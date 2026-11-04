@@ -6,6 +6,7 @@ import {composeFullPttOnExistingApi} from '../full_ptt_api_composition.mjs';
 import {verifyPublisherTimeProof,verifyCanonicalRemapProof} from './time_authority.mjs';
 import {mountTodayPublisherOnCombinedApi} from './today/today-private-post.mjs';
 import {mountTodayCadence} from './today/cadence-refresh.mjs';
+import {mountTodayWebSubOnWorker} from './today/websub-runtime.mjs';
 
 const combined = composeFullPttOnExistingApi(createExistingApiRouter,{
   verifyAuthority: async (row,env) => verifyPublisherTimeProof(row,env),
@@ -13,4 +14,6 @@ const combined = composeFullPttOnExistingApi(createExistingApiRouter,{
     verifyCanonicalRemapProof(row,sourceIdentity,env)
 });
 
-export default mountTodayCadence(mountTodayPublisherOnCombinedApi(combined));
+export default mountTodayWebSubOnWorker(
+  mountTodayCadence(mountTodayPublisherOnCombinedApi(combined))
+);

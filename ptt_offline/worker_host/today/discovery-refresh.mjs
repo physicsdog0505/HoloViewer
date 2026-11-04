@@ -51,6 +51,37 @@ async function fetchFeed(channel,fetchImpl){
   return entries(xml).filter(x=>x.channel_id===channel.id);
 }
 
+export async function reconcileTodayChannelsViaAtom(env,{roster,channelIds,fetchImpl=fetch,now=new Date(),limit=5}={}){
+  if(!env?.DB?.prepare||!roster?.version||!Array.isArray(roster.channels)||
+     !Array.isArray(channelIds)||!Number.isInteger(limit)||limit<1||limit>10)
+    throw Error('invalid bounded Atom reconciliation input');
+  const approved=new Map(roster.channels.map(c=>[c.id,c]));
+  const unique=[...new Set(channelIds)].filter(id=>approved.has(id)&&CHANNEL.test(id)).slice(0,limit);
+  let channels=0,feed_entries=0,discovered=0,failed=0;
+  for(const id of unique){
+    const channel=approved.get(id);
+    try{
+      const items=await fetchFeed(channel,fetchImpl);
+      channels++;
+      for(const entry of items){
+        feed_entries++;
+        const bytes=new TextEncoder().encode(
+          'feed-reconcile-v2:'+entry.channel_id+':'+entry.video_id+':'+roster.version
+        );
+        const hash=Array.from(
+          new Uint8Array(await crypto.subtle.digest('SHA-256',bytes)),
+          b=>b.toString(16).padStart(2,'0')
+        ).join('');
+        const stored=await persistEvent(env.DB,{
+          raw_sha256:hash,channel_id:entry.channel_id,video_id:entry.video_id,roster_version:roster.version
+        },{now});
+        if(stored.inserted)discovered++;
+      }
+    }catch{failed++;}
+  }
+  return {status:'bounded_atom_reconcile',channels,feed_entries,discovered,failed};
+}
+
 async function reconcileWave(db,roster,{fetchImpl,now}){
   const window=await nextReconcileWindow(db,roster,{now,limit:CHANNELS_PER_WAVE});
   const settled=await Promise.allSettled(window.selected.map(async channel=>({
