@@ -1,0 +1,83 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {DatabaseSync} from 'node:sqlite';
+import {readFileSync} from 'node:fs';
+
+import {readToday} from './worker_host/today/store.mjs';
+
+const roster='today-scope-fixture';
+const channel='UC'+'A'.repeat(22);
+const now=new Date('2026-11-05T06:30:00Z'); // 2026-11-05 14:30 Asia/Taipei
+
+function makeDb(){
+ const raw=new DatabaseSync(':memory:');
+ raw.exec(readFileSync(new URL('./worker_host/today/0002_today_canonical.sql',import.meta.url),'utf8'));
+ raw.exec(`CREATE TABLE public_catalog (
+   video_id TEXT PRIMARY KEY, channel_id TEXT, avatar_url TEXT,
+   actual_start TEXT, scheduled_start TEXT
+ )`);
+ raw.prepare(`INSERT INTO public_today_catalog_meta
+   (singleton,roster_version,last_success_at,expected_channels,scanned_channels,gap)
+   VALUES(1,?,?,1,1,0)`).run(roster,'2026-11-05T06:29:00Z');
+ raw.prepare(`INSERT INTO public_today_approved_channels
+   (channel_id,roster_version,activated_at,channel_group) VALUES(?,?,?,'hololive')`)
+   .run(channel,roster,'2026-11-05T00:00:00Z');
+ const insert=raw.prepare(`INSERT INTO public_today_canonical
+   (video_id,publisher_channel_id,roster_version,channel_group,title,channel_name,lifecycle_state,
+    lifecycle_observed_at,checked_at,scheduled_start,actual_start,actual_end,source_label,source_checksum)
+   VALUES(?,?,?,'hololive',?,'Fixture',?,?,?,?,?,?,'YouTube','fixture')`);
+ function add({id,state,observed,scheduled=null,start=null,end=null}){
+  insert.run(id,channel,roster,id,state,observed,observed,scheduled,start,end);
+ }
+ function prepared(sql,args=[]){
+  return {
+   bind(...next){return prepared(sql,next)},
+   async first(){return raw.prepare(sql).get(...args)??null},
+   async all(){return {results:raw.prepare(sql).all(...args)}}
+  };
+ }
+ return {raw,add,db:{prepare(sql){return prepared(sql)}}};
+}
+
+test('Today read scopes ended to Taipei day while preserving cross-midnight and live/upcoming eligibility',async()=>{
+ const fixture=makeDb();
+ fixture.add({
+  id:'todayended1',state:'ended',observed:'2026-11-05T05:10:00Z',
+  start:'2026-11-05T03:00:00Z',end:'2026-11-05T05:00:00Z'
+ });
+ fixture.add({
+  id:'crossnight1',state:'ended',observed:'2026-11-05T00:20:00Z',
+  start:'2026-11-04T15:30:00Z',end:'2026-11-04T16:10:00Z'
+ });
+ fixture.add({
+  id:'oldended001',state:'ended',observed:'2026-11-05T05:30:00Z',
+  start:'2026-08-08T12:00:00Z',end:'2026-08-08T14:00:00Z'
+ });
+ fixture.add({
+  id:'overlong001',state:'ended',observed:'2026-11-05T05:40:00Z',
+  start:'2026-11-03T15:00:00Z',end:'2026-11-04T17:00:00Z'
+ });
+ fixture.add({
+  id:'livestream1',state:'live',observed:'2026-11-05T06:20:00Z',
+  start:'2026-11-04T15:30:00Z'
+ });
+ fixture.add({
+  id:'upcoming001',state:'upcoming',observed:'2026-11-05T06:20:00Z',
+  scheduled:'2026-11-05T09:00:00Z'
+ });
+ try{
+  const result=await readToday(fixture.db,{day:'2026-11-05',now});
+  const byId=new Map(result.streams.map(row=>[row.video_id,row]));
+  assert.equal(byId.get('todayended1')?.lifecycle_state,'ended');
+  assert.equal(byId.get('crossnight1')?.lifecycle_state,'ended');
+  assert.equal(byId.has('oldended001'),false);
+  assert.equal(byId.has('overlong001'),false);
+  assert.equal(byId.get('livestream1')?.lifecycle_state,'live');
+  assert.equal(byId.get('upcoming001')?.lifecycle_state,'upcoming');
+  assert.deepEqual([...byId.keys()].sort(),[
+   'crossnight1','livestream1','todayended1','upcoming001'
+  ]);
+ }finally{
+  fixture.raw.close();
+ }
+});
