@@ -5,6 +5,19 @@ const ID=/^[A-Za-z0-9_-]{11}$/;
 const CHANNEL=/^UC[A-Za-z0-9_-]{22}$/;
 
 function iso(x){return x?new Date(x).toISOString().replace(/\.\d{3}Z$/,'Z'):null;}
+function same(a,b){return (a??null)===(b??null);}
+function sameLifecycleFacts(base,evidence){
+  return base.publisher_channel_id===evidence.channel_id &&
+    base.roster_version===evidence.roster_version &&
+    base.channel_group===evidence.group &&
+    base.title===evidence.title &&
+    (base.channel_name??'')===(evidence.channel_name??'') &&
+    base.lifecycle_state===evidence.lifecycle_state &&
+    same(base.scheduled_start,evidence.scheduled_start) &&
+    same(base.actual_start,evidence.actual_start) &&
+    same(base.actual_end,evidence.actual_end) &&
+    base.source_label===evidence.source_label;
+}
 
 export async function refreshKnownTodayLifecycle(env,{fetchImpl=fetch,now=new Date(),limit=50}={}){
   if(env?.TODAY_CADENCE_ENABLED!=='true')return {status:'disabled',requests:0,updated:0};
@@ -12,15 +25,15 @@ export async function refreshKnownTodayLifecycle(env,{fetchImpl=fetch,now=new Da
   if(!Number.isInteger(limit)||limit<1||limit>50)throw Error('invalid lifecycle refresh limit');
 
   const got=await env.DB.prepare(`
-    SELECT video_id,publisher_channel_id,roster_version,channel_group,title,channel_name,lifecycle_observed_at,
-      scheduled_start,actual_start,actual_end,
+    SELECT video_id,publisher_channel_id,roster_version,channel_group,title,channel_name,lifecycle_state,
+      lifecycle_observed_at,checked_at,scheduled_start,actual_start,actual_end,source_label,
       EXISTS(
         SELECT 1 FROM public_today_websub_events e
         WHERE e.video_id=public_today_canonical.video_id AND e.status='processed'
       ) AS from_discovery
     FROM public_today_canonical
     WHERE lifecycle_state!='ended'
-    ORDER BY lifecycle_observed_at ASC,video_id ASC
+    ORDER BY checked_at ASC,video_id ASC
     LIMIT ?`).bind(limit).all();
   const rows=got.results??[];
   const ids=rows.map(r=>r.video_id).filter(id=>ID.test(id??''));
@@ -41,6 +54,7 @@ export async function refreshKnownTodayLifecycle(env,{fetchImpl=fetch,now=new Da
   const expected=new Map(rows.map(r=>[r.video_id,r]));
   const observed_at=now.toISOString().replace(/\.\d{3}Z$/,'Z');
   let updated=0,missing=0,removed_non_live=0;
+  const unchangedIds=[];
 
   for(const id of ids){
     const base=expected.get(id),v=byId.get(id),s=v?.snippet,d=v?.liveStreamingDetails??{};
@@ -58,7 +72,7 @@ export async function refreshKnownTodayLifecycle(env,{fetchImpl=fetch,now=new Da
     }
     const lifecycle=actualEnd?'ended':s.liveBroadcastContent==='live'?'live':
       s.liveBroadcastContent==='upcoming'?'upcoming':actualStart?'live':'unknown';
-    await writeEvidence(env.DB,{
+    const evidence={
       video_id:id,
       channel_id:base.publisher_channel_id,
       roster_version:base.roster_version,
@@ -71,10 +85,34 @@ export async function refreshKnownTodayLifecycle(env,{fetchImpl=fetch,now=new Da
       actual_start:actualStart,
       actual_end:actualEnd,
       source_label:'YouTube'
-    });
-    updated++;
+    };
+
+    if(sameLifecycleFacts(base,evidence)){
+      unchangedIds.push(id);
+      continue;
+    }
+
+    const result=await writeEvidence(env.DB,evidence);
+    if(result.changed)updated++;
   }
-  return {status:'refreshed',requests:1,selected:ids.length,updated,missing,removed_non_live};
+
+  if(unchangedIds.length){
+    const placeholders=unchangedIds.map(()=>'?').join(',');
+    await env.DB.prepare(`UPDATE public_today_canonical
+      SET checked_at=?
+      WHERE video_id IN (${placeholders})`)
+      .bind(observed_at,...unchangedIds).run();
+  }
+
+  return {
+    status:'refreshed',
+    requests:1,
+    selected:ids.length,
+    updated,
+    unchanged:unchangedIds.length,
+    missing,
+    removed_non_live
+  };
 }
 
 export function shouldRunLifecycleRefresh(now){
