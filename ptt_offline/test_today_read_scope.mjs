@@ -14,6 +14,7 @@ function makeDb(){
  let todaySql='';
  let todayArgs=[];
  raw.exec(readFileSync(new URL('./worker_host/today/0002_today_canonical.sql',import.meta.url),'utf8'));
+ raw.exec(readFileSync(new URL('./worker_host/today/0004_today_read_indexes.sql',import.meta.url),'utf8'));
  raw.exec(`CREATE TABLE public_catalog (
    video_id TEXT PRIMARY KEY, channel_id TEXT, avatar_url TEXT,
    actual_start TEXT, scheduled_start TEXT
@@ -90,7 +91,9 @@ test('Today read scopes ended to Taipei day while preserving cross-midnight and 
    'crossnight1','livestream1','todayended1','upcoming001'
   ]);
   const plan=fixture.todayPlan().map(row=>String(row.detail));
-  assert.equal(plan.some(detail=>detail.includes('public_today_canonical_state')),true,plan.join('\n'));
+  assert.equal(plan.some(detail=>detail.includes('public_today_canonical_ended_at')),true,plan.join('\n'));
+  assert.equal(plan.some(detail=>detail.includes('public_today_canonical_started_at')),true,plan.join('\n'));
+  assert.equal(plan.some(detail=>detail.includes('public_today_canonical_scheduled_at')),true,plan.join('\n'));
   assert.equal(plan.some(detail=>detail==='SCAN public_today_canonical'),false,plan.join('\n'));
  }finally{
   fixture.raw.close();

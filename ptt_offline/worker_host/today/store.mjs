@@ -146,33 +146,43 @@ export async function readToday(db,{day,limit=200,offset=0,now=new Date(),profil
   const start=new Date(requestedStart.getTime()-(overnight?86400000:0)).toISOString().replace(/\.\d{3}Z$/,'Z');
   // Profile table is a separate owner-approved migration; legacy SQL remains
   // unchanged until that table is proven available and explicitly enabled.
-  const profileExpr=profileTableEnabled?`(SELECT p.avatar_url FROM public_today_channel_profiles p WHERE p.channel_id=public_today_canonical.publisher_channel_id AND p.roster_version=ac.roster_version)`:null;
+  const profileExpr=profileTableEnabled?`(SELECT p.avatar_url FROM public_today_channel_profiles p WHERE p.channel_id=c.publisher_channel_id AND p.roster_version=ac.roster_version)`:null;
   // A fresh observation is lifecycle evidence, not proof that an ended stream
   // belongs to this day. Ended rows use fixed Taipei-day bounds plus at most
   // one previous local day of cross-midnight carry. Non-ended eligibility keeps
   // the existing observation/start/overnight freshness window unchanged.
-  const rows=await db.prepare(`SELECT public_today_canonical.*,
-    ${profileExpr?`COALESCE(${profileExpr},`:''}(SELECT c.avatar_url FROM public_catalog c
-       WHERE c.channel_id=public_today_canonical.publisher_channel_id AND c.avatar_url IS NOT NULL
-       ORDER BY COALESCE(c.actual_start,c.scheduled_start) DESC,c.video_id DESC LIMIT 1)${profileExpr?')':''} AS trusted_channel_avatar
-    FROM public_today_canonical
-    JOIN public_today_approved_channels ac
-      ON ac.channel_id=public_today_canonical.publisher_channel_id AND ac.roster_version=?
-    WHERE (lifecycle_state='ended' AND (
-          (actual_end>=? AND actual_end<? AND COALESCE(actual_start,scheduled_start,actual_end)>=?)
-          OR (actual_start>=? AND actual_start<?)
-          OR (actual_start IS NULL AND scheduled_start>=? AND scheduled_start<?))
-      OR lifecycle_state IN ('unknown','upcoming','live') AND (
+  const rows=await db.prepare(`WITH eligible(video_id) AS (
+      SELECT video_id FROM public_today_canonical
+       WHERE lifecycle_state='ended' AND actual_end>=? AND actual_end<?
+         AND COALESCE(actual_start,scheduled_start,actual_end)>=?
+      UNION
+      SELECT video_id FROM public_today_canonical
+       WHERE lifecycle_state='ended' AND actual_start>=? AND actual_start<?
+      UNION
+      SELECT video_id FROM public_today_canonical
+       WHERE lifecycle_state='ended' AND actual_start IS NULL AND scheduled_start>=? AND scheduled_start<?
+      UNION
+      SELECT video_id FROM public_today_canonical
+       WHERE lifecycle_state IN ('unknown','upcoming','live') AND (
           (lifecycle_observed_at>=? AND lifecycle_observed_at<?)
           OR (scheduled_start>=? AND scheduled_start<?)
           OR (actual_start>=? AND actual_start<?)
           OR (actual_end>=? AND actual_end<?)
-          OR (lifecycle_state='live' AND actual_start<? AND actual_end IS NULL AND lifecycle_observed_at>=?)))
-    ORDER BY lifecycle_observed_at DESC,video_id DESC LIMIT ? OFFSET ?`)
-    .bind(coverage?.roster_version??'',
-      dayStart,dayEnd,carryStart,dayStart,dayEnd,dayStart,dayEnd,
+          OR (lifecycle_state='live' AND actual_start<? AND actual_end IS NULL AND lifecycle_observed_at>=?))
+    )
+    SELECT c.*,
+    ${profileExpr?`COALESCE(${profileExpr},`:''}(SELECT catalog.avatar_url FROM public_catalog catalog
+       WHERE catalog.channel_id=c.publisher_channel_id AND catalog.avatar_url IS NOT NULL
+       ORDER BY COALESCE(catalog.actual_start,catalog.scheduled_start) DESC,catalog.video_id DESC LIMIT 1)${profileExpr?')':''} AS trusted_channel_avatar
+    FROM eligible e
+    JOIN public_today_canonical c ON c.video_id=e.video_id
+    JOIN public_today_approved_channels ac
+      ON ac.channel_id=c.publisher_channel_id AND ac.roster_version=?
+    ORDER BY c.lifecycle_observed_at DESC,c.video_id DESC LIMIT ? OFFSET ?`)
+    .bind(dayStart,dayEnd,carryStart,dayStart,dayEnd,dayStart,dayEnd,
       start,dayEnd,start,dayEnd,start,dayEnd,start,dayEnd,dayEnd,
-      new Date(Date.parse(start)-86400000).toISOString().replace(/\.\d{3}Z$/,'Z'),limit+1,offset).all();
+      new Date(Date.parse(start)-86400000).toISOString().replace(/\.\d{3}Z$/,'Z'),
+      coverage?.roster_version??'',limit+1,offset).all();
   const truncated=(rows.results??[]).length>limit;
   const nowStamp=now.toISOString().replace(/\.\d{3}Z$/,'Z');
   const last=coverage?.last_success_at??null,age=last?Date.parse(nowStamp)-Date.parse(last):NaN;
