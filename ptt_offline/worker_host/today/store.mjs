@@ -162,7 +162,7 @@ export async function readToday(db,{day,limit=200,offset=0,now=new Date(),profil
           (actual_end>=? AND actual_end<? AND COALESCE(actual_start,scheduled_start,actual_end)>=?)
           OR (actual_start>=? AND actual_start<?)
           OR (actual_start IS NULL AND scheduled_start>=? AND scheduled_start<?))
-      OR lifecycle_state!='ended' AND (
+      OR lifecycle_state IN ('unknown','upcoming','live') AND (
           (lifecycle_observed_at>=? AND lifecycle_observed_at<?)
           OR (scheduled_start>=? AND scheduled_start<?)
           OR (actual_start>=? AND actual_start<?)

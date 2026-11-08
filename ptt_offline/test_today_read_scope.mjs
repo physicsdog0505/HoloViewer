@@ -11,6 +11,8 @@ const now=new Date('2026-11-05T06:30:00Z'); // 2026-11-05 14:30 Asia/Taipei
 
 function makeDb(){
  const raw=new DatabaseSync(':memory:');
+ let todaySql='';
+ let todayArgs=[];
  raw.exec(readFileSync(new URL('./worker_host/today/0002_today_canonical.sql',import.meta.url),'utf8'));
  raw.exec(`CREATE TABLE public_catalog (
    video_id TEXT PRIMARY KEY, channel_id TEXT, avatar_url TEXT,
@@ -33,10 +35,20 @@ function makeDb(){
   return {
    bind(...next){return prepared(sql,next)},
    async first(){return raw.prepare(sql).get(...args)??null},
-   async all(){return {results:raw.prepare(sql).all(...args)}}
+   async all(){
+    if(sql.includes('FROM public_today_canonical')){
+     todaySql=sql;
+     todayArgs=args;
+    }
+    return {results:raw.prepare(sql).all(...args)};
+   }
   };
  }
- return {raw,add,db:{prepare(sql){return prepared(sql)}}};
+ return {
+  raw,add,
+  db:{prepare(sql){return prepared(sql)}},
+  todayPlan(){return raw.prepare('EXPLAIN QUERY PLAN '+todaySql).all(...todayArgs)}
+ };
 }
 
 test('Today read scopes ended to Taipei day while preserving cross-midnight and live/upcoming eligibility',async()=>{
@@ -77,6 +89,9 @@ test('Today read scopes ended to Taipei day while preserving cross-midnight and 
   assert.deepEqual([...byId.keys()].sort(),[
    'crossnight1','livestream1','todayended1','upcoming001'
   ]);
+  const plan=fixture.todayPlan().map(row=>String(row.detail));
+  assert.equal(plan.some(detail=>detail.includes('public_today_canonical_state')),true,plan.join('\n'));
+  assert.equal(plan.some(detail=>detail==='SCAN public_today_canonical'),false,plan.join('\n'));
  }finally{
   fixture.raw.close();
  }
