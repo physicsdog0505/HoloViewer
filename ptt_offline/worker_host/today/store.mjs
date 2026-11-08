@@ -136,7 +136,8 @@ function consumerRow(row,nowStamp,supportColors){
  if(!video_id||!channel_id)return null;
  const color=supportColorFor(channel_id,supportColors);
  const observed=consumerTime(row.lifecycle_observed_at);
- const age=observed?Date.parse(nowStamp)-Date.parse(observed):NaN;
+ const checked=consumerTime(row.checked_at);
+ const age=checked?Date.parse(nowStamp)-Date.parse(checked):NaN;
  const fresh=Number.isFinite(age)&&age>=0&&age<=1200000;
  const state=consumerLifecycle(row.lifecycle_state);
  const lifecycle_state=state==='ended'&&consumerTime(row.actual_end)?'ended':!fresh?'stale':
@@ -185,11 +186,11 @@ export async function readToday(db,{day,limit=200,offset=0,now=new Date(),profil
       UNION
       SELECT video_id FROM public_today_canonical
        WHERE lifecycle_state IN ('unknown','upcoming','live') AND (
-          (lifecycle_observed_at>=? AND lifecycle_observed_at<?)
+          (checked_at>=? AND checked_at<?)
           OR (scheduled_start>=? AND scheduled_start<?)
           OR (actual_start>=? AND actual_start<?)
           OR (actual_end>=? AND actual_end<?)
-          OR (lifecycle_state='live' AND actual_start<? AND actual_end IS NULL AND lifecycle_observed_at>=?))
+          OR (lifecycle_state='live' AND actual_start<? AND actual_end IS NULL AND checked_at>=?))
     )
     SELECT c.*,
     ${profileExpr?`COALESCE(${profileExpr},`:''}(SELECT catalog.avatar_url FROM public_catalog catalog

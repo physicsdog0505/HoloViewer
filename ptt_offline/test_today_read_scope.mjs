@@ -29,8 +29,8 @@ function makeDb(){
    (video_id,publisher_channel_id,roster_version,channel_group,title,channel_name,lifecycle_state,
     lifecycle_observed_at,checked_at,scheduled_start,actual_start,actual_end,source_label,source_checksum)
    VALUES(?,?,?,'hololive',?,'Fixture',?,?,?,?,?,?,'YouTube','fixture')`);
- function add({id,state,observed,scheduled=null,start=null,end=null}){
-  insert.run(id,channel,roster,id,state,observed,observed,scheduled,start,end);
+ function add({id,state,observed,checked=observed,scheduled=null,start=null,end=null}){
+  insert.run(id,channel,roster,id,state,observed,checked,scheduled,start,end);
  }
  function prepared(sql,args=[]){
   return {
@@ -51,6 +51,35 @@ function makeDb(){
   todayPlan(){return raw.prepare('EXPLAIN QUERY PLAN '+todaySql).all(...todayArgs)}
  };
 }
+
+
+
+test('fresh checked_at keeps live visible when lifecycle observation is old',async()=>{
+ const fixture=makeDb();
+ const testNow=new Date('2026-11-05T08:00:00Z');
+
+ fixture.add({
+  id:'freshcheck1',
+  state:'live',
+  observed:'2026-11-05T06:00:00Z',
+  checked:'2026-11-05T07:55:00Z',
+  start:'2026-11-05T06:00:00Z'
+ });
+
+ try{
+  const result=await readToday(fixture.db,{day:'2026-11-05',now:testNow});
+  const stream=result.streams.find(row=>row.video_id==='freshcheck1');
+
+  assert.ok(stream,'fresh checked_at live stream must remain visible');
+  assert.equal(stream.lifecycle_state,'live');
+  assert.equal(stream.stale,false);
+
+  // Durable fact timestamp remains the old lifecycle observation.
+  assert.equal(stream.observed_at,'2026-11-05T06:00:00Z');
+ }finally{
+  fixture.raw.close();
+ }
+});
 
 test('Today read scopes ended to Taipei day while preserving cross-midnight and live/upcoming eligibility',async()=>{
  const fixture=makeDb();
