@@ -271,7 +271,7 @@ class PublicSmokeTests(unittest.TestCase):
         self.assertIn("function archiveObjectRange(item)", js)
         self.assertIn("crypto.subtle.digest('SHA-256',buffer)", js)
         self.assertIn("const fetchStartMs=vodPttFetchStartMs(context)??startMs", js)
-        self.assertIn("occurred>=rangeStart&&occurred<rangeEnd", js)
+        self.assertIn("occurred>=rangeStart&&occurred<playbackEnd", js)
         self.assertIn("row?.source_record_key||row?.push_id", js)
         self.assertIn("Number.isInteger(row?.floor)&&row.floor>0", js)
         self.assertIn("async function loadPttDayWindowRows(day,startMs,endMs)", js)

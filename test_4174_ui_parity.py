@@ -502,7 +502,7 @@ class ParityContract(unittest.TestCase):
         self.assertIn("const fetchStartMs=vodPttFetchStartMs(context)??startMs",viewer)
         self.assertIn("const days=archiveCoverageDays(fetchStartMs,endMs)",viewer)
         self.assertIn("const source=archiveSourceForMonth(month)",viewer)
-        self.assertIn("occurred>=rangeStart&&occurred<rangeEnd",viewer)
+        self.assertIn("occurred>=rangeStart&&occurred<playbackEnd",viewer)
         self.assertIn("row?.source_record_key||row?.push_id",viewer)
         self.assertIn("Number.isInteger(row?.floor)&&row.floor>0",viewer)
         self.assertIn("資料可能不完整",viewer)
@@ -535,7 +535,7 @@ class ParityContract(unittest.TestCase):
         self.assertIn("const VOD_PTT_HISTORY_PAGE_CAP=20;",viewer)
         self.assertIn("async function loadCoverageDrivenVodPtt(context,token)",viewer)
         self.assertIn("const fetchStartMs=vodPttFetchStartMs(context)??startMs",viewer)
-        self.assertIn("occurred>=rangeStart&&occurred<rangeEnd",viewer)
+        self.assertIn("occurred>=rangeStart&&occurred<playbackEnd",viewer)
         self.assertIn("[window.videoId,window.start,window.end,window.anchorSource,window.scheduledStart||'']",viewer)
         self.assertIn("await loadCoverageDrivenVodPtt(pttContext,token)",viewer)
         self.assertIn("Archive + D1 · ⚠ 尚未完成封存",viewer)
@@ -678,7 +678,8 @@ process.stdout.write(JSON.stringify({
 
         self.assertIn("const fetchStartMs=vodPttFetchStartMs(context)??startMs",viewer)
         self.assertIn("archiveObjectPlan([{source,manifest}],rangeStart,rangeEnd)",viewer)
-        self.assertIn("occurred>=rangeStart&&occurred<rangeEnd",viewer)
+        self.assertIn("rows.push(...archiveRowsInPlaybackWindow(pushes,rangeStart,playbackEnd))",viewer)
+        self.assertIn("occurred>=rangeStart&&occurred<playbackEnd",viewer)
         self.assertIn("const coverageStatus=archiveDayCoverageStatus(manifest,day)",viewer)
         self.assertNotIn("archiveHourKey(",viewer)
         self.assertNotIn("archiveHourKeys(",viewer)
@@ -697,6 +698,51 @@ process.stdout.write(JSON.stringify({
         self.assertIn("Archive 尚未 COMPLETE，不能宣稱這段真正沒有推文",viewer)
         self.assertIn("VOD PTT · UNKNOWN / UNAVAILABLE",viewer)
 
+    def test_historical_ptt_thread_rows_cross_midnight_in_actual_time_order(self):
+        viewer=(ROOT/'site/assets/viewer-standalone.js').read_text(encoding='utf-8')
+        filter_start=viewer.index("function archiveRowsInPlaybackWindow(rows,rangeStart,playbackEnd){")
+        filter_end=viewer.index("async function resolveCoverageDrivenVodPtt(context){",filter_start)
+        filter_helper=viewer[filter_start:filter_end]
+        row_start=viewer.index("function archiveRowIdentity(row){")
+        row_end=viewer.index("function archiveObjectPlan(archives,startMs,endMs){",row_start)
+        row_helpers=viewer[row_start:row_end]
+        visible_start=viewer.index("function buildVodPttPresentationTimes(rows){")
+        visible_end=viewer.index("function setVodPttRows(rows){",visible_start)
+        visible_helpers=viewer[visible_start:visible_end]
+        script=r"""
+FILTER_HELPER
+ROW_HELPERS
+VISIBLE_HELPERS
+const rows=[
+ {source_record_key:'night:3',aid:'night',source_line:3,content:'00:00',occurred_at:'2023-12-31T16:00:00Z'},
+ {source_record_key:'night:1',aid:'night',source_line:1,content:'23:58',occurred_at:'2023-12-31T15:58:00Z'},
+ {source_record_key:'night:4',aid:'night',source_line:4,content:'00:01',occurred_at:'2023-12-31T16:01:00Z'},
+ {source_record_key:'night:2',aid:'night',source_line:2,content:'23:59',occurred_at:'2023-12-31T15:59:00Z'}
+];
+const selected=archiveRowsInPlaybackWindow(
+ rows,Date.parse('2023-12-31T15:58:00Z'),Date.parse('2023-12-31T16:02:00Z')
+);
+const sorted=dedupeArchiveRows(selected);
+const times=buildVodPttPresentationTimes(sorted);
+process.stdout.write(JSON.stringify({
+ order:sorted.map(row=>row.content),
+ at2359:vodPttVisibleCountAt(sorted,Date.parse('2023-12-31T15:59:00Z'),times),
+ at0000:vodPttVisibleCountAt(sorted,Date.parse('2023-12-31T16:00:00Z'),times),
+ at0001:vodPttVisibleCountAt(sorted,Date.parse('2023-12-31T16:01:00Z'),times),
+ sameDayOnly:archiveRowsInPlaybackWindow(
+  rows,Date.parse('2023-12-31T15:58:00Z'),Date.parse('2023-12-31T16:00:00Z')
+ ).map(row=>row.content)
+}));
+""".replace("FILTER_HELPER",filter_helper).replace("ROW_HELPERS",row_helpers).replace("VISIBLE_HELPERS",visible_helpers)
+        result=subprocess.run(["node","-e",script],check=True,capture_output=True,text=True)
+        payload=json.loads(result.stdout)
+        self.assertEqual(payload["order"],["23:58","23:59","00:00","00:01"])
+        self.assertEqual(payload["at2359"],2)
+        self.assertEqual(payload["at0000"],3)
+        self.assertEqual(payload["at0001"],4)
+        self.assertEqual(payload["sameDayOnly"],["23:58","23:59"])
+        self.assertIn("resolveArchiveDaySlice(day,rangeStart,rangeEnd,endMs)",viewer)
+
     def test_historical_ptt_archive_transport_is_read_only(self):
         viewer=(ROOT/'site/assets/viewer-standalone.js').read_text(encoding='utf-8')
         archive=viewer.split("const archiveManifestCache=new Map();",1)[1].split("function taipeiDayStartMs(day){",1)[0]
@@ -708,7 +754,7 @@ process.stdout.write(JSON.stringify({
     def test_vod_ptt_source_selection_is_coverage_driven_per_taipei_day(self):
         viewer=(ROOT/'site/assets/viewer-standalone.js').read_text(encoding='utf-8')
         self.assertIn("function archiveDayCoverageStatus(manifest,day)",viewer)
-        self.assertIn("async function resolveArchiveDaySlice(day,rangeStart,rangeEnd)",viewer)
+        self.assertIn("async function resolveArchiveDaySlice(day,rangeStart,rangeEnd,playbackEnd=rangeEnd)",viewer)
         self.assertIn("async function resolveCoverageDrivenVodPtt(context)",viewer)
         self.assertIn("const days=archiveCoverageDays(fetchStartMs,endMs);",viewer)
         self.assertIn("if(!archive||archive.coverageStatus!=='COMPLETE')",viewer)
