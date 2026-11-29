@@ -1989,7 +1989,7 @@ function archiveDayCoverageStatus(manifest,day){
  const status=String(row?.coverage_status||'MISSING');
  return ['COMPLETE','PARTIAL','MISSING','UNKNOWN'].includes(status)?status:'UNKNOWN';
 }
-async function resolveArchiveDaySlice(day,rangeStart,rangeEnd){
+async function resolveArchiveDaySlice(day,rangeStart,rangeEnd,playbackEnd=rangeEnd){
  const month=String(day||'').slice(0,7);
  const source=archiveSourceForMonth(month);
  if(!source)throw archiveUnavailableError('歷史 PTT 月份來源未設定：'+month);
@@ -2002,10 +2002,7 @@ async function resolveArchiveDaySlice(day,rangeStart,rangeEnd){
    const rows=[];
    for(const entry of plan){
     const pushes=await fetchArchiveObject(entry.source,entry.item);
-    for(const row of pushes){
-     const occurred=Date.parse(String(row?.occurred_at||''));
-     if(Number.isFinite(occurred)&&occurred>=rangeStart&&occurred<rangeEnd)rows.push(row);
-    }
+    rows.push(...archiveRowsInPlaybackWindow(pushes,rangeStart,playbackEnd));
    }
    return {day,source,coverageStatus,rows:dedupeArchiveRows(rows),
            objectRequests:plan.map(entry=>entry.source.base+'/'+entry.item.key)};
@@ -2019,6 +2016,12 @@ async function resolveArchiveDaySlice(day,rangeStart,rangeEnd){
   }
  }
  throw lastError||archiveUnavailableError('歷史 PTT '+day+' 無法讀取');
+}
+function archiveRowsInPlaybackWindow(rows,rangeStart,playbackEnd){
+ return (Array.isArray(rows)?rows:[]).filter(row=>{
+  const occurred=Date.parse(String(row?.occurred_at||''));
+  return Number.isFinite(occurred)&&occurred>=rangeStart&&occurred<playbackEnd;
+ });
 }
 async function resolveCoverageDrivenVodPtt(context){
  const startMs=Date.parse(String(context?.start||'')),endMs=Date.parse(String(context?.end||''));
@@ -2035,7 +2038,7 @@ async function resolveCoverageDrivenVodPtt(context){
   const rangeEnd=Math.min(endMs,nextStart);
   if(rangeEnd<=rangeStart)continue;
   let archive=null,archiveError=null,d1=null,d1Error=null;
-  try{archive=await resolveArchiveDaySlice(day,rangeStart,rangeEnd)}
+  try{archive=await resolveArchiveDaySlice(day,rangeStart,rangeEnd,endMs)}
   catch(error){archiveError=error}
   if(!archive||archive.coverageStatus!=='COMPLETE'){
    try{d1=await loadPttDayWindowRows(day,rangeStart,rangeEnd)}
