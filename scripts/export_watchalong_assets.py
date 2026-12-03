@@ -132,6 +132,21 @@ SESSIONS: tuple[dict[str, Any], ...] = (
         "public_episode_start": 15,
         "pending_confirmation_count": 29,
     },
+    {
+        "master": "lZxkWmkIE3s",
+        "day": "2026-12-03",
+        "title": "#5【初見】『無職転生 Ⅱ ~異世界行ったら本気だす~』2期 同時視聴【ホロライブ/兎田ぺこら】",
+        "transcript_base_rel": "transcript_corpus/youtube/lZxkWmkIE3s/transcripts/8f01b95bb03092302d970b4e16fd070b6955f13e0853703414c2c167f9e7d856",
+        "transcript_id": "8f01b95bb03092302d970b4e16fd070b6955f13e0853703414c2c167f9e7d856",
+        "transcript_hash": "7c65daa08585a1802f12f3ce4d0df1c4a0118fe40739307b779d6f4be7ed7ee9",
+        "cue_count": 1611,
+        "translation_kind": "corpus-artifact",
+        "translation_id": "6d045285a3a5bfb366856c28661c3fa0ef33dd594ba3a8d5bd2284b20679c9bb",
+        "translation_rel": "transcript_corpus/youtube/lZxkWmkIE3s/translations/6d045285a3a5bfb366856c28661c3fa0ef33dd594ba3a8d5bd2284b20679c9bb.json",
+        "translation_quality": "antigravity-owner-complete",
+        "public_episode_start": 20,
+        "pending_confirmation_count": 0,
+    },
 )
 
 
