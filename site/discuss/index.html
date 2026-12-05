@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>討論／問題回報 · HoloDocchi</title>
+<link rel="stylesheet" href="/assets/shared-shell.css">
+<link rel="stylesheet" href="/assets/discuss.css">
+</head>
+<body>
+<aside class="client-rail" aria-label="主要功能">
+  <a class="rail-brand" href="/" aria-label="HoloDocchi 首頁"><span class="rail-icon">H</span><span class="rail-label">HoloDocchi</span></a>
+  <nav class="rail-nav">
+    <a href="/"><span class="rail-icon">今</span><span class="rail-label">今日直播</span></a>
+    <a href="/history"><span class="rail-icon">史</span><span class="rail-label">歷史直播</span></a>
+    <a href="/watchalong"><span class="rail-icon">視</span><span class="rail-label">同時視聽</span></a>
+    <a href="/daily/"><span class="rail-icon">報</span><span class="rail-label">Docchi News</span></a>
+    <a href="/custom-view"><span class="rail-icon">自</span><span class="rail-label">自訂觀看</span></a>
+    <a href="/collab"><span class="rail-icon" aria-hidden="true"></span><span class="rail-label">多人連動</span></a>
+    <a href="/ptt-today/"><span class="rail-icon">PTT</span><span class="rail-label">PTT 今日專串</span></a>
+    <a href="/discuss/" class="active" aria-current="page"><span class="rail-icon">論</span><span class="rail-label">討論／問題回報</span></a>
+  </nav>
+</aside>
+
+<nav class="mobile-bottom-dock" aria-label="手機主要功能">
+  <a data-mobile-dock-route="home" href="/" aria-label="今日直播">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5M5.5 10.5V20h13v-9.5M9.5 20v-5h5v5"/></svg>
+  </a>
+  <a data-mobile-dock-route="history" href="/history" aria-label="歷史直播">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 8v4l3 2"/></svg>
+  </a>
+  <a href="/daily/" aria-label="Docchi News 日報"><span>報</span></a>
+  <a href="/discuss/" class="active" aria-current="page" aria-label="討論／問題回報"><span>論</span></a>
+</nav>
+
+<header class="client-topbar">
+  <button id="mobileNavButton" class="mobile-nav-button" type="button" aria-expanded="false" aria-controls="mobileNav" aria-label="開啟導覽">☰</button>
+  <a class="mobile-top-brand" href="/">HoloDocchi</a>
+  <div id="page-title" class="top-status">討論／問題回報</div>
+</header>
+
+<div id="mobileNav" class="mobile-nav" hidden>
+  <a href="/">今日直播</a>
+  <a href="/history">歷史直播</a>
+  <a href="/watchalong">同時視聽</a>
+  <a href="/daily/">Docchi News</a>
+  <a href="/custom-view">自訂觀看</a>
+  <a href="/collab">多人連動</a>
+  <a href="/ptt-today/">PTT 今日專串</a>
+  <a href="/discuss/" class="active" aria-current="page">討論／問題回報</a>
+</div>
+
+<main class="client-main">
+  <div class="discuss-shell">
+    <header class="discuss-head">
+      <div>
+        <h1>討論／問題回報專串</h1>
+        <p class="discuss-subtitle" id="discussMeta">免登入純文字推文 · 台灣時間（UTC+8） · 官方回覆會顯示「站方」標記</p>
+      </div>
+      <div class="discuss-head-actions">
+        <button id="discussRefresh" class="subtle-action" type="button" aria-label="重新整理討論串">↻ 更新</button>
+      </div>
+    </header>
+
+    <section class="discuss-board" aria-label="討論串推文列表">
+      <div class="discuss-older-bar" id="discussOlderBar" hidden>
+        <button id="discussLoadOlder" class="discuss-older-btn" type="button">↑ 載入更早的推文</button>
+      </div>
+      <div id="discussBanner" class="discuss-banner" role="status" aria-live="polite" hidden></div>
+      <div id="discussEmpty" class="discuss-empty">正在載入討論串…</div>
+      <div id="discussList" class="discuss-pushes" role="log" aria-live="polite" hidden></div>
+      <button id="discussJumpLatest" class="discuss-jump-latest" type="button" hidden>↓ 最新推文</button>
+    </section>
+
+    <section class="discuss-composer" aria-label="發表推文或問題回報">
+      <div class="discuss-notice" id="discussNotice">
+        公開討論串：送出的暱稱與內容會公開顯示，請勿填寫個人隱私或帳號資訊。
+      </div>
+
+      <label id="discussContextWrap" class="discuss-context-opt" hidden>
+        <input id="discussContextConsent" type="checkbox">
+        <span id="discussContextLabel"></span>
+      </label>
+
+      <div class="discuss-form-row" role="group" aria-label="推文輸入區">
+        <div class="discuss-type-group" role="radiogroup" aria-label="推文類型">
+          <button type="button" class="discuss-type-btn active" data-push-type="推" aria-pressed="true">推</button>
+          <button type="button" class="discuss-type-btn" data-push-type="→" aria-pressed="false">→</button>
+        </div>
+
+        <label class="discuss-nick-field">
+          <span class="sr-only">暱稱</span>
+          <input
+            id="discussNickname"
+            type="text"
+            maxlength="24"
+            autocomplete="nickname"
+            placeholder="暱稱（必填）"
+            aria-label="暱稱"
+          >
+        </label>
+
+        <label class="discuss-body-field">
+          <span class="sr-only">推文內容</span>
+          <input
+            id="discussBody"
+            type="text"
+            maxlength="500"
+            autocomplete="off"
+            placeholder="輸入討論內容或問題回報（純文字，最多 500 字）…"
+            aria-label="推文內容"
+          >
+        </label>
+
+        <button id="discussSubmit" class="discuss-submit-btn" type="button">送出</button>
+      </div>
+
+      <div id="discussFormStatus" class="discuss-form-status" role="status" aria-live="polite"></div>
+    </section>
+  </div>
+</main>
+
+<script src="/assets/config.js"></script>
+<script src="/assets/discuss.js" defer></script>
+</body>
+</html>

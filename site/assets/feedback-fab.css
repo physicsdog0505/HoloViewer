@@ -1,0 +1,48 @@
+/* Unobtrusive bottom-right feedback shortcut for existing HoloDocchi pages. */
+.feedback-fab{
+  position:fixed;
+  right:16px;
+  bottom:16px;
+  z-index:55;
+  display:inline-flex;
+  align-items:center;
+  gap:6px;
+  padding:8px 13px;
+  border:1px solid rgba(166,87,136,.32);
+  border-radius:999px;
+  background:rgba(255,253,250,.92);
+  color:#6c3b59;
+  font-family:Inter,"Noto Sans TC","PingFang TC",system-ui,-apple-system,sans-serif;
+  font-size:13px;
+  font-weight:700;
+  text-decoration:none;
+  box-shadow:0 6px 20px rgba(52,44,36,.12);
+  backdrop-filter:blur(12px);
+  -webkit-backdrop-filter:blur(12px);
+  transition:transform .14s ease,background .14s ease,opacity .14s ease;
+}
+.feedback-fab:hover,.feedback-fab:focus-visible{
+  background:#fffdfa;
+  color:#a65788;
+  transform:translateY(-1px);
+}
+.feedback-fab-dot{
+  width:7px;
+  height:7px;
+  border-radius:50%;
+  background:#a65788;
+  flex:0 0 auto;
+}
+body.ptt-focus-mode .feedback-fab,
+body.immersive-mode .feedback-fab{
+  display:none!important;
+}
+@media(max-width:760px){
+  .feedback-fab{
+    right:12px;
+    bottom:calc(68px + env(safe-area-inset-bottom));
+    padding:6px 11px;
+    font-size:12px;
+    opacity:.9;
+  }
+}

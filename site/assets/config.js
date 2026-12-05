@@ -12,6 +12,14 @@ window.HOLOVIEWER_CONFIG = Object.freeze({
     pathTemplate: "/data/daily-digest/months/{month}.json",
     relatedClipsPathTemplate: "/data/daily-digest/{month}/{date}-related-clips.json"
   }),
+  discussion: Object.freeze({
+    enabled: true,
+    apiBase: "https://holoviewer-discussion-api.singlebagel.workers.dev",
+    messagesPath: "/api/discussion/v1/messages",
+    healthPath: "/api/health",
+    pollIntervalMs: 15000,
+    pageSize: 50
+  }),
   pttArchiveMonths: Object.freeze({
     "2023-01": Object.freeze({
       base: "https://holoviewer-ptt-static-assets-full-offline.singlebagel.workers.dev",
