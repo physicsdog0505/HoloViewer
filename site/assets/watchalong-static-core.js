@@ -71,6 +71,13 @@
   for(let i=1;i<segments.length;i++){if(hostMs>=Number(segments[i].host_start_ms))index=i;else break}
   return index;
  }
+ function sourcePlaybackExhausted(expectedSeconds,durationSeconds,sourceEnded){
+  const expected=Number(expectedSeconds),duration=Number(durationSeconds);
+  if(Number.isFinite(expected)&&Number.isFinite(duration)&&duration>0){
+   return expected>=Math.max(0,duration-0.75);
+  }
+  return Boolean(sourceEnded);
+ }
  function interSegmentGapUntil(segments,activeIndex,hostSeconds,sourceEnded){
   if(!sourceEnded||!Array.isArray(segments)||!finite(hostSeconds))return null;
   const index=Number(activeIndex);
@@ -80,5 +87,5 @@
   const hostMs=Number(hostSeconds)*1000;
   return hostMs<nextMs?nextMs/1000:null;
  }
- root.HoloViewerWatchalongStatic={manifestEntry,verifyDigest,validateEvent,segmentIndexAt,interSegmentGapUntil};
+ root.HoloViewerWatchalongStatic={manifestEntry,verifyDigest,validateEvent,segmentIndexAt,sourcePlaybackExhausted,interSegmentGapUntil};
 })(globalThis);
