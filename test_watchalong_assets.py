@@ -71,7 +71,7 @@ class WatchalongAssetTests(unittest.TestCase):
             "ZpGtQNsS0Fs": ("versions/ZpGtQNsS0Fs/0001-94fea609d39659d0349fb704206b694d584ba0289b455336a93b1ad461552559.json", "94fea609d39659d0349fb704206b694d584ba0289b455336a93b1ad461552559", 1),
             "hRrLTHudlN8": ("versions/hRrLTHudlN8/0001-a7af3317f40ddc46e95d89e81f8ef3410c955d8cd382ce529302eafa9cbd47f7.json", "a7af3317f40ddc46e95d89e81f8ef3410c955d8cd382ce529302eafa9cbd47f7", 1),
             "xQb9WBYcunk": ("versions/xQb9WBYcunk/0001-fe9d99c69a8cacbde5bbdd5ccfd07c1d8e14f8d12b88eb25428065598da1ef3a.json", "fe9d99c69a8cacbde5bbdd5ccfd07c1d8e14f8d12b88eb25428065598da1ef3a", 1),
-            "lZxkWmkIE3s": ("versions/lZxkWmkIE3s/0001-4da06d7d51033f3ad1181d088b4492bb911472fb432f5bc5d075434a93396563.json", "4da06d7d51033f3ad1181d088b4492bb911472fb432f5bc5d075434a93396563", 1),
+            "lZxkWmkIE3s": ("versions/lZxkWmkIE3s/0002-6fa82223d62f20db64da860ae7ae2c096466ba2cbffcb315b4f48f8993e5a1dd.json", "6fa82223d62f20db64da860ae7ae2c096466ba2cbffcb315b4f48f8993e5a1dd", 2),
         }
         for master, (relative_path, approved_sync_id, approval_version) in expected.items():
             event = json.loads((DATA / "events" / f"{master}.json").read_text(encoding="utf-8"))
@@ -186,24 +186,26 @@ class WatchalongAssetTests(unittest.TestCase):
         self.assertEqual(event["artifacts"]["translation"]["quality"], "gemini-web-owner-complete")
         self.assertEqual(event["artifacts"]["translation"]["pending_confirmation_count"], 29)
 
-    def test_lzxk_exports_public_episodes_20_through_24_with_reset_anchor(self):
+    def test_lzxk_exports_public_episodes_20_through_24_and_season_three_pv(self):
         event = json.loads((DATA / "events/lZxkWmkIE3s.json").read_text(encoding="utf-8"))
         self.assertEqual(event["session_day"], "2026-12-03")
         self.assertEqual(event["playlist_id"], "PL12UaAf_xzfoHafXDU3s3QbiDhKzs3QK0")
         self.assertEqual(event["playlist_start_index"], 21)
         self.assertEqual(event["public_episode_start"], 20)
         self.assertEqual([row["label"] for row in event["segments"]], [
-            "第 20 集", "第 21 集", "第 22 集", "第 23 集", "第 24 集",
+            "第 20 集", "第 21 集", "第 22 集", "第 23 集", "第 24 集", "第三季 PV1",
         ])
         self.assertEqual(event["source_video_ids"], [
-            "PgRB5ojouEk", "lfj9tSzJOYs", "DbHiya2SYjw", "VMKpeUPEXtM", "ryJNPCWBbDQ",
+            "PgRB5ojouEk", "lfj9tSzJOYs", "DbHiya2SYjw", "VMKpeUPEXtM", "ryJNPCWBbDQ", "ruw6C8fvfkk",
         ])
         self.assertEqual(
             [row["host_start_ms"] for row in event["segments"]],
-            [848759, 2332480, 3842000, 5425960, 6967800],
+            [848759, 2332480, 3842000, 5425960, 6967800, 8789880],
         )
         self.assertNotIn(3803119, [row["host_start_ms"] for row in event["segments"]])
-        self.assertEqual([row["source_start_ms"] for row in event["segments"]], [0, 0, 0, 0, 0])
+        self.assertEqual([row["source_start_ms"] for row in event["segments"]], [0, 0, 0, 0, 0, 0])
+        self.assertEqual(event["segments"][-1]["source_video_id"], "ruw6C8fvfkk")
+        self.assertEqual(event["segments"][-1]["label"], "第三季 PV1")
         self.assertEqual(
             event["artifacts"]["translation"]["artifact_id"],
             "6d045285a3a5bfb366856c28661c3fa0ef33dd594ba3a8d5bd2284b20679c9bb",
