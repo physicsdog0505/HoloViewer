@@ -145,6 +145,9 @@ SESSIONS: tuple[dict[str, Any], ...] = (
         "translation_rel": "transcript_corpus/youtube/lZxkWmkIE3s/translations/6d045285a3a5bfb366856c28661c3fa0ef33dd594ba3a8d5bd2284b20679c9bb.json",
         "translation_quality": "antigravity-owner-complete",
         "public_episode_start": 20,
+        "segment_labels": [
+            "第 20 集", "第 21 集", "第 22 集", "第 23 集", "第 24 集", "第三季 PV1",
+        ],
         "pending_confirmation_count": 0,
     },
 )
@@ -301,6 +304,13 @@ def build_event(source_root: Path, session: dict[str, Any], approved: dict[str, 
     sources = approved["source_video_ids"]
     host_starts = approved["host_start_ms"]
     source_starts = approved["source_start_ms"]
+    segment_labels = session.get("segment_labels")
+    if segment_labels is not None and (
+        not isinstance(segment_labels, list)
+        or len(segment_labels) != len(sources)
+        or any(not isinstance(value, str) or not value.strip() for value in segment_labels)
+    ):
+        raise ValueError(f"{session['master']} segment label cardinality mismatch")
 
     subtitles = [
         {
@@ -317,7 +327,11 @@ def build_event(source_root: Path, session: dict[str, Any], approved: dict[str, 
     sync_payload = [
         {
             "segment_id": f"episode-{index + 1:02d}",
-            "label": f"第 {session.get('public_episode_start', playlist_start) + index} 集",
+            "label": (
+                segment_labels[index]
+                if segment_labels is not None
+                else f"第 {session.get('public_episode_start', playlist_start) + index} 集"
+            ),
             "host_start_ms": host_start,
             "host_start_seconds": host_start / 1000,
             "source_start_ms": source_start,
