@@ -44,6 +44,7 @@ class DiscussionFrontendTests(unittest.TestCase):
         self.assertIn("before_id", js)
         self.assertIn("after_id", js)
         self.assertIn("Idempotency-Key", js)
+        self.assertIn('isLocalHost && urlParams.get("mock") === "1"', js)
 
     def test_feedback_fab_has_no_global_polling(self):
         fab_js = (REPO_ROOT / "site/assets/feedback-fab.js").read_text(encoding="utf-8")

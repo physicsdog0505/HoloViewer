@@ -10,7 +10,9 @@
   var urlParams = new URLSearchParams(window.location.search);
   var isLocalHost =
     window.location.hostname === "127.0.0.1" || window.location.hostname === "localhost";
-  var useMock = urlParams.get("mock") === "1";
+  // Mock data is a localhost-only development aid. A production query string
+  // must never replace real public discussion content with fixture messages.
+  var useMock = isLocalHost && urlParams.get("mock") === "1";
 
   var apiBase = String(cfg.apiBase || "").replace(/\/$/, "");
   if (isLocalHost && urlParams.get("apiBase")) {
