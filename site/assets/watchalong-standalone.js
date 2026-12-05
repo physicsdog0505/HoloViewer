@@ -25,6 +25,7 @@ const hostMuteToggle=document.getElementById('hostMuteToggle');
 const hostVolume=document.getElementById('hostVolume');
 const hostVolumeValue=document.getElementById('hostVolumeValue');
 const sourceStatus=document.getElementById('sourceStatus');
+const hostReplay=document.getElementById('hostReplay');
 const pttPanel=document.getElementById('pttPanel');
 const pttTitle=document.getElementById('pttTitle');
 const pttMeta=document.getElementById('pttMeta');
@@ -363,6 +364,10 @@ function saveCheckpoint(){
   return true;
  }catch{return false}
 }
+function clearSavedCheckpoint(){
+ const key=checkpointStorageKey();if(!key)return false;
+ try{localStorage.removeItem(key);return true}catch{return false}
+}
 // Share-link checkpoint generation is intentionally disabled; browser autoplay/user-gesture
 // restrictions can make a URL-restored time diverge from the actual player clock.
 function setSegmentBaseOffset(value){
@@ -427,6 +432,20 @@ function maybeApplyResume(){
  if(!seekWatchalongToHost(target)){resumePending=false;return}
  verifyResumeClock(target);
 }
+function replayHostFromStart(){
+ clearSavedCheckpoint();
+ pendingResumeSeconds=null;
+ resumeApplied=true;
+ resumePending=false;
+ if(resumeStatus)resumeStatus.textContent='';
+ clearSourceGap();
+ const positioned=seekWatchalongToHost(0);
+ if(!positioned){try{hostPlayer?.seekTo?.(0,true)}catch{}}
+ if(STATIC_EVENT_MODE&&segments.length)setSourceStandby(true);
+ if(hostReplay)hostReplay.hidden=true;
+ try{hostPlayer?.playVideo?.()}catch{}
+}
+hostReplay?.addEventListener('click',replayHostFromStart);
 function startCheckpointLoop(){
  if(checkpointTimer)return;
  checkpointTimer=setInterval(()=>{if(!document.hidden)saveCheckpoint()},5000);
@@ -742,6 +761,10 @@ function setSourceStandby(active){
  }
 }
 function onHostStateChange(event){
+ if(hostReplay){
+  if(event.data===YT.PlayerState.ENDED)hostReplay.hidden=false;
+  else if(event.data===YT.PlayerState.PLAYING||event.data===YT.PlayerState.CUED||event.data===YT.PlayerState.UNSTARTED)hostReplay.hidden=true;
+ }
  if(event.data===YT.PlayerState.PAUSED||event.data===YT.PlayerState.ENDED)saveCheckpoint();
  if(!linkedPlayback.checked||!timelineAligned||!sourcePlayer||suppressLinkedCommand)return;
  let host=null;try{host=hostPlayer?.getCurrentTime?.()}catch{}

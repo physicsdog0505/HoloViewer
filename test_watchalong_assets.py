@@ -335,6 +335,22 @@ assert.equal(core.sourcePlaybackExhausted(1.0,0,false),false);
         self.assertNotIn("playVideo()", handler)
         self.assertNotIn("seekTo(", handler)
 
+    def test_host_ended_exposes_replay_without_changing_source_end_hold(self):
+        html = (ROOT / "site/watchalong-viewer/index.html").read_text(encoding="utf-8")
+        css = (ROOT / "site/assets/watchalong-standalone.css").read_text(encoding="utf-8")
+        source = (ROOT / "site/assets/watchalong-standalone.js").read_text(encoding="utf-8")
+
+        self.assertIn('id="hostReplay"', html)
+        self.assertIn('class="host-replay"', html)
+        self.assertIn(".host-replay[hidden]{display:none}", css)
+        self.assertIn("const hostReplay=document.getElementById('hostReplay');", source)
+        self.assertIn("function replayHostFromStart()", source)
+        self.assertIn("clearSavedCheckpoint();", source)
+        self.assertIn("const positioned=seekWatchalongToHost(0);", source)
+        self.assertIn("hostPlayer?.playVideo?.()", source)
+        self.assertIn("if(event.data===YT.PlayerState.ENDED)hostReplay.hidden=false;", source)
+        self.assertIn("hostReplay?.addEventListener('click',replayHostFromStart);", source)
+
     def test_subtitle_and_danmaku_layers_are_independent(self):
         html = (ROOT / "site/watchalong-viewer/index.html").read_text(encoding="utf-8")
         source = (ROOT / "site/assets/watchalong-standalone.js").read_text(encoding="utf-8")
