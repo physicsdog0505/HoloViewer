@@ -696,17 +696,27 @@ function staticSegmentStarts(){
 function sourceGapActive(hostSeconds){
  return Number.isFinite(sourceGapUntilHostSeconds)&&Number.isFinite(hostSeconds)&&hostSeconds<sourceGapUntilHostSeconds;
 }
-function maybeLatchSourceGap(hostSeconds,sourceState){
- if(!STATIC_EVENT_MODE||!segments.length||!Number.isFinite(hostSeconds))return false;
- if(sourceGapActive(hostSeconds))return true;
+function sourcePlaybackExhausted(expectedSeconds,sourceState){
+ let duration=null;
+ try{duration=sourcePlayer?.getDuration?.()}catch{}
+ return HoloViewerWatchalongStatic.sourcePlaybackExhausted(
+  expectedSeconds,
+  duration,
+  sourceState===YT.PlayerState.ENDED
+ );
+}
+function maybeHoldExhaustedSource(hostSeconds,expectedSeconds,sourceState){
+ if(!STATIC_EVENT_MODE||!segments.length||!Number.isFinite(hostSeconds)||!Number.isFinite(expectedSeconds))return false;
+ if(!sourcePlaybackExhausted(expectedSeconds,sourceState))return false;
  const gapUntil=HoloViewerWatchalongStatic.interSegmentGapUntil(
   staticSegmentStarts(),
   activeSegmentIndex,
   hostSeconds,
-  sourceState===YT.PlayerState.ENDED
+  true
  );
- if(!Number.isFinite(gapUntil))return false;
- sourceGapUntilHostSeconds=gapUntil;
+ const finalSegment=activeSegmentIndex===segments.length-1;
+ if(Number.isFinite(gapUntil))sourceGapUntilHostSeconds=gapUntil;
+ else if(!finalSegment)return false;
  setSourceStandby(true,{rewind:false});
  return true;
 }
@@ -737,6 +747,9 @@ function onHostStateChange(event){
  let host=null;try{host=hostPlayer?.getCurrentTime?.()}catch{}
  if(Number.isFinite(host)&&sourceGapActive(host)){setSourceStandby(true,{rewind:false});return}
  if(Number.isFinite(host)&&sourceExpectedTime(host)<0){setSourceStandby(true);return}
+ const expected=Number.isFinite(host)?sourceExpectedTime(host):null;
+ let sourceState=null;try{sourceState=sourcePlayer.getPlayerState()}catch{}
+ if(Number.isFinite(host)&&maybeHoldExhaustedSource(host,expected,sourceState))return;
  setSourceStandby(false);
  try{
   suppressLinkedCommand=true;
@@ -749,7 +762,7 @@ function onSourceStateChange(event){
  let host=null;
  try{host=hostPlayer?.getCurrentTime?.()}catch{}
  if(!Number.isFinite(host))return;
- maybeLatchSourceGap(host,YT.PlayerState.ENDED);
+ maybeHoldExhaustedSource(host,sourceExpectedTime(host),YT.PlayerState.ENDED);
 }
 function youtubePlayerErrorLabel(code){
  const labels={2:'無效影片參數',5:'播放器 HTML5 錯誤',100:'影片不存在或已設為私人',101:'影片禁止嵌入',150:'影片禁止嵌入'};
@@ -806,7 +819,6 @@ function startSyncLoop(){
    const nextSegment=segmentIndexForHost(host);
    if(nextSegment>=0&&nextSegment!==activeSegmentIndex)applyStaticSegment(nextSegment,{seek:true});
   }
-  if(sourceGapActive(host)){setSourceStandby(true,{rewind:false});return}
   if(!linkedPlayback.checked||!timelineAligned){setSourceStandby(false);return}
   const expected=sourceExpectedTime(host);
   if(!Number.isFinite(expected))return;
@@ -818,7 +830,11 @@ function startSyncLoop(){
   let source,state,sourceState;
   try{source=sourcePlayer.getCurrentTime();state=hostPlayer.getPlayerState();sourceState=sourcePlayer.getPlayerState()}catch{return}
   if(!Number.isFinite(source))return;
-  if(maybeLatchSourceGap(host,sourceState))return;
+  if(sourceGapActive(host)){
+   if(sourcePlaybackExhausted(expected,sourceState)){setSourceStandby(true,{rewind:false});return}
+   clearSourceGap();
+  }
+  if(maybeHoldExhaustedSource(host,expected,sourceState))return;
   if(Math.abs(source-expected)>2.5){
    try{sourcePlayer.seekTo(expected,true)}catch{}
   }

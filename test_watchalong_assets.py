@@ -278,6 +278,11 @@ assert.equal(core.interSegmentGapUntil(segments,0,4.999,true),5);
 assert.equal(core.interSegmentGapUntil(segments,0,5.0,true),null);
 assert.equal(core.interSegmentGapUntil(segments,0,3.0,false),null);
 assert.equal(core.interSegmentGapUntil(segments,2,10.0,true),null);
+assert.equal(core.sourcePlaybackExhausted(99.0,100.0,false),false);
+assert.equal(core.sourcePlaybackExhausted(99.25,100.0,false),true);
+assert.equal(core.sourcePlaybackExhausted(105.0,100.0,false),true);
+assert.equal(core.sourcePlaybackExhausted(1.0,0,true),true);
+assert.equal(core.sourcePlaybackExhausted(1.0,0,false),false);
 """
         result = subprocess.run(
             ["node", "-e", textwrap.dedent(script)],
@@ -292,20 +297,23 @@ assert.equal(core.interSegmentGapUntil(segments,2,10.0,true),null);
     def test_watchalong_runtime_holds_source_during_inter_segment_gap(self):
         source = (ROOT / "site/assets/watchalong-standalone.js").read_text(encoding="utf-8")
         self.assertIn("let sourceGapUntilHostSeconds=null;", source)
-        self.assertIn("function maybeLatchSourceGap(hostSeconds,sourceState)", source)
+        self.assertIn("function maybeHoldExhaustedSource(hostSeconds,expectedSeconds,sourceState)", source)
         self.assertIn("sourceState===YT.PlayerState.ENDED", source)
+        self.assertIn("sourcePlayer?.getDuration?.()", source)
+        self.assertIn("const finalSegment=activeSegmentIndex===segments.length-1;", source)
         self.assertIn("setSourceStandby(true,{rewind:false});", source)
-        self.assertIn("if(sourceGapActive(host)){setSourceStandby(true,{rewind:false});return}", source)
-        self.assertIn("if(maybeLatchSourceGap(host,sourceState))return;", source)
+        self.assertIn("if(sourcePlaybackExhausted(expected,sourceState)){setSourceStandby(true,{rewind:false});return}", source)
+        self.assertIn("if(maybeHoldExhaustedSource(host,expected,sourceState))return;", source)
         self.assertIn("function clearSourceGap()", source)
         self.assertIn("clearSourceGap();\n setSourceStandby(false);\n activeSegmentIndex=index;", source)
 
         sync_start = source.index("function startSyncLoop(){")
         sync_end = source.index("function subtitleCueAt", sync_start)
         sync_body = source[sync_start:sync_end]
-        gap_guard = sync_body.index("if(sourceGapActive(host)){setSourceStandby(true,{rewind:false});return}")
+        gap_guard = sync_body.index("if(sourceGapActive(host)){")
         source_play = sync_body.index("sourcePlayer.playVideo()", gap_guard)
         self.assertLess(gap_guard, source_play)
+        self.assertIn("clearSourceGap();", sync_body[gap_guard:source_play])
 
         standby_start = source.index("function setSourceStandby(active){")
         standby_end = source.index("function onHostStateChange", standby_start)
@@ -317,7 +325,7 @@ assert.equal(core.interSegmentGapUntil(segments,2,10.0,true),null);
         source = (ROOT / "site/assets/watchalong-standalone.js").read_text(encoding="utf-8")
         self.assertIn("function onSourceStateChange(event)", source)
         self.assertIn("if(event?.data!==YT.PlayerState.ENDED)return;", source)
-        self.assertIn("maybeLatchSourceGap(host,YT.PlayerState.ENDED);", source)
+        self.assertIn("maybeHoldExhaustedSource(host,sourceExpectedTime(host),YT.PlayerState.ENDED);", source)
         self.assertIn("onStateChange:onSourceStateChange", source)
 
         handler_start = source.index("function onSourceStateChange(event)")
