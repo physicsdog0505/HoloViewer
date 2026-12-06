@@ -155,7 +155,7 @@ export async function readToday(db,{day,limit=200,offset=0,now=new Date(),profil
     throw Error('invalid canonical Today day');
   if (!Number.isInteger(limit)||limit<1||limit>200) throw Error('invalid limit');
   if (!Number.isSafeInteger(offset)||offset<0||offset>10000) throw Error('invalid offset');
-  const coverage=await db.prepare('SELECT * FROM public_today_catalog_meta WHERE singleton=1').first();
+  const coverage=await db.prepare('SELECT roster_version,last_success_at,scanned_channels,gap,checkpoint FROM public_today_catalog_meta WHERE singleton=1').first();
   // Taipei day boundaries are UTC+08:00. Scope includes this day's activity and
   // actively LIVE streams crossing midnight, but not unrelated historical rows.
   const requestedStart=new Date(day+'T00:00:00+08:00');
@@ -192,7 +192,8 @@ export async function readToday(db,{day,limit=200,offset=0,now=new Date(),profil
           OR (actual_end>=? AND actual_end<?)
           OR (lifecycle_state='live' AND actual_start<? AND actual_end IS NULL AND checked_at>=?))
     )
-    SELECT c.*,
+    SELECT c.video_id,c.publisher_channel_id,c.channel_group,c.title,c.channel_name,c.lifecycle_state,
+      c.lifecycle_observed_at,c.checked_at,c.scheduled_start,c.actual_start,c.actual_end,c.source_label,
     ${profileExpr?`COALESCE(${profileExpr},`:''}(SELECT catalog.avatar_url FROM public_catalog catalog
        WHERE catalog.channel_id=c.publisher_channel_id AND catalog.avatar_url IS NOT NULL
        ORDER BY COALESCE(catalog.actual_start,catalog.scheduled_start) DESC,catalog.video_id DESC LIMIT 1)${profileExpr?')':''} AS trusted_channel_avatar

@@ -6,8 +6,11 @@
 const dayRe = /^\d{4}-\d{2}-\d{2}$/;
 const keys = ['push_id','aid','source_line','kind','author','content','occurred_at','floor','source_url'];
 const select = keys.join(',');
-const json = (body, status = 200) => new Response(JSON.stringify(body), {
-  status, headers: {'content-type':'application/json; charset=utf-8', 'cache-control':'no-store'}
+const json = (body, status = 200, cacheControl = null) => new Response(JSON.stringify(body), {
+  status, headers: {
+    'content-type':'application/json; charset=utf-8',
+    'cache-control': cacheControl ?? (status === 200 ? 'public, max-age=15, s-maxage=15' : 'no-store')
+  }
 });
 
 export function publicPttFreshness(lastSuccess, nowMs = Date.now()) {

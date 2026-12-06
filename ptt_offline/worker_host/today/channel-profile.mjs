@@ -105,67 +105,87 @@ function firstPer(rows,key){
 function emptyLegacyMap(ids){
  return new Map(ids.map(id=>[id,neutralChannelProfile(id)]));
 }
-async function readLegacyCandidates(db,ids){
+async function readLegacyCandidates(db,ids,canonicalMap=new Map()){
  const out=emptyLegacyMap(ids);
+ const needField=(id,field)=>!canonicalMap.get(id)?.[field]&&!out.get(id)?.[field];
 
- const oldProfiles=firstPer(await batchRows(db,
-  `SELECT channel_id,channel_title,avatar_url,fetched_at FROM public_today_channel_profiles
-   WHERE channel_id IN (__IDS__) ORDER BY channel_id,fetched_at DESC`,ids),'channel_id');
- for(const id of ids){
-  const row=oldProfiles.get(id);if(!row)continue;
-  const p=out.get(id);
-  p.channel_name=typeof row.channel_title==='string'&&row.channel_title?row.channel_title:null;
-  p.avatar_url=safeAvatar(row.avatar_url);
+ const needOldProfile=ids.filter(id=>needField(id,'channel_name')||needField(id,'avatar_url'));
+ if(needOldProfile.length){
+  const oldProfiles=firstPer(await batchRows(db,
+   `SELECT channel_id,channel_title,avatar_url FROM public_today_channel_profiles
+    WHERE channel_id IN (__IDS__) ORDER BY channel_id,fetched_at DESC`,needOldProfile),'channel_id');
+  for(const id of needOldProfile){
+   const row=oldProfiles.get(id);if(!row)continue;
+   const p=out.get(id);
+   p.channel_name=typeof row.channel_title==='string'&&row.channel_title?row.channel_title:null;
+   p.avatar_url=safeAvatar(row.avatar_url);
+  }
  }
 
- const catalogAvatar=firstPer(await batchRows(db,
-  `SELECT channel_id,avatar_url,actual_start,scheduled_start,video_id FROM public_catalog
-   WHERE channel_id IN (__IDS__) AND avatar_url IS NOT NULL
-   ORDER BY channel_id,COALESCE(actual_start,scheduled_start) DESC,video_id DESC`,ids),'channel_id');
- for(const id of ids){
-  const row=catalogAvatar.get(id);if(!row)continue;
-  const p=out.get(id);
-  if(!p.avatar_url)p.avatar_url=safeAvatar(row.avatar_url);
- }
- const catalogName=firstPer(await batchRows(db,
-  `SELECT channel_id,channel_name,actual_start,scheduled_start,video_id FROM public_catalog
-   WHERE channel_id IN (__IDS__) AND channel_name IS NOT NULL
-   ORDER BY channel_id,COALESCE(actual_start,scheduled_start) DESC,video_id DESC`,ids),'channel_id');
- for(const id of ids){
-  const row=catalogName.get(id);if(!row)continue;
-  const p=out.get(id);
-  if(!p.channel_name&&typeof row.channel_name==='string'&&row.channel_name)p.channel_name=row.channel_name;
+ const needCatalogAvatar=ids.filter(id=>needField(id,'avatar_url'));
+ if(needCatalogAvatar.length){
+  const catalogAvatar=firstPer(await batchRows(db,
+   `SELECT channel_id,avatar_url FROM public_catalog
+    WHERE channel_id IN (__IDS__) AND avatar_url IS NOT NULL
+    ORDER BY channel_id,COALESCE(actual_start,scheduled_start) DESC,video_id DESC`,needCatalogAvatar),'channel_id');
+  for(const id of needCatalogAvatar){
+   const row=catalogAvatar.get(id);if(!row)continue;
+   const p=out.get(id);
+   if(!p.avatar_url)p.avatar_url=safeAvatar(row.avatar_url);
+  }
  }
 
- const approved=firstPer(await batchRows(db,
-  `SELECT channel_id,channel_group,activated_at,roster_version FROM public_today_approved_channels
-   WHERE channel_id IN (__IDS__)
-   ORDER BY channel_id,activated_at DESC,roster_version DESC`,ids),'channel_id');
- for(const id of ids){
-  const row=approved.get(id);if(!row)continue;
-  if(GROUPS.has(row.channel_group))out.get(id).group=row.channel_group;
+ const needCatalogName=ids.filter(id=>needField(id,'channel_name'));
+ if(needCatalogName.length){
+  const catalogName=firstPer(await batchRows(db,
+   `SELECT channel_id,channel_name FROM public_catalog
+    WHERE channel_id IN (__IDS__) AND channel_name IS NOT NULL
+    ORDER BY channel_id,COALESCE(actual_start,scheduled_start) DESC,video_id DESC`,needCatalogName),'channel_id');
+  for(const id of needCatalogName){
+   const row=catalogName.get(id);if(!row)continue;
+   const p=out.get(id);
+   if(!p.channel_name&&typeof row.channel_name==='string'&&row.channel_name)p.channel_name=row.channel_name;
+  }
  }
 
- const today=firstPer(await batchRows(db,
-  `SELECT publisher_channel_id AS channel_id,channel_group,channel_name,lifecycle_observed_at,video_id
-   FROM public_today_canonical WHERE publisher_channel_id IN (__IDS__)
-   ORDER BY publisher_channel_id,lifecycle_observed_at DESC,video_id DESC`,ids),'channel_id');
- for(const id of ids){
-  const row=today.get(id);if(!row)continue;
-  const p=out.get(id);
-  if(p.group==null&&GROUPS.has(row.channel_group))p.group=row.channel_group;
-  if(!p.channel_name&&typeof row.channel_name==='string'&&row.channel_name)p.channel_name=row.channel_name;
+ const needApproved=ids.filter(id=>needField(id,'group'));
+ if(needApproved.length){
+  const approved=firstPer(await batchRows(db,
+   `SELECT channel_id,channel_group FROM public_today_approved_channels
+    WHERE channel_id IN (__IDS__)
+    ORDER BY channel_id,activated_at DESC,roster_version DESC`,needApproved),'channel_id');
+  for(const id of needApproved){
+   const row=approved.get(id);if(!row)continue;
+   if(GROUPS.has(row.channel_group))out.get(id).group=row.channel_group;
+  }
  }
 
- const history=firstPer(await batchRows(db,
-  `SELECT channel_id,channel_name,avatar_url,actual_start,scheduled_start,video_id FROM public_history
-   WHERE channel_id IN (__IDS__)
-   ORDER BY channel_id,COALESCE(actual_start,scheduled_start) DESC,video_id DESC`,ids),'channel_id');
- for(const id of ids){
-  const row=history.get(id);if(!row)continue;
-  const p=out.get(id);
-  if(!p.channel_name&&typeof row.channel_name==='string'&&row.channel_name)p.channel_name=row.channel_name;
-  if(!p.avatar_url)p.avatar_url=safeAvatar(row.avatar_url);
+ const needToday=ids.filter(id=>needField(id,'group')||needField(id,'channel_name'));
+ if(needToday.length){
+  const today=firstPer(await batchRows(db,
+   `SELECT publisher_channel_id AS channel_id,channel_group,channel_name
+    FROM public_today_canonical WHERE publisher_channel_id IN (__IDS__)
+    ORDER BY publisher_channel_id,lifecycle_observed_at DESC,video_id DESC`,needToday),'channel_id');
+  for(const id of needToday){
+   const row=today.get(id);if(!row)continue;
+   const p=out.get(id);
+   if(p.group==null&&GROUPS.has(row.channel_group))p.group=row.channel_group;
+   if(!p.channel_name&&typeof row.channel_name==='string'&&row.channel_name)p.channel_name=row.channel_name;
+  }
+ }
+
+ const needHistory=ids.filter(id=>needField(id,'channel_name')||needField(id,'avatar_url'));
+ if(needHistory.length){
+  const history=firstPer(await batchRows(db,
+   `SELECT channel_id,channel_name,avatar_url FROM public_history
+    WHERE channel_id IN (__IDS__)
+    ORDER BY channel_id,COALESCE(actual_start,scheduled_start) DESC,video_id DESC`,needHistory),'channel_id');
+  for(const id of needHistory){
+   const row=history.get(id);if(!row)continue;
+   const p=out.get(id);
+   if(!p.channel_name&&typeof row.channel_name==='string'&&row.channel_name)p.channel_name=row.channel_name;
+   if(!p.avatar_url)p.avatar_url=safeAvatar(row.avatar_url);
+  }
  }
 
  for(const p of out.values()){
@@ -192,7 +212,6 @@ export async function readChannelProfiles(db,channelIds,{env=null}={}){
  const out=new Map();
  if(!ids.length)return out;
 
- const legacy=await readLegacyCandidates(db,ids);
  const canonicalRows=await batchRows(db,
   `SELECT channel_id,channel_name,display_name,avatar_url,channel_group,member_accent,member_accent_dual,
           support_mode,support_color_source,profile_revision,updated_at
@@ -202,6 +221,12 @@ export async function readChannelProfiles(db,channelIds,{env=null}={}){
   const normalized=normalizeChannelProfile(row,row.channel_id);
   if(normalized)canonical.set(row.channel_id,normalized);
  }
+ // Only run legacy fallback queries for channels missing canonical rows or core fields.
+ const legacyIds=ids.filter(id=>{
+  const c=canonical.get(id);
+  return !c||!c.channel_name||!c.avatar_url||!c.group;
+ });
+ const legacy=legacyIds.length?await readLegacyCandidates(db,legacyIds,canonical):new Map();
  for(const id of ids){
   const merged=mergeCanonicalOverLegacy(canonical.get(id)??null,legacy.get(id)??neutralChannelProfile(id));
   out.set(id,applyRuntimeColor(merged,id,env));

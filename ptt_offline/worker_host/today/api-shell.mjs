@@ -3,6 +3,7 @@ import {legacyHistory as defaultLegacyHistory,legacyVideo as defaultLegacyVideo}
 import {handleTodayRead} from './worker-read.mjs';
 import {handleExperienceRead} from './experience-read.mjs';
 import {handleChannelProfilesBatchRead} from './channel-profile-read.mjs';
+import {withSharedEdgeCache} from './edge-cache.mjs';
 function allowed(env){return new Set(String(env?.ALLOWED_ORIGIN??'').split(',').map(x=>x.trim()).filter(Boolean));}
 function wrap(response,origin,origins){
  const headers=new Headers(response.headers);
@@ -23,8 +24,8 @@ function json(data,status=200,age=0){
   'x-content-type-options':'nosniff'
  }});
 }
-export function createExistingApiRouter({legacyHistory=defaultLegacyHistory,legacyVideo=defaultLegacyVideo,pttHandler=null}={}){
- return {async fetch(request,env){
+export function createExistingApiRouter({legacyHistory=defaultLegacyHistory,legacyVideo=defaultLegacyVideo,pttHandler=null,cache=undefined}={}){
+ return {async fetch(request,env,ctx){
   const u=new URL(request.url),origin=request.headers.get('origin');
   const origins=allowed(env);
   if(origin&&!origins.has(origin))return wrap(json({error:'origin_not_allowed'},403),origin,origins);
@@ -39,15 +40,18 @@ export function createExistingApiRouter({legacyHistory=defaultLegacyHistory,lega
    schema:'v1'
   },env?.DB?200:503),origin,origins);
   if(!env?.DB)return wrap(json({error:'database_not_bound'},503),origin,origins);
+  const produce=async ()=>{
+   if(u.pathname==='/v1/catalog/today')return handleTodayRead(request,env);
+   if(u.pathname==='/v1/channels/profiles')return handleChannelProfilesBatchRead(request,env);
+   if(u.pathname.startsWith('/v1/collab/'))return handleExperienceRead(request,env);
+   if((u.pathname==='/v1/ptt/today'||u.pathname==='/v1/ptt/history'||u.pathname==='/v1/ptt/recent')&&pttHandler)return pttHandler(request,env);
+   if(u.pathname==='/v1/history'&&legacyHistory)return legacyHistory(request,env);
+   if(u.pathname.startsWith('/v1/catalog/videos/')&&legacyVideo)return legacyVideo(request,env);
+   return json({error:'not_found'},404);
+  };
   let response;
   try {
-  if(u.pathname==='/v1/catalog/today')response=await handleTodayRead(request,env);
-  else if(u.pathname==='/v1/channels/profiles')response=await handleChannelProfilesBatchRead(request,env);
-  else if(u.pathname.startsWith('/v1/collab/'))response=await handleExperienceRead(request,env);
-  else if((u.pathname==='/v1/ptt/today'||u.pathname==='/v1/ptt/history'||u.pathname==='/v1/ptt/recent')&&pttHandler)response=await pttHandler(request,env);
-  else if(u.pathname==='/v1/history'&&legacyHistory)response=await legacyHistory(request,env);
-  else if(u.pathname.startsWith('/v1/catalog/videos/')&&legacyVideo)response=await legacyVideo(request,env);
-  else response=json({error:'not_found'},404);
+   response=await withSharedEdgeCache(request,produce,{ctx,cache});
   } catch (error) {
    response=json({error:'read_projection_unavailable'},503);
   }
