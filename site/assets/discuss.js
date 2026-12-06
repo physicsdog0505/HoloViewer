@@ -10,8 +10,6 @@
   var urlParams = new URLSearchParams(window.location.search);
   var isLocalHost =
     window.location.hostname === "127.0.0.1" || window.location.hostname === "localhost";
-  // Mock data is a localhost-only development aid. A production query string
-  // must never replace real public discussion content with fixture messages.
   var useMock = isLocalHost && urlParams.get("mock") === "1";
 
   var apiBase = String(cfg.apiBase || "").replace(/\/$/, "");
@@ -26,7 +24,6 @@
   var pageSize = Number(cfg.pageSize) > 0 ? Number(cfg.pageSize) : DEFAULT_PAGE_SIZE;
   var featureEnabled = cfg.enabled !== false;
 
-  // DOM elements
   var listEl = document.getElementById("discussList");
   var emptyEl = document.getElementById("discussEmpty");
   var bannerEl = document.getElementById("discussBanner");
@@ -45,7 +42,6 @@
   var mobileNavBtn = document.getElementById("mobileNavButton");
   var mobileNavEl = document.getElementById("mobileNav");
 
-  // State
   var messagesById = new Map();
   var orderedIds = [];
   var selectedPushType = "推";
@@ -88,7 +84,6 @@
     try {
       window.localStorage.setItem(NICKNAME_STORAGE_KEY, nick);
     } catch (_e) {
-      // Ignore storage quota / private mode errors
     }
   }
 
@@ -296,7 +291,6 @@
     return added;
   }
 
-  // --- Mock API adapter (enabled only via ?mock=1 for offline UI preview/testing) ---
   var mockStore = [
     {
       id: 1,
@@ -555,7 +549,6 @@
     try {
       var result = await apiPostMessage(payload, pendingIdempotencyKey);
       if (result.ok && result.data && result.data.ok && result.data.message) {
-        // Remember nickname locally, clear ONLY message body per spec
         saveNickname(nickname);
         bodyInput.value = "";
         pendingIdempotencyKey = generateIdempotencyKey();
@@ -565,14 +558,12 @@
       } else {
         var errCode = result.data && result.data.error;
         var retrySec = result.data && result.data.retry_after_sec;
-        // Preserve draft on failure; rotate idempotency key on validation/rejection errors
         if (result.status >= 400 && result.status < 500 && result.status !== 429) {
           pendingIdempotencyKey = generateIdempotencyKey();
         }
         setFormStatus(mapErrorMessage(errCode, result.status, retrySec), "error");
       }
     } catch (_err) {
-      // Preserve draft & keep idempotency key for safe retry
       setFormStatus("連線失敗，草稿已保留，請稍後再試。", "error");
     } finally {
       isSubmitting = false;
@@ -582,13 +573,11 @@
   }
 
   function init() {
-    // Restore remembered nickname
     var savedNick = readSavedNickname();
     if (savedNick && nickInput) {
       nickInput.value = savedNick;
     }
 
-    // Optional page/video context consent checkbox
     if (optionalContext && contextWrapEl && contextLabelEl) {
       var parts = [];
       if (optionalContext.page_path) parts.push("頁面 " + optionalContext.page_path);
@@ -597,7 +586,6 @@
       contextWrapEl.hidden = false;
     }
 
-    // Push type buttons (推 / →)
     typeButtons.forEach(function (btn) {
       btn.addEventListener("click", function () {
         selectedPushType = btn.dataset.pushType === "→" ? "→" : "推";
@@ -609,7 +597,6 @@
       });
     });
 
-    // Submit via button or Enter key in body input
     submitBtn.addEventListener("click", handleSubmit);
     bodyInput.addEventListener("keydown", function (ev) {
       if (ev.key === "Enter" && !ev.isComposing) {
@@ -637,7 +624,6 @@
       });
     }
 
-    // Suspend polling in background, resume when visible
     document.addEventListener("visibilitychange", function () {
       if (document.visibilityState === "visible") {
         pollIncremental();
@@ -646,7 +632,6 @@
       }
     });
 
-    // Mobile drawer toggle (matches other standalone pages)
     if (mobileNavBtn && mobileNavEl) {
       mobileNavBtn.addEventListener("click", function () {
         var open = mobileNavEl.hidden;

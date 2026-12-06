@@ -1,7 +1,6 @@
 (function () {
   "use strict";
 
-  // Static shortcut link only — NEVER polls the discussion API on non-discussion pages.
   function buildDiscussHref() {
     var qs = new URLSearchParams();
     var pathname = window.location.pathname || "/";
@@ -15,7 +14,6 @@
         qs.set("v", vid);
       }
     } catch (_e) {
-      // Ignore query parse failures
     }
     var query = qs.toString();
     return query ? "/discuss/?" + query : "/discuss/";
@@ -43,7 +41,6 @@
     link.appendChild(dot);
     link.appendChild(label);
     link.addEventListener("click", function () {
-      // Refresh href at click time for SPA route transitions (/history, /watchalong, etc.)
       link.href = buildDiscussHref();
     });
     document.body.appendChild(link);
