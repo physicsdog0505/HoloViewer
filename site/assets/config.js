@@ -20,6 +20,10 @@ window.HOLOVIEWER_CONFIG = Object.freeze({
     pollIntervalMs: 15000,
     pageSize: 50
   }),
+  analytics: Object.freeze({
+    clarityEnabled: false,
+    clarityProjectId: ""
+  }),
   pttArchiveMonths: Object.freeze({
     "2022-01": Object.freeze({
       base: "https://holoviewer-ptt-static-assets-full-offline.singlebagel.workers.dev",

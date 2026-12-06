@@ -144,6 +144,56 @@ class DiscussionFrontendTests(unittest.TestCase):
         self.assertEqual(gate["status"], "PASS")
         self.assertEqual(gate["forbidden_count"], 0)
 
+    def test_discuss_changelog_tab_and_static_data(self):
+        import json
+        html = (REPO_ROOT / "site/discuss/index.html").read_text(encoding="utf-8")
+        self.assertIn('id="discussTabFeed"', html)
+        self.assertIn('id="discussTabUpdates"', html)
+        self.assertIn('id="discussChangelogPanel"', html)
+        self.assertIn("discuss-changelog.js", html)
+        self.assertNotIn("clarity-loader.js", html)
+
+        js = (REPO_ROOT / "site/assets/discuss-changelog.js").read_text(encoding="utf-8")
+        self.assertNotIn("innerHTML", js)
+        self.assertNotIn("/*", js)
+        self.assertIn("/assets/changelog.json", js)
+
+        data = json.loads((REPO_ROOT / "site/assets/changelog.json").read_text(encoding="utf-8"))
+        self.assertEqual(data.get("schema_version"), 1)
+        self.assertTrue(isinstance(data.get("entries"), list) and len(data["entries"]) >= 1)
+
+    def test_clarity_loader_and_csp_boundaries(self):
+        loader = (REPO_ROOT / "site/assets/clarity-loader.js").read_text(encoding="utf-8")
+        self.assertNotIn("innerHTML", loader)
+        self.assertIn("/discuss/", loader)
+        self.assertIn("clarityEnabled", loader)
+        self.assertIn("https://www.clarity.ms/tag/", loader)
+
+        headers = (REPO_ROOT / "site/_headers").read_text(encoding="utf-8")
+        self.assertIn("https://www.clarity.ms", headers)
+        self.assertIn("https://*.clarity.ms", headers)
+
+        for rel in (
+            "site/index.html",
+            "site/ptt-today/index.html",
+            "site/daily/index.html",
+            "site/viewer/index.html",
+            "site/watchalong-viewer/index.html",
+        ):
+            html = (REPO_ROOT / rel).read_text(encoding="utf-8")
+            self.assertIn("clarity-loader.js", html, f"missing clarity-loader.js in {rel}")
+
+        proc = subprocess.run(
+            ["node", "--check", str(REPO_ROOT / "site/assets/clarity-loader.js")],
+            capture_output=True, text=True, check=False,
+        )
+        self.assertEqual(proc.returncode, 0, proc.stderr)
+        proc2 = subprocess.run(
+            ["node", "--check", str(REPO_ROOT / "site/assets/discuss-changelog.js")],
+            capture_output=True, text=True, check=False,
+        )
+        self.assertEqual(proc2.returncode, 0, proc2.stderr)
+
 
 if __name__ == "__main__":
     unittest.main()
