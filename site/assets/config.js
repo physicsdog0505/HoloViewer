@@ -21,8 +21,8 @@ window.HOLOVIEWER_CONFIG = Object.freeze({
     pageSize: 50
   }),
   analytics: Object.freeze({
-    clarityEnabled: false,
-    clarityProjectId: ""
+    clarityEnabled: true,
+    clarityProjectId: "zowpchxtd1"
   }),
   pttArchiveMonths: Object.freeze({
     "2022-01": Object.freeze({
