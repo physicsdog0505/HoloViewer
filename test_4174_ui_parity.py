@@ -2075,15 +2075,15 @@ process.stdout.write(JSON.stringify({result,missing,calls}));
 
 
 
-    def test_watchalong_subtitle_and_danmaku_default_on_but_preserve_user_choice(self):
+    def test_watchalong_subtitle_default_on_danmaku_default_off_and_preserve_user_choice(self):
         html=(ROOT/'site/watchalong-viewer/index.html').read_text(encoding='utf-8')
         js=(ROOT/'site/assets/watchalong-standalone.js').read_text(encoding='utf-8')
         self.assertIn("let subtitleEnabled=true;",js)
-        self.assertIn("let danmakuEnabled=true;",js)
+        self.assertIn("let danmakuEnabled=false;",js)
         self.assertIn("localStorage.getItem('holoviewer-watchalong-subtitle-standard')",js)
         self.assertIn("localStorage.getItem('holoviewer-watchalong-subtitle-danmaku')",js)
         self.assertIn('data-subtitle-mode="standard" class="active" aria-pressed="true"',html)
-        self.assertIn('data-subtitle-mode="danmaku" class="active" aria-pressed="true"',html)
+        self.assertIn('data-subtitle-mode="danmaku" aria-pressed="false"',html)
 
     def test_watchalong_intermediate_width_keeps_toolbar_legible_before_mobile_stack(self):
         css=(ROOT/'site/assets/watchalong-standalone.css').read_text(encoding='utf-8')
