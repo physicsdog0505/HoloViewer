@@ -155,24 +155,29 @@
     var mainEl = document.createElement("div");
     mainEl.className = "discuss-push-main";
 
+    var prefixEl = document.createElement("div");
+    prefixEl.className = "discuss-push-prefix";
+
     if (msg.is_official) {
       var badgeEl = document.createElement("span");
       badgeEl.className = "discuss-official-badge";
       badgeEl.textContent = "站方";
-      mainEl.appendChild(badgeEl);
+      prefixEl.appendChild(badgeEl);
     }
 
     var nickEl = document.createElement("span");
     nickEl.className = "discuss-push-nick";
     nickEl.textContent = msg.nickname || "";
-    mainEl.appendChild(nickEl);
+    prefixEl.appendChild(nickEl);
 
     var sepEl = document.createElement("span");
     sepEl.className = "discuss-push-sep";
     sepEl.textContent = ":";
-    mainEl.appendChild(sepEl);
+    prefixEl.appendChild(sepEl);
 
-    var bodyEl = document.createElement("span");
+    mainEl.appendChild(prefixEl);
+
+    var bodyEl = document.createElement("div");
     bodyEl.className = "discuss-push-body";
     bodyEl.textContent = msg.body || "";
     mainEl.appendChild(bodyEl);

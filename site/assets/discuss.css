@@ -139,10 +139,17 @@ html,body{height:100%;overflow:hidden}
   padding-left:8px;
 }
 .discuss-push-main{
+  display:grid;
+  grid-template-columns:minmax(0,max-content) minmax(0,1fr);
+  column-gap:6px;
+  align-items:baseline;
   min-width:0;
   max-width:100%;
-  overflow-wrap:anywhere;
-  word-break:break-word;
+}
+.discuss-push-prefix{
+  min-width:0;
+  max-width:100%;
+  white-space:nowrap;
 }
 .discuss-push-nick{
   color:#ffff55;
@@ -169,7 +176,6 @@ html,body{height:100%;overflow:hidden}
 }
 .discuss-push-sep{
   color:#9c9ca6;
-  margin-right:4px;
 }
 .discuss-push-body{
   color:#c8c864;
@@ -304,6 +310,12 @@ html,body{height:100%;overflow:hidden}
     row-gap:2px;
     font-size:14px;
     padding:6px 6px;
+  }
+  .discuss-push-prefix{
+    max-width:14em;
+    white-space:normal;
+    overflow-wrap:anywhere;
+    word-break:break-word;
   }
   .discuss-push-time{
     font-size:11px;

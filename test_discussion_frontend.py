@@ -59,6 +59,13 @@ class DiscussionFrontendTests(unittest.TestCase):
         ):
             self.assertIn(rule, body_css)
 
+        main_block = re.search(r"\.discuss-push-main\{[^}]*\}", css)
+        self.assertIsNotNone(main_block)
+        main_css = main_block.group(0)
+        self.assertIn("display:grid", main_css)
+        self.assertIn("grid-template-columns:minmax(0,max-content) minmax(0,1fr)", main_css)
+        self.assertIn(".discuss-push-prefix{", css)
+
         textarea_blocks = re.findall(r"\.discuss-body-field textarea\{[^}]*\}", css)
         self.assertTrue(textarea_blocks)
         textarea_css = "\n".join(textarea_blocks)
@@ -100,9 +107,15 @@ class DiscussionFrontendTests(unittest.TestCase):
 
     def test_feedback_fab_has_no_global_polling(self):
         fab_js = (REPO_ROOT / "site/assets/feedback-fab.js").read_text(encoding="utf-8")
+        fab_css = (REPO_ROOT / "site/assets/feedback-fab.css").read_text(encoding="utf-8")
         self.assertNotIn("fetch(", fab_js)
         self.assertNotIn("setInterval", fab_js)
         self.assertIn("/discuss/", fab_js)
+        self.assertIn("pointerdown", fab_js)
+        self.assertIn("pointermove", fab_js)
+        self.assertIn("holodocchi_feedback_fab_pos_v1", fab_js)
+        self.assertIn("touch-action:none", fab_css)
+        self.assertIn(".feedback-fab.is-dragging", fab_css)
 
     def test_all_existing_pages_have_both_entries(self):
         pages = (
