@@ -2,6 +2,7 @@
   "use strict";
 
   var NICKNAME_STORAGE_KEY = "holodocchi_discussion_nickname_v1";
+  var DEFAULT_PUSH_TYPE = "推";
   var DEFAULT_POLL_MS = 15000;
   var MAX_BACKOFF_MS = 120000;
   var DEFAULT_PAGE_SIZE = 50;
@@ -35,16 +36,11 @@
   var bodyInput = document.getElementById("discussBody");
   var submitBtn = document.getElementById("discussSubmit");
   var formStatusEl = document.getElementById("discussFormStatus");
-  var contextWrapEl = document.getElementById("discussContextWrap");
-  var contextConsentEl = document.getElementById("discussContextConsent");
-  var contextLabelEl = document.getElementById("discussContextLabel");
-  var typeButtons = Array.prototype.slice.call(document.querySelectorAll(".discuss-type-btn"));
   var mobileNavBtn = document.getElementById("mobileNavButton");
   var mobileNavEl = document.getElementById("mobileNav");
 
   var messagesById = new Map();
   var orderedIds = [];
-  var selectedPushType = "推";
   var hasMoreBefore = false;
   var nextBeforeId = null;
   var latestKnownId = null;
@@ -54,22 +50,12 @@
   var pollTimer = null;
   var pollFailures = 0;
   var pendingIdempotencyKey = generateIdempotencyKey();
-  var optionalContext = parseOptionalContextFromQuery(urlParams);
 
   function generateIdempotencyKey() {
     if (window.crypto && typeof window.crypto.randomUUID === "function") {
       return "web-" + window.crypto.randomUUID();
     }
     return "web-" + Date.now().toString(36) + "-" + Math.random().toString(36).slice(2, 12);
-  }
-
-  function parseOptionalContextFromQuery(params) {
-    var rawFrom = (params.get("from") || "").trim().split(/[?#]/, 1)[0];
-    var cleanPath = /^\/[A-Za-z0-9/_-]{0,79}$/.test(rawFrom) ? rawFrom : null;
-    var rawVid = (params.get("v") || "").trim();
-    var cleanVid = /^[A-Za-z0-9_-]{11}$/.test(rawVid) ? rawVid : null;
-    if (!cleanPath && !cleanVid) return null;
-    return { page_path: cleanPath, video_id: cleanVid };
   }
 
   function readSavedNickname() {
@@ -137,9 +123,7 @@
         return "請輸入 1 到 24 字以內的暱稱。";
       case "invalid_body_length":
       case "body_required":
-        return "請輸入 1 到 500 字以內的推文內容。";
-      case "invalid_push_type":
-        return "目前僅支援「推」與「→」。";
+        return "請輸入 1 到 500 字以內的內容。";
       case "rate_limited_cooldown":
         return "發言過於頻繁，請稍候 " + (retryAfterSec || 5) + " 秒再試。";
       case "rate_limited_10m":
@@ -168,10 +152,6 @@
     row.className = "discuss-push" + (msg.is_official ? " is-official" : "");
     row.dataset.messageId = String(msg.id);
 
-    var typeEl = document.createElement("span");
-    typeEl.className = "discuss-push-type" + (msg.push_type === "→" ? " kind-arrow" : "");
-    typeEl.textContent = msg.push_type === "→" ? "→" : "推";
-
     var mainEl = document.createElement("div");
     mainEl.className = "discuss-push-main";
 
@@ -197,22 +177,11 @@
     bodyEl.textContent = msg.body || "";
     mainEl.appendChild(bodyEl);
 
-    if (msg.context && (msg.context.page_path || msg.context.video_id)) {
-      var ctxEl = document.createElement("span");
-      ctxEl.className = "discuss-push-ctx";
-      var parts = [];
-      if (msg.context.page_path) parts.push(msg.context.page_path);
-      if (msg.context.video_id) parts.push("v=" + msg.context.video_id);
-      ctxEl.textContent = "[" + parts.join(" ") + "]";
-      mainEl.appendChild(ctxEl);
-    }
-
     var timeEl = document.createElement("time");
     timeEl.className = "discuss-push-time";
     timeEl.dateTime = msg.created_at || "";
     timeEl.textContent = formatTaiwanTime(msg.created_at);
 
-    row.appendChild(typeEl);
     row.appendChild(mainEl);
     row.appendChild(timeEl);
     return row;
@@ -266,7 +235,7 @@
     if (orderedIds.length === 0) {
       listEl.hidden = true;
       emptyEl.hidden = false;
-      emptyEl.textContent = "目前還沒有推文，歡迎留下第一則討論或問題回報！";
+      emptyEl.textContent = "目前還沒有留言。";
     } else {
       emptyEl.hidden = true;
       listEl.hidden = false;
@@ -295,22 +264,20 @@
     {
       id: 1,
       nickname: "HoloDocchi 站方",
-      push_type: "推",
-      body: "歡迎使用 HoloDocchi 討論／問題回報專串！任何網站異常、字幕或直播顯示問題都可以在這裡回報。",
+      push_type: DEFAULT_PUSH_TYPE,
+      body: "歡迎使用 HoloDocchi 討論 / 問題回報專串。",
       created_at: new Date(Date.now() - 3600 * 1000 * 2).toISOString(),
       is_official: true,
       role: "official",
-      context: null,
     },
     {
       id: 2,
       nickname: "peko_watcher",
-      push_type: "推",
+      push_type: DEFAULT_PUSH_TYPE,
       body: "今日直播頁面的切換速度很快，感謝維護！",
       created_at: new Date(Date.now() - 3600 * 1000).toISOString(),
       is_official: false,
       role: "user",
-      context: { page_path: "/", video_id: null },
     },
   ];
   var mockNextId = 3;
@@ -374,12 +341,11 @@
       var created = {
         id: mockNextId++,
         nickname: payload.nickname,
-        push_type: payload.push_type,
+        push_type: DEFAULT_PUSH_TYPE,
         body: payload.body,
         created_at: new Date().toISOString(),
         is_official: false,
         role: "user",
-        context: payload.context || null,
       };
       mockStore.push(created);
       return { ok: true, status: 201, data: { ok: true, idempotent_replay: false, message: created } };
@@ -526,20 +492,17 @@
       return;
     }
     if (!body) {
-      setFormStatus("請輸入推文或問題回報內容。", "error");
+      setFormStatus("請輸入問題或內容。", "error");
       bodyInput.focus();
       return;
     }
 
     var payload = {
       nickname: nickname,
-      push_type: selectedPushType,
+      push_type: DEFAULT_PUSH_TYPE,
       body: body,
       idempotency_key: pendingIdempotencyKey,
     };
-    if (optionalContext && contextConsentEl && contextConsentEl.checked) {
-      payload.context = optionalContext;
-    }
 
     isSubmitting = true;
     submitBtn.disabled = true;
@@ -553,7 +516,7 @@
         bodyInput.value = "";
         pendingIdempotencyKey = generateIdempotencyKey();
         mergeAndRender([result.data.message], "post");
-        setFormStatus("已送出推文。", "ok");
+        setFormStatus("已送出。", "ok");
         bodyInput.focus();
       } else {
         var errCode = result.data && result.data.error;
@@ -578,28 +541,9 @@
       nickInput.value = savedNick;
     }
 
-    if (optionalContext && contextWrapEl && contextLabelEl) {
-      var parts = [];
-      if (optionalContext.page_path) parts.push("頁面 " + optionalContext.page_path);
-      if (optionalContext.video_id) parts.push("影片 " + optionalContext.video_id);
-      contextLabelEl.textContent = "附帶來源資訊（選填）：" + parts.join(" · ");
-      contextWrapEl.hidden = false;
-    }
-
-    typeButtons.forEach(function (btn) {
-      btn.addEventListener("click", function () {
-        selectedPushType = btn.dataset.pushType === "→" ? "→" : "推";
-        typeButtons.forEach(function (other) {
-          var active = other === btn;
-          other.classList.toggle("active", active);
-          other.setAttribute("aria-pressed", active ? "true" : "false");
-        });
-      });
-    });
-
     submitBtn.addEventListener("click", handleSubmit);
     bodyInput.addEventListener("keydown", function (ev) {
-      if (ev.key === "Enter" && !ev.isComposing) {
+      if (ev.key === "Enter" && !ev.shiftKey && !ev.isComposing) {
         ev.preventDefault();
         handleSubmit();
       }

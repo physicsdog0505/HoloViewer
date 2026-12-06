@@ -54,8 +54,7 @@
   <div class="discuss-shell">
     <header class="discuss-head">
       <div>
-        <h1>討論／問題回報專串</h1>
-        <p class="discuss-subtitle" id="discussMeta">免登入純文字推文 · 台灣時間（UTC+8） · 官方回覆會顯示「站方」標記</p>
+        <h1>討論 / 問題回報專串</h1>
       </div>
       <div class="discuss-head-actions">
         <button id="discussRefresh" class="subtle-action" type="button" aria-label="重新整理討論串">↻ 更新</button>
@@ -72,22 +71,8 @@
       <button id="discussJumpLatest" class="discuss-jump-latest" type="button" hidden>↓ 最新推文</button>
     </section>
 
-    <section class="discuss-composer" aria-label="發表推文或問題回報">
-      <div class="discuss-notice" id="discussNotice">
-        公開討論串：送出的暱稱與內容會公開顯示，請勿填寫個人隱私或帳號資訊。
-      </div>
-
-      <label id="discussContextWrap" class="discuss-context-opt" hidden>
-        <input id="discussContextConsent" type="checkbox">
-        <span id="discussContextLabel"></span>
-      </label>
-
-      <div class="discuss-form-row" role="group" aria-label="推文輸入區">
-        <div class="discuss-type-group" role="radiogroup" aria-label="推文類型">
-          <button type="button" class="discuss-type-btn active" data-push-type="推" aria-pressed="true">推</button>
-          <button type="button" class="discuss-type-btn" data-push-type="→" aria-pressed="false">→</button>
-        </div>
-
+    <section class="discuss-composer" aria-label="發表討論或問題回報">
+      <div class="discuss-form-row" role="group" aria-label="留言輸入區">
         <label class="discuss-nick-field">
           <span class="sr-only">暱稱</span>
           <input
@@ -95,21 +80,21 @@
             type="text"
             maxlength="24"
             autocomplete="nickname"
-            placeholder="暱稱（必填）"
+            placeholder="暱稱"
             aria-label="暱稱"
           >
         </label>
 
         <label class="discuss-body-field">
-          <span class="sr-only">推文內容</span>
-          <input
+          <span class="sr-only">問題／內容</span>
+          <textarea
             id="discussBody"
-            type="text"
+            rows="2"
             maxlength="500"
             autocomplete="off"
-            placeholder="輸入討論內容或問題回報（純文字，最多 500 字）…"
-            aria-label="推文內容"
-          >
+            placeholder="問題／內容"
+            aria-label="問題／內容"
+          ></textarea>
         </label>
 
         <button id="discussSubmit" class="discuss-submit-btn" type="button">送出</button>

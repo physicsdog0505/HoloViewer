@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 from pathlib import Path
+import re
 import subprocess
 import unittest
 
@@ -20,25 +21,76 @@ class DiscussionFrontendTests(unittest.TestCase):
             )
             self.assertEqual(proc.returncode, 0, f"node --check failed for {rel}: {proc.stderr}")
 
-    def test_discuss_page_structure_and_csp_safety(self):
+    def test_discuss_page_simplified_form_and_csp_safety(self):
         html = (REPO_ROOT / "site/discuss/index.html").read_text(encoding="utf-8")
+        self.assertIn("<h1>討論 / 問題回報專串</h1>", html)
+        self.assertIn('id="discussRefresh"', html)
         self.assertIn('id="discussList"', html)
         self.assertIn('id="discussNickname"', html)
         self.assertIn('id="discussBody"', html)
+        self.assertIn("<textarea", html)
         self.assertIn('id="discussSubmit"', html)
         self.assertIn('id="discussLoadOlder"', html)
-        self.assertIn('data-push-type="推"', html)
-        self.assertIn('data-push-type="→"', html)
-        self.assertNotIn('data-push-type="噓"', html)
-        self.assertIn("公開討論串", html)
+        self.assertNotIn("discuss-subtitle", html)
+        self.assertNotIn('id="discussMeta"', html)
+        self.assertNotIn("discuss-notice", html)
+        self.assertNotIn('id="discussNotice"', html)
+        self.assertNotIn("公開討論串", html)
+        self.assertNotIn("discussContextWrap", html)
+        self.assertNotIn("discussContextConsent", html)
+        self.assertNotIn("附帶來源資訊", html)
+        self.assertNotIn("discuss-type-group", html)
+        self.assertNotIn("data-push-type", html)
         self.assertNotIn("<style>", html)
         self.assertNotIn("onclick=", html)
+        self.assertNotIn("<!--", html)
+
+    def test_discuss_long_text_wrap_contract(self):
+        css = (REPO_ROOT / "site/assets/discuss.css").read_text(encoding="utf-8")
+        body_block = re.search(r"\.discuss-push-body\{[^}]*\}", css)
+        self.assertIsNotNone(body_block)
+        body_css = body_block.group(0)
+        for rule in (
+            "white-space:pre-wrap",
+            "overflow-wrap:anywhere",
+            "word-break:break-word",
+            "min-width:0",
+            "max-width:100%",
+        ):
+            self.assertIn(rule, body_css)
+
+        textarea_blocks = re.findall(r"\.discuss-body-field textarea\{[^}]*\}", css)
+        self.assertTrue(textarea_blocks)
+        textarea_css = "\n".join(textarea_blocks)
+        for rule in (
+            "white-space:pre-wrap",
+            "overflow-wrap:anywhere",
+            "word-break:break-word",
+            "min-width:0",
+            "max-width:100%",
+            "overflow-x:hidden",
+        ):
+            self.assertIn(rule, textarea_css)
+
+        self.assertIn("overflow-x:hidden", css)
+        self.assertNotIn("discuss-subtitle", css)
+        self.assertNotIn("discuss-notice", css)
+        self.assertNotIn("discuss-context-opt", css)
+        self.assertNotIn("discuss-type-group", css)
+        self.assertNotIn("discuss-push-type", css)
+        self.assertNotIn("/*", css)
 
     def test_discuss_js_security_and_behavior_invariants(self):
         js = (REPO_ROOT / "site/assets/discuss.js").read_text(encoding="utf-8")
         self.assertNotIn("innerHTML", js)
         self.assertNotIn("DISCUSSION_ADMIN_TOKEN", js)
         self.assertNotIn("/admin/", js)
+        self.assertNotIn("discussContext", js)
+        self.assertNotIn("optionalContext", js)
+        self.assertNotIn("discuss-type-btn", js)
+        self.assertNotIn("discuss-push-type", js)
+        self.assertNotIn("/*", js)
+        self.assertIn('var DEFAULT_PUSH_TYPE = "推";', js)
         self.assertIn("holodocchi_discussion_nickname_v1", js)
         self.assertIn("visibilitychange", js)
         self.assertIn("before_id", js)
