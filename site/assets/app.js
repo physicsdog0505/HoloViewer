@@ -2621,9 +2621,18 @@ async function loadPtt(){
    const previous=shiftDay(today,-1);
    carryRows=await loadPttHistoryTail(previous).catch(()=>[]);
   }
-  const data=await api('/v1/ptt/today?day='+encodeURIComponent(today)+'&limit=1000');
+  const data=await api('/v1/ptt/today?day='+encodeURIComponent(today)+'&limit=300');
   if(data?.schema_version!=='public-consumer-v1'||!Array.isArray(data.pushes))throw Error('資料格式錯誤');
-  const todayRows=data.pushes.filter(row=>row&&typeof row.content==='string');
+  let pushes=data.pushes;
+  if(!pttLastGoodCount&&data.page?.has_more){
+   const recent=await api('/v1/ptt/recent?limit=1000').catch(()=>null);
+   if(recent?.schema_version==='public-consumer-v1'&&Array.isArray(recent.pushes)&&
+      recent.window?.taipei_days?.at(-1)===today&&recent.pushes.length>=pushes.length){
+    carryRows=[];
+    pushes=recent.pushes;
+   }
+  }
+  const todayRows=pushes.filter(row=>row&&typeof row.content==='string');
   const seenRows=new Set();
   const rows=[...carryRows,...todayRows].filter(row=>{
    const key=String(row.push_id||row.aid+':'+row.source_line);
