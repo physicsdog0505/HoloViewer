@@ -61,6 +61,16 @@
       </div>
     </header>
 
+    <div class="discuss-tabs" role="tablist" aria-label="討論與站方更新分頁">
+      <button id="discussTabFeed" class="discuss-tab is-active" type="button" role="tab" aria-selected="true" aria-controls="discussList">討論 / 回報</button>
+      <button id="discussTabUpdates" class="discuss-tab" type="button" role="tab" aria-selected="false" aria-controls="discussChangelogPanel">站方更新紀錄</button>
+    </div>
+
+    <section id="discussChangelogPanel" class="discuss-changelog" role="tabpanel" aria-labelledby="discussTabUpdates" hidden>
+      <div id="discussChangelogStatus" class="discuss-empty">正在載入更新紀錄…</div>
+      <div id="discussChangelogList" class="changelog-list" hidden></div>
+    </section>
+
     <section class="discuss-board" aria-label="討論串推文列表">
       <div class="discuss-older-bar" id="discussOlderBar" hidden>
         <button id="discussLoadOlder" class="discuss-older-btn" type="button">↑ 載入更早的推文</button>
@@ -107,5 +117,6 @@
 
 <script src="/assets/config.js"></script>
 <script src="/assets/discuss.js" defer></script>
+<script src="/assets/discuss-changelog.js" defer></script>
 </body>
 </html>
