@@ -128,8 +128,9 @@ let immersiveToolbarTimer=null;
 let checkpointTimer=null;
 let resumeApplied=false;
 let resumePending=false;
-const mobileWatchMedia=window.matchMedia('(max-width:760px)');
+const mobileWatchMedia=window.matchMedia('(max-width:760px), (max-height:520px) and (orientation:landscape)');
 let mobileSourceMutedForSync=false;
+let mobileSourceUnmuteGraceUntil=0;
 // PARKED: URL time restore/share is disabled. Local progress resume remains available.
 let pendingResumeSeconds=null;
 
@@ -542,7 +543,16 @@ function refreshMobileSourceAudioUi(){
   return;
  }
  let muted=mobileSourceMutedForSync;
- try{if(typeof sourcePlayer.isMuted==='function')muted=Boolean(sourcePlayer.isMuted())}catch{}
+ if(Date.now()<mobileSourceUnmuteGraceUntil){
+  muted=false;
+ }else{
+  try{
+   if(typeof sourcePlayer.isMuted==='function'){
+    muted=Boolean(sourcePlayer.isMuted());
+    mobileSourceMutedForSync=muted;
+   }
+  }catch{}
+ }
  if(mobileSourceMuteToggle)mobileSourceMuteToggle.textContent='片源聲音：'+(muted?'已靜音':'開啟');
  if(mobileSourceAudio)mobileSourceAudio.hidden=!muted;
 }
@@ -629,6 +639,8 @@ if(mobileSourceAudio){
  mobileSourceAudio.onclick=()=>{
   if(!mobileWatchMedia.matches||!sourcePlayer)return;
   mobileSourceMutedForSync=false;
+  mobileSourceUnmuteGraceUntil=Date.now()+2500;
+  mobileSourceAudio.hidden=true;
   try{
    sourcePlayer.unMute?.();
    if(typeof sourcePlayer.getVolume==='function'&&sourcePlayer.getVolume()===0)sourcePlayer.setVolume?.(100);
@@ -644,10 +656,12 @@ if(mobileSourceMuteToggle){
   try{
    if(muted){
     mobileSourceMutedForSync=false;
+    mobileSourceUnmuteGraceUntil=Date.now()+2500;
     sourcePlayer.unMute?.();
     if(typeof sourcePlayer.getVolume==='function'&&sourcePlayer.getVolume()===0)sourcePlayer.setVolume?.(100);
    }else{
     mobileSourceMutedForSync=true;
+    mobileSourceUnmuteGraceUntil=0;
     sourcePlayer.mute?.();
    }
   }catch{}
@@ -889,6 +903,7 @@ if(window.YT?.Player)maybeMountPlayers();
 function startSyncLoop(){
  if(syncTimer||!hostPlayerReady||!sourcePlayerReady||!hostPlayer||!sourcePlayer)return;
  syncTimer=setInterval(()=>{
+  refreshMobileSourceAudioUi();
   let host=null;
   try{host=hostPlayer.getCurrentTime()}catch{return}
   if(!Number.isFinite(host))return;
