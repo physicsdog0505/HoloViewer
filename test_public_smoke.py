@@ -380,7 +380,8 @@ class PublicSmokeTests(unittest.TestCase):
             self.assertIn('data-mobile-dock-route="ptt"', html)
             dock = html.split('class="mobile-bottom-dock"', 1)[1].split('</nav>', 1)[0]
             self.assertNotIn('data-mobile-dock-route="multi"', dock)
-            self.assertNotIn('/watchalong', dock)
+            self.assertIn('data-mobile-dock-route="watchalong"', dock)
+            self.assertIn('href="/watchalong"', dock)
             self.assertNotIn('/custom-view', dock)
 
         self.assertIn('.client-rail{display:none!important}', app_css)

@@ -903,10 +903,10 @@ html.home-preboot:not(.home-hydrated) #homeDynamic{visibility:hidden}
     bottom:calc(8px + env(safe-area-inset-bottom));
     z-index:90;
     display:grid;
-    grid-template-columns:repeat(4,minmax(0,1fr));
+    grid-template-columns:repeat(5,minmax(0,1fr));
     align-items:center;
     width:auto;
-    max-width:342px;
+    max-width:372px;
     height:50px;
     margin-inline:auto;
     padding:3px 6px;
