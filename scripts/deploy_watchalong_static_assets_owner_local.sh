@@ -55,7 +55,7 @@ verify_candidate() {
     [ -f "$file" ] || fail "candidate event missing: $path"
     [ "$(sha256_file "$file")" = "$expected" ] || fail "candidate event hash mismatch: $path"
   done
-  SOURCE_ROOT="${SOURCE_ROOT:-/Users/hsuhsunshun/Downloads/Hololive-PTT-Viewer}"
+  SOURCE_ROOT="${SOURCE_ROOT:-$HOME/Downloads/Hololive-PTT-Viewer}"
   APPROVED_SYNC_ROOT="${APPROVED_SYNC_ROOT:-}"
   [ -n "$APPROVED_SYNC_ROOT" ] || fail "APPROVED_SYNC_ROOT must point to exact reviewed authority checkout"
   python3 scripts/export_watchalong_assets.py --source-root "$SOURCE_ROOT" --approved-sync-root "$APPROVED_SYNC_ROOT" --output-root "$ASSET_ROOT/data/watchalong" --check
