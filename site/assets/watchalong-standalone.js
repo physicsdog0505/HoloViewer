@@ -51,6 +51,8 @@ const mobileControlsClose=document.getElementById('mobileControlsClose');
 const mobilePrimarySource=document.getElementById('mobilePrimarySource');
 const mobilePrimaryHost=document.getElementById('mobilePrimaryHost');
 const mobileLinkedPlayback=document.getElementById('mobileLinkedPlayback');
+const mobileSourceAudio=document.getElementById('mobileSourceAudio');
+const mobileSourceMuteToggle=document.getElementById('mobileSourceMuteToggle');
 const mobileStartSync=document.getElementById('mobileStartSync');
 const mobileAlignNow=document.getElementById('mobileAlignNow');
 const mobilePrevSegment=document.getElementById('mobilePrevSegment');
@@ -127,6 +129,7 @@ let checkpointTimer=null;
 let resumeApplied=false;
 let resumePending=false;
 const mobileWatchMedia=window.matchMedia('(max-width:760px)');
+let mobileSourceMutedForSync=false;
 // PARKED: URL time restore/share is disabled. Local progress resume remains available.
 let pendingResumeSeconds=null;
 
@@ -533,12 +536,33 @@ function closeMobileControls(){
  mobileControlsPanel.hidden=true;
  mobileControlsToggle.setAttribute('aria-expanded','false');
 }
+function refreshMobileSourceAudioUi(){
+ if(!mobileWatchMedia.matches||!sourcePlayerReady||!sourcePlayer){
+  if(mobileSourceAudio)mobileSourceAudio.hidden=true;
+  return;
+ }
+ let muted=mobileSourceMutedForSync;
+ try{if(typeof sourcePlayer.isMuted==='function')muted=Boolean(sourcePlayer.isMuted())}catch{}
+ if(mobileSourceMuteToggle)mobileSourceMuteToggle.textContent='片源聲音：'+(muted?'已靜音':'開啟');
+ if(mobileSourceAudio)mobileSourceAudio.hidden=!muted;
+}
+function ensureMobileSourceMutedForSync(){
+ if(!mobileWatchMedia.matches||!sourcePlayer)return;
+ try{
+  if(sourcePlayer.getPlayerState?.()!==YT.PlayerState.PLAYING){
+   sourcePlayer.mute?.();
+   mobileSourceMutedForSync=true;
+   refreshMobileSourceAudioUi();
+  }
+ }catch{}
+}
 function refreshMobileControls(){
  if(!mobileWatchMedia.matches)return;
  mobileLinkedPlayback.textContent='連動播放：'+(linkedPlayback.checked?'開':'關');
  mobilePrevSegment.disabled=previousSegment.disabled;
  mobileNextSegment.disabled=nextSegment.disabled;
  if(mobileSubtitleMode)mobileSubtitleMode.textContent='字幕：'+subtitleModeLabel();
+ refreshMobileSourceAudioUi();
 }
 function openMobileControls(){
  if(!mobileWatchMedia.matches)return;
@@ -566,10 +590,12 @@ function mobileStartSynchronizedPlayback(){
  }
  setSourceStandby(false);
  try{
+  ensureMobileSourceMutedForSync();
   if(Number.isFinite(expected)&&Math.abs(source-expected)>1)sourcePlayer.seekTo(Math.max(0,expected),true);
   hostPlayer.playVideo();
   sourcePlayer.playVideo();
  }catch{}
+ refreshMobileSourceAudioUi();
  closeMobileControls();
 }
 function setMobilePrimary(kind){
@@ -599,6 +625,35 @@ mobileLinkedPlayback.onclick=()=>{
  refreshMobileControls();
 };
 mobileStartSync.onclick=mobileStartSynchronizedPlayback;
+if(mobileSourceAudio){
+ mobileSourceAudio.onclick=()=>{
+  if(!mobileWatchMedia.matches||!sourcePlayer)return;
+  mobileSourceMutedForSync=false;
+  try{
+   sourcePlayer.unMute?.();
+   if(typeof sourcePlayer.getVolume==='function'&&sourcePlayer.getVolume()===0)sourcePlayer.setVolume?.(100);
+  }catch{}
+  refreshMobileSourceAudioUi();
+ };
+}
+if(mobileSourceMuteToggle){
+ mobileSourceMuteToggle.onclick=()=>{
+  if(!mobileWatchMedia.matches||!sourcePlayer)return;
+  let muted=mobileSourceMutedForSync;
+  try{if(typeof sourcePlayer.isMuted==='function')muted=Boolean(sourcePlayer.isMuted())}catch{}
+  try{
+   if(muted){
+    mobileSourceMutedForSync=false;
+    sourcePlayer.unMute?.();
+    if(typeof sourcePlayer.getVolume==='function'&&sourcePlayer.getVolume()===0)sourcePlayer.setVolume?.(100);
+   }else{
+    mobileSourceMutedForSync=true;
+    sourcePlayer.mute?.();
+   }
+  }catch{}
+  refreshMobileSourceAudioUi();
+ };
+}
 mobileAlignNow.onclick=()=>{if(!mobileWatchMedia.matches)return;document.getElementById('captureOffset').click();refreshMobileControls()};
 mobilePrevSegment.onclick=()=>{if(!mobileWatchMedia.matches||previousSegment.disabled)return;previousSegment.click();refreshMobileControls()};
 mobileNextSegment.onclick=()=>{if(!mobileWatchMedia.matches||nextSegment.disabled)return;nextSegment.click();refreshMobileControls()};
@@ -620,7 +675,7 @@ document.addEventListener('pointerdown',event=>{
  if(mobileControlsPanel.contains(event.target)||mobileControlsToggle.contains(event.target))return;
  closeMobileControls();
 },{passive:true});
-mobileWatchMedia.addEventListener?.('change',event=>{if(!event.matches)mobileControlsPanel.hidden=true});
+mobileWatchMedia.addEventListener?.('change',event=>{if(!event.matches)mobileControlsPanel.hidden=true;refreshMobileSourceAudioUi()});
 document.querySelectorAll('[data-subtitle-mode]').forEach(button=>button.addEventListener('click',()=>setSubtitleDisplay(button.dataset.subtitleMode)));
 refreshSubtitleModeUi();
 setMobilePrimary('source');
@@ -776,7 +831,7 @@ function onHostStateChange(event){
  setSourceStandby(false);
  try{
   suppressLinkedCommand=true;
-  if(event.data===YT.PlayerState.PLAYING)sourcePlayer.playVideo();
+  if(event.data===YT.PlayerState.PLAYING){ensureMobileSourceMutedForSync();sourcePlayer.playVideo();}
   else if(event.data===YT.PlayerState.PAUSED)sourcePlayer.pauseVideo();
  }catch{}finally{setTimeout(()=>{suppressLinkedCommand=false},0)}
 }
@@ -815,7 +870,7 @@ function mountPlayers(){
   sourcePlayer=new YT.Player('sourcePlayer',{
    videoId:sourceVideoId||undefined,playerVars:vars,
    events:{
-    onReady:()=>{sourcePlayerReady=true;sourceStatus.textContent=PLAYLIST_ID?'Playlist 已就緒':'片源已就緒';startSyncLoop();startSubtitleLoop();maybeApplyResume()},
+    onReady:()=>{sourcePlayerReady=true;sourceStatus.textContent=PLAYLIST_ID?'Playlist 已就緒':'片源已就緒';if(mobileWatchMedia.matches){try{sourcePlayer.mute();mobileSourceMutedForSync=true}catch{}}refreshMobileSourceAudioUi();startSyncLoop();startSubtitleLoop();maybeApplyResume()},
     onStateChange:onSourceStateChange,
     onError:event=>{sourcePlayerReady=false;sourceStatus.textContent=youtubePlayerErrorLabel(event?.data)}
    }
@@ -862,7 +917,7 @@ function startSyncLoop(){
    try{sourcePlayer.seekTo(expected,true)}catch{}
   }
   if(state===YT.PlayerState.PLAYING){
-   try{if(sourcePlayer.getPlayerState()!==YT.PlayerState.PLAYING)sourcePlayer.playVideo()}catch{}
+   try{if(sourcePlayer.getPlayerState()!==YT.PlayerState.PLAYING){ensureMobileSourceMutedForSync();sourcePlayer.playVideo()}}catch{}
   }else if(state===YT.PlayerState.PAUSED){
    try{if(sourcePlayer.getPlayerState()===YT.PlayerState.PLAYING)sourcePlayer.pauseVideo()}catch{}
   }
