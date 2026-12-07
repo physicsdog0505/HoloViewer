@@ -53,6 +53,8 @@ const mobilePrimaryHost=document.getElementById('mobilePrimaryHost');
 const mobileLinkedPlayback=document.getElementById('mobileLinkedPlayback');
 const mobileSourceAudio=document.getElementById('mobileSourceAudio');
 const mobileSourceMuteToggle=document.getElementById('mobileSourceMuteToggle');
+const mobileLandscapeToggle=document.getElementById('mobileLandscapeToggle');
+const mobileLandscapePanelBtn=document.getElementById('mobileLandscapePanelBtn');
 const mobileStartSync=document.getElementById('mobileStartSync');
 const mobileAlignNow=document.getElementById('mobileAlignNow');
 const mobilePrevSegment=document.getElementById('mobilePrevSegment');
@@ -129,6 +131,7 @@ let checkpointTimer=null;
 let resumeApplied=false;
 let resumePending=false;
 const mobileWatchMedia=window.matchMedia('(max-width:760px), (max-height:520px) and (orientation:landscape)');
+const mobilePhysicalLandscapeMedia=window.matchMedia('(orientation:landscape)');
 let mobileSourceMutedForSync=false;
 let mobileSourceUnmuteGraceUntil=0;
 // PARKED: URL time restore/share is disabled. Local progress resume remains available.
@@ -566,6 +569,41 @@ function ensureMobileSourceMutedForSync(){
   }
  }catch{}
 }
+function refreshMobileLandscapeUi(){
+ const active=document.body.classList.contains('mobile-forced-landscape');
+ if(mobileLandscapeToggle){
+  mobileLandscapeToggle.textContent=active?'直式':'橫式';
+  mobileLandscapeToggle.setAttribute('aria-pressed',String(active));
+ }
+ if(mobileLandscapePanelBtn){
+  mobileLandscapePanelBtn.textContent=active?'切回直式':'切換橫式';
+ }
+}
+async function toggleMobileLandscape(){
+ if(!mobileWatchMedia.matches)return;
+ const forced=document.body.classList.contains('mobile-forced-landscape');
+ if(forced||document.fullscreenElement){
+  document.body.classList.remove('mobile-forced-landscape');
+  try{screen.orientation?.unlock?.()}catch{}
+  if(document.fullscreenElement){try{await document.exitFullscreen()}catch{}}
+  refreshMobileLandscapeUi();
+  return;
+ }
+ let lockedNative=false;
+ try{
+  if(document.documentElement.requestFullscreen){
+   await document.documentElement.requestFullscreen();
+  }
+  if(screen.orientation&&typeof screen.orientation.lock==='function'){
+   await screen.orientation.lock('landscape');
+   lockedNative=true;
+  }
+ }catch{}
+ if(!lockedNative&&!mobilePhysicalLandscapeMedia.matches){
+  document.body.classList.add('mobile-forced-landscape');
+ }
+ refreshMobileLandscapeUi();
+}
 function refreshMobileControls(){
  if(!mobileWatchMedia.matches)return;
  mobileLinkedPlayback.textContent='連動播放：'+(linkedPlayback.checked?'開':'關');
@@ -573,6 +611,7 @@ function refreshMobileControls(){
  mobileNextSegment.disabled=nextSegment.disabled;
  if(mobileSubtitleMode)mobileSubtitleMode.textContent='字幕：'+subtitleModeLabel();
  refreshMobileSourceAudioUi();
+ refreshMobileLandscapeUi();
 }
 function openMobileControls(){
  if(!mobileWatchMedia.matches)return;
@@ -689,7 +728,15 @@ document.addEventListener('pointerdown',event=>{
  if(mobileControlsPanel.contains(event.target)||mobileControlsToggle.contains(event.target))return;
  closeMobileControls();
 },{passive:true});
-mobileWatchMedia.addEventListener?.('change',event=>{if(!event.matches)mobileControlsPanel.hidden=true;refreshMobileSourceAudioUi()});
+if(mobileLandscapeToggle){mobileLandscapeToggle.onclick=()=>toggleMobileLandscape()}
+if(mobileLandscapePanelBtn){mobileLandscapePanelBtn.onclick=()=>{closeMobileControls();toggleMobileLandscape()}}
+mobilePhysicalLandscapeMedia.addEventListener?.('change',event=>{
+ if(event.matches&&document.body.classList.contains('mobile-forced-landscape')){
+  document.body.classList.remove('mobile-forced-landscape');
+  refreshMobileLandscapeUi();
+ }
+});
+mobileWatchMedia.addEventListener?.('change',event=>{if(!event.matches){mobileControlsPanel.hidden=true;document.body.classList.remove('mobile-forced-landscape')}refreshMobileSourceAudioUi();refreshMobileLandscapeUi()});
 document.querySelectorAll('[data-subtitle-mode]').forEach(button=>button.addEventListener('click',()=>setSubtitleDisplay(button.dataset.subtitleMode)));
 refreshSubtitleModeUi();
 setMobilePrimary('source');

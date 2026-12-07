@@ -1,7 +1,7 @@
 html,body{height:100%;background:var(--bg)}
 body{margin:0;overflow:hidden}
 button,input,select,output{font:inherit}
-.mobile-controls-toggle,.mobile-controls-panel,.mobile-source-audio{display:none}
+.mobile-controls-toggle,.mobile-controls-panel,.mobile-source-audio,.mobile-landscape-toggle{display:none}
 
 .watchalong-shell{margin-left:var(--rail-collapsed);min-height:100vh;background:#080a0d}
 .watchalong-topbar{
@@ -177,6 +177,12 @@ body.immersive .immersive-toolbar-trigger{
   width:42px;height:42px;border:1px solid rgba(255,255,255,.32);border-radius:999px;
   background:rgba(15,16,18,.78);color:#fff;font-size:24px;line-height:1;box-shadow:0 8px 24px rgba(0,0,0,.24)
  }
+ .mobile-landscape-toggle{
+  display:inline-flex;align-items:center;justify-content:center;position:fixed;right:62px;top:14px;z-index:95;
+  min-height:38px;padding:0 12px;border:1px solid rgba(255,255,255,.32);border-radius:999px;
+  background:rgba(15,16,18,.78);color:#fff;font-size:12px;font-weight:800;line-height:1;
+  box-shadow:0 8px 24px rgba(0,0,0,.24);cursor:pointer
+ }
  .mobile-source-audio{
   display:inline-flex;align-items:center;gap:6px;position:fixed;left:12px;top:12px;z-index:95;
   min-height:38px;padding:0 14px;border:1px solid rgba(255,255,255,.36);border-radius:999px;
@@ -309,4 +315,55 @@ body.immersive .immersive-toolbar-trigger{
  .ptt-font-control,.ptt-floor-control{display:none}
  .subtitle-line.translation{font-size:clamp(14px,3.2vh,22px)}
  .danmaku-item{font-size:15px;max-width:80%}
+ .mobile-landscape-toggle{display:none}
 }
+body.mobile-forced-landscape{overflow:hidden;height:100dvh;width:100vw;background:#080a0d}
+body.mobile-forced-landscape .watchalong-shell{
+ position:fixed;top:0;left:100vw;width:100dvh;height:100vw;min-height:0;margin:0;z-index:90;
+ transform-origin:top left;transform:rotate(90deg);background:#080a0d
+}
+body.mobile-forced-landscape .client-rail,
+body.mobile-forced-landscape .watchalong-topbar,
+body.mobile-forced-landscape .local-subtitle-panel,
+body.mobile-forced-landscape .host-volume-control,
+body.mobile-forced-landscape .mobile-swap-button{display:none!important}
+body.mobile-forced-landscape .watchalong-main{
+ height:100%;min-height:0;padding:4px
+}
+body.mobile-forced-landscape .watchalong-workspace.layout-equal,
+body.mobile-forced-landscape .watchalong-workspace.layout-source{
+ display:grid;grid-template-columns:minmax(210px,.34fr) minmax(0,1fr);gap:5px;height:100%;min-height:0
+}
+body.mobile-forced-landscape .host-stack,
+body.mobile-forced-landscape .watchalong-workspace.layout-source .host-stack{
+ display:flex;flex-direction:column;align-items:stretch;gap:5px;min-width:0;min-height:0;height:100%
+}
+body.mobile-forced-landscape .source-stack{display:grid;grid-template-rows:minmax(0,1fr);min-width:0;min-height:0;height:100%}
+body.mobile-forced-landscape .watchalong-workspace.mobile-primary-source .host-card,
+body.mobile-forced-landscape .watchalong-workspace.mobile-primary-host .host-card{
+ order:0;flex:0 0 auto;width:100%;aspect-ratio:16/9;height:auto;max-height:46%
+}
+body.mobile-forced-landscape .watchalong-workspace.mobile-primary-source .subtitle-overlay,
+body.mobile-forced-landscape .watchalong-workspace.mobile-primary-host .subtitle-overlay{order:0;flex:0 0 auto;padding:2px 4px}
+body.mobile-forced-landscape .watchalong-workspace.mobile-primary-source .watchalong-ptt,
+body.mobile-forced-landscape .watchalong-workspace.mobile-primary-host .watchalong-ptt{
+ display:block!important;order:0;flex:1 1 0;min-height:0;height:auto
+}
+body.mobile-forced-landscape .watchalong-workspace.mobile-primary-source .source-card,
+body.mobile-forced-landscape .watchalong-workspace.mobile-primary-host .source-card{
+ order:0;aspect-ratio:auto;height:100%;min-height:0
+}
+body.mobile-forced-landscape .ptt-heading{padding:4px 6px;gap:4px}
+body.mobile-forced-landscape .ptt-font-control,
+body.mobile-forced-landscape .ptt-floor-control{display:none}
+body.mobile-forced-landscape .subtitle-line.translation{font-size:clamp(14px,3.2vw,22px)}
+body.mobile-forced-landscape .mobile-controls-toggle{
+ top:auto;bottom:12px;right:12px;transform:rotate(90deg);z-index:98
+}
+body.mobile-forced-landscape .mobile-landscape-toggle{
+ display:inline-flex;top:auto;bottom:64px;right:6px;transform:rotate(90deg);z-index:98
+}
+body.mobile-forced-landscape .mobile-source-audio{
+ top:12px;left:auto;right:12px;transform-origin:top right;transform:rotate(90deg) translateX(100%);z-index:98
+}
+body.mobile-forced-landscape .mobile-controls-panel{z-index:99}
