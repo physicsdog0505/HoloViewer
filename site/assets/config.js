@@ -228,6 +228,10 @@ window.HOLOVIEWER_CONFIG = Object.freeze({
     "2026-11": Object.freeze({
       base: "https://holoviewer-ptt-static-assets-2026-11.singlebagel.workers.dev",
       manifest: "/ptt/v1/manifests/static-assets-full-2026-11.json"
+    }),
+    "2026-12": Object.freeze({
+      base: "https://holoviewer-ptt-static-assets-2026-12.singlebagel.workers.dev",
+      manifest: "/ptt/v1/manifests/static-assets-full-2026-12.json"
     })
   })
 });
