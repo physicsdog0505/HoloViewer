@@ -12,6 +12,30 @@ function el(tag,className,text){
   if(text!==undefined&&text!==null)node.textContent=String(text);
   return node;
 }
+function appendInlineBold(node,value){
+  const raw=String(value);
+  if(!raw.includes('**')){
+    node.textContent=raw;
+    return;
+  }
+  const re=/\*\*([^*\n]+?)\*\*/g;
+  let lastIndex=0;
+  let match;
+  while((match=re.exec(raw))!==null){
+    if(match.index>lastIndex)node.append(document.createTextNode(raw.slice(lastIndex,match.index)));
+    const strong=document.createElement('strong');
+    strong.textContent=match[1];
+    node.append(strong);
+    lastIndex=re.lastIndex;
+  }
+  if(lastIndex<raw.length)node.append(document.createTextNode(raw.slice(lastIndex)));
+}
+function richEl(tag,className,value){
+  const node=document.createElement(tag);
+  if(className)node.className=className;
+  if(value!==undefined&&value!==null)appendInlineBold(node,value);
+  return node;
+}
 function text(value){return value===undefined||value===null?'':String(value).trim()}
 function taipeiDay(now=new Date()){
   const parts=new Intl.DateTimeFormat('en-CA',{timeZone:TAIPEI,year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(now);
@@ -95,20 +119,20 @@ function paragraphChunks(value,{min=2,max=3}={}){
 }
 function appendParagraphs(parent,value,className){
   const chunks=paragraphChunks(value);
-  chunks.forEach(chunk=>parent.append(el('p',className,chunk)));
+  chunks.forEach(chunk=>parent.append(richEl('p',className,chunk)));
 }
 function appendStoryEditorialCopy(parent,value){
   const chunks=paragraphChunks(value,{min:2,max:5});
   if(chunks.length<3){
-    chunks.forEach(chunk=>parent.append(el('p','daily-story-summary',chunk)));
+    chunks.forEach(chunk=>parent.append(richEl('p','daily-story-summary',chunk)));
     return;
   }
   const split=Math.ceil(chunks.length/2);
   const columns=el('div','daily-story-summary-columns');
   const left=el('div','daily-story-summary-column');
   const right=el('div','daily-story-summary-column');
-  chunks.slice(0,split).forEach(chunk=>left.append(el('p','daily-story-summary',chunk)));
-  chunks.slice(split).forEach(chunk=>right.append(el('p','daily-story-summary',chunk)));
+  chunks.slice(0,split).forEach(chunk=>left.append(richEl('p','daily-story-summary',chunk)));
+  chunks.slice(split).forEach(chunk=>right.append(richEl('p','daily-story-summary',chunk)));
   columns.append(left,right);
   parent.append(columns);
 }
@@ -255,7 +279,7 @@ function streamReference(videoId,byId){
 
   const body=el('div','daily-stream-ref-detail');
   const summary=publicText(row?.summary);
-  if(summary)body.append(el('p','',summary));
+  if(summary)body.append(richEl('p','',summary));
   const topics=Array.isArray(row?.topics)?row.topics.map(publicText).filter(Boolean).slice(0,4):[];
   if(topics.length){
     const chips=el('div','daily-stream-topic-chips');
@@ -512,7 +536,7 @@ function renderOverview(target,artifact,byId){
       const copy=el('div','daily-highlight-copy');
       const rawTitle=publicText(item.title);
       copy.append(el('h3','',shortHeadline(rawTitle,64)));
-      copy.append(el('p','',clampText(item.summary,170)));
+      copy.append(richEl('p','',clampText(item.summary,170)));
       card.append(copy);
       if(story){
         const targetId='daily-story-'+String(index+1);
@@ -700,7 +724,7 @@ function renderStories(target,artifact,byId){
       if(headlineNode)flow.append(headlineNode);
       const chunks=paragraphChunks(summary,{min:3,max:6});
       chunks.forEach((chunk,chunkIndex)=>{
-        flow.append(el('p','daily-story-summary',chunk));
+        flow.append(richEl('p','daily-story-summary',chunk));
         if(chunkIndex===0&&visual)flow.append(visual);
       });
       if(!chunks.length&&visual)flow.append(visual);
@@ -729,7 +753,7 @@ function renderAnnouncements(target,artifact,byId){
     if(publicText(row.event_date_text))when.append(el('time','',publicText(row.event_date_text)));
     card.append(when);
     if(publicText(row.title))card.append(el('h3','',publicText(row.title)));
-    if(publicText(row.summary))card.append(el('p','',publicText(row.summary)));
+    if(publicText(row.summary))card.append(richEl('p','',publicText(row.summary)));
     appendReferences(card,row.video_ids,byId,{label:'來源直播'});
     timeline.append(card);
   });
