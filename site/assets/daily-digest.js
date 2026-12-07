@@ -14,18 +14,18 @@ function el(tag,className,text){
 }
 function appendInlineBold(node,value){
   const raw=String(value);
-  if(!raw.includes('**')){
+  if(!raw.includes('*')){
     node.textContent=raw;
     return;
   }
-  const re=/\*\*([^*\n]+?)\*\*/g;
+  const re=/\*\*([^*\n]+?)\*\*|\*([^*\n]+?)\*/g;
   let lastIndex=0;
   let match;
   while((match=re.exec(raw))!==null){
     if(match.index>lastIndex)node.append(document.createTextNode(raw.slice(lastIndex,match.index)));
-    const strong=document.createElement('strong');
-    strong.textContent=match[1];
-    node.append(strong);
+    const inline=document.createElement(match[1]!==undefined?'strong':'em');
+    inline.textContent=match[1]!==undefined?match[1]:match[2];
+    node.append(inline);
     lastIndex=re.lastIndex;
   }
   if(lastIndex<raw.length)node.append(document.createTextNode(raw.slice(lastIndex)));
@@ -89,6 +89,9 @@ const OVERVIEW_LAYOUTS=new Set(['compact','rail','lead']);
 function publicText(value){
   return text(value)
     .replace(/\x60[A-Za-z0-9_-]{11}\x60/g,'')
+    .replace(/([（(])\s*\x60?\[\d{2,4}\]\x60?\s*[，,、]\s*/g,'$1')
+    .replace(/\x60?\[\d{2,4}\]\x60?\s*/g,'')
+    .replace(/\x60([^`\n]+?)\x60/g,'$1')
     .replace(/\(\s*\)/g,'')
     .replace(/（\s*）/g,'')
     .replace(/\s{2,}/g,' ')
