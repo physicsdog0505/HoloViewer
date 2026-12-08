@@ -25,6 +25,54 @@ window.HOLOVIEWER_CONFIG = Object.freeze({
     clarityProjectId: "zowpchxtd1"
   }),
   pttArchiveMonths: Object.freeze({
+    "2021-01": Object.freeze({
+      base: "https://holoviewer-ptt-static-assets-full-offline.singlebagel.workers.dev",
+      manifest: "/ptt/v1/manifests/static-assets-full-2021-01.json"
+    }),
+    "2021-02": Object.freeze({
+      base: "https://holoviewer-ptt-static-assets-full-offline.singlebagel.workers.dev",
+      manifest: "/ptt/v1/manifests/static-assets-full-2021-02.json"
+    }),
+    "2021-03": Object.freeze({
+      base: "https://holoviewer-ptt-static-assets-full-offline.singlebagel.workers.dev",
+      manifest: "/ptt/v1/manifests/static-assets-full-2021-03.json"
+    }),
+    "2021-04": Object.freeze({
+      base: "https://holoviewer-ptt-static-assets-full-offline.singlebagel.workers.dev",
+      manifest: "/ptt/v1/manifests/static-assets-full-2021-04.json"
+    }),
+    "2021-05": Object.freeze({
+      base: "https://holoviewer-ptt-static-assets-full-offline.singlebagel.workers.dev",
+      manifest: "/ptt/v1/manifests/static-assets-full-2021-05.json"
+    }),
+    "2021-06": Object.freeze({
+      base: "https://holoviewer-ptt-static-assets-full-offline.singlebagel.workers.dev",
+      manifest: "/ptt/v1/manifests/static-assets-full-2021-06.json"
+    }),
+    "2021-07": Object.freeze({
+      base: "https://holoviewer-ptt-static-assets-full-offline.singlebagel.workers.dev",
+      manifest: "/ptt/v1/manifests/static-assets-full-2021-07.json"
+    }),
+    "2021-08": Object.freeze({
+      base: "https://holoviewer-ptt-static-assets-full-offline.singlebagel.workers.dev",
+      manifest: "/ptt/v1/manifests/static-assets-full-2021-08.json"
+    }),
+    "2021-09": Object.freeze({
+      base: "https://holoviewer-ptt-static-assets-full-offline.singlebagel.workers.dev",
+      manifest: "/ptt/v1/manifests/static-assets-full-2021-09.json"
+    }),
+    "2021-10": Object.freeze({
+      base: "https://holoviewer-ptt-static-assets-full-offline.singlebagel.workers.dev",
+      manifest: "/ptt/v1/manifests/static-assets-full-2021-10.json"
+    }),
+    "2021-11": Object.freeze({
+      base: "https://holoviewer-ptt-static-assets-full-offline.singlebagel.workers.dev",
+      manifest: "/ptt/v1/manifests/static-assets-full-2021-11.json"
+    }),
+    "2021-12": Object.freeze({
+      base: "https://holoviewer-ptt-static-assets-full-offline.singlebagel.workers.dev",
+      manifest: "/ptt/v1/manifests/static-assets-full-2021-12.json"
+    }),
     "2022-01": Object.freeze({
       base: "https://holoviewer-ptt-static-assets-full-offline.singlebagel.workers.dev",
       manifest: "/ptt/v1/manifests/static-assets-full-2022-01.json"
