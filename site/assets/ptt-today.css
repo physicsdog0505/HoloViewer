@@ -72,11 +72,12 @@ body.ptt-focus-mode .ptt-reader-action{display:grid}
 body.ptt-floor-hidden .ptt-reader .push{grid-template-columns:1.15em 3.15em minmax(0,1fr)}
 body.ptt-floor-hidden .ptt-push-floor{display:none!important}
 
-body.ptt-focus-mode .client-rail,body.ptt-focus-mode .client-topbar{display:none!important}
-body.ptt-focus-mode .client-main{max-width:none;padding:0!important}
-body.ptt-focus-mode .ptt-shell{max-width:none}
-body.ptt-focus-mode .ptt-reader{border:0;border-radius:0;height:100vh;min-height:100vh}
-body.ptt-focus-mode .ptt-reader .ptt-empty{height:100vh}
+body.ptt-focus-mode .client-rail,body.ptt-focus-mode .client-topbar,body.ptt-focus-mode .mobile-bottom-dock{display:none!important}
+body.ptt-focus-mode .client-main{max-width:none;height:100vh;height:100dvh;padding:0!important}
+body.ptt-focus-mode .ptt-shell{max-width:none;height:100%}
+body.ptt-focus-mode .ptt-reader{border:0;border-radius:0;height:100%;min-height:0;margin-bottom:0}
+body.ptt-focus-mode .ptt-reader .pushes{padding-bottom:calc(20px + env(safe-area-inset-bottom))}
+body.ptt-focus-mode .ptt-reader .ptt-empty{height:100%}
 body.ptt-focus-mode .ptt-shell .page-head{display:none}
 body.ptt-focus-mode .ptt-toolbar{position:fixed;z-index:20;right:12px;top:10px;width:auto;opacity:.45}
 body.ptt-focus-mode .ptt-toolbar:hover,body.ptt-focus-mode .ptt-toolbar:focus-within{opacity:1}
@@ -101,7 +102,8 @@ body.ptt-focus-mode .ptt-toolbar .subtle-action{font-size:11px;padding:6px 9px}
  }
  .ptt-reader .pushes{
   height:100%;min-height:0;overflow-y:auto;overscroll-behavior:contain;
-  -webkit-overflow-scrolling:touch
+  -webkit-overflow-scrolling:touch;
+  padding-bottom:calc(18px + env(safe-area-inset-bottom))
  }
  .ptt-reader-action{display:grid}
 }
