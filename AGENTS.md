@@ -1,7 +1,10 @@
-# Public HoloViewer agent entrypoint
+# HoloViewer Public Repository — Agent Rules
 
-**MANDATORY FIRST READ:** [HOLOVIEWER_PROJECT_GUIDELINES.md](HOLOVIEWER_PROJECT_GUIDELINES.md) from the current GitHub revision before any work. Follow its preflight, 8501 functional baseline, 4174 UI baseline, partial development release and remaining production freeze and mandatory prompt prefix. If it cannot be read, STOP risky work.
+Only irreducible judgment rules live here; structural, syntax, and hygiene invariants are enforced by `test_public_repo_hygiene.py`, `test_vod_subtitle_assets.py`, and the existing unit tests.
 
-**MANDATORY CROSS-WINDOW STATE:** Read [docs/PROJECT_STATUS.md](docs/PROJECT_STATUS.md) before resuming work, and use [docs/HANDOFF_TEMPLATE.md](docs/HANDOFF_TEMPLATE.md) for each cross-window transfer. Verify all stated SHA, PR and deployed status from current sources; treat contradictions as blockers for risky work.
-
-This is a separate **public** repository. Never copy private Collector SQLite, credentials, PTT auth, YouTube/API tokens, local environment files or unreviewed private assets. Public release, UI changes, integration, GitHub Pages deployment and merge require separately verified evidence and user approval. The old Streamlit Community Cloud app has been removed; do not redeploy it. Read the public README and relevant Issue/PR/current code before acting. A green CI run does not mean the deployed site or 8501/4174 parity is accepted.
+## Non-negotiable boundaries
+1. **Public repository boundary**: Never copy private Collector SQLite DBs, credentials, tokens, cookies, or unreviewed private assets from the private repo.
+2. **Human approval required for high-risk actions**: Never merge to `main`, deploy to Cloudflare/production, mutate live D1/Collector data, or restart running services without explicit owner approval.
+3. **Honest verification labels**: Distinguish `CODED`, `TESTED` (exact commands run), `DEPLOYED`, and `HUMAN ACCEPTED`. A passing unit test or CI run is not proof of production deployment or browser acceptance.
+4. **Minimal diff & stability first**: Stay strictly within the requested scope. Do not refactor unrelated files, change existing public contracts/URLs, or add external dependencies without approval.
+5. **Product truth**: The live owner-accepted UI/behavior is authoritative; if a requirement conflicts with existing user-visible behavior, stop and ask the owner.

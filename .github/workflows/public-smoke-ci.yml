@@ -8,7 +8,6 @@ on:
       - 'test_public_smoke.py'
       - 'test_watchalong_assets.py'
       - 'scripts/export_watchalong_assets.py'
-      - 'docs/handoffs/WATCHALONG_PUBLIC_ASSET_HANDOFF_20261020.md'
       - '.github/workflows/**'
 permissions:
   contents: read

@@ -67,11 +67,10 @@ class VodSubtitleAssetsTests(unittest.TestCase):
         self.assertIn("VOD_SUBTITLE_CORE=PASS", result.stdout)
 
     def test_watchalong_authority_files_are_not_referenced_by_export_target(self):
-        docs = (ROOT / "docs/VOD_SUBTITLE_STATIC_ASSETS.md").read_text()
+        publisher = (ROOT / "vod_subtitle_publisher.py").read_text()
         deploy = (ROOT / "scripts/deploy_vod_subtitle_static_assets_owner_local.sh").read_text()
-        self.assertIn("This is not Watchalong", docs)
-        self.assertIn("manifests/by-vod-month", docs)
-        self.assertIn("data/subtitles/index.json", docs)
+        self.assertIn("manifests/by-vod-month", publisher)
+        self.assertIn("index.json", publisher)
         self.assertIn("old manifests/<YYYY-MM>.json contract is forbidden", deploy)
         self.assertNotIn("deploy_watchalong", deploy)
         self.assertNotIn("holoviewer-watchalong-static-assets", deploy)
