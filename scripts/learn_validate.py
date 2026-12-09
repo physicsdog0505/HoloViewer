@@ -78,6 +78,11 @@ def validate_lesson(lesson: dict[str, Any], source_name: str = "<memory>") -> li
                 if _compact_ja("".join(joined)) != _compact_ja(str(sub.get("ja", ""))):
                     errors.append(f"{source_name}: subtitle[{idx}].tokens text mismatch with ja")
 
+    if subtitles and isinstance(subtitles[-1].get("end"), (int, float)):
+        tail_gap = clip_end - subtitles[-1]["end"]
+        if tail_gap > 5.0:
+            errors.append(f"{source_name}: clip_end ({clip_end}) leaves {tail_gap:.1f}s dead tail after last subtitle ({subtitles[-1]['end']})")
+
     cards = lesson.get("cards")
     if not isinstance(cards, list) or not cards:
         errors.append(f"{source_name}: cards must be a non-empty list")
