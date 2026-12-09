@@ -110,6 +110,26 @@
     return Math.max(0, Math.round(rowOffsetTop - (containerHeight - rowHeight) / 2));
   }
 
+  function collectTokensForRange(subtitles, startSec, endSec) {
+    if (!Array.isArray(subtitles) || !Number.isFinite(startSec) || !Number.isFinite(endSec)) {
+      return [];
+    }
+    const out = [];
+    for (let i = 0; i < subtitles.length; i += 1) {
+      const sub = subtitles[i];
+      if (!sub || !Array.isArray(sub.tokens)) {
+        continue;
+      }
+      for (let j = 0; j < sub.tokens.length; j += 1) {
+        const tok = sub.tokens[j];
+        if (tok.start >= startSec - 0.15 && tok.end <= endSec + 0.35) {
+          out.push(tok);
+        }
+      }
+    }
+    return out;
+  }
+
   function filterLessons(lessons, filters) {
     if (!Array.isArray(lessons)) {
       return [];
@@ -191,6 +211,7 @@
     shouldStopForBounds: shouldStopForBounds,
     shouldAutoPauseAtClipEnd: shouldAutoPauseAtClipEnd,
     computeCenteredScrollTop: computeCenteredScrollTop,
+    collectTokensForRange: collectTokensForRange,
     filterLessons: filterLessons,
     isLocalPreviewHost: isLocalPreviewHost,
     resolveLearnAssetConfig: resolveLearnAssetConfig

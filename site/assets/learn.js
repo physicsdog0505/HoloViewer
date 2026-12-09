@@ -22,6 +22,8 @@
     clipEndAutoPaused: false,
     reviewEnded: false,
     activeTtsBtn: null,
+    ttsTimer: null,
+    activeCardTokens: [],
     player: null,
     playerReady: false,
     ytApiPromise: null,
@@ -384,20 +386,37 @@
     }) || jaVoices[0];
   }
 
-  function speakJapanese(text, triggerBtn, rate) {
+  function stopTtsSync() {
+    if (state.ttsTimer) {
+      window.clearInterval(state.ttsTimer);
+      state.ttsTimer = null;
+    }
+    const quoteEl = els.studyPanel.querySelector(".quote-ja");
+    if (quoteEl) {
+      quoteEl.classList.remove("is-syncing");
+      quoteEl.querySelectorAll(".quote-tok").forEach(function (span) {
+        span.classList.remove("is-spoken", "is-current");
+      });
+    }
+  }
+
+  function speakJapanese(text, triggerBtn, rate, syncQuoteEl) {
     if (!supportsJapaneseTts() || !text) {
       return;
     }
     pausePlayer();
+    stopTtsSync();
     if (state.activeTtsBtn) {
       state.activeTtsBtn.classList.remove("speaking");
       state.activeTtsBtn = null;
     }
     try {
       window.speechSynthesis.cancel();
-      const utter = new window.SpeechSynthesisUtterance(String(text));
+      const str = String(text);
+      const utter = new window.SpeechSynthesisUtterance(str);
       utter.lang = "ja-JP";
-      utter.rate = rate || 0.88;
+      const chosenRate = rate || 0.88;
+      utter.rate = chosenRate;
       const voice = pickJapaneseVoice();
       if (voice) {
         utter.voice = voice;
@@ -406,29 +425,84 @@
         state.activeTtsBtn = triggerBtn;
         triggerBtn.classList.add("speaking");
       }
+
+      let gotBoundary = false;
+      let spans = [];
+      let charOffsets = [];
+      if (syncQuoteEl) {
+        clearNode(syncQuoteEl);
+        syncQuoteEl.classList.add("is-syncing");
+        let cursor = 0;
+        Array.from(str).forEach(function (ch) {
+          const sp = el("span", "quote-tok", ch);
+          syncQuoteEl.appendChild(sp);
+          spans.push(sp);
+          charOffsets.push(cursor);
+          cursor += ch.length;
+        });
+
+        const highlightByCharIndex = function (idx) {
+          spans.forEach(function (sp, i) {
+            const pos = charOffsets[i];
+            sp.classList.toggle("is-spoken", pos < idx);
+            sp.classList.toggle("is-current", pos >= idx && pos <= idx + 1);
+          });
+        };
+
+        utter.onboundary = function (ev) {
+          if (typeof ev.charIndex === "number") {
+            gotBoundary = true;
+            highlightByCharIndex(ev.charIndex);
+          }
+        };
+
+        // Smooth fallback for iOS Safari where onboundary often does not fire for Japanese voices
+        const estDurationMs = Math.max(900, (str.length * 165) / chosenRate);
+        const startedAt = Date.now();
+        state.ttsTimer = window.setInterval(function () {
+          if (gotBoundary) {
+            return;
+          }
+          const ratio = Math.min(1, (Date.now() - startedAt) / estDurationMs);
+          const idx = Math.min(spans.length - 1, Math.floor(ratio * spans.length));
+          spans.forEach(function (sp, i) {
+            sp.classList.toggle("is-spoken", i < idx);
+            sp.classList.toggle("is-current", i === idx);
+          });
+          if (ratio >= 1 && state.ttsTimer) {
+            window.clearInterval(state.ttsTimer);
+            state.ttsTimer = null;
+          }
+        }, 55);
+      }
+
       const clearSpeaking = function () {
+        stopTtsSync();
         if (triggerBtn) {
           triggerBtn.classList.remove("speaking");
         }
         if (state.activeTtsBtn === triggerBtn) {
           state.activeTtsBtn = null;
         }
+        if (syncQuoteEl && state.lessonMode === "study") {
+          renderStudyCard();
+        }
       };
       utter.onend = clearSpeaking;
       utter.onerror = clearSpeaking;
       window.speechSynthesis.speak(utter);
     } catch (_err) {
-      // ignore speech synthesis errors
+      stopTtsSync();
     }
   }
 
-  function makeTtsButton(text, label, ariaLabel, rate) {
+  function makeTtsButton(text, label, ariaLabel, rate, syncQuoteEl) {
     const btn = el("button", "tts-btn", label || "🔊");
     btn.type = "button";
     btn.setAttribute("aria-label", ariaLabel || ("發音：" + text));
     btn.addEventListener("click", function (ev) {
       ev.stopPropagation();
-      speakJapanese(text, btn, rate);
+      speakJapanese(text, btn, rate, syncQuoteEl);
     });
     return btn;
   }
@@ -620,11 +694,23 @@
     const quoteBlock = el("section", "study-block study-block-quote");
     const quoteHead = el("div", "quote-actions-row");
     quoteHead.appendChild(el("span", "study-badge study-badge-live", "直播原句"));
+    const quoteJaEl = el("div", "quote-ja");
+    const cardTokens = Core.collectTokensForRange(state.activeLesson.subtitles, card.listen_start, card.listen_end);
+    state.activeCardTokens = cardTokens;
+    if (cardTokens.length > 0) {
+      cardTokens.forEach(function (tok, tIdx) {
+        const sp = el("span", "quote-tok", tok.text);
+        sp.dataset.cardTokIdx = String(tIdx);
+        quoteJaEl.appendChild(sp);
+      });
+    } else {
+      quoteJaEl.textContent = card.quote_ja;
+    }
     if (supportsJapaneseTts()) {
-      quoteHead.appendChild(makeTtsButton(card.quote_ja, "🔊 清楚朗讀", "標準日文慢速朗讀原句", 0.85));
+      quoteHead.appendChild(makeTtsButton(card.quote_ja, "🔊 清楚朗讀", "標準日文慢速朗讀原句", 0.85, quoteJaEl));
     }
     quoteBlock.appendChild(quoteHead);
-    quoteBlock.appendChild(el("div", "quote-ja", card.quote_ja));
+    quoteBlock.appendChild(quoteJaEl);
     if (card.quote_reading) {
       quoteBlock.appendChild(el("div", "quote-reading", card.quote_reading));
     }
@@ -854,6 +940,20 @@
 
       const subIdx = Core.findActiveSubtitleIndex(state.activeLesson.subtitles, now);
       updateActiveSubtitleHighlight(subIdx, now);
+
+      if (state.lessonMode === "study" && !state.ttsTimer && state.activeCardTokens.length > 0) {
+        const quoteEl = els.studyPanel.querySelector(".quote-ja");
+        if (quoteEl) {
+          const cardTokIdx = Core.findActiveTokenIndex(state.activeCardTokens, now);
+          const inCardRange = now >= state.activeCardTokens[0].start - 0.1 && now <= state.activeCardTokens[state.activeCardTokens.length - 1].end + 0.1;
+          quoteEl.classList.toggle("is-syncing", inCardRange && cardTokIdx !== -1);
+          const spans = quoteEl.querySelectorAll(".quote-tok[data-card-tok-idx]");
+          spans.forEach(function (sp, idx) {
+            sp.classList.toggle("is-current", inCardRange && idx === cardTokIdx);
+            sp.classList.toggle("is-spoken", inCardRange && cardTokIdx !== -1 && idx < cardTokIdx);
+          });
+        }
+      }
 
       if (state.followVideo) {
         const cardIdx = Core.findActiveCardIndex(state.activeLesson.cards, now);

@@ -939,8 +939,24 @@ body.learn-lesson-active .feedback-fab-root {
 
 .quote-ja {
   font-size: 17px;
-  line-height: 1.55;
+  line-height: 1.65;
   font-weight: 800;
+}
+
+.quote-ja.is-syncing .quote-tok {
+  color: #8a847c;
+  transition: color 0.08s ease, background-color 0.08s ease;
+  border-radius: 5px;
+}
+
+.quote-ja.is-syncing .quote-tok.is-spoken {
+  color: var(--text);
+}
+
+.quote-ja.is-syncing .quote-tok.is-current {
+  color: var(--brand-main);
+  background: color-mix(in srgb, var(--brand-main) 16%, #fff);
+  padding: 1px 2px;
 }
 
 .quote-reading {

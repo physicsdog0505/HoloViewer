@@ -118,6 +118,9 @@ assert.strictEqual(Core.shouldAutoPauseAtClipEnd('sentence', 427.5, 427, false),
 assert.strictEqual(Core.computeCenteredScrollTop(400, 300, 80), 140);
 assert.strictEqual(Core.computeCenteredScrollTop(400, 50, 80), 0);
 
+const collected = Core.collectTokensForRange([{ tokens }], 608.1, 609.2);
+assert.strictEqual(collected.length, 3);
+
 const cfg = Core.resolveLearnAssetConfig(
   { japaneseLearning: { base: 'https://example.workers.dev', localPreviewBase: '/learn-static' } },
   { hostname: '192.168.1.10', search: '' }
