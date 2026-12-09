@@ -133,6 +133,10 @@ assert.strictEqual(prodCfg.base, 'https://example.workers.dev');
         dock_html = html[dock_start:dock_end]
         self.assertNotIn("/learn/", dock_html)
 
+    def test_site_headers_csp_allows_learn_static_assets(self):
+        headers = (ROOT / "site" / "_headers").read_text(encoding="utf-8")
+        self.assertIn("https://holoviewer-learn-static-assets.singlebagel.workers.dev", headers)
+
 
 if __name__ == "__main__":
     unittest.main()
