@@ -627,6 +627,18 @@ body.learn-lesson-active .feedback-fab-root {
   font-weight: 700;
 }
 
+.subtitle-row-zh {
+  font-size: 14px;
+  line-height: 1.5;
+  font-weight: 600;
+  color: var(--muted);
+  margin-top: 2px;
+}
+
+.subtitle-row.active .subtitle-row-zh {
+  color: var(--text);
+}
+
 .karaoke-token {
   transition: color 0.08s ease, background-color 0.08s ease;
   border-radius: 5px;

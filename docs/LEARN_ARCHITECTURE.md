@@ -50,7 +50,7 @@ When opening a lesson (`?lesson=<id>`), `body.learn-lesson-active` locks the vie
 | Feature | Implementation Detail |
 | --- | --- |
 | **Shared Playback State** | Switching between **字幕**, **學習**, and **整段複聽** reuses the same YouTube IFrame instance (`playsinline: 1`) without resetting progress. |
-| **Subtitle Mode (Default: 日文)** | Toggle order is **日文 \| 繁中** (single language at a time). Japanese mode renders word-level `.karaoke-token` spans updated every 60ms. Active rows smoothly center inside `#lessonContentScroll` (`computeCenteredScrollTop`) without shifting the outer iOS viewport. |
+| **Subtitle Mode (Default: 日文)** | Toggle order is **日文 \| 中日** (Japanese-only or bilingual Japanese+Traditional Chinese). Both modes render word-level `.karaoke-token` spans on the Japanese line updated every 60ms. Active rows smoothly center inside `#lessonContentScroll` (`computeCenteredScrollTop`) without shifting the outer iOS viewport. |
 | **Clip-End Auto-Pause** | Reaching `meta.clip_end` in normal subtitle/study playback automatically pauses the livestream (`shouldAutoPauseAtClipEnd`) and offers inline **從頭重播** / **整段原速複聽** actions. |
 | **Study Card Mode** | Follow-video auto-advances cards at `anchor_sec`. Tapping **上一張 / 下一張** enters manual browsing without interrupting playback and reveals **跟回影片**. Each card displays: Live Quote → Full Sentence Breakdown → Vocab Table → Grammar Points → Daily Examples (visually separated from live quote). |
 | **▶ 聽這句 (Single-Tap Safe)** | Seeks to `listen_start` at `1.0x`, sets an async seek grace guard (`seekGuardUntil`) so stale `getCurrentTime()` values never trigger premature pauses, and auto-pauses at `listen_end`. Live quote text also highlights word-by-word in sync. |

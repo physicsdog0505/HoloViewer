@@ -524,7 +524,7 @@
       btn.type = "button";
       btn.dataset.subIndex = String(idx);
       const relStart = Math.max(0, sub.start - clipStart);
-      const hasKaraoke = state.subLang === "ja" && Array.isArray(sub.tokens) && sub.tokens.length > 0;
+      const hasKaraoke = Array.isArray(sub.tokens) && sub.tokens.length > 0;
       const metaLabel = Core.formatClock(relStart) + " · " + (sub.speaker || "") + (hasKaraoke ? " · 逐詞跟音" : "");
       btn.appendChild(el("span", "subtitle-row-time", metaLabel));
 
@@ -536,9 +536,13 @@
           textWrap.appendChild(span);
         });
       } else {
-        textWrap.textContent = state.subLang === "ja" ? sub.ja : sub.zh;
+        textWrap.textContent = sub.ja;
       }
       btn.appendChild(textWrap);
+
+      if (state.subLang === "bilingual" && sub.zh) {
+        btn.appendChild(el("span", "subtitle-row-zh", sub.zh));
+      }
 
       btn.addEventListener("click", function () {
         state.playbackMode = "normal";
@@ -602,7 +606,7 @@
   }
 
   function updateKaraokeHighlight(subIdx, currentSec) {
-    if (!state.activeLesson || state.lessonMode !== "subtitle" || state.subLang !== "ja") {
+    if (!state.activeLesson || state.lessonMode !== "subtitle") {
       return;
     }
     if (subIdx < 0) {
