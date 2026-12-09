@@ -108,6 +108,14 @@ assert.strictEqual(Core.shouldStopForBounds('sentence', 15.0, { start: 10, end: 
 assert.strictEqual(Core.shouldStopForBounds('full-review', 266.0, { start: 193, end: 266 }), true);
 assert.strictEqual(Core.shouldStopForBounds('normal', 999, { start: 10, end: 15 }), false);
 
+assert.strictEqual(Core.shouldAutoPauseAtClipEnd('normal', 426.9, 427, false), false);
+assert.strictEqual(Core.shouldAutoPauseAtClipEnd('normal', 427.0, 427, false), true);
+assert.strictEqual(Core.shouldAutoPauseAtClipEnd('normal', 427.5, 427, true), false);
+assert.strictEqual(Core.shouldAutoPauseAtClipEnd('sentence', 427.5, 427, false), false);
+
+assert.strictEqual(Core.computeCenteredScrollTop(400, 300, 80), 140);
+assert.strictEqual(Core.computeCenteredScrollTop(400, 50, 80), 0);
+
 const cfg = Core.resolveLearnAssetConfig(
   { japaneseLearning: { base: 'https://example.workers.dev', localPreviewBase: '/learn-static' } },
   { hostname: '192.168.1.10', search: '' }

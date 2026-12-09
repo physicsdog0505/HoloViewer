@@ -18,6 +18,7 @@
     activeSubtitleIndex: -1,
     playbackMode: "normal", // "normal" | "sentence" | "full-review"
     playbackBounds: null,
+    clipEndAutoPaused: false,
     reviewEnded: false,
     player: null,
     playerReady: false,
@@ -389,10 +390,62 @@
       btn.addEventListener("click", function () {
         state.playbackMode = "normal";
         state.playbackBounds = null;
+        state.clipEndAutoPaused = false;
+        removeClipEndedBanner();
         seekAndPlay(sub.start, 1);
       });
       els.subtitlePanel.appendChild(btn);
     });
+    if (state.clipEndAutoPaused) {
+      renderClipEndedBanner();
+    }
+  }
+
+  function removeClipEndedBanner() {
+    const existing = els.subtitlePanel.querySelector(".clip-ended-banner");
+    if (existing) {
+      existing.remove();
+    }
+  }
+
+  function renderClipEndedBanner() {
+    if (!state.activeLesson || els.subtitlePanel.querySelector(".clip-ended-banner")) {
+      return;
+    }
+    const banner = el("div", "clip-ended-banner");
+    banner.appendChild(el("strong", "", "本課片段已播完，主影片已自動暫停"));
+    const actions = el("div", "clip-ended-actions");
+    const replayBtn = el("button", "review-secondary-btn", "從頭重播");
+    replayBtn.type = "button";
+    replayBtn.addEventListener("click", function () {
+      state.playbackMode = "normal";
+      state.playbackBounds = null;
+      state.clipEndAutoPaused = false;
+      removeClipEndedBanner();
+      seekAndPlay(state.activeLesson.meta.clip_start, 1);
+    });
+    const reviewBtn = el("button", "review-primary-btn", "整段原速複聽");
+    reviewBtn.type = "button";
+    reviewBtn.addEventListener("click", startFullReview);
+    actions.appendChild(replayBtn);
+    actions.appendChild(reviewBtn);
+    banner.appendChild(actions);
+    els.subtitlePanel.appendChild(banner);
+  }
+
+  function scrollSubtitleRowToCenter(row) {
+    if (!row || !els.contentScroll) {
+      return;
+    }
+    const containerRect = els.contentScroll.getBoundingClientRect();
+    const rowRect = row.getBoundingClientRect();
+    const rowOffsetInScroll = (rowRect.top - containerRect.top) + els.contentScroll.scrollTop;
+    const targetTop = Core.computeCenteredScrollTop(
+      els.contentScroll.clientHeight,
+      rowOffsetInScroll,
+      rowRect.height
+    );
+    els.contentScroll.scrollTo({ top: targetTop, behavior: "smooth" });
   }
 
   function updateKaraokeHighlight(subIdx, currentSec) {
@@ -431,7 +484,7 @@
           });
         }
         if (isActive && state.lessonMode === "subtitle") {
-          row.scrollIntoView({ block: "nearest", behavior: "smooth" });
+          scrollSubtitleRowToCenter(row);
         }
       });
     }
@@ -656,9 +709,14 @@
       const now = getCurrentPlayerTime();
       const clipStart = state.activeLesson.meta.clip_start;
       const clipEnd = state.activeLesson.meta.clip_end;
-      const relNow = Math.max(0, now - clipStart);
+      const relNow = Math.max(0, Math.min(now - clipStart, clipEnd - clipStart));
       const relDur = Math.max(0, clipEnd - clipStart);
-      els.clipClock.textContent = Core.formatClock(relNow) + " / " + Core.formatClock(relDur);
+      els.clipClock.textContent = Core.formatClock(relNow) + " / " + Core.formatClock(relDur) + (state.clipEndAutoPaused ? " · 已播完" : "");
+
+      if (now < clipEnd - 0.5 && state.clipEndAutoPaused) {
+        state.clipEndAutoPaused = false;
+        removeClipEndedBanner();
+      }
 
       if (Core.shouldStopForBounds(state.playbackMode, now, state.playbackBounds)) {
         const stoppedMode = state.playbackMode;
@@ -670,6 +728,16 @@
           updateModeUI();
         } else if (stoppedMode === "sentence") {
           renderStudyCard();
+        }
+        return;
+      }
+
+      if (Core.shouldAutoPauseAtClipEnd(state.playbackMode, now, clipEnd, state.clipEndAutoPaused)) {
+        state.clipEndAutoPaused = true;
+        pausePlayer();
+        els.clipClock.textContent = Core.formatClock(relDur) + " / " + Core.formatClock(relDur) + " · 已播完";
+        if (state.lessonMode === "subtitle") {
+          renderClipEndedBanner();
         }
         return;
       }
@@ -739,6 +807,7 @@
         state.activeSubtitleIndex = -1;
         state.playbackMode = "normal";
         state.playbackBounds = null;
+        state.clipEndAutoPaused = false;
         state.reviewEnded = false;
 
         document.body.classList.add("learn-lesson-active");

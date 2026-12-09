@@ -87,6 +87,23 @@
     return false;
   }
 
+  function shouldAutoPauseAtClipEnd(playbackMode, currentSec, clipEnd, alreadyPaused) {
+    if (playbackMode !== "normal" || alreadyPaused) {
+      return false;
+    }
+    if (!Number.isFinite(currentSec) || !Number.isFinite(clipEnd)) {
+      return false;
+    }
+    return currentSec >= clipEnd;
+  }
+
+  function computeCenteredScrollTop(containerHeight, rowOffsetTop, rowHeight) {
+    if (!Number.isFinite(containerHeight) || !Number.isFinite(rowOffsetTop) || !Number.isFinite(rowHeight)) {
+      return 0;
+    }
+    return Math.max(0, Math.round(rowOffsetTop - (containerHeight - rowHeight) / 2));
+  }
+
   function filterLessons(lessons, filters) {
     if (!Array.isArray(lessons)) {
       return [];
@@ -166,6 +183,8 @@
     findActiveCardIndex: findActiveCardIndex,
     findActiveTokenIndex: findActiveTokenIndex,
     shouldStopForBounds: shouldStopForBounds,
+    shouldAutoPauseAtClipEnd: shouldAutoPauseAtClipEnd,
+    computeCenteredScrollTop: computeCenteredScrollTop,
     filterLessons: filterLessons,
     isLocalPreviewHost: isLocalPreviewHost,
     resolveLearnAssetConfig: resolveLearnAssetConfig

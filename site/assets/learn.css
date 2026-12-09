@@ -563,7 +563,32 @@ body.learn-lesson-active .feedback-fab-root {
 /* Subtitle mode */
 .lesson-subtitle-panel {
   display: grid;
+  gap: 10px;
+  padding-top: 20px;
+  padding-bottom: 36dvh;
+}
+
+.clip-ended-banner {
+  margin-top: 8px;
+  padding: 14px;
+  border-radius: 14px;
+  border: 1px solid color-mix(in srgb, var(--brand-main) 28%, var(--line));
+  background: color-mix(in srgb, var(--brand-main) 8%, #fff);
+  display: grid;
+  gap: 10px;
+  text-align: center;
+}
+
+.clip-ended-banner strong {
+  font-size: 14px;
+  color: var(--text);
+}
+
+.clip-ended-actions {
+  display: flex;
+  justify-content: center;
   gap: 8px;
+  flex-wrap: wrap;
 }
 
 .lesson-subtitle-panel[hidden] {
