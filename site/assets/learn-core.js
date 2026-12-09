@@ -74,8 +74,11 @@
     return -1;
   }
 
-  function shouldStopForBounds(playbackMode, currentSec, bounds) {
+  function shouldStopForBounds(playbackMode, currentSec, bounds, nowMs, seekGuardUntilMs) {
     if (!bounds || !Number.isFinite(currentSec)) {
+      return false;
+    }
+    if (Number.isFinite(nowMs) && Number.isFinite(seekGuardUntilMs) && nowMs < seekGuardUntilMs) {
       return false;
     }
     if (playbackMode === "sentence" && Number.isFinite(bounds.end)) {
@@ -87,8 +90,11 @@
     return false;
   }
 
-  function shouldAutoPauseAtClipEnd(playbackMode, currentSec, clipEnd, alreadyPaused) {
+  function shouldAutoPauseAtClipEnd(playbackMode, currentSec, clipEnd, alreadyPaused, nowMs, seekGuardUntilMs) {
     if (playbackMode !== "normal" || alreadyPaused) {
+      return false;
+    }
+    if (Number.isFinite(nowMs) && Number.isFinite(seekGuardUntilMs) && nowMs < seekGuardUntilMs) {
       return false;
     }
     if (!Number.isFinite(currentSec) || !Number.isFinite(clipEnd)) {

@@ -105,6 +105,8 @@ assert.strictEqual(Core.findActiveTokenIndex(tokens, 609.5), 2);
 
 assert.strictEqual(Core.shouldStopForBounds('sentence', 14.9, { start: 10, end: 15 }), false);
 assert.strictEqual(Core.shouldStopForBounds('sentence', 15.0, { start: 10, end: 15 }), true);
+assert.strictEqual(Core.shouldStopForBounds('sentence', 420.0, { start: 374, end: 380 }, 1000, 1900), false);
+assert.strictEqual(Core.shouldStopForBounds('sentence', 380.1, { start: 374, end: 380 }, 2000, 1900), true);
 assert.strictEqual(Core.shouldStopForBounds('full-review', 266.0, { start: 193, end: 266 }), true);
 assert.strictEqual(Core.shouldStopForBounds('normal', 999, { start: 10, end: 15 }), false);
 

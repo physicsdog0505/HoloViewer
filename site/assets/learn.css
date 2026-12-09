@@ -745,8 +745,54 @@ body.learn-lesson-active .feedback-fab-root {
 }
 
 .vocab-left {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.vocab-word-stack {
   display: grid;
   gap: 2px;
+}
+
+.tts-btn {
+  flex: 0 0 auto;
+  min-width: 34px;
+  min-height: 34px;
+  padding: 4px 8px;
+  border-radius: 999px;
+  border: 1px solid var(--line);
+  background: var(--bg);
+  color: var(--text);
+  font-size: 13px;
+  font-weight: 800;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+}
+
+.tts-btn:active,
+.tts-btn.speaking {
+  background: var(--brand-main);
+  border-color: var(--brand-main);
+  color: #fff;
+}
+
+.quote-actions-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.daily-head-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
 }
 
 .vocab-word {

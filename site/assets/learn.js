@@ -18,8 +18,10 @@
     activeSubtitleIndex: -1,
     playbackMode: "normal", // "normal" | "sentence" | "full-review"
     playbackBounds: null,
+    seekGuardUntil: 0,
     clipEndAutoPaused: false,
     reviewEnded: false,
+    activeTtsBtn: null,
     player: null,
     playerReady: false,
     ytApiPromise: null,
@@ -343,6 +345,14 @@
     if (!state.player || !state.playerReady) {
       return;
     }
+    state.seekGuardUntil = Date.now() + 900;
+    if (window.speechSynthesis) {
+      try {
+        window.speechSynthesis.cancel();
+      } catch (_err) {
+        // ignore
+      }
+    }
     if (rate && typeof state.player.setPlaybackRate === "function") {
       try {
         state.player.setPlaybackRate(rate);
@@ -352,6 +362,75 @@
     }
     state.player.seekTo(sec, true);
     state.player.playVideo();
+  }
+
+  function supportsJapaneseTts() {
+    return typeof window !== "undefined" && "speechSynthesis" in window && typeof window.SpeechSynthesisUtterance === "function";
+  }
+
+  function pickJapaneseVoice() {
+    if (!supportsJapaneseTts()) {
+      return null;
+    }
+    const voices = window.speechSynthesis.getVoices() || [];
+    const jaVoices = voices.filter(function (v) {
+      return v.lang && v.lang.toLowerCase().indexOf("ja") === 0;
+    });
+    if (jaVoices.length === 0) {
+      return null;
+    }
+    return jaVoices.find(function (v) {
+      return /kyoko|google|o-ren|haruka/i.test(v.name || "");
+    }) || jaVoices[0];
+  }
+
+  function speakJapanese(text, triggerBtn, rate) {
+    if (!supportsJapaneseTts() || !text) {
+      return;
+    }
+    pausePlayer();
+    if (state.activeTtsBtn) {
+      state.activeTtsBtn.classList.remove("speaking");
+      state.activeTtsBtn = null;
+    }
+    try {
+      window.speechSynthesis.cancel();
+      const utter = new window.SpeechSynthesisUtterance(String(text));
+      utter.lang = "ja-JP";
+      utter.rate = rate || 0.88;
+      const voice = pickJapaneseVoice();
+      if (voice) {
+        utter.voice = voice;
+      }
+      if (triggerBtn) {
+        state.activeTtsBtn = triggerBtn;
+        triggerBtn.classList.add("speaking");
+      }
+      const clearSpeaking = function () {
+        if (triggerBtn) {
+          triggerBtn.classList.remove("speaking");
+        }
+        if (state.activeTtsBtn === triggerBtn) {
+          state.activeTtsBtn = null;
+        }
+      };
+      utter.onend = clearSpeaking;
+      utter.onerror = clearSpeaking;
+      window.speechSynthesis.speak(utter);
+    } catch (_err) {
+      // ignore speech synthesis errors
+    }
+  }
+
+  function makeTtsButton(text, label, ariaLabel, rate) {
+    const btn = el("button", "tts-btn", label || "🔊");
+    btn.type = "button";
+    btn.setAttribute("aria-label", ariaLabel || ("發音：" + text));
+    btn.addEventListener("click", function (ev) {
+      ev.stopPropagation();
+      speakJapanese(text, btn, rate);
+    });
+    return btn;
   }
 
   function pausePlayer() {
@@ -529,6 +608,8 @@
     listenBtn.addEventListener("click", function () {
       state.playbackMode = "sentence";
       state.playbackBounds = { start: card.listen_start, end: card.listen_end };
+      state.clipEndAutoPaused = false;
+      removeClipEndedBanner();
       seekAndPlay(card.listen_start, 1);
       renderStudyCard();
     });
@@ -537,7 +618,12 @@
 
     // Live quote block
     const quoteBlock = el("section", "study-block study-block-quote");
-    quoteBlock.appendChild(el("span", "study-badge study-badge-live", "直播原句"));
+    const quoteHead = el("div", "quote-actions-row");
+    quoteHead.appendChild(el("span", "study-badge study-badge-live", "直播原句"));
+    if (supportsJapaneseTts()) {
+      quoteHead.appendChild(makeTtsButton(card.quote_ja, "🔊 清楚朗讀", "標準日文慢速朗讀原句", 0.85));
+    }
+    quoteBlock.appendChild(quoteHead);
     quoteBlock.appendChild(el("div", "quote-ja", card.quote_ja));
     if (card.quote_reading) {
       quoteBlock.appendChild(el("div", "quote-reading", card.quote_reading));
@@ -578,10 +664,16 @@
       card.vocab.forEach(function (v) {
         const row = el("div", "vocab-row");
         const left = el("div", "vocab-left");
-        left.appendChild(el("span", "vocab-word", v.word));
-        if (v.reading) {
-          left.appendChild(el("span", "vocab-reading", v.reading));
+        if (supportsJapaneseTts()) {
+          const speakText = v.reading ? v.reading.replace(/\s+/g, "") : v.word;
+          left.appendChild(makeTtsButton(speakText, "🔊", "發音：" + v.word, 0.85));
         }
+        const stack = el("div", "vocab-word-stack");
+        stack.appendChild(el("span", "vocab-word", v.word));
+        if (v.reading) {
+          stack.appendChild(el("span", "vocab-reading", v.reading));
+        }
+        left.appendChild(stack);
         const right = el("div", "vocab-right");
         if (v.pos) {
           right.appendChild(el("span", "vocab-pos", v.pos));
@@ -641,7 +733,12 @@
       dailyBlock.appendChild(el("span", "study-badge study-badge-daily", "日常延伸例句（非直播原句）"));
       card.daily_examples.forEach(function (ex) {
         const item = el("div", "daily-item");
-        item.appendChild(el("div", "daily-ja", ex.ja));
+        const headRow = el("div", "daily-head-row");
+        headRow.appendChild(el("div", "daily-ja", ex.ja));
+        if (supportsJapaneseTts()) {
+          headRow.appendChild(makeTtsButton(ex.ja, "🔊", "朗讀例句：" + ex.ja, 0.88));
+        }
+        item.appendChild(headRow);
         if (ex.reading) {
           item.appendChild(el("div", "daily-reading", ex.reading));
         }
@@ -718,7 +815,12 @@
         removeClipEndedBanner();
       }
 
-      if (Core.shouldStopForBounds(state.playbackMode, now, state.playbackBounds)) {
+      const nowMs = Date.now();
+      if (state.seekGuardUntil && state.playbackBounds && now >= state.playbackBounds.start - 0.5 && now < state.playbackBounds.end - 0.25) {
+        state.seekGuardUntil = 0;
+      }
+
+      if (Core.shouldStopForBounds(state.playbackMode, now, state.playbackBounds, nowMs, state.seekGuardUntil)) {
         const stoppedMode = state.playbackMode;
         state.playbackMode = "normal";
         state.playbackBounds = null;
@@ -732,7 +834,7 @@
         return;
       }
 
-      if (Core.shouldAutoPauseAtClipEnd(state.playbackMode, now, clipEnd, state.clipEndAutoPaused)) {
+      if (Core.shouldAutoPauseAtClipEnd(state.playbackMode, now, clipEnd, state.clipEndAutoPaused, nowMs, state.seekGuardUntil)) {
         state.clipEndAutoPaused = true;
         pausePlayer();
         els.clipClock.textContent = Core.formatClock(relDur) + " / " + Core.formatClock(relDur) + " · 已播完";
