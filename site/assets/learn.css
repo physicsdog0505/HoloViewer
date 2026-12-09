@@ -692,6 +692,12 @@ body.learn-lesson-active .feedback-fab-root {
   gap: 2px;
 }
 
+.breakdown-chunk-line {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
 .breakdown-chunk {
   font-size: 15px;
   font-weight: 850;

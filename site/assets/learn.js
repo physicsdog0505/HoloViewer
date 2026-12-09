@@ -639,10 +639,18 @@
       card.breakdown.forEach(function (part) {
         const row = el("div", "breakdown-row");
         const left = el("div", "breakdown-chunk-wrap");
-        left.appendChild(el("span", "breakdown-chunk", part.chunk));
-        if (part.reading) {
-          left.appendChild(el("span", "breakdown-reading", part.reading));
+        const chunkLine = el("div", "breakdown-chunk-line");
+        if (supportsJapaneseTts()) {
+          const speakChunk = part.reading ? part.reading.replace(/\s+/g, "") : part.chunk;
+          chunkLine.appendChild(makeTtsButton(speakChunk, "🔊", "發音：" + part.chunk, 0.85));
         }
+        const textStack = el("div", "vocab-word-stack");
+        textStack.appendChild(el("span", "breakdown-chunk", part.chunk));
+        if (part.reading) {
+          textStack.appendChild(el("span", "breakdown-reading", part.reading));
+        }
+        chunkLine.appendChild(textStack);
+        left.appendChild(chunkLine);
         const right = el("div", "breakdown-info");
         if (part.role) {
           right.appendChild(el("span", "breakdown-role", part.role));
