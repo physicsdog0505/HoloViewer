@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <title>日文學習 · HoloDocchi</title>
+  <link rel="stylesheet" href="/assets/shared-shell.css">
+  <link rel="stylesheet" href="/assets/learn.css">
+  <link rel="stylesheet" href="/assets/feedback-fab.css">
+</head>
+<body>
+  <aside class="client-rail" aria-label="主要功能">
+    <a class="rail-brand" href="/" aria-label="HoloDocchi 首頁"><span class="rail-icon">H</span><span class="rail-label">HoloDocchi</span></a>
+    <nav class="rail-nav">
+      <a data-route="home" href="/"><span class="rail-icon">今</span><span class="rail-label">今日直播</span></a>
+      <a data-route="history" href="/history"><span class="rail-icon">史</span><span class="rail-label">歷史直播</span></a>
+      <a data-route="watchalong" href="/watchalong"><span class="rail-icon">視</span><span class="rail-label">同時視聽</span></a>
+      <a href="/daily/"><span class="rail-icon">報</span><span class="rail-label">Docchi News</span></a>
+      <a data-route="single" href="/custom-view"><span class="rail-icon">自</span><span class="rail-label">自訂觀看</span></a>
+      <a data-route="multi" href="/collab"><span class="rail-icon" aria-hidden="true"></span><span class="rail-label">多人連動</span></a>
+      <a data-route="ptt" href="/ptt-today/"><span class="rail-icon">PTT</span><span class="rail-label">PTT 今日專串</span></a>
+      <a href="/discuss/"><span class="rail-icon">論</span><span class="rail-label">討論／問題回報</span></a>
+    </nav>
+  </aside>
+
+  <nav class="mobile-bottom-dock" aria-label="手機主要功能">
+    <a data-mobile-dock-route="home" href="/" aria-label="今日直播"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5M5.5 10.5V20h13v-9.5M9.5 20v-5h5v5"/></svg></a>
+    <a data-mobile-dock-route="history" href="/history" aria-label="歷史直播"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 8v4l3 2"/></svg></a>
+    <a data-mobile-dock-route="watchalong" href="/watchalong" aria-label="同時視聽"><span>視</span></a>
+    <a href="/daily/" aria-label="Docchi News 日報"><span>報</span></a>
+    <a data-mobile-dock-route="ptt" href="/ptt-today/" aria-label="PTT 今日專串"><span>PTT</span></a>
+  </nav>
+
+  <header class="client-topbar learn-catalog-topbar" id="learnCatalogTopbar">
+    <a class="mobile-top-brand" href="/">HoloDocchi</a>
+    <span class="top-status">日文學習</span>
+  </header>
+
+  <main class="client-main learn-shell" id="learnCatalogView">
+    <header class="learn-hero">
+      <p class="learn-eyebrow">HOLODOCCHI JAPANESE MVP</p>
+      <h1>跟著推的雜談原片學日文</h1>
+      <p class="learn-hero-copy">從 1 分鐘真實橋段切入，先看字幕、再看重點卡，最後原速整段複聽跟上大意。</p>
+    </header>
+
+    <section class="learn-controls" aria-label="教材篩選與搜尋">
+      <div class="learn-search-wrap">
+        <input id="learnSearchInput" type="search" placeholder="搜尋日文、中文意思或用法（例：大丈夫、ちょっと待って）" aria-label="搜尋教材">
+      </div>
+      <div class="learn-filter-row" id="learnMemberFilters" role="group" aria-label="依成員篩選"></div>
+      <div class="learn-filter-row" id="learnLevelFilters" role="group" aria-label="依程度篩選"></div>
+      <div class="learn-view-tabs" role="tablist" aria-label="目錄瀏覽方式">
+        <button type="button" role="tab" class="learn-view-tab active" data-catalog-tab="all" aria-selected="true">全部橋段</button>
+        <button type="button" role="tab" class="learn-view-tab" data-catalog-tab="situations" aria-selected="false">按情境</button>
+        <button type="button" role="tab" class="learn-view-tab" data-catalog-tab="topics" aria-selected="false">按單字／句型</button>
+      </div>
+    </section>
+
+    <p id="learnCatalogStatus" class="learn-status" role="status" aria-live="polite">正在載入日文學習教材…</p>
+    <section id="learnCatalogContent" class="learn-catalog-content" aria-live="polite"></section>
+  </main>
+
+  <section class="learn-lesson-screen" id="learnLessonView" hidden aria-label="日文學習播放頁">
+    <header class="lesson-topbar">
+      <button type="button" id="lessonBackBtn" class="lesson-back-btn">← 目錄</button>
+      <div class="lesson-topbar-meta">
+        <span id="lessonMemberPill" class="lesson-member-pill"></span>
+        <strong id="lessonTopTitle" class="lesson-top-title"></strong>
+      </div>
+    </header>
+
+    <div class="lesson-player-shell">
+      <div class="lesson-player-aspect">
+        <div id="lessonYoutubePlayer"></div>
+      </div>
+    </div>
+
+    <div class="lesson-mode-bar" role="tablist" aria-label="學習模式切換">
+      <button type="button" role="tab" class="lesson-mode-btn active" data-lesson-mode="subtitle" aria-selected="true">字幕</button>
+      <button type="button" role="tab" class="lesson-mode-btn" data-lesson-mode="study" aria-selected="false">學習</button>
+      <button type="button" id="lessonFullReviewBtn" class="lesson-review-btn">整段複聽</button>
+    </div>
+
+    <div class="lesson-subbar" id="lessonSubtitleBar">
+      <div class="lesson-lang-toggle" role="group" aria-label="字幕語言">
+        <button type="button" class="lesson-lang-btn active" data-sub-lang="ja">日文</button>
+        <button type="button" class="lesson-lang-btn" data-sub-lang="zh">繁中</button>
+      </div>
+      <span id="lessonClipClock" class="lesson-clip-clock">0:00 / 0:00</span>
+    </div>
+
+    <div class="lesson-subbar" id="lessonStudyBar" hidden>
+      <div class="lesson-card-nav">
+        <button type="button" id="lessonPrevCardBtn" class="lesson-nav-btn">上一張</button>
+        <span id="lessonCardCounter" class="lesson-card-counter">1 / 1</span>
+        <button type="button" id="lessonNextCardBtn" class="lesson-nav-btn">下一張</button>
+      </div>
+      <button type="button" id="lessonFollowBtn" class="lesson-follow-btn" hidden>跟回影片</button>
+      <span id="lessonFollowStatus" class="lesson-follow-badge">跟播中</span>
+    </div>
+
+    <div class="lesson-content-scroll" id="lessonContentScroll">
+      <div id="lessonSubtitlePanel" class="lesson-subtitle-panel"></div>
+      <div id="lessonStudyPanel" class="lesson-study-panel" hidden></div>
+      <div id="lessonReviewPanel" class="lesson-review-panel" hidden>
+        <div class="review-box">
+          <p class="review-kicker">原速整段複聽</p>
+          <h2 id="reviewStateTitle">專心聽原音，不看字幕與提示</h2>
+          <p id="reviewStateDesc" class="review-desc">已暫時收起字幕與教材，從片段開頭以 1.0x 原速播放。隨時可以切回「字幕」或「學習」模式。</p>
+          <div class="review-actions">
+            <button type="button" id="reviewReplayBtn" class="review-primary-btn">從頭再聽一次</button>
+            <button type="button" id="reviewToSubtitleBtn" class="review-secondary-btn">切回字幕</button>
+            <button type="button" id="reviewToStudyBtn" class="review-secondary-btn">切回學習</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <script src="/assets/config.js"></script>
+  <script src="/assets/learn-core.js"></script>
+  <script src="/assets/learn.js"></script>
+  <script src="/assets/feedback-fab.js" defer></script>
+  <script src="/assets/clarity-loader.js" defer></script>
+</body>
+</html>
