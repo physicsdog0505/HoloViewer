@@ -94,3 +94,78 @@ test('today retains freshness and gaps; legacy, history, limit and cache isolati
  assert.notEqual(buildPublicCachePolicy(request(live)).key,buildPublicCachePolicy(request(live+'&tail=1')).key);
  assert.equal((await get(recent+'&tail=1&since='+full.tail_cursor)).base_cursor,undefined);
 });
+
+test('phase2: 250-push burst stays incremental (cap 500) and shared edge tail-head serves multi-cursor polls with 0 D1 reads',async t=>{
+ const {add,get,db}=setup(t);
+ for(let i=1;i<=600;i++)add(i);
+ const full=await get(recent+'&tail=1');
+ for(let i=601;i<=850;i++)add(i);
+ const burst=await get(recent+'&tail=1&since='+full.tail_cursor);
+ assert.equal(burst.schema_version,'ptt-tail-delta-v1');
+ assert.equal(burst.pushes.length,250);
+ const {handlePttRecentRead}=await import('./d1_worker_routes.js');
+ const store=new Map();
+ const fakeCache={
+  async match(req){const v=store.get(req.url);return v?v.clone():undefined;},
+  async put(req,res){store.set(req.url,res.clone());}
+ };
+ let sqlCount=0;
+ const countedDB={prepare(sql){
+  function bind(...args){
+   function run(){sqlCount++;return db.prepare(sql).all(...args);}
+   return {all:()=>({results:run()}),first:()=>run()[0]??null};
+  }
+  return {bind,...bind()};
+ }};
+ const r1=await handlePttRecentRead(request(recent+'&tail=1&since=r.'+today+'.1000.800'),countedDB,{cache:fakeCache});
+ const b1=await r1.json();
+ assert.equal(b1.pushes.length,50);
+ const afterFirst=sqlCount;
+ assert.equal(afterFirst,2);
+ for(const [from,expectedLen] of [[840,10],[850,0],[700,150]]){
+  const r=await handlePttRecentRead(request(recent+'&tail=1&since=r.'+today+'.1000.'+from),countedDB,{cache:fakeCache});
+  const b=await r.json();
+  assert.equal(b.schema_version,'ptt-tail-delta-v1');
+  assert.equal(b.pushes.length,expectedLen);
+ }
+ assert.equal(sqlCount,afterFirst);
+});
+
+test('phase2: idle websub scheduled tick skips public_today_approved_channels and roster cache invalidates on version change',async t=>{
+ const {loadApprovedTodayRoster,mountTodayWebSubOnWorker}=await import('./worker_host/today/websub-runtime.mjs');
+ const db=new DatabaseSync(':memory:');
+ db.exec(readFileSync(new URL('./worker_host/today/0002_today_canonical.sql',import.meta.url),'utf8'));
+ db.exec(readFileSync(new URL('./worker_host/today/websub-event-queue.PROPOSED.sql',import.meta.url),'utf8'));
+ db.exec("INSERT INTO public_today_catalog_meta(singleton,roster_version,expected_channels,scanned_channels,gap) VALUES (1,'v1',2,2,0)");
+ db.exec("INSERT INTO public_today_approved_channels(channel_id,roster_version,activated_at,channel_group) VALUES ('UC1111111111111111111111','v1','2026-12-12T00:00:00Z','hololive'),('UC2222222222222222222222','v1','2026-12-12T00:00:00Z','hololive')");
+ t.after(()=>db.close());
+ let approvedReads=0;
+ const DB={prepare(sql){
+  function bind(...args){
+   function run(){
+    if(sql.includes('public_today_approved_channels'))approvedReads++;
+    return db.prepare(sql).all(...args);
+   }
+   return {all:()=>({results:run()}),first:()=>run()[0]??null};
+  }
+  return {bind,...bind()};
+ }};
+ const worker=mountTodayWebSubOnWorker({async fetch(){return new Response('ok')}});
+ const out=await worker.scheduled(
+  {scheduledTime:Date.parse('2026-12-12T08:05:00Z')},
+  {DB,TODAY_WEBSUB_PROCESS_ENABLED:'true',YOUTUBE_API_KEY:'test-key'},
+  {}
+ );
+ assert.equal(out.websub.processing.status,'idle');
+ assert.equal(approvedReads,0);
+ const r1=await loadApprovedTodayRoster(DB);
+ const r2=await loadApprovedTodayRoster(DB);
+ assert.equal(r1.version,'v1');
+ assert.equal(r2.channels.length,2);
+ assert.equal(approvedReads,1);
+ db.exec("UPDATE public_today_catalog_meta SET roster_version='v2' WHERE singleton=1");
+ db.exec("UPDATE public_today_approved_channels SET roster_version='v2'");
+ const r3=await loadApprovedTodayRoster(DB);
+ assert.equal(r3.version,'v2');
+ assert.equal(approvedReads,2);
+});

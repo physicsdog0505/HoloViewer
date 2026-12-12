@@ -59,7 +59,7 @@ export function buildPublicCachePolicy(request, now = new Date()) {
     params.set('day', day);
     params.set('limit', limit);
     params.set('offset', offset);
-    return { key: `${CACHE_HOST}${path}?${params.toString()}`, ttlSeconds: 15 };
+    return { key: `${CACHE_HOST}${path}?${params.toString()}`, ttlSeconds: 45 };
   }
 
   if (path === '/v1/channels/profiles') {
@@ -68,7 +68,7 @@ export function buildPublicCachePolicy(request, now = new Date()) {
       .flatMap(v => String(v || '').split(','))
       .map(v => v.trim())
       .filter(Boolean);
-    const deduped = [...new Set(rawIds)];
+    const deduped = [...new Set(rawIds)].sort();
     if (!deduped.length) return null;
     params.set('id', deduped.join(','));
     return { key: `${CACHE_HOST}${path}?${params.toString()}`, ttlSeconds: 300 };
@@ -88,7 +88,7 @@ export function buildPublicCachePolicy(request, now = new Date()) {
     if (!day) return null;
     params.set('day', day);
     params.set('limit', limit);
-    return { key: `${CACHE_HOST}${path}?${params.toString()}`, ttlSeconds: 15 };
+    return { key: `${CACHE_HOST}${path}?${params.toString()}`, ttlSeconds: 30 };
   }
 
   if (path === '/v1/ptt/recent') {
@@ -96,7 +96,7 @@ export function buildPublicCachePolicy(request, now = new Date()) {
     // Include Taipei day so the 2-day rolling window rolls over cleanly at midnight.
     params.set('day', taipeiDay(now));
     params.set('limit', limit);
-    return { key: `${CACHE_HOST}${path}?${params.toString()}`, ttlSeconds: 15 };
+    return { key: `${CACHE_HOST}${path}?${params.toString()}`, ttlSeconds: 30 };
   }
 
   if (path === '/v1/ptt/history') {
@@ -116,7 +116,7 @@ export function buildPublicCachePolicy(request, now = new Date()) {
     );
     for (const [k, v] of entries) params.append(k, v);
     const qs = params.toString();
-    return { key: qs ? `${CACHE_HOST}${path}?${qs}` : `${CACHE_HOST}${path}`, ttlSeconds: 30 };
+    return { key: qs ? `${CACHE_HOST}${path}?${qs}` : `${CACHE_HOST}${path}`, ttlSeconds: 60 };
   }
 
   if (path === '/v1/history') {

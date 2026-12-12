@@ -1,5 +1,5 @@
 import {handleWebSub} from './websub-receiver.mjs';
-import {persistEvent} from './websub-store.mjs';
+import {persistEvent,getPendingEvents} from './websub-store.mjs';
 import {confirmSubscriptionChallenge,readSubscriptionLeases} from './websub-leases.mjs';
 import {renewSubscriptions} from './websub-renewal-send.mjs';
 import {refreshPendingVideos} from './websub-status.mjs';
@@ -9,6 +9,7 @@ const CID=/^UC[A-Za-z0-9_-]{22}$/;
 const VID=/^[A-Za-z0-9_-]{11}$/;
 const GROUPS=new Set(['hololive','holostars','mekpark','other']);
 const HUB='https://pubsubhubbub.appspot.com/subscribe';
+const approvedRosterCache=new WeakMap();
 
 function json(body,status){
  return new Response(JSON.stringify(body),{status,headers:{
@@ -44,6 +45,10 @@ export async function loadApprovedTodayRoster(db){
  if(typeof meta?.roster_version!=='string'||!meta.roster_version||
    !Number.isInteger(meta.expected_channels)||meta.expected_channels<1||meta.expected_channels>500)
   throw Error('approved Today roster metadata unavailable');
+ const cached=approvedRosterCache.get(db);
+ if(cached&&cached.version===meta.roster_version&&cached.expected_channels===meta.expected_channels){
+  return cached;
+ }
  const got=await db.prepare('SELECT channel_id,channel_group FROM public_today_approved_channels WHERE roster_version=? ORDER BY channel_id')
   .bind(meta.roster_version).all();
  const rows=got.results??[];
@@ -55,7 +60,9 @@ export async function loadApprovedTodayRoster(db){
   seen.add(r.channel_id);
   return {id:r.channel_id,group:r.channel_group};
  });
- return {version:meta.roster_version,channels,expected_channels:meta.expected_channels};
+ const roster={version:meta.roster_version,channels,expected_channels:meta.expected_channels};
+ approvedRosterCache.set(db,roster);
+ return roster;
 }
 function videoFetcher(env,fetchImpl){
  return async ids=>{
@@ -110,17 +117,23 @@ export function mountTodayWebSubOnWorker(base,{fetchImpl=fetch}={}){
    const now=Number.isFinite(event?.scheduledTime)?new Date(event.scheduledTime):new Date();
    const websub={processing:{status:'disabled',selected:0,updated:0},renewal:{status:'disabled',sent:0}};
    if(enabled(env,'TODAY_WEBSUB_PROCESS_ENABLED')){
-    const roster=await loadApprovedTodayRoster(env.DB);
     if(!env?.YOUTUBE_API_KEY)throw Error('WebSub processor API credential missing');
-    websub.processing=await refreshPendingVideos({
-     db:env.DB,roster,fetchVideos:videoFetcher(env,fetchImpl),now,limit:25
-    });
-    if(websub.processing.reconcile_required&&websub.processing.reconcile_channels?.length){
-      websub.recovery=await reconcileTodayChannelsViaAtom(env,{
-        roster,channelIds:websub.processing.reconcile_channels,fetchImpl,now,limit:5
-      });
+    const pendingPreview=await getPendingEvents(env.DB,{limit:1});
+    if(!pendingPreview.length){
+     websub.processing={status:'idle',selected:0,updated:0,failed:0,ignored_non_live:0,quota_units:0,complete:true};
+     websub.recovery={status:'not_needed',channels:0,feed_entries:0,discovered:0,failed:0};
     }else{
-      websub.recovery={status:'not_needed',channels:0,feed_entries:0,discovered:0,failed:0};
+     const roster=await loadApprovedTodayRoster(env.DB);
+     websub.processing=await refreshPendingVideos({
+      db:env.DB,roster,fetchVideos:videoFetcher(env,fetchImpl),now,limit:25
+     });
+     if(websub.processing.reconcile_required&&websub.processing.reconcile_channels?.length){
+       websub.recovery=await reconcileTodayChannelsViaAtom(env,{
+         roster,channelIds:websub.processing.reconcile_channels,fetchImpl,now,limit:5
+       });
+     }else{
+       websub.recovery={status:'not_needed',channels:0,feed_entries:0,discovered:0,failed:0};
+     }
     }
    }
    if(enabled(env,'TODAY_WEBSUB_RENEW_ENABLED')&&enabled(env,'TODAY_WEBSUB_RECEIVER_ENABLED')&&shouldRunRenewal(now)){

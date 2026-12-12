@@ -6,12 +6,114 @@
 const dayRe = /^\d{4}-\d{2}-\d{2}$/;
 const keys = ['push_id','aid','source_line','kind','author','content','occurred_at','floor','source_url'];
 const select = keys.join(',');
+const TAIL_DELTA_CAP = 500;
+const TAIL_HEAD_TTL_SECONDS = 20;
+const TAIL_HEAD_CACHE_HOST = 'https://edge-cache.holoviewer.internal';
+const tailHeadInFlight = new Map();
+const tailHeadMem = new WeakMap();
 const json = (body, status = 200, cacheControl = null) => new Response(JSON.stringify(body), {
   status, headers: {
     'content-type':'application/json; charset=utf-8',
-    'cache-control': cacheControl ?? (status === 200 ? 'public, max-age=15, s-maxage=15' : 'no-store')
+    'cache-control': cacheControl ?? (status === 200 ? 'public, max-age=30, s-maxage=30' : 'no-store')
   }
 });
+
+function defaultEdgeCache() {
+  try { return globalThis.caches?.default ?? null; } catch { return null; }
+}
+
+async function readSharedTailHead(db, cache, days) {
+  if (!cache || typeof cache.match !== 'function') return null;
+  const cacheKey = `${TAIL_HEAD_CACHE_HOST}/v1/ptt/_tail-head?day=${days[0]}`;
+  const cacheReq = new Request(cacheKey, { method: 'GET' });
+  try {
+    const hit = await cache.match(cacheReq);
+    if (hit && hit.status === 200) {
+      const parsed = await hit.json();
+      if (parsed && Number.isSafeInteger(parsed.top) && Array.isArray(parsed.rows)) return parsed;
+    }
+  } catch {}
+  let shared = tailHeadInFlight.get(cacheKey);
+  let isLeader = false;
+  if (!shared) {
+    isLeader = true;
+    shared = (async () => {
+      const ceiling = await db.prepare('SELECT rowid AS top_id FROM ptt_pushes ORDER BY rowid DESC LIMIT 1').first();
+      const top = ceiling?.top_id ?? 0;
+      if (!Number.isSafeInteger(top) || top < 0) return null;
+      const byDay = tailHeadMem.get(db) || new Map();
+      const prev = byDay.get(days[0]);
+      let payload;
+      if (prev && prev.top === top) {
+        payload = prev;
+      } else if (prev && top > prev.top && top - prev.top <= TAIL_DELTA_CAP) {
+        const sql = 'SELECT rowid AS _rowid,day,' + select + ' FROM ptt_pushes NOT INDEXED WHERE rowid>? AND rowid<=? AND day IN (?,?)';
+        const res = await db.prepare(sql).bind(prev.top, top, days[0], days.at(-1)).all();
+        const added = Array.isArray(res?.results) ? res.results : [];
+        const minRowid = Math.max(0, top - TAIL_DELTA_CAP);
+        const merged = [...prev.rows, ...added].filter(r => r._rowid > minRowid);
+        payload = { top, minRowid, rows: merged };
+      } else {
+        const minRowid = Math.max(0, top - TAIL_DELTA_CAP);
+        let rows = [];
+        if (top > 0) {
+          const sql = 'SELECT rowid AS _rowid,day,' + select + ' FROM ptt_pushes NOT INDEXED WHERE rowid>? AND rowid<=? AND day IN (?,?)';
+          const res = await db.prepare(sql).bind(minRowid, top, days[0], days.at(-1)).all();
+          rows = Array.isArray(res?.results) ? res.results : [];
+        }
+        payload = { top, minRowid, rows };
+      }
+      byDay.set(days[0], payload);
+      tailHeadMem.set(db, byDay);
+      if (typeof cache.put === 'function') {
+        try {
+          await cache.put(cacheReq, new Response(JSON.stringify(payload), {
+            status: 200,
+            headers: {
+              'content-type': 'application/json; charset=utf-8',
+              'cache-control': `public, max-age=${TAIL_HEAD_TTL_SECONDS}, s-maxage=${TAIL_HEAD_TTL_SECONDS}`
+            }
+          }));
+        } catch {}
+      }
+      return payload;
+    })();
+    tailHeadInFlight.set(cacheKey, shared);
+  }
+  try { return await shared; } finally { if (isLeader) tailHeadInFlight.delete(cacheKey); }
+}
+
+async function readTodayScopeCached(db, day, cache) {
+  if (cache && typeof cache.match === 'function') {
+    const cacheKey = `${TAIL_HEAD_CACHE_HOST}/v1/ptt/_today-scope?day=${day}`;
+    const cacheReq = new Request(cacheKey, { method: 'GET' });
+    try {
+      const hit = await cache.match(cacheReq);
+      if (hit && hit.status === 200) {
+        const parsed = await hit.json();
+        if (parsed && Array.isArray(parsed.threads) && Array.isArray(parsed.scope)) return parsed;
+      }
+    } catch {}
+    const scope = await db.prepare('SELECT aid,last_success_at,has_gap FROM ptt_provider_state WHERE day=? ORDER BY aid').bind(day).all();
+    const threads = await db.prepare('SELECT aid FROM ptt_threads WHERE day=? ORDER BY aid').bind(day).all();
+    const payload = { scope: scope.results || [], threads: threads.results || [] };
+    if (payload.threads.length && typeof cache.put === 'function') {
+      try {
+        await cache.put(cacheReq, new Response(JSON.stringify(payload), {
+          status: 200,
+          headers: {
+            'content-type': 'application/json; charset=utf-8',
+            'cache-control': `public, max-age=${TAIL_HEAD_TTL_SECONDS}, s-maxage=${TAIL_HEAD_TTL_SECONDS}`
+          }
+        }));
+      } catch {}
+    }
+    return payload;
+  }
+  const scope = await db.prepare('SELECT aid,last_success_at,has_gap FROM ptt_provider_state WHERE day=? ORDER BY aid').bind(day).all();
+  const threads = await db.prepare('SELECT aid FROM ptt_threads WHERE day=? ORDER BY aid').bind(day).all();
+  return { scope: scope.results || [], threads: threads.results || [] };
+}
 
 export function publicPttFreshness(lastSuccess, nowMs = Date.now()) {
   const checkedMs = typeof lastSuccess === 'string' ? Date.parse(lastSuccess) : NaN;
@@ -44,19 +146,38 @@ function taipeiDayParts(nowMs = Date.now()) {
 // watermark, not a durable history cursor. Clients periodically rebase for edits.
 // Capture the ceiling BEFORE the snapshot: concurrent inserts may be delivered
 // twice, never skipped. The client deduplicates by push_id.
-async function tailRead(u, db, days, limit) {
+async function tailRead(u, db, days, limit, cache = defaultEdgeCache()) {
   if (u.searchParams.get('tail') !== '1') return {};
   const prefix = (days.length === 2 ? 'r' : 't') + '.' + days[0] + '.' + limit + '.';
   const token = u.searchParams.get('since') || '';
   const value = token.startsWith(prefix) ? token.slice(prefix.length) : '';
+  const hasValidFrom = /^\d{1,16}$/.test(value);
+  const from = hasValidFrom ? Number(value) : NaN;
+  const maxDelta = Math.min(limit, TAIL_DELTA_CAP);
+
+  // Fast path: serve incremental polls from the 20s shared edge-cached tail head
+  // (0 D1 reads when multiple users/tabs poll within the same 20s window).
+  if (hasValidFrom && cache) {
+    const head = await readSharedTailHead(db, cache, days);
+    if (head && from <= head.top && head.top - from <= maxDelta && from >= head.minRowid) {
+      const snapshot = { tail_cursor: prefix + head.top };
+      const pushes = from === head.top ? [] : head.rows
+        .filter(r => r._rowid > from && (r.day === days[0] || r.day === days.at(-1)))
+        .map(row => Object.fromEntries(keys.map(k => [k, row[k] ?? null])));
+      return { ...snapshot, schema_version: 'ptt-tail-delta-v1', base_cursor: token, pushes };
+    }
+    if (head && (from > head.top || head.top - from > maxDelta)) {
+      return { tail_cursor: prefix + head.top };
+    }
+  }
+
   const ceiling = await db.prepare('SELECT rowid AS top_id FROM ptt_pushes ORDER BY rowid DESC LIMIT 1').first();
   const top = ceiling?.top_id ?? 0;
   if (!Number.isSafeInteger(top) || top < 0) return {};
   const snapshot = {tail_cursor:prefix + top};
-  const from = Number(value);
   // A large gap/reconnect costs at most one fresh window. Bound the actual
   // rowid range even if every insertion belongs to a different day.
-  if (!/^\d{1,16}$/.test(value) || from > top || top-from > Math.min(limit,128)) return snapshot;
+  if (!hasValidFrom || from > top || top-from > maxDelta) return snapshot;
   let pushes = [];
   if (top > from) {
     const sql = 'SELECT '+select+' FROM ptt_pushes NOT INDEXED WHERE rowid>? AND rowid<=? AND day IN (?,?)';
@@ -67,7 +188,7 @@ async function tailRead(u, db, days, limit) {
   return {...snapshot, schema_version:'ptt-tail-delta-v1', base_cursor:token, pushes};
 }
 
-export async function handlePttRecentRead(request, db, {nowMs=Date.now()}={}) {
+export async function handlePttRecentRead(request, db, {nowMs=Date.now(),cache=defaultEdgeCache()}={}) {
   const u=new URL(request.url);
   if(u.pathname!=='/v1/ptt/recent') return null;
   const limit=Number(u.searchParams.get('limit')||'1000');
@@ -76,7 +197,7 @@ export async function handlePttRecentRead(request, db, {nowMs=Date.now()}={}) {
   const {today,previous}=taipeiDayParts(nowMs);
   try {
     const sql=`SELECT ${select} FROM ptt_pushes WHERE day=? ORDER BY occurred_at DESC,aid DESC,source_line DESC,push_id DESC LIMIT ?`;
-    const tail=await tailRead(u,db,[today,previous],limit);
+    const tail=await tailRead(u,db,[today,previous],limit,cache);
     const window={kind:'recent-tail',taipei_days:[previous,today]};
     if (tail.base_cursor) return json({...tail,window,day:null,as_of:new Date(nowMs).toISOString()},200,'no-store');
     // Writer enforces Taipei day from UTC occurred_at. If today already
@@ -104,9 +225,9 @@ export async function handlePttRecentRead(request, db, {nowMs=Date.now()}={}) {
   }
 }
 
-export async function handlePttD1Read(request, db) {
+export async function handlePttD1Read(request, db, {cache=defaultEdgeCache()}={}) {
   const u = new URL(request.url);
-  if (u.pathname === '/v1/ptt/recent') return handlePttRecentRead(request, db);
+  if (u.pathname === '/v1/ptt/recent') return handlePttRecentRead(request, db, {cache});
   const history = u.pathname === '/v1/ptt/history';
   if (!history && u.pathname !== '/v1/ptt/today') return null;
   const day = u.searchParams.get('day') || '';
@@ -116,10 +237,8 @@ export async function handlePttD1Read(request, db) {
     return json({error:'invalid day/limit'}, 400);
   }
   try {
-    const scope = await db.prepare('SELECT aid,last_success_at,has_gap FROM ptt_provider_state WHERE day=? ORDER BY aid')
-      .bind(day).all();
-    const threads = await db.prepare('SELECT aid FROM ptt_threads WHERE day=? ORDER BY aid').bind(day).all();
-    if (!threads.results?.length) return json({error:'PTT source unavailable'}, 503);
+    const {scope: scopeRows, threads: threadRows} = await readTodayScopeCached(db, day, history ? null : cache);
+    if (!threadRows.length) return json({error:'PTT source unavailable'}, 503);
     const asOf = new Date().toISOString();
     // Keyset cursor is a *last push_id*. Never use it alone as an
     // unverified global ordering cursor: resolve its order tuple first.
@@ -138,18 +257,18 @@ export async function handlePttD1Read(request, db) {
     }
     sql += ` ORDER BY occurred_at ${history ? 'ASC' : 'DESC'},aid ${history ? 'ASC' : 'DESC'},source_line ${history ? 'ASC' : 'DESC'},push_id ${history ? 'ASC' : 'DESC'} LIMIT ?`;
     binds.push(limit + 1);
-    const tail = history ? {} : await tailRead(u,db,[day],limit);
+    const tail = history ? {} : await tailRead(u,db,[day],limit,cache);
     const got = tail.base_cursor ? {results:[]} : await db.prepare(sql).bind(...binds).all();
     const raw = got.results || [];
     // History uses forward paging. Today serves newest N in consumer order.
     const visible = history ? raw.slice(0,limit) : raw.slice(0,limit).reverse();
     const hasMore = raw.length > limit;
-    const required = new Set(threads.results.map(row=>row.aid));
-    const evidence = new Map((scope.results || []).map(row=>[row.aid,row]));
+    const required = new Set(threadRows.map(row=>row.aid));
+    const evidence = new Map(scopeRows.map(row=>[row.aid,row]));
     const checks = [...required].map(aid=>evidence.get(aid)?.last_success_at ?? null);
-    const freshness = publicPttDayFreshness(threads.results, scope.results);
+    const freshness = publicPttDayFreshness(threadRows, scopeRows);
     const lastSuccess = checks.every(Boolean) ? checks.sort()[0] : null;
-    const gap = (scope.results || []).some(x=>Boolean(x.has_gap));
+    const gap = scopeRows.some(x=>Boolean(x.has_gap));
     if (tail.base_cursor) return json({...tail,day,as_of:asOf,
       freshness:{status:freshness,last_success_at:lastSuccess},
       completeness:{status:'partial',gap}},200,'no-store');

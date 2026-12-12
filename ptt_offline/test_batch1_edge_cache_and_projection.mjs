@@ -40,7 +40,7 @@ test('cache key canonicalization, Taipei-day rollover, and cursor separation', (
     beforeMidnight
   );
   assert.equal(pDefault.key, pExplicit.key);
-  assert.equal(pDefault.ttlSeconds, 15);
+  assert.equal(pDefault.ttlSeconds, 45);
 
   const pNextDay = buildPublicCachePolicy(new Request('https://api.example/v1/catalog/today'), afterMidnight);
   assert.notEqual(pDefault.key, pNextDay.key);
@@ -59,7 +59,7 @@ test('cache key canonicalization, Taipei-day rollover, and cursor separation', (
   assert.notEqual(pHist2.key, pHist3.key);
 
   const pProf1 = buildPublicCachePolicy(new Request('https://api.example/v1/channels/profiles?id=UC1111111111111111111111,UC2222222222222222222222'));
-  const pProf2 = buildPublicCachePolicy(new Request('https://api.example/v1/channels/profiles?id=UC1111111111111111111111&id=UC2222222222222222222222&id=UC1111111111111111111111'));
+  const pProf2 = buildPublicCachePolicy(new Request('https://api.example/v1/channels/profiles?id=UC2222222222222222222222&id=UC1111111111111111111111&id=UC1111111111111111111111'));
   assert.equal(pProf1.key, pProf2.key);
   assert.equal(pProf1.ttlSeconds, 300);
 });

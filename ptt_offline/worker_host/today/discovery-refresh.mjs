@@ -8,6 +8,7 @@ const MAX_FEED_BYTES=262144;
 const FEED_ENTRIES_PER_CHANNEL=2;
 const CHANNELS_PER_WAVE=10;
 const WAVES_PER_RUN=3;
+const discoveryRosterCache=new WeakMap();
 
 function entries(xml){
   if(typeof xml!=='string'||xml.length>MAX_FEED_BYTES||/<!DOCTYPE|<!ENTITY/i.test(xml))
@@ -28,6 +29,8 @@ async function loadApprovedRoster(db){
     'SELECT roster_version FROM public_today_catalog_meta WHERE singleton=1'
   ).first();
   if(!meta?.roster_version)throw Error('Today roster metadata unavailable');
+  const cached=discoveryRosterCache.get(db);
+  if(cached&&cached.version===meta.roster_version)return cached;
   const got=await db.prepare(
     'SELECT channel_id,channel_group FROM public_today_approved_channels WHERE roster_version=? ORDER BY channel_id'
   ).bind(meta.roster_version).all();
@@ -35,7 +38,9 @@ async function loadApprovedRoster(db){
   if(!rows.length||rows.length>500)throw Error('approved Today roster unavailable');
   const channels=rows.map(row=>({id:row.channel_id,group:row.channel_group}));
   if(channels.some(x=>!CHANNEL.test(x.id)))throw Error('invalid approved channel identity');
-  return {version:meta.roster_version,channels};
+  const roster={version:meta.roster_version,channels};
+  discoveryRosterCache.set(db,roster);
+  return roster;
 }
 
 async function fetchFeed(channel,fetchImpl){
