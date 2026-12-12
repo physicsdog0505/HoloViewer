@@ -39,6 +39,34 @@ function taipeiDayParts(nowMs = Date.now()) {
   return {today,previous};
 }
 
+// Opt-in rolling window. The ordinary writer appends pushes (including late
+// arrivals) and enriches existing IDs in place. This is a short-lived insert
+// watermark, not a durable history cursor. Clients periodically rebase for edits.
+// Capture the ceiling BEFORE the snapshot: concurrent inserts may be delivered
+// twice, never skipped. The client deduplicates by push_id.
+async function tailRead(u, db, days, limit) {
+  if (u.searchParams.get('tail') !== '1') return {};
+  const prefix = (days.length === 2 ? 'r' : 't') + '.' + days[0] + '.' + limit + '.';
+  const token = u.searchParams.get('since') || '';
+  const value = token.startsWith(prefix) ? token.slice(prefix.length) : '';
+  const ceiling = await db.prepare('SELECT rowid AS top_id FROM ptt_pushes ORDER BY rowid DESC LIMIT 1').first();
+  const top = ceiling?.top_id ?? 0;
+  if (!Number.isSafeInteger(top) || top < 0) return {};
+  const snapshot = {tail_cursor:prefix + top};
+  const from = Number(value);
+  // A large gap/reconnect costs at most one fresh window. Bound the actual
+  // rowid range even if every insertion belongs to a different day.
+  if (!/^\d{1,16}$/.test(value) || from > top || top-from > Math.min(limit,128)) return snapshot;
+  let pushes = [];
+  if (top > from) {
+    const sql = 'SELECT '+select+' FROM ptt_pushes NOT INDEXED WHERE rowid>? AND rowid<=? AND day IN (?,?)';
+    const result = await db.prepare(sql).bind(from,top,days[0],days.at(-1)).all();
+    pushes = result.results;
+    if (!Array.isArray(pushes)) throw Error('Missing tail results');
+  }
+  return {...snapshot, schema_version:'ptt-tail-delta-v1', base_cursor:token, pushes};
+}
+
 export async function handlePttRecentRead(request, db, {nowMs=Date.now()}={}) {
   const u=new URL(request.url);
   if(u.pathname!=='/v1/ptt/recent') return null;
@@ -48,10 +76,14 @@ export async function handlePttRecentRead(request, db, {nowMs=Date.now()}={}) {
   const {today,previous}=taipeiDayParts(nowMs);
   try {
     const sql=`SELECT ${select} FROM ptt_pushes WHERE day=? ORDER BY occurred_at DESC,aid DESC,source_line DESC,push_id DESC LIMIT ?`;
-    const [current,prior]=await Promise.all([
-      db.prepare(sql).bind(today,limit+1).all(),
-      db.prepare(sql).bind(previous,limit+1).all(),
-    ]);
+    const tail=await tailRead(u,db,[today,previous],limit);
+    const window={kind:'recent-tail',taipei_days:[previous,today]};
+    if (tail.base_cursor) return json({...tail,window,day:null,as_of:new Date(nowMs).toISOString()},200,'no-store');
+    // Writer enforces Taipei day from UTC occurred_at. If today already
+    // proves has_more, no row from yesterday can enter the visible window.
+    const current=await db.prepare(sql).bind(today,limit+1).all();
+    const prior=current.results.length>limit ? {results:[]} :
+      await db.prepare(sql).bind(previous,current.results.length===limit?1:limit+1).all();
     const rows=[...(current.results||[]),...(prior.results||[])];
     rows.sort((a,b)=>b.occurred_at.localeCompare(a.occurred_at)||b.aid.localeCompare(a.aid)||b.source_line-a.source_line||b.push_id.localeCompare(a.push_id));
     const visible=rows.slice(0,limit).reverse();
@@ -65,7 +97,7 @@ export async function handlePttRecentRead(request, db, {nowMs=Date.now()}={}) {
       checkpoint:null,
       pushes:projected,
       page:{limit,has_more:rows.length>limit,next_checkpoint:null},
-      window:{kind:'recent-tail',taipei_days:[previous,today]}
+      window,...tail
     });
   } catch (_error) {
     return json({error:'PTT source unavailable'},503);
@@ -106,7 +138,8 @@ export async function handlePttD1Read(request, db) {
     }
     sql += ` ORDER BY occurred_at ${history ? 'ASC' : 'DESC'},aid ${history ? 'ASC' : 'DESC'},source_line ${history ? 'ASC' : 'DESC'},push_id ${history ? 'ASC' : 'DESC'} LIMIT ?`;
     binds.push(limit + 1);
-    const got = await db.prepare(sql).bind(...binds).all();
+    const tail = history ? {} : await tailRead(u,db,[day],limit);
+    const got = tail.base_cursor ? {results:[]} : await db.prepare(sql).bind(...binds).all();
     const raw = got.results || [];
     // History uses forward paging. Today serves newest N in consumer order.
     const visible = history ? raw.slice(0,limit) : raw.slice(0,limit).reverse();
@@ -117,9 +150,12 @@ export async function handlePttD1Read(request, db) {
     const freshness = publicPttDayFreshness(threads.results, scope.results);
     const lastSuccess = checks.every(Boolean) ? checks.sort()[0] : null;
     const gap = (scope.results || []).some(x=>Boolean(x.has_gap));
+    if (tail.base_cursor) return json({...tail,day,as_of:asOf,
+      freshness:{status:freshness,last_success_at:lastSuccess},
+      completeness:{status:'partial',gap}},200,'no-store');
     const projected = visible.map(row => Object.fromEntries(keys.map(k=>[k,row[k] ?? null])));
     return json({
-      schema_version:'public-consumer-v1', day, as_of:asOf,
+      schema_version:'public-consumer-v1', day, as_of:asOf, ...tail,
       freshness:{status:freshness,last_success_at:lastSuccess},
       completeness:{status:'partial',gap},
       checkpoint:null,

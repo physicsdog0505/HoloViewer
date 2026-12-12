@@ -74,6 +74,14 @@ export function buildPublicCachePolicy(request, now = new Date()) {
     return { key: `${CACHE_HOST}${path}?${params.toString()}`, ttlSeconds: 300 };
   }
 
+  if ((path === '/v1/ptt/today' || path === '/v1/ptt/recent') &&
+      url.searchParams.get('tail') === '1') {
+    // Separate full opt-in snapshots from legacy responses. Don't persist
+    // per-cursor requests in the shared cache or coalesce distinct cursors.
+    if (url.searchParams.has('since')) return null;
+    params.set('tail','1');
+  }
+
   if (path === '/v1/ptt/today') {
     const day = url.searchParams.get('day') ?? '';
     const limit = url.searchParams.get('limit') ?? '300';
