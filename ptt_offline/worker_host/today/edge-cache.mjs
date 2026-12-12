@@ -163,10 +163,15 @@ function buildStoredResponse(bodyText, status, sourceHeaders, ttlSeconds) {
 export async function withSharedEdgeCache(
   request,
   produce,
-  { ctx = null, cache = defaultCacheStorage(), now = new Date() } = {}
+  { ctx = null, recentSnapshot = false, cache = defaultCacheStorage(), now = new Date() } = {}
 ) {
   const policy = buildPublicCachePolicy(request, now);
   if (!policy) return produce();
+  if (recentSnapshot) {
+    const u = new URL(request.url);
+    if (u.pathname === "/v1/ptt/recent" && Number(u.searchParams.get("limit") || 1000) === 1000 &&
+        !u.searchParams.has("tail") && !u.searchParams.has("since")) policy.key += "&snapshot=v1";
+  }
 
   const cacheReq = new Request(policy.key, { method: 'GET' });
 
