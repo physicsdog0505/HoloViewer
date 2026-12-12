@@ -97,6 +97,10 @@ let viewerLocalSubtitleMode='holodocchi';
 let viewerLocalSubtitleTimer=null;
 let catalogRows=[];
 const syncExpected=new WeakMap();
+const liveReconnectState=new Map();
+const LIVE_RECONNECT_BUFFER_MS=18000;
+const LIVE_RECONNECT_DELAYS_MS=[3000,8000,15000];
+const LIVE_RECONNECT_PERMANENT_ERRORS=new Set([100,101,150]);
 const timelineGapPovs=new Set();
 let carouselTimer=null;
 let lockedIndex=workspaceLayout==='focus'?primaryIndex:null;
@@ -760,10 +764,94 @@ function syncPlayers(state,sourceIndex){
   }catch{}
  });
 }
+function liveReconnectEligible(){
+ return !archiveVodEntry&&!viewingTimelineActive()&&!pttVodMode();
+}
+function liveReconnectEntry(videoId){
+ const id=String(videoId||'');
+ if(!id)return null;
+ let entry=liveReconnectState.get(id);
+ if(!entry){entry={attempts:0,bufferTimer:null,retryTimer:null,userPaused:false,everPlayed:false};liveReconnectState.set(id,entry)}
+ return entry;
+}
+function clearLiveReconnectTimers(videoId){
+ const entry=liveReconnectState.get(String(videoId||''));
+ if(!entry)return;
+ clearTimeout(entry.bufferTimer);entry.bufferTimer=null;
+ clearTimeout(entry.retryTimer);entry.retryTimer=null;
+}
+function clearAllLiveReconnectTimers(){
+ for(const id of liveReconnectState.keys())clearLiveReconnectTimers(id);
+}
+function reconnectLivePlayerAt(index,reason='error'){
+ if(!liveReconnectEligible()||document.hidden||index<0||index>=streams.length)return;
+ const stream=streams[index],card=playerCards[index];
+ if(!stream||!card||!window.YT?.Player)return;
+ const entry=liveReconnectEntry(stream.videoId);
+ if(!entry||entry.userPaused)return;
+ clearLiveReconnectTimers(stream.videoId);
+ const oldPlayer=players[index];
+ let wasMuted=index!==audioMaster;
+ try{if(oldPlayer&&typeof oldPlayer.isMuted==='function')wasMuted=Boolean(oldPlayer.isMuted())}catch{}
+ try{oldPlayer?.destroy()}catch{}
+ players[index]=null;
+ card.querySelector('iframe')?.remove();
+ card.querySelector('.player-host')?.remove();
+ const host=node('div',undefined,'player-host');
+ host.id=playerHostId(stream);
+ card.append(host);
+ mountPlayerAt(index,true,null,{reconnectMuted:wasMuted,fromReconnect:true});
+}
+function scheduleLiveReconnect(index,reason='error'){
+ if(!liveReconnectEligible()||document.hidden||index<0||index>=streams.length)return;
+ const stream=streams[index];
+ if(!stream)return;
+ const entry=liveReconnectEntry(stream.videoId);
+ if(!entry||entry.userPaused||entry.retryTimer)return;
+ if(entry.attempts>=LIVE_RECONNECT_DELAYS_MS.length)return;
+ const delay=LIVE_RECONNECT_DELAYS_MS[entry.attempts];
+ entry.attempts+=1;
+ const targetId=stream.videoId;
+ entry.retryTimer=setTimeout(()=>{
+  entry.retryTimer=null;
+  const currentIndex=streams.findIndex(item=>item.videoId===targetId);
+  if(currentIndex>=0)reconnectLivePlayerAt(currentIndex,reason);
+ },delay);
+}
+function handlePlayerError(player,code){
+ const index=players.indexOf(player);
+ if(index<0||!liveReconnectEligible())return;
+ if(LIVE_RECONNECT_PERMANENT_ERRORS.has(Number(code)))return;
+ scheduleLiveReconnect(index,'error-'+String(code||''));
+}
 function handlePlayerStateChange(player,state){
  if(players[primaryIndex]===player&&pttVodMode()){
   if(state===YT.PlayerState.PLAYING)pttVodHasPlayed=true;
   syncVodPttTimeline();
+ }
+ const sourceIndex=players.indexOf(player);
+ if(sourceIndex>=0&&liveReconnectEligible()){
+  const stream=streams[sourceIndex];
+  const entry=liveReconnectEntry(stream?.videoId);
+  if(entry){
+   if(state===YT.PlayerState.PLAYING){
+    entry.everPlayed=true;entry.userPaused=false;entry.attempts=0;
+    clearLiveReconnectTimers(stream.videoId);
+   }else if(state===YT.PlayerState.PAUSED){
+    entry.userPaused=true;
+    clearLiveReconnectTimers(stream.videoId);
+   }else if(state===YT.PlayerState.BUFFERING&&entry.everPlayed&&!entry.userPaused){
+    clearTimeout(entry.bufferTimer);
+    const targetId=stream.videoId;
+    entry.bufferTimer=setTimeout(()=>{
+     entry.bufferTimer=null;
+     const idx=streams.findIndex(item=>item.videoId===targetId);
+     if(idx<0||document.hidden)return;
+     let st=null;try{st=players[idx]?.getPlayerState?.()}catch{}
+     if(st===YT.PlayerState.BUFFERING)scheduleLiveReconnect(idx,'buffering-stall');
+    },LIVE_RECONNECT_BUFFER_MS);
+   }
+  }
  }
  if(state!==YT.PlayerState.PLAYING&&state!==YT.PlayerState.PAUSED)return;
  const expected=syncExpected.get(player);
@@ -775,10 +863,9 @@ function handlePlayerStateChange(player,state){
   if(state===YT.PlayerState.PLAYING)viewingRunIntent=true;
   else if(state===YT.PlayerState.PAUSED)viewingRunIntent=false;
  }
- const sourceIndex=players.indexOf(player);
  if(sourceIndex>=0)syncPlayers(state,sourceIndex);
 }
-function mountPlayerAt(index,autoplay=false,seekSeconds=null){
+function mountPlayerAt(index,autoplay=false,seekSeconds=null,{reconnectMuted=null,fromReconnect=false}={}){
  if(!window.YT?.Player||players[index]||!streams[index])return;
  const host=document.getElementById(playerHostId(streams[index]));
  if(!host)return;
@@ -790,13 +877,18 @@ function mountPlayerAt(index,autoplay=false,seekSeconds=null){
     if(Number.isFinite(seekSeconds)){try{event.target.seekTo(Math.max(0,seekSeconds),true)}catch{}}
     if(index===primaryIndex&&pttVodMode())setTimeout(()=>syncVodPttTimeline({forceFollow:true}),0);
     if(autoplay){
-     try{if(index!==audioMaster)event.target.mute()}catch{}
-     try{event.target.playVideo()}catch{}
+     const shouldMute=reconnectMuted!==null?Boolean(reconnectMuted):(index!==audioMaster);
+     try{if(shouldMute)event.target.mute();else event.target.unMute()}catch{}
+     try{
+      if(fromReconnect)syncExpected.set(event.target,{state:YT.PlayerState.PLAYING,until:Date.now()+2500});
+      event.target.playVideo();
+     }catch{}
     }else{
      setAudioMaster(primaryIndex);
     }
    },
-   onStateChange:event=>handlePlayerStateChange(event.target,event.data)
+   onStateChange:event=>handlePlayerStateChange(event.target,event.data),
+   onError:event=>handlePlayerError(event.target,event.data)
   }
  });
 }
@@ -810,6 +902,7 @@ function mountPlayers(){
  });
 }
 function destroyPlayers(){
+ clearAllLiveReconnectTimers();
  players.forEach(player=>{try{player?.destroy()}catch{}});
  players.splice(0,players.length);
 }
@@ -2604,6 +2697,7 @@ document.addEventListener('visibilitychange',()=>{
  if(!document.hidden&&pttContext.mode==='live'&&window.HoloPttTail.shouldPollOnVisible(15000))loadPtt();
 });
 window.addEventListener('pagehide',()=>{
+ clearAllLiveReconnectTimers();
  clearInterval(collabPollTimer);clearInterval(collabVodTimer);clearInterval(viewingTimer);clearInterval(pttVodPollTimer);clearInterval(pttPollTimer);clearInterval(viewerLocalSubtitleTimer);clearInterval(youtubeChatSyncTimer);
  clearTimeout(pttLayoutRepinTimer);cancelAnimationFrame(pttResizeFrame);
  pttResizeObserver?.disconnect();
