@@ -8,6 +8,9 @@ import {FIELDS as keys,readDirect} from './direct/read.mjs';
 const select = keys.join(',');
 const TAIL_DELTA_CAP = 500;
 const TAIL_HEAD_TTL_SECONDS = 20;
+const binary=(a,b)=>a===b?0:a>b?1:-1;
+const sqlDescending=(a,b)=>binary(b.occurred_at,a.occurred_at)||
+  binary(b.aid,a.aid)||b.source_line-a.source_line||binary(b.push_id,a.push_id);
 const TAIL_HEAD_CACHE_HOST = 'https://edge-cache.holoviewer.internal';
 const tailHeadInFlight = new Map();
 const tailHeadMem = new WeakMap();
@@ -204,7 +207,7 @@ export async function handlePttRecentRead(request, db, {nowMs=Date.now(),cache=d
     if (tail.base_cursor) return json({...tail,window,day:null,as_of:new Date(nowMs).toISOString()},200,'no-store');
     // Writer enforces Taipei day from UTC occurred_at. If today already
     // proves has_more, no row from yesterday can enter the visible window.
-    const current=copy ? {results:copy.pushes} : await db.prepare(sql).bind(today,limit+1).all();
+    const current=copy ? {results:copy.rows} : await db.prepare(sql).bind(today,limit+1).all();
     const prior=copy || current.results.length>limit ? {results:[]} :
       await db.prepare(sql).bind(previous,current.results.length===limit?1:limit+1).all();
     const rows=[...(current.results||[]),...(prior.results||[])];
@@ -219,7 +222,7 @@ export async function handlePttRecentRead(request, db, {nowMs=Date.now(),cache=d
       completeness:{status:'partial',gap:null},
       checkpoint:null,
       pushes:projected,
-      page:{limit,has_more:copy ? copy.more : rows.length>limit,next_checkpoint:null},
+      page:{limit,has_more:copy ? copy.more||rows.length>limit : rows.length>limit,next_checkpoint:null},
       window,...tail
     });
   } catch (_error) {
@@ -264,7 +267,7 @@ export async function handlePttD1Read(request, db, {cache=defaultEdgeCache(),dir
       u.searchParams.get('tail')==='1' && !u.searchParams.has('since')
       ? await readDirect(db,Date.now(),true) : null;
     const tail = history || copy ? {} : await tailRead(u,db,[day],limit,cache);
-    const got = copy ? {results:copy.pushes.reverse()} : tail.base_cursor ? {results:[]} : await db.prepare(sql).bind(...binds).all();
+    const got = copy ? {results:copy.rows.slice().sort(sqlDescending)} : tail.base_cursor ? {results:[]} : await db.prepare(sql).bind(...binds).all();
     const raw = got.results || [];
     // History uses forward paging. Today serves newest N in consumer order.
     const visible = history ? raw.slice(0,limit) : raw.slice(0,limit).reverse();

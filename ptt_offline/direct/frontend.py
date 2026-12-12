@@ -1,4 +1,9 @@
-"""Stage six reviewed live assets into a NEW directory. No network or deployment."""
+"""Generate a review overlay from the exact owner-assembled live assets.
+
+The deployed frontend commit is not present in the public Git repository. This
+tool refuses source drift and writes only to a new directory, so the active
+owner-local tree can keep every unrelated asset.
+"""
 import argparse
 import hashlib
 from pathlib import Path
@@ -13,67 +18,67 @@ HASHES = {
 }
 
 
-def edit(name, text):
-    def replace(old, new):
-        nonlocal text
-        if text.count(old) != 1:
-            raise ValueError(f'unexpected {name} source')
-        text = text.replace(old, new)
+def replace_once(text, old, new, name):
+    if text.count(old) != 1:
+        raise ValueError(f'unexpected {name} source')
+    return text.replace(old, new)
 
+
+def edit(name, text):
+    replace = lambda old, new: replace_once(text, old, new, name)
     if name == 'config.js':
-        replace('pollIntervalMs: 15000', 'pollIntervalMs: 120000')
-    elif name == 'ptt-tail.js':
-        replace('return {load,reconcile,shouldPollOnVisible};', """
- // Check on a 30s tick. A hidden tab does not queue catch-up requests.
- function livePoll(fn){
-  let last=Date.now();
+        return replace('pollIntervalMs: 15000', 'pollIntervalMs: 120000')
+    if name == 'ptt-tail.js':
+        return replace(' return {load,reconcile,shouldPollOnVisible};', ''' function livePoll(fn){
+  let lastAttempt=Date.now();
   return setInterval(()=>{
    if(document.hidden)return;
    const now=Date.now(),hour=new Date(now+8*3600000).getUTCHours();
-   const period=hour>=19&&hour<22?30000:60000;
-   if(now>=last&&now-last<period-100)return;
-   last=now;
+   const interval=hour>=19&&hour<22?30000:60000;
+   if(now>=lastAttempt&&now-lastAttempt<interval-100)return;
+   lastAttempt=now;
    fn();
   },30000);
  }
- return {load,reconcile,shouldPollOnVisible,livePoll};""")
-    else:
-        replace('const PTT_POLL_MS=60000;', '''// An older cached helper keeps the original minute cadence.
-const livePoll=window.HoloPttTail?.livePoll||((fn)=>setInterval(()=>{
- if(!document.hidden)fn();
-},60000));''')
-        if name == 'app.js':
-            replace("""const pttPollTimer=setInterval(()=>{
+ return {load,reconcile,shouldPollOnVisible,livePoll};''')
+    text = replace_once(text, 'const PTT_POLL_MS=60000;\n', '', name)
+    if name == 'app.js':
+        return replace_once(text, '''const pttPollTimer=setInterval(()=>{
  if(!document.hidden&&$('ptt').classList.contains('active'))loadPtt();
-},PTT_POLL_MS);""", """const pttPollTimer=livePoll(()=>{
+},PTT_POLL_MS);''', '''const pttPollTimer=window.HoloPttTail.livePoll(()=>{
  if($('ptt').classList.contains('active'))loadPtt();
-});""")
-        elif name == 'watchalong-standalone.js':
-            replace('setInterval(()=>{if(!document.hidden)loadTodayPtt(taipeiDay())},PTT_POLL_MS)',
-                    'livePoll(()=>loadTodayPtt(taipeiDay()))')
-        else:
-            replace('setInterval(()=>{if(!document.hidden)loadPtt()},PTT_POLL_MS)', 'livePoll(loadPtt)')
-            if name == 'viewer-standalone.js':
-                replace('setInterval(()=>{if(!document.hidden)reconcileLiveCollab()},10000)',
-                        'livePoll(reconcileLiveCollab)')
-    return text
+});''', name)
+    if name == 'ptt-today.js':
+        return replace_once(text, 'const pollTimer=setInterval(()=>{if(!document.hidden)loadPtt()},PTT_POLL_MS);',
+                            'const pollTimer=window.HoloPttTail.livePoll(loadPtt);', name)
+    if name == 'viewer-standalone.js':
+        text = replace_once(text, 'collabPollTimer=setInterval(()=>{if(!document.hidden)reconcileLiveCollab()},10000);',
+                            'collabPollTimer=window.HoloPttTail.livePoll(reconcileLiveCollab);', name)
+        return replace_once(text, 'const pttPollTimer=setInterval(()=>{if(!document.hidden)loadPtt()},PTT_POLL_MS);',
+                            'const pttPollTimer=window.HoloPttTail.livePoll(loadPtt);', name)
+    if name == 'watchalong-standalone.js':
+        return replace_once(text, 'pttTimer=setInterval(()=>{if(!document.hidden)loadTodayPtt(taipeiDay())},PTT_POLL_MS);',
+                            'pttTimer=window.HoloPttTail.livePoll(()=>loadTodayPtt(taipeiDay()));', name)
+    raise ValueError('unexpected asset')
 
 
-def stage(src, out):
-    result = {}
+def stage(source, output):
+    if output.exists():
+        raise ValueError('output must not exist')
+    rendered = {}
     for name, expected in HASHES.items():
-        data = (src / name).read_bytes()
+        data = (source / name).read_bytes()
         if hashlib.sha256(data).hexdigest() != expected:
-            raise ValueError('review changed live asset before staging: ' + name)
-        result[name] = edit(name, data.decode())
-    out.mkdir(exist_ok=False, parents=True)
-    for name, text in result.items():
-        (out / name).write_text(text, encoding='utf8')
+            raise ValueError('live asset changed before staging: ' + name)
+        rendered[name] = edit(name, data.decode())
+    output.mkdir(parents=True)
+    for name, text in rendered.items():
+        (output / name).write_text(text, encoding='utf8')
 
 
 if __name__ == '__main__':
     parser = argparse.ArgumentParser()
-    parser.add_argument('assets', type=Path)
+    parser.add_argument('active_assets', type=Path)
     parser.add_argument('new_overlay', type=Path)
-    args = parser.parse_args()
-    stage(args.assets, args.new_overlay)
+    arguments = parser.parse_args()
+    stage(arguments.active_assets, arguments.new_overlay)

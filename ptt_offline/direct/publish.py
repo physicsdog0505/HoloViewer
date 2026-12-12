@@ -1,7 +1,12 @@
-"""Optional owner-local snapshot loop. Preview is offline, no Collector or ACK writes."""
+"""Owner-local Publisher-ACKed recent-window snapshot loop.
+
+Preview is offline. The source Collector and existing Publisher receipts are
+read-only. Only ``--send`` writes the independent one-row D1 snapshot.
+"""
 import argparse
 from contextlib import closing, nullcontext
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
+from hashlib import sha256
 import http.client
 import json
 import os
@@ -10,17 +15,22 @@ import re
 import time
 
 from ..collector_source_preview import open_source
-from ..publisher_cli import exclusive_lock
 from ..live_capture_publisher import (
-    TPE, active_article_ids, inspect_latest_article, state_for_source,
-    content_digest, RECOVERY_MAX_DELAY_SECONDS,
+    TPE, inspect_latest_article, state_for_source, content_digest,
+    RECOVERY_MAX_DELAY_SECONDS,
 )
 from ..ptt_aid_identity import verify_aid_url
 from ..public_today_contract import canonical_id, taipei_day
+from ..publisher_cli import exclusive_lock
 
 FIELDS = 'push_id aid source_line kind author content occurred_at floor source_url'.split()
-WRITE = """INSERT INTO ptt_direct_snapshot(id,generated_ms,payload) VALUES(1,?,?)
-ON CONFLICT(id) DO UPDATE SET generated_ms=excluded.generated_ms,payload=excluded.payload
+MAX_CANDIDATES = 2_000
+MAX_ARTICLES = 64
+SOURCE_MAX_AGE_SECONDS = 5 * 60
+WRITE = """INSERT INTO ptt_direct_snapshot
+(id,generated_ms,source_checked_ms,digest,payload) VALUES(1,?,?,?,?)
+ON CONFLICT(id) DO UPDATE SET generated_ms=excluded.generated_ms,
+source_checked_ms=excluded.source_checked_ms,digest=excluded.digest,payload=excluded.payload
 WHERE excluded.generated_ms>ptt_direct_snapshot.generated_ms RETURNING generated_ms"""
 
 
@@ -28,104 +38,202 @@ def period(now):
     return 15 if 19 <= now.astimezone(TPE).hour < 22 else 30
 
 
+def parse_time(stamp):
+    parsed = datetime.fromisoformat(str(stamp).replace('Z', '+00:00'))
+    if parsed.tzinfo is None:
+        raise ValueError('timezone required')
+    return parsed.astimezone(timezone.utc)
+
+
 def age(now, stamp):
-    return (now - datetime.fromisoformat(stamp.replace('Z', '+00:00'))).total_seconds()
+    return (now - parse_time(stamp)).total_seconds()
+
+
+def collector_checked_ms(db, now):
+    row = db.execute("SELECT MAX(last_seen_at) FROM articles WHERE board='C_Chat'").fetchone()
+    checked = parse_time(row[0] if row else None)
+    seconds = (now - checked).total_seconds()
+    if seconds < 0 or seconds > SOURCE_MAX_AGE_SECONDS:
+        raise ValueError('Collector observation is stale')
+    return int(checked.timestamp() * 1000)
+
+
+def snapshot_article_ids(db, source_urls, now):
+    urls = sorted(set(source_urls))
+    cutoff = (now - timedelta(seconds=RECOVERY_MAX_DELAY_SECONDS)).isoformat(
+        timespec='seconds').replace('+00:00', 'Z')
+    placeholders = ','.join('?' for _ in urls)
+    url_clause = f'a.url IN ({placeholders}) OR ' if urls else ''
+    rows = db.execute(f"""
+        SELECT a.id,MAX(p.collected_at) AS newest
+        FROM articles a JOIN pushes p ON p.article_id=a.id
+        WHERE a.board='C_Chat' AND ({url_clause}p.collected_at>=?)
+        GROUP BY a.id ORDER BY newest DESC,a.id DESC LIMIT ?
+    """, (*urls, cutoff, MAX_ARTICLES + 1)).fetchall()
+    if len(rows) > MAX_ARTICLES:
+        raise ValueError('too many relevant articles for bounded snapshot')
+    return [row[0] for row in rows]
+
+
+def query_candidates(rows, now):
+    today = now.astimezone(TPE).date()
+    previous = today - timedelta(days=1)
+    order = lambda row: (row['occurred_at'], row['aid'],
+                         row['source_line'], row['push_id'])
+    current = sorted((row for row in rows if taipei_day(row['occurred_at']) == str(today)),
+                     key=order, reverse=True)[:1_001]
+    if len(current) > 1_000:
+        return current
+    prior_limit = 1 if len(current) == 1_000 else 1_001
+    prior = sorted((row for row in rows if taipei_day(row['occurred_at']) == str(previous)),
+                   key=order, reverse=True)[:prior_limit]
+    candidates = current + prior
+    if len(candidates) > MAX_CANDIDATES:
+        raise ValueError('snapshot candidate budget exceeded')
+    return candidates
 
 
 def pack(rows, more):
-    body = json.dumps({'pushes': rows, 'more': more}, ensure_ascii=False, separators=(',', ':'))
+    body = json.dumps({'candidates': rows, 'more': more}, ensure_ascii=False,
+                      separators=(',', ':'))
     if len(body.encode()) > 1_800_000:
         raise ValueError('snapshot too large')
     return body
 
 
 def build(db, state_dir, seed, now):
-    # Start with a trusted public export or our previous local copy. ACK files
-    # also contain historical baseline digests; they alone cannot seed 1000 rows.
     if (seed.get('schema_version') != 'public-consumer-v1' or
             seed.get('window', {}).get('kind') != 'recent-tail' or
             not 0 <= age(now, seed['as_of']) <= RECOVERY_MAX_DELAY_SECONDS or
-            len(seed['pushes']) != 1000 or type(seed['page']['has_more']) is not bool):
-        raise ValueError('need recent full public seed')
+            not isinstance(seed.get('pushes'), list) or
+            not 0 < len(seed['pushes']) <= MAX_CANDIDATES or
+            type(seed.get('page', {}).get('has_more')) is not bool):
+        raise ValueError('need a recent public full-window seed')
+    if len(seed['pushes']) < 1_000 and seed['page']['has_more']:
+        raise ValueError('inconsistent public seed')
+
     rows = {}
-    for p in seed['pushes']:
-        if (canonical_id(p) != p['push_id'] or
-                not verify_aid_url('C_Chat', p['aid'], p['source_url']) or
-                age(now, p['occurred_at']) < 0):
+    for public in seed['pushes']:
+        if (canonical_id(public) != public['push_id'] or
+                not verify_aid_url('C_Chat', public['aid'], public['source_url']) or
+                age(now, public['occurred_at']) < 0):
             raise ValueError('bad public seed')
-        rows[p['push_id']] = {k: p[k] for k in FIELDS}
-    if len(rows) != 1000:
+        rows[public['push_id']] = {key: public[key] for key in FIELDS}
+    if len(rows) != len(seed['pushes']):
         raise ValueError('duplicate seed')
-    day = now.astimezone(TPE).date()
-    rows = {k: p for k, p in rows.items() if
-            (day - datetime.fromisoformat(taipei_day(p['occurred_at'])).date()).days in (0, 1)}
-    identities = {(p['aid'], p['source_line']): key for key, p in rows.items()}
-    sources = 0
-    for article in active_article_ids(db, limit=4):
-        plan = inspect_latest_article(db, article_id=article)
+
+    checked_ms = collector_checked_ms(db, now)
+    initial_more_day = seed.get('_more_day')
+    if initial_more_day is None and seed['page']['has_more']:
+        initial_more_day = min(taipei_day(row['occurred_at']) for row in rows.values())
+    today = now.astimezone(TPE).date()
+    allowed_days = {str(today), str(today - timedelta(days=1))}
+    if initial_more_day not in allowed_days:
+        initial_more_day = None
+    rows = {key: row for key, row in rows.items()
+            if taipei_day(row['occurred_at']) in allowed_days}
+    identities = {(row['aid'], row['source_line']): key for key, row in rows.items()}
+
+    article_ids = snapshot_article_ids(
+        db, (row['source_url'] for row in rows.values()), now)
+    for article_id in article_ids:
+        plan = inspect_latest_article(db, article_id=article_id)
         if plan['status'] != 'READY' or plan['scan_truncated']:
             raise ValueError('incomplete source')
         path = Path(state_for_source(state_dir, plan['source_identity']))
         if not path.exists():
-            if any(0 <= age(now, r['occurred_at']) <= RECOVERY_MAX_DELAY_SECONDS
-                   for r in plan['candidate_rows']):
+            if any(0 <= age(now, row['occurred_at']) <= RECOVERY_MAX_DELAY_SECONDS
+                   for row in plan['candidate_rows']):
                 raise ValueError('new article awaiting Publisher baseline')
             continue
         ack = json.loads(path.read_text(encoding='utf8'))
-        if (ack['source_identity'] != plan['source_identity'] or
-                ack['status'] not in ('ACKED', 'BASELINED')):
-            raise ValueError('publisher state blocked')
-        sources += 1
+        if (ack.get('source_identity') != plan['source_identity'] or
+                ack.get('status') not in ('ACKED', 'BASELINED') or
+                not isinstance(ack.get('accepted'), dict)):
+            raise ValueError('Publisher state blocked')
+        baseline = ack.get('baseline_source_line') or 0
+        if type(baseline) is not int or baseline < 0:
+            raise ValueError('invalid Publisher baseline')
         floors = plan['floor_by_source_line'] if plan['floor_authoritative'] else {}
-        for r in plan['candidate_rows']:
-            prior = ack['accepted'].get(r['source_record_key'])
-            if prior is not None and prior != content_digest(r):
+        for source in plan['candidate_rows']:
+            accepted = ack['accepted'].get(source['source_record_key'])
+            if accepted is None:
+                continue
+            if accepted != content_digest(source):
                 raise ValueError('source mutation')
-            old = rows.get(r['push_id'])
+            old = rows.get(source['push_id'])
             if old is None:
-                if r['source_line'] <= (ack.get('baseline_source_line') or 0):
+                if source['source_line'] <= baseline:
                     continue
-                if not 0 <= age(now, r['occurred_at']) <= RECOVERY_MAX_DELAY_SECONDS:
+                if not 0 <= age(now, source['occurred_at']) <= RECOVERY_MAX_DELAY_SECONDS:
                     continue
-            key = (r['aid'], r['source_line'])
-            if identities.setdefault(key, r['push_id']) != r['push_id']:
+            identity = (source['aid'], source['source_line'])
+            if identities.setdefault(identity, source['push_id']) != source['push_id']:
                 raise ValueError('conflicting local and published identity')
-            p = {k: r[k] for k in FIELDS}
-            p['floor'] = floors.get(r['source_line'], old and old['floor'])
-            if old and p['kind'] is None:
-                p['kind'] = old['kind']
-            rows[p['push_id']] = p
-    if not sources or len(rows) < 1000:
-        raise ValueError('no trusted full window')
-    ordered = sorted(rows.values(), key=lambda p: (
-        p['occurred_at'], p['aid'], p['source_line'], p['push_id']))
-    return ordered[-1000:], len(rows) > 1000 or seed['page']['has_more']
+            projected = {key: source[key] for key in FIELDS}
+            projected['floor'] = floors.get(source['source_line'], old and old['floor'])
+            if old and projected['kind'] is None:
+                projected['kind'] = old['kind']
+            rows[source['push_id']] = projected
+
+    candidates = query_candidates(rows.values(), now)
+    if not candidates:
+        raise ValueError('empty recent window')
+    if len(candidates) < 1_000 and initial_more_day:
+        raise ValueError('canonical reseed required for unknown older rows')
+    more = len(candidates) > 1_000 or bool(initial_more_day)
+    return candidates, more, checked_ms, initial_more_day
 
 
-def upload(ms, body):
-    # Static destination, no redirects, no automatic retries, bound JSON.
+def upload(ms, checked_ms, body):
     account = os.environ['CLOUDFLARE_ACCOUNT_ID']
     database = os.environ['PTT_SNAPSHOT_DATABASE_ID']
     if not re.fullmatch('[0-9a-f]{32}', account) or not re.fullmatch(
             '[0-9a-f]{8}-(?:[0-9a-f]{4}-){3}[0-9a-f]{12}', database):
         raise ValueError('invalid destination')
+    digest = sha256(body.encode()).hexdigest()
     conn = http.client.HTTPSConnection('api.cloudflare.com', timeout=10)
     try:
         conn.request('POST', f'/client/v4/accounts/{account}/d1/database/{database}/query',
-                     json.dumps({'sql': WRITE, 'params': [str(ms), body]},
+                     json.dumps({'sql': WRITE,
+                                 'params': [str(ms), str(checked_ms), digest, body]},
                                 ensure_ascii=False).encode(),
                      {'Authorization': 'Bearer ' + os.environ['PTT_SNAPSHOT_TOKEN'],
                       'Content-Type': 'application/json'})
-        result = conn.getresponse()
-        if result.status != 200:
+        response = conn.getresponse()
+        if response.status != 200:
             raise RuntimeError('write failed')
-        data = json.load(result)
-        stmt, = data['result']
-        if not (data['success'] and stmt['success'] and
-                stmt['results'] == [{'generated_ms': ms}]):
+        data = json.load(response)
+        statement, = data['result']
+        if not (data['success'] and statement['success'] and
+                statement['results'] == [{'generated_ms': ms}]):
             raise RuntimeError('write not confirmed')
     finally:
         conn.close()
+
+
+def run(args):
+    seed = json.loads(args.seed.read_text(encoding='utf8'))
+    for index in range(args.cycles):
+        now = datetime.now(timezone.utc)
+        with closing(open_source(args.source)) as db:
+            db.execute('BEGIN')
+            rows, more, checked_ms, more_day = build(db, args.state_dir, seed, now)
+        body = pack(rows, more)
+        if args.send:
+            if (datetime.now(timezone.utc) - now).total_seconds() >= period(now):
+                raise RuntimeError('snapshot build exceeded interval')
+            upload(int(now.timestamp() * 1000), checked_ms, body)
+        print(json.dumps({'mode': 'sent' if args.send else 'offline',
+                          'bytes': len(body.encode()), 'candidates': len(rows),
+                          'visible_max': min(1_000, len(rows)),
+                          'source_checked_ms': checked_ms,
+                          'interval': period(now)}), flush=True)
+        seed = dict(seed, pushes=rows, as_of=now.isoformat(),
+                    page={'has_more': more}, _more_day=more_day)
+        if index + 1 < args.cycles:
+            step = period(datetime.now(timezone.utc))
+            time.sleep(step - time.time() % step)
 
 
 def main():
@@ -135,7 +243,7 @@ def main():
     parser.add_argument('--cycles', type=int, default=1)
     parser.add_argument('--send', action='store_true')
     args = parser.parse_args()
-    if not 1 <= args.cycles <= 3240:
+    if not 1 <= args.cycles <= 3_240:
         parser.error('cycles must be 1..3240')
     if not args.state_dir.is_dir():
         parser.error('existing Publisher state directory required')
@@ -144,29 +252,9 @@ def main():
         run(args)
 
 
-def run(args):
-    seed = json.loads(args.seed.read_text(encoding='utf8'))
-    for i in range(args.cycles):
-        now = datetime.now(timezone.utc)
-        with closing(open_source(args.source)) as db:
-            db.execute('BEGIN')
-            rows, more = build(db, args.state_dir, seed, now)
-        body = pack(rows, more)
-        if args.send:
-            if (datetime.now(timezone.utc) - now).total_seconds() >= period(now):
-                raise RuntimeError('snapshot build exceeded interval')
-            upload(int(now.timestamp()*1000), body)
-        print(json.dumps({'mode': 'sent' if args.send else 'offline',
-                          'bytes': len(body.encode()), 'count': len(rows),
-                          'interval': period(now)}), flush=True)
-        seed = dict(seed, pushes=rows, as_of=now.isoformat(), page={'has_more': more})
-        if i+1 < args.cycles:
-            step = period(datetime.now(timezone.utc))
-            time.sleep(step - time.time() % step)
-
-
 if __name__ == '__main__':
     try:
         main()
     except Exception as exc:
-        raise SystemExit('Snapshot stopped: ' + type(exc).__name__ + '. Check local inputs and D1 state.')
+        raise SystemExit('Snapshot stopped: ' + type(exc).__name__ +
+                         '. Check local inputs and D1 state.')

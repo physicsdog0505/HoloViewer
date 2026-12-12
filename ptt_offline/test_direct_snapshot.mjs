@@ -2,12 +2,21 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {DatabaseSync} from 'node:sqlite';
 import {readFileSync} from 'node:fs';
+import {createHash} from 'node:crypto';
 import host from './worker_host/index.mjs';
 import {withSharedEdgeCache} from './worker_host/today/edge-cache.mjs';
 
 const recent='/v1/ptt/recent?limit=1000';
 const today='/v1/ptt/today?day=2026-12-13&limit=300';
 const now=Date.parse('2026-12-12T18:10:00Z');
+function aidFor(url){
+  const [,epoch,suffix]=/M\.(\d+)\.A\.([A-F0-9]{3})/.exec(url);
+  const alphabet='0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz-_';
+  const value=(BigInt(epoch)<<12n)|BigInt(parseInt(suffix,16));
+  let aid='';
+  for(let index=7;index>=0;index--)aid+=alphabet[Number((value>>BigInt(index*6))&63n)];
+  return aid;
+}
 function setup(t){
   t.mock.timers.enable({apis:['Date'],now});
   const db=new DatabaseSync(':memory:');
@@ -22,9 +31,11 @@ function setup(t){
     occurred_at:i<950?'2026-12-12T15:59:00Z':'2026-12-12T16:01:00Z',
     source_url:'https://www.ptt.cc/bbs/C_Chat/M.1797030743.A.9E1.html'
   }));
-  function install(data=pushes,ms=now){
-    db.prepare('INSERT OR REPLACE INTO ptt_direct_snapshot VALUES(1,?,?)')
-      .run(ms,JSON.stringify({pushes:data,more:true}));
+  function install(data=pushes,ms=now,checked=now,more=true){
+    const payload=JSON.stringify({candidates:data,more});
+    const digest=createHash('sha256').update(payload).digest('hex');
+    db.prepare('INSERT OR REPLACE INTO ptt_direct_snapshot VALUES(1,?,?,?,?)')
+      .run(ms,checked,digest,payload);
   }
   const calls=[];
   const DB={prepare(sql){
@@ -76,12 +87,13 @@ test('flag off, history, non-tail VOD and in-flight cursors retain canonical rea
   }
 });
 
-test('expired, future, corrupt, incomplete, duplicate, leaked field or missing table falls back',async t=>{
+test('expired, stale-source, corrupt, duplicate, leaked field or missing table falls back',async t=>{
   const f=setup(t);
   const fallback=async()=>assert.equal((await f.get(recent)).pushes[0].push_id,'old');
   await fallback();
   for(const ms of [now-90001,now+1]){f.install(f.pushes,ms);await fallback()}
-  f.install(f.pushes.slice(1));await fallback();
+  f.install([],now,now,false);await fallback();
+  f.install(f.pushes,now,now-300001);await fallback();
   f.install(f.pushes.with(0,f.pushes[1]));await fallback();
   f.install(f.pushes.with(0,{...f.pushes[0],source_record_key:'private'}));await fallback();
   f.db.exec("UPDATE ptt_direct_snapshot SET payload='{'");await fallback();
@@ -120,5 +132,21 @@ test('100 simultaneous requests coalesce within one Worker isolate',async t=>{
     withSharedEdgeCache(request,produce,{direct:true,cache})));
   assert.equal(reads,1);
   assert.equal(results.filter(r=>r.headers.get('x-holoviewer-cache')==='COALESCED').length,99);
-  for(const r of results)assert.equal((await r.json()).pushes.length,1000);
+  for(const r of results)assert.equal((await r.json()).rows.length,1000);
+});
+
+test('Worker applies locale order after receiving the SQL-sized candidate set',async t=>{
+  const f=setup(t),candidates=[];
+  for(let index=0;index<1001;index++){
+    const epoch=1797030743+index;
+    const url=`https://www.ptt.cc/bbs/C_Chat/M.${epoch}.A.9E1.html`;
+    candidates.push({...f.pushes[0],source_line:index+1,source_url:url,aid:aidFor(url),
+      push_id:'ptt:v1:'+(index+2000).toString(16).padStart(64,'0'),
+      occurred_at:'2026-12-12T17:02:00Z'});
+  }
+  f.install(candidates);
+  const expected=candidates.slice().sort((a,b)=>b.occurred_at.localeCompare(a.occurred_at)||
+    b.aid.localeCompare(a.aid)||b.source_line-a.source_line||b.push_id.localeCompare(a.push_id))
+    .slice(0,1000).reverse();
+  assert.deepEqual((await f.get(recent)).pushes,expected);
 });

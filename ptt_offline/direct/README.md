@@ -1,91 +1,103 @@
-# #403 Direct PTT snapshot and polling trial
+# #403 direct PTT snapshot trial
 
-Review branch only. Base API 4e363e8b9169f0594d605c16b5f18dc32cd4da7a.
-Independent of the earlier D1 materializer experiment. Do not deploy this
-branch's old site directory. Do not use Actions or change the running Collector,
-incremental Publisher or static asset Workers.
+Review branch only. API base is `4e363e8b9169f0594d605c16b5f18dc32cd4da7a`.
+The owner-assembled deployed frontend commit is not in this Git repository, so
+the frontend overlay is pinned to the exact six active asset hashes observed on
+2026-12-13 Taipei time and refuses later source drift. No deployment, D1
+migration, Collector change, Publisher restart or installed schedule is included.
 
 ## Offline review
 
-From the repository root with Python 3.11+ and Node 24.24:
+From the API repository root with Python 3.11+ and Node 24.24:
 
 ```sh
-python3 -B -m unittest ptt_offline.test_direct_publish ptt_offline.test_live_capture_publisher ptt_offline.test_recurring_publisher
-node --test ptt_offline/test_direct_snapshot.mjs ptt_offline/test_tail_incremental.mjs ptt_offline/test_batch1_edge_cache_and_projection.mjs
+python3 -B -m unittest \
+  ptt_offline.test_direct_publish \
+  ptt_offline.test_live_capture_publisher \
+  ptt_offline.test_recurring_publisher
+node --test \
+  ptt_offline/test_direct_snapshot.mjs \
+  ptt_offline/test_tail_incremental.mjs \
+  ptt_offline/test_batch1_edge_cache_and_projection.mjs
 ```
 
-On a machine with an existing copy of the live frontend assets, set ASSETS
-to its assets directory. The script checks six original hashes captured from
-holodocchi.com on 2026-12-13 Taipei time and writes only to a new directory.
-Source drift requires reviewing the new files. Preserve the rest of the live
-site, including Learn, VOD, Analytics and discussion.
+To review the frontend against a directory containing those six active files:
 
 ```sh
 OUT="$(mktemp -d)/overlay"
-python3 -B ptt_offline/direct/frontend.py "$ASSETS" "$OUT" &&
-node ptt_offline/direct/check_frontend.mjs "$ASSETS" "$OUT"
+python3 -B ptt_offline/direct/frontend.py "$ACTIVE_ASSETS" "$OUT"
+node ptt_offline/direct/check_frontend.mjs "$ACTIVE_ASSETS" "$OUT"
 ```
 
-The home timer and API calls are unchanged. Discussion uses its existing
-visibility and retry policy, with a 120s base interval. The visible recent
-feed, live viewer, live watchalong and managed live collab use 30s between
-19:00 and 22:00 Taipei, 60s otherwise. Initial loads, visibility refreshes
-and failure recovery can add calls. Local VOD sync timers are unchanged.
-The helper is in ptt-tail.js. Mixed old helper versions retain minute polling.
+The home timer and its API calls remain at 60 seconds. Discussion uses its
+existing visibility and retry policy with a 120-second base interval. Visible
+PTT readers and managed live collaboration use 30 seconds from 19:00 through
+21:59 Taipei and 60 seconds otherwise. Hidden tabs skip timer work. Initial
+loads, visibility refreshes and failures can add requests. VOD-only local
+timers remain unchanged.
 
-## Owner-local process
+## Source and publication boundary
 
-For an offline preview, use a **trusted, unmodified** recent public JSON export
-of /v1/ptt/recent?limit=1000 from the canonical API with direct reads off,
-saved within two hours. This is the only bootstrap input beyond local source
-and existing Publisher receipts. Never take an arbitrary uploaded file as seed.
-Do not commit source, export, tokens or receipts.
+Bootstrap with a trusted, unmodified response from the canonical API endpoint
+`/v1/ptt/recent?limit=1000` while direct reads are disabled. The response may
+contain fewer than 1000 rows only when `has_more` is false. Never use arbitrary
+uploaded JSON. Do not commit the source database, export, receipts or tokens.
 
 ```sh
-python3 -B -m ptt_offline.direct.publish --source "$COLLECTOR_DB" --state-dir "$PUBLISHER_STATE_DIR" --seed "$PUBLIC_EXPORT"
+python3 -B -m ptt_offline.direct.publish \
+  --source "$COLLECTOR_DB" \
+  --state-dir "$PUBLISHER_STATE_DIR" \
+  --seed "$PUBLIC_EXPORT"
 ```
 
-Default is one offline iteration. The separate trial reads local SQLite
-read-only, reuses the live time, ID and floor logic, and projects nine public
-fields. A local baseline may include never-published rows. Only trusted seed
-rows and eligible post-baseline additions within the two-hour recovery window
-are used. Fresh rows may lead canonical ACKs. Review this publication decision
-and local source coverage before live use. Four active articles are inspected.
-Unknown or uncertain current article state, identity conflict or truncated
-scan can halt the trial. No ACK mutation or D1 readback loop.
+Default is one offline iteration. The trial reads the Collector database and
+existing Publisher state read-only. A local row enters the snapshot only when
+the existing Publisher receipt contains its exact accepted content digest.
+Baseline-only and unacknowledged rows do not enter. Rows older than the accepted
+two-hour recovery window do not enter through this path.
 
-The in-memory window rolls forward every tick. A restart needs a fresh seed.
-The trial requires 1000 rows in the two-day window. If too few, expired,
-oversize or quarantined, stop and investigate. Do not retry a write with
-uncertain outcome automatically. Local removals and canonical remaps may
-require a new seed. Disable direct reads before maintenance. Check local
-scan time and CPU on the owner machine. Sender stops on interval overrun.
+Every active source URL already represented in the window and every locally
+observed article from the last two hours is checked, up to a fail-closed bound
+of 64 articles. The snapshot stops if a current Publisher state is missing,
+uncertain or mutated. It also stops when the Collector's latest article
+observation is more than five minutes old. Repeatedly uploading an old window
+therefore cannot keep direct reads healthy.
 
-## Activation boundaries and reversal
+The local process preserves the same SQLite binary candidate boundary used by
+the canonical API. It sends up to 2000 candidates in a single row. The Worker
+performs the final JavaScript locale order and visible 1000-row slice. This
+avoids Python/JavaScript ordering differences at equal timestamps. A legitimate
+two-day window smaller than 1000 rows is allowed. If an old bootstrap says
+unseen older rows exist but those rows are needed after rollover, the trial
+stops and requires a fresh canonical seed instead of serving an incomplete
+window.
 
-* Optional standalone schema.sql, no changes to existing tables. Compare
-  exact deployed Worker source before any owner-local deployment. Bundle
-  direct/read.mjs. PTT_DIRECT_READ must be the string true to opt in.
-* Only explicit --send writes. --cycles N permits 1..3240 iterations, with a
-  separate local process lock. Use a disposable D1 database first. Destination
-  uses CLOUDFLARE_ACCOUNT_ID, PTT_SNAPSHOT_DATABASE_ID and PTT_SNAPSHOT_TOKEN
-  with owner-local D1 rights. Never place the token in browser assets.
-  This uses D1 REST directly, no new public endpoint or public Worker upload.
-  Verify actual binding size, REST response types, RETURNING and D1 usage.
-  One conditional replacement per tick, 15s peak, 30s otherwise, about
-  3240 writes per full day. This is a bounded trial, no installed daemon.
-* Monitor a healthy copy before enabling reads. Legacy recent and initial
-  recent tail use one snapshot row on an edge miss. Live today additionally
-  keeps existing scope and gap checks and returns up to 300 current-day rows.
-  A copy carries no canonical cursor, so clients refetch a full window.
-  Existing cursors continue until their normal reset (up to 30 minutes).
-  Missing, invalid, over-90s or previous-day copies fall back to original SQL.
-  Direct edge keys have a separate 15s TTL. History and non-tail today remain
-  canonical. Freshness of a source is distinct from the time of uploading.
-* Compare 24h D1 reads and writes, Worker requests, CPU, response bytes,
-  PTT ordering, gap indicators and live-to-VOD transitions. Full-window JSON
-  may increase bandwidth over incremental responses. Cache coalescing only
-  applies within an isolate. No live savings or throughput guarantee.
-* To reverse, turn off PTT_DIRECT_READ, stop only the new loop, restore the
-  prior six assets if reverting timing changes. Leave the optional table intact.
-  No original Publisher rollback is required.
+## Activation and reversal boundaries
+
+* `schema.sql` is an optional standalone migration. It changes no canonical
+  table. Compare the exact deployed API source and bindings before considering
+  an owner-local deployment. Bundle `direct/read.mjs`.
+* Only explicit `--send` writes. `--cycles N` permits 1 through 3240 iterations
+  under a separate local lock. Use a disposable D1 database first. Destination
+  values come from owner-local `CLOUDFLARE_ACCOUNT_ID`,
+  `PTT_SNAPSHOT_DATABASE_ID` and `PTT_SNAPSHOT_TOKEN`. No browser receives the
+  token and no public upload endpoint is added.
+* The row is conditionally replaced, carries the Publisher time, Collector
+  observation time, SHA-256 payload digest and bounded JSON. Schedule is 15
+  seconds at 19:00-21:59 Taipei and 30 seconds otherwise, at most 3240 attempts
+  per complete day. This is a bounded trial, not an installed daemon.
+* Set `PTT_DIRECT_READ` to the exact string `true` only after a healthy shadow
+  copy has been monitored. Missing, corrupt, future, previous-day, over-90s
+  Publisher or over-five-minute Collector state falls back to canonical SQL.
+  Direct edge keys are separate with a 15-second TTL.
+* Legacy recent and an initial tail request can use the one-row copy. Existing
+  cursors finish on canonical incremental reads until normal rebase. Live today
+  keeps canonical scope, gap and freshness evidence. History and non-tail VOD
+  stay canonical.
+* Compare 24-hour D1 reads and writes, Worker requests and CPU, response bytes,
+  ordering, gaps and live-to-VOD transitions. Cursorless snapshot responses are
+  full-window JSON. Cache coalescing only applies within one isolate. No live
+  cost reduction is claimed before measurement.
+* To reverse, disable `PTT_DIRECT_READ`, stop only this new loop and restore the
+  prior frontend assets if reverting timing. Leave the optional table intact.
+  The original Publisher requires no rollback.
