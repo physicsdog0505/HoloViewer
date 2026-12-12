@@ -56,7 +56,7 @@ async function loadPttRecentPayload(today){
    return await api('/v1/ptt/today?day='+encodeURIComponent(today)+'&limit=1000');
   }catch(fallbackError){
    if(![400,413,422].includes(Number(fallbackError?.status)))throw fallbackError;
-   return api('/v1/ptt/today?day='+encodeURIComponent(today)+'&limit=300');
+   return window.HoloPttTail.load(api,'/v1/ptt/today?day='+encodeURIComponent(today)+'&limit=300',today);
   }
  }
 }
@@ -223,5 +223,5 @@ function init(){
 }
 init();
 const pollTimer=setInterval(()=>{if(!document.hidden)loadPtt()},PTT_POLL_MS);
-document.addEventListener('visibilitychange',()=>{if(!document.hidden)loadPtt()});
+document.addEventListener('visibilitychange',()=>{if(!document.hidden&&window.HoloPttTail.shouldPollOnVisible(15000))loadPtt()});
 window.addEventListener('pagehide',()=>clearInterval(pollTimer),{once:true});

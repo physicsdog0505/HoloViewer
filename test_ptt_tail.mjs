@@ -28,7 +28,11 @@ test('coalesces refresh, merges late inserts, deduplicates, caps and rebases',as
  assert.deepEqual(Array.from(capped.pushes,r=>r.source_line),[2,3,4]);
  assert.equal(capped.page.has_more,true);
  assert.ok(calls[2].endsWith('&since=b'));
- f.advance(600000);
+ // Still incremental at 10 minutes; rebases at 30 minutes (1,800,000 ms).
+ assert.equal(f.shouldPollOnVisible(15000),false);
+ f.advance(15000);
+ assert.equal(f.shouldPollOnVisible(15000),true);
+ f.advance(1800000);
  await read();
  await f.load(api,path,'2026-12-13');
  assert.ok(calls.slice(3).every(url=>!url.includes('since')));

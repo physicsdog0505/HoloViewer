@@ -1647,7 +1647,7 @@ staticArtifactsPromise.then(()=>{
 });
 
 document.addEventListener('visibilitychange',()=>{
- if(!document.hidden&&hostStatus.textContent==='live')loadTodayPtt(taipeiDay());
+ if(!document.hidden&&hostStatus.textContent==='live'&&window.HoloPttTail.shouldPollOnVisible(15000))loadTodayPtt(taipeiDay());
 });
 window.addEventListener('pagehide',()=>{
  saveCheckpoint();

@@ -2601,7 +2601,7 @@ window.addEventListener('blur',()=>{
  clearTimeout(callWaveTimer);callWaveTimer=null;callHeldDirection='';callSpaceHeld=false;callClearMotion();callUpdateHud('待機');
 });
 document.addEventListener('visibilitychange',()=>{
- if(!document.hidden&&pttContext.mode==='live')loadPtt();
+ if(!document.hidden&&pttContext.mode==='live'&&window.HoloPttTail.shouldPollOnVisible(15000))loadPtt();
 });
 window.addEventListener('pagehide',()=>{
  clearInterval(collabPollTimer);clearInterval(collabVodTimer);clearInterval(viewingTimer);clearInterval(pttVodPollTimer);clearInterval(pttPollTimer);clearInterval(viewerLocalSubtitleTimer);clearInterval(youtubeChatSyncTimer);

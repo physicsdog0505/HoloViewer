@@ -1,7 +1,8 @@
 'use strict';
 // One active live window per document. No cursor is persisted across reloads.
 window.HoloPttTail=(()=>{
- let state=null,pending=null;
+ let state=null,pending=null,lastSuccessAt=0;
+ const REBASE_MS=1800000;
  const rendered=new WeakMap();
  const compare=(a,b)=>a<b?-1:a>b?1:0;
  function order(recent){
@@ -11,9 +12,9 @@ window.HoloPttTail=(()=>{
  }
  async function read(api,path,day,key){
   const now=Date.now();
-  // Inserts are incremental. Refresh periodically for in-place corrections,
-  // table rebuilds and long suspensions, even on a completely idle page.
-  const base=state?.key===key&&now-state.started<600000?state:null;
+  // Inserts are incremental. Rebase every 30 minutes for rare in-place corrections,
+  // table rebuilds and long suspensions without triggering frequent full scans.
+  const base=state?.key===key&&now-state.started<REBASE_MS?state:null;
   const url=path+'&tail=1';
   let data=await api(url+(base?'&since='+encodeURIComponent(base.cursor):''));
   const recent=path.startsWith('/v1/ptt/recent?');
@@ -31,6 +32,7 @@ window.HoloPttTail=(()=>{
      page:{...previous.page,has_more:previous.page.has_more||rows.size>limit}};
     delete merged.base_cursor;
     state={...base,cursor:data.tail_cursor,data:merged};
+    lastSuccessAt=Date.now();
     return merged;
    }
   }
@@ -40,6 +42,7 @@ window.HoloPttTail=(()=>{
   if(data.tail_cursor&&matches(data)&&data.page?.limit===Number(new URLSearchParams(path.split('?')[1]).get('limit'))){
    state={key,started:now,cursor:data.tail_cursor,data};
   }
+  lastSuccessAt=Date.now();
   return data;
  }
  function load(api,path,day){
@@ -48,6 +51,9 @@ window.HoloPttTail=(()=>{
   const promise=read(api,path,day,key).finally(()=>{if(pending?.promise===promise)pending=null});
   pending={key,promise};
   return promise;
+ }
+ function shouldPollOnVisible(minIntervalMs=15000){
+  return Date.now()-lastSuccessAt>=minIntervalMs;
  }
  // Keep existing nodes (and text selection). Insert late rows before the
  // next known ID, retaining older carry-over rows outside a today window.
@@ -75,5 +81,5 @@ window.HoloPttTail=(()=>{
   while(list.children.length>limit)list.firstElementChild.remove();
   if(anchor?.isConnected)list.scrollTop=scroll+anchor.offsetTop-offset;
  }
- return {load,reconcile};
+ return {load,reconcile,shouldPollOnVisible};
 })();
