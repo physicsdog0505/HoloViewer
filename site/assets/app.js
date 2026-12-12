@@ -2621,7 +2621,7 @@ async function loadPtt(){
    const previous=shiftDay(today,-1);
    carryRows=await loadPttHistoryTail(previous).catch(()=>[]);
   }
-  const data=await api('/v1/ptt/today?day='+encodeURIComponent(today)+'&limit=300');
+  const data=await window.HoloPttTail.load(api,'/v1/ptt/today?day='+encodeURIComponent(today)+'&limit=300',today);
   if(data?.schema_version!=='public-consumer-v1'||!Array.isArray(data.pushes))throw Error('資料格式錯誤');
   let pushes=data.pushes;
   if(!pttLastGoodCount&&data.page?.has_more){
@@ -2640,18 +2640,12 @@ async function loadPtt(){
   }).slice(-1000);
   const wasEmpty=!pttLastGoodCount;
   const nearBottom=pttFollowing||pttAtBottom();
-  const previousScroll=list.scrollTop;
   if(wasEmpty){
    const frag=document.createDocumentFragment();
    rows.forEach(row=>frag.append(pttRow(row)));
    list.replaceChildren(frag);
   }else{
-   const seen=new Set([...list.children].map(el=>el.dataset.pushId));
-   for(const row of rows){
-    const key=String(row.push_id||row.aid+':'+row.source_line);
-    if(!seen.has(key)){list.append(pttRow(row));seen.add(key)}
-   }
-   while(list.children.length>1000)list.firstElementChild?.remove();
+   window.HoloPttTail.reconcile(list,rows,pttRow,1000,true);
   }
   pttLastGoodCount=list.children.length;pttLastGoodDay=today;
   const freshness=String(data.freshness?.status||'unknown');
@@ -2661,7 +2655,7 @@ async function loadPtt(){
   if(!pttLastGoodCount)empty.textContent='目前沒有今天的推文。';
   if(pttLastGoodCount){
    if(wasEmpty||nearBottom){pttFollowing=true;requestAnimationFrame(()=>requestAnimationFrame(()=>pttToLatest(true)))}
-   else{list.scrollTop=previousScroll;latest.hidden=false}
+   else{latest.hidden=false}
   }
  }catch(e){
   meta.textContent=today.replaceAll('-','/')+' · 後端暫未就緒 · 60 秒後重試 · 純 PTT 閱讀';

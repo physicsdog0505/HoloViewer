@@ -1674,29 +1674,27 @@ function showPttUnavailable(message,meta='無可用專串'){
  pttNewest.hidden=true;
 }
 async function loadLivePtt(){
+ const context=pttContext,token=pttResolveToken;
  pttPanel.hidden=false;
  pttTitle.textContent='PTT 今日專串';
  const day=taipeiDay();
  const beforeAtBottom=pttFollowing||pttAtBottom();
  try{
-  const data=await api('/v1/ptt/today?day='+encodeURIComponent(day)+'&limit=300');
+  const data=await window.HoloPttTail.load(api,'/v1/ptt/today?day='+encodeURIComponent(day)+'&limit=300',day);
+  if(context!==pttContext||token!==pttResolveToken)return;
   if(data?.schema_version!=='public-consumer-v1'||!Array.isArray(data.pushes))throw new Error('資料格式錯誤');
   const rows=data.pushes.filter(row=>row&&typeof row.content==='string');
   if(!pttLoaded){
    pttFeed.replaceChildren(...rows.map(pttRow));
    pttLoaded=true;
   }else{
-   const seen=new Set([...pttFeed.children].map(el=>el.dataset.pushId));
-   rows.forEach(row=>{
-    const key=pttKey(row);
-    if(!seen.has(key)){pttFeed.append(pttRow(row));seen.add(key)}
-   });
-   while(pttFeed.children.length>300)pttFeed.firstElementChild?.remove();
+   window.HoloPttTail.reconcile(pttFeed,rows,pttRow,300);
   }
   const freshness=String(data.freshness?.status||'unknown');
   pttMeta.textContent=day.replaceAll('-','/')+' · '+pttFeed.children.length+' 則 · '+(freshness==='fresh'?'即時':freshness==='stale'?'資料稍舊':'狀態未知');
   if(beforeAtBottom)requestAnimationFrame(pttToLatest);
  }catch{
+  if(context!==pttContext||token!==pttResolveToken)return;
   pttMeta.textContent=day.replaceAll('-','/')+' · 讀取失敗';
   if(!pttLoaded)pttFeed.replaceChildren(node('div','PTT 暫時無法讀取，稍後會自動重試。','ptt-empty'));
  }

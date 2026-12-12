@@ -49,7 +49,7 @@ async function api(path){
 }
 async function loadPttRecentPayload(today){
  try{
-  return await api('/v1/ptt/recent?limit=1000');
+  return await window.HoloPttTail.load(api,'/v1/ptt/recent?limit=1000',today);
  }catch(error){
   if(![404,405,501].includes(Number(error?.status)))throw error;
   try{
@@ -149,18 +149,12 @@ async function loadPtt(){
   if(sourceRow)pttSourceUrl=String(sourceRow.source_url);
   const wasEmpty=!pttLastGoodCount;
   const nearBottom=pttFollowing||pttAtBottom();
-  const previousScroll=list.scrollTop;
   if(wasEmpty){
    const frag=document.createDocumentFragment();
    rows.forEach(row=>frag.append(pttRow(row)));
    list.replaceChildren(frag);
   }else{
-   const seen=new Set([...list.children].map(el=>el.dataset.pushId));
-   for(const row of rows){
-    const key=pushKey(row);
-    if(!seen.has(key)){list.append(pttRow(row));seen.add(key)}
-   }
-   while(list.children.length>1000)list.firstElementChild?.remove();
+   window.HoloPttTail.reconcile(list,rows,pttRow,1000,!data.window);
   }
   pttLastGoodCount=list.children.length;pttLastGoodDay=today;
   const freshness=String(data.freshness?.status||'unknown');
@@ -170,7 +164,7 @@ async function loadPtt(){
   if(!pttLastGoodCount)empty.textContent='目前沒有今天的推文。';
   if(pttLastGoodCount){
    if(wasEmpty||nearBottom){pttFollowing=true;requestAnimationFrame(()=>requestAnimationFrame(()=>pttToLatest(true)))}
-   else{list.scrollTop=previousScroll;latest.hidden=false}
+   else{latest.hidden=false}
   }
  }catch{
   meta.textContent=today.replaceAll('-','/')+' · 後端暫未就緒 · 60 秒後重試 · 純 PTT 閱讀';

@@ -397,7 +397,7 @@ class ParityContract(unittest.TestCase):
         self.assertIn("pttFollowing", js)
         self.assertIn("list.addEventListener('wheel'", js)
         self.assertIn("list.addEventListener('scroll'", js)
-        self.assertIn("while(list.children.length>1000)", js)
+        self.assertIn("HoloPttTail.reconcile(list,rows,pttRow,1000,", js)
         self.assertIn("row.floor+'樓'", js)
         self.assertIn(".ptt-reader .pushes{height:100%;overflow-y:auto", css)
         self.assertIn("font-family:Menlo,Monaco", css)
@@ -1949,7 +1949,7 @@ process.stdout.write(JSON.stringify({result,missing,calls}));
         self.assertIn("/v1/ptt/recent?limit=1000",js)
         self.assertIn("const rows=[...carryRows,...todayRows]",js)
         self.assertIn("}).slice(-1000)",js)
-        self.assertIn("while(list.children.length>1000)",js)
+        self.assertIn("HoloPttTail.reconcile(list,rows,pttRow,1000,",js)
 
 
 

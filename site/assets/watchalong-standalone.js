@@ -1357,13 +1357,27 @@ function syncPttToHost(hostSeconds){
 async function loadTodayPtt(day,windowInfo=null){
  pttTitle.textContent=windowInfo?'PTT 今日專串 · VOD':'PTT 今日專串';
  try{
-  let data;try{data=await api('/v1/ptt/today?day='+encodeURIComponent(day)+'&limit=1000')}catch{data=await api('/v1/ptt/today?day='+encodeURIComponent(day)+'&limit=300')}
+  const path='/v1/ptt/today?day='+encodeURIComponent(day)+'&limit=300';
+  let data;
+  if(windowInfo){
+   try{data=await api('/v1/ptt/today?day='+encodeURIComponent(day)+'&limit=1000')}
+   catch{data=await api(path)}
+  }else{
+   data=await window.HoloPttTail.load(api,path,day);
+   if(hostWindow)return;
+  }
   if(!Array.isArray(data?.pushes))throw new Error('資料格式錯誤');
   const rows=windowInfo?data.pushes.filter(row=>{const t=Date.parse(String(row?.occurred_at||''));return Number.isFinite(t)&&t>=Date.parse(windowInfo.start)-3600000&&t<Date.parse(windowInfo.end)}):data.pushes;
-  setPttRows(rows);pttMeta.textContent=day.replaceAll('-','/')+' · '+rows.length+' 則'+(windowInfo?' · 對齊播放時間':' · 即時');
+  if(windowInfo)setPttRows(rows);
+  pttMeta.textContent=day.replaceAll('-','/')+' · '+rows.length+' 則'+(windowInfo?' · 對齊播放時間':' · 即時');
   if(windowInfo)primePttToHost();
-  if(!windowInfo){pttFeed.replaceChildren(...pttRows.slice(-300).map(pttRow));pttFollowing=true;requestAnimationFrame(()=>{pttFeed.scrollTop=pttFeed.scrollHeight})}
- }catch(e){pttFeed.replaceChildren();const m=document.createElement('div');m.className='ptt-empty';m.textContent='PTT 暫時無法讀取：'+String(e?.message||e);pttFeed.append(m)}
+  if(!windowInfo){
+   window.HoloPttTail.reconcile(pttFeed,rows,pttRow,300,false);
+   if(pttFollowing)requestAnimationFrame(()=>{pttFeed.scrollTop=pttFeed.scrollHeight});
+  }
+ }catch(e){
+  if(!windowInfo&&(hostWindow||pttFeed.querySelector('[data-push-id]')))return;
+  pttFeed.replaceChildren();const m=document.createElement('div');m.className='ptt-empty';m.textContent='PTT 暫時無法讀取：'+String(e?.message||e);pttFeed.append(m)}
 }
 async function archiveSha256Hex(buffer){const digest=await crypto.subtle.digest('SHA-256',buffer);return [...new Uint8Array(digest)].map(b=>b.toString(16).padStart(2,'0')).join('')}
 function archiveIntegrityError(message){
