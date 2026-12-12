@@ -4,7 +4,7 @@
 // GET /v1/ptt/history?day=YYYY-MM-DD&limit=200&after=<push_id>
 // GET /v1/ptt/recent?limit=1000
 const dayRe = /^\d{4}-\d{2}-\d{2}$/;
-const keys = ['push_id','aid','source_line','kind','author','content','occurred_at','floor','source_url'];
+import {FIELDS as keys,readDirect} from './direct/read.mjs';
 const select = keys.join(',');
 const TAIL_DELTA_CAP = 500;
 const TAIL_HEAD_TTL_SECONDS = 20;
@@ -188,7 +188,7 @@ async function tailRead(u, db, days, limit, cache = defaultEdgeCache()) {
   return {...snapshot, schema_version:'ptt-tail-delta-v1', base_cursor:token, pushes};
 }
 
-export async function handlePttRecentRead(request, db, {nowMs=Date.now(),cache=defaultEdgeCache()}={}) {
+export async function handlePttRecentRead(request, db, {nowMs=Date.now(),cache=defaultEdgeCache(),direct=false}={}) {
   const u=new URL(request.url);
   if(u.pathname!=='/v1/ptt/recent') return null;
   const limit=Number(u.searchParams.get('limit')||'1000');
@@ -197,13 +197,15 @@ export async function handlePttRecentRead(request, db, {nowMs=Date.now(),cache=d
   const {today,previous}=taipeiDayParts(nowMs);
   try {
     const sql=`SELECT ${select} FROM ptt_pushes WHERE day=? ORDER BY occurred_at DESC,aid DESC,source_line DESC,push_id DESC LIMIT ?`;
-    const tail=await tailRead(u,db,[today,previous],limit,cache);
+    const copy=direct && limit===1000 && !u.searchParams.has('since')
+      ? await readDirect(db,nowMs) : null;
+    const tail=copy ? {} : await tailRead(u,db,[today,previous],limit,cache);
     const window={kind:'recent-tail',taipei_days:[previous,today]};
     if (tail.base_cursor) return json({...tail,window,day:null,as_of:new Date(nowMs).toISOString()},200,'no-store');
     // Writer enforces Taipei day from UTC occurred_at. If today already
     // proves has_more, no row from yesterday can enter the visible window.
-    const current=await db.prepare(sql).bind(today,limit+1).all();
-    const prior=current.results.length>limit ? {results:[]} :
+    const current=copy ? {results:copy.pushes} : await db.prepare(sql).bind(today,limit+1).all();
+    const prior=copy || current.results.length>limit ? {results:[]} :
       await db.prepare(sql).bind(previous,current.results.length===limit?1:limit+1).all();
     const rows=[...(current.results||[]),...(prior.results||[])];
     rows.sort((a,b)=>b.occurred_at.localeCompare(a.occurred_at)||b.aid.localeCompare(a.aid)||b.source_line-a.source_line||b.push_id.localeCompare(a.push_id));
@@ -217,7 +219,7 @@ export async function handlePttRecentRead(request, db, {nowMs=Date.now(),cache=d
       completeness:{status:'partial',gap:null},
       checkpoint:null,
       pushes:projected,
-      page:{limit,has_more:rows.length>limit,next_checkpoint:null},
+      page:{limit,has_more:copy ? copy.more : rows.length>limit,next_checkpoint:null},
       window,...tail
     });
   } catch (_error) {
@@ -225,9 +227,9 @@ export async function handlePttRecentRead(request, db, {nowMs=Date.now(),cache=d
   }
 }
 
-export async function handlePttD1Read(request, db, {cache=defaultEdgeCache()}={}) {
+export async function handlePttD1Read(request, db, {cache=defaultEdgeCache(),direct=false}={}) {
   const u = new URL(request.url);
-  if (u.pathname === '/v1/ptt/recent') return handlePttRecentRead(request, db, {cache});
+  if (u.pathname === '/v1/ptt/recent') return handlePttRecentRead(request, db, {cache,direct});
   const history = u.pathname === '/v1/ptt/history';
   if (!history && u.pathname !== '/v1/ptt/today') return null;
   const day = u.searchParams.get('day') || '';
@@ -257,8 +259,12 @@ export async function handlePttD1Read(request, db, {cache=defaultEdgeCache()}={}
     }
     sql += ` ORDER BY occurred_at ${history ? 'ASC' : 'DESC'},aid ${history ? 'ASC' : 'DESC'},source_line ${history ? 'ASC' : 'DESC'},push_id ${history ? 'ASC' : 'DESC'} LIMIT ?`;
     binds.push(limit + 1);
-    const tail = history ? {} : await tailRead(u,db,[day],limit,cache);
-    const got = tail.base_cursor ? {results:[]} : await db.prepare(sql).bind(...binds).all();
+    // Only live tail clients. Keep scope evidence and the non-tail VOD path intact.
+    const copy=direct && !history && day===taipeiDayParts().today && limit===300 &&
+      u.searchParams.get('tail')==='1' && !u.searchParams.has('since')
+      ? await readDirect(db,Date.now(),true) : null;
+    const tail = history || copy ? {} : await tailRead(u,db,[day],limit,cache);
+    const got = copy ? {results:copy.pushes.reverse()} : tail.base_cursor ? {results:[]} : await db.prepare(sql).bind(...binds).all();
     const raw = got.results || [];
     // History uses forward paging. Today serves newest N in consumer order.
     const visible = history ? raw.slice(0,limit) : raw.slice(0,limit).reverse();
@@ -300,5 +306,5 @@ export async function handlePttPublicRead(request, env) {
       status:503,headers:{'content-type':'application/json'}
     });
   }
-  return handlePttD1Read(request, env.DB);
+  return handlePttD1Read(request, env.DB, {direct:env.PTT_DIRECT_READ==='true'});
 }

@@ -51,7 +51,7 @@ export function createExistingApiRouter({legacyHistory=defaultLegacyHistory,lega
   };
   let response;
   try {
-   response=await withSharedEdgeCache(request,produce,{ctx,cache});
+   response=await withSharedEdgeCache(request,produce,{ctx,cache,direct:env.PTT_DIRECT_READ==='true'});
   } catch (error) {
    response=json({error:'read_projection_unavailable'},503);
   }
