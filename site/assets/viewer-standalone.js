@@ -1570,6 +1570,8 @@ const vodMusicSetlist=window.HoloViewerVodMusicSetlist?.createController?.({
  paneEl:vodMusicSetlistPane,
  getPlayer:()=>players[primaryIndex]||players[0]||null,
  onHasSetlistChange:has=>{
+  if(discussionYoutubeTab)discussionYoutubeTab.hidden=Boolean(has);
+  if(has&&discussionSource==='youtube')setDiscussionSource('music');
   if(!has&&discussionSource==='music')setDiscussionSource('ptt');
  }
 });
