@@ -1,0 +1,299 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "AY1v8-jOZxk",
+  "channel_id": "UCL_qhgtOy0dy1Agp8vkySQg",
+  "channel_name": "Mori Calliope",
+  "group": "EN",
+  "member_status": "active",
+  "title": "【6th Anniversary Event】DEATH Before DISCO!! Concert and Celebration?! #calliolive",
+  "published_at": "2026-09-13T03:18:06Z",
+  "duration_seconds": 7653,
+  "category": "music_live",
+  "type_bucket": "karaoke",
+  "verification_status": "partial_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Mori Calliope",
+    "AmaLee",
+    "Ironmouse",
+    "Mint Fantôme",
+    "Victoria Roman",
+    "Phoebe Chan",
+    "Takanashi Kiara",
+    "Ninomae Ina'nis",
+    "Gigi Murin",
+    "Nerissa Ravencroft",
+    "Koseki Bijou",
+    "Cecilia Immergreen",
+    "Raora Panthera",
+    "Hakos Baelz",
+    "Kobo Kanaeru"
+  ],
+  "stream_summary_zh_tw": "Mori Calliope 六週年紀念 3D VRChat 復古迪斯可主題演唱會與慶祝直播。前半段帶來個人演唱並邀請 AmaLee (Monarch)、Ironmouse 與 Densetsu.EXE 登台合唱，中段介紹六週年紀念周邊並與 Gigi Murin、Nerissa Ravencroft、Koseki Bijou、Cecilia Immergreen、Raora Panthera、Hakos Baelz、Kobo Kanaeru 進行逆凸通話，尾聲則與 Takanashi Kiara、Ninomae Ina'nis 帶來 hololive English -Myth- 合體演出與安可曲。",
+  "track_count": 11,
+  "playable_track_count": 11,
+  "talk_chapter_count": 8,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_0911f9f6a7",
+      "start_seconds": 46,
+      "end_seconds": 180,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "R.I.P. 2",
+      "title_canonical": "R.I.P. 2",
+      "original_artist": "Arkhand / Mori Calliope",
+      "singers": [
+        "Mori Calliope"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_78ac3a827f",
+      "start_seconds": 199,
+      "end_seconds": 425,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "気分上々↑↑",
+      "title_canonical": "気分上々↑↑",
+      "original_artist": "mihimaru GT",
+      "singers": [
+        "Mori Calliope"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_a24abc0dce",
+      "start_seconds": 740,
+      "end_seconds": 925,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Orpheus",
+      "title_canonical": "Orpheus",
+      "original_artist": "Mori Calliope",
+      "singers": [
+        "Mori Calliope",
+        "AmaLee"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_511b040f3f",
+      "start_seconds": 946,
+      "end_seconds": 1170,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Dance Past Midnight (feat. AmaLee)",
+      "title_canonical": "Dance Past Midnight",
+      "original_artist": "Mori Calliope",
+      "singers": [
+        "Mori Calliope",
+        "AmaLee"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_fb1701e17e",
+      "start_seconds": 1852,
+      "end_seconds": 2085,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "CANDY POP feat. SOUL'd OUT",
+      "title_canonical": "CANDY POP feat. SOUL'd OUT",
+      "original_artist": "Heartsdales",
+      "singers": [
+        "Mori Calliope",
+        "Ironmouse"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_701172b95d",
+      "start_seconds": 2097,
+      "end_seconds": 2355,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "DISCOTHEQUE",
+      "title_canonical": "DISCOTHEQUE",
+      "original_artist": "水樹奈々",
+      "singers": [
+        "Mori Calliope",
+        "Mint Fantôme",
+        "Victoria Roman",
+        "Phoebe Chan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_fef1432f73",
+      "start_seconds": 2787,
+      "end_seconds": 3030,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Dreamland",
+      "title_canonical": "Dreamland",
+      "original_artist": "BENNIE K",
+      "singers": [
+        "Mori Calliope",
+        "Mint Fantôme",
+        "Victoria Roman",
+        "Phoebe Chan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_e5c25680c7",
+      "start_seconds": 6248,
+      "end_seconds": 6495,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "BLOODY STREAM",
+      "title_canonical": "BLOODY STREAM",
+      "original_artist": "Coda",
+      "singers": [
+        "Mori Calliope",
+        "Takanashi Kiara",
+        "Ninomae Ina'nis"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_80d288e898",
+      "start_seconds": 6895,
+      "end_seconds": 7085,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Say My Name",
+      "title_canonical": "Say My Name",
+      "original_artist": "Nerissa Ravencroft",
+      "singers": [
+        "Mori Calliope",
+        "Takanashi Kiara",
+        "Ninomae Ina'nis"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_a0e9901286",
+      "start_seconds": 7292,
+      "end_seconds": 7505,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "I Gotta Believe!",
+      "title_canonical": "I Gotta Believe!",
+      "original_artist": "PaRappa the Rapper",
+      "singers": [
+        "Mori Calliope",
+        "Takanashi Kiara",
+        "Ninomae Ina'nis"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_0911f9f6a7",
+      "start_seconds": 7513,
+      "end_seconds": 7645,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "R.I.P. 2",
+      "title_canonical": "R.I.P. 2",
+      "original_artist": "Arkhand / Mori Calliope",
+      "singers": [
+        "Mori Calliope"
+      ],
+      "version_note": "安可重唱",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 428,
+      "end_seconds": 735,
+      "title_zh_tw": "開場問候與新造型、VRChat 舞台介紹",
+      "summary_zh_tw": "Mori Calliope 介紹六週年復古迪斯可新造型與 VRChat 舞台設計，並感謝製作團隊。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1174,
+      "end_seconds": 1410,
+      "title_zh_tw": "與 AmaLee 演出感言及觀眾互動",
+      "summary_zh_tw": "感謝 AmaLee 擔任嘉賓並於虛擬吧檯與 Dead Beats 模型互動。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1615,
+      "end_seconds": 1815,
+      "title_zh_tw": "與 Ironmouse 敘舊對談",
+      "summary_zh_tw": "與 Ironmouse 寒暄敘舊、聊及過往演唱會回憶與未來同台願望。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 2360,
+      "end_seconds": 2760,
+      "title_zh_tw": "與 Densetsu.EXE 互動及吧檯小劇場",
+      "summary_zh_tw": "與 Mint Fantôme、Victoria Roman、Phoebe Chan 聊及造型配色與在吧檯調酒互動。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 3035,
+      "end_seconds": 3530,
+      "title_zh_tw": "六週年紀念周邊商品介紹",
+      "summary_zh_tw": "公開六週年推活主題紀念周邊（法被、徽章、痛包、髮帶、親簽明信片與系統語音）。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 3540,
+      "end_seconds": 6195,
+      "title_zh_tw": "好友逆凸祝賀通話（Totsumachi）",
+      "summary_zh_tw": "依序與 Gigi Murin、Nerissa Ravencroft、Koseki Bijou、Cecilia Immergreen、Raora Panthera、Hakos Baelz 及 Kobo Kanaeru 通話接受六週年祝賀。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 6496,
+      "end_seconds": 6875,
+      "title_zh_tw": "Myth 成員談話與吧檯互動",
+      "summary_zh_tw": "與 Takanashi Kiara、Ninomae Ina'nis 在迪斯可舞台與吧檯前閒聊敘舊。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 7086,
+      "end_seconds": 7285,
+      "title_zh_tw": "結尾致謝與新 MV 預告",
+      "summary_zh_tw": "感謝 Myth 成員與製作團隊，並預告最新音樂錄影帶公開資訊。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w1-b005",
+  "source_generated_at": "2026-12-13T17:05:00Z"
+}

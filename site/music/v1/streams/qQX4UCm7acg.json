@@ -1,0 +1,686 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "qQX4UCm7acg",
+  "channel_id": "UCKMWFR6lAstLa7Vbf5dH7ig",
+  "channel_name": "Rindo Chihaya",
+  "group": "DEV_IS",
+  "member_status": "active",
+  "title": "【歌枠/KARAOKE】ゆるゆると歌うぜ～～～～～！！！！【#輪堂千速 / #hololive #FLOWGLOW 】",
+  "published_at": "2026-12-04T16:53:33Z",
+  "duration_seconds": 15862,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Rindo Chihaya"
+  ],
+  "stream_summary_zh_tw": "本場為輪堂千速歷時約 4 小時 24 分鐘的隨興長篇歌回，共完整演唱 35 首日文歌曲。前半段以〈乙女解剖〉、〈ヴィラン〉、〈フィクサー〉、〈フラジール〉、〈flos〉、〈帝国少女〉、〈パメラ〉、〈絶え間なく藍色〉與〈モニタリング〉等多首 Vocaloid 經典揭開序幕，隨後串聯 Ayase、yama、YOASOBI、米津玄師與 King Gnu〈白日〉等當代熱門曲目（中途試唱〈1991〉因不順手喊卡未計入歌單）。下半場轉入 ONE OK ROCK 與 UVERworld 熱血搖滾後，更出現長達約 40 分鐘的驚喜口哨才藝秀，以口哨吹奏〈TRUTH〉並挑戰〈紅〉及莫札特古典名曲；回歸歌回後再獻唱 BUMP OF CHICKEN 三連發、EGOIST 三首名曲與澤野弘之〈Avid〉，最後以 Vaundy〈しわあわせ〉、フジファブリック〈若者のすべて〉及 ASIAN KUNG-FU GENERATION〈ソラニン〉溫柔收尾。",
+  "track_count": 35,
+  "playable_track_count": 35,
+  "talk_chapter_count": 12,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_6c01255c9d",
+      "start_seconds": 463,
+      "end_seconds": 687,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "乙女解剖",
+      "title_canonical": "乙女解剖",
+      "original_artist": "DECO*27",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": "降 3 個半音（-3 key）演唱",
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_108b1e7a88",
+      "start_seconds": 759,
+      "end_seconds": 961,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ヴィラン",
+      "title_canonical": "ヴィラン",
+      "original_artist": "てにをは",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_89de73ccdf",
+      "start_seconds": 1042,
+      "end_seconds": 1285,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "フィクサー",
+      "title_canonical": "フィクサー",
+      "original_artist": "ぬゆり",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_05abda5986",
+      "start_seconds": 1310,
+      "end_seconds": 1566,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "フラジール",
+      "title_canonical": "フラジール",
+      "original_artist": "ぬゆり",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_7f70373a37",
+      "start_seconds": 1610,
+      "end_seconds": 1890,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "flos",
+      "title_canonical": "flos",
+      "original_artist": "R Sound Design",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": "降 3 個半音（-3 key）演唱",
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_4c127d17d7",
+      "start_seconds": 1920,
+      "end_seconds": 2166,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "帝国少女",
+      "title_canonical": "帝国少女",
+      "original_artist": "R Sound Design",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_d508eeadb9",
+      "start_seconds": 2412,
+      "end_seconds": 2595,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "パメラ",
+      "title_canonical": "パメラ",
+      "original_artist": "バルーン",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": "中段一度忘詞後銜接尾段副歌完成",
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_122314cfee",
+      "start_seconds": 2618,
+      "end_seconds": 2840,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "絶え間なく藍色",
+      "title_canonical": "絶え間なく藍色",
+      "original_artist": "獅子志司",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_27c44d1399",
+      "start_seconds": 3069,
+      "end_seconds": 3250,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "モニタリング",
+      "title_canonical": "モニタリング",
+      "original_artist": "DECO*27",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_0b017a9d97",
+      "start_seconds": 3342,
+      "end_seconds": 3556,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "シネマ",
+      "title_canonical": "シネマ",
+      "original_artist": "Ayase",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_429cf1e55e",
+      "start_seconds": 3625,
+      "end_seconds": 3820,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "幽霊東京",
+      "title_canonical": "幽霊東京",
+      "original_artist": "Ayase",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": "尾奏哼唱後忘記最後一句歌詞收尾",
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_40ac90bc0f",
+      "start_seconds": 3891,
+      "end_seconds": 4158,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "夜撫でるメノウ",
+      "title_canonical": "夜撫でるメノウ",
+      "original_artist": "Ayase",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_6afab1dd8d",
+      "start_seconds": 4194,
+      "end_seconds": 4395,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "春を告げる",
+      "title_canonical": "春を告げる",
+      "original_artist": "yama",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_4892ebb64f",
+      "start_seconds": 4494,
+      "end_seconds": 4725,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "a.m.3:21",
+      "title_canonical": "a.m.3:21",
+      "original_artist": "yama",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": "THE FIRST TAKE 編曲版；前奏曾短暫重來後完整演唱",
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_10424efe7d",
+      "start_seconds": 4819,
+      "end_seconds": 5080,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "たぶん",
+      "title_canonical": "たぶん",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_7947ed93e2",
+      "start_seconds": 5374,
+      "end_seconds": 5581,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "怪物",
+      "title_canonical": "怪物",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 17,
+      "song_id": "song_6d80fe9722",
+      "start_seconds": 5755,
+      "end_seconds": 5920,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "IRIS OUT",
+      "title_canonical": "IRIS OUT",
+      "original_artist": "米津玄師",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 18,
+      "song_id": "song_89af176420",
+      "start_seconds": 6164,
+      "end_seconds": 6436,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "春雷",
+      "title_canonical": "春雷",
+      "original_artist": "米津玄師",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 19,
+      "song_id": "song_909cca480c",
+      "start_seconds": 6481,
+      "end_seconds": 6645,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "BOW AND ARROW",
+      "title_canonical": "BOW AND ARROW",
+      "original_artist": "米津玄師",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": "初次練習試唱（搭配導唱完成主副歌與尾段副歌）",
+      "clips": []
+    },
+    {
+      "track_index": 20,
+      "song_id": "song_bdce431cb9",
+      "start_seconds": 6713,
+      "end_seconds": 6948,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "海の幽霊",
+      "title_canonical": "海の幽霊",
+      "original_artist": "米津玄師",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 21,
+      "song_id": "song_aed98194d8",
+      "start_seconds": 7017,
+      "end_seconds": 7286,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "白日",
+      "title_canonical": "白日",
+      "original_artist": "King Gnu",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 22,
+      "song_id": "song_46c590aba7",
+      "start_seconds": 7727,
+      "end_seconds": 8021,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Wherever you are",
+      "title_canonical": "Wherever you are",
+      "original_artist": "ONE OK ROCK",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 23,
+      "song_id": "song_ddaa3625e1",
+      "start_seconds": 8084,
+      "end_seconds": 8395,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "c.h.a.o.s.m.y.t.h.",
+      "title_canonical": "c.h.a.o.s.m.y.t.h.",
+      "original_artist": "ONE OK ROCK",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 24,
+      "song_id": "song_efc25a1c3e",
+      "start_seconds": 8445,
+      "end_seconds": 8642,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ace of ace",
+      "title_canonical": "ace of ace",
+      "original_artist": "UVERworld",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 25,
+      "song_id": "song_62cfbdbf4d",
+      "start_seconds": 8762,
+      "end_seconds": 9019,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "7th Trigger",
+      "title_canonical": "7th Trigger",
+      "original_artist": "UVERworld",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 26,
+      "song_id": "song_96a404d0d9",
+      "start_seconds": 11471,
+      "end_seconds": 11745,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ray",
+      "title_canonical": "ray",
+      "original_artist": "BUMP OF CHICKEN",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 27,
+      "song_id": "song_0fddc09824",
+      "start_seconds": 11830,
+      "end_seconds": 12015,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ダンデライオン",
+      "title_canonical": "ダンデライオン",
+      "original_artist": "BUMP OF CHICKEN",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 28,
+      "song_id": "song_e8f8e54e2b",
+      "start_seconds": 12046,
+      "end_seconds": 12273,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ラフ・メイカー",
+      "title_canonical": "ラフ・メイカー",
+      "original_artist": "BUMP OF CHICKEN",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 29,
+      "song_id": "song_a04f560797",
+      "start_seconds": 12485,
+      "end_seconds": 12798,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "名前のない怪物",
+      "title_canonical": "名前のない怪物",
+      "original_artist": "EGOIST",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 30,
+      "song_id": "song_b07c0da0ec",
+      "start_seconds": 12828,
+      "end_seconds": 13113,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "KABANERI OF THE IRON FORTRESS",
+      "title_canonical": "KABANERI OF THE IRON FORTRESS",
+      "original_artist": "EGOIST",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 31,
+      "song_id": "song_c2d53ee116",
+      "start_seconds": 13131,
+      "end_seconds": 13483,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "All Alone With You",
+      "title_canonical": "All Alone With You",
+      "original_artist": "EGOIST",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 32,
+      "song_id": "song_ef6d77109f",
+      "start_seconds": 13661,
+      "end_seconds": 13912,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Avid",
+      "title_canonical": "Avid",
+      "original_artist": "SawanoHiroyuki[nZk]:mizuki",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 33,
+      "song_id": "song_a4bde9289b",
+      "start_seconds": 14476,
+      "end_seconds": 14738,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "しわあわせ",
+      "title_canonical": "しわあわせ",
+      "original_artist": "Vaundy",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 34,
+      "song_id": "song_09726ad206",
+      "start_seconds": 14962,
+      "end_seconds": 15250,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "若者のすべて",
+      "title_canonical": "若者のすべて",
+      "original_artist": "フジファブリック",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 35,
+      "song_id": "song_4b327a2b6f",
+      "start_seconds": 15470,
+      "end_seconds": 15715,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ソラニン",
+      "title_canonical": "ソラニン",
+      "original_artist": "ASIAN KUNG-FU GENERATION",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 462,
+      "title_zh_tw": "開場問候、新衣裝閒聊與降 Key 設定測試",
+      "summary_zh_tw": "輪堂千速以輕鬆隨興的氣氛開場，和觀眾聊起可愛又成熟的新衣裝「Nyan-chan」，並測試歌回伴奏系統與解決降 Key 設定的小狀況後，以〈乙女解剖〉揭開序幕。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 2167,
+      "end_seconds": 2411,
+      "title_zh_tw": "Vocaloid 連唱後喝水休息與預告〈パメラ〉",
+      "summary_zh_tw": "一口氣唱完六首 Vocaloid 名曲後稍作喘息喝水，與聊天室互動並調整接下來的歌單節奏，準備挑戰バルーン的〈パメラ〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 2841,
+      "end_seconds": 3068,
+      "title_zh_tw": "中場閒聊與進入 DECO*27〈モニタリング〉",
+      "summary_zh_tw": "唱完〈絶え間なく藍色〉後與觀眾輕鬆談天，稍事休息並挑選節奏鮮明的〈モニタリング〉繼續炒熱氣氛。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 5081,
+      "end_seconds": 5373,
+      "title_zh_tw": "中場休息與切換 YOASOBI〈怪物〉",
+      "summary_zh_tw": "唱完〈たぶん〉後再次喝水休息，順便和觀眾閒聊近況，接著挑出〈怪物〉延續 YOASOBI 曲目時段。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 5921,
+      "end_seconds": 6163,
+      "title_zh_tw": "試唱〈1991〉臨時喊卡改唱〈春雷〉",
+      "summary_zh_tw": "唱完〈IRIS OUT〉後原本點播米津玄師〈1991〉，但試唱中段覺得不對勁而笑著喊卡未列入歌單，隨即改點〈春雷〉繼續熱唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 7287,
+      "end_seconds": 7726,
+      "title_zh_tw": "下半場搖滾歌單切換與中場休息",
+      "summary_zh_tw": "結束米津玄師與 King Gnu〈白日〉段落後，進行較長的休息與潤喉時間，準備轉入 ONE OK ROCK 與 UVERworld 的熱血搖滾時段。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 9020,
+      "end_seconds": 11470,
+      "title_zh_tw": "驚喜口哨才藝秀與世界口哨大賽雜談",
+      "summary_zh_tw": "唱完〈7th Trigger〉後進入長達 40 分鐘的經典雜談與口哨表演時段：先試吹 X JAPAN〈紅〉隨即笑稱不列入歌單，接著完整以口哨吹奏 T-SQUARE〈TRUTH〉，又挑戰莫札特〈夜の女王のアリア〉與〈トルコ行進曲〉；期間邊與觀眾聊吹口哨嘴唇乾裂、邊觀看世界口哨大賽影片，還笑說連經紀人都傳訊吐槽直播變成口哨台，最後歷經一段耳機漏音烏龍後以 BUMP OF CHICKEN〈ray〉重回歌回。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 12274,
+      "end_seconds": 12484,
+      "title_zh_tw": "BUMP OF CHICKEN 三連發收尾與切換 EGOIST 歌單",
+      "summary_zh_tw": "結束〈ray〉、〈ダンデライオン〉、〈ラフ・メイカー〉三首連唱後短暫休息，預告進入 EGOIST 與動畫主題曲段落。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 13913,
+      "end_seconds": 14475,
+      "title_zh_tw": "動畫話題雜談與準備 Vaundy〈しわあわせ〉",
+      "summary_zh_tw": "唱完《86－不存在的戰區－》片尾曲〈Avid〉後，和觀眾暢聊動畫與音樂感想並休息潤喉，隨後帶來 Vaundy 的〈しわあわせ〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 10,
+      "start_seconds": 14739,
+      "end_seconds": 14961,
+      "title_zh_tw": "聊星街彗星翻唱印象並點播〈若者のすべて〉",
+      "summary_zh_tw": "唱完〈しわあわせ〉後聊起曾聽過星街彗星翻唱ヨルシカ版本的〈若者のすべて〉，決定親自在歌回獻唱這首經典曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 11,
+      "start_seconds": 15251,
+      "end_seconds": 15469,
+      "title_zh_tw": "挑選溫柔收尾曲並敲定壓軸〈ソラニン〉",
+      "summary_zh_tw": "唱完〈若者のすべて〉後思考適合收尾的抒情曲目，在與觀眾討論間暫時跳過原創曲，最終選定 ASIAN KUNG-FU GENERATION〈ソラニン〉作為壓軸。",
+      "clips": []
+    },
+    {
+      "chapter_index": 12,
+      "start_seconds": 15716,
+      "end_seconds": 15862,
+      "title_zh_tw": "四小時半歌回圓滿謝幕與晚安道別",
+      "summary_zh_tw": "歷時約 4 小時 24 分鐘完成 35 首歌曲熱唱，輪堂千速感謝觀眾一路陪伴，並提醒晚來的觀眾一定要回顧中段的罕見口哨表演，最後以「おつりんどう」道別下播。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w1-b001",
+  "source_generated_at": "2026-12-13T16:49:52Z"
+}

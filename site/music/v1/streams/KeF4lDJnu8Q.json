@@ -1,0 +1,238 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "KeF4lDJnu8Q",
+  "channel_id": "UC9LSiN9hXI55svYEBrrK-tw",
+  "channel_name": "Isaki Riona",
+  "group": "DEV_IS",
+  "member_status": "active",
+  "title": "【歌枠】お歌を歌わせてください！！！🎤👑【ホロライブ DEV_IS 響咲リオナ】",
+  "published_at": "2026-06-15T16:37:13Z",
+  "duration_seconds": 5651,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Isaki Riona"
+  ],
+  "stream_summary_zh_tw": "響咲梨央奈（Isaki Riona）的歌回直播，開場先真誠分享前一天參與兔田佩克拉歌唱企劃獲獎的心境與錄音設備調整過程，隨後以抒情、歌謠與夏日懷舊曲風為主軸演唱 9 首完整曲目，包含〈15の言葉〉、〈ヒカリヘ〉、〈Good-bye days〉不插電版、〈異邦人〉以及〈secret base ～君がくれたもの～〉、〈打上花火〉、〈夏祭り〉等夏日經典，中段亦暢談未來舉辦音樂劇直播的夢想。",
+  "track_count": 9,
+  "playable_track_count": 9,
+  "talk_chapter_count": 8,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_b2fa000a1f",
+      "start_seconds": 1425,
+      "end_seconds": 1661,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "15の言葉",
+      "title_canonical": "15の言葉",
+      "original_artist": "阿部真央",
+      "singers": [
+        "Isaki Riona"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_9fdb0ac942",
+      "start_seconds": 1751,
+      "end_seconds": 2037,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ヒカリヘ",
+      "title_canonical": "ヒカリヘ",
+      "original_artist": "miwa",
+      "singers": [
+        "Isaki Riona"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_73bb275bf7",
+      "start_seconds": 2179,
+      "end_seconds": 2418,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "黒毛和牛上塩タン焼680円",
+      "title_canonical": "黒毛和牛上塩タン焼680円",
+      "original_artist": "大塚愛",
+      "singers": [
+        "Isaki Riona"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_5f667ea418",
+      "start_seconds": 2500,
+      "end_seconds": 2724,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Good-bye days",
+      "title_canonical": "Good-bye days",
+      "original_artist": "YUI",
+      "singers": [
+        "Isaki Riona"
+      ],
+      "version_note": "以不插電（Acoustic）版本演唱",
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_45b3dabea8",
+      "start_seconds": 2790,
+      "end_seconds": 3000,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "異邦人",
+      "title_canonical": "異邦人",
+      "original_artist": "久保田早紀",
+      "singers": [
+        "Isaki Riona"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_9d9656e6f0",
+      "start_seconds": 3349,
+      "end_seconds": 3623,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "点描の唄",
+      "title_canonical": "点描の唄",
+      "original_artist": "Mrs. GREEN APPLE feat. 井上苑子",
+      "singers": [
+        "Isaki Riona"
+      ],
+      "version_note": "單人兼唱男女雙聲部；尾奏高音段唱錯調後中斷",
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_61943005f8",
+      "start_seconds": 3927,
+      "end_seconds": 4271,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "secret base ～君がくれたもの～",
+      "title_canonical": "secret base ～君がくれたもの～",
+      "original_artist": "ZONE",
+      "singers": [
+        "Isaki Riona"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_4f577b5395",
+      "start_seconds": 4290,
+      "end_seconds": 4573,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "打上花火",
+      "title_canonical": "打上花火",
+      "original_artist": "DAOKO × 米津玄師",
+      "singers": [
+        "Isaki Riona"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_fe6510e93b",
+      "start_seconds": 4611,
+      "end_seconds": 4841,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "夏祭り",
+      "title_canonical": "夏祭り",
+      "original_artist": "Whiteberry",
+      "singers": [
+        "Isaki Riona"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 1424,
+      "title_zh_tw": "開場問候、昨日大賽感想與音訊調整",
+      "summary_zh_tw": "以片頭曲開場並問候觀眾，分享前一日參加兔田佩克拉企劃獲得歌唱大獎的緊張與感動，接著說明新購置的錄音介面與卡拉 OK 軟體不相容而改回原設備，排除雜音測試後正式開唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1662,
+      "end_seconds": 1750,
+      "title_zh_tw": "抒情歌點歌互動",
+      "summary_zh_tw": "唱完〈15の言葉〉後詢問觀眾喜歡的抒情歌曲並整理歌單，決定接下來演唱 miwa 的〈ヒカリヘ〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 2038,
+      "end_seconds": 2178,
+      "title_zh_tw": "音響返聽設定討論與下首預告",
+      "summary_zh_tw": "唱完〈ヒカリヘ〉後談及因升降桌故障而坐著演唱，並聊到錄音介面返聽音量設定，隨後預告將帶來讓人聽得入迷的〈黒毛和牛上塩タン焼680円〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 2419,
+      "end_seconds": 2499,
+      "title_zh_tw": "牛舌閒聊與選曲互動",
+      "summary_zh_tw": "唱完〈黒毛和牛上塩タン焼680円〉後笑談牛舌價格並歡迎新加入的會員觀眾，接著挑選下一首曲目〈Good-bye days〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 2725,
+      "end_seconds": 2789,
+      "title_zh_tw": "歌謠曲話題與〈異邦人〉準備",
+      "summary_zh_tw": "唱完〈Good-bye days〉後感謝觀眾對自己加入 hololive 的支持，聊起歌謠曲很有戲劇張力，並準備演唱媽媽常在車上播放的〈異邦人〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 3001,
+      "end_seconds": 3348,
+      "title_zh_tw": "音樂劇夢想與百萬訂閱目標雜談",
+      "summary_zh_tw": "唱完〈異邦人〉後遺憾海外音樂劇歌曲受限於版權無法演唱，分享想唱《大娛樂家》等音樂劇作品的心願，並立下達成百萬訂閱時申請舉辦 VTuber 音樂劇直播的夢想。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 3624,
+      "end_seconds": 3926,
+      "title_zh_tw": "護嗓潤喉糖推薦分享",
+      "summary_zh_tw": "在〈点描の唄〉後稍作休息整理喉嚨狀態，向觀眾推薦聲樂老師介紹的森下仁丹鼻喉潤喉糖，笑說雖然味道略苦但十分有效，隨後準備進入夏日曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 4842,
+      "end_seconds": 5650,
+      "title_zh_tw": "夏日趣談、即興清唱與 Superchat 感謝收尾",
+      "summary_zh_tw": "唱完〈夏祭り〉後笑稱接連唱到夏天結束的歌並即興清唱幾句〈睡蓮花〉；隨後分享自己耐熱怕冷的體質與打開 YouTube 常看到寶鐘瑪琳前輩短片的趣事，最後感謝 Superchat 並引導觀眾前往 SU- 的凸待直播後溫馨收尾。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w1-b010",
+  "source_generated_at": "2026-12-13T17:44:48Z"
+}

@@ -1,0 +1,158 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "OpSnceCliTA",
+  "channel_id": "UCDqI2jOz0weumE8s7paEk6g",
+  "channel_name": "Robocosan",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【 歌枠】寝れないから歌をだ…ナ！【ホロライブ/ ロボ子さん 】",
+  "published_at": "2026-09-07T17:38:36Z",
+  "duration_seconds": 8146,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Robocosan"
+  ],
+  "stream_summary_zh_tw": "本場為ロボ子さん因睡不著而臨時開啟的深夜突襲雜談歌回，以輕鬆聊天為主軸並穿插 5 首獨唱曲目。歌唱部分依序帶來《ルル》、《机さする》、《きらきら》、後半段轉為清唱的《未完成婚姻論》，以及收尾曲《くつずれ》。雜談內容豐富且充滿生活感，涵蓋與百鬼あやめ逛街買秋裝、《吉伊卡哇》與《魔法少女小圓》周邊與 4DX 觀影趣事、藏壽司聯名戰果、在鷹嶺ルイ家吃手卷壽司以及夾娃娃機店社交軼事，最後在濃濃睡意中向觀眾道晚安。",
+  "track_count": 5,
+  "playable_track_count": 5,
+  "talk_chapter_count": 6,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_e1fb74b010",
+      "start_seconds": 665,
+      "end_seconds": 869,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ルル",
+      "title_canonical": "ルル",
+      "original_artist": "やくしまるえつこ",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_e76e2c55f8",
+      "start_seconds": 2094,
+      "end_seconds": 2308,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "机さする",
+      "title_canonical": "机さする",
+      "original_artist": "青木遥",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_c76d9b079f",
+      "start_seconds": 3724,
+      "end_seconds": 3916,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "きらきら",
+      "title_canonical": "きらきら",
+      "original_artist": "もさを。",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_3a668c7982",
+      "start_seconds": 4751,
+      "end_seconds": 5021,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "未完成婚姻論",
+      "title_canonical": "未完成婚姻論",
+      "original_artist": "Dannie May",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": "後半段轉清唱",
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_83fca37b49",
+      "start_seconds": 6379,
+      "end_seconds": 6519,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "くつずれ",
+      "title_canonical": "くつずれ",
+      "original_artist": "ハチワレ",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 148,
+      "end_seconds": 664,
+      "title_zh_tw": "開場打招呼、失眠原因與選曲閒聊",
+      "summary_zh_tw": "ロボ子さん因吃飽泡澡後精神太好且外頭下雨而開啟突襲歌回，分享本週忙碌的收錄行程，並與觀眾討論適合夜晚輕鬆演唱的歌單。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 870,
+      "end_seconds": 2093,
+      "title_zh_tw": "與百鬼あやめ逛街買秋裝與周邊雜談",
+      "summary_zh_tw": "分享日前拉著百鬼あやめ一起進試衣間、買成套秋裝與靴子的趣事，接著聊到《吉伊卡哇》與《魔法少女小圓》的角色推坑、夾娃娃機戰利品與店員互動。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 2309,
+      "end_seconds": 3723,
+      "title_zh_tw": "吉伊卡哇電影特典與魔法少女小圓雜談",
+      "summary_zh_tw": "講述和美甲師看《吉伊卡哇》電影卻連續抽中兩張島二郎特典的趣聞，談論《魔法少女小圓》新電影與《魔法紀錄》動畫，並解析《吉伊卡哇》世界觀魅力與對自身造型的想法。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 3917,
+      "end_seconds": 4750,
+      "title_zh_tw": "笑聲趣事、哈密瓜與藏壽司聯名戰果",
+      "summary_zh_tw": "自嘲笑聲被朋友說像壞掉的計時器或巴大蝶，聊到媽媽送的故鄉納稅哈密瓜太大顆吃不完，並分享一早去藏壽司消費一萬兩千多日圓集齊四款聯名周邊與尋找食玩的經歷。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 5022,
+      "end_seconds": 6378,
+      "title_zh_tw": "手卷壽司晚餐與夾娃娃機社交學",
+      "summary_zh_tw": "分享在鷹嶺ルイ家吃手卷壽司時貪心塞滿餡料變成超粗壽司捲的趣事，聊聊對 hololive 新人的想像，並分享自己 ENFP 在夾娃娃機店與路人、店員打成一片以及陪水宮枢夾娃娃的回憶。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 6520,
+      "end_seconds": 8094,
+      "title_zh_tw": "4DX 觀影體驗、珍獸定位與睡前道別",
+      "summary_zh_tw": "分享與百鬼あやめ、鷹嶺ルイ去看《吉伊卡哇》4DX 場次卻剛好錯過特典發放、在影廳內被座椅狂震與噴雨的爆笑體驗，笑談被大神ミオ歸類為「珍獸組」，最後感謝會員與斗內支持並打著哈欠道晚安。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w1-b006",
+  "source_generated_at": "2026-12-13T17:02:45Z"
+}

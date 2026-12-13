@@ -1,0 +1,246 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "eOeMvjGGYoc",
+  "channel_id": "UCWQtYtq9EOB4-I5P-3fh8lA",
+  "channel_name": "Otonose Kanade",
+  "group": "DEV_IS",
+  "member_status": "active",
+  "title": "【 歌枠 】久しぶりの横型うた【音乃瀬奏】#hololiveDEV_IS #ReGLOSS",
+  "published_at": "2026-08-27T11:02:27Z",
+  "duration_seconds": 3461,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Otonose Kanade"
+  ],
+  "stream_summary_zh_tw": "音乃瀬奏久違約一年再次舉辦的橫向畫面歌枠，全程選曲充滿懷舊與戀愛氛圍。前半段帶來《プラチナ》、《世界は恋に落ちている》、《気まぐれロマンティック》與《さくらんぼ》，並在演唱《恋》時因途中嗆到而重新挑戰；後半段陸續獻唱《summertime》、《長く短い祭》、《恋風邪にのせて》與 VOCALOID 名曲《Calc.》，最後以抒情曲《またねがあれば》溫柔收尾。",
+  "track_count": 10,
+  "playable_track_count": 10,
+  "talk_chapter_count": 7,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_709f2cdbd4",
+      "start_seconds": 223,
+      "end_seconds": 498,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "プラチナ",
+      "title_canonical": "プラチナ",
+      "original_artist": "坂本真綾",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_8793696e75",
+      "start_seconds": 511,
+      "end_seconds": 838,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "世界は恋に落ちている",
+      "title_canonical": "世界は恋に落ちている",
+      "original_artist": "CHiCO with HoneyWorks",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_ab5df6e50f",
+      "start_seconds": 853,
+      "end_seconds": 1102,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "気まぐれロマンティック",
+      "title_canonical": "気まぐれロマンティック",
+      "original_artist": "いきものがかり",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_46ed5a8beb",
+      "start_seconds": 1150,
+      "end_seconds": 1405,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "さくらんぼ",
+      "title_canonical": "さくらんぼ",
+      "original_artist": "大塚愛",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_42b7e0a3a6",
+      "start_seconds": 1454,
+      "end_seconds": 1768,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "恋",
+      "title_canonical": "恋",
+      "original_artist": "星野源",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": "途中むせてやり直し",
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_3a41d0ed0e",
+      "start_seconds": 1808,
+      "end_seconds": 2065,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "summertime",
+      "title_canonical": "summertime",
+      "original_artist": "cinnamons × evening cinema",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_8cb3de8624",
+      "start_seconds": 2124,
+      "end_seconds": 2392,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "長く短い祭",
+      "title_canonical": "長く短い祭",
+      "original_artist": "椎名林檎",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_c17b849665",
+      "start_seconds": 2434,
+      "end_seconds": 2697,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "恋風邪に乗せて",
+      "title_canonical": "恋風邪にのせて",
+      "original_artist": "Vaundy",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_f182dcbaa1",
+      "start_seconds": 2734,
+      "end_seconds": 2971,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Calc.",
+      "title_canonical": "Calc.",
+      "original_artist": "ジミーサムP",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_b2ed94f695",
+      "start_seconds": 2987,
+      "end_seconds": 3397,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "またねがあれば",
+      "title_canonical": "またねがあれば",
+      "original_artist": "當山みれい",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 223,
+      "title_zh_tw": "待機與久違的橫向歌枠開場",
+      "summary_zh_tw": "以招牌問候開場後調整人物與麥克風大小，笑稱自己到底要調到什麼時候，並表示久違一年左右再次開橫向歌枠，今天選了不少懷舊曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1102,
+      "end_seconds": 1150,
+      "title_zh_tw": "三連唱後小聊與挑戰不熟曲目",
+      "summary_zh_tw": "一口氣連唱三首歌曲後喘口氣感謝觀眾拍手，並提到接下來這首是平常聽過但很少自己唱過的曲目，決定現場挑戰看看。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1405,
+      "end_seconds": 1454,
+      "title_zh_tw": "《さくらんぼ》唱後喘息與升 Key 調整",
+      "summary_zh_tw": "唱完節奏輕快的《さくらんぼ》後大喊好累，接著準備唱下一首歌前發現原調對女聲太低，現場將伴奏調高三個 Key。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1768,
+      "end_seconds": 1808,
+      "title_zh_tw": "歌單變情歌特輯與下一首預告",
+      "summary_zh_tw": "笑稱回過神來發現挑的懷舊歌單幾乎變成了情歌合集，並乾脆順勢以情歌歌枠形式繼續唱下一首。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 2065,
+      "end_seconds": 2124,
+      "title_zh_tw": "《summertime》副歌洗腦與社群流行話題",
+      "summary_zh_tw": "唱完後笑說這首歌的副歌旋律非常洗腦，聽到觀眾提及這首歌曾在 Instagram 與 TikTok 爆紅後感到相當驚訝。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 2392,
+      "end_seconds": 2434,
+      "title_zh_tw": "《長く短い祭》唱後喘息與伴奏說明",
+      "summary_zh_tw": "唱完高難度的《長く短い祭》後長舒一口氣，並說明下一首因使用其他伴奏來源而不會在畫面上顯示歌詞。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 3397,
+      "end_seconds": 3459,
+      "title_zh_tw": "感謝收看與〈You＆合図〉宣傳收尾",
+      "summary_zh_tw": "感性收尾並感謝所有前來收聽歌枠的觀眾，順帶呼籲大家訂閱頻道並多加收聽第二首原創曲《You＆合図》，最後向大家道別關台。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w1-b006",
+  "source_generated_at": "2026-12-13T17:04:45Z"
+}

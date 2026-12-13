@@ -1,0 +1,238 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "pL4Xt1D3iCU",
+  "channel_id": "UCtyWhCj3AqKh2dXctLkDtng",
+  "channel_name": "Ichijou Ririka",
+  "group": "DEV_IS",
+  "member_status": "active",
+  "title": "5億年ぶり激レアのカラオケ配信です。【一条莉々華/hololive DEV_IS ReGLOSS】",
+  "published_at": "2026-08-07T12:39:36Z",
+  "duration_seconds": 4180,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "Ichijou Ririka"
+  ],
+  "stream_summary_zh_tw": "一条莉々華的 3D 卡拉 OK 歌回，全程邊唱邊跳演唱十二首橫跨日本流行、動畫歌曲與 ReGLOSS 團體及個人原創曲的作品，中段還即興挑戰身體柔軟度與重播〈LAKI MODE〉的趣味插曲。",
+  "track_count": 12,
+  "playable_track_count": 12,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_04345dd2a7",
+      "start_seconds": 194,
+      "end_seconds": 494,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "奏(かなで)",
+      "title_canonical": "奏 (かなで)",
+      "original_artist": "スキマスイッチ",
+      "singers": [
+        "Ichijou Ririka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_f8b5aa6e41",
+      "start_seconds": 583,
+      "end_seconds": 870,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "マリーゴールド",
+      "title_canonical": "マリーゴールド",
+      "original_artist": "あいみょん",
+      "singers": [
+        "Ichijou Ririka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_56680bf984",
+      "start_seconds": 940,
+      "end_seconds": 1158,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ミッドサマーシトラス",
+      "title_canonical": "ミッドサマーシトラス",
+      "original_artist": "ReGLOSS",
+      "singers": [
+        "Ichijou Ririka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_6d80fe9722",
+      "start_seconds": 1228,
+      "end_seconds": 1375,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "IRIS OUT",
+      "title_canonical": "IRIS OUT",
+      "original_artist": "米津玄師",
+      "singers": [
+        "Ichijou Ririka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_c01b7a5655",
+      "start_seconds": 1445,
+      "end_seconds": 1687,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "君の好きな人が私だったらいいな",
+      "title_canonical": "君の好きな人が私だったらいいな",
+      "original_artist": "手がクリームパン",
+      "singers": [
+        "Ichijou Ririka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_a19f4f0f34",
+      "start_seconds": 1759,
+      "end_seconds": 2015,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "アムリタ",
+      "title_canonical": "アムリタ",
+      "original_artist": "牧野由依",
+      "singers": [
+        "Ichijou Ririka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_61943005f8",
+      "start_seconds": 2092,
+      "end_seconds": 2365,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "secret base～君がくれたもの～",
+      "title_canonical": "secret base ～君がくれたもの～",
+      "original_artist": "ZONE",
+      "singers": [
+        "Ichijou Ririka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_ce631d2734",
+      "start_seconds": 2652,
+      "end_seconds": 2855,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "LAKI MODE",
+      "title_canonical": "LAKI MODE",
+      "original_artist": "音乃瀬奏・轟はじめ",
+      "singers": [
+        "Ichijou Ririka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_c1420ef062",
+      "start_seconds": 2945,
+      "end_seconds": 3198,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "milk",
+      "title_canonical": "milk",
+      "original_artist": "aiko",
+      "singers": [
+        "Ichijou Ririka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_b924ff7fcc",
+      "start_seconds": 3242,
+      "end_seconds": 3515,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Ash Like Snow",
+      "title_canonical": "Ash Like Snow",
+      "original_artist": "the brilliant green",
+      "singers": [
+        "Ichijou Ririka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_8f26e43267",
+      "start_seconds": 3579,
+      "end_seconds": 3800,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "今日も大天才っ！",
+      "title_canonical": "今日も大天才っ！",
+      "original_artist": "一条莉々華",
+      "singers": [
+        "Ichijou Ririka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_155181613d",
+      "start_seconds": 3852,
+      "end_seconds": 4113,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "変わらないもの",
+      "title_canonical": "変わらないもの",
+      "original_artist": "奥華子",
+      "singers": [
+        "Ichijou Ririka"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 76,
+      "end_seconds": 193,
+      "title_zh_tw": "開場問候與 3D 卡拉 OK 介紹",
+      "summary_zh_tw": "一条莉々華以 3D 姿態登場向觀眾問候，並說明這次現場動作歌唱的卡拉 OK 直播安排。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 2382,
+      "end_seconds": 2651,
+      "title_zh_tw": "挑戰柔韌度與〈LAKI MODE〉重播插曲",
+      "summary_zh_tw": "在 3D 空間嘗試前彎測試柔軟度，並在準備演唱〈LAKI MODE〉時發生誤觸重播的逗趣插曲。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w1-b007",
+  "source_generated_at": "2026-12-13T17:30:00Z"
+}

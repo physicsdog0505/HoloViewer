@@ -1,0 +1,374 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "1LyKGZEzFI4",
+  "channel_id": "UCAWSyEs_Io8MtpY3m-zqILA",
+  "channel_name": "Momosuzu Nene",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【 歌枠 】寝かしつけBGM、桃鈴ねね【 桃鈴ねね / hololive 】",
+  "published_at": "2026-06-21T14:44:29Z",
+  "duration_seconds": 5768,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Momosuzu Nene"
+  ],
+  "stream_summary_zh_tw": "這場由桃鈴音音主持的助眠向歌回直播總長約 96 分鐘，開播待機時先播放首張個人專輯的試聽組曲，隨後以流行快歌與 supercell 名曲炒熱氣氛，再逐步切換為多首懷舊 Vocaloid 抒情曲、YUI 經典曲目與米津玄師、RADWIMPS 的代表作，全場共演唱 18 首歌曲，在溫柔歌聲與晚安道別中畫下句點。",
+  "track_count": 18,
+  "playable_track_count": 18,
+  "talk_chapter_count": 7,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_4a2dd333b5",
+      "start_seconds": 414,
+      "end_seconds": 618,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "爆裂愛してる",
+      "title_canonical": "爆裂愛してる",
+      "original_artist": "M!LK",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_7dd0f0cdff",
+      "start_seconds": 690,
+      "end_seconds": 951,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "星が瞬くこんな夜に",
+      "title_canonical": "星が瞬くこんな夜に",
+      "original_artist": "supercell",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_ce9e251ed7",
+      "start_seconds": 976,
+      "end_seconds": 1262,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "パーフェクトデイ",
+      "title_canonical": "Perfect Day",
+      "original_artist": "supercell",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_483f2df354",
+      "start_seconds": 1347,
+      "end_seconds": 1615,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "地球最後の告白を",
+      "title_canonical": "地球最後の告白を",
+      "original_artist": "kemu",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_4aea722e87",
+      "start_seconds": 1620,
+      "end_seconds": 1896,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "No Logic",
+      "title_canonical": "No Logic",
+      "original_artist": "ジミーサムP",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_a7ed8feb0b",
+      "start_seconds": 1906,
+      "end_seconds": 2120,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "サイノウサンプラー",
+      "title_canonical": "サイノウサンプラー",
+      "original_artist": "koyori (電ポルP)",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_2ee003a8ae",
+      "start_seconds": 2180,
+      "end_seconds": 2418,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "からくりピエロ",
+      "title_canonical": "からくりピエロ",
+      "original_artist": "40mP",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_487482f808",
+      "start_seconds": 2429,
+      "end_seconds": 2646,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "スピカ",
+      "title_canonical": "SPiCa",
+      "original_artist": "とくP",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_08d1e89b69",
+      "start_seconds": 2664,
+      "end_seconds": 2858,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ココロ",
+      "title_canonical": "ココロ",
+      "original_artist": "トラボルタ",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_f34854574a",
+      "start_seconds": 2915,
+      "end_seconds": 3196,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ジェンガ",
+      "title_canonical": "ジェンガ",
+      "original_artist": "40mP",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_5a7761fe39",
+      "start_seconds": 3204,
+      "end_seconds": 3436,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "エメラルドシティ",
+      "title_canonical": "エメラルドシティ",
+      "original_artist": "TOKOTOKO (西沢さんP)",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_ac841a2013",
+      "start_seconds": 3475,
+      "end_seconds": 3724,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "クライヤ",
+      "title_canonical": "クライヤ",
+      "original_artist": "すこっぷ",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_796b330dd6",
+      "start_seconds": 3734,
+      "end_seconds": 3938,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "CHE.R.RY",
+      "title_canonical": "CHE.R.RY",
+      "original_artist": "YUI",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_ae30dac9cf",
+      "start_seconds": 3955,
+      "end_seconds": 4194,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "again",
+      "title_canonical": "again",
+      "original_artist": "YUI",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_68269379c2",
+      "start_seconds": 4215,
+      "end_seconds": 4525,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "アイネクライネ",
+      "title_canonical": "アイネクライネ",
+      "original_artist": "米津玄師",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_acdcf15790",
+      "start_seconds": 4529,
+      "end_seconds": 4895,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "スパークル",
+      "title_canonical": "スパークル",
+      "original_artist": "RADWIMPS",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 17,
+      "song_id": "song_fa117a487d",
+      "start_seconds": 4914,
+      "end_seconds": 5264,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "なんでもないや",
+      "title_canonical": "なんでもないや",
+      "original_artist": "RADWIMPS",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 18,
+      "song_id": "song_9a936a5f68",
+      "start_seconds": 5281,
+      "end_seconds": 5539,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "有心論",
+      "title_canonical": "有心論",
+      "original_artist": "RADWIMPS",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 414,
+      "title_zh_tw": "開場與首張專輯宣傳試聽",
+      "summary_zh_tw": "開播待機畫面先播放首張個人專輯試聽組曲，隨後桃鈴音音正式登場向觀眾打招呼，聊起久違開唱並挑戰時下流行新曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 618,
+      "end_seconds": 690,
+      "title_zh_tw": "歌單方向調整與催眠歌回宣言",
+      "summary_zh_tw": "唱完充滿活力的開場曲後笑說這首還無法讓人入睡，決定轉向輕柔抒情曲路線。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1262,
+      "end_seconds": 1347,
+      "title_zh_tw": "會員贈禮致謝與選曲閒聊",
+      "summary_zh_tw": "感謝觀眾贈送頻道會員資格，並和聊天室討論接下來的抒情歌單方向。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 2120,
+      "end_seconds": 2180,
+      "title_zh_tw": "尋找抒情鋼琴曲與觀眾互動",
+      "summary_zh_tw": "在幾首節奏較快的懷舊曲目後，重新搜尋更能讓人放鬆入眠的鋼琴抒情歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 2858,
+      "end_seconds": 2915,
+      "title_zh_tw": "懷舊 Vocaloid 抒情曲回憶",
+      "summary_zh_tw": "唱完經典名曲後與觀眾笑談過往常聽的 Vocaloid 抒情作品，繼續挑選適合助眠的曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 4194,
+      "end_seconds": 4215,
+      "title_zh_tw": "熱血曲後切換抒情連發",
+      "summary_zh_tw": "唱完節奏明快的動畫曲後順勢將氣氛轉回沉靜抒情，預告接下來一連串溫柔曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 5539,
+      "end_seconds": 5768,
+      "title_zh_tw": "結尾談話與晚安道別",
+      "summary_zh_tw": "演唱完壓軸曲目後感謝觀眾整晚陪伴，讀取超級留言與會員支持訊息並向大家道晚安結束直播。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w1-b010",
+  "source_generated_at": "2026-12-13T17:44:22Z"
+}

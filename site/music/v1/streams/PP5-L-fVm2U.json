@@ -1,0 +1,246 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "PP5-L-fVm2U",
+  "channel_id": "UCtyWhCj3AqKh2dXctLkDtng",
+  "channel_name": "Ichijou Ririka",
+  "group": "DEV_IS",
+  "member_status": "active",
+  "title": "【#一条莉々華3周年】歌うよ🎵一緒に3周年を迎えてくれたら嬉しいな【hololive ReGLOSS】",
+  "published_at": "2026-09-08T15:42:35Z",
+  "duration_seconds": 4033,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Ichijou Ririka"
+  ],
+  "stream_summary_zh_tw": "一条莉々華為迎接出道三週年舉辦的跨日紀念歌枠。前半段接連演唱《コネクト》、《again》、《ライオン》與《残酷な天使のテーゼ》等經典動畫名曲，並在跨入零點三週年瞬間獻唱 ReGLOSS 團體曲《フィーリングラデーション》；後半段宣布粉絲「見習生」吉祥物設計企劃與第三首原創曲製作消息後，繼續帶來《１・２・３》、《ブルーバード》、《God knows...》與《創聖のアクエリオン》，最後以安可曲《変わらないもの》感性收尾。",
+  "track_count": 10,
+  "playable_track_count": 10,
+  "talk_chapter_count": 7,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_a3bffa7d2a",
+      "start_seconds": 274,
+      "end_seconds": 540,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "コネクト",
+      "title_canonical": "コネクト",
+      "original_artist": "ClariS",
+      "singers": [
+        "Ichijou Ririka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_ae30dac9cf",
+      "start_seconds": 644,
+      "end_seconds": 893,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "again",
+      "title_canonical": "again",
+      "original_artist": "YUI",
+      "singers": [
+        "Ichijou Ririka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_cad69e2d32",
+      "start_seconds": 981,
+      "end_seconds": 1281,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ライオン",
+      "title_canonical": "ライオン",
+      "original_artist": "May'n / 中島愛",
+      "singers": [
+        "Ichijou Ririka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_be9132c6fa",
+      "start_seconds": 1398,
+      "end_seconds": 1659,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "残酷な天使のテーゼ",
+      "title_canonical": "残酷な天使のテーゼ",
+      "original_artist": "高橋洋子",
+      "singers": [
+        "Ichijou Ririka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_56aa5a31f1",
+      "start_seconds": 1704,
+      "end_seconds": 1931,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "フィーリングラデーション",
+      "title_canonical": "フィーリングラデーション",
+      "original_artist": "ReGLOSS",
+      "singers": [
+        "Ichijou Ririka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_170aae5c03",
+      "start_seconds": 2210,
+      "end_seconds": 2504,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "1・2・3",
+      "title_canonical": "１・２・３",
+      "original_artist": "After the Rain",
+      "singers": [
+        "Ichijou Ririka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_20e2fe7f10",
+      "start_seconds": 2566,
+      "end_seconds": 2784,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ブルーバード",
+      "title_canonical": "ブルーバード",
+      "original_artist": "いきものがかり",
+      "singers": [
+        "Ichijou Ririka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_3988f2361b",
+      "start_seconds": 2839,
+      "end_seconds": 3118,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "God knows",
+      "title_canonical": "God knows...",
+      "original_artist": "涼宮ハルヒ (CV. 平野綾)",
+      "singers": [
+        "Ichijou Ririka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_89655055d1",
+      "start_seconds": 3205,
+      "end_seconds": 3496,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "創聖のアクエリオン",
+      "title_canonical": "創聖のアクエリオン",
+      "original_artist": "AKINO",
+      "singers": [
+        "Ichijou Ririka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_155181613d",
+      "start_seconds": 3628,
+      "end_seconds": 3911,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "変わらないもの",
+      "title_canonical": "変わらないもの",
+      "original_artist": "奥華子",
+      "singers": [
+        "Ichijou Ririka"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 274,
+      "title_zh_tw": "三週年倒數歌枠開場與器材調整",
+      "summary_zh_tw": "以「可愛、積極、天才」招牌問候開場，笑稱差點習慣性喊出舊企劃名稱，並介紹畫面上的愛心應援螢光棒特效與 3D 幀率狀況，預告本次將以動畫歌曲為主軸。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 540,
+      "end_seconds": 644,
+      "title_zh_tw": "畫面流暢度討論與頻道訂閱衝刺",
+      "summary_zh_tw": "討論 3D 與 Live2D 畫面的流暢度差異，並提到頻道訂閱即將突破 75 萬人，呼籲觀眾順手訂閱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 893,
+      "end_seconds": 981,
+      "title_zh_tw": "對歌唱的自信轉變與感謝",
+      "summary_zh_tw": "收到滿屏彈幕稱讚後表示，過去曾對唱歌與跳舞缺乏自信，但在迎接三週年之際收到大家滿滿的溫柔與支持，如今已能開心地享受歌唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1281,
+      "end_seconds": 1398,
+      "title_zh_tw": "歌枠許願與跨日倒數前最後一首",
+      "summary_zh_tw": "感謝觀眾送出禮物並表示日常舞蹈訓練讓體力提升不少，也提到只要大家多許願就會更常開歌枠，接著準備唱出午夜零點前的最後一首曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 1931,
+      "end_seconds": 2210,
+      "title_zh_tw": "三週年企劃告知：見習生吉祥物與原創曲",
+      "summary_zh_tw": "分享迎接三週年的感想，並公開明日直播縮圖，正式宣布啟動粉絲「見習生」吉祥物設計企劃，同時預告第三首原創曲正在製作中。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 3496,
+      "end_seconds": 3628,
+      "title_zh_tw": "三週年感言與 ReGLOSS 團體直播預告",
+      "summary_zh_tw": "感性表示無論外在環境或企劃名稱如何變化，與大家心靈相連的部分永遠不變；並提醒明日吉祥物企劃及週六 ReGLOSS 直播將有令人開心的消息。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 3911,
+      "end_seconds": 4032,
+      "title_zh_tw": "安可謝幕與會員限定歌枠預告",
+      "summary_zh_tw": "感謝大家陪伴迎接三週年並約定未來會繼續開歌枠，預告下次想舉辦會員限定歌枠挑戰新曲，最後推薦當日與螺鈿的合作配信並道晚安關台。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w1-b006",
+  "source_generated_at": "2026-12-13T17:02:47Z"
+}

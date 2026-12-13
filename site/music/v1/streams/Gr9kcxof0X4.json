@@ -1,0 +1,214 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "Gr9kcxof0X4",
+  "channel_id": "UCTvHWSfBZgtxE4sILOaurIQ",
+  "channel_name": "Vestia Zeta",
+  "group": "ID",
+  "member_status": "active",
+  "title": "【3D LIVE】Dance The Night Away! ♪【#ZETA3DLIVE2026】",
+  "published_at": "2026-11-07T15:04:13Z",
+  "duration_seconds": 3381,
+  "category": "3d_live",
+  "type_bucket": "3d_live",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "{'name': 'Vestia Zeta', 'role': 'host'}"
+  ],
+  "stream_summary_zh_tw": "Vestia Zeta 2026 年 3D 生日紀念演唱會《Dance The Night Away!》。以未來感十足的全新原創曲〈Zero Gravity〉揭開序幕，接連首次 3D 演唱〈CLOSE(R)〉、〈Love Mission〉與 K-Pop 風格新曲〈RADIO:ON〉等多首原創作品，並翻唱〈偽顔〉、〈DISCOTHEQUE〉、〈愛猫〉與印尼語名曲〈Pandangan Pertama〉，中段同步發表 2026 生日周邊與首張 EP《V-Z》發行消息，最後以〈You're Mine〉Live Band 改編版劃下句點。",
+  "track_count": 9,
+  "playable_track_count": 9,
+  "talk_chapter_count": 5,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_4049e84793",
+      "start_seconds": 169,
+      "end_seconds": 392,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Zero Gravity",
+      "title_canonical": "Zero Gravity",
+      "original_artist": "Vestia Zeta",
+      "singers": [
+        "Vestia Zeta"
+      ],
+      "version_note": "新原創曲初公開",
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_727c6f487c",
+      "start_seconds": 598,
+      "end_seconds": 735,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "CLOSE(R)",
+      "title_canonical": "CLOSE(R)",
+      "original_artist": "Vestia Zeta",
+      "singers": [
+        "Vestia Zeta"
+      ],
+      "version_note": "首次 3D 演出",
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_707ebe20af",
+      "start_seconds": 765,
+      "end_seconds": 930,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Love Mission",
+      "title_canonical": "Love Mission",
+      "original_artist": "Vestia Zeta",
+      "singers": [
+        "Vestia Zeta"
+      ],
+      "version_note": "首次 3D 演出",
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_16388d3c91",
+      "start_seconds": 968,
+      "end_seconds": 1190,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "偽顔",
+      "title_canonical": "偽顔",
+      "original_artist": "yama",
+      "singers": [
+        "Vestia Zeta"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_701172b95d",
+      "start_seconds": 1214,
+      "end_seconds": 1570,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "DISCOTHEQUE",
+      "title_canonical": "DISCOTHEQUE",
+      "original_artist": "水樹奈々",
+      "singers": [
+        "Vestia Zeta"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_520ad96cfb",
+      "start_seconds": 1785,
+      "end_seconds": 1985,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "RADIO:ON",
+      "title_canonical": "RADIO:ON",
+      "original_artist": "Vestia Zeta",
+      "singers": [
+        "Vestia Zeta"
+      ],
+      "version_note": "未發行新原創曲初公開",
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_5d580aa519",
+      "start_seconds": 2009,
+      "end_seconds": 2150,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "愛猫",
+      "title_canonical": "愛猫",
+      "original_artist": "biz × ZERA feat. LOLUET",
+      "singers": [
+        "Vestia Zeta"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_7767d9b11e",
+      "start_seconds": 2691,
+      "end_seconds": 2937,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Pandangan Pertama",
+      "title_canonical": "Pandangan Pertama",
+      "original_artist": "RAN",
+      "singers": [
+        "Vestia Zeta"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_07a98d1863",
+      "start_seconds": 3042,
+      "end_seconds": 3255,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "You're Mine",
+      "title_canonical": "You're Mine",
+      "original_artist": "Vestia Zeta",
+      "singers": [
+        "Vestia Zeta"
+      ],
+      "version_note": "Live Band Remix",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 169,
+      "title_zh_tw": "開場與舞台倒數",
+      "summary_zh_tw": "3D 生日演唱會正式開場。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 392,
+      "end_seconds": 598,
+      "title_zh_tw": "MC1：新原創曲〈Zero Gravity〉介紹",
+      "summary_zh_tw": "向觀眾問候並介紹開場的未來感新原創曲〈Zero Gravity〉與本次主題標籤。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1570,
+      "end_seconds": 1785,
+      "title_zh_tw": "MC2：原創曲初 3D 演出與〈RADIO:ON〉預告",
+      "summary_zh_tw": "分享首次在 3D 舞台演唱〈CLOSE(R)〉與〈Love Mission〉的感想，並預告由韓國製作團隊打造的夏日新曲〈RADIO:ON〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 2150,
+      "end_seconds": 2691,
+      "title_zh_tw": "2026 生日周邊與首張 EP《V-Z》重大告知",
+      "summary_zh_tw": "公開誕生日紀念服飾、鑰匙圈、玩偶與毛帽等周邊，並正式宣布 11 月 8 日發行收錄本場多首原創曲的首張個人 EP《V-Z》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 3255,
+      "end_seconds": 3381,
+      "title_zh_tw": "結尾感言",
+      "summary_zh_tw": "演唱首支原創曲〈You're Mine〉Live Band 版後向觀眾道謝並結束演出。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w1-b002",
+  "source_generated_at": "2026-12-13T16:55:00Z"
+}

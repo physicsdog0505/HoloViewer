@@ -1,0 +1,214 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "4Fr59rRo_sw",
+  "channel_id": "UCDqI2jOz0weumE8s7paEk6g",
+  "channel_name": "Robocosan",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【 歌枠】NO29.7月…夏だあああああ！！！でも蒸し熱いからチル曲ウタオ💜 ろぼめろでぃ～ RBmelody 🎶 【ホロライブ/ ロボ子さん #ろぼめろでぃ】",
+  "published_at": "2026-07-05T04:45:32Z",
+  "duration_seconds": 5516,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "ロボ子さん"
+  ],
+  "stream_summary_zh_tw": "ロボ子さん第 29 回定期歌枠「ろぼめろでぃ～」，以七月夏夜的「Chill」曲風為主題，上半場連唱五首西野カナ經典戀愛歌曲，後半場則穿插動漫與 Vocaloid 曲目，並在曲間暢聊豆腐料理、信用卡扣款謎團、日本漫畫《HUNTER×HUNTER》與《朱音落語》以及古典落語《壽限無》等日常話題。",
+  "track_count": 8,
+  "playable_track_count": 8,
+  "talk_chapter_count": 7,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_ed8eb989ca",
+      "start_seconds": 1566,
+      "end_seconds": 1888,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "もっと…",
+      "title_canonical": "もっと…",
+      "original_artist": "西野カナ",
+      "singers": [
+        "ロボ子さん"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_2a5c867c50",
+      "start_seconds": 1963,
+      "end_seconds": 2085,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "会いたくて 会いたくて",
+      "title_canonical": "会いたくて 会いたくて",
+      "original_artist": "西野カナ",
+      "singers": [
+        "ロボ子さん"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_b5f70e6b2c",
+      "start_seconds": 2361,
+      "end_seconds": 2580,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Darling",
+      "title_canonical": "Darling",
+      "original_artist": "西野カナ",
+      "singers": [
+        "ロボ子さん"
+      ],
+      "version_note": "氣音唱腔嘗試",
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_7b23b2cb51",
+      "start_seconds": 2664,
+      "end_seconds": 2900,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "トリセツ",
+      "title_canonical": "トリセツ",
+      "original_artist": "西野カナ",
+      "singers": [
+        "ロボ子さん"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_0f72fa3dd9",
+      "start_seconds": 3066,
+      "end_seconds": 3283,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "No.1",
+      "title_canonical": "No.1",
+      "original_artist": "西野カナ",
+      "singers": [
+        "ロボ子さん"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_a3dd6f93de",
+      "start_seconds": 3851,
+      "end_seconds": 4064,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ウィーアー！",
+      "title_canonical": "ウィーアー！",
+      "original_artist": "きただにひろし",
+      "singers": [
+        "ロボ子さん"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_69fc97dfe8",
+      "start_seconds": 4245,
+      "end_seconds": 4448,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "HANAJI",
+      "title_canonical": "HANAJI",
+      "original_artist": "小林ゆう",
+      "singers": [
+        "ロボ子さん"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_40ac90bc0f",
+      "start_seconds": 4554,
+      "end_seconds": 4804,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "夜撫でるメノウ",
+      "title_canonical": "夜撫でるメノウ",
+      "original_artist": "Ayase",
+      "singers": [
+        "ロボ子さん"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 205,
+      "end_seconds": 1555,
+      "title_zh_tw": "開場雜談、信用卡謎團與豆腐料理分享",
+      "summary_zh_tw": "ロボ子さん測試麥克風距離並分享隨行杯與吸管的使用習慣，談及與 AZKi 合唱〈あがっぺ〉及《革命デュアリズム》突破 150 萬次播放的喜悅；接著聊到樂天卡出現不明 650 日圓扣款、過去瓦斯停供時去錢湯泡澡的回憶，以及最近用打蛋器成功製作豆腐磯邊燒的心得。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 2091,
+      "end_seconds": 2355,
+      "title_zh_tw": "唱腔檢討與昨日麻將對局回顧",
+      "summary_zh_tw": "檢討〈会いたくて 会いたくて〉沒把握的段落後，回顧前一天參加麻將聯動時一直鳴牌（碰）把歌衣メイカ弄得心態動搖的趣事。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 2905,
+      "end_seconds": 3060,
+      "title_zh_tw": "踏步機運動與愛貓チャチャ的爭寵日常",
+      "summary_zh_tw": "分享開台時會把踏步機放在腳邊做有氧運動，並笑稱只要沒收起來，愛貓チャチャ就會對佔據牠睡覺位置的踏步機生氣。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 3285,
+      "end_seconds": 3843,
+      "title_zh_tw": "《HUNTER×HUNTER》最新卷與《朱音落語》漫談",
+      "summary_zh_tw": "抱怨《HUNTER×HUNTER》最新單行本王子繼承戰登場人物過多、劇情複雜到得重看前兩卷；隨後大力推薦 Jump 落語漫畫《朱音落語》及《航海王》最新進度。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 4070,
+      "end_seconds": 4235,
+      "title_zh_tw": "《航海王》角色相性與不擅長碳酸飲料",
+      "summary_zh_tw": "笑稱身為機器人的自己若對上磁鐵果實能力者基德絕對會慘敗，並希望由貝加龐克幫忙改造，但因為討厭喝碳酸飲料而無法使用可樂當動力。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 4455,
+      "end_seconds": 4548,
+      "title_zh_tw": "「Chill 曲」定義與觀眾點歌",
+      "summary_zh_tw": "唱完〈HANAJI〉後與觀眾開玩笑討論什麼才算 Chill 曲，並挑選聊天室推薦的懷舊曲目準備開唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 4828,
+      "end_seconds": 5511,
+      "title_zh_tw": "落語《壽限無》段子、感謝禮物與收尾",
+      "summary_zh_tw": "背誦落語《壽限無》並佩服儒烏風亭螺鈿記台詞與說書的功力，最後逐一唸出禮物與新加入會員名單，宣傳首張專輯《Jewel Memory》後結束直播。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w1-b009",
+  "source_generated_at": "2026-12-13T17:45:00Z"
+}

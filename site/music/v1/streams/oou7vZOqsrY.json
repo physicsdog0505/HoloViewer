@@ -1,0 +1,310 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "oou7vZOqsrY",
+  "channel_id": "UCGzTVXqMQHa4AgJVJIVvtDQ",
+  "channel_name": "Kikirara Vivi",
+  "group": "DEV_IS",
+  "member_status": "active",
+  "title": "【 縦型歌枠 】777,777人目指せ！！【 #綺々羅々ヴィヴィ #hololive  #FLOWGLOW】",
+  "published_at": "2026-12-05T06:13:06Z",
+  "duration_seconds": 9880,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Kikirara Vivi"
+  ],
+  "stream_summary_zh_tw": "綺綺羅羅薇薇（Kikirara Vivi）於 2026 年 12 月 5 日清晨臨時舉行的直式歌回，以「目標 777,777 人訂閱」為主題，全長約 164.5 分鐘。直播中即興挑選演唱了 15 首橫跨偶像、動畫與搖滾領域的日語歌曲，包括 Perfume、KANA-BOON、乃木坂46、Eve × suis、NANA starring MIKA NAKASHIMA、miwa、フジファブリック（suis 翻唱版編曲）、松浦亜弥、HANA、SPYAIR 與 Buono! 等作品，期間也有〈バラライカ〉、〈明日も〉、〈あの子コンプレックス〉等即時挑戰但未唱完的有趣插曲；曲間與後半段穿插了面試「特大打嗝」秘辛、生誕祭選曲幕後、Minecraft 烏龍事件與近半小時的超級留言感謝，展現自然親和且充滿活力的歌回氛圍。",
+  "track_count": 15,
+  "playable_track_count": 15,
+  "talk_chapter_count": 5,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_3dd66696c9",
+      "start_seconds": 775,
+      "end_seconds": 1037,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ねぇ",
+      "title_canonical": "ねぇ",
+      "original_artist": "Perfume",
+      "singers": [
+        "Kikirara Vivi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_065e4a0b09",
+      "start_seconds": 1611,
+      "end_seconds": 1871,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ないものねだり",
+      "title_canonical": "ないものねだり",
+      "original_artist": "KANA-BOON",
+      "singers": [
+        "Kikirara Vivi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_94f805faf2",
+      "start_seconds": 2081,
+      "end_seconds": 2333,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "制服のマネキン",
+      "title_canonical": "制服のマネキン",
+      "original_artist": "乃木坂46",
+      "singers": [
+        "Kikirara Vivi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_1a2ebba8f2",
+      "start_seconds": 2453,
+      "end_seconds": 2718,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "帰り道は遠回りしたくなる",
+      "title_canonical": "帰り道は遠回りしたくなる",
+      "original_artist": "乃木坂46",
+      "singers": [
+        "Kikirara Vivi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_f8d7c3a741",
+      "start_seconds": 3161,
+      "end_seconds": 3264,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "平行線",
+      "title_canonical": "平行線",
+      "original_artist": "Eve × suis from ヨルシカ",
+      "singers": [
+        "Kikirara Vivi"
+      ],
+      "version_note": "短版（TV／一部）伴奏",
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_b155433617",
+      "start_seconds": 3400,
+      "end_seconds": 3479,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "バラライカ",
+      "title_canonical": "バラライカ",
+      "original_artist": "月島きらり starring 久住小春 (モーニング娘。)",
+      "singers": [
+        "Kikirara Vivi"
+      ],
+      "version_note": "途中斷念（未唱完）",
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_3220631da0",
+      "start_seconds": 3541,
+      "end_seconds": 3810,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "GLAMOROUS SKY",
+      "title_canonical": "GLAMOROUS SKY",
+      "original_artist": "NANA starring MIKA NAKASHIMA",
+      "singers": [
+        "Kikirara Vivi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_f8d69f96bc",
+      "start_seconds": 3922,
+      "end_seconds": 4050,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "明日も",
+      "title_canonical": "明日も",
+      "original_artist": "SHISHAMO",
+      "singers": [
+        "Kikirara Vivi"
+      ],
+      "version_note": "途中斷念（未唱完）",
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_94e5f668d8",
+      "start_seconds": 4131,
+      "end_seconds": 4381,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ChAngE",
+      "title_canonical": "ChAngE",
+      "original_artist": "miwa",
+      "singers": [
+        "Kikirara Vivi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_09726ad206",
+      "start_seconds": 5498,
+      "end_seconds": 5773,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "若者のすべて",
+      "title_canonical": "若者のすべて",
+      "original_artist": "フジファブリック",
+      "singers": [
+        "Kikirara Vivi"
+      ],
+      "version_note": "suis from ヨルシカ翻唱版編曲（原唱：フジファブリック）",
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_b222c5377b",
+      "start_seconds": 5999,
+      "end_seconds": 6254,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "♡桃色片想い♡",
+      "title_canonical": "♡桃色片想い♡",
+      "original_artist": "松浦亜弥",
+      "singers": [
+        "Kikirara Vivi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_e2415eaebb",
+      "start_seconds": 6347,
+      "end_seconds": 6442,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "あの子コンプレックス",
+      "title_canonical": "あの子コンプレックス",
+      "original_artist": "=LOVE",
+      "singers": [
+        "Kikirara Vivi"
+      ],
+      "version_note": "途中斷念（僅唱副歌，未唱完）",
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_0e56577d9b",
+      "start_seconds": 6623,
+      "end_seconds": 6827,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Blue Jeans",
+      "title_canonical": "Blue Jeans",
+      "original_artist": "HANA",
+      "singers": [
+        "Kikirara Vivi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_2367c6bf2b",
+      "start_seconds": 7115,
+      "end_seconds": 7305,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "サムライハート (Some Like It Hot!!)",
+      "title_canonical": "サムライハート (Some Like It Hot!!)",
+      "original_artist": "SPYAIR",
+      "singers": [
+        "Kikirara Vivi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_ed26a02772",
+      "start_seconds": 7854,
+      "end_seconds": 8059,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "初恋サイダー",
+      "title_canonical": "初恋サイダー",
+      "original_artist": "Buono!",
+      "singers": [
+        "Kikirara Vivi"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 774,
+      "title_zh_tw": "開場寒暄與「77億人」縮圖數字烏龍雜談",
+      "summary_zh_tw": "綺綺羅羅薇薇剛睡醒便臨時開啟直式歌回，笑談因倉促製作縮圖而誤植數字、乾脆順勢喊出「77億人耐久／全人類ビビット化計畫」的玩笑，並算起要幫 77 億人簽名得花數百年、只能跟大家一起長命百歲的趣事。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 2719,
+      "end_seconds": 3160,
+      "title_zh_tw": "碳酸飲料與面試「特大打嗝」趣談",
+      "summary_zh_tw": "聊到唱卡拉OK時點碳酸飲料邊喝邊唱容易打嗝，進而回顧日前請おかゆ前輩挑戰喝完碳酸後忍住打嗝自我介紹的無茶振，還自曝當初面試時正是憑藉這招「特大打嗝」讓公司留下深刻印象、順利進入 hololive 的爆笑往事。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 4382,
+      "end_seconds": 5497,
+      "title_zh_tw": "生誕祭選曲幕後與 Minecraft 誤會趣事",
+      "summary_zh_tw": "分享生誕祭時的選曲考量（在〈ChAngE〉、SCANDAL 與 LiSA 歌曲間抉擇並避開重複曲目）以及與佩克拉合作〈お願いダーリン〉的幕後故事；接著聊起從精華入坑的新觀眾，並重溫日前在 Minecraft 把あずき前輩誤認成偷車賊而開槍的烏龍事件。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 7306,
+      "end_seconds": 7853,
+      "title_zh_tw": "銀魂入坑契機與個人曲登上卡拉OK",
+      "summary_zh_tw": "聊到《銀魂》是自己第一部認真看完的動畫，分享最喜愛沖田總悟與三葉篇、以及從《假面騎士電王》龍塔羅斯時期就非常欣賞聲優鈴村健一；隨後也提到自己的個人曲已登上 JOYSOUND 與 DAM 卡拉OK 的喜悅。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 8060,
+      "end_seconds": 9870,
+      "title_zh_tw": "超級留言感謝時間與可愛道別",
+      "summary_zh_tw": "進入長達近半小時的超級留言感謝時段，逐一唸出觀眾的應援訊息並幽默互動，包含開玩笑把〈初恋サイダー〉歌詞送出的吻與「浪漫」都收回來，最後預告晚上可能再開台並以撒嬌可愛的語氣向觀眾道別。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w1-b001",
+  "source_generated_at": "2026-12-13T16:46:34Z"
+}

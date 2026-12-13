@@ -1,0 +1,237 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "MJCaRfxx8Uk",
+  "channel_id": "UCDqI2jOz0weumE8s7paEk6g",
+  "channel_name": "Robocosan",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【 ３Dカラオケ】お子様バッテリー１周年記念にカラオケき～たよ💝 二人っきりだね💙❤【ホロライブ/ ＃お子様バッテリー】",
+  "published_at": "2026-06-25T03:39:35Z",
+  "duration_seconds": 3644,
+  "category": "3d_live",
+  "type_bucket": "3d_live",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Robocosan",
+    "Mizumiya Su"
+  ],
+  "stream_summary_zh_tw": "ロボ子さん與水宮枢（組合「お子様バッテリー」）結成一週年紀念 3D 卡拉 OK 直播，兩人在裝飾成週年派對風格的 3D 卡拉 OK 包廂中輪流與合唱多首流行金曲、動畫歌曲與 Vocaloid 名曲，期間穿插柔軟度挑戰、一週年回憶閒聊及雙方生日周邊宣傳。",
+  "track_count": 9,
+  "playable_track_count": 9,
+  "talk_chapter_count": 7,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_3702a94df5",
+      "start_seconds": 136,
+      "end_seconds": 185,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "リルビ",
+      "title_canonical": "リルビ",
+      "original_artist": "ロボ子さん",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": "Opening / Original Song",
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_ab5df6e50f",
+      "start_seconds": 385,
+      "end_seconds": 617,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "気まぐれロマンティック",
+      "title_canonical": "気まぐれロマンティック",
+      "original_artist": "いきものがかり",
+      "singers": [
+        "Robocosan",
+        "Mizumiya Su"
+      ],
+      "version_note": "3D Karaoke Cover",
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_3a284d44f7",
+      "start_seconds": 740,
+      "end_seconds": 995,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Fantastic future",
+      "title_canonical": "Fantastic future",
+      "original_artist": "田村ゆかり",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": "3D Karaoke Cover",
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_bdc1cb6def",
+      "start_seconds": 1061,
+      "end_seconds": 1240,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "UNDEAD",
+      "title_canonical": "UNDEAD",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Mizumiya Su"
+      ],
+      "version_note": "3D Karaoke Cover",
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_70a48e9bc6",
+      "start_seconds": 1435,
+      "end_seconds": 1590,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "鬼ノ宴",
+      "title_canonical": "鬼ノ宴",
+      "original_artist": "友成空",
+      "singers": [
+        "Robocosan",
+        "Mizumiya Su"
+      ],
+      "version_note": "3D Karaoke Cover",
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_ccf5f48ab8",
+      "start_seconds": 1955,
+      "end_seconds": 2190,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ハッピーウェディング前ソング",
+      "title_canonical": "ハッピーウェディング前ソング",
+      "original_artist": "ヤバイTシャツ屋さん",
+      "singers": [
+        "Robocosan",
+        "Mizumiya Su"
+      ],
+      "version_note": "3D Karaoke Cover",
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_f8df3a45a1",
+      "start_seconds": 2410,
+      "end_seconds": 2694,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Shiny Smily Story",
+      "title_canonical": "Shiny Smily Story",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "Robocosan",
+        "Mizumiya Su"
+      ],
+      "version_note": "3D Karaoke Cover (含 Take 2 重唱)",
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_eeedef304a",
+      "start_seconds": 2841,
+      "end_seconds": 3038,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ヒバナ",
+      "title_canonical": "ヒバナ",
+      "original_artist": "DECO*27",
+      "singers": [
+        "Robocosan",
+        "Mizumiya Su"
+      ],
+      "version_note": "3D Karaoke Cover",
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_b06c9f7e22",
+      "start_seconds": 3135,
+      "end_seconds": 3362,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "少女レイ",
+      "title_canonical": "少女レイ",
+      "original_artist": "みきとP",
+      "singers": [
+        "Robocosan",
+        "Mizumiya Su"
+      ],
+      "version_note": "3D Karaoke Cover",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 202,
+      "end_seconds": 375,
+      "title_zh_tw": "開場問候與一週年紀念包廂介紹",
+      "summary_zh_tw": "ロボ子さん與水宮枢登場慶祝「お子様バッテリー」一週年，展示特別布置的卡拉 OK 包廂、粉絲繪製 LOGO 與糖果造型麥克風。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 620,
+      "end_seconds": 735,
+      "title_zh_tw": "觀眾留言互動與獨唱選曲討論",
+      "summary_zh_tw": "兩人與聊天室互動吐槽「帶孫子唱卡拉 OK」的留言，接著決定各自挑戰平時較少演唱的可愛偶像曲風與高難度快歌。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1244,
+      "end_seconds": 1430,
+      "title_zh_tw": "演唱感想與猜拳決定先後順序",
+      "summary_zh_tw": "聊到各自錄製翻唱曲的心得後，兩人透過猜拳決定下一首合唱曲的開頭順序。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1593,
+      "end_seconds": 1950,
+      "title_zh_tw": "柔軟度挑戰與手勢愛心互動",
+      "summary_zh_tw": "水宮枢與ロボ子さん在包廂內挑戰壓腿拉筋測試柔軟度，並一起比出愛心手勢與展示糖果麥克風特效。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 2192,
+      "end_seconds": 2405,
+      "title_zh_tw": "一週年回顧與私下聚會趣事",
+      "summary_zh_tw": "兩人回顧從首次在 hololive Fes 相遇至今的一週年點滴，分享每月相約吃飯及看 LOVOT 療癒機器人的日常。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 2695,
+      "end_seconds": 2840,
+      "title_zh_tw": "休息喝水與下首曲目英文歌詞討論",
+      "summary_zh_tw": "唱完 hololive 代表曲後稍作休息，討論下一首歌曲中的英文歌詞讀音與手勢動作。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 3363,
+      "end_seconds": 3530,
+      "title_zh_tw": "生日紀念周邊宣傳與結尾致謝",
+      "summary_zh_tw": "宣傳水宮枢與ロボ子さん各自的生日紀念周邊商品與原創曲，感謝觀眾陪伴度過一週年紀念直播並道別。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w1-b009",
+  "source_generated_at": "2026-12-13T17:45:29Z"
+}

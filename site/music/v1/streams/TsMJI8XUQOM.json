@@ -1,0 +1,398 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "TsMJI8XUQOM",
+  "channel_id": "UCAoy6rzhSf4ydcYjJw3WoVg",
+  "channel_name": "Airani Iofifteen",
+  "group": "ID",
+  "member_status": "active",
+  "title": "September Karaoke!",
+  "published_at": "2026-09-06T19:35:31Z",
+  "duration_seconds": 6925,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Airani Iofifteen"
+  ],
+  "stream_summary_zh_tw": "Airani Iofifteen 的九月歌回直播，從剛睡醒的輕鬆氛圍開場，曲目橫跨《哈姆太郎》、《哆啦A夢》、《櫻桃小丸子》與《BLEACH 死神》等懷舊動畫歌曲，並穿插華語經典〈情非得已〉清唱、多首日語抒情與搖滾名曲、印尼流行曲〈Tiba-Tiba Cinta Datang〉，最後以兩首個人原創曲〈Here I am〉與〈Q&A=E | Kyawaii〉收尾，展現豐富的多語種演唱實力。",
+  "track_count": 19,
+  "playable_track_count": 19,
+  "talk_chapter_count": 8,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_a55f43588d",
+      "start_seconds": 307,
+      "end_seconds": 391,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ハム太郎とっとこうた",
+      "title_canonical": "ハム太郎とっとこうた",
+      "original_artist": "ハムちゃんず",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_18661816c9",
+      "start_seconds": 412,
+      "end_seconds": 587,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ドラえもんのうた",
+      "title_canonical": "ドラえもんのうた",
+      "original_artist": "大杉久美子 / 山野さと子",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_24ff5d285e",
+      "start_seconds": 650,
+      "end_seconds": 894,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "夢をかなえてドラえもん",
+      "title_canonical": "夢をかなえてドラえもん",
+      "original_artist": "mao",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_9d0cb8b328",
+      "start_seconds": 1066,
+      "end_seconds": 1262,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "おどるポンポコリン",
+      "title_canonical": "おどるポンポコリン",
+      "original_artist": "B.B.クィーンズ",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": "間奏穿插簡短聊天與笑聲後接續最後副歌",
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_14afc4f790",
+      "start_seconds": 1456,
+      "end_seconds": 1712,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ALONES",
+      "title_canonical": "ALONES",
+      "original_artist": "Aqua Timez",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": "原曲調演唱；開頭先清唱試音，間奏時稱讚歌詞優美並笑說伴奏有印尼噹嘟（Dangdut）感",
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_c020cff1a6",
+      "start_seconds": 1801,
+      "end_seconds": 1971,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "螺旋 - RASEN -",
+      "title_canonical": "螺旋 - RASEN -",
+      "original_artist": "9Lana",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": "中段暫停回應 Superchat 後接續演唱",
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_6900ce130f",
+      "start_seconds": 1975,
+      "end_seconds": 2276,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Life is Like a Boat",
+      "title_canonical": "Life is Like a Boat",
+      "original_artist": "Rie fu",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_def0f49036",
+      "start_seconds": 2406,
+      "end_seconds": 2483,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "情非得已",
+      "title_canonical": "情非得已",
+      "original_artist": "庾澄慶",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": "清唱（A cappella）演唱",
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_f8b5aa6e41",
+      "start_seconds": 2671,
+      "end_seconds": 2949,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "マリーゴールド",
+      "title_canonical": "マリーゴールド",
+      "original_artist": "あいみょん",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_4350d76e1d",
+      "start_seconds": 3108,
+      "end_seconds": 3391,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "365日の紙飛行機",
+      "title_canonical": "365日の紙飛行機",
+      "original_artist": "AKB48",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_f882dd8e87",
+      "start_seconds": 3529,
+      "end_seconds": 3789,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "それがあなたの幸せとしても",
+      "title_canonical": "それがあなたの幸せとしても",
+      "original_artist": "Heavenz",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_3c40681b67",
+      "start_seconds": 3860,
+      "end_seconds": 4081,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Departures 〜あなたにおくるアイの歌〜",
+      "title_canonical": "Departures 〜あなたにおくるアイの歌〜",
+      "original_artist": "EGOIST",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_6a5e5437a5",
+      "start_seconds": 4257,
+      "end_seconds": 4531,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Heartache",
+      "title_canonical": "Heartache",
+      "original_artist": "ONE OK ROCK",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_46c590aba7",
+      "start_seconds": 4620,
+      "end_seconds": 4911,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Wherever you are",
+      "title_canonical": "Wherever you are",
+      "original_artist": "ONE OK ROCK",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_3a1aa90be9",
+      "start_seconds": 5036,
+      "end_seconds": 5252,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Brave Shine",
+      "title_canonical": "Brave Shine",
+      "original_artist": "Aimer",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_0d547a2a67",
+      "start_seconds": 5286,
+      "end_seconds": 5468,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "モザイクロール",
+      "title_canonical": "モザイクロール",
+      "original_artist": "DECO*27",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 17,
+      "song_id": "song_c24f1a59ec",
+      "start_seconds": 5545,
+      "end_seconds": 5835,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Tiba-Tiba Cinta Datang",
+      "title_canonical": "Tiba-Tiba Cinta Datang",
+      "original_artist": "Maudy Ayunda",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": "中段穿插即興互動談話後重唱副歌段",
+      "clips": []
+    },
+    {
+      "track_index": 18,
+      "song_id": "song_c3373e22ef",
+      "start_seconds": 5925,
+      "end_seconds": 6113,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Here I am",
+      "title_canonical": "Here I am",
+      "original_artist": "Airani Iofifteen",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 19,
+      "song_id": "song_6813dc55c2",
+      "start_seconds": 6255,
+      "end_seconds": 6487,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Q&A=E | Kyawaii",
+      "title_canonical": "Q&A=E | Kyawaii",
+      "original_artist": "Airani Iofifteen",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 306,
+      "title_zh_tw": "開場問候與待機聊天",
+      "summary_zh_tw": "待機畫面結束後與觀眾打招呼，笑稱自己只睡了一兩小時還沒完全清醒，並即興清唱一小段〈September〉後決定先唱〈哈姆太郎〉熱身醒腦。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1263,
+      "end_seconds": 1455,
+      "title_zh_tw": "動畫歌曲點歌互動與試音",
+      "summary_zh_tw": "唱完〈おどるポンポコリン〉後與觀眾聊童年動畫曲目，接著選定《BLEACH 死神》片頭曲〈ALONES〉並先清唱試音。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 2277,
+      "end_seconds": 2405,
+      "title_zh_tw": "《BLEACH 死神》與《流星花園》回憶雜談",
+      "summary_zh_tw": "聊到印尼過去電視播出《BLEACH 死神》與《流星花園》的懷舊記憶，並自然帶出下一首清唱的中文經典歌曲〈情非得已〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 2484,
+      "end_seconds": 2670,
+      "title_zh_tw": "中文歌點歌與夏季曲風討論",
+      "summary_zh_tw": "清唱〈情非得已〉後又即興哼唱幾句〈你，好不好？〉並感謝華語觀眾的 Superchat，隨後決定接續演唱夏季代表日語流行曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 2950,
+      "end_seconds": 3107,
+      "title_zh_tw": "預告進入抒情歌段落",
+      "summary_zh_tw": "唱完〈マリーゴールド〉後感嘆夏天漸入尾聲，向觀眾預告接下來將切換至抒情曲風段落。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 4082,
+      "end_seconds": 4256,
+      "title_zh_tw": "直播時長確認與留檔說明",
+      "summary_zh_tw": "確認直播已進行約一小時十五分鐘，向觀眾說明本場英語歌曲比例不多因此會正常留檔，隨即準備演唱 ONE OK ROCK 的歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 4912,
+      "end_seconds": 5035,
+      "title_zh_tw": "點歌互動與即興清唱片段",
+      "summary_zh_tw": "唱完〈Wherever you are〉後與觀眾聊天，即興清唱一小段 7!!〈オレンジ〉與〈Brave Shine〉副歌，隨後正式進入〈Brave Shine〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 6488,
+      "end_seconds": 6925,
+      "title_zh_tw": "歌回結尾雜談與隔日連動預告",
+      "summary_zh_tw": "演唱原創曲收尾後與觀眾道別聊天，預告隔日 hololive ID 全員《Mechameleon》連動與新海洋地圖內容、祝賀 Anya 紀念日，最後溫馨結束直播。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w1-b006",
+  "source_generated_at": "2026-12-13T17:04:42Z"
+}

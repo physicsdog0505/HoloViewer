@@ -1,0 +1,246 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "xNCJnz0FQAc",
+  "channel_id": "UCp-5t9SrOQwXMU7iIjQfARg",
+  "channel_name": "Ookami Mio",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】ゆるーーーい夜の歌枠はこちらです【ホロライブ/大神ミオ】",
+  "published_at": "2026-07-24T14:41:22Z",
+  "duration_seconds": 5699,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Ookami Mio"
+  ],
+  "stream_summary_zh_tw": "本場為大神ミオ的輕鬆夜間歌回，因近期忙碌與線上健身後略感疲憊，決定以放鬆步調演唱十首抒情與夏季代表曲，包括《明日への手紙》、《夜に駆ける》、《君の知らない物語》與《スパークル》等。尾聲因無法直接重新導向至虎金妃笑虎的待機室，便熱情號召觀眾手動前往祝賀其生日歌回。",
+  "track_count": 10,
+  "playable_track_count": 10,
+  "talk_chapter_count": 7,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_69b4660e38",
+      "start_seconds": 464,
+      "end_seconds": 728,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "明日への手紙",
+      "title_canonical": "明日への手紙",
+      "original_artist": "手嶌葵",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": "Piano ver.",
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_5a2c63ecbb",
+      "start_seconds": 1024,
+      "end_seconds": 1280,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "夜に駆ける",
+      "title_canonical": "夜に駆ける",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_ba0359d16e",
+      "start_seconds": 1500,
+      "end_seconds": 1698,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ただ君に晴れ",
+      "title_canonical": "ただ君に晴れ",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_25c6c49a8c",
+      "start_seconds": 1868,
+      "end_seconds": 2130,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ドライフラワー",
+      "title_canonical": "ドライフラワー",
+      "original_artist": "優里",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_37aaa935f1",
+      "start_seconds": 2381,
+      "end_seconds": 2630,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "月のワルツ",
+      "title_canonical": "月のワルツ",
+      "original_artist": "諫山実生",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_48050c149b",
+      "start_seconds": 2986,
+      "end_seconds": 3320,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "君の知らない物語",
+      "title_canonical": "君の知らない物語",
+      "original_artist": "supercell",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_f978a508a1",
+      "start_seconds": 3593,
+      "end_seconds": 3845,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "炎",
+      "title_canonical": "炎",
+      "original_artist": "LiSA",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_fa2f74e440",
+      "start_seconds": 4034,
+      "end_seconds": 4320,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ひまわりの約束",
+      "title_canonical": "ひまわりの約束",
+      "original_artist": "秦基博",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": "Piano ver.",
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_acdcf15790",
+      "start_seconds": 4636,
+      "end_seconds": 5025,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "スパークル",
+      "title_canonical": "スパークル",
+      "original_artist": "RADWIMPS",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": "+5 key",
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_bef89f8baf",
+      "start_seconds": 5357,
+      "end_seconds": 5620,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Pretender",
+      "title_canonical": "Pretender",
+      "original_artist": "Official髭男dism",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 170,
+      "end_seconds": 440,
+      "title_zh_tw": "開場問候、鹽豆大福與線上健身",
+      "summary_zh_tw": "分享直播前吃了鹽豆大福補充糖分，以及白天參加線上健身訓練導致背部痠痛，決定開一場輕鬆歌回。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 755,
+      "end_seconds": 1015,
+      "title_zh_tw": "近期近況與 Hololive 手遊抽卡",
+      "summary_zh_tw": "聊到遊玩手遊抽卡的戰果與目標角色，並因腦袋放空而鬧出計算機率的可愛口誤。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1300,
+      "end_seconds": 1490,
+      "title_zh_tw": "錄音指導像在玩音遊般的體驗",
+      "summary_zh_tw": "分享近期密集錄製新歌時，依照製作人指示在歌詞本標記音準與呼吸點的感覺就像在玩節奏遊戲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 2190,
+      "end_seconds": 2360,
+      "title_zh_tw": "開車通勤時用 Spotify 聽歌的習慣",
+      "summary_zh_tw": "提到自己開車移動時會透過 Spotify 聽各種流行樂，接觸比以前更多的音樂。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 3440,
+      "end_seconds": 3570,
+      "title_zh_tw": "やなぎなぎ為原創曲錄製假唱的感動",
+      "summary_zh_tw": "回憶やなぎなぎ為自己製作原創曲《Little Pack》時，親自獻唱 Demo 帶來的震撼與感動。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 4400,
+      "end_seconds": 4615,
+      "title_zh_tw": "加州環球影城購入的《魔法壞女巫》聯名水壺",
+      "summary_zh_tw": "介紹在加州好萊塢環球影城買到的 Stanley 與《Wicked》葛琳達聯名粉色大水壺。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 5035,
+      "end_seconds": 5350,
+      "title_zh_tw": "準備導流前往虎金妃笑虎生日歌回",
+      "summary_zh_tw": "發現無法直接設定頻道重新導向，便請觀眾手動前往祝賀虎金妃笑虎生日並加唱《Pretender》。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w1-b008",
+  "source_generated_at": "2026-12-13T17:15:00Z"
+}

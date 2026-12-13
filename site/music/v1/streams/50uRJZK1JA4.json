@@ -1,0 +1,174 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "50uRJZK1JA4",
+  "channel_id": "UC9LSiN9hXI55svYEBrrK-tw",
+  "channel_name": "Isaki Riona",
+  "group": "DEV_IS",
+  "member_status": "active",
+  "title": "【縦型歌雑枠】お話多めのお歌枠🎤【ホロライブ DEV_IS 響咲リオナ】",
+  "published_at": "2026-07-01T11:52:17Z",
+  "duration_seconds": 4266,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "響咲リオナ"
+  ],
+  "stream_summary_zh_tw": "響咲リオナ的直式歌雜談直播（縦型歌雑枠），以輕鬆聊天為主軸，穿插演唱 6 首歌曲，包含兒歌與合唱曲、米津玄師〈アイネクライネ〉、為當天生日的 AZKi 獻唱生日歌，以及《節奏天國》經典曲目，並分享了在醫院 ATM 領錢忘記拿、愛貓叫醒賴床的自己等生活趣事。",
+  "track_count": 6,
+  "playable_track_count": 6,
+  "talk_chapter_count": 6,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_5220fb5704",
+      "start_seconds": 1336,
+      "end_seconds": 1593,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "アンパンマンのマーチ",
+      "title_canonical": "アンパンマンのマーチ",
+      "original_artist": "ドリーミング",
+      "singers": [
+        "響咲リオナ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_0cca048893",
+      "start_seconds": 1634,
+      "end_seconds": 1799,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "翼をください",
+      "title_canonical": "翼をください",
+      "original_artist": "赤い鳥",
+      "singers": [
+        "響咲リオナ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_69795bb98e",
+      "start_seconds": 1880,
+      "end_seconds": 2095,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "旅立ちの日に",
+      "title_canonical": "旅立ちの日に",
+      "original_artist": "坂本浩美・小嶋登",
+      "singers": [
+        "響咲リオナ"
+      ],
+      "version_note": "日本經典畢業合唱曲",
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_68269379c2",
+      "start_seconds": 2907,
+      "end_seconds": 3190,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "アイネクライネ",
+      "title_canonical": "アイネクライネ",
+      "original_artist": "米津玄師",
+      "singers": [
+        "響咲リオナ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_e8ec45f9b8",
+      "start_seconds": 3335,
+      "end_seconds": 3556,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Happy Birthday to you you",
+      "title_canonical": "Happy Birthday to you you",
+      "original_artist": "YUI",
+      "singers": [
+        "響咲リオナ"
+      ],
+      "version_note": "獻給當天生日的 AZKi",
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_23f1847084",
+      "start_seconds": 3802,
+      "end_seconds": 3935,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ドキッ！こういうのが恋なの？",
+      "title_canonical": "ドキッ！こういうのが恋なの？",
+      "original_artist": "えり～な（キャナァーリ倶楽部）",
+      "singers": [
+        "響咲リオナ"
+      ],
+      "version_note": "首次嘗試後於 01:03:22 重唱完整版",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 282,
+      "end_seconds": 1320,
+      "title_zh_tw": "開場問候、恐怖遊戲計畫、ATM 領錢烏龍與語音錄製",
+      "summary_zh_tw": "開場說明突發改開直式歌雜談的緣由與近期遊戲實況規劃（含兎田ぺこら贈送的恐怖遊戲）；分享當天去醫院時在 ATM 領了兩萬日圓卻沒拿鈔票就離開的驚險烏龍（所幸自動收回），並預告剛錄完極具「敗北女角」氛圍的新語音作品。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1805,
+      "end_seconds": 1875,
+      "title_zh_tw": "學生時期合唱曲回憶",
+      "summary_zh_tw": "聊到以前班上唱過的合唱曲，想起〈Believe〉與準備演唱〈旅立ちの日に〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 2108,
+      "end_seconds": 2895,
+      "title_zh_tw": "音樂劇與足球話題、校內播放 FLOW GLOW 歌曲與聰明愛貓",
+      "summary_zh_tw": "談到因版權限制無法唱音樂劇歌曲而改唱合唱曲過癮；分享第一次看足球賽對自由球人牆感到好奇，並聊起《閃電十一人》與《藍色監獄》；聽聞高中生觀眾在學校午休聽到〈stay by my side〉感到超開心，最後分享愛貓只在鬧鐘響卻沒起床時才跳上胸口叫醒自己的聰明事蹟。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 3195,
+      "end_seconds": 3330,
+      "title_zh_tw": "驚覺忘記發布 6 月會員桌布而連忙致歉",
+      "summary_zh_tw": "看到會員禮物後突然想起忘記上傳 6 月份的會員限定桌布，連忙向會員誠懇道歉並承諾下播後立刻補上。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 3566,
+      "end_seconds": 3755,
+      "title_zh_tw": "對 AZKi 前輩的敬愛與《節奏天國》新作期待",
+      "summary_zh_tw": "真情告白對 AZKi 前輩的尊敬與感謝，表示能受邀出演生誕祭 Live 非常開心；接著期待隔天發售的新作《節奏天國》，回憶起 DS 時代最喜歡的小遊戲歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 3941,
+      "end_seconds": 4240,
+      "title_zh_tw": "隔日行程預告、唸 SC 感謝名單與正念冥想收尾",
+      "summary_zh_tw": "清唱一小段後預告隔天的「與リオナ午餐」直播與歌錄工作，快速唸完所有 Super Chat 感謝名單，最後再次提醒大家一起慶祝 AZKi 生日並以招牌「正念冥想」搞笑收尾。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w1-b009",
+  "source_generated_at": "2026-12-13T17:45:00Z"
+}

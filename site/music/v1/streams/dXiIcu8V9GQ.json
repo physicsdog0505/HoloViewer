@@ -1,0 +1,296 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "dXiIcu8V9GQ",
+  "channel_id": "UCENwRMx5Yh42zWpzURebzTw",
+  "channel_name": "La+ Darknesss",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【3D】holoXみんなで初めてのカラオケ配信！#SSholoX 【ラプラス・ダークネス/ホロライブ】",
+  "published_at": "2026-12-01T12:19:07Z",
+  "duration_seconds": 4396,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "La+ Darknesss",
+    "Takane Lui",
+    "Hakui Koyori",
+    "Kazama Iroha"
+  ],
+  "stream_summary_zh_tw": "本場為秘密結社 holoX 迎向五週年紀念的首次 3D 全員卡拉 OK 直播，由ラプラス・ダークネス、鷹嶺ルイ、博衣こより與風真いろは四人共同演出。開場在三人召喚總帥登場後，以《常夜リペイント》與《お姉さまラヴコール》炒熱氣氛；中段接連帶來鷹嶺ルイ獨唱《夜咄ディセイブ》、博衣こより搭配成員空氣樂團伴奏演唱《Departures 〜あなたにおくるアイの歌〜》、風真いろは模仿總帥唱腔演唱《興味ないよ》，以及《スキキライ》、《アイデンティティ》、《鬼KYOKAN》、《革命道中》等多元雙人與全員應援曲目，最後以《シュガーソングとビターステップ》作為安可曲畫下歌回句點。後半段則公開首場演唱會「First MISSION」Blu-ray 發售、五週年宇宙主題紀念周邊與四人合唱翻唱曲首播預告，並在溫馨的六週年展望中圓滿落幕。",
+  "track_count": 10,
+  "playable_track_count": 10,
+  "talk_chapter_count": 11,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_235040794f",
+      "start_seconds": 373,
+      "end_seconds": 615,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "常夜リペイント",
+      "title_canonical": "常夜リペイント",
+      "original_artist": "秘密結社holoX",
+      "singers": [
+        "La+ Darknesss",
+        "Takane Lui",
+        "Hakui Koyori",
+        "Kazama Iroha"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_a7a8d8122b",
+      "start_seconds": 785,
+      "end_seconds": 1011,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "お姉さまラヴコール",
+      "title_canonical": "お姉さまラヴコール",
+      "original_artist": "ラプラス・ダークネス",
+      "singers": [
+        "La+ Darknesss",
+        "Takane Lui",
+        "Hakui Koyori",
+        "Kazama Iroha"
+      ],
+      "version_note": "全員合唱伴唱",
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_a858095488",
+      "start_seconds": 1104,
+      "end_seconds": 1304,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "夜咄ディセイブ",
+      "title_canonical": "夜咄ディセイブ",
+      "original_artist": "じん",
+      "singers": [
+        "Takane Lui"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_3c40681b67",
+      "start_seconds": 1377,
+      "end_seconds": 1625,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Departures 〜あなたにおくるアイの歌〜",
+      "title_canonical": "Departures 〜あなたにおくるアイの歌〜",
+      "original_artist": "EGOIST",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": "全員空氣樂團伴奏",
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_1461064ef0",
+      "start_seconds": 1757,
+      "end_seconds": 1919,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "興味ないよ",
+      "title_canonical": "興味ないよ",
+      "original_artist": "ラプラス・ダークネス",
+      "singers": [
+        "Kazama Iroha"
+      ],
+      "version_note": "模仿ラプラス・ダークネス唱腔",
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_46ef5d01da",
+      "start_seconds": 2018,
+      "end_seconds": 2302,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "スキキライ",
+      "title_canonical": "スキキライ",
+      "original_artist": "HoneyWorks",
+      "singers": [
+        "Hakui Koyori",
+        "Kazama Iroha"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_1e20ec7d36",
+      "start_seconds": 2365,
+      "end_seconds": 2516,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "アイデンティティ",
+      "title_canonical": "アイデンティティ",
+      "original_artist": "Kanaria",
+      "singers": [
+        "Kazama Iroha",
+        "Takane Lui"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_04bf04591e",
+      "start_seconds": 2586,
+      "end_seconds": 2789,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "鬼KYOKAN",
+      "title_canonical": "鬼KYOKAN",
+      "original_artist": "WONDERFUL★OPPORTUNITY!",
+      "singers": [
+        "Kazama Iroha",
+        "La+ Darknesss",
+        "Takane Lui",
+        "Hakui Koyori"
+      ],
+      "version_note": "全員合唱應援",
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_78a0d94dbe",
+      "start_seconds": 2877,
+      "end_seconds": 3069,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "革命道中",
+      "title_canonical": "革命道中",
+      "original_artist": "アイナ・ジ・エンド",
+      "singers": [
+        "Hakui Koyori",
+        "Takane Lui"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_a969969e10",
+      "start_seconds": 3169,
+      "end_seconds": 3401,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "シュガーソングとビターステップ",
+      "title_canonical": "シュガーソングとビターステップ",
+      "original_artist": "UNISON SQUARE GARDEN",
+      "singers": [
+        "La+ Darknesss",
+        "Takane Lui",
+        "Hakui Koyori",
+        "Kazama Iroha"
+      ],
+      "version_note": "安可曲",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 84,
+      "end_seconds": 372,
+      "title_zh_tw": "開場召喚總帥與五週年近況閒聊",
+      "summary_zh_tw": "鷹嶺ルイ、博衣こより與風真いろは先行登場並召喚ラプラス・ダークネス，四人閒聊各自近況、秘密結社 holoX 五週年感想與 12 月個人演唱會行程。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 616,
+      "end_seconds": 784,
+      "title_zh_tw": "《常夜リペイント》曲後與伴奏音量調整",
+      "summary_zh_tw": "成員笑談剛才調整伴奏音量時不小心快轉的小插曲，總帥從虛空拿出水壺補水後，預告下一首將由自己領唱並教大家配合口號。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1012,
+      "end_seconds": 1103,
+      "title_zh_tw": "《お姉さまラヴコール》曲後吐槽與交棒",
+      "summary_zh_tw": "大家吐槽總帥剛才對著鏡頭表情太認真反而很可怕，接著輪到鷹嶺ルイ準備演唱一首懷舊曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1305,
+      "end_seconds": 1376,
+      "title_zh_tw": "鷹嶺ルイ帥氣獨唱後談話",
+      "summary_zh_tw": "成員大讚《夜咄ディセイブ》帥氣度十足，接著交棒給博衣こより準備下一首曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 1626,
+      "end_seconds": 1756,
+      "title_zh_tw": "holoX 空氣樂團回顧與開唱準備",
+      "summary_zh_tw": "大家回顧剛才在後方彈空氣吉他、貝斯、打鼓的搞笑動作，隨後風真いろは準備首次公開挑戰演唱總帥的歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 1920,
+      "end_seconds": 2017,
+      "title_zh_tw": "模仿唱腔感想與雙人曲前閒聊",
+      "summary_zh_tw": "風真いろは分享模仿總帥唱腔的心得並關心總帥沙啞的喉嚨，接著與博衣こより準備久違的雙人合唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 2303,
+      "end_seconds": 2364,
+      "title_zh_tw": "《スキキライ》曲後與換手準備",
+      "summary_zh_tw": "博衣こより笑稱演唱途中差點忍不住唱出惡搞改詞但有忍住，接著交由鷹嶺ルイ與風真いろは準備下一首合唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 2517,
+      "end_seconds": 2585,
+      "title_zh_tw": "《アイデンティティ》合聲讚嘆與點歌",
+      "summary_zh_tw": "大家稱讚兩人初次合唱卻十分契合，總帥表示喉嚨快撐不住後，由風真いろは準備點唱《鬼KYOKAN》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 2790,
+      "end_seconds": 2876,
+      "title_zh_tw": "熱唱後喘息與《革命道中》分工",
+      "summary_zh_tw": "全員在《鬼KYOKAN》大幅動作應援後喊累喘氣，接著由博衣こより與鷹嶺ルイ討論高低音分工並準備合唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 10,
+      "start_seconds": 3070,
+      "end_seconds": 3168,
+      "title_zh_tw": "麥克風倒地意外與安可曲準備",
+      "summary_zh_tw": "演唱途中因動作太激烈導致麥克風飛出倒地而全場笑翻，隨後四人整頓好心情迎接最後的安可曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 11,
+      "start_seconds": 3402,
+      "end_seconds": 4395,
+      "title_zh_tw": "重大告知、五週年周邊介紹與結尾感言",
+      "summary_zh_tw": "播放預告片宣布首場演唱會「First MISSION」Blu-ray 發售與周邊再販、回顧演唱會截圖、介紹宇宙主題五週年紀念周邊與個人周邊，預告 21:15 首播四人合唱翻唱曲，最後各自談論第六年目標並道別。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w1-b001",
+  "source_generated_at": "2026-12-13T16:49:47Z"
+}

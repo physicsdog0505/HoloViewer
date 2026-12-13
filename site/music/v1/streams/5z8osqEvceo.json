@@ -1,0 +1,272 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "5z8osqEvceo",
+  "channel_id": "UCuI_opAVX6qbxZY-a-AxFuQ",
+  "channel_name": "Koganei Niko",
+  "group": "DEV_IS",
+  "member_status": "active",
+  "title": "【生誕３Ｄライブ】星炎-Fierstra Diva-  ＃ニコたん生たん2026【虎金妃笑虎】",
+  "published_at": "2026-07-25T12:12:53Z",
+  "duration_seconds": 4296,
+  "category": "3d_live",
+  "type_bucket": "3d_live",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Koganei Niko",
+    "Tsunomaki Watame",
+    "Mori Calliope",
+    "Nerissa Ravencroft",
+    "Rindo Chihaya",
+    "Isaki Riona",
+    "Machita Chima",
+    "Takane Lui",
+    "Chibi Niko-tan",
+    "miwa"
+  ],
+  "stream_summary_zh_tw": "本場為虎金妃笑虎首次個人生誕 3D Live「星炎 -Fierstra Diva-」，以「星」與「炎」為核心選曲貫穿全場。邀請了角巻わため、Mori Calliope、Nerissa Ravencroft、輪堂千速、響咲リオナ、町田ちま、鷹嶺ルイ以及小虎金妃笑虎等多位來賓共演，更驚喜請到歌手 miwa 現身合唱《ヒカリヘ》，並公開由 miwa 作曲的首支原創單曲《星炎》。",
+  "track_count": 12,
+  "playable_track_count": 12,
+  "talk_chapter_count": 4,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_c5dfcc365e",
+      "start_seconds": 287,
+      "end_seconds": 538,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "星降る海",
+      "title_canonical": "星降る海",
+      "original_artist": "Aqu3ra / 月見ヤチヨ (CV: 早見沙織)",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_6263ef0a76",
+      "start_seconds": 629,
+      "end_seconds": 925,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ステラ",
+      "title_canonical": "ステラ",
+      "original_artist": "Leo/need (じん)",
+      "singers": [
+        "Koganei Niko",
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_3bb6d1d0de",
+      "start_seconds": 976,
+      "end_seconds": 1250,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Magia",
+      "title_canonical": "Magia",
+      "original_artist": "Kalafina",
+      "singers": [
+        "Koganei Niko",
+        "Mori Calliope",
+        "Nerissa Ravencroft"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_b937df805f",
+      "start_seconds": 1320,
+      "end_seconds": 1535,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "サンドリヨン",
+      "title_canonical": "サンドリヨン 10th Anniversary",
+      "original_artist": "Dios/シグナルP feat. 初音ミク・KAITO",
+      "singers": [
+        "Koganei Niko",
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_34aa5d53ad",
+      "start_seconds": 1564,
+      "end_seconds": 1745,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "アルビレオ",
+      "title_canonical": "アルビレオ",
+      "original_artist": "ロクデナシ",
+      "singers": [
+        "Koganei Niko",
+        "Isaki Riona"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_53efdb3b94",
+      "start_seconds": 1795,
+      "end_seconds": 2035,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "星月夜",
+      "title_canonical": "星月夜",
+      "original_artist": "由薫",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_d0fa6d73c7",
+      "start_seconds": 2079,
+      "end_seconds": 2335,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "紅蓮の弓矢",
+      "title_canonical": "紅蓮の弓矢",
+      "original_artist": "Linked Horizon",
+      "singers": [
+        "Koganei Niko",
+        "Machita Chima"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_72f22d6ccc",
+      "start_seconds": 2481,
+      "end_seconds": 2670,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "火炎",
+      "title_canonical": "火炎",
+      "original_artist": "女王蜂",
+      "singers": [
+        "Koganei Niko",
+        "Takane Lui"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_b03d95f58f",
+      "start_seconds": 2704,
+      "end_seconds": 2965,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ANIMA",
+      "title_canonical": "ANIMA",
+      "original_artist": "ReoNa",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_573b3f6593",
+      "start_seconds": 2981,
+      "end_seconds": 3205,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "サザンクロス",
+      "title_canonical": "サザンクロス",
+      "original_artist": "BUMP OF CHICKEN",
+      "singers": [
+        "Koganei Niko",
+        "Chibi Niko-tan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_9fdb0ac942",
+      "start_seconds": 3523,
+      "end_seconds": 3778,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ヒカリヘ",
+      "title_canonical": "ヒカリヘ",
+      "original_artist": "miwa",
+      "singers": [
+        "Koganei Niko",
+        "miwa"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_725ef33fd6",
+      "start_seconds": 3993,
+      "end_seconds": 4240,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "星炎",
+      "title_canonical": "星炎",
+      "original_artist": "虎金妃笑虎",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": "首支原創單曲初披露 (作曲：miwa)",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 540,
+      "end_seconds": 625,
+      "title_zh_tw": "開場問候與生誕 Live 標題含意",
+      "summary_zh_tw": "虎金妃笑虎向觀眾問好，解釋標題「星炎 -Fierstra Diva-」結合了炎、星與虎的三重含意，並介紹本場以歌唱為主軸的企劃。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 2370,
+      "end_seconds": 2465,
+      "title_zh_tw": "特別來賓町田ちま對談",
+      "summary_zh_tw": "與町田ちま互動，笑談巨大化登場與眷屬魔像的演出橋段，並分享選擇《紅蓮の弓矢》的契機。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 3230,
+      "end_seconds": 3480,
+      "title_zh_tw": "小虎金妃笑虎登場與生日紀念周邊介紹",
+      "summary_zh_tw": "與小虎金妃笑虎可愛互動後，依序介紹 2026 生日紀念壓克力立牌、隨機徽章、絨毛斜背包、玩偶吊飾及限定 ASMR 語音。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 3790,
+      "end_seconds": 3960,
+      "title_zh_tw": "歌手 miwa 驚喜現身與首支原創曲發表",
+      "summary_zh_tw": "歡迎原唱 miwa 登台並回顧出道翻唱的緣分，同時正式發表由 miwa 作曲、融入笑虎心路歷程的首支原創單曲《星炎》。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w1-b008",
+  "source_generated_at": "2026-12-13T17:15:00Z"
+}

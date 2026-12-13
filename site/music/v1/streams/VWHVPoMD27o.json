@@ -1,0 +1,350 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "VWHVPoMD27o",
+  "channel_id": "UCAWSyEs_Io8MtpY3m-zqILA",
+  "channel_name": "Momosuzu Nene",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【 歌枠 】みんなに心配かけちゃったので歌でぶっとばそう！！！【 桃鈴ねね / hololive 】",
+  "published_at": "2026-11-23T10:32:45Z",
+  "duration_seconds": 5061,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Momosuzu Nene"
+  ],
+  "stream_summary_zh_tw": "桃鈴ねね在休假出國前夕舉辦的元氣歌回，表示因為前一天讓大家擔心了，決定用歌聲將不安一掃而空。全場共演唱16首歌曲，涵蓋〈Blessing〉、〈ギターと孤独と蒼い惑星〉、〈炉心融解〉、〈天ノ弱〉、〈深海少女〉等VOCALOID與動畫歌曲，以及iLiFE!偶像曲、寶可夢與哆啦A夢懷舊曲、〈俺ら東京さ行ぐだ〉等搞笑翻唱，最後以湊あくあ的〈#あくあ色ぱれっと〉與自己的原創曲〈Orange Sparkle〉溫馨收尾。",
+  "track_count": 16,
+  "playable_track_count": 16,
+  "talk_chapter_count": 8,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_98bc06922b",
+      "start_seconds": 192,
+      "end_seconds": 465,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ブレッシング",
+      "title_canonical": "Blessing",
+      "original_artist": "halyosy",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_4d581ff709",
+      "start_seconds": 513,
+      "end_seconds": 728,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ギターと孤独と青い",
+      "title_canonical": "ギターと孤独と蒼い惑星",
+      "original_artist": "結束バンド",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_23780c5971",
+      "start_seconds": 866,
+      "end_seconds": 1157,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "炉心融解",
+      "title_canonical": "炉心融解",
+      "original_artist": "iroha(sasaki) feat. 鏡音リン",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_f7688750eb",
+      "start_seconds": 1260,
+      "end_seconds": 1505,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ラブコード",
+      "title_canonical": "#ラブコード",
+      "original_artist": "iLiFE!",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_923b9dd327",
+      "start_seconds": 1545,
+      "end_seconds": 1735,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "天ノ弱",
+      "title_canonical": "天ノ弱",
+      "original_artist": "164 feat. GUMI",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_a8aede2281",
+      "start_seconds": 1746,
+      "end_seconds": 1975,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "深海少女",
+      "title_canonical": "深海少女",
+      "original_artist": "ゆうゆ feat. 初音ミク",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_24d684e0bc",
+      "start_seconds": 2012,
+      "end_seconds": 2260,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "メランコリック",
+      "title_canonical": "メランコリック",
+      "original_artist": "Junky feat. 鏡音リン",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_b586542568",
+      "start_seconds": 2270,
+      "end_seconds": 2451,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "東京へ行く",
+      "title_canonical": "俺ら東京さ行ぐだ",
+      "original_artist": "吉幾三",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_de031500d0",
+      "start_seconds": 2463,
+      "end_seconds": 2682,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "シルブプレジデント",
+      "title_canonical": "シル・ヴ・プレジデント",
+      "original_artist": "P丸様。",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_6d51a6342d",
+      "start_seconds": 2682,
+      "end_seconds": 2915,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "雪の翼",
+      "title_canonical": "雪のツバサ",
+      "original_artist": "redballoon",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_4d9bfdc267",
+      "start_seconds": 2936,
+      "end_seconds": 3160,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "メガパック",
+      "title_canonical": "アイドルライフスターターパック",
+      "original_artist": "iLiFE!",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_c9e3bcfd69",
+      "start_seconds": 3201,
+      "end_seconds": 3395,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "タイプワイルド",
+      "title_canonical": "タイプ：ワイルド",
+      "original_artist": "松本梨香",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_5a0b4e5f14",
+      "start_seconds": 3411,
+      "end_seconds": 3695,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Together",
+      "title_canonical": "Together",
+      "original_artist": "あきよしふみえ",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_b661626370",
+      "start_seconds": 3746,
+      "end_seconds": 3994,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "夢びより",
+      "title_canonical": "夢日和",
+      "original_artist": "島谷ひとみ",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_a0412ab671",
+      "start_seconds": 4208,
+      "end_seconds": 4475,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "あくあ色ぱれっと",
+      "title_canonical": "#あくあ色ぱれっと",
+      "original_artist": "湊あくあ",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_3aaab737ef",
+      "start_seconds": 4588,
+      "end_seconds": 4797,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "オレンジスパークル",
+      "title_canonical": "Orange Sparkle",
+      "original_artist": "桃鈴ねね",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 192,
+      "title_zh_tw": "開場待機與休假前問候",
+      "summary_zh_tw": "開場播放〈last note〉與〈カラカラ！〉等原創曲待機音樂，隨後ねね向觀眾早安問候並確認麥克風音量，說明休假前要用歌回把前一天讓大家擔心的情緒一掃而空。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 465,
+      "end_seconds": 513,
+      "title_zh_tw": "感謝會員贈禮與生日祝福",
+      "summary_zh_tw": "唱完〈Blessing〉後感謝觀眾贈送會員資格，並祝賀當天生日的粉絲生日快樂。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 728,
+      "end_seconds": 866,
+      "title_zh_tw": "寫歌單與點歌挑戰準備",
+      "summary_zh_tw": "感謝多位粉絲的會員贈禮，一邊整理歌單與擤鼻子，並接受觀眾點歌決定挑戰高音難曲〈炉心融解〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1975,
+      "end_seconds": 2012,
+      "title_zh_tw": "喝水休息與音高感嘆",
+      "summary_zh_tw": "唱完〈深海少女〉後喝水休息，直呼這首歌的音調真的好高。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 3160,
+      "end_seconds": 3201,
+      "title_zh_tw": "寶可夢點歌環節",
+      "summary_zh_tw": "笑說〈アイドルライフスターターパック〉果然不是一個人唱的歌但很好玩，接著挑選寶可夢動畫歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 3695,
+      "end_seconds": 3746,
+      "title_zh_tw": "寶可夢世代與角色話題",
+      "summary_zh_tw": "大聊寶可夢《鑽石與珍珠》及《黑白》世代回憶，與觀眾爭論喜歡小光還是小霞、小剛以及莉莉艾。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 3994,
+      "end_seconds": 4208,
+      "title_zh_tw": "尋找伴奏與決定壓軸曲目",
+      "summary_zh_tw": "感謝會員贈禮並尋找點歌伴奏，最後決定由大前輩湊あくあ的〈#あくあ色ぱれっと〉作為壓軸前曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 4797,
+      "end_seconds": 5041,
+      "title_zh_tw": "休假前雜談與道別",
+      "summary_zh_tw": "分享演唱自己原創曲〈Orange Sparkle〉的緊張與害羞心情，聊到房間被紙箱堆滿準備出國度假，感謝會員贈禮並與大家道別。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w1-b002",
+  "source_generated_at": "2026-12-14T00:46:00Z"
+}

@@ -1,0 +1,254 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "E7cbFrX0xMY",
+  "channel_id": "UCdXAk5MpyLD8594lm_OvtGQ",
+  "channel_name": "Juufuutei Raden",
+  "group": "DEV_IS",
+  "member_status": "active",
+  "title": "【重大発表あり歌枠】デビュー3周年カウントダウン！でん同士に聞いた！らでんの歌ランキングベスト10を歌います！【儒烏風亭らでん #ReGLOSS 】",
+  "published_at": "2026-09-09T15:46:04Z",
+  "duration_seconds": 5957,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Juufuutei Raden"
+  ],
+  "stream_summary_zh_tw": "本場為 Juufuutei Raden 迎接出道三週年的倒數紀念歌回，依會員票選最愛歌曲排行榜從第 10 名倒數演唱至第 1 名，全程獨唱 10 首代表翻唱與原創曲，並配合每首歌切換多套 2D／3D 服裝造型。曲目依序為『すみれSeptember Love』、『1/6の夢旅人2002』、『エンバーミング』、原創 Rap『薄明エンコード』、『JAPANの美術史おぼえまSHOW!』、『さよーならまたいつか！』、『未来のミュージアム』、『落とし噺』、『死神』及奪冠的『オレンジ』。跨日迎來三週年當下正式揭曉重大發表——與岡山城再建 60 週年合作企劃，並預告隔日奈良國立博物館外景特別直播。",
+  "track_count": 10,
+  "playable_track_count": 10,
+  "talk_chapter_count": 8,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_12ce405509",
+      "start_seconds": 629,
+      "end_seconds": 819,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "すみれSeptember Love",
+      "title_canonical": "すみれSeptember Love",
+      "original_artist": "一風堂",
+      "singers": [
+        "Juufuutei Raden"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_abb90c02f9",
+      "start_seconds": 844,
+      "end_seconds": 1074,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "1/6の夢旅人2002",
+      "title_canonical": "1/6の夢旅人2002",
+      "original_artist": "樋口了一",
+      "singers": [
+        "Juufuutei Raden"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_b634fa347a",
+      "start_seconds": 1356,
+      "end_seconds": 1613,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "エンバーミング",
+      "title_canonical": "エンバーミング",
+      "original_artist": "カロンズベカラズ",
+      "singers": [
+        "Juufuutei Raden"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_056c4d7a07",
+      "start_seconds": 1633,
+      "end_seconds": 1836,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "薄明エンコード",
+      "title_canonical": "薄明エンコード",
+      "original_artist": "儒烏風亭らでん",
+      "singers": [
+        "Juufuutei Raden"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_4073c8662e",
+      "start_seconds": 2204,
+      "end_seconds": 2476,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "JAPANの美術史おぼえまSHOW!",
+      "title_canonical": "JAPANの美術史おぼえまSHOW!",
+      "original_artist": "儒烏風亭らでん",
+      "singers": [
+        "Juufuutei Raden"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_952b300597",
+      "start_seconds": 2492,
+      "end_seconds": 2692,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "さよーならまたいつか！",
+      "title_canonical": "さよーならまたいつか！",
+      "original_artist": "米津玄師",
+      "singers": [
+        "Juufuutei Raden"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_b69cf43a5f",
+      "start_seconds": 3075,
+      "end_seconds": 3274,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "未来のミュージアム",
+      "title_canonical": "未来のミュージアム",
+      "original_artist": "Perfume",
+      "singers": [
+        "Juufuutei Raden"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_02c662c1e1",
+      "start_seconds": 4540,
+      "end_seconds": 4744,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "落とし噺",
+      "title_canonical": "落とし噺",
+      "original_artist": "儒烏風亭らでん",
+      "singers": [
+        "Juufuutei Raden"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_1b0f955bce",
+      "start_seconds": 4916,
+      "end_seconds": 5095,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "死神",
+      "title_canonical": "死神",
+      "original_artist": "米津玄師",
+      "singers": [
+        "Juufuutei Raden"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_dcff0541db",
+      "start_seconds": 5287,
+      "end_seconds": 5584,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "オレンジ",
+      "title_canonical": "オレンジ",
+      "original_artist": "SPYAIR",
+      "singers": [
+        "Juufuutei Raden"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 148,
+      "end_seconds": 628,
+      "title_zh_tw": "開場問候、三週年倒數與成員投票歌單企劃說明",
+      "summary_zh_tw": "Juufuutei Raden 宣布展開出道三週年倒數歌回並預告午夜零時將有重大發表，接著說明本次歌單來自會員限定的「最喜愛曲目」票選，將從第 10 名一路倒數演唱至第 1 名。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1085,
+      "end_seconds": 1355,
+      "title_zh_tw": "第 10 名與第 9 名回顧、歌唱成長與服裝切換介紹",
+      "summary_zh_tw": "回顧出道初期發表的第 10 名『すみれSeptember Love』與團體合唱翻唱的第 9 名『1/6の夢旅人2002』，分享三年來的歌唱進步，並介紹本場將依曲目切換多套 2D 與 3D 演出服裝。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1841,
+      "end_seconds": 2203,
+      "title_zh_tw": "第 8 名與第 7 名回顧、原創 Rap 創作心路與編曲細節",
+      "summary_zh_tw": "分享第 8 名『エンバーミング』音域跨度極大的挑戰與對カロンズベカラズ的喜愛，接著回顧首次挑戰填詞的原創 Rap『薄明エンコード』，指出兩首歌本次皆有小幅編曲調整。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 2696,
+      "end_seconds": 3074,
+      "title_zh_tw": "直播突發中斷插曲、第 6 名與第 5 名回顧",
+      "summary_zh_tw": "唱完『さよーならまたいつか！』後發現直播中途曾短暫遭系統中斷而苦笑不已，承諾日後會找機會再補唱一次；同時回顧第 6 名首支原創曲『JAPANの美術史おぼえまSHOW!』因動搖而小卡詞的趣事。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 3282,
+      "end_seconds": 4539,
+      "title_zh_tw": "第 4 名回顧與重大發表「岡山城再建 60 週年×儒烏風亭らでん」合作詳情",
+      "summary_zh_tw": "分享第 4 名『未来のミュージアム』是首度自編舞步的紀念曲目，隨後於跨日三週年時刻正式揭曉重大發表——與岡山城再建 60 週年展開合作，介紹兩款新繪和服視覺、等身立牌、12 種免費語音導覽、3D 短片與夜間點燈等活動內容。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 4755,
+      "end_seconds": 4915,
+      "title_zh_tw": "第 3 名『落とし噺』練唱回憶與體力克服分享",
+      "summary_zh_tw": "回顧收錄於 ReGLOSS 第二張專輯的個人曲『落とし噺』榮獲第 3 名，坦言當初因體力不足完全無法現場唱完最後副歌而相當焦慮，經過大量練習才終於能完整駕馭。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 5118,
+      "end_seconds": 5286,
+      "title_zh_tw": "第 2 名『死神』翻唱感想與壓軸第 1 名預告",
+      "summary_zh_tw": "表示時隔多年再次演唱第 2 名『死神』讓他切身感受到吼腔等表現力的成長，並預告接下來將揭曉票數遙遙領先的壓軸第 1 名。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 5597,
+      "end_seconds": 5950,
+      "title_zh_tw": "第 1 名『オレンジ』感言、重大發表總結與奈良國立博物館外景預告",
+      "summary_zh_tw": "感性分享第 1 名『オレンジ』在各個里程碑帶來的酸甜回憶，完整總結前十名榜單與岡山城合作資訊，並預告隔日 22 時將播出與古代日本 VTuber 合作的奈良國立博物館佛像鑑賞外景直播後道別。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w1-b006",
+  "source_generated_at": "2026-12-13T17:04:00Z"
+}

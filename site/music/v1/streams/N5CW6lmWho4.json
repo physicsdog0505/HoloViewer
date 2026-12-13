@@ -1,0 +1,391 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "N5CW6lmWho4",
+  "channel_id": "UCL_qhgtOy0dy1Agp8vkySQg",
+  "channel_name": "Mori Calliope",
+  "group": "EN",
+  "member_status": "active",
+  "title": "【3D KARAOKE】last singing this summer! with...an announcement?! #calliolive",
+  "published_at": "2026-09-06T05:25:28Z",
+  "duration_seconds": 6917,
+  "category": "3d_live",
+  "type_bucket": "3d_live",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Mori Calliope",
+    "IRyS",
+    "Koseki Bijou",
+    "Nerissa Ravencroft"
+  ],
+  "stream_summary_zh_tw": "Mori Calliope 於 2026 年 9 月 6 日舉行的夏日壓軸 3D 卡拉OK派對直播，邀請 IRyS、Koseki Bijou 與 Nerissa Ravencroft 一同換上泳裝在 3D 卡拉OK包廂熱唱約 115.3 分鐘。四位成員輪流點唱《女神異聞錄3》、《KILL la KILL》、《人中之龍》、《Final Fantasy X》、《幽遊白書》、《火影忍者》、《Code Geass》、《咒術迴戰》及東方 Project〈Bad Apple!!〉等 19 首橫跨動漫、遊戲與流行金曲的曲目，期間還包含〈ROCK IN!〉清唱片段與〈テトリス〉高速挑戰，現場氣氛歡樂且互動頻繁。直播後半段 Calli 正式宣布兩項重大消息：下播後將立刻首播與 Elizabeth Rose Bloodflame 合作的《天元突破》翻唱企劃，並預告於 9 月 12 日舉辦六週年 VRChat 3D 演唱會「Death Before Disco」。",
+  "track_count": 19,
+  "playable_track_count": 19,
+  "talk_chapter_count": 3,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_162525c244",
+      "start_seconds": 569,
+      "end_seconds": 851,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Mass Destruction",
+      "title_canonical": "Mass Destruction",
+      "original_artist": "ATLUS Sound Team (Lotus Juice)",
+      "singers": [
+        "Mori Calliope",
+        "IRyS",
+        "Koseki Bijou",
+        "Nerissa Ravencroft"
+      ],
+      "version_note": "Reincarnation 版",
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_d9bf79d588",
+      "start_seconds": 966,
+      "end_seconds": 1122,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "はいよろこんで",
+      "title_canonical": "はいよろこんで",
+      "original_artist": "こっちのけんと",
+      "singers": [
+        "IRyS",
+        "Mori Calliope"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_006aac56ba",
+      "start_seconds": 1159,
+      "end_seconds": 1413,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "シリウス",
+      "title_canonical": "シリウス",
+      "original_artist": "藍井エイル",
+      "singers": [
+        "Mori Calliope"
+      ],
+      "version_note": "降 Key 版",
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_4cbcbcda85",
+      "start_seconds": 1476,
+      "end_seconds": 1766,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ばかみたい",
+      "title_canonical": "ばかみたい",
+      "original_artist": "桐生一馬 (黒田崇矢)",
+      "singers": [
+        "Koseki Bijou"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_ba4d6d9abd",
+      "start_seconds": 1817,
+      "end_seconds": 2121,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "素敵だね",
+      "title_canonical": "素敵だね",
+      "original_artist": "RIKKI",
+      "singers": [
+        "Nerissa Ravencroft"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_c85ef5780a",
+      "start_seconds": 2227,
+      "end_seconds": 2457,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "微笑みの爆弾",
+      "title_canonical": "微笑みの爆弾",
+      "original_artist": "馬渡松子",
+      "singers": [
+        "Mori Calliope",
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_f3b781ecda",
+      "start_seconds": 2518,
+      "end_seconds": 2724,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "HOT LIMIT",
+      "title_canonical": "HOT LIMIT",
+      "original_artist": "T.M.Revolution",
+      "singers": [
+        "Nerissa Ravencroft",
+        "Mori Calliope",
+        "IRyS",
+        "Koseki Bijou"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_0574f24634",
+      "start_seconds": 2796,
+      "end_seconds": 3051,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "怪獣",
+      "title_canonical": "怪獣",
+      "original_artist": "サカナクション",
+      "singers": [
+        "IRyS",
+        "Mori Calliope",
+        "Nerissa Ravencroft"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_1001a23f6a",
+      "start_seconds": 3257,
+      "end_seconds": 3520,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Bad Apple!! feat. nomico",
+      "title_canonical": "Bad Apple!! feat. nomico",
+      "original_artist": "Alstroemeria Records",
+      "singers": [
+        "Koseki Bijou",
+        "Mori Calliope",
+        "IRyS",
+        "Nerissa Ravencroft"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_cc0ffc3ccf",
+      "start_seconds": 3609,
+      "end_seconds": 3798,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Wind",
+      "title_canonical": "Wind",
+      "original_artist": "Akeboshi",
+      "singers": [
+        "Nerissa Ravencroft",
+        "Mori Calliope",
+        "IRyS",
+        "Koseki Bijou"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_039ee87361",
+      "start_seconds": 3999,
+      "end_seconds": 4204,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "if...",
+      "title_canonical": "if...",
+      "original_artist": "DA PUMP",
+      "singers": [
+        "IRyS",
+        "Mori Calliope"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_70a48e9bc6",
+      "start_seconds": 4376,
+      "end_seconds": 4543,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "鬼ノ宴",
+      "title_canonical": "鬼ノ宴",
+      "original_artist": "友成空",
+      "singers": [
+        "IRyS",
+        "Mori Calliope"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_f42aea4ace",
+      "start_seconds": 4584,
+      "end_seconds": 4794,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "COLORS",
+      "title_canonical": "COLORS",
+      "original_artist": "FLOW",
+      "singers": [
+        "Mori Calliope",
+        "IRyS",
+        "Nerissa Ravencroft",
+        "Koseki Bijou"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_701172b95d",
+      "start_seconds": 4852,
+      "end_seconds": 5085,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "DISCOTHEQUE",
+      "title_canonical": "DISCOTHEQUE",
+      "original_artist": "水樹奈々",
+      "singers": [
+        "Koseki Bijou",
+        "IRyS",
+        "Mori Calliope",
+        "Nerissa Ravencroft"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_36dd5f8e63",
+      "start_seconds": 5458,
+      "end_seconds": 5870,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "キミガタメ",
+      "title_canonical": "キミガタメ",
+      "original_artist": "Suara",
+      "singers": [
+        "Mori Calliope"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_ddbebb4931",
+      "start_seconds": 5898,
+      "end_seconds": 5926,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ROCK IN!",
+      "title_canonical": "ROCK IN!",
+      "original_artist": "Koseki Bijou",
+      "singers": [
+        "Koseki Bijou",
+        "Mori Calliope",
+        "IRyS",
+        "Nerissa Ravencroft"
+      ],
+      "version_note": "清唱副歌片段",
+      "clips": []
+    },
+    {
+      "track_index": 17,
+      "song_id": "song_4d3c54a251",
+      "start_seconds": 5957,
+      "end_seconds": 6096,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "テトリス",
+      "title_canonical": "テトリス",
+      "original_artist": "柊マグネタイト",
+      "singers": [
+        "Koseki Bijou"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 18,
+      "song_id": "song_be8a0957eb",
+      "start_seconds": 6197,
+      "end_seconds": 6386,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "青のすみか",
+      "title_canonical": "青のすみか",
+      "original_artist": "キタニタツヤ",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 19,
+      "song_id": "song_b24a12352b",
+      "start_seconds": 6493,
+      "end_seconds": 6744,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "イケナイ太陽",
+      "title_canonical": "イケナイ太陽",
+      "original_artist": "ORANGE RANGE",
+      "singers": [
+        "Mori Calliope",
+        "IRyS",
+        "Koseki Bijou",
+        "Nerissa Ravencroft"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 568,
+      "title_zh_tw": "開場動畫與 3D 夏日卡拉OK包廂破冰雜談",
+      "summary_zh_tw": "待機開場動畫結束後，Mori Calliope 與來賓 IRyS、Koseki Bijou、Nerissa Ravencroft 換上泳裝登場，四人在 3D 卡拉OK包廂熱鬧寒暄、玩起劈腿與各種搞笑動作，並確認點歌機設定後準備開唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 5086,
+      "end_seconds": 5457,
+      "title_zh_tw": "重大告知：《天元突破》翻唱首播與六週年「Death Before Disco」演唱會",
+      "summary_zh_tw": "中場告知時間宣布兩大消息：首先預告與 Elizabeth Rose Bloodflame 合作的《天元突破 紅蓮螺巖》翻唱企劃將於本場直播結束後立刻首播；接著正式公開 Mori Calliope 六週年紀念 VRChat 客製 3D 演唱會「Death Before Disco」，將於美西時間 9 月 12 日晚間 6 點登場並邀請多位來賓同樂。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 6745,
+      "end_seconds": 6910,
+      "title_zh_tw": "終場歡樂閒聊、告知提醒與道別",
+      "summary_zh_tw": "唱完壓軸曲後進入尾聲雜談，期間 IRyS 口袋裡的手機意外誤觸播放起 YouTube Shorts 引發眾人爆笑；最後 Calli 再次提醒觀眾準時收看接下來的翻唱首播與六週年演唱會，四人向觀眾揮手道別。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w1-b006",
+  "source_generated_at": "2026-12-13T17:04:27Z"
+}

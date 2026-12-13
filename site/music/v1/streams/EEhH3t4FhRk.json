@@ -1,0 +1,134 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "EEhH3t4FhRk",
+  "channel_id": "UCSjQDxud2HkAO2DVD3lwxmw",
+  "channel_name": "Hyakuto Kyoko",
+  "group": "JP / ASOBI",
+  "member_status": "active",
+  "title": "【収益化記念配信リレー】みんなー！！いつもありがとーー！！感謝の歌枠！！【百灯キョーコ/ホロライブ/アソビ★まわり隊！】",
+  "published_at": "2026-10-19T12:02:55Z",
+  "duration_seconds": 1872,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "Hyakuto Kyoko"
+  ],
+  "stream_summary_zh_tw": "百灯キョーコ為慶祝頻道開通收益化所舉辦的接力壓軸感謝歌回。為了雪恥上次歌回接力時因音量限制器影響表現的遺憾，本場以「熱血曲與抒情曲交替」的編排獻唱四首歌曲，並在中後段朗讀為觀眾準備的感謝信，感謝大家一路以來的支持。",
+  "track_count": 4,
+  "playable_track_count": 4,
+  "talk_chapter_count": 5,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_857b43f983",
+      "start_seconds": 81,
+      "end_seconds": 325,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ハネウマライダー (Haneuma Rider) / ポルノグラフィティ(Porno Graffitti)",
+      "title_canonical": "ハネウマライダー",
+      "original_artist": "ポルノグラフィティ",
+      "singers": [
+        "Hyakuto Kyoko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_90040bd659",
+      "start_seconds": 438,
+      "end_seconds": 762,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "瞳の住人 (Hitomi no Jyuunin) / L'Arc~en~Ciel",
+      "title_canonical": "瞳の住人",
+      "original_artist": "L'Arc~en~Ciel",
+      "singers": [
+        "Hyakuto Kyoko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_ae3deb6d30",
+      "start_seconds": 834,
+      "end_seconds": 1134,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "らしさ(Rashisa) / Official髭男dism",
+      "title_canonical": "らしさ",
+      "original_artist": "Official髭男dism",
+      "singers": [
+        "Hyakuto Kyoko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_55006ebe97",
+      "start_seconds": 1173,
+      "end_seconds": 1528,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "エイリアンズ(Aliens) / キリンジ(Kirinji)",
+      "title_canonical": "エイリアンズ",
+      "original_artist": "キリンジ",
+      "singers": [
+        "Hyakuto Kyoko"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 80,
+      "title_zh_tw": "開場問候與收益化感謝",
+      "summary_zh_tw": "向觀眾表達平日支持的感謝，並預告本場收益化紀念歌回將全力以赴演唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 326,
+      "end_seconds": 437,
+      "title_zh_tw": "首曲心得與歌回接力雪恥",
+      "summary_zh_tw": "分享對 Porno Graffitti 的喜愛，並提到上次歌回接力因音量限制器導致音質受損而特地前來雪恥，預告本場將以熱血與抒情交替的「三溫暖」歌單進行。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 763,
+      "end_seconds": 833,
+      "title_zh_tw": "〈瞳の住人〉餘韻與點歌分享",
+      "summary_zh_tw": "回味 L'Arc~en~Ciel 歌曲的吉他與尾奏，感謝觀眾點歌，並預告下一首將回到熱血曲風。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1135,
+      "end_seconds": 1172,
+      "title_zh_tw": "〈らしさ〉感想與下首預告",
+      "summary_zh_tw": "分享對 Official髭男dism〈らしさ〉歌詞的喜愛，並預告下一首為極度 Chill 的抒情曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 1529,
+      "end_seconds": 1872,
+      "title_zh_tw": "結尾感想、感謝信朗讀與道別",
+      "summary_zh_tw": "暢談對 KIRINJI 的喜愛並透露因時間不足未能演唱第五首預備曲目，接著朗讀為粉絲準備的感謝信，回顧無麥克風熱唱與接力心得後向大家道別。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w1-b004",
+  "source_generated_at": "2026-12-13T16:48:00Z"
+}

@@ -1,0 +1,110 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "fvBAsGLCq1c",
+  "channel_id": "UC8eitCE9Z6EwUCs-VUi1blg",
+  "channel_name": "Achichi Mela",
+  "group": "JP / ASOBI",
+  "member_status": "active",
+  "title": "【#アソビまわり隊歌枠リレー】トップバッターなのじゃ！【ホロライブ/アソビ★まわり隊！/熱千めら】",
+  "published_at": "2026-10-04T11:24:42Z",
+  "duration_seconds": 1269,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "Achichi Mela"
+  ],
+  "stream_summary_zh_tw": "熱千めら擔任「アソビ★まわり隊！」歌枠接力首棒的個人回合，展現特色語尾「のじゃー」與活潑互動，依序演唱〈サラマンダー〉、〈とまどい→レシピ〉、〈キャットラビング〉與〈Mela!〉共 4 首歌曲，為整場接力揭開熱鬧序幕。",
+  "track_count": 4,
+  "playable_track_count": 4,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_3396f426d9",
+      "start_seconds": 249,
+      "end_seconds": 409,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "(01)サラマンダー / DECO*27 ft.初音ミク[2022]",
+      "title_canonical": "サラマンダー",
+      "original_artist": "DECO*27 feat. 初音ミク",
+      "singers": [
+        "Achichi Mela"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_379e52f23f",
+      "start_seconds": 485,
+      "end_seconds": 755,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "(02)とまどい→レシピ / みかくにんぐッ！[2014]",
+      "title_canonical": "とまどい→レシピ",
+      "original_artist": "みかくにんぐッ！",
+      "singers": [
+        "Achichi Mela"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_f5f4dbb43f",
+      "start_seconds": 832,
+      "end_seconds": 950,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "(03)キャットラビング / 香椎モイミ ft.可不 [2021]",
+      "title_canonical": "キャットラビング",
+      "original_artist": "香椎モイミ feat. 可不",
+      "singers": [
+        "Achichi Mela"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_2b9858b2a9",
+      "start_seconds": 1001,
+      "end_seconds": 1220,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "(04)Mela! / 緑黄色社会[2022]",
+      "title_canonical": "Mela!",
+      "original_artist": "緑黄色社会",
+      "singers": [
+        "Achichi Mela"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 248,
+      "title_zh_tw": "接力首棒開場與流程說明",
+      "summary_zh_tw": "以招牌「のじゃー」登場問候，說明本次アソビ★まわり隊！歌枠接力流程。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1221,
+      "end_seconds": 1268,
+      "title_zh_tw": "首棒結尾道別",
+      "summary_zh_tw": "完成 20 分鐘接力回合後向觀眾道別，交棒給下一位成員。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w1-b004",
+  "source_generated_at": "2026-12-13T17:02:00Z"
+}

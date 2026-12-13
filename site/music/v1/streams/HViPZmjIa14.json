@@ -1,0 +1,338 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "HViPZmjIa14",
+  "channel_id": "UC1DCedRgGHBdm81E1llLhOQ",
+  "channel_name": "Usada Pekora",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【3D】＃ホロライブ歌うま大賞【生放送】",
+  "published_at": "2026-06-14T13:12:48Z",
+  "duration_seconds": 7640,
+  "category": "3d_live",
+  "type_bucket": "3d_live",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Usada Pekora",
+    "IRyS",
+    "Mori Calliope",
+    "Hakos Baelz",
+    "Koseki Bijou",
+    "Nerissa Ravencroft",
+    "Takanashi Kiara",
+    "Vestia Zeta",
+    "Ayunda Risu",
+    "Moona Hoshinova",
+    "Kobo Kanaeru",
+    "Isaki Riona",
+    "Koganei Niko"
+  ],
+  "stream_summary_zh_tw": "兎田ぺこら主辦、IRyS 擔任共同主持的 3D 歌唱企劃「hololive 歌唱大賞」，集結 hololive EN、ID 與 DEV_IS（FLOW GLOW）共 12 位實力派唱將（含線上參戰的 Takanashi Kiara 與 Ayunda Risu）輪番獻唱代表曲，舞台同步呈現卡拉 OK AI 評分柱。最終由全體出演者互相投票選出本屆大賞得主，由 FLOW GLOW 同期成員響咲リオナ與虎金妃笑虎以同票並列第一名奪得獎盃。",
+  "track_count": 12,
+  "playable_track_count": 12,
+  "talk_chapter_count": 13,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_8f41081d6e",
+      "start_seconds": 764,
+      "end_seconds": 1050,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "恋におちて -Fall in love-",
+      "title_canonical": "恋におちて -Fall in love-",
+      "original_artist": "小林明子",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_19620eb250",
+      "start_seconds": 1258,
+      "end_seconds": 1525,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "もう恋なんてしない",
+      "title_canonical": "もう恋なんてしない",
+      "original_artist": "槇原敬之",
+      "singers": [
+        "Kobo Kanaeru"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_6b0433c4b8",
+      "start_seconds": 1729,
+      "end_seconds": 2068,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "歌鳥風月",
+      "title_canonical": "歌鳥風月",
+      "original_artist": "Aimer",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_19b4a06a9e",
+      "start_seconds": 2267,
+      "end_seconds": 2554,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "桜色舞うころ",
+      "title_canonical": "桜色舞うころ",
+      "original_artist": "中島美嘉",
+      "singers": [
+        "Moona Hoshinova"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_a895f360b6",
+      "start_seconds": 2781,
+      "end_seconds": 3068,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "CHANGE THE WORLD",
+      "title_canonical": "CHANGE THE WORLD",
+      "original_artist": "V6",
+      "singers": [
+        "Vestia Zeta"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_22f5f4f105",
+      "start_seconds": 3301,
+      "end_seconds": 3508,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Catch You Catch Me",
+      "title_canonical": "Catch You Catch Me",
+      "original_artist": "グミ",
+      "singers": [
+        "Koseki Bijou"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_ef178c4249",
+      "start_seconds": 3769,
+      "end_seconds": 3941,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "グッバイ宣言",
+      "title_canonical": "グッバイ宣言",
+      "original_artist": "Chinozo",
+      "singers": [
+        "Takanashi Kiara"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_6358fa564b",
+      "start_seconds": 4228,
+      "end_seconds": 4467,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "♥Lonely in Gorgeous♥",
+      "title_canonical": "Lonely in Gorgeous",
+      "original_artist": "Tommy february6",
+      "singers": [
+        "Nerissa Ravencroft"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_ba4d6d9abd",
+      "start_seconds": 4689,
+      "end_seconds": 4998,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "素敵だね",
+      "title_canonical": "素敵だね",
+      "original_artist": "RIKKI",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_f629b460f2",
+      "start_seconds": 5243,
+      "end_seconds": 5482,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "生きるよすが",
+      "title_canonical": "生きるよすが",
+      "original_artist": "月詠み",
+      "singers": [
+        "Ayunda Risu"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_6bc2188e23",
+      "start_seconds": 5779,
+      "end_seconds": 6012,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "レディメイド",
+      "title_canonical": "レディメイド",
+      "original_artist": "Ado",
+      "singers": [
+        "Isaki Riona"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_3e4ceadc9d",
+      "start_seconds": 6220,
+      "end_seconds": 6437,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "心臓",
+      "title_canonical": "心臓",
+      "original_artist": "TOOBOE",
+      "singers": [
+        "Mori Calliope"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 764,
+      "title_zh_tw": "開場動畫、13 名出演者介紹與 AI 評分規則",
+      "summary_zh_tw": "播放片頭動畫後，由主辦人兎田ぺこら與 MC IRyS 共同開場，依序介紹來自 hololive EN、ID 與 DEV_IS（FLOW GLOW）的 12 位參賽成員（含線上預錄參戰的 Takanashi Kiara 與 Ayunda Risu），說明本企劃緣起於想在最前排近距離聆聽歌回，並示範舞台後方以卡拉 OK AI 採點為基準的紅色高分計分柱，隨後揭曉第一位登台的 IRyS。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1050,
+      "end_seconds": 1258,
+      "title_zh_tw": "IRyS 訪談、父親愛歌故事與專輯宣傳",
+      "summary_zh_tw": "IRyS 坦言擔任首位開唱極度緊張，分享會選唱這首老歌是因為父親從小總在房間開最大音量播放，讓她耳熟能詳；現場揭曉橘色高分成績後，IRyS 宣傳首張正規專輯《DANGERiS》CD 與 LP 黑膠版本，並正式回到 MC 席與兎田ぺこら共同主持。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1525,
+      "end_seconds": 1729,
+      "title_zh_tw": "Kobo Kanaeru 選曲契機與原創曲告知",
+      "summary_zh_tw": "Kobo 表示這首懷舊歌謠曲在印尼相當爆紅，自己也很喜歡其旋律，希望日本觀眾也能聽得開心；兩人提及自兩年前 hololive fes. 後久違見面，Kobo 看到紅色高分計分柱感動落淚，並宣傳最新原創單曲《初恋》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 2068,
+      "end_seconds": 2267,
+      "title_zh_tw": "虎金妃笑虎歌聲感動全場與新企劃發表",
+      "summary_zh_tw": "兎田ぺこら聽完直呼感動落淚，稱讚她細膩的情感與抖音表現，笑虎也分享自己對動態抒情曲的喜愛。揭曉高分後，笑虎現場首次公開下週起將開播個人歌唱企劃《歌ってニコネクト》，邀請來賓對談並合唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 2554,
+      "end_seconds": 2781,
+      "title_zh_tw": "Moona Hoshinova 抒情選曲與近況訪談",
+      "summary_zh_tw": "Moona 分享最近常唱舞曲與快節奏歌曲，這次特地挑選常駐播放清單的抒情曲轉換心情，並笑說自己在印尼大多待在家裡唱歌。公開高分成績後，Moona 推薦近期發布的原創曲《Distortion》與《Lasting Freedom》MV。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 3068,
+      "end_seconds": 3301,
+      "title_zh_tw": "Vestia Zeta 懷舊動畫歌訪談與新曲預告",
+      "summary_zh_tw": "聊到選唱《犬夜叉》經典主題曲的緣由，Zeta 笑說自己體內有六種人格剛好能分飾原唱六人團體，隨後被兎田ぺこら考最近學到的日文台詞時竟脫口而出網路看來的奇怪句子讓全場急忙喊停。揭曉高分後，Zeta 宣傳近期原創曲《Closer》並預告新作準備中。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 3508,
+      "end_seconds": 3769,
+      "title_zh_tw": "Koseki Bijou 可愛系演出與寶鐘瑪琳教日文插曲",
+      "summary_zh_tw": "兩位 MC 盛讚 Bijou 的可愛魅力與應援打氣，Bijou 表示非常喜歡《庫洛魔法使》才選唱此曲，提到最難咬字的是「誰にも」，並自爆最近從船長寶鐘瑪琳那學到「プリケツ見て」等搞笑日文讓全場笑翻。最後預告《ROCK IN》即將突破 300 萬次觀看。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 3941,
+      "end_seconds": 4228,
+      "title_zh_tw": "Takanashi Kiara 高音挑戰與日本卡拉 OK 趣談",
+      "summary_zh_tw": "兎田ぺこら佩服 Kiara 挑戰《グッバイ宣言》高難度音域的勇氣，Kiara 笑說五年前翻唱過後這次生唱有點小後悔，也分享奧地利沒有像日本那樣的單人卡拉 OK，拿手曲是松浦亞彌的歌。揭曉分數後宣傳專輯代表曲與向日本觀眾介紹 EN 成員的節目《holoEN Wine》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 4467,
+      "end_seconds": 4689,
+      "title_zh_tw": "Nerissa Ravencroft 聲線反差示範與百萬訂閱慶祝",
+      "summary_zh_tw": "兎田ぺこら直呼《Paradise Kiss》片頭曲勾起滿滿回憶，隨後請 Nerissa 現場示範最低沉帥氣與最高亢可愛的聲線反差萌。揭曉高分後，Nerissa 感謝大家陪伴達成頻道 100 萬訂閱，並宣傳新曲《Fear of a Blue World》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 10,
+      "start_seconds": 4998,
+      "end_seconds": 5243,
+      "title_zh_tw": "Hakos Baelz《FFX》名曲感動與日本健身日常",
+      "summary_zh_tw": "兎田ぺこら表示過去實況《Final Fantasy X》時曾被這首歌弄哭，因此聽到現場演繹格外感動；Baelz 則分享平時與 IRyS 去唱卡拉 OK 常合唱《薄櫻鬼》曲目，在日本也喜歡攀岩、跳舞、皮拉提斯與重訓。揭曉高分後宣傳原創曲《SNAKE EYES》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 11,
+      "start_seconds": 5482,
+      "end_seconds": 5779,
+      "title_zh_tw": "Ayunda Risu 爆發力選曲與雙聲線新歌告知",
+      "summary_zh_tw": "Risu 表示看到大家多選抒情歌，刻意挑選能展現張力的曲目為歌單增添變化，並約定下次來日本要和大家一起去卡拉 OK，也提到自己在《Metropolis》中嘗試過饒舌。揭曉高分後宣布距離百萬訂閱只差一步，並預告 6 月將推出包含「Ayunda」與「Risu」雙聲線版本的新曲《Mirror》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 12,
+      "start_seconds": 6012,
+      "end_seconds": 6220,
+      "title_zh_tw": "響咲リオナ熱血毛遂自薦與生日原創曲宣傳",
+      "summary_zh_tw": "リオナ熱情唱跳令攝影機差點跟不上，她透露當初得知企劃後主動毛遂自薦想用歌聲與舞蹈展現對舞台的熱愛，與 IRyS 初次正式打招呼也備受讚賞。揭曉高分後，リオナ宣傳上個月生誕祭公開的首支原創曲《Ring My Name》MV。",
+      "clips": []
+    },
+    {
+      "chapter_index": 13,
+      "start_seconds": 6437,
+      "end_seconds": 7640,
+      "title_zh_tw": "森カリオペ壓軸演出、全員投票評選與同點大賞頒獎",
+      "summary_zh_tw": "森カリオペ解釋選唱《心臓》是因為 AI 採點對饒舌極度不友善（彩排唱《Bling-Bang-Bang-Born》分數慘不忍睹），這次只想單純享受最喜歡的音樂，並宣傳動畫電影《機動警察 PATLABOR EZY》主題曲《黎明コンパス》。全部演唱結束後，宣布大賞不由 AI 決定，而是由全體參演者與兎田ぺこら一人一票選出最動人的演出；最終出現罕見的同票結果，由 FLOW GLOW 的響咲リオナ與虎金妃笑虎並列第一名，兩人激動落淚並共同高舉獎盃，最後全體 13 人依序發表感言道別。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w1-b010",
+  "source_generated_at": "2026-12-13T17:45:50Z"
+}

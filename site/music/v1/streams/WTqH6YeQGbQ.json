@@ -1,0 +1,422 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "WTqH6YeQGbQ",
+  "channel_id": "UCjk2nKmHzgH5Xy-C5qYRd5A",
+  "channel_name": "Mizumiya Su",
+  "group": "DEV_IS",
+  "member_status": "active",
+  "title": "【歌枠 KARAOKE】縦型歌雑談〜❕【水宮枢／ホロライブDEV_IS】",
+  "published_at": "2026-06-13T03:39:11Z",
+  "duration_seconds": 7262,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Mizumiya Su"
+  ],
+  "stream_summary_zh_tw": "本場為水宮枢於上午舉辦的縱型歌回雜談直播，開播時剛起床不久便先喝能量飲醒腦，並從偏向柔和或洗腦的『火星人』與『寝起きヤシの木』揭開序幕。整場以 Vocaloid、偶像與網路流行曲為主軸，接連演唱『プロポーズ』、『スキスキ絶頂症』（僅第一段）、『妄想アスパルテーム』、『食虫植物』、『だいしきゅーだいしゅき』與『ハッピーシンセサイザ』，大玩「偶像路線」後又以病嬌風格的『ド屑』製造反差驚喜；後半段持續挑戰『KING』、『千本桜』、『グッバイ宣言』、『ヒバナ』、『Overdose』及高速饒舌曲『Bling-Bang-Bang-Born』。最後長達二十六分鐘的雜談中，她深入分享身為饒舌團員卻不擅長饒舌的心路歷程、FLOW GLOW 錄音與 3D 演唱會兼顧唱跳與腹式呼吸的幕後祕辛，並在下午進棚工作前壓軸獻唱團體出道曲『FGロードスター』熱血收尾。",
+  "track_count": 16,
+  "playable_track_count": 16,
+  "talk_chapter_count": 17,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_b77c0d80e1",
+      "start_seconds": 392,
+      "end_seconds": 617,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "火星人",
+      "title_canonical": "火星人",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Mizumiya Su"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_3f3e57eddb",
+      "start_seconds": 740,
+      "end_seconds": 881,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "寝起きヤシの木",
+      "title_canonical": "寝起きヤシの木",
+      "original_artist": "ゆこぴ",
+      "singers": [
+        "Mizumiya Su"
+      ],
+      "version_note": "歌唱途中穿插對起床蓬鬆髮型與後續收錄行程的即興吐槽",
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_ba20674318",
+      "start_seconds": 953,
+      "end_seconds": 1128,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "プロポーズ",
+      "title_canonical": "プロポーズ",
+      "original_artist": "なとり",
+      "singers": [
+        "Mizumiya Su"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_5cada045b7",
+      "start_seconds": 1310,
+      "end_seconds": 1508,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "スキスキ絶頂症",
+      "title_canonical": "スキスキ絶頂症",
+      "original_artist": "koyori（電ポルP）",
+      "singers": [
+        "Mizumiya Su"
+      ],
+      "version_note": "僅演唱第一段（1番），後段因不熟而僅播放伴奏至曲終",
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_47f34b53b9",
+      "start_seconds": 1614,
+      "end_seconds": 1782,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "妄想アスパルテーム",
+      "title_canonical": "妄想アスパルテーム",
+      "original_artist": "picco feat. 初音ミク",
+      "singers": [
+        "Mizumiya Su"
+      ],
+      "version_note": "開頭曾因調整升調（+4）重新尋找音準後繼續演唱",
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_459706bf5c",
+      "start_seconds": 1890,
+      "end_seconds": 2039,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "食虫植物",
+      "title_canonical": "食虫植物",
+      "original_artist": "理芽",
+      "singers": [
+        "Mizumiya Su"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_f61e63015c",
+      "start_seconds": 2278,
+      "end_seconds": 2487,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "だいしきゅーだいしゅき",
+      "title_canonical": "だいしきゅーだいしゅき",
+      "original_artist": "femme fatale",
+      "singers": [
+        "Mizumiya Su"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_abcd0b86e2",
+      "start_seconds": 2665,
+      "end_seconds": 2897,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ハッピーシンセサイザー",
+      "title_canonical": "ハッピーシンセサイザ",
+      "original_artist": "EasyPop",
+      "singers": [
+        "Mizumiya Su"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_802eca5f35",
+      "start_seconds": 3159,
+      "end_seconds": 3294,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ド屑",
+      "title_canonical": "ド屑",
+      "original_artist": "なきそ",
+      "singers": [
+        "Mizumiya Su"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_637e72c3eb",
+      "start_seconds": 3500,
+      "end_seconds": 3677,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "KING",
+      "title_canonical": "KING",
+      "original_artist": "Kanaria",
+      "singers": [
+        "Mizumiya Su"
+      ],
+      "version_note": "尾奏處即興改編歌詞喊著不想當國王與不想扛別人責任",
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_caaa1dac7a",
+      "start_seconds": 3825,
+      "end_seconds": 4059,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "千本桜",
+      "title_canonical": "千本桜",
+      "original_artist": "黒うさP",
+      "singers": [
+        "Mizumiya Su"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_ef178c4249",
+      "start_seconds": 4205,
+      "end_seconds": 4375,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "グッバイ宣言",
+      "title_canonical": "グッバイ宣言",
+      "original_artist": "Chinozo",
+      "singers": [
+        "Mizumiya Su"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_eeedef304a",
+      "start_seconds": 4485,
+      "end_seconds": 4679,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ヒバナ",
+      "title_canonical": "ヒバナ",
+      "original_artist": "DECO*27",
+      "singers": [
+        "Mizumiya Su"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_3e1b9310ae",
+      "start_seconds": 4888,
+      "end_seconds": 5108,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "overdose",
+      "title_canonical": "Overdose",
+      "original_artist": "なとり",
+      "singers": [
+        "Mizumiya Su"
+      ],
+      "version_note": "前段發現音調偏低而中途升調，且副歌英文段略過未唱",
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_a60f25e5e5",
+      "start_seconds": 5246,
+      "end_seconds": 5430,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "BBBB",
+      "title_canonical": "Bling-Bang-Bang-Born",
+      "original_artist": "Creepy Nuts",
+      "singers": [
+        "Mizumiya Su"
+      ],
+      "version_note": "開頭曾先試音調（+6）並確認口齒節奏後重新正式演唱",
+      "clips": []
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_3216991a8e",
+      "start_seconds": 6994,
+      "end_seconds": 7173,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "FGロードスター",
+      "title_canonical": "FGロードスター",
+      "original_artist": "FLOW GLOW",
+      "singers": [
+        "Mizumiya Su"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 156,
+      "end_seconds": 391,
+      "title_zh_tw": "開場早安問候、喝能量飲醒腦與試音準備",
+      "summary_zh_tw": "水宮枢在上午剛起床不久開播，先喝了一罐 Oronamin C 提神醒腦，調整縱型畫面視角與冷氣溫度，並表示準備了幾首新曲與以前點不到但近期復活的曲目，先選較溫柔的曲子開嗓。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 618,
+      "end_seconds": 739,
+      "title_zh_tw": "『火星人』感想、剛起床滑手機與早上賴床狀態",
+      "summary_zh_tw": "唱完『火星人』後感嘆早晨很適合 Chill 曲風，聊到自己起床狀況極差、一醒來就會依賴手機滑個不停，順勢接唱寫實描繪賴床心情的『寝起きヤシの木』。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 882,
+      "end_seconds": 952,
+      "title_zh_tw": "『寝起きヤシの木』吐槽收尾與為收錄行程打氣",
+      "summary_zh_tw": "笑說自己剛才一邊唱歌一邊碎念與現實毫無關聯的設定吐槽，感謝觀眾為她稍後的錄音工作加油，轉動脖子放鬆後挑選下一首提神曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1129,
+      "end_seconds": 1309,
+      "title_zh_tw": "『プロポーズ』感想、調整麥克風與確認只唱第一段的曲目",
+      "summary_zh_tw": "唱完『プロポーズ』後發覺自己駝背姿勢太差而調高麥克風位置，接著在曲庫中篩選只記熟第一段的歌曲，準備挑戰快節奏曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 1509,
+      "end_seconds": 1613,
+      "title_zh_tw": "『スキスキ絶頂症』檢討與可愛系選曲前導",
+      "summary_zh_tw": "遺憾自己忘記副歌後的旋律只好讓伴奏播完，接著表示新學了一首可愛歌卻有點擔心今天嗓音能不能發揮出可愛感。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 1783,
+      "end_seconds": 1889,
+      "title_zh_tw": "『妄想アスパルテーム』感想與觀眾許願曲目回歸",
+      "summary_zh_tw": "順利唱完『妄想アスパルテーム』後，開心地說以前觀眾常點卻一直沒有伴奏的熱門 Vocaloid 曲終於上架了，準備馬上獻唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 2040,
+      "end_seconds": 2277,
+      "title_zh_tw": "『食虫植物』唱腔契合度分析與偶像曲預告",
+      "summary_zh_tw": "滿意地分析自己的氣息聲線特別適合『食虫植物』這類曲風，坦言今天主要只從 Vocaloid 分類找歌，但還是有挑出偶像曲，並自 15 萬訂閱紀念歌回後久違地再唱一次。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 2488,
+      "end_seconds": 2664,
+      "title_zh_tw": "『だいしきゅーだいしゅき』感想與自誇偶像路線",
+      "summary_zh_tw": "笑稱這首充滿懷舊偶像氛圍，堅稱自己本來就是正統偶像路線完全沒藏，還想趁著這波氣勢繼續乘勝追擊下一首偶像系名曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 2898,
+      "end_seconds": 3158,
+      "title_zh_tw": "『ハッピーシンセサイザ』感想、宣傳擔當本色與病嬌轉折",
+      "summary_zh_tw": "大讚自己偶像路線大獲好評，隨後話鋒一轉順暢地宣傳起歌回播放清單並提醒大家自己是 FLOW GLOW 宣傳擔當，接著故意挑了一首唱法反差極大的病嬌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 10,
+      "start_seconds": 3295,
+      "end_seconds": 3499,
+      "title_zh_tw": "『ド屑』反差驚嚇吐槽、調整語音音量與拒當國王宣言",
+      "summary_zh_tw": "唱完『ド屑』笑說初見觀眾一定會被嚇到，途中發覺自己人聲回音突然變大而將麥克風設定調回 1；面對觀眾點歌『KING』時，幽默宣告自己最不想站上高位扛別人的責任。",
+      "clips": []
+    },
+    {
+      "chapter_index": 11,
+      "start_seconds": 3678,
+      "end_seconds": 3824,
+      "title_zh_tw": "『KING』感想與街機『太鼓達人』懷舊回憶",
+      "summary_zh_tw": "從拒當國王的即興改詞聊到觀眾點唱『千本桜』，想起以前在遊戲中心瘋玩『太鼓達人』的懷舊時光。",
+      "clips": []
+    },
+    {
+      "chapter_index": 12,
+      "start_seconds": 4060,
+      "end_seconds": 4204,
+      "title_zh_tw": "『千本桜』感想、音遊『maimai』話題與高音挑戰",
+      "summary_zh_tw": "唱完『千本桜』後直呼想玩音遊，分享自己玩『maimai』通常都打紅色 Expert 難度且視曲目也能達成 Full Combo，接著應點歌挑戰高音偏多的『グッバイ宣言』。",
+      "clips": []
+    },
+    {
+      "chapter_index": 13,
+      "start_seconds": 4376,
+      "end_seconds": 4484,
+      "title_zh_tw": "『グッバイ宣言』笑場收尾與無開 Super Chat 說明",
+      "summary_zh_tw": "笑說最後破音的笑聲比歌聲還高，準備繼續唱『ヒバナ』時順便說明本場直播沒有開啟 Super Chat 功能，請大家安心聆聽。",
+      "clips": []
+    },
+    {
+      "chapter_index": 14,
+      "start_seconds": 4680,
+      "end_seconds": 4887,
+      "title_zh_tw": "『ヒバナ』感想、聲帶換聲區解析與『Overdose』尋調",
+      "summary_zh_tw": "發現『ヒバナ』的音域剛好落在自己容易發聲的高音區，並坦言連自己都常搞不懂聲帶換聲點在哪裡；接著選唱『Overdose』並邊唱邊摸索合適的音調。",
+      "clips": []
+    },
+    {
+      "chapter_index": 15,
+      "start_seconds": 5109,
+      "end_seconds": 5245,
+      "title_zh_tw": "『Overdose』音調回顧與挑戰高速饒舌曲",
+      "summary_zh_tw": "疑惑自己以前似乎是用更高的音調唱『Overdose』，隨後決定應觀眾要求挑戰需要高速咬字的『Bling-Bang-Bang-Born』。",
+      "clips": []
+    },
+    {
+      "chapter_index": 16,
+      "start_seconds": 5431,
+      "end_seconds": 6993,
+      "title_zh_tw": "長篇雜談：饒舌團甘苦談、即興清唱團體曲與 3D 演唱會唱跳祕辛",
+      "summary_zh_tw": "唱完高速饒舌後冒冷汗苦笑，坦言身為饒舌團員卻極度不擅長饒舌，尤其每位成員唱法不同讓她試聽時超崩潰。接著即興清唱數句試音並大談 FLOW GLOW『揺れる』等曲目錄音時的極限難度、與夥伴分工編排舞步、3D 演唱會時為了穩定歌聲必須控制下半身動作與切換腹式胸式呼吸，以及練習時間緊迫卻仍全力以赴的幕後點滴；最後因為下午全團都有工作，決定再唱一首收尾。",
+      "clips": []
+    },
+    {
+      "chapter_index": 17,
+      "start_seconds": 7174,
+      "end_seconds": 7260,
+      "title_zh_tw": "壓軸道別與全員「おつすー」收播",
+      "summary_zh_tw": "熱血唱完團體出道曲『FGロードスター』後向大家致謝，帶領觀眾齊聲喊出收播招呼語「おつすー」並道別下播。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w1-b010",
+  "source_generated_at": "2026-12-13T17:46:28Z"
+}

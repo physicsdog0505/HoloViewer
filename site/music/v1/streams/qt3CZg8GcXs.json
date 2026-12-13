@@ -1,0 +1,454 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "qt3CZg8GcXs",
+  "channel_id": "UCK9V2B22uJYu3N7eR_BT9QA",
+  "channel_name": "Omaru Polka",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠/KARAOKE】リハビリ歌枠💓こいついつもリハビリしてんな👊【尾丸ポルカ/ホロライブ】",
+  "published_at": "2026-06-25T10:07:48Z",
+  "duration_seconds": 7219,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "尾丸ポルカ"
+  ],
+  "stream_summary_zh_tw": "尾丸ポルカ睽違一陣子舉辦附伴奏的「復健歌枠」，從抒情與動畫歌曲一路唱到早安少女組、松浦亞彌等懷舊偶像金曲，以及 Vocaloid、電波與動畫名曲，共熱唱 25 首歌曲並與觀眾輕鬆閒聊。",
+  "track_count": 25,
+  "playable_track_count": 25,
+  "talk_chapter_count": 3,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_c1420ef062",
+      "start_seconds": 363,
+      "end_seconds": 580,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ミルク",
+      "title_canonical": "milk",
+      "original_artist": "aiko",
+      "singers": [
+        "尾丸ポルカ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_f0ab70a9b2",
+      "start_seconds": 648,
+      "end_seconds": 897,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "さよならを教えて",
+      "title_canonical": "さよならをおしえて",
+      "original_artist": "田村ゆかり",
+      "singers": [
+        "尾丸ポルカ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_8f459278fe",
+      "start_seconds": 939,
+      "end_seconds": 1125,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "フォニー",
+      "title_canonical": "フォニー",
+      "original_artist": "ツミキ",
+      "singers": [
+        "尾丸ポルカ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_5e8000aae3",
+      "start_seconds": 1160,
+      "end_seconds": 1380,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "運命共同体！",
+      "title_canonical": "運命共同体！",
+      "original_artist": "音莉飴",
+      "singers": [
+        "尾丸ポルカ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_b323610d01",
+      "start_seconds": 1443,
+      "end_seconds": 1710,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "staple stable",
+      "title_canonical": "staple stable",
+      "original_artist": "戦場ヶ原ひたぎ (CV.斎藤千和)",
+      "singers": [
+        "尾丸ポルカ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_25c9c2cbb6",
+      "start_seconds": 1761,
+      "end_seconds": 1990,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "BLUE BIRD",
+      "title_canonical": "BLUE BIRD",
+      "original_artist": "浜崎あゆみ",
+      "singers": [
+        "尾丸ポルカ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_0b73fbbf8d",
+      "start_seconds": 2023,
+      "end_seconds": 2310,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "恋愛レボリューション21",
+      "title_canonical": "恋愛レボリューション21",
+      "original_artist": "モーニング娘。",
+      "singers": [
+        "尾丸ポルカ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_ad2b1f00f9",
+      "start_seconds": 2325,
+      "end_seconds": 2565,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Yeah! めっちゃホリディ",
+      "title_canonical": "Yeah! めっちゃホリディ",
+      "original_artist": "松浦亜弥",
+      "singers": [
+        "尾丸ポルカ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_0c67e8351d",
+      "start_seconds": 2578,
+      "end_seconds": 2834,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Sparkling Daydream",
+      "title_canonical": "Sparkling Daydream",
+      "original_artist": "ZAQ",
+      "singers": [
+        "尾丸ポルカ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_d915ed7d19",
+      "start_seconds": 2860,
+      "end_seconds": 3100,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "シャボン玉",
+      "title_canonical": "シャボン玉",
+      "original_artist": "モーニング娘。",
+      "singers": [
+        "尾丸ポルカ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_9d37d1e86b",
+      "start_seconds": 3151,
+      "end_seconds": 3385,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Still for your love",
+      "title_canonical": "Still for your love",
+      "original_artist": "rumania montevideo",
+      "singers": [
+        "尾丸ポルカ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_2d4ed9990b",
+      "start_seconds": 3481,
+      "end_seconds": 3623,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "シンデレラ",
+      "title_canonical": "シンデレラ",
+      "original_artist": "DECO*27",
+      "singers": [
+        "尾丸ポルカ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_e9aafbf881",
+      "start_seconds": 3647,
+      "end_seconds": 3806,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "マシュマロ",
+      "title_canonical": "マシュマロ",
+      "original_artist": "DECO*27",
+      "singers": [
+        "尾丸ポルカ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_aaa2cb58a6",
+      "start_seconds": 3830,
+      "end_seconds": 4050,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "空色デイズ",
+      "title_canonical": "空色デイズ",
+      "original_artist": "中川翔子",
+      "singers": [
+        "尾丸ポルカ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_006aac56ba",
+      "start_seconds": 4080,
+      "end_seconds": 4334,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "シリウス",
+      "title_canonical": "シリウス",
+      "original_artist": "藍井エイル",
+      "singers": [
+        "尾丸ポルカ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_c76726baff",
+      "start_seconds": 4433,
+      "end_seconds": 4681,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ココ☆ナツ",
+      "title_canonical": "ココ☆ナツ",
+      "original_artist": "ももいろクローバー",
+      "singers": [
+        "尾丸ポルカ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 17,
+      "song_id": "song_9400c5666c",
+      "start_seconds": 4745,
+      "end_seconds": 4992,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "オリオンをなぞる",
+      "title_canonical": "オリオンをなぞる",
+      "original_artist": "UNISON SQUARE GARDEN",
+      "singers": [
+        "尾丸ポルカ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 18,
+      "song_id": "song_258f1c1293",
+      "start_seconds": 5028,
+      "end_seconds": 5271,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "車輪の唄",
+      "title_canonical": "車輪の唄",
+      "original_artist": "BUMP OF CHICKEN",
+      "singers": [
+        "尾丸ポルカ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 19,
+      "song_id": "song_283012b50d",
+      "start_seconds": 5294,
+      "end_seconds": 5510,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "サウダージ",
+      "title_canonical": "サウダージ",
+      "original_artist": "ポルノグラフィティ",
+      "singers": [
+        "尾丸ポルカ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 20,
+      "song_id": "song_dd65811bc6",
+      "start_seconds": 5568,
+      "end_seconds": 5820,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ラビュー・ラビュー",
+      "title_canonical": "ラビュー・ラビュー",
+      "original_artist": "ポルノグラフィティ",
+      "singers": [
+        "尾丸ポルカ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 21,
+      "song_id": "song_d246e8fef5",
+      "start_seconds": 5875,
+      "end_seconds": 6090,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ファッとして桃源郷",
+      "title_canonical": "ファッとして桃源郷",
+      "original_artist": "新庄かなえ (CV:三森すずこ)",
+      "singers": [
+        "尾丸ポルカ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 22,
+      "song_id": "song_e9dd735b1b",
+      "start_seconds": 6138,
+      "end_seconds": 6347,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "正解はひとつ!じゃない!!",
+      "title_canonical": "正解はひとつ!じゃない!!",
+      "original_artist": "ミルキィホームズ",
+      "singers": [
+        "尾丸ポルカ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 23,
+      "song_id": "song_b2cedbfff5",
+      "start_seconds": 6380,
+      "end_seconds": 6613,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Daydream café",
+      "title_canonical": "Daydream café",
+      "original_artist": "Petit Rabbit's",
+      "singers": [
+        "尾丸ポルカ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 24,
+      "song_id": "song_c07a9c6f06",
+      "start_seconds": 6641,
+      "end_seconds": 6853,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ハッピー☆マテリアル",
+      "title_canonical": "ハッピー☆マテリアル",
+      "original_artist": "麻帆良学園中等部2-A",
+      "singers": [
+        "尾丸ポルカ"
+      ],
+      "version_note": "5月度",
+      "clips": []
+    },
+    {
+      "track_index": 25,
+      "song_id": "song_f81fdb6ee1",
+      "start_seconds": 6960,
+      "end_seconds": 7190,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "1000%SPARKING!",
+      "title_canonical": "1000%SPARKING!",
+      "original_artist": "麻帆良学園中等部3-A",
+      "singers": [
+        "尾丸ポルカ"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 81,
+      "end_seconds": 360,
+      "title_zh_tw": "開場問候與梅雨空調閒聊",
+      "summary_zh_tw": "調整 BGM 與音量，聊到梅雨季悶熱潮濕的睡眠空調設定，以及打破往常以 ETERNAL BLAZE 開場的慣例。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 4335,
+      "end_seconds": 4430,
+      "title_zh_tw": "中場喝水休息與瓶裝水趣事",
+      "summary_zh_tw": "唱完《シリウス》後重新調整伴奏延遲並喝水休息，分享瓶裝水材質太軟一捏就扁的趣事。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 7190,
+      "end_seconds": 7218,
+      "title_zh_tw": "收尾道別與預告《ポルカの伝説》",
+      "summary_zh_tw": "感謝觀眾收聽這次歌枠，並預告緊接著即將播出的《ポルカの伝説》。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w1-b009",
+  "source_generated_at": "2026-12-13T17:45:00Z"
+}

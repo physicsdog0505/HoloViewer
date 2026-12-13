@@ -1,0 +1,198 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "S9WBVmRt_h8",
+  "channel_id": "UCdyqAaZDKHXg4Ahi7VENThQ",
+  "channel_name": "Shirogane Noel",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【#白銀ノエル生誕祭2026】お知らせあり！！90点以上とれないと気まずい...？！今年の誕生日パーティーはカラオケ採点だあああ🎂✨【白銀ノエル/ホロライブ】",
+  "published_at": "2026-11-24T12:32:32Z",
+  "duration_seconds": 5161,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Shirogane Noel"
+  ],
+  "stream_summary_zh_tw": "白銀諾艾爾（Shirogane Noel）於 2026 年 11 月 24 日舉行的生誕祭卡拉OK評分挑戰與新曲首播特別直播，全長約 86.3 分鐘。前半段開啟 JOYSOUND 評分模式挑戰突破 90 分，接連演唱〈ウェカピポ〉、〈ココロオドル〉、〈のびしろ〉、〈マリーゴールド〉、〈#あくあ色ぱれっと〉、〈もぐもぐYUMMY!〉，更以〈伯方の塩〉與〈どんぐりころころ〉（最高 87 分）多次衝分，過程笑料不斷；後半段正式宣布與大分縣廳合作的「#ノエルと冬の大分」冬季觀光宣傳企劃，並與白銀聖騎士團同步首播首次參與作詞的原創抒情曲〈光の海へ〉MV，感性分享創作幕後與活動回顧。",
+  "track_count": 9,
+  "playable_track_count": 9,
+  "talk_chapter_count": 3,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_4c0ac8ecf5",
+      "start_seconds": 596,
+      "end_seconds": 839,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ウェカピポ",
+      "title_canonical": "ウェカピポ",
+      "original_artist": "SOUL'd OUT",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": "卡拉OK評分挑戰（79分）",
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_702100aa02",
+      "start_seconds": 940,
+      "end_seconds": 1154,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ココロオドル",
+      "title_canonical": "ココロオドル",
+      "original_artist": "nobodyknows+",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": "卡拉OK評分挑戰（74分）",
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_b1870df76b",
+      "start_seconds": 1261,
+      "end_seconds": 1500,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "のびしろ",
+      "title_canonical": "のびしろ",
+      "original_artist": "Creepy Nuts",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": "卡拉OK評分挑戰（77分）",
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_f8b5aa6e41",
+      "start_seconds": 1598,
+      "end_seconds": 1861,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "マリーゴールド",
+      "title_canonical": "マリーゴールド",
+      "original_artist": "あいみょん",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": "卡拉OK評分挑戰（82分）",
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_a0412ab671",
+      "start_seconds": 2008,
+      "end_seconds": 2283,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "#あくあ色ぱれっと",
+      "title_canonical": "#あくあ色ぱれっと",
+      "original_artist": "湊あくあ",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": "卡拉OK評分挑戰（81分）",
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_134c15b010",
+      "start_seconds": 2421,
+      "end_seconds": 2612,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "もぐもぐYUMMY!",
+      "title_canonical": "もぐもぐYUMMY!",
+      "original_artist": "猫又おかゆ",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": "卡拉OK評分挑戰（83分）",
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_8413fc97a1",
+      "start_seconds": 2694,
+      "end_seconds": 2869,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "伯方の塩",
+      "title_canonical": "伯方の塩",
+      "original_artist": "伯方塩業",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": "卡拉OK評分連唱挑戰（第1輪，59分→82分）",
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_cdb0e3b02f",
+      "start_seconds": 2902,
+      "end_seconds": 3038,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "どんぐりころころ",
+      "title_canonical": "どんぐりころころ",
+      "original_artist": "童謡",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": "卡拉OK評分挑戰（87分，含重唱）",
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_8413fc97a1",
+      "start_seconds": 3188,
+      "end_seconds": 3269,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "伯方の塩",
+      "title_canonical": "伯方の塩",
+      "original_artist": "伯方塩業",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": "卡拉OK評分連唱挑戰（第2輪）",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 595,
+      "title_zh_tw": "待機畫面音樂與開場說明生誕企劃",
+      "summary_zh_tw": "待機畫面播放原創曲串燒後正式開場，白銀諾艾爾分享開播前電腦突發強制關機進 BIOS 的驚險插曲，並說明今年生誕 3D Live 與紀念周邊將改期舉辦，本次生日會則以卡拉OK評分挑戰搭配新曲 MV 首播與重大告知登場。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 3270,
+      "end_seconds": 3641,
+      "title_zh_tw": "大分縣冬季觀光合作告知",
+      "summary_zh_tw": "結束卡拉OK評分挑戰後進入告知環節，宣布再次與大分縣廳合作「#ノエルと冬の大分」冬季觀光宣傳企劃，預告 11 月 27 日起每週五於頻道推出 4 支美食、活動、絕景與溫泉主題短片，並於當地設置繪製立牌與等身大立牌。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 3642,
+      "end_seconds": 5155,
+      "title_zh_tw": "新曲〈光の海へ〉MV 同時視聽與首次作詞感言",
+      "summary_zh_tw": "與觀眾同步首播自己首次參與作詞的原創抒情新曲〈光の海へ〉MV，回顧影像中重現的初配信與百萬訂閱等活動軌跡；接著深入分享與作曲家マニョ合作作詞的靈感與草稿故事（將直播螢幕與獨唱演唱會的螢光棒光海意象結合），最後感謝大家慶生並溫馨道別。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w1-b001",
+  "source_generated_at": "2026-12-13T16:54:25Z"
+}

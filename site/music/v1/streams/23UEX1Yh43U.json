@@ -1,0 +1,264 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "23UEX1Yh43U",
+  "channel_id": "UC_vMYWcDjmfdpH6r4TTn1MQ",
+  "channel_name": "Kazama Iroha",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【3DLIVE】Wind Trails🍃#風真いろは生誕ライブ2026 告知&ゲストあり🎈【風真いろは/ホロライブ】",
+  "published_at": "2026-06-18T12:12:30Z",
+  "duration_seconds": 4276,
+  "category": "3d_live",
+  "type_bucket": "3d_live",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Kazama Iroha",
+    "AZKi",
+    "Ookami Mio",
+    "Shiranui Flare",
+    "Tsunomaki Watame",
+    "Momosuzu Nene"
+  ],
+  "stream_summary_zh_tw": "風真伊呂波（Kazama Iroha）2026 年生誕紀念 3D 演唱會《Wind Trails》，以象徵「風之軌跡」的戶外晴空與多彩舞台呈現 11 首曲目。邀請 AZKi、大神澪、不知火芙蕾雅、角卷綿芽與桃鈴音音五位前輩擔任來賓輪番合唱，並挑戰〈六兆年と一夜物語〉、〈ノンブレス・オブリージュ〉等高難度曲目，搭配觀眾投票選曲與壓軸首次現場演唱的新原創曲〈風向きエントロピー〉，展現兼具帥氣與感性的舞台魅力。",
+  "track_count": 11,
+  "playable_track_count": 11,
+  "talk_chapter_count": 6,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_78294cc16c",
+      "start_seconds": 308,
+      "end_seconds": 609,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "かくれんぼ",
+      "title_canonical": "かくれんぼ",
+      "original_artist": "AliA",
+      "singers": [
+        "Kazama Iroha"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_70b4fe4651",
+      "start_seconds": 793,
+      "end_seconds": 1012,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "白線",
+      "title_canonical": "白線",
+      "original_artist": "初星学園・葛城リーリヤ",
+      "singers": [
+        "Kazama Iroha"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_4b9debc950",
+      "start_seconds": 1019,
+      "end_seconds": 1247,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "未来カンパネラ",
+      "title_canonical": "未来カンパネラ",
+      "original_artist": "AZKi",
+      "singers": [
+        "Kazama Iroha",
+        "AZKi"
+      ],
+      "version_note": "與特別來賓 AZKi 合唱",
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_594d2bd39d",
+      "start_seconds": 1264,
+      "end_seconds": 1477,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "雨とペトラ",
+      "title_canonical": "雨とペトラ",
+      "original_artist": "バルーン",
+      "singers": [
+        "Kazama Iroha"
+      ],
+      "version_note": "手持紅色雨傘進行舞台演出",
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_5e82908a35",
+      "start_seconds": 1485,
+      "end_seconds": 1757,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "群青讃歌",
+      "title_canonical": "群青讃歌",
+      "original_artist": "Eve",
+      "singers": [
+        "Kazama Iroha",
+        "Ookami Mio",
+        "Shiranui Flare"
+      ],
+      "version_note": "與特別來賓大神澪（Ookami Mio）、不知火芙蕾雅（Shiranui Flare）三人合唱",
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_89e6dacf29",
+      "start_seconds": 1768,
+      "end_seconds": 1982,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "六兆年と一夜物語",
+      "title_canonical": "六兆年と一夜物語",
+      "original_artist": "kemu",
+      "singers": [
+        "Kazama Iroha"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_a8335bce77",
+      "start_seconds": 1994,
+      "end_seconds": 2227,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Star-mine",
+      "title_canonical": "Star-mine",
+      "original_artist": "初星学園・Begrazia",
+      "singers": [
+        "Kazama Iroha",
+        "Tsunomaki Watame",
+        "Momosuzu Nene"
+      ],
+      "version_note": "與特別來賓角卷綿芽（Tsunomaki Watame）、桃鈴音音（Momosuzu Nene）三人合唱",
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_a715f542da",
+      "start_seconds": 2239,
+      "end_seconds": 2444,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ノンブレス・オブリージュ",
+      "title_canonical": "ノンブレス・オブリージュ",
+      "original_artist": "ピノキオピー",
+      "singers": [
+        "Kazama Iroha"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_96a404d0d9",
+      "start_seconds": 2582,
+      "end_seconds": 2881,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ray",
+      "title_canonical": "ray",
+      "original_artist": "BUMP OF CHICKEN",
+      "singers": [
+        "Kazama Iroha"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_b03d95f58f",
+      "start_seconds": 3185,
+      "end_seconds": 3454,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ANIMA",
+      "title_canonical": "ANIMA",
+      "original_artist": "ReoNa",
+      "singers": [
+        "Kazama Iroha"
+      ],
+      "version_note": "由觀眾即時投票於〈ANIMA〉與〈ただ声一つ〉中勝出演唱",
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_115f7d55d1",
+      "start_seconds": 3860,
+      "end_seconds": 4103,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "風向きエントロピー",
+      "title_canonical": "風向きエントロピー",
+      "original_artist": "風真いろは",
+      "singers": [
+        "Kazama Iroha"
+      ],
+      "version_note": "新原創曲首次現場演唱；搭乘波可貝造型升降舞台登場",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 307,
+      "title_zh_tw": "開場廣播與暖場說明",
+      "summary_zh_tw": "直播開場進行影前廣播，提醒觀眾使用活動標籤截圖分享、注意居家安全與手機電量，並預告生誕紀念演唱會即將正式展開。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 610,
+      "end_seconds": 792,
+      "title_zh_tw": "開幕問候與舞台主題介紹",
+      "summary_zh_tw": "唱完〈かくれんぼ〉後正式向觀眾打招呼，分享本次演唱會標題《Wind Trails》代表「風之軌跡」，並介紹戶外藍天舞台設計與喝水互動。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 2445,
+      "end_seconds": 2581,
+      "title_zh_tw": "連唱感言與特別來賓致謝",
+      "summary_zh_tw": "接連完成〈六兆年と一夜物語〉與〈ノンブレス・オブリージュ〉後喘氣直呼缺氧，感謝五位前輩來賓跨刀合唱，接著介紹觀眾長期點播的〈ray〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 2882,
+      "end_seconds": 3184,
+      "title_zh_tw": "觀眾投票選曲互動環節",
+      "summary_zh_tw": "唱完〈ray〉後啟動觀眾即時投票企劃，在〈ANIMA〉與〈ただ声一つ〉之間二選一決定下一首曲目，同時展示「First Mission」服裝並預告會限安可場。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 3455,
+      "end_seconds": 3859,
+      "title_zh_tw": "生誕紀念周邊與新原創曲告知",
+      "summary_zh_tw": "演唱〈ANIMA〉後介紹 2026 生日紀念周邊（掛軸、波可貝造型連帽毛巾、寶特瓶套與語音玩偶等），並宣布由 40mP 創作的新原創曲〈風向きエントロピー〉發布與 MV 資訊。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 4104,
+      "end_seconds": 4275,
+      "title_zh_tw": "紀念合照與超商列印告知",
+      "summary_zh_tw": "新曲演唱結束後拿起自拍棒與觀眾拍攝紀念合照，說明當晚即可預購便利商店相片列印作為演唱會伴手禮，並提醒後續 MV 首播與會員限定安可場後溫馨道別。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w1-b010",
+  "source_generated_at": "2026-12-13T17:43:07Z"
+}

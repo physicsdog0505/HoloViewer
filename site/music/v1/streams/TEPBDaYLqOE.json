@@ -1,0 +1,214 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "TEPBDaYLqOE",
+  "channel_id": "UCDqI2jOz0weumE8s7paEk6g",
+  "channel_name": "Robocosan",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【 歌枠】NO36 復活のろぼめろでぃ✨ 告知があるので今週は今やるしかないないっ✨ 【ホロライブ/ ロボ子さん #ろぼめろでぃ】",
+  "published_at": "2026-11-01T13:11:09Z",
+  "duration_seconds": 4972,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Robocosan"
+  ],
+  "stream_summary_zh_tw": "ロボ子さん睽違兩個月重啟的「ろぼめろでぃ」歌回，雖然剛開完會聲音略顯疲憊，仍獻唱多首個人原創曲、動漫主題曲與可愛曲風作品，演唱動畫新曲時更因想起劇情感動落淚，並於中段正式宣布新原創曲發行與對談標籤募集告知。",
+  "track_count": 8,
+  "playable_track_count": 8,
+  "talk_chapter_count": 7,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_b50e9b16e8",
+      "start_seconds": 0,
+      "end_seconds": 219,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ロボ子さん - 現世アリス",
+      "title_canonical": "現世アリス",
+      "original_artist": "ロボ子さん",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_7373eedc4f",
+      "start_seconds": 704,
+      "end_seconds": 1002,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "椎名林檎 - ギブス",
+      "title_canonical": "ギブス",
+      "original_artist": "椎名林檎",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_d2ba1cd3ed",
+      "start_seconds": 1411,
+      "end_seconds": 1680,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ReoNa - Amore",
+      "title_canonical": "Amore",
+      "original_artist": "ReoNa",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_2bd5b64b84",
+      "start_seconds": 2020,
+      "end_seconds": 2181,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ハチワレ (CV: 田中誠人) - ひとりごつ",
+      "title_canonical": "ひとりごつ",
+      "original_artist": "ハチワレ (CV: 田中誠人)",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_1b1dbce839",
+      "start_seconds": 3286,
+      "end_seconds": 3410,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "コレサワ - 浮気したらあかんで",
+      "title_canonical": "浮気したらあかんで",
+      "original_artist": "コレサワ",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": "部分演唱",
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_e80c6a9436",
+      "start_seconds": 3456,
+      "end_seconds": 3550,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "前川みく (CV: 高森奈津美) - おねだり Shall We～？",
+      "title_canonical": "おねだり Shall We～？",
+      "original_artist": "前川みく (CV: 高森奈津美)",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_37c20be1e8",
+      "start_seconds": 3880,
+      "end_seconds": 4152,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ReoNa - シャル・ウィ・ダンス？",
+      "title_canonical": "シャル・ウィ・ダンス？",
+      "original_artist": "ReoNa",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_c40e9ada84",
+      "start_seconds": 4241,
+      "end_seconds": 4492,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ハチ - Mrs.Pumpkinの滑稽な夢",
+      "title_canonical": "Mrs.Pumpkinの滑稽な夢",
+      "original_artist": "ハチ",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 219,
+      "end_seconds": 704,
+      "title_zh_tw": "開場問候、音軌調整與近況分享",
+      "summary_zh_tw": "解決背景音樂雙重播放的問題後，分享剛開完會聲音略顯疲憊的狀態，並表示睽違兩個月重啟歌回，預告稍晚會有重要告知。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1002,
+      "end_seconds": 1411,
+      "title_zh_tw": "近期愛看動畫心得與挑戰曲目介紹",
+      "summary_zh_tw": "分享最近沉迷的動畫作品與感動哭慘的劇情，並提到即將與レオナ進行對談，同時預告接下來要挑戰尚未完全練熟的困難新曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1680,
+      "end_seconds": 2020,
+      "title_zh_tw": "唱到淚灑現場與動畫劇情共鳴",
+      "summary_zh_tw": "因想起動畫感人橋段而在演唱途中落淚，邊擦淚邊稱讚歌詞寫得太好，並表示會把這首歌當成近期的練習課題。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 2181,
+      "end_seconds": 2760,
+      "title_zh_tw": "吉伊卡哇聯名搶購戰果與日常趣事",
+      "summary_zh_tw": "大聊與朋友搶購吉伊卡哇聯名商品的經過、好友來訪把隨身物品忘在家裡的趣事，以及夾娃娃機連夾三隻大玩偶的戰績。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 2760,
+      "end_seconds": 3286,
+      "title_zh_tw": "新原創曲《Pong de Ding》發行告知",
+      "summary_zh_tw": "正式宣布新原創曲將於午夜上架各大串流平台，介紹這首難得走可愛饒舌風格的作品，並聊到錄音時咬字練習的辛苦。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 3550,
+      "end_seconds": 3880,
+      "title_zh_tw": "募集與レオナ對談的專屬標籤",
+      "summary_zh_tw": "靠事前設定的鬧鐘提醒，即時向觀眾宣布另一項募集活動，邀請大家為她與レオナ的對談直播發想社群標籤。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 4492,
+      "end_seconds": 4960,
+      "title_zh_tw": "謝幕告知、唸讀贈禮與料理閒聊",
+      "summary_zh_tw": "再次提醒新曲上架時間與訂閱按讚，接著唸讀會員與贈禮名單，最後聊到萬聖節做派、燉菜配飯或配麵包以及壓力鍋蒸咖哩等日常話題後道別。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w1-b003",
+  "source_generated_at": "2026-12-13T16:50:00Z"
+}

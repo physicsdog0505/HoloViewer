@@ -1,0 +1,229 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "Gh23DYnNskw",
+  "channel_id": "UCgmPnx-EEeOrZSg5Tiw7ZRQ",
+  "channel_name": "Hakos Baelz",
+  "group": "EN",
+  "member_status": "active",
+  "title": "≪Self 3D KARAOKE≫ Pre-Lucky Fes KARAOKE w/ Houshou Marine",
+  "published_at": "2026-08-05T02:42:12Z",
+  "duration_seconds": 4075,
+  "category": "3d_live",
+  "type_bucket": "3d_live",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Hakos Baelz",
+    "Houshou Marine"
+  ],
+  "stream_summary_zh_tw": "Hakos Baelz 邀請 Houshou Marine 同台進行夏日主題線下 3D 卡拉 OK 直播，為 8 月 10 日共同登台的 Lucky Fes 音樂祭暖身。兩人輪流點歌並合唱多首夏日與經典日語歌曲，中段宣布 Lucky Fes 由 ABEMA 免費獨家轉播的消息，安可壓軸更首度現場雙人合唱 Houshou Marine 的代表曲「I’m Your Treasure Box」。",
+  "track_count": 10,
+  "playable_track_count": 10,
+  "talk_chapter_count": 4,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_0c741e5a24",
+      "start_seconds": 520,
+      "end_seconds": 740,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "三十路岬",
+      "title_canonical": "三十路岬",
+      "original_artist": "小神あきら (CV: 今野宏美)",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_45b3dabea8",
+      "start_seconds": 814,
+      "end_seconds": 993,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "異邦人",
+      "title_canonical": "異邦人",
+      "original_artist": "久保田早紀",
+      "singers": [
+        "Hakos Baelz",
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_b155433617",
+      "start_seconds": 1143,
+      "end_seconds": 1322,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "バラライカ",
+      "title_canonical": "バラライカ",
+      "original_artist": "月島きらり starring 久住小春 (モーニング娘。)",
+      "singers": [
+        "Hakos Baelz",
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_ba0359d16e",
+      "start_seconds": 1471,
+      "end_seconds": 1665,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ただ君に晴れ",
+      "title_canonical": "ただ君に晴れ",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Hakos Baelz",
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_bc4f6b606b",
+      "start_seconds": 1730,
+      "end_seconds": 2215,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "グランドエスケープ",
+      "title_canonical": "グランドエスケープ",
+      "original_artist": "RADWIMPS feat. 三浦透子",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": "Movie edit",
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_bf8a36a912",
+      "start_seconds": 2311,
+      "end_seconds": 2525,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "天体観測",
+      "title_canonical": "天体観測",
+      "original_artist": "BUMP OF CHICKEN",
+      "singers": [
+        "Houshou Marine",
+        "Hakos Baelz"
+      ],
+      "version_note": "Houshou Marine 主唱，Hakos Baelz 副歌伴唱",
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_9d14188033",
+      "start_seconds": 2577,
+      "end_seconds": 2795,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "怪獣の花唄",
+      "title_canonical": "怪獣の花唄",
+      "original_artist": "Vaundy",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_531e5d916e",
+      "start_seconds": 2883,
+      "end_seconds": 3120,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "おつかれSUMMER",
+      "title_canonical": "おつかれSUMMER",
+      "original_artist": "HALCALI",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_a3dd6f93de",
+      "start_seconds": 3350,
+      "end_seconds": 3570,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ウィーアー!",
+      "title_canonical": "ウィーアー!",
+      "original_artist": "きただにひろし",
+      "singers": [
+        "Hakos Baelz",
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_30fcce08ce",
+      "start_seconds": 3732,
+      "end_seconds": 3982,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "I’m Your Treasure Box ＊あなたは マリンせんちょうを たからばこからみつけた。",
+      "title_canonical": "I’m Your Treasure Box ＊あなたは マリンせんちょうを たからばこからみつけた。",
+      "original_artist": "宝鐘マリン",
+      "singers": [
+        "Hakos Baelz",
+        "Houshou Marine"
+      ],
+      "version_note": "安可曲",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 165,
+      "end_seconds": 515,
+      "title_zh_tw": "開場問候與音量調整",
+      "summary_zh_tw": "兩人以經典 3D 夏日舞台開場，Marine 教導 Baelz 日語新詞「連れション」，並依照聊天室回饋調整麥克風音量平衡。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1932,
+      "end_seconds": 2125,
+      "title_zh_tw": "間奏閒聊：Lucky Fes、七週年與年齡話題",
+      "summary_zh_tw": "在『グランドエスケープ』漫長間奏期間聊起 8 月戶外音樂祭、Marine 的七週年紀念演唱會以及經典的年齡玩笑。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 3135,
+      "end_seconds": 3345,
+      "title_zh_tw": "活動告知：Lucky Fes 演出與 ABEMA 免費轉播",
+      "summary_zh_tw": "以日文與英文向觀眾宣布兩人將於 8 月 10 日登上 Lucky Fes，並公開 ABEMA 免費獨家線上直播資訊與 Marine 七週年演唱會預告。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 3985,
+      "end_seconds": 4075,
+      "title_zh_tw": "安可謝幕與八月相見道別",
+      "summary_zh_tw": "唱完安可曲後開心擦汗謝幕，約定 8 月音樂祭再見並向觀眾道別。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w1-b008",
+  "source_generated_at": "2026-12-13T17:19:28Z"
+}

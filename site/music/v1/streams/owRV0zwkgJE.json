@@ -1,0 +1,174 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "owRV0zwkgJE",
+  "channel_id": "UCYz_5n-uDuChHtLo7My1HnQ",
+  "channel_name": "Kureiji Ollie",
+  "group": "ID",
+  "member_status": "active",
+  "title": "【ARCHIVED KARAOKE】 SINGING SONGS THAT'S BEEN STUCK IN MY HEAD 脳内リピしてる曲、歌います！ 【Kureiji Ollie】",
+  "published_at": "2026-06-15T14:56:09Z",
+  "duration_seconds": 2115,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Kureiji Ollie"
+  ],
+  "stream_summary_zh_tw": "Kureiji Ollie 以「近期腦內無限循環的歌曲」為主題舉辦有留檔歌回，使用英語、日語與印尼語三語親切互動。前半場依序演唱 VOCALOID 經典《ワールドイズマイン》、《偶像大師 閃耀色彩》黛冬優子角色曲《SOS》、コレサワ《浮気したらあかんで》與乃紫《全方向美少女》；後半場因《我愛你-上海蟹-》找不到可用伴奏而改以清唱搭配哼唱完成，最後挑戰 HALCALI 的雙人饒舌曲《おつかれSUMMER》，並於該曲演唱中段（35:15）結束留檔。",
+  "track_count": 6,
+  "playable_track_count": 6,
+  "talk_chapter_count": 6,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_df37147af3",
+      "start_seconds": 368,
+      "end_seconds": 632,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "THE WORLD IS MINE",
+      "title_canonical": "ワールドイズマイン",
+      "original_artist": "ryo (supercell) feat. 初音ミク",
+      "singers": [
+        "Kureiji Ollie"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_9ac4dbee0e",
+      "start_seconds": 787,
+      "end_seconds": 1028,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "SOS",
+      "title_canonical": "SOS",
+      "original_artist": "黛冬優子 (CV.幸村恵理)",
+      "singers": [
+        "Kureiji Ollie"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_1b1dbce839",
+      "start_seconds": 1179,
+      "end_seconds": 1378,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "UWAKI SHITARA AKANDE",
+      "title_canonical": "浮気したらあかんで",
+      "original_artist": "コレサワ",
+      "singers": [
+        "Kureiji Ollie"
+      ],
+      "version_note": "初次進歌時機抓錯，於 19:39 重新正式演唱",
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_a0d6552b63",
+      "start_seconds": 1622,
+      "end_seconds": 1761,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ZENHOUKO BISHOUJO",
+      "title_canonical": "全方向美少女",
+      "original_artist": "乃紫",
+      "singers": [
+        "Kureiji Ollie"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_0050202a9b",
+      "start_seconds": 1915,
+      "end_seconds": 2006,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "我愛你-上海蟹-",
+      "title_canonical": "我愛你-上海蟹-",
+      "original_artist": "カニ研究会",
+      "singers": [
+        "Kureiji Ollie"
+      ],
+      "version_note": "無伴奏清唱（A cappella），因無可用伴奏改為清唱含哼唱段落",
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_531e5d916e",
+      "start_seconds": 2080,
+      "end_seconds": 2115,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "OTSUKARE SUMMER",
+      "title_canonical": "おつかれSUMMER",
+      "original_artist": "HALCALI",
+      "singers": [
+        "Kureiji Ollie"
+      ],
+      "version_note": "VOD 於此曲演唱中段（35:15）結束",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 368,
+      "title_zh_tw": "開場問候、歌回緊張感與 JASRAC 歌單說明",
+      "summary_zh_tw": "Kureiji Ollie 結束待機畫面後以印尼語、日語及英語向觀眾致歉稍晚開播，坦言每次開歌回仍會緊張到喉嚨微啞，說明依規定已將曲目清單與代碼放在資訊欄，並感謝觀眾贈送會員後準備開唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 632,
+      "end_seconds": 787,
+      "title_zh_tw": "與繪師好友 Marikyun 互動及下一首預告",
+      "summary_zh_tw": "唱完《ワールドイズマイン》後發現繪師兼個人勢 VTuber 好友 Marikyun 在聊天室現身並熱情介紹，歡迎新加入的 Zomily 會員，隨後預告下一首是《偶像大師 閃耀色彩》的歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1028,
+      "end_seconds": 1179,
+      "title_zh_tw": "可愛戀愛曲心得、提及 Vivi 翻唱與重唱小插曲",
+      "summary_zh_tw": "表示自己很喜歡唱可愛風格的戀愛歌曲，推薦大家去聽 Vivi 翻唱的《浮気したらあかんで》，接著準備演唱時因進歌時機沒抓準而喊停重來。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1378,
+      "end_seconds": 1622,
+      "title_zh_tw": "歌詞解說、求婚大逃殺玩笑與跨年 Live 回憶",
+      "summary_zh_tw": "以英語向海外觀眾解釋《浮気したらあかんで》的歌詞含義，笑稱太多人想求婚乾脆舉辦「大逃殺」決定勝負，並回顧曾在跨年 Live 聽過接下來要唱的《全方向美少女》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 1761,
+      "end_seconds": 1915,
+      "title_zh_tw": "尋找《我愛你-上海蟹-》伴奏未果改採清唱",
+      "summary_zh_tw": "驚訝《全方向美少女》比記憶中還短，隨後翻找下一首《我愛你-上海蟹-》卻發現沒有授權卡拉 OK 伴奏可用，決定直接以無伴奏清唱方式挑戰。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 2006,
+      "end_seconds": 2080,
+      "title_zh_tw": "清唱收尾與預告挑戰《おつかれSUMMER》饒舌",
+      "summary_zh_tw": "清唱結束後與觀眾一同拍手歡呼，接著預告將演唱在 TikTok 上相當火紅的輕快歌曲《おつかれSUMMER》，並先打預防針笑稱這首原為雙人合唱、自己一個人唱饒舌可能會大翻車。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w1-b010",
+  "source_generated_at": "2026-12-13T17:44:31Z"
+}

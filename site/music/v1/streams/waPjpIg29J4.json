@@ -1,0 +1,222 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "waPjpIg29J4",
+  "channel_id": "UCmbs8T6MWqUHP1tIQvSgKrg",
+  "channel_name": "Ouro Kronii",
+  "group": "EN",
+  "member_status": "active",
+  "title": "【3D Anniversary Live】I Reincarnated As A Villainess?! #kroniisekai",
+  "published_at": "2026-08-25T03:08:02Z",
+  "duration_seconds": 3611,
+  "category": "music_live",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Ouro Kronii",
+    "Gigi Murin",
+    "Cecilia Immergreen",
+    "Kaela Kovalskia",
+    "Oozora Subaru"
+  ],
+  "stream_summary_zh_tw": "Ouro Kronii 五週年紀念 3D 實況演唱會，以「轉生為異世界反派千金／最終魔王」為主軸串聯全程劇情短劇與 9 首現場唱跳演出。開演前待機畫面過後，Kronii 在異世界王座大廳陸續迎戰前來討伐魔王的 Gigi Murin、Cecilia Immergreen、Kaela Kovalskia 與 Oozora Subaru，並在戰鬥與合唱中逐步解開「只要盡情唱跳就能回到現實世界」的線索。中後段亦穿插五週年紀念周邊商品（漁夫帽、壓克力鑰匙圈、雙面抱枕、Boros 造型燈、情境語音等）介紹，最終以《恋》作為壓軸曲目返回現實世界，並在片尾再度被卡車撞飛迎接工作人員名單。",
+  "track_count": 9,
+  "playable_track_count": 9,
+  "talk_chapter_count": 5,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_b7371bcc71",
+      "start_seconds": 500,
+      "end_seconds": 692,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "UNDEAD (English Version)",
+      "title_canonical": "UNDEAD (English Version)",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Ouro Kronii",
+        "Gigi Murin",
+        "Cecilia Immergreen"
+      ],
+      "version_note": "English Version",
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_a7cb38d72d",
+      "start_seconds": 695,
+      "end_seconds": 909,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "あああああああああああああああ",
+      "title_canonical": "あああああああああああああああ",
+      "original_artist": "梨本うい",
+      "singers": [
+        "Ouro Kronii"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_0c0760b3e5",
+      "start_seconds": 1077,
+      "end_seconds": 1333,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "マインドブランド",
+      "title_canonical": "マインドブランド",
+      "original_artist": "MARETU",
+      "singers": [
+        "Ouro Kronii"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_b67a09ef97",
+      "start_seconds": 1338,
+      "end_seconds": 1528,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "唱",
+      "title_canonical": "唱",
+      "original_artist": "Ado",
+      "singers": [
+        "Ouro Kronii"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_6d80fe9722",
+      "start_seconds": 1535,
+      "end_seconds": 1681,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "IRIS OUT",
+      "title_canonical": "IRIS OUT",
+      "original_artist": "米津玄師",
+      "singers": [
+        "Ouro Kronii"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_9f596b0193",
+      "start_seconds": 1847,
+      "end_seconds": 2002,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "混沌ブギ",
+      "title_canonical": "混沌ブギ",
+      "original_artist": "jon-YAKITORY",
+      "singers": [
+        "Ouro Kronii",
+        "Kaela Kovalskia"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_716bc97f63",
+      "start_seconds": 2008,
+      "end_seconds": 2246,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ドラマツルギー",
+      "title_canonical": "ドラマツルギー",
+      "original_artist": "Eve",
+      "singers": [
+        "Ouro Kronii"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_d33587f154",
+      "start_seconds": 2248,
+      "end_seconds": 2466,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "セレナーデ",
+      "title_canonical": "セレナーデ",
+      "original_artist": "なとり",
+      "singers": [
+        "Ouro Kronii",
+        "Oozora Subaru"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_42b7e0a3a6",
+      "start_seconds": 3068,
+      "end_seconds": 3320,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "恋",
+      "title_canonical": "恋",
+      "original_artist": "星野源",
+      "singers": [
+        "Ouro Kronii"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 130,
+      "end_seconds": 499,
+      "title_zh_tw": "異世界轉生開場與 Gigi、Cecilia 討伐戰",
+      "summary_zh_tw": "Kronii 剛睡醒出門散步便被卡車撞到異世界王座大廳，遇上同樣被捲入的 Gigi Murin 與 Cecilia Immergreen。兩人將 Kronii 視為魔王展開討伐，最後被 Kronii 體內自動發動的神秘魔法擊倒。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 918,
+      "end_seconds": 1065,
+      "title_zh_tw": "狀態欄確認與王座休息",
+      "summary_zh_tw": "Kronii 發現兩人變成不死族後檢視自己的狀態欄與關鍵字，察覺剛才的魔法來自觀眾指令，決定先坐上王座休息片刻。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1685,
+      "end_seconds": 1845,
+      "title_zh_tw": "Kaela Kovalskia 登場與鐵鎚對決",
+      "summary_zh_tw": "同樣身為異世界魔王的 Kaela Kovalskia 來到大廳，給了 Kronii 摸頭安慰後展開一場鐵鎚對決，並提議在想辦法回家前先一起唱歌跳舞享受當下。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 2474,
+      "end_seconds": 3064,
+      "title_zh_tw": "Oozora Subaru 救援與五週年周邊介紹",
+      "summary_zh_tw": "Oozora Subaru 帶著 Subatomo 現身，說明只要像 Kaela 一樣完成戰鬥與唱跳儀式就能回到原本的世界。與 Subaru 交手告別後，Kronii 逐一介紹五週年紀念周邊商品，並準備演唱最後一首歌。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 3325,
+      "end_seconds": 3416,
+      "title_zh_tw": "返回現實世界與片尾彩蛋",
+      "summary_zh_tw": "Kronii 醒來後發現自己回到現實世界的街道，正懷疑一切是否只是夢境並思考要找誰來做飯時，再次被卡車迎面撞上，隨後進入片尾工作人員名單。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w1-b006",
+  "source_generated_at": "2026-12-13T17:10:00Z"
+}

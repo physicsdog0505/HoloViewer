@@ -1,0 +1,261 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "QB2tT48CvOI",
+  "channel_id": "UC9LSiN9hXI55svYEBrrK-tw",
+  "channel_name": "Isaki Riona",
+  "group": "DEV_IS",
+  "member_status": "active",
+  "title": "【 コラボ歌枠 】夏曲✨３Ⅾでカラオケ祭り🎵＃夏曲ホロ３Ｄカラオケ【ホロライブ DEV_IS 響咲リオナ】",
+  "published_at": "2026-07-19T12:28:17Z",
+  "duration_seconds": 4980,
+  "category": "3d_live",
+  "type_bucket": "3d_live",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Isaki Riona",
+    "Hoshimachi Suisei",
+    "Otonose Kanade",
+    "Koganei Niko"
+  ],
+  "stream_summary_zh_tw": "本場為響咲リオナ主辦的 3D 夏日限定聯動歌回，邀請星街すいせい、音乃瀬奏與虎金妃笑虎共同在夏日泳池舞台開唱。內容包含四人合唱、猜拳決定順序的個人獨唱、分組雙人對唱，以及四位成員的個人活動宣傳與大合照互動，氣氛熱鬧歡樂。",
+  "track_count": 12,
+  "playable_track_count": 12,
+  "talk_chapter_count": 3,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_4f577b5395",
+      "start_seconds": 199,
+      "end_seconds": 448,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "打上花火",
+      "title_canonical": "打上花火",
+      "original_artist": "DAOKO × 米津玄師",
+      "singers": [
+        "Isaki Riona",
+        "Hoshimachi Suisei",
+        "Otonose Kanade",
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_c069b354c2",
+      "start_seconds": 689,
+      "end_seconds": 965,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "鳥の詩",
+      "title_canonical": "鳥の詩",
+      "original_artist": "Lia",
+      "singers": [
+        "Isaki Riona"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_87c53e60c6",
+      "start_seconds": 1111,
+      "end_seconds": 1355,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "花火",
+      "title_canonical": "花火",
+      "original_artist": "aiko",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_d2fce07df7",
+      "start_seconds": 1460,
+      "end_seconds": 1680,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Alchemy",
+      "title_canonical": "Alchemy",
+      "original_artist": "Girls Dead Monster",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_b06c9f7e22",
+      "start_seconds": 1812,
+      "end_seconds": 2045,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "少女レイ",
+      "title_canonical": "少女レイ",
+      "original_artist": "みきとP",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_1f041d138e",
+      "start_seconds": 2252,
+      "end_seconds": 2500,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "だから僕は音楽を辞めた",
+      "title_canonical": "だから僕は音楽を辞めた",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Isaki Riona",
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_8cb3de8624",
+      "start_seconds": 2609,
+      "end_seconds": 2800,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "長く短い祭",
+      "title_canonical": "長く短い祭",
+      "original_artist": "椎名林檎",
+      "singers": [
+        "Hoshimachi Suisei",
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_48050c149b",
+      "start_seconds": 2911,
+      "end_seconds": 3240,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "君の知らない物語",
+      "title_canonical": "君の知らない物語",
+      "original_artist": "supercell",
+      "singers": [
+        "Isaki Riona",
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_9229e135f9",
+      "start_seconds": 3318,
+      "end_seconds": 3505,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "JANE DOE",
+      "title_canonical": "JANE DOE",
+      "original_artist": "米津玄師, 宇多田ヒカル",
+      "singers": [
+        "Hoshimachi Suisei",
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_c05b0e47f6",
+      "start_seconds": 3620,
+      "end_seconds": 3840,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "スターマイン",
+      "title_canonical": "スターマイン",
+      "original_artist": "Da-iCE",
+      "singers": [
+        "Isaki Riona",
+        "Hoshimachi Suisei"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_7e6e5ca07b",
+      "start_seconds": 3922,
+      "end_seconds": 4140,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "サマータイムレコード",
+      "title_canonical": "サマータイムレコード",
+      "original_artist": "じん",
+      "singers": [
+        "Otonose Kanade",
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_61943005f8",
+      "start_seconds": 4598,
+      "end_seconds": 4855,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "secret base ～君がくれたもの～",
+      "title_canonical": "secret base ～君がくれたもの～",
+      "original_artist": "ZONE",
+      "singers": [
+        "Isaki Riona",
+        "Hoshimachi Suisei",
+        "Otonose Kanade",
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 465,
+      "end_seconds": 675,
+      "title_zh_tw": "四人自我介紹與猜拳決定獨唱順序",
+      "summary_zh_tw": "四位成員依序問候並說明夏日限定歌回企劃，透過猜拳決定個人獨唱的登場順序。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 2165,
+      "end_seconds": 2250,
+      "title_zh_tw": "黑白配分組與「歌之呼吸」閒聊",
+      "summary_zh_tw": "討論唱歌與跳舞時的呼吸調節，並透過黑白配決定第一輪雙人合唱組合。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 4205,
+      "end_seconds": 4565,
+      "title_zh_tw": "成員近況告知與 3D 紀念自拍時間",
+      "summary_zh_tw": "四位成員輪流宣傳原創曲、翻唱 MV、生誕 Live 與演唱會資訊，隨後在舞台上擺出各種趣味姿勢讓觀眾截圖留念。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w1-b008",
+  "source_generated_at": "2026-12-13T17:15:00Z"
+}

@@ -1,0 +1,286 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "TGTgovK--ow",
+  "channel_id": "UCYz_5n-uDuChHtLo7My1HnQ",
+  "channel_name": "Kureiji Ollie",
+  "group": "ID",
+  "member_status": "active",
+  "title": "【ARCHIVED KARAOKE】 Pt. 2: SINGING SONGS THAT'S BEEN STUCK IN MY HEAD 脳内リピしてる曲、歌います！ 【Kureiji Ollie】",
+  "published_at": "2026-06-16T13:01:43Z",
+  "duration_seconds": 5475,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Kureiji Ollie"
+  ],
+  "stream_summary_zh_tw": "Kureiji Ollie 於 2026 年 6 月 15 日舉行的「腦內無限循環歌曲」存檔歌回第二部（全長約 91.2 分鐘）。因第一部直播意外中斷而重新開台，Ollie 以〈おつかれSUMMER〉與〈オトナブルー〉重新熱場，並接連獻唱〈プロポーズ〉、〈寄り酔い〉、〈B級〉、〈DIVINE〉、〈IRIS OUT〉等日系流行與動畫歌曲，同時為慶祝 Ayunda Risu 達成百萬訂閱而特別演唱其原創曲〈ALiCE&u〉。此外，獲得原作者ころねぽち授權與素材的〈ド七五サンバ〉貫穿全場共演出 5 次（含安可終曲），搭配泳裝素材演出的〈爆乳音頭〉更將氣氛炒熱至最高點。",
+  "track_count": 14,
+  "playable_track_count": 14,
+  "talk_chapter_count": 4,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_531e5d916e",
+      "start_seconds": 255,
+      "end_seconds": 491,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "おつかれSUMMER",
+      "title_canonical": "おつかれSUMMER",
+      "original_artist": "HALCALI",
+      "singers": [
+        "Kureiji Ollie"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_2e004e9a5b",
+      "start_seconds": 637,
+      "end_seconds": 840,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ド七五サンバ",
+      "title_canonical": "ド七五サンバ",
+      "original_artist": "ころねぽち",
+      "singers": [
+        "Kureiji Ollie"
+      ],
+      "version_note": "第 1 次演唱",
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_33255cfb0a",
+      "start_seconds": 1079,
+      "end_seconds": 1261,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "オトナブルー",
+      "title_canonical": "オトナブルー",
+      "original_artist": "新しい学校のリーダーズ",
+      "singers": [
+        "Kureiji Ollie"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_ba20674318",
+      "start_seconds": 1645,
+      "end_seconds": 1871,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "プロポーズ",
+      "title_canonical": "プロポーズ",
+      "original_artist": "なとり",
+      "singers": [
+        "Kureiji Ollie"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_ff0d23820d",
+      "start_seconds": 1919,
+      "end_seconds": 2140,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "寄り酔い",
+      "title_canonical": "寄り酔い",
+      "original_artist": "和ぬか",
+      "singers": [
+        "Kureiji Ollie"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_b61580d686",
+      "start_seconds": 2265,
+      "end_seconds": 2467,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "B級",
+      "title_canonical": "B級",
+      "original_artist": "ちゃんみな",
+      "singers": [
+        "Kureiji Ollie"
+      ],
+      "version_note": "含重唱",
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_f5fd9cd536",
+      "start_seconds": 2591,
+      "end_seconds": 2777,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "DIVINE",
+      "title_canonical": "DIVINE",
+      "original_artist": "MONJOE and Taku Takahashi",
+      "singers": [
+        "Kureiji Ollie"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_2e004e9a5b",
+      "start_seconds": 2828,
+      "end_seconds": 3011,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ド七五サンバ",
+      "title_canonical": "ド七五サンバ",
+      "original_artist": "ころねぽち",
+      "singers": [
+        "Kureiji Ollie"
+      ],
+      "version_note": "第 2 次演唱",
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_6d80fe9722",
+      "start_seconds": 3085,
+      "end_seconds": 3233,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "IRIS OUT",
+      "title_canonical": "IRIS OUT",
+      "original_artist": "米津玄師",
+      "singers": [
+        "Kureiji Ollie"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_2e004e9a5b",
+      "start_seconds": 3258,
+      "end_seconds": 3442,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ド七五サンバ",
+      "title_canonical": "ド七五サンバ",
+      "original_artist": "ころねぽち",
+      "singers": [
+        "Kureiji Ollie"
+      ],
+      "version_note": "第 3 次演唱",
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_4587c9ea55",
+      "start_seconds": 3676,
+      "end_seconds": 3987,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ALiCE&u",
+      "title_canonical": "ALiCE&u",
+      "original_artist": "Ayunda Risu",
+      "singers": [
+        "Kureiji Ollie"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_2e004e9a5b",
+      "start_seconds": 4076,
+      "end_seconds": 4260,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ド七五サンバ",
+      "title_canonical": "ド七五サンバ",
+      "original_artist": "ころねぽち",
+      "singers": [
+        "Kureiji Ollie"
+      ],
+      "version_note": "第 4 次演唱",
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_8137ddeec5",
+      "start_seconds": 4684,
+      "end_seconds": 4909,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "爆乳音頭",
+      "title_canonical": "爆乳音頭",
+      "original_artist": "爆乳三国志",
+      "singers": [
+        "Kureiji Ollie"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_2e004e9a5b",
+      "start_seconds": 5243,
+      "end_seconds": 5471,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ド七五サンバ",
+      "title_canonical": "ド七五サンバ",
+      "original_artist": "ころねぽち",
+      "singers": [
+        "Kureiji Ollie"
+      ],
+      "version_note": "第 5 次演唱（安可終曲）",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 254,
+      "title_zh_tw": "直播重連開場與歌回說明",
+      "summary_zh_tw": "由於第一部歌回直播意外中斷，Kureiji Ollie 重新開台接續第二部並向觀眾報平安，決定重新演唱原本已唱過的開場曲目，隨後以夏日氛圍歌曲揭開本次「腦內循環歌單」序幕。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1262,
+      "end_seconds": 1644,
+      "title_zh_tw": "慶賀 Ayunda Risu 達成百萬訂閱",
+      "summary_zh_tw": "演唱完〈オトナブルー〉後與聊天室互動，熱情慶祝 hololive Indonesia 前輩 Ayunda Risu 達成 YouTube 頻道 100 萬訂閱里程碑，並與觀眾閒聊分享喜悅。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 4261,
+      "end_seconds": 4683,
+      "title_zh_tw": "確認歌曲授權與泳裝素材準備",
+      "summary_zh_tw": "唱完第四輪〈ド七五サンバ〉後原本想點播〈Bad Apple!!〉，但現場翻找後確認未取得該曲使用授權而改挑其他曲目，並換上先前為演出準備的泳裝素材進行搞笑鋪陳。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 4910,
+      "end_seconds": 5242,
+      "title_zh_tw": "Super Chat 讀感謝與安可預告",
+      "summary_zh_tw": "進入讀 Super Chat 感謝環節，回應觀眾對整場歌回與泳裝演出橋段的熱情支持，並預告將應觀眾呼聲再唱最後一次〈ド七五サンバ〉作為安可終曲。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w1-b010",
+  "source_generated_at": "2026-12-13T17:46:53Z"
+}

@@ -1,0 +1,294 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "Q3yMMD9GNow",
+  "channel_id": "UCuI_opAVX6qbxZY-a-AxFuQ",
+  "channel_name": "Koganei Niko",
+  "group": "DEV_IS",
+  "member_status": "active",
+  "title": "【 歌枠 】お歌を歌いますよ！リクエストにも応える！【虎金妃笑虎】",
+  "published_at": "2026-11-03T07:44:21Z",
+  "duration_seconds": 5129,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Koganei Niko"
+  ],
+  "stream_summary_zh_tw": "虎金妃笑虎為測試喉嚨狀態與準備二週年活動而舉辦的復健點歌歌回，開場因誤觸提前開播而慌張搞笑，中段積極回應觀眾點歌與留言互動，涵蓋抒情、搖滾、動畫與前輩曲目，最後以安可曲溫馨收尾。",
+  "track_count": 13,
+  "playable_track_count": 13,
+  "talk_chapter_count": 7,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_d36f3592a0",
+      "start_seconds": 188,
+      "end_seconds": 422,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ヨルシカ - ノーチラス",
+      "title_canonical": "ノーチラス",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_2f700d7b00",
+      "start_seconds": 465,
+      "end_seconds": 793,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "平井堅 - 瞳をとじて",
+      "title_canonical": "瞳をとじて",
+      "original_artist": "平井堅",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_ccef85a7f9",
+      "start_seconds": 891,
+      "end_seconds": 1090,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ロクデナシ - 鯨の落ちる街",
+      "title_canonical": "鯨の落ちる街",
+      "original_artist": "ロクデナシ",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_8ca26acd60",
+      "start_seconds": 1145,
+      "end_seconds": 1410,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "aiko - カブトムシ",
+      "title_canonical": "カブトムシ",
+      "original_artist": "aiko",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_9229e135f9",
+      "start_seconds": 1478,
+      "end_seconds": 1696,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "米津玄師, 宇多田ヒカル - JANE DOE",
+      "title_canonical": "JANE DOE",
+      "original_artist": "米津玄師, 宇多田ヒカル",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_3220631da0",
+      "start_seconds": 1781,
+      "end_seconds": 2044,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "NANA starring MIKA NAKASHIMA - GLAMOROUS SKY",
+      "title_canonical": "GLAMOROUS SKY",
+      "original_artist": "NANA starring MIKA NAKASHIMA",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_387f12ac07",
+      "start_seconds": 2253,
+      "end_seconds": 2519,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Ado - 心という名の不可解",
+      "title_canonical": "心という名の不可解",
+      "original_artist": "Ado",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_091e2f2e67",
+      "start_seconds": 2533,
+      "end_seconds": 2850,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "スピッツ - 楓",
+      "title_canonical": "楓",
+      "original_artist": "スピッツ",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_0574f24634",
+      "start_seconds": 3016,
+      "end_seconds": 3265,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "サカナクション - 怪獣",
+      "title_canonical": "怪獣",
+      "original_artist": "サカナクション",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_8805ffdee9",
+      "start_seconds": 3402,
+      "end_seconds": 3620,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "back number - 水平線",
+      "title_canonical": "水平線",
+      "original_artist": "back number",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_bcd481d6c0",
+      "start_seconds": 3700,
+      "end_seconds": 4000,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "星街すいせい - Stellar Stellar",
+      "title_canonical": "Stellar Stellar",
+      "original_artist": "星街すいせい",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_db29107c84",
+      "start_seconds": 4294,
+      "end_seconds": 4627,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "BUMP OF CHICKEN - ギルド",
+      "title_canonical": "ギルド",
+      "original_artist": "BUMP OF CHICKEN",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_321e7b8152",
+      "start_seconds": 4695,
+      "end_seconds": 4950,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "徳永英明 - 壊れかけのRadio",
+      "title_canonical": "壊れかけのRadio",
+      "original_artist": "徳永英明",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": "安可曲",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 188,
+      "title_zh_tw": "開場問候與意外早開小插曲",
+      "summary_zh_tw": "向觀眾打招呼並笑稱因操作失誤提前開播，預告本場歌回將邊看留言邊接受點歌。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 793,
+      "end_seconds": 891,
+      "title_zh_tw": "歌回復健契機與二週年準備近況",
+      "summary_zh_tw": "說明因準備二週年活動與舞蹈課程許久未開唱，透過本次歌回測試喉嚨狀態並找回唱歌的感覺。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1696,
+      "end_seconds": 1781,
+      "title_zh_tw": "與觀眾互動吐槽「入坑沼」",
+      "summary_zh_tw": "回應留言區觀眾說快要入坑的反應，打趣表示想入坑就別忍耐，並和觀眾輕鬆鬥嘴。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 2044,
+      "end_seconds": 2253,
+      "title_zh_tw": "「野良貓」唱腔吐槽與點歌烏龍",
+      "summary_zh_tw": "笑回觀眾將她模仿電吉他的轉音聽成野良貓打架，隨後又把點歌《プロポーズ》誤會成向自己求婚而自嘲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 2850,
+      "end_seconds": 3016,
+      "title_zh_tw": "自誇女性粉絲多與「怪獸」話題",
+      "summary_zh_tw": "回應觀眾稱讚她很有魅力，分享握手會女粉不少，並笑稱留言區起鬨的觀眾是「怪獸」，順勢帶出下一首歌。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 4000,
+      "end_seconds": 4294,
+      "title_zh_tw": "分享前輩現場演出感動與冬日閒聊",
+      "summary_zh_tw": "聊到想再辦ホロライブ成員曲目歌回，並分享在排練時聽到常闇トワ現場演唱感動落淚的回憶，最後聊聊偏好冬天的原因。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 4950,
+      "end_seconds": 5121,
+      "title_zh_tw": "謝幕與唸讀 Super Chat 感謝",
+      "summary_zh_tw": "感謝觀眾收看並宣傳頻道與二週年活動，最後逐一唸讀 Super Chat 贊助名單並道別。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w1-b003",
+  "source_generated_at": "2026-12-13T16:50:00Z"
+}

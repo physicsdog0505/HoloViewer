@@ -1,0 +1,198 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "GtTgOHWTJ-c",
+  "channel_id": "UC8eitCE9Z6EwUCs-VUi1blg",
+  "channel_name": "Achichi Mela",
+  "group": "JP / ASOBI",
+  "member_status": "active",
+  "title": "【歌枠】ボカロオタクはじめての…【ホロライブ/熱千めら】",
+  "published_at": "2026-10-28T11:16:54Z",
+  "duration_seconds": 4446,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Achichi Mela"
+  ],
+  "stream_summary_zh_tw": "熱千めら首次舉辦 VOCALOID 與合成語音歌曲限定歌回，從 Twitter 上募集超過千則點歌中精選 8 首曲目演唱。上半場應景萬聖節帶來《Happy Halloween》並換上「のだ」語尾變裝演唱《ずんだパーリナイ》，中段接連挑戰《メルト》、《チェリーポップ》、《君が飛び降りるのならば》等高難度快歌，演唱《きゅうくらりん》時還手動即時切換圖層重現分身演出，最後以《転生林檎》與經典名曲《ヒバナ》收尾，並預告會員貼圖與隔日與 AZKi 的聯動直播。",
+  "track_count": 8,
+  "playable_track_count": 8,
+  "talk_chapter_count": 5,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_272652dffa",
+      "start_seconds": 670,
+      "end_seconds": 915,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Junky - Happy Halloween",
+      "title_canonical": "Happy Halloween",
+      "original_artist": "Junky",
+      "singers": [
+        "Achichi Mela"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_b0ecb9b87e",
+      "start_seconds": 1192,
+      "end_seconds": 1370,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "なみぐる - ずんだパーリナイ",
+      "title_canonical": "ずんだパーリナイ",
+      "original_artist": "なみぐる",
+      "singers": [
+        "Achichi Mela"
+      ],
+      "version_note": "語尾改為「のだ」變裝演唱",
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_05a2835af0",
+      "start_seconds": 1592,
+      "end_seconds": 1846,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "supercell - メルト",
+      "title_canonical": "メルト",
+      "original_artist": "supercell",
+      "singers": [
+        "Achichi Mela"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_1e9f2fe19c",
+      "start_seconds": 1990,
+      "end_seconds": 2145,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "DECO*27 - チェリーポップ",
+      "title_canonical": "チェリーポップ",
+      "original_artist": "DECO*27",
+      "singers": [
+        "Achichi Mela"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_18388f429a",
+      "start_seconds": 2330,
+      "end_seconds": 2508,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Omoi - 君が飛び降りるのならば",
+      "title_canonical": "君が飛び降りるのならば",
+      "original_artist": "Omoi",
+      "singers": [
+        "Achichi Mela"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_0d0e9f59ee",
+      "start_seconds": 2980,
+      "end_seconds": 3195,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "いよわ - きゅうくらりん",
+      "title_canonical": "きゅうくらりん",
+      "original_artist": "いよわ",
+      "singers": [
+        "Achichi Mela"
+      ],
+      "version_note": "手動切換圖層重現 MV 分身演出",
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_f57a6f1f4f",
+      "start_seconds": 3410,
+      "end_seconds": 3640,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ピノキオピー - 転生林檎",
+      "title_canonical": "転生林檎",
+      "original_artist": "ピノキオピー",
+      "singers": [
+        "Achichi Mela"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_eeedef304a",
+      "start_seconds": 3870,
+      "end_seconds": 4089,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "DECO*27 - ヒバナ",
+      "title_canonical": "ヒバナ",
+      "original_artist": "DECO*27",
+      "singers": [
+        "Achichi Mela"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 140,
+      "end_seconds": 669,
+      "title_zh_tw": "開場問候與首次 VOCALOID 歌回說明",
+      "summary_zh_tw": "忘記戴面具就開場並發現留言欄卡住，說明本次曲目皆從 Twitter 上超過千則點歌中挑選，也聊到昨天接種流感疫苗後做了惡夢與新上架的會員貼圖。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 916,
+      "end_seconds": 1191,
+      "title_zh_tw": "萬聖節變裝與合成語音曲目介紹",
+      "summary_zh_tw": "談論萬聖節「Trick or Treat」與「のだ」語尾變裝梗，並說明即將演唱なみぐる創作的 ずんだもん 歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1371,
+      "end_seconds": 1591,
+      "title_zh_tw": "練歌幕後與初聽《メルト》的回憶",
+      "summary_zh_tw": "分享為了首次演唱《ずんだパーリナイ》私下苦練的趣事，並聊到剛接觸 VOCALOID 時聽《メルト》曾把歌詞聽錯的回憶。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 2509,
+      "end_seconds": 2979,
+      "title_zh_tw": "歌單製作秘辛與《きゅうくらりん》分身企劃",
+      "summary_zh_tw": "揭露畫面上歌單其實是一張裁切顯示的透明 PNG 圖檔因此無法臨時加歌，並測試複製角色圖層準備重現《きゅうくらりん》的演出。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 4090,
+      "end_seconds": 4446,
+      "title_zh_tw": "活動宣傳與結束問候",
+      "summary_zh_tw": "回顧今晚演唱的 8 首 VOCALOID 曲目並表示未來想再辦動畫歌回，最後宣傳會員資格、隔日與 AZKi 的聯動以及後續遊戲實況行程後道別。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w1-b003",
+  "source_generated_at": "2026-12-13T16:50:00Z"
+}

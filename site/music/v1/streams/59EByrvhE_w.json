@@ -1,0 +1,248 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "59EByrvhE_w",
+  "channel_id": "UCp-5t9SrOQwXMU7iIjQfARg",
+  "channel_name": "Ookami Mio",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【３D LIVE】WOLF DREAM ✨ 重大告知＆ゲストあり✨【 #大神ミオ周年記念ライブ2026 】",
+  "published_at": "2026-12-07T12:05:59Z",
+  "duration_seconds": 3640,
+  "category": "3d_live",
+  "type_bucket": "3d_live",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Ookami Mio",
+    "Tsunomaki Watame",
+    "Inugami Korone",
+    "Shirakami Fubuki",
+    "Nakiri Ayame",
+    "Koganei Niko"
+  ],
+  "stream_summary_zh_tw": "本場為大神ミオ慶祝出道八週年舉辦的 3D 紀念演唱會《WOLF DREAM》，以回歸首張專輯時期的「帥氣風格」為核心主題，在閃耀絢麗的專屬燈光舞台上帶來 10 首歌曲演出。前半段以《モザイクロール》與《God knows...》揭開序幕，隨後邀請角巻わため合唱《My song》、戌神ころね合唱《アイデンティティ》，並熱唱近期公開 MV 的《ビギナーズ・ハイ》。中段由「いろはにほへっと あやふぶみ」（白上フブキ、百鬼あやめ、大神ミオ）合體，宣傳 2027 年 2 月有明體育館兩日專場並首度現場唱跳《極楽ごきげん縁日和》；接著獨唱鷹嶺ルイ曾許願點播的《花になって》，以及與虎金妃笑虎合唱《Bunny Girl》、獻唱《アカシア》。尾聲除介紹八週年紀念周邊外，更重磅宣布將於 2027 年 2 月 24 日推出第三張原創專輯《Wolfmare》，並首度公開演唱專輯新曲《光の礫》。",
+  "track_count": 10,
+  "playable_track_count": 10,
+  "talk_chapter_count": 6,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_e0e9a58079",
+      "start_seconds": 268,
+      "end_seconds": 436,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "モザイクロール",
+      "title_canonical": "モザイクロール",
+      "original_artist": "DECO*27 feat. GUMI",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_3988f2361b",
+      "start_seconds": 614,
+      "end_seconds": 892,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "God knows...",
+      "title_canonical": "God knows...",
+      "original_artist": "涼宮ハルヒ (CV. 平野綾)",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_a58bd48bc5",
+      "start_seconds": 898,
+      "end_seconds": 1102,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "My song",
+      "title_canonical": "My song",
+      "original_artist": "角巻わため",
+      "singers": [
+        "Ookami Mio",
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_1e20ec7d36",
+      "start_seconds": 1108,
+      "end_seconds": 1260,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "アイデンティティ",
+      "title_canonical": "アイデンティティ",
+      "original_artist": "Kanaria",
+      "singers": [
+        "Ookami Mio",
+        "Inugami Korone"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_c658381f73",
+      "start_seconds": 1269,
+      "end_seconds": 1451,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ビギナーズ・ハイ",
+      "title_canonical": "ビギナーズ・ハイ",
+      "original_artist": "大神ミオ",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_142cfcb044",
+      "start_seconds": 1785,
+      "end_seconds": 1968,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "極楽ごきげん縁日和",
+      "title_canonical": "極楽ごきげん縁日和",
+      "original_artist": "いろはにほへっと あやふぶみ",
+      "singers": [
+        "Ookami Mio",
+        "Shirakami Fubuki",
+        "Nakiri Ayame"
+      ],
+      "version_note": "現場舞蹈首度公開演出",
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_122a0dc0be",
+      "start_seconds": 1975,
+      "end_seconds": 2172,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "花になって",
+      "title_canonical": "花になって",
+      "original_artist": "緑黄色社会",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_3b219c3135",
+      "start_seconds": 2182,
+      "end_seconds": 2410,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Bunny Girl",
+      "title_canonical": "Bunny Girl",
+      "original_artist": "AKASAKI",
+      "singers": [
+        "Ookami Mio",
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_74f415ce6f",
+      "start_seconds": 2415,
+      "end_seconds": 2658,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "アカシア",
+      "title_canonical": "アカシア",
+      "original_artist": "BUMP OF CHICKEN",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_8a87858f42",
+      "start_seconds": 3340,
+      "end_seconds": 3587,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "光の礫",
+      "title_canonical": "光の礫",
+      "original_artist": "大神ミオ",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": "第三張原創專輯《Wolfmare》收錄新曲首度公開演出",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 240,
+      "title_zh_tw": "開場待機動畫",
+      "summary_zh_tw": "播放大神ミオ週年紀念直播開場待機動畫，等待八週年 3D 演唱會正式揭幕。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 437,
+      "end_seconds": 608,
+      "title_zh_tw": "八週年開場問候與「帥氣」主題舞台介紹",
+      "summary_zh_tw": "大神ミオ向觀眾問候並慶祝出道八週年，宣傳活動標籤 #大神ミオ周年記念ライブ2026，說明本場以回歸首張專輯的「帥氣」為主軸並介紹閃耀特製燈光舞台。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1455,
+      "end_seconds": 1778,
+      "title_zh_tw": "《ビギナーズ・ハイ》感言與あやふぶみ專場告知",
+      "summary_zh_tw": "回顧前幾首來賓合唱並感謝角巻わため與戌神ころね，換裝前白上フブキ與百鬼あやめ驚喜登場；三人宣傳團體首次有明體育館兩日專場演唱會，並預告首度於舞台公開《極楽ごきげん縁日和》舞蹈。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 2665,
+      "end_seconds": 3020,
+      "title_zh_tw": "四曲連發幕後故事與八週年紀念周邊介紹",
+      "summary_zh_tw": "分享四首連唱的選曲契機（包括應鷹嶺ルイ早年凸待點播而唱《花になって》、認為虎金妃笑虎非常適合《Bunny Girl》），隨後介紹八週年紀念桌墊、食物保鮮盒組、黑紅配色痛包後背包及全套親筆簽名明信片與語音特典。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 3021,
+      "end_seconds": 3333,
+      "title_zh_tw": "重大告知：第三張原創專輯《Wolfmare》發行發表",
+      "summary_zh_tw": "發表將於 2027 年 2 月 24 日推出第三張原創專輯《Wolfmare》，收錄包含新曲在內共 11 首作品並解說本場標題《WOLF DREAM》與專輯名稱的呼應，介紹完全生產限定版隨機親簽小卡與通常版預約資訊，並預告壓軸獻唱專輯新曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 3588,
+      "end_seconds": 3640,
+      "title_zh_tw": "手寫感謝訊息與新曲 MV 首播預告",
+      "summary_zh_tw": "壓軸演唱完畢後畫面呈現大神ミオ親筆繪製的八週年感謝插畫，向支持八年的粉絲致意並預告稍後 21:05 公開《光の礫》MV。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w1-b001",
+  "source_generated_at": "2026-12-13T16:46:24Z"
+}

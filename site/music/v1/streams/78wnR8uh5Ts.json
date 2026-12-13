@@ -1,0 +1,222 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "78wnR8uh5Ts",
+  "channel_id": "UCvzGlP9oQwU--Y0r9id_jnA",
+  "channel_name": "Oozora Subaru",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【#生スバル】歌枠やるしゅばあああああああああああああああああああああああああああああああああああ【ホロライブ/大空スバル】",
+  "published_at": "2026-12-03T14:46:01Z",
+  "duration_seconds": 5630,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Oozora Subaru"
+  ],
+  "stream_summary_zh_tw": "本場為 Oozora Subaru 久違開台的深夜歌回暨長篇雜談直播，前半段獨唱 9 首經典與近期愛曲，包含『チェリー』、『1/3の純情な感情』、『若者のすべて』、『盛れ！ミアモーレ』、『God knows...』、『風を食む』、『オドループ』（中途忘詞中止）、『ANIMA』及『Our Bright Parade』。後半段轉為約 40 分鐘深度雜談，暢聊近期跟隨歌唱老師學習樂理與和弦拆解的收穫、米津玄師『Plazma』的編曲細節、童年學鋼琴與自認音痴的過往，以及懷抱律師夢、苦讀補習與為家計加入 hololive 的人生故事，最後預告隔日將與戌神ころね推薦的電影『アップグレード』舉辦同時視聽。",
+  "track_count": 9,
+  "playable_track_count": 9,
+  "talk_chapter_count": 6,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_34151fd1a2",
+      "start_seconds": 365,
+      "end_seconds": 617,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "チェリー",
+      "title_canonical": "チェリー",
+      "original_artist": "スピッツ",
+      "singers": [
+        "Oozora Subaru"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_9badddd654",
+      "start_seconds": 701,
+      "end_seconds": 918,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "1/3の純情な感情",
+      "title_canonical": "1/3の純情な感情",
+      "original_artist": "SIAM SHADE",
+      "singers": [
+        "Oozora Subaru"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_09726ad206",
+      "start_seconds": 1001,
+      "end_seconds": 1294,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "若者のすべて",
+      "title_canonical": "若者のすべて",
+      "original_artist": "フジファブリック",
+      "singers": [
+        "Oozora Subaru"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_21e0e63aeb",
+      "start_seconds": 1351,
+      "end_seconds": 1580,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "盛れ！ミアモーレ",
+      "title_canonical": "盛れ！ミアモーレ",
+      "original_artist": "Juice=Juice",
+      "singers": [
+        "Oozora Subaru"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_3988f2361b",
+      "start_seconds": 1816,
+      "end_seconds": 2069,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "GOD knows",
+      "title_canonical": "God knows...",
+      "original_artist": "涼宮ハルヒ (CV.平野綾)",
+      "singers": [
+        "Oozora Subaru"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_26d9cfb899",
+      "start_seconds": 2174,
+      "end_seconds": 2434,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "風を食む",
+      "title_canonical": "風を食む",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Oozora Subaru"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_3fafcbbf7d",
+      "start_seconds": 2472,
+      "end_seconds": 2548,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "オドループ",
+      "title_canonical": "オドループ",
+      "original_artist": "フレデリック",
+      "singers": [
+        "Oozora Subaru"
+      ],
+      "version_note": "中途忘詞中止（唱至第一段副歌）",
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_b03d95f58f",
+      "start_seconds": 2598,
+      "end_seconds": 2864,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "anima",
+      "title_canonical": "ANIMA",
+      "original_artist": "ReoNa",
+      "singers": [
+        "Oozora Subaru"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_1aa47a8f60",
+      "start_seconds": 2996,
+      "end_seconds": 3261,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "OBP",
+      "title_canonical": "Our Bright Parade",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "Oozora Subaru"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 102,
+      "end_seconds": 364,
+      "title_zh_tw": "開場問候、忙碌近況與選曲定調說明",
+      "summary_zh_tw": "Oozora Subaru 以元氣問候開場，笑稱原定每月一次的歌回拖到 12 月才辦且封面還是夏季版本；接著分享近期行程滿檔但記舞步速度進步到 1.5 小時一首，並以認識「Key 概念」的『チェリー』作為第一首歌。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1581,
+      "end_seconds": 1815,
+      "title_zh_tw": "『盛れ！ミアモーレ』感想與近期歌唱進步心得",
+      "summary_zh_tw": "大讚『盛れ！ミアモーレ』結尾歌詞極具共鳴，隨後回應觀眾稱讚最近歌聲變好聽，分享自己持續練唱、練音感與學習拆解歌曲結構的樂理課後，彷彿突然打通任督二脈般感受到明顯成長。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 3262,
+      "end_seconds": 3825,
+      "title_zh_tw": "演唱難度討論、觀眾點歌與『Plazma』編曲驚豔分享",
+      "summary_zh_tw": "感嘆 hololive 團體曲難度高並請聊天室推薦適合自己音域的歌曲，陸續聊到山口百惠『プレイバックPart2』等作品，接著興奮分享米津玄師『Plazma』中歌詞與音階同步「滾落」的編曲巧思，並短暫播放片段示範。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 3876,
+      "end_seconds": 4360,
+      "title_zh_tw": "樂理拆解課程、鋼琴學習往事與音感訓練",
+      "summary_zh_tw": "詳述跟隨歌唱老師學習調性、和弦與聽貝斯線的樂理樂趣，自嘲小時候上鋼琴課總在睡覺且全家都是音痴，如今能靠鼻腔手術與多年努力訓練追上正常音準，已是滿滿「努力值」的成果。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 4361,
+      "end_seconds": 4900,
+      "title_zh_tw": "努力型偶像心境、童年律師夢與六法全書回憶",
+      "summary_zh_tw": "坦言當初把 hololive 當成打工加入，但因為想讓大家看見偶像姿態而決定繼續努力；隨後聊到小時候夢想成為律師、小學六年級買下厚重六法全書的中二往事，以及國語補習班機械式解題的經歷。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 4901,
+      "end_seconds": 5620,
+      "title_zh_tw": "學生時期補習生活、加入 hololive 契機與道別預告",
+      "summary_zh_tw": "回憶在母親嚴格栽培下奔波各科補習班、以考取好成績換取自由的青春歲月，並真摯談起當年為拯救家中經濟困境而抱著背水一戰心情加入 hololive 的契機；最後預告隔日將舉辦『アップグレード』同時視聽並向觀眾道別。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w1-b001",
+  "source_generated_at": "2026-12-13T16:51:00Z"
+}

@@ -1,0 +1,221 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "54oaXuyyfMc",
+  "channel_id": "UCotXwY6s8pWmuWd_snKYjhg",
+  "channel_name": "hololive English",
+  "group": "Official",
+  "member_status": "official_group",
+  "title": "【3D LIVE】hololive English -Advent- 3rd Anniversary Live: Bound by Fate【#AdventBoundbyFate】",
+  "published_at": "2026-08-09T04:06:07Z",
+  "duration_seconds": 3901,
+  "category": "3d_live",
+  "type_bucket": "3d_live",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "Shiori Novella",
+    "Koseki Bijou",
+    "Nerissa Ravencroft",
+    "Fuwawa Abyssgard",
+    "Mococo Abyssgard"
+  ],
+  "stream_summary_zh_tw": "hololive English -Advent- 三週年紀念 3D 演唱會存檔，五位成員齊聚帶來團體原創曲、分組翻唱以及充滿驚喜的洗牌組曲，中段穿插影子默契挑戰遊戲，展現出道三年來的團隊默契與成長。",
+  "track_count": 8,
+  "playable_track_count": 8,
+  "talk_chapter_count": 4,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_d44a5b4eb5",
+      "start_seconds": 300,
+      "end_seconds": 505,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "What Goes Around",
+      "title_canonical": "What Goes Around",
+      "original_artist": "hololive English -Advent-",
+      "singers": [
+        "Shiori Novella",
+        "Koseki Bijou",
+        "Nerissa Ravencroft",
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_ff32de7b45",
+      "start_seconds": 518,
+      "end_seconds": 725,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Breakout",
+      "title_canonical": "Breakout",
+      "original_artist": "hololive English -Advent-",
+      "singers": [
+        "Shiori Novella",
+        "Koseki Bijou",
+        "Nerissa Ravencroft",
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_bf559fd4e2",
+      "start_seconds": 894,
+      "end_seconds": 1165,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "カミイロアワセ(Kami-iro Awase)",
+      "title_canonical": "カミイロアワセ",
+      "original_artist": "binaria",
+      "singers": [
+        "Shiori Novella",
+        "Nerissa Ravencroft"
+      ],
+      "version_note": "SHIORAVEN 分組演唱",
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_eb963f3f1b",
+      "start_seconds": 1175,
+      "end_seconds": 1410,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ド・キ・ド・キ☆モーニング(Doki Doki☆Morning)",
+      "title_canonical": "ド・キ・ド・キ☆モーニング",
+      "original_artist": "BABYMETAL",
+      "singers": [
+        "Koseki Bijou",
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": "DIAMOND DOGS 分組演唱",
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_1001a23f6a",
+      "start_seconds": 1434,
+      "end_seconds": 1668,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Bad Apple!! feat.nomico",
+      "title_canonical": "Bad Apple!! feat. nomico",
+      "original_artist": "Alstroemeria Records",
+      "singers": [
+        "Shiori Novella",
+        "Koseki Bijou",
+        "Nerissa Ravencroft",
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_3075b4ebc8",
+      "start_seconds": 1798,
+      "end_seconds": 2170,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Advent shuffle medley",
+      "title_canonical": "Advent shuffle medley",
+      "original_artist": "hololive English -Advent- / 寶鐘マリン",
+      "singers": [
+        "Shiori Novella",
+        "Koseki Bijou",
+        "Nerissa Ravencroft",
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": "組曲（含 Born to be \"BAU\"DOL☆★ [SHIORAVEN ver] → ROCK IN! [Mococo ver] → Monsters and Men [Biboo ver] → お嫁♡HOLIC [Fuwawa ver]）",
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_3addbe5611",
+      "start_seconds": 2864,
+      "end_seconds": 3110,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Unchained",
+      "title_canonical": "Unchained",
+      "original_artist": "hololive English -Advent-",
+      "singers": [
+        "Shiori Novella",
+        "Koseki Bijou",
+        "Nerissa Ravencroft",
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_5f87a5127b",
+      "start_seconds": 3247,
+      "end_seconds": 3485,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Spotlight",
+      "title_canonical": "Spotlight",
+      "original_artist": "hololive English -Advent-",
+      "singers": [
+        "Shiori Novella",
+        "Koseki Bijou",
+        "Nerissa Ravencroft",
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 727,
+      "end_seconds": 893,
+      "title_zh_tw": "自我介紹與三週年開場 MC",
+      "summary_zh_tw": "五位成員向觀眾問候並慶祝 Advent 出道三週年，分享開場兩首團體曲的演出心情與舞台亮點。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1683,
+      "end_seconds": 1797,
+      "title_zh_tw": "分組翻唱感想與洗牌組曲預告",
+      "summary_zh_tw": "成員們回顧各自的分組舞台與全體合唱的〈Bad Apple!!〉，並預告接下來將互換演唱成員個人曲的洗牌組曲環節。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 2174,
+      "end_seconds": 2863,
+      "title_zh_tw": "默契影子遊戲 Shadow Art 挑戰",
+      "summary_zh_tw": "五位成員運用身體與道具在幕布後挑戰影子造型默契測驗，考驗彼此三年來的合作默契與創意。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 3523,
+      "end_seconds": 3740,
+      "title_zh_tw": "個人周邊與活動告知及結尾",
+      "summary_zh_tw": "公布三週年紀念周邊與成員近期活動消息，並由五人共同向粉絲致謝道別。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w1-b007",
+  "source_generated_at": "2026-12-13T17:30:00Z"
+}

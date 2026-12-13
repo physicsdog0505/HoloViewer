@@ -1,0 +1,65 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "bkuQTaGvLSM",
+  "channel_id": "UC6eWCld0KwmyHFbAqK3V-Rw",
+  "channel_name": "Hakui Koyori",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【 3D Live 】ソロライブ情報解禁‼️初の3D新衣装お披露目ライブ＆告知アリ‼️こよりわかり手選手権👑 #夢煌めけこより 【宝鐘マリン/尾丸ポルカ/ラプラス・ダークネス/博衣こより／ホロライブ】",
+  "published_at": "2026-10-11T12:05:18Z",
+  "duration_seconds": 3830,
+  "category": "3d_live",
+  "type_bucket": "3d_live",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "Hakui Koyori",
+    "Houshou Marine",
+    "Omaru Polka",
+    "La+ Darknesss"
+  ],
+  "stream_summary_zh_tw": "博衣小夜璃的 3D 新衣裝發表與重大告知特別直播，邀請寶鐘瑪琳、尾丸波爾卡與拉普拉斯·達克尼斯進行「小夜璃懂王錦標賽」趣味問答，揭曉首次個人 Live《Dream Spark》與第二張專輯《Chemical Spark》消息，壓軸並首唱新原創曲〈RISING酸〉。",
+  "track_count": 1,
+  "playable_track_count": 1,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_e05188ab3b",
+      "start_seconds": 3559,
+      "end_seconds": 3775,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "(新オリ曲)RISING酸",
+      "title_canonical": "RISING酸",
+      "original_artist": "博衣こより",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 3558,
+      "title_zh_tw": "3D 新衣裝展示、懂王錦標賽與重大告知",
+      "summary_zh_tw": "展示全新 3D 衣裝並與來賓進行「こよりわかり手選手権」問答企劃，接著正式解禁個人首次 Solo Live《Dream Spark》及第二張專輯《Chemical Spark》資訊。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 3776,
+      "end_seconds": 3830,
+      "title_zh_tw": "MV 首播預告與謝幕道別",
+      "summary_zh_tw": "介紹新曲〈RISING酸〉由電氣先生（でんじろう先生）參與演出的 MV 並向觀眾道別。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w1-b004",
+  "source_generated_at": "2026-12-13T17:02:00Z"
+}

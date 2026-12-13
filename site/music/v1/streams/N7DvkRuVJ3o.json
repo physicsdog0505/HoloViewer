@@ -1,0 +1,286 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "N7DvkRuVJ3o",
+  "channel_id": "UCDqI2jOz0weumE8s7paEk6g",
+  "channel_name": "Robocosan",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【 歌枠】今日はゲリラでリクエストにこたえていきたいそんな夜！ 【ホロライブ/ ロボ子さん #ろぼめろでぃ】",
+  "published_at": "2026-12-11T16:43:53Z",
+  "duration_seconds": 5880,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Robocosan"
+  ],
+  "stream_summary_zh_tw": "本場為 Robocosan 深夜睡不著而臨時開台的突發點歌歌回，全程獨唱 12 首歌曲。前半段以『残響散歌』、『森の小さなレストラン』與『酔いどれ知らず』開場，並演唱個人專輯曲『微熱』與『Pong de Ding』；中段挑戰『かくれんぼ』及『たばこ』、『別の人の彼女になったよ』、『シンデレラボーイ』等失戀情歌後，改以『Butterfly』、『キセキ』與『トリセツ』收尾。曲間穿插與癒月ちょこ討論吉伊卡哇一番賞策略、歲末斷捨離大掃除逃避現實、一風堂拉麵與馬鈴薯豆漿焗烤等生活雜談。",
+  "track_count": 12,
+  "playable_track_count": 12,
+  "talk_chapter_count": 8,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_dd16b2fbf8",
+      "start_seconds": 572,
+      "end_seconds": 734,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "残響散歌",
+      "title_canonical": "残響散歌",
+      "original_artist": "Aimer",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_91069af4bb",
+      "start_seconds": 923,
+      "end_seconds": 1021,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "森の小さなレストラン",
+      "title_canonical": "森の小さなレストラン",
+      "original_artist": "手嶌葵",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_bd92482deb",
+      "start_seconds": 2181,
+      "end_seconds": 2308,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "酔いどれ知らず",
+      "title_canonical": "酔いどれ知らず",
+      "original_artist": "Kanaria",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_1856329b0b",
+      "start_seconds": 2488,
+      "end_seconds": 2552,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "微熱",
+      "title_canonical": "微熱",
+      "original_artist": "ロボ子さん",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_48f74dd1d1",
+      "start_seconds": 2621,
+      "end_seconds": 2826,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Pong de Ding",
+      "title_canonical": "Pong de Ding",
+      "original_artist": "ロボ子さん",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_78294cc16c",
+      "start_seconds": 2999,
+      "end_seconds": 3095,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "かくれんぼ",
+      "title_canonical": "かくれんぼ",
+      "original_artist": "AliA",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_9f68d52f1d",
+      "start_seconds": 3178,
+      "end_seconds": 3507,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "たばこ",
+      "title_canonical": "たばこ",
+      "original_artist": "コレサワ",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_39c63b810c",
+      "start_seconds": 3705,
+      "end_seconds": 3826,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "別の人の彼女になったよ",
+      "title_canonical": "別の人の彼女になったよ",
+      "original_artist": "wacci",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_47d2d154e1",
+      "start_seconds": 4017,
+      "end_seconds": 4102,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "シンデレラボーイ",
+      "title_canonical": "シンデレラボーイ",
+      "original_artist": "Saucy Dog",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_f880e786f0",
+      "start_seconds": 4296,
+      "end_seconds": 4546,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Butterfly",
+      "title_canonical": "Butterfly",
+      "original_artist": "木村カエラ",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_f686f5e847",
+      "start_seconds": 4695,
+      "end_seconds": 4951,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "キセキ",
+      "title_canonical": "キセキ",
+      "original_artist": "GReeeeN",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_7b23b2cb51",
+      "start_seconds": 5148,
+      "end_seconds": 5385,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "トリセツ",
+      "title_canonical": "トリセツ",
+      "original_artist": "西野カナ",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 113,
+      "end_seconds": 571,
+      "title_zh_tw": "開場問候與吉伊卡哇一番賞攻略",
+      "summary_zh_tw": "Robocosan 以招牌問候開場並說明因為睡不著而臨時開突發歌回，接著分享正和癒月ちょこ策劃挑戰吉伊卡哇一番賞的最後賞，談到 7-11 抽選規則與過去買一整套一番賞的回憶。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1022,
+      "end_seconds": 2180,
+      "title_zh_tw": "歲末斷捨離大掃除、一風堂拉麵與酒精耐受度雜談",
+      "summary_zh_tw": "聊到年底進行房間斷捨離的進度與整理時的無聊趣事，分享稍早吃了一風堂拉麵並小睡片刻，最後在喝酒台與突發歌回之間選擇唱歌並談及自己的酒量。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 2827,
+      "end_seconds": 2998,
+      "title_zh_tw": "『Pong de Ding』錄音趣談與『かくれんぼ』試唱重啟",
+      "summary_zh_tw": "唱完『Pong de Ding』後大呼這首歌節奏與音域極具挑戰性，隨後瀏覽聊天室點歌清單，嘗試開唱『かくれんぼ』因抓不到切入點而改開導唱旋律重新起唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 3508,
+      "end_seconds": 3704,
+      "title_zh_tw": "翻找 602 首舊歌單與選曲準備",
+      "summary_zh_tw": "唱完『たばこ』後感嘆這首抒情曲的氛圍，接著打開自己過去累積的 602 首伴奏歌單挑選下一首失戀系曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 3827,
+      "end_seconds": 4016,
+      "title_zh_tw": "KTV 點唱失戀歌回憶與『シンデレラボーイ』準備",
+      "summary_zh_tw": "唱完『別の人の彼女になったよ』後笑著分享以前去 KTV 常被朋友點唱這類失戀歌曲的往事，隨後決定繼續點唱『シンデレラボーイ』。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 4103,
+      "end_seconds": 4295,
+      "title_zh_tw": "失戀歌「香菸梗」閒聊與切換歡快曲風提議",
+      "summary_zh_tw": "發現連唱幾首失戀歌裡都剛好出現香菸意象後覺得很有趣，向聊天室徵求氣氛歡快明亮的歌曲來轉換心情。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 4952,
+      "end_seconds": 5147,
+      "title_zh_tw": "『キセキ』歌詞感想與逃避斷捨離自白",
+      "summary_zh_tw": "原本以為『キセキ』偏向熱血友情主題，實際唱完才發現整首滿滿都是戀愛歌詞，並坦承今晚開歌回其實也有一半是在逃避還沒做完的斷捨離。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 5386,
+      "end_seconds": 5860,
+      "title_zh_tw": "歌回結尾感想、馬鈴薯豆漿焗烤分享與道別",
+      "summary_zh_tw": "唱完『トリセツ』後稱讚西野カナ的歌曲十分可愛且今天挑戰了多種曲風，預告在癒月ちょこ來訪前要邊看轉生系動畫邊整理房間一小時，並唸出會員名單、分享自己做的馬鈴薯豆漿焗烤料理後向觀眾道別。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w1-b001",
+  "source_generated_at": "2026-12-13T16:48:00Z"
+}

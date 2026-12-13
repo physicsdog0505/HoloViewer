@@ -1,0 +1,238 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "Zcx1344XAmI",
+  "channel_id": "UC1iA6_NT4mtAcIII6ygrvCw",
+  "channel_name": "Todoroki Hajime",
+  "group": "DEV_IS",
+  "member_status": "active",
+  "title": "【3DLIVE】Rise In Motion【轟はじめ】 #轟はじめ生誕祭2026",
+  "published_at": "2026-06-07T11:59:55Z",
+  "duration_seconds": 3660,
+  "category": "3d_live",
+  "type_bucket": "3d_live",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Todoroki Hajime",
+    "Hoshimachi Suisei",
+    "Isaki Riona",
+    "Mizumiya Su",
+    "Hakos Baelz"
+  ],
+  "stream_summary_zh_tw": "轟一 2026 年生誕祭 3D 演唱會《Rise In Motion》，以歌舞劇形式串聯多首高難度唱跳曲目，邀請星街彗星、響咲里央奈、水宮樞與 Hakos Baelz 同台演出，並首次發表原創曲《Deep Dive》。",
+  "track_count": 11,
+  "playable_track_count": 11,
+  "talk_chapter_count": 3,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_49ca3bc6af",
+      "start_seconds": 466,
+      "end_seconds": 655,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "BANZAI",
+      "title_canonical": "BANZAI",
+      "original_artist": "轟はじめ",
+      "singers": [
+        "Todoroki Hajime"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_64e899c5b9",
+      "start_seconds": 660,
+      "end_seconds": 835,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ええじゃないか",
+      "title_canonical": "ええじゃないか",
+      "original_artist": "ReGLOSS",
+      "singers": [
+        "Todoroki Hajime"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_7cfa1a8755",
+      "start_seconds": 1053,
+      "end_seconds": 1275,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "きらり",
+      "title_canonical": "きらり",
+      "original_artist": "藤井風",
+      "singers": [
+        "Todoroki Hajime"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_14b79e2988",
+      "start_seconds": 1295,
+      "end_seconds": 1485,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Theater",
+      "title_canonical": "Theater",
+      "original_artist": "King & Prince",
+      "singers": [
+        "Todoroki Hajime",
+        "Hoshimachi Suisei"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_a059093e06",
+      "start_seconds": 1594,
+      "end_seconds": 1770,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ステップはお静かに",
+      "title_canonical": "ステップはお静かに",
+      "original_artist": "Lily Mizusaki",
+      "singers": [
+        "Todoroki Hajime"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_5abe2e542c",
+      "start_seconds": 1794,
+      "end_seconds": 1990,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "BAD HATTER",
+      "title_canonical": "BAD HATTER",
+      "original_artist": "DYES IWASAKI feat. リリィミズサキ",
+      "singers": [
+        "Todoroki Hajime"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_a4fdd74189",
+      "start_seconds": 2038,
+      "end_seconds": 2175,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ナンセンス",
+      "title_canonical": "ナンセンス",
+      "original_artist": "Penthouse",
+      "singers": [
+        "Todoroki Hajime"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_b32358b59a",
+      "start_seconds": 2265,
+      "end_seconds": 2488,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "こっから",
+      "title_canonical": "こっから",
+      "original_artist": "SixTONES",
+      "singers": [
+        "Todoroki Hajime",
+        "Isaki Riona",
+        "Mizumiya Su",
+        "Hakos Baelz"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_1a272334a4",
+      "start_seconds": 2527,
+      "end_seconds": 2715,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Superstar",
+      "title_canonical": "Superstar",
+      "original_artist": "Ayumu Imazu",
+      "singers": [
+        "Todoroki Hajime"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_c755b7d2c5",
+      "start_seconds": 2902,
+      "end_seconds": 3070,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Deep Dive",
+      "title_canonical": "Deep Dive",
+      "original_artist": "轟はじめ",
+      "singers": [
+        "Todoroki Hajime"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_55d3b709ec",
+      "start_seconds": 3075,
+      "end_seconds": 3260,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Guns of Saxophone",
+      "title_canonical": "Guns of Saxophone",
+      "original_artist": "TRI4TH",
+      "singers": [
+        "Todoroki Hajime"
+      ],
+      "version_note": "純演奏曲之 3D 群舞表演",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 460,
+      "title_zh_tw": "序幕劇情與開場準備",
+      "summary_zh_tw": "以街頭夜景劇情帶入整場演唱會世界觀。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1490,
+      "end_seconds": 1590,
+      "title_zh_tw": "星街彗星中場對話",
+      "summary_zh_tw": "與嘉賓星街彗星寒暄並帶出下一段舞台。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 2720,
+      "end_seconds": 2900,
+      "title_zh_tw": "新服裝展示與生誕感言",
+      "summary_zh_tw": "展示全新 3D 服裝設計並預告新曲《Deep Dive》發行與生誕周邊。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w1-b011",
+  "source_generated_at": "2026-12-13T18:18:57Z"
+}

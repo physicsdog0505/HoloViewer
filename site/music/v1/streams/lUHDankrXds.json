@@ -1,0 +1,190 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "lUHDankrXds",
+  "channel_id": "UCt9H_RpQzhxzlyBxFqrdHqA",
+  "channel_name": "Fuwawa Abyssgard / Mococo Abyssgard",
+  "group": "EN",
+  "member_status": "active",
+  "title": "【#holoAdvent OFF-COLLAB KARAOKE in 3D SELF BOOTH】you never need an excuse to jam 🐾 【FUWAMOCO】",
+  "published_at": "2026-09-10T04:09:30Z",
+  "duration_seconds": 3923,
+  "category": "collab_karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "partial_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Fuwawa Abyssgard",
+    "Mococo Abyssgard",
+    "Nerissa Ravencroft",
+    "Koseki Bijou",
+    "Shiori Novella"
+  ],
+  "stream_summary_zh_tw": "hololive English -Advent- 五位成員在3D攝影棚舉辦的線下連動卡拉OK派對，氣氛輕鬆混亂且充滿笑料。歌單涵蓋多首動畫與流行金曲、〈チーム友達〉、惡作劇演唱〈ABOVE BELOW〉以及團體出道曲〈Rebellion〉，期間穿插打藝教學與成員互鬧互動。",
+  "track_count": 7,
+  "playable_track_count": 7,
+  "talk_chapter_count": 5,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_be9132c6fa",
+      "start_seconds": 331,
+      "end_seconds": 581,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "残酷な天使のテーゼ (Remix)",
+      "title_canonical": "残酷な天使のテーゼ",
+      "original_artist": "高橋洋子",
+      "singers": [],
+      "version_note": "混音版伴奏，成員一同熱唱與搞笑互動",
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_a3bffa7d2a",
+      "start_seconds": 710,
+      "end_seconds": 967,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "コネクト",
+      "title_canonical": "コネクト",
+      "original_artist": "ClariS",
+      "singers": [],
+      "version_note": "動畫《魔法少女小圓》主題曲，穿插打藝教學",
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_bc3d211588",
+      "start_seconds": 2281,
+      "end_seconds": 2424,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "チーム友達",
+      "title_canonical": "チーム友達",
+      "original_artist": "千葉雄喜",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard",
+        "Nerissa Ravencroft",
+        "Koseki Bijou",
+        "Shiori Novella"
+      ],
+      "version_note": "全員起身唱跳",
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_f59aff16ae",
+      "start_seconds": 2546,
+      "end_seconds": 2760,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "PONPONPON",
+      "title_canonical": "PONPONPON",
+      "original_artist": "きゃりーぱみゅぱみゅ",
+      "singers": [],
+      "version_note": "邊唱邊跳手勢舞",
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_0285a43720",
+      "start_seconds": 2850,
+      "end_seconds": 3029,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "SPECIALZ",
+      "title_canonical": "SPECIALZ",
+      "original_artist": "King Gnu",
+      "singers": [],
+      "version_note": "演唱期間提及過去翻唱版本",
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_8659e10298",
+      "start_seconds": 3120,
+      "end_seconds": 3322,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ABOVE BELOW",
+      "title_canonical": "ABOVE BELOW",
+      "original_artist": "hololive English -Justice-",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard",
+        "Nerissa Ravencroft",
+        "Koseki Bijou",
+        "Shiori Novella"
+      ],
+      "version_note": "全員先開玩笑稱要外流Advent新原創曲，實為演唱hololive English -Justice-的出道曲",
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_37e2eacd09",
+      "start_seconds": 3493,
+      "end_seconds": 3712,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Rebellion",
+      "title_canonical": "Rebellion",
+      "original_artist": "hololive English -Advent-",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard",
+        "Nerissa Ravencroft",
+        "Koseki Bijou",
+        "Shiori Novella"
+      ],
+      "version_note": "全員分工合唱收尾曲",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 132,
+      "end_seconds": 330,
+      "title_zh_tw": "3D自拍棚開場與成員介紹",
+      "summary_zh_tw": "Advent五位成員在3D攝影棚集合打招呼，Nerissa雙持麥克風登場並發生掉麥插曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 582,
+      "end_seconds": 709,
+      "title_zh_tw": "沙發黑洞與攝影棚探索",
+      "summary_zh_tw": "成員們測試攝影棚角落的沙發與鈴鼓，並討論接下來要唱的動畫歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 968,
+      "end_seconds": 1141,
+      "title_zh_tw": "螢光棒打藝教學時間",
+      "summary_zh_tw": "討論魔法少女話題後現場示範Thunder Snake等螢光棒應援動作。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 2425,
+      "end_seconds": 2545,
+      "title_zh_tw": "團體名稱諧音笑話",
+      "summary_zh_tw": "把Advent與Justice的團名玩起「Chadvent」諧音梗，全場笑成一團。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 3713,
+      "end_seconds": 3923,
+      "title_zh_tw": "結尾互動與道別",
+      "summary_zh_tw": "眾人互相打鬧、要求搖尾巴並開玩笑說會傳染「Advent病」，最後向觀眾道別結束直播。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w1-b005",
+  "source_generated_at": "2026-12-13T17:05:00Z"
+}

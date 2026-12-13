@@ -1,0 +1,302 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "B4mr_CGcfK8",
+  "channel_id": "UCuI_opAVX6qbxZY-a-AxFuQ",
+  "channel_name": "Koganei Niko",
+  "group": "DEV_IS",
+  "member_status": "active",
+  "title": "【告知歌枠】復帰してから初の公開歌枠！本気と書いてマジと読みます🔥【虎金妃笑虎】",
+  "published_at": "2026-06-20T11:24:10Z",
+  "duration_seconds": 4425,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Koganei Niko"
+  ],
+  "stream_summary_zh_tw": "虎金妃笑虎於回歸後舉辦的首場公開告知歌枠，以「認真」為主題精選共 11 首涵蓋流行、懷舊金曲與動畫歌曲的曲目，全程展現穩定且富張力的唱功。直播後半段進行雙重重大告知：先是發生《Sing My Pleasure》翻唱 MV 提前上架的可愛插曲並與觀眾同步慶祝，接著正式發表個人歌唱訪談企劃「歌ってニコネクト」，預告隔日首集將邀請 AZKi 擔任首位來賓並向粉絲徵集對來賓歌聲的印象。最後接連獻唱《あなたがいることで》與安可曲《茜さす》，向支持自己的成員與觀眾表達感謝並圓滿落幕。",
+  "track_count": 11,
+  "playable_track_count": 11,
+  "talk_chapter_count": 12,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_61b2be0734",
+      "start_seconds": 255,
+      "end_seconds": 520,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "晴る",
+      "title_canonical": "晴る",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_25c6c49a8c",
+      "start_seconds": 527,
+      "end_seconds": 805,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ドライフラワー",
+      "title_canonical": "ドライフラワー",
+      "original_artist": "優里",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_8b81bd0a9d",
+      "start_seconds": 901,
+      "end_seconds": 1206,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "流星群",
+      "title_canonical": "流星群",
+      "original_artist": "鬼束ちひろ",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_e5306ab08e",
+      "start_seconds": 1271,
+      "end_seconds": 1611,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "あなたのキスを数えましょう ～You were mine～",
+      "title_canonical": "あなたのキスを数えましょう 〜You were mine〜",
+      "original_artist": "小柳ゆき",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_21a0f63dcc",
+      "start_seconds": 1617,
+      "end_seconds": 1819,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "フライディ・チャイナタウン",
+      "title_canonical": "フライディ・チャイナタウン",
+      "original_artist": "泰葉",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_b6a245f132",
+      "start_seconds": 1897,
+      "end_seconds": 2130,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "振り子",
+      "title_canonical": "振り子",
+      "original_artist": "Uru",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_3bb6d1d0de",
+      "start_seconds": 2143,
+      "end_seconds": 2444,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Magia",
+      "title_canonical": "Magia",
+      "original_artist": "Kalafina",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_bcd481d6c0",
+      "start_seconds": 2511,
+      "end_seconds": 2809,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Stellar Stellar",
+      "title_canonical": "Stellar Stellar",
+      "original_artist": "星街すいせい",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_155181613d",
+      "start_seconds": 2879,
+      "end_seconds": 3155,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "変わらないもの",
+      "title_canonical": "変わらないもの",
+      "original_artist": "奥華子",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_e7655736fb",
+      "start_seconds": 3706,
+      "end_seconds": 4029,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "あなたがいることで",
+      "title_canonical": "あなたがいることで",
+      "original_artist": "Uru",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_c10d2b8f8c",
+      "start_seconds": 4066,
+      "end_seconds": 4360,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "茜さす",
+      "title_canonical": "茜さす",
+      "original_artist": "Aimer",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": "安可曲",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 254,
+      "title_zh_tw": "開場待機與開播問候",
+      "summary_zh_tw": "播放可愛貓咪開場待機動畫後進入直播畫面，虎金妃笑虎擔心網路連線並向觀眾打招呼，隨即直接展開第一首演唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 521,
+      "end_seconds": 526,
+      "title_zh_tw": "換曲過場",
+      "summary_zh_tw": "簡短表示要連續演唱下一首歌曲並切換伴奏。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 806,
+      "end_seconds": 900,
+      "title_zh_tw": "正式自我介紹與歌單預告",
+      "summary_zh_tw": "唱完兩首暖身後正式向觀眾問候，說明為了保護喉嚨刻意以假音做招牌打招呼，並預告這場準備了認真挑選的歌單與壓軸重大告知，預計演唱約一小時。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1207,
+      "end_seconds": 1270,
+      "title_zh_tw": "《流星群》練唱回憶與懷舊曲預告",
+      "summary_zh_tw": "分享國中小高年級時最早練唱的鬼束千尋歌曲其實是《流星群》而非《月光》，並預告接下來將帶來三首較早期風格的歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 1612,
+      "end_seconds": 1616,
+      "title_zh_tw": "歌曲銜接過場",
+      "summary_zh_tw": "以「そして昨日は金曜日」作為引子直接切入下一首歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 1820,
+      "end_seconds": 1896,
+      "title_zh_tw": "聊《フライディ・チャイナタウン》熱潮與喝水休息",
+      "summary_zh_tw": "提到這首歌最近在社群平台與 hololive 成員之間非常流行，笑稱原本想找與「明天是星期一」對仗的歌而選了這首，隨後喝水潤喉並介紹下一首電影主題曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 2131,
+      "end_seconds": 2142,
+      "title_zh_tw": "《振り子》曲後致謝",
+      "summary_zh_tw": "向觀眾說明剛才演唱的是 Uru 的《振り子》，隨即切換下一首節奏強烈的曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 2445,
+      "end_seconds": 2510,
+      "title_zh_tw": "許願與前輩三人合唱《Magia》",
+      "summary_zh_tw": "唱完《Magia》後大讚編曲帥氣並喝水喘口氣，表示未來很想由自己擔任高音部，邀請 hololive 前輩一起挑戰三部合聲版本。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 2810,
+      "end_seconds": 2878,
+      "title_zh_tw": "《Stellar Stellar》聲樂課回憶與後續預告",
+      "summary_zh_tw": "透露《Stellar Stellar》是自己剛加入 hololive 時在聲樂課練習的歌曲，向星街彗星前輩表達敬意與感謝，並預告還剩下三首歌曲，其中包含展現不變初心的選曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 10,
+      "start_seconds": 3156,
+      "end_seconds": 3705,
+      "title_zh_tw": "雙重重大告知與翻唱 MV 提前公開插曲",
+      "summary_zh_tw": "進行本場重大告知環節：先是驚覺原定直播後公開的《Sing My Pleasure》翻唱 MV 已經提前上架而慌張不已，索性邀請大家現場同步收聽；接著正式發表由青貓老師設計 Logo 的個人歌唱訪談企劃「歌ってニコネクト」，宣布首集將於隔日 19:00 登場並邀請 AZKi 擔任首位來賓，同時向觀眾徵集對 AZKi 歌聲的形容詞。",
+      "clips": []
+    },
+    {
+      "chapter_index": 11,
+      "start_seconds": 4030,
+      "end_seconds": 4065,
+      "title_zh_tw": "安可致謝與最終曲預告",
+      "summary_zh_tw": "感謝聊天室刷起的安可聲浪，隨即宣布帶來真正意義上的最後一首安可曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 12,
+      "start_seconds": 4361,
+      "end_seconds": 4424,
+      "title_zh_tw": "結尾宣傳與道別下播",
+      "summary_zh_tw": "再次感謝觀眾全程收看，提醒大家收聽《Sing My Pleasure》翻唱與準時收看隔天的新企劃首播，最後以招牌口號「虎金妃笑虎來了！」與成員限定特典畫面道別結束直播。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w1-b010",
+  "source_generated_at": "2026-12-13T17:43:01Z"
+}

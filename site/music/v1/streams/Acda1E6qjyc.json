@@ -1,0 +1,350 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "Acda1E6qjyc",
+  "channel_id": "UC-hM6YJuNYVAmUWxeIr9FeA",
+  "channel_name": "Sakura Miko",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】昭和歌謡歌枠やるにぇええええええええぇえええええええ‼🎙【ホロライブ/さくらみこ】",
+  "published_at": "2026-11-30T14:22:22Z",
+  "duration_seconds": 7856,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "description",
+  "participants": [
+    "Sakura Miko"
+  ],
+  "stream_summary_zh_tw": "さくらみこ以復古酒吧背景舉辦昭和歌謠主題歌回，依序獻唱石川さゆり、坂本冬美翻唱版、REBECCA、松田聖子、小泉今日子、ピンク・レディー、中森明菜與キャンディーズ等十二首經典昭和曲目；曲間除了分享演歌轉音與應援口號趣事，也曾在試唱《上を向いて歩こう》後因音域考量換曲。主歌單結束後進行約二十多分鐘的休息與 SuperChat 感謝雜談，最後應觀眾點歌以「大姊姊聲線」加碼演唱原創曲《サクラカゼ》作結。",
+  "track_count": 13,
+  "playable_track_count": 13,
+  "talk_chapter_count": 14,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_7ca830d88f",
+      "start_seconds": 610,
+      "end_seconds": 853,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "津軽海峡・冬景色",
+      "title_canonical": "津軽海峡・冬景色",
+      "original_artist": "石川さゆり",
+      "singers": [
+        "Sakura Miko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_ca7bdbbcdd",
+      "start_seconds": 942,
+      "end_seconds": 1255,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "天城越え",
+      "title_canonical": "天城越え",
+      "original_artist": "石川さゆり",
+      "singers": [
+        "Sakura Miko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_0c758f385c",
+      "start_seconds": 1412,
+      "end_seconds": 1701,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "また君に恋してる",
+      "title_canonical": "また君に恋してる",
+      "original_artist": "ビリー・バンバン",
+      "singers": [
+        "Sakura Miko"
+      ],
+      "version_note": "坂本冬美 ver.",
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_2bfd009a8d",
+      "start_seconds": 1816,
+      "end_seconds": 2106,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "フレンズ",
+      "title_canonical": "フレンズ",
+      "original_artist": "REBECCA",
+      "singers": [
+        "Sakura Miko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_0054dff777",
+      "start_seconds": 2215,
+      "end_seconds": 2469,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "青い珊瑚礁",
+      "title_canonical": "青い珊瑚礁",
+      "original_artist": "松田聖子",
+      "singers": [
+        "Sakura Miko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_9216843041",
+      "start_seconds": 2570,
+      "end_seconds": 2801,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "赤いスイートピー",
+      "title_canonical": "赤いスイートピー",
+      "original_artist": "松田聖子",
+      "singers": [
+        "Sakura Miko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_810a09aae1",
+      "start_seconds": 2903,
+      "end_seconds": 3187,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "瑠璃色の地球",
+      "title_canonical": "瑠璃色の地球",
+      "original_artist": "松田聖子",
+      "singers": [
+        "Sakura Miko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_b5886b6144",
+      "start_seconds": 3330,
+      "end_seconds": 3600,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "なんてったってアイドル",
+      "title_canonical": "なんてったってアイドル",
+      "original_artist": "小泉今日子",
+      "singers": [
+        "Sakura Miko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_d3db32ccf5",
+      "start_seconds": 3743,
+      "end_seconds": 3957,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "UFO",
+      "title_canonical": "UFO",
+      "original_artist": "ピンク・レディー",
+      "singers": [
+        "Sakura Miko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_1a08771616",
+      "start_seconds": 4048,
+      "end_seconds": 4312,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "DESIRE 情熱",
+      "title_canonical": "DESIRE -情熱-",
+      "original_artist": "中森明菜",
+      "singers": [
+        "Sakura Miko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_431be08bd6",
+      "start_seconds": 4411,
+      "end_seconds": 4599,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "学園天国",
+      "title_canonical": "学園天国",
+      "original_artist": "フィンガー5",
+      "singers": [
+        "Sakura Miko"
+      ],
+      "version_note": "小泉今日子 ver.",
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_9c3ce2f990",
+      "start_seconds": 4852,
+      "end_seconds": 5097,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "年下の男の子",
+      "title_canonical": "年下の男の子",
+      "original_artist": "キャンディーズ",
+      "singers": [
+        "Sakura Miko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_5889f84d74",
+      "start_seconds": 6496,
+      "end_seconds": 6722,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "サクラカゼ (お姉さん ver.)",
+      "title_canonical": "サクラカゼ",
+      "original_artist": "さくらみこ",
+      "singers": [
+        "Sakura Miko"
+      ],
+      "version_note": "お姉さん ver.",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 610,
+      "title_zh_tw": "開場招呼與昭和歌謠酒吧企劃說明",
+      "summary_zh_tw": "播放片頭動畫後登場，介紹本次昭和歌謠主題歌回與復古酒吧背景，並舉杯乾杯暖場。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 853,
+      "end_seconds": 942,
+      "title_zh_tw": "演歌初體驗與抖音技巧心得",
+      "summary_zh_tw": "分享挑戰《津軽海峡・冬景色》的感想，與觀眾討論演歌轉音技巧。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1255,
+      "end_seconds": 1412,
+      "title_zh_tw": "《天城越え》熱唱與留言互動",
+      "summary_zh_tw": "回顧演唱《天城越え》時的氣氛，笑談聊天室的熱烈呼喊與聲線表現。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1701,
+      "end_seconds": 1816,
+      "title_zh_tw": "歌曲選擇與翻唱版本閒聊",
+      "summary_zh_tw": "談論對《また君に恋してる》的印象，說明本次選唱坂本冬美版本的契機。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 2106,
+      "end_seconds": 2215,
+      "title_zh_tw": "《フレンズ》懷舊回憶與中場對話",
+      "summary_zh_tw": "與觀眾聊聊 REBECCA 名曲的魅力與昭和時期樂團歌曲話題。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 2469,
+      "end_seconds": 2570,
+      "title_zh_tw": "松田聖子偶像金曲話題",
+      "summary_zh_tw": "進入松田聖子連發單元，談及 1980 年代偶像歌曲風格與演唱感受。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 2801,
+      "end_seconds": 2903,
+      "title_zh_tw": "世代共鳴與聊天室互動",
+      "summary_zh_tw": "回應聊天室觀眾對經典情歌的共鳴，準備接續下一首松田聖子代表作。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 3187,
+      "end_seconds": 3330,
+      "title_zh_tw": "對《瑠璃色の地球》的驚豔感想",
+      "summary_zh_tw": "盛讚這首歌曲旋律優美且以前沒聽過太可惜，調整情緒準備轉往輕快偶像舞曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 3600,
+      "end_seconds": 3743,
+      "title_zh_tw": "《なんてったってアイドル》與年代金曲討論",
+      "summary_zh_tw": "感嘆小泉今日子歌曲歷久彌新，並聊到接下來要挑戰的雙人組合經典曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 10,
+      "start_seconds": 3957,
+      "end_seconds": 4048,
+      "title_zh_tw": "Pink Lady 雙人合唱話題",
+      "summary_zh_tw": "分享演唱《UFO》的心得，提到這首歌原本適合兩人合唱且結尾很有記憶點。",
+      "clips": []
+    },
+    {
+      "chapter_index": 11,
+      "start_seconds": 4312,
+      "end_seconds": 4411,
+      "title_zh_tw": "《DESIRE》「はぁ〜どっこい！」應援趣談",
+      "summary_zh_tw": "笑問觀眾「はぁ〜どっこい！」到底該喊在哪裡，與聊天室互動氣氛熱絡。",
+      "clips": []
+    },
+    {
+      "chapter_index": 12,
+      "start_seconds": 4599,
+      "end_seconds": 4852,
+      "title_zh_tw": "《学園天国》感想與試唱換曲",
+      "summary_zh_tw": "談論《学園天国》的演唱難度，隨後嘗試清唱《上を向いて歩こう》確認音域，因找不到合適女聲 Key 而改換下一首。",
+      "clips": []
+    },
+    {
+      "chapter_index": 13,
+      "start_seconds": 5097,
+      "end_seconds": 6496,
+      "title_zh_tw": "主歌單收尾、休息與 SuperChat 感謝雜談",
+      "summary_zh_tw": "結束十二首昭和金曲主歌單後短暫離席休息，接著唸讀大量 SuperChat，聊及與寶鐘瑪琳合作昭和歌回的想法、近期活動與聲線話題，最後回應點歌準備安可。",
+      "clips": []
+    },
+    {
+      "chapter_index": 14,
+      "start_seconds": 6722,
+      "end_seconds": 7856,
+      "title_zh_tw": "「大姊姊版」安可心得、行程預告與結尾道別",
+      "summary_zh_tw": "回顧以成熟大姊姊聲線演唱原創曲《サクラカゼ》的趣味，分享隔天瑪利歐賽車聯動等行程與 SuperChat 感謝後道別關台。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w1-b001",
+  "source_generated_at": "2026-12-13T16:49:52Z"
+}

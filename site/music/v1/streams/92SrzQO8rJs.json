@@ -1,0 +1,294 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "92SrzQO8rJs",
+  "channel_id": "UCuI_opAVX6qbxZY-a-AxFuQ",
+  "channel_name": "Koganei Niko",
+  "group": "DEV_IS",
+  "member_status": "active",
+  "title": "【 歌謡曲歌枠 】懐メロ曲いっぱい歌うわよ～🐯【虎金妃笑虎】",
+  "published_at": "2026-11-18T13:02:21Z",
+  "duration_seconds": 4304,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "虎金妃笑虎"
+  ],
+  "stream_summary_zh_tw": "虎金妃笑虎突然開播的昭和・平成懷舊歌謠曲歌回，化身為「Snack 笑子」媽媽桑熱情獻唱 12 首經典名曲。曲目橫跨〈桃色吐息〉、〈春よ、来い〉、〈初恋〉、〈最後の雨〉、〈シーソーゲーム 〜勇敢な恋の歌〜〉、〈エロティカ・セブン〉、〈空と君のあいだに〉、〈恋人〉、〈踊り子〉、〈ミス・ブランニュー・デイ〉與〈かもめが翔んだ日〉，最後以安可曲〈あなたのキスを数えましょう 〜You were mine〜〉圓滿閉幕。",
+  "track_count": 12,
+  "playable_track_count": 12,
+  "talk_chapter_count": 9,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_edf4406fda",
+      "start_seconds": 520,
+      "end_seconds": 720,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "桃色吐息",
+      "title_canonical": "桃色吐息",
+      "original_artist": "高橋真梨子",
+      "singers": [
+        "虎金妃笑虎"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_49970a6362",
+      "start_seconds": 770,
+      "end_seconds": 1033,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "春よ、来い",
+      "title_canonical": "春よ、来い",
+      "original_artist": "松任谷由実",
+      "singers": [
+        "虎金妃笑虎"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_be072988f8",
+      "start_seconds": 1048,
+      "end_seconds": 1260,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "初恋",
+      "title_canonical": "初恋",
+      "original_artist": "村下孝蔵",
+      "singers": [
+        "虎金妃笑虎"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_d600334093",
+      "start_seconds": 1313,
+      "end_seconds": 1565,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "最後の雨",
+      "title_canonical": "最後の雨",
+      "original_artist": "中西保志",
+      "singers": [
+        "虎金妃笑虎"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_fe6aecd8de",
+      "start_seconds": 1665,
+      "end_seconds": 1915,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "シーソーゲーム 〜勇敢な恋の歌〜",
+      "title_canonical": "シーソーゲーム 〜勇敢な恋の歌〜",
+      "original_artist": "Mr.Children",
+      "singers": [
+        "虎金妃笑虎"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_2de6f6682c",
+      "start_seconds": 2039,
+      "end_seconds": 2269,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "エロティカ・セブン",
+      "title_canonical": "エロティカ・セブン",
+      "original_artist": "サザンオールスターズ",
+      "singers": [
+        "虎金妃笑虎"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_dde0056e1c",
+      "start_seconds": 2325,
+      "end_seconds": 2560,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "空と君のあいだに",
+      "title_canonical": "空と君のあいだに",
+      "original_artist": "中島みゆき",
+      "singers": [
+        "虎金妃笑虎"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_52d6d1ed27",
+      "start_seconds": 2629,
+      "end_seconds": 2930,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "恋人",
+      "title_canonical": "恋人",
+      "original_artist": "鈴木雅之",
+      "singers": [
+        "虎金妃笑虎"
+      ],
+      "version_note": "前奏一度重來後正式演唱",
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_bbd82137e8",
+      "start_seconds": 3003,
+      "end_seconds": 3225,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "踊り子",
+      "title_canonical": "踊り子",
+      "original_artist": "村下孝蔵",
+      "singers": [
+        "虎金妃笑虎"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_be17f5a270",
+      "start_seconds": 3304,
+      "end_seconds": 3540,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ミス・ブランニュー・デイ",
+      "title_canonical": "ミス・ブランニュー・デイ (MISS BRAND-NEW DAY)",
+      "original_artist": "サザンオールスターズ",
+      "singers": [
+        "虎金妃笑虎"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_d373078507",
+      "start_seconds": 3592,
+      "end_seconds": 3778,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "かもめが翔んだ日",
+      "title_canonical": "かもめが翔んだ日",
+      "original_artist": "渡辺真知子",
+      "singers": [
+        "虎金妃笑虎"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_e5306ab08e",
+      "start_seconds": 3845,
+      "end_seconds": 4130,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "あなたのキスを数えましょう",
+      "title_canonical": "あなたのキスを数えましょう 〜You were mine〜",
+      "original_artist": "小柳ゆき",
+      "singers": [
+        "虎金妃笑虎"
+      ],
+      "version_note": "安可曲",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 29,
+      "end_seconds": 519,
+      "title_zh_tw": "突發開播與伴奏尋找",
+      "summary_zh_tw": "笑虎表示突然很想唱懷舊老歌而開播，聊到老花眼看不清卡拉 OK 字體與原本想唱的歌被下架的突發狀況，最終改選〈桃色吐息〉開場。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1263,
+      "end_seconds": 1312,
+      "title_zh_tw": "Snack 笑子小劇場",
+      "summary_zh_tw": "扮演酒店媽媽桑與客人互動，招呼加冰塊與水割威士忌。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1576,
+      "end_seconds": 1664,
+      "title_zh_tw": "笑虎爸爸的 KTV 拿手歌",
+      "summary_zh_tw": "笑談每次全家去唱 KTV 時，爸爸總會唱〈最後の雨〉唱到汗流浹背、麥克風越舉越高的趣事。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1916,
+      "end_seconds": 2038,
+      "title_zh_tw": "Mr.Children 話題與酒吧點歌",
+      "summary_zh_tw": "提到爸爸也很喜歡唱 Mr.Children 的歌，覺得男性主唱的高音域相當驚人。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 2277,
+      "end_seconds": 2324,
+      "title_zh_tw": "中場喘息與換曲風",
+      "summary_zh_tw": "唱完〈エロティカ・セブン〉後稍微喘口氣，決定下一首換成較沉穩的歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 2578,
+      "end_seconds": 2628,
+      "title_zh_tw": "錯歌重來插曲",
+      "summary_zh_tw": "形容歌單編排就像三溫暖冷熱交替，結果不小心點錯版本導致前奏播完就結束，趕緊重新點歌演唱〈恋人〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 3543,
+      "end_seconds": 3591,
+      "title_zh_tw": "宣布最後一首歌",
+      "summary_zh_tw": "宣布「Snack 笑子」出差版即將進入尾聲，準備演唱最後一首曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 3781,
+      "end_seconds": 3844,
+      "title_zh_tw": "回應安可呼聲",
+      "summary_zh_tw": "沒想到觀眾熱情喊安可，決定加碼獻唱〈あなたのキスを数えましょう〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 4139,
+      "end_seconds": 4295,
+      "title_zh_tw": "閉店致謝與關播道別",
+      "summary_zh_tw": "宣布「Snack 笑子」打烊並感謝大家光臨，預告年底前還想學更多懷舊歌謠曲再開一次歌回。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w1-b002",
+  "source_generated_at": "2026-12-14T00:46:00Z"
+}

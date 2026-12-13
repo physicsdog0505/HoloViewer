@@ -1,0 +1,214 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "uDVoQq2O9YU",
+  "channel_id": "UCDqI2jOz0weumE8s7paEk6g",
+  "channel_name": "Robocosan",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【 歌枠】NO28.ランチタイムに６月最後のろぼめろでぃ～ RBmelody 🎶 【ホロライブ/ ロボ子さん #ろぼめろでぃ】",
+  "published_at": "2026-06-28T05:24:19Z",
+  "duration_seconds": 8024,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "ロボ子さん"
+  ],
+  "stream_summary_zh_tw": "ロボ子さん第 28 回午間歌回「ろぼめろでぃ～」，在 6 月底的午餐時段帶來 10 首歌曲，前半從絢香〈にじいろ〉出發，接著連唱〈少女レイ〉、〈うそつき〉、〈プラトニック・ラヴ〉、〈ミュージックミュージック〉、〈初めての恋が終わる時〉、〈ポーカーフェイス〉、〈KiLLER LADY〉與〈蜜月アン・ドゥ・トロワ〉等懷舊 VOCALOID 名曲，最後以 ReoNa〈シャル・ウィー・ダンス？〉作結；後半段則展開烘焙豆腐生巧克力蛋糕、三麗鷗角色大賞與愛貓話題的長篇雜談。",
+  "track_count": 10,
+  "playable_track_count": 10,
+  "talk_chapter_count": 3,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_0350bd005e",
+      "start_seconds": 834,
+      "end_seconds": 1038,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "にじいろ",
+      "title_canonical": "にじいろ",
+      "original_artist": "絢香",
+      "singers": [
+        "ロボ子さん"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_b06c9f7e22",
+      "start_seconds": 2030,
+      "end_seconds": 2250,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "少女レイ",
+      "title_canonical": "少女レイ",
+      "original_artist": "みきとP",
+      "singers": [
+        "ロボ子さん"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_d65e5d10a2",
+      "start_seconds": 2321,
+      "end_seconds": 2495,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "うそつき",
+      "title_canonical": "うそつき",
+      "original_artist": "つなまる（めざめP）",
+      "singers": [
+        "ロボ子さん"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_1632f5fcab",
+      "start_seconds": 2591,
+      "end_seconds": 2775,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "プラトニック・ラヴ",
+      "title_canonical": "プラトニック・ラヴ",
+      "original_artist": "メル",
+      "singers": [
+        "ロボ子さん"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_522d16a0aa",
+      "start_seconds": 2880,
+      "end_seconds": 3085,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ミュージックミュージック",
+      "title_canonical": "ミュージックミュージック",
+      "original_artist": "とあ",
+      "singers": [
+        "ロボ子さん"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_e73b1d107f",
+      "start_seconds": 3236,
+      "end_seconds": 3550,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "初めての恋が終わる時",
+      "title_canonical": "初めての恋が終わる時",
+      "original_artist": "supercell",
+      "singers": [
+        "ロボ子さん"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_66400818eb",
+      "start_seconds": 3644,
+      "end_seconds": 3825,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ポーカーフェイス",
+      "title_canonical": "ポーカーフェイス",
+      "original_artist": "ゆちゃP",
+      "singers": [
+        "ロボ子さん"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_17747d4bd3",
+      "start_seconds": 3861,
+      "end_seconds": 4075,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "KiLLER LADY",
+      "title_canonical": "KiLLER LADY",
+      "original_artist": "八王子P",
+      "singers": [
+        "ロボ子さん"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_b6691069d3",
+      "start_seconds": 4184,
+      "end_seconds": 4375,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "蜜月アン・ドゥ・トロワ",
+      "title_canonical": "蜜月アン・ドゥ・トロワ",
+      "original_artist": "DATEKEN",
+      "singers": [
+        "ロボ子さん"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_0984ac9854",
+      "start_seconds": 5094,
+      "end_seconds": 5350,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "シャル・ウィー・ダンス？",
+      "title_canonical": "シャル・ウィー・ダンス？",
+      "original_artist": "ReoNa",
+      "singers": [
+        "ロボ子さん"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 250,
+      "end_seconds": 830,
+      "title_zh_tw": "午間開場問候",
+      "summary_zh_tw": "結束開場待機畫面後向觀眾打招呼，閒聊午餐時段近況並準備進入歌單。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1045,
+      "end_seconds": 2025,
+      "title_zh_tw": "選曲閒聊與推薦清單調整",
+      "summary_zh_tw": "調整播放清單並與觀眾聊起懷舊 VOCALOID 曲目與近期想唱的歌。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 5360,
+      "end_seconds": 8020,
+      "title_zh_tw": "烘焙、三麗鷗投票與愛貓雜談",
+      "summary_zh_tw": "演唱結束後聊到製作豆腐巧克力蛋糕的心得、2026 三麗鷗角色大賞、家中貓咪近況，並感謝觀眾的 Super Chat。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w1-b009",
+  "source_generated_at": "2026-12-13T17:46:00Z"
+}

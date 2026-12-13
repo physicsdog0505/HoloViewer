@@ -1,0 +1,274 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "T71ds94dnnM",
+  "channel_id": "UCs9_O1tRPMQTHQ-N_L6FU2g",
+  "channel_name": "Takane Lui",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【3DLIVE】超重大告知アリ！3D新衣装お披露目！！『Luminous Stairs』【鷹嶺ルイ/ホロライブ】#鷹嶺ルイ超重大生誕LIVE",
+  "published_at": "2026-06-11T12:07:44Z",
+  "duration_seconds": 4065,
+  "category": "3d_live",
+  "type_bucket": "3d_live",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Takane Lui",
+    "AZKi",
+    "Nekomata Okayu",
+    "Tokoyami Towa",
+    "Omaru Polka",
+    "La+ Darknesss",
+    "Hakui Koyori",
+    "Kazama Iroha",
+    "Mori Calliope",
+    "IRyS",
+    "Hakos Baelz",
+    "Fuwawa Abyssgard",
+    "Mococo Abyssgard",
+    "Koganei Niko",
+    "Rindo Chihaya"
+  ],
+  "stream_summary_zh_tw": "鷹嶺露依 2026 年生誕祭 3D 演唱會《Luminous Stairs》，揭曉全新 3D 服裝並攜手多位 hololive 成員與後輩同台合唱，壓軸獻唱全新原創曲《Soar》。",
+  "track_count": 12,
+  "playable_track_count": 12,
+  "talk_chapter_count": 3,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_ae42aa406d",
+      "start_seconds": 513,
+      "end_seconds": 755,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "エルフ",
+      "title_canonical": "エルフ",
+      "original_artist": "Ado",
+      "singers": [
+        "Takane Lui"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_6d80fe9722",
+      "start_seconds": 792,
+      "end_seconds": 905,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "IRIS OUT",
+      "title_canonical": "IRIS OUT",
+      "original_artist": "米津玄師",
+      "singers": [
+        "Takane Lui"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_b53d7e294c",
+      "start_seconds": 935,
+      "end_seconds": 1140,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "夢幻",
+      "title_canonical": "夢幻",
+      "original_artist": "MY FIRST STORY × HYDE",
+      "singers": [
+        "Takane Lui",
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_ef7a8b274b",
+      "start_seconds": 1373,
+      "end_seconds": 1585,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ZIG-ZAG",
+      "title_canonical": "ZIG-ZAG",
+      "original_artist": "鷹嶺ルイ",
+      "singers": [
+        "Takane Lui"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_a2e42bf831",
+      "start_seconds": 1613,
+      "end_seconds": 1835,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "アイのシナリオ",
+      "title_canonical": "アイのシナリオ",
+      "original_artist": "CHiCO with HoneyWorks",
+      "singers": [
+        "Takane Lui"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_de94b0502f",
+      "start_seconds": 1881,
+      "end_seconds": 2030,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "U.M.A. NEW WORLD!!",
+      "title_canonical": "U.M.A. NEW WORLD!!",
+      "original_artist": "ウマ娘 プリティーダービー",
+      "singers": [
+        "Takane Lui",
+        "Mori Calliope",
+        "IRyS",
+        "Rindo Chihaya"
+      ],
+      "version_note": "Game Size",
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_22e36f261a",
+      "start_seconds": 2061,
+      "end_seconds": 2178,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Legend-Changer",
+      "title_canonical": "Legend-Changer",
+      "original_artist": "ウマ娘 プリティーダービー",
+      "singers": [
+        "Takane Lui",
+        "Omaru Polka",
+        "Hakos Baelz"
+      ],
+      "version_note": "Game Size",
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_0034e6963c",
+      "start_seconds": 2225,
+      "end_seconds": 2365,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "potatoになっていく",
+      "title_canonical": "potatoになっていく",
+      "original_artist": "Neru",
+      "singers": [
+        "Takane Lui",
+        "Nekomata Okayu",
+        "AZKi",
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_b21304f265",
+      "start_seconds": 2428,
+      "end_seconds": 2600,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "クイーンオブハート",
+      "title_canonical": "クイーンオブハート",
+      "original_artist": "奏音69",
+      "singers": [
+        "Takane Lui",
+        "Tokoyami Towa"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_ed41981ec0",
+      "start_seconds": 2668,
+      "end_seconds": 2850,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "夢幻クライマックス",
+      "title_canonical": "夢幻クライマックス",
+      "original_artist": "℃-ute",
+      "singers": [
+        "Takane Lui",
+        "Hakui Koyori",
+        "La+ Darknesss",
+        "Kazama Iroha"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_de7ace7df0",
+      "start_seconds": 3018,
+      "end_seconds": 3190,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "抗う君への鎮魂歌",
+      "title_canonical": "抗う君への鎮魂歌",
+      "original_artist": "鷹嶺ルイ",
+      "singers": [
+        "Takane Lui"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_d17b48c280",
+      "start_seconds": 3794,
+      "end_seconds": 3990,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Soar",
+      "title_canonical": "Soar",
+      "original_artist": "鷹嶺ルイ",
+      "singers": [
+        "Takane Lui"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 510,
+      "title_zh_tw": "開場動畫與演唱會揭幕",
+      "summary_zh_tw": "3D 舞台序幕與新服裝剪影登場。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1145,
+      "end_seconds": 1370,
+      "title_zh_tw": "虎金妃笑虎訪談與新衣裝展示",
+      "summary_zh_tw": "與嘉賓虎金妃笑虎互動並分享舞台服裝細節。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 3195,
+      "end_seconds": 3790,
+      "title_zh_tw": "重大告知與生日感言",
+      "summary_zh_tw": "宣布個人演唱會、廣播節目與生日紀念周邊資訊，並向粉絲致謝。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w1-b011",
+  "source_generated_at": "2026-12-13T18:18:57Z"
+}

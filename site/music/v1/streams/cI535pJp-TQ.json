@@ -1,0 +1,213 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "cI535pJp-TQ",
+  "channel_id": "UCUKD-uaobj9jiqB-VXt71mA",
+  "channel_name": "Shishiro Botan",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【 #獅白ぼたん生誕祭2026 】重大告知あります！獅白ぼたん生誕3D LIVE✨『Stray&Stay』【獅白ぼたん/ホロライブ】",
+  "published_at": "2026-09-19T11:10:05Z",
+  "duration_seconds": 3535,
+  "category": "3d_live",
+  "type_bucket": "3d_live",
+  "verification_status": "partial_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Shishiro Botan",
+    "Tokino Sora",
+    "Vestia Zeta",
+    "Pavolia Reine",
+    "Nerissa Ravencroft",
+    "Tsunomaki Watame",
+    "Isaki Riona",
+    "Usada Pekora",
+    "Himemori Luna",
+    "Momosuzu Nene",
+    "Omaru Polka",
+    "Yukihana Lamy"
+  ],
+  "stream_summary_zh_tw": "獅白ぼたん 2026 年生日紀念 3D 演唱會《Stray&Stay》。她以動漫歌曲與賽博龐克電音視覺為主軸，邀請多位 hololive 成員擔任來賓合唱《逆光のフリューゲル》、《Crystal fall》、《crossing field》等曲目，在 MC 中與五期生夥伴公布生日周邊、首張專輯《BOTAN.EXE》及 2027 年特別企劃等重大消息，並首度演唱新曲《Stray&Stay》與 NePoLaBo 合唱《X-BRAVERS》。",
+  "track_count": 10,
+  "playable_track_count": 10,
+  "talk_chapter_count": 1,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_b9464786db",
+      "start_seconds": 205,
+      "end_seconds": 455,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "恋愛サーキュレーション",
+      "title_canonical": "恋愛サーキュレーション",
+      "original_artist": "花澤香菜",
+      "singers": [
+        "Shishiro Botan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_6fab0db690",
+      "start_seconds": 501,
+      "end_seconds": 750,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "逆光のフリューゲル",
+      "title_canonical": "逆光のフリューゲル",
+      "original_artist": "ツヴァイウィング",
+      "singers": [
+        "Shishiro Botan",
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_bdc1cb6def",
+      "start_seconds": 783,
+      "end_seconds": 965,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "UNDEAD",
+      "title_canonical": "UNDEAD",
+      "original_artist": "YOASOBI",
+      "singers": [],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_b1f86814b0",
+      "start_seconds": 980,
+      "end_seconds": 1265,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Crystal fall",
+      "title_canonical": "Crystal fall",
+      "original_artist": "GENKI ROCKETS",
+      "singers": [
+        "Shishiro Botan",
+        "Nerissa Ravencroft"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_48050c149b",
+      "start_seconds": 1298,
+      "end_seconds": 1615,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "君の知らない物語",
+      "title_canonical": "君の知らない物語",
+      "original_artist": "supercell",
+      "singers": [],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_d6598dac7e",
+      "start_seconds": 1662,
+      "end_seconds": 1845,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Broken Wings",
+      "title_canonical": "Broken Wings",
+      "original_artist": "種ともこ",
+      "singers": [
+        "Shishiro Botan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_b9506b5c48",
+      "start_seconds": 1886,
+      "end_seconds": 2105,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "crossing field",
+      "title_canonical": "crossing field",
+      "original_artist": "LiSA",
+      "singers": [
+        "Shishiro Botan",
+        "Isaki Riona"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_0b407a6c74",
+      "start_seconds": 2136,
+      "end_seconds": 2345,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ワールドイズマイン",
+      "title_canonical": "ワールドイズマイン",
+      "original_artist": "supercell feat. 初音ミク",
+      "singers": [
+        "Shishiro Botan",
+        "Usada Pekora",
+        "Himemori Luna"
+      ],
+      "version_note": "CPK! Remix",
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_d1c8d13540",
+      "start_seconds": 3004,
+      "end_seconds": 3135,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Stray&Stay",
+      "title_canonical": "Stray&Stay",
+      "original_artist": "獅白ぼたん",
+      "singers": [
+        "Shishiro Botan"
+      ],
+      "version_note": "新曲初披露",
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_a8e42f8dc7",
+      "start_seconds": 3187,
+      "end_seconds": 3430,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "X-BRAVERS",
+      "title_canonical": "X-BRAVERS",
+      "original_artist": "立花響(CV:悠木碧), キャロル(CV:水瀬いのり), 風鳴翼(CV:水樹奈々), 雪音クリス(CV:高垣彩陽)",
+      "singers": [
+        "Shishiro Botan",
+        "Momosuzu Nene",
+        "Omaru Polka",
+        "Yukihana Lamy"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 2371,
+      "end_seconds": 2963,
+      "title_zh_tw": "與 NePoLaBo 的生日 MC 與四大告知",
+      "summary_zh_tw": "邀請桃鈴ねね、尾丸ポルカ與雪花ラミィ登場回顧演唱會概念，並依序宣布 2026 生日紀念周邊、新歌《Stray&Stay》、首張專輯《BOTAN.EXE》與 2027 年 2 至 3 月線下特別活動。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w1-b005",
+  "source_generated_at": "2026-12-13T17:05:00Z"
+}

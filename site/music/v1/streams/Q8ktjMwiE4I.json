@@ -1,0 +1,150 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "Q8ktjMwiE4I",
+  "channel_id": "UCDqI2jOz0weumE8s7paEk6g",
+  "channel_name": "Robocosan",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【 歌枠】NO32.重大告知付き❣えもい歌のろぼめろでぃ～ RBmelody 🎶 【ホロライブ/ ロボ子さん #ろぼめろでぃ】",
+  "published_at": "2026-07-26T12:38:16Z",
+  "duration_seconds": 5664,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Robocosan"
+  ],
+  "stream_summary_zh_tw": "Robocosan 的「ろぼめろでぃ〜」第 32 回歌回，以情感細膩的抒情與鋼琴改編曲目為主軸，共獻唱 6 首歌曲。中段發表將於 8 月 2 日舉辦深海主題生誕 3D 演唱會「アトロポリス」及預告後續重大消息，尾聲則分享個人近況、成員互動與讀會員感謝名單。",
+  "track_count": 6,
+  "playable_track_count": 6,
+  "talk_chapter_count": 3,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_1c339b100b",
+      "start_seconds": 557,
+      "end_seconds": 825,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "はなびら",
+      "title_canonical": "はなびら",
+      "original_artist": "奥華子",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_371ee7add2",
+      "start_seconds": 1290,
+      "end_seconds": 1541,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "コトノハ",
+      "title_canonical": "コトノハ",
+      "original_artist": "ロボ子さん",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": "於 21:10 遇網路卡頓後在 21:30 重新起唱",
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_b704e5331f",
+      "start_seconds": 1624,
+      "end_seconds": 1862,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Answer",
+      "title_canonical": "Answer",
+      "original_artist": "幾田りら",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_aeabb36ab6",
+      "start_seconds": 2113,
+      "end_seconds": 2344,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "秒針を噛む",
+      "title_canonical": "秒針を噛む",
+      "original_artist": "ずっと真夜中でいいのに。",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": "Piano ver.",
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_7373eedc4f",
+      "start_seconds": 2471,
+      "end_seconds": 2802,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ギブス",
+      "title_canonical": "ギブス",
+      "original_artist": "椎名林檎",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": "Piano ver.",
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_ef0ac4e99d",
+      "start_seconds": 3832,
+      "end_seconds": 4151,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "115万キロのフィルム",
+      "title_canonical": "115万キロのフィルム",
+      "original_artist": "Official髭男dism",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 183,
+      "end_seconds": 550,
+      "title_zh_tw": "開場問候與手遊抽卡雜談",
+      "summary_zh_tw": "以『リルビ』片頭動畫開場後向觀眾打招呼，聊起最近遊玩節奏手遊與抽卡趣事，並預告稍後將有重大發表。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 2841,
+      "end_seconds": 3825,
+      "title_zh_tw": "重大告知：2026 海底 3D 生誕演唱會「アトロポリス」",
+      "summary_zh_tw": "正式公開將於 2026 年 8 月 2 日 20:00 舉辦深海主題生誕 3D 演唱會，同時展示新版縮圖與確認專屬標籤，預告後續還會有重大發表與粉絲投稿插畫演出。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 4164,
+      "end_seconds": 5652,
+      "title_zh_tw": "歌回總結、成員交流趣聞與讀會員名單道別",
+      "summary_zh_tw": "回顧本場 6 首情感系選曲，分享與 Holo 成員合唱音域分配、線下聚會趣事，最後逐一唱名感謝新加入與贈禮會員並道別。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w1-b008",
+  "source_generated_at": "2026-12-13T17:19:28Z"
+}

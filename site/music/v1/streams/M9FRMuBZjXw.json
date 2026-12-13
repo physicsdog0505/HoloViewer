@@ -1,0 +1,190 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "M9FRMuBZjXw",
+  "channel_id": "UCDqI2jOz0weumE8s7paEk6g",
+  "channel_name": "Robocosan",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【 歌枠】NO34.118万人まであと２人!?まにあえええ！ちいかわ沼の女です 【ホロライブ/ ロボ子さん #ろぼめろでぃ】",
+  "published_at": "2026-08-22T04:55:21Z",
+  "duration_seconds": 6503,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Robocosan"
+  ],
+  "stream_summary_zh_tw": "ロボ子さん第 34 回「#ろぼめろでぃ」歌回直播，開場在播放原創曲《現世アリス》待機畫面時成功突破 118 萬訂閱。前半場依序演唱 Aimer 的《カタオモイ》與《星屑ビーナス》，並因縮圖賀圖契機久違挑戰個人原創曲《リルビ》。中後段則全面化身為「吉伊卡哇沼之女」，除了暢聊小八貓、烏薩奇與藏壽司聯名及劇場版話題，更接連獻唱電影《吉伊卡哇 人魚島的秘密》插曲《島のうた》、片頭曲《くつずれ》，以及《ひとりごつ》與《パジャマパーティーズのうた》，共完成 7 首曲目，最後在滿滿的夾娃娃戰利品分享與 Super Chat 感謝中收尾。",
+  "track_count": 7,
+  "playable_track_count": 7,
+  "talk_chapter_count": 6,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_8a5e43cc63",
+      "start_seconds": 1119,
+      "end_seconds": 1335,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "カタオモイ",
+      "title_canonical": "カタオモイ",
+      "original_artist": "Aimer",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_a73f6473b9",
+      "start_seconds": 1732,
+      "end_seconds": 1988,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "星屑ビーナス",
+      "title_canonical": "星屑ビーナス",
+      "original_artist": "Aimer",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_3702a94df5",
+      "start_seconds": 2645,
+      "end_seconds": 2842,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "リルビ",
+      "title_canonical": "リルビ",
+      "original_artist": "ロボ子さん",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": "本人原創曲",
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_e12cebcd0f",
+      "start_seconds": 4299,
+      "end_seconds": 4424,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "島のうた",
+      "title_canonical": "島のうた (セイレーンver.)",
+      "original_artist": "セイレーン (CV.鈴木みのり)、人魚 (CV.大木咲絵子、七瀬彩夏)",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": "前奏靜聽讚嘆後接續演唱兩輪副歌",
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_2bd5b64b84",
+      "start_seconds": 4425,
+      "end_seconds": 4522,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ひとりごつ",
+      "title_canonical": "ひとりごつ",
+      "original_artist": "ハチワレ (CV.田中誠人)",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_69aaba50c9",
+      "start_seconds": 4540,
+      "end_seconds": 4846,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "くつずれ",
+      "title_canonical": "くつずれ",
+      "original_artist": "ハチワレ (CV.田中誠人)",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": "唱完第一輪後小聊想記住旋律並緊接著重唱第二輪",
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_2c10bec3a9",
+      "start_seconds": 4921,
+      "end_seconds": 5139,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "パジャマパーティーズのうた",
+      "title_canonical": "パジャマパーティーズのうた",
+      "original_artist": "パジャマパーティーズ",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 1119,
+      "title_zh_tw": "突破 118 萬訂閱開場、料理失敗談與吉伊卡哇聯名閒聊",
+      "summary_zh_tw": "播放原創曲《現世アリス》待機畫面期間順利達成 118 萬訂閱，接著調整麥克風與背景音樂，分享用蒸籠蒸越南春捲皮卻糊成一團的爆笑料理失誤，並聊到羽田機場吉伊卡哇商店與藏壽司聯名扭蛋計畫。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1335,
+      "end_seconds": 1732,
+      "title_zh_tw": "聲線特色與大富豪撲克牌局爆笑回顧",
+      "summary_zh_tw": "聊到自己兼具氣音與沙啞特質的歌唱聲線，隨後大聊日前與大空スバル等人玩大富豪時一直抽到雙鬼牌卻被迫上繳、還差點錯過革命時機的慘烈牌局幕後。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1988,
+      "end_seconds": 2645,
+      "title_zh_tw": "愛貓剃毛日常、不喝酒趣事與《リルビ》選曲契機",
+      "summary_zh_tw": "分享幫愛貓用新買的寵物電剪修剪毛髮的日常，談到自己平常不喝酒、買來當裝飾的薄酒萊一直沒開封，最後發現直播縮圖用了《リルビ》300 萬再生賀圖而決定現場挑戰這首高難度原創曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 2842,
+      "end_seconds": 4299,
+      "title_zh_tw": "吉伊卡哇深坑雜談與電影話題",
+      "summary_zh_tw": "深入分享對吉伊卡哇各角色的看法，解析為何偏愛行動派且同樣是 ENFP 的小八貓與自由率性的烏薩奇，聊到《人魚島的秘密》電影票房與特典盲抽的興奮感，並發現時間已過一小時決定多找吉伊卡哇卡拉 OK 曲目來唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 4846,
+      "end_seconds": 4921,
+      "title_zh_tw": "《くつずれ》唱後心得與睡衣派對企劃發想",
+      "summary_zh_tw": "笑說小八貓的歌搭配自己偏低的嗓音意外好唱，決定要好好練熟《くつずれ》，並順勢帶出最近超洗腦的《パジャマパーティーズのうた》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 5139,
+      "end_seconds": 6503,
+      "title_zh_tw": "睡衣派對成員選角、夾娃娃戰利品與謝幕道別",
+      "summary_zh_tw": "討論若找四位 hololive 成員翻唱睡衣派對之歌該由誰擔任綠色主唱，分享夾娃娃機戰利品、小八貓與烏薩奇餐具收藏以及博衣こより的可愛互動，最後規劃藏壽司點餐戰術並逐一唱名感謝會員贈禮與斗內，清唱幾句睡衣派對之歌作結。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w1-b006",
+  "source_generated_at": "2026-12-13T17:06:40Z"
+}
