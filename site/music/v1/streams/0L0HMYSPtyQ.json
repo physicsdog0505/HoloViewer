@@ -1,0 +1,374 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "0L0HMYSPtyQ",
+  "channel_id": "UCMwGHR0BTZuLsmjY_NT5Pwg",
+  "channel_name": "Ninomae Ina’nis",
+  "group": "EN",
+  "member_status": "active",
+  "title": "【Karaoke】 Last Stream of 2023!!!! WOOOO",
+  "published_at": "2023-12-31T23:27:34Z",
+  "duration_seconds": 4894,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Ninomae Ina'nis"
+  ],
+  "stream_summary_zh_tw": "一伊那爾栖於 2023 年最後一天舉行的壓軸歌回，全場共演唱 14 首日文人氣曲目（含兩首安可曲）。從米津玄師〈KICK BACK〉、Official髭男dism〈ミックスナッツ〉、YOASOBI〈アイドル〉與〈夜に駆ける〉，到優里、RADWIMPS、Aimer、LiSA、電影《龍與雀斑公主》雙曲，以及安可加碼的 EGOIST〈咲かせや咲かせ〉與 UNISON SQUARE GARDEN〈シュガーソングとビターステップ〉，曲間穿插跨年組曲借衣服趣事、調 Key 與忘詞發射失憶光線等輕鬆互動，也在回顧出道三年來的歌唱成長與感謝觀眾陪伴中溫暖告別 2023 年。",
+  "track_count": 14,
+  "playable_track_count": 14,
+  "talk_chapter_count": 15,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_0029f1c9e8",
+      "start_seconds": 419,
+      "end_seconds": 615,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "KICK BACK",
+      "title_canonical": "KICK BACK",
+      "original_artist": "米津玄師",
+      "singers": [
+        "Ninomae Ina'nis"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_bac5100873",
+      "start_seconds": 723,
+      "end_seconds": 935,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Mixed Nuts",
+      "title_canonical": "ミックスナッツ",
+      "original_artist": "Official髭男dism",
+      "singers": [
+        "Ninomae Ina'nis"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_561cfeab3f",
+      "start_seconds": 1043,
+      "end_seconds": 1258,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Idol",
+      "title_canonical": "アイドル",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Ninomae Ina'nis"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_25c6c49a8c",
+      "start_seconds": 1337,
+      "end_seconds": 1620,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Dry Flower",
+      "title_canonical": "ドライフラワー",
+      "original_artist": "優里",
+      "singers": [
+        "Ninomae Ina'nis"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_1605a413e1",
+      "start_seconds": 1691,
+      "end_seconds": 1929,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Betelgeuse",
+      "title_canonical": "ベテルギウス",
+      "original_artist": "優里",
+      "singers": [
+        "Ninomae Ina'nis"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_4f58dc15cf",
+      "start_seconds": 2059,
+      "end_seconds": 2341,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "me me she",
+      "title_canonical": "me me she",
+      "original_artist": "RADWIMPS",
+      "singers": [
+        "Ninomae Ina'nis"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_5a2c63ecbb",
+      "start_seconds": 2431,
+      "end_seconds": 2695,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Yoru ni kakeru",
+      "title_canonical": "夜に駆ける",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Ninomae Ina'nis"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_ceef3ed493",
+      "start_seconds": 2786,
+      "end_seconds": 2986,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Matryoshka",
+      "title_canonical": "マトリョシカ",
+      "original_artist": "ハチ",
+      "singers": [
+        "Ninomae Ina'nis"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_dd16b2fbf8",
+      "start_seconds": 3081,
+      "end_seconds": 3265,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Zankyosanka",
+      "title_canonical": "残響散歌",
+      "original_artist": "Aimer",
+      "singers": [
+        "Ninomae Ina'nis"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_1490e15541",
+      "start_seconds": 3361,
+      "end_seconds": 3658,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "unlasting",
+      "title_canonical": "unlasting",
+      "original_artist": "LiSA",
+      "singers": [
+        "Ninomae Ina'nis"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_ee242a411f",
+      "start_seconds": 3707,
+      "end_seconds": 4006,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "心のそばに",
+      "title_canonical": "心のそばに",
+      "original_artist": "Belle (中村佳穂)",
+      "singers": [
+        "Ninomae Ina'nis"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_53587d945e",
+      "start_seconds": 4059,
+      "end_seconds": 4241,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "U",
+      "title_canonical": "U",
+      "original_artist": "millennium parade × Belle",
+      "singers": [
+        "Ninomae Ina'nis"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_422039025a",
+      "start_seconds": 4320,
+      "end_seconds": 4517,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "咲かせや咲かせ",
+      "title_canonical": "咲かせや咲かせ",
+      "original_artist": "EGOIST",
+      "singers": [
+        "Ninomae Ina'nis"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_a969969e10",
+      "start_seconds": 4564,
+      "end_seconds": 4816,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "シュガーソングとビターステップ",
+      "title_canonical": "シュガーソングとビターステップ",
+      "original_artist": "UNISON SQUARE GARDEN",
+      "singers": [
+        "Ninomae Ina'nis"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 419,
+      "title_zh_tw": "開場問候、跨年組曲趣事與告別 2023",
+      "summary_zh_tw": "向各時區觀眾打招呼，笑談在 hololive 跨年組曲出借原皮服裝的趣事與練習高音段落的心得，隨後以 2023 年最愛曲目揭開歌回序幕。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 615,
+      "end_seconds": 723,
+      "title_zh_tw": "首曲感想、背景特效小插曲與次曲預告",
+      "summary_zh_tw": "笑稱唱〈KICK BACK〉從沒完全不唱錯詞，發現背景特效沒有顯示後決定隨性享受歌回，並預告接下來要唱去年推出但今年依然愛唱的歌。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 935,
+      "end_seconds": 1043,
+      "title_zh_tw": "高音歡呼與下曲挑戰預告",
+      "summary_zh_tw": "唱完〈ミックスナッツ〉直呼高音真高，與聊天室互動猜歌後，預告將挑戰先前不確定是否完整唱過的高難度曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1258,
+      "end_seconds": 1337,
+      "title_zh_tw": "饒舌段落感想與補茶閒聊",
+      "summary_zh_tw": "坦言〈アイドル〉的饒舌段仍差一點就完美，邊喝茶邊笑稱學新歌不容易，準備演唱歌回常客曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 1620,
+      "end_seconds": 1691,
+      "title_zh_tw": "〈ドライフラワー〉感想與優里新挑戰預告",
+      "summary_zh_tw": "分享〈ドライフラワー〉唱起來很過癮卻很悲傷，接著預告同樣是優里的另一首歌，坦言還沒完全熟練但想嘗試看看。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 1929,
+      "end_seconds": 2059,
+      "title_zh_tw": "低音心得與〈me me she〉試音調 Key",
+      "summary_zh_tw": "感嘆〈ベテルギウス〉比想像中還低音、需要再多練，準備唱〈me me she〉時反覆測試升 Key 與原 Key，最後決定以原 Key 開唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 2341,
+      "end_seconds": 2431,
+      "title_zh_tw": "忘詞發射失憶光線與下曲準備",
+      "summary_zh_tw": "唱完〈me me she〉發現記錯段落，幽默發射「忘記光線」要大家忘掉失誤，並決定唱一首今天特別想唱的經典曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 2695,
+      "end_seconds": 2786,
+      "title_zh_tw": "回憶出道前練唱〈夜に駆ける〉的成長",
+      "summary_zh_tw": "感性分享〈夜に駆ける〉是出道前為了直播歌回拚命練唱的特別曲目，如今唱起來輕鬆許多，切身感受到三年來的進步。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 2986,
+      "end_seconds": 3081,
+      "title_zh_tw": "更新歌單與 Aimer 選曲時間",
+      "summary_zh_tw": "直呼〈マトリョシカ〉唱起來超過癮，邊更新畫面歌單邊笑說伊那的歌回絕不能少了 Aimer，準備挑戰節奏輕快的曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 10,
+      "start_seconds": 3265,
+      "end_seconds": 3361,
+      "title_zh_tw": "喝茶關心觀眾與喉嚨狀況",
+      "summary_zh_tw": "唱完〈残響散歌〉後補茶休息，關心跨年前夕的觀眾狀態，坦言喉嚨有些疲勞但還想再唱幾首，先選一首抒情曲緩和節奏。",
+      "clips": []
+    },
+    {
+      "chapter_index": 11,
+      "start_seconds": 3658,
+      "end_seconds": 3707,
+      "title_zh_tw": "互誇歌聲與更新歌單",
+      "summary_zh_tw": "唱完〈unlasting〉感謝觀眾稱讚歌聲優美，也笑著回誇大家的聲音一定都很棒，更新歌單後緊接著演唱下一曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 12,
+      "start_seconds": 4006,
+      "end_seconds": 4059,
+      "title_zh_tw": "尾音高音驚魂與預告壓軸曲",
+      "summary_zh_tw": "笑稱唱〈心のそばに〉時差點忘了尾音有多高，更新歌單後預告接下來可能是最後一首，挑了氣氛熱鬧的歌回愛曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 13,
+      "start_seconds": 4241,
+      "end_seconds": 4320,
+      "title_zh_tw": "回顧 2023 年與回應安可呼聲",
+      "summary_zh_tw": "唱完〈U〉回顧 2023 年一起完成了許多有趣的事，感謝觀眾陪伴後，順應安可呼聲決定加碼再唱一首。",
+      "clips": []
+    },
+    {
+      "chapter_index": 14,
+      "start_seconds": 4517,
+      "end_seconds": 4564,
+      "title_zh_tw": "加碼第二首安可曲與尋找伴奏檔",
+      "summary_zh_tw": "唱完〈咲かせや咲かせ〉後意猶未盡，邊搜尋伴奏檔邊笑說下播前一定還能再擠進一首安可曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 15,
+      "start_seconds": 4816,
+      "end_seconds": 4894,
+      "title_zh_tw": "歲末致謝、迎接 2024 與道別",
+      "summary_zh_tw": "唱完熱鬧的〈シュガーソングとビターステップ〉後感謝觀眾整個 2023 年的支持與鼓勵，約定 2024 年一起開心度過並道別下播。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "pilot-stress-20",
+  "source_generated_at": "2026-12-13T14:43:00Z"
+}

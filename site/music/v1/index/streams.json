@@ -1,9 +1,94 @@
 {
   "schema_version": "holodocchi.music.static.v1",
-  "generated_at": "2026-12-13T14:34:54Z",
-  "stream_count": 5,
-  "track_count": 63,
+  "generated_at": "2026-12-13T14:50:16Z",
+  "stream_count": 25,
+  "track_count": 291,
   "streams": [
+    {
+      "video_id": "07qx3PL4b3U",
+      "channel_id": "UC1uv2Oq6kNxgATlCiez59hw",
+      "channel_name": "Tokoyami Towa",
+      "group": "JP",
+      "member_status": "active",
+      "title": "【 #常闇トワ生誕祭2026 】告知あり！新衣装お披露目ミニライブ🎶【 3DLIVE 】",
+      "published_at": "2026-08-08T11:43:12Z",
+      "duration_seconds": 2368,
+      "category": "3d_live",
+      "type_bucket": "3d_live",
+      "verification_status": "verified_setlist",
+      "setlist_source": "gemini_reconstructed",
+      "participants": [
+        "Tokoyami Towa",
+        "Momosuzu Nene"
+      ],
+      "track_count": 4,
+      "playable_track_count": 4,
+      "talk_chapter_count": 5,
+      "clip_count": 0,
+      "tracks": [
+        {
+          "i": 1,
+          "sid": "song_e7fede6dc6",
+          "s": 213,
+          "e": 419,
+          "ec": "verified",
+          "t": "魁",
+          "r": null,
+          "a": "常闇トワ",
+          "sg": [
+            "Tokoyami Towa"
+          ],
+          "vn": null,
+          "cc": 0
+        },
+        {
+          "i": 2,
+          "sid": "song_362e12ea42",
+          "s": 428,
+          "e": 641,
+          "ec": "verified",
+          "t": "不可視",
+          "r": null,
+          "a": "常闇トワ",
+          "sg": [
+            "Tokoyami Towa"
+          ],
+          "vn": null,
+          "cc": 0
+        },
+        {
+          "i": 3,
+          "sid": "song_f62de0d2dc",
+          "s": 886,
+          "e": 1050,
+          "ec": "verified",
+          "t": "#ウチらしか勝たん",
+          "r": null,
+          "a": "常闇トワ×桃鈴ねね",
+          "sg": [
+            "Tokoyami Towa",
+            "Momosuzu Nene"
+          ],
+          "vn": null,
+          "cc": 0
+        },
+        {
+          "i": 4,
+          "sid": "song_563b649c6c",
+          "s": 2115,
+          "e": 2289,
+          "ec": "verified",
+          "t": "SM4SH IT UP",
+          "r": null,
+          "a": "常闇トワ",
+          "sg": [
+            "Tokoyami Towa"
+          ],
+          "vn": null,
+          "cc": 0
+        }
+      ]
+    },
     {
       "video_id": "-0GNam-NnQ8",
       "channel_id": "UCvaTdHTWBGv3MKj3KVqJVCw",
@@ -338,6 +423,755 @@
             "Nekomata Okayu"
           ],
           "vn": null,
+          "cc": 0
+        }
+      ]
+    },
+    {
+      "video_id": "-Gua0DSzaf8",
+      "channel_id": "UCuI_opAVX6qbxZY-a-AxFuQ",
+      "channel_name": "Koganei Niko",
+      "group": "DEV_IS",
+      "member_status": "active",
+      "title": "【60万人耐久歌枠】がんばりますわよ！！【虎金妃笑虎】",
+      "published_at": "2026-01-23T06:31:26Z",
+      "duration_seconds": 7000,
+      "category": "endurance_karaoke",
+      "type_bucket": "karaoke",
+      "verification_status": "verified_setlist",
+      "setlist_source": "gemini_reconstructed",
+      "participants": [
+        "Koganei Niko"
+      ],
+      "track_count": 21,
+      "playable_track_count": 21,
+      "talk_chapter_count": 11,
+      "clip_count": 0,
+      "tracks": [
+        {
+          "i": 1,
+          "sid": "song_56c7ded09e",
+          "s": 244,
+          "e": 514,
+          "ec": "verified",
+          "t": "ハイド・アンド・シーク",
+          "r": null,
+          "a": "19 -iku- feat. 初音ミク",
+          "sg": [
+            "Koganei Niko"
+          ],
+          "vn": null,
+          "cc": 0
+        },
+        {
+          "i": 2,
+          "sid": "song_743c8e877b",
+          "s": 566,
+          "e": 880,
+          "ec": "verified",
+          "t": "ガーネット",
+          "r": null,
+          "a": "奥華子",
+          "sg": [
+            "Koganei Niko"
+          ],
+          "vn": null,
+          "cc": 0
+        },
+        {
+          "i": 3,
+          "sid": "song_155181613d",
+          "s": 885,
+          "e": 1162,
+          "ec": "verified",
+          "t": "変わらないもの",
+          "r": null,
+          "a": "奥華子",
+          "sg": [
+            "Koganei Niko"
+          ],
+          "vn": null,
+          "cc": 0
+        },
+        {
+          "i": 4,
+          "sid": "song_e7655736fb",
+          "s": 1175,
+          "e": 1485,
+          "ec": "verified",
+          "t": "あなたがいることで",
+          "r": null,
+          "a": "Uru",
+          "sg": [
+            "Koganei Niko"
+          ],
+          "vn": null,
+          "cc": 0
+        },
+        {
+          "i": 5,
+          "sid": "song_b4bd49aa02",
+          "s": 1494,
+          "e": 1790,
+          "ec": "verified",
+          "t": "月光",
+          "r": null,
+          "a": "鬼束ちひろ",
+          "sg": [
+            "Koganei Niko"
+          ],
+          "vn": null,
+          "cc": 0
+        },
+        {
+          "i": 6,
+          "sid": "song_c10d2b8f8c",
+          "s": 1804,
+          "e": 2125,
+          "ec": "verified",
+          "t": "茜さす",
+          "r": null,
+          "a": "Aimer",
+          "sg": [
+            "Koganei Niko"
+          ],
+          "vn": null,
+          "cc": 0
+        },
+        {
+          "i": 7,
+          "sid": "song_6b0433c4b8",
+          "s": 2154,
+          "e": 2496,
+          "ec": "verified",
+          "t": "歌鳥風月",
+          "r": null,
+          "a": "Aimer",
+          "sg": [
+            "Koganei Niko"
+          ],
+          "vn": null,
+          "cc": 0
+        },
+        {
+          "i": 8,
+          "sid": "song_ec0387cf00",
+          "s": 2556,
+          "e": 2797,
+          "ec": "verified",
+          "t": "悪魔の子",
+          "r": null,
+          "a": "ヒグチアイ",
+          "sg": [
+            "Koganei Niko"
+          ],
+          "vn": null,
+          "cc": 0
+        },
+        {
+          "i": 9,
+          "sid": "song_67fc0e8e5b",
+          "s": 2865,
+          "e": 3000,
+          "ec": "verified",
+          "t": "歌よ",
+          "r": null,
+          "a": "Belle (中村佳穂)",
+          "sg": [
+            "Koganei Niko"
+          ],
+          "vn": "初次忘開伴奏清唱後於47:45重新伴奏唱完",
+          "cc": 0
+        },
+        {
+          "i": 10,
+          "sid": "song_276c6f640f",
+          "s": 3038,
+          "e": 3309,
+          "ec": "verified",
+          "t": "三日月",
+          "r": null,
+          "a": "絢香",
+          "sg": [
+            "Koganei Niko"
+          ],
+          "vn": null,
+          "cc": 0
+        },
+        {
+          "i": 11,
+          "sid": "song_7373eedc4f",
+          "s": 3324,
+          "e": 3676,
+          "ec": "verified",
+          "t": "ギブス",
+          "r": null,
+          "a": "椎名林檎",
+          "sg": [
+            "Koganei Niko"
+          ],
+          "vn": "途中因音訊爆音短暫暫停調整後接續唱完",
+          "cc": 0
+        },
+        {
+          "i": 12,
+          "sid": "song_3988f2361b",
+          "s": 3694,
+          "e": 3970,
+          "ec": "verified",
+          "t": "God knows...",
+          "r": "God Knows...",
+          "a": "涼宮ハルヒ (CV.平野綾)",
+          "sg": [
+            "Koganei Niko"
+          ],
+          "vn": null,
+          "cc": 0
+        },
+        {
+          "i": 13,
+          "sid": "song_53aee4a75d",
+          "s": 3978,
+          "e": 4201,
+          "ec": "verified",
+          "t": "吉原ラメント",
+          "r": null,
+          "a": "亜沙 feat. 重音テト",
+          "sg": [
+            "Koganei Niko"
+          ],
+          "vn": null,
+          "cc": 0
+        },
+        {
+          "i": 14,
+          "sid": "song_1cb5a53f25",
+          "s": 4237,
+          "e": 4495,
+          "ec": "verified",
+          "t": "夢見る少女じゃいられない",
+          "r": null,
+          "a": "相川七瀬",
+          "sg": [
+            "Koganei Niko"
+          ],
+          "vn": null,
+          "cc": 0
+        },
+        {
+          "i": 15,
+          "sid": "song_091e2f2e67",
+          "s": 4524,
+          "e": 4844,
+          "ec": "verified",
+          "t": "楓",
+          "r": null,
+          "a": "スピッツ",
+          "sg": [
+            "Koganei Niko"
+          ],
+          "vn": null,
+          "cc": 0
+        },
+        {
+          "i": 16,
+          "sid": "song_32ef11b443",
+          "s": 4927,
+          "e": 5221,
+          "ec": "verified",
+          "t": "プロローグ",
+          "r": null,
+          "a": "Uru",
+          "sg": [
+            "Koganei Niko"
+          ],
+          "vn": null,
+          "cc": 0
+        },
+        {
+          "i": 17,
+          "sid": "song_9216843041",
+          "s": 5285,
+          "e": 5500,
+          "ec": "verified",
+          "t": "赤いスイートピー",
+          "r": null,
+          "a": "松田聖子",
+          "sg": [
+            "Koganei Niko"
+          ],
+          "vn": null,
+          "cc": 0
+        },
+        {
+          "i": 18,
+          "sid": "song_311ab49337",
+          "s": 5511,
+          "e": 5830,
+          "ec": "verified",
+          "t": "あなたに逢いたくて〜Missing You〜",
+          "r": null,
+          "a": "松田聖子",
+          "sg": [
+            "Koganei Niko"
+          ],
+          "vn": null,
+          "cc": 0
+        },
+        {
+          "i": 19,
+          "sid": "song_b4ca1417a3",
+          "s": 5862,
+          "e": 6064,
+          "ec": "verified",
+          "t": "うっせぇわ",
+          "r": null,
+          "a": "Ado",
+          "sg": [
+            "Koganei Niko"
+          ],
+          "vn": "白上吹雪於聊天室留言互動，曲中穿插多段即興吐槽改詞",
+          "cc": 0
+        },
+        {
+          "i": 20,
+          "sid": "song_da0456d25b",
+          "s": 6217,
+          "e": 6513,
+          "ec": "verified",
+          "t": "ツキミソウ",
+          "r": null,
+          "a": "Novelbright",
+          "sg": [
+            "Koganei Niko"
+          ],
+          "vn": null,
+          "cc": 0
+        },
+        {
+          "i": 21,
+          "sid": "song_9d0e922aa8",
+          "s": 6683,
+          "e": 6841,
+          "ec": "verified",
+          "t": "君と羊と青",
+          "r": null,
+          "a": "RADWIMPS",
+          "sg": [
+            "Koganei Niko"
+          ],
+          "vn": null,
+          "cc": 0
+        }
+      ]
+    },
+    {
+      "video_id": "0ih-OP2tiuE",
+      "channel_id": "UC-hM6YJuNYVAmUWxeIr9FeA",
+      "channel_name": "Sakura Miko",
+      "group": "JP",
+      "member_status": "active",
+      "title": "【 3D LIVE 】ゲスト＆重大告知あり！さくらみこ200万人＆新衣装お披露目LIVE \"Twinkle Idol Christmas\" 🎄🌸【 #さくらみこ新衣装XmasLIVE】",
+      "published_at": "2025-12-25T11:58:33Z",
+      "duration_seconds": 2986,
+      "category": "3d_live",
+      "type_bucket": "3d_live",
+      "verification_status": "verified_setlist",
+      "setlist_source": "gemini_reconstructed",
+      "participants": [
+        "Sakura Miko",
+        "AZKi",
+        "Robocosan",
+        "Shirakami Fubuki",
+        "Tokino Sora"
+      ],
+      "track_count": 10,
+      "playable_track_count": 10,
+      "talk_chapter_count": 3,
+      "clip_count": 0,
+      "tracks": [
+        {
+          "i": 1,
+          "sid": "song_49cac6b054",
+          "s": 174,
+          "e": 448,
+          "ec": "verified",
+          "t": "すてきなホリデイ",
+          "r": null,
+          "a": "竹内まりや",
+          "sg": [
+            "Sakura Miko"
+          ],
+          "vn": null,
+          "cc": 0
+        },
+        {
+          "i": 2,
+          "sid": "song_1ff77e2730",
+          "s": 452,
+          "e": 649,
+          "ec": "verified",
+          "t": "好き！雪！本気マジック",
+          "r": null,
+          "a": "Mitchie M feat. 初音ミク",
+          "sg": [
+            "Sakura Miko"
+          ],
+          "vn": null,
+          "cc": 0
+        },
+        {
+          "i": 3,
+          "sid": "song_a0542da214",
+          "s": 655,
+          "e": 845,
+          "ec": "verified",
+          "t": "さくらんぼメッセージ",
+          "r": null,
+          "a": "さくらみこ",
+          "sg": [
+            "Sakura Miko"
+          ],
+          "vn": "曲中首次變身揭曉200萬訂閱紀念居家服新衣裝",
+          "cc": 0
+        },
+        {
+          "i": 4,
+          "sid": "song_25f4a7265e",
+          "s": 1078,
+          "e": 1292,
+          "ec": "verified",
+          "t": "明日の私に幸あれ",
+          "r": null,
+          "a": "ナナヲアカリ",
+          "sg": [
+            "Sakura Miko",
+            "AZKi"
+          ],
+          "vn": null,
+          "cc": 0
+        },
+        {
+          "i": 5,
+          "sid": "song_517e682226",
+          "s": 1306,
+          "e": 1484,
+          "ec": "verified",
+          "t": "モニタリング",
+          "r": null,
+          "a": "DECO*27 feat. 初音ミク",
+          "sg": [
+            "Sakura Miko"
+          ],
+          "vn": null,
+          "cc": 0
+        },
+        {
+          "i": 6,
+          "sid": "song_8c30bbd0e2",
+          "s": 1488,
+          "e": 1667,
+          "ec": "verified",
+          "t": "ずうっといっしょ！",
+          "r": null,
+          "a": "キタニタツヤ",
+          "sg": [
+            "Sakura Miko",
+            "Robocosan"
+          ],
+          "vn": null,
+          "cc": 0
+        },
+        {
+          "i": 7,
+          "sid": "song_de72767fe5",
+          "s": 1675,
+          "e": 1903,
+          "ec": "verified",
+          "t": "天天天国地獄国",
+          "r": null,
+          "a": "Aiobahn +81 feat. ななひら & P丸様。",
+          "sg": [
+            "Sakura Miko",
+            "Shirakami Fubuki"
+          ],
+          "vn": null,
+          "cc": 0
+        },
+        {
+          "i": 8,
+          "sid": "song_2041dddb22",
+          "s": 1914,
+          "e": 2144,
+          "ec": "verified",
+          "t": "clumsy trick",
+          "r": null,
+          "a": "姫崎莉波 (CV. 薄井友里)",
+          "sg": [
+            "Sakura Miko"
+          ],
+          "vn": null,
+          "cc": 0
+        },
+        {
+          "i": 9,
+          "sid": "song_d1bce572dc",
+          "s": 2156,
+          "e": 2409,
+          "ec": "verified",
+          "t": "Snow halation",
+          "r": null,
+          "a": "μ's",
+          "sg": [
+            "Sakura Miko",
+            "Tokino Sora"
+          ],
+          "vn": null,
+          "cc": 0
+        },
+        {
+          "i": 10,
+          "sid": "song_a58ef6fa31",
+          "s": 2499,
+          "e": 2713,
+          "ec": "verified",
+          "t": "咲き誇れアイドル",
+          "r": null,
+          "a": "さくらみこ",
+          "sg": [
+            "Sakura Miko"
+          ],
+          "vn": "原創新曲首度公開演出",
+          "cc": 0
+        }
+      ]
+    },
+    {
+      "video_id": "-7fWewjcygo",
+      "channel_id": "UCJFZiqLMntJufDCHc6bQixg",
+      "channel_name": "hololive ホロライブ - VTuber Group",
+      "group": "Official",
+      "member_status": "official_group",
+      "title": "【3D LIVE】ねぽらぼ学園 ☆5周年記念！！輝く学寮祭☆【#ねぽらぼ5周年学祭3Dライブ】",
+      "published_at": "2025-08-17T12:10:52Z",
+      "duration_seconds": 3841,
+      "category": "3d_live",
+      "type_bucket": "3d_live",
+      "verification_status": "verified_setlist",
+      "setlist_source": "gemini_reconstructed",
+      "participants": [
+        "Momosuzu Nene",
+        "Omaru Polka",
+        "Yukihana Lamy",
+        "Shishiro Botan"
+      ],
+      "track_count": 12,
+      "playable_track_count": 12,
+      "talk_chapter_count": 7,
+      "clip_count": 0,
+      "tracks": [
+        {
+          "i": 1,
+          "sid": "song_24a32c76f2",
+          "s": 405,
+          "e": 664,
+          "ec": "verified",
+          "t": "キメマスター！",
+          "r": null,
+          "a": "バンドじゃないもん！",
+          "sg": [
+            "Momosuzu Nene",
+            "Omaru Polka",
+            "Yukihana Lamy",
+            "Shishiro Botan"
+          ],
+          "vn": null,
+          "cc": 0
+        },
+        {
+          "i": 2,
+          "sid": "song_93bcadb105",
+          "s": 823,
+          "e": 1082,
+          "ec": "verified",
+          "t": "Ready!! Steady!! Derby!!",
+          "r": null,
+          "a": "ジャングルポケット (CV.藤本侑里), アグネスタキオン (CV.上坂すみれ), マンハッタンカフェ (CV.小倉唯), ダンツフレーム (CV.福嶋晴菜)",
+          "sg": [
+            "Momosuzu Nene",
+            "Omaru Polka",
+            "Yukihana Lamy",
+            "Shishiro Botan"
+          ],
+          "vn": "樂團演出編制（桃鈴ねね：吉他、雪花ラミィ：鍵盤、獅白ぼたん：鼓手、尾丸ポルカ：貝斯）",
+          "cc": 0
+        },
+        {
+          "i": 3,
+          "sid": "song_d9844e4d61",
+          "s": 1202,
+          "e": 1428,
+          "ec": "verified",
+          "t": "君と夏フェス",
+          "r": null,
+          "a": "SHISHAMO",
+          "sg": [
+            "Momosuzu Nene",
+            "Omaru Polka",
+            "Yukihana Lamy",
+            "Shishiro Botan"
+          ],
+          "vn": null,
+          "cc": 0
+        },
+        {
+          "i": 4,
+          "sid": "song_fbc6af5cbb",
+          "s": 1567,
+          "e": 1811,
+          "ec": "verified",
+          "t": "花に亡霊",
+          "r": null,
+          "a": "ヨルシカ",
+          "sg": [
+            "Momosuzu Nene"
+          ],
+          "vn": "桃鈴ねね獨唱（其餘三名成員於房間舞台伴舞）",
+          "cc": 0
+        },
+        {
+          "i": 5,
+          "sid": "song_a682af4e4b",
+          "s": 1826,
+          "e": 2056,
+          "ec": "verified",
+          "t": "出会ってから付き合うまでのあの感じ",
+          "r": null,
+          "a": "SHE IS SUMMER",
+          "sg": [
+            "Omaru Polka"
+          ],
+          "vn": "尾丸ポルカ獨唱（其餘三名成員於房間舞台伴舞）",
+          "cc": 0
+        },
+        {
+          "i": 6,
+          "sid": "song_23f1847084",
+          "s": 2067,
+          "e": 2201,
+          "ec": "verified",
+          "t": "ドキッ! こういうのが恋なの?",
+          "r": "ドキッ！こういうのが恋なの？",
+          "a": "えり～な (キャナァーリ倶楽部)",
+          "sg": [
+            "Yukihana Lamy"
+          ],
+          "vn": "雪花ラミィ主唱（桃鈴ねね、尾丸ポルカ、獅白ぼたん擔任伴舞與合聲應援）",
+          "cc": 0
+        },
+        {
+          "i": 7,
+          "sid": "song_6906d89dfb",
+          "s": 2217,
+          "e": 2497,
+          "ec": "verified",
+          "t": "神様のヒマ潰し",
+          "r": null,
+          "a": "GO!GO!7188",
+          "sg": [
+            "Shishiro Botan"
+          ],
+          "vn": "獅白ぼたん獨唱（其餘三名成員於房間舞台伴舞）",
+          "cc": 0
+        },
+        {
+          "i": 8,
+          "sid": "song_2192d7611c",
+          "s": 2846,
+          "e": 2922,
+          "ec": "verified",
+          "t": "BLUE CLAPPER",
+          "r": null,
+          "a": "hololive IDOL PROJECT",
+          "sg": [
+            "Momosuzu Nene",
+            "Omaru Polka",
+            "Yukihana Lamy",
+            "Shishiro Botan"
+          ],
+          "vn": "ねぽらぼメドレー（1/4，無縫銜接組曲短版）",
+          "cc": 0
+        },
+        {
+          "i": 9,
+          "sid": "song_4963870abc",
+          "s": 2923,
+          "e": 3003,
+          "ec": "verified",
+          "t": "Hyper Jumpin'",
+          "r": null,
+          "a": "hololive 5th Generation",
+          "sg": [
+            "Momosuzu Nene",
+            "Omaru Polka",
+            "Yukihana Lamy",
+            "Shishiro Botan"
+          ],
+          "vn": "ねぽらぼメドレー（2/4，無縫銜接組曲短版）",
+          "cc": 0
+        },
+        {
+          "i": 10,
+          "sid": "song_02f5de564e",
+          "s": 3004,
+          "e": 3087,
+          "ec": "verified",
+          "t": "Cosmic Wonderful Tour!",
+          "r": null,
+          "a": "hololive 5th Generation",
+          "sg": [
+            "Momosuzu Nene",
+            "Omaru Polka",
+            "Yukihana Lamy",
+            "Shishiro Botan"
+          ],
+          "vn": "ねぽらぼメドレー（3/4，無縫銜接組曲短版）",
+          "cc": 0
+        },
+        {
+          "i": 11,
+          "sid": "song_17503a6994",
+          "s": 3088,
+          "e": 3234,
+          "ec": "verified",
+          "t": "Twinkle 4 You",
+          "r": null,
+          "a": "hololive 5th Generation",
+          "sg": [
+            "Momosuzu Nene",
+            "Omaru Polka",
+            "Yukihana Lamy",
+            "Shishiro Botan"
+          ],
+          "vn": "ねぽらぼメドレー（4/4，無縫銜接組曲短版）",
+          "cc": 0
+        },
+        {
+          "i": 12,
+          "sid": "song_a93641e674",
+          "s": 3395,
+          "e": 3654,
+          "ec": "verified",
+          "t": "ひとつになる声",
+          "r": null,
+          "a": "hololive 5th Generation",
+          "sg": [
+            "Momosuzu Nene",
+            "Omaru Polka",
+            "Yukihana Lamy",
+            "Shishiro Botan"
+          ],
+          "vn": "ねぽらぼ 5 週年全新原創曲初披露",
           "cc": 0
         }
       ]
@@ -779,6 +1613,1796 @@
       ]
     },
     {
+      "video_id": "-_4nXhh3cDQ",
+      "channel_id": "UCKMWFR6lAstLa7Vbf5dH7ig",
+      "channel_name": "Rindo Chihaya",
+      "group": "DEV_IS",
+      "member_status": "active",
+      "title": "【#ホロクリスマス歌枠リレー 】初めてのクリスマス歌枠！🎄✨【 #輪堂千速 / #hololivedev_is  #FLOWGLOW 】",
+      "published_at": "2024-12-25T05:01:57Z",
+      "duration_seconds": 1213,
+      "category": "karaoke",
+      "type_bucket": "karaoke",
+      "verification_status": "verified_setlist",
+      "setlist_source": "gemini_reconstructed",
+      "participants": [
+        "Rindo Chihaya"
+      ],
+      "track_count": 4,
+      "playable_track_count": 4,
+      "talk_chapter_count": 5,
+      "clip_count": 0,
+      "tracks": [
+        {
+          "i": 1,
+          "sid": "song_3f51625011",
+          "s": 49,
+          "e": 263,
+          "ec": "verified",
+          "t": "クリスマス・イブ",
+          "r": null,
+          "a": "山下達郎",
+          "sg": [
+            "Rindo Chihaya"
+          ],
+          "vn": null,
+          "cc": 0
+        },
+        {
+          "i": 2,
+          "sid": "song_bb01bee3ed",
+          "s": 327,
+          "e": 642,
+          "ec": "verified",
+          "t": "Winter, again",
+          "r": null,
+          "a": "GLAY",
+          "sg": [
+            "Rindo Chihaya"
+          ],
+          "vn": null,
+          "cc": 0
+        },
+        {
+          "i": 3,
+          "sid": "song_979b45aba2",
+          "s": 661,
+          "e": 925,
+          "ec": "verified",
+          "t": "君の好きなうた",
+          "r": null,
+          "a": "UVERworld",
+          "sg": [
+            "Rindo Chihaya"
+          ],
+          "vn": null,
+          "cc": 0
+        },
+        {
+          "i": 4,
+          "sid": "song_c689159005",
+          "s": 941,
+          "e": 1168,
+          "ec": "verified",
+          "t": "ロキ",
+          "r": null,
+          "a": "みきとP",
+          "sg": [
+            "Rindo Chihaya"
+          ],
+          "vn": null,
+          "cc": 0
+        }
+      ]
+    },
+    {
+      "video_id": "-ENf2IMSbqc",
+      "channel_id": "UCL_qhgtOy0dy1Agp8vkySQg",
+      "channel_name": "Mori Calliope",
+      "group": "EN",
+      "member_status": "active",
+      "title": "【OFF COLLAB】Free Style Karaoke! With Friends!! #calliolive",
+      "published_at": "2024-12-15T03:04:08Z",
+      "duration_seconds": 6062,
+      "category": "collab_karaoke",
+      "type_bucket": "karaoke",
+      "verification_status": "verified_setlist",
+      "setlist_source": "gemini_reconstructed",
+      "participants": [
+        "Mori Calliope",
+        "Koseki Bijou",
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "track_count": 10,
+      "playable_track_count": 10,
+      "talk_chapter_count": 11,
+      "clip_count": 0,
+      "tracks": [
+        {
+          "i": 1,
+          "sid": "song_be9132c6fa",
+          "s": 870,
+          "e": 1124,
+          "ec": "verified",
+          "t": "残酷な天使のテーゼ",
+          "r": null,
+          "a": "高橋洋子",
+          "sg": [
+            "Mori Calliope",
+            "Koseki Bijou"
+          ],
+          "vn": "FUWAMOCO 卡祖笛伴奏",
+          "cc": 0
+        },
+        {
+          "i": 2,
+          "sid": "song_ac859d6201",
+          "s": 1431,
+          "e": 1695,
+          "ec": "verified",
+          "t": "ジョジョ〜その血の運命〜",
+          "r": null,
+          "a": "富永TOMMY弘明",
+          "sg": [
+            "Mori Calliope",
+            "Koseki Bijou"
+          ],
+          "vn": "FUWAMOCO 卡祖笛伴奏",
+          "cc": 0
+        },
+        {
+          "i": 3,
+          "sid": "song_a3bffa7d2a",
+          "s": 1910,
+          "e": 2179,
+          "ec": "verified",
+          "t": "コネクト",
+          "r": null,
+          "a": "ClariS",
+          "sg": [
+            "Mori Calliope",
+            "Koseki Bijou"
+          ],
+          "vn": "FUWAMOCO 卡祖笛伴奏",
+          "cc": 0
+        },
+        {
+          "i": 4,
+          "sid": "song_9364901b3c",
+          "s": 2312,
+          "e": 2485,
+          "ec": "verified",
+          "t": "プリズムの魔法",
+          "r": null,
+          "a": "Koseki Bijou",
+          "sg": [
+            "Koseki Bijou"
+          ],
+          "vn": "Mori Calliope & FUWAMOCO 卡祖笛伴奏",
+          "cc": 0
+        },
+        {
+          "i": 5,
+          "sid": "song_635c4a10c3",
+          "s": 3257,
+          "e": 3479,
+          "ec": "verified",
+          "t": "Connect the World",
+          "r": null,
+          "a": "hololive English",
+          "sg": [
+            "Mori Calliope",
+            "Koseki Bijou"
+          ],
+          "vn": "FUWAMOCO 卡祖笛伴奏",
+          "cc": 0
+        },
+        {
+          "i": 6,
+          "sid": "song_561cfeab3f",
+          "s": 3662,
+          "e": 3875,
+          "ec": "verified",
+          "t": "アイドル",
+          "r": null,
+          "a": "YOASOBI",
+          "sg": [
+            "Mori Calliope",
+            "Koseki Bijou"
+          ],
+          "vn": "FUWAMOCO 卡祖笛伴奏",
+          "cc": 0
+        },
+        {
+          "i": 7,
+          "sid": "song_33255cfb0a",
+          "s": 4109,
+          "e": 4294,
+          "ec": "verified",
+          "t": "オトナブルー",
+          "r": null,
+          "a": "新しい学校のリーダーズ",
+          "sg": [
+            "Mori Calliope",
+            "Koseki Bijou"
+          ],
+          "vn": "FUWAMOCO 卡祖笛伴奏",
+          "cc": 0
+        },
+        {
+          "i": 8,
+          "sid": "song_bcd481d6c0",
+          "s": 4628,
+          "e": 4929,
+          "ec": "verified",
+          "t": "Stellar Stellar",
+          "r": null,
+          "a": "星街すいせい",
+          "sg": [
+            "Mori Calliope",
+            "Koseki Bijou",
+            "Fuwawa Abyssgard",
+            "Mococo Abyssgard"
+          ],
+          "vn": "全員卡祖笛演奏版",
+          "cc": 0
+        },
+        {
+          "i": 9,
+          "sid": "song_ff0bec88e6",
+          "s": 5130,
+          "e": 5344,
+          "ec": "verified",
+          "t": "Born to be \"BAU\"DOL☆★",
+          "r": null,
+          "a": "FUWAMOCO",
+          "sg": [
+            "Mori Calliope",
+            "Koseki Bijou"
+          ],
+          "vn": "FUWAMOCO 卡祖笛伴奏（Calli 擔當 Fuwawa、Biboo 擔當 Mococo）",
+          "cc": 0
+        },
+        {
+          "i": 10,
+          "sid": "song_f8df3a45a1",
+          "s": 5534,
+          "e": 5790,
+          "ec": "verified",
+          "t": "Shiny Smily Story",
+          "r": null,
+          "a": "hololive IDOL PROJECT",
+          "sg": [
+            "Mori Calliope",
+            "Koseki Bijou",
+            "Fuwawa Abyssgard",
+            "Mococo Abyssgard"
+          ],
+          "vn": "全員卡祖笛演奏版（Shiny Smily Kazoo Story）",
+          "cc": 0
+        }
+      ]
+    },
+    {
+      "video_id": "-9CTtbMw8mU",
+      "channel_id": "UC6eWCld0KwmyHFbAqK3V-Rw",
+      "channel_name": "Hakui Koyori",
+      "group": "JP",
+      "member_status": "active",
+      "title": "【歌枠】縦じゃない!!ボイトレ帰りの歌枠!!コラボの話とかも～～～！する！【博衣こより/ホロライブ】",
+      "published_at": "2024-10-11T12:00:44Z",
+      "duration_seconds": 6676,
+      "category": "collab_karaoke",
+      "type_bucket": "karaoke",
+      "verification_status": "verified_setlist",
+      "setlist_source": "gemini_reconstructed",
+      "participants": [
+        "Hakui Koyori"
+      ],
+      "track_count": 7,
+      "playable_track_count": 7,
+      "talk_chapter_count": 8,
+      "clip_count": 0,
+      "tracks": [
+        {
+          "i": 1,
+          "sid": "song_a027cb9414",
+          "s": 440,
+          "e": 729,
+          "ec": "verified",
+          "t": "あくたんのこと好きすぎ☆ソング",
+          "r": null,
+          "a": "湊あくあ",
+          "sg": [
+            "Hakui Koyori"
+          ],
+          "vn": null,
+          "cc": 0
+        },
+        {
+          "i": 2,
+          "sid": "song_5e51aaea54",
+          "s": 1034,
+          "e": 1266,
+          "ec": "verified",
+          "t": "最強女神†ウーサペコラ",
+          "r": null,
+          "a": "兎田ぺこら",
+          "sg": [
+            "Hakui Koyori"
+          ],
+          "vn": "播放原為ぺっこよ合作預錄之泳裝合いの手影片並現場演唱（セルフ合いの手）",
+          "cc": 0
+        },
+        {
+          "i": 3,
+          "sid": "song_0a65581d56",
+          "s": 1693,
+          "e": 1896,
+          "ec": "verified",
+          "t": "乙女よ求めよQ.E.D.",
+          "r": null,
+          "a": "博衣こより",
+          "sg": [
+            "Hakui Koyori"
+          ],
+          "vn": "與原為ぺっこよ合作預錄之雙人合唱影片進行單人合唱（セルフデュエット）",
+          "cc": 0
+        },
+        {
+          "i": 4,
+          "sid": "song_1e3f4529cc",
+          "s": 2337,
+          "e": 2582,
+          "ec": "verified",
+          "t": "ゆずれない願い",
+          "r": null,
+          "a": "田村直美",
+          "sg": [
+            "Hakui Koyori"
+          ],
+          "vn": null,
+          "cc": 0
+        },
+        {
+          "i": 5,
+          "sid": "song_28245f725a",
+          "s": 2668,
+          "e": 3019,
+          "ec": "verified",
+          "t": "YELL",
+          "r": null,
+          "a": "いきものがかり",
+          "sg": [
+            "Hakui Koyori"
+          ],
+          "vn": null,
+          "cc": 0
+        },
+        {
+          "i": 6,
+          "sid": "song_561cfeab3f",
+          "s": 3185,
+          "e": 3422,
+          "ec": "verified",
+          "t": "アイドル",
+          "r": null,
+          "a": "YOASOBI",
+          "sg": [
+            "Hakui Koyori"
+          ],
+          "vn": "中段因 OBS 意外閃退短暫中斷，隨即從第二段接續唱完",
+          "cc": 0
+        },
+        {
+          "i": 7,
+          "sid": "song_2b5dc0c225",
+          "s": 3717,
+          "e": 3930,
+          "ec": "verified",
+          "t": "アンバランス",
+          "r": null,
+          "a": "博衣こより",
+          "sg": [
+            "Hakui Koyori"
+          ],
+          "vn": null,
+          "cc": 0
+        }
+      ]
+    },
+    {
+      "video_id": "-a68MSMFuuM",
+      "channel_id": "UCdn5BQ06XqgXoAxIhbqw5Rg",
+      "channel_name": "Shirakami Fubuki",
+      "group": "JP",
+      "member_status": "active",
+      "title": "【3DLIVE】白上フブキ生誕祭2024　#FBKINGDOMPROLOGUE【ホロライブ/白上フブキ 】",
+      "published_at": "2024-10-05T12:17:08Z",
+      "duration_seconds": 4448,
+      "category": "3d_live",
+      "type_bucket": "3d_live",
+      "verification_status": "verified_setlist",
+      "setlist_source": "gemini_reconstructed",
+      "participants": [
+        "Shirakami Fubuki",
+        "AZKi",
+        "Shiranui Flare",
+        "Tsunomaki Watame",
+        "Omaru Polka",
+        "Ookami Mio",
+        "Nekomata Okayu",
+        "Takane Lui"
+      ],
+      "track_count": 12,
+      "playable_track_count": 12,
+      "talk_chapter_count": 6,
+      "clip_count": 0,
+      "tracks": [
+        {
+          "i": 1,
+          "sid": "song_18e131f541",
+          "s": 165,
+          "e": 469,
+          "ec": "verified",
+          "t": "カガリビト",
+          "r": null,
+          "a": "millstones feat. 初音ミク",
+          "sg": [
+            "Shirakami Fubuki"
+          ],
+          "vn": null,
+          "cc": 0
+        },
+        {
+          "i": 2,
+          "sid": "song_7d92c8c18b",
+          "s": 555,
+          "e": 845,
+          "ec": "verified",
+          "t": "古代竜の居る国",
+          "r": null,
+          "a": "canoue",
+          "sg": [
+            "Shirakami Fubuki"
+          ],
+          "vn": null,
+          "cc": 0
+        },
+        {
+          "i": 3,
+          "sid": "song_0317799de6",
+          "s": 1020,
+          "e": 1198,
+          "ec": "verified",
+          "t": "魔女と旋律の街",
+          "r": null,
+          "a": "Fty feat. 可不・東北きりたん",
+          "sg": [
+            "Shirakami Fubuki",
+            "AZKi"
+          ],
+          "vn": null,
+          "cc": 0
+        },
+        {
+          "i": 4,
+          "sid": "song_f50f9caf92",
+          "s": 1218,
+          "e": 1456,
+          "ec": "verified",
+          "t": "踊れオーケストラ",
+          "r": null,
+          "a": "YASUHIRO(康寛) feat. IA",
+          "sg": [
+            "Shirakami Fubuki",
+            "Shiranui Flare",
+            "Tsunomaki Watame",
+            "Omaru Polka"
+          ],
+          "vn": null,
+          "cc": 0
+        },
+        {
+          "i": 5,
+          "sid": "song_0fd88e6d4f",
+          "s": 1476,
+          "e": 1725,
+          "ec": "verified",
+          "t": "命のユースティティア",
+          "r": null,
+          "a": "Neru feat. 鏡音レン",
+          "sg": [
+            "Shirakami Fubuki",
+            "Ookami Mio"
+          ],
+          "vn": null,
+          "cc": 0
+        },
+        {
+          "i": 6,
+          "sid": "song_abb7b3811d",
+          "s": 1745,
+          "e": 1971,
+          "ec": "verified",
+          "t": "GATE～それは暁のように～",
+          "r": null,
+          "a": "岸田教団&THE明星ロケッツ",
+          "sg": [
+            "Shirakami Fubuki"
+          ],
+          "vn": "曲中首次換裝揭曉個人專屬 3D 新服裝「セイント衣装」",
+          "cc": 0
+        },
+        {
+          "i": 7,
+          "sid": "song_ff07e6af27",
+          "s": 2204,
+          "e": 2443,
+          "ec": "verified",
+          "t": "ぐだふわエブリデー",
+          "r": null,
+          "a": "悠木碧",
+          "sg": [
+            "Shirakami Fubuki"
+          ],
+          "vn": null,
+          "cc": 0
+        },
+        {
+          "i": 8,
+          "sid": "song_4c345fdfb5",
+          "s": 2455,
+          "e": 2694,
+          "ec": "verified",
+          "t": "Secret Garden",
+          "r": null,
+          "a": "hololive 1st Generation",
+          "sg": [
+            "Shirakami Fubuki",
+            "Nekomata Okayu",
+            "Takane Lui"
+          ],
+          "vn": null,
+          "cc": 0
+        },
+        {
+          "i": 9,
+          "sid": "song_3efa0a1d1b",
+          "s": 2709,
+          "e": 2907,
+          "ec": "verified",
+          "t": "福音",
+          "r": null,
+          "a": "wotaku feat. 初音ミク",
+          "sg": [
+            "Shirakami Fubuki"
+          ],
+          "vn": null,
+          "cc": 0
+        },
+        {
+          "i": 10,
+          "sid": "song_72b330b2af",
+          "s": 2919,
+          "e": 3134,
+          "ec": "verified",
+          "t": "クラブ＝マジェスティ",
+          "r": null,
+          "a": "nyanyannya feat. 鏡音レン",
+          "sg": [
+            "Shirakami Fubuki"
+          ],
+          "vn": null,
+          "cc": 0
+        },
+        {
+          "i": 11,
+          "sid": "song_c83bcabd53",
+          "s": 3141,
+          "e": 3408,
+          "ec": "verified",
+          "t": "METEOR",
+          "r": null,
+          "a": "DIVELA feat. 初音ミク",
+          "sg": [
+            "Shirakami Fubuki"
+          ],
+          "vn": null,
+          "cc": 0
+        },
+        {
+          "i": 12,
+          "sid": "song_005b05de3c",
+          "s": 3799,
+          "e": 4019,
+          "ec": "verified",
+          "t": "SUPERNOVA",
+          "r": null,
+          "a": "白上フブキ",
+          "sg": [
+            "Shirakami Fubuki"
+          ],
+          "vn": "原創新曲首度公開演出",
+          "cc": 0
+        }
+      ]
+    },
+    {
+      "video_id": "--WfCfg5530",
+      "channel_id": "UCOyYb1c43VlX9rc_lT6NKQw",
+      "channel_name": "Ayunda Risu",
+      "group": "ID",
+      "member_status": "active",
+      "title": "【#15x4nniversaryWeek】New Costume Showcase + Karaoke【Ayunda Risu】",
+      "published_at": "2024-04-10T13:23:15Z",
+      "duration_seconds": 4831,
+      "category": "karaoke",
+      "type_bucket": "karaoke",
+      "verification_status": "verified_setlist",
+      "setlist_source": "gemini_reconstructed",
+      "participants": [
+        "Ayunda Risu"
+      ],
+      "track_count": 4,
+      "playable_track_count": 4,
+      "talk_chapter_count": 8,
+      "clip_count": 0,
+      "tracks": [
+        {
+          "i": 1,
+          "sid": "song_639fc6db12",
+          "s": 579,
+          "e": 827,
+          "ec": "verified",
+          "t": "ハッピーシンセサイザ",
+          "r": null,
+          "a": "EasyPop feat. 巡音ルカ & GUMI",
+          "sg": [
+            "Ayunda Risu"
+          ],
+          "vn": "確認音訊無延遲後從頭重新演唱之完整版",
+          "cc": 0
+        },
+        {
+          "i": 2,
+          "sid": "song_2c4da3a778",
+          "s": 1034,
+          "e": 1308,
+          "ec": "verified",
+          "t": "Don't say \"lazy\"",
+          "r": null,
+          "a": "桜高軽音部",
+          "sg": [
+            "Ayunda Risu"
+          ],
+          "vn": null,
+          "cc": 0
+        },
+        {
+          "i": 3,
+          "sid": "song_e4ecae1025",
+          "s": 1388,
+          "e": 1628,
+          "ec": "verified",
+          "t": "GO!!!",
+          "r": null,
+          "a": "FLOW",
+          "sg": [
+            "Ayunda Risu"
+          ],
+          "vn": null,
+          "cc": 0
+        },
+        {
+          "i": 4,
+          "sid": "song_d7923a9a96",
+          "s": 4375,
+          "e": 4644,
+          "ec": "verified",
+          "t": "時代",
+          "r": null,
+          "a": "中島みゆき",
+          "sg": [
+            "Ayunda Risu"
+          ],
+          "vn": "換上四週年新衣裝並手持水晶麥克風演唱",
+          "cc": 0
+        }
+      ]
+    },
+    {
+      "video_id": "0L0HMYSPtyQ",
+      "channel_id": "UCMwGHR0BTZuLsmjY_NT5Pwg",
+      "channel_name": "Ninomae Ina’nis",
+      "group": "EN",
+      "member_status": "active",
+      "title": "【Karaoke】 Last Stream of 2023!!!! WOOOO",
+      "published_at": "2023-12-31T23:27:34Z",
+      "duration_seconds": 4894,
+      "category": "karaoke",
+      "type_bucket": "karaoke",
+      "verification_status": "verified_setlist",
+      "setlist_source": "gemini_reconstructed",
+      "participants": [
+        "Ninomae Ina'nis"
+      ],
+      "track_count": 14,
+      "playable_track_count": 14,
+      "talk_chapter_count": 15,
+      "clip_count": 0,
+      "tracks": [
+        {
+          "i": 1,
+          "sid": "song_0029f1c9e8",
+          "s": 419,
+          "e": 615,
+          "ec": "verified",
+          "t": "KICK BACK",
+          "r": null,
+          "a": "米津玄師",
+          "sg": [
+            "Ninomae Ina'nis"
+          ],
+          "vn": null,
+          "cc": 0
+        },
+        {
+          "i": 2,
+          "sid": "song_bac5100873",
+          "s": 723,
+          "e": 935,
+          "ec": "verified",
+          "t": "ミックスナッツ",
+          "r": "Mixed Nuts",
+          "a": "Official髭男dism",
+          "sg": [
+            "Ninomae Ina'nis"
+          ],
+          "vn": null,
+          "cc": 0
+        },
+        {
+          "i": 3,
+          "sid": "song_561cfeab3f",
+          "s": 1043,
+          "e": 1258,
+          "ec": "verified",
+          "t": "アイドル",
+          "r": "Idol",
+          "a": "YOASOBI",
+          "sg": [
+            "Ninomae Ina'nis"
+          ],
+          "vn": null,
+          "cc": 0
+        },
+        {
+          "i": 4,
+          "sid": "song_25c6c49a8c",
+          "s": 1337,
+          "e": 1620,
+          "ec": "verified",
+          "t": "ドライフラワー",
+          "r": "Dry Flower",
+          "a": "優里",
+          "sg": [
+            "Ninomae Ina'nis"
+          ],
+          "vn": null,
+          "cc": 0
+        },
+        {
+          "i": 5,
+          "sid": "song_1605a413e1",
+          "s": 1691,
+          "e": 1929,
+          "ec": "verified",
+          "t": "ベテルギウス",
+          "r": "Betelgeuse",
+          "a": "優里",
+          "sg": [
+            "Ninomae Ina'nis"
+          ],
+          "vn": null,
+          "cc": 0
+        },
+        {
+          "i": 6,
+          "sid": "song_4f58dc15cf",
+          "s": 2059,
+          "e": 2341,
+          "ec": "verified",
+          "t": "me me she",
+          "r": null,
+          "a": "RADWIMPS",
+          "sg": [
+            "Ninomae Ina'nis"
+          ],
+          "vn": null,
+          "cc": 0
+        },
+        {
+          "i": 7,
+          "sid": "song_5a2c63ecbb",
+          "s": 2431,
+          "e": 2695,
+          "ec": "verified",
+          "t": "夜に駆ける",
+          "r": "Yoru ni kakeru",
+          "a": "YOASOBI",
+          "sg": [
+            "Ninomae Ina'nis"
+          ],
+          "vn": null,
+          "cc": 0
+        },
+        {
+          "i": 8,
+          "sid": "song_ceef3ed493",
+          "s": 2786,
+          "e": 2986,
+          "ec": "verified",
+          "t": "マトリョシカ",
+          "r": "Matryoshka",
+          "a": "ハチ",
+          "sg": [
+            "Ninomae Ina'nis"
+          ],
+          "vn": null,
+          "cc": 0
+        },
+        {
+          "i": 9,
+          "sid": "song_dd16b2fbf8",
+          "s": 3081,
+          "e": 3265,
+          "ec": "verified",
+          "t": "残響散歌",
+          "r": "Zankyosanka",
+          "a": "Aimer",
+          "sg": [
+            "Ninomae Ina'nis"
+          ],
+          "vn": null,
+          "cc": 0
+        },
+        {
+          "i": 10,
+          "sid": "song_1490e15541",
+          "s": 3361,
+          "e": 3658,
+          "ec": "verified",
+          "t": "unlasting",
+          "r": null,
+          "a": "LiSA",
+          "sg": [
+            "Ninomae Ina'nis"
+          ],
+          "vn": null,
+          "cc": 0
+        },
+        {
+          "i": 11,
+          "sid": "song_ee242a411f",
+          "s": 3707,
+          "e": 4006,
+          "ec": "verified",
+          "t": "心のそばに",
+          "r": null,
+          "a": "Belle (中村佳穂)",
+          "sg": [
+            "Ninomae Ina'nis"
+          ],
+          "vn": null,
+          "cc": 0
+        },
+        {
+          "i": 12,
+          "sid": "song_53587d945e",
+          "s": 4059,
+          "e": 4241,
+          "ec": "verified",
+          "t": "U",
+          "r": null,
+          "a": "millennium parade × Belle",
+          "sg": [
+            "Ninomae Ina'nis"
+          ],
+          "vn": null,
+          "cc": 0
+        },
+        {
+          "i": 13,
+          "sid": "song_422039025a",
+          "s": 4320,
+          "e": 4517,
+          "ec": "verified",
+          "t": "咲かせや咲かせ",
+          "r": null,
+          "a": "EGOIST",
+          "sg": [
+            "Ninomae Ina'nis"
+          ],
+          "vn": null,
+          "cc": 0
+        },
+        {
+          "i": 14,
+          "sid": "song_a969969e10",
+          "s": 4564,
+          "e": 4816,
+          "ec": "verified",
+          "t": "シュガーソングとビターステップ",
+          "r": null,
+          "a": "UNISON SQUARE GARDEN",
+          "sg": [
+            "Ninomae Ina'nis"
+          ],
+          "vn": null,
+          "cc": 0
+        }
+      ]
+    },
+    {
+      "video_id": "215Bq5oo9Bw",
+      "channel_id": "UCFKOVgVbGmX65RxO3EtH3iw",
+      "channel_name": "Yukihana Lamy",
+      "group": "JP",
+      "member_status": "active",
+      "title": "【#雪花ラミィ3周年LIVE】ラミィの『大好き』詰め合わせ！Lamy＊Love♡Fest☆【雪花ラミィ/ホロライブ】",
+      "published_at": "2023-09-29T12:07:10Z",
+      "duration_seconds": 3745,
+      "category": "music_live",
+      "type_bucket": "karaoke",
+      "verification_status": "verified_setlist",
+      "setlist_source": "gemini_reconstructed",
+      "participants": [
+        "Yukihana Lamy",
+        "Nekomata Okayu",
+        "Amane Kanata",
+        "Sakura Miko",
+        "Shirakami Fubuki",
+        "Sakamata Chloe",
+        "Houshou Marine",
+        "Nakiri Ayame",
+        "Minato Aqua",
+        "Aki Rosenthal"
+      ],
+      "track_count": 13,
+      "playable_track_count": 13,
+      "talk_chapter_count": 4,
+      "clip_count": 0,
+      "tracks": [
+        {
+          "i": 1,
+          "sid": "song_1aa47a8f60",
+          "s": 79,
+          "e": 344,
+          "ec": "verified",
+          "t": "Our Bright Parade",
+          "r": null,
+          "a": "hololive IDOL PROJECT",
+          "sg": [
+            "Yukihana Lamy"
+          ],
+          "vn": null,
+          "cc": 0
+        },
+        {
+          "i": 2,
+          "sid": "song_561cfeab3f",
+          "s": 363,
+          "e": 578,
+          "ec": "verified",
+          "t": "アイドル",
+          "r": null,
+          "a": "YOASOBI",
+          "sg": [
+            "Yukihana Lamy"
+          ],
+          "vn": null,
+          "cc": 0
+        },
+        {
+          "i": 3,
+          "sid": "song_134c15b010",
+          "s": 888,
+          "e": 1090,
+          "ec": "verified",
+          "t": "もぐもぐYUMMY!",
+          "r": null,
+          "a": "猫又おかゆ",
+          "sg": [
+            "Yukihana Lamy",
+            "Nekomata Okayu"
+          ],
+          "vn": null,
+          "cc": 0
+        },
+        {
+          "i": 4,
+          "sid": "song_e9a547fd68",
+          "s": 1096,
+          "e": 1358,
+          "ec": "verified",
+          "t": "特者生存ワンダラダー!!",
+          "r": null,
+          "a": "天音かなた",
+          "sg": [
+            "Yukihana Lamy",
+            "Amane Kanata"
+          ],
+          "vn": null,
+          "cc": 0
+        },
+        {
+          "i": 5,
+          "sid": "song_2fb6d0372d",
+          "s": 1368,
+          "e": 1600,
+          "ec": "verified",
+          "t": "マイネームイズエリート☆",
+          "r": null,
+          "a": "さくらみこ",
+          "sg": [
+            "Yukihana Lamy",
+            "Sakura Miko"
+          ],
+          "vn": null,
+          "cc": 0
+        },
+        {
+          "i": 6,
+          "sid": "song_a874be47a3",
+          "s": 1610,
+          "e": 1864,
+          "ec": "verified",
+          "t": "Say!ファンファーレ!",
+          "r": null,
+          "a": "白上フブキ",
+          "sg": [
+            "Yukihana Lamy",
+            "Shirakami Fubuki"
+          ],
+          "vn": null,
+          "cc": 0
+        },
+        {
+          "i": 7,
+          "sid": "song_6b2cc2ea95",
+          "s": 1870,
+          "e": 1971,
+          "ec": "verified",
+          "t": "人生リセットボタンぽちーw",
+          "r": null,
+          "a": "沙花叉クロヱ",
+          "sg": [
+            "Yukihana Lamy",
+            "Sakamata Chloe"
+          ],
+          "vn": null,
+          "cc": 0
+        },
+        {
+          "i": 8,
+          "sid": "song_30fcce08ce",
+          "s": 1978,
+          "e": 2227,
+          "ec": "verified",
+          "t": "I'm Your Treasure Box *あなたは マリンせんちょうを たからばこから みつけた。",
+          "r": null,
+          "a": "宝鐘マリン",
+          "sg": [
+            "Yukihana Lamy",
+            "Houshou Marine"
+          ],
+          "vn": null,
+          "cc": 0
+        },
+        {
+          "i": 9,
+          "sid": "song_f52af8e206",
+          "s": 2235,
+          "e": 2462,
+          "ec": "verified",
+          "t": "夢花火",
+          "r": null,
+          "a": "百鬼あやめ",
+          "sg": [
+            "Yukihana Lamy",
+            "Nakiri Ayame"
+          ],
+          "vn": null,
+          "cc": 0
+        },
+        {
+          "i": 10,
+          "sid": "song_6c157ea140",
+          "s": 2468,
+          "e": 2685,
+          "ec": "verified",
+          "t": "未だ、青い",
+          "r": null,
+          "a": "湊あくあ",
+          "sg": [
+            "Yukihana Lamy",
+            "Minato Aqua"
+          ],
+          "vn": null,
+          "cc": 0
+        },
+        {
+          "i": 11,
+          "sid": "song_003fb8d7c3",
+          "s": 2693,
+          "e": 2959,
+          "ec": "verified",
+          "t": "シャルイース",
+          "r": null,
+          "a": "アキ・ローゼンタール",
+          "sg": [
+            "Yukihana Lamy",
+            "Aki Rosenthal"
+          ],
+          "vn": null,
+          "cc": 0
+        },
+        {
+          "i": 12,
+          "sid": "song_36a8ff32ae",
+          "s": 3078,
+          "e": 3287,
+          "ec": "verified",
+          "t": "かくしん的☆めたまるふぉ〜ぜっ!",
+          "r": null,
+          "a": "土間うまる (CV: 田中あいみ)",
+          "sg": [
+            "Yukihana Lamy"
+          ],
+          "vn": null,
+          "cc": 0
+        },
+        {
+          "i": 13,
+          "sid": "song_ffa0799d49",
+          "s": 3335,
+          "e": 3573,
+          "ec": "verified",
+          "t": "Lamy＊Love♡Fest☆",
+          "r": null,
+          "a": "雪花ラミィ",
+          "sg": [
+            "Yukihana Lamy"
+          ],
+          "vn": "新曲初披露",
+          "cc": 0
+        }
+      ]
+    },
+    {
+      "video_id": "0YRpIeIsSn8",
+      "channel_id": "UCfrWoRGlawPQDQxxeIDRP0Q",
+      "channel_name": "hololive Indonesia",
+      "group": "Official",
+      "member_status": "official_group",
+      "title": "【Mini 3D Live】hololive ID 2nd Generation Night #holoroshow",
+      "published_at": "2023-07-29T14:08:28Z",
+      "duration_seconds": 3860,
+      "category": "3d_live",
+      "type_bucket": "3d_live",
+      "verification_status": "verified_setlist",
+      "setlist_source": "gemini_reconstructed",
+      "participants": [
+        "Kureiji Ollie",
+        "Anya Melfissa",
+        "Pavolia Reine"
+      ],
+      "track_count": 5,
+      "playable_track_count": 5,
+      "talk_chapter_count": 8,
+      "clip_count": 0,
+      "tracks": [
+        {
+          "i": 1,
+          "sid": "song_78ac3a827f",
+          "s": 122,
+          "e": 353,
+          "ec": "verified",
+          "t": "気分上々↑↑",
+          "r": null,
+          "a": "mihimaru GT",
+          "sg": [
+            "Kureiji Ollie",
+            "Anya Melfissa",
+            "Pavolia Reine"
+          ],
+          "vn": null,
+          "cc": 0
+        },
+        {
+          "i": 2,
+          "sid": "song_01e1aac453",
+          "s": 593,
+          "e": 842,
+          "ec": "verified",
+          "t": "ツギハギスタッカート",
+          "r": null,
+          "a": "とあ feat. 初音ミク",
+          "sg": [
+            "Kureiji Ollie",
+            "Anya Melfissa"
+          ],
+          "vn": null,
+          "cc": 0
+        },
+        {
+          "i": 3,
+          "sid": "song_4f2a318432",
+          "s": 967,
+          "e": 1132,
+          "ec": "verified",
+          "t": "マーシャル・マキシマイザー",
+          "r": null,
+          "a": "柊マグネタイト feat. 可不",
+          "sg": [
+            "Anya Melfissa",
+            "Pavolia Reine"
+          ],
+          "vn": null,
+          "cc": 0
+        },
+        {
+          "i": 4,
+          "sid": "song_26d0fad637",
+          "s": 1259,
+          "e": 1478,
+          "ec": "verified",
+          "t": "嗚呼、素晴らしきニャン生",
+          "r": null,
+          "a": "Nem feat. GUMI・鏡音レン",
+          "sg": [
+            "Kureiji Ollie",
+            "Pavolia Reine"
+          ],
+          "vn": null,
+          "cc": 0
+        },
+        {
+          "i": 5,
+          "sid": "song_80eaae0c43",
+          "s": 3569,
+          "e": 3764,
+          "ec": "verified",
+          "t": "Slap by Step",
+          "r": null,
+          "a": "hololive Indonesia 2nd Generation",
+          "sg": [
+            "Kureiji Ollie",
+            "Anya Melfissa",
+            "Pavolia Reine"
+          ],
+          "vn": "原創新曲首度公開演出（Japanese ver.）",
+          "cc": 0
+        }
+      ]
+    },
+    {
+      "video_id": "4P8JxEDvCYE",
+      "channel_id": "UC0TXe_LYZ4scaW2XMyi5_kw",
+      "channel_name": "AZKi",
+      "group": "JP",
+      "member_status": "active",
+      "title": "【歌枠】#さかずき 歌枠コラボ！SINGING STREAM【ホロライブ / AZKi / 沙花叉クロヱ】",
+      "published_at": "2023-07-18T13:13:48Z",
+      "duration_seconds": 4063,
+      "category": "collab_karaoke",
+      "type_bucket": "karaoke",
+      "verification_status": "verified_setlist",
+      "setlist_source": "gemini_reconstructed",
+      "participants": [
+        "AZKi",
+        "Sakamata Chloe"
+      ],
+      "track_count": 9,
+      "playable_track_count": 9,
+      "talk_chapter_count": 10,
+      "clip_count": 0,
+      "tracks": [
+        {
+          "i": 1,
+          "sid": "song_3220631da0",
+          "s": 420,
+          "e": 684,
+          "ec": "verified",
+          "t": "GLAMOROUS SKY",
+          "r": null,
+          "a": "NANA starring MIKA NAKASHIMA",
+          "sg": [
+            "AZKi",
+            "Sakamata Chloe"
+          ],
+          "vn": null,
+          "cc": 0
+        },
+        {
+          "i": 2,
+          "sid": "song_89655055d1",
+          "s": 805,
+          "e": 1079,
+          "ec": "verified",
+          "t": "創聖のアクエリオン",
+          "r": null,
+          "a": "AKINO",
+          "sg": [
+            "AZKi",
+            "Sakamata Chloe"
+          ],
+          "vn": null,
+          "cc": 0
+        },
+        {
+          "i": 3,
+          "sid": "song_7683859650",
+          "s": 1232,
+          "e": 1507,
+          "ec": "verified",
+          "t": "いけないボーダーライン",
+          "r": null,
+          "a": "ワルキューレ",
+          "sg": [
+            "AZKi",
+            "Sakamata Chloe"
+          ],
+          "vn": null,
+          "cc": 0
+        },
+        {
+          "i": 4,
+          "sid": "song_5a2c63ecbb",
+          "s": 1635,
+          "e": 1898,
+          "ec": "verified",
+          "t": "夜に駆ける",
+          "r": null,
+          "a": "YOASOBI",
+          "sg": [
+            "AZKi",
+            "Sakamata Chloe"
+          ],
+          "vn": null,
+          "cc": 0
+        },
+        {
+          "i": 5,
+          "sid": "song_aeabb36ab6",
+          "s": 2029,
+          "e": 2285,
+          "ec": "verified",
+          "t": "秒針を噛む",
+          "r": null,
+          "a": "ずっと真夜中でいいのに。",
+          "sg": [
+            "AZKi",
+            "Sakamata Chloe"
+          ],
+          "vn": null,
+          "cc": 0
+        },
+        {
+          "i": 6,
+          "sid": "song_4f577b5395",
+          "s": 2467,
+          "e": 2756,
+          "ec": "verified",
+          "t": "打上花火",
+          "r": null,
+          "a": "DAOKO × 米津玄師",
+          "sg": [
+            "AZKi",
+            "Sakamata Chloe"
+          ],
+          "vn": null,
+          "cc": 0
+        },
+        {
+          "i": 7,
+          "sid": "song_60a2b6fb87",
+          "s": 2901,
+          "e": 3170,
+          "ec": "verified",
+          "t": "Suspect",
+          "r": null,
+          "a": "hololive IDOL PROJECT",
+          "sg": [
+            "AZKi",
+            "Sakamata Chloe"
+          ],
+          "vn": null,
+          "cc": 0
+        },
+        {
+          "i": 8,
+          "sid": "song_9258de0263",
+          "s": 3301,
+          "e": 3452,
+          "ec": "verified",
+          "t": "擬態ごっこ",
+          "r": null,
+          "a": "沙花叉クロヱ",
+          "sg": [
+            "AZKi",
+            "Sakamata Chloe"
+          ],
+          "vn": "さかずき特別合唱版",
+          "cc": 0
+        },
+        {
+          "i": 9,
+          "sid": "song_55e5456aba",
+          "s": 3560,
+          "e": 3850,
+          "ec": "verified",
+          "t": "キラメキライダー☆",
+          "r": null,
+          "a": "hololive IDOL PROJECT",
+          "sg": [
+            "AZKi",
+            "Sakamata Chloe"
+          ],
+          "vn": null,
+          "cc": 0
+        }
+      ]
+    },
+    {
+      "video_id": "-JyqksdfHtA",
+      "channel_id": "UCP0BspO_AMEe3aQqqpo89Dg",
+      "channel_name": "Moona Hoshinova",
+      "group": "ID",
+      "member_status": "active",
+      "title": "【MoonUtau】Sing holo song maybe?【Archive】",
+      "published_at": "2023-03-09T17:11:10Z",
+      "duration_seconds": 5236,
+      "category": "karaoke",
+      "type_bucket": "karaoke",
+      "verification_status": "verified_setlist",
+      "setlist_source": "gemini_reconstructed",
+      "participants": [
+        "Moona Hoshinova"
+      ],
+      "track_count": 13,
+      "playable_track_count": 13,
+      "talk_chapter_count": 8,
+      "clip_count": 0,
+      "tracks": [
+        {
+          "i": 1,
+          "sid": "song_5e286b0635",
+          "s": 190,
+          "e": 483,
+          "ec": "verified",
+          "t": "Ai no Chiisana Uta",
+          "r": null,
+          "a": "Moona Hoshinova",
+          "sg": [
+            "Moona Hoshinova"
+          ],
+          "vn": null,
+          "cc": 0
+        },
+        {
+          "i": 2,
+          "sid": "song_f8d541bb75",
+          "s": 535,
+          "e": 776,
+          "ec": "verified",
+          "t": "id:entity voices",
+          "r": null,
+          "a": "hololive Indonesia",
+          "sg": [
+            "Moona Hoshinova"
+          ],
+          "vn": null,
+          "cc": 0
+        },
+        {
+          "i": 3,
+          "sid": "song_235040794f",
+          "s": 824,
+          "e": 1067,
+          "ec": "verified",
+          "t": "常夜リペイント",
+          "r": null,
+          "a": "秘密結社holoX",
+          "sg": [
+            "Moona Hoshinova"
+          ],
+          "vn": null,
+          "cc": 0
+        },
+        {
+          "i": 4,
+          "sid": "song_f5d2aeb2cf",
+          "s": 1284,
+          "e": 1546,
+          "ec": "verified",
+          "t": "Caesura of Despair",
+          "r": null,
+          "a": "IRyS",
+          "sg": [
+            "Moona Hoshinova"
+          ],
+          "vn": null,
+          "cc": 0
+        },
+        {
+          "i": 5,
+          "sid": "song_98cb258f0b",
+          "s": 1739,
+          "e": 1951,
+          "ec": "verified",
+          "t": "Story Time",
+          "r": null,
+          "a": "Star Flower",
+          "sg": [
+            "Moona Hoshinova"
+          ],
+          "vn": null,
+          "cc": 0
+        },
+        {
+          "i": 6,
+          "sid": "song_0f813ae7f0",
+          "s": 2036,
+          "e": 2244,
+          "ec": "verified",
+          "t": "Palette",
+          "r": null,
+          "a": "常闇トワ",
+          "sg": [
+            "Moona Hoshinova"
+          ],
+          "vn": null,
+          "cc": 0
+        },
+        {
+          "i": 7,
+          "sid": "song_fadc6f492e",
+          "s": 2482,
+          "e": 2701,
+          "ec": "verified",
+          "t": "HI-15",
+          "r": null,
+          "a": "AREA15",
+          "sg": [
+            "Moona Hoshinova"
+          ],
+          "vn": null,
+          "cc": 0
+        },
+        {
+          "i": 8,
+          "sid": "song_e290d796dd",
+          "s": 2954,
+          "e": 3255,
+          "ec": "verified",
+          "t": "Ahoy!! 我ら宝鐘海賊団☆",
+          "r": null,
+          "a": "宝鐘マリン",
+          "sg": [
+            "Moona Hoshinova"
+          ],
+          "vn": null,
+          "cc": 0
+        },
+        {
+          "i": 9,
+          "sid": "song_7d6bf9742c",
+          "s": 3300,
+          "e": 3551,
+          "ec": "verified",
+          "t": "WAO!!",
+          "r": null,
+          "a": "博衣こより",
+          "sg": [
+            "Moona Hoshinova"
+          ],
+          "vn": null,
+          "cc": 0
+        },
+        {
+          "i": 10,
+          "sid": "song_003fb8d7c3",
+          "s": 3625,
+          "e": 3888,
+          "ec": "verified",
+          "t": "シャルイース",
+          "r": null,
+          "a": "アキ・ローゼンタール",
+          "sg": [
+            "Moona Hoshinova"
+          ],
+          "vn": null,
+          "cc": 0
+        },
+        {
+          "i": 11,
+          "sid": "song_19eceb1ad4",
+          "s": 3997,
+          "e": 4263,
+          "ec": "verified",
+          "t": "GHOST",
+          "r": null,
+          "a": "星街すいせい",
+          "sg": [
+            "Moona Hoshinova"
+          ],
+          "vn": null,
+          "cc": 0
+        },
+        {
+          "i": 12,
+          "sid": "song_0bcca684ac",
+          "s": 4339,
+          "e": 4583,
+          "ec": "verified",
+          "t": "いのち",
+          "r": null,
+          "a": "AZKi",
+          "sg": [
+            "Moona Hoshinova"
+          ],
+          "vn": null,
+          "cc": 0
+        },
+        {
+          "i": 13,
+          "sid": "song_4587c9ea55",
+          "s": 4719,
+          "e": 4988,
+          "ec": "verified",
+          "t": "ALiCE&u",
+          "r": null,
+          "a": "Ayunda Risu",
+          "sg": [
+            "Moona Hoshinova"
+          ],
+          "vn": null,
+          "cc": 0
+        }
+      ]
+    },
+    {
+      "video_id": "-KuVDoSbyHs",
+      "channel_id": "UCXTpFs_3PqI41qX2d9tL2Rw",
+      "channel_name": "Murasaki Shion",
+      "group": "JP",
+      "member_status": "graduated",
+      "title": "【歌枠】夜のまったりお歌タイム！🎵【ホロライブ/紫咲シオン】",
+      "published_at": "2023-02-28T16:54:14Z",
+      "duration_seconds": 8984,
+      "category": "karaoke",
+      "type_bucket": "karaoke",
+      "verification_status": "verified_setlist",
+      "setlist_source": "gemini_reconstructed",
+      "participants": [
+        "Murasaki Shion"
+      ],
+      "track_count": 7,
+      "playable_track_count": 7,
+      "talk_chapter_count": 8,
+      "clip_count": 0,
+      "tracks": [
+        {
+          "i": 1,
+          "sid": "song_409dc868a5",
+          "s": 1008,
+          "e": 1192,
+          "ec": "verified",
+          "t": "トウキョウ・シャンディ・ランデヴ",
+          "r": null,
+          "a": "MAISONdes feat. 花譜, ツミキ",
+          "sg": [
+            "Murasaki Shion"
+          ],
+          "vn": null,
+          "cc": 0
+        },
+        {
+          "i": 2,
+          "sid": "song_9d14188033",
+          "s": 1711,
+          "e": 1937,
+          "ec": "verified",
+          "t": "怪獣の花唄",
+          "r": null,
+          "a": "Vaundy",
+          "sg": [
+            "Murasaki Shion"
+          ],
+          "vn": null,
+          "cc": 0
+        },
+        {
+          "i": 3,
+          "sid": "song_1773939927",
+          "s": 2483,
+          "e": 2685,
+          "ec": "verified",
+          "t": "ダーリンダンス",
+          "r": null,
+          "a": "かいりきベア feat. 初音ミク",
+          "sg": [
+            "Murasaki Shion"
+          ],
+          "vn": null,
+          "cc": 0
+        },
+        {
+          "i": 4,
+          "sid": "song_80cfb6b917",
+          "s": 2843,
+          "e": 3083,
+          "ec": "verified",
+          "t": "太陽曰く燃えよカオス",
+          "r": null,
+          "a": "後ろから這いより隊G",
+          "sg": [
+            "Murasaki Shion"
+          ],
+          "vn": null,
+          "cc": 0
+        },
+        {
+          "i": 5,
+          "sid": "song_977713c1e9",
+          "s": 3560,
+          "e": 3814,
+          "ec": "verified",
+          "t": "旅立ちの日に",
+          "r": null,
+          "a": "小嶋登・坂本浩美",
+          "sg": [
+            "Murasaki Shion"
+          ],
+          "vn": "Take 2（完整演唱版；先前於 57:49 試唱時因伴奏含和聲而笑場重來）",
+          "cc": 0
+        },
+        {
+          "i": 6,
+          "sid": "song_99d70ae68b",
+          "s": 4223,
+          "e": 4523,
+          "ec": "verified",
+          "t": "クリスマスソング",
+          "r": null,
+          "a": "back number",
+          "sg": [
+            "Murasaki Shion"
+          ],
+          "vn": "Take 2（完整演唱版；彌補先前聖誕歌回接力因電腦當機中斷的雪恥重唱）",
+          "cc": 0
+        },
+        {
+          "i": 7,
+          "sid": "song_46c590aba7",
+          "s": 4745,
+          "e": 5035,
+          "ec": "verified",
+          "t": "Wherever you are",
+          "r": null,
+          "a": "ONE OK ROCK",
+          "sg": [
+            "Murasaki Shion"
+          ],
+          "vn": "Take 2（完整演唱版）",
+          "cc": 0
+        }
+      ]
+    },
+    {
       "video_id": "-5pE0rA2dBI",
       "channel_id": "UC1opHUrw8rvnsadT-iGp7Cg",
       "channel_name": "Minato Aqua",
@@ -872,6 +3496,846 @@
             "Minato Aqua"
           ],
           "vn": null,
+          "cc": 0
+        }
+      ]
+    },
+    {
+      "video_id": "-lw29hjiMM8",
+      "channel_id": "UChgTyjG-pdNvxxhdsXfHQ5Q",
+      "channel_name": "Pavolia Reine",
+      "group": "ID",
+      "member_status": "active",
+      "title": "【ARCHIVED KARAOKE】GOODBYE COUGH HELLO SINGING【Pavolia Reine/hololiveID 2nd gen】",
+      "published_at": "2022-10-26T18:01:29Z",
+      "duration_seconds": 13178,
+      "category": "karaoke",
+      "type_bucket": "karaoke",
+      "verification_status": "verified_setlist",
+      "setlist_source": "gemini_reconstructed",
+      "participants": [
+        "Pavolia Reine"
+      ],
+      "track_count": 32,
+      "playable_track_count": 32,
+      "talk_chapter_count": 22,
+      "clip_count": 0,
+      "tracks": [
+        {
+          "i": 1,
+          "sid": "song_10424efe7d",
+          "s": 496,
+          "e": 752,
+          "ec": "verified",
+          "t": "たぶん",
+          "r": "Tabun",
+          "a": "YOASOBI",
+          "sg": [
+            "Pavolia Reine"
+          ],
+          "vn": "兼作開場音量與伴奏平衡測試",
+          "cc": 0
+        },
+        {
+          "i": 2,
+          "sid": "song_7947ed93e2",
+          "s": 853,
+          "e": 1062,
+          "ec": "verified",
+          "t": "怪物",
+          "r": "Kaibutsu",
+          "a": "YOASOBI",
+          "sg": [
+            "Pavolia Reine"
+          ],
+          "vn": null,
+          "cc": 0
+        },
+        {
+          "i": 3,
+          "sid": "song_5a2c63ecbb",
+          "s": 1156,
+          "e": 1419,
+          "ec": "verified",
+          "t": "夜に駆ける",
+          "r": "Yoru ni Kakeru",
+          "a": "YOASOBI",
+          "sg": [
+            "Pavolia Reine"
+          ],
+          "vn": null,
+          "cc": 0
+        },
+        {
+          "i": 4,
+          "sid": "song_73a1b8439f",
+          "s": 1544,
+          "e": 1794,
+          "ec": "verified",
+          "t": "そばかす",
+          "r": "Sobakasu",
+          "a": "JUDY AND MARY",
+          "sg": [
+            "Pavolia Reine"
+          ],
+          "vn": null,
+          "cc": 0
+        },
+        {
+          "i": 5,
+          "sid": "song_bac5100873",
+          "s": 1935,
+          "e": 2147,
+          "ec": "verified",
+          "t": "ミックスナッツ",
+          "r": "Mixed Nuts",
+          "a": "Official髭男dism",
+          "sg": [
+            "Pavolia Reine"
+          ],
+          "vn": null,
+          "cc": 0
+        },
+        {
+          "i": 6,
+          "sid": "song_8a5e43cc63",
+          "s": 2275,
+          "e": 2485,
+          "ec": "verified",
+          "t": "カタオモイ",
+          "r": "Kataomoi",
+          "a": "Aimer",
+          "sg": [
+            "Pavolia Reine"
+          ],
+          "vn": null,
+          "cc": 0
+        },
+        {
+          "i": 7,
+          "sid": "song_c4696d2e53",
+          "s": 2538,
+          "e": 2850,
+          "ec": "verified",
+          "t": "secret base 〜君がくれたもの〜",
+          "r": "secret base",
+          "a": "ZONE",
+          "sg": [
+            "Pavolia Reine"
+          ],
+          "vn": null,
+          "cc": 0
+        },
+        {
+          "i": 8,
+          "sid": "song_f42aea4ace",
+          "s": 3054,
+          "e": 3271,
+          "ec": "verified",
+          "t": "COLORS",
+          "r": null,
+          "a": "FLOW",
+          "sg": [
+            "Pavolia Reine"
+          ],
+          "vn": null,
+          "cc": 0
+        },
+        {
+          "i": 9,
+          "sid": "song_91b56f3550",
+          "s": 3392,
+          "e": 3636,
+          "ec": "verified",
+          "t": "REFLECT",
+          "r": "Reflect",
+          "a": "Gawr Gura",
+          "sg": [
+            "Pavolia Reine"
+          ],
+          "vn": "直播首度翻唱",
+          "cc": 0
+        },
+        {
+          "i": 10,
+          "sid": "song_48050c149b",
+          "s": 3905,
+          "e": 4247,
+          "ec": "verified",
+          "t": "君の知らない物語",
+          "r": "Kimi no Shiranai Monogatari",
+          "a": "supercell",
+          "sg": [
+            "Pavolia Reine"
+          ],
+          "vn": null,
+          "cc": 0
+        },
+        {
+          "i": 11,
+          "sid": "song_a1ea14ad7b",
+          "s": 4493,
+          "e": 4703,
+          "ec": "verified",
+          "t": "Illusion Night",
+          "r": null,
+          "a": "Pavolia Reine",
+          "sg": [
+            "Pavolia Reine"
+          ],
+          "vn": "英文版（English Version）",
+          "cc": 0
+        },
+        {
+          "i": 12,
+          "sid": "song_e2a16afb7c",
+          "s": 4883,
+          "e": 5075,
+          "ec": "verified",
+          "t": "Love Me Love Me",
+          "r": null,
+          "a": "Pavolia Reine",
+          "sg": [
+            "Pavolia Reine"
+          ],
+          "vn": null,
+          "cc": 0
+        },
+        {
+          "i": 13,
+          "sid": "song_ab5df6e50f",
+          "s": 5225,
+          "e": 5467,
+          "ec": "verified",
+          "t": "気まぐれロマンティック",
+          "r": "Kimagure Romantic",
+          "a": "いきものがかり",
+          "sg": [
+            "Pavolia Reine"
+          ],
+          "vn": null,
+          "cc": 0
+        },
+        {
+          "i": 14,
+          "sid": "song_38fc7f725a",
+          "s": 5695,
+          "e": 5905,
+          "ec": "verified",
+          "t": "SPARKS",
+          "r": null,
+          "a": "Takanashi Kiara",
+          "sg": [
+            "Pavolia Reine"
+          ],
+          "vn": null,
+          "cc": 0
+        },
+        {
+          "i": 15,
+          "sid": "song_207a714c65",
+          "s": 6078,
+          "e": 6337,
+          "ec": "verified",
+          "t": "NEXT COLOR PLANET",
+          "r": null,
+          "a": "星街すいせい",
+          "sg": [
+            "Pavolia Reine"
+          ],
+          "vn": null,
+          "cc": 0
+        },
+        {
+          "i": 16,
+          "sid": "song_5c5d050f7e",
+          "s": 6635,
+          "e": 6824,
+          "ec": "verified",
+          "t": "はなまるぴっぴはよいこだけ",
+          "r": "hanamari pippi wa yoiko dake",
+          "a": "A応P",
+          "sg": [
+            "Pavolia Reine"
+          ],
+          "vn": null,
+          "cc": 0
+        },
+        {
+          "i": 17,
+          "sid": "song_56971f5c81",
+          "s": 7040,
+          "e": 7288,
+          "ec": "verified",
+          "t": "ヒトリノ夜",
+          "r": "hitori no yoru",
+          "a": "ポルノグラフィティ",
+          "sg": [
+            "Pavolia Reine"
+          ],
+          "vn": null,
+          "cc": 0
+        },
+        {
+          "i": 18,
+          "sid": "song_37504c756c",
+          "s": 7373,
+          "e": 7564,
+          "ec": "verified",
+          "t": "Rolling star",
+          "r": "Rolling Star",
+          "a": "YUI",
+          "sg": [
+            "Pavolia Reine"
+          ],
+          "vn": null,
+          "cc": 0
+        },
+        {
+          "i": 19,
+          "sid": "song_2367c6bf2b",
+          "s": 7646,
+          "e": 7838,
+          "ec": "verified",
+          "t": "サムライハート (Some Like It Hot!!)",
+          "r": "Samurai Heart",
+          "a": "SPYAIR",
+          "sg": [
+            "Pavolia Reine"
+          ],
+          "vn": null,
+          "cc": 0
+        },
+        {
+          "i": 20,
+          "sid": "song_35c931c845",
+          "s": 7939,
+          "e": 8229,
+          "ec": "verified",
+          "t": "新宝島",
+          "r": "Shin Takarajima",
+          "a": "サカナクション",
+          "sg": [
+            "Pavolia Reine"
+          ],
+          "vn": null,
+          "cc": 0
+        },
+        {
+          "i": 21,
+          "sid": "song_e9a547fd68",
+          "s": 8328,
+          "e": 8590,
+          "ec": "verified",
+          "t": "特者生存ワンダラダー!!",
+          "r": "TokushaSeizon Wandarader",
+          "a": "天音かなた",
+          "sg": [
+            "Pavolia Reine"
+          ],
+          "vn": null,
+          "cc": 0
+        },
+        {
+          "i": 22,
+          "sid": "song_7c72d765e9",
+          "s": 8740,
+          "e": 8982,
+          "ec": "verified",
+          "t": "シャルル",
+          "r": "Charles",
+          "a": "バルーン",
+          "sg": [
+            "Pavolia Reine"
+          ],
+          "vn": null,
+          "cc": 0
+        },
+        {
+          "i": 23,
+          "sid": "song_01fa37e5d4",
+          "s": 9060,
+          "e": 9312,
+          "ec": "verified",
+          "t": "only my railgun",
+          "r": null,
+          "a": "fripSide",
+          "sg": [
+            "Pavolia Reine"
+          ],
+          "vn": null,
+          "cc": 0
+        },
+        {
+          "i": 24,
+          "sid": "song_1717bfcf64",
+          "s": 9400,
+          "e": 9605,
+          "ec": "verified",
+          "t": "トリノコシティ",
+          "r": "TorinokoCity",
+          "a": "40mP feat. 初音ミク",
+          "sg": [
+            "Pavolia Reine"
+          ],
+          "vn": null,
+          "cc": 0
+        },
+        {
+          "i": 25,
+          "sid": "song_e3e2760413",
+          "s": 9719,
+          "e": 9923,
+          "ec": "verified",
+          "t": "え？あぁ、そう。",
+          "r": "E? Aa, Sou.",
+          "a": "蝶々P feat. 初音ミク",
+          "sg": [
+            "Pavolia Reine"
+          ],
+          "vn": null,
+          "cc": 0
+        },
+        {
+          "i": 26,
+          "sid": "song_6a3e4b47b1",
+          "s": 10117,
+          "e": 10391,
+          "ec": "verified",
+          "t": "ミュージック・アワー",
+          "r": "MUSIC HOUR",
+          "a": "ポルノグラフィティ",
+          "sg": [
+            "Pavolia Reine"
+          ],
+          "vn": null,
+          "cc": 0
+        },
+        {
+          "i": 27,
+          "sid": "song_7df22f236a",
+          "s": 10465,
+          "e": 10716,
+          "ec": "verified",
+          "t": "ぺこらんだむぶれいん！",
+          "r": "Pekorandombrain",
+          "a": "兎田ぺこら",
+          "sg": [
+            "Pavolia Reine"
+          ],
+          "vn": null,
+          "cc": 0
+        },
+        {
+          "i": 28,
+          "sid": "song_47f96f4bd5",
+          "s": 11010,
+          "e": 11243,
+          "ec": "verified",
+          "t": "ふがいないや",
+          "r": "Fugainaiya",
+          "a": "YUKI",
+          "sg": [
+            "Pavolia Reine"
+          ],
+          "vn": null,
+          "cc": 0
+        },
+        {
+          "i": 29,
+          "sid": "song_1162085d69",
+          "s": 11334,
+          "e": 11597,
+          "ec": "verified",
+          "t": "ドラマチック",
+          "r": "Dramatic",
+          "a": "YUKI",
+          "sg": [
+            "Pavolia Reine"
+          ],
+          "vn": "忘記開伴奏清唱開頭後重新開始之完整版",
+          "cc": 0
+        },
+        {
+          "i": 30,
+          "sid": "song_c6ec72b55a",
+          "s": 11769,
+          "e": 12046,
+          "ec": "verified",
+          "t": "Catch the Moment",
+          "r": null,
+          "a": "LiSA",
+          "sg": [
+            "Pavolia Reine"
+          ],
+          "vn": null,
+          "cc": 0
+        },
+        {
+          "i": 31,
+          "sid": "song_4dc526b546",
+          "s": 12194,
+          "e": 12432,
+          "ec": "verified",
+          "t": "紅蓮華",
+          "r": "Gurenge",
+          "a": "LiSA",
+          "sg": [
+            "Pavolia Reine"
+          ],
+          "vn": null,
+          "cc": 0
+        },
+        {
+          "i": 32,
+          "sid": "song_3d02460469",
+          "s": 12566,
+          "e": 12750,
+          "ec": "verified",
+          "t": "ヴァンパイア",
+          "r": "Vampire",
+          "a": "DECO*27 feat. 初音ミク",
+          "sg": [
+            "Pavolia Reine"
+          ],
+          "vn": null,
+          "cc": 0
+        }
+      ]
+    },
+    {
+      "video_id": "1FB-O9jU3m8",
+      "channel_id": "UCFTLzh12_nrtzqBPsTCqenA",
+      "channel_name": "Aki Rosenthal",
+      "group": "JP",
+      "member_status": "active",
+      "title": "【スペシャルゲスト回】Acoustic Session Live 8th【ホロライブ/アキ・ローゼンタール】",
+      "published_at": "2022-08-08T12:49:44Z",
+      "duration_seconds": 4380,
+      "category": "music_live",
+      "type_bucket": "karaoke",
+      "verification_status": "verified_setlist",
+      "setlist_source": "gemini_reconstructed",
+      "participants": [
+        "Aki Rosenthal",
+        "AZKi",
+        "イトイ",
+        "アシノ"
+      ],
+      "track_count": 8,
+      "playable_track_count": 8,
+      "talk_chapter_count": 9,
+      "clip_count": 0,
+      "tracks": [
+        {
+          "i": 1,
+          "sid": "song_c9a04e32da",
+          "s": 456,
+          "e": 629,
+          "ec": "verified",
+          "t": "ムーンライト伝説",
+          "r": null,
+          "a": "DALI",
+          "sg": [
+            "Aki Rosenthal",
+            "AZKi"
+          ],
+          "vn": "アコースティック生演奏（ギター：アシノ、ピアノ：イトイ；AZKi 主唱、アキ・ローゼンタール合聲）",
+          "cc": 0
+        },
+        {
+          "i": 2,
+          "sid": "song_aeabb36ab6",
+          "s": 762,
+          "e": 1022,
+          "ec": "verified",
+          "t": "秒針を噛む",
+          "r": null,
+          "a": "ずっと真夜中でいいのに。",
+          "sg": [
+            "AZKi"
+          ],
+          "vn": "アコースティック生演奏（ギター：アシノ、ピアノ：イトイ）",
+          "cc": 0
+        },
+        {
+          "i": 3,
+          "sid": "song_356633fbed",
+          "s": 1299,
+          "e": 1493,
+          "ec": "verified",
+          "t": "君をのせて",
+          "r": "きみをのせて",
+          "a": "井上あずみ",
+          "sg": [
+            "Aki Rosenthal",
+            "AZKi"
+          ],
+          "vn": "アコースティック生演奏（ギター：アシノ、ピアノ：イトイ；AZKi 主唱、アキ・ローゼンタール合聲）",
+          "cc": 0
+        },
+        {
+          "i": 4,
+          "sid": "song_8ca26acd60",
+          "s": 1707,
+          "e": 2007,
+          "ec": "verified",
+          "t": "カブトムシ",
+          "r": null,
+          "a": "aiko",
+          "sg": [
+            "Aki Rosenthal"
+          ],
+          "vn": "ピアノ伴奏生演奏（ピアノ：イトイ）",
+          "cc": 0
+        },
+        {
+          "i": 5,
+          "sid": "song_709f2cdbd4",
+          "s": 2135,
+          "e": 2388,
+          "ec": "verified",
+          "t": "プラチナ",
+          "r": null,
+          "a": "坂本真綾",
+          "sg": [
+            "AZKi"
+          ],
+          "vn": "アコースティック生演奏（ギター：アシノ、ピアノ：イトイ）",
+          "cc": 0
+        },
+        {
+          "i": 6,
+          "sid": "song_cad69e2d32",
+          "s": 2543,
+          "e": 2842,
+          "ec": "verified",
+          "t": "ライオン",
+          "r": null,
+          "a": "May'n・中島愛",
+          "sg": [
+            "Aki Rosenthal",
+            "AZKi"
+          ],
+          "vn": "アコースティック生演奏（ギター：アシノ、ピアノ：イトイ；雙人交替主唱與合聲）",
+          "cc": 0
+        },
+        {
+          "i": 7,
+          "sid": "song_56b937b1b8",
+          "s": 2961,
+          "e": 3322,
+          "ec": "verified",
+          "t": "ダイヤモンド クレバス",
+          "r": null,
+          "a": "シェリル・ノーム starring May'n",
+          "sg": [
+            "AZKi"
+          ],
+          "vn": "アコースティック生演奏（ギター：アシノ、ストリングス／キーボード：イトイ）",
+          "cc": 0
+        },
+        {
+          "i": 8,
+          "sid": "song_37aaa935f1",
+          "s": 3557,
+          "e": 3808,
+          "ec": "verified",
+          "t": "月のワルツ",
+          "r": null,
+          "a": "諫山実生",
+          "sg": [
+            "Aki Rosenthal"
+          ],
+          "vn": "アコースティック生演奏（ギター：アシノ、ピアノ：イトイ）",
+          "cc": 0
+        }
+      ]
+    },
+    {
+      "video_id": "0Gab9leyukI",
+      "channel_id": "UC8rcEBzJSleTkf_-agPM20g",
+      "channel_name": "IRyS",
+      "group": "EN",
+      "member_status": "active",
+      "title": "【KARAOKE】Let's sing baby",
+      "published_at": "2022-05-21T05:16:54Z",
+      "duration_seconds": 6490,
+      "category": "karaoke",
+      "type_bucket": "karaoke",
+      "verification_status": "verified_setlist",
+      "setlist_source": "gemini_reconstructed",
+      "participants": [
+        "IRyS"
+      ],
+      "track_count": 11,
+      "playable_track_count": 11,
+      "talk_chapter_count": 13,
+      "clip_count": 0,
+      "tracks": [
+        {
+          "i": 1,
+          "sid": "song_7c72d765e9",
+          "s": 537,
+          "e": 771,
+          "ec": "verified",
+          "t": "シャルル",
+          "r": null,
+          "a": "バルーン",
+          "sg": [
+            "IRyS"
+          ],
+          "vn": null,
+          "cc": 0
+        },
+        {
+          "i": 2,
+          "sid": "song_155181613d",
+          "s": 1179,
+          "e": 1459,
+          "ec": "verified",
+          "t": "変わらないもの",
+          "r": null,
+          "a": "奥華子",
+          "sg": [
+            "IRyS"
+          ],
+          "vn": null,
+          "cc": 0
+        },
+        {
+          "i": 3,
+          "sid": "song_d33cd4a556",
+          "s": 1666,
+          "e": 1894,
+          "ec": "verified",
+          "t": "ヒッチコック",
+          "r": null,
+          "a": "ヨルシカ",
+          "sg": [
+            "IRyS"
+          ],
+          "vn": null,
+          "cc": 0
+        },
+        {
+          "i": 4,
+          "sid": "song_8629306931",
+          "s": 2108,
+          "e": 2357,
+          "ec": "verified",
+          "t": "デリヘル呼んだら君が来た",
+          "r": null,
+          "a": "ナナホシ管弦楽団",
+          "sg": [
+            "IRyS"
+          ],
+          "vn": null,
+          "cc": 0
+        },
+        {
+          "i": 5,
+          "sid": "song_e9f0e49b58",
+          "s": 2561,
+          "e": 2879,
+          "ec": "verified",
+          "t": "The Everlasting Guilty Crown",
+          "r": null,
+          "a": "EGOIST",
+          "sg": [
+            "IRyS"
+          ],
+          "vn": null,
+          "cc": 0
+        },
+        {
+          "i": 6,
+          "sid": "song_aaa2cb58a6",
+          "s": 3270,
+          "e": 3522,
+          "ec": "verified",
+          "t": "空色デイズ",
+          "r": null,
+          "a": "中川翔子",
+          "sg": [
+            "IRyS"
+          ],
+          "vn": null,
+          "cc": 0
+        },
+        {
+          "i": 7,
+          "sid": "song_086c815fb6",
+          "s": 3808,
+          "e": 4085,
+          "ec": "verified",
+          "t": "Shangri-La",
+          "r": null,
+          "a": "angela",
+          "sg": [
+            "IRyS"
+          ],
+          "vn": null,
+          "cc": 0
+        },
+        {
+          "i": 8,
+          "sid": "song_a63fc8764b",
+          "s": 4401,
+          "e": 4595,
+          "ec": "verified",
+          "t": "いかないで",
+          "r": null,
+          "a": "想太",
+          "sg": [
+            "IRyS"
+          ],
+          "vn": null,
+          "cc": 0
+        },
+        {
+          "i": 9,
+          "sid": "song_72bbc024fe",
+          "s": 4833,
+          "e": 5089,
+          "ec": "verified",
+          "t": "アイロニ",
+          "r": null,
+          "a": "すこっぷ",
+          "sg": [
+            "IRyS"
+          ],
+          "vn": null,
+          "cc": 0
+        },
+        {
+          "i": 10,
+          "sid": "song_c09abe256a",
+          "s": 5320,
+          "e": 5598,
+          "ec": "verified",
+          "t": "I beg you",
+          "r": null,
+          "a": "Aimer",
+          "sg": [
+            "IRyS"
+          ],
+          "vn": null,
+          "cc": 0
+        },
+        {
+          "i": 11,
+          "sid": "song_e6d13da20b",
+          "s": 5911,
+          "e": 5993,
+          "ec": "verified",
+          "t": "VIOLET",
+          "r": null,
+          "a": "Ninomae Ina'nis",
+          "sg": [
+            "IRyS"
+          ],
+          "vn": "TV size（僅唱第一段副歌，使用導唱旋律伴奏）",
           "cc": 0
         }
       ]
@@ -1060,6 +4524,532 @@
             "Tsunomaki Watame"
           ],
           "vn": "アンコール",
+          "cc": 0
+        }
+      ]
+    },
+    {
+      "video_id": "1HWLCBUUsQI",
+      "channel_id": "UCZlDXzGoo7d44bwdNObFacg",
+      "channel_name": "Amane Kanata",
+      "group": "JP",
+      "member_status": "graduated",
+      "title": "【げつよる歌枠最終回】70万人耐久💓/Let's Go 700k singing!【天音かなた/ホロライブ】",
+      "published_at": "2021-02-22T15:25:14Z",
+      "duration_seconds": 5665,
+      "category": "endurance_karaoke",
+      "type_bucket": "karaoke",
+      "verification_status": "verified_setlist",
+      "setlist_source": "gemini_reconstructed",
+      "participants": [
+        "Amane Kanata"
+      ],
+      "track_count": 14,
+      "playable_track_count": 14,
+      "talk_chapter_count": 10,
+      "clip_count": 0,
+      "tracks": [
+        {
+          "i": 1,
+          "sid": "song_aaa2cb58a6",
+          "s": 236,
+          "e": 486,
+          "ec": "verified",
+          "t": "空色デイズ",
+          "r": "空色デイズ/中川 翔子",
+          "a": "中川翔子",
+          "sg": [
+            "Amane Kanata"
+          ],
+          "vn": null,
+          "cc": 0
+        },
+        {
+          "i": 2,
+          "sid": "song_03b286c580",
+          "s": 547,
+          "e": 786,
+          "ec": "verified",
+          "t": "めざせポケモンマスター",
+          "r": "めざせポケモンマスター / 松本梨香",
+          "a": "松本梨香",
+          "sg": [
+            "Amane Kanata"
+          ],
+          "vn": null,
+          "cc": 0
+        },
+        {
+          "i": 3,
+          "sid": "song_a969969e10",
+          "s": 838,
+          "e": 1088,
+          "ec": "verified",
+          "t": "シュガーソングとビターステップ",
+          "r": "シュガーソングとビターステップ / UNISON SQUARE GARDEN",
+          "a": "UNISON SQUARE GARDEN",
+          "sg": [
+            "Amane Kanata"
+          ],
+          "vn": null,
+          "cc": 0
+        },
+        {
+          "i": 4,
+          "sid": "song_bef89f8baf",
+          "s": 1239,
+          "e": 1558,
+          "ec": "verified",
+          "t": "Pretender",
+          "r": "Pretender / Official髭男dism",
+          "a": "Official髭男dism",
+          "sg": [
+            "Amane Kanata"
+          ],
+          "vn": "前奏一度重播後正式開唱",
+          "cc": 0
+        },
+        {
+          "i": 5,
+          "sid": "song_aed98194d8",
+          "s": 1620,
+          "e": 1897,
+          "ec": "verified",
+          "t": "白日",
+          "r": "白日 / King Gnu",
+          "a": "King Gnu",
+          "sg": [
+            "Amane Kanata"
+          ],
+          "vn": null,
+          "cc": 0
+        },
+        {
+          "i": 6,
+          "sid": "song_7df22f236a",
+          "s": 2049,
+          "e": 2297,
+          "ec": "verified",
+          "t": "ぺこらんだむぶれいん！",
+          "r": "ぺこらんだむぶれいん！ / 兎田ぺこら",
+          "a": "兎田ぺこら",
+          "sg": [
+            "Amane Kanata"
+          ],
+          "vn": null,
+          "cc": 0
+        },
+        {
+          "i": 7,
+          "sid": "song_b4ca1417a3",
+          "s": 2403,
+          "e": 2610,
+          "ec": "verified",
+          "t": "うっせぇわ",
+          "r": "うっせぇわ / Ado",
+          "a": "Ado",
+          "sg": [
+            "Amane Kanata"
+          ],
+          "vn": null,
+          "cc": 0
+        },
+        {
+          "i": 8,
+          "sid": "song_ca7bdbbcdd",
+          "s": 2703,
+          "e": 2987,
+          "ec": "verified",
+          "t": "天城越え",
+          "r": "天城越え / 石川さゆり",
+          "a": "石川さゆり",
+          "sg": [
+            "Amane Kanata"
+          ],
+          "vn": null,
+          "cc": 0
+        },
+        {
+          "i": 9,
+          "sid": "song_7c3411ad96",
+          "s": 3041,
+          "e": 3267,
+          "ec": "verified",
+          "t": "乙女解剖",
+          "r": "乙女解剖 / DECO*27",
+          "a": "DECO*27 feat. 初音ミク",
+          "sg": [
+            "Amane Kanata"
+          ],
+          "vn": null,
+          "cc": 0
+        },
+        {
+          "i": 10,
+          "sid": "song_89655055d1",
+          "s": 3400,
+          "e": 3682,
+          "ec": "verified",
+          "t": "創聖のアクエリオン",
+          "r": "創聖のアクエリオン / AKINO",
+          "a": "AKINO",
+          "sg": [
+            "Amane Kanata"
+          ],
+          "vn": null,
+          "cc": 0
+        },
+        {
+          "i": 11,
+          "sid": "song_891a02db0c",
+          "s": 3782,
+          "e": 4010,
+          "ec": "verified",
+          "t": "泡沫サタデーナイト！",
+          "r": "泡沫サタデーナイト！ / モーニング娘。'16",
+          "a": "モーニング娘。'16",
+          "sg": [
+            "Amane Kanata"
+          ],
+          "vn": null,
+          "cc": 0
+        },
+        {
+          "i": 12,
+          "sid": "song_cfafc2ad9d",
+          "s": 4184,
+          "e": 4507,
+          "ec": "verified",
+          "t": "魂のルフラン",
+          "r": "魂のルフラン / 高橋 洋子",
+          "a": "高橋洋子",
+          "sg": [
+            "Amane Kanata"
+          ],
+          "vn": null,
+          "cc": 0
+        },
+        {
+          "i": 13,
+          "sid": "song_e290d796dd",
+          "s": 4763,
+          "e": 5065,
+          "ec": "verified",
+          "t": "Ahoy!! 我ら宝鐘海賊団☆",
+          "r": "Ahoy!! 我ら宝鐘海賊団☆ / 宝鐘マリン",
+          "a": "宝鐘マリン",
+          "sg": [
+            "Amane Kanata"
+          ],
+          "vn": null,
+          "cc": 0
+        },
+        {
+          "i": 14,
+          "sid": "song_4b5fa7bbec",
+          "s": 5319,
+          "e": 5595,
+          "ec": "verified",
+          "t": "初音ミクの消失",
+          "r": "初音ミクの消失 / cosMo@暴走P feat. 初音ミク",
+          "a": "cosMo@暴走P feat. 初音ミク",
+          "sg": [
+            "Amane Kanata"
+          ],
+          "vn": "突破70萬訂閱後的壓軸復仇曲",
+          "cc": 0
+        }
+      ]
+    },
+    {
+      "video_id": "2-zb2AJATnc",
+      "channel_id": "UCS9uQI-jC3DE0L4IpXyvr6w",
+      "channel_name": "Kiryu Coco",
+      "group": "JP",
+      "member_status": "graduated",
+      "title": "桐生ココの伸びしろ歌枠！日本の曲限定で歌う！",
+      "published_at": "2020-07-26T18:19:52Z",
+      "duration_seconds": 12695,
+      "category": "karaoke",
+      "type_bucket": "karaoke",
+      "verification_status": "verified_setlist",
+      "setlist_source": "gemini_reconstructed",
+      "participants": [
+        "Kiryu Coco"
+      ],
+      "track_count": 18,
+      "playable_track_count": 18,
+      "talk_chapter_count": 5,
+      "clip_count": 0,
+      "tracks": [
+        {
+          "i": 1,
+          "sid": "song_35c931c845",
+          "s": 429,
+          "e": 722,
+          "ec": "verified",
+          "t": "新宝島",
+          "r": null,
+          "a": "サカナクション",
+          "sg": [
+            "Kiryu Coco"
+          ],
+          "vn": null,
+          "cc": 0
+        },
+        {
+          "i": 2,
+          "sid": "song_73a1b8439f",
+          "s": 838,
+          "e": 1091,
+          "ec": "verified",
+          "t": "そばかす",
+          "r": null,
+          "a": "JUDY AND MARY",
+          "sg": [
+            "Kiryu Coco"
+          ],
+          "vn": null,
+          "cc": 0
+        },
+        {
+          "i": 3,
+          "sid": "song_89655055d1",
+          "s": 1186,
+          "e": 1446,
+          "ec": "verified",
+          "t": "創聖のアクエリオン",
+          "r": null,
+          "a": "AKINO",
+          "sg": [
+            "Kiryu Coco"
+          ],
+          "vn": null,
+          "cc": 0
+        },
+        {
+          "i": 4,
+          "sid": "song_08ce1ef5d3",
+          "s": 1601,
+          "e": 1850,
+          "ec": "verified",
+          "t": "JOY",
+          "r": null,
+          "a": "YUKI",
+          "sg": [
+            "Kiryu Coco"
+          ],
+          "vn": null,
+          "cc": 0
+        },
+        {
+          "i": 5,
+          "sid": "song_e011d05649",
+          "s": 1953,
+          "e": 2198,
+          "ec": "verified",
+          "t": "涙そうそう",
+          "r": null,
+          "a": "夏川りみ",
+          "sg": [
+            "Kiryu Coco"
+          ],
+          "vn": null,
+          "cc": 0
+        },
+        {
+          "i": 6,
+          "sid": "song_a85cb75c58",
+          "s": 2394,
+          "e": 2673,
+          "ec": "verified",
+          "t": "I believe",
+          "r": null,
+          "a": "絢香",
+          "sg": [
+            "Kiryu Coco"
+          ],
+          "vn": null,
+          "cc": 0
+        },
+        {
+          "i": 7,
+          "sid": "song_173f6cf2c1",
+          "s": 2791,
+          "e": 3045,
+          "ec": "verified",
+          "t": "Over Drive",
+          "r": null,
+          "a": "JUDY AND MARY",
+          "sg": [
+            "Kiryu Coco"
+          ],
+          "vn": null,
+          "cc": 0
+        },
+        {
+          "i": 8,
+          "sid": "song_6e072daf05",
+          "s": 3146,
+          "e": 3420,
+          "ec": "verified",
+          "t": "くじら12号",
+          "r": null,
+          "a": "JUDY AND MARY",
+          "sg": [
+            "Kiryu Coco"
+          ],
+          "vn": null,
+          "cc": 0
+        },
+        {
+          "i": 9,
+          "sid": "song_ea108a66fd",
+          "s": 3602,
+          "e": 3847,
+          "ec": "verified",
+          "t": "NEO UNIVERSE",
+          "r": null,
+          "a": "L'Arc〜en〜Ciel",
+          "sg": [
+            "Kiryu Coco"
+          ],
+          "vn": null,
+          "cc": 0
+        },
+        {
+          "i": 10,
+          "sid": "song_3f38543cd1",
+          "s": 4296,
+          "e": 4524,
+          "ec": "verified",
+          "t": "Driver's High",
+          "r": null,
+          "a": "L'Arc〜en〜Ciel",
+          "sg": [
+            "Kiryu Coco"
+          ],
+          "vn": null,
+          "cc": 0
+        },
+        {
+          "i": 11,
+          "sid": "song_be35b72e44",
+          "s": 4650,
+          "e": 4954,
+          "ec": "verified",
+          "t": "Beautiful World",
+          "r": null,
+          "a": "宇多田ヒカル",
+          "sg": [
+            "Kiryu Coco"
+          ],
+          "vn": null,
+          "cc": 0
+        },
+        {
+          "i": 12,
+          "sid": "song_b4bd49aa02",
+          "s": 5007,
+          "e": 5301,
+          "ec": "verified",
+          "t": "月光",
+          "r": null,
+          "a": "鬼束ちひろ",
+          "sg": [
+            "Kiryu Coco"
+          ],
+          "vn": null,
+          "cc": 0
+        },
+        {
+          "i": 13,
+          "sid": "song_c34816750a",
+          "s": 5421,
+          "e": 5777,
+          "ec": "verified",
+          "t": "Jupiter",
+          "r": null,
+          "a": "平原綾香",
+          "sg": [
+            "Kiryu Coco"
+          ],
+          "vn": null,
+          "cc": 0
+        },
+        {
+          "i": 14,
+          "sid": "song_9bb4dfc80e",
+          "s": 5861,
+          "e": 6113,
+          "ec": "verified",
+          "t": "かたち あるもの",
+          "r": "かたちあるもの",
+          "a": "柴咲コウ",
+          "sg": [
+            "Kiryu Coco"
+          ],
+          "vn": null,
+          "cc": 0
+        },
+        {
+          "i": 15,
+          "sid": "song_524c0a1cbd",
+          "s": 6152,
+          "e": 6434,
+          "ec": "verified",
+          "t": "月のしずく",
+          "r": null,
+          "a": "RUI",
+          "sg": [
+            "Kiryu Coco"
+          ],
+          "vn": null,
+          "cc": 0
+        },
+        {
+          "i": 16,
+          "sid": "song_a400f0d541",
+          "s": 6506,
+          "e": 6908,
+          "ec": "verified",
+          "t": "Everything",
+          "r": null,
+          "a": "MISIA",
+          "sg": [
+            "Kiryu Coco"
+          ],
+          "vn": null,
+          "cc": 0
+        },
+        {
+          "i": 17,
+          "sid": "song_fe6510e93b",
+          "s": 7042,
+          "e": 7268,
+          "ec": "verified",
+          "t": "夏祭り",
+          "r": null,
+          "a": "Whiteberry",
+          "sg": [
+            "Kiryu Coco"
+          ],
+          "vn": "Whiteberry版（原曲：JITTERIN'JINN）",
+          "cc": 0
+        },
+        {
+          "i": 18,
+          "sid": "song_0387521ea5",
+          "s": 11219,
+          "e": 11465,
+          "ec": "verified",
+          "t": "Rockabye",
+          "r": null,
+          "a": "Clean Bandit feat. Sean Paul & Anne-Marie",
+          "sg": [
+            "Kiryu Coco"
+          ],
+          "vn": "超級留言饒舌感謝版（Superchat Rap）",
           "cc": 0
         }
       ]

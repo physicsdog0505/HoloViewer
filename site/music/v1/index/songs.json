@@ -1,8 +1,318 @@
 {
   "schema_version": "holodocchi.music.static.v1",
-  "generated_at": "2026-12-13T14:34:54Z",
-  "song_count": 61,
+  "generated_at": "2026-12-13T14:50:16Z",
+  "song_count": 256,
   "songs": [
+    {
+      "song_id": "song_561cfeab3f",
+      "title_canonical": "アイドル",
+      "original_artist": "YOASOBI",
+      "aliases": [
+        "アイドル",
+        "YOASOBI",
+        "偶像",
+        "あいどる",
+        "Idol",
+        "【我推的孩子】",
+        "【推しの子】",
+        "推しの子",
+        "我推的孩子",
+        "Aidoru",
+        "Oshi no Ko"
+      ],
+      "performance_count": 5,
+      "channels": [
+        "Hakui Koyori",
+        "Mizumiya Su",
+        "Mori Calliope",
+        "Ninomae Ina’nis",
+        "Yukihana Lamy"
+      ]
+    },
+    {
+      "song_id": "song_155181613d",
+      "title_canonical": "変わらないもの",
+      "original_artist": "奥華子",
+      "aliases": [
+        "変わらないもの",
+        "奥華子",
+        "不變的事物",
+        "かわらないもの",
+        "Kawaranai Mono",
+        "奧華子",
+        "Hanako Oku",
+        "時をかける少女",
+        "跳躍吧!時空少女",
+        "Oku Hanako",
+        "Unchanging Things",
+        "不變的東西"
+      ],
+      "performance_count": 3,
+      "channels": [
+        "IRyS",
+        "Koganei Niko",
+        "Sakamata Chloe"
+      ]
+    },
+    {
+      "song_id": "song_5a2c63ecbb",
+      "title_canonical": "夜に駆ける",
+      "original_artist": "YOASOBI",
+      "aliases": [
+        "夜に駆ける",
+        "Yoru ni Kakeru",
+        "YOASOBI",
+        "よるにかける",
+        "Into The Night",
+        "Racing into the Night",
+        "奔向夜晚",
+        "向夜晚奔去"
+      ],
+      "performance_count": 3,
+      "channels": [
+        "AZKi",
+        "Ninomae Ina’nis",
+        "Pavolia Reine"
+      ]
+    },
+    {
+      "song_id": "song_7c72d765e9",
+      "title_canonical": "シャルル",
+      "original_artist": "バルーン",
+      "aliases": [
+        "シャルル",
+        "バルーン",
+        "しゃるる",
+        "Charles",
+        "夏露露",
+        "Balloon",
+        "須田景凪",
+        "v flower",
+        "Sharuru"
+      ],
+      "performance_count": 3,
+      "channels": [
+        "IRyS",
+        "Nekomata Okayu",
+        "Pavolia Reine"
+      ]
+    },
+    {
+      "song_id": "song_89655055d1",
+      "title_canonical": "創聖のアクエリオン",
+      "original_artist": "AKINO",
+      "aliases": [
+        "創聖のアクエリオン",
+        "創聖のアクエリオン / AKINO",
+        "AKINO",
+        "そうせいのアクエリオン",
+        "Sousei no Aquarion",
+        "創聖的亞庫艾里翁",
+        "創聖的大天使",
+        "創聖機械天使",
+        "Genesis of Aquarion",
+        "bless4",
+        "菅野よう子"
+      ],
+      "performance_count": 3,
+      "channels": [
+        "AZKi",
+        "Amane Kanata",
+        "Kiryu Coco"
+      ]
+    },
+    {
+      "song_id": "song_a969969e10",
+      "title_canonical": "シュガーソングとビターステップ",
+      "original_artist": "UNISON SQUARE GARDEN",
+      "aliases": [
+        "シュガーソングとビターステップ",
+        "UNISON SQUARE GARDEN",
+        "糖歌與苦澀舞步",
+        "しゅがーそんぐとびたーすてっぷ",
+        "Sugar Song and Bitter Step",
+        "血界戰線",
+        "Sugar Song to Bitter Step",
+        "Shugaa Songu to Bitaa Suteppu",
+        "糖衣之歌與苦澀舞步",
+        "血界戦線",
+        "Blood Blockade Battlefront",
+        "シュガーソングとビターステップ / UNISON SQUARE GARDEN"
+      ],
+      "performance_count": 3,
+      "channels": [
+        "Amane Kanata",
+        "Mizumiya Su",
+        "Ninomae Ina’nis"
+      ]
+    },
+    {
+      "song_id": "song_003fb8d7c3",
+      "title_canonical": "シャルイース",
+      "original_artist": "アキ・ローゼンタール",
+      "aliases": [
+        "シャルイース",
+        "アキ・ローゼンタール",
+        "Shallys",
+        "Aki Rosenthal",
+        "SHALLYIS"
+      ],
+      "performance_count": 2,
+      "channels": [
+        "Moona Hoshinova",
+        "Yukihana Lamy"
+      ]
+    },
+    {
+      "song_id": "song_03b286c580",
+      "title_canonical": "めざせポケモンマスター",
+      "original_artist": "松本梨香",
+      "aliases": [
+        "めざせポケモンマスター",
+        "松本梨香",
+        "めざせぽけもんますたー",
+        "Mezase Pokémon Master",
+        "Aim to Be a Pokémon Master",
+        "目標是神奇寶貝大師",
+        "目標是寶可夢大師",
+        "寶可夢",
+        "精靈寶可夢",
+        "Pokémon",
+        "めざせポケモンマスター / 松本梨香",
+        "目指せポケモンマスター",
+        "Mezase Pokemon Master",
+        "ポケットモンスター"
+      ],
+      "performance_count": 2,
+      "channels": [
+        "Amane Kanata",
+        "Nekomata Okayu"
+      ]
+    },
+    {
+      "song_id": "song_33255cfb0a",
+      "title_canonical": "オトナブルー",
+      "original_artist": "新しい学校のリーダーズ",
+      "aliases": [
+        "オトナブルー",
+        "新しい学校のリーダーズ",
+        "大人藍",
+        "おとなぶるー",
+        "OTONABLUE",
+        "ATARASHII GAKKO!",
+        "Otona Blue",
+        "新學校領袖"
+      ],
+      "performance_count": 2,
+      "channels": [
+        "Mizumiya Su",
+        "Mori Calliope"
+      ]
+    },
+    {
+      "song_id": "song_35c931c845",
+      "title_canonical": "新宝島",
+      "original_artist": "サカナクション",
+      "aliases": [
+        "新宝島",
+        "Shin Takarajima",
+        "サカナクション",
+        "しんたからじま",
+        "新寶島",
+        "sakanaction",
+        "魚韻",
+        "バクマン。",
+        "爆漫王"
+      ],
+      "performance_count": 2,
+      "channels": [
+        "Kiryu Coco",
+        "Pavolia Reine"
+      ]
+    },
+    {
+      "song_id": "song_409dc868a5",
+      "title_canonical": "トウキョウ・シャンディ・ランデヴ",
+      "original_artist": "MAISONdes feat. 花譜, ツミキ",
+      "aliases": [
+        "トウキョウ・シャンディ・ランデヴ",
+        "MAISONdes feat. 花譜, ツミキ",
+        "東京香迪幽會",
+        "トウキョウシャンディランデヴ",
+        "とうきょうしゃんでぃらんでゔ",
+        "Tokyo Shandy Rendez-vous",
+        "福星小子",
+        "うる星やつら",
+        "東京シャンディランデヴ",
+        "MAISONdes",
+        "花譜",
+        "ツミキ"
+      ],
+      "performance_count": 2,
+      "channels": [
+        "Mizumiya Su",
+        "Murasaki Shion"
+      ]
+    },
+    {
+      "song_id": "song_73a1b8439f",
+      "title_canonical": "そばかす",
+      "original_artist": "JUDY AND MARY",
+      "aliases": [
+        "そばかす",
+        "Sobakasu",
+        "JUDY AND MARY",
+        "Freckles",
+        "雀斑",
+        "るろうに剣心",
+        "神劍闖江湖"
+      ],
+      "performance_count": 2,
+      "channels": [
+        "Kiryu Coco",
+        "Pavolia Reine"
+      ]
+    },
+    {
+      "song_id": "song_7df22f236a",
+      "title_canonical": "ぺこらんだむぶれいん！",
+      "original_artist": "兎田ぺこら",
+      "aliases": [
+        "ぺこらんだむぶれいん!",
+        "Pekorandombrain",
+        "兎田ぺこら",
+        "Usada Pekora",
+        "兔田佩克拉",
+        "ぺこらんだむぶれいん! / 兎田ぺこら",
+        "Peko Random Brain!",
+        "PEKORANDOMBRAIN!"
+      ],
+      "performance_count": 2,
+      "channels": [
+        "Amane Kanata",
+        "Pavolia Reine"
+      ]
+    },
+    {
+      "song_id": "song_8a5e43cc63",
+      "title_canonical": "カタオモイ",
+      "original_artist": "Aimer",
+      "aliases": [
+        "カタオモイ",
+        "Aimer",
+        "單戀",
+        "かたおもい",
+        "Kataomoi",
+        "片想い",
+        "單相思",
+        "エメ"
+      ],
+      "performance_count": 2,
+      "channels": [
+        "Mizumiya Su",
+        "Pavolia Reine"
+      ]
+    },
     {
       "song_id": "song_8ba2729f1e",
       "title_canonical": "星間飛行",
@@ -27,6 +337,169 @@
       ]
     },
     {
+      "song_id": "song_9d14188033",
+      "title_canonical": "怪獣の花唄",
+      "original_artist": "Vaundy",
+      "aliases": [
+        "怪獣の花唄",
+        "Vaundy",
+        "怪獸的花唄",
+        "かいじゅうのはなうた",
+        "Kaiju no Hanauta",
+        "バウンディ"
+      ],
+      "performance_count": 2,
+      "channels": [
+        "Mizumiya Su",
+        "Murasaki Shion"
+      ]
+    },
+    {
+      "song_id": "song_a3bffa7d2a",
+      "title_canonical": "コネクト",
+      "original_artist": "ClariS",
+      "aliases": [
+        "コネクト",
+        "ClariS",
+        "Connect",
+        "連結",
+        "Konekuto",
+        "魔法少女まどか☆マギカ",
+        "魔法少女小圓"
+      ],
+      "performance_count": 2,
+      "channels": [
+        "Mori Calliope",
+        "Sakamata Chloe"
+      ]
+    },
+    {
+      "song_id": "song_aaa2cb58a6",
+      "title_canonical": "空色デイズ",
+      "original_artist": "中川翔子",
+      "aliases": [
+        "空色デイズ",
+        "中川翔子",
+        "そらいろデイズ",
+        "Sorairo Days",
+        "空色Days",
+        "天藍色的日子",
+        "Shoko Nakagawa",
+        "天元突破グレンラガン",
+        "天元突破紅蓮螺巖",
+        "空色デイズ/中川 翔子",
+        "青空之日"
+      ],
+      "performance_count": 2,
+      "channels": [
+        "Amane Kanata",
+        "IRyS"
+      ]
+    },
+    {
+      "song_id": "song_ab5df6e50f",
+      "title_canonical": "気まぐれロマンティック",
+      "original_artist": "いきものがかり",
+      "aliases": [
+        "気まぐれロマンティック",
+        "いきものがかり",
+        "きまぐれろまんてぃっく",
+        "Kimagure Romantic",
+        "異想天開羅曼史",
+        "善變的羅曼蒂克",
+        "生物股長",
+        "Ikimonogakari",
+        "名人與貧乏太郎",
+        "きまぐれロマンティック",
+        "反覆無常的羅曼蒂克"
+      ],
+      "performance_count": 2,
+      "channels": [
+        "Nekomata Okayu",
+        "Pavolia Reine"
+      ]
+    },
+    {
+      "song_id": "song_aeabb36ab6",
+      "title_canonical": "秒針を噛む",
+      "original_artist": "ずっと真夜中でいいのに。",
+      "aliases": [
+        "秒針を噛む",
+        "ずっと真夜中でいいのに。",
+        "びょうしんをかむ",
+        "Byoushin wo Kamu",
+        "Bite the Second Hand",
+        "咬住秒針",
+        "ずとまよ",
+        "ZUTOMAYO"
+      ],
+      "performance_count": 2,
+      "channels": [
+        "AZKi",
+        "Aki Rosenthal"
+      ]
+    },
+    {
+      "song_id": "song_b4bd49aa02",
+      "title_canonical": "月光",
+      "original_artist": "鬼束ちひろ",
+      "aliases": [
+        "月光",
+        "鬼束ちひろ",
+        "げっこう",
+        "Gekkou",
+        "Moonlight",
+        "Chihiro Onitsuka",
+        "TRICK",
+        "圈套",
+        "鬼束千尋"
+      ],
+      "performance_count": 2,
+      "channels": [
+        "Kiryu Coco",
+        "Koganei Niko"
+      ]
+    },
+    {
+      "song_id": "song_b4ca1417a3",
+      "title_canonical": "うっせぇわ",
+      "original_artist": "Ado",
+      "aliases": [
+        "うっせぇわ",
+        "Ado",
+        "うっせえわ",
+        "Usseewa",
+        "煩死了",
+        "吵死了",
+        "syudou",
+        "うっせぇわ / Ado"
+      ],
+      "performance_count": 2,
+      "channels": [
+        "Amane Kanata",
+        "Koganei Niko"
+      ]
+    },
+    {
+      "song_id": "song_bac5100873",
+      "title_canonical": "ミックスナッツ",
+      "original_artist": "Official髭男dism",
+      "aliases": [
+        "ミックスナッツ",
+        "Mixed Nuts",
+        "Official髭男dism",
+        "綜合堅果",
+        "SPY×FAMILY",
+        "間諜家家酒",
+        "Mikkusu Nattsu"
+      ],
+      "performance_count": 2,
+      "channels": [
+        "Ninomae Ina’nis",
+        "Pavolia Reine"
+      ]
+    },
+    {
       "song_id": "song_bdc1cb6def",
       "title_canonical": "UNDEAD",
       "original_artist": "YOASOBI",
@@ -47,24 +520,190 @@
       ]
     },
     {
-      "song_id": "song_03b286c580",
-      "title_canonical": "めざせポケモンマスター",
-      "original_artist": "松本梨香",
+      "song_id": "song_e290d796dd",
+      "title_canonical": "Ahoy!! 我ら宝鐘海賊団☆",
+      "original_artist": "宝鐘マリン",
       "aliases": [
-        "めざせポケモンマスター",
-        "松本梨香",
-        "めざせぽけもんますたー",
-        "Mezase Pokémon Master",
-        "Aim to Be a Pokémon Master",
-        "目標是神奇寶貝大師",
-        "目標是寶可夢大師",
-        "寶可夢",
-        "精靈寶可夢",
-        "Pokémon"
+        "Ahoy!! 我ら宝鐘海賊団☆",
+        "宝鐘マリン",
+        "Ahoy!! Warera Houshou Kaizokudan",
+        "アホイ われらほうしょうかいぞくだん",
+        "Ahoy!! 我們是寶鐘海賊團☆",
+        "Houshou Marine",
+        "Ahoy!! 我ら宝鐘海賊団☆ / 宝鐘マリン",
+        "Ahoy!! Warera Houshou Kaizokudan☆",
+        "寶鐘瑪琳"
+      ],
+      "performance_count": 2,
+      "channels": [
+        "Amane Kanata",
+        "Moona Hoshinova"
+      ]
+    },
+    {
+      "song_id": "song_e9a547fd68",
+      "title_canonical": "特者生存ワンダラダー!!",
+      "original_artist": "天音かなた",
+      "aliases": [
+        "特者生存ワンダラダー!!",
+        "TokushaSeizon Wandarader",
+        "天音かなた",
+        "Tokusha Seizon Wonder-la-der!!",
+        "Amane Kanata",
+        "天音彼方",
+        "田淵智也"
+      ],
+      "performance_count": 2,
+      "channels": [
+        "Pavolia Reine",
+        "Yukihana Lamy"
+      ]
+    },
+    {
+      "song_id": "song_fbc6af5cbb",
+      "title_canonical": "花に亡霊",
+      "original_artist": "ヨルシカ",
+      "aliases": [
+        "花に亡霊",
+        "ヨルシカ",
+        "花中亡靈",
+        "はなにぼうれい",
+        "Hana ni Bourei",
+        "Ghost in a Flower",
+        "Yorushika",
+        "想哭的我戴上了貓的面具",
+        "泣きたい私は猫をかぶる",
+        "花上的亡靈"
+      ],
+      "performance_count": 2,
+      "channels": [
+        "Mizumiya Su",
+        "hololive ホロライブ - VTuber Group"
+      ]
+    },
+    {
+      "song_id": "song_0029f1c9e8",
+      "title_canonical": "KICK BACK",
+      "original_artist": "米津玄師",
+      "aliases": [
+        "KICK BACK",
+        "米津玄師",
+        "キックバック",
+        "Kenshi Yonezu",
+        "鏈鋸人",
+        "チェンソーマン",
+        "Chainsaw Man"
       ],
       "performance_count": 1,
       "channels": [
-        "Nekomata Okayu"
+        "Ninomae Ina’nis"
+      ]
+    },
+    {
+      "song_id": "song_005b05de3c",
+      "title_canonical": "SUPERNOVA",
+      "original_artist": "白上フブキ",
+      "aliases": [
+        "SUPERNOVA",
+        "白上フブキ",
+        "スーパーノヴァ",
+        "スーパーノバ",
+        "超新星",
+        "Shirakami Fubuki",
+        "小池竜暉",
+        "FBKINGDOM \"Blessing\""
+      ],
+      "performance_count": 1,
+      "channels": [
+        "Shirakami Fubuki"
+      ]
+    },
+    {
+      "song_id": "song_01e1aac453",
+      "title_canonical": "ツギハギスタッカート",
+      "original_artist": "とあ feat. 初音ミク",
+      "aliases": [
+        "ツギハギスタッカート",
+        "とあ feat. 初音ミク",
+        "つぎはぎすたっかーと",
+        "Tsugihagi Staccato",
+        "Patchwork Staccato",
+        "拼湊的斷音",
+        "とあ",
+        "toa",
+        "初音ミク"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "hololive Indonesia"
+      ]
+    },
+    {
+      "song_id": "song_01fa37e5d4",
+      "title_canonical": "only my railgun",
+      "original_artist": "fripSide",
+      "aliases": [
+        "only my railgun",
+        "fripSide",
+        "オンリーマイレールガン",
+        "とある科学の超電磁砲",
+        "科學超電磁砲"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "Pavolia Reine"
+      ]
+    },
+    {
+      "song_id": "song_02f5de564e",
+      "title_canonical": "Cosmic Wonderful Tour!",
+      "original_artist": "hololive 5th Generation",
+      "aliases": [
+        "Cosmic Wonderful Tour!",
+        "hololive 5th Generation",
+        "コズミックワンダフルツアー",
+        "ねぽらぼ"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "hololive ホロライブ - VTuber Group"
+      ]
+    },
+    {
+      "song_id": "song_0317799de6",
+      "title_canonical": "魔女と旋律の街",
+      "original_artist": "Fty feat. 可不・東北きりたん",
+      "aliases": [
+        "魔女と旋律の街",
+        "Fty feat. 可不・東北きりたん",
+        "まじょとせんりつのまち",
+        "Majo to Senritsu no Machi",
+        "魔女與旋律之街",
+        "Fty",
+        "可不",
+        "東北きりたん"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "Shirakami Fubuki"
+      ]
+    },
+    {
+      "song_id": "song_0387521ea5",
+      "title_canonical": "Rockabye",
+      "original_artist": "Clean Bandit feat. Sean Paul & Anne-Marie",
+      "aliases": [
+        "Rockabye",
+        "Clean Bandit feat. Sean Paul & Anne-Marie",
+        "ロッカバイ",
+        "Clean Bandit",
+        "Anne-Marie",
+        "Sean Paul",
+        "スパチャラップ"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "Kiryu Coco"
       ]
     },
     {
@@ -87,6 +726,87 @@
       ]
     },
     {
+      "song_id": "song_086c815fb6",
+      "title_canonical": "Shangri-La",
+      "original_artist": "angela",
+      "aliases": [
+        "Shangri-La",
+        "angela",
+        "シャングリラ",
+        "香格里拉",
+        "蒼穹のファフナー",
+        "蒼穹之戰神"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "IRyS"
+      ]
+    },
+    {
+      "song_id": "song_08ce1ef5d3",
+      "title_canonical": "JOY",
+      "original_artist": "YUKI",
+      "aliases": [
+        "JOY",
+        "YUKI",
+        "ジョイ"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "Kiryu Coco"
+      ]
+    },
+    {
+      "song_id": "song_091e2f2e67",
+      "title_canonical": "楓",
+      "original_artist": "スピッツ",
+      "aliases": [
+        "楓",
+        "スピッツ",
+        "かえで",
+        "Kaede",
+        "Spitz"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "Koganei Niko"
+      ]
+    },
+    {
+      "song_id": "song_0a65581d56",
+      "title_canonical": "乙女よ求めよQ.E.D.",
+      "original_artist": "博衣こより",
+      "aliases": [
+        "乙女よ求めよQ.E.D.",
+        "博衣こより",
+        "おとめよもとめよきゅーいーでぃー",
+        "Otome yo Motome yo Q.E.D.",
+        "少女啊追求吧Q.E.D.",
+        "Hakui Koyori",
+        "ナナホシ管弦楽団"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "Hakui Koyori"
+      ]
+    },
+    {
+      "song_id": "song_0bcca684ac",
+      "title_canonical": "いのち",
+      "original_artist": "AZKi",
+      "aliases": [
+        "いのち",
+        "AZKi",
+        "Inochi",
+        "生命",
+        "あずき"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "Moona Hoshinova"
+      ]
+    },
+    {
       "song_id": "song_0c2f3165c8",
       "title_canonical": "ゴーゴー幽霊船",
       "original_artist": "米津玄師",
@@ -106,23 +826,272 @@
       ]
     },
     {
-      "song_id": "song_155181613d",
-      "title_canonical": "変わらないもの",
-      "original_artist": "奥華子",
+      "song_id": "song_0f813ae7f0",
+      "title_canonical": "Palette",
+      "original_artist": "常闇トワ",
       "aliases": [
-        "変わらないもの",
-        "奥華子",
-        "不變的事物",
-        "かわらないもの",
-        "Kawaranai Mono",
-        "奧華子",
-        "Hanako Oku",
-        "時をかける少女",
-        "跳躍吧!時空少女"
+        "Palette",
+        "常闇トワ",
+        "パレット",
+        "Tokoyami Towa"
       ],
       "performance_count": 1,
       "channels": [
-        "Sakamata Chloe"
+        "Moona Hoshinova"
+      ]
+    },
+    {
+      "song_id": "song_0fd88e6d4f",
+      "title_canonical": "命のユースティティア",
+      "original_artist": "Neru feat. 鏡音レン",
+      "aliases": [
+        "命のユースティティア",
+        "Neru feat. 鏡音レン",
+        "いのちのユースティティア",
+        "Inochi no Justitia",
+        "生命的朱斯蒂提亞",
+        "生命的正義女神",
+        "Neru",
+        "鏡音レン"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "Shirakami Fubuki"
+      ]
+    },
+    {
+      "song_id": "song_10424efe7d",
+      "title_canonical": "たぶん",
+      "original_artist": "YOASOBI",
+      "aliases": [
+        "たぶん",
+        "Tabun",
+        "YOASOBI",
+        "Probably",
+        "大概",
+        "或許"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "Pavolia Reine"
+      ]
+    },
+    {
+      "song_id": "song_1162085d69",
+      "title_canonical": "ドラマチック",
+      "original_artist": "YUKI",
+      "aliases": [
+        "ドラマチック",
+        "Dramatic",
+        "YUKI",
+        "戲劇性",
+        "ハチミツとクローバー",
+        "蜂蜜幸運草"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "Pavolia Reine"
+      ]
+    },
+    {
+      "song_id": "song_134c15b010",
+      "title_canonical": "もぐもぐYUMMY!",
+      "original_artist": "猫又おかゆ",
+      "aliases": [
+        "もぐもぐYUMMY!",
+        "猫又おかゆ",
+        "Mogu Mogu YUMMY!",
+        "Nekomata Okayu",
+        "ピノキオピー"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "Yukihana Lamy"
+      ]
+    },
+    {
+      "song_id": "song_1490e15541",
+      "title_canonical": "unlasting",
+      "original_artist": "LiSA",
+      "aliases": [
+        "unlasting",
+        "LiSA",
+        "アンラスティング",
+        "刀劍神域",
+        "ソードアート・オンライン",
+        "Sword Art Online"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "Ninomae Ina’nis"
+      ]
+    },
+    {
+      "song_id": "song_1605a413e1",
+      "title_canonical": "ベテルギウス",
+      "original_artist": "優里",
+      "aliases": [
+        "ベテルギウス",
+        "Betelgeuse",
+        "優里",
+        "Beterugiusu",
+        "參宿四",
+        "Yuuri"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "Ninomae Ina’nis"
+      ]
+    },
+    {
+      "song_id": "song_1717bfcf64",
+      "title_canonical": "トリノコシティ",
+      "original_artist": "40mP feat. 初音ミク",
+      "aliases": [
+        "トリノコシティ",
+        "TorinokoCity",
+        "40mP feat. 初音ミク",
+        "Torinoko City",
+        "遺落之城",
+        "40mP",
+        "初音ミク"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "Pavolia Reine"
+      ]
+    },
+    {
+      "song_id": "song_173f6cf2c1",
+      "title_canonical": "Over Drive",
+      "original_artist": "JUDY AND MARY",
+      "aliases": [
+        "Over Drive",
+        "JUDY AND MARY",
+        "オーバードライブ"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "Kiryu Coco"
+      ]
+    },
+    {
+      "song_id": "song_17503a6994",
+      "title_canonical": "Twinkle 4 You",
+      "original_artist": "hololive 5th Generation",
+      "aliases": [
+        "Twinkle 4 You",
+        "hololive 5th Generation",
+        "トゥインクルフォーユー",
+        "ねぽらぼ"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "hololive ホロライブ - VTuber Group"
+      ]
+    },
+    {
+      "song_id": "song_1773939927",
+      "title_canonical": "ダーリンダンス",
+      "original_artist": "かいりきベア feat. 初音ミク",
+      "aliases": [
+        "ダーリンダンス",
+        "かいりきベア feat. 初音ミク",
+        "だーりんだんす",
+        "Darling Dance",
+        "親愛的舞步",
+        "かいりきベア",
+        "Kairiki Bear",
+        "初音ミク"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "Murasaki Shion"
+      ]
+    },
+    {
+      "song_id": "song_18e131f541",
+      "title_canonical": "カガリビト",
+      "original_artist": "millstones feat. 初音ミク",
+      "aliases": [
+        "カガリビト",
+        "millstones feat. 初音ミク",
+        "かがりびと",
+        "Kagaribito",
+        "篝火人",
+        "millstones",
+        "初音ミク"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "Shirakami Fubuki"
+      ]
+    },
+    {
+      "song_id": "song_19eceb1ad4",
+      "title_canonical": "GHOST",
+      "original_artist": "星街すいせい",
+      "aliases": [
+        "GHOST",
+        "星街すいせい",
+        "ゴースト",
+        "Hoshimachi Suisei"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "Moona Hoshinova"
+      ]
+    },
+    {
+      "song_id": "song_1aa47a8f60",
+      "title_canonical": "Our Bright Parade",
+      "original_artist": "hololive IDOL PROJECT",
+      "aliases": [
+        "Our Bright Parade",
+        "hololive IDOL PROJECT",
+        "アワーブライトパレード",
+        "hololive 4th fes. 主題曲",
+        "ホロライブ"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "Yukihana Lamy"
+      ]
+    },
+    {
+      "song_id": "song_1cb5a53f25",
+      "title_canonical": "夢見る少女じゃいられない",
+      "original_artist": "相川七瀬",
+      "aliases": [
+        "夢見る少女じゃいられない",
+        "相川七瀬",
+        "ゆめみるしょうじょじゃいられない",
+        "Yumemiru Shoujo ja Irarenai",
+        "無法再當作夢的少女",
+        "Nanase Aikawa"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "Koganei Niko"
+      ]
+    },
+    {
+      "song_id": "song_1e3f4529cc",
+      "title_canonical": "ゆずれない願い",
+      "original_artist": "田村直美",
+      "aliases": [
+        "ゆずれない願い",
+        "田村直美",
+        "譲れない願い",
+        "ゆずれないねがい",
+        "Yuzurenai Negai",
+        "無法割捨的祈願",
+        "魔法騎士レイアース",
+        "魔法騎士雷阿斯"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "Hakui Koyori"
       ]
     },
     {
@@ -144,6 +1113,221 @@
       ]
     },
     {
+      "song_id": "song_1ff77e2730",
+      "title_canonical": "好き！雪！本気マジック",
+      "original_artist": "Mitchie M feat. 初音ミク",
+      "aliases": [
+        "好き!雪!本気マジック",
+        "Mitchie M feat. 初音ミク",
+        "すき!ゆき!まじマジック",
+        "Suki! Yuki! Maji Magic",
+        "喜歡!雪!真實魔法",
+        "SNOW MIKU 2014"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "Sakura Miko"
+      ]
+    },
+    {
+      "song_id": "song_2041dddb22",
+      "title_canonical": "clumsy trick",
+      "original_artist": "姫崎莉波 (CV. 薄井友里)",
+      "aliases": [
+        "clumsy trick",
+        "姫崎莉波 (CV. 薄井友里)",
+        "クラムジートリック",
+        "姫崎莉波",
+        "学園アイドルマスター",
+        "学マス",
+        "學園偶像大師"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "Sakura Miko"
+      ]
+    },
+    {
+      "song_id": "song_207a714c65",
+      "title_canonical": "NEXT COLOR PLANET",
+      "original_artist": "星街すいせい",
+      "aliases": [
+        "NEXT COLOR PLANET",
+        "星街すいせい",
+        "ネクストカラープラネット",
+        "Hoshimachi Suisei",
+        "星街彗星"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "Pavolia Reine"
+      ]
+    },
+    {
+      "song_id": "song_2192d7611c",
+      "title_canonical": "BLUE CLAPPER",
+      "original_artist": "hololive IDOL PROJECT",
+      "aliases": [
+        "BLUE CLAPPER",
+        "hololive IDOL PROJECT",
+        "ブルークラッパー",
+        "ねぽらぼ",
+        "hololive 5th Generation",
+        "PandaBoY"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "hololive ホロライブ - VTuber Group"
+      ]
+    },
+    {
+      "song_id": "song_235040794f",
+      "title_canonical": "常夜リペイント",
+      "original_artist": "秘密結社holoX",
+      "aliases": [
+        "常夜リペイント",
+        "秘密結社holoX",
+        "じょうやリペイント",
+        "Jouya Repaint",
+        "常夜重繪",
+        "holoX"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "Moona Hoshinova"
+      ]
+    },
+    {
+      "song_id": "song_2367c6bf2b",
+      "title_canonical": "サムライハート (Some Like It Hot!!)",
+      "original_artist": "SPYAIR",
+      "aliases": [
+        "サムライハート (Some Like It Hot!!)",
+        "Samurai Heart",
+        "SPYAIR",
+        "サムライハート",
+        "Some Like It Hot!!",
+        "武士之心",
+        "銀魂",
+        "Gintama"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "Pavolia Reine"
+      ]
+    },
+    {
+      "song_id": "song_23f1847084",
+      "title_canonical": "ドキッ! こういうのが恋なの?",
+      "original_artist": "えり～な (キャナァーリ倶楽部)",
+      "aliases": [
+        "ドキッ! こういうのが恋なの?",
+        "ドキッ!こういうのが恋なの?",
+        "えり~な (キャナァーリ倶楽部)",
+        "どきっこういうのがこいなの",
+        "Doki! Kouiu no ga Koi nano?",
+        "リズム天国",
+        "節奏天國",
+        "えり~な",
+        "キャナァーリ倶楽部"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "hololive ホロライブ - VTuber Group"
+      ]
+    },
+    {
+      "song_id": "song_24a32c76f2",
+      "title_canonical": "キメマスター！",
+      "original_artist": "バンドじゃないもん！",
+      "aliases": [
+        "キメマスター!",
+        "バンドじゃないもん!",
+        "きめますたー",
+        "Kime Master!",
+        "BAND JA NAIMON!",
+        "Q-MHz"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "hololive ホロライブ - VTuber Group"
+      ]
+    },
+    {
+      "song_id": "song_25c6c49a8c",
+      "title_canonical": "ドライフラワー",
+      "original_artist": "優里",
+      "aliases": [
+        "ドライフラワー",
+        "Dry Flower",
+        "優里",
+        "Dried Flower",
+        "Dorai Furawaa",
+        "乾燥花",
+        "Yuuri"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "Ninomae Ina’nis"
+      ]
+    },
+    {
+      "song_id": "song_25f4a7265e",
+      "title_canonical": "明日の私に幸あれ",
+      "original_artist": "ナナヲアカリ",
+      "aliases": [
+        "明日の私に幸あれ",
+        "ナナヲアカリ",
+        "あしたのわたしにさちあれ",
+        "Ashita no Watashi ni Sachi Are",
+        "願明日的我幸福",
+        "Nanawo Akari"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "Sakura Miko"
+      ]
+    },
+    {
+      "song_id": "song_26d0fad637",
+      "title_canonical": "嗚呼、素晴らしきニャン生",
+      "original_artist": "Nem feat. GUMI・鏡音レン",
+      "aliases": [
+        "嗚呼、素晴らしきニャン生",
+        "Nem feat. GUMI・鏡音レン",
+        "嗚呼素晴らしきニャン生",
+        "ああ、すばらしきにゃんせい",
+        "Ah, It's a Wonderful Cat Life",
+        "Aa, Subarashiki Nyansei",
+        "啊啊,美好的喵生",
+        "Nem",
+        "GUMI",
+        "鏡音レン"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "hololive Indonesia"
+      ]
+    },
+    {
+      "song_id": "song_276c6f640f",
+      "title_canonical": "三日月",
+      "original_artist": "絢香",
+      "aliases": [
+        "三日月",
+        "絢香",
+        "みかづき",
+        "Mikazuki",
+        "新月",
+        "弦月",
+        "Ayaka"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "Koganei Niko"
+      ]
+    },
+    {
       "song_id": "song_27c44d1399",
       "title_canonical": "モニタリング",
       "original_artist": "DECO*27",
@@ -158,6 +1342,60 @@
       "performance_count": 1,
       "channels": [
         "Mizumiya Su"
+      ]
+    },
+    {
+      "song_id": "song_28245f725a",
+      "title_canonical": "YELL",
+      "original_artist": "いきものがかり",
+      "aliases": [
+        "YELL",
+        "いきものがかり",
+        "エール",
+        "えーる",
+        "生物股長",
+        "Ikimonogakari"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "Hakui Koyori"
+      ]
+    },
+    {
+      "song_id": "song_2b5dc0c225",
+      "title_canonical": "アンバランス",
+      "original_artist": "博衣こより",
+      "aliases": [
+        "アンバランス",
+        "博衣こより",
+        "あんばらんす",
+        "Unbalance",
+        "不平衡",
+        "Hakui Koyori",
+        "重永亮介"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "Hakui Koyori"
+      ]
+    },
+    {
+      "song_id": "song_2c4da3a778",
+      "title_canonical": "Don't say \"lazy\"",
+      "original_artist": "桜高軽音部",
+      "aliases": [
+        "Don't say \"lazy\"",
+        "桜高軽音部",
+        "Don't say lazy",
+        "ドントセイレイジー",
+        "放課後ティータイム",
+        "けいおん!",
+        "K-ON!",
+        "輕音少女"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "Ayunda Risu"
       ]
     },
     {
@@ -180,20 +1418,145 @@
       ]
     },
     {
-      "song_id": "song_33255cfb0a",
-      "title_canonical": "オトナブルー",
-      "original_artist": "新しい学校のリーダーズ",
+      "song_id": "song_2fb6d0372d",
+      "title_canonical": "マイネームイズエリート☆",
+      "original_artist": "さくらみこ",
       "aliases": [
-        "オトナブルー",
-        "新しい学校のリーダーズ",
-        "大人藍",
-        "おとなぶるー",
-        "OTONABLUE",
-        "ATARASHII GAKKO!"
+        "マイネームイズエリート☆",
+        "さくらみこ",
+        "My Name Is Elite☆",
+        "Sakura Miko",
+        "キノシタ"
       ],
       "performance_count": 1,
       "channels": [
-        "Mizumiya Su"
+        "Yukihana Lamy"
+      ]
+    },
+    {
+      "song_id": "song_30fcce08ce",
+      "title_canonical": "I'm Your Treasure Box *あなたは マリンせんちょうを たからばこから みつけた。",
+      "original_artist": "宝鐘マリン",
+      "aliases": [
+        "I'm Your Treasure Box *あなたは マリンせんちょうを たからばこから みつけた。",
+        "宝鐘マリン",
+        "I'm Your Treasure Box",
+        "マリ箱",
+        "マリン箱",
+        "Houshou Marine"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "Yukihana Lamy"
+      ]
+    },
+    {
+      "song_id": "song_311ab49337",
+      "title_canonical": "あなたに逢いたくて〜Missing You〜",
+      "original_artist": "松田聖子",
+      "aliases": [
+        "あなたに逢いたくて〜Missing You〜",
+        "松田聖子",
+        "あなたに逢いたくて",
+        "Anata ni Aitakute ~Missing You~",
+        "好想見你",
+        "Seiko Matsuda"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "Koganei Niko"
+      ]
+    },
+    {
+      "song_id": "song_3220631da0",
+      "title_canonical": "GLAMOROUS SKY",
+      "original_artist": "NANA starring MIKA NAKASHIMA",
+      "aliases": [
+        "GLAMOROUS SKY",
+        "NANA starring MIKA NAKASHIMA",
+        "グラマラススカイ",
+        "中島美嘉",
+        "Mika Nakashima",
+        "NANA",
+        "魅惑天空"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "AZKi"
+      ]
+    },
+    {
+      "song_id": "song_32ef11b443",
+      "title_canonical": "プロローグ",
+      "original_artist": "Uru",
+      "aliases": [
+        "プロローグ",
+        "Uru",
+        "Prologue",
+        "序幕",
+        "中学聖日記",
+        "中學聖日記"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "Koganei Niko"
+      ]
+    },
+    {
+      "song_id": "song_356633fbed",
+      "title_canonical": "君をのせて",
+      "original_artist": "井上あずみ",
+      "aliases": [
+        "君をのせて",
+        "きみをのせて",
+        "井上あずみ",
+        "Kimi wo Nosete",
+        "Carrying You",
+        "伴隨著你",
+        "載著你",
+        "Azumi Inoue",
+        "天空の城ラピュタ",
+        "天空之城",
+        "久石譲"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "Aki Rosenthal"
+      ]
+    },
+    {
+      "song_id": "song_362e12ea42",
+      "title_canonical": "不可視",
+      "original_artist": "常闇トワ",
+      "aliases": [
+        "不可視",
+        "常闇トワ",
+        "ふかし",
+        "Fukashi",
+        "Invisible",
+        "Tokoyami Towa"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "Tokoyami Towa"
+      ]
+    },
+    {
+      "song_id": "song_36a8ff32ae",
+      "title_canonical": "かくしん的☆めたまるふぉ〜ぜっ!",
+      "original_artist": "土間うまる (CV: 田中あいみ)",
+      "aliases": [
+        "かくしん的☆めたまるふぉ〜ぜっ!",
+        "土間うまる (CV: 田中あいみ)",
+        "かくしん的☆めたまるふぉ~ぜっ!",
+        "Kakushinteki Metamaruphose!",
+        "干物妹!うまるちゃん",
+        "我家有個魚乾妹",
+        "土間うまる"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "Yukihana Lamy"
       ]
     },
     {
@@ -216,6 +1579,74 @@
       ]
     },
     {
+      "song_id": "song_37504c756c",
+      "title_canonical": "Rolling star",
+      "original_artist": "YUI",
+      "aliases": [
+        "Rolling star",
+        "YUI",
+        "ローリングスター",
+        "BLEACH",
+        "死神"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "Pavolia Reine"
+      ]
+    },
+    {
+      "song_id": "song_37aaa935f1",
+      "title_canonical": "月のワルツ",
+      "original_artist": "諫山実生",
+      "aliases": [
+        "月のワルツ",
+        "諫山実生",
+        "つきのわるつ",
+        "Tsuki no Waltz",
+        "Moon Waltz",
+        "月之華爾滋",
+        "Mio Isayama",
+        "NHK みんなのうた"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "Aki Rosenthal"
+      ]
+    },
+    {
+      "song_id": "song_38fc7f725a",
+      "title_canonical": "SPARKS",
+      "original_artist": "Takanashi Kiara",
+      "aliases": [
+        "SPARKS",
+        "Takanashi Kiara",
+        "スパークス",
+        "小鳥遊キアラ"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "Pavolia Reine"
+      ]
+    },
+    {
+      "song_id": "song_3988f2361b",
+      "title_canonical": "God knows...",
+      "original_artist": "涼宮ハルヒ (CV.平野綾)",
+      "aliases": [
+        "God knows...",
+        "涼宮ハルヒ (CV.平野綾)",
+        "ゴッドノウズ",
+        "涼宮ハルヒ",
+        "平野綾",
+        "涼宮ハルヒの憂鬱",
+        "涼宮春日的憂鬱"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "Koganei Niko"
+      ]
+    },
+    {
       "song_id": "song_39e7dd20ee",
       "title_canonical": "二息歩行",
       "original_artist": "DECO*27",
@@ -234,22 +1665,73 @@
       ]
     },
     {
-      "song_id": "song_409dc868a5",
-      "title_canonical": "トウキョウ・シャンディ・ランデヴ",
-      "original_artist": "MAISONdes feat. 花譜, ツミキ",
+      "song_id": "song_3d02460469",
+      "title_canonical": "ヴァンパイア",
+      "original_artist": "DECO*27 feat. 初音ミク",
       "aliases": [
-        "トウキョウ・シャンディ・ランデヴ",
-        "MAISONdes feat. 花譜, ツミキ",
-        "東京香迪幽會",
-        "トウキョウシャンディランデヴ",
-        "とうきょうしゃんでぃらんでゔ",
-        "Tokyo Shandy Rendez-vous",
-        "福星小子",
-        "うる星やつら"
+        "ヴァンパイア",
+        "Vampire",
+        "DECO*27 feat. 初音ミク",
+        "吸血鬼",
+        "DECO*27",
+        "初音ミク"
       ],
       "performance_count": 1,
       "channels": [
-        "Mizumiya Su"
+        "Pavolia Reine"
+      ]
+    },
+    {
+      "song_id": "song_3efa0a1d1b",
+      "title_canonical": "福音",
+      "original_artist": "wotaku feat. 初音ミク",
+      "aliases": [
+        "福音",
+        "wotaku feat. 初音ミク",
+        "ふくいん",
+        "Fukuin",
+        "Gospel",
+        "wotaku",
+        "初音ミク"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "Shirakami Fubuki"
+      ]
+    },
+    {
+      "song_id": "song_3f38543cd1",
+      "title_canonical": "Driver's High",
+      "original_artist": "L'Arc〜en〜Ciel",
+      "aliases": [
+        "Driver's High",
+        "L'Arc〜en〜Ciel",
+        "ドライバーズ・ハイ",
+        "L'Arc-en-Ciel",
+        "GTO主題曲"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "Kiryu Coco"
+      ]
+    },
+    {
+      "song_id": "song_3f51625011",
+      "title_canonical": "クリスマス・イブ",
+      "original_artist": "山下達郎",
+      "aliases": [
+        "クリスマス・イブ",
+        "山下達郎",
+        "クリスマスイブ",
+        "Christmas Eve",
+        "Kurisumasu Ibu",
+        "聖誕夜",
+        "平安夜",
+        "Tatsuro Yamashita"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "Rindo Chihaya"
       ]
     },
     {
@@ -266,6 +1748,40 @@
       "performance_count": 1,
       "channels": [
         "Mizumiya Su"
+      ]
+    },
+    {
+      "song_id": "song_422039025a",
+      "title_canonical": "咲かせや咲かせ",
+      "original_artist": "EGOIST",
+      "aliases": [
+        "咲かせや咲かせ",
+        "EGOIST",
+        "さかせやさかせ",
+        "Sakase ya Sakase",
+        "綻放吧綻放吧",
+        "甲鐵城的卡巴內里",
+        "甲鉄城のカバネリ"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "Ninomae Ina’nis"
+      ]
+    },
+    {
+      "song_id": "song_4587c9ea55",
+      "title_canonical": "ALiCE&u",
+      "original_artist": "Ayunda Risu",
+      "aliases": [
+        "ALiCE&u",
+        "Ayunda Risu",
+        "Alice and You",
+        "アリスアンドユー",
+        "アユンダ・リス"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "Moona Hoshinova"
       ]
     },
     {
@@ -287,21 +1803,302 @@
       ]
     },
     {
-      "song_id": "song_561cfeab3f",
-      "title_canonical": "アイドル",
-      "original_artist": "YOASOBI",
+      "song_id": "song_46c590aba7",
+      "title_canonical": "Wherever you are",
+      "original_artist": "ONE OK ROCK",
       "aliases": [
-        "アイドル",
-        "YOASOBI",
-        "偶像",
-        "あいどる",
-        "Idol",
-        "【我推的孩子】",
-        "【推しの子】"
+        "Wherever you are",
+        "ONE OK ROCK",
+        "ウェアエバーユーアー",
+        "無論你在哪裡",
+        "ワンオクロック",
+        "ワンオク"
       ],
       "performance_count": 1,
       "channels": [
-        "Mizumiya Su"
+        "Murasaki Shion"
+      ]
+    },
+    {
+      "song_id": "song_47f96f4bd5",
+      "title_canonical": "ふがいないや",
+      "original_artist": "YUKI",
+      "aliases": [
+        "ふがいないや",
+        "Fugainaiya",
+        "YUKI",
+        "真沒出息",
+        "ハチミツとクローバー",
+        "蜂蜜幸運草"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "Pavolia Reine"
+      ]
+    },
+    {
+      "song_id": "song_48050c149b",
+      "title_canonical": "君の知らない物語",
+      "original_artist": "supercell",
+      "aliases": [
+        "君の知らない物語",
+        "Kimi no Shiranai Monogatari",
+        "supercell",
+        "きみのしらないものがたり",
+        "你不知道的故事",
+        "化物語",
+        "Bakemonogatari"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "Pavolia Reine"
+      ]
+    },
+    {
+      "song_id": "song_4963870abc",
+      "title_canonical": "Hyper Jumpin'",
+      "original_artist": "hololive 5th Generation",
+      "aliases": [
+        "Hyper Jumpin'",
+        "hololive 5th Generation",
+        "ハイパージャンピン",
+        "ねぽらぼ"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "hololive ホロライブ - VTuber Group"
+      ]
+    },
+    {
+      "song_id": "song_49cac6b054",
+      "title_canonical": "すてきなホリデイ",
+      "original_artist": "竹内まりや",
+      "aliases": [
+        "すてきなホリデイ",
+        "竹内まりや",
+        "Suteki na Holiday",
+        "美好的假期",
+        "Mariya Takeuchi"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "Sakura Miko"
+      ]
+    },
+    {
+      "song_id": "song_4b5fa7bbec",
+      "title_canonical": "初音ミクの消失",
+      "original_artist": "cosMo@暴走P feat. 初音ミク",
+      "aliases": [
+        "初音ミクの消失",
+        "初音ミクの消失 / cosMo@暴走P feat. 初音ミク",
+        "cosMo@暴走P feat. 初音ミク",
+        "はつねミクのしょうしつ",
+        "Hatsune Miku no Shoushitsu",
+        "The Disappearance of Hatsune Miku",
+        "初音未來的消失",
+        "cosMo@暴走P",
+        "初音ミク"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "Amane Kanata"
+      ]
+    },
+    {
+      "song_id": "song_4c345fdfb5",
+      "title_canonical": "Secret Garden",
+      "original_artist": "hololive 1st Generation",
+      "aliases": [
+        "Secret Garden",
+        "hololive 1st Generation",
+        "シークレットガーデン",
+        "秘密花園",
+        "ホロライブ1期生",
+        "宮崎まゆ"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "Shirakami Fubuki"
+      ]
+    },
+    {
+      "song_id": "song_4dc526b546",
+      "title_canonical": "紅蓮華",
+      "original_artist": "LiSA",
+      "aliases": [
+        "紅蓮華",
+        "Gurenge",
+        "LiSA",
+        "ぐれんげ",
+        "鬼滅の刃",
+        "鬼滅之刃"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "Pavolia Reine"
+      ]
+    },
+    {
+      "song_id": "song_4f2a318432",
+      "title_canonical": "マーシャル・マキシマイザー",
+      "original_artist": "柊マグネタイト feat. 可不",
+      "aliases": [
+        "マーシャル・マキシマイザー",
+        "柊マグネタイト feat. 可不",
+        "マーシャルマキシマイザー",
+        "Marshall Maximizer",
+        "馬歇爾最大化",
+        "柊マグネタイト",
+        "Hiiragi Magnetite",
+        "可不",
+        "KAFU"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "hololive Indonesia"
+      ]
+    },
+    {
+      "song_id": "song_4f577b5395",
+      "title_canonical": "打上花火",
+      "original_artist": "DAOKO × 米津玄師",
+      "aliases": [
+        "打上花火",
+        "DAOKO × 米津玄師",
+        "うちあげはなび",
+        "Uchiage Hanabi",
+        "Fireworks",
+        "高空煙火",
+        "煙花",
+        "DAOKO",
+        "米津玄師",
+        "Kenshi Yonezu"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "AZKi"
+      ]
+    },
+    {
+      "song_id": "song_4f58dc15cf",
+      "title_canonical": "me me she",
+      "original_artist": "RADWIMPS",
+      "aliases": [
+        "me me she",
+        "RADWIMPS",
+        "メメシィ",
+        "女々しい",
+        "ラッドウィンプス"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "Ninomae Ina’nis"
+      ]
+    },
+    {
+      "song_id": "song_517e682226",
+      "title_canonical": "モニタリング",
+      "original_artist": "DECO*27 feat. 初音ミク",
+      "aliases": [
+        "モニタリング",
+        "DECO*27 feat. 初音ミク",
+        "Monitoring",
+        "監控",
+        "DECO*27",
+        "初音ミク"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "Sakura Miko"
+      ]
+    },
+    {
+      "song_id": "song_524c0a1cbd",
+      "title_canonical": "月のしずく",
+      "original_artist": "RUI",
+      "aliases": [
+        "月のしずく",
+        "RUI",
+        "Tsuki no Shizuku",
+        "月之水滴",
+        "柴咲コウ",
+        "Kou Shibasaki"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "Kiryu Coco"
+      ]
+    },
+    {
+      "song_id": "song_53587d945e",
+      "title_canonical": "U",
+      "original_artist": "millennium parade × Belle",
+      "aliases": [
+        "U",
+        "millennium parade × Belle",
+        "millennium parade",
+        "Belle",
+        "中村佳穂",
+        "龍與雀斑公主",
+        "竜とそばかすの姫"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "Ninomae Ina’nis"
+      ]
+    },
+    {
+      "song_id": "song_53aee4a75d",
+      "title_canonical": "吉原ラメント",
+      "original_artist": "亜沙 feat. 重音テト",
+      "aliases": [
+        "吉原ラメント",
+        "亜沙 feat. 重音テト",
+        "よしわららめんと",
+        "Yoshiwara Lament",
+        "吉原哀歌",
+        "亜沙",
+        "Asa",
+        "重音テト"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "Koganei Niko"
+      ]
+    },
+    {
+      "song_id": "song_55e5456aba",
+      "title_canonical": "キラメキライダー☆",
+      "original_artist": "hololive IDOL PROJECT",
+      "aliases": [
+        "キラメキライダー☆",
+        "hololive IDOL PROJECT",
+        "キラメキライダー",
+        "Kirameki Rider☆",
+        "Kirameki Rider",
+        "閃耀騎士☆",
+        "ホロライブ"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "AZKi"
+      ]
+    },
+    {
+      "song_id": "song_563b649c6c",
+      "title_canonical": "SM4SH IT UP",
+      "original_artist": "常闇トワ",
+      "aliases": [
+        "SM4SH IT UP",
+        "常闇トワ",
+        "SMASH IT UP",
+        "スマッシュイットアップ",
+        "Tokoyami Towa"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "Tokoyami Towa"
       ]
     },
     {
@@ -320,6 +2117,135 @@
       "performance_count": 1,
       "channels": [
         "Tsunomaki Watame"
+      ]
+    },
+    {
+      "song_id": "song_56971f5c81",
+      "title_canonical": "ヒトリノ夜",
+      "original_artist": "ポルノグラフィティ",
+      "aliases": [
+        "ヒトリノ夜",
+        "hitori no yoru",
+        "ポルノグラフィティ",
+        "ひとりのよる",
+        "獨自一人的夜晚",
+        "Porno Graffitti",
+        "色情塗鴉",
+        "GTO",
+        "麻辣教師GTO"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "Pavolia Reine"
+      ]
+    },
+    {
+      "song_id": "song_56b937b1b8",
+      "title_canonical": "ダイヤモンド クレバス",
+      "original_artist": "シェリル・ノーム starring May'n",
+      "aliases": [
+        "ダイヤモンド クレバス",
+        "シェリル・ノーム starring May'n",
+        "ダイヤモンドクレバス",
+        "だいやもんどくればす",
+        "Diamond Crevasse",
+        "鑽石裂痕",
+        "May'n",
+        "マクロスF",
+        "超時空要塞 Frontier",
+        "菅野よう子"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "Aki Rosenthal"
+      ]
+    },
+    {
+      "song_id": "song_56c7ded09e",
+      "title_canonical": "ハイド・アンド・シーク",
+      "original_artist": "19 -iku- feat. 初音ミク",
+      "aliases": [
+        "ハイド・アンド・シーク",
+        "19 -iku- feat. 初音ミク",
+        "ハイドアンドシーク",
+        "Hide and Seek",
+        "捉迷藏",
+        "19 -iku-",
+        "19's Sound Factory",
+        "初音ミク"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "Koganei Niko"
+      ]
+    },
+    {
+      "song_id": "song_5c5d050f7e",
+      "title_canonical": "はなまるぴっぴはよいこだけ",
+      "original_artist": "A応P",
+      "aliases": [
+        "はなまるぴっぴはよいこだけ",
+        "hanamari pippi wa yoiko dake",
+        "A応P",
+        "Hanamaru Pippi wa Yoiko dake",
+        "おそ松さん",
+        "阿松"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "Pavolia Reine"
+      ]
+    },
+    {
+      "song_id": "song_5e286b0635",
+      "title_canonical": "Ai no Chiisana Uta",
+      "original_artist": "Moona Hoshinova",
+      "aliases": [
+        "Ai no Chiisana Uta",
+        "Moona Hoshinova",
+        "愛の小さな歌",
+        "あいのちいさなうた",
+        "愛的小小之歌",
+        "ムーナ・ホシノヴァ"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "Moona Hoshinova"
+      ]
+    },
+    {
+      "song_id": "song_5e51aaea54",
+      "title_canonical": "最強女神†ウーサペコラ",
+      "original_artist": "兎田ぺこら",
+      "aliases": [
+        "最強女神†ウーサペコラ",
+        "兎田ぺこら",
+        "さいきょうめがみうーさぺこら",
+        "Saikyou Megami Usa Pekora",
+        "最強女神兔田佩克拉",
+        "Usada Pekora"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "Hakui Koyori"
+      ]
+    },
+    {
+      "song_id": "song_60a2b6fb87",
+      "title_canonical": "Suspect",
+      "original_artist": "hololive IDOL PROJECT",
+      "aliases": [
+        "Suspect",
+        "hololive IDOL PROJECT",
+        "サスペクト",
+        "ロボ子さん",
+        "アキ・ローゼンタール",
+        "百鬼あやめ",
+        "Floral Circlet"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "AZKi"
       ]
     },
     {
@@ -365,6 +2291,61 @@
       ]
     },
     {
+      "song_id": "song_635c4a10c3",
+      "title_canonical": "Connect the World",
+      "original_artist": "hololive English",
+      "aliases": [
+        "Connect the World",
+        "hololive English",
+        "コネクト・ザ・ワールド",
+        "hololive EN 1st Concert"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "Mori Calliope"
+      ]
+    },
+    {
+      "song_id": "song_639fc6db12",
+      "title_canonical": "ハッピーシンセサイザ",
+      "original_artist": "EasyPop feat. 巡音ルカ & GUMI",
+      "aliases": [
+        "ハッピーシンセサイザ",
+        "EasyPop feat. 巡音ルカ & GUMI",
+        "Happy Synthesizer",
+        "ハピシン",
+        "快樂合成器",
+        "EasyPop",
+        "巡音ルカ",
+        "GUMI"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "Ayunda Risu"
+      ]
+    },
+    {
+      "song_id": "song_67fc0e8e5b",
+      "title_canonical": "歌よ",
+      "original_artist": "Belle (中村佳穂)",
+      "aliases": [
+        "歌よ",
+        "Belle (中村佳穂)",
+        "うたよ",
+        "Uta yo",
+        "Gales of Song",
+        "歌啊",
+        "Belle",
+        "中村佳穂",
+        "竜とそばかすの姫",
+        "龍與雀斑公主"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "Koganei Niko"
+      ]
+    },
+    {
       "song_id": "song_68269379c2",
       "title_canonical": "アイネクライネ",
       "original_artist": "米津玄師",
@@ -380,6 +2361,39 @@
       "performance_count": 1,
       "channels": [
         "Nekomata Okayu"
+      ]
+    },
+    {
+      "song_id": "song_6906d89dfb",
+      "title_canonical": "神様のヒマ潰し",
+      "original_artist": "GO!GO!7188",
+      "aliases": [
+        "神様のヒマ潰し",
+        "GO!GO!7188",
+        "かみさまのひまつぶし",
+        "Kamisama no Himatsubushi",
+        "神明的消遣"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "hololive ホロライブ - VTuber Group"
+      ]
+    },
+    {
+      "song_id": "song_6a3e4b47b1",
+      "title_canonical": "ミュージック・アワー",
+      "original_artist": "ポルノグラフィティ",
+      "aliases": [
+        "ミュージック・アワー",
+        "MUSIC HOUR",
+        "ポルノグラフィティ",
+        "ミュージックアワー",
+        "Porno Graffitti",
+        "色情塗鴉"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "Pavolia Reine"
       ]
     },
     {
@@ -401,6 +2415,38 @@
       ]
     },
     {
+      "song_id": "song_6b0433c4b8",
+      "title_canonical": "歌鳥風月",
+      "original_artist": "Aimer",
+      "aliases": [
+        "歌鳥風月",
+        "Aimer",
+        "かちょうふうげつ",
+        "Kachou Fuugetsu",
+        "花鳥風月"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "Koganei Niko"
+      ]
+    },
+    {
+      "song_id": "song_6b2cc2ea95",
+      "title_canonical": "人生リセットボタンぽちーw",
+      "original_artist": "沙花叉クロヱ",
+      "aliases": [
+        "人生リセットボタンぽちーw",
+        "沙花叉クロヱ",
+        "Jinsei Reset Button Pochi-w",
+        "人生重置按鈕按下去w",
+        "Sakamata Chloe"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "Yukihana Lamy"
+      ]
+    },
+    {
       "song_id": "song_6c01255c9d",
       "title_canonical": "乙女解剖",
       "original_artist": "DECO*27",
@@ -416,6 +2462,61 @@
       "performance_count": 1,
       "channels": [
         "Tsunomaki Watame"
+      ]
+    },
+    {
+      "song_id": "song_6c157ea140",
+      "title_canonical": "未だ、青い",
+      "original_artist": "湊あくあ",
+      "aliases": [
+        "未だ、青い",
+        "湊あくあ",
+        "まだ、あおい",
+        "Mada, Aoi",
+        "Still Blue",
+        "Minato Aqua",
+        "じん"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "Yukihana Lamy"
+      ]
+    },
+    {
+      "song_id": "song_6e072daf05",
+      "title_canonical": "くじら12号",
+      "original_artist": "JUDY AND MARY",
+      "aliases": [
+        "くじら12号",
+        "JUDY AND MARY",
+        "Kujira 12-gou",
+        "Kujira Juunigou",
+        "鯨魚12號"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "Kiryu Coco"
+      ]
+    },
+    {
+      "song_id": "song_709f2cdbd4",
+      "title_canonical": "プラチナ",
+      "original_artist": "坂本真綾",
+      "aliases": [
+        "プラチナ",
+        "坂本真綾",
+        "ぷらちな",
+        "Platinum",
+        "Purachina",
+        "白金",
+        "Maaya Sakamoto",
+        "カードキャプターさくら",
+        "庫洛魔法使",
+        "菅野よう子"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "Aki Rosenthal"
       ]
     },
     {
@@ -455,6 +2556,60 @@
       ]
     },
     {
+      "song_id": "song_72b330b2af",
+      "title_canonical": "クラブ＝マジェスティ",
+      "original_artist": "nyanyannya feat. 鏡音レン",
+      "aliases": [
+        "クラブ=マジェスティ",
+        "nyanyannya feat. 鏡音レン",
+        "Club=Majesty",
+        "Club Majesty",
+        "nyanyannya",
+        "大天才P",
+        "鏡音レン",
+        "鉛姫シリーズ"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "Shirakami Fubuki"
+      ]
+    },
+    {
+      "song_id": "song_72bbc024fe",
+      "title_canonical": "アイロニ",
+      "original_artist": "すこっぷ",
+      "aliases": [
+        "アイロニ",
+        "すこっぷ",
+        "Irony",
+        "反諷",
+        "諷刺",
+        "Scop",
+        "初音ミク"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "IRyS"
+      ]
+    },
+    {
+      "song_id": "song_7373eedc4f",
+      "title_canonical": "ギブス",
+      "original_artist": "椎名林檎",
+      "aliases": [
+        "ギブス",
+        "椎名林檎",
+        "Gips",
+        "Gibusu",
+        "石膏",
+        "Sheena Ringo"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "Koganei Niko"
+      ]
+    },
+    {
       "song_id": "song_73bb275bf7",
       "title_canonical": "黒毛和牛上塩タン焼680円",
       "original_artist": "大塚愛",
@@ -475,6 +2630,79 @@
       ]
     },
     {
+      "song_id": "song_743c8e877b",
+      "title_canonical": "ガーネット",
+      "original_artist": "奥華子",
+      "aliases": [
+        "ガーネット",
+        "奥華子",
+        "Garnet",
+        "石榴石",
+        "Oku Hanako",
+        "時をかける少女",
+        "跳躍吧!時空少女"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "Koganei Niko"
+      ]
+    },
+    {
+      "song_id": "song_7683859650",
+      "title_canonical": "いけないボーダーライン",
+      "original_artist": "ワルキューレ",
+      "aliases": [
+        "いけないボーダーライン",
+        "ワルキューレ",
+        "Ikenai Borderline",
+        "禁忌的邊界線",
+        "ギリギリ愛",
+        "Walküre",
+        "マクロスΔ",
+        "超時空要塞Δ"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "AZKi"
+      ]
+    },
+    {
+      "song_id": "song_78ac3a827f",
+      "title_canonical": "気分上々↑↑",
+      "original_artist": "mihimaru GT",
+      "aliases": [
+        "気分上々↑↑",
+        "mihimaru GT",
+        "気分上々",
+        "きぶんじょうじょう",
+        "Kibun Joujou↑↑",
+        "Kibun Jojo",
+        "心情HIGH翻天",
+        "大和美姬丸"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "hololive Indonesia"
+      ]
+    },
+    {
+      "song_id": "song_7947ed93e2",
+      "title_canonical": "怪物",
+      "original_artist": "YOASOBI",
+      "aliases": [
+        "怪物",
+        "Kaibutsu",
+        "YOASOBI",
+        "かいぶつ",
+        "Monster",
+        "BEASTARS"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "Pavolia Reine"
+      ]
+    },
+    {
       "song_id": "song_79e7f1c82f",
       "title_canonical": "踊",
       "original_artist": "Ado",
@@ -491,22 +2719,94 @@
       ]
     },
     {
-      "song_id": "song_7c72d765e9",
-      "title_canonical": "シャルル",
-      "original_artist": "バルーン",
+      "song_id": "song_7c3411ad96",
+      "title_canonical": "乙女解剖",
+      "original_artist": "DECO*27 feat. 初音ミク",
       "aliases": [
-        "シャルル",
-        "バルーン",
-        "しゃるる",
-        "Charles",
-        "夏露露",
-        "Balloon",
-        "須田景凪",
-        "v flower"
+        "乙女解剖",
+        "乙女解剖 / DECO*27",
+        "DECO*27 feat. 初音ミク",
+        "おとめかいぼう",
+        "Otome Kaibou",
+        "Otome Dissection",
+        "少女解剖",
+        "DECO*27",
+        "初音ミク"
       ],
       "performance_count": 1,
       "channels": [
-        "Nekomata Okayu"
+        "Amane Kanata"
+      ]
+    },
+    {
+      "song_id": "song_7d6bf9742c",
+      "title_canonical": "WAO!!",
+      "original_artist": "博衣こより",
+      "aliases": [
+        "WAO!!",
+        "博衣こより",
+        "ワオ",
+        "Hakui Koyori"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "Moona Hoshinova"
+      ]
+    },
+    {
+      "song_id": "song_7d92c8c18b",
+      "title_canonical": "古代竜の居る国",
+      "original_artist": "canoue",
+      "aliases": [
+        "古代竜の居る国",
+        "canoue",
+        "こだいりゅうのいるくに",
+        "Kodairyuu no Iru Kuni",
+        "古代龍所在之國",
+        "カノエ",
+        "霜月はるか",
+        "日山尚",
+        "MANYO"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "Shirakami Fubuki"
+      ]
+    },
+    {
+      "song_id": "song_80cfb6b917",
+      "title_canonical": "太陽曰く燃えよカオス",
+      "original_artist": "後ろから這いより隊G",
+      "aliases": [
+        "太陽曰く燃えよカオス",
+        "後ろから這いより隊G",
+        "たいよういわくもえよかおす",
+        "Taiyou Iwaku Moeyo Chaos",
+        "太陽說燃燒吧混沌",
+        "這いよれ!ニャル子さん",
+        "襲來!美少女邪神"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "Murasaki Shion"
+      ]
+    },
+    {
+      "song_id": "song_80eaae0c43",
+      "title_canonical": "Slap by Step",
+      "original_artist": "hololive Indonesia 2nd Generation",
+      "aliases": [
+        "Slap by Step",
+        "hololive Indonesia 2nd Generation",
+        "Slap by Step (Japanese ver.)",
+        "スラップバイステップ",
+        "holoro",
+        "hololive ID 2nd Generation",
+        "後藤涼輔"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "hololive Indonesia"
       ]
     },
     {
@@ -531,19 +2831,128 @@
       ]
     },
     {
-      "song_id": "song_8a5e43cc63",
-      "title_canonical": "カタオモイ",
-      "original_artist": "Aimer",
+      "song_id": "song_8629306931",
+      "title_canonical": "デリヘル呼んだら君が来た",
+      "original_artist": "ナナホシ管弦楽団",
       "aliases": [
-        "カタオモイ",
-        "Aimer",
-        "單戀",
-        "かたおもい",
-        "Kataomoi"
+        "デリヘル呼んだら君が来た",
+        "ナナホシ管弦楽団",
+        "deli yondara kimi ga kita",
+        "Deriheru Yondara Kimi ga Kita",
+        "叫外送茶結果來的是你",
+        "Nanahoshi Orchestra",
+        "岩見陸",
+        "初音ミク"
       ],
       "performance_count": 1,
       "channels": [
-        "Mizumiya Su"
+        "IRyS"
+      ]
+    },
+    {
+      "song_id": "song_891a02db0c",
+      "title_canonical": "泡沫サタデーナイト！",
+      "original_artist": "モーニング娘。'16",
+      "aliases": [
+        "泡沫サタデーナイト!",
+        "泡沫サタデーナイト! / モーニング娘。'16",
+        "モーニング娘。'16",
+        "うたかたサタデーナイト",
+        "Utakata Saturday Night!",
+        "泡沫星期六之夜",
+        "早安少女組。'16",
+        "ハロプロ"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "Amane Kanata"
+      ]
+    },
+    {
+      "song_id": "song_8c30bbd0e2",
+      "title_canonical": "ずうっといっしょ！",
+      "original_artist": "キタニタツヤ",
+      "aliases": [
+        "ずうっといっしょ!",
+        "キタニタツヤ",
+        "ずっと一緒",
+        "Zutto Issho!",
+        "Always Be With You Always",
+        "永遠在一起!",
+        "Tatsuya Kitani"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "Sakura Miko"
+      ]
+    },
+    {
+      "song_id": "song_8ca26acd60",
+      "title_canonical": "カブトムシ",
+      "original_artist": "aiko",
+      "aliases": [
+        "カブトムシ",
+        "aiko",
+        "かぶとむし",
+        "Kabutomushi",
+        "Beetle",
+        "獨角仙"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "Aki Rosenthal"
+      ]
+    },
+    {
+      "song_id": "song_91b56f3550",
+      "title_canonical": "REFLECT",
+      "original_artist": "Gawr Gura",
+      "aliases": [
+        "REFLECT",
+        "Gawr Gura",
+        "リフレクト",
+        "がうる・ぐら",
+        "Farhan Sarasin"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "Pavolia Reine"
+      ]
+    },
+    {
+      "song_id": "song_9216843041",
+      "title_canonical": "赤いスイートピー",
+      "original_artist": "松田聖子",
+      "aliases": [
+        "赤いスイートピー",
+        "松田聖子",
+        "あかいすいーとぴー",
+        "Akai Sweet Pea",
+        "紅色香豌豆",
+        "Seiko Matsuda"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "Koganei Niko"
+      ]
+    },
+    {
+      "song_id": "song_9258de0263",
+      "title_canonical": "擬態ごっこ",
+      "original_artist": "沙花叉クロヱ",
+      "aliases": [
+        "擬態ごっこ",
+        "沙花叉クロヱ",
+        "ぎたいごっこ",
+        "Gitai Gokko",
+        "Play Pretend",
+        "擬態遊戲",
+        "Sakamata Chloe",
+        "DECO*27"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "AZKi"
       ]
     },
     {
@@ -563,6 +2972,40 @@
       "performance_count": 1,
       "channels": [
         "Nekomata Okayu"
+      ]
+    },
+    {
+      "song_id": "song_9364901b3c",
+      "title_canonical": "プリズムの魔法",
+      "original_artist": "Koseki Bijou",
+      "aliases": [
+        "プリズムの魔法",
+        "Koseki Bijou",
+        "PRISM no Mahou",
+        "稜鏡的魔法",
+        "古石ビジュー"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "Mori Calliope"
+      ]
+    },
+    {
+      "song_id": "song_93bcadb105",
+      "title_canonical": "Ready!! Steady!! Derby!!",
+      "original_artist": "ジャングルポケット (CV.藤本侑里), アグネスタキオン (CV.上坂すみれ), マンハッタンカフェ (CV.小倉唯), ダンツフレーム (CV.福嶋晴菜)",
+      "aliases": [
+        "Ready!! Steady!! Derby!!",
+        "ジャングルポケット (CV.藤本侑里), アグネスタキオン (CV.上坂すみれ), マンハッタンカフェ (CV.小倉唯), ダンツフレーム (CV.福嶋晴菜)",
+        "レディステディダービー",
+        "ウマ娘 プリティーダービー 新時代の扉",
+        "賽馬娘 新時代之門",
+        "大石昌良",
+        "オーイシマサヨシ"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "hololive ホロライブ - VTuber Group"
       ]
     },
     {
@@ -640,6 +3083,62 @@
       ]
     },
     {
+      "song_id": "song_977713c1e9",
+      "title_canonical": "旅立ちの日に",
+      "original_artist": "小嶋登・坂本浩美",
+      "aliases": [
+        "旅立ちの日に",
+        "小嶋登・坂本浩美",
+        "たびだちのひに",
+        "Tabidachi no Hi ni",
+        "啟程的日子",
+        "離別之日",
+        "卒業ソング",
+        "合唱曲"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "Murasaki Shion"
+      ]
+    },
+    {
+      "song_id": "song_979b45aba2",
+      "title_canonical": "君の好きなうた",
+      "original_artist": "UVERworld",
+      "aliases": [
+        "君の好きなうた",
+        "UVERworld",
+        "君の好きな歌",
+        "きみのすきなうた",
+        "Kimi no Suki na Uta",
+        "你喜歡的歌",
+        "ウーバーワールド"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "Rindo Chihaya"
+      ]
+    },
+    {
+      "song_id": "song_98cb258f0b",
+      "title_canonical": "Story Time",
+      "original_artist": "Star Flower",
+      "aliases": [
+        "Story Time",
+        "Star Flower",
+        "ストーリータイム",
+        "hololive IDOL PROJECT",
+        "星街すいせい",
+        "AZKi",
+        "Moona Hoshinova",
+        "IRyS"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "Moona Hoshinova"
+      ]
+    },
+    {
       "song_id": "song_98f1806a29",
       "title_canonical": "ビビデバ",
       "original_artist": "星街すいせい",
@@ -656,6 +3155,25 @@
       "performance_count": 1,
       "channels": [
         "Nekomata Okayu"
+      ]
+    },
+    {
+      "song_id": "song_99d70ae68b",
+      "title_canonical": "クリスマスソング",
+      "original_artist": "back number",
+      "aliases": [
+        "クリスマスソング",
+        "back number",
+        "くりすますそんぐ",
+        "Christmas Song",
+        "聖誕頌歌",
+        "聖誕歌",
+        "バックナンバー",
+        "朝5晚9"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "Murasaki Shion"
       ]
     },
     {
@@ -697,6 +3215,24 @@
       ]
     },
     {
+      "song_id": "song_9bb4dfc80e",
+      "title_canonical": "かたち あるもの",
+      "original_artist": "柴咲コウ",
+      "aliases": [
+        "かたち あるもの",
+        "かたちあるもの",
+        "柴咲コウ",
+        "Katachi Aru Mono",
+        "Kou Shibasaki",
+        "柴崎幸",
+        "存在"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "Kiryu Coco"
+      ]
+    },
+    {
       "song_id": "song_9c28814fdd",
       "title_canonical": "修羅場",
       "original_artist": "東京事変",
@@ -716,19 +3252,19 @@
       ]
     },
     {
-      "song_id": "song_9d14188033",
-      "title_canonical": "怪獣の花唄",
-      "original_artist": "Vaundy",
+      "song_id": "song_9d0e922aa8",
+      "title_canonical": "君と羊と青",
+      "original_artist": "RADWIMPS",
       "aliases": [
-        "怪獣の花唄",
-        "Vaundy",
-        "怪獸的花唄",
-        "かいじゅうのはなうた",
-        "Kaiju no Hanauta"
+        "君と羊と青",
+        "RADWIMPS",
+        "きみとひつじとあお",
+        "Kimi to Hitsuji to Ao",
+        "你與羊與青"
       ],
       "performance_count": 1,
       "channels": [
-        "Mizumiya Su"
+        "Koganei Niko"
       ]
     },
     {
@@ -746,6 +3282,23 @@
       "performance_count": 1,
       "channels": [
         "Mizumiya Su"
+      ]
+    },
+    {
+      "song_id": "song_a027cb9414",
+      "title_canonical": "あくたんのこと好きすぎ☆ソング",
+      "original_artist": "湊あくあ",
+      "aliases": [
+        "あくたんのこと好きすぎ☆ソング",
+        "湊あくあ",
+        "あくたんのことすきすぎそんぐ",
+        "Akutan no Koto Sukisugi Song",
+        "太喜歡阿夸之歌",
+        "Minato Aqua"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "Hakui Koyori"
       ]
     },
     {
@@ -768,6 +3321,36 @@
       ]
     },
     {
+      "song_id": "song_a0542da214",
+      "title_canonical": "さくらんぼメッセージ",
+      "original_artist": "さくらみこ",
+      "aliases": [
+        "さくらんぼメッセージ",
+        "さくらみこ",
+        "Sakuranbo Message",
+        "櫻桃訊息"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "Sakura Miko"
+      ]
+    },
+    {
+      "song_id": "song_a1ea14ad7b",
+      "title_canonical": "Illusion Night",
+      "original_artist": "Pavolia Reine",
+      "aliases": [
+        "Illusion Night",
+        "Pavolia Reine",
+        "イリュージョンナイト",
+        "パヴォリア・レイネ"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "Pavolia Reine"
+      ]
+    },
+    {
       "song_id": "song_a22c0cd3be",
       "title_canonical": "あー夏休み",
       "original_artist": "TUBE",
@@ -786,58 +3369,170 @@
       ]
     },
     {
-      "song_id": "song_a3bffa7d2a",
-      "title_canonical": "コネクト",
-      "original_artist": "ClariS",
+      "song_id": "song_a400f0d541",
+      "title_canonical": "Everything",
+      "original_artist": "MISIA",
       "aliases": [
-        "コネクト",
-        "ClariS",
-        "Connect",
-        "連結",
-        "Konekuto",
-        "魔法少女まどか☆マギカ",
-        "魔法少女小圓"
+        "Everything",
+        "MISIA",
+        "エヴリシング",
+        "米希亞"
       ],
       "performance_count": 1,
       "channels": [
-        "Sakamata Chloe"
+        "Kiryu Coco"
       ]
     },
     {
-      "song_id": "song_a969969e10",
-      "title_canonical": "シュガーソングとビターステップ",
-      "original_artist": "UNISON SQUARE GARDEN",
+      "song_id": "song_a58ef6fa31",
+      "title_canonical": "咲き誇れアイドル",
+      "original_artist": "さくらみこ",
       "aliases": [
-        "シュガーソングとビターステップ",
-        "UNISON SQUARE GARDEN",
-        "糖歌與苦澀舞步",
-        "しゅがーそんぐとびたーすてっぷ",
-        "Sugar Song and Bitter Step",
-        "血界戰線"
+        "咲き誇れアイドル",
+        "さくらみこ",
+        "さきほこれアイドル",
+        "Sakihokore Idol",
+        "SAKIHOKORE AIDORU",
+        "盡情綻放吧偶像",
+        "HoneyWorks"
       ],
       "performance_count": 1,
       "channels": [
-        "Mizumiya Su"
+        "Sakura Miko"
       ]
     },
     {
-      "song_id": "song_ab5df6e50f",
-      "title_canonical": "気まぐれロマンティック",
-      "original_artist": "いきものがかり",
+      "song_id": "song_a63fc8764b",
+      "title_canonical": "いかないで",
+      "original_artist": "想太",
       "aliases": [
-        "気まぐれロマンティック",
-        "いきものがかり",
-        "きまぐれろまんてぃっく",
-        "Kimagure Romantic",
-        "異想天開羅曼史",
-        "善變的羅曼蒂克",
-        "生物股長",
-        "Ikimonogakari",
-        "名人與貧乏太郎"
+        "いかないで",
+        "想太",
+        "行かないで",
+        "Ikanaide",
+        "Don't Go",
+        "別走",
+        "不要走",
+        "Souta",
+        "歌愛ユキ"
       ],
       "performance_count": 1,
       "channels": [
-        "Nekomata Okayu"
+        "IRyS"
+      ]
+    },
+    {
+      "song_id": "song_a682af4e4b",
+      "title_canonical": "出会ってから付き合うまでのあの感じ",
+      "original_artist": "SHE IS SUMMER",
+      "aliases": [
+        "出会ってから付き合うまでのあの感じ",
+        "SHE IS SUMMER",
+        "であってからつきあうまでのあのかんじ",
+        "Deatte kara Tsukiau made no Ano Kanji"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "hololive ホロライブ - VTuber Group"
+      ]
+    },
+    {
+      "song_id": "song_a85cb75c58",
+      "title_canonical": "I believe",
+      "original_artist": "絢香",
+      "aliases": [
+        "I believe",
+        "絢香",
+        "Ayaka",
+        "我相信"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "Kiryu Coco"
+      ]
+    },
+    {
+      "song_id": "song_a874be47a3",
+      "title_canonical": "Say!ファンファーレ!",
+      "original_artist": "白上フブキ",
+      "aliases": [
+        "Say!ファンファーレ!",
+        "白上フブキ",
+        "Say! Fanfare!",
+        "Shirakami Fubuki"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "Yukihana Lamy"
+      ]
+    },
+    {
+      "song_id": "song_a93641e674",
+      "title_canonical": "ひとつになる声",
+      "original_artist": "hololive 5th Generation",
+      "aliases": [
+        "ひとつになる声",
+        "hololive 5th Generation",
+        "ひとつになるこえ",
+        "Hitotsu ni Naru Koe",
+        "合而為一的聲音",
+        "ねぽらぼ",
+        "中野領太"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "hololive ホロライブ - VTuber Group"
+      ]
+    },
+    {
+      "song_id": "song_abb7b3811d",
+      "title_canonical": "GATE～それは暁のように～",
+      "original_artist": "岸田教団&THE明星ロケッツ",
+      "aliases": [
+        "GATE~それは暁のように~",
+        "岸田教団&THE明星ロケッツ",
+        "GATE〜それは暁のように〜",
+        "GATE -Sore wa Akatsuki no You ni-",
+        "GATE 奇幻自衛隊",
+        "ゲート 自衛隊 彼の地にて、斯く戦えり",
+        "岸田教團&THE明星Rockets"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "Shirakami Fubuki"
+      ]
+    },
+    {
+      "song_id": "song_ac859d6201",
+      "title_canonical": "ジョジョ〜その血の運命〜",
+      "original_artist": "富永TOMMY弘明",
+      "aliases": [
+        "ジョジョ〜その血の運命〜",
+        "富永TOMMY弘明",
+        "ジョジョ~その血の運命~",
+        "JoJo ~Sono Chi no Sadame~",
+        "その血の運命",
+        "JoJo的奇妙冒險"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "Mori Calliope"
+      ]
+    },
+    {
+      "song_id": "song_aed98194d8",
+      "title_canonical": "白日",
+      "original_artist": "King Gnu",
+      "aliases": [
+        "白日",
+        "白日 / King Gnu",
+        "King Gnu",
+        "はくじつ",
+        "Hakujitsu"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "Amane Kanata"
       ]
     },
     {
@@ -860,6 +3555,39 @@
       ]
     },
     {
+      "song_id": "song_bb01bee3ed",
+      "title_canonical": "Winter, again",
+      "original_artist": "GLAY",
+      "aliases": [
+        "Winter, again",
+        "GLAY",
+        "Winter again",
+        "ウィンター・アゲイン",
+        "ウィンターアゲイン",
+        "グレイ"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "Rindo Chihaya"
+      ]
+    },
+    {
+      "song_id": "song_bcd481d6c0",
+      "title_canonical": "Stellar Stellar",
+      "original_artist": "星街すいせい",
+      "aliases": [
+        "Stellar Stellar",
+        "星街すいせい",
+        "ステラステラ",
+        "Hoshimachi Suisei",
+        "星街彗星"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "Mori Calliope"
+      ]
+    },
+    {
       "song_id": "song_bdb775785d",
       "title_canonical": "フォニイ",
       "original_artist": "ツミキ",
@@ -876,6 +3604,91 @@
       "performance_count": 1,
       "channels": [
         "Nekomata Okayu"
+      ]
+    },
+    {
+      "song_id": "song_be35b72e44",
+      "title_canonical": "Beautiful World",
+      "original_artist": "宇多田ヒカル",
+      "aliases": [
+        "Beautiful World",
+        "宇多田ヒカル",
+        "Hikaru Utada",
+        "宇多田光",
+        "ビューティフル・ワールド"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "Kiryu Coco"
+      ]
+    },
+    {
+      "song_id": "song_be9132c6fa",
+      "title_canonical": "残酷な天使のテーゼ",
+      "original_artist": "高橋洋子",
+      "aliases": [
+        "残酷な天使のテーゼ",
+        "高橋洋子",
+        "殘酷天使的行動綱領",
+        "A Cruel Angel's Thesis",
+        "Zankoku na Tenshi no These",
+        "新世紀福音戰士",
+        "Evangelion"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "Mori Calliope"
+      ]
+    },
+    {
+      "song_id": "song_bef89f8baf",
+      "title_canonical": "Pretender",
+      "original_artist": "Official髭男dism",
+      "aliases": [
+        "Pretender",
+        "Pretender / Official髭男dism",
+        "Official髭男dism",
+        "プリテンダー",
+        "ヒゲダン",
+        "信用詐欺師JP"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "Amane Kanata"
+      ]
+    },
+    {
+      "song_id": "song_c09abe256a",
+      "title_canonical": "I beg you",
+      "original_artist": "Aimer",
+      "aliases": [
+        "I beg you",
+        "Aimer",
+        "アイベッグユー",
+        "エメ",
+        "梶浦由記",
+        "Fate/stay night [Heaven's Feel]"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "IRyS"
+      ]
+    },
+    {
+      "song_id": "song_c10d2b8f8c",
+      "title_canonical": "茜さす",
+      "original_artist": "Aimer",
+      "aliases": [
+        "茜さす",
+        "Aimer",
+        "あかねさす",
+        "Akanesasu",
+        "夏目友人帳",
+        "夏目友人帳 伍"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "Koganei Niko"
       ]
     },
     {
@@ -900,6 +3713,22 @@
       ]
     },
     {
+      "song_id": "song_c34816750a",
+      "title_canonical": "Jupiter",
+      "original_artist": "平原綾香",
+      "aliases": [
+        "Jupiter",
+        "平原綾香",
+        "ジュピター",
+        "Ayaka Hirahara",
+        "木星"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "Kiryu Coco"
+      ]
+    },
+    {
       "song_id": "song_c43c81e2d5",
       "title_canonical": "桜流し",
       "original_artist": "宇多田ヒカル",
@@ -917,6 +3746,176 @@
       "performance_count": 1,
       "channels": [
         "Sakamata Chloe"
+      ]
+    },
+    {
+      "song_id": "song_c4696d2e53",
+      "title_canonical": "secret base 〜君がくれたもの〜",
+      "original_artist": "ZONE",
+      "aliases": [
+        "secret base 〜君がくれたもの〜",
+        "secret base",
+        "ZONE",
+        "secret base ~Kimi ga Kureta Mono~",
+        "秘密基地",
+        "あの日見た花の名前を僕達はまだ知らない。",
+        "未聞花名"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "Pavolia Reine"
+      ]
+    },
+    {
+      "song_id": "song_c689159005",
+      "title_canonical": "ロキ",
+      "original_artist": "みきとP",
+      "aliases": [
+        "ロキ",
+        "みきとP",
+        "ROKI",
+        "ろき",
+        "mikitoP",
+        "鏡音リン"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "Rindo Chihaya"
+      ]
+    },
+    {
+      "song_id": "song_c6ec72b55a",
+      "title_canonical": "Catch the Moment",
+      "original_artist": "LiSA",
+      "aliases": [
+        "Catch the Moment",
+        "LiSA",
+        "キャッチザモーメント",
+        "ソードアート・オンライン",
+        "刀劍神域 序列爭戰"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "Pavolia Reine"
+      ]
+    },
+    {
+      "song_id": "song_c83bcabd53",
+      "title_canonical": "METEOR",
+      "original_artist": "DIVELA feat. 初音ミク",
+      "aliases": [
+        "METEOR",
+        "DIVELA feat. 初音ミク",
+        "ミーティア",
+        "流星",
+        "DIVELA",
+        "初音ミク",
+        "マジカルミライ 2018"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "Shirakami Fubuki"
+      ]
+    },
+    {
+      "song_id": "song_c9a04e32da",
+      "title_canonical": "ムーンライト伝説",
+      "original_artist": "DALI",
+      "aliases": [
+        "ムーンライト伝説",
+        "DALI",
+        "むーんらいとでんせつ",
+        "Moonlight Densetsu",
+        "Moonlight Legend",
+        "月光傳說",
+        "美少女戦士セーラームーン",
+        "美少女戰士"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "Aki Rosenthal"
+      ]
+    },
+    {
+      "song_id": "song_ca7bdbbcdd",
+      "title_canonical": "天城越え",
+      "original_artist": "石川さゆり",
+      "aliases": [
+        "天城越え",
+        "天城越え / 石川さゆり",
+        "石川さゆり",
+        "あまぎごえ",
+        "Amagi-goe",
+        "跨越天城",
+        "石川小百合"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "Amane Kanata"
+      ]
+    },
+    {
+      "song_id": "song_cad69e2d32",
+      "title_canonical": "ライオン",
+      "original_artist": "May'n・中島愛",
+      "aliases": [
+        "ライオン",
+        "May'n・中島愛",
+        "らいおん",
+        "Lion",
+        "Raion",
+        "獅子座",
+        "May'n",
+        "中島愛",
+        "Megumi Nakajima",
+        "マクロスF",
+        "マクロスフロンティア",
+        "超時空要塞 Frontier",
+        "菅野よう子"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "Aki Rosenthal"
+      ]
+    },
+    {
+      "song_id": "song_ceef3ed493",
+      "title_canonical": "マトリョシカ",
+      "original_artist": "ハチ",
+      "aliases": [
+        "マトリョシカ",
+        "Matryoshka",
+        "ハチ",
+        "Matoryoshika",
+        "俄羅斯套娃",
+        "Hachi",
+        "米津玄師",
+        "初音ミク",
+        "GUMI"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "Ninomae Ina’nis"
+      ]
+    },
+    {
+      "song_id": "song_cfafc2ad9d",
+      "title_canonical": "魂のルフラン",
+      "original_artist": "高橋洋子",
+      "aliases": [
+        "魂のルフラン",
+        "魂のルフラン / 高橋 洋子",
+        "高橋洋子",
+        "たましいのルフラン",
+        "Tamashii no Refrain",
+        "Soul's Refrain",
+        "魂之輪迴",
+        "新世紀エヴァンゲリオン",
+        "新世紀福音戰士"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "Amane Kanata"
       ]
     },
     {
@@ -940,6 +3939,91 @@
       ]
     },
     {
+      "song_id": "song_d1bce572dc",
+      "title_canonical": "Snow halation",
+      "original_artist": "μ's",
+      "aliases": [
+        "Snow halation",
+        "μ's",
+        "スノーハレーション",
+        "スノハレ",
+        "雪色光暈",
+        "ラブライブ!",
+        "Love Live!"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "Sakura Miko"
+      ]
+    },
+    {
+      "song_id": "song_d33cd4a556",
+      "title_canonical": "ヒッチコック",
+      "original_artist": "ヨルシカ",
+      "aliases": [
+        "ヒッチコック",
+        "ヨルシカ",
+        "Hitchcock",
+        "希區考克",
+        "Yorushika",
+        "n-buna",
+        "suis"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "IRyS"
+      ]
+    },
+    {
+      "song_id": "song_d7923a9a96",
+      "title_canonical": "時代",
+      "original_artist": "中島みゆき",
+      "aliases": [
+        "時代",
+        "中島みゆき",
+        "じだい",
+        "Jidai",
+        "Miyuki Nakajima",
+        "中島美雪"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "Ayunda Risu"
+      ]
+    },
+    {
+      "song_id": "song_d9844e4d61",
+      "title_canonical": "君と夏フェス",
+      "original_artist": "SHISHAMO",
+      "aliases": [
+        "君と夏フェス",
+        "SHISHAMO",
+        "きみとなつふぇす",
+        "Kimi to Natsu Fes",
+        "與你的夏日音樂祭"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "hololive ホロライブ - VTuber Group"
+      ]
+    },
+    {
+      "song_id": "song_da0456d25b",
+      "title_canonical": "ツキミソウ",
+      "original_artist": "Novelbright",
+      "aliases": [
+        "ツキミソウ",
+        "Novelbright",
+        "月見草",
+        "つきみそう",
+        "Tsukimisou"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "Koganei Niko"
+      ]
+    },
+    {
       "song_id": "song_dab59fa963",
       "title_canonical": "巡恋歌",
       "original_artist": "長渕剛",
@@ -954,6 +4038,26 @@
       "performance_count": 1,
       "channels": [
         "Nekomata Okayu"
+      ]
+    },
+    {
+      "song_id": "song_dd16b2fbf8",
+      "title_canonical": "残響散歌",
+      "original_artist": "Aimer",
+      "aliases": [
+        "残響散歌",
+        "Zankyosanka",
+        "Aimer",
+        "ざんきょうさんか",
+        "Zankyou Sanka",
+        "殘響散歌",
+        "鬼滅之刃",
+        "鬼滅の刃",
+        "Demon Slayer"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "Ninomae Ina’nis"
       ]
     },
     {
@@ -990,6 +4094,113 @@
       ]
     },
     {
+      "song_id": "song_de72767fe5",
+      "title_canonical": "天天天国地獄国",
+      "original_artist": "Aiobahn +81 feat. ななひら & P丸様。",
+      "aliases": [
+        "天天天国地獄国",
+        "Aiobahn +81 feat. ななひら & P丸様。",
+        "てんてんてんごくじごくごく",
+        "Tententengoku Jigokugoku",
+        "天天天國地獄國",
+        "Aiobahn +81",
+        "ななひら",
+        "P丸様。"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "Sakura Miko"
+      ]
+    },
+    {
+      "song_id": "song_e011d05649",
+      "title_canonical": "涙そうそう",
+      "original_artist": "夏川りみ",
+      "aliases": [
+        "涙そうそう",
+        "夏川りみ",
+        "Nada Sou Sou",
+        "淚光閃閃",
+        "Rimi Natsukawa"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "Kiryu Coco"
+      ]
+    },
+    {
+      "song_id": "song_e2a16afb7c",
+      "title_canonical": "Love Me Love Me",
+      "original_artist": "Pavolia Reine",
+      "aliases": [
+        "Love Me Love Me",
+        "Pavolia Reine",
+        "ラブミーラブミー",
+        "LMLM",
+        "パヴォリア・レイネ"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "Pavolia Reine"
+      ]
+    },
+    {
+      "song_id": "song_e3e2760413",
+      "title_canonical": "え？あぁ、そう。",
+      "original_artist": "蝶々P feat. 初音ミク",
+      "aliases": [
+        "え?あぁ、そう。",
+        "E? Aa, Sou.",
+        "蝶々P feat. 初音ミク",
+        "Eh? Ah, Sou.",
+        "欸?啊、這樣啊。",
+        "蝶々P",
+        "papiyon",
+        "初音ミク"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "Pavolia Reine"
+      ]
+    },
+    {
+      "song_id": "song_e4ecae1025",
+      "title_canonical": "GO!!!",
+      "original_artist": "FLOW",
+      "aliases": [
+        "GO!!!",
+        "FLOW",
+        "GO",
+        "Fighting Dreamers",
+        "We Are Fighting Dreamers",
+        "NARUTO",
+        "ナルト",
+        "火影忍者"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "Ayunda Risu"
+      ]
+    },
+    {
+      "song_id": "song_e6d13da20b",
+      "title_canonical": "VIOLET",
+      "original_artist": "Ninomae Ina'nis",
+      "aliases": [
+        "VIOLET",
+        "Ninomae Ina'nis",
+        "ヴァイオレット",
+        "バイオレット",
+        "一伊那爾栖",
+        "Ina",
+        "イナ"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "IRyS"
+      ]
+    },
+    {
       "song_id": "song_e73ce5e5f3",
       "title_canonical": "少年時代",
       "original_artist": "井上陽水",
@@ -1004,6 +4215,39 @@
       "performance_count": 1,
       "channels": [
         "Tsunomaki Watame"
+      ]
+    },
+    {
+      "song_id": "song_e7655736fb",
+      "title_canonical": "あなたがいることで",
+      "original_artist": "Uru",
+      "aliases": [
+        "あなたがいることで",
+        "Uru",
+        "Anata ga Iru Koto de",
+        "因為有你在",
+        "テセウスの船",
+        "忒修斯之船"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "Koganei Niko"
+      ]
+    },
+    {
+      "song_id": "song_e7fede6dc6",
+      "title_canonical": "魁",
+      "original_artist": "常闇トワ",
+      "aliases": [
+        "魁",
+        "常闇トワ",
+        "さきがけ",
+        "Sakigake",
+        "Tokoyami Towa"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "Tokoyami Towa"
       ]
     },
     {
@@ -1039,6 +4283,80 @@
       ]
     },
     {
+      "song_id": "song_e9f0e49b58",
+      "title_canonical": "The Everlasting Guilty Crown",
+      "original_artist": "EGOIST",
+      "aliases": [
+        "The Everlasting Guilty Crown",
+        "EGOIST",
+        "エヴァーラスティングギルティクラウン",
+        "永恆的罪惡王冠",
+        "ryo (supercell)",
+        "ギルティクラウン",
+        "罪惡王冠"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "IRyS"
+      ]
+    },
+    {
+      "song_id": "song_ea108a66fd",
+      "title_canonical": "NEO UNIVERSE",
+      "original_artist": "L'Arc〜en〜Ciel",
+      "aliases": [
+        "NEO UNIVERSE",
+        "L'Arc〜en〜Ciel",
+        "L'Arc-en-Ciel",
+        "ネオ・ユニバース",
+        "彩虹樂團"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "Kiryu Coco"
+      ]
+    },
+    {
+      "song_id": "song_ec0387cf00",
+      "title_canonical": "悪魔の子",
+      "original_artist": "ヒグチアイ",
+      "aliases": [
+        "悪魔の子",
+        "ヒグチアイ",
+        "あくまのこ",
+        "Akuma no Ko",
+        "惡魔之子",
+        "Ai Higuchi",
+        "進撃の巨人",
+        "進擊的巨人"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "Koganei Niko"
+      ]
+    },
+    {
+      "song_id": "song_ee242a411f",
+      "title_canonical": "心のそばに",
+      "original_artist": "Belle (中村佳穂)",
+      "aliases": [
+        "心のそばに",
+        "Belle (中村佳穂)",
+        "こころのそばに",
+        "Kokoro no Soba ni",
+        "Lend Me Your Voice",
+        "在心靈身旁",
+        "Belle",
+        "中村佳穂",
+        "龍與雀斑公主",
+        "竜とそばかすの姫"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "Ninomae Ina’nis"
+      ]
+    },
+    {
       "song_id": "song_eeedef304a",
       "title_canonical": "ヒバナ",
       "original_artist": "DECO*27",
@@ -1054,6 +4372,97 @@
       "performance_count": 1,
       "channels": [
         "Mizumiya Su"
+      ]
+    },
+    {
+      "song_id": "song_f42aea4ace",
+      "title_canonical": "COLORS",
+      "original_artist": "FLOW",
+      "aliases": [
+        "COLORS",
+        "FLOW",
+        "カラーズ",
+        "コードギアス",
+        "Code Geass",
+        "反叛的魯路修"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "Pavolia Reine"
+      ]
+    },
+    {
+      "song_id": "song_f50f9caf92",
+      "title_canonical": "踊れオーケストラ",
+      "original_artist": "YASUHIRO(康寛) feat. IA",
+      "aliases": [
+        "踊れオーケストラ",
+        "YASUHIRO(康寛) feat. IA",
+        "おどれオーケストラ",
+        "Odore Orchestra",
+        "Dance Orchestra",
+        "起舞吧管弦樂團",
+        "舞動管弦樂團",
+        "YASUHIRO(康寛)",
+        "YASUHIRO",
+        "IA"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "Shirakami Fubuki"
+      ]
+    },
+    {
+      "song_id": "song_f52af8e206",
+      "title_canonical": "夢花火",
+      "original_artist": "百鬼あやめ",
+      "aliases": [
+        "夢花火",
+        "百鬼あやめ",
+        "ゆめはなび",
+        "Yume Hanabi",
+        "Dream Fireworks",
+        "Nakiri Ayame"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "Yukihana Lamy"
+      ]
+    },
+    {
+      "song_id": "song_f5d2aeb2cf",
+      "title_canonical": "Caesura of Despair",
+      "original_artist": "IRyS",
+      "aliases": [
+        "Caesura of Despair",
+        "IRyS",
+        "セズーラ・オブ・ディスペア",
+        "絕望的休止符",
+        "アイリス"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "Moona Hoshinova"
+      ]
+    },
+    {
+      "song_id": "song_f62de0d2dc",
+      "title_canonical": "#ウチらしか勝たん",
+      "original_artist": "常闇トワ×桃鈴ねね",
+      "aliases": [
+        "#ウチらしか勝たん",
+        "常闇トワ×桃鈴ねね",
+        "ウチらしか勝たん",
+        "うちらしかかたん",
+        "Uchira Shika Katan",
+        "ねねとわ",
+        "NeneTowa",
+        "常闇トワ",
+        "桃鈴ねね"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "Tokoyami Towa"
       ]
     },
     {
@@ -1074,23 +4483,54 @@
       ]
     },
     {
-      "song_id": "song_fbc6af5cbb",
-      "title_canonical": "花に亡霊",
-      "original_artist": "ヨルシカ",
+      "song_id": "song_f8d541bb75",
+      "title_canonical": "id:entity voices",
+      "original_artist": "hololive Indonesia",
       "aliases": [
-        "花に亡霊",
-        "ヨルシカ",
-        "花中亡靈",
-        "はなにぼうれい",
-        "Hana ni Bourei",
-        "Ghost in a Flower",
-        "Yorushika",
-        "想哭的我戴上了貓的面具",
-        "泣きたい私は猫をかぶる"
+        "id:entity voices",
+        "hololive Indonesia",
+        "identity voices",
+        "アイデンティティ・ボイシズ",
+        "holoID"
       ],
       "performance_count": 1,
       "channels": [
-        "Mizumiya Su"
+        "Moona Hoshinova"
+      ]
+    },
+    {
+      "song_id": "song_f8df3a45a1",
+      "title_canonical": "Shiny Smily Story",
+      "original_artist": "hololive IDOL PROJECT",
+      "aliases": [
+        "Shiny Smily Story",
+        "hololive IDOL PROJECT",
+        "SSS",
+        "シャイニースマイリーストーリー",
+        "ホロライブ"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "Mori Calliope"
+      ]
+    },
+    {
+      "song_id": "song_fadc6f492e",
+      "title_canonical": "HI-15",
+      "original_artist": "AREA15",
+      "aliases": [
+        "HI-15",
+        "AREA15",
+        "HI15",
+        "ハイフィフティーン",
+        "hololive Indonesia 1st Generation",
+        "Ayunda Risu",
+        "Moona Hoshinova",
+        "Airani Iofifteen"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "Moona Hoshinova"
       ]
     },
     {
@@ -1108,6 +4548,72 @@
       "performance_count": 1,
       "channels": [
         "Mizumiya Su"
+      ]
+    },
+    {
+      "song_id": "song_fe6510e93b",
+      "title_canonical": "夏祭り",
+      "original_artist": "Whiteberry",
+      "aliases": [
+        "夏祭り",
+        "Whiteberry",
+        "Natsumatsuri",
+        "Summer Festival",
+        "JITTERIN'JINN"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "Kiryu Coco"
+      ]
+    },
+    {
+      "song_id": "song_ff07e6af27",
+      "title_canonical": "ぐだふわエブリデー",
+      "original_artist": "悠木碧",
+      "aliases": [
+        "ぐだふわエブリデー",
+        "悠木碧",
+        "Gudafuwa Everyday",
+        "悠閒軟綿每一天",
+        "Aoi Yuki",
+        "スライム倒して300年、知らないうちにレベルMAXになってました",
+        "持續狩獵史萊姆三百年,不知不覺就練到LV MAX"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "Shirakami Fubuki"
+      ]
+    },
+    {
+      "song_id": "song_ff0bec88e6",
+      "title_canonical": "Born to be \"BAU\"DOL☆★",
+      "original_artist": "FUWAMOCO",
+      "aliases": [
+        "Born to be \"BAU\"DOL☆★",
+        "FUWAMOCO",
+        "Born to be BAUDOL",
+        "BAUDOL",
+        "フワモコ"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "Mori Calliope"
+      ]
+    },
+    {
+      "song_id": "song_ffa0799d49",
+      "title_canonical": "Lamy＊Love♡Fest☆",
+      "original_artist": "雪花ラミィ",
+      "aliases": [
+        "Lamy*Love♡Fest☆",
+        "雪花ラミィ",
+        "ラミィラブフェスト",
+        "Yukihana Lamy",
+        "おぐらあすか"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "Yukihana Lamy"
       ]
     },
     {

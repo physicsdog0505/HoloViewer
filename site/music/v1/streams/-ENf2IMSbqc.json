@@ -1,0 +1,294 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "-ENf2IMSbqc",
+  "channel_id": "UCL_qhgtOy0dy1Agp8vkySQg",
+  "channel_name": "Mori Calliope",
+  "group": "EN",
+  "member_status": "active",
+  "title": "【OFF COLLAB】Free Style Karaoke! With Friends!! #calliolive",
+  "published_at": "2024-12-15T03:04:08Z",
+  "duration_seconds": 6062,
+  "category": "collab_karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Mori Calliope",
+    "Koseki Bijou",
+    "Fuwawa Abyssgard",
+    "Mococo Abyssgard"
+  ],
+  "stream_summary_zh_tw": "本場為 Mori Calliope 邀請 Koseki Bijou 與 FUWAMOCO（Fuwawa Abyssgard、Mococo Abyssgard）齊聚家中暖桌舉辦的線下合作歌回，同時倒數迎接 Calliope 第二場個人演唱會『Grimoire』好萊塢帕拉丁劇院實體門票開賣。由於 FUWAMOCO 當時需要護嗓休養，姊妹倆全程以卡祖笛吹奏驚人合音伴奏，由 Calliope 與 Bijou 擔綱多數曲目主唱，輪番帶來『残酷な天使のテーゼ』、『ジョジョ〜その血の運命〜』、『コネクト』、『プリズムの魔法』、『Connect the World』、『アイドル』、『オトナブルー』及代唱 FUWAMOCO 的『Born to be \"BAU\"DOL☆★』；四人更合體以純卡祖笛演奏『Stellar Stellar』與壓軸的『Shiny Smily Story』。中段門票開賣不到一分鐘即秒殺完售令 Calliope 感動落淚，直播中也正式宣布 hololive English 全員聖誕原創曲『Odyssey』將於聖誕節登場，並展示演唱會紀念周邊。",
+  "track_count": 10,
+  "playable_track_count": 10,
+  "talk_chapter_count": 11,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_be9132c6fa",
+      "start_seconds": 870,
+      "end_seconds": 1124,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "残酷な天使のテーゼ",
+      "title_canonical": "残酷な天使のテーゼ",
+      "original_artist": "高橋洋子",
+      "singers": [
+        "Mori Calliope",
+        "Koseki Bijou"
+      ],
+      "version_note": "FUWAMOCO 卡祖笛伴奏",
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_ac859d6201",
+      "start_seconds": 1431,
+      "end_seconds": 1695,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ジョジョ〜その血の運命〜",
+      "title_canonical": "ジョジョ〜その血の運命〜",
+      "original_artist": "富永TOMMY弘明",
+      "singers": [
+        "Mori Calliope",
+        "Koseki Bijou"
+      ],
+      "version_note": "FUWAMOCO 卡祖笛伴奏",
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_a3bffa7d2a",
+      "start_seconds": 1910,
+      "end_seconds": 2179,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "コネクト",
+      "title_canonical": "コネクト",
+      "original_artist": "ClariS",
+      "singers": [
+        "Mori Calliope",
+        "Koseki Bijou"
+      ],
+      "version_note": "FUWAMOCO 卡祖笛伴奏",
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_9364901b3c",
+      "start_seconds": 2312,
+      "end_seconds": 2485,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "プリズムの魔法",
+      "title_canonical": "プリズムの魔法",
+      "original_artist": "Koseki Bijou",
+      "singers": [
+        "Koseki Bijou"
+      ],
+      "version_note": "Mori Calliope & FUWAMOCO 卡祖笛伴奏",
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_635c4a10c3",
+      "start_seconds": 3257,
+      "end_seconds": 3479,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Connect the World",
+      "title_canonical": "Connect the World",
+      "original_artist": "hololive English",
+      "singers": [
+        "Mori Calliope",
+        "Koseki Bijou"
+      ],
+      "version_note": "FUWAMOCO 卡祖笛伴奏",
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_561cfeab3f",
+      "start_seconds": 3662,
+      "end_seconds": 3875,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "アイドル",
+      "title_canonical": "アイドル",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Mori Calliope",
+        "Koseki Bijou"
+      ],
+      "version_note": "FUWAMOCO 卡祖笛伴奏",
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_33255cfb0a",
+      "start_seconds": 4109,
+      "end_seconds": 4294,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "オトナブルー",
+      "title_canonical": "オトナブルー",
+      "original_artist": "新しい学校のリーダーズ",
+      "singers": [
+        "Mori Calliope",
+        "Koseki Bijou"
+      ],
+      "version_note": "FUWAMOCO 卡祖笛伴奏",
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_bcd481d6c0",
+      "start_seconds": 4628,
+      "end_seconds": 4929,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Stellar Stellar",
+      "title_canonical": "Stellar Stellar",
+      "original_artist": "星街すいせい",
+      "singers": [
+        "Mori Calliope",
+        "Koseki Bijou",
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": "全員卡祖笛演奏版",
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_ff0bec88e6",
+      "start_seconds": 5130,
+      "end_seconds": 5344,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Born to be \"BAU\"DOL☆★",
+      "title_canonical": "Born to be \"BAU\"DOL☆★",
+      "original_artist": "FUWAMOCO",
+      "singers": [
+        "Mori Calliope",
+        "Koseki Bijou"
+      ],
+      "version_note": "FUWAMOCO 卡祖笛伴奏（Calli 擔當 Fuwawa、Biboo 擔當 Mococo）",
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_f8df3a45a1",
+      "start_seconds": 5534,
+      "end_seconds": 5790,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Shiny Smily Story",
+      "title_canonical": "Shiny Smily Story",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "Mori Calliope",
+        "Koseki Bijou",
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": "全員卡祖笛演奏版（Shiny Smily Kazoo Story）",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 330,
+      "end_seconds": 869,
+      "title_zh_tw": "開場問候、暖桌與蛋酒咖哩分享、2nd Live 門票資訊與卡祖笛練習",
+      "summary_zh_tw": "四人以卡祖笛吹奏熱鬧開場並調整畫面站位，Bijou 分享前一晚首度體驗 Calliope 家暖桌、手作蛋酒與咖哩的心得。Calliope 介紹好萊塢帕拉丁劇院第二場個人演唱會『Grimoire』座位圖與 30 分鐘後的開賣資訊，同時說明因 FUWAMOCO 護嗓休養而改用卡祖笛伴奏，接著以慣例試音曲揭開歌回序幕。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1125,
+      "end_seconds": 1430,
+      "title_zh_tw": "GIF 發音爭論、口頭禪與語癖模仿閒聊",
+      "summary_zh_tw": "眾人大讚 FUWAMOCO 的卡祖笛合音表現，隨後展開 GIF 到底該怎麼唸的爆笑辯論，並聊到 Calliope 逐漸被 Bijou 影響的口頭禪、減少講髒話的原因，以及互相模仿彼此的招牌語癖與喝水聲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1696,
+      "end_seconds": 1909,
+      "title_zh_tw": "《JoJo》系列話題與《魔法少女小圓》選曲前導",
+      "summary_zh_tw": "唱完《JoJo》主題曲後聊起第一、二部劇情與波紋設定，Calliope 推薦 Bijou 聽『BLOODY STREAM』；接著提及《黑暗靈魂 2》裡笑聲神似 Bijou 的敵人，並介紹下一首充滿魔法少女氛圍的『コネクト』。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 2180,
+      "end_seconds": 2311,
+      "title_zh_tw": "卡祖笛合音讚歎與 Biboo 原創曲點歌",
+      "summary_zh_tw": "眾人驚歎卡祖笛替合唱增添的豐富層次，Calliope 分享曾想辦全卡祖笛演唱會的點子，隨後提議由自己加入卡祖笛伴奏、讓 Bijou 獨唱原創曲『プリズムの魔法』。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 2486,
+      "end_seconds": 3256,
+      "title_zh_tw": "2nd Live 實體門票開賣倒數、秒殺完售感動感言與貓咪近況",
+      "summary_zh_tw": "眾人一同倒數『Grimoire』實體門票開賣，結果不到一分鐘便全數售罄令 Calliope 既震驚又感動落淚。她感謝粉絲支持並期盼未來能挑戰更大場地、讓更多 EN 成員舉辦個人專場，同時也對黃牛轉售致歉並呼籲大家購買線上轉播票。隨後眾人開起拉斯維加斯球體場館玩笑，並於 Bijou 暫離時聊起茶飲與 Calliope 家貓咪 Tutu 和 Ghost Cat 的趣事。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 3480,
+      "end_seconds": 3661,
+      "title_zh_tw": "門票清票動態與日本街頭偶遇原創曲趣事",
+      "summary_zh_tw": "Calliope 注意到購票頁面偶有清票釋出，鼓勵粉絲持續重新整理碰運氣；接著在準備唱『アイドル』前，Bijou 分享自己在澀谷轉蛋店聽到 Calliope 的『Go-Getters』並順利抽中心儀扭蛋的幸運故事。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 3876,
+      "end_seconds": 4108,
+      "title_zh_tw": "對 Advent 成員的真情告白與《THE FIRST TAKE》選曲由來",
+      "summary_zh_tw": "Calliope 滿意表示自己比當初翻唱『アイドル』時更輕鬆唱上高音，並真誠向 Bijou 與 FUWAMOCO 表達感謝，稱讚 Advent 為 hololive English 帶來嶄新光芒且已是重要好友；隨後聊到 Bijou 因看過《THE FIRST TAKE》而愛上『オトナブルー』。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 4295,
+      "end_seconds": 4627,
+      "title_zh_tw": "hololive EN 全員聖誕原創曲『Odyssey』正式發表與暖桌閒聊",
+      "summary_zh_tw": "正式公開 hololive English 全員合唱的聖誕原創曲『Odyssey』將於聖誕節發行，分享錄音花絮與依照成員意願調整歌詞分配的幕後細節，同時欣賞冬季主題視覺圖。隨後聊起鑽進暖桌與被套的睡眠習慣，接著預告將帶來一首純卡祖笛特別翻奏。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 4930,
+      "end_seconds": 5129,
+      "title_zh_tw": "卡祖笛肺活量吐槽與 FUWAMOCO 原創曲分角準備",
+      "summary_zh_tw": "吹完『Stellar Stellar』後 Calliope 笑稱快要斷氣並佩服雙胞胎的卡祖笛控制力；接著 Calliope 與 Bijou 決定挑戰代唱 FUWAMOCO 的『Born to be \"BAU\"DOL☆★』，分配好各自擔當 Fuwawa 與 Mococo 的段落後準備開唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 10,
+      "start_seconds": 5345,
+      "end_seconds": 5533,
+      "title_zh_tw": "稱讚來賓表現、宣傳 Promise 音樂劇與壓軸卡祖笛曲目預告",
+      "summary_zh_tw": "眾人歡呼慶祝完成『Born to be \"BAU\"DOL☆★』，Calliope 嘗試設定直播跳轉至官方頻道即將開播的 hololive Promise 音樂劇時發生未訂閱主頻道的小插曲，隨後宣布以全員卡祖笛版『Shiny Smily Story』作為本場壓軸。",
+      "clips": []
+    },
+    {
+      "chapter_index": 11,
+      "start_seconds": 5791,
+      "end_seconds": 6036,
+      "title_zh_tw": "來賓近期行程預告、2nd Live 周邊展示與卡祖笛謝幕道別",
+      "summary_zh_tw": "Bijou 預告隔日的《Hitman》合作實況，FUWAMOCO 則宣傳官方頻道的料理連動節目。Calliope 接著展示『Grimoire』演唱會應援棒、運動球衣、零錢包、鑰匙圈、桌墊與壓克力磚等周邊，最後四人齊吹卡祖笛向觀眾道別結束直播。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "pilot-stress-20",
+  "source_generated_at": "2026-12-13T14:41:41Z"
+}

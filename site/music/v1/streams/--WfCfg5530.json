@@ -1,0 +1,158 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "--WfCfg5530",
+  "channel_id": "UCOyYb1c43VlX9rc_lT6NKQw",
+  "channel_name": "Ayunda Risu",
+  "group": "ID",
+  "member_status": "active",
+  "title": "【#15x4nniversaryWeek】New Costume Showcase + Karaoke【Ayunda Risu】",
+  "published_at": "2024-04-10T13:23:15Z",
+  "duration_seconds": 4831,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Ayunda Risu"
+  ],
+  "stream_summary_zh_tw": "本場為 Ayunda Risu 於 hololive Indonesia 一期生「#15x4nniversaryWeek」企劃中舉辦的四週年紀念新衣裝展示暨歌回直播。開場先以〈ハッピーシンセサイザ〉、〈Don't say \"lazy\"〉與〈GO!!!〉三首輕快熱血的日文名曲炒熱氣氛，同接突破 9,000 人後轉場至星空舞台，透過請觀眾留言身體部位相關歌名的互動遊戲，由下而上逐一揭曉華麗的藍白金色系偶像風四週年新衣裝、紫粉背景截圖與專屬水晶麥克風，並點出帽子上的「15」字樣為 Area 15 同期共同線索。尾聲預告晚間九點的四週年凸待直播與隔日 Moona 新衣裝展示後，換上新衣裝深情獻唱中島美雪名曲〈時代〉作為壓軸收尾。",
+  "track_count": 4,
+  "playable_track_count": 4,
+  "talk_chapter_count": 8,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_639fc6db12",
+      "start_seconds": 579,
+      "end_seconds": 827,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ハッピーシンセサイザ",
+      "title_canonical": "ハッピーシンセサイザ",
+      "original_artist": "EasyPop feat. 巡音ルカ & GUMI",
+      "singers": [
+        "Ayunda Risu"
+      ],
+      "version_note": "確認音訊無延遲後從頭重新演唱之完整版",
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_2c4da3a778",
+      "start_seconds": 1034,
+      "end_seconds": 1308,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Don't say \"lazy\"",
+      "title_canonical": "Don't say \"lazy\"",
+      "original_artist": "桜高軽音部",
+      "singers": [
+        "Ayunda Risu"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_e4ecae1025",
+      "start_seconds": 1388,
+      "end_seconds": 1628,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "GO!!!",
+      "title_canonical": "GO!!!",
+      "original_artist": "FLOW",
+      "singers": [
+        "Ayunda Risu"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_d7923a9a96",
+      "start_seconds": 4375,
+      "end_seconds": 4644,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "時代",
+      "title_canonical": "時代",
+      "original_artist": "中島みゆき",
+      "singers": [
+        "Ayunda Risu"
+      ],
+      "version_note": "換上四週年新衣裝並手持水晶麥克風演唱",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 578,
+      "title_zh_tw": "開場待機、四週年問候與音訊延遲測試",
+      "summary_zh_tw": "待機動畫結束後 Ayunda Risu 登場向觀眾問候，坦言迎來出道四週年與新衣裝發表仍相當緊張，並說明受限於後續活動最多僅能開台約一小時半，決定先在衣裝揭曉前熱唱幾首歌暖場。測試伴奏與確認延遲時先試唱〈ハッピーシンセサイザ〉開頭，確認沒有明顯延遲後決定從頭重來。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 828,
+      "end_seconds": 1033,
+      "title_zh_tw": "感謝會限贈禮與新衣裝風格猜測",
+      "summary_zh_tw": "唱完第一首後感謝觀眾的拍手與會員贈禮，一邊找尋下一首伴奏一邊請聊天室猜測新衣裝是魔法少女或公主風格，自信保證新造型絕對華麗吸睛，隨即進入下一首歌。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1309,
+      "end_seconds": 1387,
+      "title_zh_tw": "揭曉前最後一首暖場曲預告",
+      "summary_zh_tw": "笑著回應觀眾拱她多唱十首的留言，表示再多唱就來不及進入衣裝展示了，決定在前往揭曉舞台前再獻唱最後一首熱血曲目並測試伴奏音量。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1629,
+      "end_seconds": 1860,
+      "title_zh_tw": "唱後補水致謝與達標九千同接轉場",
+      "summary_zh_tw": "熱唱完〈GO!!!〉直呼好熱並喝水休息，感謝大量 Super Chat 與會員贈禮，看到聊天室湧入大量觀眾便約定同接人數突破 9,000 人就正式移動至新衣裝揭曉舞台。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 1861,
+      "end_seconds": 2953,
+      "title_zh_tw": "新衣裝分部位揭曉互動遊戲與贊助音效更新",
+      "summary_zh_tw": "切換至星空主題舞台後，出題邀請聊天室留言與身體部位相關的歌名（如鞋子、手、帽子），依序從鞋子、腿部、雙手手套、帽子、蓬鬆尾巴、裙擺一路展示至上身服裝細節，並穿插介紹全新更新的 Streamlabs 贊助金額音效通知，同時感謝 YAGOO 賜予華麗新衣裝。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 2954,
+      "end_seconds": 3724,
+      "title_zh_tw": "新衣裝全貌揭曉、紫粉背景截圖與水晶麥克風展示",
+      "summary_zh_tw": "正式揭曉臉部與全套藍白金色系偶像風四週年新衣裝，回應觀眾要求切換成紫粉色背景（因瞳色為綠色而不使用綠幕）方便截圖，並展示專屬粉色水晶麥克風配件，也搞笑穿插「Ayunda」與「Risu」兩種聲線互動。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 3725,
+      "end_seconds": 4374,
+      "title_zh_tw": "髮型與「15」彩蛋細節、九點凸待週年台預告",
+      "summary_zh_tw": "近距離展示新髮型、耳環與帽子上的「15」標誌，透露這是與 Area 15 同期後續衣裝展示相呼應的共同線索；接著公開晚間 9 點（GMT+7）四週年紀念暨凸待直播待機室、徵稿標籤與轉台預告，說明本次贊助留言將於另開直播補念，最後決定在收尾前再唱一首最喜歡的歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 4645,
+      "end_seconds": 4831,
+      "title_zh_tw": "結尾致謝與明日 Moona 新衣裝展示預告",
+      "summary_zh_tw": "獻唱〈時代〉後向所有觀眾道謝並互道四週年快樂，提醒大家稍後晚間 9 點的週年凸待台以及隔天同時段（GMT+7 晚間 7 點）將輪到 Moona Hoshinova 舉辦新衣裝展示，最後揮手道別結束直播。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "pilot-stress-20",
+  "source_generated_at": "2026-12-13T14:38:00Z"
+}

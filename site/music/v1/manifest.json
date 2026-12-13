@@ -1,15 +1,15 @@
 {
   "schema_version": "holodocchi.music.static.v1",
-  "data_version": "2026-12-13-5d7dbb11b071",
-  "generated_at": "2026-12-13T14:34:54Z",
+  "data_version": "2026-12-13-55b6d94bdb5f",
+  "generated_at": "2026-12-13T14:50:16Z",
   "source_commit": "dcc9dec94eed17a13c660143c545a98c803a46ce",
   "stats": {
-    "stream_count": 5,
-    "track_count": 63,
-    "playable_track_count": 63,
-    "song_count": 61,
-    "glossary_song_count": 61,
-    "channel_count": 5,
+    "stream_count": 25,
+    "track_count": 291,
+    "playable_track_count": 291,
+    "song_count": 256,
+    "glossary_song_count": 256,
+    "channel_count": 25,
     "clip_count": 0
   },
   "paths": {
@@ -21,9 +21,29 @@
   },
   "stream_hashes": {
     "--6Gh3XBoIA": "b5364fcf2350",
+    "--WfCfg5530": "0ac9f97525a5",
     "-0GNam-NnQ8": "eafdfd38fceb",
     "-5pE0rA2dBI": "872425c60fcb",
+    "-7fWewjcygo": "1ff4073a5a59",
+    "-9CTtbMw8mU": "dcf6458bd64b",
+    "-ENf2IMSbqc": "4a1047b58329",
+    "-Gua0DSzaf8": "9d6addd2c7c5",
+    "-JyqksdfHtA": "283a029703ec",
+    "-KuVDoSbyHs": "7a432499c31d",
+    "-_4nXhh3cDQ": "eeb5f62427b0",
+    "-a68MSMFuuM": "395014be2c34",
     "-cmaugUD9Rw": "0aa6959a12cf",
-    "-u-4j9xzeHw": "5f8203f5d8fe"
+    "-lw29hjiMM8": "89891edd3aa0",
+    "-u-4j9xzeHw": "5f8203f5d8fe",
+    "07qx3PL4b3U": "2468aec86319",
+    "0Gab9leyukI": "6c0228964499",
+    "0L0HMYSPtyQ": "306e4af22efd",
+    "0YRpIeIsSn8": "2a35d33f729d",
+    "0ih-OP2tiuE": "e519e42a1e55",
+    "1FB-O9jU3m8": "8a6bdd55f655",
+    "1HWLCBUUsQI": "301244e0279a",
+    "2-zb2AJATnc": "8f8bb299505b",
+    "215Bq5oo9Bw": "c8bde717e9ac",
+    "4P8JxEDvCYE": "ad272137b927"
   }
 }
