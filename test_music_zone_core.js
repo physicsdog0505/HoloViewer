@@ -110,6 +110,16 @@ const memberIndex = core.buildMemberSearchIndex(members);
   assert.strictEqual(resSinger.matchedStreams.length, 1);
   assert.strictEqual(resSinger.matchedStreams[0].stream.video_id, "CHLOE000002");
   assert.ok(resSinger.matchedStreams[0].matchedTrackIndices.has(2));
+
+  // Guest member filter via drawer: must highlight & hoist guest-sung track and scope songs to guest
+  const resGuestFilter = core.searchStreamsAndTracks(streams, songMap, memberIndex, {
+    memberFilter: "白上フブキ",
+  });
+  assert.strictEqual(resGuestFilter.matchedStreams.length, 1);
+  assert.strictEqual(resGuestFilter.matchedStreams[0].isGuestMemberMatch, true);
+  assert.ok(resGuestFilter.matchedStreams[0].matchedTrackIndices.has(2));
+  assert.strictEqual(resGuestFilter.matchedSongs.length, 1);
+  assert.strictEqual(resGuestFilter.matchedSongs[0].song_id, "song_connect");
 }
 
 // 3. Test playback continuation: after playing track #7 from search -> next is track #8 in original stream!

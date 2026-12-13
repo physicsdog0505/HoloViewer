@@ -132,16 +132,23 @@
         [stream.title, stream.channel_name, hostBlob, ...participantBlobs, stream.category].join(" ")
       );
 
+      const isHostMatch = memberFilter ? hostBlob.includes(memberFilter) : false;
+      const memberMatchedTrackIds = new Set();
       if (memberFilter) {
-        const memberHit =
-          streamBlob.includes(memberFilter) ||
-          (stream.tracks || []).some((t) =>
-            (t.sg || []).some((sg) => getMemberBlob(memberIndex, sg, null).includes(memberFilter))
-          );
+        for (const t of stream.tracks || []) {
+          if ((t.sg || []).some((sg) => getMemberBlob(memberIndex, sg, null).includes(memberFilter))) {
+            memberMatchedTrackIds.add(t.i);
+          }
+        }
+        const memberHit = streamBlob.includes(memberFilter) || memberMatchedTrackIds.size > 0;
         if (!memberHit) continue;
       }
 
       const trackMatchIds = new Set();
+      // When filtering by a guest/co-singer (not the host channel), highlight & hoist their tracks
+      if (memberFilter && !isHostMatch && memberMatchedTrackIds.size > 0) {
+        for (const ti of memberMatchedTrackIds) trackMatchIds.add(ti);
+      }
       let streamMatchesAllTokens = true;
 
       if (tokens.length > 0) {
@@ -187,10 +194,14 @@
       matchedStreams.push({
         stream,
         matchedTrackIndices: trackMatchIds,
+        isGuestMemberMatch: Boolean(memberFilter && !isHostMatch),
       });
 
       // Collect song-grouped performances
       for (const t of stream.tracks || []) {
+        if (memberFilter && !isHostMatch && memberMatchedTrackIds.size > 0 && !memberMatchedTrackIds.has(t.i)) {
+          continue;
+        }
         if (tokens.length > 0 && !trackMatchIds.has(t.i)) {
           // If query only matched stream/member (e.g. searching just "虎鯨"), include all tracks of that stream
           const onlyStreamTokens = tokens.every((tok) => streamBlob.includes(tok));
@@ -832,7 +843,7 @@
     const parts = [];
     if (state.query.trim()) parts.push(`關鍵字「${state.query.trim()}」`);
     if (state.typeFilter !== "all") parts.push(state.typeFilter === "3d_live" ? "3D Live" : "歌回");
-    if (state.memberFilter) parts.push(`成員篩選中`);
+    if (state.memberFilter) parts.push(`成員「${state.memberFilterLabel || state.memberFilter}」`);
     summaryEl.textContent = parts.length
       ? `${parts.join(" · ")}：找到 ${matchedStreams.length} 場、${matchedSongs.length} 首歌曲`
       : `共收錄 ${matchedStreams.length} 場可公開嵌入音樂直播，${matchedSongs.length} 首不重複歌曲`;
@@ -878,7 +889,7 @@
     const container = $("mzStreamList");
     container.innerHTML = "";
 
-    for (const { stream, matchedTrackIndices } of matchedStreams) {
+    for (const { stream, matchedTrackIndices, isGuestMemberMatch } of matchedStreams) {
       const card = document.createElement("article");
       card.className = "mz-stream-card";
 
@@ -922,6 +933,13 @@
       chPill.className = "mz-channel-pill";
       chPill.textContent = stream.channel_name;
       metaBar.appendChild(chPill);
+
+      if (isGuestMemberMatch && state.memberFilterLabel) {
+        const guestPill = document.createElement("span");
+        guestPill.className = "mz-badge mz-badge-3d";
+        guestPill.textContent = `客串：${state.memberFilterLabel}`;
+        metaBar.appendChild(guestPill);
+      }
 
       const typeBadge = document.createElement("span");
       typeBadge.className = "mz-badge" + (stream.type_bucket === "3d_live" ? " mz-badge-3d" : "");
