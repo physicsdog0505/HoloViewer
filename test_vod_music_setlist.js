@@ -1,0 +1,28 @@
+const assert = require("assert");
+const vodMusic = require("./site/assets/vod-music-setlist.js");
+
+const tracks = [
+  { track_index: 1, start_seconds: 64, end_seconds: 251, auto_skip_eligible: true, title_canonical: "UNDEAD" },
+  { track_index: 2, start_seconds: 282, end_seconds: 556, auto_skip_eligible: true, title_canonical: "桜流し" },
+  { track_index: 3, start_seconds: 600, end_seconds: null, auto_skip_eligible: false, title_canonical: "Encore" },
+];
+
+// Active track detection
+assert.strictEqual(vodMusic.findActiveTrackIndex(tracks, 10), -1);
+assert.strictEqual(vodMusic.findActiveTrackIndex(tracks, 100), 0);
+assert.strictEqual(vodMusic.findActiveTrackIndex(tracks, 260), -1); // talk gap
+assert.strictEqual(vodMusic.findActiveTrackIndex(tracks, 300), 1);
+assert.strictEqual(vodMusic.findActiveTrackIndex(tracks, 650), 2);
+
+// Optional skip-talk target (never crosses to another stream, never skips unknown end)
+assert.strictEqual(vodMusic.nextSkipTalkTarget(tracks, 100, 0), null);
+const next1 = vodMusic.nextSkipTalkTarget(tracks, 250.8, 0);
+assert.ok(next1 && next1.track_index === 2);
+// Last track with unknown end -> returns null (stays in VOD, no cross-stream jump)
+assert.strictEqual(vodMusic.nextSkipTalkTarget(tracks, 900, 2), null);
+
+// Time formatting
+assert.strictEqual(vodMusic.formatTime(64), "01:04");
+assert.strictEqual(vodMusic.formatTime(4625), "1:17:05");
+
+console.log("ALL vod-music-setlist tests passed!");

@@ -79,9 +79,11 @@ const pttFontSize=document.getElementById('pttFontSize');
 const pttFontValue=document.getElementById('pttFontValue');
 const discussionPttTab=document.getElementById('discussionPttTab');
 const discussionYoutubeTab=document.getElementById('discussionYoutubeTab');
+const discussionMusicTab=document.getElementById('discussionMusicTab');
 const youtubeChatPane=document.getElementById('youtubeChatPane');
 const youtubeChatFrame=document.getElementById('youtubeChatFrame');
 const youtubeChatStatus=document.getElementById('youtubeChatStatus');
+const vodMusicSetlistPane=document.getElementById('vodMusicSetlistPane');
 const mobileSubtitlePanel=document.getElementById('mobileSubtitlePanel');
 const mobileSubtitleControl=document.getElementById('mobileSubtitleControl');
 const mobileSubtitleSwitch=document.getElementById('mobileSubtitleSwitch');
@@ -326,6 +328,7 @@ function updateUrl(){
  }
  history.replaceState(null,'','/viewer/?'+q.toString());
  refreshYoutubeChat();
+ refreshVodMusicSetlist();
 }
 
 function callEditableTarget(target){
@@ -1447,6 +1450,7 @@ async function loadCatalog(){
   renderControls();
   renderLiveRail(rows);
   refreshYoutubeChat({force:true});
+  refreshVodMusicSetlist();
  }catch{
   liveRail.hidden=true;
  }
@@ -1561,17 +1565,34 @@ function refreshYoutubeChat({force=false}={}){
   try{window.HoloViewerYouTubeChat?.sync?.(youtubeChatFrame,players[primaryIndex]?.getCurrentTime?.())}catch{}
  }
 }
+const vodMusicSetlist=window.HoloViewerVodMusicSetlist?.createController?.({
+ tabEl:discussionMusicTab,
+ paneEl:vodMusicSetlistPane,
+ getPlayer:()=>players[primaryIndex]||players[0]||null,
+ onHasSetlistChange:has=>{
+  if(!has&&discussionSource==='music')setDiscussionSource('ptt');
+ }
+});
+function refreshVodMusicSetlist(){
+ const isSingleVod=Boolean(pttVodMode()&&streams.length===1&&streams[0]?.videoId);
+ vodMusicSetlist?.probe?.(isSingleVod?streams[0].videoId:null,isSingleVod);
+}
 function setDiscussionSource(next){
- const source=next==='youtube'?'youtube':'ptt';
+ const source=next==='youtube'?'youtube':(next==='music'&&vodMusicSetlist?.hasSetlist?.())?'music':'ptt';
  if(source===discussionSource)return;
  discussionSource=source;
  const youtube=source==='youtube';
- pttPanel.classList.toggle('source-youtube',youtube);
+ const music=source==='music';
+ const ptt=source==='ptt';
+ pttPanel.classList.toggle('source-youtube',youtube||music);
  youtubeChatPane.hidden=!youtube;
- discussionPttTab?.classList.toggle('active',!youtube);
+ if(vodMusicSetlistPane)vodMusicSetlistPane.hidden=!music;
+ discussionPttTab?.classList.toggle('active',ptt);
  discussionYoutubeTab?.classList.toggle('active',youtube);
- discussionPttTab?.setAttribute('aria-selected',String(!youtube));
+ discussionMusicTab?.classList.toggle('active',music);
+ discussionPttTab?.setAttribute('aria-selected',String(ptt));
  discussionYoutubeTab?.setAttribute('aria-selected',String(youtube));
+ discussionMusicTab?.setAttribute('aria-selected',String(music));
  if(youtube)refreshYoutubeChat({force:true});
  else{
   youtubeChatIdentity='';
@@ -1581,6 +1602,7 @@ function setDiscussionSource(next){
 }
 discussionPttTab?.addEventListener('click',()=>setDiscussionSource('ptt'));
 discussionYoutubeTab?.addEventListener('click',()=>setDiscussionSource('youtube'));
+discussionMusicTab?.addEventListener('click',()=>setDiscussionSource('music'));
 youtubeChatFrame?.addEventListener('load',()=>{
  if(discussionSource==='youtube'&&pttContext.mode==='vod'){
   try{window.HoloViewerYouTubeChat?.sync?.(youtubeChatFrame,players[primaryIndex]?.getCurrentTime?.())}catch{}

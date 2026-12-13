@@ -131,6 +131,7 @@
             <div class="discussion-source-toggle" role="tablist" aria-label="留言來源">
               <button id="discussionPttTab" type="button" role="tab" aria-selected="true" class="active">PTT</button>
               <button id="discussionYoutubeTab" type="button" role="tab" aria-selected="false">YouTube Chat</button>
+              <button id="discussionMusicTab" type="button" role="tab" aria-selected="false" hidden>歌單</button>
             </div>
             <strong id="pttTitle" class="ptt-current-label">PTT 專串</strong>
             <label class="ptt-floor-control" title="顯示或隱藏樓數">
@@ -156,6 +157,7 @@
           <div id="youtubeChatStatus" class="youtube-chat-status">聊天室資料準備中</div>
           <iframe id="youtubeChatFrame" title="YouTube Chat" referrerpolicy="strict-origin-when-cross-origin"></iframe>
         </div>
+        <div id="vodMusicSetlistPane" class="vod-music-setlist-pane" hidden></div>
       </aside>
     </section>
   </main>
@@ -167,6 +169,7 @@
 <script src="/assets/ptt-links.js"></script>
 <script src="/assets/video-metadata-resolver.js"></script>
 <script src="/assets/youtube-chat-replay.js"></script>
+<script src="/assets/vod-music-setlist.js"></script>
 <script src="/assets/viewing-timeline-core.js"></script>
 <script src="/assets/viewing-timeline-viewer-adapter.js"></script>
 <script src="https://www.youtube.com/iframe_api"></script>
