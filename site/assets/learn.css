@@ -1,9 +1,9 @@
 /* HoloDocchi Japanese Learning MVP — Mobile-first portrait & desktop catalog */
 
 .learn-shell {
-  margin-left: var(--rail-collapsed);
-  max-width: 1180px;
-  padding: 20px 24px 96px;
+  max-width: calc(var(--content, 1240px) + var(--rail-collapsed));
+  margin: 0 auto;
+  padding: 24px 24px 96px calc(24px + var(--rail-collapsed));
 }
 
 .learn-hero {
@@ -1113,7 +1113,7 @@ body.learn-lesson-active .feedback-fab-root {
 
 @media (max-width: 760px) {
   .learn-shell {
-    margin-left: 0;
+    max-width: none;
     padding: 14px 14px 96px;
   }
   .learn-hero h1 {
