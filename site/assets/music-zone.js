@@ -1555,13 +1555,6 @@
     $("mzDetailTypeBadge").className =
       "mz-badge" + (detail.type_bucket === "3d_live" ? " mz-badge-3d" : "");
     $("mzDetailDate").textContent = formatDate(detail.published_at);
-    const sourceLabels = {
-      description: "說明欄歌單",
-      comment: "留言歌單",
-      gemini_reconstructed: "AI 重建歌單",
-      none: "無歌單",
-    };
-    $("mzDetailSource").textContent = sourceLabels[detail.setlist_source] || detail.setlist_source;
     $("mzDetailChannel").textContent = resolveMemberDisplayName(state.memberIndex, detail.channel_name, detail.channel_id);
     $("mzDetailTitle").textContent = detail.title;
     $("mzDetailSummary").textContent = detail.stream_summary_zh_tw || "（本場尚無摘要）";
