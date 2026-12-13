@@ -20,7 +20,7 @@
   "track_count": 9,
   "playable_track_count": 9,
   "talk_chapter_count": 7,
-  "clip_count": 0,
+  "clip_count": 5,
   "tracks": [
     {
       "track_index": 1,
@@ -36,7 +36,34 @@
         "Robocosan"
       ],
       "version_note": "Opening / Original Song",
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "Ff46yOZx3bg",
+          "title": "0期生と最も新人とは思えないほど距離感が近いロボ子さんとすぅちゃん",
+          "channel_name": "ホロライブきりぬき便",
+          "published_at": null,
+          "duration_seconds": 485,
+          "source_start_seconds": 136,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "z--c5QNIsAI",
+          "title": "ロボ子さんが叫ぶだけの柔軟",
+          "channel_name": "ホロライブきりぬき便",
+          "published_at": null,
+          "duration_seconds": 15,
+          "source_start_seconds": 136,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 2,
@@ -136,7 +163,21 @@
         "Mizumiya Su"
       ],
       "version_note": "3D Karaoke Cover (含 Take 2 重唱)",
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "2JCghQDwQ5s",
+          "title": "お子様バッテリーの可愛いじゃんけん【2026/06/24 #shorts  #ホロライブ #お子様バッテリー】",
+          "channel_name": "ホロライブの森【ホロライブ切り抜き】",
+          "published_at": null,
+          "duration_seconds": 24,
+          "source_start_seconds": 2410,
+          "attach_type": "track",
+          "track_index": 7,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 8,
@@ -231,7 +272,34 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "_6z7ApeVJC4",
+      "title": "This stream was absolute PEAK yuri",
+      "channel_name": "chewin [Okayu & Suu Zatsudan ch.]",
+      "published_at": null,
+      "duration_seconds": 237,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "q70ZxWSxpC4",
+      "title": "一開始是在壓身體讓身體軟一點,後面卻變成在想怎麼偷雞才不會被發現。蘿蔔子：這樣就看不出來了。樞：不要研究怎麼偷雞好嗎?【蘿蔔子/ロボ子/ROBOCO】【水宮枢/水宮樞】【HOLOLIVE中文】",
+      "channel_name": "【時坂】高性能ロボ子烤肉店【復健模式】",
+      "published_at": null,
+      "duration_seconds": 107,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "w1-b009",
   "source_generated_at": "2026-12-13T17:45:29Z"
 }

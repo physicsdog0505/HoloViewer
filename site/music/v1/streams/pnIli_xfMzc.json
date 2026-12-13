@@ -25,7 +25,7 @@
   "track_count": 9,
   "playable_track_count": 9,
   "talk_chapter_count": 6,
-  "clip_count": 0,
+  "clip_count": 7,
   "tracks": [
     {
       "track_index": 1,
@@ -159,7 +159,21 @@
         "Yukihana Lamy"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "eL36V9Dy1w4",
+          "title": "以五人隊形來演唱明日への境界線的NePoLaBo #vtuber #hololive中文翻譯",
+          "channel_name": "Hololive台灣應援烤肉屋",
+          "published_at": null,
+          "duration_seconds": 16,
+          "source_start_seconds": 2576,
+          "attach_type": "track",
+          "track_index": 8,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 9,
@@ -228,7 +242,86 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "3StJHr6UA2A",
+      "title": "生誕祭で初めての試み!秘密だったけど秘密じゃ無くなったw【#雪花ラミィ切り抜き】",
+      "channel_name": "じゅけ【月干 月蔵】",
+      "published_at": null,
+      "duration_seconds": 98,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "AQTH6r37O2E",
+      "title": "菈米生日live背景出現熟悉的兩人⋯ #vtuber #hololive中文翻譯",
+      "channel_name": "Hololive台灣應援烤肉屋",
+      "published_at": null,
+      "duration_seconds": 19,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "AqGTtm1JuUU",
+      "title": "Subaru Nearly Died Trying to Sing Aqua's Part😭【Hololive】",
+      "channel_name": "Sanest Tamanegi",
+      "published_at": null,
+      "duration_seconds": 165,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "LAwDXWv__OY",
+      "title": "開場的五道光…NePoLaBo合唱「明日への境界線」 #hololive #hololive中文 #hololive精華 #vtuber中文  #雪花ラミィ #桃鈴ねね #尾丸ポルカ #獅白ぼたん",
+      "channel_name": "【再D一個就好】DDKayoの雑魚翻訳ch.",
+      "published_at": null,
+      "duration_seconds": 52,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "S8APlVTwYME",
+      "title": "看了拉米的生日演唱會有感而發的角角!【Δ.DELUTAYA】【Vtuber遜炮中翻】",
+      "channel_name": "NENE社長の遜炮事務所Δ_所長",
+      "published_at": null,
+      "duration_seconds": 533,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "eCSyq0rmuXw",
+      "title": "ラミィさんが生誕祭2026を振り返ったそうです【#雪花ラミィ切り抜き】",
+      "channel_name": "じゅけ【月干 月蔵】",
+      "published_at": null,
+      "duration_seconds": 292,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "w1-b002",
   "source_generated_at": "2026-12-13T16:55:00Z"
 }

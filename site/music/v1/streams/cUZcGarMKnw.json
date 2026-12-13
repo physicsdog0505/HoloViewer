@@ -20,7 +20,7 @@
   "track_count": 7,
   "playable_track_count": 7,
   "talk_chapter_count": 8,
-  "clip_count": 0,
+  "clip_count": 1,
   "tracks": [
     {
       "track_index": 1,
@@ -201,7 +201,21 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "bZt9pXwcs4c",
+      "title": "唱到一半有人在揮螢光棒!?突然跑來送禮物的MIKO桑【hololive中文│翻譯│精華│鷹嶺琉依│櫻巫女】【鷹嶺ルイ/さくらみこ/ホロライブ】",
+      "channel_name": "Chao 超櫻波",
+      "published_at": null,
+      "duration_seconds": 103,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "w1-b010",
   "source_generated_at": "2026-12-13T17:45:51Z"
 }

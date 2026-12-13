@@ -22,7 +22,7 @@
   "track_count": 12,
   "playable_track_count": 12,
   "talk_chapter_count": 3,
-  "clip_count": 0,
+  "clip_count": 23,
   "tracks": [
     {
       "track_index": 1,
@@ -57,7 +57,21 @@
         "Isaki Riona"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "TEvxnmWYL1k",
+          "title": "Kanade in despair when she can't do her Monday taunt because tomorrow is a national holiday in Japan",
+          "channel_name": "Clipper for Flat Vtubers",
+          "published_at": null,
+          "duration_seconds": 61,
+          "source_start_seconds": 689,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 3,
@@ -173,7 +187,21 @@
         "Otonose Kanade"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "x6Q2kBdqvFE",
+          "title": "サビ[副歌] - JANE DOE (cover) #音乃瀬奏 #星街すいせい #星街彗星 #hoshimachisuisei #hololive中文 #hololive精華 #hololive翻譯",
+          "channel_name": "流星烤肉(流れ星) Nagareboshi Ch.【DD・翻訳・切り抜き】",
+          "published_at": null,
+          "duration_seconds": 23,
+          "source_start_seconds": 3318,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 10,
@@ -255,7 +283,281 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "4101-3SFoPA",
+      "title": "歌曲開頭搞砸讓全員笑倒在地的奏www...#shorts #short",
+      "channel_name": "秋元カイ",
+      "published_at": null,
+      "duration_seconds": 28,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "4ukkW_XDIbs",
+      "title": "\"엄마 저 언니 이상한 춤 춰\"",
+      "channel_name": "클립애호가 Clip Devotee",
+      "published_at": null,
+      "duration_seconds": 529,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "9e4xganwaaI",
+      "title": "Just 4 Cute Gyarus Tried to Take a Group Selfie (  ≧ᗜ≦)",
+      "channel_name": "NeetDoStuff",
+      "published_at": null,
+      "duration_seconds": 86,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "C_yJt91oBtg",
+      "title": "對莉歐娜的強烈舞蹈毫無抵抗力的奏醬www...#shorts #short",
+      "channel_name": "秋元カイ",
+      "published_at": null,
+      "duration_seconds": 36,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "KtOzY0Fu19s",
+      "title": "귀여운 여동생 까나뎅",
+      "channel_name": "Blue Guppy Ch. 青グッピー",
+      "published_at": null,
+      "duration_seconds": 112,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "PD5MXlvKnw4",
+      "title": "笑虎前輩跟新人彗醬【hololive/ホロライブ】【星街すいせい/虎金妃笑虎/響咲リオナ/音乃瀬奏】【vtuber中文翻譯】",
+      "channel_name": "tako",
+      "published_at": null,
+      "duration_seconds": 42,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Q3hIN0Bvuvc",
+      "title": "월요일의 악마 퇴치 성공",
+      "channel_name": "클립애호가 Clip Devotee",
+      "published_at": null,
+      "duration_seconds": 133,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "XbcabmhFeY0",
+      "title": "【Hololive】Successfully Defeated Monday-chan【Kanade/Riona/Niko/Suisei/Clip/Ebihurai/Comic】",
+      "channel_name": "(EN) エビフライ / Ebihurai",
+      "published_at": null,
+      "duration_seconds": 79,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Y9hoPrYE8uU",
+      "title": "莉歐娜跳的舞太厲害,學不來的星街w  #hololive #hololive精華 #vtuber中文 #hololive中文 #星街彗星 #響咲莉歐娜",
+      "channel_name": "ふみ / Fumi",
+      "published_at": null,
+      "duration_seconds": 39,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "YSWLdmzJaBA",
+      "title": "【手描き】月曜日が「海の日」だと知ってしまった奏【音乃瀬奏/星街すいせい/虎金妃笑虎/響咲リオナ/切り抜き/hololive/エビフライ】",
+      "channel_name": "エビフライ / Ebihurai",
+      "published_at": null,
+      "duration_seconds": 79,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "beoUfTV09jY",
+      "title": "When Kanade Realizes MONDAY Is a Public Holiday... 😭🤣 | Hololive Clip",
+      "channel_name": "NekoNation Ch. 【Hololive Clips】",
+      "published_at": null,
+      "duration_seconds": 23,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "eklhYs48Yog",
+      "title": "地板舞什麼的對奏醬來說還太早了啦w 怎麼沒唱歌的人反而比唱歌的人還要累啊w【響咲 リオナ/星街すいせい/虎金妃笑虎/音乃瀬奏】【Hololive中文】【Vtuber精華】",
+      "channel_name": "社畜加班中",
+      "published_at": null,
+      "duration_seconds": 137,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "fFszKyunodg",
+      "title": "歌ってる後ろでふりふりするリオーナと奏ちゃん【ホロライブ切り抜き/響咲リオナ/音乃瀬奏/星街すいせい/虎金妃笑虎/FLOW GLOW/ReGLOSS/DEV_IS】#shorts",
+      "channel_name": "DEV_ISちょきちょき",
+      "published_at": null,
+      "duration_seconds": 18,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "fkxTPRA9vX8",
+      "title": "When Kanade Realizes MONDAY Is a Public Holiday... 😭🤣 | Hololive Clip",
+      "channel_name": "NekoNation Ch. 【Hololive Clips】",
+      "published_at": null,
+      "duration_seconds": 94,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "idLgtvSZppo",
+      "title": "月曜日が祝日だと気づかされた奏ちゃんwww【ホロライブ切り抜き/響咲リオナ/音乃瀬奏/星街すいせい/虎金妃笑虎/FLOW GLOW/ReGLOSS/DEV_IS】",
+      "channel_name": "DEV_ISちょきちょき",
+      "published_at": null,
+      "duration_seconds": 336,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ifR7KNNYbdE",
+      "title": "月曜日煽りが出来なくてダメージを受ける奏【響咲リオナ/音乃瀬奏/星街すいせい/虎金妃笑虎/ホロライブ切り抜き】 #shorts #vtuber #ホロライブ切り抜き",
+      "channel_name": "ホロライブ推し【切り抜き】",
+      "published_at": null,
+      "duration_seconds": 44,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "jD47BhSPCOc",
+      "title": "星期一是假期 對Monday醬造成傷害了!! ...只是海外的各位 感覺躺著也中槍了啊QAQ【Hololive中文精華】【星街彗星+音乃瀨奏+響咲莉歐娜+虎金妃笑虎】",
+      "channel_name": "野生的全熟肉G / 野生のこんがり肉G",
+      "published_at": null,
+      "duration_seconds": 183,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "jXmVahiFVSE",
+      "title": "Riona Show Dancing Breathing First Form with Suisei Kanade Niko in 3D!!!",
+      "channel_name": "Noises V",
+      "published_at": null,
+      "duration_seconds": 102,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "pyA3NiuVqsA",
+      "title": "響咲リオナ3Dカラオケのメンバーと食事に行きとんでもない大恥をかいてしまう【ホロライブ 切り抜き】星街すいせい 音乃瀬奏 虎金妃笑虎",
+      "channel_name": "ホロライブジュース2",
+      "published_at": null,
+      "duration_seconds": 419,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "rJ0UPip2Xz8",
+      "title": "奏の世界が終わった日✨🐣",
+      "channel_name": "エビフライ / Ebihurai",
+      "published_at": null,
+      "duration_seconds": 55,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "sOVJTan9Ifo",
+      "title": "星街[米津玄師] - JANE DOE(cover) #星街すいせい #星街彗星 #hoshimachisuisei #音乃瀬奏 #hololive中文 #hololive精華 #hololive翻譯",
+      "channel_name": "流星烤肉(流れ星) Nagareboshi Ch.【DD・翻訳・切り抜き】",
+      "published_at": null,
+      "duration_seconds": 44,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "w1-b008",
   "source_generated_at": "2026-12-13T17:15:00Z"
 }

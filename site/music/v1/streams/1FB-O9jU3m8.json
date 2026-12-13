@@ -22,7 +22,7 @@
   "track_count": 8,
   "playable_track_count": 8,
   "talk_chapter_count": 9,
-  "clip_count": 0,
+  "clip_count": 1,
   "tracks": [
     {
       "track_index": 1,
@@ -72,7 +72,21 @@
         "AZKi"
       ],
       "version_note": "アコースティック生演奏（ギター：アシノ、ピアノ：イトイ；AZKi 主唱、アキ・ローゼンタール合聲）",
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "C8CdT5liT3E",
+          "title": "AZKi and Akirose are Carrying You",
+          "channel_name": "Murasaki Ringo Vtuber Events & Collabs",
+          "published_at": null,
+          "duration_seconds": 198,
+          "source_start_seconds": 1299,
+          "attach_type": "track",
+          "track_index": 3,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 4,

@@ -24,7 +24,7 @@
   "track_count": 11,
   "playable_track_count": 11,
   "talk_chapter_count": 4,
-  "clip_count": 0,
+  "clip_count": 3,
   "tracks": [
     {
       "track_index": 1,
@@ -40,7 +40,21 @@
         "Natsuiro Matsuri"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "Aha0ZNxLdwU",
+          "title": "まつりと『男女』でアドリブのつもりが大きく間違えた結果【ホロライブ切り抜き/夏色まつり】草コメランキング第3位 #shorts",
+          "channel_name": "ホロライブの草コメ",
+          "published_at": null,
+          "duration_seconds": 60,
+          "source_start_seconds": 523,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 2,
@@ -242,7 +256,34 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "gWQgJ1jYWbg",
+      "title": "演唱途中突然想強吻TOWA大人的夏哥 #vtuber #hololive中文翻譯",
+      "channel_name": "Hololive台灣應援烤肉屋",
+      "published_at": null,
+      "duration_seconds": 17,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "iuhQAjKn3y0",
+      "title": "【11月1日】視聴者のモンスターに「誰誰誰誰誰」が止まらないみこち ほか【ホロライブ草コメントランキング TOP10】※ネタバレあり",
+      "channel_name": "ホロライブの草コメ",
+      "published_at": null,
+      "duration_seconds": 567,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "w1-b003",
   "source_generated_at": "2026-12-13T16:55:00Z"
 }

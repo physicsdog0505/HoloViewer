@@ -19,7 +19,7 @@
   "track_count": 9,
   "playable_track_count": 9,
   "talk_chapter_count": 5,
-  "clip_count": 0,
+  "clip_count": 1,
   "tracks": [
     {
       "track_index": 1,
@@ -208,7 +208,21 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "lH2JLuVfm1I",
+      "title": "直播教觀眾怎麼打摳!打算在個人演唱會當天\"震豹\"演唱會會場的Nene!【桃鈴ねね/hololive】【Vtuber遜炮中翻】",
+      "channel_name": "NENE社長の遜炮事務所Δ_所長",
+      "published_at": null,
+      "duration_seconds": 362,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "w1-b008",
   "source_generated_at": "2026-12-13T17:20:00Z"
 }

@@ -19,7 +19,7 @@
   "track_count": 16,
   "playable_track_count": 16,
   "talk_chapter_count": 3,
-  "clip_count": 0,
+  "clip_count": 1,
   "tracks": [
     {
       "track_index": 1,
@@ -304,7 +304,21 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "qsFr757wMf4",
+      "title": "무언가 잘못된 세계관",
+      "channel_name": "클립애호가 Clip Devotee",
+      "published_at": null,
+      "duration_seconds": 256,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "w1-b003",
   "source_generated_at": "2026-12-13T16:55:00Z"
 }

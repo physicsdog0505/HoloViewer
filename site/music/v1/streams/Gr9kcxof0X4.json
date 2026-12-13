@@ -19,7 +19,7 @@
   "track_count": 9,
   "playable_track_count": 9,
   "talk_chapter_count": 5,
-  "clip_count": 0,
+  "clip_count": 4,
   "tracks": [
     {
       "track_index": 1,
@@ -208,7 +208,60 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "3ZEp92BcOsg",
+      "title": "【Hololive中文】蓝发败北女主kobo",
+      "channel_name": "Rainy CH. 被淋濕的烤肉",
+      "published_at": null,
+      "duration_seconds": 152,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Qs5rPrtf1Jg",
+      "title": "Ketua dikatain karbit www  #vtuber",
+      "channel_name": "imyu Ch",
+      "published_at": null,
+      "duration_seconds": 60,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "c2XSzuV91XI",
+      "title": "도로에서 만나면 반드시 피해야 할 차량",
+      "channel_name": "약돌 Yakdol",
+      "published_at": null,
+      "duration_seconds": 203,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "onwYnbywgZ0",
+      "title": "진짜 개 어흐;;;",
+      "channel_name": "Blue Guppy Ch. 青グッピー",
+      "published_at": null,
+      "duration_seconds": 103,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "w1-b002",
   "source_generated_at": "2026-12-13T16:55:00Z"
 }

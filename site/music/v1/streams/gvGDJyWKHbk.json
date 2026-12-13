@@ -28,7 +28,7 @@
   "track_count": 12,
   "playable_track_count": 12,
   "talk_chapter_count": 3,
-  "clip_count": 0,
+  "clip_count": 10,
   "tracks": [
     {
       "track_index": 1,
@@ -166,7 +166,21 @@
         "Koganei Niko"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "GwqDGofIZfw",
+          "title": "歌舞雙全的莉歐娜實在是太迷人..(JANE DOE)..#shorts #short",
+          "channel_name": "秋元カイ",
+          "published_at": null,
+          "duration_seconds": 57,
+          "source_start_seconds": 2011,
+          "attach_type": "track",
+          "track_index": 8,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 9,
@@ -214,7 +228,60 @@
         "Isaki Riona"
       ],
       "version_note": "含 5 段連續舞蹈組曲演出",
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "aFhjWPv_6aI",
+          "title": "莉歐娜的地板舞真的太好看了吧 #hololive #hololive精華 #vtuber中文 #hololive中文 #響咲莉歐娜",
+          "channel_name": "ふみ / Fumi",
+          "published_at": null,
+          "duration_seconds": 27,
+          "source_start_seconds": 3022,
+          "attach_type": "track",
+          "track_index": 11,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "eSU4xy1We6k",
+          "title": "Riona Took Pekora's Words About Her Dance To Heart【Hololive】",
+          "channel_name": "Pekora Clips",
+          "published_at": null,
+          "duration_seconds": 131,
+          "source_start_seconds": 3022,
+          "attach_type": "track",
+          "track_index": 11,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "lL5ZoVio-uI",
+          "title": "【Riona生日Live】直播上笑虎談著昨天莉歐娜Live的感想,以及合唱,還有未釋出的幕後照!?【虎金妃笑虎/響咲莉歐娜/hololive中文翻譯】",
+          "channel_name": "響咲小姐讓人想笑",
+          "published_at": null,
+          "duration_seconds": 634,
+          "source_start_seconds": 3022,
+          "attach_type": "track",
+          "track_index": 11,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "wbAOwDBzwmU",
+          "title": "【5月29日】ホロライブ草コメントランキング TOP9 Hololive funny moments ※ネタバレあり",
+          "channel_name": "ホロライブの草コメ",
+          "published_at": null,
+          "duration_seconds": 553,
+          "source_start_seconds": 3022,
+          "attach_type": "track",
+          "track_index": 11,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 12,
@@ -230,7 +297,21 @@
         "Isaki Riona"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "FLvgclbOhhI",
+          "title": "5/29 草コメント数ランキング第1位 #響咲リオナ 0時間32分ごろ",
+          "channel_name": "ホロライブの草コメ",
+          "published_at": null,
+          "duration_seconds": 60,
+          "source_start_seconds": 3201,
+          "attach_type": "track",
+          "track_index": 12,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     }
   ],
   "talk_chapters": [
@@ -259,7 +340,60 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "7GgM8U6Agno",
+      "title": "ちはの事､だ~い好きだもんね♪【ホロライブDEV IS/FLOW GLOW/虎金妃笑虎/切り抜き】",
+      "channel_name": "ホロメンのボース粒子観測所",
+      "published_at": null,
+      "duration_seconds": 142,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "9N_XdJJg89Y",
+      "title": "ニコたんのボイトレ先生からの一言【ホロライブDEV IS/FLOW GLOW/虎金妃笑虎/切り抜き】",
+      "channel_name": "ホロメンのボース粒子観測所",
+      "published_at": null,
+      "duration_seconds": 130,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Vgpo4WRMebg",
+      "title": "Niko Chihaya doki doki game EN SUBS",
+      "channel_name": "Random WaEi",
+      "published_at": null,
+      "duration_seconds": 906,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "jgct1ktwBME",
+      "title": "Her dancing is dangerous",
+      "channel_name": "Just Egg-san",
+      "published_at": null,
+      "duration_seconds": 532,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "w1-b011",
   "source_generated_at": "2026-12-13T18:18:57Z"
 }

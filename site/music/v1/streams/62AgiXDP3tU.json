@@ -31,7 +31,7 @@
   "track_count": 11,
   "playable_track_count": 11,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 5,
   "tracks": [
     {
       "track_index": 1,
@@ -157,7 +157,21 @@
         "Sakura Miko"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "bXiKMbpEyzQ",
+          "title": "RAY (BUMP OF CHICKEN) - 후부키, 미오, 스바루, 미코",
+          "channel_name": "여우무침",
+          "published_at": null,
+          "duration_seconds": 327,
+          "source_start_seconds": 1790,
+          "attach_type": "track",
+          "track_index": 7,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 8,
@@ -221,7 +235,34 @@
         "Shirakami Fubuki"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "DDZvGdWcByk",
+          "title": "백룸의 여우, 후부키의 신곡 \"FOXXXROOM\"",
+          "channel_name": "여우무침",
+          "published_at": null,
+          "duration_seconds": 209,
+          "source_start_seconds": 2648,
+          "attach_type": "track",
+          "track_index": 11,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "FhNc8DlycVs",
+          "title": "백룸의 여우, 후부키의 신곡 \"FOXXXROOM\"",
+          "channel_name": "여우무침",
+          "published_at": null,
+          "duration_seconds": 28,
+          "source_start_seconds": 2648,
+          "attach_type": "track",
+          "track_index": 11,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     }
   ],
   "talk_chapters": [
@@ -242,7 +283,34 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "9M5zYN11_AA",
+      "title": "ラミィちゃんが1年間で歌った曲まとめ ver.2026【雪花ラミィ/切り抜き】",
+      "channel_name": "松ぼっくりタケシ",
+      "published_at": null,
+      "duration_seconds": 2066,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "HNMu6AUCgZA",
+      "title": "ray(サビ)#白上フブキ生誕2026 #ド珍組 #白上フブキ #大神ミオ #さくらみこ #大空スバル #白上吹雪 #大神澪 #櫻巫女 #大空昴 #超かぐや姫 #hololive中文",
+      "channel_name": "流星烤肉(流れ星) Nagareboshi Ch.【DD・翻訳・切り抜き】",
+      "published_at": null,
+      "duration_seconds": 30,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "w1-b004",
   "source_generated_at": "2026-12-13T17:02:00Z"
 }

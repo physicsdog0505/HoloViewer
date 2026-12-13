@@ -19,7 +19,7 @@
   "track_count": 10,
   "playable_track_count": 10,
   "talk_chapter_count": 3,
-  "clip_count": 0,
+  "clip_count": 5,
   "tracks": [
     {
       "track_index": 1,
@@ -208,7 +208,73 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "DfswnOkB090",
+      "title": "每個Vtuber多少會碰到的事情,訂閱很久甚至是加了會員的觀眾問你：你推薦我推誰?蘿蔔子：這問題到底是怎麼流行起來的?【蘿蔔子/ロボ子/ROBOCO】【HOLOLIVE中文】",
+      "channel_name": "【時坂】高性能ロボ子烤肉店【復健模式】",
+      "published_at": null,
+      "duration_seconds": 55,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "KFQX5jT7Lps",
+      "title": "蘿蔔子下班回家,打開門發現老婆...我是說恰恰跟EVE守在玄關死死盯著她。蘿蔔子：看到野貓我就是要摸個兩下。【蘿蔔子/ロボ子/ROBOCO】【HOLOLIVE中文】",
+      "channel_name": "【時坂】高性能ロボ子烤肉店【復健模式】",
+      "published_at": null,
+      "duration_seconds": 57,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "dHLbT-QING4",
+      "title": "ロボ子さんのあくび可愛い!【2026/06/28 #shorts  #ホロライブ #ロボ子さん】",
+      "channel_name": "ホロライブの森【ホロライブ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 7,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "kpkHdG9tD-E",
+      "title": "別看蘿蔔子每次開台好像都很會尬聊,實際上她可是很害羞的呢。蘿蔔子：被一堆人盯著我會非常害羞。【蘿蔔子/ロボ子/ROBOCO】【HOLOLIVE中文】",
+      "channel_name": "【時坂】高性能ロボ子烤肉店【復健模式】",
+      "published_at": null,
+      "duration_seconds": 86,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "w7iK0wT3SA4",
+      "title": "為了拯救即將過期的豆腐,蘿蔔子在颱風侵襲日本的時候衝出家門了。蘿蔔子：結果我買了麵包來吃。【蘿蔔子/ロボ子/ROBOCO】【HOLOLIVE中文】",
+      "channel_name": "【時坂】高性能ロボ子烤肉店【復健模式】",
+      "published_at": null,
+      "duration_seconds": 90,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "w1-b009",
   "source_generated_at": "2026-12-13T17:46:00Z"
 }

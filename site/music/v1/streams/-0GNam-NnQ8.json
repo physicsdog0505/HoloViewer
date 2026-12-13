@@ -19,7 +19,7 @@
   "track_count": 21,
   "playable_track_count": 21,
   "talk_chapter_count": 6,
-  "clip_count": 0,
+  "clip_count": 6,
   "tracks": [
     {
       "track_index": 1,
@@ -408,7 +408,86 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "T5NRfOZRP9c",
+      "title": "永遠的16歲💜【 猫又おかゆ/ホロライブ切り抜き】 #shorts",
+      "channel_name": "陽馬 〈ヨウマ〉",
+      "published_at": null,
+      "duration_seconds": 65,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "_m2cUW-GXOM",
+      "title": "【猫又おかゆ】昔歌っていた歌が少しキツくなってきたおかゆ【ホロライブ切り抜き】",
+      "channel_name": "切り抜きちゃんねる",
+      "published_at": null,
+      "duration_seconds": 108,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "bmdC1L3fF3g",
+      "title": "【猫又おかゆ】今年から永遠の16歳になったおかゆ【ホロライブ切り抜き】",
+      "channel_name": "切り抜きちゃんねる",
+      "published_at": null,
+      "duration_seconds": 102,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "li7823y4Z70",
+      "title": "【猫又おかゆ】おすすめを聞かれてケモ耳ユニットを推奨するおかゆ【ホロライブ切り抜き】",
+      "channel_name": "切り抜きちゃんねる",
+      "published_at": null,
+      "duration_seconds": 105,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "m31za9eOJ20",
+      "title": "【猫又おかゆ】訛り萌えに実感が湧かないおかゆ【ホロライブ切り抜き】",
+      "channel_name": "切り抜きちゃんねる",
+      "published_at": null,
+      "duration_seconds": 104,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "nCxp2sqb8II",
+      "title": "ゲップした? #Shorts #ホロライブ #猫又おかゆ",
+      "channel_name": "切り抜きちゃんねる",
+      "published_at": null,
+      "duration_seconds": 51,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "pilot-batch-01",
   "source_generated_at": "2026-12-13T14:11:00Z"
 }

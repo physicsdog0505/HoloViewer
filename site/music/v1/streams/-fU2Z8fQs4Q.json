@@ -19,7 +19,7 @@
   "track_count": 6,
   "playable_track_count": 6,
   "talk_chapter_count": 6,
-  "clip_count": 0,
+  "clip_count": 5,
   "tracks": [
     {
       "track_index": 1,
@@ -168,7 +168,73 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "52_4S61je7A",
+      "title": "一直以來都很討厭伸展運動的蘿蔔子,為了明年的FES,決定以後每天都要做伸展運動。蘿蔔子：GPT叫我早上做不要晚上做,但是我就是要晚上做!【蘿蔔子/ロボ子/ROBOCO】【HOLOLIVE中文】",
+      "channel_name": "【時坂】高性能ロボ子烤肉店【復健模式】",
+      "published_at": null,
+      "duration_seconds": 82,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Qb9aE0I4DTE",
+      "title": "蘿蔔子最近很勤奮的在鍛鍊身體,聽她的形容,似乎是在做棒式?蘿蔔子：為什麼大家都不太做標準動作的伏地挺身?【蘿蔔子/ロボ子/ROBOCO】【HOLOLIVE中文】",
+      "channel_name": "【時坂】高性能ロボ子烤肉店【復健模式】",
+      "published_at": null,
+      "duration_seconds": 57,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "YozMrsTk0dw",
+      "title": "最近蘿蔔子才開始覺得自己出門採買回家動手料理很有趣而已,結果故鄉稅馬上就出來攪局了。蘿蔔子：我還在想說不吃牛肉。【蘿蔔子/ロボ子/ROBOCO】【HOLOLIVE中文】",
+      "channel_name": "【時坂】高性能ロボ子烤肉店【復健模式】",
+      "published_at": null,
+      "duration_seconds": 73,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "bvnOtmy0Nlo",
+      "title": "【オフコラボ】もはや当然のようにオフコラボで次回あずいろ食堂のメニュー開発をするあずいろ【AZKi/風真いろは/ロボ子さん/ホロライブ切り抜き/ #あずいろ 】",
+      "channel_name": "かざま隊 切り抜き侍 / ゆずみかん【ホロライブ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 933,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "vztv0u217_Q",
+      "title": "由於蘿蔔子以前有經歷過niconico的全盛期,所以她覺得只要是唱歌厲害的人,幾乎都長得很大隻。蘿蔔子：我目標是體脂肪率要降到22%!【蘿蔔子/ロボ子/ROBOCO】【HOLOLIVE中文】",
+      "channel_name": "【時坂】高性能ロボ子烤肉店【復健模式】",
+      "published_at": null,
+      "duration_seconds": 99,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "w1-b008",
   "source_generated_at": "2026-12-13T17:20:00Z"
 }

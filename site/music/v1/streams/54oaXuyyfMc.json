@@ -23,7 +23,7 @@
   "track_count": 8,
   "playable_track_count": 8,
   "talk_chapter_count": 4,
-  "clip_count": 0,
+  "clip_count": 25,
   "tracks": [
     {
       "track_index": 1,
@@ -43,7 +43,21 @@
         "Mococo Abyssgard"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "BHUS-oB6iRo",
+          "title": "Advent won the WAR... | Advent sings \"What goes Around\" 【#AdventBoundbyFate】",
+          "channel_name": "Sena Clips -【HoloEN Bloodraven & Friends】",
+          "published_at": null,
+          "duration_seconds": 205,
+          "source_start_seconds": 300,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 2,
@@ -63,7 +77,21 @@
         "Mococo Abyssgard"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "YOaWqUTmPdA",
+          "title": "Everyone was SHOCKED about Biboo DEATHSCREAM | Advent sings \"Breakout\" 【#AdventBoundbyFate】",
+          "channel_name": "Sena Clips -【HoloEN Bloodraven & Friends】",
+          "published_at": null,
+          "duration_seconds": 200,
+          "source_start_seconds": 518,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 3,
@@ -158,7 +186,21 @@
         "Mococo Abyssgard"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "DfsV-xd94xs",
+          "title": "Advents performance was truly Marvelous! | Advent sings \"Unchained\"【#AdventBoundbyFate】",
+          "channel_name": "Sena Clips -【HoloEN Bloodraven & Friends】",
+          "published_at": null,
+          "duration_seconds": 236,
+          "source_start_seconds": 2864,
+          "attach_type": "track",
+          "track_index": 7,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 8,
@@ -178,7 +220,21 @@
         "Mococo Abyssgard"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "VTF_4dx1FIs",
+          "title": "Advent STEALS The Spotlight from Justice! | Advent sings \"Spotlight\" 【#AdventBoundbyFate】",
+          "channel_name": "Sena Clips -【HoloEN Bloodraven & Friends】",
+          "published_at": null,
+          "duration_seconds": 216,
+          "source_start_seconds": 3247,
+          "attach_type": "track",
+          "track_index": 8,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     }
   ],
   "talk_chapters": [
@@ -215,7 +271,281 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "1idGw592MVs",
+      "title": "BIBOO'S DEATH GROWLS",
+      "channel_name": "TheRealDreik2",
+      "published_at": null,
+      "duration_seconds": 84,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "4XZyfabDHnM",
+      "title": "Did Shiori Just Flirt with Nerissa?! #AdventBoundbyFate",
+      "channel_name": "Sena Clips -【HoloEN Bloodraven & Friends】",
+      "published_at": null,
+      "duration_seconds": 139,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "8xMMiHlXs38",
+      "title": "Nerissa's Song is TOO EXPLICIT For Fuwawa to Sing 【HololiveEN】",
+      "channel_name": "Sashimi Clips",
+      "published_at": null,
+      "duration_seconds": 62,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "9GYiu-NIMfw",
+      "title": "𝗘𝘃𝗲𝗻 𝗿𝘂𝗺𝗼𝗿𝘀 𝗱𝗼𝗻'𝘁 𝘀𝗽𝗿𝗲𝗮𝗱 𝗮𝘀 𝗺𝘂𝗰𝗵 𝗮𝘀 𝗕𝗶𝗯𝗼𝗼 😭",
+      "channel_name": "Gomi Simpington Ch.",
+      "published_at": null,
+      "duration_seconds": 110,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "9YtsvOUypTc",
+      "title": "Nerissa accidentally mistook Fuwawa as Mococo on the Official Channel 【Hololive】",
+      "channel_name": "HoloSimper Ch.",
+      "published_at": null,
+      "duration_seconds": 85,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Fdwfr5VQrec",
+      "title": "🤣這是依然混亂的Advent三周年【FUWAMOCO/Nerissa/Shiori/Bijou】【hololive中文精華】",
+      "channel_name": "阿包包【 翻譯剪輯頻道 】",
+      "published_at": null,
+      "duration_seconds": 305,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "GZE_05ZrrwQ",
+      "title": "일루와잇!! 찰싹찰싹",
+      "channel_name": "Blue Guppy Ch. 青グッピー",
+      "published_at": null,
+      "duration_seconds": 112,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "X_z1C803KTw",
+      "title": "Advent has some very SUSPICIOUS Poses on the Official Channel... 【#AdventBoundbyFate】",
+      "channel_name": "Sena Clips -【HoloEN Bloodraven & Friends】",
+      "published_at": null,
+      "duration_seconds": 581,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "aWdrOfyMKLs",
+      "title": "Advent's Suspicious Pose While Playing a Minigame [Hololive EN]",
+      "channel_name": "Perrino Ch.",
+      "published_at": null,
+      "duration_seconds": 202,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "bKyisTyv2cM",
+      "title": "官方3D連動時Nerissa把Fuwawa誤認成Mococo了?! 等等這畫面怎麼似曾相似?!【FuwaMoco Bijou Nerissa Shiori】【Hololive 中文精華】",
+      "channel_name": "單推的DD烤肉Man",
+      "published_at": null,
+      "duration_seconds": 118,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "d2J0KAcy7oA",
+      "title": "Mococo and Biboo can't stop Fooling Around on Stage 【#AdventBoundbyFate】",
+      "channel_name": "Sena Clips -【HoloEN Bloodraven & Friends】",
+      "published_at": null,
+      "duration_seconds": 169,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "eMhOOuu917A",
+      "title": "在官方頻道的Biboo直接擺出大腿張開姿勢...【Bijou FuwaMoco Nerissa Shiori】【Hololive 中文】",
+      "channel_name": "小恐龍烤肉屋【Vtuber中文精華】",
+      "published_at": null,
+      "duration_seconds": 83,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "fsdbkKzxyyo",
+      "title": "Advent strong together |  『Hololive』",
+      "channel_name": "Clozt Hololive Clips Compilations",
+      "published_at": null,
+      "duration_seconds": 687,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "haOdjsD069s",
+      "title": "AURAFARMING Demon Dogs?! | Biboo & FWMC (DiamondDogs) Sing Doki Doki ☆ Morning 【#AdventBoundbyFate】",
+      "channel_name": "Sena Clips -【HoloEN Bloodraven & Friends】",
+      "published_at": null,
+      "duration_seconds": 223,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "jrzaREE8b1k",
+      "title": "An Truly AMAZING Performance | Advent sings \"Bad Apple\" 【#AdventBoundbyFate】",
+      "channel_name": "Sena Clips -【HoloEN Bloodraven & Friends】",
+      "published_at": null,
+      "duration_seconds": 253,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "kiuoWdZNhho",
+      "title": "What if the Toxic Yuri is Real... | Shiori and Nerissa sing \"Kami Iro Awase\" 【#AdventBoundbyFate】",
+      "channel_name": "Sena Clips -【HoloEN Bloodraven & Friends】",
+      "published_at": null,
+      "duration_seconds": 275,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "oWfDotYdh8A",
+      "title": "When hololive members couldn't tell FUWAMOCO apart",
+      "channel_name": "Reivus ch. 【FWMC Clips】",
+      "published_at": null,
+      "duration_seconds": 613,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "p4sXUgyFMPA",
+      "title": "用流暢的日文唱東方神曲,EN降臨組五人...#shorts #short",
+      "channel_name": "秋元カイ",
+      "published_at": null,
+      "duration_seconds": 56,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "u4-s8B6n5vo",
+      "title": "Everyone was left SPEECHLESS by this Advent Medley... 【#AdventBoundbyFate】",
+      "channel_name": "Sena Clips -【HoloEN Bloodraven & Friends】",
+      "published_at": null,
+      "duration_seconds": 472,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "vS5Rm0-X4rk",
+      "title": "𝗔𝗱𝘃𝗲𝗻𝘁 𝗗𝗼𝗶𝗻𝗴 𝗔 𝗦𝗵𝗮𝗱𝗼𝘄 𝗔𝗿𝘁 𝗜𝗻 𝗧𝗵𝗲 𝗢𝗳𝗳𝗶𝗰𝗶𝗮𝗹 𝗖𝗵𝗮𝗻𝗻𝗲𝗹 𝗜𝘀 𝗧𝗼𝗼 𝗛𝗶𝗹𝗮𝗿𝗶𝗼𝘂𝘀",
+      "channel_name": "RisaKura Rsws Ch.",
+      "published_at": null,
+      "duration_seconds": 575,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "wr08iEaBq7w",
+      "title": "What the Biboo doing in the official channel dawg...",
+      "channel_name": "Ninja Zombie ch",
+      "published_at": null,
+      "duration_seconds": 125,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "w1-b007",
   "source_generated_at": "2026-12-13T17:30:00Z"
 }

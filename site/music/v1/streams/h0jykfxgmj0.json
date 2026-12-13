@@ -31,7 +31,7 @@
   "track_count": 12,
   "playable_track_count": 12,
   "talk_chapter_count": 5,
-  "clip_count": 0,
+  "clip_count": 15,
   "tracks": [
     {
       "track_index": 1,
@@ -63,7 +63,21 @@
         "Mizumiya Su"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "ZnN4uZzxkqY",
+          "title": "各個Holo成員在IRIS OUT「這就是弱點?」的唱法 #hololive中文字幕 #vtuber",
+          "channel_name": "Hololive台灣應援烤肉屋",
+          "published_at": null,
+          "duration_seconds": 18,
+          "source_start_seconds": 719,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 3,
@@ -169,7 +183,21 @@
         "Oozora Subaru"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "KupLwkjkpnQ",
+          "title": "影響力の拡大に不安を感じた本音【大空スバル/ホロライブ/切り抜き/CC/clip】",
+          "channel_name": "ホロライブ きりぬきやさん",
+          "published_at": null,
+          "duration_seconds": 155,
+          "source_start_seconds": 2328,
+          "attach_type": "track",
+          "track_index": 8,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 9,
@@ -235,7 +263,47 @@
         "Mizumiya Su"
       ],
       "version_note": "新曲初披露",
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "-ll-CKYFzPM",
+          "title": "Too Cute Mini Miyu Birthday Merch Reveal!【ホロライブ切り抜き/水宮枢】",
+          "channel_name": "Bankicha【Holo Clips】",
+          "published_at": null,
+          "duration_seconds": 208,
+          "source_start_seconds": 3222,
+          "attach_type": "track",
+          "track_index": 12,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "CEY1_9wP56w",
+          "title": "欲望解放 わりとやりたい放題だったスバル先輩とのステージを振り返る枢ちゃん【ホロライブ切り抜き/水宮枢】",
+          "channel_name": "ばんきちゃ【ホロライブ 轟はじめ切り抜き】",
+          "published_at": null,
+          "duration_seconds": 384,
+          "source_start_seconds": 3222,
+          "attach_type": "track",
+          "track_index": 12,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "PxTXklYoE-0",
+          "title": "6/16 草コメント数ランキング第3位 #水宮枢 0時間29分ごろ",
+          "channel_name": "ホロライブの草コメ",
+          "published_at": null,
+          "duration_seconds": 60,
+          "source_start_seconds": 3222,
+          "attach_type": "track",
+          "track_index": 12,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     }
   ],
   "talk_chapters": [
@@ -280,7 +348,138 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "-eROEedILRI",
+      "title": "오늘도 이쁜 내 아내",
+      "channel_name": "Blue Guppy Ch. 青グッピー",
+      "published_at": null,
+      "duration_seconds": 107,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ASVss-FFOig",
+      "title": "【音MAD】でっかぁ❤【ニコらでん】【虎金妃笑虎】【儒烏風亭らでん】【ホロライブ】【hololive】【手描き】【切り抜き】",
+      "channel_name": "ばかくん三世",
+      "published_at": null,
+      "duration_seconds": 70,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "FhDLm0D1oeY",
+      "title": "【#水宮枢生誕祭2026 】ライブステージで最推しと共演した枢ちゃんと可愛いミニ宮さん【ホロライブ切り抜き/大空スバル/水宮枢】",
+      "channel_name": "ばんきちゃ【ホロライブ 轟はじめ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 820,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "MrZ1x1yQn1k",
+      "title": "Su Went Full Ahijo and Secretly Blew Subaru a Kiss on Her Birthday Concert",
+      "channel_name": "Wiselion Clips",
+      "published_at": null,
+      "duration_seconds": 290,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Youx4mme32Y",
+      "title": "眺めるだけ【ホロライブ切り抜き/Hololive】#shorts",
+      "channel_name": "ホロライブ物語【ホロライブ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 8,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "giABevYEqqM",
+      "title": "【6月16日】ホロライブ草コメントランキング TOP10 Hololive funny moments ※ネタバレあり",
+      "channel_name": "ホロライブの草コメ",
+      "published_at": null,
+      "duration_seconds": 612,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "kKBOLly-H0U",
+      "title": "水宮枢生誕ライブ2026が最高すぎた理由【水宮枢/大空スバル/ホロライブ/切り抜き】 #ホロライブ切り抜き #切り抜き #vtuber",
+      "channel_name": "ホロライブ切りトリch【VTuber切り抜き】",
+      "published_at": null,
+      "duration_seconds": 88,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "mzg8QrHfzj0",
+      "title": "Suu-chan Going Wild During a Collab with Subaru-senpai [Hololive Clip]",
+      "channel_name": "Bankicha【Holo Clips】",
+      "published_at": null,
+      "duration_seconds": 364,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "sYHyaUi4YIo",
+      "title": "이야 이게 되네【홀로라이브 // 미즈미야 스우】",
+      "channel_name": "논리폭탄 LogicBomb",
+      "published_at": null,
+      "duration_seconds": 266,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "xi2NxSV1hjY",
+      "title": "でっかぁ❤【ニコらでん】【虎金妃笑虎】【儒烏風亭らでん】【ホロライブ】【hololive】【手描き】【切り抜き】",
+      "channel_name": "ばかくん三世",
+      "published_at": null,
+      "duration_seconds": 14,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "w1-b010",
   "source_generated_at": "2026-12-13T17:50:00Z"
 }

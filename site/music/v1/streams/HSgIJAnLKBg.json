@@ -19,7 +19,7 @@
   "track_count": 19,
   "playable_track_count": 19,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 1,
   "tracks": [
     {
       "track_index": 1,
@@ -344,7 +344,21 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "kxON2l5pzTo",
+      "title": "Niko being a goofball during her karaoke #hololive #ニコたん配信中 #虎金妃笑虎",
+      "channel_name": "HoloBean Ch.【Vtuber Clips】",
+      "published_at": null,
+      "duration_seconds": 46,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "w1-b009",
   "source_generated_at": "2026-12-13T17:45:00Z"
 }

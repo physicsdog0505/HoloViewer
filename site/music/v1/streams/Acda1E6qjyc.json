@@ -19,7 +19,7 @@
   "track_count": 13,
   "playable_track_count": 13,
   "talk_chapter_count": 14,
-  "clip_count": 0,
+  "clip_count": 5,
   "tracks": [
     {
       "track_index": 1,
@@ -227,7 +227,34 @@
         "Sakura Miko"
       ],
       "version_note": "お姉さん ver.",
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "8VE6nKp3pQI",
+          "title": "這位唱歌的大姐姐是...?昭和MIKO大姐姐讓35P們腦袋當機w【hololive中文│翻譯│精華│櫻巫女】【さくらみこ/ホロライブ】",
+          "channel_name": "Chao Ch. 超櫻波",
+          "published_at": null,
+          "duration_seconds": 307,
+          "source_start_seconds": 6496,
+          "attach_type": "track",
+          "track_index": 13,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "Y5bg0SSFvdU",
+          "title": "MIKO模擬10年後的自己卻很自然的做出了瑪琳船長常做的行為ww【櫻巫女/さくらみこ 】【ホロライブ切り抜き】【HOLOLIVE中文】",
+          "channel_name": "Teru ch. 大島輝【翻訳切り抜き】",
+          "published_at": null,
+          "duration_seconds": 148,
+          "source_start_seconds": 6496,
+          "attach_type": "track",
+          "track_index": 13,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     }
   ],
   "talk_chapters": [
@@ -344,7 +371,47 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "QxphZEl1974",
+      "title": "【櫻巫女】回憶2nd演唱會唱到最後 全場 35P 一起大合唱超感動 Miko 感嘆從以前開歌回聲音抖個不停到現在真的成長了好多【櫻巫女/hololive】#hololive中文 #VTuber中文",
+      "channel_name": "阿咽鼻咽35P",
+      "published_at": null,
+      "duration_seconds": 179,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "iAdpKn95cVw",
+      "title": "원조 버른살의 위엄",
+      "channel_name": "하땃쥐 Hatachi",
+      "published_at": null,
+      "duration_seconds": 33,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "n2QOTzE_NxM",
+      "title": "Miko Imagines Herself 10 Years Later Having an Onee-san Voice 【Hololive Clip】",
+      "channel_name": "35P Nakama🌸",
+      "published_at": null,
+      "duration_seconds": 196,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "w1-b001",
   "source_generated_at": "2026-12-13T16:49:52Z"
 }

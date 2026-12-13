@@ -19,7 +19,7 @@
   "track_count": 6,
   "playable_track_count": 6,
   "talk_chapter_count": 4,
-  "clip_count": 0,
+  "clip_count": 1,
   "tracks": [
     {
       "track_index": 1,
@@ -115,7 +115,21 @@
         "Suzuna Tsuzuri"
       ],
       "version_note": "演唱中因感動落淚",
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "tiQQrwyS4xI",
+          "title": "【手描き】逃げるサボテン先輩、追うありえん後輩 [ 綺々羅々ヴィヴィ/鈴鳴つづり | ホロライブ] Cactus-Senpai as Runner and Arien-Kohai as Chaser",
+          "channel_name": "ぽんでゆす | pondeyusu",
+          "published_at": null,
+          "duration_seconds": 114,
+          "source_start_seconds": 3440,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     }
   ],
   "talk_chapters": [

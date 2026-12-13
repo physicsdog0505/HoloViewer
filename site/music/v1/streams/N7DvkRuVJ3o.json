@@ -19,7 +19,7 @@
   "track_count": 12,
   "playable_track_count": 12,
   "talk_chapter_count": 8,
-  "clip_count": 0,
+  "clip_count": 2,
   "tracks": [
     {
       "track_index": 1,
@@ -280,7 +280,34 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "EGg2NJ-RpMs",
+      "title": "年底將近,應該有人在大掃除了?蘿蔔子也不例外唷。蘿蔔子：巧可老師可能會來...(一分鐘後) 巧可老師妳明天要來我家!?【蘿蔔子/ロボ子/ROBOCO】【癒月ちょこ/癒月巧可】【HOLOLIVE中文】",
+      "channel_name": "【時坂】高性能ロボ子烤肉店【復健模式】",
+      "published_at": null,
+      "duration_seconds": 90,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "bygIw6LQ_NY",
+      "title": "煩惱該什麼時候去排一番賞而煩惱到睡不著的蘿蔔子。蘿蔔子：吉伊卡哇一番賞的戰爭又開始了。【蘿蔔子/ロボ子/ROBOCO】【HOLOLIVE中文】",
+      "channel_name": "【時坂】高性能ロボ子烤肉店【復健模式】",
+      "published_at": null,
+      "duration_seconds": 110,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "w1-b001",
   "source_generated_at": "2026-12-13T16:48:00Z"
 }

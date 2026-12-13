@@ -26,7 +26,7 @@
   "track_count": 11,
   "playable_track_count": 11,
   "talk_chapter_count": 5,
-  "clip_count": 0,
+  "clip_count": 12,
   "tracks": [
     {
       "track_index": 1,
@@ -193,7 +193,21 @@
         "Inugami Korone"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "rHOTfR6iu6c",
+          "title": "Korone sings & dance \"PANTS\" by TONIKAKU",
+          "channel_name": "Just Egg-san",
+          "published_at": null,
+          "duration_seconds": 58,
+          "source_start_seconds": 2958,
+          "attach_type": "track",
+          "track_index": 10,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 11,
@@ -209,7 +223,21 @@
         "Inugami Korone"
       ],
       "version_note": "原創曲・Live 初披露",
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "auCKMkj205E",
+          "title": "這位Koronesuki的手指應該還在吧?船長當面NTR沁音根本超勇w 【戌神ころね】【宝鐘マリン】【戌神沁音】【寶鐘瑪琳】【Hololive中文】【Vtuber精華】",
+          "channel_name": "社畜加班中",
+          "published_at": null,
+          "duration_seconds": 153,
+          "source_start_seconds": 3092,
+          "attach_type": "track",
+          "track_index": 11,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     }
   ],
   "talk_chapters": [
@@ -254,7 +282,138 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "02WXhNPXc0c",
+      "title": "Miko & Korone Rapper outfit",
+      "channel_name": "【ミーミル】Meye mir (Emu Emu)",
+      "published_at": null,
+      "duration_seconds": 321,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "2Vx6VLtbVJM",
+      "title": "She is the Rap Dog",
+      "channel_name": "Just Egg-san",
+      "published_at": null,
+      "duration_seconds": 545,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "5moUnUxHsNk",
+      "title": "How she changed the screen resolution of this video",
+      "channel_name": "Just Egg-san",
+      "published_at": null,
+      "duration_seconds": 49,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "6s0Cc4DYPzQ",
+      "title": "天才だとベタ褒めするころねの7周年ライブとボーボボの舞台で笑い転げたみこち【ホロライブ/切り抜き/さくらみこ/戌神ころね/みこにゅーす】",
+      "channel_name": "ちばちゃんねる【ホロライブ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 946,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "7pK9UQEb2nY",
+      "title": "生誕ライブを支えてくれたゲスト達への感謝を語るころね",
+      "channel_name": "ホロライブきりぬき便",
+      "published_at": null,
+      "duration_seconds": 609,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "FwAYc1NHMXA",
+      "title": "Comparing All the \"Back to the Future\" References in Korone's 7th Anniversary Concert [Hololive]",
+      "channel_name": "JShay Translations (ジェイ・シェイ)",
+      "published_at": null,
+      "duration_seconds": 165,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "MI0KXsV3cn0",
+      "title": "Korone's \"Back to the Future\" scene",
+      "channel_name": "Just Egg-san",
+      "published_at": null,
+      "duration_seconds": 5,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "WBqP3ohZxTo",
+      "title": "Please Do No Adjust Your Set (Korone is Sorting That)",
+      "channel_name": "Iduno",
+      "published_at": null,
+      "duration_seconds": 63,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "nY12TC5HQ1E",
+      "title": "Marine Tried to Seduce Koronesuki Right In Front Korone in Korone's 3D Live",
+      "channel_name": "Noises V",
+      "published_at": null,
+      "duration_seconds": 222,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "vYcZWkhRdjM",
+      "title": "沁音巫女唱RAP時的樣子囂張的太反差ww..#shorts #short",
+      "channel_name": "秋元カイ",
+      "published_at": null,
+      "duration_seconds": 27,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "w1-b010",
   "source_generated_at": "2026-12-13T17:44:41Z"
 }

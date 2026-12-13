@@ -19,7 +19,7 @@
   "track_count": 17,
   "playable_track_count": 17,
   "talk_chapter_count": 7,
-  "clip_count": 0,
+  "clip_count": 2,
   "tracks": [
     {
       "track_index": 1,
@@ -352,7 +352,34 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "KAxqVp6OL4g",
+      "title": "【50萬訂閱達成!】終於達成50萬訂閱的Riona,講述了當下以及一直以來的心情,還說100萬訂閱的話要YAGOO…【響咲莉歐娜/hololive中文翻譯】",
+      "channel_name": "響咲小姐讓人想笑",
+      "published_at": null,
+      "duration_seconds": 258,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "zYE_FAjl9zA",
+      "title": "アドリブで間奏中にチャンネル登録者50万人をさらに好きにさせるファンサをするリオーナ #shorts #ホロライブ #切り抜き #vtuber #響咲リオナ #ホロ切り抜き",
+      "channel_name": "あてぃしの!【切り抜きちゃんねる】",
+      "published_at": null,
+      "duration_seconds": 58,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "w1-b008",
   "source_generated_at": "2026-12-13T17:20:00Z"
 }

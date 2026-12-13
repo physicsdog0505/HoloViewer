@@ -19,7 +19,7 @@
   "track_count": 7,
   "playable_track_count": 7,
   "talk_chapter_count": 5,
-  "clip_count": 0,
+  "clip_count": 1,
   "tracks": [
     {
       "track_index": 1,
@@ -176,7 +176,21 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "PG84h7u0_8A",
+      "title": "After All This Time... Niko-tan Finally Meets Koganei Niko (╥ ᴗ ╥)",
+      "channel_name": "NeetDoStuff",
+      "published_at": null,
+      "duration_seconds": 161,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "w1-b008",
   "source_generated_at": "2026-12-13T17:20:00Z"
 }

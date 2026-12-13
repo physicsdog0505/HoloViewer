@@ -19,7 +19,7 @@
   "track_count": 10,
   "playable_track_count": 10,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 2,
   "tracks": [
     {
       "track_index": 1,
@@ -200,7 +200,34 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "1iG35venJ5I",
+      "title": "直覺敏銳的開拓者很多呢~有多少人在AZKi提醒下才注意到歌單是藏頭詩呢【AZKi】【Hololive中文精華】",
+      "channel_name": "單推AZKiの開拓者",
+      "published_at": null,
+      "duration_seconds": 221,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ieVG1S1lIPw",
+      "title": "セトリの縦読みで告知をしてしまうAZKi「ホロライブ切り抜き」",
+      "channel_name": "ホロライブ切り抜き太郎",
+      "published_at": null,
+      "duration_seconds": 190,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "w1-b007",
   "source_generated_at": "2026-12-13T17:20:00Z"
 }

@@ -19,7 +19,7 @@
   "track_count": 14,
   "playable_track_count": 14,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 1,
   "tracks": [
     {
       "track_index": 1,
@@ -243,7 +243,21 @@
         "角巻わため"
       ],
       "version_note": "アンコール",
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "wkZbmPuo8ao",
+          "title": "バイオを誰かとやるか悩んでる理由を語るフレアとわための反応【角巻わため/不知火フレア/ホロライブ切り抜き】※ネタバレあり",
+          "channel_name": "わための研究室",
+          "published_at": null,
+          "duration_seconds": 685,
+          "source_start_seconds": 7390,
+          "attach_type": "track",
+          "track_index": 14,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     }
   ],
   "talk_chapters": [

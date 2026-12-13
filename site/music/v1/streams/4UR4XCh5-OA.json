@@ -19,7 +19,7 @@
   "track_count": 11,
   "playable_track_count": 11,
   "talk_chapter_count": 12,
-  "clip_count": 0,
+  "clip_count": 3,
   "tracks": [
     {
       "track_index": 1,
@@ -296,7 +296,47 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "9ScLzC-6oOo",
+      "title": "新アプリに土下座があるのを見つけてそのままスパチャ読みをするリオーナ #shorts #ホロライブ #切り抜き #vtuber #響咲リオナ #ホロ切り抜き",
+      "channel_name": "あてぃしの!【切り抜きちゃんねる】",
+      "published_at": null,
+      "duration_seconds": 59,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "FTzsMt6yT_g",
+      "title": "【土下座】超絕可愛!超絕感謝!想太開的Riona不想要開除RTA而土下座感謝SC【響咲莉歐娜/hololive中文翻譯】",
+      "channel_name": "響咲小姐讓人想笑",
+      "published_at": null,
+      "duration_seconds": 468,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "qkrA9CqrYLk",
+      "title": "Riona Discovers the Funniest Way to Read Superchats ꉂ (≧ヮ≦)",
+      "channel_name": "NeetDoStuff",
+      "published_at": null,
+      "duration_seconds": 151,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "w1-b005",
   "source_generated_at": "2026-12-13T17:05:00Z"
 }

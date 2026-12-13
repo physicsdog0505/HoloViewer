@@ -19,7 +19,7 @@
   "track_count": 11,
   "playable_track_count": 11,
   "talk_chapter_count": 12,
-  "clip_count": 0,
+  "clip_count": 2,
   "tracks": [
     {
       "track_index": 1,
@@ -296,7 +296,34 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "edSXwpbCJE0",
+      "title": "3000円もお寿司を食べれる自信がなくてフードファイターのホロメンを探すあずちゃん #shorts  #ホロライブ #切り抜き #vtuber  #AZKi  #風真いろは #ホロ切り抜き",
+      "channel_name": "あてぃしの!【切り抜きちゃんねる】",
+      "published_at": null,
+      "duration_seconds": 59,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "fX-ThkHsXJI",
+      "title": "為了拿到藏壽司的Chiikawa聯動特典,AZKi需要其他Holomem的幫助,而有幾位是專業對口的www【AZKi】【Hololive中文精華】",
+      "channel_name": "單推AZKiの開拓者",
+      "published_at": null,
+      "duration_seconds": 248,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "w1-b006",
   "source_generated_at": "2026-12-13T17:05:04Z"
 }

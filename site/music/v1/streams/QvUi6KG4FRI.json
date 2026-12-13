@@ -19,7 +19,7 @@
   "track_count": 8,
   "playable_track_count": 8,
   "talk_chapter_count": 4,
-  "clip_count": 0,
+  "clip_count": 5,
   "tracks": [
     {
       "track_index": 1,
@@ -51,7 +51,21 @@
         "Otonose Kanade"
       ],
       "version_note": "Acoustic ver.",
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "G8gUsKpFSkY",
+          "title": "【10月12日】ホロライブ草コメントランキング TOP10 Hololive funny moments ※ネタバレあり",
+          "channel_name": "ホロライブの草コメ",
+          "published_at": null,
+          "duration_seconds": 612,
+          "source_start_seconds": 346,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 3,
@@ -184,7 +198,60 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "5qbdiqvUXeE",
+      "title": "작곡가 데리고 와서 왜 이렇게 어렵게 만들었냐고 물어보기",
+      "channel_name": "클립애호가 Clip Devotee",
+      "published_at": null,
+      "duration_seconds": 473,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "TY0qICjeEqo",
+      "title": "10/12 草コメント数ランキング第2位 #音乃瀬奏 0時間54分ごろ",
+      "channel_name": "ホロライブの草コメ",
+      "published_at": null,
+      "duration_seconds": 60,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "VlRUvclQ9nA",
+      "title": "장래희망 칸에 공무원이라고 적은 아이가 아이돌이 되기까찌",
+      "channel_name": "하땃쥐 Hatachi",
+      "published_at": null,
+      "duration_seconds": 43,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "XD0AaL-sPdw",
+      "title": "新歌「アイシカケ」的一些幕後故事【音乃瀬奏】",
+      "channel_name": "鮫天",
+      "published_at": null,
+      "duration_seconds": 357,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "w1-b004",
   "source_generated_at": "2026-12-13T17:02:00Z"
 }

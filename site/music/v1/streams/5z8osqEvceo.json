@@ -28,7 +28,7 @@
   "track_count": 12,
   "playable_track_count": 12,
   "talk_chapter_count": 4,
-  "clip_count": 0,
+  "clip_count": 10,
   "tracks": [
     {
       "track_index": 1,
@@ -229,7 +229,34 @@
         "Koganei Niko"
       ],
       "version_note": "首支原創單曲初披露 (作曲：miwa)",
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "b7-vGsXOF_Q",
+          "title": "エモい感じだと思ったら思ったよりもやりたい放題やってたニコたんw【ホロライブ/鷹嶺ルイ/虎金妃笑虎/切り抜き】",
+          "channel_name": "切り抜きルイ姉ch【ホロライブ切り抜き】",
+          "published_at": null,
+          "duration_seconds": 245,
+          "source_start_seconds": 3993,
+          "attach_type": "track",
+          "track_index": 12,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "ghZxNgM96d4",
+          "title": "朝からコーヒーを準備するもリアル凸待ち0人の実績解除してしまうニコたん【ホロライブ切り抜き/虎金妃笑虎】",
+          "channel_name": "ホロライブ切り抜き隊",
+          "published_at": null,
+          "duration_seconds": 919,
+          "source_start_seconds": 3993,
+          "attach_type": "track",
+          "track_index": 12,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     }
   ],
   "talk_chapters": [
@@ -266,7 +293,112 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "6FpJ9YA5oZ8",
+      "title": "Niko, Nerissa and Calli's Performance was PEAK AURAFARMING【Hololive EN】",
+      "channel_name": "Sena Clips -【HoloEN Bloodraven & Friends】",
+      "published_at": null,
+      "duration_seconds": 316,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "C9r7srHyncM",
+      "title": "Did Niko just UNLEASH her inner YANDERE towards Lui?!【Hololive JP】",
+      "channel_name": "Sena Clips -【HoloEN Bloodraven & Friends】",
+      "published_at": null,
+      "duration_seconds": 223,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "EfW4sYrzqA0",
+      "title": "伝説級の生誕ライブの裏側や想いを語るニコたん",
+      "channel_name": "ホロライブきりぬき便",
+      "published_at": null,
+      "duration_seconds": 509,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "MkofuMhY2ho",
+      "title": "Smol Niko-tan is the MOST ADORABLE thing in the Universe! (Hololive)",
+      "channel_name": "Whatopia",
+      "published_at": null,
+      "duration_seconds": 93,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "OTKUnl8Bs0A",
+      "title": "【Albireo】笑虎回顧Live上與Riona的《アルビレオ》,還有兩人貼貼?的幕後照,以及Riona一天就完成的編舞!?【虎金妃笑虎/響咲莉歐娜/hololive中文翻譯】",
+      "channel_name": "響咲小姐讓人想笑",
+      "published_at": null,
+      "duration_seconds": 928,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "bIkoZH9EVe8",
+      "title": "Niko and Chihaya were absolute Lovely Together on Stage【Hololive JP】",
+      "channel_name": "Sena Clips -【HoloEN Bloodraven & Friends】",
+      "published_at": null,
+      "duration_seconds": 286,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "os81nx8k068",
+      "title": "【7月25日】ホロライブ草コメントランキング TOP10 Hololive funny moments ※ネタバレあり",
+      "channel_name": "ホロライブの草コメ",
+      "published_at": null,
+      "duration_seconds": 552,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "rAyq4Nd8Gq8",
+      "title": "Chibi Niko-tan is in Danger (｡•́ㅁ•̀｡)",
+      "channel_name": "NeetDoStuff",
+      "published_at": null,
+      "duration_seconds": 103,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "w1-b008",
   "source_generated_at": "2026-12-13T17:15:00Z"
 }

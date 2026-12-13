@@ -19,7 +19,7 @@
   "track_count": 10,
   "playable_track_count": 10,
   "talk_chapter_count": 7,
-  "clip_count": 0,
+  "clip_count": 3,
   "tracks": [
     {
       "track_index": 1,
@@ -240,7 +240,47 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "Dg6UlXZga8o",
+      "title": "在合作直播解禁之前,夏哥已經約好了和某新人一起去吃飯...?!【Hololive 中文精華⼁夏色祭】",
+      "channel_name": "月夜 Tsukiyo",
+      "published_at": null,
+      "duration_seconds": 133,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "DvouCSwvPBk",
+      "title": "まつりあるアソビまわり隊新人ちゃんをご飯に誘う事に成功した話【夏色まつり/ホロライブ切り抜き】",
+      "channel_name": "ホロDEV_ISの部屋",
+      "published_at": null,
+      "duration_seconds": 589,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "LvFcECSrFnM",
+      "title": "看到新人漲粉速度太驚人!馬自立竟動起了「蹭熱度」的歪心思!?【夏色まつり/夏色祭】【hololive中文/翻譯/精華】",
+      "channel_name": "Dar烤肉!",
+      "published_at": null,
+      "duration_seconds": 482,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "w1-b004",
   "source_generated_at": "2026-12-13T17:02:00Z"
 }

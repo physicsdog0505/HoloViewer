@@ -19,7 +19,7 @@
   "track_count": 18,
   "playable_track_count": 18,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 2,
   "tracks": [
     {
       "track_index": 1,
@@ -328,7 +328,34 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "7EDNQWQzJ_c",
+      "title": "忙到力竭時就找阿羊充電? 想變成綿芽一樣的小雞【角卷綿芽/音乃瀬奏】【hololive中文】【Vtuber精華】",
+      "channel_name": "角卷Hippo",
+      "published_at": null,
+      "duration_seconds": 170,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "dyONmdx6zYc",
+      "title": "部分倍化之術 綿芽的臉!!【角巻わため】【角卷綿芽】【hololive中文】【Vtuber精華】",
+      "channel_name": "角卷Hippo",
+      "published_at": null,
+      "duration_seconds": 166,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "w1-b005",
   "source_generated_at": "2026-12-13T17:04:30Z"
 }

@@ -19,7 +19,7 @@
   "track_count": 19,
   "playable_track_count": 14,
   "talk_chapter_count": 3,
-  "clip_count": 0,
+  "clip_count": 2,
   "tracks": [
     {
       "track_index": 1,
@@ -352,7 +352,34 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "QhfJkDes9d0",
+      "title": "無情簽名機器?IRyS 為了趕低標自願被關在工作室...【IRyS / hololive 精華】",
+      "channel_name": "HoloPromise 文和烤肉譯站",
+      "published_at": null,
+      "duration_seconds": 116,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "kr1LShzQji4",
+      "title": "Irys Tells What Happen If She Do The Sign Card Alone Without The Staff Helping Her【Hololive EN】",
+      "channel_name": "Perrino Ch.",
+      "published_at": null,
+      "duration_seconds": 149,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "w1-b007",
   "source_generated_at": "2026-12-13T17:30:00Z"
 }

@@ -19,7 +19,7 @@
   "track_count": 7,
   "playable_track_count": 7,
   "talk_chapter_count": 6,
-  "clip_count": 0,
+  "clip_count": 3,
   "tracks": [
     {
       "track_index": 1,
@@ -184,7 +184,47 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "1pGrCn4nBCM",
+      "title": "新アプリのプールで溺れてしまう千速【輪堂千速/ホロライブ切り抜き】#shorts #vtuber #ホロライブ切り抜き",
+      "channel_name": "ホロライブ推し【切り抜き】",
+      "published_at": null,
+      "duration_seconds": 15,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "7rq6OUerTnM",
+      "title": "[hololive] Chihaya Reveals One Unique Feature Of Her 3D Model [ Rindo Chihaya ]",
+      "channel_name": "Jinyas Zero",
+      "published_at": null,
+      "duration_seconds": 358,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "YmwCjHUlnw4",
+      "title": "Chihaya Reveals Feature Of Her 3D Model That Was Hidden For Years【Hololive】",
+      "channel_name": "Hololive Subs",
+      "published_at": null,
+      "duration_seconds": 141,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "w1-b003",
   "source_generated_at": "2026-12-13T16:50:00Z"
 }

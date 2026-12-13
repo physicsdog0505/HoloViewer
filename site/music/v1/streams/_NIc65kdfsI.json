@@ -19,7 +19,7 @@
   "track_count": 8,
   "playable_track_count": 8,
   "talk_chapter_count": 9,
-  "clip_count": 0,
+  "clip_count": 2,
   "tracks": [
     {
       "track_index": 1,
@@ -224,7 +224,34 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "HmlM_cHuluA",
+      "title": "一首角色歌讓玫拉變成歌曲宅!從追內田真禮到追作曲家ZAQ,連動畫都回頭補了【熱千めら/hololive中文】",
+      "channel_name": "公園草",
+      "published_at": null,
+      "duration_seconds": 809,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "xZzQvC0F9Ik",
+      "title": "經歷昨天的喝酒連動,才發現自己酒量很差的玫拉,下次要在會限喝了啦ww 【熱千めら】【Hololive中文翻譯】",
+      "channel_name": "瑪魯萊伊 Marulaiiyoo ch.",
+      "published_at": null,
+      "duration_seconds": 214,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "w1-b002",
   "source_generated_at": "2026-12-14T00:46:00Z"
 }

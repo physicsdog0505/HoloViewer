@@ -19,7 +19,7 @@
   "track_count": 10,
   "playable_track_count": 10,
   "talk_chapter_count": 3,
-  "clip_count": 0,
+  "clip_count": 4,
   "tracks": [
     {
       "track_index": 1,
@@ -179,7 +179,34 @@
         "Kikirara Vivi"
       ],
       "version_note": "Encore",
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "M0DSKWdJaJ8",
+          "title": "ヴィヴィすうちゃんの支えに涙とぺこらのヴィヴィ野郎とちいかわパーク枠に気付き爆笑【綺々羅々ヴィヴィ/兎田ぺこら/水宮枢/ホロライブ切り抜き】",
+          "channel_name": "ホロDEV_ISの部屋",
+          "published_at": null,
+          "duration_seconds": 634,
+          "source_start_seconds": 6159,
+          "attach_type": "track",
+          "track_index": 10,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "QsILNv5rETI",
+          "title": "ヴィヴィの涙とチャットの向こうで泣いていた枢ちゃん【水宮枢/綺々羅々ヴィヴィ/ホロライブ/DEV_IS/切り抜き/CC/clip】",
+          "channel_name": "ホロライブ きりぬきやさん",
+          "published_at": null,
+          "duration_seconds": 346,
+          "source_start_seconds": 6159,
+          "attach_type": "track",
+          "track_index": 10,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     }
   ],
   "talk_chapters": [
@@ -208,7 +235,34 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "0eKaGiv6z-Y",
+      "title": "PekoVivi Went to Chiikawa Park",
+      "channel_name": "hololive subs",
+      "published_at": null,
+      "duration_seconds": 420,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "b1o8wdLMxTk",
+      "title": "PekoVivi Teetee at Chiikawa Park",
+      "channel_name": "hololive subs",
+      "published_at": null,
+      "duration_seconds": 170,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "w1-b007",
   "source_generated_at": "2026-12-13T17:20:00Z"
 }

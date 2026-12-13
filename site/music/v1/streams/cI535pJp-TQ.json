@@ -30,7 +30,7 @@
   "track_count": 10,
   "playable_track_count": 10,
   "talk_chapter_count": 1,
-  "clip_count": 0,
+  "clip_count": 6,
   "tracks": [
     {
       "track_index": 1,
@@ -175,7 +175,34 @@
         "Shishiro Botan"
       ],
       "version_note": "新曲初披露",
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "0LNzWqkzwog",
+          "title": "9/19 草コメント数ランキング第3位 #獅白ぼたん 0時間49分ごろ",
+          "channel_name": "ホロライブの草コメ",
+          "published_at": null,
+          "duration_seconds": 60,
+          "source_start_seconds": 3004,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "5VE6gNE_Om8",
+          "title": "This was Pure BLISS... | Nerissa and Shishiro Sing \"Crystall Fall\" #獅白ぼたん生誕祭2026",
+          "channel_name": "Sena Clips -【HoloEN Bloodraven & Friends】",
+          "published_at": null,
+          "duration_seconds": 332,
+          "source_start_seconds": 3004,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 10,
@@ -207,7 +234,60 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "-3Tb6ukroSg",
+      "title": "【9月19日】ホロライブ草コメントランキング TOP10 Hololive funny moments ※ネタバレあり",
+      "channel_name": "ホロライブの草コメ",
+      "published_at": null,
+      "duration_seconds": 612,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "79gqtVsxtw4",
+      "title": "差點被猜中祕密活動,大獅光速換衣衝出來阻止w #shorts #hololive精華 ​#vtuber",
+      "channel_name": "Fumichi CH.符咪焼肉屋",
+      "published_at": null,
+      "duration_seconds": 44,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "9M5zYN11_AA",
+      "title": "ラミィちゃんが1年間で歌った曲まとめ ver.2026【雪花ラミィ/切り抜き】",
+      "channel_name": "松ぼっくりタケシ",
+      "published_at": null,
+      "duration_seconds": 2066,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "BlmcLGJljmk",
+      "title": "太星爆了!強大舞台表現力的獅白與莉歐娜!【獅白牡丹/響咲莉歐娜】 #hololive中文字幕 #vtuber",
+      "channel_name": "Hololive台灣應援烤肉屋",
+      "published_at": null,
+      "duration_seconds": 48,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "w1-b005",
   "source_generated_at": "2026-12-13T17:05:00Z"
 }

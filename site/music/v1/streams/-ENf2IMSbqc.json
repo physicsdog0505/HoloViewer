@@ -22,7 +22,7 @@
   "track_count": 10,
   "playable_track_count": 10,
   "talk_chapter_count": 11,
-  "clip_count": 0,
+  "clip_count": 21,
   "tracks": [
     {
       "track_index": 1,
@@ -176,7 +176,60 @@
         "Koseki Bijou"
       ],
       "version_note": "FUWAMOCO 卡祖笛伴奏（Calli 擔當 Fuwawa、Biboo 擔當 Mococo）",
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "3rXEHCdQBMM",
+          "title": "FuwaMoco Exposed Calli That's Make Everyone Laughing About That",
+          "channel_name": "Perrino Ch.",
+          "published_at": null,
+          "duration_seconds": 152,
+          "source_start_seconds": 5130,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "Q9KQ8RuWZfU",
+          "title": "𝗙𝘂𝘄𝗮𝗺𝗼𝗰𝗼 𝗮𝗻𝗱 𝗕𝗶𝗯𝗼𝗼 𝘂𝘀𝗲 𝗞𝗔𝗭𝗢𝗢 𝘁𝗼 𝗹𝗮𝘂𝗴𝗵 𝗮𝘁 𝗖𝗮𝗹𝗹𝗶",
+          "channel_name": "VClips Ch",
+          "published_at": null,
+          "duration_seconds": 83,
+          "source_start_seconds": 5130,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "b3Hz5pZbJOs",
+          "title": "𝗖𝗮𝗹𝗹𝗶 𝗚𝗼𝘁 𝗘𝘅𝗽𝗼𝘀𝗲𝗱 𝗔𝗻𝗱 𝗙𝗨𝗪𝗔𝗠𝗢𝗖𝗢, 𝗕𝗶𝗯𝗼𝗼 𝗖𝗮𝗻'𝘁 𝗦𝘁𝗼𝗽 𝗟𝗮𝘂𝗴𝗵𝗶𝗻𝗴 𝗢𝗻 𝗧𝗵𝗲𝗶𝗿 𝗞𝗮𝘇𝗼𝗼𝘀",
+          "channel_name": "RisaKura Rsws Ch.",
+          "published_at": null,
+          "duration_seconds": 200,
+          "source_start_seconds": 5130,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "lCx3bX9gV0w",
+          "title": "𝗙𝘂𝘄𝗮𝗺𝗼𝗰𝗼 𝘄𝗮𝘀 𝗮𝗺𝗮𝘇𝗲𝗱 𝗯𝘆 𝗖𝗮𝗹𝗹𝗶 𝗮𝗻𝗱 𝗕𝗶𝗯𝗼𝗼 𝘀𝗶𝗻𝗴𝗶𝗻𝗴 𝗞𝗔𝗭𝗢𝗢 \"𝗕𝗔𝗨\" 𝗗𝗢𝗟 𝘀𝗼𝗻𝗴",
+          "channel_name": "VClips Ch",
+          "published_at": null,
+          "duration_seconds": 313,
+          "source_start_seconds": 5130,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 10,
@@ -195,7 +248,34 @@
         "Mococo Abyssgard"
       ],
       "version_note": "全員卡祖笛演奏版（Shiny Smily Kazoo Story）",
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "Q4x_nqiMLws",
+          "title": "Biboo Accidentally Takes Over Calli's Body IRL !【HololiveEN】",
+          "channel_name": "Sashimi Clips",
+          "published_at": null,
+          "duration_seconds": 81,
+          "source_start_seconds": 5534,
+          "attach_type": "track",
+          "track_index": 10,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "oHPEtxV9dsE",
+          "title": "'Calli gets self-conscious of her breath IRL during off-collab' 𝙈𝙤𝙘𝙤𝙘𝙤:               |Hololive|",
+          "channel_name": "Gomi Simpington Ch.",
+          "published_at": null,
+          "duration_seconds": 60,
+          "source_start_seconds": 5534,
+          "attach_type": "track",
+          "track_index": 10,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     }
   ],
   "talk_chapters": [
@@ -288,7 +368,203 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "-INGaryCSds",
+      "title": "Calli第二場個人演唱會一分鐘內就完售了?Calli對這事以及黃牛高價轉賣的想法【Mori Calliope/FUWAMOCO/Koseki Bijou】【hololive-EN】【中英字幕】",
+      "channel_name": "DD烤肉MAN",
+      "published_at": null,
+      "duration_seconds": 286,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "-aHfgSMROgA",
+      "title": "𝗕𝗶𝗯𝗼𝗼 𝗮𝗰𝗰𝘂𝗿𝗮𝘁𝗲 𝗵𝗲𝗶𝗴𝗵𝘁𝘀 𝗮𝗰𝗰𝗼𝗿𝗱𝗶𝗻𝗴 𝘁𝗼 𝗖𝗮𝗹𝗹𝗶",
+      "channel_name": "VClips Ch",
+      "published_at": null,
+      "duration_seconds": 109,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "47Rvv6aq0ZI",
+      "title": "😆 Calli教小俗投和BAU BAU們怎麼正確的GUH【Mori Calliope💀 x FUWAMOCO🐾x Koseki Bijou🗿】【hololive中文】",
+      "channel_name": "咖哩歐趴糖",
+      "published_at": null,
+      "duration_seconds": 78,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "P3Q05KtB24g",
+      "title": "Calli and FUWAMOCO Can't Hold Their Laughter When Biboo Imitates Calli 【Hololive】",
+      "channel_name": "HoloSimper Ch.",
+      "published_at": null,
+      "duration_seconds": 138,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Q6HtjOSTxsY",
+      "title": "PONにより後輩に爆笑されるカリオペ【森カリオペ/フワモコ/古石ビジュー/ホロライブ切り抜き/日本語翻訳】",
+      "channel_name": "日々ホロライブ",
+      "published_at": null,
+      "duration_seconds": 156,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "SF0hJEbglJ0",
+      "title": "Born To Be \"BAU\"DOL karaoke #moricalliope #kosekibijou #fuwamoco #hololiveclip #hololiveen",
+      "channel_name": "jack the clipper",
+      "published_at": null,
+      "duration_seconds": 59,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ZFh9UIYHiUU",
+      "title": "カリオペのグッズ紹介で見事なワイプ芸を見せるビブー【森カリオペ/フワモコ/古石ビジュー/ホロライブ切り抜き/日本語翻訳】",
+      "channel_name": "日々ホロライブ",
+      "published_at": null,
+      "duration_seconds": 144,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "aqzWRyx_VhY",
+      "title": "𝗕𝗶𝗯𝗼𝗼 𝘀𝗶𝗻𝗴𝘀 𝗞𝗔𝗭𝗢𝗢 \"𝗣𝗿𝗶𝘀𝗺 𝗡𝗼 𝗠𝗮𝗵𝗼𝘂\" 𝘄𝗶𝘁𝗵 𝗙𝘂𝘄𝗮𝗺𝗼𝗰𝗼 𝗮𝗻𝗱 𝗖𝗮𝗹𝗹𝗶",
+      "channel_name": "VClips Ch",
+      "published_at": null,
+      "duration_seconds": 205,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "bTpDc5S9Ilg",
+      "title": "ENの公式チャンネルを登録してなかった事が配信中に分かり、後輩3人に爆笑されるカリオペさん【ホロライブ切り抜き/森カリオペ/フワモコ/古石ビジュー】",
+      "channel_name": "たー【ホロライブわいわい切り抜きch】",
+      "published_at": null,
+      "duration_seconds": 137,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ffYmFIixA-4",
+      "title": "😆 プリズムの魔法但卡祖笛【Mori Calliope💀 x FUWAMOCO🐾x Koseki Bijou🗿】",
+      "channel_name": "咖哩歐趴糖",
+      "published_at": null,
+      "duration_seconds": 18,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "kF5Bs_t2-lQ",
+      "title": "Calli expressed how proud she is of FuwaMoco and Biboo!!! [Hololive/FuwaMoco] [EngSub]",
+      "channel_name": "Yabaii Ch.",
+      "published_at": null,
+      "duration_seconds": 80,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "pGUnhIB84rs",
+      "title": "Calli現場被抓包沒在訂閱HololiveEN主頻道?結果Biboo開始嘲笑超屑ww【Calli FuwaMoco Bijou】【Hololive 中文精華】",
+      "channel_name": "單推的DD烤肉Man",
+      "published_at": null,
+      "duration_seconds": 125,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "rMsQL4F1jSU",
+      "title": "😆 Bau Bau卡祖笛和音也太可愛xD【Mori Calliope💀 x FUWAMOCO🐾x Koseki Bijou🗿】",
+      "channel_name": "咖哩歐趴糖",
+      "published_at": null,
+      "duration_seconds": 22,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "rvkh95bF0_U",
+      "title": "Biboo雙子和Calli可愛地互相模仿對方的獨特聲音? HAEH?【FuwaMoco Nerissa Bijou Calli】【Hololive 中文】",
+      "channel_name": "小恐龍烤肉屋【Vtuber中文精華】",
+      "published_at": null,
+      "duration_seconds": 118,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "zLSN998YCh4",
+      "title": "Biboo: Haeh! Mogogo:..【HoloEN】",
+      "channel_name": "Rei Clips HololiveEn",
+      "published_at": null,
+      "duration_seconds": 43,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "pilot-stress-20",
   "source_generated_at": "2026-12-13T14:41:41Z"
 }

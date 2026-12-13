@@ -23,7 +23,7 @@
   "track_count": 9,
   "playable_track_count": 9,
   "talk_chapter_count": 5,
-  "clip_count": 0,
+  "clip_count": 30,
   "tracks": [
     {
       "track_index": 1,
@@ -41,7 +41,34 @@
         "Cecilia Immergreen"
       ],
       "version_note": "English Version",
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "L23XbcNxeAQ",
+          "title": "Kronii, Gigi and CC's Performance of \"UNDEAD\" was Truly Priceless #kroniisekai",
+          "channel_name": "Sena Clips -【HoloEN Bloodraven & Friends】",
+          "published_at": null,
+          "duration_seconds": 200,
+          "source_start_seconds": 500,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "NtKLCjKiUMw",
+          "title": "Kronii got ISEKAID and immediatly Turned Autofister into UNDEAD... #kroniisekai",
+          "channel_name": "Sena Clips -【HoloEN Bloodraven & Friends】",
+          "published_at": null,
+          "duration_seconds": 479,
+          "source_start_seconds": 500,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 2,
@@ -89,7 +116,34 @@
         "Ouro Kronii"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "5oucsu7iORo",
+          "title": "Kronii Accidentally Shows Her Browser Tab, Chat:",
+          "channel_name": "HoloSimper Ch.",
+          "published_at": null,
+          "duration_seconds": 101,
+          "source_start_seconds": 1338,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "u_2nYHsQqAw",
+          "title": "Subaru's ENGLISH is so good and adorable",
+          "channel_name": "Ninja Zombie ch",
+          "published_at": null,
+          "duration_seconds": 282,
+          "source_start_seconds": 1338,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 5,
@@ -105,7 +159,21 @@
         "Ouro Kronii"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "ZnN4uZzxkqY",
+          "title": "各個Holo成員在IRIS OUT「這就是弱點?」的唱法 #hololive中文字幕 #vtuber",
+          "channel_name": "Hololive台灣應援烤肉屋",
+          "published_at": null,
+          "duration_seconds": 18,
+          "source_start_seconds": 1535,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 6,
@@ -138,7 +206,34 @@
         "Ouro Kronii"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "W9nk83WDG58",
+          "title": "Kronii won't ever beat the PETPLAY Allegations ever again... #kroniisekai",
+          "channel_name": "Sena Clips -【HoloEN Bloodraven & Friends】",
+          "published_at": null,
+          "duration_seconds": 339,
+          "source_start_seconds": 2008,
+          "attach_type": "track",
+          "track_index": 7,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "eLUyU15nB5A",
+          "title": "CCGG Still Bullied Kronii On Pure Instinct Even In Isekai",
+          "channel_name": "Chaser Clips 【HoloEN Justice English Sub】",
+          "published_at": null,
+          "duration_seconds": 245,
+          "source_start_seconds": 2008,
+          "attach_type": "track",
+          "track_index": 7,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 8,
@@ -216,7 +311,307 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "2A4JnzbwAF8",
+      "title": "The Warden of Time Can't Escape Truck-kun |  『Hololive』",
+      "channel_name": "Clozt Hololive Clips Compilations",
+      "published_at": null,
+      "duration_seconds": 757,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "4vE7J-3HPp4",
+      "title": "餓狼伝説に何故かいるクリロナやエロい女たちに目移りしながらも、テリー・ボガードのストーリーに感動する大空スバル ※ネタバレあり【餓狼CotW/ホロライブ切り抜き】",
+      "channel_name": "ホロライブ速報【切り抜きch】",
+      "published_at": null,
+      "duration_seconds": 1562,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "5fEXWYnxAEw",
+      "title": "486召喚48友出來戰鬥,結果弱的可憐www...#shorts #short",
+      "channel_name": "秋元カイ",
+      "published_at": null,
+      "duration_seconds": 26,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "7kSlCZ7PEE0",
+      "title": "Why Kronii Did So Much PET PLAY During Her 3D Live 【Ouro Kronii / HololiveEN】",
+      "channel_name": "Sashimi Clips",
+      "published_at": null,
+      "duration_seconds": 86,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "8yMJ1peRBAE",
+      "title": "My status screen says I'm a PET?! NO WAY! 🐾  #kroniisekai",
+      "channel_name": "Sena Clips -【HoloEN Bloodraven & Friends】",
+      "published_at": null,
+      "duration_seconds": 43,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "C6Da3bosyMs",
+      "title": "진짜 쟤랑 싸워요?",
+      "channel_name": "Blue Guppy Ch. 青グッピー",
+      "published_at": null,
+      "duration_seconds": 118,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "I0WWBzy2wUQ",
+      "title": "Kronii's Petplay #hololive",
+      "channel_name": "Vtuber I Like Sub (VeeSub)",
+      "published_at": null,
+      "duration_seconds": 53,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "IPm8CqBmZ98",
+      "title": "Kronii casualy Kills Off Autofister... #kroniisekai",
+      "channel_name": "Sena Clips -【HoloEN Bloodraven & Friends】",
+      "published_at": null,
+      "duration_seconds": 39,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "RO308yICU3U",
+      "title": "Kronii vs Gigi, CC, Kaela, and Subaru... And It's Hilarious",
+      "channel_name": "Nouhasaurus ch",
+      "published_at": null,
+      "duration_seconds": 711,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "SX5EpLoQ4qw",
+      "title": "上一秒Kronii還說自己不喜歡寵物play...結果下一秒就喵喵叫要Kaela寵愛摸頭 486：你還好嗎?【Kronii 大空昴 Kaela】【Hololive 中文】",
+      "channel_name": "小恐龍烤肉屋【Vtuber中文精華】",
+      "published_at": null,
+      "duration_seconds": 90,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "UqI5G92wvaY",
+      "title": "Kronii's Status Window CONFIRMS the PETPLAY ALLEGATIONS...",
+      "channel_name": "TheRealDreik2",
+      "published_at": null,
+      "duration_seconds": 227,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "UvCDFYgMlPI",
+      "title": "Kronii just straight up accept \"the allegation\" at this point...",
+      "channel_name": "Whatopia",
+      "published_at": null,
+      "duration_seconds": 99,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "VYHu-G2J5gA",
+      "title": "Kronii Explains That the AUTOFISTER in This World Is an Alternate Version of Cecilia and Gigi",
+      "channel_name": "TheHolyOtomos",
+      "published_at": null,
+      "duration_seconds": 161,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Yz9ck6Esjv0",
+      "title": "눈이 돌아있는게 정상이 아닌게 분명함",
+      "channel_name": "약돌 Yakdol",
+      "published_at": null,
+      "duration_seconds": 342,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "_O67s2cdKtw",
+      "title": "Kronii gets exposed by her Isekai Status Window",
+      "channel_name": "ShiroClips Ch.",
+      "published_at": null,
+      "duration_seconds": 62,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "bP3xHlhTPWc",
+      "title": "Kronii Flirts With Gigi and Cece",
+      "channel_name": "Vadur",
+      "published_at": null,
+      "duration_seconds": 15,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "bf5AIUl7VyQ",
+      "title": "Kronii's Aggressive Hips Dance Makes People Bark",
+      "channel_name": "Nerrev⏳",
+      "published_at": null,
+      "duration_seconds": 72,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "jmtY8nY_xpI",
+      "title": "當486在3D Live使用全英文念一大堆台詞...【Ouro Kronii】【大空スバル】【Hololive 中文】",
+      "channel_name": "Kahng",
+      "published_at": null,
+      "duration_seconds": 276,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "rTheFcq_TA8",
+      "title": "時后 3D 劇場 🛻💥異世界 CCGG 拔刀相向【Hololive EN 中字】",
+      "channel_name": "追加一盤▶烤肉麵",
+      "published_at": null,
+      "duration_seconds": 245,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "s5iPOsJRDFg",
+      "title": "Kronii Kept Trying To Be Petted In Her 3D Live",
+      "channel_name": "VP Ch.",
+      "published_at": null,
+      "duration_seconds": 93,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "tgRu3HM6-6U",
+      "title": "Kronii Finally Accepts The Pet Play Allegation and Got Headpatted by Kaela 【Hololive】",
+      "channel_name": "HoloSimper Ch.",
+      "published_at": null,
+      "duration_seconds": 134,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "uFcVy_5nwF4",
+      "title": "Chat Reaction While Kronii Got Spoil By Kaela Was So Funny【Hololive EN】",
+      "channel_name": "Perrino Ch.",
+      "published_at": null,
+      "duration_seconds": 220,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "yQ0eDJWFuuQ",
+      "title": "Kronii被叫完美女人的原因..#shorts #short",
+      "channel_name": "秋元カイ",
+      "published_at": null,
+      "duration_seconds": 43,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "w1-b006",
   "source_generated_at": "2026-12-13T17:10:00Z"
 }

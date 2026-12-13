@@ -19,7 +19,7 @@
   "track_count": 13,
   "playable_track_count": 13,
   "talk_chapter_count": 8,
-  "clip_count": 0,
+  "clip_count": 4,
   "tracks": [
     {
       "track_index": 1,
@@ -179,7 +179,21 @@
         "Moona Hoshinova"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "R-BN7AhAxyE",
+          "title": "【アキロゼ】シャルイースのLIVE演出が凄すぎる3つの理由|“ Historic ROUTE 5 \"アキ・ローゼンタール 5周年LIVE感想【ホロライブ切り抜き】",
+          "channel_name": "【ホロライブ切り抜きch】🐧ペンギン",
+          "published_at": null,
+          "duration_seconds": 175,
+          "source_start_seconds": 3625,
+          "attach_type": "track",
+          "track_index": 10,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 11,
@@ -296,7 +310,47 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "cTLU4pvaY6k",
+      "title": "【Moona Hoshinova】《Story Time》MAD  Moona獨唱版  特效畫面  中日歌詞 (HololiveAlternative/GuraShark'd/PerisaiJitu)",
+      "channel_name": "【兔月露璐的秘密音樂盒】",
+      "published_at": null,
+      "duration_seconds": 212,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "du2vlM9fKng",
+      "title": "アキロゼのオリ曲をムーナが歌ってみた【ホロライブID】",
+      "channel_name": "ホロライブ切り抜き【満月印】",
+      "published_at": null,
+      "duration_seconds": 263,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "s-q1KIOzAw8",
+      "title": "【Moona Hoshinova】《Story Time》MAD  Moona獨唱版  特效畫面  中日歌詞 (Hololive Alternative)",
+      "channel_name": "【兔月露璐的秘密音樂盒】",
+      "published_at": null,
+      "duration_seconds": 213,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "pilot-stress-20",
   "source_generated_at": "2026-12-13T14:44:00Z"
 }

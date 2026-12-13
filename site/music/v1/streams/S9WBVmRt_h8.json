@@ -19,7 +19,7 @@
   "track_count": 9,
   "playable_track_count": 9,
   "talk_chapter_count": 3,
-  "clip_count": 0,
+  "clip_count": 3,
   "tracks": [
     {
       "track_index": 1,
@@ -192,7 +192,47 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "A3rtYRnufjo",
+      "title": "「普通にもぐもぐ言ってんのに」採点に納得できないノエル【ホロライブ切り抜き/白銀ノエル】草コメランキング第2位 #shorts",
+      "channel_name": "ホロライブの草コメ",
+      "published_at": null,
+      "duration_seconds": 60,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "kMoCH7tUPkE",
+      "title": "かなたんに作詞のコツを聞いたら丁寧なアドバイスをくれた話をする団長 #shorts  #ホロライブ #切り抜き #vtuber #白銀ノエル #ホロ切り抜き #天音かなた",
+      "channel_name": "あてぃしの!【切り抜きちゃんねる】",
+      "published_at": null,
+      "duration_seconds": 61,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "wvecZ0vib04",
+      "title": "【11月24日】運転拒否の妹に『一生お兄ちゃんと車の中』と迫るこより ほか【ホロライブ草コメントランキング TOP10】※ネタバレあり",
+      "channel_name": "ホロライブの草コメ",
+      "published_at": null,
+      "duration_seconds": 612,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "w1-b001",
   "source_generated_at": "2026-12-13T16:54:25Z"
 }

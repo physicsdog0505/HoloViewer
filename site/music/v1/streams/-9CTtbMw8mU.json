@@ -19,7 +19,7 @@
   "track_count": 7,
   "playable_track_count": 7,
   "talk_chapter_count": 8,
-  "clip_count": 0,
+  "clip_count": 8,
   "tracks": [
     {
       "track_index": 1,
@@ -200,7 +200,112 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "7QOIIeswUrs",
+      "title": "あてぃしのことばかり考えているぺこーらに隣で嫉妬していたこよちゃん #shorts  #ホロライブ #博衣こより #湊あくあ #切り抜き  #切り抜きあくたん  #vtuber  #兎田ぺこら",
+      "channel_name": "あてぃしの!【切り抜きちゃんねる】",
+      "published_at": null,
+      "duration_seconds": 60,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "C1U7fgjAC_4",
+      "title": "【ホロライブ切り抜き】こよりがぺこらとのオフコラボのエゴサ結果と話しそびれた裏話で発覚!ワーカホリックトークで盛り上がり、まさかの共感と〇〇は解釈不一致w【博衣こより/兎田ぺこら/ホロライブ】",
+      "channel_name": "見たことないホロライブ切り抜き【あすまる】",
+      "published_at": null,
+      "duration_seconds": 241,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "DEvByjv1ZfI",
+      "title": "千呼萬喚Koyo不出來!學了聲樂課後對之前自己唱過的Blue Journey的歌曲感到羞恥的Koyo【博衣こより/Hakui Koyori】【博衣小夜璃中文翻譯精華】",
+      "channel_name": "千小火龍",
+      "published_at": null,
+      "duration_seconds": 207,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "DpLAgaCZEHo",
+      "title": "ぺこらに手料理をご馳走する機会を逃してしまうこより【兎田ぺこら/博衣こより/ホロライブ/切り抜き】",
+      "channel_name": "ホロライブ研究所 / ホロライブ切り抜き",
+      "published_at": null,
+      "duration_seconds": 410,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "OsF_kCzRNp0",
+      "title": "ぺこちゃんとオフコラボの後、一緒にご飯を食べた話をするこよちゃん【ホロライブ切り抜き/博衣こより/兎田ぺこら/秘密結社holoX】",
+      "channel_name": "ばさみ",
+      "published_at": null,
+      "duration_seconds": 338,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "e5E4vWM6xZk",
+      "title": "在佩可拉關台之後約她吃飯!? 這種高難度的挑戰..小夜璃居然成功了!!【hololive中文】 【Vtuber精華】【博衣小夜璃】",
+      "channel_name": "角卷綿羊x赤井心豚牧場",
+      "published_at": null,
+      "duration_seconds": 246,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "f5ZH19BZNNc",
+      "title": "【ホロライブ切り抜き】こよりとぺこらが急接近!こよりの手料理をぺこらに振る舞うチャンス到来!ぺこらの胃袋をゲット?&ホロメンに懐くちいこよに女好き説浮上【博衣こより/兎田ぺこら/ホロライブ】",
+      "channel_name": "見たことないホロライブ切り抜き【あすまる】",
+      "published_at": null,
+      "duration_seconds": 286,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "t14ORgUE3ho",
+      "title": "Pekora eats dinner at Koyori's house.【Animated Hololive/Eng sub】【Pekora/Koyori】",
+      "channel_name": "NUKINO. EN",
+      "published_at": null,
+      "duration_seconds": 86,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "pilot-stress-20",
   "source_generated_at": "2026-12-13T14:41:32Z"
 }

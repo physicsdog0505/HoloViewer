@@ -22,7 +22,7 @@
   "track_count": 4,
   "playable_track_count": 4,
   "talk_chapter_count": 1,
-  "clip_count": 0,
+  "clip_count": 1,
   "tracks": [
     {
       "track_index": 1,
@@ -107,7 +107,21 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "VlRUvclQ9nA",
+      "title": "장래희망 칸에 공무원이라고 적은 아이가 아이돌이 되기까찌",
+      "channel_name": "하땃쥐 Hatachi",
+      "published_at": null,
+      "duration_seconds": 43,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "w1-b007",
   "source_generated_at": "2026-12-13T17:20:00Z"
 }

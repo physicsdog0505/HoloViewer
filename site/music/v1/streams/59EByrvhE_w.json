@@ -24,7 +24,7 @@
   "track_count": 10,
   "playable_track_count": 10,
   "talk_chapter_count": 6,
-  "clip_count": 0,
+  "clip_count": 2,
   "tracks": [
     {
       "track_index": 1,
@@ -242,7 +242,34 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "L5MCRKi5Qag",
+      "title": "Korone showcasing her rare Deep Voice singing",
+      "channel_name": "Just Egg-san",
+      "published_at": null,
+      "duration_seconds": 64,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "obAXG8C06Ws",
+      "title": "狼媽看了自己的演唱會對自己MC的樣子感到超羞恥ww【大神澪/大神ミオ】【ホロライブ切り抜き】【HOLOLIVE中文】",
+      "channel_name": "Teru ch. 大島輝【翻訳切り抜き】",
+      "published_at": null,
+      "duration_seconds": 210,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "w1-b001",
   "source_generated_at": "2026-12-13T16:46:24Z"
 }

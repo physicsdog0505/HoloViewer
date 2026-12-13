@@ -26,7 +26,7 @@
   "track_count": 12,
   "playable_track_count": 12,
   "talk_chapter_count": 6,
-  "clip_count": 0,
+  "clip_count": 19,
   "tracks": [
     {
       "track_index": 1,
@@ -225,7 +225,47 @@
         "Shirakami Fubuki"
       ],
       "version_note": "原創新曲首度公開演出",
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "CUyhXtBI9YM",
+          "title": "【白上フブキ】FBKINGDOMPROLOGUE影片中文翻譯【2024生日祭/中文翻譯】",
+          "channel_name": "Fir3k0",
+          "published_at": null,
+          "duration_seconds": 206,
+          "source_start_seconds": 3799,
+          "attach_type": "track",
+          "track_index": 12,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "HrHCHJIfhSg",
+          "title": "SUPERNOVA - 白上フブキ【白上吹雪/Shirakami Fubuki】【歌詞中文翻譯】",
+          "channel_name": "Fir3k0",
+          "published_at": null,
+          "duration_seconds": 229,
+          "source_start_seconds": 3799,
+          "attach_type": "track",
+          "track_index": 12,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "px9B-tP8LMs",
+          "title": "Dr. FUBUKI Became Villain 【Shirakami Fubuki】",
+          "channel_name": "3FatRick",
+          "published_at": null,
+          "duration_seconds": 57,
+          "source_start_seconds": 3799,
+          "attach_type": "track",
+          "track_index": 12,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     }
   ],
   "talk_chapters": [
@@ -278,7 +318,216 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "2LBteW0GG5E",
+      "title": "Fubuki Might've Gotten 𝘽𝙐𝙁𝙁𝙀𝘿 a Little Too Much in Her New Outfit...【Hololive】",
+      "channel_name": "Hololive Addict",
+      "published_at": null,
+      "duration_seconds": 89,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "6bJetUZUV5o",
+      "title": "【歌詞付き】Secret Garden・hololive 1st Generation【白上フブキ/猫又おかゆ/鷹嶺ルイ/3DLive(2024/10/5)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 244,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "GHxmZ-5tFec",
+      "title": "只是換件衣服就變大了!? 這好狐加料也加得太嚴重了吧!!【Hololive中文精華】【白上吹雪】",
+      "channel_name": "野生的全熟肉G / 野生のこんがり肉G",
+      "published_at": null,
+      "duration_seconds": 209,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "I4AmaHUKSkI",
+      "title": "クラブ=マジェスティ (Club=Majesty) - nyanyannya【白上フブキ】【歌詞中文翻譯】",
+      "channel_name": "Fir3k0",
+      "published_at": null,
+      "duration_seconds": 219,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Js7MCUczpTk",
+      "title": "福音(Gospel) - wotaku【白上フブキ】【歌詞中文翻譯】",
+      "channel_name": "Fir3k0",
+      "published_at": null,
+      "duration_seconds": 203,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "NnuocZX8ghE",
+      "title": "魔女と旋律の街 - Fty【白上フブキ/AZKi】【歌詞中文翻譯】",
+      "channel_name": "Fir3k0",
+      "published_at": null,
+      "duration_seconds": 181,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "OXczt6am5d0",
+      "title": "Ollie ได้ชุดใหม่มาก็ไม่วายต้องเถียงเรื่องขนาดกับแชท【Vtuber Hololive ซับไทย】",
+      "channel_name": "Akane TH Sub",
+      "published_at": null,
+      "duration_seconds": 244,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Y7pp_Z0LKIA",
+      "title": "白上吹雪生日LIVE的連環畫劇全熟!關於一隻夢想著有屬於自己的王國的白色小狐狸的故事【hololive中文字幕精華】",
+      "channel_name": "えりっくEric",
+      "published_at": null,
+      "duration_seconds": 192,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ZAaRDBpIkY0",
+      "title": "Fubuki is Just TOO ADORABLE For Everyone...",
+      "channel_name": "Hakichu",
+      "published_at": null,
+      "duration_seconds": 33,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "cuaoXvvGEow",
+      "title": "FBKingdom國王白上吹雪的3D新衣裝!更有國王的風範卻還是很可愛!【hololive中文字幕精華】",
+      "channel_name": "えりっくEric",
+      "published_at": null,
+      "duration_seconds": 293,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "feecctpaWjk",
+      "title": "カガリビト (縫合者) - millstones【白上フブキ】【歌詞中文翻譯】",
+      "channel_name": "Fir3k0",
+      "published_at": null,
+      "duration_seconds": 305,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "h1EhsLXp9kE",
+      "title": "白上吹雪的3D新衣裝的King罩杯太大了引起司空部們的懷疑,好狐表示本來就是這樣的啊www【hololive中文字幕精華】",
+      "channel_name": "えりっくEric",
+      "published_at": null,
+      "duration_seconds": 164,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "isdqDfYhOEA",
+      "title": "しぐれうい最強説、ぺこみこ視聴数、ミリプロ躍進、V豚がバカにされる理由、赤見かるびの件、星街すいせい路上ライブ、奈羅花の件【にじさんじ/ぶいすぽ/あおぎり高校/ホロライブの歴史/VTuber/獅白杯】",
+      "channel_name": "VTuber速報",
+      "published_at": null,
+      "duration_seconds": 5554,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "kYc3NtotoJ0",
+      "title": "【歌詞付き】魔女と旋律の街(Witches Chant in the Town)・Fty【白上フブキ/AZKi/3DLive(2024/10/5)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 188,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "nR6VPbNGqEU",
+      "title": "METEOR - DIVELA【白上フブキ】【歌詞中文翻譯】",
+      "channel_name": "Fir3k0",
+      "published_at": null,
+      "duration_seconds": 273,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "qEFleXMkT44",
+      "title": "命のユースティティア (Justitia of Life) - Neru【白上フブキ/大神ミオ】【歌詞中文翻譯】",
+      "channel_name": "Fir3k0",
+      "published_at": null,
+      "duration_seconds": 254,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "pilot-stress-20",
   "source_generated_at": "2026-12-13T14:37:39Z"
 }

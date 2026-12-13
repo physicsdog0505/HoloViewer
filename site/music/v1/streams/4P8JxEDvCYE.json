@@ -20,7 +20,7 @@
   "track_count": 9,
   "playable_track_count": 9,
   "talk_chapter_count": 10,
-  "clip_count": 0,
+  "clip_count": 25,
   "tracks": [
     {
       "track_index": 1,
@@ -156,7 +156,73 @@
         "Sakamata Chloe"
       ],
       "version_note": "さかずき特別合唱版",
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "-r5jtxK4Qto",
+          "title": "AZKi和沙花叉在測試YT Ban頻道的禁忌邊緣線www【Hololive中文精華】【AZKi x 沙花叉克蘿耶/ 沙花叉クロヱ】",
+          "channel_name": "單推AZKiの開拓者",
+          "published_at": null,
+          "duration_seconds": 99,
+          "source_start_seconds": 3301,
+          "attach_type": "track",
+          "track_index": 8,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "47DORc-1cmo",
+          "title": "聽到AZKi蘿莉版咬咬的虎鯨,差點不獸控制w 【沙花叉クロヱ】【hololive精華】",
+          "channel_name": "沙花叉の可愛飼育員",
+          "published_at": null,
+          "duration_seconds": 111,
+          "source_start_seconds": 3301,
+          "attach_type": "track",
+          "track_index": 8,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "4L1h48Q00so",
+          "title": "【歌詞付き】擬態ごっこ(gitaigokko)・沙花叉クロヱ(sakamatakuroe)【AZKi/沙花叉クロヱ/歌枠(2023/7/18)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 149,
+          "source_start_seconds": 3301,
+          "attach_type": "track",
+          "track_index": 8,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "fj1ONe-t0mY",
+          "title": "煩惱中的AZKi也好可愛,虎鯨的天才命名AZKi極度好評【沙花叉クロヱ】【hololive精華】",
+          "channel_name": "沙花叉の可愛飼育員",
+          "published_at": null,
+          "duration_seconds": 99,
+          "source_start_seconds": 3301,
+          "attach_type": "track",
+          "track_index": 8,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "mVksHquK-GM",
+          "title": "當AZKi說出虎鯨的招呼語的時候,似乎會變成蘿莉?!【AZKi】【沙花叉クロヱ】【hololive中文】",
+          "channel_name": "辣醬烤肉　タバスコ切り抜きチャンネル",
+          "published_at": null,
+          "duration_seconds": 168,
+          "source_start_seconds": 3301,
+          "attach_type": "track",
+          "track_index": 8,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 9,
@@ -173,7 +239,34 @@
         "Sakamata Chloe"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "FNUZK_RTUXc",
+          "title": "【7/18】ホロライブの昨日の見所まとめてみました【博衣こより・姫森ルーナ・白上フブキ・風真いろは・AZKi・鷹嶺ルイ・湊あくあ・猫又おかゆ/ホロライブ切り抜き】",
+          "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
+          "published_at": null,
+          "duration_seconds": 1767,
+          "source_start_seconds": 3560,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "g5wU27x2OzY",
+          "title": "【手描き】みぎ ホロライブ切り抜きまとめ③2023年12月〜【Hololive/ホロライブ切り抜き/ReGLOSS/Hololive English】",
+          "channel_name": "みぎ_Migi",
+          "published_at": null,
+          "duration_seconds": 1124,
+          "source_start_seconds": 3560,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     }
   ],
   "talk_chapters": [
@@ -258,7 +351,242 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "1XQPf2kNH6o",
+      "title": "何故かロリに?可愛すぎるあずきちのばっくばっく♡【ホロライブ/AZKi/沙花叉クロヱ】",
+      "channel_name": "開拓者-ホロメガネ 【Hololive_clip】",
+      "published_at": null,
+      "duration_seconds": 239,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "53U2SulHWhk",
+      "title": "【歌詞付き】創聖のアクエリオン(genesis of aquarion)・AKINO from bless4【AZKi/沙花叉クロヱ/歌枠(2023/7/18)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 282,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "N8CcmlyKfnc",
+      "title": "【手描き】挨拶を取られる沙花叉と何故かロリになるあずきち【Hololive/ホロライブ切り抜き/AZKi/沙花叉クロヱ】",
+      "channel_name": "みぎ_Migi",
+      "published_at": null,
+      "duration_seconds": 59,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "NmvKToAXZlM",
+      "title": "【歌詞付き】Suspect・hololive IDOL PROJECT【AZKi/沙花叉クロヱ/歌枠(2023/7/18)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 266,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "RPljADhBhZ0",
+      "title": "【歌詞付き】夜に駆ける(yorunikakeru)・YOASOBI【AZKi/沙花叉クロヱ/歌枠(2023/7/18)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 262,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "SBjrORjUatI",
+      "title": "收下沙花叉的第一次嗎? 等等 你不要破壞人家清楚的形象喇!【Hololive中文精華】【沙花叉克蘿耶+AZKi】",
+      "channel_name": "野生的全熟肉G / 野生のこんがり肉G",
+      "published_at": null,
+      "duration_seconds": 118,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "VCGHW_soZ6M",
+      "title": "【歌詞付き】秒針を噛む(Byoushin wo Hamu)・ずっと真夜中でいいのに。(zuttomayonakadeiinoni)【AZKi/沙花叉クロヱ/歌枠(2023/7/18)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 256,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "WJvNf18QA9w",
+      "title": "【歌詞付き】キラメキライダー☆(kiramekirider)・hololive IDOL PROJECT【AZKi/沙花叉クロヱ/歌枠(2023/7/18)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 287,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "YBZ8cBnjNqc",
+      "title": "【AZKi/沙花叉庫洛艾】臭虎鯨與香AZKi合唱超時空要塞Δ名曲「いけないボーダーライン」(中日歌詞)!!🎣⚒️【Hololive/ホロライブ/沙花叉クロヱ】 | 渣翻譯Vtuber | 歌曲翻譯剪輯",
+      "channel_name": "R.P.S. Channel",
+      "published_at": null,
+      "duration_seconds": 285,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "YoSYvqVhDtY",
+      "title": "最高のユニゾン誕生!AZKiちゃんと沙花叉の『打上花火』【AZKi/沙花叉クロヱ/歌枠(2023/7/18)】#shorts",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 42,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ZDZOztrs5n0",
+      "title": "【歌詞付き】いけないボーダーライン(ikenaiborderline)・ワルキューレ(walkure)【AZKi/沙花叉クロヱ/歌枠(2023/7/18)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 277,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "_tl3IXV40oE",
+      "title": "【中日字幕】Azki和虎鯨合唱『夜に駆ける』 【AZKi】【沙花叉克蘿耶/ 沙花叉クロヱ】【 Hololive 中文】",
+      "channel_name": "鯊魚學長的烤肉攤",
+      "published_at": null,
+      "duration_seconds": 262,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "fqexneJ0CG4",
+      "title": "【手描き】挨拶を取られる沙花叉と何故かロリになるあずきち【ホロライブ切り抜き/AZKi/沙花叉クロヱ】#ホロライブ #hololive #shorts",
+      "channel_name": "みぎ_Migi",
+      "published_at": null,
+      "duration_seconds": 50,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ga9chgYvUWI",
+      "title": "体調不良にチャンネル不調が重なった上に後輩にいけないボーダーラインを攻められる【AZKi/ホロライブ0期生/沙花叉クロエ/holoX】",
+      "channel_name": "ホロライブンブンブン",
+      "published_at": null,
+      "duration_seconds": 363,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "iluqQIusdgw",
+      "title": "【歌詞付き】GLAMOROUS SKY・中島美嘉(nakashima mika)【AZKi/沙花叉クロヱ/歌枠(2023/7/18)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 266,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "lEbS0zN6tlA",
+      "title": "【歌詞付き】打上花火(utiagehanabi)・DAOKO×米津玄師(Yonezu Kenshi)【AZKi/沙花叉クロヱ/歌枠(2023/7/18)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 286,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "sGXFhE3imy0",
+      "title": "【手描き】あずきちにアイデンティティを取られかける沙花叉【ホロライブ切り抜き/沙花叉クロヱ/AZKi】#ホロライブ #hololive #shorts",
+      "channel_name": "みぎ_Migi",
+      "published_at": null,
+      "duration_seconds": 51,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "uInv0C0U5BE",
+      "title": "【Romaji lyrics】Suspect・hololive IDOL PROJECT【AZKi/SakamataChloe/stream(2023/7/18)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 265,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "pilot-stress-20",
   "source_generated_at": "2026-12-13T14:36:56Z"
 }

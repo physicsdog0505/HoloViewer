@@ -19,7 +19,7 @@
   "track_count": 18,
   "playable_track_count": 18,
   "talk_chapter_count": 5,
-  "clip_count": 0,
+  "clip_count": 5,
   "tracks": [
     {
       "track_index": 1,
@@ -35,7 +35,21 @@
         "Kiryu Coco"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "xQ2Ywap1doM",
+          "title": "Hololive and Holostars sing Shin Takarajima/新宝島 (Sakanaction) [20 VTubers Mashup]",
+          "channel_name": "tsurumi Ch.",
+          "published_at": null,
+          "duration_seconds": 301,
+          "source_start_seconds": 429,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 2,
@@ -352,7 +366,60 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "0Gwxm1Jw_7w",
+      "title": "【Kiryu Coco Dragon Noises】5. Ureshii(rare)",
+      "channel_name": "Felix172【Coco Clips Only】",
+      "published_at": null,
+      "duration_seconds": 3,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "1w1aa_ZaGO0",
+      "title": "【Kiryu Coco】Real fan? Wise Words From Coco ENG SUB",
+      "channel_name": "Felix172【Coco Clips Only】",
+      "published_at": null,
+      "duration_seconds": 246,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "L_XyBY4M_Wk",
+      "title": "Kiryu Coco Karaoke Playlist 2020 - Best Japanese Songs Collection 【桐生ココ】2020歌枠ベスト40曲",
+      "channel_name": "Felix172【Coco Clips Only】",
+      "published_at": null,
+      "duration_seconds": 10540,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "iQ4Poox6kgI",
+      "title": "[Hololive][Holostars] Weekly Highlights #5 Idols being Idols pt. 5",
+      "channel_name": "Ponkotsu Subs",
+      "published_at": null,
+      "duration_seconds": 353,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "pilot-stress-20",
   "source_generated_at": "2026-12-13T14:43:58Z"
 }

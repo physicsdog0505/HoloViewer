@@ -19,7 +19,7 @@
   "track_count": 10,
   "playable_track_count": 10,
   "talk_chapter_count": 4,
-  "clip_count": 0,
+  "clip_count": 2,
   "tracks": [
     {
       "track_index": 1,
@@ -216,7 +216,34 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "CtN0vrGvIlo",
+      "title": "Chat Said Tsuzuri's Cool Big Sister Logged Out【Hololive】",
+      "channel_name": "Fugu Clips",
+      "published_at": null,
+      "duration_seconds": 63,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "fYFBdcA_rmk",
+      "title": "そぴあっちゃ~んおいでぇ【ホロライブ切り抜き/Hololive】#shorts",
+      "channel_name": "ホロライブ物語【ホロライブ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 10,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "w1-b002",
   "source_generated_at": "2026-12-14T00:46:00Z"
 }

@@ -19,7 +19,7 @@
   "track_count": 19,
   "playable_track_count": 19,
   "talk_chapter_count": 7,
-  "clip_count": 0,
+  "clip_count": 1,
   "tracks": [
     {
       "track_index": 1,
@@ -115,7 +115,21 @@
         "La+ Darknesss"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "_ZhWpf1ERUw",
+          "title": "관제탑으로부터 管制塔より - 하쿠이 코요리 博衣こより 라플라스 다크니스 ラプラスダークネス / ホロライブ",
+          "channel_name": "라플라스最強伝説🛸💜",
+          "published_at": null,
+          "duration_seconds": 187,
+          "source_start_seconds": 1576,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 7,

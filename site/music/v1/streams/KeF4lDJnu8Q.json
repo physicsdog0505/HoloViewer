@@ -19,7 +19,7 @@
   "track_count": 9,
   "playable_track_count": 9,
   "talk_chapter_count": 8,
-  "clip_count": 0,
+  "clip_count": 5,
   "tracks": [
     {
       "track_index": 1,
@@ -232,7 +232,73 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "bpji6CNYN90",
+      "title": "リオーナ先輩の想いに涙と初対面のぺこらに話しかけたら色々語ってくれた話【響咲リオナ/兎田ぺこら/ホロライブ切り抜き】",
+      "channel_name": "ホロDEV_ISの部屋",
+      "published_at": null,
+      "duration_seconds": 514,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "dtb3BC7MfUs",
+      "title": "オフで初めてぺこらに会ってお話したことや楽屋での様子を話すリオーナ #shorts #ホロライブ #切り抜き #vtuber #響咲リオナ #ホロ切り抜き #兎田ぺこら",
+      "channel_name": "あてぃしの!【切り抜きちゃんねる】",
+      "published_at": null,
+      "duration_seconds": 54,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "nrAQ0dZJ1Pk",
+      "title": "遂にぺこらに初対面したリオーナ【2026/06/15 #shorts  #ホロライブ #響咲リオナ】",
+      "channel_name": "ホロライブの森【ホロライブ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 35,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "rspXBQsCFDo",
+      "title": "Riona Meets Pekora For The First Time IRL【Hololive】",
+      "channel_name": "Hololive Subs",
+      "published_at": null,
+      "duration_seconds": 162,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "uxzM8czV9ik",
+      "title": "Riona回顧初次見族長以及獲獎的感想!RIona：Pekora前輩超漂亮超可愛的!【響咲莉歐娜】【hololive中文精華】【ホロライブ切り抜き】",
+      "channel_name": "Cxcat烤肉店",
+      "published_at": null,
+      "duration_seconds": 181,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "w1-b010",
   "source_generated_at": "2026-12-13T17:44:48Z"
 }

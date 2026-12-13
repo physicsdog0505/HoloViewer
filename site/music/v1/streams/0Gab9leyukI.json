@@ -19,7 +19,7 @@
   "track_count": 11,
   "playable_track_count": 11,
   "talk_chapter_count": 13,
-  "clip_count": 0,
+  "clip_count": 4,
   "tracks": [
     {
       "track_index": 1,
@@ -35,7 +35,21 @@
         "IRyS"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "TmStxwsl1WI",
+          "title": "IRyS 1.0 and IRyS 2.0 sing Charles / シャルル",
+          "channel_name": "Anthi7💎",
+          "published_at": null,
+          "duration_seconds": 233,
+          "source_start_seconds": 537,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 2,
@@ -131,7 +145,21 @@
         "IRyS"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "o1qyQL3Cgsw",
+          "title": "IRyS - Shangri-La / angela",
+          "channel_name": "SkyFreedom",
+          "published_at": null,
+          "duration_seconds": 286,
+          "source_start_seconds": 3808,
+          "attach_type": "track",
+          "track_index": 7,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 8,
@@ -195,7 +223,21 @@
         "IRyS"
       ],
       "version_note": "TV size（僅唱第一段副歌，使用導唱旋律伴奏）",
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "i1mW9qspdrM",
+          "title": "𝑷𝑶𝑽: 𝑰𝑹𝒚𝑺-𝒔𝒂𝒎𝒂 𝒅𝒐𝒎𝒊𝒏𝒂𝒕𝒆𝒔 𝒚𝒐𝒖 𝒂𝒏𝒅 𝒚𝒐𝒖 𝒍𝒊𝒌𝒆 𝒊𝒕...",
+          "channel_name": "Holozilla",
+          "published_at": null,
+          "duration_seconds": 33,
+          "source_start_seconds": 5911,
+          "attach_type": "track",
+          "track_index": 11,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     }
   ],
   "talk_chapters": [
@@ -304,7 +346,21 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "nWJboHMqtuo",
+      "title": "【裝高冷的可愛RyS】想讓觀眾求自己唱安可IRyS 反而被觀眾說沒關係你可以走了ww【IRyS】",
+      "channel_name": "Silvertail【銀貓】",
+      "published_at": null,
+      "duration_seconds": 200,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "pilot-stress-20",
   "source_generated_at": "2026-12-13T14:42:42Z"
 }

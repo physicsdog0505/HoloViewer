@@ -22,7 +22,7 @@
   "track_count": 12,
   "playable_track_count": 12,
   "talk_chapter_count": 7,
-  "clip_count": 0,
+  "clip_count": 2,
   "tracks": [
     {
       "track_index": 1,
@@ -95,7 +95,21 @@
         "Momosuzu Nene"
       ],
       "version_note": "桃鈴ねね獨唱（其餘三名成員於房間舞台伴舞）",
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "5VPfp9emY0U",
+          "title": "花に亡霊 - ヨルシカ【桃鈴ねね × 尾丸ポルカ/雪花ラミィ/獅白ぼたん】【歌詞中文翻譯】",
+          "channel_name": "Fir3k0",
+          "published_at": null,
+          "duration_seconds": 241,
+          "source_start_seconds": 1567,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 5,
@@ -299,7 +313,21 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "q559sJonvNA",
+      "title": "【ラミィちゃん誕生日記念2025】ここ1年で歌ったお歌まとめ【雪花ラミィ/切り抜き】",
+      "channel_name": "松ぼっくりタケシ",
+      "published_at": null,
+      "duration_seconds": 1560,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "pilot-stress-20",
   "source_generated_at": "2026-12-13T14:33:34Z"
 }

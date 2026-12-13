@@ -33,7 +33,7 @@
   "track_count": 12,
   "playable_track_count": 12,
   "talk_chapter_count": 3,
-  "clip_count": 0,
+  "clip_count": 6,
   "tracks": [
     {
       "track_index": 1,
@@ -65,7 +65,21 @@
         "Takane Lui"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "ZnN4uZzxkqY",
+          "title": "各個Holo成員在IRIS OUT「這就是弱點?」的唱法 #hololive中文字幕 #vtuber",
+          "channel_name": "Hololive台灣應援烤肉屋",
+          "published_at": null,
+          "duration_seconds": 18,
+          "source_start_seconds": 792,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 3,
@@ -171,7 +185,21 @@
         "Mococo Abyssgard"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "uvcnKo1UL_Q",
+          "title": "Lui, Fuwamoco, Azki and Okayu Performing potatoになっていく was BREATHTAKING!",
+          "channel_name": "Sena Clips -【HoloEN Bloodraven & Friends】",
+          "published_at": null,
+          "duration_seconds": 186,
+          "source_start_seconds": 2225,
+          "attach_type": "track",
+          "track_index": 8,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 9,
@@ -268,7 +296,60 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "KvKlucAA8-Y",
+      "title": "舞踏会の会場には入れてもらえなかったけど、ルイ姉からしっかりと大切にされているニコたん【ホロライブ/鷹嶺ルイ/虎金妃笑虎/切り抜き】",
+      "channel_name": "切り抜きルイ姉ch【ホロライブ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 400,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "NG3KLf_0TOM",
+      "title": "\"Soar\"的合唱片段到底有沒有486!? 連Lui自己都產生懷疑w 並有件事希望Sololive來場的大家記好了!!(流程暴雷!)【Hololive中文精華】【鷹嶺ルイ/ホロライブ切り抜き】",
+      "channel_name": "陽馬 〈ヨウマ〉",
+      "published_at": null,
+      "duration_seconds": 198,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "WfXupsxjp64",
+      "title": "【6月11日】ホロライブ草コメントランキング TOP10 Hololive funny moments ※ネタバレあり",
+      "channel_name": "ホロライブの草コメ",
+      "published_at": null,
+      "duration_seconds": 612,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "tAkg8DGQLtg",
+      "title": "6/11 草コメント数ランキング第1位 #鷹嶺ルイ 0時間22分ごろ",
+      "channel_name": "ホロライブの草コメ",
+      "published_at": null,
+      "duration_seconds": 60,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "w1-b011",
   "source_generated_at": "2026-12-13T18:18:57Z"
 }

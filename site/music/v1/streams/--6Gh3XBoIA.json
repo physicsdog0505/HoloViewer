@@ -19,7 +19,7 @@
   "track_count": 22,
   "playable_track_count": 22,
   "talk_chapter_count": 7,
-  "clip_count": 0,
+  "clip_count": 2,
   "tracks": [
     {
       "track_index": 1,
@@ -432,7 +432,34 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "gm9h8F7Bo_I",
+      "title": "Suu is watching an inappropriate show for her age",
+      "channel_name": "chewin [Okayu & Suu Zatsudan ch.]",
+      "published_at": null,
+      "duration_seconds": 82,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "lz_Seyt1jxQ",
+      "title": "The stream crashed, so Suu crashed harder",
+      "channel_name": "chewin [Okayu & Suu Zatsudan ch.]",
+      "published_at": null,
+      "duration_seconds": 223,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "pilot-batch-01",
   "source_generated_at": "2026-12-13T14:11:00Z"
 }

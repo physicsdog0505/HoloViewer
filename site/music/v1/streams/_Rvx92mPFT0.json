@@ -23,7 +23,7 @@
   "track_count": 11,
   "playable_track_count": 11,
   "talk_chapter_count": 3,
-  "clip_count": 0,
+  "clip_count": 12,
   "tracks": [
     {
       "track_index": 1,
@@ -188,7 +188,21 @@
       "original_artist": "博衣こより",
       "singers": [],
       "version_note": "原創曲洗牌組曲第5首，當日公開新曲，無法確認實際合唱人數",
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "JE3RENwsx3A",
+          "title": "9/12 草コメント数ランキング第3位 #博衣こより 0時間36分ごろ",
+          "channel_name": "ホロライブの草コメ",
+          "published_at": null,
+          "duration_seconds": 60,
+          "source_start_seconds": 2860,
+          "attach_type": "track",
+          "track_index": 10,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 11,
@@ -208,7 +222,86 @@
         "Koganei Niko"
       ],
       "version_note": "全員大合唱安可收尾曲",
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "ABIfJnpM-mI",
+          "title": "【9月12日】ホロライブ草コメントランキング TOP10 Hololive funny moments ※ネタバレあり",
+          "channel_name": "ホロライブの草コメ",
+          "published_at": null,
+          "duration_seconds": 612,
+          "source_start_seconds": 3691,
+          "attach_type": "track",
+          "track_index": 11,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "KErn8en5F1M",
+          "title": "Kobo Falls Asleep On Stream and Beats Towa For Waking Her Up【Hololive】",
+          "channel_name": "Random Tako",
+          "published_at": null,
+          "duration_seconds": 66,
+          "source_start_seconds": 3691,
+          "attach_type": "track",
+          "track_index": 11,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "LF8s1aThG3Q",
+          "title": "Kobo fell Asleep during Koyori 3D Live is too Adorable! (Hololive)",
+          "channel_name": "Whatopia",
+          "published_at": null,
+          "duration_seconds": 97,
+          "source_start_seconds": 3691,
+          "attach_type": "track",
+          "track_index": 11,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "XgF60n14Qxk",
+          "title": "Kobo在Koyori發佈公告時直接睡著,結果被Towa踢醒了www【Hololive中文】",
+          "channel_name": "山寨猫 Copy Cat",
+          "published_at": null,
+          "duration_seconds": 109,
+          "source_start_seconds": 3691,
+          "attach_type": "track",
+          "track_index": 11,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "u2ii3fNO4Rc",
+          "title": "The WORST Hololive WILD 3D Moments",
+          "channel_name": "Holy Shrimp Ch.",
+          "published_at": null,
+          "duration_seconds": 842,
+          "source_start_seconds": 3691,
+          "attach_type": "track",
+          "track_index": 11,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "xJss7TPwUts",
+          "title": "重現划船迷因動作的小夜璃、kobo、笑虎 #hololive #hololive中文字幕",
+          "channel_name": "Hololive台灣應援烤肉屋",
+          "published_at": null,
+          "duration_seconds": 39,
+          "source_start_seconds": 3691,
+          "attach_type": "track",
+          "track_index": 11,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     }
   ],
   "talk_chapters": [
@@ -237,7 +330,73 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "EcmyNhoKqJI",
+      "title": "小夜璃宣傳時,在後面打架的小鬼們www...#shorts #short",
+      "channel_name": "秋元カイ",
+      "published_at": null,
+      "duration_seconds": 31,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "YY73-ayjzoM",
+      "title": "Ketika Niko menghasut Kobo buat minta barang yang SUPER MAHAL",
+      "channel_name": "Angin Font",
+      "published_at": null,
+      "duration_seconds": 154,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "hAa_WuQYV-c",
+      "title": "Kobo ketiduran di live, langsung dibangunin towa pakai kaki...",
+      "channel_name": "Lemper ID [Hololive & Vtuber Clip]",
+      "published_at": null,
+      "duration_seconds": 83,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "pYGtl85w2n4",
+      "title": "토와한테 밟히는 코보",
+      "channel_name": "Blue Guppy Ch. 青グッピー",
+      "published_at": null,
+      "duration_seconds": 117,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "qjaa6IfAkNg",
+      "title": "Koyori lagi promosi merch, KOBO malah tiduran, auto kena tendang TOWA www 🤣",
+      "channel_name": "imyu Ch",
+      "published_at": null,
+      "duration_seconds": 84,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "w1-b005",
   "source_generated_at": "2026-12-13T17:05:00Z"
 }

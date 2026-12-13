@@ -19,7 +19,7 @@
   "track_count": 20,
   "playable_track_count": 20,
   "talk_chapter_count": 4,
-  "clip_count": 0,
+  "clip_count": 6,
   "tracks": [
     {
       "track_index": 1,
@@ -376,7 +376,86 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "58UXaZ4k7bE",
+      "title": "[HOLOLIVE] Laplus Doing Imitations Of Raden And Marine [ Laplus Darknesss ]",
+      "channel_name": "Jinyas Zero",
+      "published_at": null,
+      "duration_seconds": 212,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "DSJJuHZiiz8",
+      "title": "らでんちゃんの声マネが異常に似てるラプ様【ラプラス・ダークネス/ホロライブ切り抜き】",
+      "channel_name": "はやこじ2nd",
+      "published_at": null,
+      "duration_seconds": 45,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Qy45j0-y_CA",
+      "title": "Laplus Sounds Exactly Like Raden【Hololive】",
+      "channel_name": "Hololive Subs",
+      "published_at": null,
+      "duration_seconds": 151,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ZzN6da8V_qM",
+      "title": "らでんちゃんのモノマネのクオリティがやたら高い自覚があるラプ様 #shorts #ホロライブ #切り抜き #vtuber #ラプラスダークネス #ホロ切り抜き #儒烏風亭らでん",
+      "channel_name": "あてぃしの!【切り抜きちゃんねる】",
+      "published_at": null,
+      "duration_seconds": 60,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "apB3l-J1oso",
+      "title": "らでんちゃんの声マネが異常に似てるラプ様【ラプラス・ダークネス/ホロライブ切り抜き】",
+      "channel_name": "はやこじ",
+      "published_at": null,
+      "duration_seconds": 32,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "kdSgIDtaFNw",
+      "title": "らでんちゃんの声マネが異常に似てるラプ様【ラプラス・ダークネス/ホロライブ切り抜き】",
+      "channel_name": "はやこじ",
+      "published_at": null,
+      "duration_seconds": 32,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "w1-b004",
   "source_generated_at": "2026-12-13T17:02:00Z"
 }

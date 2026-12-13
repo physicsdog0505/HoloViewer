@@ -1,6 +1,6 @@
 {
   "schema_version": "holodocchi.music.static.v1",
-  "generated_at": "2026-12-13T18:28:35Z",
+  "generated_at": "2026-12-13T18:37:06Z",
   "stream_count": 236,
   "track_count": 2669,
   "streams": [
@@ -23,7 +23,7 @@
       "track_count": 12,
       "playable_track_count": 12,
       "talk_chapter_count": 8,
-      "clip_count": 0,
+      "clip_count": 2,
       "tracks": [
         {
           "i": 1,
@@ -953,7 +953,7 @@
       "track_count": 10,
       "playable_track_count": 10,
       "talk_chapter_count": 6,
-      "clip_count": 0,
+      "clip_count": 2,
       "tracks": [
         {
           "i": 1,
@@ -2255,7 +2255,7 @@
       "track_count": 39,
       "playable_track_count": 39,
       "talk_chapter_count": 10,
-      "clip_count": 0,
+      "clip_count": 3,
       "tracks": [
         {
           "i": 1,
@@ -2905,7 +2905,7 @@
       "track_count": 9,
       "playable_track_count": 9,
       "talk_chapter_count": 6,
-      "clip_count": 0,
+      "clip_count": 1,
       "tracks": [
         {
           "i": 1,
@@ -3066,7 +3066,7 @@
       "track_count": 10,
       "playable_track_count": 10,
       "talk_chapter_count": 11,
-      "clip_count": 0,
+      "clip_count": 11,
       "tracks": [
         {
           "i": 1,
@@ -3254,7 +3254,7 @@
       "track_count": 16,
       "playable_track_count": 16,
       "talk_chapter_count": 6,
-      "clip_count": 0,
+      "clip_count": 2,
       "tracks": [
         {
           "i": 1,
@@ -3517,7 +3517,7 @@
       "track_count": 13,
       "playable_track_count": 13,
       "talk_chapter_count": 14,
-      "clip_count": 0,
+      "clip_count": 5,
       "tracks": [
         {
           "i": 1,
@@ -3712,7 +3712,7 @@
             "Sakura Miko"
           ],
           "vn": "お姉さん ver.",
-          "cc": 0
+          "cc": 2
         }
       ]
     },
@@ -3735,7 +3735,7 @@
       "track_count": 10,
       "playable_track_count": 10,
       "talk_chapter_count": 11,
-      "clip_count": 0,
+      "clip_count": 1,
       "tracks": [
         {
           "i": 1,
@@ -3908,7 +3908,7 @@
       "track_count": 11,
       "playable_track_count": 11,
       "talk_chapter_count": 4,
-      "clip_count": 0,
+      "clip_count": 15,
       "tracks": [
         {
           "i": 1,
@@ -4502,7 +4502,7 @@
       "track_count": 9,
       "playable_track_count": 9,
       "talk_chapter_count": 3,
-      "clip_count": 0,
+      "clip_count": 3,
       "tracks": [
         {
           "i": 1,
@@ -4660,7 +4660,7 @@
       "track_count": 16,
       "playable_track_count": 16,
       "talk_chapter_count": 8,
-      "clip_count": 0,
+      "clip_count": 1,
       "tracks": [
         {
           "i": 1,
@@ -4923,7 +4923,7 @@
       "track_count": 11,
       "playable_track_count": 11,
       "talk_chapter_count": 7,
-      "clip_count": 0,
+      "clip_count": 2,
       "tracks": [
         {
           "i": 1,
@@ -5317,7 +5317,7 @@
       "track_count": 16,
       "playable_track_count": 16,
       "talk_chapter_count": 5,
-      "clip_count": 0,
+      "clip_count": 16,
       "tracks": [
         {
           "i": 1,
@@ -5497,7 +5497,7 @@
             "Nerissa Ravencroft"
           ],
           "vn": null,
-          "cc": 0
+          "cc": 1
         },
         {
           "i": 11,
@@ -5625,7 +5625,7 @@
       "track_count": 8,
       "playable_track_count": 8,
       "talk_chapter_count": 9,
-      "clip_count": 0,
+      "clip_count": 2,
       "tracks": [
         {
           "i": 1,
@@ -5768,7 +5768,7 @@
       "track_count": 5,
       "playable_track_count": 5,
       "talk_chapter_count": 6,
-      "clip_count": 0,
+      "clip_count": 2,
       "tracks": [
         {
           "i": 1,
@@ -6213,7 +6213,7 @@
       "track_count": 8,
       "playable_track_count": 8,
       "talk_chapter_count": 3,
-      "clip_count": 0,
+      "clip_count": 10,
       "tracks": [
         {
           "i": 1,
@@ -6334,7 +6334,7 @@
             "Nerissa Ravencroft"
           ],
           "vn": "安可原曲伴唱（因缺少純伴奏而搭配原曲合唱）",
-          "cc": 0
+          "cc": 1
         }
       ]
     },
@@ -6363,7 +6363,7 @@
       "track_count": 9,
       "playable_track_count": 9,
       "talk_chapter_count": 6,
-      "clip_count": 0,
+      "clip_count": 7,
       "tracks": [
         {
           "i": 1,
@@ -6489,7 +6489,7 @@
             "Yukihana Lamy"
           ],
           "vn": null,
-          "cc": 0
+          "cc": 1
         },
         {
           "i": 9,
@@ -7870,7 +7870,7 @@
       "track_count": 5,
       "playable_track_count": 5,
       "talk_chapter_count": 6,
-      "clip_count": 0,
+      "clip_count": 5,
       "tracks": [
         {
           "i": 1,
@@ -8171,7 +8171,7 @@
       "track_count": 10,
       "playable_track_count": 10,
       "talk_chapter_count": 4,
-      "clip_count": 0,
+      "clip_count": 2,
       "tracks": [
         {
           "i": 1,
@@ -8562,7 +8562,7 @@
       "track_count": 9,
       "playable_track_count": 9,
       "talk_chapter_count": 5,
-      "clip_count": 0,
+      "clip_count": 4,
       "tracks": [
         {
           "i": 1,
@@ -9359,7 +9359,7 @@
       "track_count": 7,
       "playable_track_count": 7,
       "talk_chapter_count": 6,
-      "clip_count": 0,
+      "clip_count": 3,
       "tracks": [
         {
           "i": 1,
@@ -9635,7 +9635,7 @@
       "track_count": 11,
       "playable_track_count": 11,
       "talk_chapter_count": 4,
-      "clip_count": 0,
+      "clip_count": 3,
       "tracks": [
         {
           "i": 1,
@@ -9650,7 +9650,7 @@
             "Natsuiro Matsuri"
           ],
           "vn": null,
-          "cc": 0
+          "cc": 1
         },
         {
           "i": 2,
@@ -9828,7 +9828,7 @@
       "track_count": 12,
       "playable_track_count": 12,
       "talk_chapter_count": 16,
-      "clip_count": 0,
+      "clip_count": 2,
       "tracks": [
         {
           "i": 1,
@@ -10008,7 +10008,7 @@
             "Tsunomaki Watame"
           ],
           "vn": "アンコール",
-          "cc": 0
+          "cc": 1
         }
       ]
     },
@@ -10031,7 +10031,7 @@
       "track_count": 16,
       "playable_track_count": 16,
       "talk_chapter_count": 3,
-      "clip_count": 0,
+      "clip_count": 1,
       "tracks": [
         {
           "i": 1,
@@ -10467,7 +10467,7 @@
       "track_count": 8,
       "playable_track_count": 8,
       "talk_chapter_count": 5,
-      "clip_count": 0,
+      "clip_count": 1,
       "tracks": [
         {
           "i": 1,
@@ -11542,7 +11542,7 @@
       "track_count": 6,
       "playable_track_count": 6,
       "talk_chapter_count": 4,
-      "clip_count": 0,
+      "clip_count": 1,
       "tracks": [
         {
           "i": 1,
@@ -11632,7 +11632,7 @@
             "Suzuna Tsuzuri"
           ],
           "vn": "演唱中因感動落淚",
-          "cc": 0
+          "cc": 1
         }
       ]
     },
@@ -11934,7 +11934,7 @@
       "track_count": 5,
       "playable_track_count": 5,
       "talk_chapter_count": 4,
-      "clip_count": 0,
+      "clip_count": 2,
       "tracks": [
         {
           "i": 1,
@@ -12032,7 +12032,7 @@
       "track_count": 4,
       "playable_track_count": 4,
       "talk_chapter_count": 4,
-      "clip_count": 0,
+      "clip_count": 1,
       "tracks": [
         {
           "i": 1,
@@ -12126,7 +12126,7 @@
       "track_count": 9,
       "playable_track_count": 9,
       "talk_chapter_count": 3,
-      "clip_count": 0,
+      "clip_count": 22,
       "tracks": [
         {
           "i": 1,
@@ -12295,7 +12295,7 @@
       "track_count": 9,
       "playable_track_count": 9,
       "talk_chapter_count": 5,
-      "clip_count": 0,
+      "clip_count": 2,
       "tracks": [
         {
           "i": 1,
@@ -12994,7 +12994,7 @@
       "track_count": 20,
       "playable_track_count": 20,
       "talk_chapter_count": 4,
-      "clip_count": 0,
+      "clip_count": 6,
       "tracks": [
         {
           "i": 1,
@@ -13317,7 +13317,7 @@
       "track_count": 10,
       "playable_track_count": 10,
       "talk_chapter_count": 4,
-      "clip_count": 0,
+      "clip_count": 1,
       "tracks": [
         {
           "i": 1,
@@ -13490,7 +13490,7 @@
       "track_count": 8,
       "playable_track_count": 8,
       "talk_chapter_count": 4,
-      "clip_count": 0,
+      "clip_count": 5,
       "tracks": [
         {
           "i": 1,
@@ -13520,7 +13520,7 @@
             "Otonose Kanade"
           ],
           "vn": "Acoustic ver.",
-          "cc": 0
+          "cc": 1
         },
         {
           "i": 3,
@@ -13636,7 +13636,7 @@
       "track_count": 1,
       "playable_track_count": 1,
       "talk_chapter_count": 2,
-      "clip_count": 0,
+      "clip_count": 11,
       "tracks": [
         {
           "i": 1,
@@ -13651,7 +13651,7 @@
             "Hakui Koyori"
           ],
           "vn": null,
-          "cc": 0
+          "cc": 8
         }
       ]
     },
@@ -13992,7 +13992,7 @@
       "track_count": 9,
       "playable_track_count": 9,
       "talk_chapter_count": 5,
-      "clip_count": 0,
+      "clip_count": 1,
       "tracks": [
         {
           "i": 1,
@@ -14150,7 +14150,7 @@
       "track_count": 8,
       "playable_track_count": 8,
       "talk_chapter_count": 4,
-      "clip_count": 0,
+      "clip_count": 1,
       "tracks": [
         {
           "i": 1,
@@ -14305,7 +14305,7 @@
       "track_count": 11,
       "playable_track_count": 11,
       "talk_chapter_count": 2,
-      "clip_count": 0,
+      "clip_count": 5,
       "tracks": [
         {
           "i": 1,
@@ -14424,7 +14424,7 @@
             "Sakura Miko"
           ],
           "vn": null,
-          "cc": 0
+          "cc": 1
         },
         {
           "i": 8,
@@ -14484,7 +14484,7 @@
             "Shirakami Fubuki"
           ],
           "vn": null,
-          "cc": 0
+          "cc": 2
         }
       ]
     },
@@ -14725,7 +14725,7 @@
       "track_count": 10,
       "playable_track_count": 10,
       "talk_chapter_count": 7,
-      "clip_count": 0,
+      "clip_count": 3,
       "tracks": [
         {
           "i": 1,
@@ -14901,7 +14901,7 @@
       "track_count": 3,
       "playable_track_count": 3,
       "talk_chapter_count": 3,
-      "clip_count": 0,
+      "clip_count": 10,
       "tracks": [
         {
           "i": 1,
@@ -14951,7 +14951,7 @@
             "Hyakuto Kyoko"
           ],
           "vn": null,
-          "cc": 0
+          "cc": 2
         }
       ]
     },
@@ -15223,7 +15223,7 @@
       "track_count": 4,
       "playable_track_count": 4,
       "talk_chapter_count": 2,
-      "clip_count": 0,
+      "clip_count": 2,
       "tracks": [
         {
           "i": 1,
@@ -15306,7 +15306,7 @@
       "track_count": 7,
       "playable_track_count": 7,
       "talk_chapter_count": 8,
-      "clip_count": 0,
+      "clip_count": 12,
       "tracks": [
         {
           "i": 1,
@@ -15411,7 +15411,7 @@
             "熱千めら (Achichi Mela)"
           ],
           "vn": null,
-          "cc": 0
+          "cc": 10
         }
       ]
     },
@@ -15592,7 +15592,7 @@
       "track_count": 11,
       "playable_track_count": 11,
       "talk_chapter_count": 12,
-      "clip_count": 0,
+      "clip_count": 3,
       "tracks": [
         {
           "i": 1,
@@ -15953,7 +15953,7 @@
       "track_count": 12,
       "playable_track_count": 12,
       "talk_chapter_count": 7,
-      "clip_count": 0,
+      "clip_count": 1,
       "tracks": [
         {
           "i": 1,
@@ -16043,7 +16043,7 @@
             "轟はじめ"
           ],
           "vn": null,
-          "cc": 0
+          "cc": 1
         },
         {
           "i": 7,
@@ -16156,7 +16156,7 @@
       "track_count": 16,
       "playable_track_count": 16,
       "talk_chapter_count": 4,
-      "clip_count": 0,
+      "clip_count": 16,
       "tracks": [
         {
           "i": 1,
@@ -16419,7 +16419,7 @@
       "track_count": 10,
       "playable_track_count": 10,
       "talk_chapter_count": 3,
-      "clip_count": 0,
+      "clip_count": 3,
       "tracks": [
         {
           "i": 1,
@@ -16592,7 +16592,7 @@
       "track_count": 18,
       "playable_track_count": 18,
       "talk_chapter_count": 2,
-      "clip_count": 0,
+      "clip_count": 2,
       "tracks": [
         {
           "i": 1,
@@ -16887,7 +16887,7 @@
       "track_count": 7,
       "playable_track_count": 7,
       "talk_chapter_count": 6,
-      "clip_count": 0,
+      "clip_count": 1,
       "tracks": [
         {
           "i": 1,
@@ -16904,7 +16904,7 @@
             "Ookami Mio"
           ],
           "vn": "アコースティックアレンジ",
-          "cc": 0
+          "cc": 1
         },
         {
           "i": 2,
@@ -17494,7 +17494,7 @@
       "track_count": 9,
       "playable_track_count": 9,
       "talk_chapter_count": 3,
-      "clip_count": 0,
+      "clip_count": 12,
       "tracks": [
         {
           "i": 1,
@@ -17672,7 +17672,7 @@
       "track_count": 10,
       "playable_track_count": 10,
       "talk_chapter_count": 1,
-      "clip_count": 0,
+      "clip_count": 6,
       "tracks": [
         {
           "i": 1,
@@ -17808,7 +17808,7 @@
             "Shishiro Botan"
           ],
           "vn": "新曲初披露",
-          "cc": 0
+          "cc": 2
         },
         {
           "i": 10,
@@ -18112,7 +18112,7 @@
       "track_count": 18,
       "playable_track_count": 18,
       "talk_chapter_count": 2,
-      "clip_count": 0,
+      "clip_count": 8,
       "tracks": [
         {
           "i": 1,
@@ -18419,7 +18419,7 @@
       "track_count": 11,
       "playable_track_count": 11,
       "talk_chapter_count": 8,
-      "clip_count": 0,
+      "clip_count": 24,
       "tracks": [
         {
           "i": 1,
@@ -18567,7 +18567,7 @@
             "Ninomae Ina'nis"
           ],
           "vn": null,
-          "cc": 0
+          "cc": 1
         },
         {
           "i": 10,
@@ -18626,7 +18626,7 @@
       "track_count": 11,
       "playable_track_count": 11,
       "talk_chapter_count": 3,
-      "clip_count": 0,
+      "clip_count": 12,
       "tracks": [
         {
           "i": 1,
@@ -18781,7 +18781,7 @@
           "a": "博衣こより",
           "sg": [],
           "vn": "原創曲洗牌組曲第5首，當日公開新曲，無法確認實際合唱人數",
-          "cc": 0
+          "cc": 1
         },
         {
           "i": 11,
@@ -18800,7 +18800,7 @@
             "Koganei Niko"
           ],
           "vn": "全員大合唱安可收尾曲",
-          "cc": 0
+          "cc": 6
         }
       ]
     },
@@ -18823,7 +18823,7 @@
       "track_count": 18,
       "playable_track_count": 18,
       "talk_chapter_count": 4,
-      "clip_count": 0,
+      "clip_count": 1,
       "tracks": [
         {
           "i": 1,
@@ -19120,7 +19120,7 @@
       "track_count": 7,
       "playable_track_count": 7,
       "talk_chapter_count": 5,
-      "clip_count": 0,
+      "clip_count": 20,
       "tracks": [
         {
           "i": 1,
@@ -19425,7 +19425,7 @@
       "track_count": 10,
       "playable_track_count": 10,
       "talk_chapter_count": 7,
-      "clip_count": 0,
+      "clip_count": 2,
       "tracks": [
         {
           "i": 1,
@@ -19500,7 +19500,7 @@
             "Ichijou Ririka"
           ],
           "vn": null,
-          "cc": 0
+          "cc": 1
         },
         {
           "i": 6,
@@ -19598,7 +19598,7 @@
       "track_count": 5,
       "playable_track_count": 5,
       "talk_chapter_count": 6,
-      "clip_count": 0,
+      "clip_count": 7,
       "tracks": [
         {
           "i": 1,
@@ -20368,7 +20368,7 @@
       "track_count": 19,
       "playable_track_count": 19,
       "talk_chapter_count": 3,
-      "clip_count": 0,
+      "clip_count": 16,
       "tracks": [
         {
           "i": 1,
@@ -20635,7 +20635,7 @@
             "Nerissa Ravencroft"
           ],
           "vn": "清唱副歌片段",
-          "cc": 0
+          "cc": 1
         },
         {
           "i": 17,
@@ -20706,7 +20706,7 @@
       "track_count": 11,
       "playable_track_count": 11,
       "talk_chapter_count": 12,
-      "clip_count": 0,
+      "clip_count": 2,
       "tracks": [
         {
           "i": 1,
@@ -20896,7 +20896,7 @@
       "track_count": 3,
       "playable_track_count": 3,
       "talk_chapter_count": 9,
-      "clip_count": 0,
+      "clip_count": 12,
       "tracks": [
         {
           "i": 1,
@@ -20941,7 +20941,7 @@
             "Hoshimachi Suisei"
           ],
           "vn": "新曲初披露",
-          "cc": 0
+          "cc": 11
         }
       ]
     },
@@ -20974,7 +20974,7 @@
       "track_count": 11,
       "playable_track_count": 11,
       "talk_chapter_count": 4,
-      "clip_count": 0,
+      "clip_count": 13,
       "tracks": [
         {
           "i": 1,
@@ -21009,7 +21009,7 @@
             "Koseki Bijou"
           ],
           "vn": "hololive English -Advent- 5人合唱版本（ReUnion -Advent ver.-）",
-          "cc": 0
+          "cc": 2
         },
         {
           "i": 3,
@@ -21125,7 +21125,7 @@
             "Mococo Abyssgard"
           ],
           "vn": "原創新曲初披露（New Song!）",
-          "cc": 0
+          "cc": 3
         },
         {
           "i": 10,
@@ -21189,7 +21189,7 @@
       "track_count": 8,
       "playable_track_count": 8,
       "talk_chapter_count": 9,
-      "clip_count": 0,
+      "clip_count": 7,
       "tracks": [
         {
           "i": 1,
@@ -21332,7 +21332,7 @@
       "track_count": 10,
       "playable_track_count": 10,
       "talk_chapter_count": 12,
-      "clip_count": 0,
+      "clip_count": 1,
       "tracks": [
         {
           "i": 1,
@@ -21513,7 +21513,7 @@
       "track_count": 12,
       "playable_track_count": 12,
       "talk_chapter_count": 5,
-      "clip_count": 0,
+      "clip_count": 24,
       "tracks": [
         {
           "i": 1,
@@ -21558,7 +21558,7 @@
             "Kikirara Vivi"
           ],
           "vn": null,
-          "cc": 0
+          "cc": 2
         },
         {
           "i": 4,
@@ -21609,7 +21609,7 @@
             "Houshou Marine"
           ],
           "vn": null,
-          "cc": 0
+          "cc": 1
         },
         {
           "i": 7,
@@ -21625,7 +21625,7 @@
             "Mizumiya Su"
           ],
           "vn": null,
-          "cc": 0
+          "cc": 1
         },
         {
           "i": 8,
@@ -21657,7 +21657,7 @@
             "Kikirara Vivi"
           ],
           "vn": "ゲストコール＆レスポンス参加",
-          "cc": 0
+          "cc": 1
         },
         {
           "i": 10,
@@ -21673,7 +21673,7 @@
             "Tsunomaki Watame"
           ],
           "vn": null,
-          "cc": 0
+          "cc": 1
         },
         {
           "i": 11,
@@ -21688,7 +21688,7 @@
             "Kikirara Vivi"
           ],
           "vn": null,
-          "cc": 0
+          "cc": 1
         },
         {
           "i": 12,
@@ -21703,7 +21703,7 @@
             "Kikirara Vivi"
           ],
           "vn": "新曲初披露",
-          "cc": 0
+          "cc": 1
         }
       ]
     },
@@ -21899,7 +21899,7 @@
       "track_count": 19,
       "playable_track_count": 19,
       "talk_chapter_count": 7,
-      "clip_count": 0,
+      "clip_count": 1,
       "tracks": [
         {
           "i": 1,
@@ -21989,7 +21989,7 @@
             "La+ Darknesss"
           ],
           "vn": null,
-          "cc": 0
+          "cc": 1
         },
         {
           "i": 7,
@@ -22211,7 +22211,7 @@
       "track_count": 9,
       "playable_track_count": 9,
       "talk_chapter_count": 5,
-      "clip_count": 0,
+      "clip_count": 30,
       "tracks": [
         {
           "i": 1,
@@ -22228,7 +22228,7 @@
             "Cecilia Immergreen"
           ],
           "vn": "English Version",
-          "cc": 0
+          "cc": 2
         },
         {
           "i": 2,
@@ -22273,7 +22273,7 @@
             "Ouro Kronii"
           ],
           "vn": null,
-          "cc": 0
+          "cc": 2
         },
         {
           "i": 5,
@@ -22288,7 +22288,7 @@
             "Ouro Kronii"
           ],
           "vn": null,
-          "cc": 0
+          "cc": 1
         },
         {
           "i": 6,
@@ -22319,7 +22319,7 @@
             "Ouro Kronii"
           ],
           "vn": null,
-          "cc": 0
+          "cc": 2
         },
         {
           "i": 8,
@@ -22549,7 +22549,7 @@
       "track_count": 4,
       "playable_track_count": 4,
       "talk_chapter_count": 1,
-      "clip_count": 0,
+      "clip_count": 1,
       "tracks": [
         {
           "i": 1,
@@ -22640,7 +22640,7 @@
       "track_count": 7,
       "playable_track_count": 7,
       "talk_chapter_count": 6,
-      "clip_count": 0,
+      "clip_count": 1,
       "tracks": [
         {
           "i": 1,
@@ -22685,7 +22685,7 @@
             "Robocosan"
           ],
           "vn": "本人原創曲",
-          "cc": 0
+          "cc": 1
         },
         {
           "i": 4,
@@ -22768,7 +22768,7 @@
       "track_count": 10,
       "playable_track_count": 10,
       "talk_chapter_count": 2,
-      "clip_count": 0,
+      "clip_count": 2,
       "tracks": [
         {
           "i": 1,
@@ -22944,7 +22944,7 @@
       "track_count": 9,
       "playable_track_count": 9,
       "talk_chapter_count": 1,
-      "clip_count": 0,
+      "clip_count": 1,
       "tracks": [
         {
           "i": 1,
@@ -23361,7 +23361,7 @@
       "track_count": 7,
       "playable_track_count": 7,
       "talk_chapter_count": 3,
-      "clip_count": 0,
+      "clip_count": 3,
       "tracks": [
         {
           "i": 1,
@@ -23490,7 +23490,7 @@
       "track_count": 12,
       "playable_track_count": 12,
       "talk_chapter_count": 2,
-      "clip_count": 0,
+      "clip_count": 8,
       "tracks": [
         {
           "i": 1,
@@ -23833,7 +23833,7 @@
       "track_count": 10,
       "playable_track_count": 10,
       "talk_chapter_count": 2,
-      "clip_count": 0,
+      "clip_count": 2,
       "tracks": [
         {
           "i": 1,
@@ -23983,7 +23983,7 @@
             "Tsunomaki Watame"
           ],
           "vn": "Encore",
-          "cc": 0
+          "cc": 2
         }
       ]
     },
@@ -24016,7 +24016,7 @@
       "track_count": 11,
       "playable_track_count": 11,
       "talk_chapter_count": 5,
-      "clip_count": 0,
+      "clip_count": 29,
       "tracks": [
         {
           "i": 1,
@@ -24050,7 +24050,7 @@
             "Shigure Ui"
           ],
           "vn": null,
-          "cc": 0
+          "cc": 1
         },
         {
           "i": 3,
@@ -24083,7 +24083,7 @@
             "Mori Calliope"
           ],
           "vn": "メドレー",
-          "cc": 0
+          "cc": 1
         },
         {
           "i": 5,
@@ -24218,7 +24218,7 @@
       "track_count": 10,
       "playable_track_count": 10,
       "talk_chapter_count": 3,
-      "clip_count": 0,
+      "clip_count": 4,
       "tracks": [
         {
           "i": 1,
@@ -24368,7 +24368,7 @@
             "Kikirara Vivi"
           ],
           "vn": "Encore",
-          "cc": 0
+          "cc": 2
         }
       ]
     },
@@ -24395,7 +24395,7 @@
       "track_count": 8,
       "playable_track_count": 8,
       "talk_chapter_count": 4,
-      "clip_count": 0,
+      "clip_count": 25,
       "tracks": [
         {
           "i": 1,
@@ -24414,7 +24414,7 @@
             "Mococo Abyssgard"
           ],
           "vn": null,
-          "cc": 0
+          "cc": 1
         },
         {
           "i": 2,
@@ -24433,7 +24433,7 @@
             "Mococo Abyssgard"
           ],
           "vn": null,
-          "cc": 0
+          "cc": 1
         },
         {
           "i": 3,
@@ -24523,7 +24523,7 @@
             "Mococo Abyssgard"
           ],
           "vn": null,
-          "cc": 0
+          "cc": 1
         },
         {
           "i": 8,
@@ -24542,7 +24542,7 @@
             "Mococo Abyssgard"
           ],
           "vn": null,
-          "cc": 0
+          "cc": 1
         }
       ]
     },
@@ -24565,7 +24565,7 @@
       "track_count": 10,
       "playable_track_count": 10,
       "talk_chapter_count": 3,
-      "clip_count": 0,
+      "clip_count": 1,
       "tracks": [
         {
           "i": 1,
@@ -24739,7 +24739,7 @@
       "track_count": 4,
       "playable_track_count": 4,
       "talk_chapter_count": 5,
-      "clip_count": 0,
+      "clip_count": 6,
       "tracks": [
         {
           "i": 1,
@@ -24823,7 +24823,7 @@
       "track_count": 19,
       "playable_track_count": 14,
       "talk_chapter_count": 3,
-      "clip_count": 0,
+      "clip_count": 2,
       "tracks": [
         {
           "i": 1,
@@ -25507,7 +25507,7 @@
       "track_count": 12,
       "playable_track_count": 12,
       "talk_chapter_count": 2,
-      "clip_count": 0,
+      "clip_count": 3,
       "tracks": [
         {
           "i": 1,
@@ -25672,7 +25672,7 @@
             "Ichijou Ririka"
           ],
           "vn": null,
-          "cc": 0
+          "cc": 2
         },
         {
           "i": 12,
@@ -25710,7 +25710,7 @@
       "track_count": 11,
       "playable_track_count": 11,
       "talk_chapter_count": 2,
-      "clip_count": 0,
+      "clip_count": 6,
       "tracks": [
         {
           "i": 1,
@@ -26072,7 +26072,7 @@
       "track_count": 10,
       "playable_track_count": 10,
       "talk_chapter_count": 4,
-      "clip_count": 0,
+      "clip_count": 4,
       "tracks": [
         {
           "i": 1,
@@ -26228,7 +26228,7 @@
             "Houshou Marine"
           ],
           "vn": "安可曲",
-          "cc": 0
+          "cc": 1
         }
       ]
     },
@@ -26475,7 +26475,7 @@
       "track_count": 11,
       "playable_track_count": 11,
       "talk_chapter_count": 4,
-      "clip_count": 0,
+      "clip_count": 6,
       "tracks": [
         {
           "i": 1,
@@ -26490,7 +26490,7 @@
             "Robocosan"
           ],
           "vn": null,
-          "cc": 0
+          "cc": 1
         },
         {
           "i": 2,
@@ -27281,7 +27281,7 @@
       "track_count": 10,
       "playable_track_count": 10,
       "talk_chapter_count": 7,
-      "clip_count": 0,
+      "clip_count": 2,
       "tracks": [
         {
           "i": 1,
@@ -27356,7 +27356,7 @@
             "Isaki Riona"
           ],
           "vn": null,
-          "cc": 0
+          "cc": 1
         },
         {
           "i": 6,
@@ -27454,7 +27454,7 @@
       "track_count": 6,
       "playable_track_count": 6,
       "talk_chapter_count": 3,
-      "clip_count": 0,
+      "clip_count": 2,
       "tracks": [
         {
           "i": 1,
@@ -27576,7 +27576,7 @@
       "track_count": 12,
       "playable_track_count": 12,
       "talk_chapter_count": 4,
-      "clip_count": 0,
+      "clip_count": 10,
       "tracks": [
         {
           "i": 1,
@@ -27765,7 +27765,7 @@
             "Koganei Niko"
           ],
           "vn": "首支原創單曲初披露 (作曲：miwa)",
-          "cc": 0
+          "cc": 2
         }
       ]
     },
@@ -27788,7 +27788,7 @@
       "track_count": 10,
       "playable_track_count": 10,
       "talk_chapter_count": 7,
-      "clip_count": 0,
+      "clip_count": 1,
       "tracks": [
         {
           "i": 1,
@@ -27964,7 +27964,7 @@
       "track_count": 12,
       "playable_track_count": 12,
       "talk_chapter_count": 3,
-      "clip_count": 0,
+      "clip_count": 23,
       "tracks": [
         {
           "i": 1,
@@ -27997,7 +27997,7 @@
             "Isaki Riona"
           ],
           "vn": null,
-          "cc": 0
+          "cc": 1
         },
         {
           "i": 3,
@@ -28106,7 +28106,7 @@
             "Otonose Kanade"
           ],
           "vn": null,
-          "cc": 0
+          "cc": 1
         },
         {
           "i": 10,
@@ -28194,7 +28194,7 @@
       "track_count": 10,
       "playable_track_count": 10,
       "talk_chapter_count": 3,
-      "clip_count": 0,
+      "clip_count": 9,
       "tracks": [
         {
           "i": 1,
@@ -28326,7 +28326,7 @@
             "Oozora Subaru"
           ],
           "vn": null,
-          "cc": 0
+          "cc": 1
         },
         {
           "i": 9,
@@ -28385,7 +28385,7 @@
       "track_count": 6,
       "playable_track_count": 6,
       "talk_chapter_count": 6,
-      "clip_count": 0,
+      "clip_count": 5,
       "tracks": [
         {
           "i": 1,
@@ -28821,7 +28821,7 @@
       "track_count": 9,
       "playable_track_count": 9,
       "talk_chapter_count": 5,
-      "clip_count": 0,
+      "clip_count": 1,
       "tracks": [
         {
           "i": 1,
@@ -28979,7 +28979,7 @@
       "track_count": 17,
       "playable_track_count": 17,
       "talk_chapter_count": 7,
-      "clip_count": 0,
+      "clip_count": 2,
       "tracks": [
         {
           "i": 1,
@@ -29678,7 +29678,7 @@
       "track_count": 11,
       "playable_track_count": 11,
       "talk_chapter_count": 7,
-      "clip_count": 0,
+      "clip_count": 3,
       "tracks": [
         {
           "i": 1,
@@ -29866,7 +29866,7 @@
       "track_count": 7,
       "playable_track_count": 7,
       "talk_chapter_count": 5,
-      "clip_count": 0,
+      "clip_count": 1,
       "tracks": [
         {
           "i": 1,
@@ -30177,7 +30177,7 @@
       "track_count": 11,
       "playable_track_count": 11,
       "talk_chapter_count": 7,
-      "clip_count": 0,
+      "clip_count": 2,
       "tracks": [
         {
           "i": 1,
@@ -30333,7 +30333,7 @@
             "Rindo Chihaya"
           ],
           "vn": "長號純演奏版 (Trombone instrumental)",
-          "cc": 0
+          "cc": 1
         },
         {
           "i": 11,
@@ -30348,7 +30348,7 @@
             "Rindo Chihaya"
           ],
           "vn": "1st 個人原創曲首唱",
-          "cc": 0
+          "cc": 1
         }
       ]
     },
@@ -30639,7 +30639,7 @@
       "track_count": 12,
       "playable_track_count": 12,
       "talk_chapter_count": 4,
-      "clip_count": 0,
+      "clip_count": 18,
       "tracks": [
         {
           "i": 1,
@@ -30872,7 +30872,7 @@
       "track_count": 9,
       "playable_track_count": 9,
       "talk_chapter_count": 5,
-      "clip_count": 0,
+      "clip_count": 2,
       "tracks": [
         {
           "i": 1,
@@ -31030,7 +31030,7 @@
       "track_count": 8,
       "playable_track_count": 8,
       "talk_chapter_count": 7,
-      "clip_count": 0,
+      "clip_count": 4,
       "tracks": [
         {
           "i": 1,
@@ -31331,7 +31331,7 @@
       "track_count": 19,
       "playable_track_count": 19,
       "talk_chapter_count": 2,
-      "clip_count": 0,
+      "clip_count": 1,
       "tracks": [
         {
           "i": 1,
@@ -31646,7 +31646,7 @@
       "track_count": 10,
       "playable_track_count": 10,
       "talk_chapter_count": 4,
-      "clip_count": 0,
+      "clip_count": 20,
       "tracks": [
         {
           "i": 1,
@@ -31778,7 +31778,7 @@
             "Mizumiya Su"
           ],
           "vn": "3D Live Cover",
-          "cc": 0
+          "cc": 1
         },
         {
           "i": 9,
@@ -31833,7 +31833,7 @@
       "track_count": 6,
       "playable_track_count": 6,
       "talk_chapter_count": 6,
-      "clip_count": 0,
+      "clip_count": 3,
       "tracks": [
         {
           "i": 1,
@@ -31946,7 +31946,7 @@
       "track_count": 14,
       "playable_track_count": 14,
       "talk_chapter_count": 2,
-      "clip_count": 0,
+      "clip_count": 1,
       "tracks": [
         {
           "i": 1,
@@ -32156,7 +32156,7 @@
             "角巻わため"
           ],
           "vn": "アンコール",
-          "cc": 0
+          "cc": 1
         }
       ]
     },
@@ -32179,7 +32179,7 @@
       "track_count": 15,
       "playable_track_count": 15,
       "talk_chapter_count": 12,
-      "clip_count": 0,
+      "clip_count": 6,
       "tracks": [
         {
           "i": 1,
@@ -32239,7 +32239,7 @@
             "音乃瀬奏"
           ],
           "vn": null,
-          "cc": 0
+          "cc": 2
         },
         {
           "i": 5,
@@ -32427,7 +32427,7 @@
       "track_count": 19,
       "playable_track_count": 19,
       "talk_chapter_count": 2,
-      "clip_count": 0,
+      "clip_count": 5,
       "tracks": [
         {
           "i": 1,
@@ -32735,7 +32735,7 @@
       "track_count": 10,
       "playable_track_count": 10,
       "talk_chapter_count": 3,
-      "clip_count": 0,
+      "clip_count": 5,
       "tracks": [
         {
           "i": 1,
@@ -32911,7 +32911,7 @@
       "track_count": 1,
       "playable_track_count": 1,
       "talk_chapter_count": 8,
-      "clip_count": 0,
+      "clip_count": 32,
       "tracks": [
         {
           "i": 1,
@@ -33351,7 +33351,7 @@
       "track_count": 9,
       "playable_track_count": 9,
       "talk_chapter_count": 7,
-      "clip_count": 0,
+      "clip_count": 5,
       "tracks": [
         {
           "i": 1,
@@ -33366,7 +33366,7 @@
             "Robocosan"
           ],
           "vn": "Opening / Original Song",
-          "cc": 0
+          "cc": 2
         },
         {
           "i": 2,
@@ -33460,7 +33460,7 @@
             "Mizumiya Su"
           ],
           "vn": "3D Karaoke Cover (含 Take 2 重唱)",
-          "cc": 0
+          "cc": 1
         },
         {
           "i": 8,
@@ -33534,7 +33534,7 @@
       "track_count": 10,
       "playable_track_count": 10,
       "talk_chapter_count": 4,
-      "clip_count": 0,
+      "clip_count": 6,
       "tracks": [
         {
           "i": 1,
@@ -33688,7 +33688,7 @@
             "エリザベス・ローズ・ブラッドフレイム"
           ],
           "vn": null,
-          "cc": 0
+          "cc": 1
         },
         {
           "i": 10,
@@ -33703,7 +33703,7 @@
             "角巻わため"
           ],
           "vn": null,
-          "cc": 0
+          "cc": 1
         }
       ]
     },
@@ -33726,7 +33726,7 @@
       "track_count": 9,
       "playable_track_count": 9,
       "talk_chapter_count": 3,
-      "clip_count": 0,
+      "clip_count": 1,
       "tracks": [
         {
           "i": 1,
@@ -33884,7 +33884,7 @@
       "track_count": 14,
       "playable_track_count": 14,
       "talk_chapter_count": 3,
-      "clip_count": 0,
+      "clip_count": 1,
       "tracks": [
         {
           "i": 1,
@@ -34486,7 +34486,7 @@
       "track_count": 9,
       "playable_track_count": 9,
       "talk_chapter_count": 8,
-      "clip_count": 0,
+      "clip_count": 2,
       "tracks": [
         {
           "i": 1,
@@ -34645,7 +34645,7 @@
       "track_count": 10,
       "playable_track_count": 10,
       "talk_chapter_count": 11,
-      "clip_count": 0,
+      "clip_count": 1,
       "tracks": [
         {
           "i": 1,
@@ -35216,7 +35216,7 @@
       "track_count": 11,
       "playable_track_count": 11,
       "talk_chapter_count": 6,
-      "clip_count": 0,
+      "clip_count": 1,
       "tracks": [
         {
           "i": 1,
@@ -35797,7 +35797,7 @@
       "track_count": 12,
       "playable_track_count": 12,
       "talk_chapter_count": 5,
-      "clip_count": 0,
+      "clip_count": 15,
       "tracks": [
         {
           "i": 1,
@@ -35827,7 +35827,7 @@
             "Mizumiya Su"
           ],
           "vn": null,
-          "cc": 0
+          "cc": 1
         },
         {
           "i": 3,
@@ -35927,7 +35927,7 @@
             "Oozora Subaru"
           ],
           "vn": null,
-          "cc": 0
+          "cc": 1
         },
         {
           "i": 9,
@@ -35989,7 +35989,7 @@
             "Mizumiya Su"
           ],
           "vn": "新曲初披露",
-          "cc": 0
+          "cc": 3
         }
       ]
     },
@@ -36245,7 +36245,7 @@
       "track_count": 9,
       "playable_track_count": 9,
       "talk_chapter_count": 8,
-      "clip_count": 0,
+      "clip_count": 5,
       "tracks": [
         {
           "i": 1,
@@ -36523,7 +36523,7 @@
       "track_count": 11,
       "playable_track_count": 11,
       "talk_chapter_count": 5,
-      "clip_count": 0,
+      "clip_count": 12,
       "tracks": [
         {
           "i": 1,
@@ -36680,7 +36680,7 @@
             "Inugami Korone"
           ],
           "vn": null,
-          "cc": 0
+          "cc": 1
         },
         {
           "i": 11,
@@ -36695,7 +36695,7 @@
             "Inugami Korone"
           ],
           "vn": "原創曲・Live 初披露",
-          "cc": 0
+          "cc": 1
         }
       ]
     },
@@ -36718,7 +36718,7 @@
       "track_count": 17,
       "playable_track_count": 17,
       "talk_chapter_count": 8,
-      "clip_count": 0,
+      "clip_count": 2,
       "tracks": [
         {
           "i": 1,
@@ -37008,7 +37008,7 @@
       "track_count": 12,
       "playable_track_count": 12,
       "talk_chapter_count": 13,
-      "clip_count": 0,
+      "clip_count": 34,
       "tracks": [
         {
           "i": 1,
@@ -37128,7 +37128,7 @@
             "Nerissa Ravencroft"
           ],
           "vn": null,
-          "cc": 0
+          "cc": 1
         },
         {
           "i": 9,
@@ -37677,7 +37677,7 @@
       "track_count": 18,
       "playable_track_count": 18,
       "talk_chapter_count": 6,
-      "clip_count": 0,
+      "clip_count": 1,
       "tracks": [
         {
           "i": 1,
@@ -37971,7 +37971,7 @@
       "track_count": 7,
       "playable_track_count": 7,
       "talk_chapter_count": 8,
-      "clip_count": 0,
+      "clip_count": 1,
       "tracks": [
         {
           "i": 1,
@@ -38099,7 +38099,7 @@
       "track_count": 10,
       "playable_track_count": 10,
       "talk_chapter_count": 2,
-      "clip_count": 0,
+      "clip_count": 2,
       "tracks": [
         {
           "i": 1,
@@ -38286,7 +38286,7 @@
       "track_count": 12,
       "playable_track_count": 12,
       "talk_chapter_count": 3,
-      "clip_count": 0,
+      "clip_count": 6,
       "tracks": [
         {
           "i": 1,
@@ -38316,7 +38316,7 @@
             "Takane Lui"
           ],
           "vn": null,
-          "cc": 0
+          "cc": 1
         },
         {
           "i": 3,
@@ -38416,7 +38416,7 @@
             "Mococo Abyssgard"
           ],
           "vn": null,
-          "cc": 0
+          "cc": 1
         },
         {
           "i": 9,
@@ -38631,7 +38631,7 @@
       "track_count": 7,
       "playable_track_count": 7,
       "talk_chapter_count": 2,
-      "clip_count": 0,
+      "clip_count": 9,
       "tracks": [
         {
           "i": 1,
@@ -38763,7 +38763,7 @@
       "track_count": 11,
       "playable_track_count": 11,
       "talk_chapter_count": 3,
-      "clip_count": 0,
+      "clip_count": 26,
       "tracks": [
         {
           "i": 1,
@@ -38778,7 +38778,7 @@
             "Todoroki Hajime"
           ],
           "vn": null,
-          "cc": 0
+          "cc": 1
         },
         {
           "i": 2,
@@ -38956,7 +38956,7 @@
       "track_count": 9,
       "playable_track_count": 9,
       "talk_chapter_count": 2,
-      "clip_count": 0,
+      "clip_count": 1,
       "tracks": [
         {
           "i": 1,
@@ -39123,7 +39123,7 @@
       "track_count": 7,
       "playable_track_count": 7,
       "talk_chapter_count": 2,
-      "clip_count": 0,
+      "clip_count": 3,
       "tracks": [
         {
           "i": 1,
@@ -39251,7 +39251,7 @@
       "track_count": 10,
       "playable_track_count": 10,
       "talk_chapter_count": 2,
-      "clip_count": 0,
+      "clip_count": 2,
       "tracks": [
         {
           "i": 1,
@@ -39424,7 +39424,7 @@
       "track_count": 7,
       "playable_track_count": 7,
       "talk_chapter_count": 2,
-      "clip_count": 0,
+      "clip_count": 1,
       "tracks": [
         {
           "i": 1,
@@ -39561,7 +39561,7 @@
       "track_count": 12,
       "playable_track_count": 12,
       "talk_chapter_count": 3,
-      "clip_count": 0,
+      "clip_count": 10,
       "tracks": [
         {
           "i": 1,
@@ -39691,7 +39691,7 @@
             "Koganei Niko"
           ],
           "vn": null,
-          "cc": 0
+          "cc": 1
         },
         {
           "i": 9,
@@ -39736,7 +39736,7 @@
             "Isaki Riona"
           ],
           "vn": "含 5 段連續舞蹈組曲演出",
-          "cc": 0
+          "cc": 4
         },
         {
           "i": 12,
@@ -39751,7 +39751,7 @@
             "Isaki Riona"
           ],
           "vn": null,
-          "cc": 0
+          "cc": 1
         }
       ]
     },
@@ -39776,7 +39776,7 @@
       "track_count": 9,
       "playable_track_count": 9,
       "talk_chapter_count": 3,
-      "clip_count": 0,
+      "clip_count": 1,
       "tracks": [
         {
           "i": 1,
@@ -40186,7 +40186,7 @@
       "track_count": 9,
       "playable_track_count": 9,
       "talk_chapter_count": 3,
-      "clip_count": 0,
+      "clip_count": 19,
       "tracks": [
         {
           "i": 1,
@@ -40292,7 +40292,7 @@
             "La+ Darknesss"
           ],
           "vn": null,
-          "cc": 0
+          "cc": 3
         },
         {
           "i": 8,
@@ -40751,7 +40751,7 @@
       "track_count": 10,
       "playable_track_count": 10,
       "talk_chapter_count": 2,
-      "clip_count": 0,
+      "clip_count": 1,
       "tracks": [
         {
           "i": 1,
@@ -40924,7 +40924,7 @@
       "track_count": 9,
       "playable_track_count": 9,
       "talk_chapter_count": 2,
-      "clip_count": 0,
+      "clip_count": 1,
       "tracks": [
         {
           "i": 1,
@@ -41059,7 +41059,7 @@
             "Isaki Riona"
           ],
           "vn": null,
-          "cc": 0
+          "cc": 1
         }
       ]
     },
@@ -41082,7 +41082,7 @@
       "track_count": 16,
       "playable_track_count": 16,
       "talk_chapter_count": 2,
-      "clip_count": 0,
+      "clip_count": 2,
       "tracks": [
         {
           "i": 1,
@@ -41345,7 +41345,7 @@
       "track_count": 9,
       "playable_track_count": 9,
       "talk_chapter_count": 2,
-      "clip_count": 0,
+      "clip_count": 1,
       "tracks": [
         {
           "i": 1,
@@ -41503,7 +41503,7 @@
       "track_count": 21,
       "playable_track_count": 21,
       "talk_chapter_count": 6,
-      "clip_count": 0,
+      "clip_count": 6,
       "tracks": [
         {
           "i": 1,
@@ -41841,7 +41841,7 @@
       "track_count": 21,
       "playable_track_count": 21,
       "talk_chapter_count": 11,
-      "clip_count": 0,
+      "clip_count": 1,
       "tracks": [
         {
           "i": 1,
@@ -42183,7 +42183,7 @@
       "track_count": 10,
       "playable_track_count": 10,
       "talk_chapter_count": 3,
-      "clip_count": 0,
+      "clip_count": 9,
       "tracks": [
         {
           "i": 1,
@@ -42363,7 +42363,7 @@
       "track_count": 12,
       "playable_track_count": 12,
       "talk_chapter_count": 7,
-      "clip_count": 0,
+      "clip_count": 2,
       "tracks": [
         {
           "i": 1,
@@ -42432,7 +42432,7 @@
             "Momosuzu Nene"
           ],
           "vn": "桃鈴ねね獨唱（其餘三名成員於房間舞台伴舞）",
-          "cc": 0
+          "cc": 1
         },
         {
           "i": 5,
@@ -42590,7 +42590,7 @@
       "track_count": 22,
       "playable_track_count": 22,
       "talk_chapter_count": 7,
-      "clip_count": 0,
+      "clip_count": 2,
       "tracks": [
         {
           "i": 1,
@@ -42943,7 +42943,7 @@
       "track_count": 4,
       "playable_track_count": 4,
       "talk_chapter_count": 4,
-      "clip_count": 0,
+      "clip_count": 2,
       "tracks": [
         {
           "i": 1,
@@ -42958,7 +42958,7 @@
             "Sakamata Chloe"
           ],
           "vn": null,
-          "cc": 0
+          "cc": 1
         },
         {
           "i": 2,
@@ -42973,7 +42973,7 @@
             "Sakamata Chloe"
           ],
           "vn": null,
-          "cc": 0
+          "cc": 1
         },
         {
           "i": 3,
@@ -43026,7 +43026,7 @@
       "track_count": 4,
       "playable_track_count": 4,
       "talk_chapter_count": 5,
-      "clip_count": 0,
+      "clip_count": 4,
       "tracks": [
         {
           "i": 1,
@@ -43041,7 +43041,7 @@
             "Rindo Chihaya"
           ],
           "vn": null,
-          "cc": 0
+          "cc": 1
         },
         {
           "i": 2,
@@ -43056,7 +43056,7 @@
             "Rindo Chihaya"
           ],
           "vn": null,
-          "cc": 0
+          "cc": 1
         },
         {
           "i": 3,
@@ -43071,7 +43071,7 @@
             "Rindo Chihaya"
           ],
           "vn": null,
-          "cc": 0
+          "cc": 1
         },
         {
           "i": 4,
@@ -43086,7 +43086,7 @@
             "Rindo Chihaya"
           ],
           "vn": null,
-          "cc": 0
+          "cc": 1
         }
       ]
     },
@@ -43112,7 +43112,7 @@
       "track_count": 10,
       "playable_track_count": 10,
       "talk_chapter_count": 11,
-      "clip_count": 0,
+      "clip_count": 21,
       "tracks": [
         {
           "i": 1,
@@ -43257,7 +43257,7 @@
             "Koseki Bijou"
           ],
           "vn": "FUWAMOCO 卡祖笛伴奏（Calli 擔當 Fuwawa、Biboo 擔當 Mococo）",
-          "cc": 0
+          "cc": 4
         },
         {
           "i": 10,
@@ -43275,7 +43275,7 @@
             "Mococo Abyssgard"
           ],
           "vn": "全員卡祖笛演奏版（Shiny Smily Kazoo Story）",
-          "cc": 0
+          "cc": 2
         }
       ]
     },
@@ -43298,7 +43298,7 @@
       "track_count": 7,
       "playable_track_count": 7,
       "talk_chapter_count": 8,
-      "clip_count": 0,
+      "clip_count": 8,
       "tracks": [
         {
           "i": 1,
@@ -43433,7 +43433,7 @@
       "track_count": 12,
       "playable_track_count": 12,
       "talk_chapter_count": 6,
-      "clip_count": 0,
+      "clip_count": 19,
       "tracks": [
         {
           "i": 1,
@@ -43620,7 +43620,7 @@
             "Shirakami Fubuki"
           ],
           "vn": "原創新曲首度公開演出",
-          "cc": 0
+          "cc": 3
         }
       ]
     },
@@ -43643,7 +43643,7 @@
       "track_count": 4,
       "playable_track_count": 4,
       "talk_chapter_count": 8,
-      "clip_count": 0,
+      "clip_count": 6,
       "tracks": [
         {
           "i": 1,
@@ -43688,7 +43688,7 @@
             "Ayunda Risu"
           ],
           "vn": null,
-          "cc": 0
+          "cc": 1
         },
         {
           "i": 4,
@@ -43726,7 +43726,7 @@
       "track_count": 14,
       "playable_track_count": 14,
       "talk_chapter_count": 15,
-      "clip_count": 0,
+      "clip_count": 12,
       "tracks": [
         {
           "i": 1,
@@ -43968,7 +43968,7 @@
       "track_count": 13,
       "playable_track_count": 13,
       "talk_chapter_count": 4,
-      "clip_count": 0,
+      "clip_count": 28,
       "tracks": [
         {
           "i": 1,
@@ -43983,7 +43983,7 @@
             "Yukihana Lamy"
           ],
           "vn": null,
-          "cc": 0
+          "cc": 7
         },
         {
           "i": 2,
@@ -44172,7 +44172,7 @@
             "Yukihana Lamy"
           ],
           "vn": "新曲初披露",
-          "cc": 0
+          "cc": 1
         }
       ]
     },
@@ -44197,7 +44197,7 @@
       "track_count": 5,
       "playable_track_count": 5,
       "talk_chapter_count": 8,
-      "clip_count": 0,
+      "clip_count": 19,
       "tracks": [
         {
           "i": 1,
@@ -44279,7 +44279,7 @@
             "Pavolia Reine"
           ],
           "vn": "原創新曲首度公開演出（Japanese ver.）",
-          "cc": 0
+          "cc": 7
         }
       ]
     },
@@ -44303,7 +44303,7 @@
       "track_count": 9,
       "playable_track_count": 9,
       "talk_chapter_count": 10,
-      "clip_count": 0,
+      "clip_count": 25,
       "tracks": [
         {
           "i": 1,
@@ -44431,7 +44431,7 @@
             "Sakamata Chloe"
           ],
           "vn": "さかずき特別合唱版",
-          "cc": 0
+          "cc": 5
         },
         {
           "i": 9,
@@ -44447,7 +44447,7 @@
             "Sakamata Chloe"
           ],
           "vn": null,
-          "cc": 0
+          "cc": 2
         }
       ]
     },
@@ -44470,7 +44470,7 @@
       "track_count": 13,
       "playable_track_count": 13,
       "talk_chapter_count": 8,
-      "clip_count": 0,
+      "clip_count": 4,
       "tracks": [
         {
           "i": 1,
@@ -44620,7 +44620,7 @@
             "Moona Hoshinova"
           ],
           "vn": null,
-          "cc": 0
+          "cc": 1
         },
         {
           "i": 11,
@@ -44688,7 +44688,7 @@
       "track_count": 7,
       "playable_track_count": 7,
       "talk_chapter_count": 8,
-      "clip_count": 0,
+      "clip_count": 47,
       "tracks": [
         {
           "i": 1,
@@ -44703,7 +44703,7 @@
             "Murasaki Shion"
           ],
           "vn": null,
-          "cc": 0
+          "cc": 4
         },
         {
           "i": 2,
@@ -44816,7 +44816,7 @@
       "track_count": 5,
       "playable_track_count": 5,
       "talk_chapter_count": 2,
-      "clip_count": 0,
+      "clip_count": 1,
       "tracks": [
         {
           "i": 1,
@@ -44891,7 +44891,7 @@
             "Minato Aqua"
           ],
           "vn": null,
-          "cc": 0
+          "cc": 1
         }
       ]
     },
@@ -45420,7 +45420,7 @@
       "track_count": 8,
       "playable_track_count": 8,
       "talk_chapter_count": 9,
-      "clip_count": 0,
+      "clip_count": 1,
       "tracks": [
         {
           "i": 1,
@@ -45467,7 +45467,7 @@
             "AZKi"
           ],
           "vn": "アコースティック生演奏（ギター：アシノ、ピアノ：イトイ；AZKi 主唱、アキ・ローゼンタール合聲）",
-          "cc": 0
+          "cc": 1
         },
         {
           "i": 4,
@@ -45566,7 +45566,7 @@
       "track_count": 11,
       "playable_track_count": 11,
       "talk_chapter_count": 13,
-      "clip_count": 0,
+      "clip_count": 4,
       "tracks": [
         {
           "i": 1,
@@ -45581,7 +45581,7 @@
             "IRyS"
           ],
           "vn": null,
-          "cc": 0
+          "cc": 1
         },
         {
           "i": 2,
@@ -45671,7 +45671,7 @@
             "IRyS"
           ],
           "vn": null,
-          "cc": 0
+          "cc": 1
         },
         {
           "i": 8,
@@ -45731,7 +45731,7 @@
             "IRyS"
           ],
           "vn": "TV size（僅唱第一段副歌，使用導唱旋律伴奏）",
-          "cc": 0
+          "cc": 1
         }
       ]
     },
@@ -45754,7 +45754,7 @@
       "track_count": 11,
       "playable_track_count": 11,
       "talk_chapter_count": 6,
-      "clip_count": 0,
+      "clip_count": 17,
       "tracks": [
         {
           "i": 1,
@@ -45799,7 +45799,7 @@
             "Tsunomaki Watame"
           ],
           "vn": null,
-          "cc": 0
+          "cc": 1
         },
         {
           "i": 4,
@@ -45904,7 +45904,7 @@
             "Tsunomaki Watame"
           ],
           "vn": "アンコール",
-          "cc": 0
+          "cc": 5
         },
         {
           "i": 11,
@@ -45942,7 +45942,7 @@
       "track_count": 14,
       "playable_track_count": 14,
       "talk_chapter_count": 10,
-      "clip_count": 0,
+      "clip_count": 25,
       "tracks": [
         {
           "i": 1,
@@ -45957,7 +45957,7 @@
             "Amane Kanata"
           ],
           "vn": null,
-          "cc": 0
+          "cc": 1
         },
         {
           "i": 2,
@@ -45972,7 +45972,7 @@
             "Amane Kanata"
           ],
           "vn": null,
-          "cc": 0
+          "cc": 1
         },
         {
           "i": 3,
@@ -45987,7 +45987,7 @@
             "Amane Kanata"
           ],
           "vn": null,
-          "cc": 0
+          "cc": 1
         },
         {
           "i": 4,
@@ -46002,7 +46002,7 @@
             "Amane Kanata"
           ],
           "vn": "前奏一度重播後正式開唱",
-          "cc": 0
+          "cc": 1
         },
         {
           "i": 5,
@@ -46017,7 +46017,7 @@
             "Amane Kanata"
           ],
           "vn": null,
-          "cc": 0
+          "cc": 1
         },
         {
           "i": 6,
@@ -46032,7 +46032,7 @@
             "Amane Kanata"
           ],
           "vn": null,
-          "cc": 0
+          "cc": 3
         },
         {
           "i": 7,
@@ -46047,7 +46047,7 @@
             "Amane Kanata"
           ],
           "vn": null,
-          "cc": 0
+          "cc": 1
         },
         {
           "i": 8,
@@ -46062,7 +46062,7 @@
             "Amane Kanata"
           ],
           "vn": null,
-          "cc": 0
+          "cc": 1
         },
         {
           "i": 9,
@@ -46077,7 +46077,7 @@
             "Amane Kanata"
           ],
           "vn": null,
-          "cc": 0
+          "cc": 2
         },
         {
           "i": 10,
@@ -46092,7 +46092,7 @@
             "Amane Kanata"
           ],
           "vn": null,
-          "cc": 0
+          "cc": 1
         },
         {
           "i": 11,
@@ -46107,7 +46107,7 @@
             "Amane Kanata"
           ],
           "vn": null,
-          "cc": 0
+          "cc": 1
         },
         {
           "i": 12,
@@ -46122,7 +46122,7 @@
             "Amane Kanata"
           ],
           "vn": null,
-          "cc": 0
+          "cc": 1
         },
         {
           "i": 13,
@@ -46137,7 +46137,7 @@
             "Amane Kanata"
           ],
           "vn": null,
-          "cc": 0
+          "cc": 2
         },
         {
           "i": 14,
@@ -46175,7 +46175,7 @@
       "track_count": 18,
       "playable_track_count": 18,
       "talk_chapter_count": 5,
-      "clip_count": 0,
+      "clip_count": 5,
       "tracks": [
         {
           "i": 1,
@@ -46190,7 +46190,7 @@
             "Kiryu Coco"
           ],
           "vn": null,
-          "cc": 0
+          "cc": 1
         },
         {
           "i": 2,

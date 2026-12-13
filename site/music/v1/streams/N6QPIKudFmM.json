@@ -19,7 +19,7 @@
   "track_count": 10,
   "playable_track_count": 10,
   "talk_chapter_count": 11,
-  "clip_count": 0,
+  "clip_count": 1,
   "tracks": [
     {
       "track_index": 1,
@@ -272,7 +272,21 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "9dh2pSTtl6c",
+      "title": "歌回變雜談台,只聽 Vocaloid 跟動畫歌的歌宅玫拉被發現了!?【熱千めら/hololive中文】",
+      "channel_name": "公園草",
+      "published_at": null,
+      "duration_seconds": 3808,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "w1-b001",
   "source_generated_at": "2026-12-13T16:50:41Z"
 }

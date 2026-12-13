@@ -27,7 +27,7 @@
   "track_count": 12,
   "playable_track_count": 12,
   "talk_chapter_count": 5,
-  "clip_count": 0,
+  "clip_count": 24,
   "tracks": [
     {
       "track_index": 1,
@@ -75,7 +75,34 @@
         "Kikirara Vivi"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "7RXFzo58akE",
+          "title": "薇薇呀啦系驚人舞蹈的「IRIS OUT」【中文字幕】【綺綺羅羅薇薇】 #hololive #hololive中文字幕 #vtuber",
+          "channel_name": "Hololive台灣應援烤肉屋",
+          "published_at": null,
+          "duration_seconds": 61,
+          "source_start_seconds": 1050,
+          "attach_type": "track",
+          "track_index": 3,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "ZnN4uZzxkqY",
+          "title": "各個Holo成員在IRIS OUT「這就是弱點?」的唱法 #hololive中文字幕 #vtuber",
+          "channel_name": "Hololive台灣應援烤肉屋",
+          "published_at": null,
+          "duration_seconds": 18,
+          "source_start_seconds": 1050,
+          "attach_type": "track",
+          "track_index": 3,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 4,
@@ -129,7 +156,21 @@
         "Houshou Marine"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "FPxsVHqdVqg",
+          "title": "Vivi瑪琳床上視角「モニタリング」【寶鐘瑪琳/綺綺羅羅薇薇】 #hololive #vtuber",
+          "channel_name": "Hololive台灣應援烤肉屋",
+          "published_at": null,
+          "duration_seconds": 30,
+          "source_start_seconds": 1772,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 7,
@@ -146,7 +187,21 @@
         "Mizumiya Su"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "NdgoQb9enfA",
+          "title": "佩克拉前輩拜託你了Darling~「おねがいダーリン」【綺綺羅羅薇薇/兔田佩可拉】 #vtuber #hololive中文",
+          "channel_name": "Hololive台灣應援烤肉屋",
+          "published_at": null,
+          "duration_seconds": 23,
+          "source_start_seconds": 1958,
+          "attach_type": "track",
+          "track_index": 7,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 8,
@@ -180,7 +235,21 @@
         "Kikirara Vivi"
       ],
       "version_note": "ゲストコール＆レスポンス参加",
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "PjZvWo7USAo",
+          "title": "像公主一樣的薇薇「戀愛循環」【中文字幕】【綺綺羅羅薇薇】 #hololive #vtuber #hololive中文字幕",
+          "channel_name": "Hololive台灣應援烤肉屋",
+          "published_at": null,
+          "duration_seconds": 17,
+          "source_start_seconds": 2648,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 10,
@@ -197,7 +266,21 @@
         "Tsunomaki Watame"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "ZwkKwbMyEf4",
+          "title": "薇薇與綿芽帥氣十足的「chAngE」【綺綺羅羅薇薇/角卷綿芽】 #hololive #hololive中文字幕 #vtuber",
+          "channel_name": "Hololive台灣應援烤肉屋",
+          "published_at": null,
+          "duration_seconds": 37,
+          "source_start_seconds": 2909,
+          "attach_type": "track",
+          "track_index": 10,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 11,
@@ -213,7 +296,21 @@
         "Kikirara Vivi"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "L9gftrdOLgo",
+          "title": "神級轉場~最符合演唱會當下的歌詞「Luna say maybe」【中文字幕】【綺綺羅羅薇薇】 #hololive #hololive中文字幕 #vtuber #vutber精華",
+          "channel_name": "Hololive台灣應援烤肉屋",
+          "published_at": null,
+          "duration_seconds": 26,
+          "source_start_seconds": 3175,
+          "attach_type": "track",
+          "track_index": 11,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 12,
@@ -229,7 +326,21 @@
         "Kikirara Vivi"
       ],
       "version_note": "新曲初披露",
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "HBXW9zo4isc",
+          "title": "8/27 草コメント数ランキング第2位 #綺々羅々ヴィヴィ 0時間38分ごろ",
+          "channel_name": "ホロライブの草コメ",
+          "published_at": null,
+          "duration_seconds": 60,
+          "source_start_seconds": 3538,
+          "attach_type": "track",
+          "track_index": 12,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     }
   ],
   "talk_chapters": [
@@ -274,7 +385,216 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "23OAzMIg52I",
+      "title": "남자들이 어디를 보는지 너무 잘 알고 있는 페코라",
+      "channel_name": "레잔의 홀로클립",
+      "published_at": null,
+      "duration_seconds": 89,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "2t1lcta64sA",
+      "title": "【8月27日】ホロライブ草コメントランキング TOP10 Hololive funny moments ※ネタバレあり",
+      "channel_name": "ホロライブの草コメ",
+      "published_at": null,
+      "duration_seconds": 612,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "6QAOSjmgqgA",
+      "title": "FG團中最純潔的人是誰呢?【響咲莉歐娜/輪堂千速/白上吹雪/常闇永遠】 #hololive中文字幕 #vtuber",
+      "channel_name": "Hololive台灣應援烤肉屋",
+      "published_at": null,
+      "duration_seconds": 35,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "9FhNvWN_3YA",
+      "title": "這就是完美的偶像嗎⋯⋯ 【寶鐘瑪琳/綺綺羅羅薇薇/兔田佩可拉】",
+      "channel_name": "Hololive台灣應援烤肉屋",
+      "published_at": null,
+      "duration_seconds": 27,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Jg_C2LUyEsc",
+      "title": "FLOW GLOW情緒爆發歌唱「Cry  baby」【綺綺羅羅薇薇/響咲莉歐娜/輪堂千速/水宮樞/虎金妃笑虎】",
+      "channel_name": "Hololive台灣應援烤肉屋",
+      "published_at": null,
+      "duration_seconds": 93,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "MYx-tNh-1Sg",
+      "title": "戴口罩真的好澀喔【常闇永遠/綺綺羅羅薇薇】 #hololive #vtuber",
+      "channel_name": "Hololive台灣應援烤肉屋",
+      "published_at": null,
+      "duration_seconds": 36,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Ot3V0yVgdMw",
+      "title": "니가 먼저 꼬신 거다??",
+      "channel_name": "Blue Guppy Ch. 青グッピー",
+      "published_at": null,
+      "duration_seconds": 108,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Pu_oR5tvBpc",
+      "title": "看著佩可薇薇的關係 居然會覺得很高興!? 原來船長你喜歡被NT…的嗎【Hololive中文精華】【寶鐘瑪琳+綺綺羅羅薇薇+兔田佩可拉】",
+      "channel_name": "野生的全熟肉G / 野生のこんがり肉G",
+      "published_at": null,
+      "duration_seconds": 270,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "QU0xBIc-pdI",
+      "title": "目を合わせられないが､とある視線には鋭いらしいぺこちゃん【兎田ぺこら/ホロライブ】",
+      "channel_name": "ホロファミ",
+      "published_at": null,
+      "duration_seconds": 205,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "TvR7aJ3mldE",
+      "title": "船長ViVi破壞力超強的第一視角...#shorts #",
+      "channel_name": "秋元カイ",
+      "published_at": null,
+      "duration_seconds": 30,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "WqBco19BbRY",
+      "title": "POV: You're the Luckiest Person in the World",
+      "channel_name": "Aiko Okonomiyaki",
+      "published_at": null,
+      "duration_seconds": 16,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "bCVA67HT8s0",
+      "title": "PV放閃中突然衝出來搗亂的船長www..#shorts #short",
+      "channel_name": "秋元カイ",
+      "published_at": null,
+      "duration_seconds": 33,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "c3YPlPP7PL4",
+      "title": "FLOW GLOW情緒爆發歌唱「Cry  baby」【綺綺羅羅薇薇/響咲莉歐娜/輪堂千速/水宮樞/虎金妃笑虎】 #hololive #vtuber #hololive中文字幕 #vutber精華",
+      "channel_name": "Hololive台灣應援烤肉屋",
+      "published_at": null,
+      "duration_seconds": 61,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "gk8LHGBwuuU",
+      "title": "Marine And Vivi Fighting For Pekora In 3D【Hololive】",
+      "channel_name": "Pekora Clips",
+      "published_at": null,
+      "duration_seconds": 162,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "nmXM2ch4aII",
+      "title": "我們三人是M‧V‧P!生日祭三人組成最強完全體!【Hololive中文精華】【寶鐘瑪琳/綺綺羅羅薇薇/兔田佩可拉】",
+      "channel_name": "Hololive台灣應援烤肉屋",
+      "published_at": null,
+      "duration_seconds": 280,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "tCpgJZmBxUw",
+      "title": "Holo動捕神技術,細微到ViVi手指抖動都能抓到...#shorts #short",
+      "channel_name": "秋元カイ",
+      "published_at": null,
+      "duration_seconds": 20,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "w1-b006",
   "source_generated_at": "2026-12-13T17:05:00Z"
 }

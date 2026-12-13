@@ -22,7 +22,7 @@
   "track_count": 19,
   "playable_track_count": 19,
   "talk_chapter_count": 3,
-  "clip_count": 0,
+  "clip_count": 16,
   "tracks": [
     {
       "track_index": 1,
@@ -305,7 +305,21 @@
         "Nerissa Ravencroft"
       ],
       "version_note": "清唱副歌片段",
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "NPRGbP2fV8M",
+          "title": "[JP/ENG SUB] ヒトカラでアイス食べ放題を楽しむ、すっかり日本慣れしたビブーw / I went to karaoke by myself!【古石ビジュー/ホロライブ/切り抜き】",
+          "channel_name": "ホロライブをひとつまみ【holo clips】",
+          "published_at": null,
+          "duration_seconds": 159,
+          "source_start_seconds": 5898,
+          "attach_type": "track",
+          "track_index": 16,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 17,
@@ -385,7 +399,203 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "1MkCdqkwyAQ",
+      "title": "Good Girls Go Bad ; Calli Biboo Nerissa IRyS |  『Hololive』",
+      "channel_name": "Clozt Hololive Clips Compilations",
+      "published_at": null,
+      "duration_seconds": 1249,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "4HxouriJkIQ",
+      "title": "𝗜𝗥𝘆𝗦 𝗮𝗻𝗱 𝗕𝗶𝗯𝗼𝗼 𝘄𝗵𝗶𝗹𝗲 𝗡𝗲𝗿𝗶𝘀𝘀𝗮 𝗶𝘀 𝘀𝗶𝗻𝗴𝗶𝗻𝗴:",
+      "channel_name": "Gomi Simpington Ch.",
+      "published_at": null,
+      "duration_seconds": 137,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "84ML7DnJU-0",
+      "title": "Calli深情獻唱~ 背後的IRyS與Biboo搶盡鋒頭w【hololive精華|Mori/IRyS/Calli/Bijou】",
+      "channel_name": "HoloPromise 文和烤肉譯站",
+      "published_at": null,
+      "duration_seconds": 174,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "G6UYL0dJWSc",
+      "title": "Biboo妳幹嘛啦妳在對IRyS做什麼啦不可以啦【Bijou IRyS 】#hololiveenglish #shorts #vtuber",
+      "channel_name": "R-YONG的DD烤肉頻道",
+      "published_at": null,
+      "duration_seconds": 18,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "R5qf5PDCFeM",
+      "title": "Nerissa在唱歌的時候 Biboo IRyS 妳們兩個在幹嘛啦w【Nerissa Bijou IRyS 】#hololiveenglish #shorts #vtuber",
+      "channel_name": "R-YONG的DD烤肉頻道",
+      "published_at": null,
+      "duration_seconds": 32,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "SofKO8aNTW4",
+      "title": "沒什麼,就只是讓大家看看Rissa的迷人動作(?) #shorts #rissalive",
+      "channel_name": "瑪魯萊伊 Marulaiiyoo ch.",
+      "published_at": null,
+      "duration_seconds": 44,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "aT_YjAnkKCA",
+      "title": "Calli Couldn't Handle Their Yabai Behavior",
+      "channel_name": "VP Ch.",
+      "published_at": null,
+      "duration_seconds": 82,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "d-774KPdX_k",
+      "title": "Nerissa's Karaoke Suddenly Turns into something Unhinged...【Hololive EN】",
+      "channel_name": "Sena Clips -【HoloEN Bloodraven & Friends】",
+      "published_at": null,
+      "duration_seconds": 327,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "evrETZrFre4",
+      "title": "Nerissa Sits on Biboo's Laps in 3D looks So CUTE 【Hololive】",
+      "channel_name": "HoloSimper Ch.",
+      "published_at": null,
+      "duration_seconds": 80,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "fDWVnzS1J90",
+      "title": "Everyone Wants to Be Punished by Calli and She's About to Punish Them for Real",
+      "channel_name": "Jello Clips",
+      "published_at": null,
+      "duration_seconds": 74,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "gSHR1dh7eAc",
+      "title": "Nerissa、IRyS跟Biboo被Calli兇的樣子煞到,紛紛求Calli處罰她們...【Bijou Nerissa Mori IRyS 】【Hololive EN】",
+      "channel_name": "R-YONG的DD烤肉頻道",
+      "published_at": null,
+      "duration_seconds": 164,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "lafa9bGCbl0",
+      "title": "Just Biboo Being Biboo【Hololive EN】",
+      "channel_name": "Perrino Ch.",
+      "published_at": null,
+      "duration_seconds": 101,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "tpo1RIoK5qg",
+      "title": "Calli and Nerissa Have No Idea What Biboo and Irys Are Doing!!",
+      "channel_name": "Chikara clip",
+      "published_at": null,
+      "duration_seconds": 131,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "uonG5LSAwMo",
+      "title": "Biboo and IRyS are a dangerous combo",
+      "channel_name": "ShiroClips Ch.",
+      "published_at": null,
+      "duration_seconds": 137,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "zdFiaQoMVyM",
+      "title": "當Nerissa和Calli坐下時...一位是優雅淑女另一位卻是豪放大叔腿開開? 突然意識到自己也是女人的Calli:【Calli Nerissa Bijou IRyS】【Hololive 中文精華】",
+      "channel_name": "單推的DD烤肉Man",
+      "published_at": null,
+      "duration_seconds": 71,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "w1-b006",
   "source_generated_at": "2026-12-13T17:04:27Z"
 }

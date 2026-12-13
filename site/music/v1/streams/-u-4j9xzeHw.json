@@ -19,7 +19,7 @@
   "track_count": 11,
   "playable_track_count": 11,
   "talk_chapter_count": 6,
-  "clip_count": 0,
+  "clip_count": 17,
   "tracks": [
     {
       "track_index": 1,
@@ -67,7 +67,21 @@
         "Tsunomaki Watame"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "VvbN5llE0Rs",
+          "title": "Watame vibes to 踊 [Odo] by Ado",
+          "channel_name": "角卷波貼chi",
+          "published_at": null,
+          "duration_seconds": 205,
+          "source_start_seconds": 1941,
+          "attach_type": "track",
+          "track_index": 3,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 4,
@@ -179,7 +193,73 @@
         "Tsunomaki Watame"
       ],
       "version_note": "アンコール",
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "LcIX8E8d3AE",
+          "title": "又打破直播總時數紀錄!!害經理人生氣了?! 經理人:需要我再說明一次嗎?^^【角巻わため】【角卷綿芽】【Vtuber中文翻譯】",
+          "channel_name": "タク-ふーみ專門店",
+          "published_at": null,
+          "duration_seconds": 144,
+          "source_start_seconds": 5380,
+          "attach_type": "track",
+          "track_index": 10,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "ZAAXzFaB7vo",
+          "title": "在工作中受傷了?讓綿芽來把你的痛痛都飛走吧!原來綿芽的口水竟有這種功效?!【角巻わため】【角卷綿芽】【Vtuber中文翻譯】",
+          "channel_name": "タク-ふーみ專門店",
+          "published_at": null,
+          "duration_seconds": 79,
+          "source_start_seconds": 5380,
+          "attach_type": "track",
+          "track_index": 10,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "_hOXojVeX_o",
+          "title": "稀有的音速綿芽出現!!!有人能捕捉到那麼皮的綿芽麼?=͟͟͞͞( •̀д•́)【角巻わため】【角卷綿芽】【Vtuber中文翻譯】【Vtuber精華】【hololive中文】",
+          "channel_name": "萌毒的廢片專門店",
+          "published_at": null,
+          "duration_seconds": 120,
+          "source_start_seconds": 5380,
+          "attach_type": "track",
+          "track_index": 10,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "cJyfnbZ6reo",
+          "title": "【角巻わため】害羞羊說出 萌ㄟ~萌ㄟ ~啾! 【角卷綿芽】【Hololive中文/Vtuber精華】",
+          "channel_name": "席可翻譯【星川烤肉屋】",
+          "published_at": null,
+          "duration_seconds": 7,
+          "source_start_seconds": 5380,
+          "attach_type": "track",
+          "track_index": 10,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "mjWjF_omNoI",
+          "title": "【Vtuber中文】綿芽口水噴出來了【角巻わため】",
+          "channel_name": "西瓜Suika",
+          "published_at": null,
+          "duration_seconds": 59,
+          "source_start_seconds": 5380,
+          "attach_type": "track",
+          "track_index": 10,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 11,
@@ -248,7 +328,151 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "-EzKCj-oZEY",
+      "title": "Watame streamed for ○○ hours in this July and finally is scolded by her manager 【Tsunomaki Watame】",
+      "channel_name": "Iroha Translation",
+      "published_at": null,
+      "duration_seconds": 123,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "0c6Twvw_ckU",
+      "title": "\"Watame has a ᴅᴇʟɪᴄɪᴏᴜꜱ face...\"",
+      "channel_name": "Kenshi Ch.",
+      "published_at": null,
+      "duration_seconds": 141,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "4zrlkYjWKkA",
+      "title": "【ホロライブ】絶対に休みたくないわためVS絶対に休ませたいマネちゃん【ホロライブ/角巻わため/切り抜き】",
+      "channel_name": "動画投稿終了します",
+      "published_at": null,
+      "duration_seconds": 122,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "6AhFOJO0fxI",
+      "title": "【いっき見】2023年8月面白人気切り抜き17選総集編【ホロライブ切り抜き / 角巻わため】",
+      "channel_name": "わための研究室",
+      "published_at": null,
+      "duration_seconds": 3318,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Dtv7NuKhSks",
+      "title": "ホロライブ一速く動ける角巻わため【watame No.1】",
+      "channel_name": "Vtuberで目と耳が幸せ【わため切り抜き】",
+      "published_at": null,
+      "duration_seconds": 100,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ShBPHsJBS6Q",
+      "title": "【hololive】超級電王廚的WTM：變身!【角巻わため】【角卷綿芽】",
+      "channel_name": "雪花居酒屋",
+      "published_at": null,
+      "duration_seconds": 72,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "aTYbrklvrh8",
+      "title": "【角巻わため】シュールすぎる夢を見て爆笑寝起きするわため【ホロライブ切り抜き】",
+      "channel_name": "わための研究室",
+      "published_at": null,
+      "duration_seconds": 188,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "cvI4Fiybhbw",
+      "title": "Ватаме, скажи что-нибудь по-русски [Hololive RU SUB]",
+      "channel_name": "Chotto!",
+      "published_at": null,
+      "duration_seconds": 60,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "eiO4O3qOSn8",
+      "title": "Watame's Response to Chat Calling Her 'Little Fat Face' 【ENG Sub/Hololive】",
+      "channel_name": "Vtube Tengoku",
+      "published_at": null,
+      "duration_seconds": 89,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "kRJ2jTel8dc",
+      "title": "【角巻綿芽/角巻わため】宣傳羊",
+      "channel_name": "【WD】Weilo",
+      "published_at": null,
+      "duration_seconds": 71,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "vRL3vGZDHWY",
+      "title": "さらに配信時間更新でマネージャーから、3連休の意味を再確認されるも逃げ出す角巻わため 【ホロライブ切り抜き】",
+      "channel_name": "ホロライブ切り抜き速報",
+      "published_at": null,
+      "duration_seconds": 161,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "pilot-batch-09",
   "source_generated_at": "2026-12-13T14:10:00Z"
 }

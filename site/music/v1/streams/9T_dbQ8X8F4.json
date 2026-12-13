@@ -19,7 +19,7 @@
   "track_count": 7,
   "playable_track_count": 7,
   "talk_chapter_count": 3,
-  "clip_count": 0,
+  "clip_count": 3,
   "tracks": [
     {
       "track_index": 1,
@@ -160,7 +160,47 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "3OWFboIsMSI",
+      "title": "由於AKI沒有買各種周邊跟囤東西的經驗,所以人生第一次被初音的景品給煞到,馬上就栽進陷阱裡面去了。AKI：...景品店是什麼東西?【アキロゼ/AkiRose/亞綺羅森】【HOLOLIVE中文】",
+      "channel_name": "【時坂】高性能ロボ子烤肉店【復健模式】",
+      "published_at": null,
+      "duration_seconds": 122,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "8hWI_PqNKCE",
+      "title": "這次AKI的新衣有機會出figure嗎?AKI：如果大家都發個一億次推文給COVER或是模型廠商,或許會有機會...一百次應該就有機會了?【アキロゼ/AkiRose/亞綺羅森】【HOLOLIVE中文】",
+      "channel_name": "【時坂】高性能ロボ子烤肉店【復健模式】",
+      "published_at": null,
+      "duration_seconds": 155,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "WzpUm4ac4QM",
+      "title": "由於AKI沒有買各種周邊跟囤東西的經驗,所以人生第一次被初音的景品給煞到,馬上就栽進陷阱裡面去了。AKI：...景品店是什麼東西?【アキロゼ/AkiRose/亞綺羅森】【HOLOLIVE中文】",
+      "channel_name": "【時坂】高性能ロボ子烤肉店【復健模式】",
+      "published_at": null,
+      "duration_seconds": 81,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "w1-b007",
   "source_generated_at": "2026-12-13T17:20:00Z"
 }

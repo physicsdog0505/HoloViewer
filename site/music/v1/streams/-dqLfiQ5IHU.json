@@ -29,7 +29,7 @@
   "track_count": 11,
   "playable_track_count": 11,
   "talk_chapter_count": 7,
-  "clip_count": 0,
+  "clip_count": 2,
   "tracks": [
     {
       "track_index": 1,
@@ -195,7 +195,21 @@
         "Rindo Chihaya"
       ],
       "version_note": "長號純演奏版 (Trombone instrumental)",
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "nVjGeHoh6BU",
+          "title": "Chihaya Played SSS on Trombone With Cecilia Last Year, Now She Plays It in 3D【Hololive】",
+          "channel_name": "Random Tako",
+          "published_at": null,
+          "duration_seconds": 131,
+          "source_start_seconds": 3640,
+          "attach_type": "track",
+          "track_index": 10,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 11,
@@ -211,7 +225,21 @@
         "Rindo Chihaya"
       ],
       "version_note": "1st 個人原創曲首唱",
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "fAXyT6yp5Ik",
+          "title": "笑虎在千速LIVE邊唱邊在那邊怪動作ww #shorts #輪堂千速 #虎金妃笑虎",
+          "channel_name": "瑪魯萊伊 Marulaiiyoo ch.",
+          "published_at": null,
+          "duration_seconds": 26,
+          "source_start_seconds": 3944,
+          "attach_type": "track",
+          "track_index": 11,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     }
   ],
   "talk_chapters": [

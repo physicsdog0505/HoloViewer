@@ -19,7 +19,7 @@
   "track_count": 12,
   "playable_track_count": 12,
   "talk_chapter_count": 7,
-  "clip_count": 0,
+  "clip_count": 1,
   "tracks": [
     {
       "track_index": 1,
@@ -115,7 +115,21 @@
         "轟はじめ"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "b6mzDb18IgQ",
+          "title": "【歌枠】ReGLOSS次のデュエット曲 莉々華ちゃんと出すならどんな曲か悩むばんちょ―【ホロライブ切り抜き/轟はじめ】",
+          "channel_name": "ばんきちゃ【ホロライブ 轟はじめ切り抜き】",
+          "published_at": null,
+          "duration_seconds": 279,
+          "source_start_seconds": 2134,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 7,

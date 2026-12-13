@@ -19,7 +19,7 @@
   "track_count": 9,
   "playable_track_count": 9,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 1,
   "tracks": [
     {
       "track_index": 1,
@@ -163,7 +163,21 @@
         "Isaki Riona"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "WwjDxgQsW3M",
+          "title": "みこちの“伝説の睡眠配信\"に憧れ、36時間配信で実践するリオナw【さくらみこ/ホロライブ切り抜き】",
+          "channel_name": "みこち切り抜き本舗【さくらみこ切り抜き】",
+          "published_at": null,
+          "duration_seconds": 570,
+          "source_start_seconds": 3355,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     }
   ],
   "talk_chapters": [

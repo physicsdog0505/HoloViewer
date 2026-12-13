@@ -20,7 +20,7 @@
   "track_count": 8,
   "playable_track_count": 8,
   "talk_chapter_count": 3,
-  "clip_count": 0,
+  "clip_count": 10,
   "tracks": [
     {
       "track_index": 1,
@@ -149,7 +149,21 @@
         "Nerissa Ravencroft"
       ],
       "version_note": "安可原曲伴唱（因缺少純伴奏而搭配原曲合唱）",
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "JGIPCH72I1s",
+          "title": "Bae將釋出新的全動畫MV!! 又繼續欠債沒錢了...【Hakos Baelz】【Nerissa Ravencroft】【Hololive 中文】",
+          "channel_name": "小恐龍烤肉屋【Vtuber中文精華】",
+          "published_at": null,
+          "duration_seconds": 101,
+          "source_start_seconds": 4497,
+          "attach_type": "track",
+          "track_index": 8,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     }
   ],
   "talk_chapters": [
@@ -178,7 +192,125 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "3Xj-qaF3084",
+      "title": "Nerissa也成為Ceci釣魚執法的受害者? Rissa向Bae解釋在CC的直播上到底發生什麼事w【Nerissa Baelz Cecilia】【Hololive EN】",
+      "channel_name": "R-YONG的DD烤肉頻道",
+      "published_at": null,
+      "duration_seconds": 136,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "KloVB_ieOSQ",
+      "title": "Nerissa and Bae can't believe they didn't Collab for THREE YEARS...【Nerissa Ravencroft / Hololive】",
+      "channel_name": "Sena Clips -【HoloEN Bloodraven & Friends】",
+      "published_at": null,
+      "duration_seconds": 96,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "MkdnQYzGlTM",
+      "title": "Nerissa Tells Bae How Cecilia Gaslighting Her",
+      "channel_name": "Nouhasaurus ch",
+      "published_at": null,
+      "duration_seconds": 154,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "OJNTiDl5afA",
+      "title": "Why Bae and Nerissa Rarely Do One-on-One Collabs 【HololiveEN】",
+      "channel_name": "Sashimi Clips",
+      "published_at": null,
+      "duration_seconds": 67,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "PCDWwHPwRHs",
+      "title": "When Anime Girls LOVE Watching Anime|  『Hololive』",
+      "channel_name": "Clozt Hololive Clips Compilations",
+      "published_at": null,
+      "duration_seconds": 620,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "dqc7Py4WdLE",
+      "title": "都不愛事先約好?Bae & Nerissa 兩個隨興派從不主動排連動【Baelz / Nerissa|hololive精華】",
+      "channel_name": "HoloPromise 文和烤肉譯站",
+      "published_at": null,
+      "duration_seconds": 95,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "h5Hh5iTPuTQ",
+      "title": "Nerissa Explains How CC Gaslit Bae Into Thinking She Hates Education",
+      "channel_name": "Jello Clips",
+      "published_at": null,
+      "duration_seconds": 102,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "h66y9UtzZxI",
+      "title": "Bae STUNLOCKED Nerissa With This Fact During Her Anime MV Announcement 【Hololive】",
+      "channel_name": "HoloSimper Ch.",
+      "published_at": null,
+      "duration_seconds": 104,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "zLqHzJLAJEE",
+      "title": "【HololiveEN】",
+      "channel_name": "Sashimi Clips",
+      "published_at": null,
+      "duration_seconds": 67,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "w1-b002",
   "source_generated_at": "2026-12-13T16:55:00Z"
 }

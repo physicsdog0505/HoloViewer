@@ -22,7 +22,7 @@
   "track_count": 16,
   "playable_track_count": 16,
   "talk_chapter_count": 5,
-  "clip_count": 0,
+  "clip_count": 16,
   "tracks": [
     {
       "track_index": 1,
@@ -212,7 +212,21 @@
         "Nerissa Ravencroft"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "YFHDlig10xM",
+          "title": "IRyS Says She's NOT a Babe But Everyone Wants to See her Shake It...",
+          "channel_name": "TheRealDreik2",
+          "published_at": null,
+          "duration_seconds": 208,
+          "source_start_seconds": 4331,
+          "attach_type": "track",
+          "track_index": 10,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 11,
@@ -368,7 +382,203 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "20jCAXUEjAE",
+      "title": "IRyS 再次被嘴最老!那死神進來是不是要叫曾祖母了w【IRyS / Bae / Bijou / Nerissa|hololive精華】",
+      "channel_name": "HoloPromise 文和烤肉譯站",
+      "published_at": null,
+      "duration_seconds": 143,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "3XeN8fR12GA",
+      "title": "Irys's Different Reactions When Biboo Calls Her \"Babe\" And When Nerissa Calls Her \"Babe\"【Hololive】",
+      "channel_name": "Perrino Ch.",
+      "published_at": null,
+      "duration_seconds": 124,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "GspFJMQTC1Y",
+      "title": "Bae和Nerissa的嬌屬性測驗結果?! Biboo和IRyS的結果會是什麼呢?【Bae IRyS Bijou Nerissa】【Hololive中文】",
+      "channel_name": "小恐龍烤肉屋【Vtuber中文精華】",
+      "published_at": null,
+      "duration_seconds": 72,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "MIpYdC0rPUw",
+      "title": "Nerissa Yaps About Her NEED to Be Perfect all the TIME",
+      "channel_name": "Clozt Hololive Clips Compilations",
+      "published_at": null,
+      "duration_seconds": 482,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "MZMo51yCuaA",
+      "title": "Peak 3D Idol Energy! IRyS, Bae, Biboo & Nerissa's Cutest Dance Compilation",
+      "channel_name": "VClips Ch",
+      "published_at": null,
+      "duration_seconds": 190,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "PO2YliHl05A",
+      "title": "YabaiRyS lúc nào cũng sẵn sàng lên sóng...【Hololive Vietsub】",
+      "channel_name": "YunaLiv Ch.",
+      "published_at": null,
+      "duration_seconds": 84,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Q9sg5QAOTaw",
+      "title": "𝗕𝗶𝗯𝗼𝗼, 𝗡𝗲𝗿𝗶𝘀𝘀𝗮, 𝗜𝗿𝘆𝘀 𝗔𝗿𝗲 𝗦𝗼 𝗗𝗶𝘀𝗴𝘂𝘀𝘁𝗲𝗱 𝗪𝗵𝗲𝗻 𝗕𝗮𝗲 𝗦𝗵𝗮𝗿𝗲𝘀 𝗧𝗵𝗶𝘀 𝗡𝗲𝘄 𝗔𝗹𝗽𝗵𝗮𝗯𝗲𝘁 𝗦𝗼𝗻𝗴",
+      "channel_name": "RisaKura Rsws Ch.",
+      "published_at": null,
+      "duration_seconds": 104,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "QmvKlrKuL4g",
+      "title": "[ENG SUB/Hololive] Nerissa has to sit down on the floor because Biboo is too short to reach her head",
+      "channel_name": "The Arrow 🎥 草 Clipper",
+      "published_at": null,
+      "duration_seconds": 90,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "g2Fk-_zaVdU",
+      "title": "\"It's Disgusting!\" - IRyS Rejects Biboo's Rizz While Falling For Nerissa",
+      "channel_name": "VClips Ch",
+      "published_at": null,
+      "duration_seconds": 172,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "jOqrj4xGsz8",
+      "title": "Nerissa's Migraine leads to Cute JEWELBIRD Crumbs feat. Irys, Biboo and Bae 【Hololive】",
+      "channel_name": "Sena Clips -【HoloEN Bloodraven & Friends】",
+      "published_at": null,
+      "duration_seconds": 161,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "kFs-yghPNFA",
+      "title": "ビブーとネリッサで態度が違いすぎるIRyS【ホロライブ切り抜き/IRyS/ビジュー/ネリッサ/ハコス】",
+      "channel_name": "たー【ホロライブわいわい切り抜きch】",
+      "published_at": null,
+      "duration_seconds": 142,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "rWYW5ISqDt4",
+      "title": "The Contrast in How Irys Treated Bijou vs Nerissa is Actually WILD",
+      "channel_name": "Osekkaiおせっかい",
+      "published_at": null,
+      "duration_seconds": 204,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "u0eoa2yc1dU",
+      "title": "Off Collab Sillness",
+      "channel_name": "Clozt Hololive Clips Compilations",
+      "published_at": null,
+      "duration_seconds": 943,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "xRGXrEXEv6c",
+      "title": "Biboo, Nerissa, Bae & IRyS React To HoloEN Dere Type Test 【Hololive】",
+      "channel_name": "HoloSimper Ch.",
+      "published_at": null,
+      "duration_seconds": 186,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "xw-7Gw_gAUA",
+      "title": "IRyS雙標?! 被Biboo叫寶貝覺得超噁心,但被Nerissa叫寶貝卻超開心w【IRyS Bijou Nerissa Baelz】【Hololive EN】",
+      "channel_name": "R-YONG的DD烤肉頻道",
+      "published_at": null,
+      "duration_seconds": 173,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "w1-b002",
   "source_generated_at": "2026-12-13T16:55:00Z"
 }

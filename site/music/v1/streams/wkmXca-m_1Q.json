@@ -19,7 +19,7 @@
   "track_count": 8,
   "playable_track_count": 8,
   "talk_chapter_count": 9,
-  "clip_count": 0,
+  "clip_count": 7,
   "tracks": [
     {
       "track_index": 1,
@@ -224,7 +224,99 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "4tmDrgUvqNQ",
+      "title": "你也有流量上不來的煩惱嗎?來看看蘿蔔子是怎麼樣抓到流量密碼的(自稱)蘿蔔子：不是剪自己想給人的,而是要剪別人想看的。【蘿蔔子/ロボ子/ROBOCO】【HOLOLIVE中文】",
+      "channel_name": "【時坂】高性能ロボ子烤肉店【復健模式】",
+      "published_at": null,
+      "duration_seconds": 78,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "BocLdegN_hY",
+      "title": "幾乎沒有人能抵抗大小姐的撒嬌。蘿蔔子：看著她那可愛的樣子,我根本無法拒絕。【蘿蔔子/ロボ子/ROBOCO】【百鬼あやめ/百鬼綾目】【HOLOLIVE中文】",
+      "channel_name": "【時坂】高性能ロボ子烤肉店【復健模式】",
+      "published_at": null,
+      "duration_seconds": 63,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "feJx2ilr0Tc",
+      "title": "許願果然就是要許些正常手段所無法達成的願望。蘿蔔子：我想在天上飛。【蘿蔔子/ロボ子/ROBOCO】【HOLOLIVE中文】",
+      "channel_name": "【時坂】高性能ロボ子烤肉店【復健模式】",
+      "published_at": null,
+      "duration_seconds": 114,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ii1x-gVsA9w",
+      "title": "Ayame Wants to Be More Than Just Cute",
+      "channel_name": "hololive subs",
+      "published_at": null,
+      "duration_seconds": 312,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "v6yStB2hmHc",
+      "title": "同一時期整理家裡的兩人,互相將整理出來多餘的東西贈與對方...這樣真的有整理到嗎?蘿蔔子：我不想看到家裡又有一堆箱子了。【蘿蔔子/ロボ子/ROBOCO】【百鬼あやめ/百鬼綾目】【HOLOLIVE中文】",
+      "channel_name": "【時坂】高性能ロボ子烤肉店【復健模式】",
+      "published_at": null,
+      "duration_seconds": 97,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "wDycv0Vnugk",
+      "title": "Ayame Wants to Get Her Driver's License, But...",
+      "channel_name": "hololive subs",
+      "published_at": null,
+      "duration_seconds": 225,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "yY3nvhAulCk",
+      "title": "Roboco Just Couldn't Say No to Ayame",
+      "channel_name": "hololive subs",
+      "published_at": null,
+      "duration_seconds": 273,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "w1-b006",
   "source_generated_at": "2026-12-13T17:04:32Z"
 }

@@ -19,7 +19,7 @@
   "track_count": 12,
   "playable_track_count": 12,
   "talk_chapter_count": 16,
-  "clip_count": 0,
+  "clip_count": 2,
   "tracks": [
     {
       "track_index": 1,
@@ -211,7 +211,21 @@
         "Tsunomaki Watame"
       ],
       "version_note": "アンコール",
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "-QObpEbAXk0",
+          "title": "萬聖節的暴君綿芽 一招讓聊天室安靜【角巻わため】【角卷綿芽】【hololive中文】【Vtuber精華】",
+          "channel_name": "角卷Hippo",
+          "published_at": null,
+          "duration_seconds": 154,
+          "source_start_seconds": 6794,
+          "attach_type": "track",
+          "track_index": 12,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     }
   ],
   "talk_chapters": [
@@ -344,7 +358,21 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "scWl_NoYRKM",
+      "title": "這麼說 綿芽你很勇囉?【角卷綿芽/時乃空】【hololive中文】【Vtuber精華】",
+      "channel_name": "角卷Hippo",
+      "published_at": null,
+      "duration_seconds": 112,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "w1-b003",
   "source_generated_at": "2026-12-13T16:49:35Z"
 }

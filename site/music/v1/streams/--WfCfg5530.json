@@ -19,7 +19,7 @@
   "track_count": 4,
   "playable_track_count": 4,
   "talk_chapter_count": 8,
-  "clip_count": 0,
+  "clip_count": 6,
   "tracks": [
     {
       "track_index": 1,
@@ -67,7 +67,21 @@
         "Ayunda Risu"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "dKoDmCCYd-Y",
+          "title": "Ayunda Rizumaki Sings GO!!! Before Her New Costume Reveal | Ayunda Risu | Hololive Indonesia",
+          "channel_name": "EMUL Clips",
+          "published_at": null,
+          "duration_seconds": 276,
+          "source_start_seconds": 1388,
+          "attach_type": "track",
+          "track_index": 3,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 4,
@@ -152,7 +166,73 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "4BduZOPF_h4",
+      "title": "Risu's New Costume Is So Fricking Cool & Hot!!!",
+      "channel_name": "Enya Clips",
+      "published_at": null,
+      "duration_seconds": 260,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "7SWUsi-OIto",
+      "title": "Risu Reveals Her New Costume To Us, Exodia-style! | Ayunda Risu | Hololive Indonesia",
+      "channel_name": "EMUL Clips",
+      "published_at": null,
+      "duration_seconds": 409,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "M__QRHMkh5Q",
+      "title": "Wake Up Babe, Risu's Streamlabs Notification Is Updated And The $1000 Instantly Unlocked!",
+      "channel_name": "Enya Clips",
+      "published_at": null,
+      "duration_seconds": 107,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "m8EpQK3sNDE",
+      "title": "와 다람이 눈나아아아아",
+      "channel_name": "Blue Guppy Ch. 青グッピー",
+      "published_at": null,
+      "duration_seconds": 79,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "sp8XztSQov0",
+      "title": "Risu New Costume Bikin Semuanya Mendadak Diabetes .. [Ayunda Risu Clip]",
+      "channel_name": "Chisei Ch.",
+      "published_at": null,
+      "duration_seconds": 93,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "pilot-stress-20",
   "source_generated_at": "2026-12-13T14:38:00Z"
 }

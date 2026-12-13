@@ -61,7 +61,7 @@
   "track_count": 39,
   "playable_track_count": 39,
   "talk_chapter_count": 10,
-  "clip_count": 0,
+  "clip_count": 3,
   "tracks": [
     {
       "track_index": 1,
@@ -812,7 +812,47 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "NdXEl7IeHis",
+      "title": "【Hololive中文字幕】ERB×Ollie〈DADDY! DADDY! DO!〉& Nerissa×Ollie〈晴天好心情〉合唱精華|#OLLIEPALOOZA26",
+      "channel_name": "影子貓精華剪輯",
+      "published_at": null,
+      "duration_seconds": 458,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "aVwhD4JukEc",
+      "title": "Ollie's Wish finally became True...Singing with her beloved Bloodraven feat. Liz and Nerissa",
+      "channel_name": "Sena Clips -【HoloEN Bloodraven & Friends】",
+      "published_at": null,
+      "duration_seconds": 555,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "hLllpTMFot4",
+      "title": "Ollie Refuses To Get Between Gigi and CC Because She's The Strongest Autofister Soldier",
+      "channel_name": "UffUff",
+      "published_at": null,
+      "duration_seconds": 122,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "w1-b001",
   "source_generated_at": "2026-12-13T16:51:49Z"
 }

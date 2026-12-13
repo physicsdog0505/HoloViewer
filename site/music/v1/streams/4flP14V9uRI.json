@@ -19,7 +19,7 @@
   "track_count": 15,
   "playable_track_count": 15,
   "talk_chapter_count": 12,
-  "clip_count": 0,
+  "clip_count": 6,
   "tracks": [
     {
       "track_index": 1,
@@ -83,7 +83,34 @@
         "音乃瀬奏"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "5ur7djpGaEM",
+          "title": "Monday-chan Can't be this Cute... Right? ✨ 【Otonose Kanade】",
+          "channel_name": "3FatRick",
+          "published_at": null,
+          "duration_seconds": 106,
+          "source_start_seconds": 1550,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "BLbT4bsMuac",
+          "title": "Kanade crash out when she found out people now calls her \"Monday\"",
+          "channel_name": "Clipper for Flat Vtubers",
+          "published_at": null,
+          "duration_seconds": 103,
+          "source_start_seconds": 1550,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 5,
@@ -360,7 +387,60 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "9dN7s2Ai5TE",
+      "title": "자자 잠시 소란이 있었어요",
+      "channel_name": "하땃쥐 Hatachi",
+      "published_at": null,
+      "duration_seconds": 59,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "TXUdAPAMTlE",
+      "title": "저는 월요일 인간입니다",
+      "channel_name": "클립애호가 Clip Devotee",
+      "published_at": null,
+      "duration_seconds": 231,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Vp_47iq6ah0",
+      "title": "あたし助かる【ホロライブ切り抜き/音乃瀬奏/ReGLOSS/DEV_IS】#shorts",
+      "channel_name": "DEV_ISちょきちょき",
+      "published_at": null,
+      "duration_seconds": 24,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "f-HVhcFAXBg",
+      "title": "「大家好,我是 Mr. Monday...w」小奏被玩梗改名改到自己都失笑出來w【Hololive中文精華】【音乃瀬奏/ホロライブ切り抜き】",
+      "channel_name": "陽馬 〈ヨウマ〉",
+      "published_at": null,
+      "duration_seconds": 226,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "w1-b009",
   "source_generated_at": "2026-12-13T17:45:00Z"
 }
