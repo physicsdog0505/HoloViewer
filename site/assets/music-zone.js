@@ -724,6 +724,13 @@
     if (drawer) drawer.hidden = !state.memberDrawerOpen;
   }
 
+  function displayMemberGroup(group) {
+    const raw = String(group || "").trim();
+    if (!raw) return "";
+    if (raw.toUpperCase() === "JP / ASOBI") return "ASOBI";
+    return raw;
+  }
+
   function renderMemberChips() {
     updateMemberTriggerUI();
     const groupTabs = $("mzMemberGroupTabs");
@@ -732,7 +739,7 @@
 
     // Collect available groups dynamically
     const groups = Array.from(
-      new Set(state.members.map((m) => (m.group || "").trim()).filter(Boolean))
+      new Set(state.members.map((m) => displayMemberGroup(m.group)).filter(Boolean))
     ).sort();
 
     if (groupTabs) {
@@ -753,7 +760,7 @@
     host.innerHTML = "";
     const q = normalizeText(state.memberQuickQuery);
     const visibleMembers = state.members.filter((m) => {
-      if (state.memberGroupFilter !== "all" && (m.group || "") !== state.memberGroupFilter) {
+      if (state.memberGroupFilter !== "all" && displayMemberGroup(m.group) !== state.memberGroupFilter) {
         return false;
       }
       if (!q) return true;
