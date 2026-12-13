@@ -1,0 +1,1686 @@
+/* HoloDocchi Music Zone (#594) — Search, Pure-Music Auto-Skip Player & /m Short URLs */
+(function (root) {
+  "use strict";
+
+  const MUSIC_BASE = "/music/v1";
+  const STORAGE_KEY_RECENT = "holodocchi_music_v1_recent";
+  const STORAGE_KEY_MODE = "holodocchi_music_v1_play_mode";
+  const RECENT_LIMIT = 15;
+  const PREVIEW_COUNT = 5;
+  const AUTO_SKIP_POLL_MS = 350;
+  const AUTO_SKIP_END_EPSILON = 0.4;
+  const MAX_CONSECUTIVE_ERRORS = 5;
+
+  const VALID_PLAY_MODES = new Set([
+    "site_newest",
+    "channel_newest",
+    "stop_after_stream",
+    "random_stream",
+    "random_track",
+  ]);
+
+  /* ---------------- Pure Utility & Search / Queue Core ---------------- */
+
+  function normalizeText(raw) {
+    if (!raw) return "";
+    return String(raw).normalize("NFKC").toLowerCase().trim();
+  }
+
+  function tokenizeQuery(query) {
+    return normalizeText(query)
+      .split(/\s+/)
+      .filter(Boolean);
+  }
+
+  function formatTime(totalSeconds) {
+    const s = Math.max(0, Math.floor(Number(totalSeconds) || 0));
+    const hrs = Math.floor(s / 3600);
+    const mins = Math.floor((s % 3600) / 60);
+    const secs = s % 60;
+    const mm = String(mins).padStart(2, "0");
+    const ss = String(secs).padStart(2, "0");
+    return hrs > 0 ? `${hrs}:${mm}:${ss}` : `${mm}:${ss}`;
+  }
+
+  function formatDate(iso) {
+    if (!iso) return "";
+    return String(iso).slice(0, 10);
+  }
+
+  function parseMusicRoute(pathname) {
+    const clean = String(pathname || "/m").replace(/\/+$/, "") || "/m";
+    const m = clean.match(/^\/m(?:\/([A-Za-z0-9_-]{11})(?:\/(\d+))?)?$/);
+    if (!m) return { mode: "browse", videoId: null, startSeconds: null };
+    if (!m[1]) return { mode: "browse", videoId: null, startSeconds: null };
+    return {
+      mode: "player",
+      videoId: m[1],
+      startSeconds: m[2] !== undefined ? parseInt(m[2], 10) : null,
+    };
+  }
+
+  function buildTrackUrl(videoId, startSeconds) {
+    const base = `/m/${encodeURIComponent(videoId)}`;
+    if (startSeconds !== null && startSeconds !== undefined && Number.isFinite(Number(startSeconds))) {
+      return `${base}/${Math.max(0, Math.floor(Number(startSeconds)))}`;
+    }
+    return base;
+  }
+
+  function buildMemberSearchIndex(membersList) {
+    // Map normalized member name / channel_id -> joined searchable alias blob
+    const byChannel = new Map();
+    const byName = new Map();
+    for (const m of membersList || []) {
+      const blob = normalizeText(
+        [m.canonical_name, m.display_name, ...(m.aliases || [])].filter(Boolean).join(" ")
+      );
+      if (m.channel_id) byChannel.set(m.channel_id, blob);
+      for (const a of [m.canonical_name, m.display_name, ...(m.aliases || [])]) {
+        const na = normalizeText(a);
+        if (na) byName.set(na, blob);
+      }
+    }
+    return { byChannel, byName };
+  }
+
+  function getMemberBlob(memberIndex, name, channelId) {
+    const parts = [];
+    if (channelId && memberIndex.byChannel.has(channelId)) {
+      parts.push(memberIndex.byChannel.get(channelId));
+    }
+    const nn = normalizeText(name);
+    if (nn) {
+      parts.push(nn);
+      if (memberIndex.byName.has(nn)) parts.push(memberIndex.byName.get(nn));
+    }
+    return parts.join(" ");
+  }
+
+  function buildSongMap(songsList) {
+    const map = new Map();
+    for (const s of songsList || []) {
+      if (s && s.song_id) map.set(s.song_id, s);
+    }
+    return map;
+  }
+
+  /**
+   * Cross-field multi-token search across streams & tracks.
+   * Every query token must match either stream-level fields (title, host/participant aliases)
+   * or track-level fields (title, artist, song glossary aliases, actual singers + singer aliases).
+   * Matched tracks are surfaced first in the 5-track preview even if beyond track #5.
+   */
+  function searchStreamsAndTracks(streams, songMap, memberIndex, options) {
+    const opts = options || {};
+    const tokens = tokenizeQuery(opts.query || "");
+    const typeFilter = opts.typeFilter || "all";
+    const memberFilter = normalizeText(opts.memberFilter || "");
+    const sortBy = opts.sortBy || "latest";
+
+    const matchedStreams = [];
+    const matchedPerformancesBySong = new Map();
+
+    for (const stream of streams || []) {
+      if (typeFilter !== "all" && stream.type_bucket !== typeFilter) continue;
+
+      const hostBlob = getMemberBlob(memberIndex, stream.channel_name, stream.channel_id);
+      const participantBlobs = (stream.participants || []).map((p) =>
+        getMemberBlob(memberIndex, p, null)
+      );
+      const streamBlob = normalizeText(
+        [stream.title, stream.channel_name, hostBlob, ...participantBlobs, stream.category].join(" ")
+      );
+
+      if (memberFilter) {
+        const memberHit =
+          streamBlob.includes(memberFilter) ||
+          (stream.tracks || []).some((t) =>
+            (t.sg || []).some((sg) => getMemberBlob(memberIndex, sg, null).includes(memberFilter))
+          );
+        if (!memberHit) continue;
+      }
+
+      const trackMatchIds = new Set();
+      let streamMatchesAllTokens = true;
+
+      if (tokens.length > 0) {
+        // Check which tokens match stream-level metadata vs track-level metadata
+        const nonStreamTokens = tokens.filter((tok) => !streamBlob.includes(tok));
+
+        for (const t of stream.tracks || []) {
+          const song = songMap.get(t.sid);
+          const singerBlob = (t.sg || [])
+            .map((sg) => getMemberBlob(memberIndex, sg, null))
+            .join(" ");
+          const trackBlob = normalizeText(
+            [
+              t.t,
+              t.r,
+              t.a,
+              t.vn,
+              singerBlob,
+              ...(song ? song.aliases || [] : []),
+            ]
+              .filter(Boolean)
+              .join(" ")
+          );
+          const combinedBlob = `${streamBlob} ${trackBlob}`;
+
+          // Does this specific track satisfy ALL tokens (combining stream + track context)?
+          const trackSatisfiesAll = tokens.every((tok) => combinedBlob.includes(tok));
+          // Does this track specifically hit any token directly (song/artist/alias/singer)?
+          const trackHitsDirect = tokens.some((tok) => trackBlob.includes(tok));
+
+          if (trackSatisfiesAll && (nonStreamTokens.length > 0 || trackHitsDirect)) {
+            trackMatchIds.add(t.i);
+          }
+        }
+
+        if (nonStreamTokens.length > 0 && trackMatchIds.size === 0) {
+          streamMatchesAllTokens = false;
+        }
+      }
+
+      if (!streamMatchesAllTokens) continue;
+
+      matchedStreams.push({
+        stream,
+        matchedTrackIndices: trackMatchIds,
+      });
+
+      // Collect song-grouped performances
+      for (const t of stream.tracks || []) {
+        if (tokens.length > 0 && !trackMatchIds.has(t.i)) {
+          // If query only matched stream/member (e.g. searching just "虎鯨"), include all tracks of that stream
+          const onlyStreamTokens = tokens.every((tok) => streamBlob.includes(tok));
+          if (!onlyStreamTokens) continue;
+        }
+        const sid = t.sid || `${t.t}||${t.a || ""}`;
+        let group = matchedPerformancesBySong.get(sid);
+        if (!group) {
+          const songMeta = songMap.get(t.sid);
+          group = {
+            song_id: sid,
+            title_canonical: (songMeta && songMeta.title_canonical) || t.t,
+            original_artist: (songMeta && songMeta.original_artist) || t.a || "",
+            aliases: (songMeta && songMeta.aliases) || [],
+            performances: [],
+          };
+          matchedPerformancesBySong.set(sid, group);
+        }
+        group.performances.push({ stream, track: t });
+      }
+    }
+
+    if (sortBy === "most_tracks") {
+      matchedStreams.sort(
+        (a, b) =>
+          (b.stream.track_count || 0) - (a.stream.track_count || 0) ||
+          String(b.stream.published_at || "").localeCompare(String(a.stream.published_at || ""))
+      );
+    } else {
+      matchedStreams.sort((a, b) =>
+        String(b.stream.published_at || "").localeCompare(String(a.stream.published_at || ""))
+      );
+    }
+
+    const matchedSongs = Array.from(matchedPerformancesBySong.values()).sort(
+      (a, b) =>
+        b.performances.length - a.performances.length ||
+        a.title_canonical.localeCompare(b.title_canonical, "zh-Hant")
+    );
+
+    return { matchedStreams, matchedSongs };
+  }
+
+  /**
+   * Prioritize matched tracks into the 5-track preview while preserving original order
+   * among matched tracks and filling remaining slots with leading tracks.
+   */
+  function selectPreviewTracks(tracks, matchedIndices, limit) {
+    const maxN = limit || PREVIEW_COUNT;
+    if (!tracks || tracks.length <= maxN) return tracks || [];
+    if (!matchedIndices || matchedIndices.size === 0) return tracks.slice(0, maxN);
+
+    const hits = tracks.filter((t) => matchedIndices.has(t.i));
+    const rest = tracks.filter((t) => !matchedIndices.has(t.i));
+    return [...hits, ...rest].slice(0, maxN);
+  }
+
+  /**
+   * Decide the next playback target after current track finishes (or user presses Next).
+   * Enforces #589 rules:
+   * - Within same stream: advance sequentially to next track in original setlist order.
+   * - Cross-stream: depends on playMode (site_newest, channel_newest, stop_after_stream,
+   *   random_stream, random_track).
+   * - Random modes pick member first, then stream/track, avoiding recent repeats,
+   *   and never infinite-looping on 0 or 1 candidate.
+   */
+  function pickNextTarget(params) {
+    const {
+      streams,
+      currentStream,
+      currentTrackIndex,
+      playMode,
+      recentVideoIds,
+      recentTrackKeys,
+      failedVideoIds,
+      rng,
+    } = params;
+
+    const rand = typeof rng === "function" ? rng : Math.random;
+    const failed = failedVideoIds || new Set();
+    const availableStreams = (streams || []).filter(
+      (s) => !failed.has(s.video_id) && (s.tracks || []).length > 0
+    );
+    if (availableStreams.length === 0) return { action: "stop", reason: "no_candidates" };
+
+    // Random track mode always jumps to a random playable track across streams
+    if (playMode === "random_track") {
+      return pickRandomTrack(availableStreams, recentTrackKeys || [], rand);
+    }
+
+    // 1. Check if there is a next track in the CURRENT stream (sequential continuation)
+    if (currentStream && !failed.has(currentStream.video_id)) {
+      const tracks = currentStream.tracks || [];
+      const curPos = tracks.findIndex((t) => (t.track_index || t.i) === currentTrackIndex);
+      if (curPos >= 0 && curPos + 1 < tracks.length) {
+        const nextTrack = tracks[curPos + 1];
+        return {
+          action: "play",
+          videoId: currentStream.video_id,
+          trackIndex: nextTrack.track_index || nextTrack.i,
+          startSeconds: nextTrack.start_seconds !== undefined ? nextTrack.start_seconds : nextTrack.s,
+          sameStream: true,
+        };
+      }
+    }
+
+    // 2. End of current stream -> apply cross-stream mode
+    if (playMode === "stop_after_stream") {
+      return { action: "stop", reason: "stream_completed" };
+    }
+
+    if (playMode === "random_stream") {
+      return pickRandomStream(availableStreams, currentStream ? currentStream.video_id : null, recentVideoIds || [], rand);
+    }
+
+    if (playMode === "channel_newest") {
+      const targetChannel = currentStream ? currentStream.channel_id : null;
+      const sameChannel = availableStreams.filter((s) => s.channel_id === targetChannel);
+      const idx = sameChannel.findIndex((s) => currentStream && s.video_id === currentStream.video_id);
+      if (idx >= 0 && idx + 1 < sameChannel.length) {
+        const nextStream = sameChannel[idx + 1];
+        const first = nextStream.tracks[0];
+        return {
+          action: "play",
+          videoId: nextStream.video_id,
+          trackIndex: first.i || first.track_index,
+          startSeconds: first.s !== undefined ? first.s : first.start_seconds,
+          sameStream: false,
+        };
+      }
+      return { action: "stop", reason: "channel_end" };
+    }
+
+    // Default: site_newest (newest -> oldest, stops at end)
+    const idx = availableStreams.findIndex((s) => currentStream && s.video_id === currentStream.video_id);
+    if (idx >= 0 && idx + 1 < availableStreams.length) {
+      const nextStream = availableStreams[idx + 1];
+      const first = nextStream.tracks[0];
+      return {
+        action: "play",
+        videoId: nextStream.video_id,
+        trackIndex: first.i || first.track_index,
+        startSeconds: first.s !== undefined ? first.s : first.start_seconds,
+        sameStream: false,
+      };
+    }
+    return { action: "stop", reason: "site_end" };
+  }
+
+  function pickRandomStream(availableStreams, currentVideoId, recentVideoIds, rand) {
+    if (availableStreams.length === 0) return { action: "stop", reason: "no_candidates" };
+    if (availableStreams.length === 1) {
+      const only = availableStreams[0];
+      if (only.video_id === currentVideoId) return { action: "stop", reason: "single_candidate_exhausted" };
+      const first = only.tracks[0];
+      return {
+        action: "play",
+        videoId: only.video_id,
+        trackIndex: first.i || first.track_index,
+        startSeconds: first.s !== undefined ? first.s : first.start_seconds,
+        sameStream: false,
+      };
+    }
+
+    const recentSet = new Set(recentVideoIds.slice(0, 5));
+    if (currentVideoId) recentSet.add(currentVideoId);
+
+    // Prefer non-recent candidates; fall back to any stream != currentVideoId
+    let pool = availableStreams.filter((s) => !recentSet.has(s.video_id));
+    if (pool.length === 0) {
+      pool = availableStreams.filter((s) => s.video_id !== currentVideoId);
+    }
+    if (pool.length === 0) return { action: "stop", reason: "no_candidates" };
+
+    // Member-first random selection (#589: 全站隨機優先抽成員再抽場次)
+    const byMember = new Map();
+    for (const s of pool) {
+      const key = s.channel_id || s.channel_name || "unknown";
+      if (!byMember.has(key)) byMember.set(key, []);
+      byMember.get(key).push(s);
+    }
+    const members = Array.from(byMember.keys());
+    const chosenMember = members[Math.floor(rand() * members.length) % members.length];
+    const memberStreams = byMember.get(chosenMember);
+    const chosen = memberStreams[Math.floor(rand() * memberStreams.length) % memberStreams.length];
+    const first = chosen.tracks[0];
+    return {
+      action: "play",
+      videoId: chosen.video_id,
+      trackIndex: first.i || first.track_index,
+      startSeconds: first.s !== undefined ? first.s : first.start_seconds,
+      sameStream: false,
+    };
+  }
+
+  function pickRandomTrack(availableStreams, recentTrackKeys, rand) {
+    const byMember = new Map();
+    const allCandidates = [];
+
+    for (const s of availableStreams) {
+      const memberKey = s.channel_id || s.channel_name || "unknown";
+      for (const t of s.tracks || []) {
+        const tIdx = t.i || t.track_index;
+        const tStart = t.s !== undefined ? t.s : t.start_seconds;
+        const tEnd = t.e !== undefined ? t.e : t.end_seconds;
+        const tEc = t.ec || t.end_confidence || "unknown";
+        // Prefer auto-skip eligible tracks for random pure-music mode
+        const eligible = tEnd !== null && tEnd !== undefined && (tEc === "verified" || tEc === "estimated");
+        if (!eligible) continue;
+        const item = {
+          key: `${s.video_id}:${tIdx}`,
+          videoId: s.video_id,
+          trackIndex: tIdx,
+          startSeconds: tStart,
+          memberKey,
+        };
+        allCandidates.push(item);
+      }
+    }
+
+    if (allCandidates.length === 0) return { action: "stop", reason: "no_candidates" };
+    if (allCandidates.length === 1) {
+      const only = allCandidates[0];
+      if (recentTrackKeys.length > 0 && recentTrackKeys[0] === only.key) {
+        return { action: "stop", reason: "single_candidate_exhausted" };
+      }
+      return {
+        action: "play",
+        videoId: only.videoId,
+        trackIndex: only.trackIndex,
+        startSeconds: only.startSeconds,
+        sameStream: false,
+      };
+    }
+
+    const recentSet = new Set(recentTrackKeys.slice(0, 12));
+    let pool = allCandidates.filter((c) => !recentSet.has(c.key));
+    if (pool.length === 0) {
+      pool = allCandidates.filter((c) => c.key !== recentTrackKeys[0]);
+    }
+    if (pool.length === 0) pool = allCandidates;
+
+    for (const item of pool) {
+      if (!byMember.has(item.memberKey)) byMember.set(item.memberKey, []);
+      byMember.get(item.memberKey).push(item);
+    }
+    const members = Array.from(byMember.keys());
+    const chosenMember = members[Math.floor(rand() * members.length) % members.length];
+    const memberTracks = byMember.get(chosenMember);
+    const chosen = memberTracks[Math.floor(rand() * memberTracks.length) % memberTracks.length];
+    return {
+      action: "play",
+      videoId: chosen.videoId,
+      trackIndex: chosen.trackIndex,
+      startSeconds: chosen.startSeconds,
+      sameStream: false,
+    };
+  }
+
+  const CORE_API = {
+    normalizeText,
+    tokenizeQuery,
+    formatTime,
+    formatDate,
+    parseMusicRoute,
+    buildTrackUrl,
+    buildMemberSearchIndex,
+    buildSongMap,
+    searchStreamsAndTracks,
+    selectPreviewTracks,
+    pickNextTarget,
+    pickRandomStream,
+    pickRandomTrack,
+  };
+
+  if (typeof module !== "undefined" && module.exports) {
+    module.exports = CORE_API;
+    return;
+  }
+  root.__HOLODOCCHI_MUSIC_CORE__ = CORE_API;
+
+  /* ---------------- Browser Application ---------------- */
+
+  const $ = (id) => document.getElementById(id);
+
+  const state = {
+    manifest: null,
+    streams: [],
+    songs: [],
+    songMap: new Map(),
+    members: [],
+    memberIndex: { byChannel: new Map(), byName: new Map() },
+    detailCache: new Map(),
+
+    // Browse state
+    query: "",
+    viewTab: "streams", // "streams" | "songs"
+    typeFilter: "all", // "all" | "karaoke" | "3d_live"
+    memberFilter: "",
+    sortBy: "latest",
+    expandedStreams: new Set(),
+
+    // Player state
+    activeView: "browse", // "browse" | "player"
+    currentStream: null, // full stream detail
+    currentTrackIndex: null,
+    playMode: "site_newest",
+    mobilePanel: "setlist",
+    setlistUserScrolled: false,
+    talkClipOnly: false,
+
+    // Runtime playback state
+    ytApiReady: false,
+    ytPlayer: null,
+    ytLoadedVideoId: null,
+    isPlaying: false,
+    pollTimer: null,
+    autoSkipLockUntil: 0,
+    consecutiveErrors: 0,
+    failedVideoIds: new Set(),
+    recentVideoIds: [],
+    recentTrackKeys: [],
+    recentHistory: [],
+  };
+
+  /* ---- LocalStorage helpers ---- */
+
+  function loadLocalPrefs() {
+    try {
+      const savedMode = localStorage.getItem(STORAGE_KEY_MODE);
+      if (savedMode && VALID_PLAY_MODES.has(savedMode)) {
+        state.playMode = savedMode;
+      }
+      const rawRecent = localStorage.getItem(STORAGE_KEY_RECENT);
+      if (rawRecent) {
+        const parsed = JSON.parse(rawRecent);
+        if (Array.isArray(parsed)) state.recentHistory = parsed.slice(0, RECENT_LIMIT);
+      }
+    } catch {
+      // Ignore storage failures in restricted browsing modes
+    }
+  }
+
+  function savePlayMode(mode) {
+    if (!VALID_PLAY_MODES.has(mode)) return;
+    state.playMode = mode;
+    try {
+      localStorage.setItem(STORAGE_KEY_MODE, mode);
+    } catch {}
+  }
+
+  function recordRecentPlay(stream, track) {
+    if (!stream || !track) return;
+    const entry = {
+      video_id: stream.video_id,
+      channel_name: stream.channel_name,
+      stream_title: stream.title,
+      track_index: track.track_index,
+      start_seconds: track.start_seconds,
+      title_canonical: track.title_canonical,
+      original_artist: track.original_artist || "",
+      played_at: Date.now(),
+    };
+    state.recentHistory = [
+      entry,
+      ...state.recentHistory.filter(
+        (r) => !(r.video_id === entry.video_id && r.track_index === entry.track_index)
+      ),
+    ].slice(0, RECENT_LIMIT);
+    state.recentVideoIds = [
+      stream.video_id,
+      ...state.recentVideoIds.filter((v) => v !== stream.video_id),
+    ].slice(0, 20);
+    const tKey = `${stream.video_id}:${track.track_index}`;
+    state.recentTrackKeys = [tKey, ...state.recentTrackKeys.filter((k) => k !== tKey)].slice(0, 30);
+
+    try {
+      localStorage.setItem(STORAGE_KEY_RECENT, JSON.stringify(state.recentHistory));
+    } catch {}
+    renderRecentHistory();
+  }
+
+  function clearRecentHistory() {
+    state.recentHistory = [];
+    try {
+      localStorage.removeItem(STORAGE_KEY_RECENT);
+    } catch {}
+    renderRecentHistory();
+    showToast("已清除本機近期聆聽紀錄");
+  }
+
+  /* ---- Toast ---- */
+
+  let toastTimer = null;
+  function showToast(msg) {
+    const el = $("mzToast");
+    if (!el) return;
+    el.textContent = msg;
+    el.hidden = false;
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => {
+      el.hidden = true;
+    }, 2600);
+  }
+
+  async function copyText(text, successMsg) {
+    try {
+      await navigator.clipboard.writeText(text);
+      showToast(successMsg);
+    } catch {
+      const ta = document.createElement("textarea");
+      ta.value = text;
+      ta.style.position = "fixed";
+      ta.style.opacity = "0";
+      document.body.appendChild(ta);
+      ta.select();
+      document.execCommand("copy");
+      ta.remove();
+      showToast(successMsg);
+    }
+  }
+
+  /* ---- Data Loading ---- */
+
+  async function fetchJson(path) {
+    const res = await fetch(path, { cache: "no-store" });
+    if (!res.ok) throw new Error(`HTTP ${res.status} for ${path}`);
+    return res.json();
+  }
+
+  async function loadIndexes() {
+    const [manifest, streamsIdx, songsIdx, membersIdx] = await Promise.all([
+      fetchJson(`${MUSIC_BASE}/manifest.json`),
+      fetchJson(`${MUSIC_BASE}/index/streams.json`),
+      fetchJson(`${MUSIC_BASE}/index/songs.json`),
+      fetchJson(`${MUSIC_BASE}/index/members.json`),
+    ]);
+    state.manifest = manifest;
+    state.streams = streamsIdx.streams || [];
+    state.songs = songsIdx.songs || [];
+    state.songMap = buildSongMap(state.songs);
+    state.members = membersIdx.members || [];
+    state.memberIndex = buildMemberSearchIndex(state.members);
+
+    const st = manifest.stats || {};
+    $("mzDatasetStats").textContent = `${st.stream_count || state.streams.length} 場 · ${
+      st.track_count || 0
+    } 首曲目 · ${st.song_count || state.songs.length} 首歌`;
+
+    renderMemberChips();
+    renderRecentHistory();
+    renderBrowseResults();
+  }
+
+  async function loadStreamDetail(videoId) {
+    if (state.detailCache.has(videoId)) return state.detailCache.get(videoId);
+    const detail = await fetchJson(`${MUSIC_BASE}/streams/${encodeURIComponent(videoId)}.json`);
+    state.detailCache.set(videoId, detail);
+    return detail;
+  }
+
+  /* ---- Browse Rendering ---- */
+
+  function renderMemberChips() {
+    const host = $("mzMemberChips");
+    if (!host) return;
+    host.innerHTML = "";
+    const label = document.createElement("span");
+    label.style.fontSize = "12px";
+    label.style.color = "var(--muted)";
+    label.style.fontWeight = "700";
+    label.textContent = "成員：";
+    host.appendChild(label);
+
+    const allBtn = document.createElement("button");
+    allBtn.type = "button";
+    allBtn.className = "mz-member-chip" + (!state.memberFilter ? " active" : "");
+    allBtn.textContent = "全部成員";
+    allBtn.onclick = () => {
+      state.memberFilter = "";
+      renderMemberChips();
+      renderBrowseResults();
+    };
+    host.appendChild(allBtn);
+
+    for (const m of state.members) {
+      const btn = document.createElement("button");
+      btn.type = "button";
+      const val = normalizeText(m.canonical_name || m.display_name);
+      btn.className = "mz-member-chip" + (state.memberFilter === val ? " active" : "");
+      btn.textContent = m.canonical_name || m.display_name;
+      btn.onclick = () => {
+        state.memberFilter = state.memberFilter === val ? "" : val;
+        renderMemberChips();
+        renderBrowseResults();
+      };
+      host.appendChild(btn);
+    }
+  }
+
+  function renderRecentHistory() {
+    const sec = $("mzRecentSection");
+    const list = $("mzRecentList");
+    if (!sec || !list) return;
+    if (!state.recentHistory.length) {
+      sec.hidden = true;
+      return;
+    }
+    sec.hidden = false;
+    list.innerHTML = "";
+    for (const item of state.recentHistory) {
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "mz-recent-item";
+      btn.onclick = () => openPlayerRoute(item.video_id, item.start_seconds, true);
+
+      const img = document.createElement("img");
+      img.src = `https://i.ytimg.com/vi/${item.video_id}/mqdefault.jpg`;
+      img.alt = "";
+      img.loading = "lazy";
+
+      const copy = document.createElement("div");
+      copy.className = "mz-recent-copy";
+      const song = document.createElement("span");
+      song.className = "mz-recent-song";
+      song.textContent = item.title_canonical;
+      const meta = document.createElement("span");
+      meta.className = "mz-recent-meta";
+      meta.textContent = `${item.channel_name} · ${formatTime(item.start_seconds)}`;
+      copy.append(song, meta);
+
+      btn.append(img, copy);
+      list.appendChild(btn);
+    }
+  }
+
+  function renderBrowseResults() {
+    const { matchedStreams, matchedSongs } = searchStreamsAndTracks(
+      state.streams,
+      state.songMap,
+      state.memberIndex,
+      {
+        query: state.query,
+        typeFilter: state.typeFilter,
+        memberFilter: state.memberFilter,
+        sortBy: state.sortBy,
+      }
+    );
+
+    $("mzTabStreamsCount").textContent = String(matchedStreams.length);
+    $("mzTabSongsCount").textContent = String(matchedSongs.length);
+
+    const summaryEl = $("mzSearchSummary");
+    const parts = [];
+    if (state.query.trim()) parts.push(`關鍵字「${state.query.trim()}」`);
+    if (state.typeFilter !== "all") parts.push(state.typeFilter === "3d_live" ? "3D Live" : "歌回");
+    if (state.memberFilter) parts.push(`成員篩選中`);
+    summaryEl.textContent = parts.length
+      ? `${parts.join(" · ")}：找到 ${matchedStreams.length} 場、${matchedSongs.length} 首歌曲`
+      : `共收錄 ${matchedStreams.length} 場可公開嵌入音樂直播，${matchedSongs.length} 首不重複歌曲`;
+
+    const isEmpty =
+      state.viewTab === "streams" ? matchedStreams.length === 0 : matchedSongs.length === 0;
+    $("mzEmptyState").hidden = !isEmpty;
+    $("mzStreamsPanel").hidden = state.viewTab !== "streams" || isEmpty;
+    $("mzSongsPanel").hidden = state.viewTab !== "songs" || isEmpty;
+
+    renderStreamCards(matchedStreams);
+    renderSongCards(matchedSongs);
+  }
+
+  function renderStreamCards(matchedStreams) {
+    const container = $("mzStreamList");
+    container.innerHTML = "";
+
+    for (const { stream, matchedTrackIndices } of matchedStreams) {
+      const card = document.createElement("article");
+      card.className = "mz-stream-card";
+
+      // Left column: thumbnail & metadata
+      const thumbCol = document.createElement("div");
+      thumbCol.className = "mz-thumb-col";
+
+      const firstTargetTrack =
+        matchedTrackIndices.size > 0
+          ? stream.tracks.find((t) => matchedTrackIndices.has(t.i)) || stream.tracks[0]
+          : stream.tracks[0];
+      const firstStart = firstTargetTrack ? firstTargetTrack.s : 0;
+
+      const thumbBtn = document.createElement("button");
+      thumbBtn.type = "button";
+      thumbBtn.className = "mz-thumb-btn";
+      thumbBtn.onclick = () => openPlayerRoute(stream.video_id, firstStart, true);
+
+      const img = document.createElement("img");
+      img.src = `https://i.ytimg.com/vi/${stream.video_id}/mqdefault.jpg`;
+      img.alt = stream.title;
+      img.loading = "lazy";
+      thumbBtn.appendChild(img);
+
+      if (stream.duration_seconds) {
+        const dur = document.createElement("span");
+        dur.className = "mz-thumb-duration";
+        dur.textContent = formatTime(stream.duration_seconds);
+        thumbBtn.appendChild(dur);
+      }
+
+      const playBadge = document.createElement("span");
+      playBadge.className = "mz-thumb-play";
+      playBadge.textContent = "▶ 純聽歌開播";
+      thumbBtn.appendChild(playBadge);
+
+      const metaBar = document.createElement("div");
+      metaBar.className = "mz-stream-meta-bar";
+
+      const chPill = document.createElement("span");
+      chPill.className = "mz-channel-pill";
+      chPill.textContent = stream.channel_name;
+      metaBar.appendChild(chPill);
+
+      const typeBadge = document.createElement("span");
+      typeBadge.className = "mz-badge" + (stream.type_bucket === "3d_live" ? " mz-badge-3d" : "");
+      typeBadge.textContent = stream.type_bucket === "3d_live" ? "3D Live" : "歌回";
+      metaBar.appendChild(typeBadge);
+
+      const dateSpan = document.createElement("span");
+      dateSpan.textContent = formatDate(stream.published_at);
+      metaBar.appendChild(dateSpan);
+
+      const cntSpan = document.createElement("span");
+      cntSpan.textContent = `${stream.track_count} 首`;
+      metaBar.appendChild(cntSpan);
+
+      thumbCol.append(thumbBtn, metaBar);
+
+      // Right column: title + track preview + expand
+      const body = document.createElement("div");
+      body.className = "mz-stream-body";
+
+      const head = document.createElement("div");
+      head.className = "mz-stream-head";
+      const titleBtn = document.createElement("button");
+      titleBtn.type = "button";
+      titleBtn.className = "mz-stream-title-btn";
+      titleBtn.textContent = stream.title;
+      titleBtn.onclick = () => openPlayerRoute(stream.video_id, firstStart, true);
+      head.appendChild(titleBtn);
+      body.appendChild(head);
+
+      const isExpanded = state.expandedStreams.has(stream.video_id);
+      const visibleTracks = isExpanded
+        ? stream.tracks
+        : selectPreviewTracks(stream.tracks, matchedTrackIndices, PREVIEW_COUNT);
+
+      const preview = document.createElement("div");
+      preview.className = "mz-track-preview";
+
+      for (const t of visibleTracks) {
+        const row = document.createElement("button");
+        row.type = "button";
+        row.className = "mz-track-row" + (matchedTrackIndices.has(t.i) ? " is-match" : "");
+        row.onclick = () => openPlayerRoute(stream.video_id, t.s, true);
+
+        const ts = document.createElement("span");
+        ts.className = "mz-track-ts";
+        ts.textContent = formatTime(t.s);
+
+        const info = document.createElement("span");
+        info.className = "mz-track-info";
+        const nameEl = document.createElement("span");
+        nameEl.className = "mz-track-name";
+        nameEl.textContent = `${t.i}. ${t.t}`;
+        info.appendChild(nameEl);
+        if (t.a) {
+          const artEl = document.createElement("span");
+          artEl.className = "mz-track-artist";
+          artEl.textContent = `/ ${t.a}`;
+          info.appendChild(artEl);
+        }
+
+        const singersEl = document.createElement("span");
+        singersEl.className = "mz-track-singers";
+        if (t.sg && t.sg.length > 0 && (t.sg.length > 1 || t.sg[0] !== stream.channel_name)) {
+          singersEl.textContent = t.sg.join(" · ");
+        } else if (t.vn) {
+          singersEl.textContent = t.vn;
+        }
+
+        row.append(ts, info, singersEl);
+        preview.appendChild(row);
+      }
+      body.appendChild(preview);
+
+      if (stream.tracks.length > PREVIEW_COUNT) {
+        const expBtn = document.createElement("button");
+        expBtn.type = "button";
+        expBtn.className = "mz-expand-btn";
+        expBtn.textContent = isExpanded
+          ? "收合歌單"
+          : `展開完整歌單（共 ${stream.tracks.length} 首）`;
+        expBtn.onclick = () => {
+          if (state.expandedStreams.has(stream.video_id)) {
+            state.expandedStreams.delete(stream.video_id);
+          } else {
+            state.expandedStreams.add(stream.video_id);
+          }
+          renderBrowseResults();
+        };
+        body.appendChild(expBtn);
+      }
+
+      card.append(thumbCol, body);
+      container.appendChild(card);
+    }
+  }
+
+  function renderSongCards(matchedSongs) {
+    const container = $("mzSongList");
+    container.innerHTML = "";
+
+    for (const song of matchedSongs) {
+      const card = document.createElement("article");
+      card.className = "mz-song-card";
+
+      const head = document.createElement("div");
+      head.className = "mz-song-card-head";
+      const left = document.createElement("div");
+      const title = document.createElement("h3");
+      title.className = "mz-song-card-title";
+      title.textContent = song.title_canonical;
+      if (song.original_artist) {
+        const art = document.createElement("span");
+        art.className = "mz-song-card-artist";
+        art.textContent = `/ ${song.original_artist}`;
+        title.appendChild(art);
+      }
+      left.appendChild(title);
+
+      const countBadge = document.createElement("span");
+      countBadge.className = "mz-badge mz-badge-soft";
+      countBadge.textContent = `${song.performances.length} 個演唱版本`;
+      head.append(left, countBadge);
+      card.appendChild(head);
+
+      const perfList = document.createElement("div");
+      perfList.className = "mz-perf-list";
+      for (const { stream, track } of song.performances) {
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = "mz-perf-btn";
+        btn.onclick = () => openPlayerRoute(stream.video_id, track.s, true);
+
+        const who = document.createElement("span");
+        who.className = "mz-channel-pill";
+        who.textContent =
+          track.sg && track.sg.length > 0 ? track.sg.join(" · ") : stream.channel_name;
+
+        const streamInfo = document.createElement("span");
+        streamInfo.className = "mz-perf-stream";
+        streamInfo.textContent = `${formatDate(stream.published_at)} · ${stream.title}`;
+
+        const ts = document.createElement("span");
+        ts.className = "mz-track-ts";
+        ts.textContent = `▶ ${formatTime(track.s)}`;
+
+        btn.append(who, streamInfo, ts);
+        perfList.appendChild(btn);
+      }
+      card.appendChild(perfList);
+      container.appendChild(card);
+    }
+  }
+
+  /* ---- Player View & YouTube IFrame API ---- */
+
+  function ensureYouTubeApi() {
+    if (window.YT && window.YT.Player) {
+      state.ytApiReady = true;
+      return Promise.resolve();
+    }
+    return new Promise((resolve) => {
+      const prev = window.onYouTubeIframeAPIReady;
+      window.onYouTubeIframeAPIReady = () => {
+        state.ytApiReady = true;
+        if (typeof prev === "function") prev();
+        resolve();
+      };
+      if (!document.querySelector('script[src="https://www.youtube.com/iframe_api"]')) {
+        const tag = document.createElement("script");
+        tag.src = "https://www.youtube.com/iframe_api";
+        document.head.appendChild(tag);
+      }
+    });
+  }
+
+  function showView(view) {
+    state.activeView = view;
+    $("mzBrowseView").hidden = view !== "browse";
+    $("mzPlayerView").hidden = view !== "player";
+    $("mzBackToBrowse").hidden = view !== "player";
+    if (view === "browse") {
+      stopPlaybackPolling();
+      if (state.ytPlayer && typeof state.ytPlayer.pauseVideo === "function") {
+        try {
+          state.ytPlayer.pauseVideo();
+        } catch {}
+      }
+      document.title = "音樂專區 · HoloDocchi";
+    }
+  }
+
+  function openBrowseRoute(push) {
+    showView("browse");
+    if (push) {
+      history.pushState({ view: "browse" }, "", "/m");
+    }
+  }
+
+  async function openPlayerRoute(videoId, startSeconds, pushHistory) {
+    showView("player");
+    $("mzAutoplayGate").hidden = true;
+    state.setlistUserScrolled = false;
+    $("mzFollowCurrentBtn").hidden = true;
+
+    let detail;
+    try {
+      detail = await loadStreamDetail(videoId);
+    } catch (err) {
+      showToast("找不到此場歌單資料，已返回列表");
+      openBrowseRoute(false);
+      return;
+    }
+
+    state.currentStream = detail;
+    const tracks = detail.tracks || [];
+    let targetTrack = tracks[0] || null;
+    if (startSeconds !== null && startSeconds !== undefined && tracks.length > 0) {
+      // Find exact start match, or track containing startSeconds, or closest start
+      targetTrack =
+        tracks.find((t) => t.start_seconds === startSeconds) ||
+        tracks.find(
+          (t) =>
+            t.start_seconds <= startSeconds &&
+            (t.end_seconds === null || startSeconds < t.end_seconds)
+        ) ||
+        tracks.reduce((best, t) =>
+          Math.abs(t.start_seconds - startSeconds) < Math.abs(best.start_seconds - startSeconds)
+            ? t
+            : best
+        );
+    }
+
+    const chosenStart = targetTrack ? targetTrack.start_seconds : startSeconds || 0;
+    const chosenIdx = targetTrack ? targetTrack.track_index : null;
+    state.currentTrackIndex = chosenIdx;
+
+    const targetUrl = buildTrackUrl(videoId, chosenStart);
+    if (pushHistory) {
+      history.pushState({ view: "player", videoId, startSeconds: chosenStart }, "", targetUrl);
+    } else {
+      history.replaceState({ view: "player", videoId, startSeconds: chosenStart }, "", targetUrl);
+    }
+
+    renderStreamDetail(detail);
+    updateNowPlayingUI(detail, targetTrack);
+    if (targetTrack) recordRecentPlay(detail, targetTrack);
+
+    await playVideoAt(videoId, chosenStart);
+  }
+
+  function getCurrentTrack() {
+    if (!state.currentStream) return null;
+    return (
+      (state.currentStream.tracks || []).find((t) => t.track_index === state.currentTrackIndex) ||
+      null
+    );
+  }
+
+  async function playVideoAt(videoId, startSeconds) {
+    await ensureYouTubeApi();
+    state.autoSkipLockUntil = Date.now() + 1800;
+
+    if (!state.ytPlayer) {
+      state.ytLoadedVideoId = videoId;
+      state.ytPlayer = new window.YT.Player("mzYtPlayerHost", {
+        videoId,
+        playerVars: {
+          autoplay: 1,
+          playsinline: 1,
+          rel: 0,
+          modestbranding: 1,
+          start: Math.max(0, Math.floor(startSeconds || 0)),
+        },
+        events: {
+          onReady: (e) => {
+            try {
+              e.target.playVideo();
+            } catch {}
+            startPlaybackPolling();
+          },
+          onStateChange: onYtStateChange,
+          onError: onYtError,
+        },
+      });
+      return;
+    }
+
+    if (state.ytLoadedVideoId === videoId) {
+      try {
+        state.ytPlayer.seekTo(Math.max(0, Math.floor(startSeconds || 0)), true);
+        state.ytPlayer.playVideo();
+      } catch {}
+    } else {
+      state.ytLoadedVideoId = videoId;
+      try {
+        state.ytPlayer.loadVideoById({
+          videoId,
+          startSeconds: Math.max(0, Math.floor(startSeconds || 0)),
+        });
+      } catch {}
+    }
+    startPlaybackPolling();
+  }
+
+  function onYtStateChange(ev) {
+    const YTState = window.YT && window.YT.PlayerState;
+    if (!YTState) return;
+    if (ev.data === YTState.PLAYING) {
+      state.isPlaying = true;
+      state.consecutiveErrors = 0;
+      $("mzAutoplayGate").hidden = true;
+      $("mzPlayPauseBtn").textContent = "⏸";
+      startPlaybackPolling();
+    } else if (ev.data === YTState.PAUSED) {
+      state.isPlaying = false;
+      $("mzPlayPauseBtn").textContent = "▶";
+    } else if (ev.data === YTState.CUED) {
+      // Browser may have blocked autoplay after cross-stream transition
+      state.isPlaying = false;
+      $("mzPlayPauseBtn").textContent = "▶";
+      $("mzAutoplayGate").hidden = false;
+    } else if (ev.data === YTState.ENDED) {
+      state.isPlaying = false;
+      $("mzPlayPauseBtn").textContent = "▶";
+      advanceToNext("video_ended");
+    }
+  }
+
+  function onYtError(ev) {
+    if (!state.currentStream) return;
+    const failedVid = state.currentStream.video_id;
+    state.failedVideoIds.add(failedVid);
+    state.consecutiveErrors += 1;
+
+    if (state.consecutiveErrors >= MAX_CONSECUTIVE_ERRORS) {
+      showToast(`播放器連續發生錯誤（代碼 ${ev.data}），已暫停自動略過`);
+      return;
+    }
+    showToast(`此影片暫時無法嵌入播放（代碼 ${ev.data}），自動跳往下一場…`);
+    advanceToNext("player_error");
+  }
+
+  function startPlaybackPolling() {
+    stopPlaybackPolling();
+    state.pollTimer = setInterval(pollPlaybackProgress, AUTO_SKIP_POLL_MS);
+  }
+
+  function stopPlaybackPolling() {
+    if (state.pollTimer) {
+      clearInterval(state.pollTimer);
+      state.pollTimer = null;
+    }
+  }
+
+  function pollPlaybackProgress() {
+    if (state.activeView !== "player" || !state.ytPlayer || !state.currentStream) return;
+    if (typeof state.ytPlayer.getCurrentTime !== "function") return;
+
+    const now = state.ytPlayer.getCurrentTime();
+    if (!Number.isFinite(now)) return;
+
+    const track = getCurrentTrack();
+    if (track) {
+      const endLabel = track.end_seconds !== null ? formatTime(track.end_seconds) : "--:--";
+      $("mzNpTime").textContent = `${formatTime(now)} / ${endLabel}`;
+    }
+
+    if (Date.now() < state.autoSkipLockUntil) return;
+    if (!state.isPlaying) return;
+
+    // Pure-music auto-skip: only switch automatically when track has confirmed end_seconds
+    if (track && track.auto_skip_eligible && track.end_seconds !== null) {
+      if (now >= track.end_seconds - AUTO_SKIP_END_EPSILON) {
+        advanceToNext("track_end_autoskip");
+        return;
+      }
+    }
+
+    // If user manually scrubbed inside the same video to another track, sync active highlight
+    const tracks = state.currentStream.tracks || [];
+    const matching = tracks.find(
+      (t) =>
+        now >= t.start_seconds &&
+        (t.end_seconds !== null ? now < t.end_seconds - AUTO_SKIP_END_EPSILON : false)
+    );
+    if (matching && matching.track_index !== state.currentTrackIndex) {
+      state.currentTrackIndex = matching.track_index;
+      history.replaceState(
+        { view: "player", videoId: state.currentStream.video_id, startSeconds: matching.start_seconds },
+        "",
+        buildTrackUrl(state.currentStream.video_id, matching.start_seconds)
+      );
+      updateNowPlayingUI(state.currentStream, matching);
+      recordRecentPlay(state.currentStream, matching);
+    }
+  }
+
+  async function selectTrackInCurrentStream(track) {
+    if (!state.currentStream || !track) return;
+    state.currentTrackIndex = track.track_index;
+    history.replaceState(
+      { view: "player", videoId: state.currentStream.video_id, startSeconds: track.start_seconds },
+      "",
+      buildTrackUrl(state.currentStream.video_id, track.start_seconds)
+    );
+    updateNowPlayingUI(state.currentStream, track);
+    recordRecentPlay(state.currentStream, track);
+    await playVideoAt(state.currentStream.video_id, track.start_seconds);
+  }
+
+  async function advanceToNext(reason) {
+    state.autoSkipLockUntil = Date.now() + 1800;
+    const next = pickNextTarget({
+      streams: state.streams,
+      currentStream: state.currentStream,
+      currentTrackIndex: state.currentTrackIndex,
+      playMode: state.playMode,
+      recentVideoIds: state.recentVideoIds,
+      recentTrackKeys: state.recentTrackKeys,
+      failedVideoIds: state.failedVideoIds,
+    });
+
+    if (next.action === "stop") {
+      if (state.ytPlayer && typeof state.ytPlayer.pauseVideo === "function") {
+        try {
+          state.ytPlayer.pauseVideo();
+        } catch {}
+      }
+      const msgMap = {
+        stream_completed: "本場歌單已播完（播完停止模式）",
+        channel_end: "已播完此頻道最後一場歌回",
+        site_end: "已播完目前收錄的最後一場歌回",
+        single_candidate_exhausted: "目前只有一首／一場候選，已停止連播",
+        no_candidates: "沒有可連播的下一首候選",
+      };
+      showToast(msgMap[next.reason] || "連播已結束");
+      return;
+    }
+
+    if (next.sameStream && state.currentStream && next.videoId === state.currentStream.video_id) {
+      const t = (state.currentStream.tracks || []).find((x) => x.track_index === next.trackIndex);
+      if (t) {
+        await selectTrackInCurrentStream(t);
+        if (reason === "track_end_autoskip") {
+          showToast(`自動跳過雜談 → ${t.title_canonical}`);
+        }
+      }
+      return;
+    }
+
+    // Cross-stream transition (replaceState so history doesn't pile up on auto-advance)
+    await openPlayerRoute(next.videoId, next.startSeconds, false);
+  }
+
+  async function goToPreviousTrack() {
+    if (!state.currentStream) return;
+    const tracks = state.currentStream.tracks || [];
+    const idx = tracks.findIndex((t) => t.track_index === state.currentTrackIndex);
+    if (idx > 0) {
+      await selectTrackInCurrentStream(tracks[idx - 1]);
+    } else if (tracks[0]) {
+      await selectTrackInCurrentStream(tracks[0]);
+    }
+  }
+
+  /* ---- Player UI Rendering ---- */
+
+  function renderStreamDetail(detail) {
+    $("mzDetailTypeBadge").textContent = detail.type_bucket === "3d_live" ? "3D Live" : "歌回";
+    $("mzDetailTypeBadge").className =
+      "mz-badge" + (detail.type_bucket === "3d_live" ? " mz-badge-3d" : "");
+    $("mzDetailDate").textContent = formatDate(detail.published_at);
+    const sourceLabels = {
+      description: "說明欄歌單",
+      comment: "留言歌單",
+      gemini_reconstructed: "AI 重建歌單",
+      none: "無歌單",
+    };
+    $("mzDetailSource").textContent = sourceLabels[detail.setlist_source] || detail.setlist_source;
+    $("mzDetailChannel").textContent = detail.channel_name;
+    $("mzDetailTitle").textContent = detail.title;
+    $("mzDetailSummary").textContent = detail.stream_summary_zh_tw || "（本場尚無摘要）";
+
+    $("mzSetlistMeta").textContent = `共 ${detail.track_count} 首（${detail.playable_track_count} 首支援自動跳雜談）`;
+
+    renderSetlistItems(detail);
+    renderTalkChapters(detail);
+    renderClips(detail);
+  }
+
+  function renderSetlistItems(detail) {
+    const scroll = $("mzSetlistScroll");
+    scroll.innerHTML = "";
+    for (const t of detail.tracks || []) {
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "mz-setlist-item" + (t.track_index === state.currentTrackIndex ? " is-active" : "");
+      btn.dataset.trackIndex = String(t.track_index);
+      btn.onclick = () => selectTrackInCurrentStream(t);
+
+      const num = document.createElement("span");
+      num.className = "mz-setlist-num";
+      num.textContent = String(t.track_index);
+
+      const mid = document.createElement("div");
+      const title = document.createElement("div");
+      title.className = "mz-setlist-title";
+      title.textContent = t.title_canonical;
+      mid.appendChild(title);
+
+      const subParts = [];
+      if (t.original_artist) subParts.push(t.original_artist);
+      if (t.singers && t.singers.length > 0 && (t.singers.length > 1 || t.singers[0] !== detail.channel_name)) {
+        subParts.push(`演唱：${t.singers.join("、")}`);
+      }
+      if (t.version_note) subParts.push(t.version_note);
+      if (subParts.length) {
+        const sub = document.createElement("div");
+        sub.className = "mz-setlist-sub";
+        sub.textContent = subParts.join(" · ");
+        mid.appendChild(sub);
+      }
+      if (!t.auto_skip_eligible) {
+        const warn = document.createElement("span");
+        warn.className = "mz-setlist-warn";
+        warn.textContent = "曲尾未確認（不自動跳轉）";
+        mid.appendChild(warn);
+      }
+
+      const ts = document.createElement("div");
+      ts.className = "mz-setlist-ts";
+      ts.textContent = formatTime(t.start_seconds);
+
+      btn.append(num, mid, ts);
+      scroll.appendChild(btn);
+    }
+  }
+
+  function renderTalkChapters(detail) {
+    const list = $("mzTalkList");
+    list.innerHTML = "";
+    const talks = detail.talk_chapters || [];
+    const hasTalkClips = talks.some((c) => (c.clips || []).length > 0);
+    $("mzTalkClipFilterWrap").hidden = !hasTalkClips;
+
+    const filtered = state.talkClipOnly ? talks.filter((c) => (c.clips || []).length > 0) : talks;
+    if (!filtered.length) {
+      const p = document.createElement("p");
+      p.className = "mz-card-hint";
+      p.textContent = state.talkClipOnly ? "沒有含剪片的雜談章節。" : "本場無雜談章節紀錄。";
+      list.appendChild(p);
+      return;
+    }
+
+    for (const ch of filtered) {
+      const det = document.createElement("details");
+      det.className = "mz-talk-item";
+
+      const sum = document.createElement("summary");
+      sum.className = "mz-talk-summary-row";
+
+      const left = document.createElement("span");
+      left.className = "mz-talk-left";
+      left.textContent = `▸ ${ch.title_zh_tw || "雜談片段"}`;
+
+      const ytLink = document.createElement("a");
+      ytLink.className = "mz-talk-yt-link";
+      ytLink.href = `https://www.youtube.com/watch?v=${encodeURIComponent(detail.video_id)}&t=${ch.start_seconds}s`;
+      ytLink.target = "_blank";
+      ytLink.rel = "noopener noreferrer";
+      ytLink.textContent = `${formatTime(ch.start_seconds)} ↗`;
+      ytLink.onclick = (e) => e.stopPropagation();
+
+      sum.append(left, ytLink);
+
+      const body = document.createElement("div");
+      body.className = "mz-talk-body";
+      body.textContent = ch.summary_zh_tw || "（無摘要）";
+
+      det.append(sum, body);
+      list.appendChild(det);
+    }
+  }
+
+  function renderClips(detail) {
+    const list = $("mzClipList");
+    list.innerHTML = "";
+    const allClips = [
+      ...(detail.clips || []).map((c) => ({ ...c, _context: "整場剪片" })),
+      ...(detail.tracks || []).flatMap((t) =>
+        (t.clips || []).map((c) => ({ ...c, _context: `曲目 #${t.track_index} ${t.title_canonical}` }))
+      ),
+      ...(detail.talk_chapters || []).flatMap((ch) =>
+        (ch.clips || []).map((c) => ({ ...c, _context: `雜談：${ch.title_zh_tw}` }))
+      ),
+    ];
+
+    if (!allClips.length) {
+      const p = document.createElement("p");
+      p.className = "mz-card-hint";
+      p.textContent = "目前尚無關聯剪片（支援日後增量關聯）。";
+      list.appendChild(p);
+      return;
+    }
+
+    for (const clip of allClips) {
+      const a = document.createElement("a");
+      a.className = "mz-clip-item";
+      a.href = `https://www.youtube.com/watch?v=${encodeURIComponent(clip.clip_video_id)}`;
+      a.target = "_blank";
+      a.rel = "noopener noreferrer";
+      a.innerHTML = `<span><strong>${clip.title || clip.clip_video_id}</strong><br><small style="color:var(--muted)">${clip._context}</small></span><span class="mz-talk-yt-link">開 YouTube ↗</span>`;
+      list.appendChild(a);
+    }
+  }
+
+  function updateNowPlayingUI(detail, track) {
+    if (!track) {
+      $("mzNpIndex").textContent = "-";
+      $("mzNpSongTitle").textContent = detail.title;
+      $("mzNpSubline").textContent = detail.channel_name;
+      $("mzOpenYtLink").href = `https://www.youtube.com/watch?v=${encodeURIComponent(detail.video_id)}`;
+      return;
+    }
+
+    $("mzNpIndex").textContent = `#${track.track_index} / ${detail.track_count}`;
+    $("mzNpSongTitle").textContent = track.title_canonical;
+
+    const subParts = [];
+    if (track.original_artist) subParts.push(`原唱：${track.original_artist}`);
+    if (track.singers && track.singers.length > 0) {
+      subParts.push(`演唱：${track.singers.join("、")}`);
+    } else {
+      subParts.push(detail.channel_name);
+    }
+    if (track.version_note) subParts.push(track.version_note);
+    $("mzNpSubline").textContent = subParts.join(" · ");
+
+    const badge = $("mzNpAutoSkipBadge");
+    if (track.auto_skip_eligible) {
+      badge.textContent = "純聽歌跳雜談中";
+      badge.className = "mz-badge mz-badge-soft";
+    } else {
+      badge.textContent = "曲尾未確認（手動切換）";
+      badge.className = "mz-badge mz-badge-warn";
+    }
+
+    const endLabel = track.end_seconds !== null ? formatTime(track.end_seconds) : "--:--";
+    $("mzNpTime").textContent = `${formatTime(track.start_seconds)} / ${endLabel}`;
+    $("mzOpenYtLink").href = `https://www.youtube.com/watch?v=${encodeURIComponent(detail.video_id)}&t=${track.start_seconds}s`;
+    document.title = `${track.title_canonical} · ${detail.channel_name} · HoloDocchi 音樂專區`;
+
+    // Update setlist active highlight & auto-follow if user hasn't manually scrolled away
+    const scroll = $("mzSetlistScroll");
+    let activeEl = null;
+    for (const item of scroll.querySelectorAll(".mz-setlist-item")) {
+      const isAct = Number(item.dataset.trackIndex) === track.track_index;
+      item.classList.toggle("is-active", isAct);
+      if (isAct) activeEl = item;
+    }
+    if (activeEl && !state.setlistUserScrolled) {
+      activeEl.scrollIntoView({ block: "nearest", behavior: "smooth" });
+    }
+  }
+
+  /* ---- Event Wiring ---- */
+
+  function wireEvents() {
+    $("mzBrandLink").onclick = (e) => {
+      e.preventDefault();
+      openBrowseRoute(true);
+    };
+    $("mzBackToBrowse").onclick = () => openBrowseRoute(true);
+
+    const searchInput = $("mzSearchInput");
+    const clearBtn = $("mzSearchClear");
+    searchInput.addEventListener("input", () => {
+      state.query = searchInput.value;
+      clearBtn.hidden = !state.query;
+      renderBrowseResults();
+    });
+    clearBtn.onclick = () => {
+      state.query = "";
+      searchInput.value = "";
+      clearBtn.hidden = true;
+      renderBrowseResults();
+      searchInput.focus();
+    };
+
+    document.querySelectorAll("[data-view-tab]").forEach((btn) => {
+      btn.onclick = () => {
+        state.viewTab = btn.dataset.viewTab;
+        document.querySelectorAll("[data-view-tab]").forEach((b) => {
+          const active = b.dataset.viewTab === state.viewTab;
+          b.classList.toggle("active", active);
+          b.setAttribute("aria-selected", String(active));
+        });
+        renderBrowseResults();
+      };
+    });
+
+    document.querySelectorAll("[data-type-filter]").forEach((btn) => {
+      btn.onclick = () => {
+        state.typeFilter = btn.dataset.typeFilter;
+        document.querySelectorAll("[data-type-filter]").forEach((b) => {
+          b.classList.toggle("active", b.dataset.typeFilter === state.typeFilter);
+        });
+        renderBrowseResults();
+      };
+    });
+
+    $("mzSortSelect").addEventListener("change", (e) => {
+      state.sortBy = e.target.value;
+      renderBrowseResults();
+    });
+
+    $("mzResetFilters").onclick = () => {
+      state.query = "";
+      state.typeFilter = "all";
+      state.memberFilter = "";
+      searchInput.value = "";
+      clearBtn.hidden = true;
+      document.querySelectorAll("[data-type-filter]").forEach((b) => {
+        b.classList.toggle("active", b.dataset.typeFilter === "all");
+      });
+      renderMemberChips();
+      renderBrowseResults();
+    };
+
+    $("mzRecentClear").onclick = clearRecentHistory;
+
+    $("mzQuickRandomStream").onclick = () => {
+      savePlayMode("random_stream");
+      $("mzPlayModeSelect").value = "random_stream";
+      const pick = pickRandomStream(state.streams, null, state.recentVideoIds, Math.random);
+      if (pick.action === "play") {
+        openPlayerRoute(pick.videoId, pick.startSeconds, true);
+      } else {
+        showToast("目前沒有可隨機播放的歌回");
+      }
+    };
+
+    $("mzQuickRandomTrack").onclick = () => {
+      savePlayMode("random_track");
+      $("mzPlayModeSelect").value = "random_track";
+      const pick = pickRandomTrack(state.streams, state.recentTrackKeys, Math.random);
+      if (pick.action === "play") {
+        openPlayerRoute(pick.videoId, pick.startSeconds, true);
+      } else {
+        showToast("目前沒有可隨機播放的曲目");
+      }
+    };
+
+    // Player controls
+    $("mzPrevBtn").onclick = goToPreviousTrack;
+    $("mzNextBtn").onclick = () => advanceToNext("manual_next");
+    $("mzPlayPauseBtn").onclick = () => {
+      if (!state.ytPlayer) return;
+      try {
+        if (state.isPlaying) state.ytPlayer.pauseVideo();
+        else state.ytPlayer.playVideo();
+      } catch {}
+    };
+    $("mzAutoplayResume").onclick = () => {
+      $("mzAutoplayGate").hidden = true;
+      if (state.ytPlayer && typeof state.ytPlayer.playVideo === "function") {
+        try {
+          state.ytPlayer.playVideo();
+        } catch {}
+      }
+    };
+
+    const modeSelect = $("mzPlayModeSelect");
+    modeSelect.value = state.playMode;
+    modeSelect.addEventListener("change", (e) => {
+      savePlayMode(e.target.value);
+      showToast(`連播模式已切換：${e.target.options[e.target.selectedIndex].text.replace("連播：", "")}`);
+    });
+
+    // Share / copy buttons
+    $("mzCopyTrackLink").onclick = () => {
+      const track = getCurrentTrack();
+      if (!state.currentStream) return;
+      const url = `${location.origin}${buildTrackUrl(
+        state.currentStream.video_id,
+        track ? track.start_seconds : 0
+      )}`;
+      copyText(url, "已複製單曲短網址");
+    };
+    $("mzCopyStreamLink").onclick = () => {
+      if (!state.currentStream) return;
+      const url = `${location.origin}${buildTrackUrl(state.currentStream.video_id, null)}`;
+      copyText(url, "已複製整場短網址");
+    };
+    $("mzCopyYtLink").onclick = () => {
+      const track = getCurrentTrack();
+      if (!state.currentStream) return;
+      const s = track ? track.start_seconds : 0;
+      const url = `https://www.youtube.com/watch?v=${state.currentStream.video_id}&t=${s}s`;
+      copyText(url, "已複製 YouTube 時間戳連結");
+    };
+
+    // Setlist manual scroll detection + follow-current button
+    const setlistScroll = $("mzSetlistScroll");
+    setlistScroll.addEventListener("scroll", () => {
+      const activeEl = setlistScroll.querySelector(".mz-setlist-item.is-active");
+      if (!activeEl) return;
+      const box = setlistScroll.getBoundingClientRect();
+      const item = activeEl.getBoundingClientRect();
+      const outOfView = item.bottom < box.top + 8 || item.top > box.bottom - 8;
+      state.setlistUserScrolled = outOfView;
+      $("mzFollowCurrentBtn").hidden = !outOfView;
+    });
+    $("mzFollowCurrentBtn").onclick = () => {
+      state.setlistUserScrolled = false;
+      $("mzFollowCurrentBtn").hidden = true;
+      const activeEl = setlistScroll.querySelector(".mz-setlist-item.is-active");
+      if (activeEl) activeEl.scrollIntoView({ block: "center", behavior: "smooth" });
+    };
+
+    $("mzTalkClipOnly").addEventListener("change", (e) => {
+      state.talkClipOnly = e.target.checked;
+      if (state.currentStream) renderTalkChapters(state.currentStream);
+    });
+
+    // Mobile tabs
+    const playerView = $("mzPlayerView");
+    playerView.dataset.mobilePanel = state.mobilePanel;
+    document.querySelectorAll("[data-mobile-panel]").forEach((btn) => {
+      btn.onclick = () => {
+        state.mobilePanel = btn.dataset.mobilePanel;
+        playerView.dataset.mobilePanel = state.mobilePanel;
+        document.querySelectorAll("[data-mobile-panel]").forEach((b) => {
+          const act = b.dataset.mobilePanel === state.mobilePanel;
+          b.classList.toggle("active", act);
+          b.setAttribute("aria-selected", String(act));
+        });
+      };
+    });
+
+    // Browser Back/Forward support
+    window.addEventListener("popstate", () => {
+      handleCurrentRoute();
+    });
+  }
+
+  async function handleCurrentRoute() {
+    const route = parseMusicRoute(location.pathname);
+    if (route.mode === "player" && route.videoId) {
+      await openPlayerRoute(route.videoId, route.startSeconds, false);
+    } else {
+      showView("browse");
+    }
+  }
+
+  async function boot() {
+    loadLocalPrefs();
+    wireEvents();
+    try {
+      await loadIndexes();
+      await handleCurrentRoute();
+    } catch (err) {
+      $("mzDatasetStats").textContent = "載入歌單索引失敗";
+      $("mzSearchSummary").textContent = `無法載入 /music/v1/ 索引資料：${err.message}`;
+    }
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", boot);
+  } else {
+    boot();
+  }
+})(typeof window !== "undefined" ? window : globalThis);

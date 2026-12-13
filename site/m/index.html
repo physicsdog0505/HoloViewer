@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <title>音樂專區 · HoloDocchi</title>
+  <link rel="stylesheet" href="/assets/music-zone.css">
+</head>
+<body>
+  <header class="mz-topbar">
+    <div class="mz-topbar-inner">
+      <a class="mz-brand" href="/m" id="mzBrandLink">
+        <span class="mz-brand-badge" aria-hidden="true">♪</span>
+        <span class="mz-brand-text">HoloDocchi <strong>音樂專區</strong></span>
+      </a>
+      <div class="mz-topbar-actions">
+        <span id="mzDatasetStats" class="mz-stats-pill" aria-live="polite">載入歌單索引中…</span>
+        <button id="mzBackToBrowse" class="mz-btn mz-btn-ghost" type="button" hidden>← 返回列表</button>
+        <a class="mz-btn mz-btn-ghost" href="/">回 HoloDocchi</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="mz-main">
+    <!-- Browse & Search View -->
+    <section id="mzBrowseView" class="mz-view">
+      <div class="mz-hero">
+        <div class="mz-hero-copy">
+          <p class="mz-eyebrow">HOLODOCCHI MUSIC · PURE LISTENING</p>
+          <h1>找成員、找歌、純聽歌連播</h1>
+          <p class="mz-subtitle">支援繁中／日文／假名／羅馬字／原唱／作品名交叉搜尋（例如 <code>虎鯨 YOASOBI</code>、<code>魔法少女小圓</code>、<code>星間飛行</code>）。點任一首即可從該首開播，並自動跳過雜談照原歌單聽下去。</p>
+        </div>
+        <div class="mz-hero-quick">
+          <button id="mzQuickRandomStream" class="mz-btn mz-btn-primary" type="button">隨機整場開播</button>
+          <button id="mzQuickRandomTrack" class="mz-btn mz-btn-secondary" type="button">跨場隨機聽歌</button>
+        </div>
+      </div>
+
+      <section class="mz-search-bar" aria-label="搜尋與篩選">
+        <div class="mz-search-input-wrap">
+          <span class="mz-search-icon" aria-hidden="true">⌕</span>
+          <input id="mzSearchInput" type="search" autocomplete="off" placeholder="搜尋成員、歌名、原唱、動畫名或別名（例：虎鯨 YOASOBI、水宮 星間飛行、DECO*27）…">
+          <button id="mzSearchClear" class="mz-clear-btn" type="button" aria-label="清除搜尋" hidden>×</button>
+        </div>
+
+        <div class="mz-controls-row">
+          <div class="mz-segmented" role="tablist" aria-label="檢視模式">
+            <button type="button" role="tab" class="mz-seg-btn active" data-view-tab="streams" aria-selected="true">場次列表 <span id="mzTabStreamsCount" class="mz-count">0</span></button>
+            <button type="button" role="tab" class="mz-seg-btn" data-view-tab="songs" aria-selected="false">歌曲版本 <span id="mzTabSongsCount" class="mz-count">0</span></button>
+          </div>
+
+          <div class="mz-filter-group" role="group" aria-label="直播類型篩選">
+            <button type="button" class="mz-chip active" data-type-filter="all">全部</button>
+            <button type="button" class="mz-chip" data-type-filter="karaoke">歌回</button>
+            <button type="button" class="mz-chip" data-type-filter="3d_live">3D Live</button>
+          </div>
+
+          <label class="mz-sort-label">
+            <span>排序</span>
+            <select id="mzSortSelect" aria-label="排序方式">
+              <option value="latest">最新</option>
+              <option value="most_tracks">曲數最多</option>
+            </select>
+          </label>
+        </div>
+
+        <div id="mzMemberChips" class="mz-member-chips" aria-label="成員快速篩選"></div>
+      </section>
+
+      <!-- Recent local history -->
+      <section id="mzRecentSection" class="mz-recent-section" hidden>
+        <div class="mz-section-head">
+          <h2>近期聆聽</h2>
+          <button id="mzRecentClear" class="mz-link-btn" type="button">清除本機紀錄</button>
+        </div>
+        <div id="mzRecentList" class="mz-recent-list"></div>
+      </section>
+
+      <div id="mzSearchSummary" class="mz-search-summary" role="status" aria-live="polite"></div>
+
+      <!-- Streams results -->
+      <section id="mzStreamsPanel" class="mz-results-panel">
+        <div id="mzStreamList" class="mz-stream-list"></div>
+      </section>
+
+      <!-- Songs results -->
+      <section id="mzSongsPanel" class="mz-results-panel" hidden>
+        <div id="mzSongList" class="mz-song-list"></div>
+      </section>
+
+      <div id="mzEmptyState" class="mz-empty" hidden>
+        <p class="mz-empty-title">找不到符合條件的歌回或歌曲</p>
+        <p class="mz-empty-desc">試試看更換關鍵字、原唱或清除類型篩選。</p>
+        <button id="mzResetFilters" class="mz-btn mz-btn-secondary" type="button">重設篩選</button>
+      </div>
+    </section>
+
+    <!-- Player Workspace View -->
+    <section id="mzPlayerView" class="mz-view mz-player-view" hidden>
+      <div class="mz-player-grid">
+        <!-- Left column: Video + Controls + Summary/Talks/Clips -->
+        <div class="mz-player-primary">
+          <div class="mz-sticky-player-box">
+            <div class="mz-video-frame">
+              <div id="mzYtPlayerHost" class="mz-yt-host"></div>
+              <div id="mzAutoplayGate" class="mz-autoplay-gate" hidden>
+                <p id="mzAutoplayMessage">瀏覽器暫停了自動播放，點擊即可繼續純聽歌連播。</p>
+                <button id="mzAutoplayResume" class="mz-btn mz-btn-primary" type="button">繼續播放</button>
+              </div>
+            </div>
+
+            <div class="mz-now-playing">
+              <div class="mz-np-meta">
+                <div class="mz-np-kicker">
+                  <span id="mzNpIndex" class="mz-badge">#1</span>
+                  <span id="mzNpAutoSkipBadge" class="mz-badge mz-badge-soft">純聽歌跳雜談中</span>
+                  <span id="mzNpTime" class="mz-time-mono">00:00 / 00:00</span>
+                </div>
+                <h1 id="mzNpSongTitle" class="mz-np-title">選擇一首歌曲開始播放</h1>
+                <p id="mzNpSubline" class="mz-np-subline"></p>
+              </div>
+
+              <div class="mz-np-controls">
+                <div class="mz-transport">
+                  <button id="mzPrevBtn" class="mz-icon-btn" type="button" title="上一首" aria-label="上一首">⏮</button>
+                  <button id="mzPlayPauseBtn" class="mz-icon-btn mz-icon-btn-primary" type="button" title="播放 / 暫停" aria-label="播放或暫停">▶</button>
+                  <button id="mzNextBtn" class="mz-icon-btn" type="button" title="下一首" aria-label="下一首">⏭</button>
+                </div>
+
+                <label class="mz-mode-select-wrap">
+                  <span class="mz-sr-only">連播模式</span>
+                  <select id="mzPlayModeSelect" aria-label="連播模式">
+                    <option value="site_newest">連播：全站最新</option>
+                    <option value="channel_newest">連播：同頻道</option>
+                    <option value="stop_after_stream">連播：播完停止</option>
+                    <option value="random_stream">連播：隨機整場</option>
+                    <option value="random_track">連播：跨場隨機歌曲</option>
+                  </select>
+                </label>
+
+                <div class="mz-share-group">
+                  <button id="mzCopyTrackLink" class="mz-btn mz-btn-sm" type="button">複製單曲</button>
+                  <button id="mzCopyStreamLink" class="mz-btn mz-btn-sm" type="button">複製整場</button>
+                  <button id="mzCopyYtLink" class="mz-btn mz-btn-sm" type="button">YouTube 時間點</button>
+                  <a id="mzOpenYtLink" class="mz-btn mz-btn-sm mz-btn-yt" href="#" target="_blank" rel="noopener noreferrer">開 YouTube ↗</a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Mobile panel switcher -->
+          <div class="mz-mobile-tabs" role="tablist" aria-label="播放器分頁">
+            <button type="button" role="tab" class="mz-mobile-tab active" data-mobile-panel="setlist" aria-selected="true">歌單</button>
+            <button type="button" role="tab" class="mz-mobile-tab" data-mobile-panel="details" aria-selected="false">摘要與雜談</button>
+            <button type="button" role="tab" class="mz-mobile-tab" data-mobile-panel="clips" aria-selected="false">剪片</button>
+          </div>
+
+          <!-- Stream info + Summary + Talk chapters + Clips (desktop below video; mobile tabbed) -->
+          <div id="mzDetailsBlock" class="mz-details-block">
+            <article class="mz-card mz-stream-info-card">
+              <div class="mz-stream-info-head">
+                <div>
+                  <span id="mzDetailTypeBadge" class="mz-badge">歌回</span>
+                  <span id="mzDetailDate" class="mz-meta-text"></span>
+                  <span id="mzDetailSource" class="mz-meta-text"></span>
+                </div>
+                <span id="mzDetailChannel" class="mz-channel-pill"></span>
+              </div>
+              <h2 id="mzDetailTitle" class="mz-detail-title"></h2>
+              <p id="mzDetailSummary" class="mz-detail-summary"></p>
+            </article>
+
+            <article class="mz-card mz-talks-card">
+              <div class="mz-card-head">
+                <div>
+                  <h3>雜談章節</h3>
+                  <p class="mz-card-hint">摘要預設收合；點擊時間戳將另開分頁前往 YouTube 原直播時間點，保留目前聽歌進度。</p>
+                </div>
+                <label class="mz-checkbox-pill" id="mzTalkClipFilterWrap" hidden>
+                  <input id="mzTalkClipOnly" type="checkbox"> 僅看有剪片段落
+                </label>
+              </div>
+              <div id="mzTalkList" class="mz-talk-list"></div>
+            </article>
+          </div>
+
+          <div id="mzClipsBlock" class="mz-clips-block">
+            <article class="mz-card mz-clips-card">
+              <div class="mz-card-head">
+                <div>
+                  <h3>相關剪片</h3>
+                  <p class="mz-card-hint">剪片另開分頁至 YouTube 觀看，不中斷專區狀態。</p>
+                </div>
+              </div>
+              <div id="mzClipList" class="mz-clip-list"></div>
+            </article>
+          </div>
+        </div>
+
+        <!-- Right column: Setlist -->
+        <aside id="mzSetlistBlock" class="mz-setlist-aside" aria-label="本場歌單">
+          <div class="mz-setlist-head">
+            <div>
+              <h2>本場歌單</h2>
+              <p id="mzSetlistMeta" class="mz-setlist-meta"></p>
+            </div>
+            <button id="mzFollowCurrentBtn" class="mz-btn mz-btn-sm mz-btn-primary" type="button" hidden>回到目前歌曲</button>
+          </div>
+          <div id="mzSetlistScroll" class="mz-setlist-scroll"></div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <div id="mzToast" class="mz-toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="/assets/music-zone.js"></script>
+</body>
+</html>

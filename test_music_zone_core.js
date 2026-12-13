@@ -1,0 +1,196 @@
+const assert = require("assert");
+const core = require("./site/assets/music-zone.js");
+
+const members = [
+  {
+    channel_id: "UC_AYAME",
+    canonical_name: "百鬼あやめ",
+    display_name: "Nakiri Ayame",
+    aliases: ["百鬼あやめ", "Nakiri Ayame", "大小姐", "百鬼", "余"],
+  },
+  {
+    channel_id: "UC_CHLOE",
+    canonical_name: "沙花叉クロヱ",
+    display_name: "Sakamata Chloe",
+    aliases: ["沙花叉クロヱ", "Sakamata Chloe", "虎鯨", "沙花叉"],
+  },
+  {
+    channel_id: "UC_FUBUKI",
+    canonical_name: "白上フブキ",
+    display_name: "Shirakami Fubuki",
+    aliases: ["白上フブキ", "Shirakami Fubuki", "狐狸", "好狐"],
+  },
+];
+
+const songs = [
+  {
+    song_id: "song_undead",
+    title_canonical: "UNDEAD",
+    original_artist: "YOASOBI",
+    aliases: ["UNDEAD", "アンデッド", "YOASOBI", "物語系列"],
+  },
+  {
+    song_id: "song_idol",
+    title_canonical: "アイドル",
+    original_artist: "YOASOBI",
+    aliases: ["アイドル", "Idol", "偶像", "YOASOBI", "我推的孩子"],
+  },
+  {
+    song_id: "song_connect",
+    title_canonical: "コネクト",
+    original_artist: "ClariS",
+    aliases: ["コネクト", "Connect", "ClariS", "魔法少女小圓"],
+  },
+];
+
+const streams = [
+  {
+    video_id: "AYAME000001",
+    channel_id: "UC_AYAME",
+    channel_name: "Nakiri Ayame",
+    title: "【歌枠】夜唱一下！",
+    published_at: "2026-12-12T12:00:00Z",
+    type_bucket: "karaoke",
+    participants: ["Nakiri Ayame"],
+    track_count: 8,
+    tracks: [
+      { i: 1, sid: "song_connect", s: 60, e: 260, ec: "verified", t: "コネクト", a: "ClariS", sg: ["Nakiri Ayame"] },
+      { i: 2, sid: "song_other2", s: 300, e: 500, ec: "verified", t: "Song 2", a: "A", sg: ["Nakiri Ayame"] },
+      { i: 3, sid: "song_other3", s: 520, e: 700, ec: "verified", t: "Song 3", a: "A", sg: ["Nakiri Ayame"] },
+      { i: 4, sid: "song_other4", s: 720, e: 900, ec: "verified", t: "Song 4", a: "A", sg: ["Nakiri Ayame"] },
+      { i: 5, sid: "song_other5", s: 920, e: 1100, ec: "verified", t: "Song 5", a: "A", sg: ["Nakiri Ayame"] },
+      { i: 6, sid: "song_other6", s: 1120, e: 1300, ec: "verified", t: "Song 6", a: "A", sg: ["Nakiri Ayame"] },
+      // Track #7 is outside the first 5 preview items!
+      { i: 7, sid: "song_idol", s: 1400, e: 1620, ec: "verified", t: "アイドル", a: "YOASOBI", sg: ["Nakiri Ayame"] },
+      { i: 8, sid: "song_other8", s: 1700, e: null, ec: "unknown", t: "Encore", a: "B", sg: ["Nakiri Ayame"] },
+    ],
+  },
+  {
+    video_id: "CHLOE000002",
+    channel_id: "UC_CHLOE",
+    channel_name: "Sakamata Chloe",
+    title: "【3D Live】Christmas Special",
+    published_at: "2026-12-10T12:00:00Z",
+    type_bucket: "3d_live",
+    participants: ["Sakamata Chloe", "Shirakami Fubuki"],
+    track_count: 2,
+    tracks: [
+      { i: 1, sid: "song_undead", s: 64, e: 251, ec: "verified", t: "UNDEAD", a: "YOASOBI", sg: ["Sakamata Chloe"] },
+      { i: 2, sid: "song_connect", s: 300, e: 560, ec: "verified", t: "コネクト", a: "ClariS", sg: ["Shirakami Fubuki"] },
+    ],
+  },
+];
+
+const songMap = core.buildSongMap(songs);
+const memberIndex = core.buildMemberSearchIndex(members);
+
+// 1. Test "大小姐 YOASOBI" cross-field query + out-of-preview track #7 hoisted to top!
+{
+  const res = core.searchStreamsAndTracks(streams, songMap, memberIndex, { query: "大小姐 YOASOBI" });
+  assert.strictEqual(res.matchedStreams.length, 1);
+  assert.strictEqual(res.matchedStreams[0].stream.video_id, "AYAME000001");
+  assert.ok(res.matchedStreams[0].matchedTrackIndices.has(7), "Track #7 must match");
+  const preview = core.selectPreviewTracks(
+    res.matchedStreams[0].stream.tracks,
+    res.matchedStreams[0].matchedTrackIndices,
+    5
+  );
+  assert.strictEqual(preview.length, 5);
+  assert.strictEqual(preview[0].i, 7, "Out-of-preview matched track #7 must be hoisted to preview[0]");
+}
+
+// 2. Test alias search ("我推的孩子" -> アイドル) & actual singer search ("好狐" -> Track #2 in Chloe's 3D Live)
+{
+  const resAnime = core.searchStreamsAndTracks(streams, songMap, memberIndex, { query: "我推的孩子" });
+  assert.strictEqual(resAnime.matchedStreams.length, 1);
+  assert.strictEqual(resAnime.matchedSongs.length, 1);
+  assert.strictEqual(resAnime.matchedSongs[0].song_id, "song_idol");
+
+  const resSinger = core.searchStreamsAndTracks(streams, songMap, memberIndex, { query: "好狐 魔法少女小圓" });
+  assert.strictEqual(resSinger.matchedStreams.length, 1);
+  assert.strictEqual(resSinger.matchedStreams[0].stream.video_id, "CHLOE000002");
+  assert.ok(resSinger.matchedStreams[0].matchedTrackIndices.has(2));
+}
+
+// 3. Test playback continuation: after playing track #7 from search -> next is track #8 in original stream!
+{
+  const next = core.pickNextTarget({
+    streams,
+    currentStream: streams[0],
+    currentTrackIndex: 7,
+    playMode: "site_newest",
+  });
+  assert.strictEqual(next.action, "play");
+  assert.strictEqual(next.videoId, "AYAME000001");
+  assert.strictEqual(next.trackIndex, 8);
+  assert.strictEqual(next.sameStream, true);
+}
+
+// 4. Test end of stream -> site_newest jumps to CHLOE000002 track 1 (3D Live shares same logic), then stops at end!
+{
+  const next1 = core.pickNextTarget({
+    streams,
+    currentStream: streams[0],
+    currentTrackIndex: 8,
+    playMode: "site_newest",
+  });
+  assert.strictEqual(next1.action, "play");
+  assert.strictEqual(next1.videoId, "CHLOE000002");
+  assert.strictEqual(next1.trackIndex, 1);
+
+  const nextEnd = core.pickNextTarget({
+    streams,
+    currentStream: streams[1],
+    currentTrackIndex: 2,
+    playMode: "site_newest",
+  });
+  assert.strictEqual(nextEnd.action, "stop");
+  assert.strictEqual(nextEnd.reason, "site_end");
+}
+
+// 5. Test channel_newest, stop_after_stream, failed video skip, 1-candidate & 0-candidate guards
+{
+  const stopMode = core.pickNextTarget({
+    streams,
+    currentStream: streams[0],
+    currentTrackIndex: 8,
+    playMode: "stop_after_stream",
+  });
+  assert.strictEqual(stopMode.action, "stop");
+
+  const failedSkip = core.pickNextTarget({
+    streams,
+    currentStream: streams[0],
+    currentTrackIndex: 8,
+    playMode: "site_newest",
+    failedVideoIds: new Set(["CHLOE000002"]),
+  });
+  assert.strictEqual(failedSkip.action, "stop");
+
+  const singleRandomStream = core.pickRandomStream([streams[0]], "AYAME000001", [], () => 0.5);
+  assert.strictEqual(singleRandomStream.action, "stop");
+  assert.strictEqual(singleRandomStream.reason, "single_candidate_exhausted");
+
+  const zeroRandomTrack = core.pickRandomTrack([], [], () => 0.5);
+  assert.strictEqual(zeroRandomTrack.action, "stop");
+  assert.strictEqual(zeroRandomTrack.reason, "no_candidates");
+}
+
+// 6. Test /m short URL parsing & building
+{
+  assert.deepStrictEqual(core.parseMusicRoute("/m"), { mode: "browse", videoId: null, startSeconds: null });
+  assert.deepStrictEqual(core.parseMusicRoute("/m/-cmaugUD9Rw"), {
+    mode: "player",
+    videoId: "-cmaugUD9Rw",
+    startSeconds: null,
+  });
+  assert.deepStrictEqual(core.parseMusicRoute("/m/-cmaugUD9Rw/64"), {
+    mode: "player",
+    videoId: "-cmaugUD9Rw",
+    startSeconds: 64,
+  });
+  assert.strictEqual(core.buildTrackUrl("-cmaugUD9Rw", 64), "/m/-cmaugUD9Rw/64");
+  assert.strictEqual(core.buildTrackUrl("-cmaugUD9Rw", null), "/m/-cmaugUD9Rw");
+}
+
+console.log("ALL music-zone core tests passed!");

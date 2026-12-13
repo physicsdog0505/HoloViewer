@@ -1,0 +1,29 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "data_version": "2026-12-13-5d7dbb11b071",
+  "generated_at": "2026-12-13T14:34:54Z",
+  "source_commit": "dcc9dec94eed17a13c660143c545a98c803a46ce",
+  "stats": {
+    "stream_count": 5,
+    "track_count": 63,
+    "playable_track_count": 63,
+    "song_count": 61,
+    "glossary_song_count": 61,
+    "channel_count": 5,
+    "clip_count": 0
+  },
+  "paths": {
+    "streams_index": "index/streams.json",
+    "songs_index": "index/songs.json",
+    "members_index": "index/members.json",
+    "glossary": "glossary.json",
+    "stream_detail_template": "streams/{video_id}.json"
+  },
+  "stream_hashes": {
+    "--6Gh3XBoIA": "b5364fcf2350",
+    "-0GNam-NnQ8": "eafdfd38fceb",
+    "-5pE0rA2dBI": "872425c60fcb",
+    "-cmaugUD9Rw": "0aa6959a12cf",
+    "-u-4j9xzeHw": "5f8203f5d8fe"
+  }
+}
