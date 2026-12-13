@@ -51,15 +51,16 @@ export function buildPublicCachePolicy(request, now = new Date()) {
   }
 
   const params = new URLSearchParams();
+  const today = taipeiDay(now);
 
   if (path === '/v1/catalog/today') {
-    const day = url.searchParams.get('day') ?? taipeiDay(now);
+    const day = url.searchParams.get('day') ?? today;
     const limit = url.searchParams.get('limit') ?? '200';
     const offset = url.searchParams.get('offset') ?? '0';
     params.set('day', day);
     params.set('limit', limit);
     params.set('offset', offset);
-    return { key: `${CACHE_HOST}${path}?${params.toString()}`, ttlSeconds: 45 };
+    return { key: `${CACHE_HOST}${path}?${params.toString()}`, ttlSeconds: day < today ? 300 : 60 };
   }
 
   if (path === '/v1/channels/profiles') {
@@ -88,13 +89,13 @@ export function buildPublicCachePolicy(request, now = new Date()) {
     if (!day) return null;
     params.set('day', day);
     params.set('limit', limit);
-    return { key: `${CACHE_HOST}${path}?${params.toString()}`, ttlSeconds: 30 };
+    return { key: `${CACHE_HOST}${path}?${params.toString()}`, ttlSeconds: day < today ? 600 : 30 };
   }
 
   if (path === '/v1/ptt/recent') {
     const limit = url.searchParams.get('limit') ?? '1000';
     // Include Taipei day so the 2-day rolling window rolls over cleanly at midnight.
-    params.set('day', taipeiDay(now));
+    params.set('day', today);
     params.set('limit', limit);
     return { key: `${CACHE_HOST}${path}?${params.toString()}`, ttlSeconds: 30 };
   }
@@ -107,7 +108,7 @@ export function buildPublicCachePolicy(request, now = new Date()) {
     params.set('day', day);
     params.set('limit', limit);
     if (after !== null && after !== '') params.set('after', after);
-    return { key: `${CACHE_HOST}${path}?${params.toString()}`, ttlSeconds: 15 };
+    return { key: `${CACHE_HOST}${path}?${params.toString()}`, ttlSeconds: day < today ? 600 : 15 };
   }
 
   if (path.startsWith('/v1/collab/')) {

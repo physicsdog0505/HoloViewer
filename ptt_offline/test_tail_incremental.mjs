@@ -169,3 +169,77 @@ test('phase2: idle websub scheduled tick skips public_today_approved_channels an
  assert.equal(r3.version,'v2');
  assert.equal(approvedReads,2);
 });
+
+test('phase3: exact prior-day remainder bound and watermark-validated window cache with delta merge',async t=>{
+ const {add,get,logs,db}=setup(t);
+ // 1. Partial today (3 rows) + yesterday (10 rows) with limit=5 should query only 5+1-3 = 3 rows from yesterday.
+ for(let i=1;i<=10;i++)add(i,prev);
+ for(let i=11;i<=13;i++)add(i,today);
+ const partial=await get('/v1/ptt/recent?limit=5&tail=1');
+ assert.equal(partial.pushes.length,5);
+ assert.equal(partial.page.has_more,true);
+ assert.equal(logs.at(-1).args[0],prev);
+ assert.equal(logs.at(-1).args[1],3);
+
+ // 2. Watermark-validated window cache: unchanged top skips full scan; small delta merges without full scan.
+ const {handlePttRecentRead,handlePttD1Read}=await import('./d1_worker_routes.js');
+ const store=new Map();
+ const fakeCache={
+  async match(req){const v=store.get(req.url);return v?v.clone():undefined;},
+  async put(req,res){store.set(req.url,res.clone());}
+ };
+ const sqlLogs=[];
+ const trackedDB={prepare(sql){
+  function bind(...args){
+   function run(){
+    const rows=db.prepare(sql).all(...args);
+    sqlLogs.push({sql,args,n:rows.length});
+    return rows;
+   }
+   return {all:()=>({results:run()}),first:()=>run()[0]??null};
+  }
+  return {bind,...bind()};
+ }};
+
+ // Cold full read populates _win-recent and preserves tail_cursor
+ const r1=await (await handlePttRecentRead(request('/v1/ptt/recent?limit=5&tail=1'),trackedDB,{cache:fakeCache})).json();
+ assert.equal(r1.pushes.length,5);
+ assert.ok(r1.tail_cursor);
+ assert.equal(sqlLogs.filter(l=>l.sql.includes('ORDER BY occurred_at DESC')).length,2);
+
+ // Second call with unchanged top (even from legacy non-tail client): 0 full-window scans!
+ sqlLogs.length=0;
+ const r2=await (await handlePttRecentRead(request('/v1/ptt/recent?limit=5'),trackedDB,{cache:fakeCache})).json();
+ assert.deepEqual(r2.pushes,r1.pushes);
+ assert.equal(r2.page.has_more,r1.page.has_more);
+ assert.equal(sqlLogs.filter(l=>l.sql.includes('ORDER BY occurred_at DESC')).length,0);
+ assert.equal(sqlLogs.reduce((s,l)=>s+l.n,0),1);
+
+ // Add 2 new pushes (one delayed) -> delta merge with 0 full-window scans, exact parity with raw SQL
+ add(14,today,'10:05:00');
+ add(15,today,'09:59:59');
+ sqlLogs.length=0;
+ const r3=await (await handlePttRecentRead(request('/v1/ptt/recent?limit=5&tail=1'),trackedDB,{cache:fakeCache})).json();
+ assert.ok(r3.tail_cursor && r3.tail_cursor!==r1.tail_cursor);
+ assert.equal(sqlLogs.filter(l=>l.sql.includes('ORDER BY occurred_at DESC')).length,0);
+ const raw3=await get('/v1/ptt/recent?limit=5');
+ assert.deepEqual(r3.pushes,raw3.pushes);
+ assert.equal(r3.page.has_more,raw3.page.has_more);
+
+ // Same watermark-validated cache for /v1/ptt/today
+ sqlLogs.length=0;
+ const t1=await (await handlePttD1Read(request('/v1/ptt/today?day='+today+'&limit=3&tail=1'),trackedDB,{cache:fakeCache})).json();
+ assert.equal(t1.pushes.length,3);
+ assert.ok(t1.tail_cursor);
+ sqlLogs.length=0;
+ const t2=await (await handlePttD1Read(request('/v1/ptt/today?day='+today+'&limit=3&tail=1'),trackedDB,{cache:fakeCache})).json();
+ assert.deepEqual(t2.pushes,t1.pushes);
+ assert.equal(sqlLogs.filter(l=>l.sql.includes('ORDER BY occurred_at DESC')).length,0);
+ add(16,today,'10:06:00');
+ sqlLogs.length=0;
+ const t3=await (await handlePttD1Read(request('/v1/ptt/today?day='+today+'&limit=3&tail=1'),trackedDB,{cache:fakeCache})).json();
+ assert.equal(sqlLogs.filter(l=>l.sql.includes('ORDER BY occurred_at DESC')).length,0);
+ const rawT3=await get('/v1/ptt/today?day='+today+'&limit=3');
+ assert.deepEqual(t3.pushes,rawT3.pushes);
+ assert.equal(t3.page.has_more,rawT3.page.has_more);
+});

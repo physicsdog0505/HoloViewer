@@ -40,7 +40,22 @@ test('cache key canonicalization, Taipei-day rollover, and cursor separation', (
     beforeMidnight
   );
   assert.equal(pDefault.key, pExplicit.key);
-  assert.equal(pDefault.ttlSeconds, 45);
+  assert.equal(pDefault.ttlSeconds, 60);
+  const pPastCatalog = buildPublicCachePolicy(
+    new Request('https://api.example/v1/catalog/today?day=2026-12-05&limit=200&offset=0'),
+    beforeMidnight
+  );
+  assert.equal(pPastCatalog.ttlSeconds, 300);
+
+  const pTodayPtt = buildPublicCachePolicy(new Request('https://api.example/v1/ptt/today?day=2026-12-06&limit=300'), beforeMidnight);
+  const pPastPtt = buildPublicCachePolicy(new Request('https://api.example/v1/ptt/today?day=2026-12-05&limit=300'), beforeMidnight);
+  assert.equal(pTodayPtt.ttlSeconds, 30);
+  assert.equal(pPastPtt.ttlSeconds, 600);
+
+  const pTodayHist = buildPublicCachePolicy(new Request('https://api.example/v1/ptt/history?day=2026-12-06&limit=200'), beforeMidnight);
+  const pPastHist = buildPublicCachePolicy(new Request('https://api.example/v1/ptt/history?day=2026-12-05&limit=200'), beforeMidnight);
+  assert.equal(pTodayHist.ttlSeconds, 15);
+  assert.equal(pPastHist.ttlSeconds, 600);
 
   const pNextDay = buildPublicCachePolicy(new Request('https://api.example/v1/catalog/today'), afterMidnight);
   assert.notEqual(pDefault.key, pNextDay.key);

@@ -8,9 +8,21 @@ const keys = ['push_id','aid','source_line','kind','author','content','occurred_
 const select = keys.join(',');
 const TAIL_DELTA_CAP = 500;
 const TAIL_HEAD_TTL_SECONDS = 20;
+const WINDOW_CACHE_TTL_SECONDS = 300;
+const PAST_DAY_SCOPE_TTL_SECONDS = 300;
 const TAIL_HEAD_CACHE_HOST = 'https://edge-cache.holoviewer.internal';
 const tailHeadInFlight = new Map();
 const tailHeadMem = new WeakMap();
+const windowInFlight = new Map();
+const binary = (a, b) => a === b ? 0 : a > b ? 1 : -1;
+const recentDesc = (a, b) => b.occurred_at.localeCompare(a.occurred_at)
+  || b.aid.localeCompare(a.aid)
+  || b.source_line - a.source_line
+  || b.push_id.localeCompare(a.push_id);
+const todayDesc = (a, b) => binary(b.occurred_at, a.occurred_at)
+  || binary(b.aid, a.aid)
+  || b.source_line - a.source_line
+  || binary(b.push_id, a.push_id);
 const json = (body, status = 200, cacheControl = null) => new Response(JSON.stringify(body), {
   status, headers: {
     'content-type':'application/json; charset=utf-8',
@@ -83,7 +95,125 @@ async function readSharedTailHead(db, cache, days) {
   try { return await shared; } finally { if (isLeader) tailHeadInFlight.delete(cacheKey); }
 }
 
-async function readTodayScopeCached(db, day, cache) {
+async function peekSharedTailHead(cache, days) {
+  if (!cache || typeof cache.match !== 'function') return null;
+  const cacheKey = `${TAIL_HEAD_CACHE_HOST}/v1/ptt/_tail-head?day=${days[0]}`;
+  try {
+    const hit = await cache.match(new Request(cacheKey, { method: 'GET' }));
+    if (hit && hit.status === 200) {
+      const parsed = await hit.json();
+      if (parsed && Number.isSafeInteger(parsed.top) && Array.isArray(parsed.rows)) return parsed;
+    }
+  } catch {}
+  return null;
+}
+
+function cursorTop(tailCursor) {
+  if (typeof tailCursor !== 'string') return null;
+  const dot = tailCursor.lastIndexOf('.');
+  if (dot < 0) return null;
+  const raw = tailCursor.slice(dot + 1);
+  if (!/^\d{1,16}$/.test(raw)) return null;
+  const n = Number(raw);
+  return Number.isSafeInteger(n) && n >= 0 ? n : null;
+}
+
+// Watermark-validated window cache (TTL 300s).
+// Validates cached full windows against MAX(rowid):
+// - unchanged top -> 0 full-window D1 reads
+// - small delta (<= TAIL_DELTA_CAP) -> merge only delta rows (or reuse warm _tail-head)
+// - cold miss / large jump -> run full SQL once and cache with top watermark.
+async function readWindowCached(db, cache, cacheKey, days, limit, descComparator, knownTop, fetchFull) {
+  if (!cache || typeof cache.match !== 'function') return fetchFull();
+  let shared = windowInFlight.get(cacheKey);
+  let isLeader = false;
+  if (!shared) {
+    isLeader = true;
+    shared = (async () => {
+      const cacheReq = new Request(cacheKey, { method: 'GET' });
+      let cached = null;
+      try {
+        const hit = await cache.match(cacheReq);
+        if (hit && hit.status === 200) {
+          const parsed = await hit.json();
+          if (parsed && Number.isSafeInteger(parsed.top) && Array.isArray(parsed.projected) && typeof parsed.hasMore === 'boolean') {
+            cached = parsed;
+          }
+        }
+      } catch {}
+
+      let top = Number.isSafeInteger(knownTop) && knownTop >= 0 ? knownTop : null;
+      const head = await peekSharedTailHead(cache, days);
+      if (top === null && head) top = head.top;
+      if (top === null) {
+        const ceiling = await db.prepare('SELECT rowid AS top_id FROM ptt_pushes ORDER BY rowid DESC LIMIT 1').first();
+        const t = ceiling?.top_id ?? 0;
+        if (Number.isSafeInteger(t) && t >= 0) top = t;
+      }
+
+      if (cached && top !== null) {
+        if (cached.top === top) {
+          return { projected: cached.projected, hasMore: cached.hasMore };
+        }
+        if (top > cached.top && top - cached.top <= TAIL_DELTA_CAP) {
+          let added = null;
+          if (head && head.top === top && cached.top >= head.minRowid) {
+            added = head.rows.filter(r => r._rowid > cached.top && (r.day === days[0] || r.day === days.at(-1)));
+          } else {
+            const sql = 'SELECT ' + select + ' FROM ptt_pushes NOT INDEXED WHERE rowid>? AND rowid<=? AND day IN (?,?)';
+            const res = await db.prepare(sql).bind(cached.top, top, days[0], days.at(-1)).all();
+            if (Array.isArray(res?.results)) added = res.results;
+          }
+          if (added !== null) {
+            let projected = cached.projected;
+            let hasMore = cached.hasMore;
+            if (added.length) {
+              const byId = new Map(cached.projected.map(r => [r.push_id, r]));
+              for (const row of added) {
+                const proj = Object.fromEntries(keys.map(k => [k, row[k] ?? null]));
+                byId.set(proj.push_id, proj);
+              }
+              const merged = [...byId.values()].sort(descComparator);
+              projected = merged.slice(0, limit).reverse();
+              hasMore = Boolean(cached.hasMore) || merged.length > limit;
+            }
+            const next = { top, projected, hasMore };
+            if (typeof cache.put === 'function') {
+              try {
+                await cache.put(cacheReq, new Response(JSON.stringify(next), {
+                  status: 200,
+                  headers: {
+                    'content-type': 'application/json; charset=utf-8',
+                    'cache-control': `public, max-age=${WINDOW_CACHE_TTL_SECONDS}, s-maxage=${WINDOW_CACHE_TTL_SECONDS}`
+                  }
+                }));
+              } catch {}
+            }
+            return { projected, hasMore };
+          }
+        }
+      }
+
+      const fresh = await fetchFull();
+      if (top !== null && typeof cache.put === 'function') {
+        try {
+          await cache.put(cacheReq, new Response(JSON.stringify({ top, projected: fresh.projected, hasMore: fresh.hasMore }), {
+            status: 200,
+            headers: {
+              'content-type': 'application/json; charset=utf-8',
+              'cache-control': `public, max-age=${WINDOW_CACHE_TTL_SECONDS}, s-maxage=${WINDOW_CACHE_TTL_SECONDS}`
+            }
+          }));
+        } catch {}
+      }
+      return fresh;
+    })();
+    windowInFlight.set(cacheKey, shared);
+  }
+  try { return await shared; } finally { if (isLeader) windowInFlight.delete(cacheKey); }
+}
+
+async function readTodayScopeCached(db, day, cache, ttlSeconds = TAIL_HEAD_TTL_SECONDS) {
   if (cache && typeof cache.match === 'function') {
     const cacheKey = `${TAIL_HEAD_CACHE_HOST}/v1/ptt/_today-scope?day=${day}`;
     const cacheReq = new Request(cacheKey, { method: 'GET' });
@@ -103,7 +233,7 @@ async function readTodayScopeCached(db, day, cache) {
           status: 200,
           headers: {
             'content-type': 'application/json; charset=utf-8',
-            'cache-control': `public, max-age=${TAIL_HEAD_TTL_SECONDS}, s-maxage=${TAIL_HEAD_TTL_SECONDS}`
+            'cache-control': `public, max-age=${ttlSeconds}, s-maxage=${ttlSeconds}`
           }
         }));
       } catch {}
@@ -202,13 +332,25 @@ export async function handlePttRecentRead(request, db, {nowMs=Date.now(),cache=d
     if (tail.base_cursor) return json({...tail,window,day:null,as_of:new Date(nowMs).toISOString()},200,'no-store');
     // Writer enforces Taipei day from UTC occurred_at. If today already
     // proves has_more, no row from yesterday can enter the visible window.
-    const current=await db.prepare(sql).bind(today,limit+1).all();
-    const prior=current.results.length>limit ? {results:[]} :
-      await db.prepare(sql).bind(previous,current.results.length===limit?1:limit+1).all();
-    const rows=[...(current.results||[]),...(prior.results||[])];
-    rows.sort((a,b)=>b.occurred_at.localeCompare(a.occurred_at)||b.aid.localeCompare(a.aid)||b.source_line-a.source_line||b.push_id.localeCompare(a.push_id));
-    const visible=rows.slice(0,limit).reverse();
-    const projected=visible.map(row=>Object.fromEntries(keys.map(k=>[k,row[k]??null])));
+    // Otherwise request only the exact number of rows needed from yesterday.
+    const winKey = `${TAIL_HEAD_CACHE_HOST}/v1/ptt/_win-recent?day=${today}&limit=${limit}`;
+    const {projected, hasMore} = await readWindowCached(
+      db, cache, winKey, [today, previous], limit, recentDesc, cursorTop(tail.tail_cursor),
+      async () => {
+        const current = await db.prepare(sql).bind(today, limit + 1).all();
+        const curRows = current.results || [];
+        const priorNeed = limit + 1 - curRows.length;
+        const prior = priorNeed <= 0 ? {results:[]} :
+          await db.prepare(sql).bind(previous, priorNeed).all();
+        const rows = [...curRows, ...(prior.results || [])];
+        rows.sort(recentDesc);
+        const visible = rows.slice(0, limit).reverse();
+        return {
+          projected: visible.map(row => Object.fromEntries(keys.map(k => [k, row[k] ?? null]))),
+          hasMore: rows.length > limit
+        };
+      }
+    );
     return json({
       schema_version:'public-consumer-v1',
       day:null,
@@ -217,7 +359,7 @@ export async function handlePttRecentRead(request, db, {nowMs=Date.now(),cache=d
       completeness:{status:'partial',gap:null},
       checkpoint:null,
       pushes:projected,
-      page:{limit,has_more:rows.length>limit,next_checkpoint:null},
+      page:{limit,has_more:hasMore,next_checkpoint:null},
       window,...tail
     });
   } catch (_error) {
@@ -237,7 +379,10 @@ export async function handlePttD1Read(request, db, {cache=defaultEdgeCache()}={}
     return json({error:'invalid day/limit'}, 400);
   }
   try {
-    const {scope: scopeRows, threads: threadRows} = await readTodayScopeCached(db, day, history ? null : cache);
+    const isPastDay = day < taipeiDayParts().today;
+    const {scope: scopeRows, threads: threadRows} = await readTodayScopeCached(
+      db, day, history ? null : cache, isPastDay ? PAST_DAY_SCOPE_TTL_SECONDS : TAIL_HEAD_TTL_SECONDS
+    );
     if (!threadRows.length) return json({error:'PTT source unavailable'}, 503);
     const asOf = new Date().toISOString();
     // Keyset cursor is a *last push_id*. Never use it alone as an
@@ -258,11 +403,6 @@ export async function handlePttD1Read(request, db, {cache=defaultEdgeCache()}={}
     sql += ` ORDER BY occurred_at ${history ? 'ASC' : 'DESC'},aid ${history ? 'ASC' : 'DESC'},source_line ${history ? 'ASC' : 'DESC'},push_id ${history ? 'ASC' : 'DESC'} LIMIT ?`;
     binds.push(limit + 1);
     const tail = history ? {} : await tailRead(u,db,[day],limit,cache);
-    const got = tail.base_cursor ? {results:[]} : await db.prepare(sql).bind(...binds).all();
-    const raw = got.results || [];
-    // History uses forward paging. Today serves newest N in consumer order.
-    const visible = history ? raw.slice(0,limit) : raw.slice(0,limit).reverse();
-    const hasMore = raw.length > limit;
     const required = new Set(threadRows.map(row=>row.aid));
     const evidence = new Map(scopeRows.map(row=>[row.aid,row]));
     const checks = [...required].map(aid=>evidence.get(aid)?.last_success_at ?? null);
@@ -272,14 +412,35 @@ export async function handlePttD1Read(request, db, {cache=defaultEdgeCache()}={}
     if (tail.base_cursor) return json({...tail,day,as_of:asOf,
       freshness:{status:freshness,last_success_at:lastSuccess},
       completeness:{status:'partial',gap}},200,'no-store');
-    const projected = visible.map(row => Object.fromEntries(keys.map(k=>[k,row[k] ?? null])));
+    let projected, hasMore;
+    if (history) {
+      const got = await db.prepare(sql).bind(...binds).all();
+      const raw = got.results || [];
+      const visible = raw.slice(0, limit);
+      hasMore = raw.length > limit;
+      projected = visible.map(row => Object.fromEntries(keys.map(k => [k, row[k] ?? null])));
+    } else {
+      const winKey = `${TAIL_HEAD_CACHE_HOST}/v1/ptt/_win-today?day=${day}&limit=${limit}`;
+      ({projected, hasMore} = await readWindowCached(
+        db, cache, winKey, [day], limit, todayDesc, cursorTop(tail.tail_cursor),
+        async () => {
+          const got = await db.prepare(sql).bind(...binds).all();
+          const raw = got.results || [];
+          const visible = raw.slice(0, limit).reverse();
+          return {
+            projected: visible.map(row => Object.fromEntries(keys.map(k => [k, row[k] ?? null]))),
+            hasMore: raw.length > limit
+          };
+        }
+      ));
+    }
     return json({
       schema_version:'public-consumer-v1', day, as_of:asOf, ...tail,
       freshness:{status:freshness,last_success_at:lastSuccess},
       completeness:{status:'partial',gap},
       checkpoint:null,
       pushes:projected,
-      page:{limit,has_more:hasMore,next_checkpoint:history && hasMore && visible.length ? visible.at(-1).push_id : null}
+      page:{limit,has_more:hasMore,next_checkpoint:history && hasMore && projected.length ? projected.at(-1).push_id : null}
     });
   } catch (_error) {
     return json({error:'PTT source unavailable'},503);
