@@ -988,18 +988,36 @@
     });
   }
 
+  function destroyYouTubePlayer() {
+    stopPlaybackPolling();
+    state.isPlaying = false;
+    state.ytPlayerReady = false;
+    state.ytLoadedVideoId = null;
+    state.pendingTarget = null;
+    if (state.ytPlayer) {
+      try {
+        if (typeof state.ytPlayer.destroy === "function") state.ytPlayer.destroy();
+      } catch {}
+      state.ytPlayer = null;
+    }
+    const frame = document.querySelector(".mz-video-frame");
+    if (frame && !$("mzYtPlayerHost")) {
+      const host = document.createElement("div");
+      host.id = "mzYtPlayerHost";
+      host.className = "mz-yt-host";
+      frame.prepend(host);
+    }
+  }
+
   function showView(view) {
     state.activeView = view;
     $("mzBrowseView").hidden = view !== "browse";
     $("mzPlayerView").hidden = view !== "player";
     $("mzBackToBrowse").hidden = view !== "player";
     if (view === "browse") {
-      stopPlaybackPolling();
-      if (state.ytPlayer && typeof state.ytPlayer.pauseVideo === "function") {
-        try {
-          state.ytPlayer.pauseVideo();
-        } catch {}
-      }
+      // Destroy YT.Player before hiding with display:none so Chrome/Safari never
+      // leaves a detached iframe with a dead postMessage channel on next return.
+      destroyYouTubePlayer();
       document.title = "音樂專區 · HoloDocchi";
     }
   }
@@ -1106,6 +1124,8 @@
           playsinline: 1,
           rel: 0,
           modestbranding: 1,
+          enablejsapi: 1,
+          origin: location.origin,
           start: startSec,
         },
         events: {
@@ -1117,6 +1137,7 @@
                 state.ytLoadedVideoId = target.videoId;
                 e.target.loadVideoById({ videoId: target.videoId, startSeconds: target.startSeconds });
               } else {
+                e.target.seekTo(startSec, true);
                 e.target.playVideo();
               }
             } catch {}
