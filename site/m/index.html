@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-  <title>音樂專區 · HoloDocchi</title>
+  <title>HoloDocchi Music</title>
   <link rel="stylesheet" href="/assets/music-zone.css">
 </head>
 <body>
@@ -11,7 +11,7 @@
     <div class="mz-topbar-inner">
       <a class="mz-brand" href="/m" id="mzBrandLink">
         <span class="mz-brand-badge" aria-hidden="true">♪</span>
-        <span class="mz-brand-text">HoloDocchi <strong>音樂專區</strong></span>
+        <span class="mz-brand-text">HoloDocchi <strong>Music</strong></span>
       </a>
       <div class="mz-topbar-actions">
         <span id="mzDatasetStats" class="mz-stats-pill" aria-live="polite">載入歌單索引中…</span>
@@ -24,23 +24,17 @@
   <main class="mz-main">
     <!-- Browse & Search View -->
     <section id="mzBrowseView" class="mz-view">
-      <div class="mz-hero">
-        <div class="mz-hero-copy">
-          <p class="mz-eyebrow">HOLODOCCHI MUSIC · PURE LISTENING</p>
-          <h1>找成員、找歌、純聽歌連播</h1>
-          <p class="mz-subtitle">支援繁中／日文／假名／羅馬字／原唱／作品名交叉搜尋（例如 <code>虎鯨 YOASOBI</code>、<code>魔法少女小圓</code>、<code>星間飛行</code>）。點任一首即可從該首開播，並自動跳過雜談照原歌單聽下去。</p>
-        </div>
-        <div class="mz-hero-quick">
-          <button id="mzQuickRandomStream" class="mz-btn mz-btn-primary" type="button">全站隨機整場</button>
-          <button id="mzQuickRandomTrack" class="mz-btn mz-btn-secondary" type="button">全站跨場隨機聽歌</button>
-        </div>
-      </div>
-
       <section class="mz-search-bar" aria-label="搜尋與篩選">
-        <div class="mz-search-input-wrap">
-          <span class="mz-search-icon" aria-hidden="true">⌕</span>
-          <input id="mzSearchInput" type="search" autocomplete="off" placeholder="搜尋成員、歌名、原唱、動畫名或別名（例：虎鯨 YOASOBI、水宮 星間飛行、DECO*27）…">
-          <button id="mzSearchClear" class="mz-clear-btn" type="button" aria-label="清除搜尋" hidden>×</button>
+        <div class="mz-search-top-row">
+          <div class="mz-search-input-wrap">
+            <span class="mz-search-icon" aria-hidden="true">⌕</span>
+            <input id="mzSearchInput" type="search" autocomplete="off" placeholder="搜尋成員、歌名、原唱、動畫名或別名…">
+            <button id="mzSearchClear" class="mz-clear-btn" type="button" aria-label="清除搜尋" hidden>×</button>
+          </div>
+          <div class="mz-hero-quick">
+            <button id="mzQuickRandomStream" class="mz-btn mz-btn-primary" type="button">全站隨機整場</button>
+            <button id="mzQuickRandomTrack" class="mz-btn mz-btn-secondary" type="button">全站跨場隨機聽歌</button>
+          </div>
         </div>
 
         <div class="mz-controls-row">
@@ -55,16 +49,30 @@
             <button type="button" class="mz-chip" data-type-filter="3d_live">3D Live</button>
           </div>
 
-          <label class="mz-sort-label">
-            <span>排序</span>
-            <select id="mzSortSelect" aria-label="排序方式">
-              <option value="latest">最新</option>
-              <option value="most_tracks">曲數最多</option>
-            </select>
-          </label>
+          <div class="mz-controls-right">
+            <button id="mzMemberDrawerToggle" class="mz-chip mz-member-trigger" type="button" aria-expanded="false" aria-controls="mzMemberDrawer">
+              <span id="mzMemberTriggerLabel">成員：全部</span>
+              <span aria-hidden="true">▾</span>
+            </button>
+            <button id="mzMemberClearBtn" class="mz-chip mz-member-clear" type="button" aria-label="清除成員篩選" hidden>×</button>
+
+            <label class="mz-sort-label">
+              <span>排序</span>
+              <select id="mzSortSelect" aria-label="排序方式">
+                <option value="latest">最新</option>
+                <option value="most_tracks">曲數最多</option>
+              </select>
+            </label>
+          </div>
         </div>
 
-        <div id="mzMemberChips" class="mz-member-chips" aria-label="成員快速篩選"></div>
+        <div id="mzMemberDrawer" class="mz-member-drawer" hidden>
+          <div class="mz-member-drawer-head">
+            <input id="mzMemberQuickFilter" type="search" autocomplete="off" placeholder="快速篩選成員名稱…">
+            <div id="mzMemberGroupTabs" class="mz-member-group-tabs" role="group" aria-label="成員群組"></div>
+          </div>
+          <div id="mzMemberChips" class="mz-member-chips" aria-label="成員清單"></div>
+        </div>
       </section>
 
       <!-- Recent local history -->

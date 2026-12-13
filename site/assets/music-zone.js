@@ -490,6 +490,10 @@
     viewTab: "streams", // "streams" | "songs"
     typeFilter: "all", // "all" | "karaoke" | "3d_live"
     memberFilter: "",
+    memberFilterLabel: "",
+    memberDrawerOpen: false,
+    memberQuickQuery: "",
+    memberGroupFilter: "all",
     sortBy: "latest",
     expandedStreams: new Set(),
 
@@ -682,36 +686,89 @@
 
   /* ---- Browse Rendering ---- */
 
+  function updateMemberTriggerUI() {
+    const trigger = $("mzMemberDrawerToggle");
+    const label = $("mzMemberTriggerLabel");
+    const clearBtn = $("mzMemberClearBtn");
+    const drawer = $("mzMemberDrawer");
+    if (!trigger || !label) return;
+    if (state.memberFilter) {
+      label.textContent = `成員：${state.memberFilterLabel || state.memberFilter}`;
+      trigger.classList.add("has-selection");
+      if (clearBtn) clearBtn.hidden = false;
+    } else {
+      label.textContent = "成員：全部";
+      trigger.classList.remove("has-selection");
+      if (clearBtn) clearBtn.hidden = true;
+    }
+    trigger.setAttribute("aria-expanded", String(state.memberDrawerOpen));
+    if (drawer) drawer.hidden = !state.memberDrawerOpen;
+  }
+
   function renderMemberChips() {
+    updateMemberTriggerUI();
+    const groupTabs = $("mzMemberGroupTabs");
     const host = $("mzMemberChips");
     if (!host) return;
+
+    // Collect available groups dynamically
+    const groups = Array.from(
+      new Set(state.members.map((m) => (m.group || "").trim()).filter(Boolean))
+    ).sort();
+
+    if (groupTabs) {
+      groupTabs.innerHTML = "";
+      for (const grp of ["all", ...groups]) {
+        const gbtn = document.createElement("button");
+        gbtn.type = "button";
+        gbtn.className = "mz-chip" + (state.memberGroupFilter === grp ? " active" : "");
+        gbtn.textContent = grp === "all" ? "全部" : grp;
+        gbtn.onclick = () => {
+          state.memberGroupFilter = grp;
+          renderMemberChips();
+        };
+        groupTabs.appendChild(gbtn);
+      }
+    }
+
     host.innerHTML = "";
-    const label = document.createElement("span");
-    label.style.fontSize = "12px";
-    label.style.color = "var(--muted)";
-    label.style.fontWeight = "700";
-    label.textContent = "成員：";
-    host.appendChild(label);
+    const q = normalizeText(state.memberQuickQuery);
+    const visibleMembers = state.members.filter((m) => {
+      if (state.memberGroupFilter !== "all" && (m.group || "") !== state.memberGroupFilter) {
+        return false;
+      }
+      if (!q) return true;
+      const blob = normalizeText(
+        [m.canonical_name, m.display_name, ...(m.aliases || [])].filter(Boolean).join(" ")
+      );
+      return blob.includes(q);
+    });
 
-    const allBtn = document.createElement("button");
-    allBtn.type = "button";
-    allBtn.className = "mz-member-chip" + (!state.memberFilter ? " active" : "");
-    allBtn.textContent = "全部成員";
-    allBtn.onclick = () => {
-      state.memberFilter = "";
-      renderMemberChips();
-      renderBrowseResults();
-    };
-    host.appendChild(allBtn);
+    if (visibleMembers.length === 0) {
+      const empty = document.createElement("span");
+      empty.style.fontSize = "12px";
+      empty.style.color = "var(--muted)";
+      empty.textContent = "沒有符合的成員";
+      host.appendChild(empty);
+      return;
+    }
 
-    for (const m of state.members) {
+    for (const m of visibleMembers) {
       const btn = document.createElement("button");
       btn.type = "button";
-      const val = normalizeText(m.canonical_name || m.display_name);
+      const display = m.canonical_name || m.display_name;
+      const val = normalizeText(display);
       btn.className = "mz-member-chip" + (state.memberFilter === val ? " active" : "");
-      btn.textContent = m.canonical_name || m.display_name;
+      btn.textContent = display;
       btn.onclick = () => {
-        state.memberFilter = state.memberFilter === val ? "" : val;
+        if (state.memberFilter === val) {
+          state.memberFilter = "";
+          state.memberFilterLabel = "";
+        } else {
+          state.memberFilter = val;
+          state.memberFilterLabel = display;
+          state.memberDrawerOpen = false;
+        }
         renderMemberChips();
         renderBrowseResults();
       };
@@ -1068,7 +1125,7 @@
       // Destroy YT.Player before hiding with display:none so Chrome/Safari never
       // leaves a detached iframe with a dead postMessage channel on next return.
       destroyYouTubePlayer();
-      document.title = "音樂專區 · HoloDocchi";
+      document.title = "HoloDocchi Music";
     }
   }
 
@@ -1619,7 +1676,7 @@
     const endLabel = track.end_seconds !== null ? formatTime(track.end_seconds) : "--:--";
     $("mzNpTime").textContent = `${formatTime(track.start_seconds)} / ${endLabel}`;
     $("mzOpenYtLink").href = `https://www.youtube.com/watch?v=${encodeURIComponent(detail.video_id)}&t=${track.start_seconds}s`;
-    document.title = `${track.title_canonical} · ${detail.channel_name} · HoloDocchi 音樂專區`;
+    document.title = `${track.title_canonical} · ${detail.channel_name} · HoloDocchi Music`;
 
     // Update setlist active highlight & auto-follow if user hasn't manually scrolled away
     const scroll = $("mzSetlistScroll");
@@ -1689,7 +1746,13 @@
       state.query = "";
       state.typeFilter = "all";
       state.memberFilter = "";
+      state.memberFilterLabel = "";
+      state.memberDrawerOpen = false;
+      state.memberQuickQuery = "";
+      state.memberGroupFilter = "all";
       searchInput.value = "";
+      const mq = $("mzMemberQuickFilter");
+      if (mq) mq.value = "";
       clearBtn.hidden = true;
       document.querySelectorAll("[data-type-filter]").forEach((b) => {
         b.classList.toggle("active", b.dataset.typeFilter === "all");
@@ -1697,6 +1760,25 @@
       renderMemberChips();
       renderBrowseResults();
     };
+
+    $("mzMemberDrawerToggle").onclick = () => {
+      state.memberDrawerOpen = !state.memberDrawerOpen;
+      updateMemberTriggerUI();
+      if (state.memberDrawerOpen) {
+        const mq = $("mzMemberQuickFilter");
+        if (mq) mq.focus();
+      }
+    };
+    $("mzMemberClearBtn").onclick = () => {
+      state.memberFilter = "";
+      state.memberFilterLabel = "";
+      renderMemberChips();
+      renderBrowseResults();
+    };
+    $("mzMemberQuickFilter").addEventListener("input", (e) => {
+      state.memberQuickQuery = e.target.value;
+      renderMemberChips();
+    });
 
     $("mzRecentClear").onclick = clearRecentHistory;
 
