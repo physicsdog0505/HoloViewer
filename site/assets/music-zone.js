@@ -1670,19 +1670,19 @@
     const list = $("mzClipList");
     list.innerHTML = "";
     const allClips = [
-      ...(detail.clips || []).map((c) => ({ ...c, _context: "整場剪片" })),
       ...(detail.tracks || []).flatMap((t) =>
-        (t.clips || []).map((c) => ({ ...c, _context: `曲目 #${t.track_index} ${t.title_canonical}` }))
+        (t.clips || []).map((c) => ({ ...c, _context: `#${t.track_index} ${t.title_canonical}`, _attached: true }))
       ),
       ...(detail.talk_chapters || []).flatMap((ch) =>
-        (ch.clips || []).map((c) => ({ ...c, _context: `雜談：${ch.title_zh_tw}` }))
+        (ch.clips || []).map((c) => ({ ...c, _context: `雜談：${ch.title_zh_tw}`, _attached: true }))
       ),
+      ...(detail.clips || []).map((c) => ({ ...c, _context: "整場剪片", _attached: false })),
     ];
 
     if (!allClips.length) {
       const p = document.createElement("p");
       p.className = "mz-card-hint";
-      p.textContent = "目前尚無關聯剪片（支援日後增量關聯）。";
+      p.textContent = "目前尚無關聯剪片。";
       list.appendChild(p);
       return;
     }
@@ -1693,7 +1693,44 @@
       a.href = `https://www.youtube.com/watch?v=${encodeURIComponent(clip.clip_video_id)}`;
       a.target = "_blank";
       a.rel = "noopener noreferrer";
-      a.innerHTML = `<span><strong>${clip.title || clip.clip_video_id}</strong><br><small style="color:var(--muted)">${clip._context}</small></span><span class="mz-talk-yt-link">開 YouTube ↗</span>`;
+
+      const thumb = document.createElement("div");
+      thumb.className = "mz-clip-thumb";
+      const img = document.createElement("img");
+      img.src = `https://i.ytimg.com/vi/${encodeURIComponent(clip.clip_video_id)}/mqdefault.jpg`;
+      img.alt = "";
+      img.loading = "lazy";
+      thumb.appendChild(img);
+      if (clip.duration_seconds) {
+        const dur = document.createElement("span");
+        dur.className = "mz-clip-dur";
+        dur.textContent = formatTime(clip.duration_seconds);
+        thumb.appendChild(dur);
+      }
+
+      const body = document.createElement("div");
+      body.className = "mz-clip-body";
+      const title = document.createElement("div");
+      title.className = "mz-clip-title";
+      title.textContent = clip.title || clip.clip_video_id;
+
+      const meta = document.createElement("div");
+      meta.className = "mz-clip-meta";
+      if (clip.channel_name) {
+        const ch = document.createElement("span");
+        ch.className = "mz-clip-channel";
+        ch.textContent = clip.channel_name;
+        meta.appendChild(ch);
+      }
+      if (clip._attached) {
+        const tag = document.createElement("span");
+        tag.className = "mz-clip-tag is-attached";
+        tag.textContent = clip._context;
+        meta.appendChild(tag);
+      }
+
+      body.append(title, meta);
+      a.append(thumb, body);
       list.appendChild(a);
     }
   }

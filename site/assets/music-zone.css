@@ -492,12 +492,43 @@ code {
   border-top: 1px dashed var(--line); padding-top: 8px;
 }
 
-.mz-clip-list { display: grid; gap: 8px; }
-.mz-clip-item {
-  display: flex; align-items: center; justify-content: space-between; gap: 10px;
-  padding: 10px 12px; border: 1px solid var(--line); border-radius: 11px; background: #faf8f5;
+.mz-clip-list {
+  display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px;
 }
-.mz-clip-item:hover { border-color: var(--accent); background: var(--accent-soft); }
+.mz-clip-item {
+  display: grid; grid-template-columns: 112px minmax(0, 1fr); align-items: start; gap: 10px;
+  padding: 8px; border: 1px solid var(--line); border-radius: 12px; background: #faf8f5;
+  transition: border-color .14s ease, background .14s ease, transform .12s ease;
+}
+.mz-clip-item:hover { border-color: var(--accent); background: var(--accent-soft); transform: translateY(-1px); }
+.mz-clip-thumb {
+  position: relative; width: 112px; aspect-ratio: 16 / 9; border-radius: 8px;
+  overflow: hidden; background: #ddd7cf; flex-shrink: 0;
+}
+.mz-clip-thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.mz-clip-dur {
+  position: absolute; right: 4px; bottom: 4px;
+  background: rgba(18, 18, 18, 0.82); color: #fff;
+  padding: 1px 5px; border-radius: 5px; font-size: 10px; font-weight: 700;
+  font-variant-numeric: tabular-nums; line-height: 1.3;
+}
+.mz-clip-body { min-width: 0; display: grid; gap: 4px; align-content: start; }
+.mz-clip-title {
+  font-size: 12.5px; font-weight: 700; line-height: 1.38; color: var(--text);
+  display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
+}
+.mz-clip-meta {
+  display: flex; align-items: center; gap: 6px; flex-wrap: wrap;
+  font-size: 11px; color: var(--muted); line-height: 1.3;
+}
+.mz-clip-channel {
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 140px;
+}
+.mz-clip-tag {
+  font-size: 10.5px; font-weight: 700; padding: 1px 6px; border-radius: 999px;
+  background: var(--surface-2); color: #5b5750;
+}
+.mz-clip-tag.is-attached { background: var(--brand-soft); color: var(--brand); }
 
 /* Mobile tabs (hidden on desktop) */
 .mz-mobile-tabs { display: none; }
@@ -519,6 +550,7 @@ code {
   .mz-stream-card { grid-template-columns: 1fr; gap: 10px; }
   .mz-track-row { grid-template-columns: 48px minmax(0, 1fr); gap: 3px 8px; }
   .mz-track-singers { grid-column: 2; max-width: none; text-align: left; }
+  .mz-clip-list { grid-template-columns: 1fr; }
   .mz-player-grid { grid-template-columns: 1fr; gap: 12px; }
 
   /* Sticky compact player on mobile portrait */
