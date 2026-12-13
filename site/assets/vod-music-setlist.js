@@ -133,7 +133,7 @@
       skipChk.onchange = () => {
         skipTalkEnabled = skipChk.checked;
       };
-      skipLabel.append(skipChk, document.createTextNode(" 跳雜談"));
+      skipLabel.append(skipChk, document.createTextNode(" Skip 雜談"));
 
       controls.append(prevBtn, nextBtn, skipLabel);
       paneEl.appendChild(controls);
