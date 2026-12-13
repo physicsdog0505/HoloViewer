@@ -1679,13 +1679,25 @@
       ...(detail.clips || []).map((c) => ({ ...c, _context: "整場剪片", _attached: false })),
     ];
 
+    const clipsBlock = $("mzClipsBlock");
+    const mobileClipsTab = document.querySelector('[data-mobile-panel="clips"]');
     if (!allClips.length) {
-      const p = document.createElement("p");
-      p.className = "mz-card-hint";
-      p.textContent = "目前尚無關聯剪片。";
-      list.appendChild(p);
+      if (clipsBlock) clipsBlock.hidden = true;
+      if (mobileClipsTab) mobileClipsTab.hidden = true;
+      if (state.mobilePanel === "clips") {
+        state.mobilePanel = "setlist";
+        const pv = $("mzPlayerView");
+        if (pv) pv.dataset.mobilePanel = "setlist";
+        document.querySelectorAll("[data-mobile-panel]").forEach((b) => {
+          const act = b.dataset.mobilePanel === "setlist";
+          b.classList.toggle("active", act);
+          b.setAttribute("aria-selected", String(act));
+        });
+      }
       return;
     }
+    if (clipsBlock) clipsBlock.hidden = false;
+    if (mobileClipsTab) mobileClipsTab.hidden = false;
 
     for (const clip of allClips) {
       const a = document.createElement("a");

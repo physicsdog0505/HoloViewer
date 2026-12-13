@@ -564,7 +564,7 @@ code {
   .mz-share-group { width: 100%; }
 
   .mz-mobile-tabs {
-    display: grid; grid-template-columns: repeat(3, 1fr); gap: 4px;
+    display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; gap: 4px;
     background: var(--surface-2); padding: 4px; border-radius: 12px;
   }
   .mz-mobile-tab {
