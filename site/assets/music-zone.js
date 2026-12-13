@@ -76,20 +76,40 @@
   }
 
   function buildMemberSearchIndex(membersList) {
-    // Map normalized member name / channel_id -> joined searchable alias blob
+    // Map normalized member name / channel_id -> joined searchable alias blob & canonical display name
     const byChannel = new Map();
     const byName = new Map();
+    const canonicalByChannel = new Map();
+    const canonicalByName = new Map();
     for (const m of membersList || []) {
+      const canonical = m.canonical_name || m.display_name || "";
       const blob = normalizeText(
         [m.canonical_name, m.display_name, ...(m.aliases || [])].filter(Boolean).join(" ")
       );
-      if (m.channel_id) byChannel.set(m.channel_id, blob);
+      if (m.channel_id) {
+        byChannel.set(m.channel_id, blob);
+        if (canonical) canonicalByChannel.set(m.channel_id, canonical);
+      }
       for (const a of [m.canonical_name, m.display_name, ...(m.aliases || [])]) {
         const na = normalizeText(a);
-        if (na) byName.set(na, blob);
+        if (na) {
+          byName.set(na, blob);
+          if (canonical && !canonicalByName.has(na)) canonicalByName.set(na, canonical);
+        }
       }
     }
-    return { byChannel, byName };
+    return { byChannel, byName, canonicalByChannel, canonicalByName };
+  }
+
+  function resolveMemberDisplayName(memberIndex, name, channelId) {
+    if (channelId && memberIndex.canonicalByChannel && memberIndex.canonicalByChannel.has(channelId)) {
+      return memberIndex.canonicalByChannel.get(channelId);
+    }
+    const nn = normalizeText(name);
+    if (nn && memberIndex.canonicalByName && memberIndex.canonicalByName.has(nn)) {
+      return memberIndex.canonicalByName.get(nn);
+    }
+    return name || "";
   }
 
   function getMemberBlob(memberIndex, name, channelId) {
@@ -830,7 +850,7 @@
       song.textContent = item.title_canonical;
       const meta = document.createElement("span");
       meta.className = "mz-recent-meta";
-      meta.textContent = `${item.channel_name} · ${formatTime(item.start_seconds)}`;
+      meta.textContent = `${resolveMemberDisplayName(state.memberIndex, item.channel_name, null)} · ${formatTime(item.start_seconds)}`;
       copy.append(song, meta);
 
       btn.append(img, copy);
@@ -946,7 +966,8 @@
 
       const chPill = document.createElement("span");
       chPill.className = "mz-channel-pill";
-      chPill.textContent = stream.channel_name;
+      const hostDisplayName = resolveMemberDisplayName(state.memberIndex, stream.channel_name, stream.channel_id);
+      chPill.textContent = hostDisplayName;
       metaBar.appendChild(chPill);
 
       if (isGuestMemberMatch && state.memberFilterLabel) {
@@ -1017,7 +1038,7 @@
         const singersEl = document.createElement("span");
         singersEl.className = "mz-track-singers";
         if (t.sg && t.sg.length > 0 && (t.sg.length > 1 || t.sg[0] !== stream.channel_name)) {
-          singersEl.textContent = t.sg.join(" · ");
+          singersEl.textContent = t.sg.map((sg) => resolveMemberDisplayName(state.memberIndex, sg, null)).join(" · ");
         } else if (t.vn) {
           singersEl.textContent = t.vn;
         }
@@ -1088,7 +1109,9 @@
         const who = document.createElement("span");
         who.className = "mz-channel-pill";
         who.textContent =
-          track.sg && track.sg.length > 0 ? track.sg.join(" · ") : stream.channel_name;
+          track.sg && track.sg.length > 0
+            ? track.sg.map((sg) => resolveMemberDisplayName(state.memberIndex, sg, null)).join(" · ")
+            : resolveMemberDisplayName(state.memberIndex, stream.channel_name, stream.channel_id);
 
         const streamInfo = document.createElement("span");
         streamInfo.className = "mz-perf-stream";
@@ -1539,7 +1562,7 @@
       none: "無歌單",
     };
     $("mzDetailSource").textContent = sourceLabels[detail.setlist_source] || detail.setlist_source;
-    $("mzDetailChannel").textContent = detail.channel_name;
+    $("mzDetailChannel").textContent = resolveMemberDisplayName(state.memberIndex, detail.channel_name, detail.channel_id);
     $("mzDetailTitle").textContent = detail.title;
     $("mzDetailSummary").textContent = detail.stream_summary_zh_tw || "（本場尚無摘要）";
 
@@ -1572,7 +1595,7 @@
       const subParts = [];
       if (t.original_artist) subParts.push(t.original_artist);
       if (t.singers && t.singers.length > 0 && (t.singers.length > 1 || t.singers[0] !== detail.channel_name)) {
-        subParts.push(`演唱：${t.singers.join("、")}`);
+        subParts.push(`演唱：${t.singers.map((sg) => resolveMemberDisplayName(state.memberIndex, sg, null)).join("、")}`);
       }
       if (t.version_note) subParts.push(t.version_note);
       if (subParts.length) {
@@ -1676,10 +1699,11 @@
   }
 
   function updateNowPlayingUI(detail, track) {
+    const detailHostDisplay = resolveMemberDisplayName(state.memberIndex, detail.channel_name, detail.channel_id);
     if (!track) {
       $("mzNpIndex").textContent = "-";
       $("mzNpSongTitle").textContent = detail.title;
-      $("mzNpSubline").textContent = detail.channel_name;
+      $("mzNpSubline").textContent = detailHostDisplay;
       $("mzOpenYtLink").href = `https://www.youtube.com/watch?v=${encodeURIComponent(detail.video_id)}`;
       return;
     }
@@ -1690,9 +1714,9 @@
     const subParts = [];
     if (track.original_artist) subParts.push(`原唱：${track.original_artist}`);
     if (track.singers && track.singers.length > 0) {
-      subParts.push(`演唱：${track.singers.join("、")}`);
+      subParts.push(`演唱：${track.singers.map((sg) => resolveMemberDisplayName(state.memberIndex, sg, null)).join("、")}`);
     } else {
-      subParts.push(detail.channel_name);
+      subParts.push(detailHostDisplay);
     }
     if (track.version_note) subParts.push(track.version_note);
     $("mzNpSubline").textContent = subParts.join(" · ");
@@ -1709,7 +1733,7 @@
     const endLabel = track.end_seconds !== null ? formatTime(track.end_seconds) : "--:--";
     $("mzNpTime").textContent = `${formatTime(track.start_seconds)} / ${endLabel}`;
     $("mzOpenYtLink").href = `https://www.youtube.com/watch?v=${encodeURIComponent(detail.video_id)}&t=${track.start_seconds}s`;
-    document.title = `${track.title_canonical} · ${detail.channel_name} · HoloDocchi Music`;
+    document.title = `${track.title_canonical} · ${detailHostDisplay} · HoloDocchi Music`;
 
     // Update setlist active highlight & auto-follow if user hasn't manually scrolled away
     const scroll = $("mzSetlistScroll");

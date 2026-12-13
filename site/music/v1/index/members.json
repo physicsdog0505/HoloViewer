@@ -1,7 +1,7 @@
 {
   "schema_version": "holodocchi.music.static.v1",
-  "generated_at": "2026-12-13T18:37:06Z",
-  "member_count": 144,
+  "generated_at": "2026-12-13T18:47:44Z",
+  "member_count": 140,
   "members": [
     {
       "channel_id": "UC0TXe_LYZ4scaW2XMyi5_kw",
@@ -11,16 +11,6 @@
       "aliases": [
         "AZKi",
         "AZ"
-      ]
-    },
-    {
-      "channel_id": "UC8eitCE9Z6EwUCs-VUi1blg",
-      "canonical_name": "Achichi Mela",
-      "display_name": "Achichi Mela",
-      "group": "JP / ASOBI",
-      "aliases": [
-        "Achichi Mela",
-        "Mela"
       ]
     },
     {
@@ -42,15 +32,6 @@
       "group": null,
       "aliases": [
         "AmaLee"
-      ]
-    },
-    {
-      "channel_id": "UCZlDXzGoo7d44bwdNObFacg",
-      "canonical_name": "Amane Kanata",
-      "display_name": "Amane Kanata",
-      "group": "JP",
-      "aliases": [
-        "Amane Kanata"
       ]
     },
     {
@@ -282,15 +263,6 @@
       ]
     },
     {
-      "channel_id": "UCS9uQI-jC3DE0L4IpXyvr6w",
-      "canonical_name": "Kiryu Coco",
-      "display_name": "Kiryu Coco",
-      "group": "JP",
-      "aliases": [
-        "Kiryu Coco"
-      ]
-    },
-    {
       "channel_id": null,
       "canonical_name": "Kitashirakawa Kakapo",
       "display_name": "Kitashirakawa Kakapo",
@@ -382,23 +354,6 @@
       ]
     },
     {
-      "channel_id": "UC1opHUrw8rvnsadT-iGp7Cg",
-      "canonical_name": "Minato Aqua",
-      "display_name": "Minato Aqua",
-      "group": "JP",
-      "aliases": [
-        "Minato Aqua",
-        "湊あくあ",
-        "湊阿庫婭",
-        "阿夸",
-        "誇寶",
-        "洋蔥",
-        "あくあ",
-        "あくたん",
-        "Aqua"
-      ]
-    },
-    {
       "channel_id": null,
       "canonical_name": "Mint Fantôme",
       "display_name": "Mint Fantôme",
@@ -428,15 +383,6 @@
         "Calli",
         "Mori",
         "死神"
-      ]
-    },
-    {
-      "channel_id": "UCXTpFs_3PqI41qX2d9tL2Rw",
-      "canonical_name": "Murasaki Shion",
-      "display_name": "Murasaki Shion",
-      "group": "JP",
-      "aliases": [
-        "Murasaki Shion"
       ]
     },
     {
@@ -591,34 +537,12 @@
       ]
     },
     {
-      "channel_id": "UCy9mgxB8pn2C4aNK_MPthDQ",
-      "canonical_name": "Sorashina Sopia",
-      "display_name": "Suzuna Tsuzuri",
-      "group": "JP / ASOBI",
-      "aliases": [
-        "Sorashina Sopia",
-        "Sopia",
-        "Suzuna Tsuzuri"
-      ]
-    },
-    {
       "channel_id": null,
       "canonical_name": "Suzuki Konomi",
       "display_name": "Suzuki Konomi",
       "group": null,
       "aliases": [
         "Suzuki Konomi"
-      ]
-    },
-    {
-      "channel_id": "UCROQtXcp2loQEmvpe5rhJzQ",
-      "canonical_name": "Suzuna Tsuzuri",
-      "display_name": "Sorashina Sopia",
-      "group": "JP / ASOBI",
-      "aliases": [
-        "Suzuna Tsuzuri",
-        "Tsuzuri",
-        "Sorashina Sopia"
       ]
     },
     {
@@ -1141,15 +1065,7 @@
         "Mio",
         "大神澪",
         "狼媽",
-        "狼妈"
-      ]
-    },
-    {
-      "channel_id": null,
-      "canonical_name": "大神ミオ (Ookami Mio)",
-      "display_name": "大神ミオ (Ookami Mio)",
-      "group": null,
-      "aliases": [
+        "狼妈",
         "大神ミオ (Ookami Mio)"
       ]
     },
@@ -1172,6 +1088,20 @@
       ]
     },
     {
+      "channel_id": "UCZlDXzGoo7d44bwdNObFacg",
+      "canonical_name": "天音かなた",
+      "display_name": "Amane Kanata",
+      "group": "JP",
+      "aliases": [
+        "Amane Kanata",
+        "天音かなた",
+        "天音彼方",
+        "かなた",
+        "PPT",
+        "Kanata"
+      ]
+    },
+    {
       "channel_id": "UCa9Y57gfeY0Zro_noHRVrnw",
       "canonical_name": "姫森ルーナ",
       "display_name": "姫森ルーナ",
@@ -1186,21 +1116,39 @@
       ]
     },
     {
+      "channel_id": "UCROQtXcp2loQEmvpe5rhJzQ",
+      "canonical_name": "宙科そぴあ",
+      "display_name": "Sorashina Sopia",
+      "group": "JP / ASOBI",
+      "aliases": [
+        "Suzuna Tsuzuri",
+        "Tsuzuri",
+        "Sorashina Sopia",
+        "宙科そぴあ",
+        "そぴあ",
+        "Sopia"
+      ]
+    },
+    {
+      "channel_id": "UCy9mgxB8pn2C4aNK_MPthDQ",
+      "canonical_name": "宙科そぴあ",
+      "display_name": "宙科そぴあ (Sorashina Sopia)",
+      "group": "JP / ASOBI",
+      "aliases": [
+        "Sorashina Sopia",
+        "Sopia",
+        "Suzuna Tsuzuri",
+        "宙科そぴあ",
+        "宙科そぴあ (Sorashina Sopia)"
+      ]
+    },
+    {
       "channel_id": null,
       "canonical_name": "宙科そぴあ",
       "display_name": "宙科そぴあ",
       "group": null,
       "aliases": [
         "宙科そぴあ"
-      ]
-    },
-    {
-      "channel_id": null,
-      "canonical_name": "宙科そぴあ (Sorashina Sopia)",
-      "display_name": "宙科そぴあ (Sorashina Sopia)",
-      "group": null,
-      "aliases": [
-        "宙科そぴあ (Sorashina Sopia)"
       ]
     },
     {
@@ -1303,6 +1251,20 @@
       ]
     },
     {
+      "channel_id": "UCS9uQI-jC3DE0L4IpXyvr6w",
+      "canonical_name": "桐生ココ",
+      "display_name": "Kiryu Coco",
+      "group": "JP",
+      "aliases": [
+        "Kiryu Coco",
+        "桐生ココ",
+        "桐生可可",
+        "會長",
+        "ココ",
+        "Coco"
+      ]
+    },
+    {
       "channel_id": "UCjk2nKmHzgH5Xy-C5qYRd5A",
       "canonical_name": "水宮枢",
       "display_name": "Mizumiya Su",
@@ -1338,21 +1300,42 @@
       ]
     },
     {
+      "channel_id": "UC1opHUrw8rvnsadT-iGp7Cg",
+      "canonical_name": "湊あくあ",
+      "display_name": "Minato Aqua",
+      "group": "JP",
+      "aliases": [
+        "Minato Aqua",
+        "湊あくあ",
+        "湊阿庫婭",
+        "阿夸",
+        "誇寶",
+        "洋蔥",
+        "あくあ",
+        "あくたん",
+        "Aqua"
+      ]
+    },
+    {
+      "channel_id": "UC8eitCE9Z6EwUCs-VUi1blg",
+      "canonical_name": "熱千めら",
+      "display_name": "Achichi Mela",
+      "group": "JP / ASOBI",
+      "aliases": [
+        "Achichi Mela",
+        "Mela",
+        "熱千めら",
+        "めら",
+        "熱千めら (Achichi Mela)"
+      ]
+    },
+    {
       "channel_id": null,
       "canonical_name": "熱千めら",
       "display_name": "熱千めら",
       "group": null,
       "aliases": [
         "熱千めら"
-      ]
-    },
-    {
-      "channel_id": null,
-      "canonical_name": "熱千めら (Achichi Mela)",
-      "display_name": "熱千めら (Achichi Mela)",
-      "group": null,
-      "aliases": [
-        "熱千めら (Achichi Mela)"
       ]
     },
     {
@@ -1470,6 +1453,19 @@
         "大小姐",
         "百鬼",
         "あやめ"
+      ]
+    },
+    {
+      "channel_id": "UCXTpFs_3PqI41qX2d9tL2Rw",
+      "canonical_name": "紫咲シオン",
+      "display_name": "Murasaki Shion",
+      "group": "JP",
+      "aliases": [
+        "Murasaki Shion",
+        "紫咲シオン",
+        "紫咲詩音",
+        "シオン",
+        "Shion"
       ]
     },
     {
@@ -1592,15 +1588,7 @@
         "Riona",
         "リオナ",
         "響咲",
-        "响咲"
-      ]
-    },
-    {
-      "channel_id": null,
-      "canonical_name": "響咲リオナ (Isaki Riona)",
-      "display_name": "響咲リオナ (Isaki Riona)",
-      "group": null,
-      "aliases": [
+        "响咲",
         "響咲リオナ (Isaki Riona)"
       ]
     },
