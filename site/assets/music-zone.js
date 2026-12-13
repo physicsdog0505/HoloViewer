@@ -1746,7 +1746,6 @@
       $("mzNpIndex").textContent = "-";
       $("mzNpSongTitle").textContent = detail.title;
       $("mzNpSubline").textContent = detailHostDisplay;
-      $("mzOpenYtLink").href = `https://www.youtube.com/watch?v=${encodeURIComponent(detail.video_id)}`;
       return;
     }
 
@@ -1774,7 +1773,6 @@
 
     const endLabel = track.end_seconds !== null ? formatTime(track.end_seconds) : "--:--";
     $("mzNpTime").textContent = `${formatTime(track.start_seconds)} / ${endLabel}`;
-    $("mzOpenYtLink").href = `https://www.youtube.com/watch?v=${encodeURIComponent(detail.video_id)}&t=${track.start_seconds}s`;
     document.title = `${track.title_canonical} · ${detailHostDisplay} · HoloDocchi Music`;
 
     // Update setlist active highlight & auto-follow if user hasn't manually scrolled away
@@ -1962,13 +1960,6 @@
       if (!state.currentStream) return;
       const url = `${location.origin}${buildTrackUrl(state.currentStream.video_id, null)}`;
       copyText(url, "已複製整場分享連結");
-    };
-    $("mzCopyYtLink").onclick = () => {
-      const track = getCurrentTrack();
-      if (!state.currentStream) return;
-      const s = track ? track.start_seconds : 0;
-      const url = `https://www.youtube.com/watch?v=${state.currentStream.video_id}&t=${s}s`;
-      copyText(url, "已複製 YouTube 時間戳連結");
     };
 
     // Setlist manual scroll detection + follow-current button
