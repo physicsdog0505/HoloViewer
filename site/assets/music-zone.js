@@ -586,6 +586,30 @@
     showToast("已清除本機近期聆聽紀錄");
   }
 
+  function hasSelectedText() {
+    try {
+      const sel = window.getSelection && window.getSelection();
+      return Boolean(sel && sel.toString().trim().length > 0);
+    } catch {
+      return false;
+    }
+  }
+
+  function makeSelectableClickable(el, onActivate) {
+    el.tabIndex = 0;
+    el.setAttribute("role", "button");
+    el.onclick = () => {
+      if (hasSelectedText()) return;
+      onActivate();
+    };
+    el.onkeydown = (e) => {
+      if (e.key === "Enter" || e.key === " ") {
+        e.preventDefault();
+        onActivate();
+      }
+    };
+  }
+
   /* ---- Toast ---- */
 
   let toastTimer = null;
@@ -863,12 +887,11 @@
 
       const head = document.createElement("div");
       head.className = "mz-stream-head";
-      const titleBtn = document.createElement("button");
-      titleBtn.type = "button";
-      titleBtn.className = "mz-stream-title-btn";
-      titleBtn.textContent = stream.title;
-      titleBtn.onclick = () => openPlayerRoute(stream.video_id, firstStart, true, { fromBrowse: true });
-      head.appendChild(titleBtn);
+      const titleEl = document.createElement("h3");
+      titleEl.className = "mz-stream-title-btn";
+      titleEl.textContent = stream.title;
+      makeSelectableClickable(titleEl, () => openPlayerRoute(stream.video_id, firstStart, true, { fromBrowse: true }));
+      head.appendChild(titleEl);
       body.appendChild(head);
 
       const isExpanded = state.expandedStreams.has(stream.video_id);
@@ -880,10 +903,9 @@
       preview.className = "mz-track-preview";
 
       for (const t of visibleTracks) {
-        const row = document.createElement("button");
-        row.type = "button";
+        const row = document.createElement("div");
         row.className = "mz-track-row" + (matchedTrackIndices.has(t.i) ? " is-match" : "");
-        row.onclick = () => openPlayerRoute(stream.video_id, t.s, true, { fromBrowse: true });
+        makeSelectableClickable(row, () => openPlayerRoute(stream.video_id, t.s, true, { fromBrowse: true }));
 
         const ts = document.createElement("span");
         ts.className = "mz-track-ts";
@@ -910,25 +932,7 @@
           singersEl.textContent = t.vn;
         }
 
-        const copyBtn = document.createElement("span");
-        copyBtn.role = "button";
-        copyBtn.tabIndex = 0;
-        copyBtn.className = "mz-copy-inline-btn";
-        copyBtn.textContent = "複製";
-        copyBtn.title = `複製歌名：${t.t}`;
-        copyBtn.onclick = (e) => {
-          e.stopPropagation();
-          copyText(t.t, `已複製歌名：${t.t}`);
-        };
-        copyBtn.onkeydown = (e) => {
-          if (e.key === "Enter" || e.key === " ") {
-            e.preventDefault();
-            e.stopPropagation();
-            copyText(t.t, `已複製歌名：${t.t}`);
-          }
-        };
-
-        row.append(ts, info, singersEl, copyBtn);
+        row.append(ts, info, singersEl);
         preview.appendChild(row);
       }
       body.appendChild(preview);
@@ -978,31 +982,18 @@
       }
       left.appendChild(title);
 
-      const rightActions = document.createElement("div");
-      rightActions.style.display = "inline-flex";
-      rightActions.style.alignItems = "center";
-      rightActions.style.gap = "6px";
-
-      const copySongBtn = document.createElement("button");
-      copySongBtn.type = "button";
-      copySongBtn.className = "mz-copy-inline-btn";
-      copySongBtn.textContent = "複製歌名";
-      copySongBtn.onclick = () => copyText(song.title_canonical, `已複製歌名：${song.title_canonical}`);
-
       const countBadge = document.createElement("span");
       countBadge.className = "mz-badge mz-badge-soft";
       countBadge.textContent = `${song.performances.length} 個演唱版本`;
-      rightActions.append(copySongBtn, countBadge);
-      head.append(left, rightActions);
+      head.append(left, countBadge);
       card.appendChild(head);
 
       const perfList = document.createElement("div");
       perfList.className = "mz-perf-list";
       for (const { stream, track } of song.performances) {
-        const btn = document.createElement("button");
-        btn.type = "button";
+        const btn = document.createElement("div");
         btn.className = "mz-perf-btn";
-        btn.onclick = () => openPlayerRoute(stream.video_id, track.s, true, { fromBrowse: true });
+        makeSelectableClickable(btn, () => openPlayerRoute(stream.video_id, track.s, true, { fromBrowse: true }));
 
         const who = document.createElement("span");
         who.className = "mz-channel-pill";
@@ -1473,11 +1464,10 @@
     const scroll = $("mzSetlistScroll");
     scroll.innerHTML = "";
     for (const t of detail.tracks || []) {
-      const btn = document.createElement("button");
-      btn.type = "button";
+      const btn = document.createElement("div");
       btn.className = "mz-setlist-item" + (t.track_index === state.currentTrackIndex ? " is-active" : "");
       btn.dataset.trackIndex = String(t.track_index);
-      btn.onclick = () => selectTrackInCurrentStream(t);
+      makeSelectableClickable(btn, () => selectTrackInCurrentStream(t));
 
       const num = document.createElement("span");
       num.className = "mz-setlist-num";
@@ -1778,11 +1768,6 @@
     });
 
     // Share / copy buttons
-    $("mzCopySongTitle").onclick = () => {
-      const track = getCurrentTrack();
-      if (!track) return;
-      copyText(track.title_canonical, `已複製歌名：${track.title_canonical}`);
-    };
     $("mzCopyTrackLink").onclick = () => {
       const track = getCurrentTrack();
       if (!state.currentStream) return;
