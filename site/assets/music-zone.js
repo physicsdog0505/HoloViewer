@@ -516,6 +516,8 @@
     recentVideoIds: [],
     recentTrackKeys: [],
     recentHistory: [],
+    filteredRandomPool: null, // Optional scoped track pool when playing random from search results
+    lastSearchCandidates: [],
   };
 
   /* ---- LocalStorage helpers ---- */
@@ -754,6 +756,33 @@
       ? `${parts.join(" · ")}：找到 ${matchedStreams.length} 場、${matchedSongs.length} 首歌曲`
       : `共收錄 ${matchedStreams.length} 場可公開嵌入音樂直播，${matchedSongs.length} 首不重複歌曲`;
 
+    const hasActiveFilter = Boolean(state.query.trim() || state.typeFilter !== "all" || state.memberFilter);
+    const filteredCandidates = [];
+    for (const song of matchedSongs) {
+      for (const { stream, track } of song.performances) {
+        const eligible = track.e !== null && track.e !== undefined && (track.ec === "verified" || track.ec === "estimated");
+        if (!eligible) continue;
+        filteredCandidates.push({
+          key: `${stream.video_id}:${track.i}`,
+          videoId: stream.video_id,
+          trackIndex: track.i,
+          startSeconds: track.s,
+          memberKey: stream.channel_id || stream.channel_name || "unknown",
+        });
+      }
+    }
+    state.lastSearchCandidates = filteredCandidates;
+
+    const randBtn = $("mzRandomFilteredBtn");
+    if (randBtn) {
+      if (hasActiveFilter && filteredCandidates.length > 0) {
+        randBtn.hidden = false;
+        randBtn.textContent = `🔀 隨機聽這批結果（${filteredCandidates.length} 首）`;
+      } else {
+        randBtn.hidden = true;
+      }
+    }
+
     const isEmpty =
       state.viewTab === "streams" ? matchedStreams.length === 0 : matchedSongs.length === 0;
     $("mzEmptyState").hidden = !isEmpty;
@@ -881,7 +910,25 @@
           singersEl.textContent = t.vn;
         }
 
-        row.append(ts, info, singersEl);
+        const copyBtn = document.createElement("span");
+        copyBtn.role = "button";
+        copyBtn.tabIndex = 0;
+        copyBtn.className = "mz-copy-inline-btn";
+        copyBtn.textContent = "複製";
+        copyBtn.title = `複製歌名：${t.t}`;
+        copyBtn.onclick = (e) => {
+          e.stopPropagation();
+          copyText(t.t, `已複製歌名：${t.t}`);
+        };
+        copyBtn.onkeydown = (e) => {
+          if (e.key === "Enter" || e.key === " ") {
+            e.preventDefault();
+            e.stopPropagation();
+            copyText(t.t, `已複製歌名：${t.t}`);
+          }
+        };
+
+        row.append(ts, info, singersEl, copyBtn);
         preview.appendChild(row);
       }
       body.appendChild(preview);
@@ -931,10 +978,22 @@
       }
       left.appendChild(title);
 
+      const rightActions = document.createElement("div");
+      rightActions.style.display = "inline-flex";
+      rightActions.style.alignItems = "center";
+      rightActions.style.gap = "6px";
+
+      const copySongBtn = document.createElement("button");
+      copySongBtn.type = "button";
+      copySongBtn.className = "mz-copy-inline-btn";
+      copySongBtn.textContent = "複製歌名";
+      copySongBtn.onclick = () => copyText(song.title_canonical, `已複製歌名：${song.title_canonical}`);
+
       const countBadge = document.createElement("span");
       countBadge.className = "mz-badge mz-badge-soft";
       countBadge.textContent = `${song.performances.length} 個演唱版本`;
-      head.append(left, countBadge);
+      rightActions.append(copySongBtn, countBadge);
+      head.append(left, rightActions);
       card.appendChild(head);
 
       const perfList = document.createElement("div");
@@ -1034,6 +1093,7 @@
     // Per #589: clicking a specific stream or song from browse/search plays from that track
     // and continues in the original stream's setlist order (never hijacked by random_track).
     if (options.fromBrowse && state.playMode === "random_track") {
+      state.filteredRandomPool = null;
       savePlayMode("site_newest");
       const modeSelect = $("mzPlayModeSelect");
       if (modeSelect) modeSelect.value = "site_newest";
@@ -1300,17 +1360,46 @@
     await playVideoAt(state.currentStream.video_id, track.start_seconds);
   }
 
+  function pickFromCandidatePool(pool, recentTrackKeys, failedVideoIds) {
+    const failed = failedVideoIds || new Set();
+    const valid = (pool || []).filter((c) => !failed.has(c.videoId));
+    if (valid.length === 0) return { action: "stop", reason: "no_candidates" };
+    if (valid.length === 1) {
+      if (recentTrackKeys.length > 0 && recentTrackKeys[0] === valid[0].key) {
+        return { action: "stop", reason: "single_candidate_exhausted" };
+      }
+      return { action: "play", videoId: valid[0].videoId, trackIndex: valid[0].trackIndex, startSeconds: valid[0].startSeconds, sameStream: false };
+    }
+    const recentSet = new Set(recentTrackKeys.slice(0, 12));
+    let sub = valid.filter((c) => !recentSet.has(c.key));
+    if (sub.length === 0) sub = valid.filter((c) => c.key !== recentTrackKeys[0]);
+    if (sub.length === 0) sub = valid;
+    const byMember = new Map();
+    for (const item of sub) {
+      if (!byMember.has(item.memberKey)) byMember.set(item.memberKey, []);
+      byMember.get(item.memberKey).push(item);
+    }
+    const members = Array.from(byMember.keys());
+    const chosenMember = members[Math.floor(Math.random() * members.length) % members.length];
+    const memberTracks = byMember.get(chosenMember);
+    const chosen = memberTracks[Math.floor(Math.random() * memberTracks.length) % memberTracks.length];
+    return { action: "play", videoId: chosen.videoId, trackIndex: chosen.trackIndex, startSeconds: chosen.startSeconds, sameStream: false };
+  }
+
   async function advanceToNext(reason) {
     state.autoSkipLockUntil = Date.now() + 1800;
-    const next = pickNextTarget({
-      streams: state.streams,
-      currentStream: state.currentStream,
-      currentTrackIndex: state.currentTrackIndex,
-      playMode: state.playMode,
-      recentVideoIds: state.recentVideoIds,
-      recentTrackKeys: state.recentTrackKeys,
-      failedVideoIds: state.failedVideoIds,
-    });
+    const next =
+      state.playMode === "random_track" && state.filteredRandomPool && state.filteredRandomPool.length > 0
+        ? pickFromCandidatePool(state.filteredRandomPool, state.recentTrackKeys, state.failedVideoIds)
+        : pickNextTarget({
+            streams: state.streams,
+            currentStream: state.currentStream,
+            currentTrackIndex: state.currentTrackIndex,
+            playMode: state.playMode,
+            recentVideoIds: state.recentVideoIds,
+            recentTrackKeys: state.recentTrackKeys,
+            failedVideoIds: state.failedVideoIds,
+          });
 
     if (next.action === "stop") {
       if (state.ytPlayer && typeof state.ytPlayer.pauseVideo === "function") {
@@ -1622,6 +1711,7 @@
     $("mzRecentClear").onclick = clearRecentHistory;
 
     $("mzQuickRandomStream").onclick = () => {
+      state.filteredRandomPool = null;
       savePlayMode("random_stream");
       $("mzPlayModeSelect").value = "random_stream";
       const pick = pickRandomStream(state.streams, null, state.recentVideoIds, Math.random);
@@ -1633,6 +1723,7 @@
     };
 
     $("mzQuickRandomTrack").onclick = () => {
+      state.filteredRandomPool = null;
       savePlayMode("random_track");
       $("mzPlayModeSelect").value = "random_track";
       const pick = pickRandomTrack(state.streams, state.recentTrackKeys, Math.random);
@@ -1640,6 +1731,22 @@
         openPlayerRoute(pick.videoId, pick.startSeconds, true);
       } else {
         showToast("目前沒有可隨機播放的曲目");
+      }
+    };
+
+    $("mzRandomFilteredBtn").onclick = () => {
+      const pool = state.lastSearchCandidates || [];
+      if (!pool.length) {
+        showToast("目前搜尋結果沒有可自動連播的曲目");
+        return;
+      }
+      state.filteredRandomPool = pool.slice();
+      savePlayMode("random_track");
+      $("mzPlayModeSelect").value = "random_track";
+      const pick = pickFromCandidatePool(state.filteredRandomPool, state.recentTrackKeys, state.failedVideoIds);
+      if (pick.action === "play") {
+        showToast(`開始隨機播放這批搜尋結果（共 ${pool.length} 首）`);
+        openPlayerRoute(pick.videoId, pick.startSeconds, true);
       }
     };
 
@@ -1665,11 +1772,17 @@
     const modeSelect = $("mzPlayModeSelect");
     modeSelect.value = state.playMode;
     modeSelect.addEventListener("change", (e) => {
+      if (e.target.value !== "random_track") state.filteredRandomPool = null;
       savePlayMode(e.target.value);
       showToast(`連播模式已切換：${e.target.options[e.target.selectedIndex].text.replace("連播：", "")}`);
     });
 
     // Share / copy buttons
+    $("mzCopySongTitle").onclick = () => {
+      const track = getCurrentTrack();
+      if (!track) return;
+      copyText(track.title_canonical, `已複製歌名：${track.title_canonical}`);
+    };
     $("mzCopyTrackLink").onclick = () => {
       const track = getCurrentTrack();
       if (!state.currentStream) return;
@@ -1677,12 +1790,12 @@
         state.currentStream.video_id,
         track ? track.start_seconds : 0
       )}`;
-      copyText(url, "已複製單曲短網址");
+      copyText(url, "已複製單曲分享連結");
     };
     $("mzCopyStreamLink").onclick = () => {
       if (!state.currentStream) return;
       const url = `${location.origin}${buildTrackUrl(state.currentStream.video_id, null)}`;
-      copyText(url, "已複製整場短網址");
+      copyText(url, "已複製整場分享連結");
     };
     $("mzCopyYtLink").onclick = () => {
       const track = getCurrentTrack();

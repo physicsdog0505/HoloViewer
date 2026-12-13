@@ -31,8 +31,8 @@
           <p class="mz-subtitle">支援繁中／日文／假名／羅馬字／原唱／作品名交叉搜尋（例如 <code>虎鯨 YOASOBI</code>、<code>魔法少女小圓</code>、<code>星間飛行</code>）。點任一首即可從該首開播，並自動跳過雜談照原歌單聽下去。</p>
         </div>
         <div class="mz-hero-quick">
-          <button id="mzQuickRandomStream" class="mz-btn mz-btn-primary" type="button">隨機整場開播</button>
-          <button id="mzQuickRandomTrack" class="mz-btn mz-btn-secondary" type="button">跨場隨機聽歌</button>
+          <button id="mzQuickRandomStream" class="mz-btn mz-btn-primary" type="button">全站隨機整場</button>
+          <button id="mzQuickRandomTrack" class="mz-btn mz-btn-secondary" type="button">全站跨場隨機聽歌</button>
         </div>
       </div>
 
@@ -76,7 +76,10 @@
         <div id="mzRecentList" class="mz-recent-list"></div>
       </section>
 
-      <div id="mzSearchSummary" class="mz-search-summary" role="status" aria-live="polite"></div>
+      <div class="mz-search-summary-row">
+        <div id="mzSearchSummary" class="mz-search-summary" role="status" aria-live="polite"></div>
+        <button id="mzRandomFilteredBtn" class="mz-btn mz-btn-sm mz-btn-secondary" type="button" hidden>🔀 隨機聽這批結果</button>
+      </div>
 
       <!-- Streams results -->
       <section id="mzStreamsPanel" class="mz-results-panel">
@@ -116,7 +119,10 @@
                   <span id="mzNpAutoSkipBadge" class="mz-badge mz-badge-soft">純聽歌跳雜談中</span>
                   <span id="mzNpTime" class="mz-time-mono">00:00 / 00:00</span>
                 </div>
-                <h1 id="mzNpSongTitle" class="mz-np-title">選擇一首歌曲開始播放</h1>
+                <div class="mz-np-title-row">
+                  <h1 id="mzNpSongTitle" class="mz-np-title">選擇一首歌曲開始播放</h1>
+                  <button id="mzCopySongTitle" class="mz-btn mz-btn-sm mz-btn-ghost" type="button" title="複製歌名文字">複製歌名</button>
+                </div>
                 <p id="mzNpSubline" class="mz-np-subline"></p>
               </div>
 
@@ -139,8 +145,8 @@
                 </label>
 
                 <div class="mz-share-group">
-                  <button id="mzCopyTrackLink" class="mz-btn mz-btn-sm" type="button">複製單曲</button>
-                  <button id="mzCopyStreamLink" class="mz-btn mz-btn-sm" type="button">複製整場</button>
+                  <button id="mzCopyTrackLink" class="mz-btn mz-btn-sm" type="button">分享單曲</button>
+                  <button id="mzCopyStreamLink" class="mz-btn mz-btn-sm" type="button">分享整場</button>
                   <button id="mzCopyYtLink" class="mz-btn mz-btn-sm" type="button">YouTube 時間點</button>
                   <a id="mzOpenYtLink" class="mz-btn mz-btn-sm mz-btn-yt" href="#" target="_blank" rel="noopener noreferrer">開 YouTube ↗</a>
                 </div>

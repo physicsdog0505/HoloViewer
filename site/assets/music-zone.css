@@ -210,7 +210,11 @@ code {
   white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
 }
 
-.mz-search-summary { font-size: 13px; color: var(--muted); margin-bottom: 12px; font-weight: 600; }
+.mz-search-summary-row {
+  display: flex; align-items: center; justify-content: space-between; gap: 10px;
+  flex-wrap: wrap; margin-bottom: 12px;
+}
+.mz-search-summary { font-size: 13px; color: var(--muted); font-weight: 600; }
 
 /* Stream cards (HoloIndex-style) */
 .mz-stream-list { display: grid; gap: 14px; }
@@ -266,11 +270,17 @@ code {
 /* Track preview list inside stream card */
 .mz-track-preview { display: grid; gap: 4px; }
 .mz-track-row {
-  display: grid; grid-template-columns: 56px minmax(0, 1fr) auto; align-items: center; gap: 10px;
+  display: grid; grid-template-columns: 56px minmax(0, 1fr) auto auto; align-items: center; gap: 8px;
   padding: 6px 10px; border-radius: 10px; border: 1px solid transparent;
   background: #faf8f5; cursor: pointer; text-align: left; width: 100%;
   transition: background .12s ease, border-color .12s ease;
 }
+.mz-copy-inline-btn {
+  border: 1px solid var(--line); background: var(--surface); color: var(--muted);
+  border-radius: 7px; padding: 2px 7px; font-size: 11px; font-weight: 700;
+  cursor: pointer; flex-shrink: 0;
+}
+.mz-copy-inline-btn:hover { background: var(--text); color: #fff; border-color: var(--text); }
 .mz-track-row:hover { background: var(--accent-soft); border-color: #c5e0ec; }
 .mz-track-row.is-match { background: #fdf3f8; border-color: #ebd0e0; }
 .mz-track-ts {
@@ -354,7 +364,8 @@ code {
   margin-left: auto; font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
   font-size: 12px; font-weight: 700; color: var(--muted); font-variant-numeric: tabular-nums;
 }
-.mz-np-title { margin: 4px 0 2px; font-size: 20px; font-weight: 800; letter-spacing: -0.02em; line-height: 1.3; }
+.mz-np-title-row { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.mz-np-title { margin: 4px 0 2px; font-size: 20px; font-weight: 800; letter-spacing: -0.02em; line-height: 1.3; user-select: text; }
 .mz-np-subline { margin: 0; font-size: 13px; color: var(--muted); }
 
 .mz-np-controls {
