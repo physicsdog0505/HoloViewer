@@ -504,8 +504,10 @@
 
     // Runtime playback state
     ytApiReady: false,
+    ytPlayerReady: false,
     ytPlayer: null,
     ytLoadedVideoId: null,
+    pendingTarget: null,
     isPlaying: false,
     pollTimer: null,
     autoSkipLockUntil: 0,
@@ -783,7 +785,7 @@
       const thumbBtn = document.createElement("button");
       thumbBtn.type = "button";
       thumbBtn.className = "mz-thumb-btn";
-      thumbBtn.onclick = () => openPlayerRoute(stream.video_id, firstStart, true);
+      thumbBtn.onclick = () => openPlayerRoute(stream.video_id, firstStart, true, { fromBrowse: true });
 
       const img = document.createElement("img");
       img.src = `https://i.ytimg.com/vi/${stream.video_id}/mqdefault.jpg`;
@@ -836,7 +838,7 @@
       titleBtn.type = "button";
       titleBtn.className = "mz-stream-title-btn";
       titleBtn.textContent = stream.title;
-      titleBtn.onclick = () => openPlayerRoute(stream.video_id, firstStart, true);
+      titleBtn.onclick = () => openPlayerRoute(stream.video_id, firstStart, true, { fromBrowse: true });
       head.appendChild(titleBtn);
       body.appendChild(head);
 
@@ -852,7 +854,7 @@
         const row = document.createElement("button");
         row.type = "button";
         row.className = "mz-track-row" + (matchedTrackIndices.has(t.i) ? " is-match" : "");
-        row.onclick = () => openPlayerRoute(stream.video_id, t.s, true);
+        row.onclick = () => openPlayerRoute(stream.video_id, t.s, true, { fromBrowse: true });
 
         const ts = document.createElement("span");
         ts.className = "mz-track-ts";
@@ -941,7 +943,7 @@
         const btn = document.createElement("button");
         btn.type = "button";
         btn.className = "mz-perf-btn";
-        btn.onclick = () => openPlayerRoute(stream.video_id, track.s, true);
+        btn.onclick = () => openPlayerRoute(stream.video_id, track.s, true, { fromBrowse: true });
 
         const who = document.createElement("span");
         who.className = "mz-channel-pill";
@@ -1009,11 +1011,22 @@
     }
   }
 
-  async function openPlayerRoute(videoId, startSeconds, pushHistory) {
+  async function openPlayerRoute(videoId, startSeconds, pushHistory, opts) {
+    const options = opts || {};
+    // Per #589: clicking a specific stream or song from browse/search plays from that track
+    // and continues in the original stream's setlist order (never hijacked by random_track).
+    if (options.fromBrowse && state.playMode === "random_track") {
+      savePlayMode("site_newest");
+      const modeSelect = $("mzPlayModeSelect");
+      if (modeSelect) modeSelect.value = "site_newest";
+    }
+
     showView("player");
     $("mzAutoplayGate").hidden = true;
     state.setlistUserScrolled = false;
     $("mzFollowCurrentBtn").hidden = true;
+    state.failedVideoIds.delete(videoId);
+    state.consecutiveErrors = 0;
 
     let detail;
     try {
@@ -1070,11 +1083,22 @@
   }
 
   async function playVideoAt(videoId, startSeconds) {
+    const startSec = Math.max(0, Math.floor(startSeconds || 0));
+    stopPlaybackPolling();
+    state.isPlaying = false;
+    state.autoSkipLockUntil = Date.now() + 2000;
+    state.pendingTarget = {
+      videoId,
+      startSeconds: startSec,
+      trackIndex: state.currentTrackIndex,
+      armed: false,
+    };
+
     await ensureYouTubeApi();
-    state.autoSkipLockUntil = Date.now() + 1800;
 
     if (!state.ytPlayer) {
       state.ytLoadedVideoId = videoId;
+      state.ytPlayerReady = false;
       state.ytPlayer = new window.YT.Player("mzYtPlayerHost", {
         videoId,
         playerVars: {
@@ -1082,12 +1106,19 @@
           playsinline: 1,
           rel: 0,
           modestbranding: 1,
-          start: Math.max(0, Math.floor(startSeconds || 0)),
+          start: startSec,
         },
         events: {
           onReady: (e) => {
+            state.ytPlayerReady = true;
+            const target = state.pendingTarget;
             try {
-              e.target.playVideo();
+              if (target && target.videoId !== state.ytLoadedVideoId) {
+                state.ytLoadedVideoId = target.videoId;
+                e.target.loadVideoById({ videoId: target.videoId, startSeconds: target.startSeconds });
+              } else {
+                e.target.playVideo();
+              }
             } catch {}
             startPlaybackPolling();
           },
@@ -1098,17 +1129,22 @@
       return;
     }
 
-    if (state.ytLoadedVideoId === videoId) {
+    if (!state.ytPlayerReady) {
+      // Wait for onReady to pick up state.pendingTarget
+      return;
+    }
+
+    if (state.ytLoadedVideoId === videoId && typeof state.ytPlayer.seekTo === "function") {
       try {
-        state.ytPlayer.seekTo(Math.max(0, Math.floor(startSeconds || 0)), true);
+        state.ytPlayer.seekTo(startSec, true);
         state.ytPlayer.playVideo();
       } catch {}
-    } else {
+    } else if (typeof state.ytPlayer.loadVideoById === "function") {
       state.ytLoadedVideoId = videoId;
       try {
         state.ytPlayer.loadVideoById({
           videoId,
-          startSeconds: Math.max(0, Math.floor(startSeconds || 0)),
+          startSeconds: startSec,
         });
       } catch {}
     }
@@ -1135,6 +1171,8 @@
     } else if (ev.data === YTState.ENDED) {
       state.isPlaying = false;
       $("mzPlayPauseBtn").textContent = "▶";
+      // Ignore stale ENDED events while transitioning to a newly requested video/track
+      if (state.pendingTarget && !state.pendingTarget.armed) return;
       advanceToNext("video_ended");
     }
   }
@@ -1169,6 +1207,14 @@
     if (state.activeView !== "player" || !state.ytPlayer || !state.currentStream) return;
     if (typeof state.ytPlayer.getCurrentTime !== "function") return;
 
+    // Guard against stale player readings while YouTube is still switching videos
+    if (typeof state.ytPlayer.getVideoData === "function") {
+      const vdata = state.ytPlayer.getVideoData();
+      if (vdata && vdata.video_id && vdata.video_id !== state.currentStream.video_id) {
+        return;
+      }
+    }
+
     const now = state.ytPlayer.getCurrentTime();
     if (!Number.isFinite(now)) return;
 
@@ -1176,6 +1222,18 @@
     if (track) {
       const endLabel = track.end_seconds !== null ? formatTime(track.end_seconds) : "--:--";
       $("mzNpTime").textContent = `${formatTime(now)} / ${endLabel}`;
+
+      // Arm auto-skip only after playback has genuinely entered the requested track window
+      if (state.pendingTarget && !state.pendingTarget.armed) {
+        const inWindow =
+          now >= Math.max(0, track.start_seconds - 2) &&
+          (track.end_seconds === null || now < track.end_seconds - AUTO_SKIP_END_EPSILON);
+        if (inWindow && state.isPlaying) {
+          state.pendingTarget.armed = true;
+        } else {
+          return;
+        }
+      }
     }
 
     if (Date.now() < state.autoSkipLockUntil) return;
