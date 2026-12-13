@@ -1,0 +1,690 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "PGppUhILuP4",
+  "channel_id": "UCW5uhrG1eCBYditmhL0Ykjw",
+  "channel_name": "Elizabeth Rose Bloodflame",
+  "group": "EN",
+  "member_status": "active",
+  "title": "【3D BIRTHDAY LIVE】NOW That's an 80s BOP! #ERBday2026",
+  "published_at": "2026-04-25T13:03:23Z",
+  "duration_seconds": 3485,
+  "category": "music_live",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Elizabeth Rose Bloodflame",
+    "Oozora Subaru",
+    "Tokino Sora",
+    "Robocosan",
+    "Yuzuki Choco",
+    "Houshou Marine",
+    "Inugami Korone",
+    "Nerissa Ravencroft",
+    "Omaru Polka",
+    "Tsunomaki Watame",
+    "Fuwawa Abyssgard",
+    "Mococo Abyssgard",
+    "Momosuzu Nene",
+    "Kazama Iroha"
+  ],
+  "stream_summary_zh_tw": "Elizabeth Rose Bloodflame 於 2026 年 4 月 25 日舉行的首次 3D 生日紀念 Live，全長約 58.1 分鐘。整場演出以復古電視台「ERBtv」與 1980 年代經典金曲為核心主題，Elizabeth 率先以鋼琴伴奏演繹〈フライデー・チャイナタウン〉，隨後與 13 位 hololive 前輩及夥伴輪番帶來〈男のコになりたい〉、〈SWEET MEMORIES〉、〈IT'S LOVE〉、〈RIDE ON TIME〉等雙人／多人合作舞台，並集結七人豪華陣容熱唱〈CHA-LA HEAD-CHA-LA〉；壓軸獨唱經典曲目〈POLLYANNA (I BELIEVE IN YOU)〉並公布 2026 年生日紀念周邊後圓滿謝幕。",
+  "track_count": 9,
+  "playable_track_count": 9,
+  "talk_chapter_count": 5,
+  "clip_count": 34,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_743e20da67",
+      "start_seconds": 259,
+      "end_seconds": 460,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "フライデー・チャイナタウン",
+      "title_canonical": "フライデー・チャイナタウン",
+      "original_artist": "泰葉",
+      "singers": [
+        "Elizabeth Rose Bloodflame"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "6ofQEM0irow",
+          "title": "穿越回 80 年代：Elizabeth 完美詮釋 City Pop 神曲《Fly-Day Chinatown》",
+          "channel_name": "影子貓精華剪輯",
+          "published_at": null,
+          "duration_seconds": 201,
+          "source_start_seconds": 259,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "C5QHRKzRNa0",
+          "title": "穿越回 80 年代：Elizabeth 完美詮釋 City Pop 神曲《Fly-Day Chinatown》",
+          "channel_name": "影子貓精華剪輯",
+          "published_at": null,
+          "duration_seconds": 34,
+          "source_start_seconds": 259,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "LKQPci40n5A",
+          "title": "這歌聲太 80s 了!ERB 完美還原 City Pop 神曲《Fly-Day Chinatown》#ERBday2026 #vtuber",
+          "channel_name": "影子貓精華剪輯",
+          "published_at": null,
+          "duration_seconds": 48,
+          "source_start_seconds": 259,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_ee44dd2603",
+      "start_seconds": 469,
+      "end_seconds": 655,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "男のコになりたい",
+      "title_canonical": "男のコになりたい",
+      "original_artist": "酒井法子",
+      "singers": [
+        "Elizabeth Rose Bloodflame",
+        "Oozora Subaru"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "9hQOSVu4MSI",
+          "title": "ERB 與 大空昴 實力演繹最強 80s 偶像酒井法子出道曲 男のコになりたい",
+          "channel_name": "影子貓精華剪輯",
+          "published_at": null,
+          "duration_seconds": 49,
+          "source_start_seconds": 469,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_be2ccbbce0",
+      "start_seconds": 662,
+      "end_seconds": 944,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "SWEET MEMORIES",
+      "title_canonical": "SWEET MEMORIES",
+      "original_artist": "松田聖子",
+      "singers": [
+        "Elizabeth Rose Bloodflame",
+        "Tokino Sora",
+        "Robocosan",
+        "Yuzuki Choco"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "7uFja9TYQrg",
+          "title": "Hololive 元老級成員  空媽、Roboco、Choco與ERB 完美合音《Sweet Memories》",
+          "channel_name": "影子貓精華剪輯",
+          "published_at": null,
+          "duration_seconds": 60,
+          "source_start_seconds": 662,
+          "attach_type": "track",
+          "track_index": 3,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_f5a1bf7893",
+      "start_seconds": 1144,
+      "end_seconds": 1320,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "コブラ",
+      "title_canonical": "コブラ",
+      "original_artist": "前野曜子",
+      "singers": [
+        "Elizabeth Rose Bloodflame"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "CyVO1JhnFMc",
+          "title": "這歌聲太硬派了!Elizabeth 完美詮釋經典動漫 OP《COBRA》🎵 #ERBday2026 #vtuber",
+          "channel_name": "影子貓精華剪輯",
+          "published_at": null,
+          "duration_seconds": 175,
+          "source_start_seconds": 1144,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "SgMxAnocjCM",
+          "title": "這歌聲太硬派了!Elizabeth 完美詮釋經典動漫 OP《COBRA》🎵 #ERBday2026 #vtuber",
+          "channel_name": "影子貓精華剪輯",
+          "published_at": null,
+          "duration_seconds": 60,
+          "source_start_seconds": 1144,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_d94c35480e",
+      "start_seconds": 1345,
+      "end_seconds": 1530,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "IT'S LOVE",
+      "title_canonical": "IT'S LOVE",
+      "original_artist": "RABBIT",
+      "singers": [
+        "Elizabeth Rose Bloodflame",
+        "Houshou Marine",
+        "Inugami Korone"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "W55b15ADvDo",
+          "title": "Elizabeth X寶鐘瑪琳 (Marine) 與 戌神沁音 (Korone)夢幻聯動 《亂馬 1/2》經典 ED 《IT'S LOVE》#ERBday2026 #vtuber",
+          "channel_name": "影子貓精華剪輯",
+          "published_at": null,
+          "duration_seconds": 59,
+          "source_start_seconds": 1345,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_8f41081d6e",
+      "start_seconds": 1554,
+      "end_seconds": 1852,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "恋におちて -Fall in love-",
+      "title_canonical": "恋におちて -Fall in love-",
+      "original_artist": "小林明子",
+      "singers": [
+        "Elizabeth Rose Bloodflame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_678b1d4702",
+      "start_seconds": 1869,
+      "end_seconds": 2158,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "RIDE ON TIME",
+      "title_canonical": "RIDE ON TIME",
+      "original_artist": "山下達郎",
+      "singers": [
+        "Elizabeth Rose Bloodflame",
+        "Nerissa Ravencroft"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "I6BrzuDDwv4",
+          "title": "「完美和聲!Elizabeth & Nerissa 震撼翻唱山下達郎《RIDE ON TIME》🎵 #ERBday2026 #vtuber",
+          "channel_name": "影子貓精華剪輯",
+          "published_at": null,
+          "duration_seconds": 306,
+          "source_start_seconds": 1869,
+          "attach_type": "track",
+          "track_index": 7,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "xu7hUoYigos",
+          "title": "「完美和聲!Elizabeth & Nerissa 震撼翻唱山下達郎《RIDE ON TIME》🎵 #ERBday2026 #vtuber",
+          "channel_name": "影子貓精華剪輯",
+          "published_at": null,
+          "duration_seconds": 58,
+          "source_start_seconds": 1869,
+          "attach_type": "track",
+          "track_index": 7,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_0bd6a97b93",
+      "start_seconds": 2322,
+      "end_seconds": 2515,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "CHA-LA HEAD-CHA-LA",
+      "title_canonical": "CHA-LA HEAD-CHA-LA",
+      "original_artist": "影山ヒロノブ",
+      "singers": [
+        "Elizabeth Rose Bloodflame",
+        "Omaru Polka",
+        "Tsunomaki Watame",
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard",
+        "Momosuzu Nene",
+        "Kazama Iroha"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "WgecCpQPftM",
+          "title": "熱血炸裂!Hololive 豪華陣容合唱《七龍珠 Z》主題曲《CHA-LA HEAD-CHA-LA》#ERBday2026 #vtuber",
+          "channel_name": "影子貓精華剪輯",
+          "published_at": null,
+          "duration_seconds": 60,
+          "source_start_seconds": 2322,
+          "attach_type": "track",
+          "track_index": 8,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_7fed5daf24",
+      "start_seconds": 2775,
+      "end_seconds": 2997,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "POLLYANNA (I BELIEVE IN YOU)",
+      "title_canonical": "POLLYANNA (I BELIEVE IN YOU)",
+      "original_artist": "Catherine Warwick",
+      "singers": [
+        "Elizabeth Rose Bloodflame"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 258,
+      "title_zh_tw": "ERBtv 開場與 80 年代生日 Live 揭幕",
+      "summary_zh_tw": "待機畫面結束後，Elizabeth Rose Bloodflame 以復古電視台「ERBtv」主持人身分登場，向 Rosarians 熱情問候並介紹本次以 1980 年代經典金曲為主題的首次 3D 生日 Live。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 945,
+      "end_seconds": 1143,
+      "title_zh_tw": "Tokino Sora、Nerissa Ravencroft 串場訪談",
+      "summary_zh_tw": "〈SWEET MEMORIES〉演出結束後進入 ERBtv 轉場與舞台訪談，Elizabeth 與 Tokino Sora、Nerissa Ravencroft 暢聊雙人組團名發想（「Blue Mega」）、想主演的 80 年代電影《E.T.》以及最愛的 80 年代樂團（The Smiths）。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 2159,
+      "end_seconds": 2321,
+      "title_zh_tw": "Houshou Marine、Inugami Korone 校園舞會短劇",
+      "summary_zh_tw": "〈RIDE ON TIME〉後的 ERBtv 轉場帶出 80 年代高校制服短劇，Houshou Marine 與 Inugami Korone 爭奪「學校番長」寶座並展開搞笑熱舞對決，最後一同為觀眾引出下一首高能量合唱曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 2516,
+      "end_seconds": 2774,
+      "title_zh_tw": "Momosuzu Nene、Kazama Iroha 訪談與壓軸預告",
+      "summary_zh_tw": "七人大合唱〈CHA-LA HEAD-CHA-LA〉後，Elizabeth 與 Momosuzu Nene、Kazama Iroha 分享宛如「超級賽亞人」般的舞台能量，兩位來賓現場展示龍族與武士架勢，隨後接棒主持引出最終壓軸曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 3015,
+      "end_seconds": 3483,
+      "title_zh_tw": "生日紀念周邊介紹與謝幕結尾",
+      "summary_zh_tw": "演唱完壓軸曲〈POLLYANNA (I BELIEVE IN YOU)〉後，Elizabeth 公布 2026 年生日紀念周邊（復古掛軸、ERBtv 馬克杯、Rosarian 玩偶、徽章組、英語與日語雙版本健身語音包與親簽／複寫簽名明信片），並向所有來賓、製作團隊與粉絲致謝道別，最後於工作人員名單與全體插畫片尾曲中落幕。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "-O8fUsRnIME",
+      "title": "Liz thats NOT how you should ARREST Nerissa...",
+      "channel_name": "Sena Clips -【HoloEN Bloodraven & Friends】",
+      "published_at": null,
+      "duration_seconds": 22,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "5I_OVj4Mkp8",
+      "title": "Liz Hips Don't Lie【Hololive EN】",
+      "channel_name": "Random Tako",
+      "published_at": null,
+      "duration_seconds": 33,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "6MLoI43o7Jk",
+      "title": "Chat When Liz and Nerissa being romantic in 3D 【Hololive】",
+      "channel_name": "HoloSimper Ch.",
+      "published_at": null,
+      "duration_seconds": 116,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "81A7VQHztP8",
+      "title": "This is why Liz can't never catch Advent...",
+      "channel_name": "Whatopia",
+      "published_at": null,
+      "duration_seconds": 70,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "96g6H0X8Fcw",
+      "title": "在伊莉莎白的生日Live中演唱七龍珠的成員,大家公認\"最自由奔放的女人\"Nene!【伊麗莎白/桃鈴ねね/風真いろは/hololiveen】【Vtuber遜炮中翻】",
+      "channel_name": "NENE社長の遜炮事務所Δ_所長",
+      "published_at": null,
+      "duration_seconds": 218,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ESTm8CKnknc",
+      "title": "[JP/ENG SUB] リアルでもめっちゃ褒めてくるリズに困惑するござるさんw / Liz is hyping me up!【風真いろは/エリザベス・ローズ・ブラッドフレイム/切り抜き】",
+      "channel_name": "ホロライブをひとつまみ【holo clips】",
+      "published_at": null,
+      "duration_seconds": 189,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "KCnCnM8O9gA",
+      "title": "Liz Hips made Chat go FERAL | Hololive Clips",
+      "channel_name": "Sena Clips -【HoloEN Bloodraven & Friends】",
+      "published_at": null,
+      "duration_seconds": 104,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Lb01buFs_T4",
+      "title": "ERB Is Literally Suffering From Success |  『Hololive』",
+      "channel_name": "Clozt Hololive Clips Compilations",
+      "published_at": null,
+      "duration_seconds": 714,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "O3-HF5VKfbs",
+      "title": "스바루 보러 온 주인장",
+      "channel_name": "Blue Guppy Ch. 青グッピー",
+      "published_at": null,
+      "duration_seconds": 97,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "PrmYD8nf6eI",
+      "title": "エリザベスのライブ出演はどうしても受けたい【風真いろは/エリザベス/ホロライブ/切り抜き/CC/clip】",
+      "channel_name": "ホロライブ きりぬきやさん",
+      "published_at": null,
+      "duration_seconds": 236,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Qz1ZSMjWRPo",
+      "title": "Iroha Got Enveloped by Liz's Mom Energy As They Practiced for Liz's Birthday Live",
+      "channel_name": "Wiselion Clips",
+      "published_at": null,
+      "duration_seconds": 234,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "U9U42PoAyv8",
+      "title": "Marine and Korone Came to Elizabeth's 3D Birthday Pary Live and Mess Around With Her!!!",
+      "channel_name": "Noises V",
+      "published_at": null,
+      "duration_seconds": 146,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Ub-Gi18kzpk",
+      "title": "ライブに懸けるそら先輩の想いに感銘を受けるござるさん",
+      "channel_name": "ホロライブきりぬき便",
+      "published_at": null,
+      "duration_seconds": 790,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "YdFFLsuW19I",
+      "title": "Liz Picks Up and Spins Nerissa About Her Head...",
+      "channel_name": "TheRealDreik2",
+      "published_at": null,
+      "duration_seconds": 106,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "_MjGDRl0fq0",
+      "title": "𝗘𝗹𝗶𝘇𝗮𝗯𝗲𝘁𝗵 𝗠𝗮𝘁𝗶𝗻𝗴 𝗗𝗮𝗻𝗰𝗲",
+      "channel_name": "RisaKura Rsws Ch.",
+      "published_at": null,
+      "duration_seconds": 60,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "b2rMr6nsI4I",
+      "title": "Liz超強 ! 傳說中的舉高高出現了💥 Gigi 無比羨慕 ~ 舉我 舉我 舉我【Hololive EN 中字】",
+      "channel_name": "追加一盤▶烤肉麵",
+      "published_at": null,
+      "duration_seconds": 101,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "eAycZobI1qo",
+      "title": "Liz was MONITORING Nerissa very CLOSELY",
+      "channel_name": "Sena Clips -【HoloEN Bloodraven & Friends】",
+      "published_at": null,
+      "duration_seconds": 16,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "eNd1M-pmkC4",
+      "title": "ERBtv ads",
+      "channel_name": "Just Egg-san",
+      "published_at": null,
+      "duration_seconds": 99,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "giuwGl7gql4",
+      "title": "Korone's \"Thriller\" Dance",
+      "channel_name": "Just Egg-san",
+      "published_at": null,
+      "duration_seconds": 13,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "mOa_vb_45Ho",
+      "title": "Liz 2 Seconds After Staff Asks Her To Do A Cute Pose With Nerissa:",
+      "channel_name": "Aiko Okonomiyaki",
+      "published_at": null,
+      "duration_seconds": 87,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "pbdGcpQZ2KE",
+      "title": "Nerissa and Elizabeth were Romantic on Stage and Everyone did go CRAZY | [Hololive]",
+      "channel_name": "Sena Clips -【HoloEN Bloodraven & Friends】",
+      "published_at": null,
+      "duration_seconds": 236,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "sefF5JY8UJg",
+      "title": "Gigi went from wholesome fangirl to aggressive gatekeeper in just 2 seconds...",
+      "channel_name": "Chaser Clips 【HoloEN Justice English Sub】",
+      "published_at": null,
+      "duration_seconds": 101,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "zburySZTaFg",
+      "title": "女王的臂力到底有多強w #hololive #hololive精華 #vtuber中文 #hololive中文 #elizabethRoseBloodflame #nerissaravencroft",
+      "channel_name": "ふみ / Fumi",
+      "published_at": null,
+      "duration_seconds": 19,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w1-b013",
+  "source_generated_at": "2026-12-13T18:27:03Z"
+}

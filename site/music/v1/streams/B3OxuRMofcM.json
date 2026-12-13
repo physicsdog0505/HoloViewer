@@ -1,0 +1,305 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "B3OxuRMofcM",
+  "channel_id": "UC-hM6YJuNYVAmUWxeIr9FeA",
+  "channel_name": "Sakura Miko",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【3D LIVE】ゲスト多数 &超告知＆新衣装あり‼ さくらみこ生誕祭2026\" Fashion Beat \" 🌸【 #さくらみこ生誕祭2026 】",
+  "published_at": "2026-03-05T13:13:48Z",
+  "duration_seconds": 3605,
+  "category": "3d_live",
+  "type_bucket": "3d_live",
+  "verification_status": "verified_setlist",
+  "setlist_source": "description",
+  "participants": [
+    "Sakura Miko",
+    "Inugami Korone",
+    "Tokoyami Towa",
+    "Shirakami Fubuki",
+    "Ookami Mio",
+    "Oozora Subaru",
+    "Houshou Marine",
+    "Nakiri Ayame"
+  ],
+  "stream_summary_zh_tw": "さくらみこ 2026 年 3D 生誕祭「Fashion Beat」，邀請戌神ころね、常闇トワ、白上フブキ、大神ミオ、大空スバル、宝鐘マリン、百鬼あやめ等豪華來賓共演，並於尾聲公開新曲〈ファッションビート〉與多項大型聯名告知。",
+  "track_count": 12,
+  "playable_track_count": 4,
+  "talk_chapter_count": 2,
+  "clip_count": 4,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_c40fbd2f78",
+      "start_seconds": 335,
+      "end_seconds": 558,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "DAIDAIDAIファンタジスタ / さくらみこ",
+      "title_canonical": "DAIDAIDAIファンタジスタ",
+      "original_artist": "さくらみこ",
+      "singers": [
+        "Sakura Miko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_ba9732c362",
+      "start_seconds": 585,
+      "end_seconds": 828,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "とくべチュ、して / =LOVE",
+      "title_canonical": "とくべチュ、して",
+      "original_artist": "=LOVE",
+      "singers": [
+        "Sakura Miko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_404513169e",
+      "start_seconds": 985,
+      "end_seconds": 1285,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ファッションモンスター / きゃりーぱみゅぱみゅ",
+      "title_canonical": "ファッションモンスター",
+      "original_artist": "きゃりーぱみゅぱみゅ",
+      "singers": [
+        "Sakura Miko",
+        "Inugami Korone"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_e9975ee720",
+      "start_seconds": 1315,
+      "end_seconds": 1575,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "夢色フェスティバル / さくらみこ",
+      "title_canonical": "夢色フェスティバル",
+      "original_artist": "さくらみこ",
+      "singers": [
+        "Sakura Miko",
+        "Tokoyami Towa"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_ba296c0e35",
+      "start_seconds": 1590,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "聖少女領域 / ALI PROJECT",
+      "title_canonical": "聖少女領域",
+      "original_artist": "ALI PROJECT",
+      "singers": [
+        "Sakura Miko",
+        "Shirakami Fubuki"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_c427425ea0",
+      "start_seconds": 1914,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "恥ずかしいか青春は / 緑黄色社会",
+      "title_canonical": "恥ずかしいか青春は",
+      "original_artist": "緑黄色社会",
+      "singers": [
+        "Sakura Miko",
+        "Ookami Mio",
+        "Oozora Subaru"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_a58ef6fa31",
+      "start_seconds": 2215,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "咲き誇れアイドル",
+      "title_canonical": "咲き誇れアイドル",
+      "original_artist": "さくらみこ",
+      "singers": [
+        "Sakura Miko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_3e4bc3afd1",
+      "start_seconds": 2438,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "ファンサ / HoneyWorks",
+      "title_canonical": "ファンサ",
+      "original_artist": "HoneyWorks",
+      "singers": [
+        "Sakura Miko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_9b0308719d",
+      "start_seconds": 2508,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "Fighting My Way / 初星学園",
+      "title_canonical": "Fighting My Way",
+      "original_artist": "初星学園",
+      "singers": [
+        "Sakura Miko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_78a0d94dbe",
+      "start_seconds": 2725,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "革命道中 / アイナ・ジ・エンド",
+      "title_canonical": "革命道中",
+      "original_artist": "アイナ・ジ・エンド",
+      "singers": [
+        "Sakura Miko",
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_05a0320bea",
+      "start_seconds": 2943,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "CH4NGE / Giga",
+      "title_canonical": "CH4NGE",
+      "original_artist": "Giga",
+      "singers": [
+        "Sakura Miko",
+        "Nakiri Ayame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_86092a3428",
+      "start_seconds": 3138,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "ファッションビート / さくらみこ",
+      "title_canonical": "ファッションビート",
+      "original_artist": "さくらみこ",
+      "singers": [
+        "Sakura Miko"
+      ],
+      "version_note": "新曲",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 828,
+      "end_seconds": 985,
+      "title_zh_tw": "開場問候與「Fashion Beat」主題介紹",
+      "summary_zh_tw": "向觀眾打招呼、介紹時尚舞台佈景與服裝細節，並預告來賓登場。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 3057,
+      "end_seconds": 3604,
+      "title_zh_tw": "生誕紀念周邊與多項聯名大告知",
+      "summary_zh_tw": "依序介紹生日紀念周邊、學習參考書系列、繪本、等身大模型、HYTE 聯名 PC 機殼與新曲發表。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "A-is6oTC3Pw",
+      "title": "ファッションビート/Fashion Beat 🌸 櫻巫女原創曲  特製3DLIVE+MV混合版 動態中日字幕【さくらみこ/Sakura Miko】    #ファッションビート #さくらみこ #櫻巫女",
+      "channel_name": "【兔月露璐的秘密音樂盒】",
+      "published_at": null,
+      "duration_seconds": 220,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Ij3AxQcAoMk",
+      "title": "3/5 草コメント数ランキング第2位 #さくらみこ 0時間58分ごろ",
+      "channel_name": "ホロライブの草コメ",
+      "published_at": null,
+      "duration_seconds": 60,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Wrn-EJcRup0",
+      "title": "【3月5日】ホロライブ草コメントランキング TOP7 Hololive funny moments ※ネタバレあり",
+      "channel_name": "ホロライブの草コメ",
+      "published_at": null,
+      "duration_seconds": 435,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "rxQkJKQy8Ac",
+      "title": "【ファン企画】いいみこの日企画2026【ホロライブ/さくらみこ】",
+      "channel_name": "Dark Pobre",
+      "published_at": null,
+      "duration_seconds": 1065,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w1-b015",
+  "source_generated_at": "2026-12-13T19:05:00Z"
+}

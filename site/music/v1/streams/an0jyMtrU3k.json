@@ -1,0 +1,782 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "an0jyMtrU3k",
+  "channel_id": "UC6eWCld0KwmyHFbAqK3V-Rw",
+  "channel_name": "Hakui Koyori",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【ゲリラ歌枠】ゲリラで135万人耐久！？？？【博衣こより/ホロライブ】",
+  "published_at": "2026-01-13T14:25:30Z",
+  "duration_seconds": 12244,
+  "category": "endurance_karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Hakui Koyori"
+  ],
+  "stream_summary_zh_tw": "這場由博衣こより臨時發起的 2026 年首次突襲歌回暨 135 萬訂閱耐久直播總長約 204.1 分鐘，全場共演唱 36 首歌曲。前半段一連帶來〈ETERNAL BLAZE〉、〈IRIS OUT〉、〈Our Bright Parade〉、〈革命道中〉、〈God knows...〉、〈花の塔〉、〈ブルーバード〉與〈創聖のアクエリオン〉等 25 首動畫金曲與 VOCALOID 名作，並於演唱〈創聖のアクエリオン〉時順利達成 135 萬訂閱；達標後隨即展開〈WAO!!〉、〈乙女よ求めよQ.E.D.〉、〈史上最大のQUESTION!〉、〈Tear-Gazer〉、〈New Journey〉、〈デコレート〉、〈シアワセ√コヨリニウム〉與〈爆ラブ＋ケミストリー〉等 11 首個人原創曲連唱作為答謝，氣氛熱烈又充滿驚喜。",
+  "track_count": 36,
+  "playable_track_count": 36,
+  "talk_chapter_count": 22,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_77179301cf",
+      "start_seconds": 385,
+      "end_seconds": 694,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ETERNAL BLAZE",
+      "title_canonical": "ETERNAL BLAZE",
+      "original_artist": "水樹奈々",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_6d80fe9722",
+      "start_seconds": 821,
+      "end_seconds": 964,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "IRIS OUT",
+      "title_canonical": "IRIS OUT",
+      "original_artist": "米津玄師",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_1aa47a8f60",
+      "start_seconds": 1061,
+      "end_seconds": 1324,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Our Bright Parade",
+      "title_canonical": "Our Bright Parade",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_78a0d94dbe",
+      "start_seconds": 1475,
+      "end_seconds": 1671,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "革命道中",
+      "title_canonical": "革命道中",
+      "original_artist": "アイナ・ジ・エンド",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_9400c5666c",
+      "start_seconds": 1758,
+      "end_seconds": 2024,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "オリオンをなぞる",
+      "title_canonical": "オリオンをなぞる",
+      "original_artist": "UNISON SQUARE GARDEN",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_ebb22d857a",
+      "start_seconds": 2090,
+      "end_seconds": 2276,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ルマ",
+      "title_canonical": "ルマ",
+      "original_artist": "かいりきベア",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_3988f2361b",
+      "start_seconds": 2354,
+      "end_seconds": 2633,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "God knows...",
+      "title_canonical": "God knows...",
+      "original_artist": "涼宮ハルヒ(CV.平野綾)",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_4743f79db4",
+      "start_seconds": 2755,
+      "end_seconds": 3056,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "心做し",
+      "title_canonical": "心做し",
+      "original_artist": "蝶々P",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_63799ee32e",
+      "start_seconds": 3140,
+      "end_seconds": 3413,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "花の塔",
+      "title_canonical": "花の塔",
+      "original_artist": "さユり",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_20e2fe7f10",
+      "start_seconds": 3500,
+      "end_seconds": 3720,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ブルーバード",
+      "title_canonical": "ブルーバード",
+      "original_artist": "いきものがかり",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_b06c9f7e22",
+      "start_seconds": 3824,
+      "end_seconds": 4112,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "少女レイ",
+      "title_canonical": "少女レイ",
+      "original_artist": "みきとP",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_aaa2cb58a6",
+      "start_seconds": 4186,
+      "end_seconds": 4442,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "空色デイズ",
+      "title_canonical": "空色デイズ",
+      "original_artist": "中川翔子",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_b8d1bac5b9",
+      "start_seconds": 4599,
+      "end_seconds": 4862,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Butter-Fly",
+      "title_canonical": "Butter-Fly",
+      "original_artist": "和田光司",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_a94c5a9e37",
+      "start_seconds": 4946,
+      "end_seconds": 5223,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "春擬き",
+      "title_canonical": "春擬き",
+      "original_artist": "やなぎなぎ",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_98f1806a29",
+      "start_seconds": 5347,
+      "end_seconds": 5520,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ビビデバ",
+      "title_canonical": "ビビデバ",
+      "original_artist": "星街すいせい",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_709f2cdbd4",
+      "start_seconds": 5546,
+      "end_seconds": 5799,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "プラチナ",
+      "title_canonical": "プラチナ",
+      "original_artist": "坂本真綾",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 17,
+      "song_id": "song_a60f25e5e5",
+      "start_seconds": 5814,
+      "end_seconds": 5987,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Bling-Bang-Bang-Born",
+      "title_canonical": "Bling-Bang-Bang-Born",
+      "original_artist": "Creepy Nuts",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 18,
+      "song_id": "song_deb257826d",
+      "start_seconds": 6090,
+      "end_seconds": 6347,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "誇り高きアイドル",
+      "title_canonical": "誇り高きアイドル",
+      "original_artist": "HoneyWorks feat. Kotoha",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 19,
+      "song_id": "song_a2370fa298",
+      "start_seconds": 6465,
+      "end_seconds": 6719,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "星座になれたら",
+      "title_canonical": "星座になれたら",
+      "original_artist": "結束バンド",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 20,
+      "song_id": "song_a716d2f5ca",
+      "start_seconds": 6831,
+      "end_seconds": 7054,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "負けないで",
+      "title_canonical": "負けないで",
+      "original_artist": "ZARD",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 21,
+      "song_id": "song_bac5100873",
+      "start_seconds": 7315,
+      "end_seconds": 7523,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ミックスナッツ",
+      "title_canonical": "ミックスナッツ",
+      "original_artist": "Official髭男dism",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 22,
+      "song_id": "song_c689159005",
+      "start_seconds": 7840,
+      "end_seconds": 8063,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ロキ",
+      "title_canonical": "ロキ",
+      "original_artist": "みきとP",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 23,
+      "song_id": "song_a3e958e630",
+      "start_seconds": 8074,
+      "end_seconds": 8331,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Lost my music",
+      "title_canonical": "Lost my music",
+      "original_artist": "涼宮ハルヒ(CV.平野綾)",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 24,
+      "song_id": "song_a3bffa7d2a",
+      "start_seconds": 8351,
+      "end_seconds": 8620,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "コネクト",
+      "title_canonical": "コネクト",
+      "original_artist": "ClariS",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 25,
+      "song_id": "song_89655055d1",
+      "start_seconds": 8632,
+      "end_seconds": 8909,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "創聖のアクエリオン",
+      "title_canonical": "創聖のアクエリオン",
+      "original_artist": "AKINO",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 26,
+      "song_id": "song_7d6bf9742c",
+      "start_seconds": 8932,
+      "end_seconds": 9094,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "WAO!!",
+      "title_canonical": "WAO!!",
+      "original_artist": "博衣こより",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 27,
+      "song_id": "song_0a65581d56",
+      "start_seconds": 9130,
+      "end_seconds": 9335,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "乙女よ求めよQ.E.D.",
+      "title_canonical": "乙女よ求めよQ.E.D.",
+      "original_artist": "博衣こより",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 28,
+      "song_id": "song_6bc5b450b3",
+      "start_seconds": 9418,
+      "end_seconds": 9636,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "史上最大のQUESTION!",
+      "title_canonical": "史上最大のQUESTION!",
+      "original_artist": "博衣こより",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 29,
+      "song_id": "song_65171a91fc",
+      "start_seconds": 9651,
+      "end_seconds": 9861,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "エゴイスティック・シーソー",
+      "title_canonical": "エゴイスティック・シーソー",
+      "original_artist": "博衣こより",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 30,
+      "song_id": "song_2b5dc0c225",
+      "start_seconds": 9880,
+      "end_seconds": 10091,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "アンバランス",
+      "title_canonical": "アンバランス",
+      "original_artist": "博衣こより",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 31,
+      "song_id": "song_63256a965f",
+      "start_seconds": 10114,
+      "end_seconds": 10382,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Tear-Gazer",
+      "title_canonical": "Tear-Gazer",
+      "original_artist": "博衣こより",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 32,
+      "song_id": "song_bc3e122fbc",
+      "start_seconds": 10715,
+      "end_seconds": 10966,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "New Journey",
+      "title_canonical": "New Journey",
+      "original_artist": "博衣こより",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 33,
+      "song_id": "song_c5fbbdad01",
+      "start_seconds": 10994,
+      "end_seconds": 11169,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "デコレート",
+      "title_canonical": "デコレート",
+      "original_artist": "博衣こより",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 34,
+      "song_id": "song_9cb5a48180",
+      "start_seconds": 11185,
+      "end_seconds": 11392,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "シアワセ√コヨリニウム",
+      "title_canonical": "シアワセ√コヨリニウム",
+      "original_artist": "博衣こより",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 35,
+      "song_id": "song_01f6c1947f",
+      "start_seconds": 11421,
+      "end_seconds": 11626,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "キミ＝♡",
+      "title_canonical": "キミ＝♡",
+      "original_artist": "博衣こより",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 36,
+      "song_id": "song_4a10365802",
+      "start_seconds": 11718,
+      "end_seconds": 11885,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "爆ラブ＋ケミストリー",
+      "title_canonical": "爆ラブ＋ケミストリー",
+      "original_artist": "博衣こより",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 385,
+      "title_zh_tw": "開場問候與突襲 135 萬訂閱耐久緣起",
+      "summary_zh_tw": "博衣こより結束工作後發現晚間七點時段沒有任何 hololive 成員開台，決定突襲舉辦今年首次歌回並順勢挑戰 135 萬訂閱耐久，同時調整卡拉 OK 背景圖與音量測試。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 694,
+      "end_seconds": 821,
+      "title_zh_tw": "開場謝幕與〈IRIS OUT〉前奏閒聊",
+      "summary_zh_tw": "唱完〈ETERNAL BLAZE〉後向初見觀眾打招呼並徵集點歌，分享去年底一人紅白歌合戰由男生聲線演唱〈IRIS OUT〉，這次則是首次以本音挑戰並宣傳當天發布的「蕾潔舞」Shorts。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1324,
+      "end_seconds": 1475,
+      "title_zh_tw": "回憶 4th fes 首次合唱與音遊期待",
+      "summary_zh_tw": "談及〈Our Bright Parade〉是自己在 hololive 全體曲中最喜歡且唯一參與錄音的作品，回顧首次登上 4th fes 舞台的感動，也期待即將推出的 hololive 音遊收錄這首歌。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1671,
+      "end_seconds": 1758,
+      "title_zh_tw": "切層誤觸脫衣小插曲與《膽大黨》感想",
+      "summary_zh_tw": "唱完〈革命道中〉時因誤觸圖層操作意外讓外套瞬間消失，笑稱讓觀眾體驗了一秒頓悟時刻，隨後也聊起《膽大黨》動畫並準備進入下一首高能曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 2024,
+      "end_seconds": 2090,
+      "title_zh_tw": "突襲歌回挨拶與〈ルマ〉點歌回應",
+      "summary_zh_tw": "向中途加入的新觀眾說明突襲歌回與 135 萬耐久企劃，並在點歌機中挑出久違的〈ルマ〉準備演唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 2276,
+      "end_seconds": 2354,
+      "title_zh_tw": "回顧出道翻唱與四年唱功成長",
+      "summary_zh_tw": "提到〈ルマ〉是四年前剛出道時推出的第一首翻唱作品，感謝發聲訓練帶來的明顯進步，接著應觀眾點歌準備招牌曲〈God knows...〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 2633,
+      "end_seconds": 2755,
+      "title_zh_tw": "閉眼唱腔趣談與四月 holoX 演唱會預告",
+      "summary_zh_tw": "笑稱唱〈God knows...〉時總會受動畫畫面影響而不自覺閉上眼睛，與發聲課要求張眼唱的原則矛盾；隨後也宣傳四月的 holoX 演唱會並切換至慢歌節奏。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 4442,
+      "end_seconds": 4599,
+      "title_zh_tw": "出道前單人卡拉 OK（ヒトカラ）趣事與數碼寶貝新作",
+      "summary_zh_tw": "回憶出道前在行程空檔常跑去單人包廂練唱並順便吃烏龍麵，雖然現在也是一人在房間唱歌但有觀眾陪伴非常開心；接著推薦正在追的數碼寶貝新作動畫。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 4862,
+      "end_seconds": 4946,
+      "title_zh_tw": "「ハレンチモン」諧音吐槽與換裝黑色禮服",
+      "summary_zh_tw": "吐槽留言區把沒穿外套的造型戲稱為「ハレンチモン」，隨後為了避免演算法誤判而換上黑色服裝，並挑選氣氛溫暖的〈春擬き〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 10,
+      "start_seconds": 5223,
+      "end_seconds": 5347,
+      "title_zh_tw": "感謝會員贈禮與歌單選曲思考",
+      "summary_zh_tw": "感謝觀眾贈送會員資格與大家陪唱，笑稱自己腦中的大眾金曲庫可能有點懷舊，決定穿插演唱較近期的〈ビビデバ〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 11,
+      "start_seconds": 5987,
+      "end_seconds": 6090,
+      "title_zh_tw": "聊〈Bling-Bang-Bang-Born〉跨年長紅與開台宣傳",
+      "summary_zh_tw": "分享每年底為一人紅白調查流行歌時，驚訝發現前年爆紅的〈Bling-Bang-Bang-Born〉到了 2025 年依然榜上有名，同時呼籲大家開啟訂閱與通知鈴鐺。",
+      "clips": []
+    },
+    {
+      "chapter_index": 12,
+      "start_seconds": 6347,
+      "end_seconds": 6465,
+      "title_zh_tw": "回憶 3D 披露踏步編舞與偶像曲共鳴",
+      "summary_zh_tw": "表示每次唱〈誇り高きアイドル〉都會想起三、四年前 3D 披露時大力踏步的編舞動作，身體至今仍記得節奏，並感性談及 HoneyWorks 偶像曲對自己的特別意義。",
+      "clips": []
+    },
+    {
+      "chapter_index": 13,
+      "start_seconds": 6719,
+      "end_seconds": 6831,
+      "title_zh_tw": "《孤獨搖滾！》共鳴與「ぼっち屬性」心境",
+      "summary_zh_tw": "聊到自己與主角小孤獨一樣擁有強烈的孤僻屬性，看動畫時看著主角逐漸交到樂團夥伴既感動又帶點羨慕；隨後在歌單中看到〈負けないで〉便決定獻給正在衝刺耐久的大家。",
+      "clips": []
+    },
+    {
+      "chapter_index": 14,
+      "start_seconds": 7054,
+      "end_seconds": 7315,
+      "title_zh_tw": "會員桌布福利與送安妮亞一番賞給阿姨趣聞",
+      "summary_zh_tw": "介紹頻道會員本月提供兩張桌布福利後，分享母親那邊的阿姨非常喜歡《間諜家家酒》的安妮亞，因此把自己抽一番賞得到的 A 賞大型模型與各式周邊全數打包送給阿姨。",
+      "clips": []
+    },
+    {
+      "chapter_index": 15,
+      "start_seconds": 7523,
+      "end_seconds": 7840,
+      "title_zh_tw": "聊「和聲忍耐遊戲」企劃與歌單限制說明",
+      "summary_zh_tw": "回顧過年在家看電視綜藝《ハモリ我慢ゲーム》時覺得超有趣，希望未來有機會找專業合唱團辦線下連動挑戰；同時婉拒部分受版權限制無法演唱的點歌。",
+      "clips": []
+    },
+    {
+      "chapter_index": 16,
+      "start_seconds": 8909,
+      "end_seconds": 8932,
+      "title_zh_tw": "達成 135 萬訂閱歡呼與向助手君告白",
+      "summary_zh_tw": "在演唱〈創聖のアクエリオン〉期間正式突破 135 萬訂閱，開心笑稱自己早從一億兩千年前就愛著助手君們，隨即以〈WAO!!〉慶祝。",
+      "clips": []
+    },
+    {
+      "chapter_index": 17,
+      "start_seconds": 9094,
+      "end_seconds": 9130,
+      "title_zh_tw": "感謝達成目標並展開原創曲連唱單元",
+      "summary_zh_tw": "再次感謝大家支持讓突襲耐久順利達標，並宣布接下來要一連串演唱平時較少有機會唱齊的個人原創曲組曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 18,
+      "start_seconds": 9335,
+      "end_seconds": 9418,
+      "title_zh_tw": "圓周率 39 位背誦與〈史上最大のQUESTION!〉預告",
+      "summary_zh_tw": "笑稱學會〈乙女よ求めよQ.E.D.〉就能把圓周率背到小數點後 39 位，隨後在手忙腳亂找歌序後準備演唱自我介紹曲〈史上最大のQUESTION!〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 19,
+      "start_seconds": 10382,
+      "end_seconds": 10715,
+      "title_zh_tw": "〈New Journey〉誤播版本插曲與中場休息",
+      "summary_zh_tw": "準備演唱〈New Journey〉時發現伴奏與歌詞版本不符而臨時喊停，順道去趟洗手間休息後回來重新整理音檔，終於順利開唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 20,
+      "start_seconds": 11392,
+      "end_seconds": 11421,
+      "title_zh_tw": "回味去年 fes 與點選〈キミ＝♡〉",
+      "summary_zh_tw": "剛唱完〈シアワセ√コヨリニウム〉直呼懷念去年的 fes 舞台，接著檢查伴奏檔並準備演唱〈キミ＝♡〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 21,
+      "start_seconds": 11626,
+      "end_seconds": 11718,
+      "title_zh_tw": "揭露〈キミ＝♡〉自創台詞幕後秘辛",
+      "summary_zh_tw": "透露〈キミ＝♡〉中間的口白原本歌詞卡上有不同版本，當初是自己重新構思才改成現在的台詞，剛剛看著舊版歌詞卡差點唱錯；接著宣布最後一首壓軸曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 22,
+      "start_seconds": 11885,
+      "end_seconds": 12243,
+      "title_zh_tw": "歌詞看錯吐槽、原創曲連唱回顧與隔日預告",
+      "summary_zh_tw": "笑說〈爆ラブ＋ケミストリー〉因為看錯歌詞位置反倒唱得手忙腳亂，回顧原原本本想把專輯曲全唱完結果體力與喉嚨已到極限；最後預告隔天晚間 20 點與 22 點的兩場連動（含與鷹嶺ルイ、みこ及エル的麻將連動）後向大家道晚安。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w1-b018",
+  "source_generated_at": "2026-12-13T19:06:33Z"
+}

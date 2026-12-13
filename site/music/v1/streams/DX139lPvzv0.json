@@ -1,0 +1,318 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "DX139lPvzv0",
+  "channel_id": "UCQ0UDLQCjY0rmuxCDE38FGg",
+  "channel_name": "Natsuiro Matsuri",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】GWって最強だ。【ホロライブ/夏色まつり】",
+  "published_at": "2026-05-05T03:16:07Z",
+  "duration_seconds": 6175,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "Natsuiro Matsuri"
+  ],
+  "stream_summary_zh_tw": "本場為夏色まつり於黃金週期間舉辦的個人歌回，節奏緊湊地演唱 17 首歌曲，選曲以 VOCALOID 熱門曲與經典動畫歌曲為主，並包含 Hoshimatic Project 的《BEEP BEEP》。",
+  "track_count": 17,
+  "playable_track_count": 17,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_e29596439b",
+      "start_seconds": 253,
+      "end_seconds": 440,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "フォニィ / ツミキ ft.可不",
+      "title_canonical": "フォニィ",
+      "original_artist": "ツミキ ft.可不",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_459706bf5c",
+      "start_seconds": 539,
+      "end_seconds": 694,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "食虫植物 / 理芽",
+      "title_canonical": "食虫植物",
+      "original_artist": "理芽",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_a6800431b4",
+      "start_seconds": 1033,
+      "end_seconds": 1220,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "BEEP BEEP / Hoshimatic Project",
+      "title_canonical": "BEEP BEEP",
+      "original_artist": "Hoshimatic Project",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_3fe6a66bd3",
+      "start_seconds": 1478,
+      "end_seconds": 1692,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "きみのためのうた / nyamura × 内緒のピアス",
+      "title_canonical": "きみのためのうた",
+      "original_artist": "nyamura × 内緒のピアス",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_2f18d125ca",
+      "start_seconds": 1766,
+      "end_seconds": 1997,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "プロポーズ / 内緒のピアス ft.可不",
+      "title_canonical": "プロポーズ",
+      "original_artist": "内緒のピアス ft.可不",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_84b6668e38",
+      "start_seconds": 2371,
+      "end_seconds": 2612,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "太陽曰く燃えよカオス / 後ろから這いより隊",
+      "title_canonical": "太陽曰く燃えよカオス",
+      "original_artist": "後ろから這いより隊",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_01fa37e5d4",
+      "start_seconds": 2668,
+      "end_seconds": 2772,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "only my railgun / fripSide",
+      "title_canonical": "only my railgun",
+      "original_artist": "fripSide",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_0fb2fb55b3",
+      "start_seconds": 2940,
+      "end_seconds": 3035,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Los!Los!Los! / 悠木碧",
+      "title_canonical": "Los!Los!Los!",
+      "original_artist": "悠木碧",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_4021498f6e",
+      "start_seconds": 3135,
+      "end_seconds": 3325,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "脳漿炸裂ガール / れるりり ft.初音ミク&GUMI",
+      "title_canonical": "脳漿炸裂ガール",
+      "original_artist": "れるりり ft.初音ミク&GUMI",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_6d1969efd3",
+      "start_seconds": 3723,
+      "end_seconds": 4004,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "少女レイ / みきとP ft.初音ミク",
+      "title_canonical": "少女レイ",
+      "original_artist": "みきとP ft.初音ミク",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_ef8f07c15b",
+      "start_seconds": 4125,
+      "end_seconds": 4320,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "みむかゥわナイストライ / ぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬ ft.初音ミク",
+      "title_canonical": "みむかゥわナイストライ",
+      "original_artist": "ぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬ ft.初音ミク",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_9fde72cc6b",
+      "start_seconds": 4583,
+      "end_seconds": 4735,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ダーリン / 須田景凪",
+      "title_canonical": "ダーリン",
+      "original_artist": "須田景凪",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_fb5f9d8e64",
+      "start_seconds": 4816,
+      "end_seconds": 4975,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ラムのラブソング / 松谷祐子",
+      "title_canonical": "ラムのラブソング",
+      "original_artist": "松谷祐子",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_7f23632e95",
+      "start_seconds": 5033,
+      "end_seconds": 5281,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Deriheru呼んだら君が来た / ナナホシ管弦楽団 ft.初音ミク",
+      "title_canonical": "Deriheru呼んだら君が来た",
+      "original_artist": "ナナホシ管弦楽団 ft.初音ミク",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_e99ee68ae8",
+      "start_seconds": 5351,
+      "end_seconds": 5504,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "混沌ブギ / Jon-YAKITORY ft.初音ミク",
+      "title_canonical": "混沌ブギ",
+      "original_artist": "Jon-YAKITORY ft.初音ミク",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_0be66ec303",
+      "start_seconds": 5592,
+      "end_seconds": 5725,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "人マニア / 原口沙輔 ft.重音テト",
+      "title_canonical": "人マニア",
+      "original_artist": "原口沙輔 ft.重音テト",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 17,
+      "song_id": "song_255157e23a",
+      "start_seconds": 5807,
+      "end_seconds": 5984,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "モニタリング / DECO*27 ft.初音ミク",
+      "title_canonical": "モニタリング",
+      "original_artist": "DECO*27 ft.初音ミク",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 253,
+      "title_zh_tw": "開場問候與黃金週雜談",
+      "summary_zh_tw": "向觀眾打招呼並開啟黃金週連假歌回。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 5984,
+      "end_seconds": 6174,
+      "title_zh_tw": "結尾道別",
+      "summary_zh_tw": "感謝觀眾收聽並結束本次直播。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w1-b012",
+  "source_generated_at": "2026-12-13T18:42:00Z"
+}

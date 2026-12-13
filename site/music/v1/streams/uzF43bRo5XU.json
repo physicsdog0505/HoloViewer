@@ -1,0 +1,364 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "uzF43bRo5XU",
+  "channel_id": "UC727SQYUvx5pDDGQpTICNWg",
+  "channel_name": "Anya Melfissa",
+  "group": "ID",
+  "member_status": "active",
+  "title": "【3D BIRTHDAY LIVE 2026 3D生誕祭ライブ】The Great Ancient Detective's Bizarre Investigation #DetectiveAnya3D",
+  "published_at": "2026-03-12T13:06:39Z",
+  "duration_seconds": 3536,
+  "category": "music_live",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "Anya Melfissa",
+    "Ninomae Ina'nis",
+    "Takanashi Kiara",
+    "Tsunomaki Watame",
+    "IRyS",
+    "Oozora Subaru",
+    "Hakos Baelz",
+    "Moona Hoshinova",
+    "Pavolia Reine",
+    "Vestia Zeta",
+    "Hatsune Miku"
+  ],
+  "stream_summary_zh_tw": "Anya Melfissa 的 2026 年 3D 生日演唱會，以偵探解謎故事為主軸，邀請眾多 hololive 成員與初音未來擔任來賓共演，並於壓軸獻唱個人原創曲〈炎夏 (ENCOUNT)〉。",
+  "track_count": 9,
+  "playable_track_count": 9,
+  "talk_chapter_count": 0,
+  "clip_count": 13,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_bdc1cb6def",
+      "start_seconds": 173,
+      "end_seconds": 375,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "UNDEAD / YOASOBI",
+      "title_canonical": "UNDEAD",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Anya Melfissa"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_6d80fe9722",
+      "start_seconds": 370,
+      "end_seconds": 515,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "IRIS OUT / 米津玄師",
+      "title_canonical": "IRIS OUT",
+      "original_artist": "米津玄師",
+      "singers": [
+        "Anya Melfissa"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_f6ab9d0e0f",
+      "start_seconds": 643,
+      "end_seconds": 792,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "きゅびずむ / 超てんちゃん",
+      "title_canonical": "きゅびずむ",
+      "original_artist": "超てんちゃん",
+      "singers": [
+        "Anya Melfissa",
+        "Ninomae Ina'nis"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_a8f6ef9fae",
+      "start_seconds": 910,
+      "end_seconds": 1065,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ダイダイダイダイダイキライ / 雨良 Amala ft. 初音ミク・重音テト",
+      "title_canonical": "ダイダイダイダイダイキライ",
+      "original_artist": "雨良 Amala",
+      "singers": [
+        "Anya Melfissa",
+        "Takanashi Kiara"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_96a51fd5b9",
+      "start_seconds": 1238,
+      "end_seconds": 1415,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ULTRA C / Vivid BAD SQUAD",
+      "title_canonical": "ULTRA C",
+      "original_artist": "Vivid BAD SQUAD",
+      "singers": [
+        "Anya Melfissa",
+        "Tsunomaki Watame",
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_bc01c887f7",
+      "start_seconds": 1599,
+      "end_seconds": 1795,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "㋰責任集合体 / マサラダ ft. 重音テト",
+      "title_canonical": "㋰責任集合体",
+      "original_artist": "マサラダ",
+      "singers": [
+        "Anya Melfissa",
+        "Oozora Subaru",
+        "Hakos Baelz"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_4095d24838",
+      "start_seconds": 2012,
+      "end_seconds": 2185,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Sympathy / Leo/need",
+      "title_canonical": "Sympathy",
+      "original_artist": "Leo/need",
+      "singers": [
+        "Anya Melfissa",
+        "Moona Hoshinova",
+        "Pavolia Reine",
+        "Vestia Zeta"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_ec36a03c3f",
+      "start_seconds": 2241,
+      "end_seconds": 2443,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "M@GICAL☆CURE! LOVE SHOT! / SAWTOWNE ft. 初音ミク",
+      "title_canonical": "M@GICAL☆CURE! LOVE SHOT!",
+      "original_artist": "SAWTOWNE",
+      "singers": [
+        "Anya Melfissa",
+        "Hatsune Miku"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_d6a6cf59dd",
+      "start_seconds": 2567,
+      "end_seconds": 2775,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "炎夏 (ENCOUNT) / Anya Melfissa",
+      "title_canonical": "炎夏 (ENCOUNT)",
+      "original_artist": "Anya Melfissa",
+      "singers": [
+        "Anya Melfissa"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "sGUVNhRZ284",
+          "title": "M@GICAL☆CURE! LOVE ♥ SHOT! - Anya Melfissa & Hatsune Miku 【Anya 3DLIVE BDAY 2026】",
+          "channel_name": "3FatRick",
+          "published_at": null,
+          "duration_seconds": 208,
+          "source_start_seconds": 2567,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    }
+  ],
+  "talk_chapters": [],
+  "clips": [
+    {
+      "clip_video_id": "BAv3cDNtsXg",
+      "title": "Anya shares her thought on the \"Yagoo's daughter\" joke",
+      "channel_name": "VioleClips",
+      "published_at": null,
+      "duration_seconds": 147,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "CabeO-MdtD0",
+      "title": "IS THAT HATSUNE MIKU!!!? ANYA SPECIAL GUEST IS FREAKING MIKU!!!!!! 🩵🤎 ANYA 3D BDAY LIVE 37:23 Anya I",
+      "channel_name": "RisaKura Rsws Ch.",
+      "published_at": null,
+      "duration_seconds": 15,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "IGkClXCy3i8",
+      "title": "Miku From Fortnite 😱 #anyamelfissa #hatsunemiku",
+      "channel_name": "At Da Moment【 RORIN 】",
+      "published_at": null,
+      "duration_seconds": 43,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "KCIrpJ-G1HY",
+      "title": "Di Balik Anya Nyanyi Sama Miku, Ternyata Ollie & Reine Juga Ada Bagiannya",
+      "channel_name": "At Da Moment【 RORIN 】",
+      "published_at": null,
+      "duration_seconds": 227,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "OOwrTjegoKs",
+      "title": "Anya Surprisingly She Duet With... #hololive #shorts",
+      "channel_name": "Jomiruji",
+      "published_at": null,
+      "duration_seconds": 23,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "V5zHZMeFIXc",
+      "title": "Holy Anya got Miku for her 3D live!!\nhttps://www.youtube.com/watch?v=uzF43bRo5XU",
+      "channel_name": "Another Hololive Clip Channel",
+      "published_at": null,
+      "duration_seconds": 15,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "cRpjBuXMNPs",
+      "title": "Aku tidak menyangka akan ada tamu #hololive #vtuber #vtuberclips #holoid #hololiveid",
+      "channel_name": "Angin Font",
+      "published_at": null,
+      "duration_seconds": 22,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "dFCHmko9UX8",
+      "title": "Siapa Sangka Anya Ngundang Hatsune Miku dan VA Populer Ke 3D Birthday-nya. WILD!",
+      "channel_name": "At Da Moment【 RORIN 】",
+      "published_at": null,
+      "duration_seconds": 245,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "e7WFq3pwK5w",
+      "title": "Anya的3D生日Live請來了特別嘉賓...初音未來?!!【Anya Melfissa】【Hololive中文】",
+      "channel_name": "小恐龍烤肉屋【Vtuber中文精華】",
+      "published_at": null,
+      "duration_seconds": 73,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "iia6rHcpleQ",
+      "title": "Kiara's Reaction To Hatsune Miku Appearing In Anya's 3D Live:",
+      "channel_name": "Aiko Okonomiyaki",
+      "published_at": null,
+      "duration_seconds": 79,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "scvXD-v7m9c",
+      "title": "Anya 3D Birthday Live's Special guest is HATSUNE MIKU ?!!!!!",
+      "channel_name": "Ninja Zombie ch",
+      "published_at": null,
+      "duration_seconds": 90,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "vaXdMfMhZ_4",
+      "title": "Gw ketinggalan, baru nonton sekarang bjir",
+      "channel_name": "VSI",
+      "published_at": null,
+      "duration_seconds": 4207,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w1-b015",
+  "source_generated_at": "2026-12-13T19:05:00Z"
+}

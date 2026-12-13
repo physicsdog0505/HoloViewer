@@ -1,0 +1,247 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "pmWH-wAJYRE",
+  "channel_id": "UC1uv2Oq6kNxgATlCiez59hw",
+  "channel_name": "Tokoyami Towa",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【 #常闇トワ6周年記念LIVE 】ROCK Festa !!!【 3DLIVE 】",
+  "published_at": "2026-01-03T12:06:40Z",
+  "duration_seconds": 4081,
+  "category": "3d_live",
+  "type_bucket": "3d_live",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Tokoyami Towa",
+    "Natsuiro Matsuri",
+    "Takane Lui",
+    "IRyS",
+    "Otonose Kanade",
+    "Mori Calliope",
+    "Rindo Chihaya",
+    "AZKi",
+    "Nekota Tsuna"
+  ],
+  "stream_summary_zh_tw": "常闇永遠活動六週年紀念 3D LIVE「ROCK Festa !!!」，以搖滾音樂節為主題呈現十一首演出，前半段由常闇永遠獨唱揭開序幕，中段邀請夏色祭、鷹嶺露依、IRyS、音乃瀨奏、Mori Calliope、輪堂千速、AZKi 與貓汰月奈等嘉賓接力合唱，壓軸獻唱動畫《勇者パーティーを追い出された器用貧乏》主題曲〈シルベ〉並公開單曲與週年紀念周邊消息。",
+  "track_count": 11,
+  "playable_track_count": 11,
+  "talk_chapter_count": 4,
+  "clip_count": 1,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_5d2e449dc1",
+      "start_seconds": 342,
+      "end_seconds": 590,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "BE ALL LIE / ユアネス",
+      "title_canonical": "BE ALL LIE",
+      "original_artist": "ユアネス",
+      "singers": [
+        "Tokoyami Towa"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_b5f335250c",
+      "start_seconds": 652,
+      "end_seconds": 830,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "アダルトスーツ / ONE OK ROCK",
+      "title_canonical": "アダルトスーツ",
+      "original_artist": "ONE OK ROCK",
+      "singers": [
+        "Tokoyami Towa"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_602c7740c0",
+      "start_seconds": 988,
+      "end_seconds": 1168,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "絆ノ奇跡 / MAN WITH A MISSION × milet",
+      "title_canonical": "絆ノ奇跡",
+      "original_artist": "MAN WITH A MISSION × milet",
+      "singers": [],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_f507f35145",
+      "start_seconds": 1208,
+      "end_seconds": 1385,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ブルーアンバー / back number",
+      "title_canonical": "ブルーアンバー",
+      "original_artist": "back number",
+      "singers": [],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_50c24bf7bb",
+      "start_seconds": 1429,
+      "end_seconds": 1675,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "蝶々結び / Aimer",
+      "title_canonical": "蝶々結び",
+      "original_artist": "Aimer",
+      "singers": [],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_122a0dc0be",
+      "start_seconds": 1738,
+      "end_seconds": 1905,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "花になって / 緑黄色社会",
+      "title_canonical": "花になって",
+      "original_artist": "緑黄色社会",
+      "singers": [],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_25c6c49a8c",
+      "start_seconds": 1943,
+      "end_seconds": 2185,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ドライフラワー / 優里",
+      "title_canonical": "ドライフラワー",
+      "original_artist": "優里",
+      "singers": [],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_bb1e128d8c",
+      "start_seconds": 2237,
+      "end_seconds": 2485,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "二人三脚 / 常闇トワ feat. 猫汰つな",
+      "title_canonical": "二人三脚",
+      "original_artist": "常闇トワ feat. 猫汰つな",
+      "singers": [
+        "Tokoyami Towa",
+        "Nekota Tsuna"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_03b7958d62",
+      "start_seconds": 2770,
+      "end_seconds": 3015,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "第ゼロ感 / 10-FEET",
+      "title_canonical": "第ゼロ感",
+      "original_artist": "10-FEET",
+      "singers": [],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_b53d7e294c",
+      "start_seconds": 3039,
+      "end_seconds": 3255,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "夢幻 / MY FIRST STORY × HYDE",
+      "title_canonical": "夢幻",
+      "original_artist": "MY FIRST STORY × HYDE",
+      "singers": [],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_86910e2527",
+      "start_seconds": 3479,
+      "end_seconds": 3665,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "シルベ / 常闇トワ",
+      "title_canonical": "シルベ",
+      "original_artist": "常闇トワ",
+      "singers": [
+        "Tokoyami Towa"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 867,
+      "end_seconds": 955,
+      "title_zh_tw": "六週年開場 MC 與嘉賓單元預告",
+      "summary_zh_tw": "慶祝活動六週年並說明本次全篇預錄與搖滾祭典主題，隨即進入嘉賓合唱單元。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 2504,
+      "end_seconds": 2735,
+      "title_zh_tw": "與貓汰月奈的拍照與合作感言 MC",
+      "summary_zh_tw": "談及時隔兩年在 3D 舞台再次合唱〈二人三脚〉的喜悅，並與貓汰月奈擺出多種姿勢合影。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 3286,
+      "end_seconds": 3475,
+      "title_zh_tw": "嘉賓單元結束與〈シルベ〉情報預告",
+      "summary_zh_tw": "回顧與各嘉賓合作的自由舞台風格，預告新曲〈シルベ〉MV 與單曲發售資訊後進入壓軸曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 3683,
+      "end_seconds": 4081,
+      "title_zh_tw": "單曲與六週年紀念周邊詳細告知",
+      "summary_zh_tw": "詳細介紹〈シルベ〉單曲 CD 規格、活動六週年紀念壓克力立牌、運動外套與手機腕帶等周邊，以及會限迷你 Live 預告。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "aCyUEFtF6X8",
+      "title": "[홀로라이브] 브이스포에서 찾아온 츠나와 3D LIVE! [토코야미 토와]",
+      "channel_name": "도토리묵",
+      "published_at": null,
+      "duration_seconds": 484,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w1-b019",
+  "source_generated_at": "2026-12-13T19:05:21Z"
+}

@@ -1,0 +1,316 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "N1kL0qf_K9A",
+  "channel_id": "UC1iA6_NT4mtAcIII6ygrvCw",
+  "channel_name": "Todoroki Hajime",
+  "group": "DEV_IS",
+  "member_status": "active",
+  "title": "【歌枠】アニソン縛りで歌っちゃお！【轟はじめ/ReGLOSS】",
+  "published_at": "2026-04-25T15:24:22Z",
+  "duration_seconds": 4799,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Todoroki Hajime"
+  ],
+  "stream_summary_zh_tw": "轟はじめ（Todoroki Hajime）於 2026 年 4 月 25 日舉辦的動畫歌曲主題歌回直播。直播中她一邊喝著咖啡拿鐵，一邊接連演唱《庫洛魔法使》、《七龍珠Z》、《數碼寶貝》、《魔法少年賈修》、《亂馬1/2》、《航海王》、《昭和元祿落語心中》、《K-ON!!》等橫跨不同世代的經典動畫主題曲，並以《創傷イノセンス》作為壓軸。原直播畫面歌單原列有 15 首曲目，但留檔版本（約 80 分鐘）已修剪移除其中 4 首（《残酷な天使のテーゼ》、《Over Soul》、《太陽曰く燃えよカオス》、《Shangri-La》），本紀錄僅收錄留檔中完整保留的 11 首已驗證曲目。",
+  "track_count": 11,
+  "playable_track_count": 11,
+  "talk_chapter_count": 12,
+  "clip_count": 1,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_f9770cdbc4",
+      "start_seconds": 235,
+      "end_seconds": 453,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Catch You Catch Me",
+      "title_canonical": "Catch You Catch Me",
+      "original_artist": "グミ (日向めぐみ)",
+      "singers": [
+        "Todoroki Hajime"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_0bd6a97b93",
+      "start_seconds": 751,
+      "end_seconds": 948,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "CHA-LA HEAD-CHA-LA",
+      "title_canonical": "CHA-LA HEAD-CHA-LA",
+      "original_artist": "影山ヒロノブ",
+      "singers": [
+        "Todoroki Hajime"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_b8d1bac5b9",
+      "start_seconds": 1061,
+      "end_seconds": 1321,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Butter-Fly",
+      "title_canonical": "Butter-Fly",
+      "original_artist": "和田光司",
+      "singers": [
+        "Todoroki Hajime"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_09fdc8b367",
+      "start_seconds": 1479,
+      "end_seconds": 1673,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "カサブタ",
+      "title_canonical": "カサブタ",
+      "original_artist": "千綿ヒデノリ",
+      "singers": [
+        "Todoroki Hajime"
+      ],
+      "version_note": "Key +3",
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_952b419c41",
+      "start_seconds": 1881,
+      "end_seconds": 2086,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "じゃじゃ馬にさせないで",
+      "title_canonical": "じゃじゃ馬にさせないで",
+      "original_artist": "西尾えつ子",
+      "singers": [
+        "Todoroki Hajime"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_4956dc1aed",
+      "start_seconds": 2181,
+      "end_seconds": 2389,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "プラトニックつらぬいて",
+      "title_canonical": "プラトニックつらぬいて",
+      "original_artist": "坂上香織",
+      "singers": [
+        "Todoroki Hajime"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_a3dd6f93de",
+      "start_seconds": 2528,
+      "end_seconds": 2769,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ウィーアー!",
+      "title_canonical": "ウィーアー!",
+      "original_artist": "きただにひろし",
+      "singers": [
+        "Todoroki Hajime"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_0236d28126",
+      "start_seconds": 3151,
+      "end_seconds": 3343,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "薄ら氷心中",
+      "title_canonical": "薄ら氷心中",
+      "original_artist": "林原めぐみ",
+      "singers": [
+        "Todoroki Hajime"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_ad5df18023",
+      "start_seconds": 3442,
+      "end_seconds": 3665,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Listen!!",
+      "title_canonical": "Listen!!",
+      "original_artist": "放課後ティータイム",
+      "singers": [
+        "Todoroki Hajime"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_701172b95d",
+      "start_seconds": 3921,
+      "end_seconds": 4164,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "DISCOTHEQUE",
+      "title_canonical": "DISCOTHEQUE",
+      "original_artist": "水樹奈々",
+      "singers": [
+        "Todoroki Hajime"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_88a5b094b0",
+      "start_seconds": 4345,
+      "end_seconds": 4566,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "創傷イノセンス",
+      "title_canonical": "創傷イノセンス",
+      "original_artist": "内田真礼",
+      "singers": [
+        "Todoroki Hajime"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 234,
+      "title_zh_tw": "開場問候與動畫歌曲主題說明",
+      "summary_zh_tw": "轟はじめ開場向觀眾打招呼並調整留言框延遲問題，一邊喝著咖啡拿鐵一邊說明本次歌回採動畫歌曲主題，隨後演唱第一首《Catch You Catch Me》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 454,
+      "end_seconds": 750,
+      "title_zh_tw": "拿鐵糖漿趣談與近期直播話題",
+      "summary_zh_tw": "唱完後聊到在咖啡拿鐵裡加糖漿的小故事，也提及觀看成員直播與 ReGLOSS 迷你四驅車企劃的趣事，接著選唱《CHA-LA HEAD-CHA-LA》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 949,
+      "end_seconds": 1060,
+      "title_zh_tw": "《七龍珠Z》懷舊與選曲",
+      "summary_zh_tw": "回味《七龍珠Z》的經典旋律與童年記憶，接著決定下一首演唱《Butter-Fly》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1322,
+      "end_seconds": 1478,
+      "title_zh_tw": "《數碼寶貝》回憶與發聲練習趣事",
+      "summary_zh_tw": "聊起《數碼寶貝》帶來的懷舊感，分享聲樂老師糾正自己發聲習慣的趣事，並將《カサブタ》調升 3 個 Key 後開唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 1674,
+      "end_seconds": 1880,
+      "title_zh_tw": "歌後閒聊與《亂馬1/2》曲目銜接",
+      "summary_zh_tw": "演唱《カサブタ》後與觀眾互動閒聊，隨後準備切換至《亂馬1/2》經典片頭曲《じゃじゃ馬にさせないで》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 2087,
+      "end_seconds": 2180,
+      "title_zh_tw": "延續《亂馬1/2》片尾曲熱度",
+      "summary_zh_tw": "聊完對《亂馬1/2》的喜愛後，緊接著再選唱同作品中自己相當喜歡的片尾曲《プラトニックつらぬいて》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 2390,
+      "end_seconds": 2527,
+      "title_zh_tw": "城市流行曲風讚嘆與《航海王》選曲",
+      "summary_zh_tw": "稱讚《プラトニックつらぬいて》充滿魅力的 City Pop 曲風，隨後決定接唱熱血的《ウィーアー!》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 2770,
+      "end_seconds": 3150,
+      "title_zh_tw": "《航海王》話題與《薄ら氷心中》導言",
+      "summary_zh_tw": "聊起《航海王》相關話題與近期直播互動，接著介紹《薄ら氷心中》並準備開唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 3344,
+      "end_seconds": 3441,
+      "title_zh_tw": "曲風轉換與唇顫音暖嗓",
+      "summary_zh_tw": "談論《薄ら氷心中》帶來的成熟戲劇感，隨後以唇顫音暖嗓，準備演唱《Listen!!》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 10,
+      "start_seconds": 3666,
+      "end_seconds": 3920,
+      "title_zh_tw": "喉嚨狀態討論與《DISCOTHEQUE》選曲",
+      "summary_zh_tw": "聊到喉嚨稍微沙啞的狀態，在《DISCOTHEQUE》與《カワキヲアメク》之間抉擇後，決定演唱《DISCOTHEQUE》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 11,
+      "start_seconds": 4165,
+      "end_seconds": 4344,
+      "title_zh_tw": "喝完拿鐵並預告壓軸曲目",
+      "summary_zh_tw": "喝完手邊的咖啡拿鐵稍作休息，決定以內田真禮演唱的《創傷イノセンス》作為本次歌回的壓軸歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 12,
+      "start_seconds": 4567,
+      "end_seconds": 4798,
+      "title_zh_tw": "歌回結語與近期行程分享",
+      "summary_zh_tw": "唱完壓軸曲後向觀眾道謝，送上生日祝福並談及黃金週與後續直播規劃，笑稱暫時不想再組裝家具，最後道別結束直播。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "baOXF_XBo2Y",
+      "title": "ダンスの先生に口癖をうつしちゃうばんちょー【ホロライブ切り抜き/轟はじめ】",
+      "channel_name": "ばんきちゃ【ホロライブ 轟はじめ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 145,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w1-b013",
+  "source_generated_at": "2026-12-13T18:28:18Z"
+}

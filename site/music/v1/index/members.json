@@ -1,7 +1,7 @@
 {
   "schema_version": "holodocchi.music.static.v1",
-  "generated_at": "2026-12-13T18:47:44Z",
-  "member_count": 140,
+  "generated_at": "2026-12-13T19:14:25Z",
+  "member_count": 156,
   "members": [
     {
       "channel_id": "UC0TXe_LYZ4scaW2XMyi5_kw",
@@ -27,11 +27,29 @@
     },
     {
       "channel_id": null,
+      "canonical_name": "Akami Karubi",
+      "display_name": "Akami Karubi",
+      "group": null,
+      "aliases": [
+        "Akami Karubi"
+      ]
+    },
+    {
+      "channel_id": null,
       "canonical_name": "AmaLee",
       "display_name": "AmaLee",
       "group": null,
       "aliases": [
         "AmaLee"
+      ]
+    },
+    {
+      "channel_id": null,
+      "canonical_name": "Amaki Pururu",
+      "display_name": "Amaki Pururu",
+      "group": null,
+      "aliases": [
+        "Amaki Pururu"
       ]
     },
     {
@@ -42,6 +60,15 @@
       "aliases": [
         "Anya Melfissa",
         "Anya"
+      ]
+    },
+    {
+      "channel_id": null,
+      "canonical_name": "Astel Leda",
+      "display_name": "Astel Leda",
+      "group": null,
+      "aliases": [
+        "Astel Leda"
       ]
     },
     {
@@ -108,6 +135,15 @@
       "group": null,
       "aliases": [
         "Dayum Dahlia"
+      ]
+    },
+    {
+      "channel_id": null,
+      "canonical_name": "DyaRikku",
+      "display_name": "DyaRikku",
+      "group": null,
+      "aliases": [
+        "DyaRikku"
       ]
     },
     {
@@ -182,6 +218,15 @@
     },
     {
       "channel_id": null,
+      "canonical_name": "Hatsune Miku",
+      "display_name": "Hatsune Miku",
+      "group": null,
+      "aliases": [
+        "Hatsune Miku"
+      ]
+    },
+    {
+      "channel_id": null,
       "canonical_name": "Himesaki Rinami",
       "display_name": "Himesaki Rinami",
       "group": null,
@@ -196,6 +241,15 @@
       "group": "EN",
       "aliases": [
         "IRyS"
+      ]
+    },
+    {
+      "channel_id": null,
+      "canonical_name": "Inui Toko",
+      "display_name": "Inui Toko",
+      "group": null,
+      "aliases": [
+        "Inui Toko"
       ]
     },
     {
@@ -242,6 +296,15 @@
       "group": null,
       "aliases": [
         "Kaguya"
+      ]
+    },
+    {
+      "channel_id": null,
+      "canonical_name": "Kanade Izuru",
+      "display_name": "Kanade Izuru",
+      "group": null,
+      "aliases": [
+        "Kanade Izuru"
       ]
     },
     {
@@ -319,6 +382,24 @@
     },
     {
       "channel_id": null,
+      "canonical_name": "Kuro-chan",
+      "display_name": "Kuro-chan",
+      "group": null,
+      "aliases": [
+        "Kuro-chan"
+      ]
+    },
+    {
+      "channel_id": null,
+      "canonical_name": "Lotus Juice",
+      "display_name": "Lotus Juice",
+      "group": null,
+      "aliases": [
+        "Lotus Juice"
+      ]
+    },
+    {
+      "channel_id": null,
       "canonical_name": "Machita Chima",
       "display_name": "Machita Chima",
       "group": null,
@@ -392,6 +473,15 @@
       "group": null,
       "aliases": [
         "Nana Asteria"
+      ]
+    },
+    {
+      "channel_id": null,
+      "canonical_name": "Nekota Tsuna",
+      "display_name": "Nekota Tsuna",
+      "group": null,
+      "aliases": [
+        "Nekota Tsuna"
       ]
     },
     {
@@ -508,6 +598,15 @@
     },
     {
       "channel_id": null,
+      "canonical_name": "Rikka",
+      "display_name": "Rikka",
+      "group": null,
+      "aliases": [
+        "Rikka"
+      ]
+    },
+    {
+      "channel_id": null,
       "canonical_name": "Saya",
       "display_name": "Saya",
       "group": null,
@@ -534,6 +633,15 @@
         "Shiori",
         "詩織",
         "诗织"
+      ]
+    },
+    {
+      "channel_id": null,
+      "canonical_name": "Suara",
+      "display_name": "Suara",
+      "group": null,
+      "aliases": [
+        "Suara"
       ]
     },
     {
@@ -596,6 +704,15 @@
       ]
     },
     {
+      "channel_id": null,
+      "canonical_name": "Wada Arco",
+      "display_name": "Wada Arco",
+      "group": null,
+      "aliases": [
+        "Wada Arco"
+      ]
+    },
+    {
       "channel_id": "UCyl1z3jo3XHR1riLFKG5UAg",
       "canonical_name": "Watson Amelia",
       "display_name": "Watson Amelia",
@@ -622,12 +739,30 @@
       ]
     },
     {
+      "channel_id": null,
+      "canonical_name": "Zuzu",
+      "display_name": "Zuzu",
+      "group": null,
+      "aliases": [
+        "Zuzu"
+      ]
+    },
+    {
       "channel_id": "UCotXwY6s8pWmuWd_snKYjhg",
       "canonical_name": "hololive English",
       "display_name": "hololive English",
       "group": "Official",
       "aliases": [
         "hololive English"
+      ]
+    },
+    {
+      "channel_id": "UCu2n3qHuOuQIygREMnWeQWg",
+      "canonical_name": "hololive FLOW GLOW",
+      "display_name": "hololive FLOW GLOW",
+      "group": "Official",
+      "aliases": [
+        "hololive FLOW GLOW"
       ]
     },
     {
@@ -673,6 +808,15 @@
       "group": null,
       "aliases": [
         "rachie"
+      ]
+    },
+    {
+      "channel_id": null,
+      "canonical_name": "syudou",
+      "display_name": "syudou",
+      "group": null,
+      "aliases": [
+        "syudou"
       ]
     },
     {

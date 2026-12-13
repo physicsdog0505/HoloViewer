@@ -1,0 +1,338 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "-DCl364Qfws",
+  "channel_id": "UCDqI2jOz0weumE8s7paEk6g",
+  "channel_name": "Robocosan",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【 縦型/歌枠】NO23.今日はダウナーろぼちゃんでし🌸🎤ろぼめろでぃ～ RBmelody  🎶 【ホロライブ/ ロボ子さん #ろぼめろでぃ】",
+  "published_at": "2026-04-10T09:29:43Z",
+  "duration_seconds": 4904,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Robocosan"
+  ],
+  "stream_summary_zh_tw": "ロボ子さん在直式深夜定期歌回「Midnight RBmelody」中，因天候寒冷加上略帶鼻音，以偏沉穩抒情的「ダウナー」曲風為主軸，共演唱 11 首懷舊與動畫名曲。開場先後帶來《雫》、《季節は次々死んでいく》、《アイのシナリオ》、《ヒトリゴト》與《異邦人》，中段挑戰低音雙人分飾《青春アミーゴ》，並嘗試演唱《宙船（そらふね）》但中途因忘詞略過，接續唱完《地上の星》、《タッチ》與《キューティーハニー》；尾聲介紹八週年紀念周邊與會員禮物唸讀後，臨時加碼安可曲《Legend of Mermaid》作結。",
+  "track_count": 11,
+  "playable_track_count": 11,
+  "talk_chapter_count": 5,
+  "clip_count": 7,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_dc2d937585",
+      "start_seconds": 452,
+      "end_seconds": 649,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "雫",
+      "title_canonical": "雫",
+      "original_artist": "スキマスイッチ",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_c816ca5491",
+      "start_seconds": 1199,
+      "end_seconds": 1539,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "季節は次々死んでいく",
+      "title_canonical": "季節は次々死んでいく",
+      "original_artist": "amazarashi",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_a2e42bf831",
+      "start_seconds": 1678,
+      "end_seconds": 1951,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "アイのシナリオ",
+      "title_canonical": "アイのシナリオ",
+      "original_artist": "CHiCO with HoneyWorks",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_198d86873a",
+      "start_seconds": 2076,
+      "end_seconds": 2311,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ヒトリゴト",
+      "title_canonical": "ヒトリゴト",
+      "original_artist": "ClariS",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_45b3dabea8",
+      "start_seconds": 2444,
+      "end_seconds": 2642,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "異邦人",
+      "title_canonical": "異邦人",
+      "original_artist": "久保田早紀",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_a65af6c04e",
+      "start_seconds": 2737,
+      "end_seconds": 3014,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "青春アミーゴ",
+      "title_canonical": "青春アミーゴ",
+      "original_artist": "修二と彰",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": "一人分飾兩角低音演唱",
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_98080317de",
+      "start_seconds": 3036,
+      "end_seconds": 3133,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "宙船（そらふね）",
+      "title_canonical": "宙船（そらふね）",
+      "original_artist": "TOKIO",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": "因歌詞記不太熟，演唱至 52:13 中途略過",
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_440fc2dfc9",
+      "start_seconds": 3147,
+      "end_seconds": 3380,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "地上の星",
+      "title_canonical": "地上の星",
+      "original_artist": "中島みゆき",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_dd99a1863e",
+      "start_seconds": 3728,
+      "end_seconds": 3941,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "タッチ",
+      "title_canonical": "タッチ",
+      "original_artist": "岩崎良美",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_dde9ed51f5",
+      "start_seconds": 4000,
+      "end_seconds": 4177,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "キューティーハニー",
+      "title_canonical": "キューティーハニー",
+      "original_artist": "前川陽子",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_7b18e24994",
+      "start_seconds": 4544,
+      "end_seconds": 4808,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Legend of Mermaid",
+      "title_canonical": "Legend of Mermaid",
+      "original_artist": "七海るちあ（中田あすみ）・宝生波音（寺門仁美）・洞院リナ（浅野まゆみ）",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": "安可曲",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 452,
+      "title_zh_tw": "待機片頭與近況寒暄",
+      "summary_zh_tw": "播放待機動畫與片頭曲後登場打招呼，聊起當天氣溫驟降、按摩時肚子痛的小插曲以及偏沉穩的選曲方向。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 649,
+      "end_seconds": 1199,
+      "title_zh_tw": "與成員吃飯趣事與日常受傷談",
+      "summary_zh_tw": "分享近期與好友約吃飯改期、冷凍食品保存期限趣談，以及切酪梨不小心割傷手指的生活小故事。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 3380,
+      "end_seconds": 3728,
+      "title_zh_tw": "一番賞模型與周邊雜談",
+      "summary_zh_tw": "聊到近期關注的一番賞模型造型與展示空間煩惱，並順勢接回懷舊金曲時間。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 4177,
+      "end_seconds": 4544,
+      "title_zh_tw": "八週年周邊介紹與會員唸讀",
+      "summary_zh_tw": "回顧本場歌單並介紹活動八週年紀念迷你玩偶與相關周邊，隨後唸讀會員加入與禮物名單時聯想到《真珠美人魚》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 4808,
+      "end_seconds": 4904,
+      "title_zh_tw": "安可致謝與收播道別",
+      "summary_zh_tw": "感謝觀眾贈禮與陪伴，再度提醒八週年周邊購買期限後以「おつろぼめろでぃ」道別收播。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "2OWQjOY0ozU",
+      "title": "約好一起吃飯卻前後輪番肚子痛的三個人,其中一個人還不只一次。蘿蔔子：羽衣媽媽好像是年底的...【蘿蔔子/ロボ子/ROBOCO】【水宮枢/水宮樞】【時雨羽衣/しぐれうい 】【HOLOLIVE中文】",
+      "channel_name": "【時坂】高性能ロボ子烤肉店【復健模式】",
+      "published_at": null,
+      "duration_seconds": 93,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "BBrTpxUbvTE",
+      "title": "因為各種理由不斷跑廁所的蘿蔔子,讓原本只需要1小時的按摩拉長到了1小時40分才結束...。蘿蔔子：原來飲食正常也會想跑廁所。【蘿蔔子/ロボ子/ROBOCO】【HOLOLIVE中文】",
+      "channel_name": "【時坂】高性能ロボ子烤肉店【復健模式】",
+      "published_at": null,
+      "duration_seconds": 86,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "OskHJfOypR8",
+      "title": "雖然沒玩過妮姬,但是一番賞做的實在太棒了,讓蘿蔔子看了很想去抽。蘿蔔子：可是抽到了我也不知道擺哪邊。【蘿蔔子/ロボ子/ROBOCO】【HOLOLIVE中文】",
+      "channel_name": "【時坂】高性能ロボ子烤肉店【復健模式】",
+      "published_at": null,
+      "duration_seconds": 93,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "T4FnqPxzzw0",
+      "title": "ユニット名が酷いw",
+      "channel_name": "High-Spec Robotto-san",
+      "published_at": null,
+      "duration_seconds": 119,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "WyliB8ofVck",
+      "title": "肚子才剛好,雙手就受傷,蘿蔔子的身體怎麼總是破破爛爛的呢?蘿蔔子：我暫時不會再去切酪梨了。【蘿蔔子/ロボ子/ROBOCO】【HOLOLIVE中文】",
+      "channel_name": "【時坂】高性能ロボ子烤肉店【復健模式】",
+      "published_at": null,
+      "duration_seconds": 92,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "mLKjJ2Nfwfw",
+      "title": "The Unit Name of This Trio Sounds Poor",
+      "channel_name": "High-Spec Robotto-san",
+      "published_at": null,
+      "duration_seconds": 119,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "sBXj8UPZKQA",
+      "title": "Roboco & Ui-mama's Disregard Of Expiry Dates... (Roboco / Hololive) [Eng Sub]",
+      "channel_name": "Yura",
+      "published_at": null,
+      "duration_seconds": 205,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w1-b013",
+  "source_generated_at": "2026-12-13T18:29:33Z"
+}

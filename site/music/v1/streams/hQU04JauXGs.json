@@ -1,0 +1,191 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "hQU04JauXGs",
+  "channel_id": "UCQ0UDLQCjY0rmuxCDE38FGg",
+  "channel_name": "Natsuiro Matsuri",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【朝活歌枠】GW明けの君へ！早起きえらいっ☀【ホロライブ/夏色まつり】",
+  "published_at": "2026-05-06T22:41:09Z",
+  "duration_seconds": 5556,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "Natsuiro Matsuri"
+  ],
+  "stream_summary_zh_tw": "本場為夏色まつり於黃金週結束後的晨間歌回，共演唱 6 首輕快活潑的曲目（含原創曲與 hololive 體操歌），中段穿插長達近 40 分鐘的早餐、新家家務、Discord 詐騙提醒與中二病回憶雜談。",
+  "track_count": 6,
+  "playable_track_count": 6,
+  "talk_chapter_count": 3,
+  "clip_count": 3,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_479e20000a",
+      "start_seconds": 239,
+      "end_seconds": 475,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "金曜日のおはよう / HoneyWorks",
+      "title_canonical": "金曜日のおはよう",
+      "original_artist": "HoneyWorks",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_fb8ac76cc5",
+      "start_seconds": 663,
+      "end_seconds": 902,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ホロメン体操 / hololive IDOL PROJECT",
+      "title_canonical": "ホロメン体操",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_78ac3a827f",
+      "start_seconds": 1231,
+      "end_seconds": 1460,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "気分上々↑↑ / mihimaru GT",
+      "title_canonical": "気分上々↑↑",
+      "original_artist": "mihimaru GT",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_9aba810e93",
+      "start_seconds": 1852,
+      "end_seconds": 2051,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ドレミファロンド / 40mP",
+      "title_canonical": "ドレミファロンド",
+      "original_artist": "40mP",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_732ea83374",
+      "start_seconds": 2318,
+      "end_seconds": 2525,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "美少女戦士まつりみっとZero / 夏色まつり",
+      "title_canonical": "美少女戦士まつりみっとZero",
+      "original_artist": "夏色まつり",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "G0oPn0Yyd1Q",
+          "title": "頑張っててエラいリスナーたち全員が寝てる間にキスしようとしたらやめてねと言われて動揺するまつりちゃん #shorts #ホロライブ #切り抜き #vtuber #夏色まつり #ホロ切り抜き",
+          "channel_name": "あてぃしの!【切り抜きちゃんねる】",
+          "published_at": null,
+          "duration_seconds": 58,
+          "source_start_seconds": 2318,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "nuXfC5bvuOo",
+          "title": "ホロドリの核心に触れる夏色まつりw",
+          "channel_name": "ほろこれ[ホロライブ切り抜き]",
+          "published_at": null,
+          "duration_seconds": 130,
+          "source_start_seconds": 2318,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_ceef3ed493",
+      "start_seconds": 4880,
+      "end_seconds": 5063,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "マトリョシカ / ハチ",
+      "title_canonical": "マトリョシカ",
+      "original_artist": "ハチ",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 74,
+      "end_seconds": 239,
+      "title_zh_tw": "黃金週後晨間問候",
+      "summary_zh_tw": "向早起的觀眾打招呼並聊黃金週結束後的心情。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 2525,
+      "end_seconds": 4880,
+      "title_zh_tw": "長篇中場雜談：早餐、詐騙提醒與新居生活",
+      "summary_zh_tw": "聊早餐內容、提醒觀眾防範 Discord 詐騙、分享新家與家政服務體驗及學生時期中二病回憶。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 5063,
+      "end_seconds": 5555,
+      "title_zh_tw": "結尾雜談與 Raid 道別",
+      "summary_zh_tw": "演唱完壓軸曲後與觀眾道別並準備 Raid。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "x2AD2fw8lCk",
+      "title": "사람은 진짜 착함....",
+      "channel_name": "벨다",
+      "published_at": null,
+      "duration_seconds": 171,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w1-b012",
+  "source_generated_at": "2026-12-13T18:42:00Z"
+}

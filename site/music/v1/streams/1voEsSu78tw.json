@@ -1,0 +1,395 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "1voEsSu78tw",
+  "channel_id": "UCKMWFR6lAstLa7Vbf5dH7ig",
+  "channel_name": "Rindo Chihaya",
+  "group": "DEV_IS",
+  "member_status": "active",
+  "title": "【歌枠】深夜のちるわく【#輪堂千速 / #hololivedev_is  #FLOWGLOW 】",
+  "published_at": "2026-03-11T17:51:49Z",
+  "duration_seconds": 7931,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "Rindo Chihaya"
+  ],
+  "stream_summary_zh_tw": "輪堂千速的深夜放鬆歌回，超過兩小時一口氣演唱 22 首曲目（含安可曲〈なんでもないや〉），曲風橫跨都會流行、搖滾樂團、動畫歌曲與 VOCALOID 名曲。",
+  "track_count": 22,
+  "playable_track_count": 22,
+  "talk_chapter_count": 0,
+  "clip_count": 1,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_c1b5ac405d",
+      "start_seconds": 270,
+      "end_seconds": 428,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "fake face dance music / 音田雅則",
+      "title_canonical": "fake face dance music",
+      "original_artist": "音田雅則",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_ba20674318",
+      "start_seconds": 568,
+      "end_seconds": 750,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "プロポーズ / なとり",
+      "title_canonical": "プロポーズ",
+      "original_artist": "なとり",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_09e1faec1b",
+      "start_seconds": 803,
+      "end_seconds": 1045,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "丸の内サディスティック / 椎名林檎",
+      "title_canonical": "丸の内サディスティック",
+      "original_artist": "椎名林檎",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_3e1b9310ae",
+      "start_seconds": 1073,
+      "end_seconds": 1265,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Overdose / なとり",
+      "title_canonical": "Overdose",
+      "original_artist": "なとり",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_6afab1dd8d",
+      "start_seconds": 1418,
+      "end_seconds": 1616,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "春を告げる / yama",
+      "title_canonical": "春を告げる",
+      "original_artist": "yama",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_952b300597",
+      "start_seconds": 1722,
+      "end_seconds": 1925,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "さよーならまたいつか！ / 米津玄師",
+      "title_canonical": "さよーならまたいつか！",
+      "original_artist": "米津玄師",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_5e136fcdaa",
+      "start_seconds": 2087,
+      "end_seconds": 2410,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "福笑い / 高橋優",
+      "title_canonical": "福笑い",
+      "original_artist": "高橋優",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_2c91fe21a5",
+      "start_seconds": 2497,
+      "end_seconds": 2697,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "白昼夢 / UVERworld",
+      "title_canonical": "白昼夢",
+      "original_artist": "UVERworld",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_03a852ee9d",
+      "start_seconds": 2828,
+      "end_seconds": 3105,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "転がる岩、君に朝が降る / ASIAN KUNG-FU GENERATION",
+      "title_canonical": "転がる岩、君に朝が降る",
+      "original_artist": "ASIAN KUNG-FU GENERATION",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_04ee965946",
+      "start_seconds": 3144,
+      "end_seconds": 3335,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "死ぬのがいいわ / 藤井風",
+      "title_canonical": "死ぬのがいいわ",
+      "original_artist": "藤井風",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_2fbbf3336f",
+      "start_seconds": 3410,
+      "end_seconds": 3658,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "深い森 / Do As Infinity",
+      "title_canonical": "深い森",
+      "original_artist": "Do As Infinity",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_1c62a37c70",
+      "start_seconds": 3818,
+      "end_seconds": 4040,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "踊り子 / Vaundy",
+      "title_canonical": "踊り子",
+      "original_artist": "Vaundy",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_4161fcd3e5",
+      "start_seconds": 4072,
+      "end_seconds": 4340,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ハナウタ / [Alexandros]×最果タヒ",
+      "title_canonical": "ハナウタ",
+      "original_artist": "[Alexandros]×最果タヒ",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_40ac90bc0f",
+      "start_seconds": 4763,
+      "end_seconds": 4995,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "夜撫でるメノウ / Ayase",
+      "title_canonical": "夜撫でるメノウ",
+      "original_artist": "Ayase",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_e18ca6e0a8",
+      "start_seconds": 5058,
+      "end_seconds": 5265,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "give it back / Cö shu Nie",
+      "title_canonical": "give it back",
+      "original_artist": "Cö shu Nie",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_2bdf194a60",
+      "start_seconds": 5300,
+      "end_seconds": 5482,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "回る空うさぎ / Orangestar",
+      "title_canonical": "回る空うさぎ",
+      "original_artist": "Orangestar",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 17,
+      "song_id": "song_50c24bf7bb",
+      "start_seconds": 5520,
+      "end_seconds": 5820,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "蝶々結び / Aimer",
+      "title_canonical": "蝶々結び",
+      "original_artist": "Aimer",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 18,
+      "song_id": "song_56c41a388c",
+      "start_seconds": 6027,
+      "end_seconds": 6258,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "アポリア / ヨルシカ",
+      "title_canonical": "アポリア",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 19,
+      "song_id": "song_8a9b3a1de0",
+      "start_seconds": 6344,
+      "end_seconds": 6605,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "栞 / クリープハイプ",
+      "title_canonical": "栞",
+      "original_artist": "クリープハイプ",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 20,
+      "song_id": "song_4a99244201",
+      "start_seconds": 6693,
+      "end_seconds": 6978,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "明日はきっといい日になる / 高橋優",
+      "title_canonical": "明日はきっといい日になる",
+      "original_artist": "高橋優",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 21,
+      "song_id": "song_de0e04a12e",
+      "start_seconds": 7020,
+      "end_seconds": 7222,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ねむるまち / くじら",
+      "title_canonical": "ねむるまち",
+      "original_artist": "くじら",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 22,
+      "song_id": "song_fa117a487d",
+      "start_seconds": 7473,
+      "end_seconds": 7830,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "なんでもないや / RADWIMPS",
+      "title_canonical": "なんでもないや",
+      "original_artist": "RADWIMPS",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": "アンコール",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [],
+  "clips": [
+    {
+      "clip_video_id": "qaZhdDxhmBw",
+      "title": "千速可不一樣捏~【Hololive中文精華】【輪堂千速/ホロライブ切り抜き】#vtuber #hololive #shorts",
+      "channel_name": "陽馬 〈ヨウマ〉",
+      "published_at": null,
+      "duration_seconds": 48,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w1-b015",
+  "source_generated_at": "2026-12-13T19:05:00Z"
+}

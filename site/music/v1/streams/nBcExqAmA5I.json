@@ -1,0 +1,342 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "nBcExqAmA5I",
+  "channel_id": "UChAnqc_AY5_I3Px5dig3X1Q",
+  "channel_name": "Inugami Korone",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】リベンジするぞ～シェフの気まぐれBANを添えて～",
+  "published_at": "2026-05-14T14:57:04Z",
+  "duration_seconds": 6460,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "Inugami Korone"
+  ],
+  "stream_summary_zh_tw": "本場為戌神ころね的復仇歌回，精選 16 首經典懷舊動畫與特攝主題曲，包含《無敵鐵金剛》、《魯邦三世》、《七龍珠》與《鄰家女孩》等名曲，展現滿滿昭和與平成動漫魂。",
+  "track_count": 16,
+  "playable_track_count": 16,
+  "talk_chapter_count": 2,
+  "clip_count": 3,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_0b736f28bb",
+      "start_seconds": 369,
+      "end_seconds": 530,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "きてよパーマン",
+      "title_canonical": "きてよパーマン",
+      "original_artist": "三輪勝恵",
+      "singers": [
+        "Inugami Korone"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_dde9ed51f5",
+      "start_seconds": 669,
+      "end_seconds": 810,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "キューティーハニー",
+      "title_canonical": "キューティーハニー",
+      "original_artist": "前川陽子",
+      "singers": [
+        "Inugami Korone"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_9ee4489b50",
+      "start_seconds": 965,
+      "end_seconds": 1130,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "鉄腕アトム",
+      "title_canonical": "鉄腕アトム",
+      "original_artist": "上高田少年合唱団",
+      "singers": [
+        "Inugami Korone"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_de289ce5cc",
+      "start_seconds": 1231,
+      "end_seconds": 1460,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "true blue",
+      "title_canonical": "true blue",
+      "original_artist": "LUNA SEA",
+      "singers": [
+        "Inugami Korone"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_9fb4152bb1",
+      "start_seconds": 1574,
+      "end_seconds": 1685,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "マジンガーZ",
+      "title_canonical": "マジンガーZ",
+      "original_artist": "水木一郎",
+      "singers": [
+        "Inugami Korone"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_247f98f063",
+      "start_seconds": 1907,
+      "end_seconds": 2015,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "鉄人28号",
+      "title_canonical": "鉄人28号",
+      "original_artist": "デューク・エイセス",
+      "singers": [
+        "Inugami Korone"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_042cf4ad1d",
+      "start_seconds": 2336,
+      "end_seconds": 2475,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "おれはグレートマジンガー",
+      "title_canonical": "おれはグレートマジンガー",
+      "original_artist": "水木一郎・コロムビアゆりかご会",
+      "singers": [
+        "Inugami Korone"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_058a52ed2f",
+      "start_seconds": 2647,
+      "end_seconds": 2850,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ルパン三世のテーマ",
+      "title_canonical": "ルパン三世のテーマ",
+      "original_artist": "ピートマック・ジュニア",
+      "singers": [
+        "Inugami Korone"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_f8cde698ad",
+      "start_seconds": 2958,
+      "end_seconds": 3150,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ゲッターロボ！",
+      "title_canonical": "ゲッターロボ！",
+      "original_artist": "ささきいさお",
+      "singers": [
+        "Inugami Korone"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_d3c28b5067",
+      "start_seconds": 3219,
+      "end_seconds": 3395,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "コン・バトラーVのテーマ",
+      "title_canonical": "コン・バトラーVのテーマ",
+      "original_artist": "水木一郎",
+      "singers": [
+        "Inugami Korone"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_eeb75a5ec9",
+      "start_seconds": 3444,
+      "end_seconds": 3670,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "摩訶不思議アドベンチャー！",
+      "title_canonical": "摩訶不思議アドベンチャー！",
+      "original_artist": "高橋洋樹",
+      "singers": [
+        "Inugami Korone"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_5f7aa3ff57",
+      "start_seconds": 3733,
+      "end_seconds": 3855,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "マッハゴー・ゴー・ゴー",
+      "title_canonical": "マッハゴー・ゴー・ゴー",
+      "original_artist": "ボーカル・ショップ",
+      "singers": [
+        "Inugami Korone"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_d50e922ed2",
+      "start_seconds": 3967,
+      "end_seconds": 4155,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "キン肉マン Go Fight！",
+      "title_canonical": "キン肉マン Go Fight！",
+      "original_artist": "串田アキラ",
+      "singers": [
+        "Inugami Korone"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_dd99a1863e",
+      "start_seconds": 4297,
+      "end_seconds": 4492,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "タッチ",
+      "title_canonical": "タッチ",
+      "original_artist": "岩崎良美",
+      "singers": [
+        "Inugami Korone"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_6d80fe9722",
+      "start_seconds": 4585,
+      "end_seconds": 4735,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "IRIS OUT",
+      "title_canonical": "IRIS OUT",
+      "original_artist": "米津玄師",
+      "singers": [
+        "Inugami Korone"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_5697f150c9",
+      "start_seconds": 4869,
+      "end_seconds": 5060,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "エースをねらえ！",
+      "title_canonical": "エースをねらえ！",
+      "original_artist": "大杉久美子",
+      "singers": [
+        "Inugami Korone"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 369,
+      "title_zh_tw": "開場與復仇歌回說明",
+      "summary_zh_tw": "向觀眾問候並說明本次懷舊動畫歌復仇歌回的主題。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 5060,
+      "end_seconds": 6460,
+      "title_zh_tw": "唱後雜談與收尾",
+      "summary_zh_tw": "結束 16 首演唱後與觀眾聊天並感謝收聽。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "Ip0evqbCeDM",
+      "title": "【Hololive中文翻譯】手機的分頁居然有辦法開到快500個 狗狗到底是積了多少一直沒去看的分頁啦www【戌神ころね/戌神沁音】",
+      "channel_name": "阿尼ch.【烤肉Man&VTyper】",
+      "published_at": null,
+      "duration_seconds": 114,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "t5Lh2jKoRYw",
+      "title": "手機分頁總是超多的沁音【Hololive中文精華】【戌神ころね/ホロライブ切り抜き】",
+      "channel_name": "陽馬 〈ヨウマ〉",
+      "published_at": null,
+      "duration_seconds": 59,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ybzTx6ExpsY",
+      "title": "Korone explains why she NEEDED all 483 of those iPhone tabs",
+      "channel_name": "【ミーミル】Meye mir (Emu Emu)",
+      "published_at": null,
+      "duration_seconds": 86,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w1-b012",
+  "source_generated_at": "2026-12-13T18:35:00Z"
+}

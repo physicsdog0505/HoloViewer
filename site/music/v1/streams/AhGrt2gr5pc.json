@@ -1,0 +1,172 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "AhGrt2gr5pc",
+  "channel_id": "UC9p_lqQ0FEDz327Vgf5JwqA",
+  "channel_name": "Koseki Bijou",
+  "group": "EN",
+  "member_status": "active",
+  "title": "【FORTNITE】THE SUISEI CONCERT IN FORTNITE?!",
+  "published_at": "2026-05-02T12:38:37Z",
+  "duration_seconds": 7345,
+  "category": "music_live",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Koseki Bijou",
+    "Hoshimachi Suisei"
+  ],
+  "stream_summary_zh_tw": "這場由古石碧珠主持的 Fortnite 實況直播總長約 122.3 分鐘，前半段先與觀眾閒聊並等待官方正式開放時間，隨後進入星街彗星與 Fortnite 合作的「STELLAR in FORTNITE」虛擬演唱會，完整體驗〈Stellar Stellar〉、〈もうどうなってもいいや〉與〈ビビデバ〉共 3 首演出與多變的宇宙舞台特效；演唱會結束後參觀會場紀念展區並與粉絲合照，後半段則邀請觀眾組隊進行兩場大逃殺並順利奪冠收尾。",
+  "track_count": 3,
+  "playable_track_count": 3,
+  "talk_chapter_count": 5,
+  "clip_count": 4,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_bcd481d6c0",
+      "start_seconds": 2347,
+      "end_seconds": 2650,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Stellar Stellar",
+      "title_canonical": "Stellar Stellar",
+      "original_artist": "星街すいせい",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": "Fortnite 合作虛擬演唱會「STELLAR in FORTNITE」演出版本（古石碧珠同步跟唱與互動）",
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_3338e368d0",
+      "start_seconds": 2720,
+      "end_seconds": 2920,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "もうどうなってもいいや",
+      "title_canonical": "もうどうなってもいいや",
+      "original_artist": "星街すいせい",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": "Fortnite 合作虛擬演唱會「STELLAR in FORTNITE」演出版本",
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_98f1806a29",
+      "start_seconds": 2971,
+      "end_seconds": 3153,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ビビデバ",
+      "title_canonical": "ビビデバ",
+      "original_artist": "星街すいせい",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": "Fortnite 合作虛擬演唱會「STELLAR in FORTNITE」壓軸演出版本（古石碧珠同步跟唱與互動）",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 2347,
+      "title_zh_tw": "開場閒聊與等待演唱會開場",
+      "summary_zh_tw": "待機畫面結束後，古石碧珠展示星街彗星 Fortnite 造型並與觀眾聊起吉伊卡哇、貓咪近況、麻辣燙與防災包等話題，隨後於官方正式開放時間帶領觀眾一同進入「STELLAR in FORTNITE」會場倒數待機。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 2650,
+      "end_seconds": 2720,
+      "title_zh_tw": "演唱會第一段談話：合作舞台介紹",
+      "summary_zh_tw": "星街彗星在演唱完〈Stellar Stellar〉後向 Fortnite 玩家打招呼，說明本次合作舞台會隨歌曲切換場景，並預告下一首曲目〈もうどうなってもいいや〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 2920,
+      "end_seconds": 2971,
+      "title_zh_tw": "演唱會第二段談話：新動作與壓軸預告",
+      "summary_zh_tw": "演唱完〈もうどうなってもいいや〉後，星街彗星介紹 Fortnite 新實裝的〈ビビデバ〉表情動作，並宣布迎來最後一首壓軸曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 3153,
+      "end_seconds": 4250,
+      "title_zh_tw": "演唱會謝幕、會場紀念區探索與離場",
+      "summary_zh_tw": "星街彗星於〈ビビデバ〉後感謝觀眾參與特別舞台並道別；古石碧珠隨後留在會場與粉絲合照、參觀星街彗星玻璃鞋與彗星列車等主題展區並切換造型遊玩，最後領取紀念武士刀離開會場。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 4250,
+      "end_seconds": 7345,
+      "title_zh_tw": "粉絲組隊大逃殺實況與結尾道別",
+      "summary_zh_tw": "古石碧珠邀請觀眾加入小隊進行兩場 Fortnite 大逃殺，在第二場成功奪得勝利皇冠後，感謝觀眾與官方人員支持，預告隔日將參加 hololive 動物疊疊樂大賽並向大家道別結束直播。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "NGvOtcp6jhc",
+      "title": "[JP/ENG SUB] デススト等で有名な俳優のちいかわ好きに驚くビブーw / Does Norman like Chiikawa?【古石ビジュー/ホロライブ/切り抜き】",
+      "channel_name": "ホロライブをひとつまみ【holo clips】",
+      "published_at": null,
+      "duration_seconds": 143,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "m9s0V1Waaho",
+      "title": "Biboo didn't expect official Fortnite to show up in chat",
+      "channel_name": "ShiroClips Ch.",
+      "published_at": null,
+      "duration_seconds": 115,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "pWf5dNkNchY",
+      "title": "Batman Became Suisei's Number One Fan After Watching The Fortnite Concert...【Koseki Bijou / HoloEN】",
+      "channel_name": "Rei Clips HololiveEn",
+      "published_at": null,
+      "duration_seconds": 109,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "x2aDgA6sEoU",
+      "title": "Biboo Hi Honey【Koseki Bijou】#hololiveenglish #shorts #vtuber",
+      "channel_name": "R-YONG的DD烤肉頻道",
+      "published_at": null,
+      "duration_seconds": 13,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w1-b013",
+  "source_generated_at": "2026-12-13T18:26:21Z"
+}

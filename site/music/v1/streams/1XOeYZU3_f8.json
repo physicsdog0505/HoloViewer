@@ -1,0 +1,188 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "1XOeYZU3_f8",
+  "channel_id": "UCjLEmnpCNeisMxy134KPwWw",
+  "channel_name": "Kobo Kanaeru",
+  "group": "ID",
+  "member_status": "active",
+  "title": "【Kobo 4th Anniversary】ANNOUNCEMENT AFTER SINGING!!! #Kobo4thAnniversary",
+  "published_at": "2026-03-27T16:47:03Z",
+  "duration_seconds": 4669,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Kobo Kanaeru"
+  ],
+  "stream_summary_zh_tw": "Kobo Kanaeru 四週年紀念歌回暨重大告知直播，選唱《Viator》、動畫《光逝去的夏天》插曲《Remnants》、槇原敬之、山崎將義、もさを。、Vestia Zeta《CLOSE(R)》與個人原創曲《初恋》。",
+  "track_count": 8,
+  "playable_track_count": 8,
+  "talk_chapter_count": 2,
+  "clip_count": 1,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_c2f4768cb3",
+      "start_seconds": 697,
+      "end_seconds": 955,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Viator - Rionos",
+      "title_canonical": "Viator",
+      "original_artist": "rionos",
+      "singers": [
+        "Kobo Kanaeru"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_bc838565ef",
+      "start_seconds": 1082,
+      "end_seconds": 1245,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "The Summer Hikaru Died - Remnants",
+      "title_canonical": "Remnants (Hikaru and Yoshiki)",
+      "original_artist": "Hikaru (CV: Shuichiro Umeda), Yoshiki Tsujinaka (CV: Chiaki Kobayashi)",
+      "singers": [
+        "Kobo Kanaeru"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_19620eb250",
+      "start_seconds": 1352,
+      "end_seconds": 1670,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Noriyuki Makihara - Mou Koinante Shinai",
+      "title_canonical": "もう恋なんてしない",
+      "original_artist": "槇原敬之",
+      "singers": [
+        "Kobo Kanaeru"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_a1e4062cd3",
+      "start_seconds": 1801,
+      "end_seconds": 2109,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "One more time, One more chance",
+      "title_canonical": "One more time, One more chance",
+      "original_artist": "山崎まさよし",
+      "singers": [
+        "Kobo Kanaeru"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_17649d800d",
+      "start_seconds": 2255,
+      "end_seconds": 2560,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Mosawo - Koiro",
+      "title_canonical": "恋色",
+      "original_artist": "もさを。",
+      "singers": [
+        "Kobo Kanaeru"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_727c6f487c",
+      "start_seconds": 2663,
+      "end_seconds": 2800,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "CLOSE(R)",
+      "title_canonical": "CLOSE(R)",
+      "original_artist": "Vestia Zeta",
+      "singers": [
+        "Kobo Kanaeru"
+      ],
+      "version_note": "初次嘗試（中途停下重來）",
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_727c6f487c",
+      "start_seconds": 3023,
+      "end_seconds": 3170,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "CLOSE(R)",
+      "title_canonical": "CLOSE(R)",
+      "original_artist": "Vestia Zeta",
+      "singers": [
+        "Kobo Kanaeru"
+      ],
+      "version_note": "完整重唱版",
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_a48670a40f",
+      "start_seconds": 3284,
+      "end_seconds": 3535,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Kobo Kanaeru - Hatsukoi",
+      "title_canonical": "初恋",
+      "original_artist": "Kobo Kanaeru",
+      "singers": [
+        "Kobo Kanaeru"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 695,
+      "title_zh_tw": "四週年開場問候與心情分享",
+      "summary_zh_tw": "感謝粉絲陪伴度過四週年並準備開始歌回。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 3540,
+      "end_seconds": 4668,
+      "title_zh_tw": "四週年重大告知與結尾感言",
+      "summary_zh_tw": "發表四週年紀念企劃與周邊情報並向觀眾道謝。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "xWwYUtzVAKc",
+      "title": "Kobo 4th Anniversary new outfit core  #holoid #kobo_kanaeru  #Kobo4thAnniversary  #vtuber",
+      "channel_name": "Nero id",
+      "published_at": null,
+      "duration_seconds": 57,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w1-b014",
+  "source_generated_at": "2026-12-13T18:31:29Z"
+}

@@ -1,0 +1,444 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "J53rX5brbUw",
+  "channel_id": "UC8rcEBzJSleTkf_-agPM20g",
+  "channel_name": "IRyS",
+  "group": "EN",
+  "member_status": "active",
+  "title": "【3D LIVE - RACING TOWARDS HOPE】IRyS 2026 BIRTHDAY LIVE + 3D OUTFIT & BIG ANNOUNCEMENTS #IRySBDay2026",
+  "published_at": "2026-03-21T04:11:35Z",
+  "duration_seconds": 4031,
+  "category": "3d_live",
+  "type_bucket": "3d_live",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "IRyS",
+    "Nekomata Okayu",
+    "FUWAMOCO",
+    "Shirakami Fubuki",
+    "Ookami Mio",
+    "Shiranui Flare",
+    "Hakos Baelz",
+    "Ouro Kronii",
+    "Koseki Bijou",
+    "Cecilia Immergreen",
+    "Nerissa Ravencroft",
+    "Ninomae Ina'nis"
+  ],
+  "stream_summary_zh_tw": "IRyS 2026 生日紀念 3D 演唱會《RACING TOWARDS HOPE》，揭露全新 3D 服裝造型並邀請貓又小粥、FUWAMOCO、白上吹雪、大神澪、不知火芙蕾雅、Hakos Baelz、Ouro Kronii、Koseki Bijou、Cecilia Immergreen、Nerissa Ravencroft 與一伊那爾栖聯手演出。",
+  "track_count": 11,
+  "playable_track_count": 11,
+  "talk_chapter_count": 4,
+  "clip_count": 14,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_e3a864bea8",
+      "start_seconds": 275,
+      "end_seconds": 445,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Daisuke",
+      "title_canonical": "Daisuke",
+      "original_artist": "Y&Co.",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_88449a3bef",
+      "start_seconds": 537,
+      "end_seconds": 740,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Carbonated Love",
+      "title_canonical": "Carbonated Love",
+      "original_artist": "IRyS",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_9229e135f9",
+      "start_seconds": 1220,
+      "end_seconds": 1400,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "JANE DOE",
+      "title_canonical": "JANE DOE",
+      "original_artist": "米津玄師, 宇多田ヒカル",
+      "singers": [
+        "IRyS",
+        "Nekomata Okayu"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_2c87a35e3a",
+      "start_seconds": 1460,
+      "end_seconds": 1695,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Gaze on Me!",
+      "title_canonical": "Gaze on Me!",
+      "original_artist": "ウマ娘 プリティーダービー",
+      "singers": [
+        "IRyS",
+        "FUWAMOCO"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_f5127ab812",
+      "start_seconds": 1714,
+      "end_seconds": 1935,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "愛♡スクリ～ム！",
+      "title_canonical": "愛♡スクリ～ム！",
+      "original_artist": "AiScReam",
+      "singers": [
+        "IRyS",
+        "Shirakami Fubuki",
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_6af73066bc",
+      "start_seconds": 1971,
+      "end_seconds": 2145,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "モニタリング (Best Friend Remix)",
+      "title_canonical": "モニタリング (Best Friend Remix)",
+      "original_artist": "DECO*27",
+      "singers": [
+        "IRyS",
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_dde4902e41",
+      "start_seconds": 2171,
+      "end_seconds": 2495,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "GO BEAT CRAZY",
+      "title_canonical": "GO BEAT CRAZY",
+      "original_artist": "Fastway",
+      "singers": [
+        "IRyS",
+        "Hakos Baelz",
+        "Ouro Kronii"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_b100a5e09c",
+      "start_seconds": 2532,
+      "end_seconds": 2685,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "カリスマックス",
+      "title_canonical": "カリスマックス",
+      "original_artist": "Snow Man",
+      "singers": [
+        "IRyS",
+        "Koseki Bijou",
+        "Cecilia Immergreen",
+        "Nerissa Ravencroft",
+        "Ninomae Ina'nis"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "___3LezQEBc",
+          "title": "Just a CharisMAX Ina 【HoloEN】",
+          "channel_name": "Boubon Clipper Ch.",
+          "published_at": null,
+          "duration_seconds": 43,
+          "source_start_seconds": 2532,
+          "attach_type": "track",
+          "track_index": 8,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_2600449d8a",
+      "start_seconds": 2701,
+      "end_seconds": 2865,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "FOCUS",
+      "title_canonical": "FOCUS",
+      "original_artist": "KIRA",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_6de8d41d69",
+      "start_seconds": 2908,
+      "end_seconds": 3030,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "DARK ARIA <LV2>",
+      "title_canonical": "DARK ARIA <LV2>",
+      "original_artist": "澤野弘之",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_f2c25c411b",
+      "start_seconds": 3420,
+      "end_seconds": 3680,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "BE MY FLAME",
+      "title_canonical": "BE MY FLAME",
+      "original_artist": "IRyS",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 270,
+      "title_zh_tw": "開場賽車動畫與演出揭幕",
+      "summary_zh_tw": "以賽車主題動畫揭開 2026 生日 3D 演唱會序幕。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 745,
+      "end_seconds": 1215,
+      "title_zh_tw": "新 3D 服裝造型展示與 MC",
+      "summary_zh_tw": "展示全新 3D 造型並向觀眾介紹生日紀念演出概念。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 3035,
+      "end_seconds": 3415,
+      "title_zh_tw": "生日紀念周邊與重大發表",
+      "summary_zh_tw": "公布生日紀念商品及新單曲《BE MY FLAME》相關資訊。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 3685,
+      "end_seconds": 4030,
+      "title_zh_tw": "謝幕致詞與落幕",
+      "summary_zh_tw": "感謝所有來賓與粉絲支持並結束生日演唱會。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "2ppQNZp-5UQ",
+      "title": "總之就是可愛系列 白上フブキ3 #白上フブキ #hololive #hololive翻譯#vtuber精華#hololive中文",
+      "channel_name": "友達100 Life",
+      "published_at": null,
+      "duration_seconds": 18,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "CoHwgiJjnn8",
+      "title": "IRyS 超重大大大告知!將在10月東京舉辦首場個人演唱會!【IRyS 】【hololive 烤肉精華】",
+      "channel_name": "HoloPromise 文和烤肉譯站",
+      "published_at": null,
+      "duration_seconds": 150,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "DTZ9aZMqjnE",
+      "title": "Race Queen IRyS is TOO ADORABLE in 3D! (Hololive)",
+      "channel_name": "Whatopia",
+      "published_at": null,
+      "duration_seconds": 121,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "GuYLSs9aHYQ",
+      "title": "Hololive Fast & Furious Entry!",
+      "channel_name": "Yamu Ch。やむ",
+      "published_at": null,
+      "duration_seconds": 34,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "MYpGll6mhaQ",
+      "title": "【HoloEN翻譯】生日LIVE有兩隻GuyRyS在身後伴舞!怎麼反而是他們比IRyS更搶眼啦XD | 本來計畫要Promise三人一起新衣表演...但好像有個人會很突兀耶...www【IRyS】",
+      "channel_name": "Yuuta Clip",
+      "published_at": null,
+      "duration_seconds": 330,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "OnoIDjY7JhU",
+      "title": "Irys Finally Got Her First Sololive Concert In Tokyo【Hololive EN】",
+      "channel_name": "Perrino Ch.",
+      "published_at": null,
+      "duration_seconds": 195,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "QCNHZSHxq1c",
+      "title": "【HoloEN翻譯】生日LIVE有兩隻GuyRyS在身後伴舞!怎麼反而是他們比IRyS更搶眼啦XD | 本來計畫要Promise三人一起新衣表演...但好像有個人會很突兀耶...www【IRyS】",
+      "channel_name": "Yuuta Clip",
+      "published_at": null,
+      "duration_seconds": 330,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "S8GnbnzxKxw",
+      "title": "【ホロライブ切り抜き】大親友のふーたんと『モニタリング (Best Friend Remix)』を歌った感想を語るIRyS【不知火フレア】",
+      "channel_name": "初風",
+      "published_at": null,
+      "duration_seconds": 107,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "U84DQpGgMJ8",
+      "title": "Pha đua xe giữa Hope, Thời gian và RAT 【Hololive Vietsub】",
+      "channel_name": "YunaLiv Ch.",
+      "published_at": null,
+      "duration_seconds": 336,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "arCnoxl-ih8",
+      "title": "IRyS 演唱會幕後趣事!承諾組歌曲選擇與服裝搭配?想看 Ina 和 Biboo 饒舌?【IRyS 】【hololive 烤肉精華】",
+      "channel_name": "HoloPromise 文和烤肉譯站",
+      "published_at": null,
+      "duration_seconds": 286,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "qrunP_8Zv9A",
+      "title": "IRyS 2026 Birthday Live! Racing Towards Hope! #shorts #IRySBDay2026 #ホロライブ",
+      "channel_name": "Yamu Ch。やむ",
+      "published_at": null,
+      "duration_seconds": 34,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "s9Q5RMDO2zQ",
+      "title": "Ollie lets her GAY out during the drawn by dawn watchalong",
+      "channel_name": "Karl's Clips",
+      "published_at": null,
+      "duration_seconds": 211,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "tHXIitM-0cs",
+      "title": "IRyS looks so good 😍😍\nhttps://www.youtube.com/watch?v=J53rX5brbUw",
+      "channel_name": "Another Hololive Clip Channel",
+      "published_at": null,
+      "duration_seconds": 2,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w1-b014",
+  "source_generated_at": "2026-12-13T18:31:29Z"
+}

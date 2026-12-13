@@ -1,0 +1,172 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "G2aV6S4cPrQ",
+  "channel_id": "UCp6993wxpyDPHUpavwDFqgg",
+  "channel_name": "Tokino Sora",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】新しいエコーでふぁああああな歌枠【ホロライブ/ときのそら】",
+  "published_at": "2026-02-08T06:33:46Z",
+  "duration_seconds": 3436,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Tokino Sora"
+  ],
+  "stream_summary_zh_tw": "ときのそら在測試新購置的 TC Electronic 效果器回音設定之際舉辦午後短歌回，期間邊調整監聽音量與耳道式耳機，邊與觀眾閒聊音響設備及操作 Stream Deck 的煩惱。本場共演唱 6 首歌曲，包含《一心不乱》、《エイリアンエイリアン》、原創曲《エレクトリカル・サーフィン》、《ダイダイダイダイダイキライ》、近期翻唱新作《限りなく灰色へ》以及《シネマ》，最後因工作會議提前而先行收播並預告晚間再開下半場歌回。",
+  "track_count": 6,
+  "playable_track_count": 6,
+  "talk_chapter_count": 4,
+  "clip_count": 1,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_9e1b2d47a2",
+      "start_seconds": 470,
+      "end_seconds": 673,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "一心不乱",
+      "title_canonical": "一心不乱",
+      "original_artist": "梅とら",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_12244b6d90",
+      "start_seconds": 999,
+      "end_seconds": 1182,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "エイリアンエイリアン",
+      "title_canonical": "エイリアンエイリアン",
+      "original_artist": "ナユタン星人",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_d636880729",
+      "start_seconds": 1576,
+      "end_seconds": 1756,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "エレクトリカル・サーフィン",
+      "title_canonical": "エレクトリカル・サーフィン",
+      "original_artist": "ときのそら",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": "原創曲",
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_a8f6ef9fae",
+      "start_seconds": 2025,
+      "end_seconds": 2195,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ダイダイダイダイダイキライ",
+      "title_canonical": "ダイダイダイダイダイキライ",
+      "original_artist": "雨良 Amala",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_cfe3a76223",
+      "start_seconds": 2365,
+      "end_seconds": 2645,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "限りなく灰色へ",
+      "title_canonical": "限りなく灰色へ",
+      "original_artist": "すりぃ",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_0b017a9d97",
+      "start_seconds": 2929,
+      "end_seconds": 3154,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "シネマ",
+      "title_canonical": "シネマ",
+      "original_artist": "Ayase",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 470,
+      "title_zh_tw": "開場待機、立牌話題與新回音設備測試",
+      "summary_zh_tw": "伴隨原創曲片頭進場後，分享收到成員贈送的立牌禮物，並介紹向混音師請教後入手的新款 TC Electronic 回音效果器與調音心得。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1756,
+      "end_seconds": 2025,
+      "title_zh_tw": "Stream Deck 購置猶豫與類比設備雜談",
+      "summary_zh_tw": "聊起想買 Stream Deck 卻擔心不擅長設定操作，笑談自己最近才剛學會複製貼上快捷鍵，還是習慣實體旋鈕的類比操作。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 2645,
+      "end_seconds": 2929,
+      "title_zh_tw": "換用舞台監聽耳機調整音量",
+      "summary_zh_tw": "因覺得監聽聲音偏小，決定在直播中改戴舞台專用的耳道式監聽耳機並提醒大家注意聽力保護。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 3154,
+      "end_seconds": 3436,
+      "title_zh_tw": "工作會議提前通知與晚間再開預告",
+      "summary_zh_tw": "告知後續工作會議提前半小時開始，因此決定先結束午後場並預告晚上九點或十點再開下半場歌回，最後以各國語言道謝收播。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "4DLEk0-O1U8",
+      "title": "Sora-chan when she doesn't want to learn [EngSub]",
+      "channel_name": "Imca Ch.櫻井 イムカ",
+      "published_at": null,
+      "duration_seconds": 130,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w1-b017",
+  "source_generated_at": "2026-12-13T18:53:43Z"
+}

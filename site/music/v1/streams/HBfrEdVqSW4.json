@@ -1,0 +1,299 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "HBfrEdVqSW4",
+  "channel_id": "UCDqI2jOz0weumE8s7paEk6g",
+  "channel_name": "Robocosan",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【 縦型/歌枠】NO18.ボカロうたうぞおおおお🎤ろぼめろでぃ～ Midnight RBmelody  🎶 【ホロライブ/ ロボ子さん #ろぼめろでぃ】",
+  "published_at": "2026-01-25T15:44:09Z",
+  "duration_seconds": 5702,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Robocosan"
+  ],
+  "stream_summary_zh_tw": "這場深夜直式歌回〈Midnight RBmelody〉以「想唱 Vocaloid 經典曲」為主題，卻因大量 Vocaloid 伴奏版權受限而多次現找可唱曲目。前半段她接連演唱 supercell 經典四連發〈ワールドイズマイン〉、〈メルト〉、〈初めての恋が終わる時〉與〈ブラック★ロックシューター〉，中段轉唱《BLEACH》與《SD鋼彈FORCE》熱血動畫組曲〈＊～アスタリスク～〉、〈GO!!!〉與〈ココロオドル〉。後半她在中場長雜談聊起耳洞規劃、與ラプラス及ちょこ先的聚餐趣事，以及動畫《超かぐや姫！》的推坑心得，隨後懷舊獻唱〈サブリナ〉（1番サビまで）並以〈神のまにまに〉壓軸收尾，全程共演唱 9 首曲目。",
+  "track_count": 9,
+  "playable_track_count": 9,
+  "talk_chapter_count": 9,
+  "clip_count": 4,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_0b407a6c74",
+      "start_seconds": 516,
+      "end_seconds": 767,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ワールドイズマイン",
+      "title_canonical": "ワールドイズマイン",
+      "original_artist": "supercell feat. 初音ミク",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_36296c25d3",
+      "start_seconds": 959,
+      "end_seconds": 1215,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "メルト",
+      "title_canonical": "メルト",
+      "original_artist": "supercell feat. 初音ミク",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_e096039e81",
+      "start_seconds": 1550,
+      "end_seconds": 1855,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "初めての恋が終わる時",
+      "title_canonical": "初めての恋が終わる時",
+      "original_artist": "supercell feat. 初音ミク",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": "ピアノ伴奏版",
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_58301ca5a1",
+      "start_seconds": 2008,
+      "end_seconds": 2289,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ブラック★ロックシューター",
+      "title_canonical": "ブラック★ロックシューター",
+      "original_artist": "supercell feat. 初音ミク",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": "ピアノ伴奏版",
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_cf051d84f5",
+      "start_seconds": 2840,
+      "end_seconds": 2997,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "＊～アスタリスク～",
+      "title_canonical": "＊～アスタリスク～",
+      "original_artist": "ORANGE RANGE",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_e4ecae1025",
+      "start_seconds": 3062,
+      "end_seconds": 3296,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "GO!!!",
+      "title_canonical": "GO!!!",
+      "original_artist": "FLOW",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_702100aa02",
+      "start_seconds": 3306,
+      "end_seconds": 3535,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ココロオドル",
+      "title_canonical": "ココロオドル",
+      "original_artist": "nobodyknows+",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_75d919b4b5",
+      "start_seconds": 4649,
+      "end_seconds": 4727,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "サブリナ",
+      "title_canonical": "サブリナ",
+      "original_artist": "家入レオ",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": "1番サビまで",
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_058d803088",
+      "start_seconds": 5110,
+      "end_seconds": 5340,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "神のまにまに",
+      "title_canonical": "神のまにまに",
+      "original_artist": "れるりり",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 105,
+      "end_seconds": 515,
+      "title_zh_tw": "開場雜談：剛睡醒的沙啞嗓音與《超かぐや姫！》推薦",
+      "summary_zh_tw": "開台後以剛睡醒的低沉沙啞嗓音向觀眾打招呼，邊調整麥克風回音邊聊起《超かぐや姫！》與想唱 Vocaloid 曲的心情，並預告想開唱〈ワールドイズマイン〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 768,
+      "end_seconds": 958,
+      "title_zh_tw": "曲間雜談：初唱〈ワールドイズマイン〉感想與〈メルト〉Rap 版回憶",
+      "summary_zh_tw": "唱完〈ワールドイズマイン〉後驚喜發現自己第一次在直播上唱完這首歌，接著和觀眾聊起過去聽過的〈メルト〉Rap 翻唱版本，準備接唱〈メルト〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1216,
+      "end_seconds": 1549,
+      "title_zh_tw": "曲間雜談：重溫〈メルト〉Rap 版與尋找可唱伴奏",
+      "summary_zh_tw": "因聊天室熱烈討論而分享〈メルト〉男聲 Rap 版的青春回憶，隨後一邊翻找伴奏清單、排除版權受限曲目，選定鋼琴伴奏版的〈初めての恋が終わる時〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1856,
+      "end_seconds": 2007,
+      "title_zh_tw": "曲間雜談：今年專輯目標與點歌〈ブラック★ロックシューター〉",
+      "summary_zh_tw": "聊到今年想推出專輯與多發歌的目標，順便在 X 發文互動，接著挑選了早年常聽的〈ブラック★ロックシューター〉鋼琴伴奏版。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 2290,
+      "end_seconds": 2839,
+      "title_zh_tw": "曲間雜談：老歌歌詞記憶與大量 Vocaloid 曲目版權苦戰",
+      "summary_zh_tw": "驚訝自己過了這麼多年依然記得老歌歌詞，但隨後發現許多想唱的 Vocaloid 曲目無法使用伴奏，於是改找同樣懷舊的動畫歌〈＊～アスタリスク～〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 2998,
+      "end_seconds": 3061,
+      "title_zh_tw": "曲間雜談：《BLEACH》主題曲情懷與接唱〈GO!!!〉",
+      "summary_zh_tw": "回味《BLEACH》早期經典片頭曲的熱血感，隨即接上同樣令人懷念的《火影忍者》名曲〈GO!!!〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 3536,
+      "end_seconds": 4648,
+      "title_zh_tw": "中場長雜談：耳洞規劃、經紀人互動與與ラプラス／ちょこ先聚餐趣事",
+      "summary_zh_tw": "聊起想補打耳洞與對戴耳環的執著、分享和經紀人的日常互動，中途短暫離席洗手間後，回憶與ラプラス、ちょこ先一起吃飯的趣事，並打開懷舊歌單找到〈サブリナ〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 4728,
+      "end_seconds": 5109,
+      "title_zh_tw": "曲間雜談：《超かぐや姫！》聲優話題與再尋可唱 Vocaloid 曲",
+      "summary_zh_tw": "聊起當年《美食獵人》與〈ワールドイズマイン〉的回憶，並大力稱讚《超かぐや姫！》聲優陣容與劇情氛圍，隨後終於找到可唱的 Vocaloid 經典曲〈神のまにまに〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 5341,
+      "end_seconds": 5700,
+      "title_zh_tw": "收尾雜談與謝幕：Niconico「歌ってみた」回憶與「おつろぼ」道別",
+      "summary_zh_tw": "唱完〈神のまにまに〉後感嘆「好懷念」，回憶 Niconico 時代大家一起合唱的動畫文化，最後唸出頻道會員與禮物感謝名單並以「おつろぼ」結束直播。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "7X0YMQwOmjI",
+      "title": "想被拉普認定為大姊姊的蘿蔔子,看來離目標還有一大段距離。【蘿蔔子/ロボ子/ROBOCO】【ラプラス‧ダークネス/拉普拉斯‧達克妮斯】【癒月ちょこ/癒月巧可】【HOLOLIVE中文】",
+      "channel_name": "【時坂】高性能ロボ子烤肉店【復健模式】",
+      "published_at": null,
+      "duration_seconds": 73,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "AYUMhkvKdyI",
+      "title": "ちょこ先生があーんした時と露骨に態度がちがうラプ様にムカついた話をするロボ子さん #shorts  #ホロライブ #切り抜き #vtuber #ラプラスダークネス #ロボ子さん #ホロ切り抜き",
+      "channel_name": "あてぃしの!【切り抜きちゃんねる】",
+      "published_at": null,
+      "duration_seconds": 59,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Mtacfh46lIw",
+      "title": "行動力很強的蘿蔔子,想到什麼就做什麼的,總是讓馬內醬忙得手忙腳亂。蘿蔔子：當我的馬內醬要很有熱情才行。【蘿蔔子/ロボ子/ROBOCO】【HOLOLIVE中文】",
+      "channel_name": "【時坂】高性能ロボ子烤肉店【復健模式】",
+      "published_at": null,
+      "duration_seconds": 94,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "f4Y6CwABzpc",
+      "title": "【ホロライブ切り抜き/ロボ子さん】ラプ様におじやをふーふーしてあげるちょこ先生とロボ子さんとラプ様の反応について語る【ラプラスダークネス/癒月ちょこ】",
+      "channel_name": "ホロライブ面白シーン切り抜きチャンネル【ホロクリップ】",
+      "published_at": null,
+      "duration_seconds": 513,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w1-b018",
+  "source_generated_at": "2026-12-13T19:08:00Z"
+}

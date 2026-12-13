@@ -1,0 +1,302 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "KI42-csKR20",
+  "channel_id": "UCdXAk5MpyLD8594lm_OvtGQ",
+  "channel_name": "Juufuutei Raden",
+  "group": "DEV_IS",
+  "member_status": "active",
+  "title": "【歌枠】平沢進縛り歌枠【儒烏風亭らでん #ReGLOSS 】",
+  "published_at": "2026-01-05T16:45:30Z",
+  "duration_seconds": 6067,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Juufuutei Raden"
+  ],
+  "stream_summary_zh_tw": "儒烏風亭螺鈿的平沢進主題限定歌回，開場以一段小落語破題後，接連獻唱十五首平沢進、P-MODEL 與核P-MODEL 經典曲目，並於安可再次重唱〈MOTHER〉。",
+  "track_count": 15,
+  "playable_track_count": 15,
+  "talk_chapter_count": 4,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_091b2c14a5",
+      "start_seconds": 115,
+      "end_seconds": 365,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "オーロラ / 平沢進",
+      "title_canonical": "オーロラ",
+      "original_artist": "平沢進",
+      "singers": [
+        "Juufuutei Raden"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_36f5ccf6f4",
+      "start_seconds": 375,
+      "end_seconds": 660,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "白虎野の娘 / 平沢進",
+      "title_canonical": "白虎野の娘",
+      "original_artist": "平沢進",
+      "singers": [
+        "Juufuutei Raden"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_14b3d33300",
+      "start_seconds": 975,
+      "end_seconds": 1304,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "パレード / 平沢進",
+      "title_canonical": "パレード",
+      "original_artist": "平沢進",
+      "singers": [
+        "Juufuutei Raden"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_99c254935b",
+      "start_seconds": 1320,
+      "end_seconds": 1535,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "遮眼大師 / 核P-MODEL",
+      "title_canonical": "遮眼大師",
+      "original_artist": "核P-MODEL",
+      "singers": [
+        "Juufuutei Raden"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_56d3657c02",
+      "start_seconds": 1820,
+      "end_seconds": 2082,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "MOTHER / 平沢進",
+      "title_canonical": "MOTHER",
+      "original_artist": "平沢進",
+      "singers": [
+        "Juufuutei Raden"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_475c1780b9",
+      "start_seconds": 2100,
+      "end_seconds": 2297,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "環太平洋擬装網 / 平沢進",
+      "title_canonical": "環太平洋擬装網",
+      "original_artist": "平沢進",
+      "singers": [
+        "Juufuutei Raden"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_e97c0e70cd",
+      "start_seconds": 2305,
+      "end_seconds": 2498,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ヴァーチャル・ラビット / 平沢進",
+      "title_canonical": "ヴァーチャル・ラビット",
+      "original_artist": "平沢進",
+      "singers": [
+        "Juufuutei Raden"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_96b9656ca1",
+      "start_seconds": 2505,
+      "end_seconds": 2695,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "2D OR NOT 2D / P-MODEL",
+      "title_canonical": "2D OR NOT 2D",
+      "original_artist": "P-MODEL",
+      "singers": [
+        "Juufuutei Raden"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_625b490553",
+      "start_seconds": 2725,
+      "end_seconds": 3025,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "KINGDOM / 平沢進",
+      "title_canonical": "KINGDOM",
+      "original_artist": "平沢進",
+      "singers": [
+        "Juufuutei Raden"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_0942b4decf",
+      "start_seconds": 3032,
+      "end_seconds": 3291,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "庭師KING / 平沢進",
+      "title_canonical": "庭師KING",
+      "original_artist": "平沢進",
+      "singers": [
+        "Juufuutei Raden"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_83ec249740",
+      "start_seconds": 3815,
+      "end_seconds": 4090,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "FROZEN BEACH / 平沢進",
+      "title_canonical": "FROZEN BEACH",
+      "original_artist": "平沢進",
+      "singers": [
+        "Juufuutei Raden"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_35a91a8877",
+      "start_seconds": 4110,
+      "end_seconds": 4300,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "金星 / 平沢進",
+      "title_canonical": "金星",
+      "original_artist": "平沢進",
+      "singers": [
+        "Juufuutei Raden"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_e052a3ad34",
+      "start_seconds": 4310,
+      "end_seconds": 4583,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "バンディリア旅行団 / 平沢進",
+      "title_canonical": "バンディリア旅行団",
+      "original_artist": "平沢進",
+      "singers": [
+        "Juufuutei Raden"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_3bb08d8bdb",
+      "start_seconds": 4730,
+      "end_seconds": 5011,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "広場で / 平沢進",
+      "title_canonical": "広場で",
+      "original_artist": "平沢進",
+      "singers": [
+        "Juufuutei Raden"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_56d3657c02",
+      "start_seconds": 5210,
+      "end_seconds": 5475,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "MOTHER / 平沢進",
+      "title_canonical": "MOTHER",
+      "original_artist": "平沢進",
+      "singers": [
+        "Juufuutei Raden"
+      ],
+      "version_note": "安可重唱",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 115,
+      "title_zh_tw": "開場落語與平沢進專場介紹",
+      "summary_zh_tw": "以一段應景落語開場，並說明本場平沢進與 P-MODEL 限定歌單的準備心情。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1540,
+      "end_seconds": 1815,
+      "title_zh_tw": "移調筆記與演唱難度閒聊",
+      "summary_zh_tw": "笑談手邊筆記標錯升降 key 的烏龍，以及演唱〈遮眼大師〉的肺活量挑戰。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 3300,
+      "end_seconds": 3810,
+      "title_zh_tw": "中場休息與「馬骨」樂迷文化互動",
+      "summary_zh_tw": "補水休息並與熟悉平沢進作品的觀眾聊編曲特色與經典名曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 5480,
+      "end_seconds": 6067,
+      "title_zh_tw": "安可感想與謝幕收尾",
+      "summary_zh_tw": "完成十五曲專場演出後與觀眾分享感想並道別。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w1-b019",
+  "source_generated_at": "2026-12-13T19:05:21Z"
+}

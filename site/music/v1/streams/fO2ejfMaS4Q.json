@@ -1,0 +1,260 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "fO2ejfMaS4Q",
+  "channel_id": "UCWQtYtq9EOB4-I5P-3fh8lA",
+  "channel_name": "Otonose Kanade",
+  "group": "DEV_IS",
+  "member_status": "active",
+  "title": "【 縦型歌枠 】REC帰りののんびり歌枠【音乃瀬奏】#hololiveDEV_IS #ReGLOSS",
+  "published_at": "2026-03-04T15:04:55Z",
+  "duration_seconds": 5514,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "Otonose Kanade"
+  ],
+  "stream_summary_zh_tw": "音乃瀬奏結束錄音後的悠閒縱型歌回，共演唱 12 首曲目（含兩度演唱〈ray〉及〈Color Rise Harmony〉、〈群青讃歌〉等），中間分享洗鼻趣事與錄音室導演的爆笑烏龍對話。",
+  "track_count": 12,
+  "playable_track_count": 12,
+  "talk_chapter_count": 3,
+  "clip_count": 1,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_a82d80bbb6",
+      "start_seconds": 495,
+      "end_seconds": 815,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ラプンツェル / n-buna",
+      "title_canonical": "ラプンツェル",
+      "original_artist": "n-buna",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_d36f3592a0",
+      "start_seconds": 949,
+      "end_seconds": 1170,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ノーチラス / ヨルシカ",
+      "title_canonical": "ノーチラス",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_0951f38e83",
+      "start_seconds": 1257,
+      "end_seconds": 1560,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "炉心融解 / iroha(sasaki)",
+      "title_canonical": "炉心融解",
+      "original_artist": "iroha(sasaki)",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_96a404d0d9",
+      "start_seconds": 1756,
+      "end_seconds": 2070,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ray / BUMP OF CHICKEN",
+      "title_canonical": "ray",
+      "original_artist": "BUMP OF CHICKEN",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_a2370fa298",
+      "start_seconds": 2219,
+      "end_seconds": 2478,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "星座になれたら / 結束バンド",
+      "title_canonical": "星座になれたら",
+      "original_artist": "結束バンド",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_f05b9098d7",
+      "start_seconds": 2577,
+      "end_seconds": 2775,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "心予報 / Eve",
+      "title_canonical": "心予報",
+      "original_artist": "Eve",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_67f8c7e0b6",
+      "start_seconds": 2842,
+      "end_seconds": 3155,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "鱗 / 秦 基博",
+      "title_canonical": "鱗",
+      "original_artist": "秦 基博",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_1dc85b7fb5",
+      "start_seconds": 3358,
+      "end_seconds": 3560,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ノーダウト / Official髭男dism",
+      "title_canonical": "ノーダウト",
+      "original_artist": "Official髭男dism",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_96a404d0d9",
+      "start_seconds": 3690,
+      "end_seconds": 3990,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ray / BUMP OF CHICKEN",
+      "title_canonical": "ray",
+      "original_artist": "BUMP OF CHICKEN",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": "再唱",
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_ae4190597d",
+      "start_seconds": 4355,
+      "end_seconds": 4592,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Color Rise Harmony / hololive IDOL PROJECT",
+      "title_canonical": "Color Rise Harmony",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_2b9858b2a9",
+      "start_seconds": 4743,
+      "end_seconds": 4985,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Mela! / 緑黄色社会",
+      "title_canonical": "Mela!",
+      "original_artist": "緑黄色社会",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_5e82908a35",
+      "start_seconds": 5181,
+      "end_seconds": 5455,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "群青讃歌 / Eve",
+      "title_canonical": "群青讃歌",
+      "original_artist": "Eve",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 8,
+      "end_seconds": 495,
+      "title_zh_tw": "開場問候與洗鼻趣事",
+      "summary_zh_tw": "分享剛結束發聲課與錄音，以及洗完鼻子後出現鼻音的趣事。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 4000,
+      "end_seconds": 4355,
+      "title_zh_tw": "錄音室導演烏龍對話",
+      "summary_zh_tw": "分享近期每天錄音時與導演道別互祝「新年快樂／明年見」的搞笑誤會。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 5455,
+      "end_seconds": 5514,
+      "title_zh_tw": "收尾道別",
+      "summary_zh_tw": "表示肚子餓準備去吃飯並向觀眾道別。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "aypuQctE5tU",
+      "title": "(이미 씻어서 싫은 거임 절대 더러운 거 아님) [홀로라이브 | 오토노세 카나데]",
+      "channel_name": "클립애호가 Clip Devotee",
+      "published_at": null,
+      "duration_seconds": 204,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w1-b015",
+  "source_generated_at": "2026-12-13T19:05:00Z"
+}

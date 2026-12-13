@@ -1,0 +1,252 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "yNAYmjmC9ZY",
+  "channel_id": "UCt9H_RpQzhxzlyBxFqrdHqA",
+  "channel_name": "Fuwawa Abyssgard / Mococo Abyssgard",
+  "group": "EN",
+  "member_status": "active",
+  "title": "【FUWAMOCO ROCK N' RAWR PARTY】sweet songs to soothe the soul 💕 #FWMCbeats 【ラブソング縛り歌枠】",
+  "published_at": "2026-02-24T14:21:56Z",
+  "duration_seconds": 5458,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Fuwawa Abyssgard",
+    "Mococo Abyssgard"
+  ],
+  "stream_summary_zh_tw": "本場為 FUWAMOCO 的情歌主題歌回，雙人輪流及合唱共 10 首日文經典戀愛與動畫歌曲，包含《赤いスイートピー》、《ラムのラブソング》、《Pretender》及《Feeling Heart》等曲目。",
+  "track_count": 10,
+  "playable_track_count": 10,
+  "talk_chapter_count": 3,
+  "clip_count": 2,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_457d5ebd00",
+      "start_seconds": 635,
+      "end_seconds": 897,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "はじめてのチュウ",
+      "title_canonical": "はじめてのチュウ",
+      "original_artist": "あんしんパパ",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_9216843041",
+      "start_seconds": 1057,
+      "end_seconds": 1283,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "赤いスイートピー",
+      "title_canonical": "赤いスイートピー",
+      "original_artist": "松田聖子",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_fb5f9d8e64",
+      "start_seconds": 1411,
+      "end_seconds": 1590,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ラムのラブソング",
+      "title_canonical": "ラムのラブソング",
+      "original_artist": "松谷祐子",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_7863738c4e",
+      "start_seconds": 1808,
+      "end_seconds": 2054,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "オレンジ",
+      "title_canonical": "オレンジ",
+      "original_artist": "7!!",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_bef89f8baf",
+      "start_seconds": 2323,
+      "end_seconds": 2614,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Pretender",
+      "title_canonical": "Pretender",
+      "original_artist": "Official髭男dism",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_796b330dd6",
+      "start_seconds": 3242,
+      "end_seconds": 3462,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "CHE.R.RY",
+      "title_canonical": "CHE.R.RY",
+      "original_artist": "YUI",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_13db6ebdc0",
+      "start_seconds": 3740,
+      "end_seconds": 4030,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Galge",
+      "title_canonical": "Galge",
+      "original_artist": "桃井はるこ",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_06f468dace",
+      "start_seconds": 4125,
+      "end_seconds": 4341,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "バレンタイン・キッス",
+      "title_canonical": "バレンタイン・キッス",
+      "original_artist": "国生さゆり with おニャン子クラブ",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_1730f54d39",
+      "start_seconds": 4506,
+      "end_seconds": 4833,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "制服",
+      "title_canonical": "制服",
+      "original_artist": "松田聖子",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_1b44122ea2",
+      "start_seconds": 4907,
+      "end_seconds": 5134,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Feeling Heart",
+      "title_canonical": "Feeling Heart",
+      "original_artist": "中司雅美",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 635,
+      "title_zh_tw": "開場問候與情歌歌回說明",
+      "summary_zh_tw": "FUWAMOCO 向 Ruffians 打招呼並介紹本次情歌主題。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 2614,
+      "end_seconds": 3242,
+      "title_zh_tw": "中場休息與粉絲互動",
+      "summary_zh_tw": "閱讀聊天室留言與點歌反應，稍作休息後繼續下半場。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 5134,
+      "end_seconds": 5458,
+      "title_zh_tw": "收尾感謝與晚安道別",
+      "summary_zh_tw": "感謝大家收聽並以招牌口號結束本次歌回。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "lq8smEFbHmA",
+      "title": "モコちゃんのくしゃみ助かる!2回!!【2026/02/24 #shorts  #ホロライブ #FUWAMOCO】",
+      "channel_name": "ホロライブの森【ホロライブ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 9,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "pHrOF9-w8eA",
+      "title": "FuwaMoco finds out the Ruffians making fun of their pronunciation [Hololive/FuwaMoco]",
+      "channel_name": "Yabaii Ch.",
+      "published_at": null,
+      "duration_seconds": 86,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w1-b016",
+  "source_generated_at": "2026-12-13T19:00:00Z"
+}

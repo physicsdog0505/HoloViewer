@@ -1,0 +1,230 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "aIi1h6-GhuI",
+  "channel_id": "UCdyqAaZDKHXg4Ahi7VENThQ",
+  "channel_name": "Shirogane Noel",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【朝活】久しぶりの縦型歌枠でキミを起こしちゃう💡【白銀ノエル/ホロライブ】",
+  "published_at": "2026-02-23T03:15:31Z",
+  "duration_seconds": 11105,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Shirogane Noel"
+  ],
+  "stream_summary_zh_tw": "本場為白銀諾艾爾的久違直式朝活歌回，開場後共演唱 11 首流行與 VOCALOID 曲目，包括〈promise〉、〈3月9日〉、〈アイドル〉與〈IRIS OUT〉等，後半段則進行長時間的聊天與 Super Chat 感謝讀信。",
+  "track_count": 11,
+  "playable_track_count": 11,
+  "talk_chapter_count": 3,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_a786db793c",
+      "start_seconds": 970,
+      "end_seconds": 1217,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "promise",
+      "title_canonical": "promise",
+      "original_artist": "広瀬香美",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_ab32d8a0fb",
+      "start_seconds": 1682,
+      "end_seconds": 1930,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "3月9日",
+      "title_canonical": "3月9日",
+      "original_artist": "レミオロメン",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_eeedef304a",
+      "start_seconds": 2340,
+      "end_seconds": 2550,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ヒバナ",
+      "title_canonical": "ヒバナ",
+      "original_artist": "DECO*27",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_b7f5d268d8",
+      "start_seconds": 2647,
+      "end_seconds": 2841,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "天ノ弱",
+      "title_canonical": "天ノ弱",
+      "original_artist": "164",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_561cfeab3f",
+      "start_seconds": 3542,
+      "end_seconds": 3742,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "アイドル",
+      "title_canonical": "アイドル",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_dd9e6b6e21",
+      "start_seconds": 5061,
+      "end_seconds": 5268,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "オトノケ",
+      "title_canonical": "オトノケ",
+      "original_artist": "Creepy Nuts",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_78a0d94dbe",
+      "start_seconds": 5670,
+      "end_seconds": 5870,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "革命道中",
+      "title_canonical": "革命道中",
+      "original_artist": "アイナ・ジ・エンド",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_d5b42e52d1",
+      "start_seconds": 6002,
+      "end_seconds": 6190,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "RODEO",
+      "title_canonical": "RODEO",
+      "original_artist": "梅田サイファー",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_6d80fe9722",
+      "start_seconds": 6400,
+      "end_seconds": 6529,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "IRIS OUT",
+      "title_canonical": "IRIS OUT",
+      "original_artist": "米津玄師",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_27c44d1399",
+      "start_seconds": 6650,
+      "end_seconds": 6841,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "モニタリング",
+      "title_canonical": "モニタリング",
+      "original_artist": "DECO*27",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_98f1806a29",
+      "start_seconds": 7278,
+      "end_seconds": 7462,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ビビデバ",
+      "title_canonical": "ビビデバ",
+      "original_artist": "星街すいせい",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 970,
+      "title_zh_tw": "開場 BGM 烏龍與早安問候",
+      "summary_zh_tw": "因誤播開場曲而笑稱突然開台，隨後與團員早安閒聊近況。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 3742,
+      "end_seconds": 5061,
+      "title_zh_tw": "中場長時間雜談",
+      "summary_zh_tw": "分享生活近況與最近感興趣的話題，氣氛輕鬆愉快。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 7462,
+      "end_seconds": 11105,
+      "title_zh_tw": "Super Chat 感謝與收尾雜談",
+      "summary_zh_tw": "演唱結束後逐一感謝 Super Chat 並閒聊至直播結束。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w1-b016",
+  "source_generated_at": "2026-12-13T19:00:00Z"
+}

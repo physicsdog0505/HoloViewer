@@ -1,0 +1,373 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "aMojzTRVbJM",
+  "channel_id": "UCW5uhrG1eCBYditmhL0Ykjw",
+  "channel_name": "Elizabeth Rose Bloodflame",
+  "group": "EN",
+  "member_status": "active",
+  "title": "【ARCHIVED KARAOKE】Plus Announcement ~! 💄",
+  "published_at": "2026-04-17T13:49:24Z",
+  "duration_seconds": 6076,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Elizabeth Rose Bloodflame"
+  ],
+  "stream_summary_zh_tw": "Elizabeth Rose Bloodflame 於 2026 年 4 月 17 日舉行的可留檔卡拉 OK 暨重大告知直播（約 101 分鐘）。全場共演唱 9 首曲目（含安可投票曲），橫跨日語流行與動畫歌曲（〈CANDY CANDY〉、〈深い森〉、〈Around The World〉、〈真夜中のドア〜stay with me〉、〈YONA YONA DANCE〉、〈天使のウィンク〉）、英語原創曲（Gavis Bettel〈Unlucky〉、hololive English -Justice-〈ABOVE BELOW〉），並於直播中段正式發表 4 月 25 日 80 年代主題生日 Live「ERB TV: Now That's An 80s Bop!」，預告將邀請 13 位特別來賓共同演出。",
+  "track_count": 9,
+  "playable_track_count": 9,
+  "talk_chapter_count": 10,
+  "clip_count": 9,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_ef403ad2a0",
+      "start_seconds": 607,
+      "end_seconds": 836,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "CANDY CANDY",
+      "title_canonical": "CANDY CANDY",
+      "original_artist": "きゃりーぱみゅぱみゅ",
+      "singers": [
+        "Elizabeth Rose Bloodflame"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "M-d6iTDV--8",
+          "title": "【歌ってみた】Elizabeth Rose Bloodflame - CANDY CANDY (Cover) | 皇女殿下的甜心魅力!",
+          "channel_name": "影子貓精華剪輯",
+          "published_at": null,
+          "duration_seconds": 15,
+          "source_start_seconds": 607,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "o6KSSLbR69E",
+          "title": "【歌ってみた】Elizabeth Rose Bloodflame - CANDY CANDY (Cover) | 皇女殿下的甜心魅力!",
+          "channel_name": "影子貓精華剪輯",
+          "published_at": null,
+          "duration_seconds": 224,
+          "source_start_seconds": 607,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_2fbbf3336f",
+      "start_seconds": 1217,
+      "end_seconds": 1453,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Fukai Mori",
+      "title_canonical": "深い森",
+      "original_artist": "Do As Infinity",
+      "singers": [
+        "Elizabeth Rose Bloodflame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_a2e3a4edff",
+      "start_seconds": 1716,
+      "end_seconds": 1935,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Around The World",
+      "title_canonical": "Around The World",
+      "original_artist": "MONKEY MAJIK",
+      "singers": [
+        "Elizabeth Rose Bloodflame"
+      ],
+      "version_note": "False start at 25:30–27:37 due to OBS instrumental audio issue; restarted cleanly from the beginning at 28:36.",
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_f907d7743d",
+      "start_seconds": 2085,
+      "end_seconds": 2340,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Unlucky",
+      "title_canonical": "Unlucky",
+      "original_artist": "Gavis Bettel",
+      "singers": [
+        "Elizabeth Rose Bloodflame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_fe9382a87d",
+      "start_seconds": 2938,
+      "end_seconds": 3253,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Stay With Me",
+      "title_canonical": "真夜中のドア〜stay with me",
+      "original_artist": "松原みき",
+      "singers": [
+        "Elizabeth Rose Bloodflame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_880217d6c3",
+      "start_seconds": 3349,
+      "end_seconds": 3573,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Yona Yona Dance",
+      "title_canonical": "YONA YONA DANCE",
+      "original_artist": "和田アキ子",
+      "singers": [
+        "Elizabeth Rose Bloodflame"
+      ],
+      "version_note": "Elizabeth mentions her hololive group cover arrangement before singing.",
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_8e4d7d3337",
+      "start_seconds": 3940,
+      "end_seconds": 4170,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Tenshi No Wink",
+      "title_canonical": "天使のウィンク",
+      "original_artist": "松田聖子",
+      "singers": [
+        "Elizabeth Rose Bloodflame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_8659e10298",
+      "start_seconds": 4773,
+      "end_seconds": 4973,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Above Below",
+      "title_canonical": "ABOVE BELOW",
+      "original_artist": "hololive English -Justice-",
+      "singers": [
+        "Elizabeth Rose Bloodflame"
+      ],
+      "version_note": "False start at 78:48–79:15 after a vocal crack; restarted cleanly from the beginning at 79:33.",
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_a2e3a4edff",
+      "start_seconds": 5676,
+      "end_seconds": 5883,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Around The World",
+      "title_canonical": "Around The World",
+      "original_artist": "MONKEY MAJIK",
+      "singers": [
+        "Elizabeth Rose Bloodflame"
+      ],
+      "version_note": "Encore performance chosen via live audience poll.",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 439,
+      "end_seconds": 606,
+      "title_zh_tw": "開場問候與歌回預告",
+      "summary_zh_tw": "Elizabeth 以招牌紅藍火焰開場白向觀眾問候，預告將先唱歌約 50 至 60 分鐘再公開重大告知。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 837,
+      "end_seconds": 1216,
+      "title_zh_tw": "曲間雜談：甜點喜好、聊天室互動與選曲",
+      "summary_zh_tw": "笑談差點把曲名唸成 Candy Love，與觀眾閒聊喜歡甜食與成為大家的廣播電台，並提起 Advent 的〈POM POM〉翻唱後準備演唱《犬夜叉》片尾曲〈深い森〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1454,
+      "end_seconds": 1715,
+      "title_zh_tw": "曲間雜談：伴奏音訊故障與〈Around The World〉重唱",
+      "summary_zh_tw": "準備演唱〈Around The World〉時遇上 OBS 伴奏未送出的狀況，清唱一小段後重啟伴奏並再次從頭演唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1936,
+      "end_seconds": 2084,
+      "title_zh_tw": "曲間雜談：喝水休息與〈Unlucky〉介紹",
+      "summary_zh_tw": "分享演唱〈Around The World〉的暢快感並喝水休息，隨後介紹並測試 Gavis Bettel 原創曲〈Unlucky〉的伴奏。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 2341,
+      "end_seconds": 2937,
+      "title_zh_tw": "曲間雜談：皇家餅乾罐玩笑、郵輪話題與〈Stay With Me〉",
+      "summary_zh_tw": "盛讚〈Unlucky〉原曲並與聊天室大開「皇家餅乾罐」與愚人節玩笑，接著聊到郵輪與搭渡輪暈船經驗，再進入〈真夜中のドア〜stay with me〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 3254,
+      "end_seconds": 3348,
+      "title_zh_tw": "曲間雜談：感謝 SC 與〈YONA YONA DANCE〉翻唱介紹",
+      "summary_zh_tw": "感謝觀眾的 Super Chat 與會員支持，並介紹自己先前與多位 hololive 成員合作編排和聲的〈YONA YONA DANCE〉翻唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 3574,
+      "end_seconds": 3939,
+      "title_zh_tw": "重大告知：80 年代主題生日 Live「ERB TV」發表",
+      "summary_zh_tw": "正式公開 4 月 25 日生日 Live 企劃「ERB TV: Now That's An 80s Bop!」，預告將邀請 13 位特別來賓登場，隨後選唱 80 年代經典曲〈天使のウィンク〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 4171,
+      "end_seconds": 4772,
+      "title_zh_tw": "曲間雜談：生日 Live 製作幕後與〈ABOVE BELOW〉重唱",
+      "summary_zh_tw": "感謝主視覺繪師與 Logo 設計師，說明此次生日 Live 因配合 13 位來賓檔期而採全預錄，並與聊天室的 Raora 與 Nerissa 互動後進入〈ABOVE BELOW〉（初唱破音後笑著從頭重唱）。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 4974,
+      "end_seconds": 5675,
+      "title_zh_tw": "安可投票與多語致謝：〈Around The World〉獲選",
+      "summary_zh_tw": "發起最終安可曲投票並繼續聊起生日 Live 幕後與「ERB TV」命名由來，最終由〈Around The World〉勝出，並用日文向日本觀眾致謝。",
+      "clips": []
+    },
+    {
+      "chapter_index": 10,
+      "start_seconds": 5884,
+      "end_seconds": 5945,
+      "title_zh_tw": "謝幕與晚安道別",
+      "summary_zh_tw": "感謝所有觀眾的支持、Super Chat 與會員續訂，叮嚀大家記得吃飯、喝水與好好休息後道別結束直播。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "3r2wPGvrbl8",
+      "title": "【歌ってみた】MONKEY MAJIK - Around the World /Elizabeth Rose Bloodflame - 猴子把戲",
+      "channel_name": "影子貓精華剪輯",
+      "published_at": null,
+      "duration_seconds": 20,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "J-tuKdER3Rc",
+      "title": "Liz Goes Silent Looking At Chat After Making Fun Of Nerissa Waiting For Her To Show Up",
+      "channel_name": "Aiko Okonomiyaki",
+      "published_at": null,
+      "duration_seconds": 78,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "MtnKi5u9vio",
+      "title": "就算發生練唱事故 liz也是實力輾壓.......... #VTuber #爆笑",
+      "channel_name": "影子貓精華剪輯",
+      "published_at": null,
+      "duration_seconds": 44,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "RynJf8kL2rA",
+      "title": "【歌ってみた】MONKEY MAJIK - Around the World /Elizabeth Rose Bloodflame - 猴子把戲",
+      "channel_name": "影子貓精華剪輯",
+      "published_at": null,
+      "duration_seconds": 206,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "UPaEJWbJiPU",
+      "title": "女王Liz展現神級唱功驚艷眾人?! 唱到一半才發現竟然沒有伴奏? 真的太強了【Elizabeth Rose Bloodflame】【Hololive 中文精華】",
+      "channel_name": "單推的DD烤肉Man",
+      "published_at": null,
+      "duration_seconds": 154,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "X3ziaPEypXk",
+      "title": "Liz's Nihongo Is Painfully Cute and a Treat to the Ears",
+      "channel_name": "Nouhasaurus ch",
+      "published_at": null,
+      "duration_seconds": 111,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ZLp7NvElFAI",
+      "title": "합법적으로 가창력 자랑하기",
+      "channel_name": "하땃쥐 Hatachi",
+      "published_at": null,
+      "duration_seconds": 125,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w1-b013",
+  "source_generated_at": "2026-12-13T18:45:00Z"
+}

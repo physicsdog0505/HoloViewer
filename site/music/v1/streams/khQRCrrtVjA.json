@@ -1,0 +1,503 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "khQRCrrtVjA",
+  "channel_id": "UCgmPnx-EEeOrZSg5Tiw7ZRQ",
+  "channel_name": "Hakos Baelz",
+  "group": "EN",
+  "member_status": "active",
+  "title": "≪ReCOLOR 3D LIVE≫ Hakos Baelz Birthday Live 2026 + NEW 3D OUTFIT! #ReCOLOR3D",
+  "published_at": "2026-02-28T04:11:47Z",
+  "duration_seconds": 3951,
+  "category": "3d_live",
+  "type_bucket": "3d_live",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "Hakos Baelz",
+    "Kureiji Ollie",
+    "IRyS",
+    "Ouro Kronii",
+    "Mori Calliope",
+    "Takane Lui",
+    "Kanade Izuru",
+    "Astel Leda",
+    "Kobo Kanaeru"
+  ],
+  "stream_summary_zh_tw": "Hakos Baelz 的 2026 年 3D 生日演唱會「ReCOLOR」，公開全新 3D 造型與升級版舞群服裝，邀請 Ollie、IRyS、Kronii、Calliope、Lui、Izuru、Astel 與 Kobo 共演，並首次披露親自填詞編舞的新原創曲〈SNAKE EYES〉。",
+  "track_count": 12,
+  "playable_track_count": 12,
+  "talk_chapter_count": 5,
+  "clip_count": 17,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_6eab12d818",
+      "start_seconds": 319,
+      "end_seconds": 465,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Winning the soul / トウカイテイオー (CV: Machico)",
+      "title_canonical": "Winning the soul",
+      "original_artist": "トウカイテイオー (CV: Machico)",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": "SOLO",
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_c99ed5f6fd",
+      "start_seconds": 601,
+      "end_seconds": 780,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "G4L / Giga",
+      "title_canonical": "G4L",
+      "original_artist": "Giga",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": "SOLO",
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_d87a55d670",
+      "start_seconds": 789,
+      "end_seconds": 970,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "CR詠ZY / Vivid BAD SQUAD",
+      "title_canonical": "CR詠ZY",
+      "original_artist": "Vivid BAD SQUAD",
+      "singers": [
+        "Hakos Baelz",
+        "Kureiji Ollie"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_b0270bd660",
+      "start_seconds": 990,
+      "end_seconds": 1145,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "美人 (BIJIN) / ちゃんみな",
+      "title_canonical": "美人",
+      "original_artist": "ちゃんみな",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": "SOLO",
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_ee60ac4cd2",
+      "start_seconds": 1364,
+      "end_seconds": 1545,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "キツネノマド (Queen Fox) / ラオン",
+      "title_canonical": "キツネノマド",
+      "original_artist": "Raon",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": "SOLO",
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_fcdc52f198",
+      "start_seconds": 1557,
+      "end_seconds": 1745,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "威風堂々 / 梅とら",
+      "title_canonical": "威風堂々",
+      "original_artist": "梅とら",
+      "singers": [
+        "Hakos Baelz",
+        "IRyS",
+        "Ouro Kronii"
+      ],
+      "version_note": "Promise",
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_1a63b93a56",
+      "start_seconds": 1764,
+      "end_seconds": 1935,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "HIT ME UP / KIRA x ASTEROID",
+      "title_canonical": "HIT ME UP",
+      "original_artist": "KIRA x ASTEROID",
+      "singers": [
+        "Hakos Baelz",
+        "Mori Calliope",
+        "Takane Lui"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_53efd6a8dc",
+      "start_seconds": 2219,
+      "end_seconds": 2380,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "PANIGHT / NEGI☆U",
+      "title_canonical": "PANIGHT",
+      "original_artist": "NEGI☆U",
+      "singers": [
+        "Hakos Baelz",
+        "IRyS",
+        "Mori Calliope"
+      ],
+      "version_note": "CHAD CAST",
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_5cfb223abe",
+      "start_seconds": 2405,
+      "end_seconds": 2595,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "サイバーパンクデッドボーイ / マイキP",
+      "title_canonical": "サイバーパンクデッドボーイ",
+      "original_artist": "マイキP",
+      "singers": [
+        "Hakos Baelz",
+        "Kanade Izuru",
+        "Astel Leda",
+        "Kobo Kanaeru"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_122a03dc97",
+      "start_seconds": 2636,
+      "end_seconds": 2825,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "V / HIMEHINA",
+      "title_canonical": "V",
+      "original_artist": "HIMEHINA",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": "SOLO",
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_7d8c49a3d6",
+      "start_seconds": 2918,
+      "end_seconds": 3115,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "SNAKE EYES / Hakos Baelz",
+      "title_canonical": "SNAKE EYES",
+      "original_artist": "Hakos Baelz",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": "新原創曲 / SOLO",
+      "clips": [
+        {
+          "clip_video_id": "ITTRE1_Padg",
+          "title": "Another Cool Outfit Bae and Also Backup Dancers Goes brrrr 【Hakos Baelz】",
+          "channel_name": "3FatRick",
+          "published_at": null,
+          "duration_seconds": 152,
+          "source_start_seconds": 2918,
+          "attach_type": "track",
+          "track_index": 11,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "XRplK5Z_MdM",
+          "title": "Bae 全新3D服裝展示!包括舞團也全面升級!【Hakos Baelz 】【hololive 烤肉精華】",
+          "channel_name": "HoloPromise 文和烤肉譯站",
+          "published_at": null,
+          "duration_seconds": 212,
+          "source_start_seconds": 2918,
+          "attach_type": "track",
+          "track_index": 11,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_b03d95f58f",
+      "start_seconds": 3664,
+      "end_seconds": 3930,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ANIMA / ReoNa",
+      "title_canonical": "ANIMA",
+      "original_artist": "ReoNa",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": "アンコール / SOLO",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 26,
+      "end_seconds": 315,
+      "title_zh_tw": "開演前注意事項廣播",
+      "summary_zh_tw": "以英日雙語進行開演前廣播，提醒飲食注意與社群分享標籤。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 467,
+      "end_seconds": 595,
+      "title_zh_tw": "開場問候與「ReCOLOR」主題介紹",
+      "summary_zh_tw": "感謝大家前來參與 2026 年非生日的生日 3D Live 並介紹色彩主題。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1155,
+      "end_seconds": 1355,
+      "title_zh_tw": "全新 3D 造型與舞者服裝展示",
+      "summary_zh_tw": "展示狼尾剪新髮型、MC 專屬尾巴與升級版舞群服裝細節。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1959,
+      "end_seconds": 2205,
+      "title_zh_tw": "與 CHAD CAST 成員同台聊天",
+      "summary_zh_tw": "與 Calli、IRyS 輕鬆對談並分享演出感想。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 3115,
+      "end_seconds": 3655,
+      "title_zh_tw": "新曲製作感言與生日紀念周邊介紹",
+      "summary_zh_tw": "分享〈SNAKE EYES〉作詞編舞心得與 3D MV 預告，並介紹滑鼠墊、娃娃鑰匙圈、收納袋與首部 ASMR 語音包。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "-rsILVcn8TU",
+      "title": "Look at this rat mooooves | Bae's new costume showcase and birthday 3D live digest 【Hololive Clips】",
+      "channel_name": "Shiinorama Ch.",
+      "published_at": null,
+      "duration_seconds": 538,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "0g0QG03oY1s",
+      "title": "Bae's Back Up Dancers' New Outfits Are So 🥵 #hakosbaelz #febaerary",
+      "channel_name": "MelonSoda Ch.",
+      "published_at": null,
+      "duration_seconds": 79,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "9V7iYNCaqaE",
+      "title": "在Bae生日回上舞力全開的Bae Kobo Astel Izuru🔥🔥🔥【2026 Bae 3D生日回】 #hakosbaelz #kobokanaeru #astelleda #奏手イヅル",
+      "channel_name": "Sour",
+      "published_at": null,
+      "duration_seconds": 229,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "BQ0Fzkek9e4",
+      "title": "2025~2026Hololive x Holostars 3D live合集【ホロスターズ/ホロライブ】",
+      "channel_name": "Kay Irol ケイ",
+      "published_at": null,
+      "duration_seconds": 714,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Cazf5c7TCjM",
+      "title": "뭐야 왜 한국어로 불러요",
+      "channel_name": "호소이누 Hosoinu",
+      "published_at": null,
+      "duration_seconds": 98,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "UtFVeQnW92c",
+      "title": "超帥老鼠新衣裝變身 #hakosbaelz #baelz #hololive",
+      "channel_name": "Kayama-混沌老鼠的烤起司攤 Bae’s Cheese Vendor",
+      "published_at": null,
+      "duration_seconds": 31,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "_6H1_MGWzbs",
+      "title": "當Bae和她的女伴舞們穿著新衣服開始搖屁股時讓聊天室射射了!【Hololive中文】",
+      "channel_name": "山寨猫 Copy Cat",
+      "published_at": null,
+      "duration_seconds": 85,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "bRX5uelxjqY",
+      "title": "ダンサーさんのふりふりで興奮が止まらないチャットwww【ホロライブ/ハコ太郎/ベールズ】",
+      "channel_name": "めぐ / 翻訳切り抜き",
+      "published_at": null,
+      "duration_seconds": 201,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "dJG-KRBqguQ",
+      "title": "Bae and Rat Dancers got New Outfits and They Look Amazing",
+      "channel_name": "TheRealDreik2",
+      "published_at": null,
+      "duration_seconds": 200,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "pl95yV9n7NA",
+      "title": "Chat Goes Wild When Hololive's Backup Dancers Starts Shaking Their Hips 【Hololive】",
+      "channel_name": "HoloSimper Ch.",
+      "published_at": null,
+      "duration_seconds": 176,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "tV0ju44mL20",
+      "title": "IRyS看到穿著新衣裝的Bae,那不安分的手又想亂摸,她果然還是一如往常地牙敗【Bae/IRyS/Calli】【hololive中文精華】",
+      "channel_name": "我不是DD",
+      "published_at": null,
+      "duration_seconds": 139,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "xi_y_drlwIg",
+      "title": "Bae Completely Broke Chat When She Revealed This About Her First ASMR Voice Pack",
+      "channel_name": "Aiko Okonomiyaki",
+      "published_at": null,
+      "duration_seconds": 96,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "xw0Y7M5wRaM",
+      "title": "When the side character even better than the main character:",
+      "channel_name": "Whatopia",
+      "published_at": null,
+      "duration_seconds": 98,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "yVsE573kGKI",
+      "title": "B-Bae please... the Brats can't handle this anymore...",
+      "channel_name": "Whatopia",
+      "published_at": null,
+      "duration_seconds": 81,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "zNr8ezzdl4Y",
+      "title": "Bae's NEWEST 3D Outfit Is Looking So Sexy And Gorgeous!!",
+      "channel_name": "Alpha.K",
+      "published_at": null,
+      "duration_seconds": 200,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w1-b015",
+  "source_generated_at": "2026-12-13T19:05:00Z"
+}

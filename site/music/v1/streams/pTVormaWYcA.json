@@ -1,0 +1,327 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "pTVormaWYcA",
+  "channel_id": "UCgmPnx-EEeOrZSg5Tiw7ZRQ",
+  "channel_name": "Hakos Baelz",
+  "group": "EN",
+  "member_status": "active",
+  "title": "≪SELF 3D KARAOKE≫ Her name is Hakos Baelz",
+  "published_at": "2026-02-16T04:11:39Z",
+  "duration_seconds": 4060,
+  "category": "3d_live",
+  "type_bucket": "3d_live",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Hakos Baelz"
+  ],
+  "stream_summary_zh_tw": "本場為 Hakos Baelz 的自助 3D 卡拉 OK 歌回，演唱包含〈イケナイ太陽〉、〈モエチャッカファイア〉、〈革命道中〉、〈IRIS OUT〉、〈死神〉、〈残響散歌〉、〈怪獣の花唄〉與〈夢幻〉在內共 10 次演出（含 3 次挑戰重唱）。",
+  "track_count": 11,
+  "playable_track_count": 11,
+  "talk_chapter_count": 2,
+  "clip_count": 8,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_b24a12352b",
+      "start_seconds": 612,
+      "end_seconds": 856,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "イケナイ太陽",
+      "title_canonical": "イケナイ太陽",
+      "original_artist": "ORANGE RANGE",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_a16a479c41",
+      "start_seconds": 975,
+      "end_seconds": 1110,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "モエチャッカファイア (Take 1)",
+      "title_canonical": "モエチャッカファイア",
+      "original_artist": "弌誠",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": "Take 1",
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_a16a479c41",
+      "start_seconds": 1280,
+      "end_seconds": 1490,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "モエチャッカファイア (Retry)",
+      "title_canonical": "モエチャッカファイア",
+      "original_artist": "弌誠",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": "Retry",
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_78a0d94dbe",
+      "start_seconds": 1650,
+      "end_seconds": 1841,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "革命道中 (Take 1)",
+      "title_canonical": "革命道中",
+      "original_artist": "アイナ・ジ・エンド",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": "Take 1",
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_78a0d94dbe",
+      "start_seconds": 1924,
+      "end_seconds": 2115,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "革命道中 (Retry)",
+      "title_canonical": "革命道中",
+      "original_artist": "アイナ・ジ・エンド",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": "Retry",
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_6d80fe9722",
+      "start_seconds": 2206,
+      "end_seconds": 2325,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "IRIS OUT",
+      "title_canonical": "IRIS OUT",
+      "original_artist": "米津玄師",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_1b0f955bce",
+      "start_seconds": 2490,
+      "end_seconds": 2654,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "死神 (Take 1)",
+      "title_canonical": "死神",
+      "original_artist": "米津玄師",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": "Take 1",
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_1b0f955bce",
+      "start_seconds": 2715,
+      "end_seconds": 2885,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "死神 (Retry)",
+      "title_canonical": "死神",
+      "original_artist": "米津玄師",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": "Retry",
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_dd16b2fbf8",
+      "start_seconds": 3004,
+      "end_seconds": 3165,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "残響散歌",
+      "title_canonical": "残響散歌",
+      "original_artist": "Aimer",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_9d14188033",
+      "start_seconds": 3365,
+      "end_seconds": 3592,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "怪獣の花唄",
+      "title_canonical": "怪獣の花唄",
+      "original_artist": "Vaundy",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_b53d7e294c",
+      "start_seconds": 3693,
+      "end_seconds": 3925,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "夢幻",
+      "title_canonical": "夢幻",
+      "original_artist": "MY FIRST STORY × HYDE",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 612,
+      "title_zh_tw": "3D 舞台開場與器材暖身",
+      "summary_zh_tw": "向觀眾問候並測試 3D 自助棚動作與麥克風音量。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 3925,
+      "end_seconds": 4060,
+      "title_zh_tw": "謝幕感言",
+      "summary_zh_tw": "感謝觀眾收看本次 3D 歌回並道別。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "9Hz2dFMNNDs",
+      "title": "Evolution Of Hololive 3D Model [ Hololive ]",
+      "channel_name": "MelonSoda Ch.",
+      "published_at": null,
+      "duration_seconds": 134,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "KnvbjE8B0os",
+      "title": "Bae Has To Stop Herself From Doing This When She Realizes The Staff Is Watching",
+      "channel_name": "Aiko Okonomiyaki",
+      "published_at": null,
+      "duration_seconds": 92,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "L937Y5sbxVM",
+      "title": "Me Patiently Waiting For Bae To Play Pirate Yakuza: #hakosbaelz #likeadragonpirateyakuzainhawaii",
+      "channel_name": "MelonSoda Ch.",
+      "published_at": null,
+      "duration_seconds": 44,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Ph8MUibEX7c",
+      "title": "ハコ太郎、カラオケで奇声をあげ、店員と気まずくなり配信即終了【ホロライブEN/ベールズ/ハコ太郎】",
+      "channel_name": "めぐ / 翻訳切り抜き",
+      "published_at": null,
+      "duration_seconds": 245,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ZiPfb7rWQQc",
+      "title": "Bae的偶像坐姿 #hololiveen #vtuber #hakosbaelz  #vtuberclips",
+      "channel_name": "瑋哥wayne liu的渣翻頻道【hololive EN中字翻譯】",
+      "published_at": null,
+      "duration_seconds": 72,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "fV6V3JB2SQo",
+      "title": "Bae Has Been On The Floor For All The 3D Streams In Febaerary #hakosbaelz #febaerary",
+      "channel_name": "MelonSoda Ch.",
+      "published_at": null,
+      "duration_seconds": 60,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "m7lsrFBXGSI",
+      "title": "Difference between Liz and Bae's posture sitting down...",
+      "channel_name": "TheRealDreik2",
+      "published_at": null,
+      "duration_seconds": 178,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "raotM1RCzX4",
+      "title": "Bae Sits Down",
+      "channel_name": "Random Tako",
+      "published_at": null,
+      "duration_seconds": 36,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w1-b016",
+  "source_generated_at": "2026-12-13T19:00:00Z"
+}

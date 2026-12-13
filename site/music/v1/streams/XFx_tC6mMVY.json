@@ -1,0 +1,379 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "XFx_tC6mMVY",
+  "channel_id": "UC7fk0CB07ly8oSl0aqKkqFg",
+  "channel_name": "Nakiri Ayame",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】お知らせアリ！？な歌枠【百鬼あやめ/ホロライブ】",
+  "published_at": "2026-02-11T14:42:23Z",
+  "duration_seconds": 8578,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Nakiri Ayame"
+  ],
+  "stream_summary_zh_tw": "百鬼綾目於 2026 年 2 月 11 日舉行的久違個人歌枠，全場約 143 分鐘，採用 JOYSOUND 卡拉OK 伴奏與歌詞顯示，共演唱 12 首曲目。歌單涵蓋吉卜力、動畫名曲、樂團與 VOCALOID 作品，包括〈風になる〉、〈夜もすがら君想ふ〉、〈可愛くてごめん〉、〈空色デイズ〉、〈シルエット〉、〈オレンジ〉、〈ナイショの話〉、〈いつもこの場所で〉、〈花降らし〉、〈夜明けと蛍〉、〈ANGELUS -アンジェラス-〉與〈Brave Shine〉。中場她正式公布將於 2 月 14 日 21:00 舉行今年首次新衣裝披露配信，後半段則一邊感謝大量訂閱成長與 Superchat 支持，一邊分享睡眠分數、豬排飯與醃菜喜好、Switch 2 話題及轉蛋近況。",
+  "track_count": 12,
+  "playable_track_count": 12,
+  "talk_chapter_count": 13,
+  "clip_count": 4,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_c20b76eae8",
+      "start_seconds": 1015,
+      "end_seconds": 1243,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "風になる",
+      "title_canonical": "風になる",
+      "original_artist": "つじあやの",
+      "singers": [
+        "Nakiri Ayame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_f92141f49f",
+      "start_seconds": 1556,
+      "end_seconds": 1789,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "夜もすがら君想ふ",
+      "title_canonical": "夜もすがら君想ふ",
+      "original_artist": "TOKOTOKO（西沢さんP）",
+      "singers": [
+        "Nakiri Ayame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_4667a0bc86",
+      "start_seconds": 1895,
+      "end_seconds": 2111,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "可愛くてごめん",
+      "title_canonical": "可愛くてごめん",
+      "original_artist": "HoneyWorks feat. ちゅーたん",
+      "singers": [
+        "Nakiri Ayame"
+      ],
+      "version_note": "JOYSOUND 採用 Ado 翻唱版伴奏",
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_aaa2cb58a6",
+      "start_seconds": 2259,
+      "end_seconds": 2510,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "空色デイズ",
+      "title_canonical": "空色デイズ",
+      "original_artist": "中川翔子",
+      "singers": [
+        "Nakiri Ayame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_8c199ca2c2",
+      "start_seconds": 2675,
+      "end_seconds": 2897,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "シルエット",
+      "title_canonical": "シルエット",
+      "original_artist": "KANA-BOON",
+      "singers": [
+        "Nakiri Ayame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_dcff0541db",
+      "start_seconds": 3165,
+      "end_seconds": 3376,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "オレンジ",
+      "title_canonical": "オレンジ",
+      "original_artist": "SPYAIR",
+      "singers": [
+        "Nakiri Ayame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_7dbf5c4d72",
+      "start_seconds": 3937,
+      "end_seconds": 4190,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ナイショの話",
+      "title_canonical": "ナイショの話",
+      "original_artist": "ClariS",
+      "singers": [
+        "Nakiri Ayame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_2be5d68906",
+      "start_seconds": 4328,
+      "end_seconds": 4640,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "いつもこの場所で",
+      "title_canonical": "いつもこの場所で",
+      "original_artist": "彩音",
+      "singers": [
+        "Nakiri Ayame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_b0521a207b",
+      "start_seconds": 4734,
+      "end_seconds": 5000,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "花降らし",
+      "title_canonical": "花降らし",
+      "original_artist": "n-buna",
+      "singers": [
+        "Nakiri Ayame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_ac21b1032c",
+      "start_seconds": 5160,
+      "end_seconds": 5452,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "夜明けと蛍",
+      "title_canonical": "夜明けと蛍",
+      "original_artist": "n-buna",
+      "singers": [
+        "Nakiri Ayame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_ec0b805945",
+      "start_seconds": 5605,
+      "end_seconds": 5844,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "アンジェラス",
+      "title_canonical": "ANGELUS -アンジェラス-",
+      "original_artist": "島谷ひとみ",
+      "singers": [
+        "Nakiri Ayame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_3a1aa90be9",
+      "start_seconds": 6024,
+      "end_seconds": 6252,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Brave Shine",
+      "title_canonical": "Brave Shine",
+      "original_artist": "Aimer",
+      "singers": [
+        "Nakiri Ayame"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 1015,
+      "title_zh_tw": "開場調整與久違的個人歌枠寒暄",
+      "summary_zh_tw": "換上巫女服並說明本次使用 JOYSOUND 系統與歌詞顯示，提醒歌枠部分禁止剪輯轉載；同時擺出衝擊 170 萬訂閱的目標，聊到上次在貓又小粥台合唱時對方提起五、六年前的〈風になる〉趣事。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1243,
+      "end_seconds": 1556,
+      "title_zh_tw": "音訊回音確認與懷舊 VOCALOID 話題",
+      "summary_zh_tw": "向觀眾確認伴奏與麥克風回音設定後，聊起懷舊 VOCALOID 曲目與みきとP 等創作者，隨即決定演唱〈夜もすがら君想ふ〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1789,
+      "end_seconds": 1895,
+      "title_zh_tw": "可愛系選曲討論",
+      "summary_zh_tw": "在可愛系曲目中挑選，最後決定演唱〈可愛くてごめん〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 2111,
+      "end_seconds": 2259,
+      "title_zh_tw": "選曲插曲與動畫歌心情",
+      "summary_zh_tw": "發現想點的〈恋愛サーキュレーション〉未收錄於系統後，改選熱血動畫名曲〈空色デイズ〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 2510,
+      "end_seconds": 2675,
+      "title_zh_tw": "訂閱數成長感謝與《VALORANT》短片話題",
+      "summary_zh_tw": "看到訂閱計數器明顯增加而向觀眾道謝，接著提到自己在短影音常看到搭配〈シルエット〉剪輯的《VALORANT》特務奔跑影片覺得相當感動，並初次在歌枠完整挑戰該曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 2897,
+      "end_seconds": 3165,
+      "title_zh_tw": "樂團系歌曲與《排球少年!!》主題曲尋找",
+      "summary_zh_tw": "聊到平時也常聽樂團系歌曲，搜尋眾多同名〈オレンジ〉曲目後找到 SPYAIR 演唱的《排球少年!!》劇場版主題曲並試唱挑戰。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 3376,
+      "end_seconds": 3937,
+      "title_zh_tw": "2 月 14 日情人節新衣裝披露預告與可愛曲選歌",
+      "summary_zh_tw": "於開播近一小時時正式宣布將於 2026 年 2 月 14 日 21:00 公開今年首套超可愛新衣裝，並穿插魔人普烏「變成巧克力」模仿話題；隨後搜尋系統曲庫後決定演唱〈ナイショの話〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 4190,
+      "end_seconds": 4328,
+      "title_zh_tw": "水杯插曲與《命運石之門》劇場版歌曲介紹",
+      "summary_zh_tw": "不小心敲到保溫杯發出聲響後，介紹一直想在歌枠演唱的《命運石之門》劇場版歌曲〈いつもこの場所で〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 4640,
+      "end_seconds": 4734,
+      "title_zh_tw": "初次挑戰曲〈花降らし〉介紹",
+      "summary_zh_tw": "表示想再多挑戰一首從未在歌枠唱過的抒情曲〈花降らし〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 10,
+      "start_seconds": 5000,
+      "end_seconds": 5160,
+      "title_zh_tw": "收尾曲挑選與高音挑戰準備",
+      "summary_zh_tw": "尋找適合作為結尾的曲目，確認〈夜明けと蛍〉有收錄後決定挑戰這首情感濃烈的高音曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 11,
+      "start_seconds": 5452,
+      "end_seconds": 5605,
+      "title_zh_tw": "決定加碼熱血曲帶動氣氛",
+      "summary_zh_tw": "覺得以傷感曲收尾有些寂寞，決定順應觀眾點歌加碼演唱《犬夜叉》熱血片頭曲〈ANGELUS -アンジェラス-〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 12,
+      "start_seconds": 5844,
+      "end_seconds": 6024,
+      "title_zh_tw": "曲數盤點與最終壓軸曲〈Brave Shine〉介紹",
+      "summary_zh_tw": "盤點當晚已唱了 11 首歌，決定以日前在貓又小粥台唱過的帥氣曲目〈Brave Shine〉作為最後壓軸。",
+      "clips": []
+    },
+    {
+      "chapter_index": 13,
+      "start_seconds": 6252,
+      "end_seconds": 8578,
+      "title_zh_tw": "新衣裝再宣傳、飲食睡覺近況與 Superchat 感謝雜談",
+      "summary_zh_tw": "唱完後再次宣傳 2 月 14 日 21:00 新衣裝配信與復刻帽T、鴨舌帽及語音周邊，並分享前晚玩《動物森友會》熬夜後補眠獲得健康 App 99 分的趣事；讀 Superchat 時一度誤讀上一場紀錄才切換回本場名單，席間大聊豬排丼與吉豚屋醃菜、期待白色款 Switch 2 與柔和色手把、近期轉蛋花費，並得知開播兩小時內訂閱增加約千人，最後應觀眾要求擺出大哭笑臉表情道別。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "-UknswVSj-Q",
+      "title": "難倒阿鬼的超大哭臉微笑 #百鬼あやめ  #vtuber  #百鬼綾目 #百鬼あやめ切り抜き",
+      "channel_name": "江玉",
+      "published_at": null,
+      "duration_seconds": 34,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "S9kCie0CHlc",
+      "title": "犬夜叉を知らない世代に精神的ダメージを負ったり存在が消滅するおじたんたち【百鬼あやめ/ホロライブ切り抜き】",
+      "channel_name": "ホロ切り抜き編集室・天然甘栗",
+      "published_at": null,
+      "duration_seconds": 94,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "_wjByJVkapg",
+      "title": "情人節巧克力是余だ余  #百鬼あやめ  #vtuber  #百鬼綾目 #百鬼あやめ切り抜き",
+      "channel_name": "江玉",
+      "published_at": null,
+      "duration_seconds": 34,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "gLjRrRrfbS0",
+      "title": "只吃一餐肚子餓的大小姐卻在深夜聊炸豬排是否搞錯了什麼?【百鬼あやめ】【Hololive】【vtuber中文字幕】",
+      "channel_name": "友達100 Life",
+      "published_at": null,
+      "duration_seconds": 249,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w1-b017",
+  "source_generated_at": ""
+}

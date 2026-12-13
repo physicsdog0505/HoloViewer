@@ -1,0 +1,215 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "mjjSz4f-GFw",
+  "channel_id": "UCDqI2jOz0weumE8s7paEk6g",
+  "channel_name": "Robocosan",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【 縦型/歌枠】NO22.初めてのお昼に🌸🎤ろぼめろでぃ～ Lunch Time RBmelody  🎶 【ホロライブ/ ロボ子さん #ろぼめろでぃ】",
+  "published_at": "2026-03-28T03:28:26Z",
+  "duration_seconds": 4878,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Robocosan"
+  ],
+  "stream_summary_zh_tw": "蘿蔔子首次於午間舉行的直式歌回《ろぼめろでぃ～》，演唱原創曲《アカンベーダー》、永遠是深夜有多好。《秒針を噛む》、Vaundy、Aimer 與藥師丸悅子《ルル》等曲目。",
+  "track_count": 7,
+  "playable_track_count": 7,
+  "talk_chapter_count": 4,
+  "clip_count": 3,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_8ac7910db3",
+      "start_seconds": 344,
+      "end_seconds": 560,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "忘れじの言の葉",
+      "title_canonical": "忘れじの言の葉",
+      "original_artist": "安次嶺希和子",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_27b8d8ee86",
+      "start_seconds": 765,
+      "end_seconds": 910,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "アカンベーダー",
+      "title_canonical": "アカンベーダー",
+      "original_artist": "ロボ子さん",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "zKyjmUXcj4g",
+          "title": "ロボ子さんのあくび可愛い【2026/03/28 #shorts  #ホロライブ #ロボ子さん】",
+          "channel_name": "ホロライブの森【ホロライブ切り抜き】",
+          "published_at": null,
+          "duration_seconds": 8,
+          "source_start_seconds": 765,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_aeabb36ab6",
+      "start_seconds": 1165,
+      "end_seconds": 1385,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "秒針を噛む",
+      "title_canonical": "秒針を噛む",
+      "original_artist": "ずっと真夜中でいいのに。",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_952b419c41",
+      "start_seconds": 1614,
+      "end_seconds": 1702,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "じゃじゃ馬にさせないで",
+      "title_canonical": "じゃじゃ馬にさせないで",
+      "original_artist": "西尾えつ子",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_195f0ffeb0",
+      "start_seconds": 1890,
+      "end_seconds": 2120,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "東京フラッシュ",
+      "title_canonical": "東京フラッシュ",
+      "original_artist": "Vaundy",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_50c24bf7bb",
+      "start_seconds": 3170,
+      "end_seconds": 3455,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "蝶々結び",
+      "title_canonical": "蝶々結び",
+      "original_artist": "Aimer",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_e1fb74b010",
+      "start_seconds": 4271,
+      "end_seconds": 4490,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ルル",
+      "title_canonical": "ルル",
+      "original_artist": "やくしまるえつこ",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 340,
+      "title_zh_tw": "午間開場問候",
+      "summary_zh_tw": "首次挑戰中午時段歌回並與觀眾聊天暖場。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 2125,
+      "end_seconds": 3165,
+      "title_zh_tw": "長段午間雜談",
+      "summary_zh_tw": "與觀眾分享日常近況、飲食與活動話題。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 3460,
+      "end_seconds": 4265,
+      "title_zh_tw": "後半段閒聊互動",
+      "summary_zh_tw": "回應觀眾留言並討論後續歌唱選曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 4495,
+      "end_seconds": 4877,
+      "title_zh_tw": "結尾道別",
+      "summary_zh_tw": "感謝午間收聽的觀眾並結束直播。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "SKtt5utymcs",
+      "title": "巧可老師到蘿蔔子家玩,然後在蘿蔔子睡覺的時候開台,然後她就PON了。蘿蔔子：我都幫她設定好了說。【蘿蔔子/ロボ子/ROBOCO】【HOLOLIVE中文】",
+      "channel_name": "【時坂】高性能ロボ子烤肉店【復健模式】",
+      "published_at": null,
+      "duration_seconds": 66,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "jC6foOyY_Q4",
+      "title": "蘿蔔子小號的日常推文莫名其妙的爆火,似乎是奶奶太吸引人了?蘿蔔子：還沒講兩句話她就把電話掛了。【蘿蔔子/ロボ子/ROBOCO】【HOLOLIVE中文】",
+      "channel_name": "【時坂】高性能ロボ子烤肉店【復健模式】",
+      "published_at": null,
+      "duration_seconds": 82,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w1-b014",
+  "source_generated_at": "2026-12-13T18:31:29Z"
+}
