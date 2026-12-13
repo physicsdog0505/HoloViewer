@@ -61,9 +61,21 @@ button,input,select{font:inherit}
 .status-pill.upcoming{background:#fff3d9;color:#8e6500}
 .status-pill.ended{background:#eeece9;color:#706b64}
 .card-meta{display:flex;align-items:center;gap:8px;color:var(--muted);font-size:11px;margin-top:6px}
-.feature-row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
-.feature-card{padding:20px;min-height:126px;border:1px solid var(--line);border-radius:18px;background:var(--surface);display:flex;flex-direction:column;justify-content:space-between}
-.feature-card strong{font-size:18px}.feature-card span{margin-top:8px;color:var(--muted);font-size:13px;line-height:1.55}
+.feature-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px}
+.feature-card{position:relative;overflow:hidden;padding:20px;min-height:132px;border:1px solid var(--line);border-radius:18px;background:var(--surface);display:flex;flex-direction:column;justify-content:space-between;transition:transform .14s ease,border-color .14s ease,box-shadow .14s ease}
+.feature-card:hover,.feature-card:focus-visible{transform:translateY(-2px);box-shadow:0 8px 22px rgba(52,44,36,.07);outline:none}
+.feature-card strong{font-size:18px;display:block;margin-top:3px}.feature-card span{margin-top:8px;color:var(--muted);font-size:13px;line-height:1.55;position:relative;z-index:1}
+.feature-card>div{position:relative;z-index:1}
+.feature-card-art{position:absolute;right:8px;bottom:4px;width:104px;height:88px;pointer-events:none;z-index:0;opacity:.9;transition:transform .18s ease}
+.feature-card:hover .feature-card-art{transform:scale(1.05) translateY(-2px)}
+.feature-card--learn{background:linear-gradient(135deg,#fffdfa 32%,#e8f3f9 100%);border-color:#cfe2ee;color:#3f7a96}
+.feature-card--learn .eyebrow{color:#3f7a96}
+.feature-card--learn strong{color:#213d4c}
+.feature-card--learn span{color:#536b78;max-width:78%}
+.feature-card--music{background:linear-gradient(135deg,#fffdfa 28%,#f6e8f1 100%);border-color:#e5cadb;color:#a65788}
+.feature-card--music .eyebrow{color:#a65788}
+.feature-card--music strong{color:#783460}
+.feature-card--music span{color:#6d5866;max-width:78%}
 .tool-card{padding:20px;border:1px solid var(--line);border-radius:18px;background:var(--surface)}
 input,select{width:100%;border:1px solid #d8d3cc;border-radius:11px;padding:11px 12px;background:white;color:var(--text)}
 input:focus,select:focus{outline:2px solid #cfe4ed;border-color:#9fc7d7}

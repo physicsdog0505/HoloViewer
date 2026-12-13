@@ -2,7 +2,15 @@
 (function (root) {
   "use strict";
 
-  const MUSIC_BASE = "/music/v1";
+  const MUSIC_STATIC_BASE =
+    typeof window !== "undefined" &&
+    window.HOLOVIEWER_CONFIG &&
+    window.HOLOVIEWER_CONFIG.musicStaticBase &&
+    location.hostname !== "localhost" &&
+    location.hostname !== "127.0.0.1"
+      ? String(window.HOLOVIEWER_CONFIG.musicStaticBase).replace(/\/+$/, "")
+      : "";
+  const MUSIC_BASE = `${MUSIC_STATIC_BASE}/music/v1`;
   const STORAGE_KEY_RECENT = "holodocchi_music_v1_recent";
   const STORAGE_KEY_MODE = "holodocchi_music_v1_play_mode";
   const RECENT_LIMIT = 15;
