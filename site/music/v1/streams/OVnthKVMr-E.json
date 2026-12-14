@@ -13,10 +13,10 @@
   "verification_status": "verified_setlist",
   "setlist_source": "gemini_reconstructed",
   "participants": [
-    "Usada Pekora",
-    "Houshou Marine",
-    "Shiranui Flare",
-    "Shirogane Noel"
+    "白銀ノエル",
+    "不知火フレア",
+    "宝鐘マリン",
+    "兎田ぺこら"
   ],
   "stream_summary_zh_tw": "本場為 hololive 三期生全員集合的 3D 卡拉 OK 特別直播，兔田佩克拉、寶鐘瑪琳、不知火芙蕾雅與白銀諾艾爾輪流獨唱、雙人合唱及大合唱多首經典歌曲，後半段並進行新曲 Call 練習與多項重大告知。",
   "track_count": 8,
@@ -68,37 +68,38 @@
       "title_canonical": "残酷な天使のテーゼ",
       "original_artist": "高橋洋子",
       "singers": [
-        "Usada Pekora"
+        "兎田ぺこら",
+        "白銀ノエル"
       ],
       "version_note": null,
       "clips": []
     },
     {
       "track_index": 4,
-      "song_id": "song_2ee003a8ae",
+      "song_id": "song_f182dcbaa1",
       "start_seconds": 1525,
       "end_seconds": 1718,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
-      "title_raw": "からくりピエロ",
-      "title_canonical": "からくりピエロ",
-      "original_artist": "40mP",
+      "title_raw": "Calc.",
+      "title_canonical": "Calc.",
+      "original_artist": "ジミーサムP",
       "singers": [
-        "Shirogane Noel"
+        "不知火フレア"
       ],
       "version_note": null,
       "clips": []
     },
     {
       "track_index": 5,
-      "song_id": "song_9bb5456042",
+      "song_id": "song_ef7693ba7a",
       "start_seconds": 1828,
       "end_seconds": 1872,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
-      "title_raw": "檄！帝国華撃団",
-      "title_canonical": "檄！帝国華撃団",
-      "original_artist": "真宮寺さくら（横山智佐）＆帝国歌劇団",
+      "title_raw": "檄！帝〜最終章〜",
+      "title_canonical": "檄！帝〜最終章〜",
+      "original_artist": "大神華撃団",
       "singers": [
         "Houshou Marine"
       ],

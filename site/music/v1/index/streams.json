@@ -1,6 +1,6 @@
 {
   "schema_version": "holodocchi.music.static.v1",
-  "generated_at": "2026-12-14T18:23:04Z",
+  "generated_at": "2026-12-14T19:10:21Z",
   "stream_count": 3513,
   "track_count": 40330,
   "streams": [
@@ -5375,7 +5375,7 @@
           "e": 1710,
           "ec": "estimated",
           "t": "オレンジ ~とらドラ!より~",
-          "r": "Shojo anime song (title unverified)",
+          "r": null,
           "a": "小桃音まい",
           "sg": [
             "IRyS"
@@ -5538,7 +5538,7 @@
           "e": 6140,
           "ec": "estimated",
           "t": "Believe",
-          "r": "Anime song (title unverified)",
+          "r": null,
           "a": "玉置成実",
           "sg": [
             "IRyS",
@@ -24363,8 +24363,7 @@
         "Shiori Novella",
         "Koseki Bijou",
         "Nerissa Ravencroft",
-        "Fuwawa Abyssgard",
-        "Mococo Abyssgard"
+        "FUWAMOCO"
       ],
       "track_count": 8,
       "playable_track_count": 8,
@@ -24463,13 +24462,13 @@
         },
         {
           "i": 6,
-          "sid": "song_3075b4ebc8",
+          "sid": "song_2b0d6938d9",
           "s": 1798,
           "e": 2170,
           "ec": "verified",
           "t": "Advent shuffle medley",
           "r": null,
-          "a": "hololive English -Advent- / 寶鐘マリン",
+          "a": "hololive English -Advent-",
           "sg": [
             "Shiori Novella",
             "Koseki Bijou",
@@ -58184,7 +58183,7 @@
           "e": 1970,
           "ec": "verified",
           "t": "ぼくらはみんな意味不明",
-          "r": "僕らはみんな意味不明",
+          "r": null,
           "a": "ピノキオピー",
           "sg": [
             "猫又おかゆ",
@@ -59313,7 +59312,7 @@
           "e": 2325,
           "ec": "verified",
           "t": "深い森",
-          "r": "Sky",
+          "r": null,
           "a": "Do As Infinity",
           "sg": [
             "Mori Calliope"
@@ -59344,7 +59343,7 @@
           "e": 3070,
           "ec": "verified",
           "t": "はじめてのチュウ",
-          "r": "Loving You",
+          "r": null,
           "a": "あんしんパパ",
           "sg": [
             "Mori Calliope"
@@ -71849,66 +71848,65 @@
       "verification_status": "verified_setlist",
       "setlist_source": "description",
       "participants": [
-        "Tokino Sora",
-        "Robocosan",
-        "Sakura Miko",
-        "AZKi",
-        "Aki Rosenthal",
-        "Akai Haato",
-        "Shirakami Fubuki",
-        "Natsuiro Matsuri",
-        "Nakiri Ayame",
-        "Yuzuki Choco",
-        "Oozora Subaru",
-        "Ookami Mio",
-        "Nekomata Okayu",
-        "Inugami Korone",
-        "Usada Pekora",
-        "Shiranui Flare",
-        "Shirogane Noel",
-        "Houshou Marine",
-        "Tsunomaki Watame",
-        "Tokoyami Towa",
-        "Yukihana Lamy",
-        "Momosuzu Nene",
-        "Shishiro Botan",
-        "Omaru Polka",
-        "La+ Darknesss",
-        "Takane Lui",
-        "Hakui Koyori",
-        "Kazama Iroha",
-        "Ayunda Risu",
-        "Moona Hoshinova",
-        "Airani Iofifteen",
-        "Kureiji Ollie",
-        "Anya Melfissa",
-        "Pavolia Reine",
-        "Vestia Zeta",
-        "Kobo Kanaeru",
-        "Mori Calliope",
-        "Takanashi Kiara",
-        "Ninomae Ina'nis",
-        "IRyS",
-        "Ouro Kronii",
-        "Hakos Baelz",
-        "Shiori Novella",
-        "Koseki Bijou",
-        "Nerissa Ravencroft",
-        "Fuwawa Abyssgard",
-        "Mococo Abyssgard",
+        "響咲リオナ",
+        "虎金妃笑虎",
+        "水宮枢",
+        "輪堂千速",
+        "綺々羅々ヴィヴィ",
         "Elizabeth Rose Bloodflame",
         "Gigi Murin",
         "Cecilia Immergreen",
         "Raora Panthera",
-        "Otonose Kanade",
-        "Ichijou Ririka",
-        "Juufuutei Raden",
-        "Todoroki Hajime",
-        "Isaki Riona",
-        "Koganei Niko",
-        "Mizumiya Su",
-        "Rindou Chihaya",
-        "Kikirara Vivi"
+        "音乃瀬奏",
+        "一条莉々華",
+        "儒烏風亭らでん",
+        "轟はじめ",
+        "Shiori Novella",
+        "Koseki Bijou",
+        "Nerissa Ravencroft",
+        "FUWAMOCO",
+        "Vestia Zeta",
+        "Kobo Kanaeru",
+        "ラプラス・ダークネス",
+        "鷹嶺ルイ",
+        "博衣こより",
+        "風真いろは",
+        "IRyS",
+        "Ouro Kronii",
+        "Hakos Baelz",
+        "Kureiji Ollie",
+        "Anya Melfissa",
+        "Pavolia Reine",
+        "Mori Calliope",
+        "Takanashi Kiara",
+        "Ninomae Ina'nis",
+        "雪花ラミィ",
+        "桃鈴ねね",
+        "獅白ぼたん",
+        "尾丸ポルカ",
+        "Ayunda Risu",
+        "Moona Hoshinova",
+        "Airani Iofifteen",
+        "角巻わため",
+        "常闇トワ",
+        "兎田ぺこら",
+        "不知火フレア",
+        "白銀ノエル",
+        "宝鐘マリン",
+        "白上フブキ",
+        "大神ミオ",
+        "猫又おかゆ",
+        "戌神ころね",
+        "百鬼あやめ",
+        "癒月ちょこ",
+        "大空スバル",
+        "アキ・ローゼンタール",
+        "赤井はあと",
+        "夏色まつり",
+        "ときのそら",
+        "ロボ子さん",
+        "AZKi",
+        "さくらみこ"
       ],
       "track_count": 22,
       "playable_track_count": 22,
@@ -71925,11 +71923,11 @@
           "r": null,
           "a": "FLOW GLOW",
           "sg": [
-            "Isaki Riona",
-            "Koganei Niko",
-            "Mizumiya Su",
-            "Rindou Chihaya",
-            "Kikirara Vivi"
+            "響咲リオナ",
+            "虎金妃笑虎",
+            "水宮枢",
+            "輪堂千速",
+            "綺々羅々ヴィヴィ"
           ],
           "vn": null,
           "cc": 0
@@ -72127,13 +72125,13 @@
         },
         {
           "i": 13,
-          "sid": "song_5b2dff4e72",
+          "sid": "song_adf6792a9e",
           "s": 3489,
           "e": 3731,
           "ec": "verified",
           "t": "夢見る空へ",
           "r": null,
-          "a": "hololive 3rd Generation",
+          "a": "hololive IDOL PROJECT",
           "sg": [
             "Usada Pekora",
             "Shiranui Flare",
@@ -72303,15 +72301,15 @@
           "r": null,
           "a": "ReGLOSS / FLOW GLOW",
           "sg": [
-            "Otonose Kanade",
-            "Ichijou Ririka",
-            "Juufuutei Raden",
-            "Todoroki Hajime",
-            "Isaki Riona",
-            "Koganei Niko",
-            "Mizumiya Su",
-            "Rindou Chihaya",
-            "Kikirara Vivi"
+            "音乃瀬奏",
+            "一条莉々華",
+            "儒烏風亭らでん",
+            "轟はじめ",
+            "響咲リオナ",
+            "虎金妃笑虎",
+            "水宮枢",
+            "輪堂千速",
+            "綺々羅々ヴィヴィ"
           ],
           "vn": "メドレー（FG ROADSTER [ReGLOSS] → フィーリングラデーション [FLOW GLOW & ReGLOSS]）",
           "cc": 0
@@ -75643,7 +75641,7 @@
           "e": 2427,
           "ec": "verified",
           "t": "誰も見てない夢を見ろ",
-          "r": "誰も見ていない夢を見ろ",
+          "r": null,
           "a": "Amane Kanata",
           "sg": [
             "Amane Kanata"
@@ -75818,13 +75816,13 @@
         },
         {
           "i": 20,
-          "sid": "song_9d366eb863",
+          "sid": "song_a7bc1ddadf",
           "s": 3978,
           "e": 4230,
           "ec": "verified",
           "t": "キセキ結び",
           "r": null,
-          "a": "Amane Kanata",
+          "a": "ホロライブ4期生",
           "sg": [
             "Amane Kanata"
           ],
@@ -89719,13 +89717,13 @@
       "setlist_source": "gemini_reconstructed",
       "participants": [
         "Koseki Bijou",
-        "Robocosan",
+        "ロボ子さん",
         "Ninomae Ina'nis",
         "IRyS",
-        "Shirakami Fubuki",
-        "Todoroki Hajime",
-        "Amane Kanata",
-        "La+ Darknesss"
+        "白上フブキ",
+        "轟はじめ",
+        "天音かなた",
+        "ラプラス・ダークネス"
       ],
       "track_count": 10,
       "playable_track_count": 10,
@@ -89797,13 +89795,13 @@
         },
         {
           "i": 5,
-          "sid": "song_e21aa4e694",
+          "sid": "song_0d2b3b3e4b",
           "s": 6511,
           "e": 6990,
           "ec": "verified",
           "t": "LONELY ROLLING STAR",
           "r": null,
-          "a": "矢野顕子",
+          "a": "椛田早紀",
           "sg": [
             "Koseki Bijou",
             "Shirakami Fubuki"
@@ -104217,12 +104215,12 @@
         },
         {
           "i": 5,
-          "sid": "song_461ff53ac7",
+          "sid": "song_9073367cb5",
           "s": 1297,
           "e": 1485,
           "ec": "verified",
-          "t": "ひゅるりらぱっぱ",
-          "r": "(INA) ひゆるりらぽっぱ - tuki",
+          "t": "(INA) ひゅるりらぱっぱ - tuki.",
+          "r": null,
           "a": "tuki.",
           "sg": [
             "Ninomae Ina'nis"
@@ -104232,12 +104230,12 @@
         },
         {
           "i": 6,
-          "sid": "song_6af8b954af",
+          "sid": "song_8c224f2ce3",
           "s": 1497,
           "e": 1682,
           "ec": "verified",
-          "t": "caramel ribbon cursetard",
-          "r": "(KIARA+ INA) caramel ribbon custard - Kana Hanazawa, Saori Hayami",
+          "t": "(KIARA+ INA) caramel ribbon cursetard - Kana Hanazawa, Saori Hayami",
+          "r": null,
           "a": "花澤香菜・早見沙織",
           "sg": [
             "Takanashi Kiara",
@@ -118312,10 +118310,10 @@
       "verification_status": "verified_setlist",
       "setlist_source": "gemini_reconstructed",
       "participants": [
-        "Momosuzu Nene",
-        "Omaru Polka",
-        "Yukihana Lamy",
-        "Shishiro Botan"
+        "雪花ラミィ",
+        "桃鈴ねね",
+        "獅白ぼたん",
+        "尾丸ポルカ"
       ],
       "track_count": 12,
       "playable_track_count": 12,
@@ -118386,7 +118384,10 @@
           "r": null,
           "a": "ヨルシカ",
           "sg": [
-            "Momosuzu Nene"
+            "雪花ラミィ",
+            "桃鈴ねね",
+            "獅白ぼたん",
+            "尾丸ポルカ"
           ],
           "vn": "桃鈴ねね獨唱（其餘三名成員於房間舞台伴舞）",
           "cc": 1
@@ -118401,7 +118402,10 @@
           "r": null,
           "a": "SHE IS SUMMER",
           "sg": [
-            "Omaru Polka"
+            "雪花ラミィ",
+            "桃鈴ねね",
+            "獅白ぼたん",
+            "尾丸ポルカ"
           ],
           "vn": "尾丸ポルカ獨唱（其餘三名成員於房間舞台伴舞）",
           "cc": 0
@@ -118416,9 +118420,12 @@
           "r": "ドキッ！こういうのが恋なの？",
           "a": "えり～な (キャナァーリ倶楽部)",
           "sg": [
-            "Yukihana Lamy"
+            "雪花ラミィ",
+            "桃鈴ねね",
+            "獅白ぼたん",
+            "尾丸ポルカ"
           ],
-          "vn": "雪花ラミィ主唱（桃鈴ねね、尾丸ポルカ、獅白ぼたん擔任伴舞與合聲應援）",
+          "vn": null,
           "cc": 0
         },
         {
@@ -118431,7 +118438,10 @@
           "r": null,
           "a": "GO!GO!7188",
           "sg": [
-            "Shishiro Botan"
+            "雪花ラミィ",
+            "桃鈴ねね",
+            "獅白ぼたん",
+            "尾丸ポルカ"
           ],
           "vn": "獅白ぼたん獨唱（其餘三名成員於房間舞台伴舞）",
           "cc": 0
@@ -199658,7 +199668,7 @@
           "e": 380,
           "ec": "estimated",
           "t": "Distance 〜Special Full Version〜",
-          "r": "開場曲目（待確認）",
+          "r": null,
           "a": "青山 操",
           "sg": [
             "兎田ぺこら"
@@ -199705,7 +199715,7 @@
           "e": 1375,
           "ec": "estimated",
           "t": "闘いの詩",
-          "r": "演出曲目 4（待確認）",
+          "r": null,
           "a": "THE NEUTRAL",
           "sg": [
             "兎田ぺこら",
@@ -199721,7 +199731,7 @@
           "e": 1710,
           "ec": "estimated",
           "t": "Synchrogazer",
-          "r": "演出曲目 5（待確認）",
+          "r": null,
           "a": "水樹奈々",
           "sg": [
             "兎田ぺこら",
@@ -199769,7 +199779,7 @@
           "e": 2605,
           "ec": "estimated",
           "t": "You're already dead",
-          "r": "演出曲目 8（待確認）",
+          "r": null,
           "a": "MY FIRST STORY",
           "sg": [
             "兎田ぺこら",
@@ -199821,7 +199831,7 @@
           "e": 3800,
           "ec": "estimated",
           "t": "ミーモ・ダンシング",
-          "r": "壓軸原創/主題曲（待確認）",
+          "r": null,
           "a": "兎田ぺこら",
           "sg": [
             "兎田ぺこら"
@@ -201088,9 +201098,9 @@
       "setlist_source": "gemini_reconstructed",
       "participants": [
         "天音かなた",
+        "姫森ルーナ",
         "角巻わため",
-        "常闇トワ",
-        "姫森ルーナ"
+        "常闇トワ"
       ],
       "track_count": 11,
       "playable_track_count": 11,
@@ -201107,7 +201117,7 @@
           "r": null,
           "a": "土間うまる(田中あいみ)",
           "sg": [
-            "姫森ルーナ"
+            "天音かなた"
           ],
           "vn": null,
           "cc": 0
@@ -201121,21 +201131,23 @@
           "t": "ゆずれない願い",
           "r": null,
           "a": "田村直美",
-          "sg": [],
+          "sg": [
+            "姫森ルーナ"
+          ],
           "vn": null,
           "cc": 0
         },
         {
           "i": 3,
-          "sid": "song_ccecaf7852",
+          "sid": "song_57cc502e3b",
           "s": 673,
           "e": 855,
           "ec": "estimated",
-          "t": "オーバードーズ",
+          "t": "Teenager Forever",
           "r": null,
-          "a": "なとり",
+          "a": "King Gnu",
           "sg": [
-            "常闇トワ"
+            "角巻わため"
           ],
           "vn": null,
           "cc": 2
@@ -201162,9 +201174,11 @@
           "e": 1360,
           "ec": "estimated",
           "t": "片羽",
-          "r": "演出曲目 5（待確認）",
+          "r": null,
           "a": "天音かなた",
-          "sg": [],
+          "sg": [
+            "天音かなた"
+          ],
           "vn": "含歌詞「あなたのくれた希望で約束の羽で」",
           "cc": 0
         },
@@ -201177,7 +201191,9 @@
           "t": "君をのせて",
           "r": null,
           "a": "井上あずみ",
-          "sg": [],
+          "sg": [
+            "姫森ルーナ"
+          ],
           "vn": null,
           "cc": 0
         },
@@ -201190,7 +201206,10 @@
           "t": "Get Wild",
           "r": null,
           "a": "TM NETWORK",
-          "sg": [],
+          "sg": [
+            "天音かなた",
+            "姫森ルーナ"
+          ],
           "vn": null,
           "cc": 0
         },
@@ -201211,15 +201230,15 @@
         },
         {
           "i": 9,
-          "sid": "song_e3991a8ac5",
+          "sid": "song_3e1b9310ae",
           "s": 2164,
           "e": 2340,
           "ec": "estimated",
-          "t": "Overdose (Towa)",
-          "r": "角巻わため 演唱曲（待確認）",
+          "t": "Overdose",
+          "r": null,
           "a": "なとり",
           "sg": [
-            "角巻わため"
+            "常闇トワ"
           ],
           "vn": "MC 中確認由角巻わため演唱",
           "cc": 0
@@ -201242,14 +201261,19 @@
         },
         {
           "i": 11,
-          "sid": "song_b08df1c761",
+          "sid": "song_c689159005",
           "s": 2898,
           "e": 3110,
           "ec": "estimated",
-          "t": "テレキャスタービーボーイ",
+          "t": "ロキ",
           "r": null,
-          "a": "すりぃ",
-          "sg": [],
+          "a": "みきとP",
+          "sg": [
+            "天音かなた",
+            "角巻わため",
+            "常闇トワ",
+            "姫森ルーナ"
+          ],
           "vn": null,
           "cc": 0
         }
@@ -202532,7 +202556,65 @@
       "verification_status": "verified_setlist",
       "setlist_source": "description",
       "participants": [
-        "hololive production"
+        "姫森ルーナ",
+        "Ceres Fauna",
+        "沙花叉クロヱ",
+        "Kaela Kovalskia",
+        "紫咲シオン",
+        "癒月ちょこ",
+        "白銀ノエル",
+        "Kureiji Ollie",
+        "ときのそら",
+        "不知火フレア",
+        "音乃瀬奏",
+        "戌神ころね",
+        "尾丸ポルカ",
+        "Mori Calliope",
+        "Nerissa Ravencroft",
+        "白上フブキ",
+        "さくらみこ",
+        "天音かなた",
+        "FUWAMOCO",
+        "大空スバル",
+        "Takanashi Kiara",
+        "Hakos Baelz",
+        "角巻わため",
+        "雪花ラミィ",
+        "Anya Melfissa",
+        "猫又おかゆ",
+        "Nanashi Mumei",
+        "Vestia Zeta",
+        "Ayunda Risu",
+        "風真いろは",
+        "儒烏風亭らでん",
+        "常闇トワ",
+        "Airani Iofifteen",
+        "Ninomae Ina'nis",
+        "Shiori Novella",
+        "ロボ子さん",
+        "百鬼あやめ",
+        "鷹嶺ルイ",
+        "轟はじめ",
+        "獅白ぼたん",
+        "Pavolia Reine",
+        "IRyS",
+        "Ouro Kronii",
+        "ラプラス・ダークネス",
+        "博衣こより",
+        "Kobo Kanaeru",
+        "夏色まつり",
+        "兎田ぺこら",
+        "桃鈴ねね",
+        "アキ・ローゼンタール",
+        "AZKi",
+        "火威青",
+        "一条莉々華",
+        "大神ミオ",
+        "宝鐘マリン",
+        "Moona Hoshinova",
+        "Gawr Gura",
+        "赤井はあと",
+        "Koseki Bijou"
       ],
       "track_count": 24,
       "playable_track_count": 24,
@@ -202549,7 +202631,10 @@
           "r": null,
           "a": "乃紫",
           "sg": [
-            "hololive production"
+            "姫森ルーナ",
+            "Ceres Fauna",
+            "沙花叉クロヱ",
+            "Kaela Kovalskia"
           ],
           "vn": null,
           "cc": 0
@@ -202564,7 +202649,10 @@
           "r": null,
           "a": "Creepy Nuts",
           "sg": [
-            "hololive production"
+            "紫咲シオン",
+            "癒月ちょこ",
+            "白銀ノエル",
+            "Kureiji Ollie"
           ],
           "vn": null,
           "cc": 0
@@ -202579,7 +202667,9 @@
           "r": null,
           "a": "サツキ feat. 初音ミク・重音テト",
           "sg": [
-            "hololive production"
+            "ときのそら",
+            "不知火フレア",
+            "音乃瀬奏"
           ],
           "vn": null,
           "cc": 0
@@ -202594,7 +202684,10 @@
           "r": null,
           "a": "こっちのけんと",
           "sg": [
-            "hololive production"
+            "戌神ころね",
+            "尾丸ポルカ",
+            "Mori Calliope",
+            "Nerissa Ravencroft"
           ],
           "vn": null,
           "cc": 0
@@ -202609,7 +202702,10 @@
           "r": null,
           "a": "ななひら",
           "sg": [
-            "hololive production"
+            "白上フブキ",
+            "さくらみこ",
+            "天音かなた",
+            "FUWAMOCO"
           ],
           "vn": null,
           "cc": 0
@@ -202624,7 +202720,10 @@
           "r": null,
           "a": "シカ部",
           "sg": [
-            "hololive production"
+            "白上フブキ",
+            "さくらみこ",
+            "天音かなた",
+            "FUWAMOCO"
           ],
           "vn": null,
           "cc": 0
@@ -202639,7 +202738,9 @@
           "r": null,
           "a": "Da-iCE",
           "sg": [
-            "hololive production"
+            "大空スバル",
+            "Takanashi Kiara",
+            "Hakos Baelz"
           ],
           "vn": null,
           "cc": 0
@@ -202654,7 +202755,9 @@
           "r": null,
           "a": "Omoinotake",
           "sg": [
-            "hololive production"
+            "角巻わため",
+            "雪花ラミィ",
+            "Anya Melfissa"
           ],
           "vn": null,
           "cc": 0
@@ -202669,7 +202772,9 @@
           "r": null,
           "a": "米津玄師",
           "sg": [
-            "hololive production"
+            "猫又おかゆ",
+            "Nanashi Mumei",
+            "Vestia Zeta"
           ],
           "vn": null,
           "cc": 0
@@ -202684,7 +202789,9 @@
           "r": null,
           "a": "tuki.",
           "sg": [
-            "hololive production"
+            "Ayunda Risu",
+            "風真いろは",
+            "儒烏風亭らでん"
           ],
           "vn": null,
           "cc": 0
@@ -202699,7 +202806,10 @@
           "r": null,
           "a": "ヨルシカ",
           "sg": [
-            "hololive production"
+            "常闇トワ",
+            "Airani Iofifteen",
+            "Ninomae Ina'nis",
+            "Shiori Novella"
           ],
           "vn": null,
           "cc": 0
@@ -202714,7 +202824,10 @@
           "r": null,
           "a": "友成空",
           "sg": [
-            "hololive production"
+            "ロボ子さん",
+            "百鬼あやめ",
+            "鷹嶺ルイ",
+            "轟はじめ"
           ],
           "vn": null,
           "cc": 0
@@ -202729,7 +202842,10 @@
           "r": null,
           "a": "GEMN",
           "sg": [
-            "hololive production"
+            "獅白ぼたん",
+            "Pavolia Reine",
+            "IRyS",
+            "Ouro Kronii"
           ],
           "vn": null,
           "cc": 0
@@ -202744,7 +202860,9 @@
           "r": null,
           "a": "原口沙輔 feat. 重音テト",
           "sg": [
-            "hololive production"
+            "ラプラス・ダークネス",
+            "博衣こより",
+            "Kobo Kanaeru"
           ],
           "vn": null,
           "cc": 0
@@ -202759,7 +202877,9 @@
           "r": null,
           "a": "jon-YAKITORY feat. 初音ミク",
           "sg": [
-            "hololive production"
+            "夏色まつり",
+            "兎田ぺこら",
+            "桃鈴ねね"
           ],
           "vn": null,
           "cc": 0
@@ -202774,7 +202894,9 @@
           "r": null,
           "a": "緑黄色社会",
           "sg": [
-            "hololive production"
+            "アキ・ローゼンタール",
+            "AZKi",
+            "火威青"
           ],
           "vn": null,
           "cc": 0
@@ -202789,7 +202911,9 @@
           "r": null,
           "a": "星街すいせい",
           "sg": [
-            "hololive production"
+            "さくらみこ",
+            "Vestia Zeta",
+            "Nerissa Ravencroft"
           ],
           "vn": null,
           "cc": 0
@@ -202804,7 +202928,11 @@
           "r": null,
           "a": "ReGLOSS",
           "sg": [
-            "hololive production"
+            "火威青",
+            "音乃瀬奏",
+            "一条莉々華",
+            "儒烏風亭らでん",
+            "轟はじめ"
           ],
           "vn": null,
           "cc": 0
@@ -202819,7 +202947,10 @@
           "r": null,
           "a": "宝鐘マリン・Gawr Gura",
           "sg": [
-            "hololive production"
+            "大神ミオ",
+            "宝鐘マリン",
+            "Moona Hoshinova",
+            "Gawr Gura"
           ],
           "vn": null,
           "cc": 0
@@ -202834,7 +202965,9 @@
           "r": null,
           "a": "Kobo Kanaeru",
           "sg": [
-            "hololive production"
+            "尾丸ポルカ",
+            "Hakos Baelz",
+            "Kobo Kanaeru"
           ],
           "vn": null,
           "cc": 0
@@ -202849,7 +202982,11 @@
           "r": null,
           "a": "鷹嶺ルイ",
           "sg": [
-            "hololive production"
+            "大空スバル",
+            "Takanashi Kiara",
+            "Pavolia Reine",
+            "Nanashi Mumei",
+            "鷹嶺ルイ"
           ],
           "vn": null,
           "cc": 0
@@ -202864,7 +203001,9 @@
           "r": null,
           "a": "角巻わため",
           "sg": [
-            "hololive production"
+            "角巻わため",
+            "獅白ぼたん",
+            "Ouro Kronii"
           ],
           "vn": null,
           "cc": 0
@@ -202879,7 +203018,10 @@
           "r": null,
           "a": "Mori Calliope",
           "sg": [
-            "hololive production"
+            "赤井はあと",
+            "Mori Calliope",
+            "Koseki Bijou",
+            "一条莉々華"
           ],
           "vn": null,
           "cc": 0
@@ -202894,7 +203036,10 @@
           "r": null,
           "a": "宝鐘マリン・Kobo Kanaeru",
           "sg": [
-            "hololive production"
+            "猫又おかゆ",
+            "宝鐘マリン",
+            "IRyS",
+            "Kobo Kanaeru"
           ],
           "vn": null,
           "cc": 0
@@ -216114,7 +216259,11 @@
           "r": null,
           "a": "Creepy Nuts",
           "sg": [
-            "hololive ReGLOSS"
+            "火威青",
+            "音乃瀬奏",
+            "一条莉々華",
+            "儒烏風亭らでん",
+            "轟はじめ"
           ],
           "vn": null,
           "cc": 0
@@ -216129,7 +216278,8 @@
           "r": null,
           "a": "back number",
           "sg": [
-            "hololive ReGLOSS"
+            "音乃瀬奏",
+            "一条莉々華"
           ],
           "vn": null,
           "cc": 0
@@ -216144,7 +216294,11 @@
           "r": null,
           "a": "こっちのけんと",
           "sg": [
-            "hololive ReGLOSS"
+            "火威青",
+            "音乃瀬奏",
+            "一条莉々華",
+            "儒烏風亭らでん",
+            "轟はじめ"
           ],
           "vn": null,
           "cc": 0
@@ -216159,7 +216313,11 @@
           "r": null,
           "a": "Da-iCE",
           "sg": [
-            "hololive ReGLOSS"
+            "火威青",
+            "音乃瀬奏",
+            "一条莉々華",
+            "儒烏風亭らでん",
+            "轟はじめ"
           ],
           "vn": null,
           "cc": 0
@@ -216174,22 +216332,25 @@
           "r": null,
           "a": "レミオロメン",
           "sg": [
-            "hololive ReGLOSS"
+            "火威青",
+            "一条莉々華",
+            "轟はじめ"
           ],
           "vn": null,
           "cc": 0
         },
         {
           "i": 6,
-          "sid": "song_561cfeab3f",
+          "sid": "song_e98516d308",
           "s": 2520,
           "e": 2745,
           "ec": "verified",
-          "t": "アイドル",
+          "t": "愛包ダンスホール",
           "r": null,
-          "a": "YOASOBI",
+          "a": "HIMEHINA",
           "sg": [
-            "hololive ReGLOSS"
+            "音乃瀬奏",
+            "儒烏風亭らでん"
           ],
           "vn": null,
           "cc": 0
@@ -216204,7 +216365,11 @@
           "r": null,
           "a": "ReGLOSS",
           "sg": [
-            "hololive ReGLOSS"
+            "火威青",
+            "音乃瀬奏",
+            "一条莉々華",
+            "儒烏風亭らでん",
+            "轟はじめ"
           ],
           "vn": null,
           "cc": 0
@@ -228662,7 +228827,7 @@
           "e": 1060,
           "ec": "estimated",
           "t": "まつり",
-          "r": "不明 (未確認)",
+          "r": null,
           "a": "藤井 風",
           "sg": [
             "Mori Calliope",
@@ -228693,7 +228858,7 @@
           "e": 2095,
           "ec": "estimated",
           "t": "Femme Fatale",
-          "r": "不明 (未確認)",
+          "r": null,
           "a": "ヒプノシスマイク -D.R.B- (中王区 言の葉党)",
           "sg": [
             "Mori Calliope",
@@ -228710,7 +228875,7 @@
           "e": 2610,
           "ec": "estimated",
           "t": "GILA GILA",
-          "r": "不明 (未確認)",
+          "r": null,
           "a": "Awich",
           "sg": [
             "Mori Calliope"
@@ -228725,7 +228890,7 @@
           "e": 3075,
           "ec": "estimated",
           "t": "miss you",
-          "r": "不明 (未確認)",
+          "r": null,
           "a": "m-flo loves melody. & 山本領平",
           "sg": [
             "Mori Calliope"
@@ -236251,7 +236416,7 @@
           "r": null,
           "a": "hololive IDOL PROJECT",
           "sg": [
-            "轟はじめ"
+            "火威青"
           ],
           "vn": null,
           "cc": 0
@@ -236266,7 +236431,7 @@
           "r": null,
           "a": "HY",
           "sg": [
-            "一条莉々華"
+            "音乃瀬奏"
           ],
           "vn": "アカペラ",
           "cc": 0
@@ -236911,10 +237076,7 @@
           "sg": [
             "天音かなた",
             "さくらみこ",
-            "姫森ルーナ",
-            "宝鐘マリン",
-            "紫咲シオン",
-            "沙花叉クロヱ"
+            "姫森ルーナ"
           ],
           "vn": null,
           "cc": 0
@@ -236929,9 +237091,6 @@
           "r": null,
           "a": "優里",
           "sg": [
-            "天音かなた",
-            "さくらみこ",
-            "姫森ルーナ",
             "宝鐘マリン",
             "紫咲シオン",
             "沙花叉クロヱ"
@@ -237059,10 +237218,7 @@
           "sg": [
             "天音かなた",
             "さくらみこ",
-            "姫森ルーナ",
-            "宝鐘マリン",
-            "紫咲シオン",
-            "沙花叉クロヱ"
+            "姫森ルーナ"
           ],
           "vn": null,
           "cc": 0
@@ -237077,9 +237233,6 @@
           "r": null,
           "a": "優里",
           "sg": [
-            "天音かなた",
-            "さくらみこ",
-            "姫森ルーナ",
             "宝鐘マリン",
             "紫咲シオン",
             "沙花叉クロヱ"
@@ -237203,7 +237356,7 @@
           "r": null,
           "a": "Watson Amelia",
           "sg": [
-            "Watson Amelia"
+            "Takanashi Kiara"
           ],
           "vn": null,
           "cc": 0
@@ -237234,22 +237387,21 @@
           "r": null,
           "a": "Mori Calliope",
           "sg": [
-            "Mori Calliope"
+            "Ninomae Ina'nis"
           ],
           "vn": null,
           "cc": 0
         },
         {
           "i": 5,
-          "sid": "song_51ddd6ea16",
+          "sid": "song_05c1193329",
           "s": 2073,
           "e": 2266,
           "ec": "estimated",
-          "t": "Q",
+          "t": "CHIMERA",
           "r": null,
-          "a": "Mori Calliope & Gawr Gura",
+          "a": "Takanashi Kiara",
           "sg": [
-            "Mori Calliope",
             "Gawr Gura"
           ],
           "vn": null,
@@ -237265,11 +237417,9 @@
           "r": null,
           "a": "Mori Calliope",
           "sg": [
-            "Mori Calliope",
-            "Takanashi Kiara",
+            "Watson Amelia",
             "Ninomae Ina'nis",
-            "Gawr Gura",
-            "Watson Amelia"
+            "Gawr Gura"
           ],
           "vn": null,
           "cc": 0
@@ -238696,8 +238846,8 @@
       "participants": [
         "ときのそら",
         "ロボ子さん",
-        "さくらみこ",
         "AZKi",
+        "さくらみこ",
         "星街すいせい"
       ],
       "track_count": 8,
@@ -238715,7 +238865,11 @@
           "r": null,
           "a": "ときのそら",
           "sg": [
-            "ときのそら"
+            "ときのそら",
+            "ロボ子さん",
+            "AZKi",
+            "さくらみこ",
+            "星街すいせい"
           ],
           "vn": null,
           "cc": 0
@@ -238730,7 +238884,9 @@
           "r": null,
           "a": "さくらみこ",
           "sg": [
-            "さくらみこ"
+            "さくらみこ",
+            "ときのそら",
+            "AZKi"
           ],
           "vn": null,
           "cc": 0
@@ -238745,7 +238901,8 @@
           "r": null,
           "a": "星街すいせい",
           "sg": [
-            "星街すいせい"
+            "星街すいせい",
+            "ロボ子さん"
           ],
           "vn": null,
           "cc": 0
@@ -238760,7 +238917,9 @@
           "r": null,
           "a": "ロボ子さん",
           "sg": [
-            "ロボ子さん"
+            "ロボ子さん",
+            "ときのそら",
+            "さくらみこ"
           ],
           "vn": null,
           "cc": 0
@@ -238775,7 +238934,9 @@
           "r": null,
           "a": "AZKi",
           "sg": [
-            "AZKi"
+            "AZKi",
+            "星街すいせい",
+            "ロボ子さん"
           ],
           "vn": null,
           "cc": 0
@@ -238805,7 +238966,7 @@
           "r": null,
           "a": "さくらみこ",
           "sg": [
-            "さくらみこ"
+            "ロボ子さん"
           ],
           "vn": null,
           "cc": 0
@@ -238820,7 +238981,7 @@
           "r": null,
           "a": "ときのそら",
           "sg": [
-            "ときのそら"
+            "星街すいせい"
           ],
           "vn": null,
           "cc": 0
@@ -242570,11 +242731,11 @@
         },
         {
           "i": 2,
-          "sid": "song_96946e6845",
+          "sid": "song_e4bc9f94d0",
           "s": 2262,
           "e": 2428,
           "ec": "estimated",
-          "t": "HI-15",
+          "t": "HI:STREET TIME",
           "r": null,
           "a": "hololive Indonesia",
           "sg": [
@@ -244502,10 +244663,7 @@
           "r": null,
           "a": "fhána",
           "sg": [
-            "兎田ぺこら",
-            "不知火フレア",
-            "白銀ノエル",
-            "宝鐘マリン"
+            "兎田ぺこら"
           ],
           "vn": null,
           "cc": 0
@@ -244520,10 +244678,7 @@
           "r": null,
           "a": "ヨルシカ",
           "sg": [
-            "兎田ぺこら",
-            "不知火フレア",
-            "白銀ノエル",
-            "宝鐘マリン"
+            "不知火フレア"
           ],
           "vn": null,
           "cc": 0
@@ -244538,10 +244693,7 @@
           "r": null,
           "a": "Creepy Nuts",
           "sg": [
-            "兎田ぺこら",
-            "不知火フレア",
-            "白銀ノエル",
-            "宝鐘マリン"
+            "白銀ノエル"
           ],
           "vn": null,
           "cc": 0
@@ -244556,9 +244708,6 @@
           "r": null,
           "a": "乃紫",
           "sg": [
-            "兎田ぺこら",
-            "不知火フレア",
-            "白銀ノエル",
             "宝鐘マリン"
           ],
           "vn": null,
@@ -244574,9 +244723,7 @@
           "r": null,
           "a": "tuki.",
           "sg": [
-            "兎田ぺこら",
             "不知火フレア",
-            "白銀ノエル",
             "宝鐘マリン"
           ],
           "vn": null,
@@ -244593,9 +244740,7 @@
           "a": "影山ヒロノブ",
           "sg": [
             "兎田ぺこら",
-            "不知火フレア",
-            "白銀ノエル",
-            "宝鐘マリン"
+            "白銀ノエル"
           ],
           "vn": null,
           "cc": 0
@@ -244610,10 +244755,8 @@
           "r": "ちゅ、多様性",
           "a": "ano",
           "sg": [
-            "兎田ぺこら",
             "不知火フレア",
-            "白銀ノエル",
-            "宝鐘マリン"
+            "白銀ノエル"
           ],
           "vn": null,
           "cc": 0
@@ -244629,8 +244772,6 @@
           "a": "HIMEHINA",
           "sg": [
             "兎田ぺこら",
-            "不知火フレア",
-            "白銀ノエル",
             "宝鐘マリン"
           ],
           "vn": null,
@@ -313397,10 +313538,10 @@
       "verification_status": "verified_setlist",
       "setlist_source": "gemini_reconstructed",
       "participants": [
-        "Usada Pekora",
-        "Houshou Marine",
-        "Shiranui Flare",
-        "Shirogane Noel"
+        "白銀ノエル",
+        "不知火フレア",
+        "宝鐘マリン",
+        "兎田ぺこら"
       ],
       "track_count": 8,
       "playable_track_count": 8,
@@ -313448,35 +313589,36 @@
           "r": null,
           "a": "高橋洋子",
           "sg": [
-            "Usada Pekora"
+            "兎田ぺこら",
+            "白銀ノエル"
           ],
           "vn": null,
           "cc": 0
         },
         {
           "i": 4,
-          "sid": "song_2ee003a8ae",
+          "sid": "song_f182dcbaa1",
           "s": 1525,
           "e": 1718,
           "ec": "verified",
-          "t": "からくりピエロ",
+          "t": "Calc.",
           "r": null,
-          "a": "40mP",
+          "a": "ジミーサムP",
           "sg": [
-            "Shirogane Noel"
+            "不知火フレア"
           ],
           "vn": null,
           "cc": 0
         },
         {
           "i": 5,
-          "sid": "song_9bb5456042",
+          "sid": "song_ef7693ba7a",
           "s": 1828,
           "e": 1872,
           "ec": "verified",
-          "t": "檄！帝国華撃団",
+          "t": "檄！帝〜最終章〜",
           "r": null,
-          "a": "真宮寺さくら（横山智佐）＆帝国歌劇団",
+          "a": "大神華撃団",
           "sg": [
             "Houshou Marine"
           ],
@@ -328367,11 +328509,11 @@
         },
         {
           "i": 2,
-          "sid": "song_49b5dc1759",
+          "sid": "song_ea15c1ab41",
           "s": 363,
           "e": 681,
           "ec": "verified",
-          "t": "フィットしてマーマレード",
+          "t": "ピッとして！マーマレード",
           "r": null,
           "a": "ときのそら",
           "sg": [
@@ -388862,39 +389004,19 @@
       "verification_status": "verified_setlist",
       "setlist_source": "gemini_reconstructed",
       "participants": [
-        "Tokino Sora",
-        "Roboco",
-        "Sakura Miko",
-        "Hoshimachi Suisei",
-        "AZKi",
-        "Aki Rosenthal",
-        "Shirakami Fubuki",
-        "Natsuiro Matsuri",
-        "Akai Haato",
-        "Minato Aqua",
-        "Murasaki Shion",
-        "Nakiri Ayame",
-        "Yuzuki Choco",
-        "Oozora Subaru",
-        "Ookami Mio",
-        "Inugami Korone",
-        "Usada Pekora",
-        "Shiranui Flare",
-        "Shirogane Noel",
-        "Houshou Marine",
-        "Amane Kanata",
-        "Tsunomaki Watame",
-        "Tokoyami Towa",
-        "Himemori Luna",
-        "Yukihana Lamy",
-        "Momosuzu Nene",
-        "Shishiro Botan",
-        "Omaru Polka",
-        "La+ Darknesss",
-        "Takane Lui",
-        "Hakui Koyori",
-        "Sakamata Chloe",
-        "Kazama Iroha",
+        "赤井はあと",
+        "夏色まつり",
+        "不知火フレア",
+        "尾丸ポルカ",
+        "博衣こより",
+        "百鬼あやめ",
+        "癒月ちょこ",
+        "ラプラス・ダークネス",
+        "鷹嶺ルイ",
+        "ロボ子さん",
+        "大神ミオ",
+        "獅白ぼたん",
+        "沙花叉クロヱ",
         "Ayunda Risu",
         "Moona Hoshinova",
         "Airani Iofifteen",
@@ -388902,11 +389024,31 @@
         "Takanashi Kiara",
         "Gawr Gura",
         "Watson Amelia",
-        "Arurandeisu",
-        "Aragami Oga",
-        "Rikka",
-        "Kanade Izuru",
-        "Astel Leda"
+        "さくらみこ",
+        "白上フブキ",
+        "湊あくあ",
+        "風真いろは",
+        "アキ・ローゼンタール",
+        "戌神ころね",
+        "白銀ノエル",
+        "姫森ルーナ",
+        "アルランディス",
+        "荒咬オウガ",
+        "ときのそら",
+        "AZKi",
+        "律可",
+        "星街すいせい",
+        "奏手イヅル",
+        "アステル・レダ",
+        "大空スバル",
+        "兎田ぺこら",
+        "宝鐘マリン",
+        "雪花ラミィ",
+        "桃鈴ねね",
+        "紫咲シオン",
+        "天音かなた",
+        "角巻わため",
+        "常闇トワ"
       ],
       "track_count": 15,
       "playable_track_count": 15,
@@ -389049,10 +389191,10 @@
           "r": null,
           "a": "鈴木雅之 feat. 鈴木愛理",
           "sg": [
-            "Shirakami Fubuki",
-            "Natsuiro Matsuri",
-            "Arurandeisu",
-            "Aragami Oga"
+            "白上フブキ",
+            "夏色まつり",
+            "アルランディス",
+            "荒咬オウガ"
           ],
           "vn": "hololive × HOLOSTARS 雙邊同步聯動曲目",
           "cc": 0
@@ -389067,9 +389209,9 @@
           "r": null,
           "a": "Awesome City Club",
           "sg": [
-            "Tokino Sora",
+            "ときのそら",
             "AZKi",
-            "Rikka"
+            "律可"
           ],
           "vn": "hololive × HOLOSTARS 雙邊同步聯動曲目",
           "cc": 0
@@ -389084,9 +389226,9 @@
           "r": null,
           "a": "Ayase",
           "sg": [
-            "Hoshimachi Suisei",
-            "Kanade Izuru",
-            "Astel Leda"
+            "星街すいせい",
+            "奏手イヅル",
+            "アステル・レダ"
           ],
           "vn": "hololive × HOLOSTARS 雙邊同步聯動曲目",
           "cc": 0
@@ -419818,9 +419960,9 @@
       "verification_status": "verified_setlist",
       "setlist_source": "gemini_reconstructed",
       "participants": [
+        "Ayunda Risu",
         "Moona Hoshinova",
-        "Airani Iofifteen",
-        "Ayunda Risu"
+        "Airani Iofifteen"
       ],
       "track_count": 5,
       "playable_track_count": 5,
@@ -419854,9 +419996,8 @@
           "r": null,
           "a": "ワルキューレ",
           "sg": [
-            "Moona Hoshinova",
-            "Airani Iofifteen",
-            "Ayunda Risu"
+            "Ayunda Risu",
+            "Moona Hoshinova"
           ],
           "vn": null,
           "cc": 0
@@ -419872,8 +420013,7 @@
           "a": "μ's",
           "sg": [
             "Moona Hoshinova",
-            "Airani Iofifteen",
-            "Ayunda Risu"
+            "Airani Iofifteen"
           ],
           "vn": null,
           "cc": 0
@@ -419888,9 +420028,8 @@
           "r": null,
           "a": "ZONE",
           "sg": [
-            "Moona Hoshinova",
-            "Airani Iofifteen",
-            "Ayunda Risu"
+            "Ayunda Risu",
+            "Airani Iofifteen"
           ],
           "vn": null,
           "cc": 0
@@ -425792,43 +425931,43 @@
       "verification_status": "verified_setlist",
       "setlist_source": "gemini_reconstructed",
       "participants": [
-        "Tokino Sora",
-        "Robocosan",
-        "Sakura Miko",
-        "Hoshimachi Suisei",
-        "AZKi",
-        "Yozora Mel",
-        "Aki Rosenthal",
-        "Akai Haato",
-        "Shirakami Fubuki",
-        "Natsuiro Matsuri",
-        "Minato Aqua",
-        "Murasaki Shion",
-        "Nakiri Ayame",
-        "Yuzuki Choco",
-        "Oozora Subaru",
-        "Ookami Mio",
-        "Nekomata Okayu",
-        "Inugami Korone",
-        "Usada Pekora",
-        "Shiranui Flare",
-        "Shirogane Noel",
-        "Houshou Marine",
-        "Amane Kanata",
-        "Tsunomaki Watame",
-        "Tokoyami Towa",
-        "Himemori Luna",
-        "Yukihana Lamy",
-        "Momosuzu Nene",
-        "Shishiro Botan",
-        "Omaru Polka",
-        "La+ Darknesss",
-        "Takane Lui",
-        "Hakui Koyori",
-        "Sakamata Chloe",
-        "Kazama Iroha",
+        "ときのそら",
+        "宝鐘マリン",
+        "角巻わため",
+        "雪花ラミィ",
+        "博衣こより",
+        "ロボ子さん",
+        "猫又おかゆ",
+        "白銀ノエル",
+        "紫咲シオン",
+        "癒月ちょこ",
+        "天音かなた",
+        "姫森ルーナ",
+        "桃鈴ねね",
+        "獅白ぼたん",
+        "尾丸ポルカ",
+        "夜空メル",
+        "アキ・ローゼンタール",
+        "赤井はあと",
+        "白上フブキ",
+        "夏色まつり",
+        "さくらみこ",
+        "不知火フレア",
+        "鷹嶺ルイ",
+        "湊あくあ",
         "Ninomae Ina'nis",
-        "Gawr Gura"
+        "Gawr Gura",
+        "沙花叉クロヱ",
+        "AZKi",
+        "兎田ぺこら",
+        "大空スバル",
+        "戌神ころね",
+        "常闇トワ",
+        "ラプラス・ダークネス",
+        "星街すいせい",
+        "百鬼あやめ",
+        "大神ミオ",
+        "風真いろは"
       ],
       "track_count": 12,
       "playable_track_count": 12,
@@ -426042,7 +426181,43 @@
           "t": "Shiny Smily Story (2022 ver.)",
           "r": null,
           "a": "hololive IDOL PROJECT",
-          "sg": [],
+          "sg": [
+            "ときのそら",
+            "ロボ子さん",
+            "さくらみこ",
+            "星街すいせい",
+            "AZKi",
+            "夜空メル",
+            "アキ・ローゼンタール",
+            "赤井はあと",
+            "白上フブキ",
+            "夏色まつり",
+            "湊あくあ",
+            "紫咲シオン",
+            "百鬼あやめ",
+            "癒月ちょこ",
+            "大空スバル",
+            "大神ミオ",
+            "猫又おかゆ",
+            "戌神ころね",
+            "兎田ぺこら",
+            "不知火フレア",
+            "白銀ノエル",
+            "宝鐘マリン",
+            "天音かなた",
+            "角巻わため",
+            "常闇トワ",
+            "姫森ルーナ",
+            "雪花ラミィ",
+            "桃鈴ねね",
+            "獅白ぼたん",
+            "尾丸ポルカ",
+            "ラプラス・ダークネス",
+            "鷹嶺ルイ",
+            "博衣こより",
+            "沙花叉クロヱ",
+            "風真いろは"
+          ],
           "vn": "特別片尾影像（2022 ver.）",
           "cc": 0
         }
@@ -477126,7 +477301,7 @@
           "e": 2005,
           "ec": "estimated",
           "t": "Catch You Catch Me",
-          "r": "キャッチ・ミー（30:24–33:25 不明曲）",
+          "r": null,
           "a": "日向めぐみ",
           "sg": [
             "さくらみこ",
@@ -477142,7 +477317,7 @@
           "e": 2305,
           "ec": "verified",
           "t": "約束の絆",
-          "r": "フューチャースター",
+          "r": null,
           "a": "妖夢討伐隊[栗山未来(CV.種田梨沙)、名瀬美月(CV.茅原実里)、新堂愛(CV.山岡ゆり)]",
           "sg": [
             "Sakura Miko",
@@ -485424,7 +485599,7 @@
           "e": 1509,
           "ec": "verified",
           "t": "チェリボム",
-          "r": "チェリチェリボム",
+          "r": null,
           "a": "Silent Siren",
           "sg": [
             "癒月ちょこ",
@@ -541124,7 +541299,6 @@
           "r": null,
           "a": "AZKi",
           "sg": [
-            "AZKi",
             "水科葵"
           ],
           "vn": null,
@@ -590411,8 +590585,8 @@
       "verification_status": "verified_setlist",
       "setlist_source": "gemini_reconstructed",
       "participants": [
-        "Shiranui Flare",
-        "Shirogane Noel"
+        "不知火フレア",
+        "白銀ノエル"
       ],
       "track_count": 5,
       "playable_track_count": 5,
@@ -590436,13 +590610,13 @@
         },
         {
           "i": 2,
-          "sid": "song_d374a2e839",
+          "sid": "song_42a460346f",
           "s": 541,
           "e": 853,
           "ec": "verified",
           "t": "絶望と希望",
           "r": null,
-          "a": "島みやえい子",
+          "a": "川嶋あい",
           "sg": [
             "Shiranui Flare"
           ],
@@ -623681,7 +623855,8 @@
       "verification_status": "verified_setlist",
       "setlist_source": "gemini_reconstructed",
       "participants": [
-        "Tsunomaki Watame"
+        "角巻わため",
+        "Mori Calliope"
       ],
       "track_count": 8,
       "playable_track_count": 8,
@@ -623803,7 +623978,8 @@
           "r": "曇天羊",
           "a": "角巻わため feat. Mori Calliope",
           "sg": [
-            "Tsunomaki Watame"
+            "角巻わため",
+            "Mori Calliope"
           ],
           "vn": "首張專輯《わためのうた vol.1》收錄曲",
           "cc": 0
@@ -652751,9 +652927,19 @@
       "verification_status": "verified_setlist",
       "setlist_source": "gemini_reconstructed",
       "participants": [
-        "Sakura Miko",
-        "Tokino Sora",
-        "Robocosan"
+        "さくらみこ",
+        "夜空メル",
+        "アキ・ローゼンタール",
+        "赤井はあと",
+        "白上フブキ",
+        "夏色まつり",
+        "戌神ころね",
+        "兎田ぺこら",
+        "宝鐘マリン",
+        "天音かなた",
+        "角巻わため",
+        "常闇トワ",
+        "姫森ルーナ"
       ],
       "track_count": 6,
       "playable_track_count": 6,
@@ -652792,15 +652978,20 @@
         },
         {
           "i": 3,
-          "sid": "song_f8df3a45a1",
+          "sid": "song_adf6792a9e",
           "s": 1585,
           "e": 1855,
           "ec": "estimated",
-          "t": "Shiny Smily Story",
+          "t": "夢見る空へ",
           "r": null,
           "a": "hololive IDOL PROJECT",
           "sg": [
-            "Sakura Miko"
+            "さくらみこ",
+            "夜空メル",
+            "アキ・ローゼンタール",
+            "赤井はあと",
+            "白上フブキ",
+            "夏色まつり"
           ],
           "vn": null,
           "cc": 0
@@ -652815,22 +653006,29 @@
           "r": null,
           "a": "どうぶつビスケッツ×PPP",
           "sg": [
-            "Sakura Miko"
+            "さくらみこ",
+            "戌神ころね",
+            "兎田ぺこら",
+            "宝鐘マリン"
           ],
           "vn": null,
           "cc": 0
         },
         {
           "i": 5,
-          "sid": "song_adf6792a9e",
+          "sid": "song_55e5456aba",
           "s": 2910,
           "e": 3180,
           "ec": "estimated",
-          "t": "夢見る空へ",
+          "t": "キラメキライダー☆",
           "r": null,
           "a": "hololive IDOL PROJECT",
           "sg": [
-            "Sakura Miko"
+            "さくらみこ",
+            "天音かなた",
+            "角巻わため",
+            "常闇トワ",
+            "姫森ルーナ"
           ],
           "vn": null,
           "cc": 0

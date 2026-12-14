@@ -14,9 +14,9 @@
   "setlist_source": "gemini_reconstructed",
   "participants": [
     "天音かなた",
+    "姫森ルーナ",
     "角巻わため",
-    "常闇トワ",
-    "姫森ルーナ"
+    "常闇トワ"
   ],
   "stream_summary_zh_tw": "hololive 四期生（天音かなた、角巻わため、常闇トワ、姫森ルーナ）舉辦五週年紀念 3D LIVE，輪番帶來獨唱、雙人合唱與四期生大合唱，包含《ゆずれない願い》、《オーバードーズ》、《ギターと孤独と蒼い惑星》、《Get Wild》與角巻わため新曲《Our Step》等 11 首演出。",
   "track_count": 11,
@@ -35,7 +35,7 @@
       "title_canonical": "かくしん的☆めたまるふぉ〜ぜっ!",
       "original_artist": "土間うまる(田中あいみ)",
       "singers": [
-        "姫森ルーナ"
+        "天音かなた"
       ],
       "version_note": null,
       "clips": []
@@ -50,22 +50,24 @@
       "title_raw": "ゆずれない願い",
       "title_canonical": "ゆずれない願い",
       "original_artist": "田村直美",
-      "singers": [],
+      "singers": [
+        "姫森ルーナ"
+      ],
       "version_note": null,
       "clips": []
     },
     {
       "track_index": 3,
-      "song_id": "song_ccecaf7852",
+      "song_id": "song_57cc502e3b",
       "start_seconds": 673,
       "end_seconds": 855,
       "end_confidence": "estimated",
       "auto_skip_eligible": true,
-      "title_raw": "オーバードーズ",
-      "title_canonical": "オーバードーズ",
-      "original_artist": "なとり",
+      "title_raw": "Teenager Forever",
+      "title_canonical": "Teenager Forever",
+      "original_artist": "King Gnu",
       "singers": [
-        "常闇トワ"
+        "角巻わため"
       ],
       "version_note": null,
       "clips": [
@@ -134,10 +136,12 @@
       "end_seconds": 1360,
       "end_confidence": "estimated",
       "auto_skip_eligible": true,
-      "title_raw": "演出曲目 5（待確認）",
+      "title_raw": "片羽",
       "title_canonical": "片羽",
       "original_artist": "天音かなた",
-      "singers": [],
+      "singers": [
+        "天音かなた"
+      ],
       "version_note": "含歌詞「あなたのくれた希望で約束の羽で」",
       "clips": []
     },
@@ -151,7 +155,9 @@
       "title_raw": "君をのせて",
       "title_canonical": "君をのせて",
       "original_artist": "井上あずみ",
-      "singers": [],
+      "singers": [
+        "姫森ルーナ"
+      ],
       "version_note": null,
       "clips": []
     },
@@ -165,7 +171,10 @@
       "title_raw": "Get Wild",
       "title_canonical": "Get Wild",
       "original_artist": "TM NETWORK",
-      "singers": [],
+      "singers": [
+        "天音かなた",
+        "姫森ルーナ"
+      ],
       "version_note": null,
       "clips": []
     },
@@ -227,16 +236,16 @@
     },
     {
       "track_index": 9,
-      "song_id": "song_e3991a8ac5",
+      "song_id": "song_3e1b9310ae",
       "start_seconds": 2164,
       "end_seconds": 2340,
       "end_confidence": "estimated",
       "auto_skip_eligible": true,
-      "title_raw": "角巻わため 演唱曲（待確認）",
-      "title_canonical": "Overdose (Towa)",
+      "title_raw": "Overdose",
+      "title_canonical": "Overdose",
       "original_artist": "なとり",
       "singers": [
-        "角巻わため"
+        "常闇トワ"
       ],
       "version_note": "MC 中確認由角巻わため演唱",
       "clips": []
@@ -260,15 +269,20 @@
     },
     {
       "track_index": 11,
-      "song_id": "song_b08df1c761",
+      "song_id": "song_c689159005",
       "start_seconds": 2898,
       "end_seconds": 3110,
       "end_confidence": "estimated",
       "auto_skip_eligible": true,
-      "title_raw": "テレキャスタービーボーイ",
-      "title_canonical": "テレキャスタービーボーイ",
-      "original_artist": "すりぃ",
-      "singers": [],
+      "title_raw": "ロキ",
+      "title_canonical": "ロキ",
+      "original_artist": "みきとP",
+      "singers": [
+        "天音かなた",
+        "角巻わため",
+        "常闇トワ",
+        "姫森ルーナ"
+      ],
       "version_note": null,
       "clips": []
     }

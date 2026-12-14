@@ -1,7 +1,7 @@
 {
   "schema_version": "holodocchi.music.static.v1",
-  "generated_at": "2026-12-14T18:23:04Z",
-  "song_count": 7503,
+  "generated_at": "2026-12-14T19:10:21Z",
+  "song_count": 7499,
   "songs": [
     {
       "song_id": "song_5a2c63ecbb",
@@ -286,7 +286,7 @@
         "hololive社歌",
         "Hololive全體曲"
       ],
-      "performance_count": 175,
+      "performance_count": 174,
       "channels": [
         "AZKi",
         "Achichi Mela",
@@ -1341,7 +1341,7 @@
         "我推的孩子 OP",
         "アイドル(ゲスト:フブキ/ミオ/ころね)"
       ],
-      "performance_count": 119,
+      "performance_count": 118,
       "channels": [
         "AZKi",
         "Airani Iofifteen",
@@ -1384,7 +1384,6 @@
         "Tsunomaki Watame",
         "Usada Pekora",
         "Yukihana Lamy",
-        "hololive ReGLOSS",
         "hololive ホロライブ - VTuber Group"
       ]
     },
@@ -2065,6 +2064,67 @@
       ]
     },
     {
+      "song_id": "song_c689159005",
+      "title_canonical": "ロキ",
+      "original_artist": "みきとP",
+      "aliases": [
+        "ロキ",
+        "みきとP",
+        "ROKI",
+        "ろき",
+        "mikitoP",
+        "鏡音リン",
+        "Loki",
+        "Mikito-P",
+        "みきとP - ロキ",
+        "(RADEN) + MATSURI* ロキ (Roki) - mikitoP",
+        "Roki - mikitoP",
+        "洛基",
+        "Mikito-P Roki",
+        "mikitoP ROKI",
+        "ロキ / Roki",
+        "鏡音鈴",
+        "ロキ / みきとP"
+      ],
+      "performance_count": 98,
+      "channels": [
+        "AZKi",
+        "Amane Kanata",
+        "Hakos Baelz",
+        "Hakui Koyori",
+        "Himemori Luna",
+        "Hoshimachi Suisei",
+        "Houshou Marine",
+        "IRyS",
+        "Inugami Korone",
+        "Isaki Riona",
+        "Juufuutei Raden",
+        "Kazama Iroha",
+        "Kiryu Coco",
+        "Kureiji Ollie",
+        "La+ Darknesss",
+        "Minato Aqua",
+        "Momosuzu Nene",
+        "Murasaki Shion",
+        "Natsuiro Matsuri",
+        "Nekomata Okayu",
+        "Omaru Polka",
+        "Ookami Mio",
+        "Oozora Subaru",
+        "Otonose Kanade",
+        "Pavolia Reine",
+        "Rindo Chihaya",
+        "Robocosan",
+        "Sakamata Chloe",
+        "Shirakami Fubuki",
+        "Shiranui Flare",
+        "Shirogane Noel",
+        "Tokino Sora",
+        "Tsunomaki Watame",
+        "hololive ホロライブ - VTuber Group"
+      ]
+    },
+    {
       "song_id": "song_01fa37e5d4",
       "title_canonical": "only my railgun",
       "original_artist": "fripSide",
@@ -2268,67 +2328,6 @@
         "Tokino Sora",
         "Tsunomaki Watame",
         "hololive English",
-        "hololive ホロライブ - VTuber Group"
-      ]
-    },
-    {
-      "song_id": "song_c689159005",
-      "title_canonical": "ロキ",
-      "original_artist": "みきとP",
-      "aliases": [
-        "ロキ",
-        "みきとP",
-        "ROKI",
-        "ろき",
-        "mikitoP",
-        "鏡音リン",
-        "Loki",
-        "Mikito-P",
-        "みきとP - ロキ",
-        "(RADEN) + MATSURI* ロキ (Roki) - mikitoP",
-        "Roki - mikitoP",
-        "洛基",
-        "Mikito-P Roki",
-        "mikitoP ROKI",
-        "ロキ / Roki",
-        "鏡音鈴",
-        "ロキ / みきとP"
-      ],
-      "performance_count": 97,
-      "channels": [
-        "AZKi",
-        "Amane Kanata",
-        "Hakos Baelz",
-        "Hakui Koyori",
-        "Himemori Luna",
-        "Hoshimachi Suisei",
-        "Houshou Marine",
-        "IRyS",
-        "Inugami Korone",
-        "Isaki Riona",
-        "Juufuutei Raden",
-        "Kazama Iroha",
-        "Kiryu Coco",
-        "Kureiji Ollie",
-        "La+ Darknesss",
-        "Minato Aqua",
-        "Momosuzu Nene",
-        "Murasaki Shion",
-        "Natsuiro Matsuri",
-        "Nekomata Okayu",
-        "Omaru Polka",
-        "Ookami Mio",
-        "Oozora Subaru",
-        "Otonose Kanade",
-        "Pavolia Reine",
-        "Rindo Chihaya",
-        "Robocosan",
-        "Sakamata Chloe",
-        "Shirakami Fubuki",
-        "Shiranui Flare",
-        "Shirogane Noel",
-        "Tokino Sora",
-        "Tsunomaki Watame",
         "hololive ホロライブ - VTuber Group"
       ]
     },
@@ -3891,7 +3890,7 @@
         "からくりピエロ / 40meterp【初音ミク(40メートル)】",
         "からくりピエロ - 40mP (2011)"
       ],
-      "performance_count": 78,
+      "performance_count": 77,
       "channels": [
         "Airani Iofifteen",
         "Akai Haato",
@@ -3920,8 +3919,7 @@
         "Tokino Sora",
         "Tokoyami Towa",
         "Tsunomaki Watame",
-        "Usada Pekora",
-        "hololive ホロライブ - VTuber Group"
+        "Usada Pekora"
       ]
     },
     {
@@ -4177,6 +4175,72 @@
       ]
     },
     {
+      "song_id": "song_55e5456aba",
+      "title_canonical": "キラメキライダー☆",
+      "original_artist": "hololive IDOL PROJECT",
+      "aliases": [
+        "キラメキライダー☆",
+        "hololive IDOL PROJECT",
+        "キラメキライダー",
+        "Kirameki Rider☆",
+        "Kirameki Rider",
+        "閃耀騎士☆",
+        "ホロライブ",
+        "閃耀騎士",
+        "キラメキライダー☆ / hololive IDOL PROJECT",
+        "hololive",
+        "hololive IDOL PROJECT — Kirameki Rider",
+        "hololive IDOL PROJECT - キラメキライダー☆",
+        "きらめきらいだー",
+        "7. キラメキライダー☆/hololive IDOL PROJECT",
+        "キラメキライダー☆/hololive IDOL PROJECT",
+        "キラメキライダー (Kirameki Rider)",
+        "キラメキライダー☆ (Kirameki Rider)",
+        "Kirameki Rider (Acapella)",
+        "5.1 Kirameki Rider - hololive IDOL PROJECT",
+        "hololive IDOL PROJECT キラメキライダー☆",
+        "Kirameki Rider (キラメキライダー☆) - hololive IDOL PROJECT",
+        "キラメキライダー☆ (kirameki rider) / hololive IDOL PROJECT",
+        "キラメキライダー☆(Kirameki Rider☆)/Hololive IDOL PROJECT",
+        "Kirameki Rider / キラメキライダー☆",
+        "キラメキライダー☆(kirameki rider)",
+        "EN. Kirameki Rider",
+        "Yumemiru Sora e",
+        "飛向夢想的天空"
+      ],
+      "performance_count": 72,
+      "channels": [
+        "AZKi",
+        "Airani Iofifteen",
+        "Akai Haato",
+        "Amane Kanata",
+        "Fuwawa Abyssgard / Mococo Abyssgard",
+        "Gawr Gura",
+        "Hakui Koyori",
+        "Himemori Luna",
+        "Hoshimachi Suisei",
+        "Houshou Marine",
+        "IRyS",
+        "Kureiji Ollie",
+        "Minato Aqua",
+        "Momosuzu Nene",
+        "Mori Calliope",
+        "Natsuiro Matsuri",
+        "Omaru Polka",
+        "Ookami Mio",
+        "Otonose Kanade",
+        "Sakura Miko",
+        "Shirakami Fubuki",
+        "Shirogane Noel",
+        "Todoroki Hajime",
+        "Tokino Sora",
+        "Tokoyami Towa",
+        "Tsunomaki Watame",
+        "Usada Pekora",
+        "hololive ホロライブ - VTuber Group"
+      ]
+    },
+    {
       "song_id": "song_6f50273864",
       "title_canonical": "粉雪",
       "original_artist": "レミオロメン",
@@ -4266,70 +4330,6 @@
         "Sakamata Chloe",
         "Shiranui Flare",
         "Tokoyami Towa",
-        "hololive ホロライブ - VTuber Group"
-      ]
-    },
-    {
-      "song_id": "song_55e5456aba",
-      "title_canonical": "キラメキライダー☆",
-      "original_artist": "hololive IDOL PROJECT",
-      "aliases": [
-        "キラメキライダー☆",
-        "hololive IDOL PROJECT",
-        "キラメキライダー",
-        "Kirameki Rider☆",
-        "Kirameki Rider",
-        "閃耀騎士☆",
-        "ホロライブ",
-        "閃耀騎士",
-        "キラメキライダー☆ / hololive IDOL PROJECT",
-        "hololive",
-        "hololive IDOL PROJECT — Kirameki Rider",
-        "hololive IDOL PROJECT - キラメキライダー☆",
-        "きらめきらいだー",
-        "7. キラメキライダー☆/hololive IDOL PROJECT",
-        "キラメキライダー☆/hololive IDOL PROJECT",
-        "キラメキライダー (Kirameki Rider)",
-        "キラメキライダー☆ (Kirameki Rider)",
-        "Kirameki Rider (Acapella)",
-        "5.1 Kirameki Rider - hololive IDOL PROJECT",
-        "hololive IDOL PROJECT キラメキライダー☆",
-        "Kirameki Rider (キラメキライダー☆) - hololive IDOL PROJECT",
-        "キラメキライダー☆ (kirameki rider) / hololive IDOL PROJECT",
-        "キラメキライダー☆(Kirameki Rider☆)/Hololive IDOL PROJECT",
-        "Kirameki Rider / キラメキライダー☆",
-        "キラメキライダー☆(kirameki rider)",
-        "EN. Kirameki Rider"
-      ],
-      "performance_count": 71,
-      "channels": [
-        "AZKi",
-        "Airani Iofifteen",
-        "Akai Haato",
-        "Amane Kanata",
-        "Fuwawa Abyssgard / Mococo Abyssgard",
-        "Gawr Gura",
-        "Hakui Koyori",
-        "Himemori Luna",
-        "Hoshimachi Suisei",
-        "Houshou Marine",
-        "IRyS",
-        "Kureiji Ollie",
-        "Minato Aqua",
-        "Momosuzu Nene",
-        "Mori Calliope",
-        "Natsuiro Matsuri",
-        "Omaru Polka",
-        "Ookami Mio",
-        "Otonose Kanade",
-        "Sakura Miko",
-        "Shirakami Fubuki",
-        "Shirogane Noel",
-        "Todoroki Hajime",
-        "Tokino Sora",
-        "Tokoyami Towa",
-        "Tsunomaki Watame",
-        "Usada Pekora",
         "hololive ホロライブ - VTuber Group"
       ]
     },
@@ -8126,6 +8126,50 @@
       ]
     },
     {
+      "song_id": "song_3e1b9310ae",
+      "title_canonical": "Overdose",
+      "original_artist": "なとり",
+      "aliases": [
+        "Overdose",
+        "なとり",
+        "natori",
+        "オーバードーズ",
+        "Overdose / なとり",
+        "なとり - Overdose",
+        "Overdose/なとり ※キー調整",
+        "おーばーどーず",
+        "6. Overdose",
+        "Overdose natori",
+        "♪Overdose",
+        "Overdose (natori) (first part only)"
+      ],
+      "performance_count": 48,
+      "channels": [
+        "Hiodoshi Ao",
+        "Hoshimachi Suisei",
+        "Houshou Marine",
+        "IRyS",
+        "Kobo Kanaeru",
+        "Kureiji Ollie",
+        "La+ Darknesss",
+        "Minato Aqua",
+        "Mizumiya Su",
+        "Murasaki Shion",
+        "Ookami Mio",
+        "Otonose Kanade",
+        "Pavolia Reine",
+        "Rindo Chihaya",
+        "Robocosan",
+        "Sakamata Chloe",
+        "Shirogane Noel",
+        "Takane Lui",
+        "Todoroki Hajime",
+        "Tokoyami Towa",
+        "Tsunomaki Watame",
+        "hololive ホロライブ - VTuber Group"
+      ]
+    },
+    {
       "song_id": "song_516da7f90d",
       "title_canonical": "可愛くてごめん",
       "original_artist": "HoneyWorks feat. かぴ",
@@ -8307,50 +8351,6 @@
         "Shirogane Noel",
         "Todoroki Hajime",
         "Tokino Sora"
-      ]
-    },
-    {
-      "song_id": "song_3e1b9310ae",
-      "title_canonical": "Overdose",
-      "original_artist": "なとり",
-      "aliases": [
-        "Overdose",
-        "なとり",
-        "natori",
-        "オーバードーズ",
-        "Overdose / なとり",
-        "なとり - Overdose",
-        "Overdose/なとり ※キー調整",
-        "おーばーどーず",
-        "6. Overdose",
-        "Overdose natori",
-        "♪Overdose",
-        "Overdose (natori) (first part only)"
-      ],
-      "performance_count": 47,
-      "channels": [
-        "Hiodoshi Ao",
-        "Hoshimachi Suisei",
-        "Houshou Marine",
-        "IRyS",
-        "Kobo Kanaeru",
-        "Kureiji Ollie",
-        "La+ Darknesss",
-        "Minato Aqua",
-        "Mizumiya Su",
-        "Murasaki Shion",
-        "Ookami Mio",
-        "Otonose Kanade",
-        "Pavolia Reine",
-        "Rindo Chihaya",
-        "Robocosan",
-        "Sakamata Chloe",
-        "Shirogane Noel",
-        "Takane Lui",
-        "Todoroki Hajime",
-        "Tokoyami Towa",
-        "Tsunomaki Watame",
-        "hololive ホロライブ - VTuber Group"
       ]
     },
     {
@@ -12523,44 +12523,6 @@
       ]
     },
     {
-      "song_id": "song_b08df1c761",
-      "title_canonical": "テレキャスタービーボーイ",
-      "original_artist": "すりぃ",
-      "aliases": [
-        "テレキャスタービーボーイ",
-        "すりぃ",
-        "Telecaster B-Boy",
-        "テレーキャスタービーボーイ",
-        "鏡音レン",
-        "てれきゃすたーびーぼーい",
-        "Three",
-        "Telecaster B Boy",
-        "すりぃ - テレキャスタービーボーイ",
-        "Telecaster B Boy - Surii/Three",
-        "Surii",
-        "テレキャスタービーボーイ / すりぃ【feat. 鏡音レン】"
-      ],
-      "performance_count": 32,
-      "channels": [
-        "Akai Haato",
-        "Amane Kanata",
-        "Hiodoshi Ao",
-        "Hoshimachi Suisei",
-        "IRyS",
-        "Kureiji Ollie",
-        "La+ Darknesss",
-        "Minato Aqua",
-        "Momosuzu Nene",
-        "Natsuiro Matsuri",
-        "Rindo Chihaya",
-        "Sakamata Chloe",
-        "Shirogane Noel",
-        "Takane Lui",
-        "Tokoyami Towa",
-        "hololive ホロライブ - VTuber Group"
-      ]
-    },
-    {
       "song_id": "song_d795311a70",
       "title_canonical": "至上主義アドトラック",
       "original_artist": "hololive IDOL PROJECT",
@@ -12762,6 +12724,43 @@
         "Shirakami Fubuki",
         "Shiranui Flare",
         "Tsunomaki Watame"
+      ]
+    },
+    {
+      "song_id": "song_b08df1c761",
+      "title_canonical": "テレキャスタービーボーイ",
+      "original_artist": "すりぃ",
+      "aliases": [
+        "テレキャスタービーボーイ",
+        "すりぃ",
+        "Telecaster B-Boy",
+        "テレーキャスタービーボーイ",
+        "鏡音レン",
+        "てれきゃすたーびーぼーい",
+        "Three",
+        "Telecaster B Boy",
+        "すりぃ - テレキャスタービーボーイ",
+        "Telecaster B Boy - Surii/Three",
+        "Surii",
+        "テレキャスタービーボーイ / すりぃ【feat. 鏡音レン】"
+      ],
+      "performance_count": 31,
+      "channels": [
+        "Akai Haato",
+        "Amane Kanata",
+        "Hiodoshi Ao",
+        "Hoshimachi Suisei",
+        "IRyS",
+        "Kureiji Ollie",
+        "La+ Darknesss",
+        "Minato Aqua",
+        "Momosuzu Nene",
+        "Natsuiro Matsuri",
+        "Rindo Chihaya",
+        "Sakamata Chloe",
+        "Shirogane Noel",
+        "Takane Lui",
+        "Tokoyami Towa"
       ]
     },
     {
@@ -14310,47 +14309,6 @@
       ]
     },
     {
-      "song_id": "song_9bb5456042",
-      "title_canonical": "檄！帝国華撃団",
-      "original_artist": "真宮寺さくら (横山智佐) & 帝国歌劇団",
-      "aliases": [
-        "檄!帝国華撃団",
-        "真宮寺さくら (横山智佐) & 帝国歌劇団",
-        "Geki! Teikoku Kagekidan",
-        "檄!帝国華撃団 / declaration! imperial assault force",
-        "真宮寺さくら(横山智佐)&帝国歌劇団",
-        "げきていこくかげきだん",
-        "櫻花大戰",
-        "真宮寺さくら",
-        "帝国歌劇団",
-        "檄!帝國華擊團",
-        "サクラ大戦",
-        "檄!帝国華撃団 / Geki! Teikoku Kagekidan",
-        "真宮寺さくら(横山智佐) & 帝国歌劇団",
-        "ゲキテイ",
-        "Sakura Wars",
-        "真宮寺さくら(横山智佐)& 帝国歌劇団",
-        "げき!ていこくかげきだん",
-        "櫻花大戰 主題曲",
-        "Geki! Teikoku Kagekidan / 檄!帝国華撃団"
-      ],
-      "performance_count": 27,
-      "channels": [
-        "AZKi",
-        "Fuwawa Abyssgard / Mococo Abyssgard",
-        "Hakui Koyori",
-        "Himemori Luna",
-        "Houshou Marine",
-        "Inugami Korone",
-        "Omaru Polka",
-        "Rindo Chihaya",
-        "Sakura Miko",
-        "Shiranui Flare",
-        "Tokino Sora",
-        "hololive ホロライブ - VTuber Group"
-      ]
-    },
-    {
       "song_id": "song_9bddc63cd4",
       "title_canonical": "Grip!",
       "original_artist": "Every Little Thing",
@@ -14723,6 +14681,46 @@
         "Tokino Sora",
         "Usada Pekora",
         "Yuzuki Choco"
+      ]
+    },
+    {
+      "song_id": "song_9bb5456042",
+      "title_canonical": "檄！帝国華撃団",
+      "original_artist": "真宮寺さくら (横山智佐) & 帝国歌劇団",
+      "aliases": [
+        "檄!帝国華撃団",
+        "真宮寺さくら (横山智佐) & 帝国歌劇団",
+        "Geki! Teikoku Kagekidan",
+        "檄!帝国華撃団 / declaration! imperial assault force",
+        "真宮寺さくら(横山智佐)&帝国歌劇団",
+        "げきていこくかげきだん",
+        "櫻花大戰",
+        "真宮寺さくら",
+        "帝国歌劇団",
+        "檄!帝國華擊團",
+        "サクラ大戦",
+        "檄!帝国華撃団 / Geki! Teikoku Kagekidan",
+        "真宮寺さくら(横山智佐) & 帝国歌劇団",
+        "ゲキテイ",
+        "Sakura Wars",
+        "真宮寺さくら(横山智佐)& 帝国歌劇団",
+        "げき!ていこくかげきだん",
+        "櫻花大戰 主題曲",
+        "Geki! Teikoku Kagekidan / 檄!帝国華撃団"
+      ],
+      "performance_count": 26,
+      "channels": [
+        "AZKi",
+        "Fuwawa Abyssgard / Mococo Abyssgard",
+        "Hakui Koyori",
+        "Himemori Luna",
+        "Houshou Marine",
+        "Inugami Korone",
+        "Omaru Polka",
+        "Rindo Chihaya",
+        "Sakura Miko",
+        "Shiranui Flare",
+        "Tokino Sora"
       ]
     },
     {
@@ -17936,6 +17934,43 @@
       ]
     },
     {
+      "song_id": "song_adf6792a9e",
+      "title_canonical": "夢見る空へ",
+      "original_artist": "hololive IDOL PROJECT",
+      "aliases": [
+        "夢見る空へ",
+        "hololive IDOL PROJECT",
+        "Yumemiru Sora e",
+        "飛向夢想的天空",
+        "Dreaming Sky",
+        "朝向夢想的天空",
+        "hololive",
+        "Yumemiru Sora e / 夢見る空へ",
+        "邁向夢想的天空",
+        "ゆめみるそらへ",
+        "夢見る空へ / hololive IDOL PROJECT",
+        "Yumemiru Sora He",
+        "SSS",
+        "シャイニースマイリーストーリー",
+        "hololive Fantasy"
+      ],
+      "performance_count": 21,
+      "channels": [
+        "Houshou Marine",
+        "Minato Aqua",
+        "Nakiri Ayame",
+        "Natsuiro Matsuri",
+        "Nekomata Okayu",
+        "Omaru Polka",
+        "Ookami Mio",
+        "Oozora Subaru",
+        "Sakura Miko",
+        "Shiranui Flare",
+        "Takanashi Kiara",
+        "hololive ホロライブ - VTuber Group"
+      ]
+    },
+    {
       "song_id": "song_bc5ab40e97",
       "title_canonical": "白金ディスコ",
       "original_artist": "阿良々木月火 (CV: 井口裕香)",
@@ -18789,40 +18824,6 @@
         "Rindo Chihaya",
         "Robocosan",
         "Tokino Sora",
-        "hololive ホロライブ - VTuber Group"
-      ]
-    },
-    {
-      "song_id": "song_adf6792a9e",
-      "title_canonical": "夢見る空へ",
-      "original_artist": "hololive IDOL PROJECT",
-      "aliases": [
-        "夢見る空へ",
-        "hololive IDOL PROJECT",
-        "Yumemiru Sora e",
-        "飛向夢想的天空",
-        "Dreaming Sky",
-        "朝向夢想的天空",
-        "hololive",
-        "Yumemiru Sora e / 夢見る空へ",
-        "邁向夢想的天空",
-        "ゆめみるそらへ",
-        "夢見る空へ / hololive IDOL PROJECT",
-        "Yumemiru Sora He"
-      ],
-      "performance_count": 20,
-      "channels": [
-        "Houshou Marine",
-        "Minato Aqua",
-        "Nakiri Ayame",
-        "Natsuiro Matsuri",
-        "Nekomata Okayu",
-        "Omaru Polka",
-        "Ookami Mio",
-        "Oozora Subaru",
-        "Sakura Miko",
-        "Shiranui Flare",
-        "Takanashi Kiara",
         "hololive ホロライブ - VTuber Group"
       ]
     },
@@ -32306,6 +32307,34 @@
       ]
     },
     {
+      "song_id": "song_f182dcbaa1",
+      "title_canonical": "Calc.",
+      "original_artist": "ジミーサムP",
+      "aliases": [
+        "Calc.",
+        "ジミーサムP",
+        "Calc. (JimmyThumb-P)",
+        "カルク",
+        "JimmyThumb-P Calc.",
+        "Calc. / ジミーサムP",
+        "JimmyThumb-P",
+        "初音ミク",
+        "からくりピエロ",
+        "Karakuri Pierrot",
+        "活動小丑",
+        "40mP"
+      ],
+      "performance_count": 10,
+      "channels": [
+        "Hoshimachi Suisei",
+        "La+ Darknesss",
+        "Natsuiro Matsuri",
+        "Otonose Kanade",
+        "Rindo Chihaya",
+        "hololive ホロライブ - VTuber Group"
+      ]
+    },
+    {
       "song_id": "song_f49d992d9d",
       "title_canonical": "いいんですか?",
       "original_artist": "RADWIMPS",
@@ -34317,29 +34346,6 @@
         "Shirakami Fubuki",
         "Shiranui Flare",
         "Tsunomaki Watame"
-      ]
-    },
-    {
-      "song_id": "song_f182dcbaa1",
-      "title_canonical": "Calc.",
-      "original_artist": "ジミーサムP",
-      "aliases": [
-        "Calc.",
-        "ジミーサムP",
-        "Calc. (JimmyThumb-P)",
-        "カルク",
-        "JimmyThumb-P Calc.",
-        "Calc. / ジミーサムP",
-        "JimmyThumb-P",
-        "初音ミク"
-      ],
-      "performance_count": 9,
-      "channels": [
-        "Hoshimachi Suisei",
-        "La+ Darknesss",
-        "Natsuiro Matsuri",
-        "Otonose Kanade",
-        "Rindo Chihaya"
       ]
     },
     {
@@ -37470,6 +37476,29 @@
       "channels": [
         "Airani Iofifteen",
         "Shiranui Flare"
+      ]
+    },
+    {
+      "song_id": "song_ea15c1ab41",
+      "title_canonical": "ピッとして！マーマレード",
+      "original_artist": "ときのそら",
+      "aliases": [
+        "ピッとして!マーマレード",
+        "ときのそら",
+        "ピッと!して!マーマレード!",
+        "Pitto Shite! Marmalade",
+        "Tokino Sora",
+        "時乃空",
+        "ピッとして!マーマレード(アカペラ)",
+        "ピッ!としてマーマレード",
+        "Pi! to shite Marmalade",
+        "時乃空原創曲",
+        "フィットしてマーマレード",
+        "Fit Shite Marmalade"
+      ],
+      "performance_count": 8,
+      "channels": [
+        "Tokino Sora"
       ]
     },
     {
@@ -40666,24 +40695,29 @@
       ]
     },
     {
-      "song_id": "song_ea15c1ab41",
-      "title_canonical": "ピッとして！マーマレード",
-      "original_artist": "ときのそら",
+      "song_id": "song_e98516d308",
+      "title_canonical": "愛包ダンスホール",
+      "original_artist": "HIMEHINA",
       "aliases": [
-        "ピッとして!マーマレード",
-        "ときのそら",
-        "ピッと!して!マーマレード!",
-        "Pitto Shite! Marmalade",
-        "Tokino Sora",
-        "時乃空",
-        "ピッとして!マーマレード(アカペラ)",
-        "ピッ!としてマーマレード",
-        "Pi! to shite Marmalade",
-        "時乃空原創曲"
+        "愛包ダンスホール",
+        "HIMEHINA",
+        "Aipai Dancehall",
+        "愛包ダンスホール (Heart Pie Dancehall) - HIMEHINA",
+        "Heart Pie Dancehall",
+        "ヒメヒナ",
+        "愛包舞廳",
+        "あいぱいだんすほーる",
+        "Idol"
       ],
       "performance_count": 7,
       "channels": [
-        "Tokino Sora"
+        "Amane Kanata",
+        "Anya Melfissa",
+        "Houshou Marine",
+        "Juufuutei Raden",
+        "Otonose Kanade",
+        "hololive ReGLOSS",
+        "hololive ホロライブ - VTuber Group"
       ]
     },
     {
@@ -43639,6 +43673,30 @@
       ]
     },
     {
+      "song_id": "song_a7bc1ddadf",
+      "title_canonical": "キセキ結び",
+      "original_artist": "ホロライブ4期生",
+      "aliases": [
+        "キセキ結び",
+        "ホロライブ4期生",
+        "Kiseki Musubi",
+        "Kiseki Knot",
+        "奇蹟連結",
+        "hololive 4th Generation",
+        "きせきむすび",
+        "奇蹟之結",
+        "桐生ココ",
+        "奇跡結び",
+        "hololive 4th Gen"
+      ],
+      "performance_count": 6,
+      "channels": [
+        "Amane Kanata",
+        "Kiryu Coco",
+        "Tokoyami Towa"
+      ]
+    },
+    {
       "song_id": "song_a8586e89ef",
       "title_canonical": "合法的トビ方ノススメ",
       "original_artist": "Creepy Nuts",
@@ -44933,30 +44991,6 @@
       ]
     },
     {
-      "song_id": "song_e98516d308",
-      "title_canonical": "愛包ダンスホール",
-      "original_artist": "HIMEHINA",
-      "aliases": [
-        "愛包ダンスホール",
-        "HIMEHINA",
-        "Aipai Dancehall",
-        "愛包ダンスホール (Heart Pie Dancehall) - HIMEHINA",
-        "Heart Pie Dancehall",
-        "ヒメヒナ",
-        "愛包舞廳",
-        "あいぱいだんすほーる"
-      ],
-      "performance_count": 6,
-      "channels": [
-        "Amane Kanata",
-        "Anya Melfissa",
-        "Houshou Marine",
-        "Juufuutei Raden",
-        "Otonose Kanade",
-        "hololive ホロライブ - VTuber Group"
-      ]
-    },
-    {
       "song_id": "song_ebb22d857a",
       "title_canonical": "ルマ",
       "original_artist": "かいりきベア",
@@ -45362,6 +45396,25 @@
       "channels": [
         "Minato Aqua",
         "Tokoyami Towa"
+      ]
+    },
+    {
+      "song_id": "song_05c1193329",
+      "title_canonical": "CHIMERA",
+      "original_artist": "Takanashi Kiara",
+      "aliases": [
+        "CHIMERA",
+        "CHIMERA / Takanashi Kiara",
+        "Takanashi Kiara",
+        "キメラ",
+        "小鳥遊キアラ"
+      ],
+      "performance_count": 5,
+      "channels": [
+        "IRyS",
+        "Koseki Bijou",
+        "Takanashi Kiara",
+        "hololive English"
       ]
     },
     {
@@ -47050,28 +47103,6 @@
       ]
     },
     {
-      "song_id": "song_51ddd6ea16",
-      "title_canonical": "Q",
-      "original_artist": "Mori Calliope & Gawr Gura",
-      "aliases": [
-        "Q",
-        "Mori Calliope & Gawr Gura",
-        "キュー",
-        "森美聲",
-        "噶嗚·古拉",
-        "Gawr Gura",
-        "Mori Calliope"
-      ],
-      "performance_count": 5,
-      "channels": [
-        "Fuwawa Abyssgard / Mococo Abyssgard",
-        "Hakos Baelz",
-        "Moona Hoshinova",
-        "Takanashi Kiara",
-        "hololive English"
-      ]
-    },
-    {
       "song_id": "song_533fcb5aff",
       "title_canonical": "テレキャスタービーボーイ",
       "original_artist": "すりぃ feat. 鏡音レン",
@@ -48719,30 +48750,6 @@
       "channels": [
         "IRyS",
         "Mori Calliope"
-      ]
-    },
-    {
-      "song_id": "song_a7bc1ddadf",
-      "title_canonical": "キセキ結び",
-      "original_artist": "ホロライブ4期生",
-      "aliases": [
-        "キセキ結び",
-        "ホロライブ4期生",
-        "Kiseki Musubi",
-        "Kiseki Knot",
-        "奇蹟連結",
-        "hololive 4th Generation",
-        "きせきむすび",
-        "奇蹟之結",
-        "桐生ココ",
-        "奇跡結び",
-        "hololive 4th Gen"
-      ],
-      "performance_count": 5,
-      "channels": [
-        "Amane Kanata",
-        "Kiryu Coco",
-        "Tokoyami Towa"
       ]
     },
     {
@@ -50604,24 +50611,6 @@
       "performance_count": 4,
       "channels": [
         "Natsuiro Matsuri"
-      ]
-    },
-    {
-      "song_id": "song_05c1193329",
-      "title_canonical": "CHIMERA",
-      "original_artist": "Takanashi Kiara",
-      "aliases": [
-        "CHIMERA",
-        "CHIMERA / Takanashi Kiara",
-        "Takanashi Kiara",
-        "キメラ",
-        "小鳥遊キアラ"
-      ],
-      "performance_count": 4,
-      "channels": [
-        "IRyS",
-        "Koseki Bijou",
-        "Takanashi Kiara"
       ]
     },
     {
@@ -52866,6 +52855,27 @@
         "Houshou Marine",
         "Inugami Korone",
         "Robocosan"
+      ]
+    },
+    {
+      "song_id": "song_51ddd6ea16",
+      "title_canonical": "Q",
+      "original_artist": "Mori Calliope & Gawr Gura",
+      "aliases": [
+        "Q",
+        "Mori Calliope & Gawr Gura",
+        "キュー",
+        "森美聲",
+        "噶嗚·古拉",
+        "Gawr Gura",
+        "Mori Calliope"
+      ],
+      "performance_count": 4,
+      "channels": [
+        "Fuwawa Abyssgard / Mococo Abyssgard",
+        "Hakos Baelz",
+        "Moona Hoshinova",
+        "Takanashi Kiara"
       ]
     },
     {
@@ -56205,25 +56215,6 @@
         "Isaki Riona",
         "Todoroki Hajime",
         "hololive FLOW GLOW"
-      ]
-    },
-    {
-      "song_id": "song_ccecaf7852",
-      "title_canonical": "オーバードーズ",
-      "original_artist": "なとり",
-      "aliases": [
-        "オーバードーズ",
-        "なとり",
-        "なとり - オーバードーズ",
-        "Overdose",
-        "natori"
-      ],
-      "performance_count": 4,
-      "channels": [
-        "Hiodoshi Ao",
-        "La+ Darknesss",
-        "Shirogane Noel",
-        "hololive ホロライブ - VTuber Group"
       ]
     },
     {
@@ -60245,6 +60236,25 @@
       ]
     },
     {
+      "song_id": "song_42a460346f",
+      "title_canonical": "絶望と希望",
+      "original_artist": "川嶋あい",
+      "aliases": [
+        "絶望と希望",
+        "川嶋あい",
+        "Zetsubou to Kibou",
+        "絕望與希望",
+        "川嶋あい 絶望と希望",
+        "Ai Kawashima Zetsubou to Kibou",
+        "暮蟬悲鳴時",
+        "ひぐらしのなく頃に"
+      ],
+      "performance_count": 3,
+      "channels": [
+        "Shiranui Flare"
+      ]
+    },
+    {
       "song_id": "song_42a5c804ab",
       "title_canonical": "Re:make",
       "original_artist": "ONE OK ROCK",
@@ -60349,27 +60359,6 @@
       "performance_count": 3,
       "channels": [
         "Akai Haato"
-      ]
-    },
-    {
-      "song_id": "song_461ff53ac7",
-      "title_canonical": "ひゅるりらぱっぱ",
-      "original_artist": "tuki.",
-      "aliases": [
-        "ひゅるりらぱっぱ",
-        "ひゅるりらぱっぱ / tuki.",
-        "tuki.",
-        "Hyururirapappa",
-        "(INA) ひゆるりらぽっぱ - tuki",
-        "ひゆるりらぽっぱ",
-        "tuki",
-        "(+SOLO) ひゅるりらぱっぱ(Hyururirapappa) / tuki."
-      ],
-      "performance_count": 3,
-      "channels": [
-        "Hakos Baelz",
-        "Ninomae Ina’nis",
-        "hololive English"
       ]
     },
     {
@@ -65438,6 +65427,24 @@
       ]
     },
     {
+      "song_id": "song_ccecaf7852",
+      "title_canonical": "オーバードーズ",
+      "original_artist": "なとり",
+      "aliases": [
+        "オーバードーズ",
+        "なとり",
+        "なとり - オーバードーズ",
+        "Overdose",
+        "natori"
+      ],
+      "performance_count": 3,
+      "channels": [
+        "Hiodoshi Ao",
+        "La+ Darknesss",
+        "Shirogane Noel"
+      ]
+    },
+    {
       "song_id": "song_ccf5f48ab8",
       "title_canonical": "ハッピーウェディング前ソング",
       "original_artist": "ヤバイTシャツ屋さん",
@@ -68323,6 +68330,23 @@
       "channels": [
         "Kazama Iroha",
         "Shirakami Fubuki"
+      ]
+    },
+    {
+      "song_id": "song_0d2b3b3e4b",
+      "title_canonical": "LONELY ROLLING STAR",
+      "original_artist": "椛田早紀",
+      "aliases": [
+        "LONELY ROLLING STAR",
+        "椛田早紀",
+        "ロンリーローリングスター",
+        "塊魂",
+        "Katamari Damacy",
+        "矢野顕子"
+      ],
+      "performance_count": 2,
+      "channels": [
+        "Koseki Bijou"
       ]
     },
     {
@@ -71505,23 +71529,6 @@
       ]
     },
     {
-      "song_id": "song_42a460346f",
-      "title_canonical": "絶望と希望",
-      "original_artist": "川嶋あい",
-      "aliases": [
-        "絶望と希望",
-        "川嶋あい",
-        "Zetsubou to Kibou",
-        "絕望與希望",
-        "川嶋あい 絶望と希望",
-        "Ai Kawashima Zetsubou to Kibou"
-      ],
-      "performance_count": 2,
-      "channels": [
-        "Shiranui Flare"
-      ]
-    },
-    {
       "song_id": "song_42a88cc65e",
       "title_canonical": "Raining",
       "original_artist": "Cocco",
@@ -71714,6 +71721,26 @@
       "performance_count": 2,
       "channels": [
         "Shirogane Noel"
+      ]
+    },
+    {
+      "song_id": "song_461ff53ac7",
+      "title_canonical": "ひゅるりらぱっぱ",
+      "original_artist": "tuki.",
+      "aliases": [
+        "ひゅるりらぱっぱ",
+        "ひゅるりらぱっぱ / tuki.",
+        "tuki.",
+        "Hyururirapappa",
+        "(INA) ひゆるりらぽっぱ - tuki",
+        "ひゆるりらぽっぱ",
+        "tuki",
+        "(+SOLO) ひゅるりらぱっぱ(Hyururirapappa) / tuki."
+      ],
+      "performance_count": 2,
+      "channels": [
+        "Hakos Baelz",
+        "Ninomae Ina’nis"
       ]
     },
     {
@@ -71979,22 +72006,6 @@
       "performance_count": 2,
       "channels": [
         "Tsunomaki Watame"
-      ]
-    },
-    {
-      "song_id": "song_49b5dc1759",
-      "title_canonical": "フィットしてマーマレード",
-      "original_artist": "ときのそら",
-      "aliases": [
-        "フィットしてマーマレード",
-        "ときのそら",
-        "Fit Shite Marmalade",
-        "Tokino Sora",
-        "時乃空"
-      ],
-      "performance_count": 2,
-      "channels": [
-        "Tokino Sora"
       ]
     },
     {
@@ -72990,6 +73001,21 @@
       "performance_count": 2,
       "channels": [
         "AZKi"
+      ]
+    },
+    {
+      "song_id": "song_57cc502e3b",
+      "title_canonical": "Teenager Forever",
+      "original_artist": "King Gnu",
+      "aliases": [
+        "Teenager Forever",
+        "King Gnu",
+        "ティーンエイジャー・フォーエバー"
+      ],
+      "performance_count": 2,
+      "channels": [
+        "Shirakami Fubuki",
+        "hololive ホロライブ - VTuber Group"
       ]
     },
     {
@@ -82334,6 +82360,22 @@
       ]
     },
     {
+      "song_id": "song_e4bc9f94d0",
+      "title_canonical": "Hi:Street Time",
+      "original_artist": "hololive Indonesia",
+      "aliases": [
+        "Hi:Street Time",
+        "Hi:Street Time - hololive Indonesia",
+        "hololive Indonesia",
+        "holoID"
+      ],
+      "performance_count": 2,
+      "channels": [
+        "Kobo Kanaeru",
+        "hololive Indonesia"
+      ]
+    },
+    {
       "song_id": "song_e4faa00264",
       "title_canonical": "なんでやねんねん",
       "original_artist": "浜田ばみゅばみゅ",
@@ -87240,22 +87282,6 @@
       "performance_count": 1,
       "channels": [
         "Shiranui Flare"
-      ]
-    },
-    {
-      "song_id": "song_0d2b3b3e4b",
-      "title_canonical": "LONELY ROLLING STAR",
-      "original_artist": "椛田早紀",
-      "aliases": [
-        "LONELY ROLLING STAR",
-        "椛田早紀",
-        "ロンリーローリングスター",
-        "塊魂",
-        "Katamari Damacy"
-      ],
-      "performance_count": 1,
-      "channels": [
-        "Koseki Bijou"
       ]
     },
     {
@@ -94258,6 +94284,23 @@
       ]
     },
     {
+      "song_id": "song_2b0d6938d9",
+      "title_canonical": "Advent shuffle medley",
+      "original_artist": "hololive English -Advent-",
+      "aliases": [
+        "Advent shuffle medley",
+        "hololive English -Advent-",
+        "Born to be \"BAU\"DOL☆★",
+        "ROCK IN!",
+        "Monsters and Men",
+        "お嫁♡HOLIC"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "hololive English"
+      ]
+    },
+    {
       "song_id": "song_2b1175d686",
       "title_canonical": "PARTY☆NIGHT",
       "original_artist": "真田アサミ・氷上恭子・沢城みゆき",
@@ -95451,23 +95494,6 @@
       "performance_count": 1,
       "channels": [
         "Tokino Sora"
-      ]
-    },
-    {
-      "song_id": "song_3075b4ebc8",
-      "title_canonical": "Advent shuffle medley",
-      "original_artist": "hololive English -Advent- / 寶鐘マリン",
-      "aliases": [
-        "Advent shuffle medley",
-        "hololive English -Advent- / 寶鐘マリン",
-        "Born to be \"BAU\"DOL☆★",
-        "ROCK IN!",
-        "Monsters and Men",
-        "お嫁♡HOLIC"
-      ],
-      "performance_count": 1,
-      "channels": [
-        "hololive English"
       ]
     },
     {
@@ -101240,6 +101266,22 @@
       ]
     },
     {
+      "song_id": "song_49b5dc1759",
+      "title_canonical": "フィットしてマーマレード",
+      "original_artist": "ときのそら",
+      "aliases": [
+        "フィットしてマーマレード",
+        "ときのそら",
+        "Fit Shite Marmalade",
+        "Tokino Sora",
+        "時乃空"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "Tokino Sora"
+      ]
+    },
+    {
       "song_id": "song_49bce4d859",
       "title_canonical": "drop pop candy",
       "original_artist": "Giga & Reol",
@@ -105121,20 +105163,6 @@
       ]
     },
     {
-      "song_id": "song_57cc502e3b",
-      "title_canonical": "Teenager Forever",
-      "original_artist": "King Gnu",
-      "aliases": [
-        "Teenager Forever",
-        "King Gnu",
-        "ティーンエイジャー・フォーエバー"
-      ],
-      "performance_count": 1,
-      "channels": [
-        "Shirakami Fubuki"
-      ]
-    },
-    {
       "song_id": "song_57da7d189c",
       "title_canonical": "ホタルノヒカリ",
       "original_artist": "いきものがかり",
@@ -105900,22 +105928,6 @@
       "performance_count": 1,
       "channels": [
         "Airani Iofifteen"
-      ]
-    },
-    {
-      "song_id": "song_5b2dff4e72",
-      "title_canonical": "夢見る空へ",
-      "original_artist": "hololive 3rd Generation",
-      "aliases": [
-        "夢見る空へ",
-        "hololive 3rd Generation",
-        "ゆめみるそらへ",
-        "Yumemiru Sora e",
-        "hololive Fantasy"
-      ],
-      "performance_count": 1,
-      "channels": [
-        "hololive ホロライブ - VTuber Group"
       ]
     },
     {
@@ -109782,28 +109794,6 @@
       "performance_count": 1,
       "channels": [
         "IRyS"
-      ]
-    },
-    {
-      "song_id": "song_6af8b954af",
-      "title_canonical": "caramel ribbon cursetard",
-      "original_artist": "花澤香菜・早見沙織",
-      "aliases": [
-        "caramel ribbon cursetard",
-        "(KIARA+ INA) caramel ribbon custard - Kana Hanazawa, Saori Hayami",
-        "花澤香菜・早見沙織",
-        "caramel ribbon custard",
-        "キャラメルリボンカスタード",
-        "花澤香菜",
-        "早見沙織",
-        "Kana Hanazawa",
-        "Saori Hayami",
-        "物語系列",
-        "Monogatari"
-      ],
-      "performance_count": 1,
-      "channels": [
-        "hololive English"
       ]
     },
     {
@@ -117522,6 +117512,28 @@
       ]
     },
     {
+      "song_id": "song_8c224f2ce3",
+      "title_canonical": "(KIARA+ INA) caramel ribbon cursetard - Kana Hanazawa, Saori Hayami",
+      "original_artist": "花澤香菜・早見沙織",
+      "aliases": [
+        "(KIARA+ INA) caramel ribbon cursetard - Kana Hanazawa, Saori Hayami",
+        "花澤香菜・早見沙織",
+        "caramel ribbon cursetard",
+        "caramel ribbon custard",
+        "キャラメルリボンカスタード",
+        "花澤香菜",
+        "早見沙織",
+        "Kana Hanazawa",
+        "Saori Hayami",
+        "物語系列",
+        "Monogatari"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "hololive English"
+      ]
+    },
+    {
       "song_id": "song_8c2e2bea9c",
       "title_canonical": "私の彼は左きき",
       "original_artist": "麻丘めぐみ",
@@ -118350,6 +118362,23 @@
       "performance_count": 1,
       "channels": [
         "Isaki Riona"
+      ]
+    },
+    {
+      "song_id": "song_9073367cb5",
+      "title_canonical": "(INA) ひゅるりらぱっぱ - tuki.",
+      "original_artist": "tuki.",
+      "aliases": [
+        "(INA) ひゅるりらぱっぱ - tuki.",
+        "tuki.",
+        "ひゅるりらぱっぱ",
+        "ひゆるりらぽっぱ",
+        "Hyururirapappa",
+        "tuki"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "hololive English"
       ]
     },
     {
@@ -119635,19 +119664,6 @@
       "performance_count": 1,
       "channels": [
         "Ayunda Risu"
-      ]
-    },
-    {
-      "song_id": "song_96946e6845",
-      "title_canonical": "HI-15",
-      "original_artist": "hololive Indonesia",
-      "aliases": [
-        "HI-15",
-        "hololive Indonesia"
-      ],
-      "performance_count": 1,
-      "channels": [
-        "hololive Indonesia"
       ]
     },
     {
@@ -120977,20 +120993,6 @@
       "performance_count": 1,
       "channels": [
         "Moona Hoshinova"
-      ]
-    },
-    {
-      "song_id": "song_9d366eb863",
-      "title_canonical": "キセキ結び",
-      "original_artist": "Amane Kanata",
-      "aliases": [
-        "キセキ結び",
-        "Amane Kanata",
-        "Kiseki Musubi"
-      ],
-      "performance_count": 1,
-      "channels": [
-        "Amane Kanata"
       ]
     },
     {
@@ -133347,22 +133349,6 @@
       ]
     },
     {
-      "song_id": "song_d374a2e839",
-      "title_canonical": "絶望と希望",
-      "original_artist": "島みやえい子",
-      "aliases": [
-        "絶望と希望",
-        "島みやえい子",
-        "Zetsubou to Kibou",
-        "暮蟬悲鳴時",
-        "ひぐらしのなく頃に"
-      ],
-      "performance_count": 1,
-      "channels": [
-        "Shiranui Flare"
-      ]
-    },
-    {
       "song_id": "song_d37d80cbe7",
       "title_canonical": "劣等上等",
       "original_artist": "Giga (鏡音リン・レン)",
@@ -136920,21 +136906,6 @@
       ]
     },
     {
-      "song_id": "song_e21aa4e694",
-      "title_canonical": "LONELY ROLLING STAR",
-      "original_artist": "矢野顕子",
-      "aliases": [
-        "LONELY ROLLING STAR",
-        "矢野顕子",
-        "塊魂",
-        "Katamari Damacy"
-      ],
-      "performance_count": 1,
-      "channels": [
-        "Koseki Bijou"
-      ]
-    },
-    {
       "song_id": "song_e21d9bfbcf",
       "title_canonical": "LOVE",
       "original_artist": "MACO",
@@ -137362,20 +137333,6 @@
       ]
     },
     {
-      "song_id": "song_e3991a8ac5",
-      "title_canonical": "Overdose (Towa)",
-      "original_artist": "なとり",
-      "aliases": [
-        "Overdose (Towa)",
-        "角巻わため 演唱曲(待確認)",
-        "なとり"
-      ],
-      "performance_count": 1,
-      "channels": [
-        "hololive ホロライブ - VTuber Group"
-      ]
-    },
-    {
       "song_id": "song_e39a6306e6",
       "title_canonical": "桜の樹の下",
       "original_artist": "KOKIA",
@@ -137627,21 +137584,6 @@
       "performance_count": 1,
       "channels": [
         "Kureiji Ollie"
-      ]
-    },
-    {
-      "song_id": "song_e4bc9f94d0",
-      "title_canonical": "Hi:Street Time",
-      "original_artist": "hololive Indonesia",
-      "aliases": [
-        "Hi:Street Time",
-        "Hi:Street Time - hololive Indonesia",
-        "hololive Indonesia",
-        "holoID"
-      ],
-      "performance_count": 1,
-      "channels": [
-        "Kobo Kanaeru"
       ]
     },
     {
@@ -140012,6 +139954,25 @@
       "performance_count": 1,
       "channels": [
         "Momosuzu Nene"
+      ]
+    },
+    {
+      "song_id": "song_ef7693ba7a",
+      "title_canonical": "檄！帝〜最終章〜",
+      "original_artist": "大神華撃団",
+      "aliases": [
+        "檄!帝〜最終章〜",
+        "大神華撃団",
+        "檄!帝国華撃団",
+        "ゲキテイ",
+        "Geki! Teikoku Kagekidan",
+        "檄!帝國華擊團",
+        "櫻花大戰",
+        "サクラ大戦"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "hololive ホロライブ - VTuber Group"
       ]
     },
     {

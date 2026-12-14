@@ -1,7 +1,7 @@
 {
   "schema_version": "holodocchi.music.glossary.v1",
-  "generated_at": "2026-12-14T18:23:04Z",
-  "song_count": 7517,
+  "generated_at": "2026-12-14T19:10:21Z",
+  "song_count": 7521,
   "songs": {
     "song_0016f34e66": {
       "song_id": "song_0016f34e66",
@@ -3419,7 +3419,7 @@
         "キメラ",
         "小鳥遊キアラ"
       ],
-      "performance_count": 4,
+      "performance_count": 5,
       "first_seen_at": "2026-12-14T01:48:35Z",
       "updated_at": "2026-12-14T01:48:35Z"
     },
@@ -7058,11 +7058,12 @@
         "椛田早紀",
         "ロンリーローリングスター",
         "塊魂",
-        "Katamari Damacy"
+        "Katamari Damacy",
+        "矢野顕子"
       ],
-      "performance_count": 1,
+      "performance_count": 2,
       "first_seen_at": "2026-12-14T01:48:35Z",
-      "updated_at": "2026-12-14T01:48:35Z"
+      "updated_at": "2026-12-14T19:10:21Z"
     },
     "song_0d484ab5fe": {
       "song_id": "song_0d484ab5fe",
@@ -21992,6 +21993,23 @@
       "first_seen_at": "2026-12-13T18:28:35Z",
       "updated_at": "2026-12-14T12:06:29Z"
     },
+    "song_2b0d6938d9": {
+      "song_id": "song_2b0d6938d9",
+      "canonical_key": "adventshufflemedley||hololiveenglishadvent",
+      "title_canonical": "Advent shuffle medley",
+      "original_artist": "hololive English -Advent-",
+      "aliases": [
+        "Advent shuffle medley",
+        "hololive English -Advent-",
+        "Born to be \"BAU\"DOL☆★",
+        "ROCK IN!",
+        "Monsters and Men",
+        "お嫁♡HOLIC"
+      ],
+      "performance_count": 1,
+      "first_seen_at": "2026-12-14T19:10:21Z",
+      "updated_at": "2026-12-14T19:10:21Z"
+    },
     "song_2b1175d686": {
       "song_id": "song_2b1175d686",
       "canonical_key": "party☆night||真田アサミ氷上恭子沢城みゆき",
@@ -23639,7 +23657,7 @@
         "からくりピエロ / 40meterp【初音ミク(40メートル)】",
         "からくりピエロ - 40mP (2011)"
       ],
-      "performance_count": 78,
+      "performance_count": 77,
       "first_seen_at": "2026-12-13T14:34:54Z",
       "updated_at": "2026-12-14T12:06:29Z"
     },
@@ -24508,7 +24526,7 @@
         "Monsters and Men",
         "お嫁♡HOLIC"
       ],
-      "performance_count": 1,
+      "performance_count": 0,
       "first_seen_at": "2026-12-13T18:28:13Z",
       "updated_at": "2026-12-13T18:28:13Z"
     },
@@ -31163,7 +31181,7 @@
         "♪Overdose",
         "Overdose (natori) (first part only)"
       ],
-      "performance_count": 47,
+      "performance_count": 48,
       "first_seen_at": "2026-12-13T18:28:35Z",
       "updated_at": "2026-12-14T12:06:29Z"
     },
@@ -33501,11 +33519,13 @@
         "Zetsubou to Kibou",
         "絕望與希望",
         "川嶋あい 絶望と希望",
-        "Ai Kawashima Zetsubou to Kibou"
+        "Ai Kawashima Zetsubou to Kibou",
+        "暮蟬悲鳴時",
+        "ひぐらしのなく頃に"
       ],
-      "performance_count": 2,
+      "performance_count": 3,
       "first_seen_at": "2026-12-14T12:06:29Z",
-      "updated_at": "2026-12-14T12:06:29Z"
+      "updated_at": "2026-12-14T19:10:21Z"
     },
     "song_42a5c804ab": {
       "song_id": "song_42a5c804ab",
@@ -35280,7 +35300,7 @@
         "tuki",
         "(+SOLO) ひゅるりらぱっぱ(Hyururirapappa) / tuki."
       ],
-      "performance_count": 3,
+      "performance_count": 2,
       "first_seen_at": "2026-12-13T19:13:52Z",
       "updated_at": "2026-12-14T05:33:30Z"
     },
@@ -37278,7 +37298,7 @@
         "Tokino Sora",
         "時乃空"
       ],
-      "performance_count": 2,
+      "performance_count": 1,
       "first_seen_at": "2026-12-14T12:06:29Z",
       "updated_at": "2026-12-14T12:06:29Z"
     },
@@ -41709,7 +41729,7 @@
         "Gawr Gura",
         "Mori Calliope"
       ],
-      "performance_count": 5,
+      "performance_count": 4,
       "first_seen_at": "2026-12-14T05:33:30Z",
       "updated_at": "2026-12-14T12:06:29Z"
     },
@@ -43955,11 +43975,13 @@
         "キラメキライダー☆(Kirameki Rider☆)/Hololive IDOL PROJECT",
         "Kirameki Rider / キラメキライダー☆",
         "キラメキライダー☆(kirameki rider)",
-        "EN. Kirameki Rider"
+        "EN. Kirameki Rider",
+        "Yumemiru Sora e",
+        "飛向夢想的天空"
       ],
-      "performance_count": 71,
+      "performance_count": 72,
       "first_seen_at": "2026-12-13T14:50:16Z",
-      "updated_at": "2026-12-14T12:06:29Z"
+      "updated_at": "2026-12-14T19:10:21Z"
     },
     "song_55f399c86e": {
       "song_id": "song_55f399c86e",
@@ -44119,7 +44141,7 @@
         "我推的孩子 OP",
         "アイドル(ゲスト:フブキ/ミオ/ころね)"
       ],
-      "performance_count": 119,
+      "performance_count": 118,
       "first_seen_at": "2026-12-13T14:34:54Z",
       "updated_at": "2026-12-14T12:06:29Z"
     },
@@ -45154,7 +45176,7 @@
         "King Gnu",
         "ティーンエイジャー・フォーエバー"
       ],
-      "performance_count": 1,
+      "performance_count": 2,
       "first_seen_at": "2026-12-14T12:06:29Z",
       "updated_at": "2026-12-14T12:06:29Z"
     },
@@ -46632,7 +46654,7 @@
         "Yumemiru Sora e",
         "hololive Fantasy"
       ],
-      "performance_count": 1,
+      "performance_count": 0,
       "first_seen_at": "2026-12-14T01:48:35Z",
       "updated_at": "2026-12-14T01:48:35Z"
     },
@@ -54515,7 +54537,7 @@
         "物語系列",
         "Monogatari"
       ],
-      "performance_count": 1,
+      "performance_count": 0,
       "first_seen_at": "2026-12-14T01:48:35Z",
       "updated_at": "2026-12-14T01:48:35Z"
     },
@@ -71662,6 +71684,28 @@
       "first_seen_at": "2026-12-14T12:06:29Z",
       "updated_at": "2026-12-14T12:06:29Z"
     },
+    "song_8c224f2ce3": {
+      "song_id": "song_8c224f2ce3",
+      "canonical_key": "kiara+inacaramelribboncursetardkanahanazawasaorihayami||花澤香菜早見沙織",
+      "title_canonical": "(KIARA+ INA) caramel ribbon cursetard - Kana Hanazawa, Saori Hayami",
+      "original_artist": "花澤香菜・早見沙織",
+      "aliases": [
+        "(KIARA+ INA) caramel ribbon cursetard - Kana Hanazawa, Saori Hayami",
+        "花澤香菜・早見沙織",
+        "caramel ribbon cursetard",
+        "caramel ribbon custard",
+        "キャラメルリボンカスタード",
+        "花澤香菜",
+        "早見沙織",
+        "Kana Hanazawa",
+        "Saori Hayami",
+        "物語系列",
+        "Monogatari"
+      ],
+      "performance_count": 1,
+      "first_seen_at": "2026-12-14T19:10:21Z",
+      "updated_at": "2026-12-14T19:10:21Z"
+    },
     "song_8c2b0cdca0": {
       "song_id": "song_8c2b0cdca0",
       "canonical_key": "flashpoint||regloss",
@@ -73594,6 +73638,23 @@
       "performance_count": 18,
       "first_seen_at": "2026-12-14T01:48:35Z",
       "updated_at": "2026-12-14T12:06:29Z"
+    },
+    "song_9073367cb5": {
+      "song_id": "song_9073367cb5",
+      "canonical_key": "inaひゅるりらぱっぱtuki||tuki",
+      "title_canonical": "(INA) ひゅるりらぱっぱ - tuki.",
+      "original_artist": "tuki.",
+      "aliases": [
+        "(INA) ひゅるりらぱっぱ - tuki.",
+        "tuki.",
+        "ひゅるりらぱっぱ",
+        "ひゆるりらぽっぱ",
+        "Hyururirapappa",
+        "tuki"
+      ],
+      "performance_count": 1,
+      "first_seen_at": "2026-12-14T19:10:21Z",
+      "updated_at": "2026-12-14T19:10:21Z"
     },
     "song_90796f8ff2": {
       "song_id": "song_90796f8ff2",
@@ -76485,7 +76546,7 @@
         "HI-15",
         "hololive Indonesia"
       ],
-      "performance_count": 1,
+      "performance_count": 0,
       "first_seen_at": "2026-12-14T05:33:30Z",
       "updated_at": "2026-12-14T05:33:30Z"
     },
@@ -79006,7 +79067,7 @@
         "櫻花大戰 主題曲",
         "Geki! Teikoku Kagekidan / 檄!帝国華撃団"
       ],
-      "performance_count": 27,
+      "performance_count": 26,
       "first_seen_at": "2026-12-13T18:28:13Z",
       "updated_at": "2026-12-14T12:06:29Z"
     },
@@ -79671,7 +79732,7 @@
         "Amane Kanata",
         "Kiseki Musubi"
       ],
-      "performance_count": 1,
+      "performance_count": 0,
       "first_seen_at": "2026-12-14T01:48:35Z",
       "updated_at": "2026-12-14T01:48:35Z"
     },
@@ -85116,7 +85177,7 @@
         "奇跡結び",
         "hololive 4th Gen"
       ],
-      "performance_count": 5,
+      "performance_count": 6,
       "first_seen_at": "2026-12-14T01:48:35Z",
       "updated_at": "2026-12-14T12:06:29Z"
     },
@@ -88639,11 +88700,14 @@
         "邁向夢想的天空",
         "ゆめみるそらへ",
         "夢見る空へ / hololive IDOL PROJECT",
-        "Yumemiru Sora He"
+        "Yumemiru Sora He",
+        "SSS",
+        "シャイニースマイリーストーリー",
+        "hololive Fantasy"
       ],
-      "performance_count": 20,
+      "performance_count": 21,
       "first_seen_at": "2026-12-13T19:13:52Z",
-      "updated_at": "2026-12-14T13:24:51Z"
+      "updated_at": "2026-12-14T19:10:21Z"
     },
     "song_adfb9f7a30": {
       "song_id": "song_adfb9f7a30",
@@ -89988,7 +90052,7 @@
         "Surii",
         "テレキャスタービーボーイ / すりぃ【feat. 鏡音レン】"
       ],
-      "performance_count": 32,
+      "performance_count": 31,
       "first_seen_at": "2026-12-14T01:48:35Z",
       "updated_at": "2026-12-14T12:06:29Z"
     },
@@ -101822,7 +101886,7 @@
         "鏡音鈴",
         "ロキ / みきとP"
       ],
-      "performance_count": 97,
+      "performance_count": 98,
       "first_seen_at": "2026-12-13T14:50:16Z",
       "updated_at": "2026-12-14T12:06:29Z"
     },
@@ -104963,7 +105027,7 @@
         "Overdose",
         "natori"
       ],
-      "performance_count": 4,
+      "performance_count": 3,
       "first_seen_at": "2026-12-14T01:48:35Z",
       "updated_at": "2026-12-14T12:06:29Z"
     },
@@ -108527,7 +108591,7 @@
         "暮蟬悲鳴時",
         "ひぐらしのなく頃に"
       ],
-      "performance_count": 1,
+      "performance_count": 0,
       "first_seen_at": "2026-12-14T12:06:29Z",
       "updated_at": "2026-12-14T12:06:29Z"
     },
@@ -116259,7 +116323,7 @@
         "塊魂",
         "Katamari Damacy"
       ],
-      "performance_count": 1,
+      "performance_count": 0,
       "first_seen_at": "2026-12-14T01:48:35Z",
       "updated_at": "2026-12-14T01:48:35Z"
     },
@@ -117053,7 +117117,7 @@
         "角巻わため 演唱曲(待確認)",
         "なとり"
       ],
-      "performance_count": 1,
+      "performance_count": 0,
       "first_seen_at": "2026-12-14T18:23:04Z",
       "updated_at": "2026-12-14T18:23:04Z"
     },
@@ -117461,7 +117525,7 @@
         "hololive Indonesia",
         "holoID"
       ],
-      "performance_count": 1,
+      "performance_count": 2,
       "first_seen_at": "2026-12-14T01:48:35Z",
       "updated_at": "2026-12-14T01:48:35Z"
     },
@@ -119618,11 +119682,12 @@
         "Heart Pie Dancehall",
         "ヒメヒナ",
         "愛包舞廳",
-        "あいぱいだんすほーる"
+        "あいぱいだんすほーる",
+        "Idol"
       ],
-      "performance_count": 6,
+      "performance_count": 7,
       "first_seen_at": "2026-12-14T05:33:30Z",
-      "updated_at": "2026-12-14T12:06:29Z"
+      "updated_at": "2026-12-14T19:10:21Z"
     },
     "song_e989af81e0": {
       "song_id": "song_e989af81e0",
@@ -120033,11 +120098,13 @@
         "ピッとして!マーマレード(アカペラ)",
         "ピッ!としてマーマレード",
         "Pi! to shite Marmalade",
-        "時乃空原創曲"
+        "時乃空原創曲",
+        "フィットしてマーマレード",
+        "Fit Shite Marmalade"
       ],
-      "performance_count": 7,
+      "performance_count": 8,
       "first_seen_at": "2026-12-13T18:28:13Z",
-      "updated_at": "2026-12-14T12:06:29Z"
+      "updated_at": "2026-12-14T19:10:21Z"
     },
     "song_ea2d616684": {
       "song_id": "song_ea2d616684",
@@ -122888,6 +122955,25 @@
       "first_seen_at": "2026-12-13T18:28:13Z",
       "updated_at": "2026-12-14T12:06:29Z"
     },
+    "song_ef7693ba7a": {
+      "song_id": "song_ef7693ba7a",
+      "canonical_key": "檄帝〜最終章〜||大神華撃団",
+      "title_canonical": "檄！帝〜最終章〜",
+      "original_artist": "大神華撃団",
+      "aliases": [
+        "檄!帝〜最終章〜",
+        "大神華撃団",
+        "檄!帝国華撃団",
+        "ゲキテイ",
+        "Geki! Teikoku Kagekidan",
+        "檄!帝國華擊團",
+        "櫻花大戰",
+        "サクラ大戦"
+      ],
+      "performance_count": 1,
+      "first_seen_at": "2026-12-14T19:10:21Z",
+      "updated_at": "2026-12-14T19:10:21Z"
+    },
     "song_ef7a8b274b": {
       "song_id": "song_ef7a8b274b",
       "canonical_key": "zigzag||鷹嶺ルイ",
@@ -123851,11 +123937,15 @@
         "JimmyThumb-P Calc.",
         "Calc. / ジミーサムP",
         "JimmyThumb-P",
-        "初音ミク"
+        "初音ミク",
+        "からくりピエロ",
+        "Karakuri Pierrot",
+        "活動小丑",
+        "40mP"
       ],
-      "performance_count": 9,
+      "performance_count": 10,
       "first_seen_at": "2026-12-13T18:28:13Z",
-      "updated_at": "2026-12-14T05:33:30Z"
+      "updated_at": "2026-12-14T19:10:21Z"
     },
     "song_f1830d1668": {
       "song_id": "song_f1830d1668",
@@ -127502,7 +127592,7 @@
         "hololive社歌",
         "Hololive全體曲"
       ],
-      "performance_count": 175,
+      "performance_count": 174,
       "first_seen_at": "2026-12-13T14:50:16Z",
       "updated_at": "2026-12-14T13:24:51Z"
     },

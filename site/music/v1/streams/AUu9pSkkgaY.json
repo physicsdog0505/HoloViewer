@@ -15,8 +15,8 @@
   "participants": [
     "ときのそら",
     "ロボ子さん",
-    "さくらみこ",
     "AZKi",
+    "さくらみこ",
     "星街すいせい"
   ],
   "stream_summary_zh_tw": "hololive 0期生五位成員（時乃空、蘿蔔子、櫻巫女、AZKi、星街彗星）共同舉辦的聯合 3D 演唱會《Ray of Jewelry》，輪流演唱各自的代表性個人原創曲目與團體橋段。",
@@ -36,7 +36,11 @@
       "title_canonical": "Dream☆Story",
       "original_artist": "ときのそら",
       "singers": [
-        "ときのそら"
+        "ときのそら",
+        "ロボ子さん",
+        "AZKi",
+        "さくらみこ",
+        "星街すいせい"
       ],
       "version_note": null,
       "clips": []
@@ -52,7 +56,9 @@
       "title_canonical": "サクラカゼ",
       "original_artist": "さくらみこ",
       "singers": [
-        "さくらみこ"
+        "さくらみこ",
+        "ときのそら",
+        "AZKi"
       ],
       "version_note": null,
       "clips": []
@@ -68,7 +74,8 @@
       "title_canonical": "褪せたハナミドリ",
       "original_artist": "星街すいせい",
       "singers": [
-        "星街すいせい"
+        "星街すいせい",
+        "ロボ子さん"
       ],
       "version_note": null,
       "clips": []
@@ -84,7 +91,9 @@
       "title_canonical": "アザミナ",
       "original_artist": "ロボ子さん",
       "singers": [
-        "ロボ子さん"
+        "ロボ子さん",
+        "ときのそら",
+        "さくらみこ"
       ],
       "version_note": null,
       "clips": []
@@ -100,7 +109,9 @@
       "title_canonical": "いのち",
       "original_artist": "AZKi",
       "singers": [
-        "AZKi"
+        "AZKi",
+        "星街すいせい",
+        "ロボ子さん"
       ],
       "version_note": null,
       "clips": []
@@ -132,7 +143,7 @@
       "title_canonical": "マイネームイズエリート☆",
       "original_artist": "さくらみこ",
       "singers": [
-        "さくらみこ"
+        "ロボ子さん"
       ],
       "version_note": null,
       "clips": []
@@ -148,7 +159,7 @@
       "title_canonical": "Step and Go!!",
       "original_artist": "ときのそら",
       "singers": [
-        "ときのそら"
+        "星街すいせい"
       ],
       "version_note": null,
       "clips": []
