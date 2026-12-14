@@ -217,9 +217,22 @@ code {
 }
 #mzMemberQuickFilter:focus { outline: 2px solid #cfe4ed; border-color: var(--accent); }
 .mz-member-group-tabs { display: flex; gap: 5px; flex-wrap: wrap; }
+.mz-member-selected-bar {
+  display: flex; align-items: center; justify-content: space-between; gap: 8px;
+  flex-wrap: wrap; padding: 8px 10px; border-radius: 11px;
+  background: var(--brand-soft); border: 1px solid #e6cbdc;
+}
+.mz-member-selected-chips { display: flex; gap: 6px; flex-wrap: wrap; align-items: center; }
+.mz-selected-pill {
+  display: inline-flex; align-items: center; gap: 5px;
+  padding: 3px 9px; border-radius: 999px; border: 0;
+  background: var(--brand); color: #fff; font-size: 12px; font-weight: 700; cursor: pointer;
+}
+.mz-selected-pill:hover { background: #8f4774; }
+.mz-member-mode-toggle .mz-seg-btn { padding: 4px 10px; font-size: 12px; }
 .mz-member-chips {
   display: flex; gap: 6px; flex-wrap: wrap; align-items: center;
-  max-height: 180px; overflow-y: auto; padding-right: 4px;
+  max-height: 200px; overflow-y: auto; padding-right: 4px;
 }
 .mz-member-chip {
   border: 1px solid var(--line); background: var(--surface-2);

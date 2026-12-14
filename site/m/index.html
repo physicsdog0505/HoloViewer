@@ -68,6 +68,14 @@
           <div class="mz-member-drawer-head">
             <input id="mzMemberQuickFilter" type="search" autocomplete="off" placeholder="快速篩選成員名稱…">
             <div id="mzMemberGroupTabs" class="mz-member-group-tabs" role="group" aria-label="成員群組"></div>
+            <button id="mzMemberDrawerDone" class="mz-btn mz-btn-sm mz-btn-primary" type="button">完成</button>
+          </div>
+          <div id="mzMemberSelectedBar" class="mz-member-selected-bar" hidden>
+            <div id="mzMemberSelectedChips" class="mz-member-selected-chips"></div>
+            <div id="mzMemberModeToggle" class="mz-segmented mz-member-mode-toggle" role="group" aria-label="複數成員條件" hidden>
+              <button type="button" class="mz-seg-btn active" data-member-mode="or" aria-pressed="true">任一成員</button>
+              <button type="button" class="mz-seg-btn" data-member-mode="and" aria-pressed="false">共同出場</button>
+            </div>
           </div>
           <div id="mzMemberChips" class="mz-member-chips" aria-label="成員清單"></div>
         </div>

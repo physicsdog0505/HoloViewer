@@ -120,6 +120,39 @@ const memberIndex = core.buildMemberSearchIndex(members);
   assert.ok(resGuestFilter.matchedStreams[0].matchedTrackIndices.has(2));
   assert.strictEqual(resGuestFilter.matchedSongs.length, 1);
   assert.strictEqual(resGuestFilter.matchedSongs[0].song_id, "song_connect");
+
+  // Multi-member OR (union): Ayame OR Chloe -> both streams
+  const resUnion = core.searchStreamsAndTracks(streams, songMap, memberIndex, {
+    memberFilters: ["百鬼あやめ", "沙花叉クロヱ"],
+    memberMode: "or",
+  });
+  assert.strictEqual(resUnion.matchedStreams.length, 2);
+
+  // Multi-member AND (intersection): Chloe AND Fubuki -> only CHLOE000002; Ayame AND Fubuki -> 0
+  const resAndHit = core.searchStreamsAndTracks(streams, songMap, memberIndex, {
+    memberFilters: ["沙花叉クロヱ", "白上フブキ"],
+    memberMode: "and",
+  });
+  assert.strictEqual(resAndHit.matchedStreams.length, 1);
+  assert.strictEqual(resAndHit.matchedStreams[0].stream.video_id, "CHLOE000002");
+
+  const resAndMiss = core.searchStreamsAndTracks(streams, songMap, memberIndex, {
+    memberFilters: ["百鬼あやめ", "白上フブキ"],
+    memberMode: "and",
+  });
+  assert.strictEqual(resAndMiss.matchedStreams.length, 0);
+
+  // Generation ordering: JP Gen 0 -> JP Gen 2 -> JP Gen 6 -> EN Myth
+  const sorted = core.sortMembersByGeneration([
+    { canonical_name: "Mori Calliope", group: "EN", aliases: [] },
+    { canonical_name: "沙花叉クロヱ", group: "JP", aliases: [] },
+    { canonical_name: "ときのそら", group: "JP", aliases: [] },
+    { canonical_name: "百鬼あやめ", group: "JP", aliases: [] },
+  ]);
+  assert.deepStrictEqual(
+    sorted.map((m) => m.canonical_name),
+    ["ときのそら", "百鬼あやめ", "沙花叉クロヱ", "Mori Calliope"]
+  );
 }
 
 // 3. Test playback continuation: after playing track #7 from search -> next is track #8 in original stream!

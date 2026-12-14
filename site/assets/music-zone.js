@@ -125,6 +125,83 @@
     return parts.join(" ");
   }
 
+  const GROUP_ORDER = ["JP", "DEV_IS", "ASOBI", "EN", "ID", "Official"];
+
+  // Generation-ordered Hololive roster (JP 0..6 -> DEV_IS -> ASOBI -> EN -> ID -> Official)
+  const MEMBER_GENERATION_ORDER = [
+    // JP Gen 0
+    "ときのそら", "ロボ子さん", "AZKi", "さくらみこ", "星街すいせい",
+    // JP Gen 1
+    "夜空メル", "アキ・ローゼンタール", "赤井はあと", "白上フブキ", "夏色まつり",
+    // JP Gen 2
+    "湊あくあ", "紫咲シオン", "百鬼あやめ", "癒月ちょこ", "大空スバル",
+    // JP GAMERS
+    "大神ミオ", "猫又おかゆ", "戌神ころね",
+    // JP Gen 3
+    "兎田ぺこら", "潤羽るしあ", "不知火フレア", "白銀ノエル", "宝鐘マリン",
+    // JP Gen 4
+    "天音かなた", "角巻わため", "常闇トワ", "姫森ルーナ", "桐生ココ",
+    // JP Gen 5
+    "雪花ラミィ", "桃鈴ねね", "獅白ぼたん", "魔乃アロエ", "尾丸ポルカ",
+    // JP Gen 6 (holoX)
+    "ラプラス・ダークネス", "鷹嶺ルイ", "博衣こより", "沙花叉クロヱ", "風真いろは",
+    // DEV_IS ReGLOSS
+    "火威青", "音乃瀬奏", "一条莉々華", "儒烏風亭らでん", "轟はじめ",
+    // DEV_IS FLOW GLOW
+    "響咲リオナ", "虎金妃笑虎", "水宮枢", "輪堂千速", "綺々羅々ヴィヴィ",
+    // ASOBI
+    "熱千めら", "宙科そぴあ", "鈴鳴つづり", "百灯キョーコ",
+    // EN Myth
+    "Mori Calliope", "Takanashi Kiara", "Ninomae Ina'nis", "Ninomae Ina’nis", "Gawr Gura", "Watson Amelia",
+    // EN Promise / Council + Hope
+    "IRyS", "Ceres Fauna", "Ouro Kronii", "Nanashi Mumei", "Hakos Baelz", "Tsukumo Sana",
+    // EN Advent
+    "Shiori Novella", "Koseki Bijou", "Nerissa Ravencroft", "FUWAMOCO",
+    // EN Justice
+    "Elizabeth Rose Bloodflame", "Gigi Murin", "Cecilia Immergreen", "Raora Panthera",
+    // ID Gen 1
+    "Ayunda Risu", "Moona Hoshinova", "Airani Iofifteen",
+    // ID Gen 2
+    "Kureiji Ollie", "Anya Melfissa", "Pavolia Reine",
+    // ID Gen 3
+    "Vestia Zeta", "Kaela Kovalskia", "Kobo Kanaeru",
+    // Official
+    "hololive ホロライブ - VTuber Group", "hololive ReGLOSS", "hololive English", "hololive Indonesia",
+  ];
+  const MEMBER_ORDER_MAP = new Map(MEMBER_GENERATION_ORDER.map((n, i) => [normalizeText(n), i]));
+
+  function displayMemberGroup(group) {
+    const raw = String(group || "").trim();
+    if (!raw) return "";
+    if (raw.toUpperCase() === "JP / ASOBI") return "ASOBI";
+    return raw;
+  }
+
+  function memberSortRank(m) {
+    const g = displayMemberGroup(m.group);
+    const gIdx = GROUP_ORDER.indexOf(g);
+    const groupRank = gIdx >= 0 ? gIdx : GROUP_ORDER.length;
+    const candidates = [m.canonical_name, m.display_name, ...(m.aliases || [])];
+    let genRank = 9999;
+    for (const c of candidates) {
+      const nc = normalizeText(c);
+      if (MEMBER_ORDER_MAP.has(nc)) {
+        genRank = Math.min(genRank, MEMBER_ORDER_MAP.get(nc));
+      }
+    }
+    return [groupRank, genRank, normalizeText(m.canonical_name || m.display_name)];
+  }
+
+  function sortMembersByGeneration(membersList) {
+    return (membersList || []).slice().sort((a, b) => {
+      const ra = memberSortRank(a);
+      const rb = memberSortRank(b);
+      if (ra[0] !== rb[0]) return ra[0] - rb[0];
+      if (ra[1] !== rb[1]) return ra[1] - rb[1];
+      return ra[2].localeCompare(rb[2], "ja");
+    });
+  }
+
   function buildSongMap(songsList) {
     const map = new Map();
     for (const s of songsList || []) {
@@ -143,7 +220,13 @@
     const opts = options || {};
     const tokens = tokenizeQuery(opts.query || "");
     const typeFilter = opts.typeFilter || "all";
-    const memberFilter = normalizeText(opts.memberFilter || "");
+    // Support both legacy single `memberFilter` string and multi-member `memberFilters` array + `memberMode` ("or" | "and")
+    const memberFilters = Array.isArray(opts.memberFilters)
+      ? opts.memberFilters.map((m) => normalizeText(m)).filter(Boolean)
+      : opts.memberFilter
+        ? [normalizeText(opts.memberFilter)].filter(Boolean)
+        : [];
+    const memberMode = opts.memberMode === "and" ? "and" : "or";
     const sortBy = opts.sortBy || "latest";
 
     const matchedStreams = [];
@@ -160,21 +243,52 @@
         [stream.title, stream.channel_name, hostBlob, ...participantBlobs, stream.category].join(" ")
       );
 
-      const isHostMatch = memberFilter ? hostBlob.includes(memberFilter) : false;
+      let isHostMatch = false;
+      const matchedGuestFilters = [];
       const memberMatchedTrackIds = new Set();
-      if (memberFilter) {
-        for (const t of stream.tracks || []) {
-          if ((t.sg || []).some((sg) => getMemberBlob(memberIndex, sg, null).includes(memberFilter))) {
-            memberMatchedTrackIds.add(t.i);
+      const collabDuetTrackIds = new Set();
+
+      if (memberFilters.length > 0) {
+        const perFilterHits = memberFilters.map((mf) => {
+          const hostHit = hostBlob.includes(mf);
+          const streamHit = streamBlob.includes(mf);
+          const trackIds = new Set();
+          for (const t of stream.tracks || []) {
+            if ((t.sg || []).some((sg) => getMemberBlob(memberIndex, sg, null).includes(mf))) {
+              trackIds.add(t.i);
+            }
+          }
+          return { mf, hostHit, matched: streamHit || trackIds.size > 0, trackIds };
+        });
+
+        const passesMembers =
+          memberMode === "and"
+            ? perFilterHits.every((h) => h.matched)
+            : perFilterHits.some((h) => h.matched);
+        if (!passesMembers) continue;
+
+        isHostMatch = perFilterHits.some((h) => h.hostHit);
+        for (const h of perFilterHits) {
+          if (h.matched && !h.hostHit) matchedGuestFilters.push(h.mf);
+          for (const ti of h.trackIds) memberMatchedTrackIds.add(ti);
+        }
+
+        // In AND mode with 2+ members, highlight tracks sung together by all selected members first
+        if (memberMode === "and" && memberFilters.length >= 2) {
+          for (const t of stream.tracks || []) {
+            if (perFilterHits.every((h) => h.trackIds.has(t.i))) {
+              collabDuetTrackIds.add(t.i);
+            }
           }
         }
-        const memberHit = streamBlob.includes(memberFilter) || memberMatchedTrackIds.size > 0;
-        if (!memberHit) continue;
       }
 
       const trackMatchIds = new Set();
-      // When filtering by a guest/co-singer (not the host channel), highlight & hoist their tracks
-      if (memberFilter && !isHostMatch && memberMatchedTrackIds.size > 0) {
+      if (collabDuetTrackIds.size > 0) {
+        for (const ti of collabDuetTrackIds) trackMatchIds.add(ti);
+      } else if (memberFilters.length > 0 && !isHostMatch && memberMatchedTrackIds.size > 0) {
+        for (const ti of memberMatchedTrackIds) trackMatchIds.add(ti);
+      } else if (memberMode === "and" && memberFilters.length >= 2 && memberMatchedTrackIds.size > 0) {
         for (const ti of memberMatchedTrackIds) trackMatchIds.add(ti);
       }
       let streamMatchesAllTokens = true;
@@ -219,15 +333,20 @@
 
       if (!streamMatchesAllTokens) continue;
 
+      const isGuestMemberMatch = Boolean(memberFilters.length > 0 && !isHostMatch);
       matchedStreams.push({
         stream,
         matchedTrackIndices: trackMatchIds,
-        isGuestMemberMatch: Boolean(memberFilter && !isHostMatch),
+        isGuestMemberMatch,
+        matchedGuestFilters,
       });
 
       // Collect song-grouped performances
       for (const t of stream.tracks || []) {
-        if (memberFilter && !isHostMatch && memberMatchedTrackIds.size > 0 && !memberMatchedTrackIds.has(t.i)) {
+        if (collabDuetTrackIds.size > 0 && !collabDuetTrackIds.has(t.i)) {
+          continue;
+        }
+        if (isGuestMemberMatch && memberMatchedTrackIds.size > 0 && !memberMatchedTrackIds.has(t.i)) {
           continue;
         }
         if (tokens.length > 0 && !trackMatchIds.has(t.i)) {
@@ -498,6 +617,7 @@
     buildTrackUrl,
     buildMemberSearchIndex,
     buildSongMap,
+    sortMembersByGeneration,
     searchStreamsAndTracks,
     selectPreviewTracks,
     pickNextTarget,
@@ -528,8 +648,8 @@
     query: "",
     viewTab: "streams", // "streams" | "songs"
     selectedTypes: new Set(), // empty or both selected => all; single => filtered
-    memberFilter: "",
-    memberFilterLabel: "",
+    selectedMembers: [], // array of { key: normalized, label: display }
+    memberMode: "or", // "or" (任一成員) | "and" (共同出場)
     memberDrawerOpen: false,
     memberQuickQuery: "",
     memberGroupFilter: "all",
@@ -703,7 +823,7 @@
     state.streams = streamsIdx.streams || [];
     state.songs = songsIdx.songs || [];
     state.songMap = buildSongMap(state.songs);
-    state.members = membersIdx.members || [];
+    state.members = sortMembersByGeneration(membersIdx.members || []);
     state.memberIndex = buildMemberSearchIndex(state.members);
 
     const statsEl = $("mzDatasetStats");
@@ -733,25 +853,54 @@
     const label = $("mzMemberTriggerLabel");
     const clearBtn = $("mzMemberClearBtn");
     const drawer = $("mzMemberDrawer");
+    const selectedBar = $("mzMemberSelectedBar");
+    const selectedChips = $("mzMemberSelectedChips");
+    const modeToggle = $("mzMemberModeToggle");
     if (!trigger || !label) return;
-    if (state.memberFilter) {
-      label.textContent = `成員：${state.memberFilterLabel || state.memberFilter}`;
-      trigger.classList.add("has-selection");
-      if (clearBtn) clearBtn.hidden = false;
-    } else {
+
+    const count = state.selectedMembers.length;
+    if (count === 0) {
       label.textContent = "成員：全部";
       trigger.classList.remove("has-selection");
       if (clearBtn) clearBtn.hidden = true;
+    } else if (count === 1) {
+      label.textContent = `成員：${state.selectedMembers[0].label}`;
+      trigger.classList.add("has-selection");
+      if (clearBtn) clearBtn.hidden = false;
+    } else {
+      const modeText = state.memberMode === "and" ? "共同" : "任一";
+      label.textContent = `成員：${count} 人（${modeText}）`;
+      trigger.classList.add("has-selection");
+      if (clearBtn) clearBtn.hidden = false;
     }
+
+    if (selectedBar && selectedChips) {
+      selectedBar.hidden = count === 0;
+      selectedChips.innerHTML = "";
+      for (const item of state.selectedMembers) {
+        const pill = document.createElement("button");
+        pill.type = "button";
+        pill.className = "mz-selected-pill";
+        pill.textContent = `${item.label} ×`;
+        pill.onclick = () => {
+          state.selectedMembers = state.selectedMembers.filter((m) => m.key !== item.key);
+          renderMemberChips();
+          renderBrowseResults();
+        };
+        selectedChips.appendChild(pill);
+      }
+    }
+    if (modeToggle) {
+      modeToggle.hidden = count < 2;
+      modeToggle.querySelectorAll("[data-member-mode]").forEach((b) => {
+        const act = b.dataset.memberMode === state.memberMode;
+        b.classList.toggle("active", act);
+        b.setAttribute("aria-pressed", String(act));
+      });
+    }
+
     trigger.setAttribute("aria-expanded", String(state.memberDrawerOpen));
     if (drawer) drawer.hidden = !state.memberDrawerOpen;
-  }
-
-  function displayMemberGroup(group) {
-    const raw = String(group || "").trim();
-    if (!raw) return "";
-    if (raw.toUpperCase() === "JP / ASOBI") return "ASOBI";
-    return raw;
   }
 
   function renderMemberChips() {
@@ -760,10 +909,12 @@
     const host = $("mzMemberChips");
     if (!host) return;
 
-    // Collect available groups dynamically
-    const groups = Array.from(
-      new Set(state.members.map((m) => displayMemberGroup(m.group)).filter(Boolean))
-    ).sort();
+    // Group tabs in JP-first order (全部 -> JP -> DEV_IS -> ASOBI -> EN -> ID -> Official)
+    const present = new Set(state.members.map((m) => displayMemberGroup(m.group)).filter(Boolean));
+    const groups = [
+      ...GROUP_ORDER.filter((g) => present.has(g)),
+      ...Array.from(present).filter((g) => !GROUP_ORDER.includes(g)).sort(),
+    ];
 
     if (groupTabs) {
       groupTabs.innerHTML = "";
@@ -782,6 +933,7 @@
 
     host.innerHTML = "";
     const q = normalizeText(state.memberQuickQuery);
+    const selectedKeys = new Set(state.selectedMembers.map((m) => m.key));
     const visibleMembers = state.members.filter((m) => {
       if (state.memberGroupFilter !== "all" && displayMemberGroup(m.group) !== state.memberGroupFilter) {
         return false;
@@ -807,16 +959,15 @@
       btn.type = "button";
       const display = m.canonical_name || m.display_name;
       const val = normalizeText(display);
-      btn.className = "mz-member-chip" + (state.memberFilter === val ? " active" : "");
+      const isSel = selectedKeys.has(val);
+      btn.className = "mz-member-chip" + (isSel ? " active" : "");
+      btn.setAttribute("aria-pressed", String(isSel));
       btn.textContent = display;
       btn.onclick = () => {
-        if (state.memberFilter === val) {
-          state.memberFilter = "";
-          state.memberFilterLabel = "";
+        if (selectedKeys.has(val)) {
+          state.selectedMembers = state.selectedMembers.filter((x) => x.key !== val);
         } else {
-          state.memberFilter = val;
-          state.memberFilterLabel = display;
-          state.memberDrawerOpen = false;
+          state.selectedMembers = [...state.selectedMembers, { key: val, label: display }];
         }
         renderMemberChips();
         renderBrowseResults();
@@ -870,6 +1021,7 @@
 
   function renderBrowseResults() {
     const activeType = effectiveTypeFilter();
+    const memberKeys = state.selectedMembers.map((m) => m.key);
     const { matchedStreams, matchedSongs } = searchStreamsAndTracks(
       state.streams,
       state.songMap,
@@ -877,7 +1029,8 @@
       {
         query: state.query,
         typeFilter: activeType,
-        memberFilter: state.memberFilter,
+        memberFilters: memberKeys,
+        memberMode: state.memberMode,
         sortBy: state.sortBy,
       }
     );
@@ -889,12 +1042,18 @@
     const parts = [];
     if (state.query.trim()) parts.push(`關鍵字「${state.query.trim()}」`);
     if (activeType !== "all") parts.push(activeType === "3d_live" ? "3D Live" : "歌回");
-    if (state.memberFilter) parts.push(`成員「${state.memberFilterLabel || state.memberFilter}」`);
+    if (state.selectedMembers.length === 1) {
+      parts.push(`成員「${state.selectedMembers[0].label}」`);
+    } else if (state.selectedMembers.length > 1) {
+      const sep = state.memberMode === "and" ? " ＋ " : " / ";
+      const modeLbl = state.memberMode === "and" ? "共同出場" : "任一成員";
+      parts.push(`${modeLbl}「${state.selectedMembers.map((m) => m.label).join(sep)}」`);
+    }
     summaryEl.textContent = parts.length
       ? `${parts.join(" · ")}：找到 ${matchedStreams.length} 場、${matchedSongs.length} 首歌曲`
       : `共收錄 ${matchedStreams.length} 場可公開嵌入音樂直播，${matchedSongs.length} 首不重複歌曲`;
 
-    const hasActiveFilter = Boolean(state.query.trim() || activeType !== "all" || state.memberFilter);
+    const hasActiveFilter = Boolean(state.query.trim() || activeType !== "all" || state.selectedMembers.length > 0);
     const filteredCandidates = [];
     for (const song of matchedSongs) {
       for (const { stream, track } of song.performances) {
@@ -935,7 +1094,7 @@
     const container = $("mzStreamList");
     container.innerHTML = "";
 
-    for (const { stream, matchedTrackIndices, isGuestMemberMatch } of matchedStreams) {
+    for (const { stream, matchedTrackIndices, isGuestMemberMatch, matchedGuestFilters } of matchedStreams) {
       const card = document.createElement("article");
       card.className = "mz-stream-card";
 
@@ -981,11 +1140,16 @@
       chPill.textContent = hostDisplayName;
       metaBar.appendChild(chPill);
 
-      if (isGuestMemberMatch && state.memberFilterLabel) {
-        const guestPill = document.createElement("span");
-        guestPill.className = "mz-badge mz-badge-3d";
-        guestPill.textContent = `客串：${state.memberFilterLabel}`;
-        metaBar.appendChild(guestPill);
+      if (isGuestMemberMatch && matchedGuestFilters && matchedGuestFilters.length > 0) {
+        const guestLabels = state.selectedMembers
+          .filter((m) => matchedGuestFilters.includes(m.key))
+          .map((m) => m.label);
+        if (guestLabels.length > 0) {
+          const guestPill = document.createElement("span");
+          guestPill.className = "mz-badge mz-badge-3d";
+          guestPill.textContent = `客串：${guestLabels.join("、")}`;
+          metaBar.appendChild(guestPill);
+        }
       }
 
       const typeBadge = document.createElement("span");
@@ -1857,8 +2021,8 @@
     $("mzResetFilters").onclick = () => {
       state.query = "";
       state.selectedTypes.clear();
-      state.memberFilter = "";
-      state.memberFilterLabel = "";
+      state.selectedMembers = [];
+      state.memberMode = "or";
       state.memberDrawerOpen = false;
       state.memberQuickQuery = "";
       state.memberGroupFilter = "all";
@@ -1882,12 +2046,23 @@
         if (mq) mq.focus();
       }
     };
+    $("mzMemberDrawerDone").onclick = () => {
+      state.memberDrawerOpen = false;
+      updateMemberTriggerUI();
+    };
     $("mzMemberClearBtn").onclick = () => {
-      state.memberFilter = "";
-      state.memberFilterLabel = "";
+      state.selectedMembers = [];
+      state.memberMode = "or";
       renderMemberChips();
       renderBrowseResults();
     };
+    document.querySelectorAll("[data-member-mode]").forEach((btn) => {
+      btn.onclick = () => {
+        state.memberMode = btn.dataset.memberMode === "and" ? "and" : "or";
+        updateMemberTriggerUI();
+        renderBrowseResults();
+      };
+    });
     $("mzMemberQuickFilter").addEventListener("input", (e) => {
       state.memberQuickQuery = e.target.value;
       renderMemberChips();
