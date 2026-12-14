@@ -373,11 +373,11 @@
       }
     }
 
-    if (sortBy === "most_tracks") {
+    if (sortBy === "oldest") {
       matchedStreams.sort(
         (a, b) =>
-          (b.stream.track_count || 0) - (a.stream.track_count || 0) ||
-          String(b.stream.published_at || "").localeCompare(String(a.stream.published_at || ""))
+          String(a.stream.published_at || "").localeCompare(String(b.stream.published_at || "")) ||
+          String(a.stream.video_id || "").localeCompare(String(b.stream.video_id || ""))
       );
     } else {
       matchedStreams.sort((a, b) =>
@@ -657,7 +657,7 @@
     if (members.length > 1 && o.memberMode === "and") params.set("mode", "and");
     if (o.typeFilter === "karaoke" || o.typeFilter === "3d_live") params.set("type", o.typeFilter);
     if (o.viewTab === "songs") params.set("tab", "songs");
-    if (o.sortBy === "most_tracks" || o.sortBy === "tracks") params.set("sort", "most_tracks");
+    if (o.sortBy === "oldest") params.set("sort", "oldest");
     const qs = params.toString();
     return qs ? `/m/?${qs}` : "/m";
   }
@@ -674,7 +674,7 @@
     const typeFilter = rawType === "karaoke" || rawType === "3d_live" ? rawType : "all";
     const viewTab = params.get("tab") === "songs" ? "songs" : "streams";
     const rawSort = params.get("sort");
-    const sortBy = rawSort === "most_tracks" || rawSort === "tracks" ? "most_tracks" : "latest";
+    const sortBy = rawSort === "oldest" ? "oldest" : "latest";
     return { query, members: rawMembers, memberMode, typeFilter, viewTab, sortBy };
   }
 
