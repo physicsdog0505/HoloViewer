@@ -1,0 +1,208 @@
+{
+  "version": 1,
+  "updated_at": "2026-12-15T00:35:00+08:00",
+  "title": "Hololive 零基礎日文教材",
+  "subtitle": "從零基礎學起 × Hololive 直播與演唱會 MC 實戰",
+  "description": "專為想透過 Hololive 學日文的初學者設計。每一課先從核心單字打底，再用學過的單字練習基礎句型、雙版本對話、聊天室金句與演唱會 MC 小抄，看台聽得懂、去現場也能抓出 MC 流程。",
+  "units": [
+    {
+      "id": "unit-0",
+      "unit_number": 0,
+      "status": "draft",
+      "badge": "Unit 0",
+      "title": "假名與數字（聽讀暖身）",
+      "subtitle": "五十音聽讀・直播常見片假名・濁音／長音／促音・數字 1–10 與時／分／日",
+      "level": "零基礎入門",
+      "grammar_focus": [
+        "片假名外來語聽讀",
+        "長音「ー」與促音「っ」",
+        "數字 1–10・時・分・日"
+      ],
+      "can_do": "能讀出 Unit 1 所有單字的假名讀音，聽到 1–10、～時、～分、～日（1–10 日）時能辨認數字",
+      "vocab_count": 12,
+      "pattern_count": 1,
+      "quiz_count": 6,
+      "estimated_minutes": 30,
+      "featured_members": [
+        "ロボ子さん",
+        "百鬼あやめ",
+        "白上フブキ",
+        "大神ミオ"
+      ]
+    },
+    {
+      "id": "unit-1",
+      "unit_number": 1,
+      "badge": "Unit 1",
+      "title": "開台打招呼、自我介紹與表達喜歡",
+      "subtitle": "32 個基礎單字・は／の／です／じゃない・疑問句・時間區間・～が好き",
+      "level": "零基礎入門",
+      "grammar_focus": [
+        "A は B です ／ A は B じゃない",
+        "～ですか？（疑問句）",
+        "A から B まで ／ あと＋時間",
+        "A は B が 好き です"
+      ],
+      "can_do": "進直播間用日文打招呼、自我介紹、看懂開台時間，並用簡單句子表達喜歡哪種直播",
+      "vocab_count": 32,
+      "pattern_count": 4,
+      "quiz_count": 9,
+      "estimated_minutes": 25,
+      "featured_members": [
+        "百鬼あやめ",
+        "兎田ぺこら",
+        "大空スバル",
+        "ロボ子さん"
+      ]
+    },
+    {
+      "id": "unit-2",
+      "unit_number": 2,
+      "badge": "Unit 2",
+      "title": "指示詞、位置、會場與周邊",
+      "subtitle": "32 個基礎單字・これ／それ／あれ・ここ／そこ／どこ・あります／います・方位 N の 上／下／前／後ろ に",
+      "level": "零基礎入門",
+      "grammar_focus": [
+        "これ・それ・あれ ／ この・その・あの",
+        "ここ・そこ・あそこ・どこ",
+        "場所 に N が あります／います",
+        "N の 上／下／前／後ろ／右／左／中 に"
+      ],
+      "can_do": "在演唱會或活動會場問入口、座位與廁所位置，聊新周邊，聽懂成員找東西與分區互動",
+      "vocab_count": 32,
+      "pattern_count": 4,
+      "quiz_count": 9,
+      "estimated_minutes": 25,
+      "featured_members": [
+        "ロボ子さん",
+        "兎田ぺこら",
+        "百鬼あやめ",
+        "白上フブキ"
+      ]
+    },
+    {
+      "id": "unit-3",
+      "unit_number": 3,
+      "badge": "Unit 3",
+      "title": "誇獎歌枠、聊遊戲心得與形容感受",
+      "subtitle": "い形容詞與な形容詞的現在／過去／否定・形容詞連接くて／で・程度副詞",
+      "level": "零基礎入門",
+      "grammar_focus": [
+        "い形容詞變化（～い／～くない／～かった）",
+        "な形容詞變化（～だ／～じゃない／～だった）",
+        "形容詞並列連接（～くて ／ ～で）",
+        "程度副詞（めっちゃ・すごく・ちょっと）"
+      ],
+      "can_do": "在歌枠誇獎好聽可愛、聽懂成員抱怨天氣冷或遊戲太難、用口語表達真實感想",
+      "vocab_count": 22,
+      "pattern_count": 4,
+      "quiz_count": 10,
+      "estimated_minutes": 25,
+      "featured_members": [
+        "星街すいせい",
+        "ロボ子さん",
+        "兎田ぺこら",
+        "宝鐘マリン"
+      ]
+    },
+    {
+      "id": "unit-4",
+      "unit_number": 4,
+      "badge": "Unit 4",
+      "title": "動詞 ます系＋原形／ない、を・に・で、から",
+      "subtitle": "動詞三類與ます四形・受詞與地點助詞 を／に／で・口語原形／ない形・理由 から／だから",
+      "level": "基礎日常",
+      "grammar_focus": [
+        "動詞三類與ます四形（ます／ません／ました／ませんでした）",
+        "助詞：N を V・場所 に・場所 で V",
+        "口語原形與ない形（見る／見ない）",
+        "理由句：～から ／ ～だから"
+      ],
+      "can_do": "說出昨天看了誰的直播、在哪裡買周邊、等等要補檔，並聽懂成員說明理由與介紹下一首歌",
+      "vocab_count": 22,
+      "pattern_count": 4,
+      "quiz_count": 9,
+      "estimated_minutes": 25,
+      "featured_members": [
+        "大空スバル",
+        "さくらみこ",
+        "百鬼あやめ",
+        "白上フブキ"
+      ]
+    },
+    {
+      "id": "unit-5",
+      "unit_number": 5,
+      "badge": "Unit 5",
+      "title": "て形＋た形：開台應援與演唱會 MC 主力",
+      "subtitle": "て形與た形規則・～てください／てね・～ている（てる）・～てくれて／てきた／ちゃう",
+      "level": "基礎日常",
+      "grammar_focus": [
+        "て形＋た形共用變化規則",
+        "～てください ／ ～てね（請求・應援）",
+        "～ている ／ ～てる（進行與狀態）",
+        "～てくれて・～てきた・～ちゃう"
+      ],
+      "can_do": "在聊天室幫成員加油或請對方休息，聽懂演唱會 MC 應援與現場狀況的て形／た形句型",
+      "vocab_count": 21,
+      "pattern_count": 4,
+      "quiz_count": 9,
+      "estimated_minutes": 25,
+      "featured_members": [
+        "百鬼あやめ",
+        "兎田ぺこら",
+        "常闇トワ",
+        "大空スバル"
+      ]
+    },
+    {
+      "id": "unit-6",
+      "unit_number": 6,
+      "badge": "Unit 6",
+      "title": "願望、可能形、狀態變化與意向形",
+      "subtitle": "～たい（想看／想去）・可能形（できる／言えない／行ける）・～くなる／になる・意向形（ましょう／よう）",
+      "level": "基礎日常",
+      "grammar_focus": [
+        "動詞ます形去掉ます ＋ たい（好想…）",
+        "可能形（できる・見られる・言えない）",
+        "狀態變化（～くなる ／ ～になる）",
+        "意向形（～ましょう ／ ～よう）"
+      ],
+      "can_do": "表達想去日本看 LIVE、聽懂能力限制與狀態變化，並聽懂 MC 常見的「一起唱吧／下次再見」",
+      "vocab_count": 22,
+      "pattern_count": 4,
+      "quiz_count": 9,
+      "estimated_minutes": 25,
+      "featured_members": [
+        "ロボ子さん",
+        "星街すいせい",
+        "大空スバル",
+        "兎田ぺこら"
+      ]
+    },
+    {
+      "id": "unit-7",
+      "unit_number": 7,
+      "status": "draft",
+      "badge": "Unit 7",
+      "title": "演唱會 MC 實戰",
+      "subtitle": "不教新文法・8 大演唱會 MC 場景・聽力關鍵詞與跟讀實戰",
+      "level": "實戰應用",
+      "grammar_focus": [
+        "登場／感謝／確認狀態",
+        "應援 Call & Response",
+        "曲振り／告知／安可／告別"
+      ],
+      "can_do": "在演唱會現場 MC 時，抓出登場、感謝、確認狀態、應援、曲振り、告知、安可、告別 8 大場景的關鍵詞與流程",
+      "vocab_count": 6,
+      "pattern_count": 1,
+      "quiz_count": 6,
+      "estimated_minutes": 60,
+      "featured_members": [
+        "百鬼あやめ",
+        "白上フブキ",
+        "大神ミオ"
+      ]
+    }
+  ]
+}

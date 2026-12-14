@@ -1,0 +1,1186 @@
+{
+  "version": 1,
+  "id": "ref-kana",
+  "title": "假名速查（五十音・濁音・拗音・擴充音）",
+  "status": "draft",
+  "intro": "隨時回來查閱平假名、片假名、羅馬字與輸入法打法。發音提示為近似說明，請搭配朗讀按鈕確認。",
+  "practice_tips": [
+    "第 1 步：先用「清音」小範圍，目標是每字 1.5 秒內打對、正確率 95% 以上，再加濁音、拗音，最後混合平／片假名。",
+    "第 2 步：每天 10 分鐘，不要一次練超過 20 分鐘。",
+    "第 3 步：讀得快了，再把教材裡的外來語與單字整個詞一起練。"
+  ],
+  "recommended_tools": [
+    {
+      "name": "Japanese Typing Game（GyanMirai）",
+      "url": "https://www.gyanmirai.com/tools/japanese-typing-game",
+      "desc": "免費免註冊、掉落式假名打字遊戲，接受 si/shi 等輸入法各種拼法，電腦用掉落模式、手機有無計時模式。"
+    },
+    {
+      "name": "KanaDojo",
+      "url": "https://kanadojo.com/kana",
+      "desc": "免費免註冊，可依「行」分組練習，濁音與拗音有獨立分組，可用「選擇→輸入→Blitz」循序加壓。"
+    },
+    {
+      "name": "Kana Pro",
+      "url": "https://kana.pro/app",
+      "desc": "iOS／Android／網頁皆有，內建弱點字群組與計時器，適合通勤用手機零碎時間練。"
+    }
+  ],
+  "sections": [
+    {
+      "id": "seion",
+      "title": "清音（46 音）",
+      "kind": "grid",
+      "groups": [
+        {
+          "label": "あ行",
+          "tip": "5 個母音：あ≈ㄚ、い≈ㄧ、え≈ㄝ（短）、お≈ㄛ；う≈ㄨ 但嘴唇不要嘟圓，比注音的ㄨ更扁。",
+          "cells": [
+            {
+              "hira": "あ",
+              "kata": "ア",
+              "romaji": "a"
+            },
+            {
+              "hira": "い",
+              "kata": "イ",
+              "romaji": "i"
+            },
+            {
+              "hira": "う",
+              "kata": "ウ",
+              "romaji": "u"
+            },
+            {
+              "hira": "え",
+              "kata": "エ",
+              "romaji": "e"
+            },
+            {
+              "hira": "お",
+              "kata": "オ",
+              "romaji": "o"
+            }
+          ]
+        },
+        {
+          "label": "か行",
+          "tip": "介於ㄍ與ㄎ之間，不要像ㄎ那樣用力送氣；詞中聽起來更接近ㄍ。",
+          "cells": [
+            {
+              "hira": "か",
+              "kata": "カ",
+              "romaji": "ka"
+            },
+            {
+              "hira": "き",
+              "kata": "キ",
+              "romaji": "ki"
+            },
+            {
+              "hira": "く",
+              "kata": "ク",
+              "romaji": "ku"
+            },
+            {
+              "hira": "け",
+              "kata": "ケ",
+              "romaji": "ke"
+            },
+            {
+              "hira": "こ",
+              "kata": "コ",
+              "romaji": "ko"
+            }
+          ]
+        },
+        {
+          "label": "さ行",
+          "tip": "ㄙ 系；し≈ㄒㄧ（舌面音，比「西」更扁平）；す 嘴唇不圓。",
+          "cells": [
+            {
+              "hira": "さ",
+              "kata": "サ",
+              "romaji": "sa"
+            },
+            {
+              "hira": "し",
+              "kata": "シ",
+              "romaji": "shi",
+              "ime_alt": "si"
+            },
+            {
+              "hira": "す",
+              "kata": "ス",
+              "romaji": "su"
+            },
+            {
+              "hira": "せ",
+              "kata": "セ",
+              "romaji": "se"
+            },
+            {
+              "hira": "そ",
+              "kata": "ソ",
+              "romaji": "so"
+            }
+          ]
+        },
+        {
+          "label": "た行",
+          "tip": "た・て・と介於ㄉ與ㄊ之間；ち≈輕的ㄑㄧ；つ≈ㄘ＋不圓唇的ㄨ（不是ㄊㄨ）。",
+          "cells": [
+            {
+              "hira": "た",
+              "kata": "タ",
+              "romaji": "ta"
+            },
+            {
+              "hira": "ち",
+              "kata": "チ",
+              "romaji": "chi",
+              "ime_alt": "ti"
+            },
+            {
+              "hira": "つ",
+              "kata": "ツ",
+              "romaji": "tsu",
+              "ime_alt": "tu"
+            },
+            {
+              "hira": "て",
+              "kata": "テ",
+              "romaji": "te"
+            },
+            {
+              "hira": "と",
+              "kata": "ト",
+              "romaji": "to"
+            }
+          ]
+        },
+        {
+          "label": "な行",
+          "tip": "ㄋ 系，沒有難點。",
+          "cells": [
+            {
+              "hira": "な",
+              "kata": "ナ",
+              "romaji": "na"
+            },
+            {
+              "hira": "に",
+              "kata": "ニ",
+              "romaji": "ni"
+            },
+            {
+              "hira": "ぬ",
+              "kata": "ヌ",
+              "romaji": "nu"
+            },
+            {
+              "hira": "ね",
+              "kata": "ネ",
+              "romaji": "ne"
+            },
+            {
+              "hira": "の",
+              "kata": "ノ",
+              "romaji": "no"
+            }
+          ]
+        },
+        {
+          "label": "は行",
+          "tip": "ひ：帶摩擦的ㄏㄧ；ふ：雙唇輕輕吹氣的「呼」，上齒不要咬下唇；助詞 は 唸 wa、へ 唸 e。",
+          "cells": [
+            {
+              "hira": "は",
+              "kata": "ハ",
+              "romaji": "ha"
+            },
+            {
+              "hira": "ひ",
+              "kata": "ヒ",
+              "romaji": "hi"
+            },
+            {
+              "hira": "ふ",
+              "kata": "フ",
+              "romaji": "fu",
+              "ime_alt": "hu"
+            },
+            {
+              "hira": "へ",
+              "kata": "ヘ",
+              "romaji": "he"
+            },
+            {
+              "hira": "ほ",
+              "kata": "ホ",
+              "romaji": "ho"
+            }
+          ]
+        },
+        {
+          "label": "ま行",
+          "tip": "ㄇ 系，沒有難點；む 嘴唇不圓。",
+          "cells": [
+            {
+              "hira": "ま",
+              "kata": "マ",
+              "romaji": "ma"
+            },
+            {
+              "hira": "み",
+              "kata": "ミ",
+              "romaji": "mi"
+            },
+            {
+              "hira": "む",
+              "kata": "ム",
+              "romaji": "mu"
+            },
+            {
+              "hira": "め",
+              "kata": "メ",
+              "romaji": "me"
+            },
+            {
+              "hira": "も",
+              "kata": "モ",
+              "romaji": "mo"
+            }
+          ]
+        },
+        {
+          "label": "や行",
+          "tip": "や≈ㄧㄚ、ゆ≈ㄧㄨ（嘴不嘟）、よ≈ㄧㄛ；只有 3 個。",
+          "cells": [
+            {
+              "hira": "や",
+              "kata": "ヤ",
+              "romaji": "ya"
+            },
+            {
+              "hira": "ゆ",
+              "kata": "ユ",
+              "romaji": "yu"
+            },
+            {
+              "hira": "よ",
+              "kata": "ヨ",
+              "romaji": "yo"
+            }
+          ]
+        },
+        {
+          "label": "ら行",
+          "tip": "舌尖輕彈上顎一下，介於ㄌ與ㄖ；不要捲舌，初學先用ㄌ代替。",
+          "cells": [
+            {
+              "hira": "ら",
+              "kata": "ラ",
+              "romaji": "ra"
+            },
+            {
+              "hira": "り",
+              "kata": "リ",
+              "romaji": "ri"
+            },
+            {
+              "hira": "る",
+              "kata": "ル",
+              "romaji": "ru"
+            },
+            {
+              "hira": "れ",
+              "kata": "レ",
+              "romaji": "re"
+            },
+            {
+              "hira": "ろ",
+              "kata": "ロ",
+              "romaji": "ro"
+            }
+          ]
+        },
+        {
+          "label": "わ行・ん",
+          "tip": "を 與 お 同音（唸 o），只當助詞用；ん 是鼻音，單獨唸約一拍的ㄣ。",
+          "cells": [
+            {
+              "hira": "わ",
+              "kata": "ワ",
+              "romaji": "wa"
+            },
+            {
+              "hira": "を",
+              "kata": "ヲ",
+              "romaji": "wo"
+            },
+            {
+              "hira": "ん",
+              "kata": "ン",
+              "romaji": "n",
+              "ime_alt": "nn"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dakuon",
+      "title": "濁音（20 音）",
+      "kind": "grid",
+      "groups": [
+        {
+          "label": "が行",
+          "tip": "か行加濁點；詞中常帶鼻音（像 ng），初學用ㄍ即可。",
+          "cells": [
+            {
+              "hira": "が",
+              "kata": "ガ",
+              "romaji": "ga"
+            },
+            {
+              "hira": "ぎ",
+              "kata": "ギ",
+              "romaji": "gi"
+            },
+            {
+              "hira": "ぐ",
+              "kata": "グ",
+              "romaji": "gu"
+            },
+            {
+              "hira": "げ",
+              "kata": "ゲ",
+              "romaji": "ge"
+            },
+            {
+              "hira": "ご",
+              "kata": "ゴ",
+              "romaji": "go"
+            }
+          ]
+        },
+        {
+          "label": "ざ行",
+          "tip": "さ行加濁點；じ≈有聲的ㄐㄧ；ず≈有聲的ㄗㄨ。",
+          "cells": [
+            {
+              "hira": "ざ",
+              "kata": "ザ",
+              "romaji": "za"
+            },
+            {
+              "hira": "じ",
+              "kata": "ジ",
+              "romaji": "ji",
+              "ime_alt": "zi"
+            },
+            {
+              "hira": "ず",
+              "kata": "ズ",
+              "romaji": "zu"
+            },
+            {
+              "hira": "ぜ",
+              "kata": "ゼ",
+              "romaji": "ze"
+            },
+            {
+              "hira": "ぞ",
+              "kata": "ゾ",
+              "romaji": "zo"
+            }
+          ]
+        },
+        {
+          "label": "だ行",
+          "tip": "ぢ 與 じ、づ 與 ず 現代日語同音，只出現在少數詞（はなぢ、つづく）；平常打字用 ji、zu。",
+          "cells": [
+            {
+              "hira": "だ",
+              "kata": "ダ",
+              "romaji": "da"
+            },
+            {
+              "hira": "ぢ",
+              "kata": "ヂ",
+              "romaji": "ji",
+              "ime_alt": "di"
+            },
+            {
+              "hira": "づ",
+              "kata": "ヅ",
+              "romaji": "zu",
+              "ime_alt": "du"
+            },
+            {
+              "hira": "で",
+              "kata": "デ",
+              "romaji": "de"
+            },
+            {
+              "hira": "ど",
+              "kata": "ド",
+              "romaji": "do"
+            }
+          ]
+        },
+        {
+          "label": "ば行",
+          "tip": "は行加濁點。",
+          "cells": [
+            {
+              "hira": "ば",
+              "kata": "バ",
+              "romaji": "ba"
+            },
+            {
+              "hira": "び",
+              "kata": "ビ",
+              "romaji": "bi"
+            },
+            {
+              "hira": "ぶ",
+              "kata": "ブ",
+              "romaji": "bu"
+            },
+            {
+              "hira": "べ",
+              "kata": "ベ",
+              "romaji": "be"
+            },
+            {
+              "hira": "ぼ",
+              "kata": "ボ",
+              "romaji": "bo"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "handakuon",
+      "title": "半濁音（5 音）",
+      "kind": "grid",
+      "groups": [
+        {
+          "label": "ぱ行",
+          "tip": "は行加半濁點（圓圈）；音介於ㄅ與ㄆ之間。",
+          "cells": [
+            {
+              "hira": "ぱ",
+              "kata": "パ",
+              "romaji": "pa"
+            },
+            {
+              "hira": "ぴ",
+              "kata": "ピ",
+              "romaji": "pi"
+            },
+            {
+              "hira": "ぷ",
+              "kata": "プ",
+              "romaji": "pu"
+            },
+            {
+              "hira": "ぺ",
+              "kata": "ペ",
+              "romaji": "pe"
+            },
+            {
+              "hira": "ぽ",
+              "kata": "ポ",
+              "romaji": "po"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "youon",
+      "title": "拗音（33 音，含濁拗音、半濁拗音）",
+      "kind": "grid",
+      "groups": [
+        {
+          "label": "き＋ゃゅょ",
+          "tip": "兩個假名合成「一拍」，小字不是獨立一拍。",
+          "cells": [
+            {
+              "hira": "きゃ",
+              "kata": "キャ",
+              "romaji": "kya"
+            },
+            {
+              "hira": "きゅ",
+              "kata": "キュ",
+              "romaji": "kyu"
+            },
+            {
+              "hira": "きょ",
+              "kata": "キョ",
+              "romaji": "kyo"
+            }
+          ]
+        },
+        {
+          "label": "し＋ゃゅょ",
+          "tip": "",
+          "cells": [
+            {
+              "hira": "しゃ",
+              "kata": "シャ",
+              "romaji": "sha",
+              "ime_alt": "sya"
+            },
+            {
+              "hira": "しゅ",
+              "kata": "シュ",
+              "romaji": "shu",
+              "ime_alt": "syu"
+            },
+            {
+              "hira": "しょ",
+              "kata": "ショ",
+              "romaji": "sho",
+              "ime_alt": "syo"
+            }
+          ]
+        },
+        {
+          "label": "ち＋ゃゅょ",
+          "tip": "",
+          "cells": [
+            {
+              "hira": "ちゃ",
+              "kata": "チャ",
+              "romaji": "cha",
+              "ime_alt": "tya"
+            },
+            {
+              "hira": "ちゅ",
+              "kata": "チュ",
+              "romaji": "chu",
+              "ime_alt": "tyu"
+            },
+            {
+              "hira": "ちょ",
+              "kata": "チョ",
+              "romaji": "cho",
+              "ime_alt": "tyo"
+            }
+          ]
+        },
+        {
+          "label": "に＋ゃゅょ",
+          "tip": "",
+          "cells": [
+            {
+              "hira": "にゃ",
+              "kata": "ニャ",
+              "romaji": "nya"
+            },
+            {
+              "hira": "にゅ",
+              "kata": "ニュ",
+              "romaji": "nyu"
+            },
+            {
+              "hira": "にょ",
+              "kata": "ニョ",
+              "romaji": "nyo"
+            }
+          ]
+        },
+        {
+          "label": "ひ＋ゃゅょ",
+          "tip": "",
+          "cells": [
+            {
+              "hira": "ひゃ",
+              "kata": "ヒャ",
+              "romaji": "hya"
+            },
+            {
+              "hira": "ひゅ",
+              "kata": "ヒュ",
+              "romaji": "hyu"
+            },
+            {
+              "hira": "ひょ",
+              "kata": "ヒョ",
+              "romaji": "hyo"
+            }
+          ]
+        },
+        {
+          "label": "み＋ゃゅょ",
+          "tip": "",
+          "cells": [
+            {
+              "hira": "みゃ",
+              "kata": "ミャ",
+              "romaji": "mya"
+            },
+            {
+              "hira": "みゅ",
+              "kata": "ミュ",
+              "romaji": "myu"
+            },
+            {
+              "hira": "みょ",
+              "kata": "ミョ",
+              "romaji": "myo"
+            }
+          ]
+        },
+        {
+          "label": "り＋ゃゅょ",
+          "tip": "",
+          "cells": [
+            {
+              "hira": "りゃ",
+              "kata": "リャ",
+              "romaji": "rya"
+            },
+            {
+              "hira": "りゅ",
+              "kata": "リュ",
+              "romaji": "ryu"
+            },
+            {
+              "hira": "りょ",
+              "kata": "リョ",
+              "romaji": "ryo"
+            }
+          ]
+        },
+        {
+          "label": "ぎ＋ゃゅょ（濁）",
+          "tip": "",
+          "cells": [
+            {
+              "hira": "ぎゃ",
+              "kata": "ギャ",
+              "romaji": "gya"
+            },
+            {
+              "hira": "ぎゅ",
+              "kata": "ギュ",
+              "romaji": "gyu"
+            },
+            {
+              "hira": "ぎょ",
+              "kata": "ギョ",
+              "romaji": "gyo"
+            }
+          ]
+        },
+        {
+          "label": "じ＋ゃゅょ（濁）",
+          "tip": "最常用的濁拗音。（另：ぢゃ／ぢゅ／ぢょ［dya/dyu/dyo］與じゃ行同音，極罕見）",
+          "cells": [
+            {
+              "hira": "じゃ",
+              "kata": "ジャ",
+              "romaji": "ja",
+              "ime_alt": "zya / jya"
+            },
+            {
+              "hira": "じゅ",
+              "kata": "ジュ",
+              "romaji": "ju",
+              "ime_alt": "zyu / jyu"
+            },
+            {
+              "hira": "じょ",
+              "kata": "ジョ",
+              "romaji": "jo",
+              "ime_alt": "zyo / jyo"
+            }
+          ]
+        },
+        {
+          "label": "び＋ゃゅょ（濁）",
+          "tip": "",
+          "cells": [
+            {
+              "hira": "びゃ",
+              "kata": "ビャ",
+              "romaji": "bya"
+            },
+            {
+              "hira": "びゅ",
+              "kata": "ビュ",
+              "romaji": "byu"
+            },
+            {
+              "hira": "びょ",
+              "kata": "ビョ",
+              "romaji": "byo"
+            }
+          ]
+        },
+        {
+          "label": "ぴ＋ゃゅょ（半濁）",
+          "tip": "",
+          "cells": [
+            {
+              "hira": "ぴゃ",
+              "kata": "ピャ",
+              "romaji": "pya"
+            },
+            {
+              "hira": "ぴゅ",
+              "kata": "ピュ",
+              "romaji": "pyu"
+            },
+            {
+              "hira": "ぴょ",
+              "kata": "ピョ",
+              "romaji": "pyo"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sokuon",
+      "title": "促音（っ／ッ）",
+      "kind": "rules",
+      "rules": [
+        {
+          "rule": "停頓一拍，再爆出下一個子音（嘴型先擺好下一個音，靜止約一個假名的長度再發出）。",
+          "ime": "重複下一個子音（kitte、zasshi、guzzu）；單獨打用 ltu / xtu。",
+          "verified": false,
+          "examples": [
+            "きて (kite) ／ きって (kitte)",
+            "グズ ／ グッズ (guzzu)",
+            "やった！ (yatta)",
+            "めっちゃ (metcha / mettya)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chouon",
+      "title": "長音",
+      "kind": "rules",
+      "rules": [
+        {
+          "rule": "平假名長音：あ段＋あ（おかあさん）、い段＋い（おにいさん）、う段＋う（くうこう）、え段＋い（せんせい；少數＋え 如 おねえさん）、お段＋う（ありがとう；少數＋お 如 おおきい）。",
+          "ime": "照假名拼寫打（toukyou、ookii、arigatou）。",
+          "verified": false,
+          "examples": [
+            "おばさん（阿姨）／ おばあさん（奶奶）",
+            "ゆき（雪）／ ゆうき（勇氣）"
+          ]
+        },
+        {
+          "rule": "片假名長音：一律寫「ー」，占 2 拍（拉長而不是再唸一次）。",
+          "ime": "日文模式下按 -（減號鍵）：ko-hi-、ge-mu。",
+          "verified": false,
+          "examples": [
+            "コーヒー（咖啡）",
+            "ゲーム（遊戲）",
+            "アーカイブ（存檔）"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kata-ext",
+      "title": "片假名擴充音（外來語專用）",
+      "kind": "ext",
+      "rows": [
+        {
+          "group": "ティ・ディ 系",
+          "items": [
+            {
+              "kana": "ティ",
+              "romaji": "ti",
+              "ime": "thi"
+            },
+            {
+              "kana": "ディ",
+              "romaji": "di",
+              "ime": "dhi"
+            },
+            {
+              "kana": "テュ",
+              "romaji": "tyu",
+              "ime": "thu"
+            },
+            {
+              "kana": "デュ",
+              "romaji": "dyu",
+              "ime": "dhu"
+            },
+            {
+              "kana": "トゥ",
+              "romaji": "tu",
+              "ime": "twu"
+            },
+            {
+              "kana": "ドゥ",
+              "romaji": "du",
+              "ime": "dwu"
+            }
+          ],
+          "note": "原本日語沒有 ti/di/tu/du 音，外來語才補出來；注意 ti 不是ち，tu 不是つ。",
+          "verified": false
+        },
+        {
+          "group": "ファ 系",
+          "items": [
+            {
+              "kana": "ファ",
+              "romaji": "fa",
+              "ime": "fa"
+            },
+            {
+              "kana": "フィ",
+              "romaji": "fi",
+              "ime": "fi"
+            },
+            {
+              "kana": "フェ",
+              "romaji": "fe",
+              "ime": "fe"
+            },
+            {
+              "kana": "フォ",
+              "romaji": "fo",
+              "ime": "fo"
+            },
+            {
+              "kana": "フュ",
+              "romaji": "fyu",
+              "ime": "fyu"
+            }
+          ],
+          "note": "嘴唇輕吹，不咬下唇；ファン＝fan。",
+          "verified": false
+        },
+        {
+          "group": "ウィ 系",
+          "items": [
+            {
+              "kana": "ウィ",
+              "romaji": "wi",
+              "ime": "wi"
+            },
+            {
+              "kana": "ウェ",
+              "romaji": "we",
+              "ime": "we"
+            },
+            {
+              "kana": "ウォ",
+              "romaji": "wo",
+              "ime": "who（備用 u＋xo）"
+            }
+          ],
+          "note": "ウォ 與 を 的 wo 不同字，輸入法鍵法也不同。",
+          "verified": false
+        },
+        {
+          "group": "ヴ 系（v 音）",
+          "items": [
+            {
+              "kana": "ヴァ",
+              "romaji": "va",
+              "ime": "va"
+            },
+            {
+              "kana": "ヴィ",
+              "romaji": "vi",
+              "ime": "vi"
+            },
+            {
+              "kana": "ヴ",
+              "romaji": "vu",
+              "ime": "vu"
+            },
+            {
+              "kana": "ヴェ",
+              "romaji": "ve",
+              "ime": "ve"
+            },
+            {
+              "kana": "ヴォ",
+              "romaji": "vo",
+              "ime": "vo"
+            }
+          ],
+          "note": "多數人實際唸成 ba/bi/bu/be/bo，ヴ 只是表記上標示原文的 v 音。",
+          "verified": false
+        },
+        {
+          "group": "シェ・ジェ・チェ",
+          "items": [
+            {
+              "kana": "シェ",
+              "romaji": "she",
+              "ime": "she / sye"
+            },
+            {
+              "kana": "ジェ",
+              "romaji": "je",
+              "ime": "je / zye"
+            },
+            {
+              "kana": "チェ",
+              "romaji": "che",
+              "ime": "che / tye"
+            }
+          ],
+          "note": "チェック＝check；シェア＝share。",
+          "verified": false
+        },
+        {
+          "group": "ツァ 系",
+          "items": [
+            {
+              "kana": "ツァ",
+              "romaji": "tsa",
+              "ime": "tsa"
+            },
+            {
+              "kana": "ツィ",
+              "romaji": "tsi",
+              "ime": "tsi"
+            },
+            {
+              "kana": "ツェ",
+              "romaji": "tse",
+              "ime": "tse"
+            },
+            {
+              "kana": "ツォ",
+              "romaji": "tso",
+              "ime": "tso"
+            }
+          ],
+          "note": "較少見。",
+          "verified": false
+        },
+        {
+          "group": "イェ・クァ 系",
+          "items": [
+            {
+              "kana": "イェ",
+              "romaji": "ye",
+              "ime": "ye"
+            },
+            {
+              "kana": "クァ",
+              "romaji": "kwa",
+              "ime": "kwa"
+            },
+            {
+              "kana": "クィ",
+              "romaji": "kwi",
+              "ime": "kwi"
+            },
+            {
+              "kana": "クェ",
+              "romaji": "kwe",
+              "ime": "kwe"
+            },
+            {
+              "kana": "クォ",
+              "romaji": "kwo",
+              "ime": "kwo"
+            }
+          ],
+          "note": "較少見。",
+          "verified": false
+        }
+      ]
+    }
+  ],
+  "confusables": [
+    {
+      "chars": [
+        "シ",
+        "ツ"
+      ],
+      "romaji": "shi ／ tsu",
+      "tip": "兩者都是「兩點＋一撇」：シ 的兩點橫向並排、最後一筆由下往右上掃；ツ 的兩點偏直向、最後一筆由上往左下撇。口訣：シ＝橫（側躺笑臉），ツ＝直。",
+      "needs_review": true
+    },
+    {
+      "chars": [
+        "ソ",
+        "ン"
+      ],
+      "romaji": "so ／ n",
+      "tip": "ソ＝ツ 少一點，筆畫偏直、由上往下；ン＝シ 少一點，筆畫偏橫、最後往右上掃。",
+      "needs_review": true
+    },
+    {
+      "chars": [
+        "ぬ",
+        "め"
+      ],
+      "romaji": "nu ／ me",
+      "tip": "差在尾巴：ぬ 的尾巴有一個圈（繞圈收筆），め 沒有圈、直接收尾。",
+      "needs_review": true
+    },
+    {
+      "chars": [
+        "ね",
+        "れ",
+        "わ"
+      ],
+      "romaji": "ne ／ re ／ wa",
+      "tip": "三個左半邊相同。ね 尾巴有圈（像ぬ）；れ 尾巴往外撇、沒有圈；わ 尾巴往內側彎勾、收在右下。",
+      "needs_review": true
+    },
+    {
+      "chars": [
+        "る",
+        "ろ"
+      ],
+      "romaji": "ru ／ ro",
+      "tip": "差在尾巴：る 尾巴有一個小圈，ろ 沒有（與 ぬ／ね 的「有圈」同一規則）。",
+      "needs_review": true
+    },
+    {
+      "chars": [
+        "さ",
+        "ち"
+      ],
+      "romaji": "sa ／ chi",
+      "tip": "さ：上橫、斜筆、下方另有開口向右上的弧；ち：上橫＋一筆連續向右下鉤，像數字 5。（待對照字形圖校對）",
+      "needs_review": true
+    }
+  ],
+  "confusable_quiz": [
+    {
+      "id": "kana-c1",
+      "type": "易混字",
+      "question": "片假名「シ」的讀音是？",
+      "options": [
+        "shi",
+        "tsu",
+        "so"
+      ],
+      "answer_index": 0,
+      "explanation": "シ 兩點橫排、最後由下往右上掃，讀作 shi。"
+    },
+    {
+      "id": "kana-c2",
+      "type": "易混字",
+      "question": "片假名「ツ」的讀音是？",
+      "options": [
+        "shi",
+        "tsu",
+        "n"
+      ],
+      "answer_index": 1,
+      "explanation": "ツ 兩點偏直、最後由上往左下撇，讀作 tsu。"
+    },
+    {
+      "id": "kana-c3",
+      "type": "易混字",
+      "question": "片假名「ソ」的讀音是？",
+      "options": [
+        "n",
+        "so",
+        "shi"
+      ],
+      "answer_index": 1,
+      "explanation": "ソ＝ツ 少一點、由上往下，讀作 so。"
+    },
+    {
+      "id": "kana-c4",
+      "type": "易混字",
+      "question": "片假名「ン」的讀音是？",
+      "options": [
+        "n",
+        "so",
+        "tsu"
+      ],
+      "answer_index": 0,
+      "explanation": "ン＝シ 少一點、由下往右上掃，讀作 n。"
+    },
+    {
+      "id": "kana-c5",
+      "type": "易混字",
+      "question": "平假名「ぬ」的讀音是？",
+      "options": [
+        "me",
+        "nu",
+        "ne"
+      ],
+      "answer_index": 1,
+      "explanation": "ぬ 尾巴有圈是 nu；め 沒圈是 me。"
+    },
+    {
+      "id": "kana-c6",
+      "type": "易混字",
+      "question": "平假名「め」的讀音是？",
+      "options": [
+        "me",
+        "nu",
+        "wa"
+      ],
+      "answer_index": 0,
+      "explanation": "め 沒有繞圈直接收尾，讀作 me。"
+    },
+    {
+      "id": "kana-c7",
+      "type": "易混字",
+      "question": "平假名「ね」「れ」「わ」中，哪一個讀作「re」？",
+      "options": [
+        "ね",
+        "れ",
+        "わ"
+      ],
+      "answer_index": 1,
+      "explanation": "ね（ne）有圈、れ（re）往外撇、わ（wa）往內彎勾。"
+    },
+    {
+      "id": "kana-c8",
+      "type": "易混字",
+      "question": "平假名「わ」的讀音是？",
+      "options": [
+        "ne",
+        "re",
+        "wa"
+      ],
+      "answer_index": 2,
+      "explanation": "わ 尾巴往內側彎勾，讀作 wa。"
+    },
+    {
+      "id": "kana-c9",
+      "type": "易混字",
+      "question": "平假名「る」與「ろ」中，哪一個讀作「ru」？",
+      "options": [
+        "る",
+        "ろ",
+        "ぬ"
+      ],
+      "answer_index": 0,
+      "explanation": "る 尾巴有小圈是 ru，ろ 沒圈是 ro。"
+    },
+    {
+      "id": "kana-c10",
+      "type": "易混字",
+      "question": "平假名「ち」的讀音是？",
+      "options": [
+        "sa",
+        "chi",
+        "ki"
+      ],
+      "answer_index": 1,
+      "explanation": "ち 一筆向右下鉤像數字 5，讀作 chi。"
+    }
+  ]
+}

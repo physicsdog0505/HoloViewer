@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <title>Hololive 日文基礎教材 · HoloDocchi</title>
+  <link rel="stylesheet" href="/assets/shared-shell.css">
+  <link rel="stylesheet" href="/assets/textbook.css">
+  <link rel="stylesheet" href="/assets/feedback-fab.css">
+</head>
+<body>
+  <aside class="client-rail" aria-label="主要功能">
+    <a class="rail-brand" href="/" aria-label="HoloDocchi 首頁"><span class="rail-icon">H</span><span class="rail-label">HoloDocchi</span></a>
+    <nav class="rail-nav">
+      <a data-route="home" href="/"><span class="rail-icon">今</span><span class="rail-label">今日直播</span></a>
+      <a data-route="history" href="/history"><span class="rail-icon">史</span><span class="rail-label">歷史直播</span></a>
+      <a data-route="watchalong" href="/watchalong"><span class="rail-icon">視</span><span class="rail-label">同時視聽</span></a>
+      <a href="/daily/"><span class="rail-icon">報</span><span class="rail-label">Docchi News</span></a>
+      <a data-route="single" href="/custom-view"><span class="rail-icon">自</span><span class="rail-label">自訂觀看</span></a>
+      <a data-route="multi" href="/collab"><span class="rail-icon" aria-hidden="true"></span><span class="rail-label">多人連動</span></a>
+      <a data-route="ptt" href="/ptt-today/"><span class="rail-icon">PTT</span><span class="rail-label">PTT 今日專串</span></a>
+      <a href="/discuss/"><span class="rail-icon">論</span><span class="rail-label">討論／問題回報</span></a>
+    </nav>
+  </aside>
+
+  <nav class="mobile-bottom-dock" aria-label="手機主要功能">
+    <a data-mobile-dock-route="home" href="/" aria-label="今日直播"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5M5.5 10.5V20h13v-9.5M9.5 20v-5h5v5"/></svg></a>
+    <a data-mobile-dock-route="history" href="/history" aria-label="歷史直播"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 8v4l3 2"/></svg></a>
+    <a data-mobile-dock-route="watchalong" href="/watchalong" aria-label="同時視聽"><span>視</span></a>
+    <a href="/daily/" aria-label="Docchi News 日報"><span>報</span></a>
+    <a data-mobile-dock-route="ptt" href="/ptt-today/" aria-label="PTT 今日專串"><span>PTT</span></a>
+  </nav>
+
+  <header class="client-topbar tb-topbar" id="tbCatalogTopbar">
+    <a class="mobile-top-brand" href="/">HoloDocchi</a>
+    <span class="top-status">日文基礎教材</span>
+  </header>
+
+  <main class="client-main tb-shell" id="tbCatalogView">
+    <header class="tb-hero">
+      <p class="tb-eyebrow">HOLODOCCHI JAPANESE TEXTBOOK</p>
+      <h1 id="tbHeroTitle">Hololive 零基礎日文教材</h1>
+      <p id="tbHeroCopy" class="tb-hero-copy">專為想透過 Hololive 學日文的初學者設計。每一課先從核心單字打底，再用學過的單字練習基礎句型、雙版本對話與聊天室實戰留言。</p>
+      <div class="tb-ref-bar" aria-label="永久速查參考頁">
+        <a class="tb-ref-link" href="?ref=kana" target="_blank" rel="noopener">假名速查（五十音）</a>
+        <a class="tb-ref-link" href="?ref=ime" target="_blank" rel="noopener">日文輸入法指南</a>
+        <a class="tb-ref-link" href="?ref=loanwords" target="_blank" rel="noopener">高頻外來語速查</a>
+      </div>
+      <div class="tb-progress-strip" id="tbProgressStrip" hidden></div>
+    </header>
+
+    <section class="tb-controls" aria-label="教材篩選與搜尋">
+      <div class="tb-search-wrap">
+        <input id="tbSearchInput" type="search" placeholder="搜尋單元、文法、成員或單字（例：て形、こんあやめ、喜歡、星街）" aria-label="搜尋基礎教材">
+      </div>
+      <div class="tb-filter-row" id="tbLevelFilters" role="group" aria-label="依程度篩選"></div>
+    </section>
+
+    <p id="tbCatalogStatus" class="tb-status" role="status" aria-live="polite">正在載入 Hololive 日文基礎教材…</p>
+    <section id="tbCatalogGrid" class="tb-catalog-grid" aria-live="polite"></section>
+  </main>
+
+  <main class="client-main tb-shell tb-unit-shell" id="tbUnitView" hidden>
+    <header class="tb-unit-topbar">
+      <button type="button" id="tbBackBtn" class="tb-back-btn">← 單元目錄</button>
+      <div class="tb-unit-topbar-meta">
+        <span id="tbUnitBadge" class="tb-badge"></span>
+        <strong id="tbUnitTopTitle" class="tb-unit-top-title"></strong>
+      </div>
+      <a class="tb-topbar-ref-btn" href="?ref=kana" target="_blank" rel="noopener">假名速查 ↗</a>
+    </header>
+
+    <nav class="tb-section-nav" id="tbSectionNav" aria-label="單元章節快速跳轉">
+      <button type="button" class="tb-sec-tab active" data-sec-target="sec-vocab">精選單字</button>
+      <button type="button" class="tb-sec-tab" data-sec-target="sec-patterns">句型文法</button>
+      <button type="button" class="tb-sec-tab" data-sec-target="sec-dialogue">雙版對話</button>
+      <button type="button" class="tb-sec-tab" data-sec-target="sec-chat">聊天室金句</button>
+      <button type="button" class="tb-sec-tab" data-sec-target="sec-quiz">隨堂測驗</button>
+    </nav>
+
+    <article id="tbUnitBody" class="tb-unit-body" aria-live="polite"></article>
+  </main>
+
+  <main class="client-main tb-shell tb-unit-shell" id="tbRefView" hidden>
+    <header class="tb-unit-topbar">
+      <button type="button" id="tbRefBackBtn" class="tb-back-btn">← 單元目錄</button>
+      <div class="tb-unit-topbar-meta">
+        <span class="tb-badge">速查</span>
+        <strong id="tbRefTopTitle" class="tb-unit-top-title">參考頁</strong>
+      </div>
+    </header>
+    <article id="tbRefBody" class="tb-unit-body" aria-live="polite"></article>
+  </main>
+
+  <script src="/assets/config.js"></script>
+  <script src="/assets/textbook-core.js"></script>
+  <script src="/assets/textbook.js"></script>
+  <script src="/assets/feedback-fab.js"></script>
+</body>
+</html>

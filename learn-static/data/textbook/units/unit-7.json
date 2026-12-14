@@ -1,0 +1,536 @@
+{
+  "version": 1,
+  "id": "unit-7",
+  "unit_number": 7,
+  "status": "draft",
+  "badge": "Unit 7",
+  "title": "演唱會 MC 實戰",
+  "subtitle": "不教新文法・8 大演唱會 MC 場景 32 句固定表達・聽力與跟讀實戰",
+  "level": "實戰應用",
+  "estimated_minutes": 60,
+  "can_do": "在演唱會現場 MC 時，抓出登場、感謝、確認狀態、應援、曲振り、告知、安可、告別 8 大場景的關鍵詞與流程",
+  "overview": "（架構骨架，待官方影片語料核對後補齊真實音檔與完整 32 句）本單元收集演唱會 MC 常見句型與 8 大場景聽力關鍵詞；不教新文法，以聽力辨認與跟讀為主，首批語料以數位成員為例。下方 MC 句子目前皆標記為尚未以官方影片核對。",
+  "mindsets": [
+    {
+      "title": "演唱會 MC 聽力訓練原則",
+      "points": [
+        "「抓關鍵詞」比「逐字聽懂」更重要：先辨認現在進入哪個場景（感謝／確認狀態／應援／下一首／告知／安可／告別）。",
+        "成員招呼先以「聽到就認得是誰」為目標：例如百鬼あやめ「こんなきり」、大神ミオ「うちだよ」。",
+        "注意：下方 MC 句子目前為日本現場 live 常見固定表達（verified: false），待官方公開 live 影片逐字稿核對後更新。"
+      ]
+    }
+  ],
+  "vocab_groups": [
+    {
+      "title": "A. Unit 7 演唱會 MC 新詞（6 個）",
+      "items": [
+        {
+          "word": "あっという間",
+          "reading": "あっというま",
+          "pos": "名詞",
+          "meaning": "一轉眼、一下子",
+          "tip": "「あっという間でした（一下子就結束了）」曲末常用。"
+        },
+        {
+          "word": "ドキドキ",
+          "reading": "どきどき",
+          "pos": "副詞",
+          "meaning": "心跳加速、好緊張",
+          "tip": "「ドキドキしています（好緊張）」。",
+          "origin": {
+            "kind": "native",
+            "word": "ドキドキ",
+            "note": "非外來語，只是用片假名寫的日語擬態語"
+          }
+        },
+        {
+          "word": "帰る",
+          "reading": "かえる",
+          "pos": "1類動詞",
+          "meaning": "回家",
+          "tip": "散場常聽到「気をつけて帰ってね（回家路上小心喔）」。"
+        },
+        {
+          "word": "お願いします",
+          "reading": "おねがいします",
+          "pos": "慣用語",
+          "meaning": "拜託了、請多指教",
+          "tip": "「よろしくお願いします」「もう一回お願いします」。"
+        },
+        {
+          "word": "アンコール",
+          "reading": "あんこーる",
+          "pos": "名詞",
+          "meaning": "安可",
+          "tip": "← 法語 encore。「アンコールありがとう！」。",
+          "origin": {
+            "kind": "loan",
+            "lang": "fr",
+            "word": "encore",
+            "note": "法語（英文 encore 也借自法語）"
+          }
+        },
+        {
+          "word": "よろしく",
+          "reading": "よろしく",
+          "pos": "副詞",
+          "meaning": "請多指教",
+          "tip": "自我介紹結尾：「よろしくお願いします！」。"
+        }
+      ]
+    }
+  ],
+  "patterns": [
+    {
+      "id": "u7-p1",
+      "formula": "現場 MC 8 大場景關鍵詞辨認",
+      "meaning": "聽到關鍵詞立刻對應現場流程",
+      "explanation": "本單元不教新文法，整合 Unit 1–6 已學句型，直接對照現場 MC 的 8 個常見流程段落。",
+      "comparisons": [
+        {
+          "style": "開場與感謝（U1・U5）",
+          "tag": "polite",
+          "ja": "みなさん、こんばんは！今日は 来てくれて ありがとう！",
+          "reading": "みなさん、こんばんは！きょうは きてくれて ありがとう！",
+          "zh": "大家晚上好！謝謝你們今天來！",
+          "note": "抓關鍵詞：みなさん／来てくれて／ありがとう。"
+        },
+        {
+          "style": "曲振り與告別（U4・U6）",
+          "tag": "stream",
+          "ja": "次の 曲は 〜 です。一緒に 歌いましょう！また 会いましょう！",
+          "reading": "つぎの きょくは 〜 です。いっしょに うたいましょう！また あいましょう！",
+          "zh": "下一首是〜。一起唱吧！下次再見！",
+          "note": "抓關鍵詞：次の曲／一緒に歌いましょう／また会いましょう。"
+        }
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "scene-opening",
+      "title": "1. 登場／問候",
+      "clip": null,
+      "phrases": [
+        {
+          "ja": "みなさん、こんにちは！／こんばんは！",
+          "reading": "みなさん、こんにちは！／こんばんは！",
+          "zh": "大家好！／大家晚上好！",
+          "needs_unit": 1,
+          "member": "共通",
+          "source": "common-live-mc",
+          "verified": false
+        },
+        {
+          "ja": "百鬼あやめです！よろしくお願いします！",
+          "reading": "なきりあやめです！よろしくおねがいします！",
+          "zh": "我是百鬼綾目！請多指教！",
+          "needs_unit": 1,
+          "member": "あやめ",
+          "source": "common-live-mc",
+          "verified": false
+        }
+      ]
+    },
+    {
+      "id": "scene-thanks",
+      "title": "2. 感謝",
+      "clip": null,
+      "phrases": [
+        {
+          "ja": "今日は 来てくれて ありがとう！",
+          "reading": "きょうは きてくれて ありがとう！",
+          "zh": "謝謝你們今天來！",
+          "needs_unit": 5,
+          "member": "共通",
+          "source": "common-live-mc",
+          "verified": false
+        },
+        {
+          "ja": "配信で 見ている みなさんも ありがとう！",
+          "reading": "はいしんで みている みなさんも ありがとう！",
+          "zh": "線上看的大家也謝謝！",
+          "needs_unit": 5,
+          "member": "共通",
+          "source": "common-live-mc",
+          "verified": false
+        }
+      ]
+    },
+    {
+      "id": "scene-check",
+      "title": "3. 確認狀態",
+      "clip": null,
+      "phrases": [
+        {
+          "ja": "楽しんでますか？",
+          "reading": "たのしんでますか？",
+          "zh": "玩得開心嗎？",
+          "needs_unit": 5,
+          "member": "共通",
+          "source": "common-live-mc",
+          "verified": false
+        },
+        {
+          "ja": "聞こえてますか？",
+          "reading": "きこえてますか？",
+          "zh": "聽得到嗎？",
+          "needs_unit": 5,
+          "member": "共通",
+          "source": "common-live-mc",
+          "verified": false
+        },
+        {
+          "ja": "元気ですか？",
+          "reading": "げんきですか？",
+          "zh": "大家有精神嗎？",
+          "needs_unit": 3,
+          "member": "共通",
+          "source": "common-live-mc",
+          "verified": false
+        }
+      ]
+    },
+    {
+      "id": "scene-call",
+      "title": "4. 應援／Call & Response",
+      "clip": null,
+      "phrases": [
+        {
+          "ja": "声 出して！",
+          "reading": "こえ だして！",
+          "zh": "把聲音喊出來！",
+          "needs_unit": 5,
+          "member": "共通",
+          "source": "common-live-mc",
+          "verified": false
+        },
+        {
+          "ja": "せーの！",
+          "reading": "せーの！",
+          "zh": "預備—起！",
+          "needs_unit": 5,
+          "member": "共通",
+          "source": "common-live-mc",
+          "verified": false
+        },
+        {
+          "ja": "もう一回！",
+          "reading": "もう いっかい！",
+          "zh": "再一次！",
+          "needs_unit": 5,
+          "member": "共通",
+          "source": "common-live-mc",
+          "verified": false
+        },
+        {
+          "ja": "ペンライトを 振ってね！",
+          "reading": "ぺんらいとを ふってね！",
+          "zh": "請揮動螢光棒喔！",
+          "needs_unit": 5,
+          "member": "共通",
+          "source": "common-live-mc",
+          "verified": false
+        },
+        {
+          "ja": "右の 方！左の 方！後ろの 方も！",
+          "reading": "みぎの かた！ひだりの かた！うしろの かたも！",
+          "zh": "右邊的大家！左邊的大家！後面的大家也是！",
+          "needs_unit": 2,
+          "member": "共通",
+          "source": "common-live-mc",
+          "verified": false
+        }
+      ]
+    },
+    {
+      "id": "scene-next-song",
+      "title": "5. 曲振り（介紹下一首）",
+      "clip": null,
+      "phrases": [
+        {
+          "ja": "次の 曲は 〜 です。",
+          "reading": "つぎの きょくは 〜 です。",
+          "zh": "下一首是〜。",
+          "needs_unit": 4,
+          "member": "共通",
+          "source": "common-live-mc",
+          "verified": false
+        },
+        {
+          "ja": "聴いて ください。",
+          "reading": "きいて ください。",
+          "zh": "請聽。",
+          "needs_unit": 5,
+          "member": "共通",
+          "source": "common-live-mc",
+          "verified": false
+        },
+        {
+          "ja": "一緒に 歌いましょう！",
+          "reading": "いっしょに うたいましょう！",
+          "zh": "一起唱吧！",
+          "needs_unit": 6,
+          "member": "共通",
+          "source": "common-live-mc",
+          "verified": false
+        },
+        {
+          "ja": "最後の 曲です。",
+          "reading": "さいごの きょくです。",
+          "zh": "最後一首了。",
+          "needs_unit": 4,
+          "member": "共通",
+          "source": "common-live-mc",
+          "verified": false
+        }
+      ]
+    },
+    {
+      "id": "scene-announce",
+      "title": "6. 告知",
+      "clip": null,
+      "phrases": [
+        {
+          "ja": "お知らせが あります！",
+          "reading": "おしらせが あります！",
+          "zh": "有消息要宣布！",
+          "needs_unit": 6,
+          "member": "共通",
+          "source": "common-live-mc",
+          "verified": false
+        },
+        {
+          "ja": "〜が 決まりました！",
+          "reading": "〜が きまりました！",
+          "zh": "〜決定了！",
+          "needs_unit": 6,
+          "member": "共通",
+          "source": "common-live-mc",
+          "verified": false
+        },
+        {
+          "ja": "楽しみに していて ください！",
+          "reading": "たのしみに していて ください！",
+          "zh": "敬請期待！",
+          "needs_unit": 6,
+          "member": "共通",
+          "source": "common-live-mc",
+          "verified": false
+        }
+      ]
+    },
+    {
+      "id": "scene-encore",
+      "title": "7. 安可",
+      "clip": null,
+      "phrases": [
+        {
+          "ja": "アンコール ありがとう！",
+          "reading": "あんこーる ありがとう！",
+          "zh": "謝謝你們的安可！",
+          "needs_unit": 1,
+          "member": "共通",
+          "source": "common-live-mc",
+          "verified": false
+        },
+        {
+          "ja": "もう 1曲 いきます！",
+          "reading": "もう いっきょく いきます！",
+          "zh": "再唱一首！",
+          "needs_unit": 4,
+          "member": "共通",
+          "source": "common-live-mc",
+          "verified": false
+        }
+      ]
+    },
+    {
+      "id": "scene-farewell",
+      "title": "8. 告別",
+      "clip": null,
+      "phrases": [
+        {
+          "ja": "今日は 本当に ありがとうございました！",
+          "reading": "きょうは ほんとうに ありがとうございました！",
+          "zh": "今天真的非常感謝！",
+          "needs_unit": 6,
+          "member": "共通",
+          "source": "common-live-mc",
+          "verified": false
+        },
+        {
+          "ja": "最高の 思い出に なりました。",
+          "reading": "さいこうの おもいでに なりました。",
+          "zh": "成為了最棒的回憶。",
+          "needs_unit": 6,
+          "member": "共通",
+          "source": "common-live-mc",
+          "verified": false
+        },
+        {
+          "ja": "また 会いましょう！",
+          "reading": "また あいましょう！",
+          "zh": "下次再見！",
+          "needs_unit": 6,
+          "member": "共通",
+          "source": "common-live-mc",
+          "verified": false
+        },
+        {
+          "ja": "気を つけて 帰ってね！",
+          "reading": "きを つけて かえってね！",
+          "zh": "回家路上請小心喔！",
+          "needs_unit": 5,
+          "member": "共通",
+          "source": "common-live-mc",
+          "verified": false
+        },
+        {
+          "ja": "おつかれさまでした！",
+          "reading": "おつかれさまでした！",
+          "zh": "辛苦了！",
+          "needs_unit": 1,
+          "member": "共通",
+          "source": "common-live-mc",
+          "verified": false
+        }
+      ]
+    }
+  ],
+  "dialogues": {
+    "situation": "（骨架階段：待官方 live 影片語料核對後替換為真實 MC 對話）",
+    "polite": {
+      "label": "演唱會開場 MC 模擬流程",
+      "lines": [
+        {
+          "speaker": "MC",
+          "ja": "みなさん、こんばんは！今日は 来てくれて ありがとう！",
+          "reading": "みなさん、こんばんは！きょうは きてくれて ありがとう！",
+          "zh": "大家晚上好！謝謝你們今天來！"
+        },
+        {
+          "speaker": "MC",
+          "ja": "楽しんでますか？次の 曲は 〜 です。聴いて ください。",
+          "reading": "たのしんでますか？つぎの きょくは 〜 です。きいて ください。",
+          "zh": "玩得開心嗎？下一首是〜。請聽。"
+        }
+      ]
+    },
+    "stream": {
+      "label": "演唱會安可與散場模擬流程",
+      "lines": [
+        {
+          "speaker": "MC",
+          "ja": "アンコール ありがとう！もう 1曲 いきます！",
+          "reading": "あんこーる ありがとう！もう いっきょく いきます！",
+          "zh": "謝謝安可！再唱一首！"
+        },
+        {
+          "speaker": "MC",
+          "ja": "今日は 本当に ありがとうございました！また 会いましょう！",
+          "reading": "きょうは ほんとうに ありがとうございました！また あいましょう！",
+          "zh": "今天真的非常感謝！下次再見！"
+        }
+      ]
+    }
+  },
+  "live_chat_phrases": [
+    {
+      "ja": "アンコール！",
+      "reading": "あんこーる！",
+      "zh": "安可！",
+      "when": "本篇結束期待安可時",
+      "tone": "現場應援"
+    },
+    {
+      "ja": "ありがとう！最高だった！",
+      "reading": "ありがとう！さいこうだった！",
+      "zh": "謝謝！太棒了！",
+      "when": "演出結束感謝成員時",
+      "tone": "親切口語"
+    },
+    {
+      "ja": "おつかれさまでした！",
+      "reading": "おつかれさまでした！",
+      "zh": "辛苦了！",
+      "when": "散場或轉播結束時",
+      "tone": "禮貌萬用"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "u7-q1",
+      "type": "MC 場景",
+      "question": "台上成員喊「楽しんでますか？」，是在哪一個場景？",
+      "options": [
+        "確認觀眾狀態",
+        "宣布告知",
+        "安可謝幕"
+      ],
+      "answer_index": 0,
+      "explanation": "「楽しんでますか？（玩得開心嗎？）」是現場確認觀眾情緒與狀態的典型句子。"
+    },
+    {
+      "id": "u7-q2",
+      "type": "MC 場景",
+      "question": "聽到「お知らせが あります！」，接下來台上要做什麼？",
+      "options": [
+        "介紹最後一首歌",
+        "宣布新消息／告知",
+        "請大家揮螢光棒"
+      ],
+      "answer_index": 1,
+      "explanation": "「お知らせ（通知／消息）＋があります」是告知環節的固定開場。"
+    },
+    {
+      "id": "u7-q3",
+      "type": "MC 場景",
+      "question": "聽到「次の 曲は 〜 です。聴いて ください。」，代表？",
+      "options": [
+        "準備進入下一首歌",
+        "演唱會結束散場",
+        "確認麥克風音量"
+      ],
+      "answer_index": 0,
+      "explanation": "「次の曲（下一首歌）＋聴いてください（請聽）」是曲振り（報歌名）。"
+    },
+    {
+      "id": "u7-q4",
+      "type": "MC 應援",
+      "question": "台上喊「せーの！」時，現場觀眾接下來要做什麼？",
+      "options": [
+        "安靜坐下",
+        "跟著節拍一起喊聲或合唱",
+        "準備離場"
+      ],
+      "answer_index": 1,
+      "explanation": "「せーの！」是「預備—起！」，用來對齊全場觀眾的口號或合唱時機。"
+    },
+    {
+      "id": "u7-q5",
+      "type": "MC 告別",
+      "question": "散場時聽到「気を つけて 帰ってね！」，是什麼意思？",
+      "options": [
+        "請再聽一首喔！",
+        "回家路上請小心喔！",
+        "請揮動螢光棒喔！"
+      ],
+      "answer_index": 1,
+      "explanation": "「気をつけて（小心）＋帰ってね（回家喔）」是演唱會結尾最常聽到的暖心叮嚀。"
+    },
+    {
+      "id": "u7-q6",
+      "type": "外來語原文",
+      "question": "演唱會常聽到的「アンコール（安可）」源自哪種語言？",
+      "options": [
+        "法語 encore",
+        "德語 Arbeit",
+        "西班牙語 guerrilla"
+      ],
+      "answer_index": 0,
+      "explanation": "アンコール源自法語 encore（英文 encore 也是借自法語）。"
+    }
+  ],
+  "related_clips": []
+}
