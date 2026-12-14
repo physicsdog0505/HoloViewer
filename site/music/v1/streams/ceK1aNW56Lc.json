@@ -1,0 +1,579 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "ceK1aNW56Lc",
+  "channel_id": "UCt9H_RpQzhxzlyBxFqrdHqA",
+  "channel_name": "Fuwawa Abyssgard / Mococo Abyssgard",
+  "group": "EN",
+  "member_status": "active",
+  "title": "【FUWAMOCO ROCK N' RAWR PARTY】celebrating our ultimate idol momoi haruko ♪ #FWMCbeats 【桃井はるこ曲縛り】",
+  "published_at": "2025-10-17T06:11:43Z",
+  "duration_seconds": 11006,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "Fuwawa Abyssgard",
+    "Mococo Abyssgard"
+  ],
+  "stream_summary_zh_tw": "本場為 FUWAMOCO 雙人舉辦的「桃井晴子歌曲限定歌回」，致敬兩人的神推與迎來出道 25 週年的秋葉原系女王桃井晴子。兩人戴上眼鏡致敬 UNDER17 時期經典造型，演唱共 19 首本篇曲目與 1 首安可曲，涵蓋〈くじびきアンバランス〉、〈ぽぽたん畑でつかまえて〉、〈愛のメディスン〉、〈Mail Me〉、〈LOVE.EXE〉等經典動畫與美少女遊戲名曲，並首度現場演唱兩人參與和聲錄製的新曲〈NANIKA〉。直播途中桃井晴子本尊更現身聊天室送上 Super Chat，讓全場氣氛沸騰。",
+  "track_count": 20,
+  "playable_track_count": 20,
+  "talk_chapter_count": 21,
+  "clip_count": 3,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_8d1bf5e537",
+      "start_seconds": 1161,
+      "end_seconds": 1440,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Kujibiki Unbalance",
+      "title_canonical": "くじびきアンバランス",
+      "original_artist": "UNDER17",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_6b768fba1e",
+      "start_seconds": 1645,
+      "end_seconds": 1880,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Popotan Batake ni Tsukamoete",
+      "title_canonical": "ぽぽたん畑でつかまえて",
+      "original_artist": "UNDER17",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_14ebc846ca",
+      "start_seconds": 2072,
+      "end_seconds": 2355,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Party Love ~Okkiku Naritai~",
+      "title_canonical": "Party Love〜おっきくなりたい〜",
+      "original_artist": "RO-KYU-BU!",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_544a4fa2fd",
+      "start_seconds": 2586,
+      "end_seconds": 2828,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Ai no Medicine",
+      "title_canonical": "愛のメディスン",
+      "original_artist": "桃井はるこ",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_75834616b2",
+      "start_seconds": 3032,
+      "end_seconds": 3405,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Mail Me",
+      "title_canonical": "Mail Me",
+      "original_artist": "桃井はるこ",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_30cc380ffd",
+      "start_seconds": 3544,
+      "end_seconds": 3840,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "GURA GURA",
+      "title_canonical": "GURA GURA",
+      "original_artist": "桃井はるこ",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_17ef95bea3",
+      "start_seconds": 4035,
+      "end_seconds": 4320,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Let me Love you",
+      "title_canonical": "Let me Love you",
+      "original_artist": "桃井はるこ",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_b4b7a3be92",
+      "start_seconds": 4520,
+      "end_seconds": 4728,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Popotan",
+      "title_canonical": "いっちゃえ! ぽぽたん",
+      "original_artist": "UNDER17",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_45405b16f4",
+      "start_seconds": 4882,
+      "end_seconds": 5106,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Mouse Chu Mouse",
+      "title_canonical": "マウスChuマウス",
+      "original_artist": "UNDER17",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_d31ccde027",
+      "start_seconds": 5319,
+      "end_seconds": 5565,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Akibaranger Season Tsuu!",
+      "title_canonical": "アキバレンジャー シーズン痛!",
+      "original_artist": "桃井はるこ feat. 山形ユキオあんどMoJo",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_80b2e212c2",
+      "start_seconds": 5663,
+      "end_seconds": 6048,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "1+1",
+      "title_canonical": "1+1",
+      "original_artist": "UNDER17",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_c9019f007b",
+      "start_seconds": 6205,
+      "end_seconds": 6488,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Love Slave",
+      "title_canonical": "ラブスレイブ",
+      "original_artist": "UNDER17",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_aa6c411666",
+      "start_seconds": 6622,
+      "end_seconds": 6910,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "2001-nen no Game Kiss",
+      "title_canonical": "2001年のゲーム・キッス",
+      "original_artist": "桃井はるこ",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_82d62835b5",
+      "start_seconds": 7138,
+      "end_seconds": 7436,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Figure no Naritai",
+      "title_canonical": "フィギュアになりたい",
+      "original_artist": "桃井はるこ",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_3711f6897e",
+      "start_seconds": 7561,
+      "end_seconds": 7828,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Ganbare... Sore wa I Love You",
+      "title_canonical": "がんばれ…それは、I Love You",
+      "original_artist": "桃井はるこ",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_ad1bedb74a",
+      "start_seconds": 7938,
+      "end_seconds": 8340,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Kotae",
+      "title_canonical": "こたえ",
+      "original_artist": "UNDER17",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 17,
+      "song_id": "song_ae9463f560",
+      "start_seconds": 8437,
+      "end_seconds": 8625,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Tenbatsu! Angel Rabbie",
+      "title_canonical": "天罰! エンジェルラビィ",
+      "original_artist": "UNDER17",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 18,
+      "song_id": "song_fbc2db6b75",
+      "start_seconds": 9084,
+      "end_seconds": 9365,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "NANIKA",
+      "title_canonical": "NANIKA",
+      "original_artist": "桃井はるこ",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 19,
+      "song_id": "song_008ad2c517",
+      "start_seconds": 9485,
+      "end_seconds": 9761,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "LOVE.EXE",
+      "title_canonical": "LOVE.EXE",
+      "original_artist": "桃井はるこ",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 20,
+      "song_id": "song_17ef95bea3",
+      "start_seconds": 10065,
+      "end_seconds": 10352,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Let me Love you",
+      "title_canonical": "Let me Love you",
+      "original_artist": "桃井はるこ",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": "Encore",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 1160,
+      "title_zh_tw": "開場問候與桃井晴子介紹",
+      "summary_zh_tw": "FUWAMOCO 開場與觀眾打招呼，說明本次「桃井晴子歌曲限定歌回」的企劃緣起，介紹桃井晴子在秋葉原文化、聲優與萌系歌曲領域的傳奇地位，並分享兩人參與新曲〈NANIKA〉和聲錄製的感動。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1440,
+      "end_seconds": 1644,
+      "title_zh_tw": "《現視研》雜談與戴眼鏡造型由來",
+      "summary_zh_tw": "聊聊《現視研》作品小知識與桃井晴子音樂對兩人的深遠影響，並解釋今天特地戴上眼鏡致敬桃井晴子在 UNDER17 時期經典造型的原因。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1880,
+      "end_seconds": 2071,
+      "title_zh_tw": "《蒲公英》動畫回憶與曲目介紹",
+      "summary_zh_tw": "分享觀看動畫《蒲公英》的感動與 Cecilia 學習日文時喜歡蒲公英角色的趣事，接著預告下一首為運動動畫《蘿球社！》的片尾曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 2355,
+      "end_seconds": 2585,
+      "title_zh_tw": "螢光棒應援文化與桃井晴子本尊現身",
+      "summary_zh_tw": "聊起早期「桃井主義者」使用折式螢光棒（サイリウム）的應援文化，途中驚喜發現桃井晴子本尊在聊天室發送 Super Chat，讓兩人激動不已。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 2828,
+      "end_seconds": 3031,
+      "title_zh_tw": "聲優出道作與桃井晴子主流出道曲介紹",
+      "summary_zh_tw": "回顧《魔法護士小麥》作為桃井晴子正式聲優出道作的意義，並介紹下一首是她的主流出道曲〈Mail Me〉，推薦觀眾欣賞充滿舊秋葉原風貌的音樂錄影帶。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 3405,
+      "end_seconds": 3543,
+      "title_zh_tw": "跨時代歌詞共鳴與復古遊戲梗預告",
+      "summary_zh_tw": "感嘆雖然時代從呼叫器一路演變至今，但歌中傳達的情感始終不變，隨後預告下一首充滿復古電玩彩蛋的經典歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 3840,
+      "end_seconds": 4034,
+      "title_zh_tw": "比基尼鎧甲造型話題與《School Days》同時視聽回憶",
+      "summary_zh_tw": "聊到比基尼鎧甲配 Power Glove 的夢幻裝備，接著提起過去與觀眾一起同時視聽動畫《School Days》的難忘場景，引出下一首插曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 4320,
+      "end_seconds": 4519,
+      "title_zh_tw": "最愛專輯《SHOWA》告白與選曲幕後",
+      "summary_zh_tw": "Fuwawa 告白自己心中世界最棒的專輯是桃井晴子的《SHOWA》，並提醒許多早期名曲尚未上架串流平台，需要收藏實體 CD。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 4728,
+      "end_seconds": 4881,
+      "title_zh_tw": "歌單挑選的兩難與下一首動畫曲",
+      "summary_zh_tw": "坦言桃井晴子的好歌實在太多，這次排歌單時相當苦惱、刪減了好幾首想唱的曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 10,
+      "start_seconds": 5106,
+      "end_seconds": 5318,
+      "title_zh_tw": "老鼠話題與《非公認戰隊秋葉原連者》介紹",
+      "summary_zh_tw": "笑稱〈マウスChuマウス〉很適合找老鼠前輩來唱，接著介紹特攝作品《非公認戰隊秋葉原連者》及與 Advent 成員逛中野百老匯的趣事。",
+      "clips": []
+    },
+    {
+      "chapter_index": 11,
+      "start_seconds": 5565,
+      "end_seconds": 5662,
+      "title_zh_tw": "戰隊回憶與抒情曲預告",
+      "summary_zh_tw": "表示很想找時間重溫《非公認戰隊秋葉原連者》，並預告接下來要演唱過去也曾唱過的抒情曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 12,
+      "start_seconds": 6048,
+      "end_seconds": 6204,
+      "title_zh_tw": "歌詞分享與《DearS》片頭曲緣起",
+      "summary_zh_tw": "希望 Ruffians 也能細細品味剛剛那首歌的歌詞，並分享下一首《DearS》片頭曲是兩人最初接觸到的桃井晴子動畫歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 13,
+      "start_seconds": 6488,
+      "end_seconds": 6621,
+      "title_zh_tw": "雙胞胎同步率與〈2001年のゲーム・キッス〉趣事",
+      "summary_zh_tw": "笑談兩人的高度同步，並提到原本想翻唱〈2001年のゲーム・キッス〉卻被動畫《VTuber 傳說》搶先一步的有趣插曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 14,
+      "start_seconds": 6910,
+      "end_seconds": 7137,
+      "title_zh_tw": "模型周邊情報與〈フィギュアになりたい〉介紹",
+      "summary_zh_tw": "興奮分享 FUWAMOCO 黏土人、POP UP PARADE 與等身大模型等周邊消息，隨後帶出容易讓人誤會歌名的深情歌曲〈フィギュアになりたい〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 15,
+      "start_seconds": 7436,
+      "end_seconds": 7560,
+      "title_zh_tw": "日語「加油」的隱藏含意分享",
+      "summary_zh_tw": "分享日本文化中「がんばって（加油）」一詞有時帶來的壓力與背後的溫柔心意，以此帶入下一首〈がんばれ…それは、I Love You〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 16,
+      "start_seconds": 7828,
+      "end_seconds": 7937,
+      "title_zh_tw": "後半段預告與《蒲公英》遊戲片尾曲",
+      "summary_zh_tw": "感謝觀眾一路陪伴至今，說明雖然進入歌回後半段但還沒結束，接著演唱 Mococo 非常喜愛的《蒲公英》遊戲片尾曲〈こたえ〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 17,
+      "start_seconds": 8340,
+      "end_seconds": 8436,
+      "title_zh_tw": "熱血遊戲曲預告",
+      "summary_zh_tw": "預告下一首是充滿桃井晴子招牌能量的遊戲主題曲〈天罰! エンジェルラビィ〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 18,
+      "start_seconds": 8625,
+      "end_seconds": 9083,
+      "title_zh_tw": "〈NANIKA〉合作企劃與發售活動宣傳",
+      "summary_zh_tw": "澄清歌名「天罰」不是英文「Ten bucks」，接著詳細介紹「AKIBA-KEI BESTIES」合作陣容與《NewGame+》發行活動資訊，並坦言因隔天要實況《零～紅蝶～》無法親自前往。",
+      "clips": []
+    },
+    {
+      "chapter_index": 19,
+      "start_seconds": 9365,
+      "end_seconds": 9484,
+      "title_zh_tw": "〈NANIKA〉錄音感想與壓軸曲預告",
+      "summary_zh_tw": "分享錄製〈NANIKA〉和聲與搶先讀到歌詞的感動，並請大家準備好 Ultra Orange 螢光棒迎接本篇最後一首曲目〈LOVE.EXE〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 20,
+      "start_seconds": 9761,
+      "end_seconds": 10064,
+      "title_zh_tw": "安可呼聲與投票選曲",
+      "summary_zh_tw": "本篇演唱結束後觀眾熱情喊出安可，兩人臨時研究起 YouTube 投票功能，最終由〈Let me Love you〉高票當選安可曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 21,
+      "start_seconds": 10352,
+      "end_seconds": 11005,
+      "title_zh_tw": "感性謝幕與後續直播預告",
+      "summary_zh_tw": "兩人再次向迎來出道 25 週年的桃井晴子表達深厚愛意，接著預告隔天的《零～紅蝶～》實況與 FUWAMOCO Morning 節目，最後公布通關密語並以「BAU BAU」道別。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "6ntmGKAtbxE",
+      "title": "FuwaMoco got a surprise superchat from their KamiOshii [Hololive/FuwaMoco] [EngSub]",
+      "channel_name": "Yabaii Ch.",
+      "published_at": null,
+      "duration_seconds": 103,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "I4jnzUCJ_aQ",
+      "title": "Mococo Claims This Loli Anime Was Aired Recently, For Some Reason...",
+      "channel_name": "Alpha.K",
+      "published_at": null,
+      "duration_seconds": 69,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "tXNFxIM1tjQ",
+      "title": "收到自推偶像的Superchat是甚麼體驗?Mococo整個超害羞完全不能鎮定,甚至選擇躲起來?[Fuwawa Mococo] [Hololive-EN]",
+      "channel_name": "玄武烤肉屋",
+      "published_at": null,
+      "duration_seconds": 112,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w2-b008",
+  "source_generated_at": "2026-12-13T22:58:00Z"
+}

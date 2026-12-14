@@ -1,0 +1,398 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "V0Sde9_VKkQ",
+  "channel_id": "UCjk2nKmHzgH5Xy-C5qYRd5A",
+  "channel_name": "Mizumiya Su",
+  "group": "DEV_IS",
+  "member_status": "active",
+  "title": "【歌枠 KARAOKE】縦型歌雑談❕【水宮枢／ホロライブDEV_IS】",
+  "published_at": "2025-12-28T04:14:34Z",
+  "duration_seconds": 9247,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Mizumiya Su"
+  ],
+  "stream_summary_zh_tw": "水宮樞（Mizumiya Su）於年末舉辦的直式歌回兼雜談直播，結合大量日常近況分享與 15 首曲目演唱（含 14 首完整伴奏曲與 1 首 SC 感謝期間的清唱片段）。直播中她暢談與前輩出遊、舞蹈課程、過敏與飲食習慣、有馬紀念賽馬選號、角色偏好，以及新衣裝預告與 Shorts 上架宣傳，曲風橫跨《麵包超人進行曲》《晴る》《アイドル》等人氣動畫歌、Vocaloid 名曲與《賽馬娘》招牌曲，最後在長段 SC 感謝與晚間實況預告中溫馨收尾。",
+  "track_count": 15,
+  "playable_track_count": 15,
+  "talk_chapter_count": 16,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_5220fb5704",
+      "start_seconds": 971,
+      "end_seconds": 1135,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "アンパンマン",
+      "title_canonical": "アンパンマンのマーチ",
+      "original_artist": "ドリーミング",
+      "singers": [
+        "Mizumiya Su"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_61b2be0734",
+      "start_seconds": 1466,
+      "end_seconds": 1736,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "晴る",
+      "title_canonical": "晴る",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Mizumiya Su"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_a532857d19",
+      "start_seconds": 2874,
+      "end_seconds": 3005,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "エンヴィーベイビー",
+      "title_canonical": "エンヴィーベイビー",
+      "original_artist": "Kanaria feat. GUMI",
+      "singers": [
+        "Mizumiya Su"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_1d1bbcfcdf",
+      "start_seconds": 3050,
+      "end_seconds": 3184,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "KING",
+      "title_canonical": "KING",
+      "original_artist": "Kanaria feat. GUMI",
+      "singers": [
+        "Mizumiya Su"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_f5f4dbb43f",
+      "start_seconds": 3622,
+      "end_seconds": 3737,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "キャットラビング",
+      "title_canonical": "キャットラビング",
+      "original_artist": "香椎モイミ feat. 可不",
+      "singers": [
+        "Mizumiya Su"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_98f1806a29",
+      "start_seconds": 3878,
+      "end_seconds": 4036,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ビビデバ",
+      "title_canonical": "ビビデバ",
+      "original_artist": "星街すいせい",
+      "singers": [
+        "Mizumiya Su"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_09651d82da",
+      "start_seconds": 4141,
+      "end_seconds": 4333,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "チュルリラチュルリラ ダッダッダ",
+      "title_canonical": "チュルリラ・チュルリラ・ダッダッダ！",
+      "original_artist": "和田たけあき(くらげP) feat. 結月ゆかり",
+      "singers": [
+        "Mizumiya Su"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_517e682226",
+      "start_seconds": 4470,
+      "end_seconds": 4648,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "モニタリング",
+      "title_canonical": "モニタリング",
+      "original_artist": "DECO*27 feat. 初音ミク",
+      "singers": [
+        "Mizumiya Su"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_f59eeb64e8",
+      "start_seconds": 4894,
+      "end_seconds": 5062,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "バグ",
+      "title_canonical": "バグ",
+      "original_artist": "かいりきベア feat. 初音ミク",
+      "singers": [
+        "Mizumiya Su"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_aeabb36ab6",
+      "start_seconds": 5120,
+      "end_seconds": 5361,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "秒針を噛む",
+      "title_canonical": "秒針を噛む",
+      "original_artist": "ずっと真夜中でいいのに。",
+      "singers": [
+        "Mizumiya Su"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_561cfeab3f",
+      "start_seconds": 5644,
+      "end_seconds": 5859,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "アイドル",
+      "title_canonical": "アイドル",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Mizumiya Su"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_70a48e9bc6",
+      "start_seconds": 5988,
+      "end_seconds": 6181,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "鬼の宴",
+      "title_canonical": "鬼ノ宴",
+      "original_artist": "友成空",
+      "singers": [
+        "Mizumiya Su"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_374a5525d2",
+      "start_seconds": 6340,
+      "end_seconds": 6594,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "うまぴょい伝説",
+      "title_canonical": "うまぴょい伝説",
+      "original_artist": "ウマ娘 プリティーダービー",
+      "singers": [
+        "Mizumiya Su"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_1758bcf664",
+      "start_seconds": 7474,
+      "end_seconds": 7688,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "おじゃま虫",
+      "title_canonical": "おじゃま虫",
+      "original_artist": "DECO*27 feat. 初音ミク",
+      "singers": [
+        "Mizumiya Su"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_e6618fc9db",
+      "start_seconds": 8511,
+      "end_seconds": 8536,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "バニーガール",
+      "title_canonical": "バニーガール",
+      "original_artist": "AKASAKI",
+      "singers": [
+        "Mizumiya Su"
+      ],
+      "version_note": "スパチャ読み中のアカペラ（ワンフレーズ）",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 971,
+      "title_zh_tw": "開場問候與近況雜談",
+      "summary_zh_tw": "待機動畫後以 2D 姿態登場，說明慣用的伴奏軟體結束服務導致今日以常唱曲目為主；接著分享與ロボコ先輩逛街及在計程車上幫司機做人生諮詢、與前輩們上基礎舞蹈課和トワ先輩吃飯的趣事，最後聊到排球話題並決定開嗓。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1135,
+      "end_seconds": 1466,
+      "title_zh_tw": "麵包超人話題與喝水雜談",
+      "summary_zh_tw": "表示自己喜歡細菌人，聊起若擔任舞台大姊姊呼喚觀眾名字的搞笑想像，並打趣自己不是英雄以及喝水時嚐到鼻血鐵味等日常插曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1736,
+      "end_seconds": 2874,
+      "title_zh_tw": "過年計畫、飲食體質與過敏話題",
+      "summary_zh_tw": "詢問觀眾年末年初安排並提到自己過年後才會回老家，聊到沒訂年菜可能靠超商度過、吃麻糬容易飽的體質，以及對塵蟎、花粉、貓狗毛和爬蟲類等寵物的過敏經驗與看法。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 3005,
+      "end_seconds": 3050,
+      "title_zh_tw": "預測選字趣事與選唱《KING》",
+      "summary_zh_tw": "笑說打字變快其實只是因為先前打過有預測選字，並因昨晚聽了歌回而決定接著演唱《KING》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 3184,
+      "end_seconds": 3622,
+      "title_zh_tw": "稱讚かなた先輩與新年連動預告",
+      "summary_zh_tw": "稱讚かなた先輩的《KING》非常帥氣並分享同經紀人的互動，預告 1 月 2 日正月新衣裝發表與剪影猜想募集，以及 1 月初多場連動計畫，隨後挑選可愛曲風開唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 3737,
+      "end_seconds": 3878,
+      "title_zh_tw": "「あざとい」唱腔討論與換歌",
+      "summary_zh_tw": "笑談自己剛剛用了偏「あざとい」的唱腔並與聊天室鬥嘴，接著決定換個氣氛挑戰帥氣一點的歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 4036,
+      "end_seconds": 4141,
+      "title_zh_tw": "低音饒舌感想與準備下首歌",
+      "summary_zh_tw": "坦言《ビビデバ》低音饒舌段聲音有點發抖，感嘆久違開歌回後準備演唱下一首。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 4333,
+      "end_seconds": 4470,
+      "title_zh_tw": "否認伏筆玩笑與翻找點歌",
+      "summary_zh_tw": "笑著否認剛才的歌是前面魚類話題的伏筆，接著在伴奏清單裡尋找觀眾點唱的曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 4648,
+      "end_seconds": 4894,
+      "title_zh_tw": "肚子餓話題與挑戰《バグ》",
+      "summary_zh_tw": "順著歌詞開玩笑說肚子好餓想吃餃子或拉麵，看著清單猶豫一番後決定演唱《バグ》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 10,
+      "start_seconds": 5062,
+      "end_seconds": 5120,
+      "title_zh_tw": "清楚系曲風與 Shorts 上架預告",
+      "summary_zh_tw": "表示接下來要換唱清楚系風格的歌曲，並提醒大家再過約 6 分鐘中午 12 點就會發布新 Shorts。",
+      "clips": []
+    },
+    {
+      "chapter_index": 11,
+      "start_seconds": 5361,
+      "end_seconds": 5644,
+      "title_zh_tw": "新 Shorts 上架宣傳與《世界計畫》舞步",
+      "summary_zh_tw": "確認中午 12 點新 Shorts 順利公開並同步發文，請觀眾前往觀看與留言，並分享這次學了《世界計畫》橫向舞步的心得，隨後進入偶像時間。",
+      "clips": []
+    },
+    {
+      "chapter_index": 12,
+      "start_seconds": 5859,
+      "end_seconds": 5988,
+      "title_zh_tw": "喝水休息與挑選低音曲目",
+      "summary_zh_tw": "表示《アイドル》雖然音很高但唱得很開心，喝水潤喉後決定接一首偏低音的歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 13,
+      "start_seconds": 6181,
+      "end_seconds": 6340,
+      "title_zh_tw": "和聲感想與有馬紀念話題",
+      "summary_zh_tw": "笑說原曲和聲太強差點笑場，婉拒觀眾清唱提議後，注意到聊天室提到當天是有馬紀念賽馬日。",
+      "clips": []
+    },
+    {
+      "chapter_index": 14,
+      "start_seconds": 6594,
+      "end_seconds": 7474,
+      "title_zh_tw": "有馬紀念選號、喜好角色與推坑哲學",
+      "summary_zh_tw": "應觀眾要求選出 3、15、4 三個數字並笑稱輸了別怪她；聊起《賽馬娘》雙渦輪與各作品中偏愛「帶點陰暗面卻努力」及雙丸子頭角色，接著談及一推與二推的心態，並宣布唱完最後一首就唸 SC。",
+      "clips": []
+    },
+    {
+      "chapter_index": 15,
+      "start_seconds": 7688,
+      "end_seconds": 8511,
+      "title_zh_tw": "訂閱計數器介紹與前半段 SC 感謝",
+      "summary_zh_tw": "介紹自己買的可愛訂閱計數器並宣布開始唸 SC（同時預告 17 點 Shorts 與 22 點《七龍珠》實況），期間分享與ルーナ先輩吃聖誕期間下午茶、聊舞蹈與《アンデッド》的回憶，以及細菌人與大耳蛙聲優、三麗鷗山姆企鵝周邊等話題。",
+      "clips": []
+    },
+    {
+      "chapter_index": 16,
+      "start_seconds": 8536,
+      "end_seconds": 9247,
+      "title_zh_tw": "後半段 SC 感謝、談話會心情與道別",
+      "summary_zh_tw": "繼續感謝 SC 並分享年末趕工錄音與補眠近況，坦言首次參加現場監聽談話會既緊張又期待，看到觀眾抽中 EXPO 與入手周邊也十分開心，最後提醒晚上 22 點再見並以「おつおつ」道別下播。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w2-b001",
+  "source_generated_at": "2026-12-13T19:33:04Z"
+}

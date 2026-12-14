@@ -1,0 +1,340 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "Ie0_Iybn5ic",
+  "channel_id": "UCp6993wxpyDPHUpavwDFqgg",
+  "channel_name": "Tokino Sora",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌】そらセレクションオリ曲のエモ楽曲歌います！【ホロライブ/ときのそら】",
+  "published_at": "2025-08-23T02:49:59Z",
+  "duration_seconds": 5541,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "Tokino Sora"
+  ],
+  "stream_summary_zh_tw": "本場為ときのそら於週六早晨舉辦的「そらセレクション」個人原創曲歌回，以抒情、溫暖與情感系樂曲為主題，大致依發行年代順序精選歷年專輯與週年紀念作品演唱，共收錄 12 首曲目（含 1 首安可曲）。直播中除了回顧最早原創曲與各專輯創作時期的點滴，也向新加入的國內外觀眾介紹自身音樂歷程，並宣傳即將於十月舉行的八週年紀念演唱會。",
+  "track_count": 12,
+  "playable_track_count": 12,
+  "talk_chapter_count": 13,
+  "clip_count": 1,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_9f325ba4c5",
+      "start_seconds": 315,
+      "end_seconds": 580,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ときのそら - ヒロイック・ヒロイン",
+      "title_canonical": "ヒロイック・ヒロイン",
+      "original_artist": "ときのそら",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_1463625ff8",
+      "start_seconds": 752,
+      "end_seconds": 994,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ときのそら - 好き、泣いちゃいそうだ",
+      "title_canonical": "好き、泣いちゃいそうだ",
+      "original_artist": "ときのそら",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_386619f870",
+      "start_seconds": 1201,
+      "end_seconds": 1485,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ときのそら - 夢色アスタリスク",
+      "title_canonical": "夢色アスタリスク",
+      "original_artist": "ときのそら",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_119448d372",
+      "start_seconds": 1746,
+      "end_seconds": 1965,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ときのそら - ゆっくり走れば風は吹く",
+      "title_canonical": "ゆっくり走れば風は吹く",
+      "original_artist": "ときのそら",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_01e0a0f739",
+      "start_seconds": 2064,
+      "end_seconds": 2330,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ときのそら - Step and Go!!",
+      "title_canonical": "Step and Go!!",
+      "original_artist": "ときのそら",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_b8fca7e127",
+      "start_seconds": 2444,
+      "end_seconds": 2790,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ときのそら - 花時の空",
+      "title_canonical": "花時の空",
+      "original_artist": "ときのそら",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_c6157cb78f",
+      "start_seconds": 2942,
+      "end_seconds": 3152,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ときのそら - ポラリスソラリス",
+      "title_canonical": "ポラリスソラリス",
+      "original_artist": "ときのそら",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_baf6a06be2",
+      "start_seconds": 3468,
+      "end_seconds": 3740,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ときのそら - ユメゾラ☆ファンファーレ",
+      "title_canonical": "ユメゾラ☆ファンファーレ",
+      "original_artist": "ときのそら",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_0e6a13e9b6",
+      "start_seconds": 3893,
+      "end_seconds": 4163,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ときのそら - Beyond",
+      "title_canonical": "Beyond",
+      "original_artist": "ときのそら",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_a9a70f1704",
+      "start_seconds": 4326,
+      "end_seconds": 4533,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ときのそら - はじまりは一直線",
+      "title_canonical": "はじまりは一直線",
+      "original_artist": "ときのそら",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_549d2ab4da",
+      "start_seconds": 4658,
+      "end_seconds": 4923,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ときのそら - ラッキーセブンスホイッスル",
+      "title_canonical": "ラッキーセブンスホイッスル",
+      "original_artist": "ときのそら",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_099fff514c",
+      "start_seconds": 5105,
+      "end_seconds": 5321,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ときのそら - フレーフレーLOVE",
+      "title_canonical": "フレーフレーLOVE",
+      "original_artist": "ときのそら",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": "安可曲 (Encore)",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 313,
+      "title_zh_tw": "開場片頭與「情感系原創曲」主題介紹",
+      "summary_zh_tw": "播放開場動畫後向早起收看的國內外觀眾打招呼，說明本次歌回主題為精選個人原創曲中的情感系樂曲，預計演唱 11 首並搭配創作背景閒聊。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 580,
+      "end_seconds": 750,
+      "title_zh_tw": "早晨開嗓與第一首感想",
+      "summary_zh_tw": "笑稱剛起床約一小時就開唱、平常這個時段還在睡覺，並打趣說自己的原創曲似乎不太適合一大早演唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 994,
+      "end_seconds": 1199,
+      "title_zh_tw": "初見觀眾互動與依發行年代選曲說明",
+      "summary_zh_tw": "向早晨收看的海外與新加入觀眾打招呼，說明接下來將大致依照發行時期從早期作品依序演唱，讓新粉絲認識自己的音樂歷程。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1485,
+      "end_seconds": 1744,
+      "title_zh_tw": "早期作品回顧與專輯順序趣事",
+      "summary_zh_tw": "驚訝週六早上竟有這麼多人即時收看，回顧 2018 年首張專輯與迷你專輯時期，並差點把專輯名稱口誤成角卷綿芽的歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 1965,
+      "end_seconds": 2062,
+      "title_zh_tw": "曲目數量調整與收錄時期確認",
+      "summary_zh_tw": "意識到準備了 11 首曲子節奏得稍微加快，確認《花時の空》與《ON STAGE!》的發行年份順序後準備進入下一首。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 2330,
+      "end_seconds": 2442,
+      "title_zh_tw": "《花時の空》誕生背景介紹",
+      "summary_zh_tw": "介紹《花時の空》是自己最早的原創曲，早在 2017 年 12 月便已存在，後來在生日實況時請原作者重新編曲，也是自己的音樂原點之一。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 2790,
+      "end_seconds": 2940,
+      "title_zh_tw": "午後練舞行程與五週年專輯《Sign》介紹",
+      "summary_zh_tw": "說明因為下午要密集練舞才選在早上開歌回，接著介紹五週年紀念專輯《Sign》，並預告未來也會另外舉辦嗨歌精選歌回。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 3152,
+      "end_seconds": 3466,
+      "title_zh_tw": "音域調整與「バレへん」聊天室文化閒聊",
+      "summary_zh_tw": "提到從《Sign》時期開始選曲音域變得更貼合自己，並分享關於觀眾在唱錯時刷「沒被發現」彈幕的各頻道禁忌與自己的開放態度。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 3740,
+      "end_seconds": 3891,
+      "title_zh_tw": "多語觀眾感謝與《Beyond》介紹",
+      "summary_zh_tw": "感謝英語與韓語觀眾的支持，提到這次選唱的都是各專輯的代表性或主打情感曲，接著準備演唱《Beyond》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 10,
+      "start_seconds": 4163,
+      "end_seconds": 4324,
+      "title_zh_tw": "六週年紀念曲《はじまりは一直線》介紹",
+      "summary_zh_tw": "細數前面已唱過六張作品的代表曲，接著進入 2024 年發行的六週年紀念曲，希望藉此讓近年認識自己的新粉絲與老朋友都能感受這份心意。",
+      "clips": []
+    },
+    {
+      "chapter_index": 11,
+      "start_seconds": 4533,
+      "end_seconds": 4656,
+      "title_zh_tw": "約七十首原創曲與七週年最新曲介紹",
+      "summary_zh_tw": "提到自己已有約七十首原創曲，今天只唱了七分之一左右，隨後介紹作為七週年紀念的最新曲目《ラッキーセブンスホイッスル》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 12,
+      "start_seconds": 4923,
+      "end_seconds": 5103,
+      "title_zh_tw": "本篇結尾感想與安可曲決定",
+      "summary_zh_tw": "希望這場溫柔療癒的歌回能陪伴大家度過週六早晨，並臨時加碼原本忍痛割愛未排入歌單的最愛曲目《フレーフレーLOVE》作為安可曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 13,
+      "start_seconds": 5321,
+      "end_seconds": 5540,
+      "title_zh_tw": "十月個人演唱會宣傳與道別",
+      "summary_zh_tw": "宣傳將於 10 月 1 日與 2 日舉行的八週年個人演唱會「Starry Bl∞min’」，說明兩天歌單構成將完全不同，並預告下次將舉辦嗨歌精選歌回後向觀眾道別。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "iHmssIuyfso",
+      "title": "Your daily Morning Aka-chan",
+      "channel_name": "Imca Ch.櫻井 イムカ",
+      "published_at": null,
+      "duration_seconds": 57,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w2-b011",
+  "source_generated_at": "2026-12-14T00:03:00Z"
+}

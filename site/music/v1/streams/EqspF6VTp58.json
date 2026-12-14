@@ -1,0 +1,228 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "EqspF6VTp58",
+  "channel_id": "UCFTLzh12_nrtzqBPsTCqenA",
+  "channel_name": "Aki Rosenthal",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【耐久歌枠】登録者102万人達成したら重大発表＆告知させてくれ！【アキロゼ/ホロライブ】",
+  "published_at": "2025-12-19T12:43:40Z",
+  "duration_seconds": 5366,
+  "category": "endurance_karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Aki Rosenthal"
+  ],
+  "stream_summary_zh_tw": "本場為 Aki Rosenthal 挑戰 102 萬訂閱的耐久歌回，前半段連續演唱七首涵蓋昭和懷舊金曲、個人原創曲與熱門翻唱的作品，成功於第七首尾聲達成 102 萬訂閱目標；後半段隨即揭曉 100 萬訂閱紀念周邊套組並宣布睽違四年的新衣裝將於 12 月 22 日公開，最後逐一感謝觀眾的超級留言與會員贈禮。",
+  "track_count": 7,
+  "playable_track_count": 7,
+  "talk_chapter_count": 9,
+  "clip_count": 1,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_45b3dabea8",
+      "start_seconds": 612,
+      "end_seconds": 839,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "異邦人",
+      "title_canonical": "異邦人",
+      "original_artist": "久保田早紀",
+      "singers": [
+        "Aki Rosenthal"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_a3c3f3d2f1",
+      "start_seconds": 1079,
+      "end_seconds": 1276,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ヒロインオーディション",
+      "title_canonical": "ヒロインオーディション",
+      "original_artist": "アキ・ローゼンタール",
+      "singers": [
+        "Aki Rosenthal"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_c09abe256a",
+      "start_seconds": 1460,
+      "end_seconds": 1746,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "I beg you",
+      "title_canonical": "I beg you",
+      "original_artist": "Aimer",
+      "singers": [
+        "Aki Rosenthal"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_fb5f9d8e64",
+      "start_seconds": 1870,
+      "end_seconds": 2033,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ラムのラブソング",
+      "title_canonical": "ラムのラブソング",
+      "original_artist": "松谷祐子",
+      "singers": [
+        "Aki Rosenthal"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_70bae613d5",
+      "start_seconds": 2241,
+      "end_seconds": 2468,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ローズオブザランプ",
+      "title_canonical": "ROSE of the LAMP",
+      "original_artist": "アキ・ローゼンタール",
+      "singers": [
+        "Aki Rosenthal"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "QaeEYu6iItc",
+          "title": "不知不覺已經過去四年了,AKI今年終於迎來了新衣服,你各位趕快去投稿新衣猜想圖啊!AKI：我太興奮不小心把東西弄倒啦!【アキロゼ/AkiRose/亞綺羅森】【HOLOLIVE中文】",
+          "channel_name": "【時坂】高性能ロボ子烤肉店【復健模式】",
+          "published_at": null,
+          "duration_seconds": 105,
+          "source_start_seconds": 2241,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_6bc2188e23",
+      "start_seconds": 2750,
+      "end_seconds": 2993,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "レディメイド",
+      "title_canonical": "レディメイド",
+      "original_artist": "Ado",
+      "singers": [
+        "Aki Rosenthal"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_37aaa935f1",
+      "start_seconds": 3057,
+      "end_seconds": 3330,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "月のワルツ",
+      "title_canonical": "月のワルツ",
+      "original_artist": "諫山実生",
+      "singers": [
+        "Aki Rosenthal"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 238,
+      "title_zh_tw": "開場待機畫面與片頭曲播放",
+      "summary_zh_tw": "播放待機動畫與片頭曲，等待直播正式開始。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 238,
+      "end_seconds": 612,
+      "title_zh_tw": "開場問候與耐久目標說明",
+      "summary_zh_tw": "登場後排解人物畫面與音量狀況，說明本次耐久目標為達成 102 萬訂閱並預告將帶來重大發表與告知，隨後準備以經典老歌開嗓。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 839,
+      "end_seconds": 1079,
+      "title_zh_tw": "懷舊選曲感言與原創曲介紹",
+      "summary_zh_tw": "笑談剛才宛如小酒館駐唱氛圍，分享選曲方向後介紹接下來要演唱的個人原創曲〈ヒロインオーディション〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1276,
+      "end_seconds": 1460,
+      "title_zh_tw": "歌迷應援互動與曲風轉換",
+      "summary_zh_tw": "感謝觀眾在副歌時的熱情呼應，提到當天有些鼻炎但會當成特色繼續唱，預告下一首將從可愛風格切換為帶有神秘氣息的〈I beg you〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 1746,
+      "end_seconds": 1870,
+      "title_zh_tw": "訂閱倒數與可愛曲風挑戰",
+      "summary_zh_tw": "看到距離目標剩下不到 500 人相當開心，笑稱自己雖不擅長可愛歌曲，仍應聖誕氣氛邀請大家聽〈ラムのラブソング〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 2033,
+      "end_seconds": 2241,
+      "title_zh_tw": "演唱感想與原創舞曲預告",
+      "summary_zh_tw": "笑說這種可愛表現兩三年才放送一次，隨後預告演唱許多成員也喜歡的原創舞曲〈ROSE of the LAMP〉炒熱現場氣氛。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 2468,
+      "end_seconds": 2750,
+      "title_zh_tw": "現場喊聲期待與曲庫挑選",
+      "summary_zh_tw": "分享對演唱會現場互動喊聲的期待並報告距離目標剩 205 人，隨後查看伴奏曲庫並決定挑戰 Ado 的〈レディメイド〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 2993,
+      "end_seconds": 3057,
+      "title_zh_tw": "衝刺最後 70 人與最終曲準備",
+      "summary_zh_tw": "距離 102 萬訂閱只剩約 70 人，在情緒高漲下決定立刻接唱〈月のワルツ〉衝線。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 3330,
+      "end_seconds": 5366,
+      "title_zh_tw": "102 萬訂閱達成、重大發表與超級留言致謝",
+      "summary_zh_tw": "在第七首歌尾聲順利突破 102 萬訂閱，隨即發表 100 萬訂閱紀念周邊套組並公開睽違四年的新衣裝將於 12 月 22 日揭露，最後逐一唱名感謝超級留言與會員贈禮觀眾至直播結束。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w2-b003",
+  "source_generated_at": "2026-12-13T20:39:00Z"
+}

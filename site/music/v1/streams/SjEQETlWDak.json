@@ -1,0 +1,462 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "SjEQETlWDak",
+  "channel_id": "UChAnqc_AY5_I3Px5dig3X1Q",
+  "channel_name": "Inugami Korone",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】プチ重大告知あり！！昭和のアニソン歌うでな～🐶🎆【戌神ころね】",
+  "published_at": "2025-09-26T14:09:37Z",
+  "duration_seconds": 7285,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "Inugami Korone"
+  ],
+  "stream_summary_zh_tw": "本場為戌神沁音以「昭和動畫歌曲」為主題的歌回直播，起因於日前受邀觀看動畫歌曲煙火大會後深受感動而開唱。正片連唱 17 首經典昭和動畫主題曲，曲目涵蓋《小超人帕門》、《原子小金剛》、《金肉人》、《小甜甜》、《科學小飛俠》、《機動戰士鋼彈》與《惡魔人》等；唱完後正式公布 9 月 30 日新衣裝發表兼生日倒數、10 月 1 日「戌神沁音理解力大賽」及生日周邊等重大消息，並於 Super Chat 讀謝環節加碼演唱 4 首安可曲，全場共計 21 首。",
+  "track_count": 21,
+  "playable_track_count": 21,
+  "talk_chapter_count": 7,
+  "clip_count": 3,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_0b736f28bb",
+      "start_seconds": 370,
+      "end_seconds": 535,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "きてよパーマン(音量調整)",
+      "title_canonical": "きてよパーマン",
+      "original_artist": "三輪勝恵",
+      "singers": [
+        "Inugami Korone"
+      ],
+      "version_note": "音量調整",
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_9ee4489b50",
+      "start_seconds": 649,
+      "end_seconds": 795,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "鉄腕アトム(こんばんは)",
+      "title_canonical": "鉄腕アトム",
+      "original_artist": "上高田少年合唱団",
+      "singers": [
+        "Inugami Korone"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_d50e922ed2",
+      "start_seconds": 873,
+      "end_seconds": 1055,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "キン肉マン Go Fight!",
+      "title_canonical": "キン肉マン Go Fight!",
+      "original_artist": "串田アキラ",
+      "singers": [
+        "Inugami Korone"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_530bbb85e1",
+      "start_seconds": 1093,
+      "end_seconds": 1248,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "とべ！グレンダイザー",
+      "title_canonical": "とべ！グレンダイザー",
+      "original_artist": "ささきいさお",
+      "singers": [
+        "Inugami Korone"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_419456e674",
+      "start_seconds": 1318,
+      "end_seconds": 1518,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "キャンディ キャンディ",
+      "title_canonical": "キャンディ キャンディ",
+      "original_artist": "堀江美都子",
+      "singers": [
+        "Inugami Korone"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_e9905a167a",
+      "start_seconds": 1616,
+      "end_seconds": 1748,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "銀河旋風ブライガー",
+      "title_canonical": "銀河旋風ブライガー",
+      "original_artist": "たいらいさお",
+      "singers": [
+        "Inugami Korone"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_ef6b3c7d2e",
+      "start_seconds": 1845,
+      "end_seconds": 2020,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ガッチャマンの歌",
+      "title_canonical": "ガッチャマンの歌",
+      "original_artist": "子門真人",
+      "singers": [
+        "Inugami Korone"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_ceeb1ad41a",
+      "start_seconds": 2084,
+      "end_seconds": 2199,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "タイガーマスク",
+      "title_canonical": "タイガーマスク",
+      "original_artist": "新田洋",
+      "singers": [
+        "Inugami Korone"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_dde9ed51f5",
+      "start_seconds": 2285,
+      "end_seconds": 2425,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "キューティーハニー",
+      "title_canonical": "キューティーハニー",
+      "original_artist": "前川陽子",
+      "singers": [
+        "Inugami Korone"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_a6e573957f",
+      "start_seconds": 2483,
+      "end_seconds": 2636,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "翔べ！ガンダム",
+      "title_canonical": "翔べ！ガンダム",
+      "original_artist": "池田鴻",
+      "singers": [
+        "Inugami Korone"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_c2ede1abc9",
+      "start_seconds": 2664,
+      "end_seconds": 2805,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "おれはグレートマジンガー",
+      "title_canonical": "おれはグレートマジンガー",
+      "original_artist": "水木一郎",
+      "singers": [
+        "Inugami Korone"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_5f7aa3ff57",
+      "start_seconds": 2873,
+      "end_seconds": 2990,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "マッハ・ゴー・ゴー・ゴー",
+      "title_canonical": "マッハ・ゴー・ゴー・ゴー",
+      "original_artist": "ボーカル・ショップ",
+      "singers": [
+        "Inugami Korone"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_d3c28b5067",
+      "start_seconds": 3009,
+      "end_seconds": 3174,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "コン・バトラーVのテーマ",
+      "title_canonical": "コン・バトラーVのテーマ",
+      "original_artist": "水木一郎",
+      "singers": [
+        "Inugami Korone"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_f8cde698ad",
+      "start_seconds": 3196,
+      "end_seconds": 3385,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ゲッターロボ！",
+      "title_canonical": "ゲッターロボ！",
+      "original_artist": "ささきいさお",
+      "singers": [
+        "Inugami Korone"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_f69c81b5be",
+      "start_seconds": 3399,
+      "end_seconds": 3565,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "デビルマンのうた",
+      "title_canonical": "デビルマンのうた",
+      "original_artist": "十田敬三",
+      "singers": [
+        "Inugami Korone"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_bf4c554498",
+      "start_seconds": 3591,
+      "end_seconds": 3752,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "たたかえ！キャシャーン",
+      "title_canonical": "たたかえ！キャシャーン",
+      "original_artist": "ささきいさお",
+      "singers": [
+        "Inugami Korone"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 17,
+      "song_id": "song_bb408b18da",
+      "start_seconds": 3767,
+      "end_seconds": 3930,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "倒せ！ギャラクター",
+      "title_canonical": "倒せ！ギャラクター",
+      "original_artist": "コロムビアゆりかご会",
+      "singers": [
+        "Inugami Korone"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 18,
+      "song_id": "song_d50e922ed2",
+      "start_seconds": 6314,
+      "end_seconds": 6500,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "キン肉マン Go Fight!",
+      "title_canonical": "キン肉マン Go Fight!",
+      "original_artist": "串田アキラ",
+      "singers": [
+        "Inugami Korone"
+      ],
+      "version_note": "安可曲",
+      "clips": []
+    },
+    {
+      "track_index": 19,
+      "song_id": "song_dfc196231b",
+      "start_seconds": 6614,
+      "end_seconds": 6809,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "薔薇は美しく散る",
+      "title_canonical": "薔薇は美しく散る",
+      "original_artist": "鈴木宏子",
+      "singers": [
+        "Inugami Korone"
+      ],
+      "version_note": "安可曲",
+      "clips": []
+    },
+    {
+      "track_index": 20,
+      "song_id": "song_454b27a34f",
+      "start_seconds": 7040,
+      "end_seconds": 7169,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "宇宙戦艦ヤマト",
+      "title_canonical": "宇宙戦艦ヤマト",
+      "original_artist": "ささきいさお",
+      "singers": [
+        "Inugami Korone"
+      ],
+      "version_note": "安可曲",
+      "clips": []
+    },
+    {
+      "track_index": 21,
+      "song_id": "song_9fb4152bb1",
+      "start_seconds": 7174,
+      "end_seconds": 7280,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "マジンガーZ",
+      "title_canonical": "マジンガーZ",
+      "original_artist": "水木一郎",
+      "singers": [
+        "Inugami Korone"
+      ],
+      "version_note": "安可曲",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 112,
+      "end_seconds": 369,
+      "title_zh_tw": "開場問候與動畫歌曲煙火感想",
+      "summary_zh_tw": "處理社群發文異常後向觀眾打招呼，分享日前觀看動畫歌曲煙火大會的感動，並準備進行久違的歌回與音量測試。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 536,
+      "end_seconds": 648,
+      "title_zh_tw": "確認音訊平衡與調整歌單順序",
+      "summary_zh_tw": "向觀眾確認人聲與伴奏的音量比例，表示將依照現場伴奏資源調整後續演唱曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 796,
+      "end_seconds": 872,
+      "title_zh_tw": "談論伴奏曲目與準備演唱拿手曲",
+      "summary_zh_tw": "說明因部分煙火大會曲目缺乏伴奏而無法全唱，隨後準備帶來拿手的熱血動畫歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 3931,
+      "end_seconds": 4320,
+      "title_zh_tw": "9 月 30 日新衣裝與 10 月 1 日企劃重大公告",
+      "summary_zh_tw": "宣布 9 月 30 日 23 點將公開新衣裝並同步迎接生日倒數，10 月 1 日 20 點舉辦「戌神沁音理解力大賽」（由貓又小粥擔任主持），並預告生日周邊與原創曲相關驚喜。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 4321,
+      "end_seconds": 6313,
+      "title_zh_tw": "Super Chat 讀謝、訂閱紀念與懷舊動畫雜談",
+      "summary_zh_tw": "感謝觀眾的 Super Chat 與 225 萬訂閱祝賀，暢談昭和動畫歌曲的魅力、過去與其他成員去唱卡拉 OK 的趣事，以及對《金肉人》與配音歌手唱腔的心得。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 6501,
+      "end_seconds": 6613,
+      "title_zh_tw": "安可演唱感想與點歌互動",
+      "summary_zh_tw": "笑稱受觀眾留言慫恿才加唱《キン肉マン Go Fight!》，接著回應點歌決定再加碼演唱《凡爾賽玫瑰》主題曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 6810,
+      "end_seconds": 7039,
+      "title_zh_tw": "繼續感謝留言與加碼最終安可曲",
+      "summary_zh_tw": "完成剩下的 Super Chat 讀謝後，應觀眾熱情要求決定在收尾前加碼最後兩首安可曲《宇宙戦艦ヤマト》與《マジンガーZ》。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "RoVkBSustbM",
+      "title": "ANTIQUE ANIME SONG OKAY?",
+      "channel_name": "Just Egg-san",
+      "published_at": null,
+      "duration_seconds": 74,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "fiTQsvDQBog",
+      "title": "【2025年9月part3】月刊ホロライブ腹筋崩壊シーンまとめpart3ww【ホロライブ切り抜き/みこち/スバル/ラプラス/フブキ/ミオ/ういママ/千速/総集編】",
+      "channel_name": "ホロライブ切り抜きまとめ💫",
+      "published_at": null,
+      "duration_seconds": 5098,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "u8qioBKGjJw",
+      "title": "【総集編】ホロメンの失言を1年分掘り続けたら明らかにスバル率が高すぎた161連発w【ホロライブ切り抜き/👑失言王スバル/ころね/みこち/ヴィヴィ/マリン/ニコたん/千速/総集編】",
+      "channel_name": "ホロライブ切り抜きまとめ💫",
+      "published_at": null,
+      "duration_seconds": 3534,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w2-b008",
+  "source_generated_at": "2026-12-13T22:57:00Z"
+}

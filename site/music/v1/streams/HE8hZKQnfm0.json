@@ -1,0 +1,268 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "HE8hZKQnfm0",
+  "channel_id": "UC0TXe_LYZ4scaW2XMyi5_kw",
+  "channel_name": "AZKi",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】令和ソングを歌う！！！！！！告知あり！！！ Singing Stream【ホロライブ / AZKi】",
+  "published_at": "2025-10-22T11:05:25Z",
+  "duration_seconds": 3564,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "AZKi"
+  ],
+  "stream_summary_zh_tw": "本場為 AZKi 以「令和歌曲」為主題的個人歌回直播，共演唱 9 首橫跨令和時期的人氣動畫歌、VOCALOID 作品與 hololive 相關歌曲，並於尾聲公布新 EP 試聽首播、個人演唱會及雜誌封面等最新活動資訊。",
+  "track_count": 9,
+  "playable_track_count": 9,
+  "talk_chapter_count": 10,
+  "clip_count": 1,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_561cfeab3f",
+      "start_seconds": 410,
+      "end_seconds": 605,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "アイドル / YOASOBI",
+      "title_canonical": "アイドル",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_a16a479c41",
+      "start_seconds": 786,
+      "end_seconds": 922,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "モエチャッカファイア / 弌誠",
+      "title_canonical": "モエチャッカファイア",
+      "original_artist": "弌誠",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_b03d95f58f",
+      "start_seconds": 1041,
+      "end_seconds": 1315,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ANIMA / ReoNa",
+      "title_canonical": "ANIMA",
+      "original_artist": "ReoNa",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_dd16b2fbf8",
+      "start_seconds": 1434,
+      "end_seconds": 1595,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "残響散歌 / Aimer",
+      "title_canonical": "残響散歌",
+      "original_artist": "Aimer",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_27c44d1399",
+      "start_seconds": 1837,
+      "end_seconds": 2015,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "モニタリング / DECO*27",
+      "title_canonical": "モニタリング",
+      "original_artist": "DECO*27",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_5f59341461",
+      "start_seconds": 2201,
+      "end_seconds": 2432,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Luna say maybe / 初星学園",
+      "title_canonical": "Luna say maybe",
+      "original_artist": "初星学園",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_95d722ea76",
+      "start_seconds": 2615,
+      "end_seconds": 2791,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "青い傷 / 猫又おかゆ",
+      "title_canonical": "青い傷",
+      "original_artist": "猫又おかゆ",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_ccfe9d98f0",
+      "start_seconds": 2874,
+      "end_seconds": 3057,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "アワータイムイエロー / ReGLOSS",
+      "title_canonical": "アワータイムイエロー",
+      "original_artist": "ReGLOSS",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_274a12c1ce",
+      "start_seconds": 3134,
+      "end_seconds": 3339,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "世界の色 / AZKi・内田真礼",
+      "title_canonical": "世界の色",
+      "original_artist": "AZKi・内田真礼",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "VsOSjOnKETQ",
+          "title": "免費就可以看到過去AZKi的Live?!而且還是4場?!我還不看爆!!!【AZKi】【Hololive中文精華】",
+          "channel_name": "單推AZKiの開拓者",
+          "published_at": null,
+          "duration_seconds": 111,
+          "source_start_seconds": 3134,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 409,
+      "title_zh_tw": "開場問候與令和歌回主題介紹",
+      "summary_zh_tw": "AZKi 向觀眾打招呼，說明本場以令和歌曲為主題，並預告稍晚 20:00 有新 EP 試聽首播及直播尾聲的告知消息。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 605,
+      "end_seconds": 785,
+      "title_zh_tw": "談令和動畫歌曲的節奏與難度",
+      "summary_zh_tw": "分享演唱〈アイドル〉的感想，感嘆近年動畫歌節奏快速、2023 年歌曲已有懷舊感，並介紹首次在個人歌回演唱的〈モエチャッカファイア〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 922,
+      "end_seconds": 1040,
+      "title_zh_tw": "聊令和歌曲的精簡趨勢與年份",
+      "summary_zh_tw": "聊到現代歌曲重視時間效率、曲長偏短的特點，並提到這次歌單最早期只回溯到 2020 年的歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1315,
+      "end_seconds": 1433,
+      "title_zh_tw": "回顧 2020 年與跨場合唱回憶",
+      "summary_zh_tw": "驚訝於 2020 年已是五年前，並回憶曾與博衣こより在活動中合唱〈残響散歌〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 1595,
+      "end_seconds": 1836,
+      "title_zh_tw": "飲水休息與選曲分享",
+      "summary_zh_tw": "補充水分並談及令和歌單的曲目安排，介紹新練習的原版〈モニタリング〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 2015,
+      "end_seconds": 2200,
+      "title_zh_tw": "高難度曲目感言與下一首預告",
+      "summary_zh_tw": "笑稱唱完高密度的〈モニタリング〉快要缺氧，接著介紹來自《學園偶像大師》的〈Luna say maybe〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 2432,
+      "end_seconds": 2614,
+      "title_zh_tw": "預告 hololive 成員歌曲三連發",
+      "summary_zh_tw": "宣布最後三首將連續演唱 hololive 相關曲目，並介紹出自貓又小粥專輯的〈青い傷〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 2791,
+      "end_seconds": 2873,
+      "title_zh_tw": "介紹 ReGLOSS 最新單曲",
+      "summary_zh_tw": "分享剛唱完的〈青い傷〉感想後，隨即介紹 ReGLOSS 的最新歌曲〈アワータイムイエロー〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 3057,
+      "end_seconds": 3133,
+      "title_zh_tw": "分享 MV 喜愛點與壓軸曲介紹",
+      "summary_zh_tw": "稱讚〈アワータイムイエロー〉的黃色系 MV 與饒舌段落，並介紹與內田真礼合唱的 Holoearth 主題曲〈世界の色〉作為壓軸。",
+      "clips": []
+    },
+    {
+      "chapter_index": 10,
+      "start_seconds": 3339,
+      "end_seconds": 3564,
+      "title_zh_tw": "近期活動重大告知與結尾道別",
+      "summary_zh_tw": "宣傳當晚 20:00 的新 EP 跨曲試聽首播、11 月 5 日雙 EP 發行、個人演唱會轉讓與見切席售票、過往演唱會精華公開與雜誌封面消息，最後向觀眾道別。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w2-b006",
+  "source_generated_at": "2026-12-13T21:58:00Z"
+}

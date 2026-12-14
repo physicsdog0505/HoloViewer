@@ -1,0 +1,336 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "zSQAUrxkTVg",
+  "channel_id": "UC9LSiN9hXI55svYEBrrK-tw",
+  "channel_name": "Isaki Riona",
+  "group": "DEV_IS",
+  "member_status": "active",
+  "title": "【縦型雑談歌枠】山の日ですぜえ✨祝日ー！！【ホロライブ DEV_IS 響咲リオナ】",
+  "published_at": "2025-08-11T11:16:42Z",
+  "duration_seconds": 6953,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Isaki Riona"
+  ],
+  "stream_summary_zh_tw": "本場為響咲リオナ於山之日國定假日舉辦的直式雜談歌回直播，共演唱 10 首歌曲（含 8 首伴奏演唱與 2 首阿部真央曲目的無伴奏清唱）。曲風橫跨 J-POP、搖滾、饒舌與偶像歌曲，包含神聖かまってちゃん〈フロントメモリー〉、SCANDAL〈下弦の月〉、MYERA〈Lie ライ Lie ライ〉、RADWIMPS〈me me she〉、Vaundy 製作的〈おもかげ〉（Vaundy 翻唱版）、iLiFE!〈sweet timer〉以及 aiko 的〈花火〉與〈カブトムシ〉。直播中也穿插了豐富的日常雜談與互動橋段，包括喉嚨保養、洋樂偏好、リオナ小測驗、夏日活動清單與學會享受獨處的目標，最後以搞笑的「歇斯底里構文」短劇讀取超級留言，並預告晚間十點的 Minecraft 直播。",
+  "track_count": 10,
+  "playable_track_count": 10,
+  "talk_chapter_count": 10,
+  "clip_count": 5,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_25572c5d37",
+      "start_seconds": 363,
+      "end_seconds": 587,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "フロントメモリー",
+      "title_canonical": "フロントメモリー",
+      "original_artist": "神聖かまってちゃん",
+      "singers": [
+        "Isaki Riona"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_ddd358657a",
+      "start_seconds": 722,
+      "end_seconds": 914,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "下弦の月",
+      "title_canonical": "下弦の月",
+      "original_artist": "SCANDAL",
+      "singers": [
+        "Isaki Riona"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_76c36666b5",
+      "start_seconds": 1083,
+      "end_seconds": 1265,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Lie ライ Lie ライ",
+      "title_canonical": "Lie ライ Lie ライ",
+      "original_artist": "MYERA",
+      "singers": [
+        "Isaki Riona"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_4f58dc15cf",
+      "start_seconds": 1710,
+      "end_seconds": 1985,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "me me she",
+      "title_canonical": "me me she",
+      "original_artist": "RADWIMPS",
+      "singers": [
+        "Isaki Riona"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_8a69b7827e",
+      "start_seconds": 2158,
+      "end_seconds": 2345,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "おもかげ",
+      "title_canonical": "おもかげ (produced by Vaundy)",
+      "original_artist": "milet×Aimer×幾田りら",
+      "singers": [
+        "Isaki Riona"
+      ],
+      "version_note": "Vaundy セルフカバー版（使用作曲者自翻唱版本伴奏）",
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_a9374bd48a",
+      "start_seconds": 2440,
+      "end_seconds": 2595,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "貴方の恋人になりたいのです",
+      "title_canonical": "貴方の恋人になりたいのです",
+      "original_artist": "阿部真央",
+      "singers": [
+        "Isaki Riona"
+      ],
+      "version_note": "無伴奏清唱",
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_fff658acec",
+      "start_seconds": 2620,
+      "end_seconds": 2652,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ロンリー",
+      "title_canonical": "ロンリー",
+      "original_artist": "阿部真央",
+      "singers": [
+        "Isaki Riona"
+      ],
+      "version_note": "無伴奏清唱短版",
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_a3117aa7b5",
+      "start_seconds": 2910,
+      "end_seconds": 3145,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "sweet timer",
+      "title_canonical": "sweet timer",
+      "original_artist": "iLiFE!",
+      "singers": [
+        "Isaki Riona"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_87c53e60c6",
+      "start_seconds": 4001,
+      "end_seconds": 4250,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "花火",
+      "title_canonical": "花火",
+      "original_artist": "aiko",
+      "singers": [
+        "Isaki Riona"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_8ca26acd60",
+      "start_seconds": 4952,
+      "end_seconds": 5225,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "カブトムシ",
+      "title_canonical": "カブトムシ",
+      "original_artist": "aiko",
+      "singers": [
+        "Isaki Riona"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 178,
+      "end_seconds": 363,
+      "title_zh_tw": "開場問候與山之日行程預告",
+      "summary_zh_tw": "播放開場音樂後與觀眾打招呼，聊到當天是「山之日」國定假日，並預告晚上十點還有一場 Minecraft 直播。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 590,
+      "end_seconds": 715,
+      "title_zh_tw": "護嗓茶飲與新服裝話題",
+      "summary_zh_tw": "分享洗鼻子的習慣與角卷綿芽前輩推薦的護嗓茶飲，同時提到身上展現成熟魅力的新服裝。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 914,
+      "end_seconds": 1080,
+      "title_zh_tw": "SCANDAL 曲目與團體歌回話題",
+      "summary_zh_tw": "回顧剛唱完的 SCANDAL 歌曲與其他愛曲，聊到 FLOW GLOW 團體歌回的趣事以及鍵盤 Caps Lock 鍵的話題。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1270,
+      "end_seconds": 1708,
+      "title_zh_tw": "饒舌曲挑戰、洋樂偏好與《玻璃假面》",
+      "summary_zh_tw": "談論演唱饒舌歌曲的難度與平時喜歡的洋樂抒情歌（如 Vanessa Carlton、Kelly Clarkson 等），分享登台前聽悲傷洋樂沉澱心情的習慣，以及媽媽買的《玻璃假面》漫畫。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 1990,
+      "end_seconds": 2152,
+      "title_zh_tw": "日常道謝與分配歌詞趣事",
+      "summary_zh_tw": "呼應〈me me she〉歌詞，聊到在日常與工作中向成員或工作人員坦率表達「對不起」與「謝謝」的重要性，以及製作歌曲分配歌詞的心得。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 2350,
+      "end_seconds": 2438,
+      "title_zh_tw": "想唱阿部真央歌曲的點歌話題",
+      "summary_zh_tw": "分享非常喜歡阿部真央的歌曲，可惜伴奏系統裡沒有收錄，於是決定接著直接清唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 2655,
+      "end_seconds": 2905,
+      "title_zh_tw": "美甲、短暫休息與偶像歌曲話題",
+      "summary_zh_tw": "聊到留長指甲的話題並進行約一分半的短暫休息，回來後表示喝了護嗓茶感覺聲音恢復了不少，接著準備演唱偶像歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 3150,
+      "end_seconds": 4000,
+      "title_zh_tw": "リオナ小測驗與夏日宅家宣言",
+      "summary_zh_tw": "舉辦關於自己喜好的「リオナ小測驗」（最愛零食是雪之宿仙貝、拿手料理是奶油醬油炒蔬菜配白飯），並幽默吐槽烤肉、煙火大會與泳池等夏日活動，直言自己更想待在家玩《闇影詩章》和看書，還曾邀妹妹一起同樂。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 4255,
+      "end_seconds": 4950,
+      "title_zh_tw": "夏日想挑戰的 9 件事與享受獨處",
+      "summary_zh_tw": "列舉豪華露營、穿浴衣看煙火、觀星、去海邊與夏日祭典等 9 項想做的夏日活動，並分享今年想學會好好享受「獨處時光」的目標。",
+      "clips": []
+    },
+    {
+      "chapter_index": 10,
+      "start_seconds": 5240,
+      "end_seconds": 6940,
+      "title_zh_tw": "發聲練習、貓咪拔線與「歇斯底里構文」讀 SC",
+      "summary_zh_tw": "聊到說話與唱歌時喉嚨疲勞的差異並練習笑聲，中途貓咪還差點拔掉滑鼠線；隨後一邊用搞笑的「歇斯底里構文」短劇回應觀眾的超級留言，最後提醒大家使用專屬標籤發文並預告晚間十點的 Minecraft 直播。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "5ljbcBIow8U",
+      "title": "RioNiko全集 預告",
+      "channel_name": "響咲小姐讓人想笑",
+      "published_at": null,
+      "duration_seconds": 158,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "MWrvfBx5FCs",
+      "title": "【夏日樂園】從一見面到結束都一直在貼的Riona跟笑虎,拍照、相性占卜,還有SM!?【響咲莉歐娜/虎金妃笑虎/hololive中文翻譯】",
+      "channel_name": "響咲小姐讓人想笑",
+      "published_at": null,
+      "duration_seconds": 709,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Pir2JpCvhTk",
+      "title": "【即興原創曲!?】如果Riona實裝進Hololive Dreams的話(純屬娛樂)【響咲莉歐娜/hololive中文翻譯】",
+      "channel_name": "響咲小姐讓人想笑",
+      "published_at": null,
+      "duration_seconds": 326,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "QWFfWAgSOcY",
+      "title": "【新技能】被觀眾說像笑虎而開始尋找自我的Riona,最終成為了柱【響咲莉歐娜/hololive中文翻譯】",
+      "channel_name": "響咲小姐讓人想笑",
+      "published_at": null,
+      "duration_seconds": 359,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "d9ZqRRe4aXE",
+      "title": "【魔笛】在歌回開發新笑聲的Riona【響咲莉歐娜/hololive中文翻譯】",
+      "channel_name": "響咲小姐讓人想笑",
+      "published_at": null,
+      "duration_seconds": 111,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w2-b012",
+  "source_generated_at": "2026-12-14T00:06:00Z"
+}

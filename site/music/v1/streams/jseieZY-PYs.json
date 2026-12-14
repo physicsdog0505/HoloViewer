@@ -1,0 +1,172 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "jseieZY-PYs",
+  "channel_id": "UCp6993wxpyDPHUpavwDFqgg",
+  "channel_name": "Tokino Sora",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】#ホロナツ歌枠リレー １９時スタート！！【ホロライブ/ときのそら】",
+  "published_at": "2025-07-25T10:22:38Z",
+  "duration_seconds": 1249,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "Tokino Sora"
+  ],
+  "stream_summary_zh_tw": "本場為時乃空擔任 Hololive 夏日歌回接力第一棒的個人直播，在二十分鐘內緊湊演唱〈青春アーカイブ〉、個人日劇主題曲〈Dancing Reed〉、〈HOT LIMIT〉、〈夏祭り〉及〈スタースタースタート〉共五首曲目，最後以多國語言感謝觀眾並將接力棒交給下一棒的一条莉々華。",
+  "track_count": 5,
+  "playable_track_count": 5,
+  "talk_chapter_count": 6,
+  "clip_count": 1,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_3d1cd09400",
+      "start_seconds": 155,
+      "end_seconds": 336,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "青春アーカイブ",
+      "title_canonical": "青春アーカイブ",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_f50ecd266f",
+      "start_seconds": 351,
+      "end_seconds": 551,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Dancing Reed",
+      "title_canonical": "Dancing Reed",
+      "original_artist": "ときのそら",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_f3b781ecda",
+      "start_seconds": 573,
+      "end_seconds": 789,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "HOT LIMIT",
+      "title_canonical": "HOT LIMIT",
+      "original_artist": "T.M.Revolution",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_fe6510e93b",
+      "start_seconds": 804,
+      "end_seconds": 1019,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "夏祭り",
+      "title_canonical": "夏祭り",
+      "original_artist": "Whiteberry",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_b6ef176af9",
+      "start_seconds": 1032,
+      "end_seconds": 1227,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "スタースタースタート",
+      "title_canonical": "スタースタースタート",
+      "original_artist": "ときのそら",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 155,
+      "title_zh_tw": "開場動畫與第一棒問候",
+      "summary_zh_tw": "播放開場影片並以招牌哼唱開場，以本次夏日歌回接力第一棒身分向觀眾問候，隨即準備演唱第一首曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 336,
+      "end_seconds": 351,
+      "title_zh_tw": "介紹個人新曲〈Dancing Reed〉",
+      "summary_zh_tw": "提醒整場只有二十分鐘要把握時間，接著介紹並獻唱自己擔任七月檔期日劇主題曲的新歌。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 551,
+      "end_seconds": 573,
+      "title_zh_tw": "夏日代表曲預告與音量調整",
+      "summary_zh_tw": "預告接下來將演唱夏日代表曲〈HOT LIMIT〉，並配合曲目調整伴奏音量。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 789,
+      "end_seconds": 804,
+      "title_zh_tw": "歌曲銜接與時間評估",
+      "summary_zh_tw": "宣布下一首演唱〈夏祭り〉，同時評估剩餘時間是否足夠唱完五首歌。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 1019,
+      "end_seconds": 1032,
+      "title_zh_tw": "壓軸曲目開場與下一棒預告",
+      "summary_zh_tw": "表示最後一首歌將盡力唱到時間結束，並預告下一棒將交給一条莉々華。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 1227,
+      "end_seconds": 1248,
+      "title_zh_tw": "多國語言致謝與接力交棒",
+      "summary_zh_tw": "以多國語言向觀眾表達感謝，並引導大家前往下一場一条莉々華的歌回接力。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "TsgDzCT4Ngg",
+      "title": "【ホロライブ切り抜き】2025年7月もそらちゃんはかわいいまとめ【ときのそら/さくらみこ/AZKi/星街すいせい/ロボ子さん/兎田ぺこら/ぺこらマミー/エリザベス・ローズ・ブラッドフレイム】",
+      "channel_name": "クロミドリ",
+      "published_at": null,
+      "duration_seconds": 653,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w2-b015",
+  "source_generated_at": "2026-12-14T00:38:00Z"
+}

@@ -1,0 +1,590 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "bTNx6xRYLrQ",
+  "channel_id": "UCWQtYtq9EOB4-I5P-3fh8lA",
+  "channel_name": "Otonose Kanade",
+  "group": "DEV_IS",
+  "member_status": "active",
+  "title": "【 縦型歌枠 】【音乃瀬奏】#hololiveDEV_IS #ReGLOSS",
+  "published_at": "2025-12-29T11:11:19Z",
+  "duration_seconds": 7440,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Otonose Kanade"
+  ],
+  "stream_summary_zh_tw": "音乃瀬奏（Otonose Kanade）於 2025 年 12 月 29 日舉辦的直式個人歌回，總長約 124 分鐘。直播從個人原創曲〈GREATEST〉與後輩團曲〈FG ROADSTER〉揭開序幕，接著首次挑戰儒烏風亭らでん的〈落噺〉、〈2co1〉，以及 ReGLOSS 的〈SKAVLA〉與壓軸曲〈XOVERLINE〉等多首團體相關曲目；中後半段則應聊天室點歌展開一連串懷舊 Vocaloid 馬拉松，接連獻唱〈ホシアイ〉、〈オレンジ〉、〈マトリョシカ〉、〈千本桜〉、〈炉心融解〉與〈メルト〉，並穿插護喉保養、年末美食推薦與語言學習回憶等豐富雜談，總計完整演唱 23 首歌曲。",
+  "track_count": 23,
+  "playable_track_count": 23,
+  "talk_chapter_count": 24,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_b8471ba6b5",
+      "start_seconds": 231,
+      "end_seconds": 455,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "GREATEST",
+      "title_canonical": "GREATEST",
+      "original_artist": "音乃瀬奏",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_a142ef2163",
+      "start_seconds": 532,
+      "end_seconds": 718,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "FG ROADSTER",
+      "title_canonical": "FG ROADSTER",
+      "original_artist": "FLOW GLOW",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_2cd6a2054b",
+      "start_seconds": 854,
+      "end_seconds": 1053,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "落噺",
+      "title_canonical": "落噺",
+      "original_artist": "儒烏風亭らでん",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_f1ac43b9b0",
+      "start_seconds": 1195,
+      "end_seconds": 1374,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "2co1",
+      "title_canonical": "2co1",
+      "original_artist": "ReGLOSS",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_cb40a39b87",
+      "start_seconds": 1463,
+      "end_seconds": 1666,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ハイド・アンド・シーク",
+      "title_canonical": "ハイド・アンド・シーク",
+      "original_artist": "NOMELON NOLEMON",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_98f1806a29",
+      "start_seconds": 1770,
+      "end_seconds": 1943,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ビビデバ",
+      "title_canonical": "ビビデバ",
+      "original_artist": "星街すいせい",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_f623bbe22c",
+      "start_seconds": 2011,
+      "end_seconds": 2165,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "カルチャ",
+      "title_canonical": "カルチャ",
+      "original_artist": "ツミキ",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_bdb775785d",
+      "start_seconds": 2215,
+      "end_seconds": 2415,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "フォニイ",
+      "title_canonical": "フォニイ",
+      "original_artist": "ツミキ",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_bf8a36a912",
+      "start_seconds": 2645,
+      "end_seconds": 2870,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "天体観測",
+      "title_canonical": "天体観測",
+      "original_artist": "BUMP OF CHICKEN",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": "キー+4",
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_76d19e5fea",
+      "start_seconds": 3033,
+      "end_seconds": 3235,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "SKAVLA",
+      "title_canonical": "SKAVLA",
+      "original_artist": "ReGLOSS",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_7c72d765e9",
+      "start_seconds": 3306,
+      "end_seconds": 3543,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "シャルル",
+      "title_canonical": "シャルル",
+      "original_artist": "バルーン",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_27c44d1399",
+      "start_seconds": 3586,
+      "end_seconds": 3772,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "モニタリング",
+      "title_canonical": "モニタリング",
+      "original_artist": "DECO*27",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_2ddfa2db1f",
+      "start_seconds": 3840,
+      "end_seconds": 4055,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "カトラリー",
+      "title_canonical": "カトラリー",
+      "original_artist": "有機酸",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": "キー+3",
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_7a949e7fd5",
+      "start_seconds": 4253,
+      "end_seconds": 4536,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ホシアイ",
+      "title_canonical": "ホシアイ",
+      "original_artist": "レフティーモンスターP",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": "キー+4（冒頭キー確認のためやり直しあり）",
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_3b661854e5",
+      "start_seconds": 4628,
+      "end_seconds": 4883,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "オレンジ",
+      "title_canonical": "オレンジ",
+      "original_artist": "トーマ",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": "キー+5（+2で試唱後やり直し）",
+      "clips": []
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_6c213073fa",
+      "start_seconds": 4960,
+      "end_seconds": 5126,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "マーシャル・マキシマイザー",
+      "title_canonical": "マーシャル・マキシマイザー",
+      "original_artist": "柊マグネタイト",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 17,
+      "song_id": "song_ceef3ed493",
+      "start_seconds": 5200,
+      "end_seconds": 5395,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "マトリョシカ",
+      "title_canonical": "マトリョシカ",
+      "original_artist": "ハチ",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 18,
+      "song_id": "song_caaa1dac7a",
+      "start_seconds": 5475,
+      "end_seconds": 5692,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "千本桜",
+      "title_canonical": "千本桜",
+      "original_artist": "黒うさP",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 19,
+      "song_id": "song_0951f38e83",
+      "start_seconds": 5790,
+      "end_seconds": 6093,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "炉心融解",
+      "title_canonical": "炉心融解",
+      "original_artist": "iroha(sasaki)",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 20,
+      "song_id": "song_05a2835af0",
+      "start_seconds": 6215,
+      "end_seconds": 6457,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "メルト",
+      "title_canonical": "メルト",
+      "original_artist": "supercell",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 21,
+      "song_id": "song_716bc97f63",
+      "start_seconds": 6520,
+      "end_seconds": 6744,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ドラマツルギー",
+      "title_canonical": "ドラマツルギー",
+      "original_artist": "Eve",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 22,
+      "song_id": "song_9229e135f9",
+      "start_seconds": 6820,
+      "end_seconds": 7025,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "JANE DOE",
+      "title_canonical": "JANE DOE",
+      "original_artist": "米津玄師, 宇多田ヒカル",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 23,
+      "song_id": "song_a0beaf0513",
+      "start_seconds": 7185,
+      "end_seconds": 7373,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "XOVERLINE",
+      "title_canonical": "XOVERLINE",
+      "original_artist": "ReGLOSS",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 231,
+      "title_zh_tw": "開場問候、年末倒數與〈GREATEST〉歌聲變化感言",
+      "summary_zh_tw": "音乃瀬奏以直式歌回形式開場問候，笑談肚子餓想吃漢堡與距離跨年只剩 3 天，並分享第一首個人原創曲〈GREATEST〉因喉嚨成長與當時 Key 設定較高而產生的演唱感受變化。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 455,
+      "end_seconds": 532,
+      "title_zh_tw": "〈GREATEST〉演唱感想、禁止剪輯提醒與挑選〈FG ROADSTER〉",
+      "summary_zh_tw": "唱完〈GREATEST〉後直呼這首歌難度極高，接著提醒觀眾本次歌回禁止剪輯（切り抜き禁止），並選唱後輩團 FLOW GLOW 的〈FG ROADSTER〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 718,
+      "end_seconds": 854,
+      "title_zh_tw": "稱讚 FLOW GLOW 饒舌、確認音量並挑戰〈落噺〉",
+      "summary_zh_tw": "稱讚後輩成員的饒舌十分帥氣並與觀眾確認伴奏音量平衡，隨後決定首次在歌回挑戰儒烏風亭らでん 收錄於《Snapshot》的個人曲〈落噺〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1053,
+      "end_seconds": 1195,
+      "title_zh_tw": "唱完〈落噺〉滿頭大汗與挑選〈2co1〉",
+      "summary_zh_tw": "唱完〈落噺〉後笑說唱到流汗，短暫確認〈ビリラビリラ〉後改選轟はじめ與儒烏風亭らでん的雙人曲〈2co1〉，坦言因自己沒參與該曲而一直沒機會唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 1374,
+      "end_seconds": 1463,
+      "title_zh_tw": "大讚〈2co1〉氛圍並銜接〈ハイド・アンド・シーク〉",
+      "summary_zh_tw": "感嘆〈2co1〉歌曲十分帥氣，隨即挑選 NOMELON NOLEMON 的〈ハイド・アンド・シーク〉繼續演唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 1666,
+      "end_seconds": 1770,
+      "title_zh_tw": "睡覺開兩台加濕器仍喉嚨乾、向鷹嶺ルイ請教護喉妙招",
+      "summary_zh_tw": "分享睡覺時就算開了兩台加濕器早上喉嚨依然乾燥，因此請教鷹嶺ルイ並獲得「戴口罩睡覺」的建議，也聊到加濕器水垢與氣味困擾，隨後點唱星街すいせい的〈ビビデバ〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 1943,
+      "end_seconds": 2011,
+      "title_zh_tw": "從〈ビビデバ〉銜接ツミキ〈カルチャ〉",
+      "summary_zh_tw": "唱完〈ビビデバ〉後稍作調整，接著選唱ツミキ創作的〈カルチャ〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 2165,
+      "end_seconds": 2215,
+      "title_zh_tw": "熱唱到流汗並接續同作者〈フォニイ〉",
+      "summary_zh_tw": "唱完快節奏的〈カルチャ〉後直呼好熱，緊接著選唱同為ツミキ創作的〈フォニイ〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 2415,
+      "end_seconds": 2645,
+      "title_zh_tw": "年末放假慰勞美食推薦與家政婦手作關東煮近況",
+      "summary_zh_tw": "關心觀眾是否已經開始放年末連假，推薦螃蟹、壽司、涮涮鍋、關東煮與河豚等慰勞美食，並分享兩週前剛請的家政婦第二次來訪時親手做了關東煮，最後調好 Key +4 進入〈天体観測〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 10,
+      "start_seconds": 2870,
+      "end_seconds": 3033,
+      "title_zh_tw": "低音進步心得與 ReGLOSS 冬季曲〈SKAVLA〉話題",
+      "summary_zh_tw": "表示〈天体観測〉就算升 4 個 Key 低音還是很低，但也感覺自己近期低音域進步不少，接著聊到 ReGLOSS 冬季代表曲〈SKAVLA〉並期待 MV 上線。",
+      "clips": []
+    },
+    {
+      "chapter_index": 11,
+      "start_seconds": 3235,
+      "end_seconds": 3306,
+      "title_zh_tw": "〈SKAVLA〉尾奏感想與左腳抽筋小插曲",
+      "summary_zh_tw": "提到〈SKAVLA〉尾聲與卡拉 OK 導唱合聲重疊的趣事，同時笑稱唱到左腳快抽筋，稍作休息後準備演唱〈シャルル〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 12,
+      "start_seconds": 3543,
+      "end_seconds": 3586,
+      "title_zh_tw": "〈シャルル〉高音心得並銜接〈モニタリング〉",
+      "summary_zh_tw": "回顧〈シャルル〉副歌高音衝刺的張力，接著選唱 DECO*27 的〈モニタリング〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 13,
+      "start_seconds": 3772,
+      "end_seconds": 3840,
+      "title_zh_tw": "〈モニタリング〉難度感想與回應觀眾點歌〈カトラリー〉",
+      "summary_zh_tw": "直言〈モニタリング〉真的非常難唱，隨即看到聊天室點歌〈カトラリー〉並設定 Key +3 開始演唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 14,
+      "start_seconds": 4055,
+      "end_seconds": 4253,
+      "title_zh_tw": "懷舊動畫與 Vocaloid 點歌潮、〈ホシアイ〉試 Key 重唱",
+      "summary_zh_tw": "看到聊天室點歌〈only my railgun〉而笑稱是「懷舊動畫」並連忙向觀眾道歉，接著挑選懷舊 Vocaloid 曲〈ホシアイ〉，冒頭試唱確認 Key +4 後重新起唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 15,
+      "start_seconds": 4536,
+      "end_seconds": 4628,
+      "title_zh_tw": "續唱懷舊 Vocaloid 曲〈オレンジ〉並試調 Key +5",
+      "summary_zh_tw": "延續懷舊 Vocaloid 氣氛選出トーマ的〈オレンジ〉，先以 +2 試唱後覺得太低，改調為 Key +5 正式演唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 16,
+      "start_seconds": 4883,
+      "end_seconds": 4960,
+      "title_zh_tw": "童年 Vocaloid 回憶與選唱〈マーシャル・マキシマイザー〉",
+      "summary_zh_tw": "感嘆這幾首 Vocaloid 名曲充滿童年回憶，接著選唱柊マグネタイト的〈マーシャル・マキシマイザー〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 17,
+      "start_seconds": 5126,
+      "end_seconds": 5200,
+      "title_zh_tw": "唱到缺氧喘息、分享歌ってみた入坑契機與〈マトリョシカ〉",
+      "summary_zh_tw": "唱完〈マーシャル・マキシマイザー〉後喘氣直呼需要氧氣，聊到自己最早是透過「歌ってみた」認識 Vocaloid 的，隨後點唱ハチ的經典曲〈マトリョシカ〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 18,
+      "start_seconds": 5395,
+      "end_seconds": 5475,
+      "title_zh_tw": "驚訝還記得〈マトリョシカ〉歌詞並接唱〈千本桜〉",
+      "summary_zh_tw": "驚訝自己小時候背過的〈マトリョシカ〉歌詞至今依然記得，緊接著挑選另一首家喻戶曉的〈千本桜〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 19,
+      "start_seconds": 5692,
+      "end_seconds": 5790,
+      "title_zh_tw": "不會唸〈千本桜〉漢字與靠羅馬拼音記憶〈炉心融解〉往事",
+      "summary_zh_tw": "笑說〈千本桜〉橋段的漢字還是不會唸，並回憶自己早在還看不太懂日文時就靠羅馬拼音與簡單漢字記下〈千本桜〉和〈炉心融解〉，隨即開唱〈炉心融解〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 20,
+      "start_seconds": 6093,
+      "end_seconds": 6215,
+      "title_zh_tw": "〈炉心融解〉高音換氣請益想法與「Vocaloid 大叔大嬸」玩笑",
+      "summary_zh_tw": "唱完〈炉心融解〉後直呼高音部分肺活量快撐不住、想找歌唱老師請教氣息運用，並笑著自嘲大家一起當「Vocaloid 大叔／大嬸」，接著進入〈メルト〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 21,
+      "start_seconds": 6457,
+      "end_seconds": 6520,
+      "title_zh_tw": "稱讚〈メルト〉難度並挑選想挑戰的〈ドラマツルギー〉",
+      "summary_zh_tw": "感嘆早期 Vocaloid 歌曲一首比一首難唱，隨後表示想挑戰今日曲單中的 Eve 代表作〈ドラマツルギー〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 22,
+      "start_seconds": 6744,
+      "end_seconds": 6820,
+      "title_zh_tw": "熱唱到滿頭大汗並回應觀眾點唱〈JANE DOE〉",
+      "summary_zh_tw": "唱完〈ドラマツルギー〉後大喘氣直呼汗流浹背，接著依觀眾熱烈要求選唱米津玄師與宇多田ヒカル合作的〈JANE DOE〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 23,
+      "start_seconds": 7025,
+      "end_seconds": 7185,
+      "title_zh_tw": "《鏈鋸人》話題與〈JANE DOE〉感想、預告壓軸〈XOVERLINE〉",
+      "summary_zh_tw": "聊起《鏈鋸人》中淀治與蕾潔的角色氛圍以及〈JANE DOE〉冷靜低沉的演唱感，隨後宣布將以 ReGLOSS 團體曲〈XOVERLINE〉作為本場歌回的最後一首。",
+      "clips": []
+    },
+    {
+      "chapter_index": 24,
+      "start_seconds": 7373,
+      "end_seconds": 7440,
+      "title_zh_tw": "壓軸曲感謝詞、訂閱呼籲與直播道別",
+      "summary_zh_tw": "唱完〈XOVERLINE〉後向觀眾致謝，邀請初次來訪的觀眾按下頻道訂閱與喜歡，並溫暖道別結束本場直式歌回。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w2-b001",
+  "source_generated_at": "2026-12-13T19:33:44Z"
+}

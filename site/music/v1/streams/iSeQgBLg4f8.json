@@ -1,0 +1,597 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "iSeQgBLg4f8",
+  "channel_id": "UCHsx4Hqa-1ORjQTh9TYDhww",
+  "channel_name": "Takanashi Kiara",
+  "group": "EN",
+  "member_status": "active",
+  "title": "【KARAOKE】Tako & Tori Karaoke Time!!! #kfp #takotori #キアライブ #takotime",
+  "published_at": "2025-11-14T13:06:07Z",
+  "duration_seconds": 7091,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Takanashi Kiara",
+    "Ninomae Ina'nis"
+  ],
+  "stream_summary_zh_tw": "本場為 Takanashi Kiara 與 Ninomae Ina'nis 在日本進行的 3D 線下連動「Tako & Tori Karaoke Time」卡拉 OK 直播，使用實機 DAM 點歌系統輪流與合唱了 17 首歌曲。曲目涵蓋 Hello! Project（Berryz工房、℃-ute、DEF.DIVA）、〈物語〉系列動畫歌曲、J-POP 熱門曲與 hololive English 團體曲，中後段亦換上聖誕裝扮演唱並穿插兩人互動與活動預告。",
+  "track_count": 17,
+  "playable_track_count": 17,
+  "talk_chapter_count": 15,
+  "clip_count": 13,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_61b141b110",
+      "start_seconds": 595,
+      "end_seconds": 830,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ふわふわ時間",
+      "title_canonical": "ふわふわ時間",
+      "original_artist": "放課後ティータイム",
+      "singers": [
+        "Takanashi Kiara",
+        "Ninomae Ina'nis"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_4afc1faa76",
+      "start_seconds": 998,
+      "end_seconds": 1257,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "世界一HAPPYな女の子",
+      "title_canonical": "世界一HAPPYな女の子",
+      "original_artist": "℃-ute",
+      "singers": [
+        "Takanashi Kiara"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_0029f1c9e8",
+      "start_seconds": 1366,
+      "end_seconds": 1565,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "KICK BACK",
+      "title_canonical": "KICK BACK",
+      "original_artist": "米津玄師",
+      "singers": [
+        "Ninomae Ina'nis"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_9f86400d3b",
+      "start_seconds": 1635,
+      "end_seconds": 1852,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "MADAYADE",
+      "title_canonical": "MADAYADE",
+      "original_artist": "Berryz工房",
+      "singers": [
+        "Takanashi Kiara"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_9a2756df98",
+      "start_seconds": 2045,
+      "end_seconds": 2278,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Same Blue",
+      "title_canonical": "Same Blue",
+      "original_artist": "Official髭男dism",
+      "singers": [
+        "Ninomae Ina'nis"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_c44bed3f91",
+      "start_seconds": 2355,
+      "end_seconds": 2541,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Breaking Dimensions",
+      "title_canonical": "Breaking Dimensions",
+      "original_artist": "hololive English",
+      "singers": [
+        "Takanashi Kiara",
+        "Ninomae Ina'nis"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_118a5e4a16",
+      "start_seconds": 2724,
+      "end_seconds": 2958,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "夕立方程式",
+      "title_canonical": "夕立方程式",
+      "original_artist": "老倉育(CV:井上麻里奈)",
+      "singers": [
+        "Ninomae Ina'nis"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_a7e07ffb45",
+      "start_seconds": 3210,
+      "end_seconds": 3435,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "愛を伝えたいだとか",
+      "title_canonical": "愛を伝えたいだとか",
+      "original_artist": "あいみょん",
+      "singers": [
+        "Takanashi Kiara",
+        "Ninomae Ina'nis"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_1f560122fb",
+      "start_seconds": 3550,
+      "end_seconds": 3770,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "VERY BEAUTY",
+      "title_canonical": "VERY BEAUTY",
+      "original_artist": "Berryz工房",
+      "singers": [
+        "Ninomae Ina'nis"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_122a0dc0be",
+      "start_seconds": 3815,
+      "end_seconds": 4043,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "花になって",
+      "title_canonical": "花になって",
+      "original_artist": "緑黄色社会",
+      "singers": [
+        "Takanashi Kiara"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_f32e588238",
+      "start_seconds": 4255,
+      "end_seconds": 4500,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ロマンスを語って",
+      "title_canonical": "ロマンスを語って",
+      "original_artist": "Berryz工房",
+      "singers": [
+        "Takanashi Kiara"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_6b6ad20fb4",
+      "start_seconds": 4620,
+      "end_seconds": 4891,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Ref:rain",
+      "title_canonical": "Ref:rain",
+      "original_artist": "Aimer",
+      "singers": [
+        "Ninomae Ina'nis"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_c608eca316",
+      "start_seconds": 5055,
+      "end_seconds": 5294,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "chocolate insomnia",
+      "title_canonical": "chocolate insomnia",
+      "original_artist": "羽川翼(CV:堀江由衣)",
+      "singers": [
+        "Ninomae Ina'nis"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_f152fc3831",
+      "start_seconds": 5325,
+      "end_seconds": 5531,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "dark cherry mystery",
+      "title_canonical": "dark cherry mystery",
+      "original_artist": "忍野扇(CV:水橋かおり)",
+      "singers": [
+        "Ninomae Ina'nis"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_b42b5cd9de",
+      "start_seconds": 5702,
+      "end_seconds": 5955,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "群青",
+      "title_canonical": "群青",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Ninomae Ina'nis"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_a2c0a732ff",
+      "start_seconds": 6022,
+      "end_seconds": 6310,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "好きすぎて バカみたい",
+      "title_canonical": "好きすぎて バカみたい",
+      "original_artist": "DEF.DIVA",
+      "singers": [
+        "Takanashi Kiara"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 17,
+      "song_id": "song_3450032c6b",
+      "start_seconds": 6602,
+      "end_seconds": 6845,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Non-Fiction",
+      "title_canonical": "Non-Fiction",
+      "original_artist": "hololive English -Myth-",
+      "singers": [
+        "Takanashi Kiara",
+        "Ninomae Ina'nis"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 594,
+      "title_zh_tw": "開場寒暄與線下 3D 卡拉 OK 介紹",
+      "summary_zh_tw": "兩人以成對浴衣造型登場，介紹這次日本線下 3D 卡拉 OK 企劃與 DAM 點歌機選曲方式，並調整麥克風與鏡頭視角。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 831,
+      "end_seconds": 997,
+      "title_zh_tw": "《K-ON!》角色閒聊",
+      "summary_zh_tw": "分享各自喜歡的《K-ON!》角色與配樂，討論接下來的選曲節奏。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1258,
+      "end_seconds": 1365,
+      "title_zh_tw": "輪流點歌準備",
+      "summary_zh_tw": "兩人互誇表現並準備進入 Ina 的個人選曲時段。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1566,
+      "end_seconds": 1634,
+      "title_zh_tw": "Berryz工房歌曲介紹",
+      "summary_zh_tw": "Kiara 介紹自己最喜歡的偶像團體 Berryz工房並準備接下來的熱鬧曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 1853,
+      "end_seconds": 2044,
+      "title_zh_tw": "舞蹈回憶與經紀人貓叫彩蛋",
+      "summary_zh_tw": "Kiara 談到從練舞影片學來的舞步與 Hello! Project 懷舊話題，期間工作人員與貓咪互動插曲逗笑兩人。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 2279,
+      "end_seconds": 2354,
+      "title_zh_tw": "合唱曲目暖身",
+      "summary_zh_tw": "讚美〈Same Blue〉演唱表現後，挑選兩人曾一起唱過的英文團體曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 2542,
+      "end_seconds": 2723,
+      "title_zh_tw": "演唱會回憶與〈物語〉系列選曲",
+      "summary_zh_tw": "回味〈Breaking Dimensions〉在演唱會現場的震撼感，接著進入 Ina 挑選的〈物語〉系列歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 2959,
+      "end_seconds": 3209,
+      "title_zh_tw": "〈物語〉角色討論與電腦排錯趣事",
+      "summary_zh_tw": "討論老倉育的角色故事與系列新作，並聊到前一天 Ina 透過 Discord 協助 Kiara 排除電腦故障的經過。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 3436,
+      "end_seconds": 3549,
+      "title_zh_tw": "空氣沙發深蹲與溫柔曲風轉場",
+      "summary_zh_tw": "兩人開玩笑說在空氣沙發上深蹲很耗體力，接著 Ina 介紹〈VERY BEAUTY〉的團體合作故事。",
+      "clips": []
+    },
+    {
+      "chapter_index": 10,
+      "start_seconds": 4044,
+      "end_seconds": 4254,
+      "title_zh_tw": "《藥師少女的獨語》推薦與換裝準備",
+      "summary_zh_tw": "Kiara 向 Ina 推薦《藥師少女的獨語》，隨後兩人討論換上聖誕服裝並調整 3D 追蹤動作。",
+      "clips": []
+    },
+    {
+      "chapter_index": 11,
+      "start_seconds": 4501,
+      "end_seconds": 4619,
+      "title_zh_tw": "聖誕造型亮相與節日問候",
+      "summary_zh_tw": "換裝後提前祝賀聖誕節與各種節慶，並準備接下來的抒情歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 12,
+      "start_seconds": 4892,
+      "end_seconds": 5054,
+      "title_zh_tw": "3D 動作調整與連續〈物語〉點歌",
+      "summary_zh_tw": "重新校正 3D 追蹤與鏡頭畫面，Ina 預告將連續演唱兩首〈物語〉系列主題曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 13,
+      "start_seconds": 5532,
+      "end_seconds": 5701,
+      "title_zh_tw": "閱讀習慣與互補色冷笑話",
+      "summary_zh_tw": "聊到小說閱讀與對比色概念，從橘色（紅蘿蔔）一路引導出下一首代表藍色的歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 14,
+      "start_seconds": 6311,
+      "end_seconds": 6601,
+      "title_zh_tw": "聯名合作預告與紐約工作花絮",
+      "summary_zh_tw": "分享對 Hello! Project 子團的熱情，預告週末的 TakoTori 連動與後續企劃，並提及先前的紐約工作行程。",
+      "clips": []
+    },
+    {
+      "chapter_index": 15,
+      "start_seconds": 6846,
+      "end_seconds": 7090,
+      "title_zh_tw": "謝幕致謝與收播彩蛋",
+      "summary_zh_tw": "演唱〈Non-Fiction〉後向觀眾與現場工作人員致謝，再次提醒鎖定週末活動並愉快道別下播。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "HmhwniCazo4",
+      "title": "這年頭經紀人不好當,不僅要控制鏡頭,還要在直播上學貓叫【Ina/Kiara】【hololive中文精華】",
+      "channel_name": "我不是DD",
+      "published_at": null,
+      "duration_seconds": 37,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "LvT54o_uDtw",
+      "title": "Ina, your skirt is disappearing…",
+      "channel_name": "Aiko Okonomiyaki",
+      "published_at": null,
+      "duration_seconds": 103,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "NIcW7OnzEes",
+      "title": "𝗜𝗻𝗮 𝗔𝗻𝗱 𝗞𝗶𝗮𝗿𝗮 𝗕𝗲𝗶𝗻𝗴 𝗦𝗼 𝗦𝗶𝗹𝗹𝘆 𝗗𝘂𝗿𝗶𝗻𝗴 𝗧𝗵𝗲𝗶𝗿 𝟯𝗗 𝗞𝗮𝗿𝗮𝗼𝗸𝗲 𝗜𝘀 𝗦𝗼 𝗙𝘂𝗻𝗻𝘆 𝗔𝗻𝗱 𝗪𝗵𝗼𝗹𝗲𝘀𝗼𝗺𝗲",
+      "channel_name": "RisaKura Rsws Ch.",
+      "published_at": null,
+      "duration_seconds": 609,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "V2sNTsSus3o",
+      "title": "Kiara and Ina being silly together in 3D",
+      "channel_name": "Whatopia",
+      "published_at": null,
+      "duration_seconds": 98,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "_K8muTzBOVY",
+      "title": "Kiara Makes Her Manager Meow on Stream and It's Too Cute",
+      "channel_name": "Aiko Okonomiyaki",
+      "published_at": null,
+      "duration_seconds": 55,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "b34soUgL3ss",
+      "title": "Ina Thighs 🙏 【Hololive】",
+      "channel_name": "Hololive Addict",
+      "published_at": null,
+      "duration_seconds": 78,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "kfMNfgMbi7o",
+      "title": "Speen Ina Speen",
+      "channel_name": "Random Tako",
+      "published_at": null,
+      "duration_seconds": 19,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "lLIdF3DfKbE",
+      "title": "Ina大腿🙏【Hololive中文】",
+      "channel_name": "山寨猫 Copy Cat",
+      "published_at": null,
+      "duration_seconds": 78,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "lrnJk3Dt7Oc",
+      "title": "Kiara Makes Her Manager MEOWS on Stream",
+      "channel_name": "Sashimi Clips",
+      "published_at": null,
+      "duration_seconds": 28,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "o8QExTyQg-0",
+      "title": "Takotori線下歌回貼貼!這兩人在一起真的太歡樂了XD【Ninomae Ina'nis/Takanashi Kiara】【hololive-EN】【中英字幕】",
+      "channel_name": "DD烤肉MAN",
+      "published_at": null,
+      "duration_seconds": 493,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "olfnfFVNuS8",
+      "title": "Ina: \"I'm Not a Kid!\", Kiara:",
+      "channel_name": "TheRealDreik2",
+      "published_at": null,
+      "duration_seconds": 130,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "tsf5jfsFKxM",
+      "title": "Takodachi shall remember this Wawa...",
+      "channel_name": "Vaan Ch.",
+      "published_at": null,
+      "duration_seconds": 65,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "vLrHsfbDoIk",
+      "title": "T̶o̶m̶ ̶H̶o̶l̶l̶ TakoTori makes PONma panic【HoloEN】",
+      "channel_name": "Boubon Clipper Ch.",
+      "published_at": null,
+      "duration_seconds": 146,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w2-b005",
+  "source_generated_at": "2026-12-13T21:55:30Z"
+}

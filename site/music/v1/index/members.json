@@ -1,7 +1,7 @@
 {
   "schema_version": "holodocchi.music.static.v1",
-  "generated_at": "2026-12-13T19:14:25Z",
-  "member_count": 156,
+  "generated_at": "2026-12-14T01:49:20Z",
+  "member_count": 167,
   "members": [
     {
       "channel_id": "UC0TXe_LYZ4scaW2XMyi5_kw",
@@ -218,6 +218,15 @@
     },
     {
       "channel_id": null,
+      "canonical_name": "Harusaki Nodoka",
+      "display_name": "Harusaki Nodoka",
+      "group": null,
+      "aliases": [
+        "Harusaki Nodoka"
+      ]
+    },
+    {
+      "channel_id": null,
       "canonical_name": "Hatsune Miku",
       "display_name": "Hatsune Miku",
       "group": null,
@@ -235,12 +244,39 @@
       ]
     },
     {
+      "channel_id": null,
+      "canonical_name": "Hoshikawa Sara",
+      "display_name": "Hoshikawa Sara",
+      "group": null,
+      "aliases": [
+        "Hoshikawa Sara"
+      ]
+    },
+    {
+      "channel_id": null,
+      "canonical_name": "Hyakumantenbara Salome",
+      "display_name": "Hyakumantenbara Salome",
+      "group": null,
+      "aliases": [
+        "Hyakumantenbara Salome"
+      ]
+    },
+    {
       "channel_id": "UC8rcEBzJSleTkf_-agPM20g",
       "canonical_name": "IRyS",
       "display_name": "IRyS",
       "group": "EN",
       "aliases": [
         "IRyS"
+      ]
+    },
+    {
+      "channel_id": null,
+      "canonical_name": "Iida Pochi",
+      "display_name": "Iida Pochi",
+      "group": null,
+      "aliases": [
+        "Iida Pochi"
       ]
     },
     {
@@ -409,6 +445,15 @@
     },
     {
       "channel_id": null,
+      "canonical_name": "Maid Mint",
+      "display_name": "Maid Mint",
+      "group": null,
+      "aliases": [
+        "Maid Mint"
+      ]
+    },
+    {
+      "channel_id": null,
       "canonical_name": "Marikyuun",
       "display_name": "Marikyuun",
       "group": null,
@@ -570,6 +615,15 @@
     },
     {
       "channel_id": null,
+      "canonical_name": "Pia Meraleo",
+      "display_name": "Pia Meraleo",
+      "group": null,
+      "aliases": [
+        "Pia Meraleo"
+      ]
+    },
+    {
+      "channel_id": null,
       "canonical_name": "Rae Laveire",
       "display_name": "Rae Laveire",
       "group": null,
@@ -603,6 +657,15 @@
       "group": null,
       "aliases": [
         "Rikka"
+      ]
+    },
+    {
+      "channel_id": null,
+      "canonical_name": "Rindou Chihaya",
+      "display_name": "Rindou Chihaya",
+      "group": null,
+      "aliases": [
+        "Rindou Chihaya"
       ]
     },
     {
@@ -1246,9 +1309,18 @@
       ]
     },
     {
+      "channel_id": null,
+      "canonical_name": "天音かなた",
+      "display_name": "天音かなた",
+      "group": null,
+      "aliases": [
+        "天音かなた"
+      ]
+    },
+    {
       "channel_id": "UCa9Y57gfeY0Zro_noHRVrnw",
       "canonical_name": "姫森ルーナ",
-      "display_name": "姫森ルーナ",
+      "display_name": "Himemori Luna",
       "group": "JP",
       "aliases": [
         "姫森ルーナ",
@@ -1461,6 +1533,25 @@
       ]
     },
     {
+      "channel_id": "UCMGfV7TVTmHhEErVJg1oHBQ",
+      "canonical_name": "火威青",
+      "display_name": "Hiodoshi Ao",
+      "group": "DEV_IS",
+      "aliases": [
+        "Hiodoshi Ao",
+        "火威青"
+      ]
+    },
+    {
+      "channel_id": null,
+      "canonical_name": "火威青",
+      "display_name": "火威青",
+      "group": null,
+      "aliases": [
+        "火威青"
+      ]
+    },
+    {
       "channel_id": "UC8eitCE9Z6EwUCs-VUi1blg",
       "canonical_name": "熱千めら",
       "display_name": "Achichi Mela",
@@ -1655,6 +1746,22 @@
         "羊",
         "わため",
         "わためぇ"
+      ]
+    },
+    {
+      "channel_id": "UC1CfXB_kRs3C-zaeTG3oGyg",
+      "canonical_name": "赤井はあと",
+      "display_name": "Akai Haato",
+      "group": "JP",
+      "aliases": [
+        "赤井はあと",
+        "Akai Haato",
+        "Haato",
+        "Haachama",
+        "はあちゃま",
+        "哈洽馬",
+        "哈洽马",
+        "心心"
       ]
     },
     {

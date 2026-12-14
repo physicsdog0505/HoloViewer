@@ -1,0 +1,134 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "St6kCyIF_ag",
+  "channel_id": "UC8rcEBzJSleTkf_-agPM20g",
+  "channel_name": "IRyS",
+  "group": "EN",
+  "member_status": "active",
+  "title": "【#ホロナツ歌枠リレー | Summer Relay Karaoke】Hot Singing🌺",
+  "published_at": "2025-07-26T02:23:10Z",
+  "duration_seconds": 1349,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "IRyS"
+  ],
+  "stream_summary_zh_tw": "本場為 IRyS 參與夏日歌回接力的單人歌回，以經典「夏日懷舊金曲（夏メロ）」為主題，共演唱 4 首昭和至平成時期的代表性夏夜情歌。中段一邊調整畫面歌單字幕一邊與觀眾互動，尾聲因接近接力交棒時間，最後一首僅演唱第一段後便準時向觀眾道別並交棒給下一棒不知火芙蕾雅。",
+  "track_count": 4,
+  "playable_track_count": 4,
+  "talk_chapter_count": 5,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_152efdd7a6",
+      "start_seconds": 228,
+      "end_seconds": 475,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "渚のはいから人魚 (Nagisa no Haikara Ningyo)",
+      "title_canonical": "渚のはいから人魚",
+      "original_artist": "小泉今日子",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_901a5d1516",
+      "start_seconds": 529,
+      "end_seconds": 853,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "SUMMER CANDLES",
+      "title_canonical": "SUMMER CANDLES",
+      "original_artist": "杏里",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_4495ab1ee0",
+      "start_seconds": 928,
+      "end_seconds": 1215,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "夏の月 (Natsu no Tsuki)",
+      "title_canonical": "夏の月",
+      "original_artist": "杏里",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_c8de5b56b0",
+      "start_seconds": 1240,
+      "end_seconds": 1328,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "渚のバルコニー (Nagisa no Balcony)",
+      "title_canonical": "渚のバルコニー",
+      "original_artist": "松田聖子",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": "僅唱第一段",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 227,
+      "title_zh_tw": "開場待機與夏日懷舊歌回主題介紹",
+      "summary_zh_tw": "開場進行 Loading 待機畫面，隨後 IRyS 現身確認聊天室顯示狀況，並預告本場歌回接力將全部選唱充滿復古氛圍的經典夏日老歌。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 476,
+      "end_seconds": 528,
+      "title_zh_tw": "補上畫面歌單與第二首選曲前言",
+      "summary_zh_tw": "唱完第一首後發現忘記在畫面左上角更新歌單，邊補上曲名與確認音量，邊預告下一首將帶來較為抒情溫柔的夏夜歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 854,
+      "end_seconds": 927,
+      "title_zh_tw": "修正畫面歌單拼字與挑選抒情曲",
+      "summary_zh_tw": "更新第二首曲名並修正第一首的羅馬拼音拼寫，同時一邊確認歌單拼字一邊準備進入下一首夏日抒情曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1216,
+      "end_seconds": 1239,
+      "title_zh_tw": "確認剩餘時間並決定壓軸短唱",
+      "summary_zh_tw": "發現接力時段即將結束，決定最後一首只唱第一段作為壓軸。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 1329,
+      "end_seconds": 1349,
+      "title_zh_tw": "謝幕道別與交棒預告",
+      "summary_zh_tw": "向觀眾致謝並道別，預告下一棒將由不知火芙蕾雅接手開唱。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w2-b014",
+  "source_generated_at": "2026-12-14T00:30:00Z"
+}

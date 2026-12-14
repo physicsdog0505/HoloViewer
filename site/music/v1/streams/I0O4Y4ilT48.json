@@ -1,0 +1,353 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "I0O4Y4ilT48",
+  "channel_id": "UCp6993wxpyDPHUpavwDFqgg",
+  "channel_name": "Tokino Sora",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠ちょうでんぱぴーす】もうすぐMV公開枠！！【ホロライブ/ときのそら】",
+  "published_at": "2025-06-28T09:36:40Z",
+  "duration_seconds": 6376,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "Tokino Sora"
+  ],
+  "stream_summary_zh_tw": "本場為ときのそら（Tokino Sora）在新曲〈∞超スーパー無限インフィニティ∞〉MV 首播前舉辦的「超電波」主題歌回，接連演唱多首節奏明快的網路人氣曲目與個人原創曲，其中〈Shiny Smily Story〉更現場升調重唱比較音域差異。直播後段與觀眾同步觀看新曲全 3D 舞蹈 MV，並清唱一段與大家分享錄音趣事及創作理念。",
+  "track_count": 12,
+  "playable_track_count": 12,
+  "talk_chapter_count": 13,
+  "clip_count": 2,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_b6ef176af9",
+      "start_seconds": 374,
+      "end_seconds": 584,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "スタースタースタート",
+      "title_canonical": "スタースタースタート",
+      "original_artist": "ときのそら",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_27c44d1399",
+      "start_seconds": 856,
+      "end_seconds": 1043,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "モニタリング",
+      "title_canonical": "モニタリング",
+      "original_artist": "DECO*27",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_bdc1cb6def",
+      "start_seconds": 1159,
+      "end_seconds": 1365,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "UNDEAD",
+      "title_canonical": "UNDEAD",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_abcd0b86e2",
+      "start_seconds": 1475,
+      "end_seconds": 1707,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ハッピーシンセサイザ",
+      "title_canonical": "ハッピーシンセサイザ",
+      "original_artist": "EasyPop",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_348309f5b6",
+      "start_seconds": 2009,
+      "end_seconds": 2213,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Beyond the way",
+      "title_canonical": "Beyond the way",
+      "original_artist": "Giga",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_c689159005",
+      "start_seconds": 2439,
+      "end_seconds": 2677,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ロキ",
+      "title_canonical": "ロキ",
+      "original_artist": "みきとP",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_359048e78d",
+      "start_seconds": 2827,
+      "end_seconds": 2973,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "デジタリックリリック",
+      "title_canonical": "デジタリックリリック",
+      "original_artist": "ときのそら",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_f8df3a45a1",
+      "start_seconds": 3074,
+      "end_seconds": 3333,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Shiny Smily Story",
+      "title_canonical": "Shiny Smily Story",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_f8df3a45a1",
+      "start_seconds": 3429,
+      "end_seconds": 3692,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Shiny Smily Story",
+      "title_canonical": "Shiny Smily Story",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": "+2キー",
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_549d2ab4da",
+      "start_seconds": 3853,
+      "end_seconds": 4110,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ラッキーセブンスホイッスル",
+      "title_canonical": "ラッキーセブンスホイッスル",
+      "original_artist": "ときのそら",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_d636880729",
+      "start_seconds": 4327,
+      "end_seconds": 4500,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "エレクトリカル・サーフィン",
+      "title_canonical": "エレクトリカル・サーフィン",
+      "original_artist": "ときのそら",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_ad7e9a7c1f",
+      "start_seconds": 4987,
+      "end_seconds": 5198,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "∞超スーパー無限インフィニティ∞（アカペラ）",
+      "title_canonical": "∞超スーパー無限インフィニティ∞",
+      "original_artist": "ときのそら",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": "アカペラ",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 373,
+      "title_zh_tw": "開場片頭與近況問候",
+      "summary_zh_tw": "播放開場片頭動畫並排除雜音問題，隨後向觀眾打招呼，聊起久違一週的日常直播心情，並預告稍後 18 點即將公開新曲 MV。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 585,
+      "end_seconds": 855,
+      "title_zh_tw": "〈スタースタースタート〉唱後與近況分享",
+      "summary_zh_tw": "說明提早開台是為了配合 MV 首播與避免喉嚨沙啞，順道提醒自己記得吃藥，並聊到新曲與先前〈モニタリング〉翻跳影片的話題。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1044,
+      "end_seconds": 1158,
+      "title_zh_tw": "〈モニタリング〉唱後與挑戰〈UNDEAD〉的猶豫",
+      "summary_zh_tw": "感謝觀眾掌聲後，思考在沒有合聲伴奏的情況下能否順利駕馭〈UNDEAD〉，最後決定發揮挑戰精神嘗試演唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1366,
+      "end_seconds": 1474,
+      "title_zh_tw": "〈UNDEAD〉唱後直呼高難度與新翻跳預告",
+      "summary_zh_tw": "笑稱完全搞不清楚這首歌該在哪裡換氣，接著預告最近剛錄製了〈ハッピーシンセサイザ〉的翻跳影片。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 1708,
+      "end_seconds": 2008,
+      "title_zh_tw": "〈ハッピーシンセサイザ〉唱後與觀眾日常互動",
+      "summary_zh_tw": "聊起 17 點過後的喉嚨狀態與聊天室觀眾的日常活動，順道提及近期工作宣傳，接著決定獨唱〈Beyond the way〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 2214,
+      "end_seconds": 2438,
+      "title_zh_tw": "〈Beyond the way〉唱後與電波歌單主題說明",
+      "summary_zh_tw": "讚嘆這首歌的音高跨度，並說明本場歌回以「超電波」及網路風格曲目為主題，準備演唱久違的〈ロキ〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 2678,
+      "end_seconds": 2826,
+      "title_zh_tw": "〈ロキ〉唱後調整選曲與轉唱原創曲",
+      "summary_zh_tw": "表示原本打算唱的下一首對喉嚨負擔過大決定留待改天，改選自己的電波風格原創曲〈デジタリックリリック〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 2974,
+      "end_seconds": 3073,
+      "title_zh_tw": "〈デジタリックリリック〉唱後與選唱〈Shiny Smily Story〉",
+      "summary_zh_tw": "笑說自己的原創曲其實也不輕鬆，隨後應觀眾建議準備演唱對喉嚨較為友善的〈Shiny Smily Story〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 3334,
+      "end_seconds": 3428,
+      "title_zh_tw": "調整音調（+2 Key）準備再唱一次",
+      "summary_zh_tw": "覺得原調對自己而言偏低，評估最適音域後決定將伴奏升兩個 Key 再重新演唱一遍。",
+      "clips": []
+    },
+    {
+      "chapter_index": 10,
+      "start_seconds": 3693,
+      "end_seconds": 3852,
+      "title_zh_tw": "升 Key 演唱心得與原創曲序曲介紹",
+      "summary_zh_tw": "表示升兩個 Key 後避開了換聲區反而更好唱，並因新曲名稱帶有「超電波ピース」，決定接著演唱前作〈ラッキーセブンスホイッスル〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 11,
+      "start_seconds": 4111,
+      "end_seconds": 4326,
+      "title_zh_tw": "粉絲溫馨留言分享與 MV 公開倒數",
+      "summary_zh_tw": "分享看到家長留言說孩子也很喜歡聽自己的歌而感到開心，確認距離新曲 MV 公開只剩約 8 分鐘後準備演唱〈エレクトリカル・サーフィン〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 12,
+      "start_seconds": 4501,
+      "end_seconds": 4986,
+      "title_zh_tw": "MV 首播倒數與同步觀看新曲",
+      "summary_zh_tw": "引導觀眾開啟雙視窗前往新曲 MV 首播頁面，倒數計時並與大家一起同步觀看全 3D 舞蹈 MV，熱烈討論舞蹈動作與應援口號。",
+      "clips": []
+    },
+    {
+      "chapter_index": 13,
+      "start_seconds": 5199,
+      "end_seconds": 6375,
+      "title_zh_tw": "新曲 MV 幕後心得、宣傳企劃與結尾道別",
+      "summary_zh_tw": "清唱完新曲後分享錄音時繞口令歌詞頻頻吃螺絲的趣事、與製作團隊調整音域讓大家更易於翻唱的理念，以及待機畫面剪輯與社群推廣計畫，最後邀請大家多多收聽並道別結束直播。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "rQSq-TL_5CI",
+      "title": "關於空媽新歌的歌名真正唸法,一開始連空媽自己都不知道怎麼唸好w #hololive中文 #vtuber #hololive精華 #時乃空 #ときのそら #Hololive #ホロライブ",
+      "channel_name": "羽月的行動烤肉攤",
+      "published_at": null,
+      "duration_seconds": 63,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "unEpY8HhrgU",
+      "title": "Aka-chan is confused with her own title",
+      "channel_name": "Imca Ch.櫻井 イムカ",
+      "published_at": null,
+      "duration_seconds": 37,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w2-b018",
+  "source_generated_at": "2026-12-14T01:33:00Z"
+}

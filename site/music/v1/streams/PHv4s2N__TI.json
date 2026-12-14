@@ -1,0 +1,134 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "PHv4s2N__TI",
+  "channel_id": "UCp-5t9SrOQwXMU7iIjQfARg",
+  "channel_name": "Ookami Mio",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【 #ホロクリスマス歌枠リレー 】今年もみんなと一緒に歌枠で過ごすクリスマス🎄【大神ミオ】",
+  "published_at": "2025-12-24T07:45:11Z",
+  "duration_seconds": 1514,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Ookami Mio"
+  ],
+  "stream_summary_zh_tw": "本場為 2025 年 hololive 聖誕歌回接力首棒，由大神澪擔任主辦並揭開序幕。開場先說明接力規則、轉台設定與當晚時間表，隨後演唱〈恋人がサンタクロース〉、〈歌舞伎町の女王〉、〈異邦人〉及女聲升調版〈クリスマス・イブ〉共四首結合聖誕氛圍與經典懷舊金曲的曲目，最後將接力棒交給下一棒常闇永遠。",
+  "track_count": 4,
+  "playable_track_count": 4,
+  "talk_chapter_count": 5,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_02a454330d",
+      "start_seconds": 451,
+      "end_seconds": 763,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "恋人がサンタクロース",
+      "title_canonical": "恋人がサンタクロース",
+      "original_artist": "松任谷由実",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_8c5616a912",
+      "start_seconds": 798,
+      "end_seconds": 974,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "歌舞伎町の女王",
+      "title_canonical": "歌舞伎町の女王",
+      "original_artist": "椎名林檎",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_45b3dabea8",
+      "start_seconds": 1038,
+      "end_seconds": 1257,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "異邦人",
+      "title_canonical": "異邦人",
+      "original_artist": "久保田早紀",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_3f51625011",
+      "start_seconds": 1318,
+      "end_seconds": 1493,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "クリスマス・イブ",
+      "title_canonical": "クリスマス・イブ",
+      "original_artist": "山下達郎",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": "女性キー +4",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 450,
+      "title_zh_tw": "待機與聖誕歌回接力開場說明",
+      "summary_zh_tw": "播放待機曲後正式問候觀眾，說明今年聖誕歌回接力的主辦與 20 分鐘接力規則、轉台設定、突發狀況備援機制與節目時間表，並預告將從應景的聖誕歌曲唱起。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 764,
+      "end_seconds": 797,
+      "title_zh_tw": "首曲感言與第二首選曲介紹",
+      "summary_zh_tw": "分享第一首歌長音較多、唱起來頗具挑戰，接著轉換氣氛介紹下一首非聖誕主題的輕快曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 975,
+      "end_seconds": 1037,
+      "title_zh_tw": "口哨話題與懷舊選曲串場",
+      "summary_zh_tw": "聊到剛才歌曲間奏自己也有吹口哨，並表示這次歌單收錄了不少懷舊老歌，隨後準備演唱第三首。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1258,
+      "end_seconds": 1317,
+      "title_zh_tw": "壓軸曲目介紹與下一棒預告",
+      "summary_zh_tw": "感嘆時間過得很快、已進入最後一首，說明將以女聲升四度演唱聖誕經典收尾，並提醒觀眾 40 分起由常闇永遠接棒開唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 1494,
+      "end_seconds": 1514,
+      "title_zh_tw": "結尾致謝與交棒常闇永遠",
+      "summary_zh_tw": "向觀眾道謝並提醒接著前往常闇永遠的直播間繼續欣賞接力歌回，以招牌道別語結束本場。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w2-b002",
+  "source_generated_at": "2026-12-13T20:35:00Z"
+}

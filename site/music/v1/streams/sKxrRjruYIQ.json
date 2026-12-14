@@ -1,0 +1,263 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "sKxrRjruYIQ",
+  "channel_id": "UCQ0UDLQCjY0rmuxCDE38FGg",
+  "channel_name": "Natsuiro Matsuri",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】⋈SINGING! ⋈るーるるるん♪【ホロライブ/夏色まつり】",
+  "published_at": "2025-06-17T10:08:19Z",
+  "duration_seconds": 3833,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "Natsuiro Matsuri"
+  ],
+  "stream_summary_zh_tw": "本場為夏色まつり睽違兩週舉辦的個人歌回，由夏日酷暑話題展開並以〈夏祭り〉揭開序幕，接連獻唱〈青春アーカイブ〉、〈炎〉、〈丸の内サディスティック〉等 8 首歌曲，其中包含在觀眾熱烈敲碗下首度解禁挑戰的星街すいせい〈ビビデバ〉，以及自身翻唱過的〈チチンプイプイ〉與壓軸〈モニタリング〉。雜談中穿插了 hololive 全員 3D 泳裝預算估算、樂團曲與長號吹奏經歷等趣味話題，最後因後台系統異常未能讀完當日 Super Chat 而約定下次補讀後結束直播。",
+  "track_count": 8,
+  "playable_track_count": 8,
+  "talk_chapter_count": 8,
+  "clip_count": 3,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_fe6510e93b",
+      "start_seconds": 355,
+      "end_seconds": 580,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "夏祭り/Whiteberry",
+      "title_canonical": "夏祭り",
+      "original_artist": "Whiteberry",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_3d1cd09400",
+      "start_seconds": 742,
+      "end_seconds": 925,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "青春アーカイブ/hololive IDOL PROJECT",
+      "title_canonical": "青春アーカイブ",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_f978a508a1",
+      "start_seconds": 1314,
+      "end_seconds": 1586,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "炎/LiSA",
+      "title_canonical": "炎",
+      "original_artist": "LiSA",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_09e1faec1b",
+      "start_seconds": 1679,
+      "end_seconds": 1918,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "丸の内サディスティック/椎名林檎",
+      "title_canonical": "丸の内サディスティック",
+      "original_artist": "椎名林檎",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_98f1806a29",
+      "start_seconds": 2110,
+      "end_seconds": 2280,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ビビデバ/星街すいせい",
+      "title_canonical": "ビビデバ",
+      "original_artist": "星街すいせい",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "YaTTZuqLf5M",
+          "title": "Why No Individual Swimsuits For Hololive Summer (Natsuiro Matsuri / Hololive) [Eng Subs]",
+          "channel_name": "Yura",
+          "published_at": null,
+          "duration_seconds": 143,
+          "source_start_seconds": 2110,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "gLxIjr9ZwvQ",
+          "title": "Matusri The Bibideba Extremist (Natsuiro Matsuri / Hololive) [Eng Subs]",
+          "channel_name": "Yura",
+          "published_at": null,
+          "duration_seconds": 185,
+          "source_start_seconds": 2110,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_640ef31e6d",
+      "start_seconds": 2792,
+      "end_seconds": 2980,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "スマイルあげない/あの",
+      "title_canonical": "スマイルあげない",
+      "original_artist": "あの",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_68b2c41ca1",
+      "start_seconds": 3027,
+      "end_seconds": 3223,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "チチンプイプイ/あを。",
+      "title_canonical": "チチンプイプイ",
+      "original_artist": "あを。",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_27c44d1399",
+      "start_seconds": 3293,
+      "end_seconds": 3481,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "モニタリング/DECO*27",
+      "title_canonical": "モニタリング",
+      "original_artist": "DECO*27",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 112,
+      "end_seconds": 355,
+      "title_zh_tw": "開場問候、近期行程與夏日酷暑閒聊",
+      "summary_zh_tw": "夏色まつり向觀眾打招呼，提到因工商與 Minecraft 活動隔了兩週再開歌回，並抱怨當天高達 36 度的炎熱天氣與梅雨季消失，順勢決定以夏日曲〈夏祭り〉開場。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 580,
+      "end_seconds": 742,
+      "title_zh_tw": "談論夏日祭典、宅家避暑與點歌〈青春アーカイブ〉",
+      "summary_zh_tw": "聊到自己夏天幾乎不出門、只想在家避暑假眠，並宣傳祭典周邊商品，隨後回應觀眾點歌準備挑戰演唱〈青春アーカイブ〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 925,
+      "end_seconds": 1314,
+      "title_zh_tw": "獨唱團體曲感想、3D 製作成本與〈炎〉選曲",
+      "summary_zh_tw": "分享單人演唱多人團體曲的難度，與觀眾算起全員個別泳裝 3D 的龐大製作預算與工期；接著強調不需侷限於夏日曲，決定挑戰較少唱的〈炎〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1586,
+      "end_seconds": 1679,
+      "title_zh_tw": "〈炎〉演唱感想與〈丸の内サディスティック〉",
+      "summary_zh_tw": "表示其實對〈炎〉的節奏不算熟練但嗓音狀態不錯，婉拒〈粉雪〉後選唱〈丸の内サディスティック〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 1918,
+      "end_seconds": 2110,
+      "title_zh_tw": "「ビビデバ過激派」自白與首度解禁挑戰",
+      "summary_zh_tw": "笑稱自己原本是「ビビデバ過激派」，認為星街すいせい的原版已完美到無法超越而遲遲不敢翻唱，但在觀眾熱情敲碗下終於決定首次挑戰。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 2280,
+      "end_seconds": 2792,
+      "title_zh_tw": "〈ビビデバ〉感想、英文歌詞苦戰與吹奏樂經歷",
+      "summary_zh_tw": "唱完〈ビビデバ〉後再次感嘆原唱高超的饒舌實力，接著聊到自己不擅長英文歌詞、對樂團曲風有自信，以及誤將 Mrs. GREEN APPLE 記成簡稱的自嘲迴力鏢，並分享曾吹奏長號與就讀工業高中的過往。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 2980,
+      "end_seconds": 3027,
+      "title_zh_tw": "推薦個人翻唱曲〈チチンプイプイ〉",
+      "summary_zh_tw": "大讚あのちゃん十分可愛後，向喜歡這類音色的觀眾推薦自己的翻唱作品〈チチンプイプイ〉並現場開唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 3481,
+      "end_seconds": 3833,
+      "title_zh_tw": "隔日行程預告與 Super Chat 系統異常致歉",
+      "summary_zh_tw": "預告接下來幾天的忙碌工作與開台排程，進入片尾謝幕後因系統異常無法正常顯示當日 Super Chat 紀錄，多次重新整理仍未果，向觀眾致歉並約定下次補讀。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "5rfYAO1yO3I",
+      "title": "超大ヒット曲ビビデバをなぜか絶対に歌わないと豪語する理由を話す夏色まつり【ホロライブ/ホロライブ切り抜き】",
+      "channel_name": "ホロライブの部屋【切り抜きch】",
+      "published_at": null,
+      "duration_seconds": 338,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w2-b019",
+  "source_generated_at": "2026-12-14T01:35:19Z"
+}

@@ -1,0 +1,518 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "Aye39k60YFs",
+  "channel_id": "UCuI_opAVX6qbxZY-a-AxFuQ",
+  "channel_name": "Koganei Niko",
+  "group": "DEV_IS",
+  "member_status": "active",
+  "title": "【ゲリ歌枠】新しい曲も少しだけ【虎金妃笑虎】",
+  "published_at": "2025-10-18T08:37:06Z",
+  "duration_seconds": 8067,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Koganei Niko"
+  ],
+  "stream_summary_zh_tw": "本場為虎金妃笑虎長達逾兩小時的突襲歌回直播，全場一口氣獻唱 25 首曲目。歌單涵蓋米津玄師話題新曲〈JANE DOE〉與〈IRIS OUT〉、ヨルシカ、さユり多首代表作（〈レイメイ〉、〈ミカヅキ〉、〈花の塔〉、〈フラレガイガール〉）、中島美雪與宇多田光經典名曲，以及壓軸的 BUMP OF CHICKEN 四連發（含安可曲〈メーデー〉）。直播途中也穿插標題誤打成「ゲリ（腹瀉）」而非「ゲリラ（突襲）」的爆笑插曲，氣氛輕鬆熱鬧。",
+  "track_count": 25,
+  "playable_track_count": 25,
+  "talk_chapter_count": 11,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_1cc4bc5b2d",
+      "start_seconds": 330,
+      "end_seconds": 535,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ロキ",
+      "title_canonical": "ロキ",
+      "original_artist": "みきとP feat. 鏡音リン",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": "誤開清唱後重放伴奏重唱",
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_1e20ec7d36",
+      "start_seconds": 685,
+      "end_seconds": 825,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "アイデンティティ",
+      "title_canonical": "アイデンティティ",
+      "original_artist": "Kanaria",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_6506481d02",
+      "start_seconds": 1018,
+      "end_seconds": 1295,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "愛のうた",
+      "title_canonical": "愛のうた",
+      "original_artist": "倖田來未",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_9229e135f9",
+      "start_seconds": 1335,
+      "end_seconds": 1548,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "JANE DOE",
+      "title_canonical": "JANE DOE",
+      "original_artist": "米津玄師, 宇多田ヒカル",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_6d80fe9722",
+      "start_seconds": 1590,
+      "end_seconds": 1721,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "IRIS OUT",
+      "title_canonical": "IRIS OUT",
+      "original_artist": "米津玄師",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_3d1d6cd791",
+      "start_seconds": 1798,
+      "end_seconds": 2115,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "you",
+      "title_canonical": "you",
+      "original_artist": "癒月",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": "因節奏抓不準重唱一次",
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_11e3683b69",
+      "start_seconds": 2160,
+      "end_seconds": 2381,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "忘れてください",
+      "title_canonical": "忘れてください",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_03a6b5223f",
+      "start_seconds": 2472,
+      "end_seconds": 2690,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "アルジャーノン",
+      "title_canonical": "アルジャーノン",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_6d13b082b5",
+      "start_seconds": 2745,
+      "end_seconds": 3055,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "竈門炭治郎のうた",
+      "title_canonical": "竈門炭治郎のうた",
+      "original_artist": "椎名豪 featuring 中川奈美",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_f978a508a1",
+      "start_seconds": 3110,
+      "end_seconds": 3355,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "炎",
+      "title_canonical": "炎",
+      "original_artist": "LiSA",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_c3b6e6b3d3",
+      "start_seconds": 3382,
+      "end_seconds": 3675,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "レイメイ",
+      "title_canonical": "レイメイ",
+      "original_artist": "さユり×MY FIRST STORY",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_b78a78feb9",
+      "start_seconds": 3718,
+      "end_seconds": 3975,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ミカヅキ",
+      "title_canonical": "ミカヅキ",
+      "original_artist": "さユり",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_63799ee32e",
+      "start_seconds": 4009,
+      "end_seconds": 4260,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "花の塔",
+      "title_canonical": "花の塔",
+      "original_artist": "さユり",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_a1d2f06ac3",
+      "start_seconds": 4283,
+      "end_seconds": 4645,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "フラレガイガール",
+      "title_canonical": "フラレガイガール",
+      "original_artist": "さユり",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_2fa33209d9",
+      "start_seconds": 4710,
+      "end_seconds": 4900,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "糸",
+      "title_canonical": "糸",
+      "original_artist": "中島みゆき",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_dde0056e1c",
+      "start_seconds": 4930,
+      "end_seconds": 5185,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "空と君のあいだに",
+      "title_canonical": "空と君のあいだに",
+      "original_artist": "中島みゆき",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 17,
+      "song_id": "song_276c6f640f",
+      "start_seconds": 5234,
+      "end_seconds": 5485,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "三日月",
+      "title_canonical": "三日月",
+      "original_artist": "絢香",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 18,
+      "song_id": "song_5c14a3e069",
+      "start_seconds": 5514,
+      "end_seconds": 5815,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "小さきもの",
+      "title_canonical": "小さきもの",
+      "original_artist": "林明日香",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 19,
+      "song_id": "song_be35b72e44",
+      "start_seconds": 5880,
+      "end_seconds": 6090,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Beautiful World",
+      "title_canonical": "Beautiful World",
+      "original_artist": "宇多田ヒカル",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 20,
+      "song_id": "song_8f2194ab2c",
+      "start_seconds": 6269,
+      "end_seconds": 6475,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "First Love",
+      "title_canonical": "First Love",
+      "original_artist": "宇多田ヒカル",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 21,
+      "song_id": "song_cffe91abef",
+      "start_seconds": 6535,
+      "end_seconds": 6763,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ピースサイン",
+      "title_canonical": "ピースサイン",
+      "original_artist": "米津玄師",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 22,
+      "song_id": "song_45586cc302",
+      "start_seconds": 6797,
+      "end_seconds": 7055,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "記念撮影",
+      "title_canonical": "記念撮影",
+      "original_artist": "BUMP OF CHICKEN",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 23,
+      "song_id": "song_58fa366c4e",
+      "start_seconds": 7103,
+      "end_seconds": 7410,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Butterfly",
+      "title_canonical": "Butterfly",
+      "original_artist": "BUMP OF CHICKEN",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 24,
+      "song_id": "song_05c94ab1fd",
+      "start_seconds": 7459,
+      "end_seconds": 7665,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "虹を待つ人",
+      "title_canonical": "虹を待つ人",
+      "original_artist": "BUMP OF CHICKEN",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 25,
+      "song_id": "song_4a329cf647",
+      "start_seconds": 7720,
+      "end_seconds": 7985,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "メーデー",
+      "title_canonical": "メーデー",
+      "original_artist": "BUMP OF CHICKEN",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": "安可曲",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 325,
+      "title_zh_tw": "開場自創曲暖身與〈ロキ〉清唱失誤",
+      "summary_zh_tw": "以招牌即興自我介紹歌曲暖場開場，隨後準備演唱〈ロキ〉時忘記開啟伴奏而笑場重來。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 540,
+      "end_seconds": 680,
+      "title_zh_tw": "壁咚身高差玩笑與標題誤字「ゲリ」烏龍",
+      "summary_zh_tw": "一邊做壁咚姿勢與觀眾互動身高差，一邊驚覺直播標題將「ゲリラ（突襲）」誤打成「ゲリ（腹瀉）」，因無法在直式畫面即時修改而哭笑不得，請觀眾幫忙向新進來的聽眾澄清。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 830,
+      "end_seconds": 1015,
+      "title_zh_tw": "對唱曲感想、新表情實裝與畫面調整",
+      "summary_zh_tw": "感嘆連續唱了幾首適合雙人合唱的歌曲，隨後展示新升級的豐富面部表情（如「雜魚」嘲諷臉），並微調直式畫面位置與大小後進入〈愛のうた〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1550,
+      "end_seconds": 1588,
+      "title_zh_tw": "〈JANE DOE〉感想與饒舌新歌預告",
+      "summary_zh_tw": "稱讚〈JANE DOE〉的哀傷轉折，並表示接下來想挑戰一首即使饒舌段落很難也想唱的新曲〈IRIS OUT〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 1725,
+      "end_seconds": 1795,
+      "title_zh_tw": "〈IRIS OUT〉感想與直率唱腔預告",
+      "summary_zh_tw": "讚嘆〈IRIS OUT〉若能帥氣吼唱會非常過癮，接著預告下一首〈you〉將以直率純粹的唱腔首次挑戰。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 2385,
+      "end_seconds": 2470,
+      "title_zh_tw": "〈忘れてください〉MV 花語分享與點歌互動",
+      "summary_zh_tw": "分享ヨルシカ〈忘れてください〉MV 中枇杷花語「愛的記憶」的小知識，並回應聊天室點歌與自嘲最近常咬字吃螺絲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 3980,
+      "end_seconds": 4006,
+      "title_zh_tw": "陽台賞月聽〈ミカヅキ〉的回憶",
+      "summary_zh_tw": "回憶起大約一年半前曾在夜晚走出陽台仰望夜空，邊聽さユり的〈ミカヅキ〉邊感動落淚的往事。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 4648,
+      "end_seconds": 4708,
+      "title_zh_tw": "確認音訊卡頓狀況與進入中島美雪連發",
+      "summary_zh_tw": "確認剛才是否有出現音訊雜音卡頓，確定恢復正常後轉入中島美雪經典曲目〈糸〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 6120,
+      "end_seconds": 6265,
+      "title_zh_tw": "New York City Boy 即興梗與〈First Love〉回憶",
+      "summary_zh_tw": "唱完〈Beautiful World〉後突然即興哼起「New York City Boy」並稍微嗆到咳嗽，隨後聊到媽媽總是吐槽自己〈First Love〉的唱法跟原曲不同。",
+      "clips": []
+    },
+    {
+      "chapter_index": 10,
+      "start_seconds": 7060,
+      "end_seconds": 7100,
+      "title_zh_tw": "等待《我的英雄學院》動畫播出與《BUMP OF CHICKEN》連發",
+      "summary_zh_tw": "提到再過二十分鐘就是《我的英雄學院》最新一集播出時間，順勢開啟 BUMP OF CHICKEN 連續熱唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 11,
+      "start_seconds": 7670,
+      "end_seconds": 8065,
+      "title_zh_tw": "回應安可獻唱〈メーデー〉與謝幕道別",
+      "summary_zh_tw": "唱完〈虹を待つ人〉道別後看見聊天室滿滿安可聲，驚喜加碼演唱〈メーデー〉，最後感謝所有觀眾與新朋友的陪伴並相約下次見。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w2-b007",
+  "source_generated_at": "2026-12-13T21:59:19Z"
+}

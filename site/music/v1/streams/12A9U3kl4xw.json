@@ -1,0 +1,134 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "12A9U3kl4xw",
+  "channel_id": "UCdyqAaZDKHXg4Ahi7VENThQ",
+  "channel_name": "Shirogane Noel",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【#ホロナツ歌枠リレー】11時40分！お昼に夏ソングだあああああ🌞✨【白銀ノエル/ホロライブ】",
+  "published_at": "2025-07-26T03:01:52Z",
+  "duration_seconds": 1163,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Shirogane Noel"
+  ],
+  "stream_summary_zh_tw": "本場為白銀ノエル參與「#ホロナツ歌枠リレー」的午間夏日歌回接力，開場邊唱邊排除設備延遲問題，接連演唱夏日搖滾、個人原創曲與嘻哈名曲，最後因時間限制在〈睡蓮花〉唱到一半時準時交棒給寶鐘マリン。",
+  "track_count": 4,
+  "playable_track_count": 4,
+  "talk_chapter_count": 5,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_d541b66577",
+      "start_seconds": 59,
+      "end_seconds": 243,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "シャカビーチ〜LakaLaka La〜",
+      "title_canonical": "シャカビーチ〜Laka Laka La〜",
+      "original_artist": "UVERworld",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_fda0dcd5e8",
+      "start_seconds": 375,
+      "end_seconds": 628,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "リリカルmonster",
+      "title_canonical": "リリカルMonster",
+      "original_artist": "白銀ノエル",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_566fa35376",
+      "start_seconds": 672,
+      "end_seconds": 911,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "楽園ベイベー",
+      "title_canonical": "楽園ベイベー",
+      "original_artist": "RIP SLYME",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_19e017c076",
+      "start_seconds": 942,
+      "end_seconds": 1128,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "睡蓮花",
+      "title_canonical": "睡蓮花",
+      "original_artist": "湘南乃風",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": "途中切歌（因接力時間限制僅演唱前半段）",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 59,
+      "title_zh_tw": "開場待機畫面",
+      "summary_zh_tw": "直播開頭的待機畫面與過場動畫，隨即直接進入第一首歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 243,
+      "end_seconds": 375,
+      "title_zh_tw": "音訊延遲調整與自我介紹",
+      "summary_zh_tw": "唱完第一首後察覺接上設備後出現聲音延遲問題，切換預設設定修正並補上自我介紹，預告接下來演唱原創曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 628,
+      "end_seconds": 672,
+      "title_zh_tw": "曲間閒聊與 RIP SLYME 介紹",
+      "summary_zh_tw": "談到下一首是自己常唱的愛曲，並提及原唱團體今年以五人陣容重新展開活動。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 911,
+      "end_seconds": 942,
+      "title_zh_tw": "壓軸曲目時間預告",
+      "summary_zh_tw": "說明距離接力結束只剩約五分鐘，但想唱的〈睡蓮花〉長達七分鐘，預告會在中途切歌並直接交棒。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 1128,
+      "end_seconds": 1163,
+      "title_zh_tw": "結尾致謝與交棒出航",
+      "summary_zh_tw": "感謝觀眾收看，宣布不播片尾直接引導大家前往寶鐘マリン的頻道接續觀看。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w2-b014",
+  "source_generated_at": "2026-12-14T00:34:00Z"
+}

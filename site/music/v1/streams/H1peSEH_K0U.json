@@ -1,0 +1,289 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "H1peSEH_K0U",
+  "channel_id": "UCjLEmnpCNeisMxy134KPwWw",
+  "channel_name": "Kobo Kanaeru",
+  "group": "ID",
+  "member_status": "active",
+  "title": "【#holoID_IGNiTE】Offcollab Karaoke dan...PENGUMUMAN DAHSYAT BANGET?!?! HARUS NONTON!",
+  "published_at": "2025-08-17T13:23:02Z",
+  "duration_seconds": 4107,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "description",
+  "participants": [
+    "Ayunda Risu",
+    "Pavolia Reine",
+    "Kobo Kanaeru"
+  ],
+  "stream_summary_zh_tw": "本場為 Ayunda Risu、Pavolia Reine 與 Kobo Kanaeru 三人齊聚的 hololive Indonesia 線下連動歌回暨重大發表直播。前半段配合任務機制使用 DAM 卡拉 OK 機接力合唱 7 首 hololive 人氣曲目，包含〈Yummy Yum Yummy〉、〈ビビデバ〉、〈III〉、〈Senandung Jiwa〉、〈Sleep Talking〉、〈Metropolis〉與〈Hi:Street Time〉，每唱完一首便解鎖一個線索字母；後半段則正式揭曉 hololive Indonesia 五週年全員線下演唱會「Chromatic Future」的舉辦日期、場地與售票等詳細資訊。",
+  "track_count": 7,
+  "playable_track_count": 7,
+  "talk_chapter_count": 8,
+  "clip_count": 5,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_12492a5588",
+      "start_seconds": 538,
+      "end_seconds": 717,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Yummy Yum Yummy - Pavolia Reine",
+      "title_canonical": "Yummy Yum Yummy",
+      "original_artist": "Pavolia Reine",
+      "singers": [
+        "Ayunda Risu",
+        "Pavolia Reine",
+        "Kobo Kanaeru"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_98f1806a29",
+      "start_seconds": 885,
+      "end_seconds": 1038,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "BIBIDEBA - Hoshimachi Suisei",
+      "title_canonical": "ビビデバ",
+      "original_artist": "星街すいせい",
+      "singers": [
+        "Ayunda Risu",
+        "Pavolia Reine",
+        "Kobo Kanaeru"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "8Z04oybYSE8",
+          "title": "Reaksi Fans Hololive ID Yang Akhirnya Dapat Konser Offline [CHROMATIC FUTURE]",
+          "channel_name": "At Da Moment【 RORIN 】",
+          "published_at": null,
+          "duration_seconds": 105,
+          "source_start_seconds": 885,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "u6AqMQ732wI",
+          "title": "Reaksi Kiara Waktu Tahu Kalau Member ID Dapat Konser | Hololive Clip",
+          "channel_name": "DS Clip",
+          "published_at": null,
+          "duration_seconds": 284,
+          "source_start_seconds": 885,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_7351a650f8",
+      "start_seconds": 1140,
+      "end_seconds": 1318,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "III - 宝鐘マリン＆Kobo Kanaeru",
+      "title_canonical": "III",
+      "original_artist": "宝鐘マリン & Kobo Kanaeru",
+      "singers": [
+        "Ayunda Risu",
+        "Pavolia Reine",
+        "Kobo Kanaeru"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_d745f3e60b",
+      "start_seconds": 1451,
+      "end_seconds": 1658,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Senandung Jiwa - hololive Indonesia",
+      "title_canonical": "Senandung Jiwa",
+      "original_artist": "hololive Indonesia",
+      "singers": [
+        "Ayunda Risu",
+        "Pavolia Reine",
+        "Kobo Kanaeru"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_351e4a281a",
+      "start_seconds": 1798,
+      "end_seconds": 2012,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Sleep Talking - Takanashi Kiara",
+      "title_canonical": "Sleep Talking",
+      "original_artist": "Takanashi Kiara",
+      "singers": [
+        "Ayunda Risu",
+        "Pavolia Reine",
+        "Kobo Kanaeru"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_b85555bc92",
+      "start_seconds": 2085,
+      "end_seconds": 2272,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Metropolis - Ayunda Risu",
+      "title_canonical": "Metropolis",
+      "original_artist": "Ayunda Risu",
+      "singers": [
+        "Ayunda Risu",
+        "Pavolia Reine",
+        "Kobo Kanaeru"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_e4bc9f94d0",
+      "start_seconds": 2373,
+      "end_seconds": 2543,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Hi:Street Time - hololive Indonesia",
+      "title_canonical": "Hi:Street Time",
+      "original_artist": "hololive Indonesia",
+      "singers": [
+        "Ayunda Risu",
+        "Pavolia Reine",
+        "Kobo Kanaeru"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 98,
+      "end_seconds": 528,
+      "title_zh_tw": "開場自我介紹與特別企劃說明",
+      "summary_zh_tw": "Ayunda Risu、Pavolia Reine 與 Kobo Kanaeru 齊聚線下連動，慶祝印尼國慶日並宣讀營運任務：必須合唱 7 首 hololive 熱門歌曲，每唱完一首就能獲得一個關於重大發表的線索。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 718,
+      "end_seconds": 882,
+      "title_zh_tw": "線索「C」與麥克風音量調整",
+      "summary_zh_tw": "唱完〈Yummy Yum Yummy〉後獲得第一個字母線索「C」，三人猜測代表「Concert」並順便調整線下麥克風距離與收音音量。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1039,
+      "end_seconds": 1138,
+      "title_zh_tw": "線索「CC」解謎與卡拉 OK 機操作",
+      "summary_zh_tw": "唱完〈ビビデバ〉後獲得第二個線索「CC」，三人邊猜謎邊由擔任操作員的 Reine 操作 DAM 卡拉 OK 機點播下一首歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1319,
+      "end_seconds": 1450,
+      "title_zh_tw": "線索「CMC」與合唱默契閒聊",
+      "summary_zh_tw": "聊起剛才〈III〉的空拍與三人合唱的熱鬧氛圍，並針對新線索「CMC」展開各種搞笑聯想。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 1659,
+      "end_seconds": 1796,
+      "title_zh_tw": "線索「K」與表情吐槽",
+      "summary_zh_tw": "獲得線索「K」後發現之前的拼字方向可能搞錯，Kobo 順勢吐槽 Reine 唱歌時的表情，隨後喝水休息準備下一首。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 2013,
+      "end_seconds": 2083,
+      "title_zh_tw": "線索「KROMIC」與 17 首誤會",
+      "summary_zh_tw": "看到越來越多字母線索，三人開玩笑確認今天只要唱 7 首不是 17 首，接著直接點播下一首準備給觀眾驚喜。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 2273,
+      "end_seconds": 2372,
+      "title_zh_tw": "線索「CHROMATIC」揭曉",
+      "summary_zh_tw": "唱完〈Metropolis〉後湊出「CHROMATIC」字樣，三人帶領觀眾猜測含義並預告最後一首與時間、街道相關的曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 2544,
+      "end_seconds": 4106,
+      "title_zh_tw": "重大發表：hololive Indonesia 5 週年線下演唱會「Chromatic Future」",
+      "summary_zh_tw": "完整線索「Chromatic Future」揭曉後播放預告片，宣布 hololive Indonesia 9 位成員全員將於 2025 年 11 月 15 日在雅加達 Comic Frontier 21（Hall 6）舉辦首度完整體線下演唱會，並介紹 Unreal Engine 360 度舞台、8 月 27 日售票資訊與在地限定周邊，最後向觀眾道別結束直播。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "CAw9DXxSrMc",
+      "title": "Rasanya Aneh Tahun Ini Gak Ada HoloID Cup. Tapi, Dapet Yang LEBIH 🔥",
+      "channel_name": "At Da Moment【 RORIN 】",
+      "published_at": null,
+      "duration_seconds": 76,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "LAdSkD0P7bE",
+      "title": "HoloID終於有自己的第一場現地演唱會啦!!這次還是用了虛幻引擎技術!【holoIDChromaticFuture】【HoloID】【Hololive中文】",
+      "channel_name": "U0のDD剪輯 Ch. Ice Oni clip",
+      "published_at": null,
+      "duration_seconds": 503,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "uB8Pe1B2A7Q",
+      "title": "AFTER 5 YEARS!!! HOLOLIVE INDONESIA CONCERT IS HAPPENING!!!!",
+      "channel_name": "Ninja Zombie ch",
+      "published_at": null,
+      "duration_seconds": 113,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w2-b012",
+  "source_generated_at": "2026-12-14T00:08:00Z"
+}

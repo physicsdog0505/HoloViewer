@@ -1,0 +1,506 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "qb51ZfcpDx0",
+  "channel_id": "UC9p_lqQ0FEDz327Vgf5JwqA",
+  "channel_name": "Koseki Bijou",
+  "group": "EN",
+  "member_status": "active",
+  "title": "【3D LIVE + ROCK IN! AFTERPARTY】BEHIND THE SCENES WITH BIBOO (aka where my bruises came from)",
+  "published_at": "2025-11-03T03:08:08Z",
+  "duration_seconds": 10326,
+  "category": "3d_live",
+  "type_bucket": "3d_live",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Koseki Bijou",
+    "Robocosan",
+    "Ninomae Ina'nis",
+    "IRyS",
+    "Shirakami Fubuki",
+    "Todoroki Hajime",
+    "Amane Kanata",
+    "La+ Darknesss"
+  ],
+  "stream_summary_zh_tw": "本場為 Koseki Bijou 針對前一日 3D Live「LOG IN: GAME START」與原創曲〈ROCK IN!〉所舉辦的會後慶功暨幕後花絮直播。前半段深入分享企劃發想、歌曲版權申請、MV 製作與動作捕捉趣事，後半段依序播放並講評整場 3D Live 的 10 首演出曲目（含 7 位來賓合唱片段），最後回答觀眾提問並收尾。",
+  "track_count": 10,
+  "playable_track_count": 10,
+  "talk_chapter_count": 5,
+  "clip_count": 20,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_e51e494640",
+      "start_seconds": 5580,
+      "end_seconds": 5725,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "This game",
+      "title_canonical": "This game",
+      "original_artist": "鈴木このみ",
+      "singers": [
+        "Koseki Bijou"
+      ],
+      "version_note": "3D Live 會後回顧講評播放片段",
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_be12b759c2",
+      "start_seconds": 5726,
+      "end_seconds": 6065,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "リモコン",
+      "title_canonical": "リモコン",
+      "original_artist": "じーざすP (ワンダフル☆オポチュニティ！)",
+      "singers": [
+        "Koseki Bijou",
+        "Robocosan"
+      ],
+      "version_note": "3D Live 會後回顧講評播放片段",
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_a8133c4186",
+      "start_seconds": 6066,
+      "end_seconds": 6069,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "DIAMOND GIRLFRIEND",
+      "title_canonical": "DIAMOND GIRLFRIEND",
+      "original_artist": "IRyS feat. MOTSU",
+      "singers": [
+        "Koseki Bijou",
+        "Ninomae Ina'nis",
+        "IRyS"
+      ],
+      "version_note": "完整片段已於 72:13–76:00 搶先播放，此處僅快速帶過",
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_4d3c54a251",
+      "start_seconds": 6095,
+      "end_seconds": 6510,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "テトリス",
+      "title_canonical": "テトリス",
+      "original_artist": "柊マグネタイト",
+      "singers": [
+        "Koseki Bijou"
+      ],
+      "version_note": "3D Live 會後回顧講評播放片段",
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_e21aa4e694",
+      "start_seconds": 6511,
+      "end_seconds": 6990,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "LONELY ROLLING STAR",
+      "title_canonical": "LONELY ROLLING STAR",
+      "original_artist": "矢野顕子",
+      "singers": [
+        "Koseki Bijou",
+        "Shirakami Fubuki"
+      ],
+      "version_note": "3D Live 會後回顧講評播放片段",
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_631193c647",
+      "start_seconds": 7000,
+      "end_seconds": 7660,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "チルノのパーフェクトさんすう教室",
+      "title_canonical": "チルノのパーフェクトさんすう教室",
+      "original_artist": "ARM (IOSYS)",
+      "singers": [
+        "Koseki Bijou",
+        "Todoroki Hajime"
+      ],
+      "version_note": "3D Live 會後回顧講評播放片段（含開場暫停解說）",
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_f70ebc40fa",
+      "start_seconds": 7675,
+      "end_seconds": 8035,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Make It Out Alive",
+      "title_canonical": "Make It Out Alive",
+      "original_artist": "ONE OK ROCK",
+      "singers": [
+        "Koseki Bijou",
+        "Amane Kanata",
+        "La+ Darknesss"
+      ],
+      "version_note": "3D Live 會後回顧講評播放片段",
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_19a3d2f177",
+      "start_seconds": 8040,
+      "end_seconds": 8445,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Flow",
+      "title_canonical": "Flow",
+      "original_artist": "Masayoshi Soken / Amanda Achen",
+      "singers": [
+        "Koseki Bijou"
+      ],
+      "version_note": "3D Live 會後回顧講評播放片段",
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_95cdba46d0",
+      "start_seconds": 8450,
+      "end_seconds": 8860,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Weight of the World/壊レタ世界ノ歌",
+      "title_canonical": "Weight of the World/壊レタ世界ノ歌",
+      "original_artist": "岡部啓一 (MONACA) / J'Nique Nicole / 河野万里奈",
+      "singers": [
+        "Koseki Bijou"
+      ],
+      "version_note": "3D Live 會後回顧講評播放片段",
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_ddbebb4931",
+      "start_seconds": 9160,
+      "end_seconds": 9415,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ROCK IN!",
+      "title_canonical": "ROCK IN!",
+      "original_artist": "Koseki Bijou",
+      "singers": [
+        "Koseki Bijou"
+      ],
+      "version_note": "3D Live 會後回顧講評播放片段",
+      "clips": [
+        {
+          "clip_video_id": "FRIZmesH1WM",
+          "title": "お●ぱいマウスパッドのセンシティブ判定に格差がある件について話すこよちゃんwww【ホロライブ切り抜き/博衣こより/猫又おかゆ/夏色まつり/古石ビジュー/秘密結社holoX】",
+          "channel_name": "ばさみ",
+          "published_at": null,
+          "duration_seconds": 499,
+          "source_start_seconds": 9160,
+          "attach_type": "track",
+          "track_index": 10,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "Px8zQid3Bs4",
+          "title": "Biboo蠻喜歡自己剛出道的時候【Koseki Bijou】【Hololive/ホロライブ】【vtuber中文字幕】",
+          "channel_name": "馬鈴薯烤肉屋(pontato clip)",
+          "published_at": null,
+          "duration_seconds": 229,
+          "source_start_seconds": 9160,
+          "attach_type": "track",
+          "track_index": 10,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "WXJF9YMRdNg",
+          "title": "新オリジナル曲『ROCK IN!』に込められた本当のメッセージを明かすビブー【ホロライブ切り抜き/古石ビジュー/Koseki Bijou】",
+          "channel_name": "たー【ホロライブわいわい切り抜きch】",
+          "published_at": null,
+          "duration_seconds": 389,
+          "source_start_seconds": 9160,
+          "attach_type": "track",
+          "track_index": 10,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "onWEi_LEN5w",
+          "title": "Biboo對於跟她一起工作的人都很懂她這件事感觸深刻 【 Koseki Bijou 】【Hololive En】【翻譯修正】",
+          "channel_name": "R-YONG的DD烤肉頻道",
+          "published_at": null,
+          "duration_seconds": 208,
+          "source_start_seconds": 9160,
+          "attach_type": "track",
+          "track_index": 10,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "rxG_aqba8Lw",
+          "title": "俗頭分享新歌概念及其更深層的含義?希望不完美的自己,能鼓勵到現在的你!【Koseki Bijou】【hololive-EN】【中英字幕】",
+          "channel_name": "DD烤肉MAN",
+          "published_at": null,
+          "duration_seconds": 360,
+          "source_start_seconds": 9160,
+          "attach_type": "track",
+          "track_index": 10,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "surm-EjATBE",
+          "title": "一緒に仕事をしてる周りの人たちが、自分の好みを完全に理解していて感動するビブー【ホロライブ切り抜き/古石ビジュー/Koseki Bijou】",
+          "channel_name": "たー【ホロライブわいわい切り抜きch】",
+          "published_at": null,
+          "duration_seconds": 155,
+          "source_start_seconds": 9160,
+          "attach_type": "track",
+          "track_index": 10,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "umS6bF3t22A",
+          "title": "[JP/ENG SUB] 新曲に込めた想いを語るビブー Biboo's Message in Her New Song.【古石ビジュー/ホロライブ/切り抜き】",
+          "channel_name": "ホロライブをひとつまみ【holo clips】",
+          "published_at": null,
+          "duration_seconds": 231,
+          "source_start_seconds": 9160,
+          "attach_type": "track",
+          "track_index": 10,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "zJsK2oghN7A",
+          "title": "Biboo對於跟她一起工作的人都很懂她這件事感觸深刻【 Koseki Bijou 】【Hololive En】",
+          "channel_name": "R-YONG的DD烤肉頻道",
+          "published_at": null,
+          "duration_seconds": 208,
+          "source_start_seconds": 9160,
+          "attach_type": "track",
+          "track_index": 10,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 600,
+      "title_zh_tw": "開場除錯、問候觀眾與後台趣事",
+      "summary_zh_tw": "開場解決 GoXLR 回音問題後，以塑膠椅迷因造型登場向觀眾打招呼，笑談抓包粉絲偷帶爆米花入場，並預告稍晚將支持 Calliope 的新歌首播。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 601,
+      "end_seconds": 3840,
+      "title_zh_tw": "3D Live 企劃緣起與〈ROCK IN!〉MV 幕後製作",
+      "summary_zh_tw": "回顧一年多前向觀眾徵集遊戲歌曲點子的起源，並深入分享原創曲〈ROCK IN!〉的歌詞理念、從自我成長出發的創作心境，以及賽博龐克風格 MV 與非官方 3D 模型的製作秘辛。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 3841,
+      "end_seconds": 5579,
+      "title_zh_tw": "版權授權甘苦、賽車橋段揭秘與歌單總覽",
+      "summary_zh_tw": "說明遊戲音樂授權的困難並特別感謝 Square Enix 核准《FF14》與《尼爾》樂曲，搶先播放〈DIAMOND GIRLFRIEND〉碰碰車橋段並揭露是由工作人員在後方推車，最後公開完整 10 首曲目歌單準備進入實況回顧。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 8861,
+      "end_seconds": 9159,
+      "title_zh_tw": "〈Weight of the World〉情感告白與曲後感言",
+      "summary_zh_tw": "在播放完〈Weight of the World〉後暫停畫面，真誠分享自己平時不擅長表達負面情緒、習慣透過歌唱抒發心境，並說明這首歌對整場演出的核心意義。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 9416,
+      "end_seconds": 10325,
+      "title_zh_tw": "Q&A 問答、最愛曲目分享與收尾預告",
+      "summary_zh_tw": "播畢〈ROCK IN!〉後回答觀眾提問，包含周邊延期原因、最喜歡〈テトリス〉、最難忘〈チルノのパーフェクトさんすう教室〉以及黑化版 Biboo 的靈感來源，最後感謝粉絲支持並準備突襲前往 Calliope 的新歌首播。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "-xuh3taWzA4",
+      "title": "Why Biboo Still Changing Her Singing Voice 【Hololive】",
+      "channel_name": "HoloSimper Ch.",
+      "published_at": null,
+      "duration_seconds": 117,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "7Dp6G8agF7k",
+      "title": "ENまで伝染するロボ子さんのはげーぼー",
+      "channel_name": "High-Spec Robotto-san",
+      "published_at": null,
+      "duration_seconds": 66,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "7cW_C73hf5k",
+      "title": "Guys, I think Bijou needs to be exorcised  [Hololive/clip]",
+      "channel_name": "Mnicc",
+      "published_at": null,
+      "duration_seconds": 16,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "BTpmBCAxa1s",
+      "title": "The Reason why Biboo Went Bald...",
+      "channel_name": "High-Spec Robotto-san",
+      "published_at": null,
+      "duration_seconds": 66,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "FANiIm3KU0s",
+      "title": "Biboo REVEALS How She Got Her BRUISES",
+      "channel_name": "Virtual Crush",
+      "published_at": null,
+      "duration_seconds": 201,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "TNYchUwcYeQ",
+      "title": "𝗕𝗶𝗯𝗼𝗼 𝗹𝗲𝗮𝗿𝗻𝗲𝗱 𝘁𝗵𝗮𝘁 𝘁𝗵𝗲 𝗗𝗼𝗱𝗴𝗲𝗿𝘀 𝘄𝗼𝗻 𝗮𝘁 𝘁𝗵𝗲 𝘀𝗮𝗺𝗲 𝘁𝗶𝗺𝗲 𝘀𝗵𝗲 𝘄𝗮𝘀 𝘀𝗶𝗻𝗴𝗶𝗻𝗴 𝗵𝗲𝗿 𝗻𝗲𝘄 𝘀𝗼𝗻𝗴 |Hololive|",
+      "channel_name": "Gomi Simpington Ch.",
+      "published_at": null,
+      "duration_seconds": 134,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "XvNUJ-8ZWNo",
+      "title": "【ホロライブ切り抜き/ロボ子さん】ニコたんの心配とフログロ3D話ハゲるビジュー話ラプラスはあちゃまの飲み会話について語るロボ子さん",
+      "channel_name": "ホロライブ面白シーン切り抜きチャンネル【ホロクリップ】",
+      "published_at": null,
+      "duration_seconds": 543,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "h91uJmlJFf8",
+      "title": "Even Dance-sensei Treats Biboo Like She's Her Own Baby! [Hololive EN]",
+      "channel_name": "HOLOLIVE-STARS D-Lay Days",
+      "published_at": null,
+      "duration_seconds": 105,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "iy4m-w7hzBA",
+      "title": "[ENG SUB/Hololive] Biboo made all the pebbles proud of her",
+      "channel_name": "The Arrow 🎥 草 Clipper",
+      "published_at": null,
+      "duration_seconds": 324,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "kTk8zaawMp0",
+      "title": "Koyori試圖調查光頭Biboo之謎但問了俗頭本人之後依然有聽沒有懂ww【博衣こより/博衣Koyori】【ホロライブ切り抜き】",
+      "channel_name": "Teru ch. 大島輝【翻訳切り抜き】",
+      "published_at": null,
+      "duration_seconds": 208,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "qs9stev5UU0",
+      "title": "Biboo Gets Shocked by a Picture of Her Weird Pose!!",
+      "channel_name": "Chikara clip",
+      "published_at": null,
+      "duration_seconds": 87,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "vo56y1H8ni0",
+      "title": "Biboo Calls Out Hololive English For Posting The Wrong Link To Her New Song",
+      "channel_name": "Aiko Okonomiyaki",
+      "published_at": null,
+      "duration_seconds": 59,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w2-b005",
+  "source_generated_at": "2026-12-13T21:55:17Z"
+}

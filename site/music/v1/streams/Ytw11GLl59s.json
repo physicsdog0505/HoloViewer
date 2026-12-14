@@ -1,0 +1,366 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "Ytw11GLl59s",
+  "channel_id": "UCgmPnx-EEeOrZSg5Tiw7ZRQ",
+  "channel_name": "Hakos Baelz",
+  "group": "EN",
+  "member_status": "active",
+  "title": "≪KARAOKE・歌件≫ FOR YOUR HEALTH! w/ ANNOUNCEMENT!",
+  "published_at": "2025-07-06T06:44:41Z",
+  "duration_seconds": 8836,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "Hakos Baelz"
+  ],
+  "stream_summary_zh_tw": "本場為 Hakos Baelz 應觀眾戒菸願望而開的「為了健康」留檔歌回，全場原唱 16 首動漫、J-POP 與 Vocaloid 歌曲（其中第 5 首於公開存檔中剪輯刪除）。直播中段穿插兩項重大公告，分別預告 7 月 13 日的新衣裝發表會與隨後的全新翻唱曲，後半段則公開新衣裝剪影、說明下週包含雪梨世界巡演與《Clair Obscur: Expedition 33》實況的行程，並在超級留言謝幕時段分享戒菸鼓勵、雪梨美食與香港見面會的廣東話練習趣事。",
+  "track_count": 16,
+  "playable_track_count": 15,
+  "talk_chapter_count": 5,
+  "clip_count": 3,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_24ff5d285e",
+      "start_seconds": 441,
+      "end_seconds": 688,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "MAO - 夢をかなえてドラえもん",
+      "title_canonical": "夢をかなえてドラえもん",
+      "original_artist": "mao",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_45b3dabea8",
+      "start_seconds": 864,
+      "end_seconds": 1110,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "久保田早紀 - 異邦人",
+      "title_canonical": "異邦人",
+      "original_artist": "久保田早紀",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_6f52deb7f7",
+      "start_seconds": 1242,
+      "end_seconds": 1475,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ヨルシカ - 言って。",
+      "title_canonical": "言って。",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_c9a04e32da",
+      "start_seconds": 1555,
+      "end_seconds": 1725,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "DALI - ムーンライト伝説",
+      "title_canonical": "ムーンライト伝説",
+      "original_artist": "DALI",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_f08a859755",
+      "start_seconds": 2062,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "堀江由衣 - Sugar Sweet Nightmare",
+      "title_canonical": "Sugar Sweet Nightmare",
+      "original_artist": "堀江由衣",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": "已從公開存檔剪輯刪除",
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_40d9c6c3aa",
+      "start_seconds": 2289,
+      "end_seconds": 2575,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "LiSA - Rising Hope",
+      "title_canonical": "Rising Hope",
+      "original_artist": "LiSA",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_d9bf79d588",
+      "start_seconds": 2688,
+      "end_seconds": 2848,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "こっちのけんと - はいよろこんで",
+      "title_canonical": "はいよろこんで",
+      "original_artist": "こっちのけんと",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_7129c0a2e3",
+      "start_seconds": 2969,
+      "end_seconds": 3145,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "吉田夜世 - オーバーライド(OVERRIDE)",
+      "title_canonical": "オーバーライド",
+      "original_artist": "吉田夜世",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_e050525f00",
+      "start_seconds": 3212,
+      "end_seconds": 3500,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "JAM PROJECT - GONG",
+      "title_canonical": "GONG",
+      "original_artist": "JAM Project",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_a55f43588d",
+      "start_seconds": 3677,
+      "end_seconds": 3770,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ハムちゃんず - ハム太郎とっとこうた",
+      "title_canonical": "ハム太郎とっとこうた",
+      "original_artist": "ハムちゃんず",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_f63c74c302",
+      "start_seconds": 3931,
+      "end_seconds": 4245,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ジミーサムP - reboot",
+      "title_canonical": "reboot",
+      "original_artist": "ジミーサムP",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_bd65b6474c",
+      "start_seconds": 4268,
+      "end_seconds": 4515,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "MY FIRST STORY - I'm a mess",
+      "title_canonical": "I'm a mess",
+      "original_artist": "MY FIRST STORY",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_7facf5b53e",
+      "start_seconds": 4722,
+      "end_seconds": 4998,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "篠原涼子 - 恋しさと せつなさと 心強さと",
+      "title_canonical": "恋しさと せつなさと 心強さと",
+      "original_artist": "篠原涼子",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_ae22a490b3",
+      "start_seconds": 5191,
+      "end_seconds": 5505,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "釘宮理恵&堀江由衣&喜多村英梨 - オレンジ",
+      "title_canonical": "オレンジ",
+      "original_artist": "釘宮理恵・堀江由衣・喜多村英梨",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_b9464786db",
+      "start_seconds": 5695,
+      "end_seconds": 6025,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "花澤香菜 - 恋愛サーキュレーション",
+      "title_canonical": "恋愛サーキュレーション",
+      "original_artist": "花澤香菜",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_4bf858eeec",
+      "start_seconds": 6090,
+      "end_seconds": 6360,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "放課後ティータイム - Don't say \"lazy\"",
+      "title_canonical": "Don't say \"lazy\"",
+      "original_artist": "放課後ティータイム",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 440,
+      "title_zh_tw": "開場問候、道奇隊活動感想與戒菸歌回契機",
+      "summary_zh_tw": "以標誌性開場白問候觀眾，聊到剛結束的道奇隊合作比賽體驗，並說明本場是為了幫想戒菸的觀眾加油而開的留檔歌回，同時預告稍後將有新消息公布。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1730,
+      "end_seconds": 2061,
+      "title_zh_tw": "重大公告一：新衣裝發表會預告",
+      "summary_zh_tw": "正式宣布將於下週 7 月 13 日舉辦全新衣裝發表會，透露這套服裝相當特別，並邀請觀眾在社群上使用指定標籤投稿服裝剪影猜想圖。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 3771,
+      "end_seconds": 3930,
+      "title_zh_tw": "〈reboot〉MV 回憶與高音挑戰說明",
+      "summary_zh_tw": "分享終於找到一直想唱的伴奏曲目，並講述當年第一次看〈reboot〉MV 時被三位好友的故事感動落淚的回憶。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 5000,
+      "end_seconds": 5190,
+      "title_zh_tw": "重大公告二：全新翻唱曲預告",
+      "summary_zh_tw": "公布第二項消息，預告下週新衣裝發表會結束後將推出全新翻唱作品，並短暫抽身處理偶像會議後回到歌回。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 6361,
+      "end_seconds": 8835,
+      "title_zh_tw": "公布剪影、下週行程與超級留言謝幕",
+      "summary_zh_tw": "在直播中即時於社群發出新衣裝剪影，接續介紹下週包含《Clair Obscur: Expedition 33》、雪梨世界巡演與新衣裝發表的行程。隨後一邊享用 Calli 送的芒果乾一邊唸出超級留言致謝，暢聊戒菸經驗、雪梨推薦景點與香港見面會的廣東話練習。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "6-lrjfNZG-g",
+      "title": "Bae Announces New Outfit And It Looks Sleepy And Comfy...",
+      "channel_name": "Alpha.K",
+      "published_at": null,
+      "duration_seconds": 138,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Ofj23gD5448",
+      "title": "[JP/ENG SUB] 日本語を話すコツと、歯磨き粉の疑問について話すハコス Any tips for learning Japanese?【ハコス・ベールズ/ホロライブ/切り抜き】",
+      "channel_name": "ホロライブをひとつまみ【holo clips】",
+      "published_at": null,
+      "duration_seconds": 119,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "s9x-i41QMDc",
+      "title": "【Hakos Baelz】太久沒講粵語的Bae對於要去香港參加活動感到非常緊張XD【Hololive中文翻譯】",
+      "channel_name": "Kayama-混沌老鼠的烤起司攤 Bae’s Cheese Vendor",
+      "published_at": null,
+      "duration_seconds": 186,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w2-b017",
+  "source_generated_at": "2026-12-14T01:29:08Z"
+}

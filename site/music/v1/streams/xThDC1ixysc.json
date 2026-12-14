@@ -1,0 +1,255 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "xThDC1ixysc",
+  "channel_id": "UCu2n3qHuOuQIygREMnWeQWg",
+  "channel_name": "hololive FLOW GLOW",
+  "group": "Official",
+  "member_status": "official_group",
+  "title": "【#FGカラオケ初コラボ】真夏の大熱唱！熱帯夜をぶっ飛ばせえぇぇぇえええ!!!",
+  "published_at": "2025-08-09T12:04:25Z",
+  "duration_seconds": 3629,
+  "category": "collab_karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "Isaki Riona",
+    "Koganei Niko",
+    "Mizumiya Su",
+    "Rindo Chihaya",
+    "Kikirara Vivi"
+  ],
+  "stream_summary_zh_tw": "本場為 hololive FLOW GLOW 五位成員於 2025 年 8 月 9 日舉辦的首次團體卡拉OK連動直播，主題為「Rap 限定」熱唱。全場共演唱 8 首曲目，包含五人各自的獨唱、虎金妃笑虎與輪堂千速的雙人合唱、響咲リオナ／水宮枢／綺々羅々ヴィヴィ的三人合唱，以及最後全員大合唱〈ココロオドル〉；直播中亦穿插慶祝虎金妃笑虎頻道突破 50 萬訂閱與團體出道 9 個月的感動時刻，並宣布情境語音、週日雙人翻唱接力企劃與〈上海ハニー〉翻唱 MV 等三大消息。",
+  "track_count": 8,
+  "playable_track_count": 8,
+  "talk_chapter_count": 9,
+  "clip_count": 1,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_76c36666b5",
+      "start_seconds": 117,
+      "end_seconds": 306,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Lie ライ Lie ライ",
+      "title_canonical": "Lie ライ Lie ライ",
+      "original_artist": "MYERA",
+      "singers": [
+        "Isaki Riona"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_9e940dbb96",
+      "start_seconds": 551,
+      "end_seconds": 758,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "三原色",
+      "title_canonical": "三原色",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_05a0320bea",
+      "start_seconds": 945,
+      "end_seconds": 1085,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "CH4NGE",
+      "title_canonical": "CH4NGE",
+      "original_artist": "Giga",
+      "singers": [
+        "Mizumiya Su"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_22ab31834c",
+      "start_seconds": 1325,
+      "end_seconds": 1555,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "砂の惑星",
+      "title_canonical": "砂の惑星",
+      "original_artist": "ハチ",
+      "singers": [
+        "Koganei Niko",
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_e448825ea9",
+      "start_seconds": 1786,
+      "end_seconds": 1970,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "エジソン",
+      "title_canonical": "エジソン",
+      "original_artist": "水曜日のカンパネラ",
+      "singers": [
+        "Kikirara Vivi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_d541b66577",
+      "start_seconds": 2140,
+      "end_seconds": 2345,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "シャカビーチ 〜Laka Laka La〜",
+      "title_canonical": "シャカビーチ 〜Laka Laka La〜",
+      "original_artist": "UVERworld",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_9b0308719d",
+      "start_seconds": 2631,
+      "end_seconds": 2832,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Fighting My Way",
+      "title_canonical": "Fighting My Way",
+      "original_artist": "初星学園",
+      "singers": [
+        "Isaki Riona",
+        "Mizumiya Su",
+        "Kikirara Vivi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_702100aa02",
+      "start_seconds": 3310,
+      "end_seconds": 3550,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ココロオドル",
+      "title_canonical": "ココロオドル",
+      "original_artist": "nobodyknows+",
+      "singers": [
+        "Isaki Riona",
+        "Koganei Niko",
+        "Mizumiya Su",
+        "Rindo Chihaya",
+        "Kikirara Vivi"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 117,
+      "title_zh_tw": "開場準備與首位登場預告",
+      "summary_zh_tw": "FLOW GLOW 五位成員齊聚卡拉OK包廂，由響咲リオナ擔任首位演唱者並準備開唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 306,
+      "end_seconds": 551,
+      "title_zh_tw": "五人首次卡拉OK連動與 Rap 主題說明",
+      "summary_zh_tw": "成員們笑稱這是五人第一次一起去卡拉OK，正式宣布本場以「Rap 限定」為主題，並分享各自的饒舌咬字與節奏技巧後交棒給虎金妃笑虎。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 758,
+      "end_seconds": 945,
+      "title_zh_tw": "慶祝 50 萬訂閱感動落淚與下一棒交接",
+      "summary_zh_tw": "演唱完〈三原色〉後適逢頻道突破 50 萬訂閱與出道滿 9 個月，虎金妃笑虎感動落淚，隨後成員互相打鬧並請水宮枢接棒轉換氣氛。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1085,
+      "end_seconds": 1325,
+      "title_zh_tw": "卡拉OK廁所禮儀話題與雙人合唱登場",
+      "summary_zh_tw": "聊到「Darkness Su」稱號與包廂揮螢光棒的趣事，接著分享在卡拉OK想去洗手間的尷尬小習慣，並由虎金妃笑虎與輪堂千速組成雙人組接力演唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 1555,
+      "end_seconds": 1786,
+      "title_zh_tw": "雙人合唱感想與成員身高身材打鬧",
+      "summary_zh_tw": "虎金妃笑虎與輪堂千速分享分配高難度 Rap 段落卻不小心吃螺絲的幕後，成員們一陣打鬧吐槽後，由綺々羅々ヴィヴィ接棒展現可愛擔當魅力。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 1970,
+      "end_seconds": 2140,
+      "title_zh_tw": "背景熱舞吐槽與輪堂千速接棒",
+      "summary_zh_tw": "成員們笑談綺々羅々ヴィヴィ演唱時後排激烈伴舞與反覆練習台詞的趣事，接著由輪堂千速自信接棒準備炒熱夏日氣氛。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 2345,
+      "end_seconds": 2631,
+      "title_zh_tw": "空氣樂團激戰與三人小隊登場",
+      "summary_zh_tw": "吐槽綺々羅々ヴィヴィ在後方打「空氣超高鼓組」與大家在座位下狂甩毛巾的畫面，隨後決定由響咲リオナ、水宮枢與綺々羅々ヴィヴィ組成三人組演唱可愛系歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 2832,
+      "end_seconds": 3310,
+      "title_zh_tw": "包廂加時通知與三大官方重大告知",
+      "summary_zh_tw": "三人組演唱結束後接到包廂即將到時的提醒並成功延長時間，接著由水宮枢依序帶來語音企劃、週日雙人翻唱接力特別節目及團體翻唱〈上海ハニー〉公開告知，並分享全員連動感想。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 3550,
+      "end_seconds": 3628,
+      "title_zh_tw": "全員大合唱收尾與道別",
+      "summary_zh_tw": "五人齊聲大合唱〈ココロオドル〉將氣氛推向最高潮，感謝觀眾收看並約定下次再一起舉辦卡拉OK連動後圓滿收播。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "_k3WJvKTkGY",
+      "title": "【2025年8月前半】月刊ホロライブ腹筋崩壊シーンまとめ前半戦www【ホロライブ切り抜き/みこち/スバル/マリン/ぺこら/こより/ころね/ニコたん/フワモコ/総集編】",
+      "channel_name": "ホロライブ切り抜きまとめ💫",
+      "published_at": null,
+      "duration_seconds": 4791,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w2-b012",
+  "source_generated_at": "2026-12-14T00:03:50Z"
+}

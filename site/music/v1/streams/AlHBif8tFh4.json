@@ -1,0 +1,254 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "AlHBif8tFh4",
+  "channel_id": "UCp-5t9SrOQwXMU7iIjQfARg",
+  "channel_name": "Ookami Mio",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】ゆるっと好きな歌をうたって過ごす枠【大神ミオ/ホロライブ】",
+  "published_at": "2025-12-12T10:34:42Z",
+  "duration_seconds": 5271,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Ookami Mio"
+  ],
+  "stream_summary_zh_tw": "本場為大神ミオ於 2025 年 12 月 12 日晚間舉辦的隨性冬日抒情歌回，開頭距離 134 萬訂閱僅一步之遙，並於演唱〈Everything〉期間順利達成里程碑。全場選唱多首冬季與聖誕氛圍名曲，包含〈雪の華〉、〈すてきなホリデイ〉、〈三日月〉與〈粉雪〉；期間還宣傳了 12 月 24 日主辦的聖誕歌回接力與年末節目《ゆくホロくるホロ》花絮。演唱〈Lemon〉時曾因突發地震（最大震度 4）中斷確認觀眾安全後重新開唱，整體氣氛溫暖真摯。",
+  "track_count": 9,
+  "playable_track_count": 9,
+  "talk_chapter_count": 10,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_02253d9119",
+      "start_seconds": 317,
+      "end_seconds": 662,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "雪の華",
+      "title_canonical": "雪の華",
+      "original_artist": "中島美嘉",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_49cac6b054",
+      "start_seconds": 772,
+      "end_seconds": 1047,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "すてきなホリデイ",
+      "title_canonical": "すてきなホリデイ",
+      "original_artist": "竹内まりや",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_a400f0d541",
+      "start_seconds": 1414,
+      "end_seconds": 1833,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Everything",
+      "title_canonical": "Everything",
+      "original_artist": "MISIA",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_276c6f640f",
+      "start_seconds": 2063,
+      "end_seconds": 2348,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "三日月",
+      "title_canonical": "三日月",
+      "original_artist": "絢香",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_cf140147b4",
+      "start_seconds": 2489,
+      "end_seconds": 2773,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "前前前世",
+      "title_canonical": "前前前世",
+      "original_artist": "RADWIMPS",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": "ピアノver. (+5キー)",
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_99d70ae68b",
+      "start_seconds": 2858,
+      "end_seconds": 3205,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "クリスマスソング",
+      "title_canonical": "クリスマスソング",
+      "original_artist": "back number",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": "+3キー",
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_61b2be0734",
+      "start_seconds": 3303,
+      "end_seconds": 3588,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "晴る",
+      "title_canonical": "晴る",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_d081b08393",
+      "start_seconds": 4051,
+      "end_seconds": 4315,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Lemon",
+      "title_canonical": "Lemon",
+      "original_artist": "米津玄師",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": "ピアノver. (+5キー)；前次試唱因地震中斷後重唱",
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_6f50273864",
+      "start_seconds": 4883,
+      "end_seconds": 5209,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "粉雪",
+      "title_canonical": "粉雪",
+      "original_artist": "レミオロメン",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 317,
+      "title_zh_tw": "開場待機與問候閒聊",
+      "summary_zh_tw": "播放待機動畫與待機歌曲後登場，自嘲開場音量過大並差點吞下潤喉糖，說明距離 134 萬訂閱僅差一點，決定先以冬季歌曲開嗓。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 662,
+      "end_seconds": 772,
+      "title_zh_tw": "134 萬訂閱倒數與聖誕歌回接力預告",
+      "summary_zh_tw": "感謝觀眾支持訂閱，並宣傳將於 12 月 24 日 16:00 起主辦今年的「ホロライブクリスマス歌枠リレー」。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1047,
+      "end_seconds": 1414,
+      "title_zh_tw": "年末感言、ホロくる節目預告與選曲",
+      "summary_zh_tw": "聊到年末將近與肯德基、摩斯炸雞話題，透露參與了《ゆくホロくるホロ》預錄的「飯合戦」企劃並笑稱是史上最辛苦的錄製，隨後在距離 134 萬訂閱僅剩約 50 人時選唱抒情名曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1833,
+      "end_seconds": 2063,
+      "title_zh_tw": "突破 134 萬訂閱致謝與未來目標",
+      "summary_zh_tw": "感謝觀眾在上一首歌演唱期間達成 134 萬訂閱里程碑，表示會以 200 萬訂閱為長遠目標穩步前進。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 2348,
+      "end_seconds": 2489,
+      "title_zh_tw": "抒情歌氛圍閒聊與鋼琴伴奏選曲",
+      "summary_zh_tw": "感嘆冬日讓人特別想唱抒情歌，接著挑選鋼琴伴奏版並升 5 個 Key 演唱〈前前前世〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 2773,
+      "end_seconds": 2858,
+      "title_zh_tw": "每年必練的聖誕曲話題",
+      "summary_zh_tw": "笑談〈クリスマスソング〉每年都會挑戰卻總在某處卡詞，決定升 3 個 Key 再次練習。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 3205,
+      "end_seconds": 3303,
+      "title_zh_tw": "演唱檢討與下首選曲",
+      "summary_zh_tw": "自評上一首只發揮了約三成實力、改天要再雪恥，隨後改唱很有把握的ヨルシカ〈晴る〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 3588,
+      "end_seconds": 4051,
+      "title_zh_tw": "會員桌布與新語音企劃告知、地震中斷插曲",
+      "summary_zh_tw": "提醒透過會員贈禮新加入的觀眾可至 YouTube 貼文區領取 12 月聖誕市集主題桌布，並預告正籌備每月一次的會員限定語音新企劃；之後試唱〈Lemon〉時因發生最大震度 4 的地震而暫停確認大家安全，確認無礙後重新開始演唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 4315,
+      "end_seconds": 4883,
+      "title_zh_tw": "地震應對檢討與防災儲備閒聊",
+      "summary_zh_tw": "反思直播遇地震時應如何更妥善引導觀眾避難，接著分享家中有飲水機、α米與簡易廁所等防災儲備，並幽默聊到貓砂話題，最後決定再加唱一首〈粉雪〉作為安可壓軸。",
+      "clips": []
+    },
+    {
+      "chapter_index": 10,
+      "start_seconds": 5209,
+      "end_seconds": 5270,
+      "title_zh_tw": "結尾道謝與下播",
+      "summary_zh_tw": "宣布歌回結束，再次感謝今日達成 134 萬訂閱以及贈送會員與超級留言的觀眾。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w2-b003",
+  "source_generated_at": "2026-12-13T20:40:00Z"
+}

@@ -1,0 +1,519 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "IQNJqLNHe4g",
+  "channel_id": "UC7fk0CB07ly8oSl0aqKkqFg",
+  "channel_name": "Nakiri Ayame",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】るんるんるんるん♪【百鬼あやめ/ホロライブ】",
+  "published_at": "2025-06-14T14:45:48Z",
+  "duration_seconds": 8592,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [],
+  "stream_summary_zh_tw": "這場由 Nakiri Ayame 帶來的歌回直播，是她睽違約四個月（自情人節以來）再次舉辦的公開歌回，總計演唱了 9 首曲目（含 1 首安可曲）。直播開場她先展示了全新的歌回背景與調整好的回音設定，並分享不久前在 Takane Lui 生誕祭上演唱〈チャンカパーナ〉且被要求戴墨鏡帥氣演出的幕後趣事。前半段她挑戰了〈可愛くてごめん〉、〈The Biggest Dreamer〉、〈Grip!〉、〈許婚っきゅん〉與〈恋愛サーキュレーション〉等可愛與懷舊動畫歌曲；後半段則切換成帶點梅雨季感傷氛圍的「Emo」歌單，帶來〈空は高く風は歌う〉、〈ebb and flow〉與〈あなたがいることで〉，最後以安可曲〈LAST STARDUST〉收尾。歌回結束後進入長篇讀取 Super Chat 與雜談時間，聊到近期上聲樂課與老師變熟的互動、Lawson 山藥泥蕎麥麵與夏倦期食慾、超GAMERS 活動期待，以及任天堂鬧鐘「Alarmo」的各種有趣設定，最後在溫馨道別中結束直播。",
+  "track_count": 9,
+  "playable_track_count": 9,
+  "talk_chapter_count": 10,
+  "clip_count": 20,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_516da7f90d",
+      "start_seconds": 841,
+      "end_seconds": 1068,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "可愛くてごめん",
+      "title_canonical": "可愛くてごめん",
+      "original_artist": "HoneyWorks feat. かぴ",
+      "singers": [
+        "Nakiri Ayame"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "Cup7hz0vLx0",
+          "title": "【歌詞付き】可愛くてごめん(kawaikutegomen)・HoneyWorks【百鬼あやめ/歌枠(2025/6/14)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 217,
+          "source_start_seconds": 841,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_504d4cc3a9",
+      "start_seconds": 1288,
+      "end_seconds": 1525,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "The Biggest Dreamer",
+      "title_canonical": "The Biggest Dreamer",
+      "original_artist": "和田光司",
+      "singers": [
+        "Nakiri Ayame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_9bddc63cd4",
+      "start_seconds": 1820,
+      "end_seconds": 2088,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Grip!",
+      "title_canonical": "Grip!",
+      "original_artist": "Every Little Thing",
+      "singers": [
+        "Nakiri Ayame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_16a677099f",
+      "start_seconds": 2198,
+      "end_seconds": 2368,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "許婚っきゅん",
+      "title_canonical": "許婚っきゅん",
+      "original_artist": "ano",
+      "singers": [
+        "Nakiri Ayame"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "-zAo0Fa4PEw",
+          "title": "【百鬼あやめ】許婚っきゅん - ano【歌回中文翻譯】",
+          "channel_name": "Fir3k0",
+          "published_at": null,
+          "duration_seconds": 178,
+          "source_start_seconds": 2198,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "YixNyygufC0",
+          "title": "【歌詞付き】許婚っきゅん(Iinazukkyun)・ano【百鬼あやめ/歌枠(2025/6/14)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 176,
+          "source_start_seconds": 2198,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_5a3efa7267",
+      "start_seconds": 2588,
+      "end_seconds": 2848,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "恋愛サーキュレーション",
+      "title_canonical": "恋愛サーキュレーション",
+      "original_artist": "千石撫子 (CV: 花澤香菜)",
+      "singers": [
+        "Nakiri Ayame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_89fa2012a0",
+      "start_seconds": 2993,
+      "end_seconds": 3246,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "空は高く風は歌う",
+      "title_canonical": "空は高く風は歌う",
+      "original_artist": "春奈るな",
+      "singers": [
+        "Nakiri Ayame"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "oRB_kcyv-Bw",
+          "title": "【歌詞付き】空は高く風は歌う(SorahaTakakuKazehaUtau)・春奈るな(Haruna Luna)【百鬼あやめ/歌枠(2025/6/14)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 261,
+          "source_start_seconds": 2993,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_abc95445ee",
+      "start_seconds": 3480,
+      "end_seconds": 3732,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ebb and flow",
+      "title_canonical": "ebb and flow",
+      "original_artist": "Ray",
+      "singers": [
+        "Nakiri Ayame"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "QyRYchvSmbs",
+          "title": "【lyrics】ebb and flow・Ray【百鬼あやめ/歌枠(2025/6/14)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 250,
+          "source_start_seconds": 3480,
+          "attach_type": "track",
+          "track_index": 7,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_e7655736fb",
+      "start_seconds": 3902,
+      "end_seconds": 4198,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "あなたがいることで",
+      "title_canonical": "あなたがいることで",
+      "original_artist": "Uru",
+      "singers": [
+        "Nakiri Ayame"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "HZn2CO27ePA",
+          "title": "【歌詞付き】あなたがいることで(anatagairukotode)・Uru【百鬼あやめ/歌枠(2025/6/14)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 311,
+          "source_start_seconds": 3902,
+          "attach_type": "track",
+          "track_index": 8,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_e5af958d8d",
+      "start_seconds": 4430,
+      "end_seconds": 4728,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "LAST STARDUST",
+      "title_canonical": "LAST STARDUST",
+      "original_artist": "Aimer",
+      "singers": [
+        "Nakiri Ayame"
+      ],
+      "version_note": "encore",
+      "clips": [
+        {
+          "clip_video_id": "4E3mWrWIxq8",
+          "title": "【百鬼あやめ】LAST STARDUST - Aimer【歌回中文翻譯】",
+          "channel_name": "Fir3k0",
+          "published_at": null,
+          "duration_seconds": 318,
+          "source_start_seconds": 4430,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "FHPyQWsM5rw",
+          "title": "【lyrics】LAST STARDUST・Aimer【百鬼あやめ/歌枠(2025/6/14)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 313,
+          "source_start_seconds": 4430,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 840,
+      "title_zh_tw": "開場問候、新背景公開與近期生誕祭幕後",
+      "summary_zh_tw": "確認聲音與新歌回背景後與觀眾打招呼，笑談自己睽違四個月再開歌回，並分享在 Takane Lui 生誕祭演唱〈チャンカパーナ〉戴墨鏡演出的害羞回憶，隨後調整回音準備演唱第一首歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1068,
+      "end_seconds": 1287,
+      "title_zh_tw": "歌回曲風切換與〈The Biggest Dreamer〉選曲",
+      "summary_zh_tw": "唱完〈可愛くてごめん〉後直呼自己平時不太習慣這麼可愛的歌詞，接著看到推薦清單跳出先前在會限唱過的〈The Biggest Dreamer〉，決定順勢接唱這首充滿活力的動畫曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1525,
+      "end_seconds": 1819,
+      "title_zh_tw": "動畫歌雜談與《犬夜叉》回憶",
+      "summary_zh_tw": "與觀眾聊起《HUNTER×HUNTER》與《犬夜叉》等經典動畫歌曲，表示自己非常喜歡高橋留美子老師的作品，並在演唱〈Grip!〉前確認回音狀態。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 2088,
+      "end_seconds": 2197,
+      "title_zh_tw": "高橋留美子作品接力與《亂馬1/2》新版片頭曲",
+      "summary_zh_tw": "順著高橋留美子話題接續挑選了新版《亂馬1/2》動畫片頭曲〈許婚っきゅん〉，表示這是首次在公開直播演唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 2368,
+      "end_seconds": 2587,
+      "title_zh_tw": "MV 感想、《亂馬1/2》最愛角色與選曲",
+      "summary_zh_tw": "喘口氣表示這首歌換氣好難，大讚 ano 的 MV 相當可愛，接著聊到《亂馬1/2》裡最喜歡珊璞的外型但仍支持亂馬與小茜配對，隨後選出〈恋愛サーキュレーション〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 2848,
+      "end_seconds": 2992,
+      "title_zh_tw": "切換至抒情「Emo」曲風與《Fate》系列",
+      "summary_zh_tw": "表示自己可愛曲目的歌單不多，接下來要切換為感性抒情曲風，挑選了先前僅在會限唱過的《Fate/Zero》片尾曲〈空は高く風は歌う〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 3246,
+      "end_seconds": 3479,
+      "title_zh_tw": "懷舊抒情歌〈ebb and flow〉準備",
+      "summary_zh_tw": "聊到這首歌在一般直播也是首次公開演唱，接著從過去歌回常唱的懷舊曲目中挑選了〈ebb and flow〉，並先測試音量避免爆音。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 3732,
+      "end_seconds": 3901,
+      "title_zh_tw": "首次挑戰 Uru〈あなたがいることで〉",
+      "summary_zh_tw": "看到觀眾被感動後決定再加碼一首催淚抒情歌，挑戰自己從未唱過的 Uru〈あなたがいることで〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 4198,
+      "end_seconds": 4429,
+      "title_zh_tw": "喉嚨狀態確認與安可曲決定",
+      "summary_zh_tw": "唱完後笑稱這首難度很高、喉嚨稍微有點沙啞，接著回應觀眾安可呼聲，決定演唱帥氣風格的《Fate/stay night [UBW]》插曲〈LAST STARDUST〉作為結尾。",
+      "clips": []
+    },
+    {
+      "chapter_index": 10,
+      "start_seconds": 4728,
+      "end_seconds": 8592,
+      "title_zh_tw": "聲樂課近況、Super Chat 感謝與生活雜談",
+      "summary_zh_tw": "歌回結束後分享最近每週上聲樂課與老師變得比較熟絡的趣事，接著逐一讀取觀眾留言與 Super Chat，話題涵蓋夏倦期最愛的 Lawson 山藥泥蕎麥麵、遠洋漁夫觀眾的應援、自製乾咖哩、對超 GAMERS 活動的期待、未來想玩的遊戲（《Good Pizza, Great Pizza》、《Galaxy Burger》等），以及任天堂鬧鐘「Alarmo」的各種有趣功能，最後在晚安聲中結束直播。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "1Qk69iogKCs",
+      "title": "だったりなり~【ホロライブ切り抜き/Hololive】#vtuber #shorts #百鬼あやめ",
+      "channel_name": "ホロライブ物語【ホロライブ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 14,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "3MmVm-JV038",
+      "title": "【歌詞付き】ライラック(Lilac)・Mrs. GREEN APPLE【百鬼あやめ/歌枠(2025/6/14)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 287,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "DUPbxYfV4p4",
+      "title": "コンビニの戦略にまんまとハマってしまったが満更でもないあやめ【百鬼あやめ/ホロライブ切り抜き】",
+      "channel_name": "ホロ切り抜き編集室・天然甘栗",
+      "published_at": null,
+      "duration_seconds": 136,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "M144qsAKTQE",
+      "title": "switch2がまだないお嬢の唐突なおこ【百鬼あやめ/ホロライブ切り抜き】 #shorts #vtuber #ホロライブ切り抜き",
+      "channel_name": "ホロライブ推し【切り抜き】",
+      "published_at": null,
+      "duration_seconds": 11,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "NXUqSO65ROg",
+      "title": "一人で行動するお嬢がかわ余過ぎてメロメロなみこち達w【 R.E.P.O. 】【百鬼あやめ】【さくらみこ】【戌神ころね】【鷹嶺ルイ】",
+      "channel_name": "ホロライブ切り抜きしぐれ煮",
+      "published_at": null,
+      "duration_seconds": 481,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "OcaKydkitFM",
+      "title": "Ayame Snapped After Chat Suggested She Play Mario Kart",
+      "channel_name": "Noises V",
+      "published_at": null,
+      "duration_seconds": 79,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "_DyGcIcCoGM",
+      "title": "還在當學生的聽好,大小姐只教一次,如何變成可愛余【 #百鬼綾目 】",
+      "channel_name": "柊切【hololive熟肉】",
+      "published_at": null,
+      "duration_seconds": 59,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "bs57QFSU9YA",
+      "title": "百鬼家でも好評の余さんの手作りキーマカレー【百鬼あやめ/ホロライブ切り抜き】",
+      "channel_name": "ホロ切り抜き編集室・天然甘栗",
+      "published_at": null,
+      "duration_seconds": 81,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "nPlYip0Z6lA",
+      "title": "百鬼組無心的提問讓大小姐直接爆氣【 #百鬼綾目 】#shorts",
+      "channel_name": "柊切【hololive熟肉】",
+      "published_at": null,
+      "duration_seconds": 20,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "pN6nowE9uvg",
+      "title": "被觀眾問到要不要玩瑪車 突然就生氣的大小姐也太可愛了吧w【Hololive中文精華】【百鬼綾目】",
+      "channel_name": "野生的全熟肉G / 野生のこんがり肉G",
+      "published_at": null,
+      "duration_seconds": 153,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "qz7Q_O3HN-8",
+      "title": "【百鬼あやめ 歌回】可愛いくてこめ (這麼可愛真抱歉)",
+      "channel_name": "江玉",
+      "published_at": null,
+      "duration_seconds": 223,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "saY8-J5wOEI",
+      "title": "Ayame Mendadak Ngamuk【Hololive JP Sub Indo】",
+      "channel_name": "Riansa",
+      "published_at": null,
+      "duration_seconds": 131,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w2-b019",
+  "source_generated_at": ""
+}

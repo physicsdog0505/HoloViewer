@@ -1,0 +1,381 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "H8A2CZiyc_E",
+  "channel_id": "UCJFZiqLMntJufDCHc6bQixg",
+  "channel_name": "hololive ホロライブ - VTuber Group",
+  "group": "Official",
+  "member_status": "official_group",
+  "title": "【3D LIVE】1 day 4 colors【#ホロ4期生ライブ2025】",
+  "published_at": "2025-01-05T11:58:48Z",
+  "duration_seconds": 3383,
+  "category": "3d_live",
+  "type_bucket": "3d_live",
+  "verification_status": "partial_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "天音かなた",
+    "角巻わため",
+    "常闇トワ",
+    "姫森ルーナ"
+  ],
+  "stream_summary_zh_tw": "hololive 四期生（天音かなた、角巻わため、常闇トワ、姫森ルーナ）舉辦五週年紀念 3D LIVE，輪番帶來獨唱、雙人合唱與四期生大合唱，包含《ゆずれない願い》、《オーバードーズ》、《ギターと孤独と蒼い惑星》、《Get Wild》與角巻わため新曲《Our Step》等 11 首演出。",
+  "track_count": 11,
+  "playable_track_count": 11,
+  "talk_chapter_count": 1,
+  "clip_count": 13,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_18387c4471",
+      "start_seconds": 195,
+      "end_seconds": 395,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "かくしん的☆めたまるふぉ〜ぜっ!",
+      "title_canonical": "かくしん的☆めたまるふぉ〜ぜっ!",
+      "original_artist": "土間うまる(田中あいみ)",
+      "singers": [
+        "姫森ルーナ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_1e3f4529cc",
+      "start_seconds": 411,
+      "end_seconds": 630,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ゆずれない願い",
+      "title_canonical": "ゆずれない願い",
+      "original_artist": "田村直美",
+      "singers": [],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_ccecaf7852",
+      "start_seconds": 673,
+      "end_seconds": 855,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "オーバードーズ",
+      "title_canonical": "オーバードーズ",
+      "original_artist": "なとり",
+      "singers": [
+        "常闇トワ"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "5vdCFW2Jdk0",
+          "title": "【歌詞付き】Overdose・なとり(natori)【常闇トワ/3DLive(2025/1/5)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 198,
+          "source_start_seconds": 673,
+          "attach_type": "track",
+          "track_index": 3,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "XLQrNSCHiIQ",
+          "title": "Overdose - なとり【常闇トワ/Tokoyami Towa】【歌詞中文翻譯】",
+          "channel_name": "Fir3k0",
+          "published_at": null,
+          "duration_seconds": 194,
+          "source_start_seconds": 673,
+          "attach_type": "track",
+          "track_index": 3,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_4d581ff709",
+      "start_seconds": 883,
+      "end_seconds": 1075,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ギターと孤独と蒼い惑星",
+      "title_canonical": "ギターと孤独と蒼い惑星",
+      "original_artist": "結束バンド",
+      "singers": [
+        "常闇トワ"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "AdPWTvG6L6U",
+          "title": "【歌詞付き】ギターと孤独と青い惑星(Guitar, Loneliness and Blue Planet)・結束バンド(kessokuband)【常闇トワ/3DLive(2025/1/5)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 233,
+          "source_start_seconds": 883,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_ba5e98a901",
+      "start_seconds": 1129,
+      "end_seconds": 1360,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "演出曲目 5（待確認）",
+      "title_canonical": "演出曲目 5（待確認）",
+      "original_artist": null,
+      "singers": [],
+      "version_note": "含歌詞「あなたのくれた希望で約束の羽で」",
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_356633fbed",
+      "start_seconds": 1396,
+      "end_seconds": 1555,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "君をのせて",
+      "title_canonical": "君をのせて",
+      "original_artist": "井上あずみ",
+      "singers": [],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_ee755f9da2",
+      "start_seconds": 1672,
+      "end_seconds": 1880,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Get Wild",
+      "title_canonical": "Get Wild",
+      "original_artist": "TM NETWORK",
+      "singers": [],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_3fa81ebcb0",
+      "start_seconds": 1925,
+      "end_seconds": 2135,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Our Step",
+      "title_canonical": "Our Step",
+      "original_artist": "角巻わため",
+      "singers": [
+        "角巻わため"
+      ],
+      "version_note": "新曲初披露",
+      "clips": [
+        {
+          "clip_video_id": "HEm3mGCKzMI",
+          "title": "ロキ - みきとP【常闇トワ/角巻わため/姫森ルーナ/天音かなた】【歌詞中文翻譯】",
+          "channel_name": "Fir3k0",
+          "published_at": null,
+          "duration_seconds": 229,
+          "source_start_seconds": 1925,
+          "attach_type": "track",
+          "track_index": 8,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "Il7hVFQeepg",
+          "title": "【歌詞付き】Our step・角巻わため(TsunomakiWatame)【角巻わため/3DLive(2025/1/5)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 232,
+          "source_start_seconds": 1925,
+          "attach_type": "track",
+          "track_index": 8,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "pAEKHMcyOFs",
+          "title": "【Hololive四期生】蛤?蛤?蛤?蛤?哈啊啊啊...【Hololive/ホロライブ/天音かなた/角巻わため/常闇トワ/姫森ルーナ】 | 渣翻譯Vtuber",
+          "channel_name": "R.P.S. Channel",
+          "published_at": null,
+          "duration_seconds": 16,
+          "source_start_seconds": 1925,
+          "attach_type": "track",
+          "track_index": 8,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_51eb49ae43",
+      "start_seconds": 2164,
+      "end_seconds": 2340,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "角巻わため 演唱曲（待確認）",
+      "title_canonical": "角巻わため 演唱曲（待確認）",
+      "original_artist": null,
+      "singers": [
+        "角巻わため"
+      ],
+      "version_note": "MC 中確認由角巻わため演唱",
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_6baf15ea75",
+      "start_seconds": 2605,
+      "end_seconds": 2830,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "メリーゴーランド",
+      "title_canonical": "メリーゴーランド",
+      "original_artist": "優里",
+      "singers": [
+        "常闇トワ",
+        "角巻わため"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_b08df1c761",
+      "start_seconds": 2898,
+      "end_seconds": 3110,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "テレキャスタービーボーイ",
+      "title_canonical": "テレキャスタービーボーイ",
+      "original_artist": "すりぃ",
+      "singers": [],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 2340,
+      "end_seconds": 2605,
+      "title_zh_tw": "四期生中場 MC 與選曲回顧",
+      "summary_zh_tw": "四期生四位成員分享各自選曲心得，並為接下來的合作舞台暖場。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "-k9ZFv1Zjj8",
+      "title": "【歌詞付き】メリーゴーランド(merry go round)・優里(Yuuri)【常闇トワ/角巻わため/3DLive(2025/1/5)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 255,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "4aku8V3DfRU",
+      "title": "【MeSTAGE】巨大企業のVsingerプロジェクト加入で決意を語るDELUTAYA【SCARZ ビクターエンターテインメント】",
+      "channel_name": "ヨーヘーニュース",
+      "published_at": null,
+      "duration_seconds": 290,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "CM2XsXBBCuE",
+      "title": "五年就屬於公司老前輩了!? 這隻羊不要以為人家是天使 就很好欺負呀w【Hololive中文精華】【常闇永遠+角卷綿芽】",
+      "channel_name": "野生的全熟肉G / 野生のこんがり肉G",
+      "published_at": null,
+      "duration_seconds": 147,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "NDANMnBisTg",
+      "title": "メリーゴーランド - 優里【常闇トワ/角巻わため】【歌詞中文翻譯】",
+      "channel_name": "Fir3k0",
+      "published_at": null,
+      "duration_seconds": 255,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "jgJCqQlfp50",
+      "title": "Thank you, Amane Kanata! 【Tribute MV】",
+      "channel_name": "Boubon Clipper Ch.",
+      "published_at": null,
+      "duration_seconds": 199,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "o1dEoBpLV_o",
+      "title": "GetWildを歌いまくった結果水着とサングラスが定番に?4期生ライブの裏話を語るルーナ姫【姫森ルーナ/ホロライブ切り抜き】",
+      "channel_name": "【毎日ルーナ姫切り抜き】うまいささみ",
+      "published_at": null,
+      "duration_seconds": 472,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "r2BXRZqCOfo",
+      "title": "【歌詞付き】片羽(Kataha)・天音かなた(AmaneKanata)【天音かなた/3DLive(2025/1/5)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 253,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w2-b031",
+  "source_generated_at": "2026-12-14T01:41:00Z"
+}

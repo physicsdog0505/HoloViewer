@@ -1,0 +1,190 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "ry3qT6Il7x8",
+  "channel_id": "UCGzTVXqMQHa4AgJVJIVvtDQ",
+  "channel_name": "Kikirara Vivi",
+  "group": "DEV_IS",
+  "member_status": "active",
+  "title": "【 縦型歌枠】４７万人を目指して！！！！！【 #綺々羅々ヴィヴィ #hololiveDEV_IS #FLOWGLOW】",
+  "published_at": "2025-10-30T12:42:18Z",
+  "duration_seconds": 6168,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Kikirara Vivi"
+  ],
+  "stream_summary_zh_tw": "本場為綺々羅々ヴィヴィ挑戰 47 萬訂閱的直式耐久歌回下半場，承接前一場因電腦與 OBS 異常中斷後的重新開台，共演唱 6 首歌曲。開唱不久便以《サムライハート(Some Like It Hot!!)》再度上演誤開清唱的小插曲，隨後在演唱〈誇り高きアイドル〉期間正式達成 47 萬訂閱里程碑，並因歌詞觸動加上器材故障復原後的安心感而當場感性落淚，與觀眾展開近二十分鐘的真摯長談。最後以〈明日の私に幸あれ〉與〈浮気したらあかんで〉劃下歌唱句點，並花了約四十分鐘逐一唸完所有 Super Chat。",
+  "track_count": 6,
+  "playable_track_count": 6,
+  "talk_chapter_count": 8,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_73a1b8439f",
+      "start_seconds": 555,
+      "end_seconds": 790,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "そばかす",
+      "title_canonical": "そばかす",
+      "original_artist": "JUDY AND MARY",
+      "singers": [
+        "Kikirara Vivi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_2367c6bf2b",
+      "start_seconds": 875,
+      "end_seconds": 1065,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "サムライハート(Some Like It Hot!!)",
+      "title_canonical": "サムライハート(Some Like It Hot!!)",
+      "original_artist": "SPYAIR",
+      "singers": [
+        "Kikirara Vivi"
+      ],
+      "version_note": "清唱（誤開清唱後繼續唱完）",
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_cf86a6b257",
+      "start_seconds": 1150,
+      "end_seconds": 1418,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "春の歌",
+      "title_canonical": "春の歌",
+      "original_artist": "スピッツ",
+      "singers": [
+        "Kikirara Vivi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_deb257826d",
+      "start_seconds": 1485,
+      "end_seconds": 1720,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "誇り高きアイドル",
+      "title_canonical": "誇り高きアイドル",
+      "original_artist": "HoneyWorks feat. Kotoha",
+      "singers": [
+        "Kikirara Vivi"
+      ],
+      "version_note": "演唱期間達成 47 萬訂閱",
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_25f4a7265e",
+      "start_seconds": 2820,
+      "end_seconds": 3045,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "明日の私に幸あれ",
+      "title_canonical": "明日の私に幸あれ",
+      "original_artist": "ナナヲアカリ",
+      "singers": [
+        "Kikirara Vivi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_1b1dbce839",
+      "start_seconds": 3103,
+      "end_seconds": 3308,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "浮気したらあかんで",
+      "title_canonical": "浮気したらあかんで",
+      "original_artist": "コレサワ",
+      "singers": [
+        "Kikirara Vivi"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 4,
+      "end_seconds": 552,
+      "title_zh_tw": "設備故障重開說明與再開緊張心情",
+      "summary_zh_tw": "說明剛才電腦與 OBS 完全無反應導致緊急關台，重開機十幾分鐘後才奇蹟恢復收音，並坦言距離 47 萬訂閱僅剩約五百人，既擔心麥克風再度斷線又得應付隔天凌晨四點早起的行程。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 795,
+      "end_seconds": 872,
+      "title_zh_tw": "自嘲副歌擔當與《雀魂》銀魂連動閒聊",
+      "summary_zh_tw": "笑稱自己很多歌只記得副歌，接著聊到想玩《雀魂》與《銀魂》的連動活動，順勢挑選熟悉的〈サムライハート(Some Like It Hot!!)〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1068,
+      "end_seconds": 1146,
+      "title_zh_tw": "誤開清唱自嘲與挑選〈春の歌〉",
+      "summary_zh_tw": "吐槽自己又一次沒放伴奏直接清唱，並表示自己常唱懷舊老歌，隨後確認這次有正常播放伴奏才開唱〈春の歌〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1420,
+      "end_seconds": 1482,
+      "title_zh_tw": "倒數一百人衝刺 47 萬訂閱",
+      "summary_zh_tw": "一邊稱讚スピッツ的歌曲魅力，一邊看見訂閱數只差一百人就要突破 47 萬，鼓起精神準備下一首曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 1722,
+      "end_seconds": 2816,
+      "title_zh_tw": "突破 47 萬訂閱感性落淚與自我肯定長談",
+      "summary_zh_tw": "因〈誇り高きアイドル〉歌詞觸動心弦，加上設備突發狀況後的壓力釋放與觀眾溫暖留言，止不住眼淚邊哭邊擤鼻涕；隨後坦率談及自己情感外顯的性格、音樂帶來的共鳴與力量，以及從十幾歲起對理想與現實落差的煩惱和建立「自我效能感」的心路歷程。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 3048,
+      "end_seconds": 3100,
+      "title_zh_tw": "獻給明日大家的祝福與最後一曲預告",
+      "summary_zh_tw": "祝福所有觀眾明天也能順心幸福，並預告將以〈浮気したらあかんで〉作為本場歌回的最後一首歌。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 3310,
+      "end_seconds": 5785,
+      "title_zh_tw": "翻唱觀看數分享與 Super Chat 逐一唱名感謝",
+      "summary_zh_tw": "感謝大家長時間陪伴達成 47 萬訂閱，聊到自己的〈明日の私に幸あれ〉翻唱即將突破 60 萬觀看數，隨後逐一唸完前一場與本場的所有 Super Chat（期間短暫離席去洗手間約兩分鐘），並與各語系粉絲互動道謝。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 5786,
+      "end_seconds": 6161,
+      "title_zh_tw": "目標 50 萬訂閱宣言與依依不捨道別",
+      "summary_zh_tw": "宣示將繼續以自己的步調邁向 50 萬訂閱，並承諾會詢問廠商確認電腦斷訊原因；最後以招牌「おつヴィヴィ」及英語向海外觀眾道別，在與聊天室互喊倒數的可愛拉扯中結束直播。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w2-b006",
+  "source_generated_at": "2026-12-13T21:55:52Z"
+}

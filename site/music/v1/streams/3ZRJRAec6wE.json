@@ -1,0 +1,508 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "3ZRJRAec6wE",
+  "channel_id": "UCvInZx9h3jC2JzsIzoOebWg",
+  "channel_name": "Shiranui Flare",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠/告知アリ！】アニソン中心に歌うよ～～！🎤【不知火フレア/ホロライブ】",
+  "published_at": "2025-09-17T17:11:04Z",
+  "duration_seconds": 14106,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "Shiranui Flare"
+  ],
+  "stream_summary_zh_tw": "本場為不知火フレア（Shiranui Flare）長達近 4 小時的動畫歌回與告知直播，共演唱 26 首橫跨經典與懷舊動畫、角色歌、合唱曲及 Vocaloid 的曲目，涵蓋《蠟筆小新》、《犬夜叉》、《魔法少年賈修》、《潮與虎》、《妙手小廚師》、《中華一番！》、《小魔女 DoReMi》、《暮蟬悲鳴時》與《星空清理者》等作品。中段正式發表將於 9 月 25 日公開新衣裝的重大告知並釋出剪影；後半段則在《Don Quijote》主題曲大合唱後，進入近半小時的近況雜談與 Labubu 話題，圓滿結束這場高滿足度的深夜歌回。",
+  "track_count": 26,
+  "playable_track_count": 26,
+  "talk_chapter_count": 6,
+  "clip_count": 1,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_9cafc26633",
+      "start_seconds": 607,
+      "end_seconds": 820,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "○あげよう - NO PLAN (2004)",
+      "title_canonical": "○あげよう",
+      "original_artist": "NO PLAN",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_ffa4089d15",
+      "start_seconds": 992,
+      "end_seconds": 1185,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ノイズ - ミオヤマザキ (2017)",
+      "title_canonical": "ノイズ",
+      "original_artist": "ミオヤマザキ",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_db894a42cc",
+      "start_seconds": 1294,
+      "end_seconds": 1547,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "I'll be the one - HAL (2002)",
+      "title_canonical": "I'll be the one",
+      "original_artist": "HΛL",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_78f1a18a54",
+      "start_seconds": 1723,
+      "end_seconds": 1932,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "だってアタシのヒーロー。 - LiSA (2017)",
+      "title_canonical": "だってアタシのヒーロー。",
+      "original_artist": "LiSA",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_bbe11198ed",
+      "start_seconds": 2039,
+      "end_seconds": 2180,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Time Capsule with EAST SOUTH feat.KABE - EIKO (2023)",
+      "title_canonical": "Time Capsule with EAST SOUTH feat.KABE",
+      "original_artist": "EIKO",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_9bddc63cd4",
+      "start_seconds": 2276,
+      "end_seconds": 2540,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Grip! - Every Little Thing (2003)",
+      "title_canonical": "Grip!",
+      "original_artist": "Every Little Thing",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_b93f315de3",
+      "start_seconds": 2604,
+      "end_seconds": 2832,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Wake Up Your Heart - KENN with The NaＢ's (2005)",
+      "title_canonical": "Wake Up Your Heart",
+      "original_artist": "KENN with The NaB's",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_84db1003f6",
+      "start_seconds": 3243,
+      "end_seconds": 3490,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Synchrogazer - 水樹奈々 (2012)",
+      "title_canonical": "Synchrogazer",
+      "original_artist": "水樹奈々",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_71e777cbb4",
+      "start_seconds": 3841,
+      "end_seconds": 4074,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Promise - TiA (2005)",
+      "title_canonical": "Promise",
+      "original_artist": "TiA",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_f5d7b5af1e",
+      "start_seconds": 4133,
+      "end_seconds": 4390,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "風向きが変わったら - 竹内順子 (2000)",
+      "title_canonical": "風向きが変わったら",
+      "original_artist": "竹内順子",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_8826402489",
+      "start_seconds": 4518,
+      "end_seconds": 4781,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "いつも いつでも - AiM (2000)",
+      "title_canonical": "いつも いつでも",
+      "original_artist": "AiM",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_06e13fce1a",
+      "start_seconds": 4943,
+      "end_seconds": 5212,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ココロノチカラ - 高嶺清麿(櫻井孝宏) (2003)",
+      "title_canonical": "ココロノチカラ",
+      "original_artist": "高嶺清麿（櫻井孝宏）",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_b612b7ccf5",
+      "start_seconds": 5267,
+      "end_seconds": 5522,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "僕はここにいる - rino (2003)",
+      "title_canonical": "僕はここにいる",
+      "original_artist": "rino",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_d14648c0f1",
+      "start_seconds": 5624,
+      "end_seconds": 5844,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "決戦前夜 - LUNKHEAD (2016)",
+      "title_canonical": "決戦前夜",
+      "original_artist": "LUNKHEAD",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_a0f835488a",
+      "start_seconds": 5903,
+      "end_seconds": 6070,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ルネッサンス情熱 - 国安わたる (1988)",
+      "title_canonical": "ルネッサンス情熱",
+      "original_artist": "国安わたる",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_c0f74c023d",
+      "start_seconds": 6271,
+      "end_seconds": 6480,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Dang Dang 気になる - 中村由真 (1989)",
+      "title_canonical": "Dang Dang 気になる",
+      "original_artist": "中村由真",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "nvU1omBuY5E",
+          "title": "【美味しんぼ】富井副部長(CV:周防パトラ)がやって来た!みこち勝てるか!?※ボイス、不知火フレアの歌とアニメには無い名シーン解説付き!【ホロライブ切り抜き/さくらみこ/ソウルキャリバー6/フレパト】",
+          "channel_name": "のんびりホロぴっく【ホロライブ切り抜き】",
+          "published_at": null,
+          "duration_seconds": 258,
+          "source_start_seconds": 6271,
+          "attach_type": "track",
+          "track_index": 16,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 17,
+      "song_id": "song_90e86b4610",
+      "start_seconds": 6566,
+      "end_seconds": 6824,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "息もできない - ZARD (1998)",
+      "title_canonical": "息もできない",
+      "original_artist": "ZARD",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 18,
+      "song_id": "song_3f51af612e",
+      "start_seconds": 7564,
+      "end_seconds": 7784,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "たからもの - こむろゆい (2004)",
+      "title_canonical": "たからもの",
+      "original_artist": "こむろゆい",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 19,
+      "song_id": "song_74cdd4673b",
+      "start_seconds": 8031,
+      "end_seconds": 8305,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Wonderful Life - 酒井ミキオ (2003)",
+      "title_canonical": "Wonderful Life",
+      "original_artist": "酒井ミキオ",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 20,
+      "song_id": "song_62642f239e",
+      "start_seconds": 9175,
+      "end_seconds": 9466,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "schwarzweiβ〜霧の向こうに繋がる世界〜 - 霜月はるか、Revo (2006)",
+      "title_canonical": "schwarzweiβ〜霧の向こうに繋がる世界〜",
+      "original_artist": "霜月はるか♡Revo",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 21,
+      "song_id": "song_7e005289d8",
+      "start_seconds": 9635,
+      "end_seconds": 9893,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Believe - 合唱曲 (杉本竜一) (1998)",
+      "title_canonical": "Believe",
+      "original_artist": "杉本竜一",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 22,
+      "song_id": "song_e8f8e54e2b",
+      "start_seconds": 10018,
+      "end_seconds": 10250,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ラフ・メイカー - BUMP OF CHICKEN (2000)",
+      "title_canonical": "ラフ・メイカー",
+      "original_artist": "BUMP OF CHICKEN",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 23,
+      "song_id": "song_307f90bb91",
+      "start_seconds": 10369,
+      "end_seconds": 10752,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "粘着系男子の15年ネチネチ - 家の裏でマンボウがシんでるP feat. 初音ミク (2010)",
+      "title_canonical": "粘着系男子の15年ネチネチ",
+      "original_artist": "家の裏でマンボウがシんでるP feat. 初音ミク",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 24,
+      "song_id": "song_85ed119bd8",
+      "start_seconds": 11318,
+      "end_seconds": 11402,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "元気だしてこーか - Fortune Cats (2008)",
+      "title_canonical": "元気だしてこーか",
+      "original_artist": "Fortune Cats",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": "唱至副歌後中斷",
+      "clips": []
+    },
+    {
+      "track_index": 25,
+      "song_id": "song_6e135b7124",
+      "start_seconds": 11527,
+      "end_seconds": 11801,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "なのです☆ - 堀江由衣 (2007)",
+      "title_canonical": "なのです☆",
+      "original_artist": "堀江由衣",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 26,
+      "song_id": "song_213f9d3c13",
+      "start_seconds": 12180,
+      "end_seconds": 12393,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "MIRACLE SHOPPING ～ドン・キホーテのテーマ～ - 田中マイミ (1999)",
+      "title_canonical": "MIRACLE SHOPPING 〜ドン・キホーテのテーマ〜",
+      "original_artist": "田中マイミ",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 607,
+      "title_zh_tw": "開場問候、訂閱數目標與歌回形式說明",
+      "summary_zh_tw": "以原創曲開場後正式打招呼，笑談久違未使用直式版面而改回全螢幕直播，並設定輕鬆朝 115 萬訂閱邁進的目標，預告本次將使用平常較少見的 JOYSOUND 串流伴奏庫挑戰動畫歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 2832,
+      "end_seconds": 3243,
+      "title_zh_tw": "重大告知發表：9 月 25 日新衣裝公開預告",
+      "summary_zh_tw": "正式宣布將於 9 月 25 日晚間舉行新衣裝發表會，提前兩三天搶先公開剪影讓大家有充裕時間繪製預測圖，並說明稍後會在 X 發文公布專用標籤。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 6824,
+      "end_seconds": 7564,
+      "title_zh_tw": "《中華一番！》動畫漫談與中場休息",
+      "summary_zh_tw": "熱烈分享對舊版《中華一番！》動畫畫風與漫畫原作「碎手環」橋段的喜愛，清唱一小段〈君さえいれば〉與玩起「薄荷巧克力」梗後，暫時離席進行中場休息。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 8305,
+      "end_seconds": 9175,
+      "title_zh_tw": "摯愛作品《星空清理者（PLANETES）》深度推薦",
+      "summary_zh_tw": "清唱〈PLANETES〉與〈Dive in the Sky〉並強力推薦心中第一神作《星空清理者》，細數動畫與漫畫版視角差異及動畫原創角色魅力，呼籲所有觀眾務必補完這部太空職場群像劇。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 10752,
+      "end_seconds": 11318,
+      "title_zh_tw": "歌曲感想、動畫改編組曲話題與《招財貓》主題曲試唱",
+      "summary_zh_tw": "回味〈粘着系男子の15年ネチネチ〉的驚悚結局，聊到因版權無法在直播演唱喜愛的動畫惡搞組曲，接著清唱回憶卡拉 OK 店《招財貓》主題曲並試唱找出伴奏。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 12393,
+      "end_seconds": 14106,
+      "title_zh_tw": "歌回結語、近況雜談、Labubu 話題與新衣裝再宣傳",
+      "summary_zh_tw": "以〈Don Quijote〉主題曲大合唱收尾歌回後，暢聊近期日程、與三期生及白銀ノエル變成「飯友」的互動、與尾丸ポルカ泡溫泉搓澡的趣事，以及自己面對邀約時的社恐心境；最後分享 Labubu 潮玩與宅文化「痛包保護套 vs. 名人裸掛」的有趣差異，並再次宣傳 9 月 25 日的新衣裝發表會。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w2-b010",
+  "source_generated_at": "2026-12-13T23:01:29Z"
+}

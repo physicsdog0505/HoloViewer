@@ -1,0 +1,246 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "6-rZ7ZJSZSU",
+  "channel_id": "UCGzTVXqMQHa4AgJVJIVvtDQ",
+  "channel_name": "Kikirara Vivi",
+  "group": "DEV_IS",
+  "member_status": "active",
+  "title": "【 縦型歌枠】４７万人を目指して！！！！！【 #綺々羅々ヴィヴィ #hololiveDEV_IS #FLOWGLOW】",
+  "published_at": "2025-10-30T10:22:42Z",
+  "duration_seconds": 5491,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Kikirara Vivi"
+  ],
+  "stream_summary_zh_tw": "本場為綺々羅々ヴィヴィ挑戰訂閱數邁向 47 萬（口誤說成 48 萬）的直式歌回，共演唱 11 首曲目。選曲以感性抒情歌與ヨルシカ作品為主軸，包含《だから僕は音楽を辞めた》、《春泥棒》、《晴る》與《言って。》，並演唱《KissHug》、《絶対アイドル辞めないで》、《怪獣の花唄》、《変わらないもの》、《夜に駆ける》、《若者のすべて》及壓軸曲《丸の内サディスティック》。整體氣氛輕鬆可愛，期間不時與觀眾閒聊關西腔、翻唱短片與挑戰音準的趣味插曲。",
+  "track_count": 11,
+  "playable_track_count": 11,
+  "talk_chapter_count": 5,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_701ea88e36",
+      "start_seconds": 601,
+      "end_seconds": 930,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "aiko - KissHug",
+      "title_canonical": "KissHug",
+      "original_artist": "aiko",
+      "singers": [
+        "Kikirara Vivi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_970893a218",
+      "start_seconds": 1153,
+      "end_seconds": 1381,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "=LOVE - 絶対アイドル辞めないで",
+      "title_canonical": "絶対アイドル辞めないで",
+      "original_artist": "=LOVE",
+      "singers": [
+        "Kikirara Vivi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_1f041d138e",
+      "start_seconds": 1560,
+      "end_seconds": 1830,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ヨルシカ - だから僕は音楽を辞めた",
+      "title_canonical": "だから僕は音楽を辞めた",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Kikirara Vivi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_fd78391795",
+      "start_seconds": 2000,
+      "end_seconds": 2280,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ヨルシカ - 春泥棒",
+      "title_canonical": "春泥棒",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Kikirara Vivi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_61b2be0734",
+      "start_seconds": 2355,
+      "end_seconds": 2615,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ヨルシカ - 晴る",
+      "title_canonical": "晴る",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Kikirara Vivi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_9d14188033",
+      "start_seconds": 2800,
+      "end_seconds": 3020,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Vaundy - 怪獣の花唄",
+      "title_canonical": "怪獣の花唄",
+      "original_artist": "Vaundy",
+      "singers": [
+        "Kikirara Vivi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_155181613d",
+      "start_seconds": 3175,
+      "end_seconds": 3441,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "奥華子 - 変わらないもの",
+      "title_canonical": "変わらないもの",
+      "original_artist": "奥華子",
+      "singers": [
+        "Kikirara Vivi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_6f52deb7f7",
+      "start_seconds": 3633,
+      "end_seconds": 3701,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ヨルシカ - 言って。",
+      "title_canonical": "言って。",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Kikirara Vivi"
+      ],
+      "version_note": "短版演唱",
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_5a2c63ecbb",
+      "start_seconds": 3855,
+      "end_seconds": 4120,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "YOASOBI - 夜に駆ける",
+      "title_canonical": "夜に駆ける",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Kikirara Vivi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_09726ad206",
+      "start_seconds": 4296,
+      "end_seconds": 4640,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "フジファブリック - 若者のすべて",
+      "title_canonical": "若者のすべて",
+      "original_artist": "フジファブリック",
+      "singers": [
+        "Kikirara Vivi"
+      ],
+      "version_note": "中段迷音後重新接唱",
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_09e1faec1b",
+      "start_seconds": 4977,
+      "end_seconds": 5178,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "椎名林檎 - 丸の内サディスティック",
+      "title_canonical": "丸の内サディスティック",
+      "original_artist": "椎名林檎",
+      "singers": [
+        "Kikirara Vivi"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 600,
+      "title_zh_tw": "開場問候、訂閱目標口誤與翻唱短片話題",
+      "summary_zh_tw": "向觀眾打招呼後發現自己把訂閱目標 47 萬口誤講成 48 萬，接著聊到剛發布的翻唱短片繞口令段落與關西腔是否擅長快嘴的話題。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 930,
+      "end_seconds": 1152,
+      "title_zh_tw": "冬季抒情歌話題與「十八番」念法趣談",
+      "summary_zh_tw": "聊到接近冬天就特別想唱悲傷抒情歌，並準備演唱自己的拿手曲《絶対アイドル辞めないで》，期間還與觀眾討論日文「十八番（お箱）」的念法由來。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 2615,
+      "end_seconds": 2799,
+      "title_zh_tw": "甜點偏好與男歌手歌曲難度討論",
+      "summary_zh_tw": "看到觀眾說吃完一整個蒙布朗蛋糕後笑稱自己雖然超愛甜食卻唯獨不吃蒙布朗，接著表示男歌手的歌曲雖然好聽但唱起來相當困難。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 4640,
+      "end_seconds": 4976,
+      "title_zh_tw": "走音趣談與選曲尋找插曲",
+      "summary_zh_tw": "笑看自己唱《若者のすべて》時迷失音準，感謝觀眾因為覺得可愛而訂閱頻道，隨後在歌單應用程式中翻找《君の知らない物語》未果而改選《丸の内サディスティック》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 5178,
+      "end_seconds": 5490,
+      "title_zh_tw": "謝幕感謝與道別",
+      "summary_zh_tw": "感謝觀眾一路的陪伴與留言應援後結束本場直式歌回。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w2-b006",
+  "source_generated_at": "2026-12-13T22:06:00Z"
+}

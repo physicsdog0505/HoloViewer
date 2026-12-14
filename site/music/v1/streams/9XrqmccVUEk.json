@@ -1,0 +1,326 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "9XrqmccVUEk",
+  "channel_id": "UCdyqAaZDKHXg4Ahi7VENThQ",
+  "channel_name": "Shirogane Noel",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【縦型歌枠】牛の歩みも千里🐄🎶楽しく歌いたい✨【白銀ノエル/ホロライブ】",
+  "published_at": "2025-09-10T06:30:03Z",
+  "duration_seconds": 11097,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "Shirogane Noel"
+  ],
+  "stream_summary_zh_tw": "白銀諾艾爾以居家 3D 形式進行的午間縱向歌回直播，全場氣氛輕鬆自在。前半段接連獻唱《銀魂》、《火影忍者》、《BLEACH 死神》、《我的英雄學院》及《假面騎士電王》等熱血動畫與特攝主題曲，並穿插 Creepy Nuts、ハチ與大神澪的歌曲；中段安排約一小時的護嗓雜談，暢聊動漫心得、生活近況與駕照話題；後半段則以 UVERworld 與 DECO*27 的曲目作為安可收尾，最後提醒大家晚上收看大神澪的個人演唱會。",
+  "track_count": 12,
+  "playable_track_count": 12,
+  "talk_chapter_count": 13,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_2367c6bf2b",
+      "start_seconds": 609,
+      "end_seconds": 809,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "サムライハート ／ SPYAIR",
+      "title_canonical": "サムライハート (Some Like It Hot!!)",
+      "original_artist": "SPYAIR",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_e4ecae1025",
+      "start_seconds": 1113,
+      "end_seconds": 1347,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "GO!!! ／ FLOW",
+      "title_canonical": "GO!!!",
+      "original_artist": "FLOW",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_37504c756c",
+      "start_seconds": 1586,
+      "end_seconds": 1760,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Rolling star ／ YUI",
+      "title_canonical": "Rolling star",
+      "original_artist": "YUI",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_b1870df76b",
+      "start_seconds": 2087,
+      "end_seconds": 2324,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "のびしろ ／ Creepy Nuts",
+      "title_canonical": "のびしろ",
+      "original_artist": "Creepy Nuts",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_cffe91abef",
+      "start_seconds": 2555,
+      "end_seconds": 2803,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ピースサイン ／ 米津玄師",
+      "title_canonical": "ピースサイン",
+      "original_artist": "米津玄師",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_1321c8bb86",
+      "start_seconds": 2946,
+      "end_seconds": 3194,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Climax Jump ／ AAA DEN-O form",
+      "title_canonical": "Climax Jump",
+      "original_artist": "AAA DEN-O form",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_311efe26c7",
+      "start_seconds": 3512,
+      "end_seconds": 3724,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "パンダヒーロー ／ ハチ feat. GUMI",
+      "title_canonical": "パンダヒーロー",
+      "original_artist": "ハチ feat. GUMI",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_e9e28f6155",
+      "start_seconds": 4138,
+      "end_seconds": 4332,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ナイトループ ／ 大神ミオ",
+      "title_canonical": "ナイトループ",
+      "original_artist": "大神ミオ",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_b586542568",
+      "start_seconds": 4816,
+      "end_seconds": 4995,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "俺ら東京さ行ぐだ ／ 吉幾三",
+      "title_canonical": "俺ら東京さ行ぐだ",
+      "original_artist": "吉幾三",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_9018514475",
+      "start_seconds": 5738,
+      "end_seconds": 6040,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "世界はそれを愛と呼ぶんだぜ ／ サンボマスター",
+      "title_canonical": "世界はそれを愛と呼ぶんだぜ",
+      "original_artist": "サンボマスター",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_aa9ad5f102",
+      "start_seconds": 9397,
+      "end_seconds": 9725,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "REVERSI ／ UVERworld",
+      "title_canonical": "REVERSI",
+      "original_artist": "UVERworld",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_de012e3af7",
+      "start_seconds": 10221,
+      "end_seconds": 10499,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "妄想感傷代償連盟 ／ DECO*27",
+      "title_canonical": "妄想感傷代償連盟",
+      "original_artist": "DECO*27",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 609,
+      "title_zh_tw": "開場問候與近況閒聊",
+      "summary_zh_tw": "以開台問候展開直播，分享近日疲勞喝平價營養飲料的心得、誤以為隔天才到來的日期烏龍，以及期待大神澪今晚首次個人演唱會的心情，並聊到愛犬去狗狗幼兒園上課的趣事。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 809,
+      "end_seconds": 1113,
+      "title_zh_tw": "《銀魂》話題與《火影忍者》漫畫回憶",
+      "summary_zh_tw": "聊到還沒補完《銀魂》但很喜歡作品的惡搞梗，表示今天想唱一首大神澪的原創曲，並分享自己多半透過漫畫追《火影忍者》的習慣。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1347,
+      "end_seconds": 1586,
+      "title_zh_tw": "懷舊動畫年代感與《BLEACH 死神》選曲討論",
+      "summary_zh_tw": "驚訝《GO!!!》已是二十多年前的作品，並與觀眾討論《BLEACH 死神》歷代主題曲與「My Pace」的生活步調。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1760,
+      "end_seconds": 2087,
+      "title_zh_tw": "Creepy Nuts 選曲與聲優話題閒聊",
+      "summary_zh_tw": "挑選要演唱的 Creepy Nuts 曲目，笑談 VTuber 不會變老的設定，並聊到資深聲優的專業實力。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 2324,
+      "end_seconds": 2555,
+      "title_zh_tw": "成員合作回憶與白上吹雪話題",
+      "summary_zh_tw": "回顧曾與角卷綿芽、鷹嶺琉依合唱的經歷，歡迎因白上吹雪粉絲推薦而來的新觀眾，並聊到自己最近記性變差的趣事。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 2803,
+      "end_seconds": 2946,
+      "title_zh_tw": "昨日直播回顧與鍵盤敲擊聲話題",
+      "summary_zh_tw": "聊到前一天唱過《Climax Jump》，順帶分享兔田佩克拉鍵盤敲擊聲很療癒的印象，並準備演唱電王主題曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 3194,
+      "end_seconds": 3512,
+      "title_zh_tw": "童年逆反期回憶與《鋼彈》心理陰影",
+      "summary_zh_tw": "分享小時候受哥哥影響而刻意反骨、錯過《真珠美人魚》與《假面騎士電王》的往事，也提到對初代《鋼彈》劇情橋段的心理陰影。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 3724,
+      "end_seconds": 4138,
+      "title_zh_tw": "米津玄師才華與大神澪歌唱實力",
+      "summary_zh_tw": "讚嘆八爺（米津玄師）詞曲唱畫兼備的多才多藝，並預告獻唱大神澪的《ナイトループ》，同時分享出道初期聲樂老師對大神澪歌聲的讚賞。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 4332,
+      "end_seconds": 4816,
+      "title_zh_tw": "考駕照經歷、自動駕駛夢想與家鄉交通話題",
+      "summary_zh_tw": "聊到想搭特斯拉自動駕駛、自排與手排駕照的選擇、過去上班族時期考照的契機，以及東京停車費與大分老家需要開車的交通差異。",
+      "clips": []
+    },
+    {
+      "chapter_index": 10,
+      "start_seconds": 4995,
+      "end_seconds": 5738,
+      "title_zh_tw": "3D 墨鏡與手部追蹤趣事、近況行程與新曲解禁規則",
+      "summary_zh_tw": "大玩 3D 墨鏡位置與手部動作捕捉的趣味互動，分享下雨天取消整骨的打算，並說明想先在個人 Live 舞台初披露《トレビアンナイト》的自訂規則。",
+      "clips": []
+    },
+    {
+      "chapter_index": 11,
+      "start_seconds": 6040,
+      "end_seconds": 9397,
+      "title_zh_tw": "中場護嗓長談：動漫、戲劇與生活雜談",
+      "summary_zh_tw": "中場休息嗓子並展開近一小時的深度雜談，聊到 Blue Journey 指甲彩繪與回憶、《獵人》念能力、《火影忍者》最愛角色雛田、看作品容易過度投入情緒的體質，以及《一拳超人》、《逃避雖可恥但有用》、《GTO》等作品，最後以 UVERworld 話題帶出安可曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 12,
+      "start_seconds": 9725,
+      "end_seconds": 10221,
+      "title_zh_tw": "黑白棋敗戰回憶與《丸少爺》模仿",
+      "summary_zh_tw": "笑稱點歌《REVERSI》的觀眾是想教自己下黑白棋，回顧曾慘敗給音乃瀨奏的趣事，並即興模仿《丸少爺》角色後準備演唱最後一首歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 13,
+      "start_seconds": 10499,
+      "end_seconds": 11096,
+      "title_zh_tw": "結尾雜談、中文留言互動與下播道別",
+      "summary_zh_tw": "感謝觀眾的中文稱讚留言並分享漢字梗圖趣事，慶祝按讚數突破八千，提醒大家今晚收看大神澪的個人演唱會，最後向觀眾道別結束直播。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w2-b011",
+  "source_generated_at": "2026-12-13T23:58:00Z"
+}

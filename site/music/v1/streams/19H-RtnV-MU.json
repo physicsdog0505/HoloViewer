@@ -1,0 +1,148 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "19H-RtnV-MU",
+  "channel_id": "UCqm3BQLlJfvkTsX_hvm0UmA",
+  "channel_name": "Tsunomaki Watame",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【 #ホロクリスマス歌枠リレー 】メリークリスマス！みんなで楽しもう！！！【角巻わため/ホロライブ４期生】",
+  "published_at": "2025-12-24T14:45:14Z",
+  "duration_seconds": 1311,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Tsunomaki Watame"
+  ],
+  "stream_summary_zh_tw": "本場為角卷綿芽於 2025 年 12 月 24 日參與的「Hololive 聖誕歌回接力」場次。不同於傳統柔和聖誕曲風，她一開場便戴上墨鏡以《One Night Carnival》與《愛をとりもどせ!!》等熱血名曲炒熱氣氛，接著帶來《踊》與壓軸《夜もすがら君想ふ》共 4 首歌曲，期間也宣傳了 12 月 29 日的六週年 3D 卡拉OK 直播，最後順利將接力棒交給 FUWAMOCO。",
+  "track_count": 4,
+  "playable_track_count": 4,
+  "talk_chapter_count": 5,
+  "clip_count": 1,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_a6acb12ebc",
+      "start_seconds": 131,
+      "end_seconds": 423,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "One Night Carnival",
+      "title_canonical": "One Night Carnival",
+      "original_artist": "氣志團",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_337dfb4b48",
+      "start_seconds": 465,
+      "end_seconds": 636,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "愛をとりもどせ!!",
+      "title_canonical": "愛をとりもどせ!!",
+      "original_artist": "クリスタルキング",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_79e7f1c82f",
+      "start_seconds": 739,
+      "end_seconds": 947,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "踊",
+      "title_canonical": "踊",
+      "original_artist": "Ado",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_f92141f49f",
+      "start_seconds": 997,
+      "end_seconds": 1230,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "夜もすがら君想ふ",
+      "title_canonical": "夜もすがら君想ふ",
+      "original_artist": "TOKOTOKO（西沢さんP）",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 131,
+      "title_zh_tw": "片頭曲與戴墨鏡開場預告",
+      "summary_zh_tw": "播放片頭動畫與歌曲後向觀眾問好，表示已接下歌回接力棒次，並笑稱自己戴著墨鏡就是要從熱血歌曲開始炒熱氣氛。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 423,
+      "end_seconds": 465,
+      "title_zh_tw": "曲間互動與下首熱血曲預告",
+      "summary_zh_tw": "演唱完畢後感謝觀眾，接著預告下一首同樣是氣勢十足的熱血名曲，笑稱明明剛剛才練習過卻沒在清單上找到，隨即進入演唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 636,
+      "end_seconds": 739,
+      "title_zh_tw": "聖誕節感言與撞歌道歉",
+      "summary_zh_tw": "笑著問大家跟不跟得上這波熱血節奏，坦言今天雖然是聖誕節但偶爾這樣嗨也不錯，並為接下來要唱的曲目跟前面棒次撞歌致歉，邀請大家一起跟著音頭跳舞。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 947,
+      "end_seconds": 997,
+      "title_zh_tw": "六週年 3D 卡拉OK 告知與壓軸預告",
+      "summary_zh_tw": "驚覺時間所剩無幾，趕緊宣傳 12 月 29 日六週年紀念晚間 8 點的 3D 卡拉OK 直播與重大告知，並預告最後一首歌曲後將交棒給 FUWAMOCO。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 1230,
+      "end_seconds": 1311,
+      "title_zh_tw": "片尾曲與結尾交棒致謝",
+      "summary_zh_tw": "播放片尾曲後向觀眾致謝並感嘆時間過得飛快，最後引導大家前往下一棒 FUWAMOCO 的頻道。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "Joy9KMxbwLc",
+      "title": "為了讓大家不要想起\"畢業\" 綿芽這次聖誕歌曲選嗨歌!【角巻わため】【角卷綿芽】【hololive中文】【Vtuber精華】",
+      "channel_name": "角卷Hippo",
+      "published_at": null,
+      "duration_seconds": 125,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w2-b003",
+  "source_generated_at": "2026-12-13T20:38:00Z"
+}

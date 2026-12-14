@@ -1,0 +1,433 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "i2tSHVcDitQ",
+  "channel_id": "UCDqI2jOz0weumE8s7paEk6g",
+  "channel_name": "Robocosan",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【 縦型/歌枠】NO10💜 114万人耐久♪ 今日はアニソン多めに歌っちゃお！ Midnight RBmelody  🎶 【ホロライブ/ ロボ子さん #ろぼめろでぃ】",
+  "published_at": "2025-11-22T17:17:03Z",
+  "duration_seconds": 10852,
+  "category": "endurance_karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Robocosan"
+  ],
+  "stream_summary_zh_tw": "本場為 Robocosan 的第 10 回深夜定期歌回「Midnight RBmelody」暨 114 萬訂閱耐久直播，以懷舊動畫歌曲與近期熱門曲目為主軸，共演唱 16 首歌曲。直播中段接連演唱〈IRIS OUT〉與〈革命道中〉時順利達成 114 萬訂閱目標，並於後半段帶來〈ハッピーサマーウェディング〉、〈ワールドイズマイン〉及安可曲〈ムーンライト伝説〉，同時穿插近況雜談、合作咖啡廳與粉絲見面會宣傳、抽一番賞趣事與感謝贈禮環節。",
+  "track_count": 16,
+  "playable_track_count": 16,
+  "talk_chapter_count": 15,
+  "clip_count": 2,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_9cc40c4ace",
+      "start_seconds": 595,
+      "end_seconds": 802,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ハッピークレセント",
+      "title_canonical": "ハッピークレセント",
+      "original_artist": "中川かのん starring 東山奈央",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_bf753e7391",
+      "start_seconds": 970,
+      "end_seconds": 1212,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Perfect-area complete!",
+      "title_canonical": "Perfect-area complete!",
+      "original_artist": "麻生夏子",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_abc95445ee",
+      "start_seconds": 1790,
+      "end_seconds": 1900,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ebb and flow",
+      "title_canonical": "ebb and flow",
+      "original_artist": "Ray",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": "前半のみ（途中まで）",
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_69fc97dfe8",
+      "start_seconds": 2338,
+      "end_seconds": 2550,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "HANAJI",
+      "title_canonical": "HANAJI",
+      "original_artist": "小林ゆう",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_b8d1bac5b9",
+      "start_seconds": 3104,
+      "end_seconds": 3346,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Butter-Fly",
+      "title_canonical": "Butter-Fly",
+      "original_artist": "和田光司",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_c9b8d9f9ad",
+      "start_seconds": 3670,
+      "end_seconds": 3913,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "departure!",
+      "title_canonical": "departure!",
+      "original_artist": "小野正利",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_750a79265d",
+      "start_seconds": 4438,
+      "end_seconds": 4648,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "DAN DAN 心魅かれてく",
+      "title_canonical": "DAN DAN 心魅かれてく",
+      "original_artist": "FIELD OF VIEW",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_a3dd6f93de",
+      "start_seconds": 5180,
+      "end_seconds": 5412,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ウィーアー！",
+      "title_canonical": "ウィーアー！",
+      "original_artist": "きただにひろし",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_fd10e0d02b",
+      "start_seconds": 5818,
+      "end_seconds": 6046,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "勇気100%",
+      "title_canonical": "勇気100%",
+      "original_artist": "光GENJI",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_6d80fe9722",
+      "start_seconds": 6135,
+      "end_seconds": 6275,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "IRIS OUT",
+      "title_canonical": "IRIS OUT",
+      "original_artist": "米津玄師",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_78a0d94dbe",
+      "start_seconds": 6288,
+      "end_seconds": 6480,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "革命道中",
+      "title_canonical": "革命道中",
+      "original_artist": "アイナ・ジ・エンド",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_f0b6fee392",
+      "start_seconds": 6834,
+      "end_seconds": 7090,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ハッピーサマーウェディング",
+      "title_canonical": "ハッピーサマーウェディング",
+      "original_artist": "モーニング娘。",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_f9ee2ba0d0",
+      "start_seconds": 7150,
+      "end_seconds": 7328,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "カービィ★マーチ",
+      "title_canonical": "カービィ★マーチ",
+      "original_artist": "シャンチー",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_dd99a1863e",
+      "start_seconds": 7588,
+      "end_seconds": 7755,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "タッチ",
+      "title_canonical": "タッチ",
+      "original_artist": "岩崎良美",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_0b407a6c74",
+      "start_seconds": 8042,
+      "end_seconds": 8282,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ワールドイズマイン",
+      "title_canonical": "ワールドイズマイン",
+      "original_artist": "supercell feat. 初音ミク",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_c9a04e32da",
+      "start_seconds": 9888,
+      "end_seconds": 10045,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ムーンライト伝説",
+      "title_canonical": "ムーンライト伝説",
+      "original_artist": "DALI",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 594,
+      "title_zh_tw": "開場問候與尋曲閒聊",
+      "summary_zh_tw": "調整音量與螢幕配置，說明本次 114 萬訂閱耐久歌回方針，並請觀眾協助回想《只有神知道的世界》角色曲〈ハッピークレセント〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 803,
+      "end_seconds": 969,
+      "title_zh_tw": "懷舊動畫回憶",
+      "summary_zh_tw": "聊到學生時期偷偷看的作品與《笨蛋，測驗，召喚獸》等輕小說改編動畫。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1213,
+      "end_seconds": 1789,
+      "title_zh_tw": "輕小說與近況閒聊",
+      "summary_zh_tw": "分享喜愛的角色、曾經沉迷圖書館與《奇諾之旅》的回憶，以及近期遊戲與流感防護話題。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1901,
+      "end_seconds": 2337,
+      "title_zh_tw": "動畫與童年書架床組",
+      "summary_zh_tw": "談及《命運石之門》、《會長是女僕大人！》漫畫全套收藏，以及童年塞滿漫畫的雙層床組。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 2551,
+      "end_seconds": 3103,
+      "title_zh_tw": "美甲師趣事與三螢幕近況",
+      "summary_zh_tw": "聊到聖誕歌回接力、與美甲師逛《櫻蘭高校男公關部》快閃店，以及家中累積了三台壞掉螢幕與愛貓睡姿。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 3347,
+      "end_seconds": 3669,
+      "title_zh_tw": "卡牌回憶與獵人一番賞預告",
+      "summary_zh_tw": "分享《數碼寶貝》與《遊戲王》、《決鬥王》卡牌話題，並提到 11 月底《HUNTER×HUNTER》一番賞。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 3914,
+      "end_seconds": 4437,
+      "title_zh_tw": "一番賞戰果與自抽會員贈禮趣事",
+      "summary_zh_tw": "分享抽《HUNTER×HUNTER》一番賞包套取得 Last One 賞的經過，以及自己的備用帳號意外收到自家頻道會員贈禮。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 4649,
+      "end_seconds": 5179,
+      "title_zh_tw": "合作咖啡廳預告與遊戲雜談",
+      "summary_zh_tw": "聊到 3D 擺出飲茶姿勢、愛貓黏人、即將舉辦的秋葉原合作咖啡廳與成員限定練習台，以及《ARC Raiders》語音與槍枝話題。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 5413,
+      "end_seconds": 5817,
+      "title_zh_tw": "航海王話題與和雪花菈米聚會計畫",
+      "summary_zh_tw": "談及《航海王》龐克哈薩特篇與羅的台詞，並聊到和雪花菈米約喝酒但想偷偷點白開水的小計畫。",
+      "clips": []
+    },
+    {
+      "chapter_index": 10,
+      "start_seconds": 6047,
+      "end_seconds": 6134,
+      "title_zh_tw": "倒數百人衝刺",
+      "summary_zh_tw": "距離 114 萬訂閱僅剩兩位數，聊起實況玩《底特律：變人》的回憶後準備衝刺。",
+      "clips": []
+    },
+    {
+      "chapter_index": 11,
+      "start_seconds": 6481,
+      "end_seconds": 6833,
+      "title_zh_tw": "達成 114 萬訂閱慶祝",
+      "summary_zh_tw": "在〈革命道中〉結尾剛好達成 114 萬訂閱，向觀眾致謝並推薦與 AZKi 合唱的翻唱版本，接著挑選慶祝用的快樂歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 12,
+      "start_seconds": 7329,
+      "end_seconds": 7587,
+      "title_zh_tw": "卡比新作與大姊姊聲線模仿",
+      "summary_zh_tw": "談到對卡比新作的興趣與《ARC Raiders》，並切換為大姊姊聲線與蝴蝶忍聲線互動。",
+      "clips": []
+    },
+    {
+      "chapter_index": 13,
+      "start_seconds": 7756,
+      "end_seconds": 8041,
+      "title_zh_tw": "Netflix 新作電影與 Vocaloid 選曲",
+      "summary_zh_tw": "期待早見沙織出演的《超時空輝耀姬！》，並切入 Vocaloid 經典曲準備。",
+      "clips": []
+    },
+    {
+      "chapter_index": 14,
+      "start_seconds": 8283,
+      "end_seconds": 9887,
+      "title_zh_tw": "讀感謝名單、頻道 Handle 與 Kobo Raid 互動",
+      "summary_zh_tw": "暢談鏡音連等 Vocaloid 喜愛角色、朗讀新加入會員與贈禮名單、討論 YouTube Handle 顯示與學生時期社團秘密，並迎接 Kobo Kanaeru 的 Raid 進行趣味英文互動。",
+      "clips": []
+    },
+    {
+      "chapter_index": 15,
+      "start_seconds": 10046,
+      "end_seconds": 10850,
+      "title_zh_tw": "安可後閒聊與收播道別",
+      "summary_zh_tw": "感謝巴西與各地觀眾、分享愛貓照片與作業用遊戲《gogh》、將目標更新為 115 萬訂閱，最後聊到助眠方法與豆乳鍋料理失敗趣事後道別下播。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "YpAtT8NBjFU",
+      "title": "所以到底是什麼兒童床組讓蘿蔔子這個大人遲遲不願意放手?蘿蔔子：那床組被我塞了滿滿的漫畫。【蘿蔔子/ロボ子/ROBOCO】【HOLOLIVE中文】",
+      "channel_name": "【時坂】高性能ロボ子烤肉店【復健模式】",
+      "published_at": null,
+      "duration_seconds": 94,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "_axuScu57e0",
+      "title": "三個壞螢幕勝過一個好螢幕(並沒有),蘿蔔子留著那麼多壞掉的螢幕到底要幹嘛?蘿蔔子：不是我不丟,是我要等堆滿了再一次丟!【蘿蔔子/ロボ子/ROBOCO】【HOLOLIVE中文】",
+      "channel_name": "【時坂】高性能ロボ子烤肉店【復健模式】",
+      "published_at": null,
+      "duration_seconds": 80,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w2-b005",
+  "source_generated_at": "2026-12-13T21:54:00Z"
+}

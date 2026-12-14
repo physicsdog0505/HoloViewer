@@ -1,0 +1,249 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "1wZaZx_dej4",
+  "channel_id": "UCtyWhCj3AqKh2dXctLkDtng",
+  "channel_name": "Ichijou Ririka",
+  "group": "DEV_IS",
+  "member_status": "active",
+  "title": "【雑談＆歌枠】ただいま～～！！！帰ってきたよ～～✨【一条莉々華/hololive DEV_IS　ReGLOSS】",
+  "published_at": "2025-07-21T12:16:54Z",
+  "duration_seconds": 6178,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Ichijou Ririka"
+  ],
+  "stream_summary_zh_tw": "本場為 ReGLOSS 成員一条莉々華於夏日歌回接力前夕舉辦的「雜談＆練唱」直播，同時兼作新電腦的音質與伴奏測試。前半段先演唱〈少女レイ〉與〈ただ君に晴れ〉後，進入約四十五分鐘的京都出差雜談，詳細分享任天堂博物館、BitSummit 獨立遊戲展五大推薦作品、在京都入手 Switch 2 與母親早晨叫醒自己的趣事；後半段再接連獻唱七首歌曲，包含誤把〈SAKURA〉當成〈HANABI〉點唱的爆笑插曲，以及〈again〉、〈アンインストール〉、〈ぎゅっと。〉與〈愛を伝えたいだとか〉等，共計演唱九首曲目。",
+  "track_count": 9,
+  "playable_track_count": 9,
+  "talk_chapter_count": 6,
+  "clip_count": 2,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_b06c9f7e22",
+      "start_seconds": 362,
+      "end_seconds": 582,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "少女レイ",
+      "title_canonical": "少女レイ",
+      "original_artist": "みきとP",
+      "singers": [
+        "Ichijou Ririka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_ba0359d16e",
+      "start_seconds": 660,
+      "end_seconds": 862,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ただ君に晴れ",
+      "title_canonical": "ただ君に晴れ",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Ichijou Ririka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_20e2fe7f10",
+      "start_seconds": 3570,
+      "end_seconds": 3772,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ブルーバード",
+      "title_canonical": "ブルーバード",
+      "original_artist": "いきものがかり",
+      "singers": [
+        "Ichijou Ririka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_1585c9a858",
+      "start_seconds": 3808,
+      "end_seconds": 4125,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "SAKURA",
+      "title_canonical": "SAKURA",
+      "original_artist": "いきものがかり",
+      "singers": [
+        "Ichijou Ririka"
+      ],
+      "version_note": "原本想唱〈HANABI〉卻誤選成春曲〈SAKURA〉，邊笑場邊唱完",
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_2864cfeb3d",
+      "start_seconds": 4255,
+      "end_seconds": 4484,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "雲は白リンゴは赤",
+      "title_canonical": "雲は白リンゴは赤",
+      "original_artist": "aiko",
+      "singers": [
+        "Ichijou Ririka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_ae30dac9cf",
+      "start_seconds": 4590,
+      "end_seconds": 4815,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "again",
+      "title_canonical": "again",
+      "original_artist": "YUI",
+      "singers": [
+        "Ichijou Ririka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_a1d006b2d0",
+      "start_seconds": 4870,
+      "end_seconds": 5125,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "アンインストール",
+      "title_canonical": "アンインストール",
+      "original_artist": "石川智晶",
+      "singers": [
+        "Ichijou Ririka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_275a00d7a8",
+      "start_seconds": 5180,
+      "end_seconds": 5438,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ぎゅっと。",
+      "title_canonical": "ぎゅっと。",
+      "original_artist": "もさを。",
+      "singers": [
+        "Ichijou Ririka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_a7e07ffb45",
+      "start_seconds": 5758,
+      "end_seconds": 5980,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "愛を伝えたいだとか",
+      "title_canonical": "愛を伝えたいだとか",
+      "original_artist": "あいみょん",
+      "singers": [
+        "Ichijou Ririka"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 362,
+      "title_zh_tw": "開場問候與新電腦音效測試",
+      "summary_zh_tw": "以「一条企業」台詞開場並問候觀眾，說明在 25 日夏日歌回接力前先用新電腦測試伴奏與音質，並兼作開嗓練習與雜談。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 862,
+      "end_seconds": 2038,
+      "title_zh_tw": "京都任天堂博物館遊記與體驗區分享",
+      "summary_zh_tw": "分享趁京都工作空檔悄悄造訪任天堂博物館的心得，細數歷代主機與遊戲展示、花札歷史以及地下體驗區的計分遊戲，並展示在物販大買花札與四款手把造型抱枕的戰利品。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 2038,
+      "end_seconds": 2828,
+      "title_zh_tw": "BitSummit 獨立遊戲展五大推薦作品",
+      "summary_zh_tw": "介紹參加京都 BitSummit 並登上舞台的心得，精選五款親自試玩後最推薦的獨立遊戲與試玩趣事。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 2828,
+      "end_seconds": 3570,
+      "title_zh_tw": "京都入手 Switch 2、母親叫床趣事與近況",
+      "summary_zh_tw": "開心宣布在京都家電量販店買到 Switch 2 瑪利歐賽車同捆組，接著分享母親幫忙照顧文鳥並一大早連環叫醒她的趣事、電子雞「小海豚」陣亡插曲以及隔日街霸 6 練習計畫，隨後準備重啟下半場練唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 5438,
+      "end_seconds": 5758,
+      "title_zh_tw": "情歌話題延伸與 Gift 感謝名單",
+      "summary_zh_tw": "唱完〈ぎゅっと。〉後自豪證明自己也能唱情歌，請觀眾推薦更多情歌歌單，接著一口氣唸出大量斗內感謝名單並順口哼唱幾句小段歌詞。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 5980,
+      "end_seconds": 6178,
+      "title_zh_tw": "收播感想、明日直播預告與道別",
+      "summary_zh_tw": "感謝觀眾陪自己完成這場兼具雜談、音質測試與練唱的直播，預告隔晚 19 點開台並提醒相關直播禮儀，最後溫暖道晚安結束本場。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "5XWC6bry6Fk",
+      "title": "ririka's woman welcomes her back from kyoto【hololive/Ichijou Ririka】",
+      "channel_name": "little ghost",
+      "published_at": null,
+      "duration_seconds": 669,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "HfoSp2aYTo8",
+      "title": "莉莉華成功入手Switch2!落選組又少一人了!買了很久的pro手把於能拿出來用了【一条莉々華/一条莉莉華|Ririka|hololive DEV_IS ReGLOSS】【hololive 中文翻譯】",
+      "channel_name": "莉莉華社長的私人助理【一条莉々華 中文剪輯】",
+      "published_at": null,
+      "duration_seconds": 102,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w2-b016",
+  "source_generated_at": "2026-12-14T00:41:00Z"
+}

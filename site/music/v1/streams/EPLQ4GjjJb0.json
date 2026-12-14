@@ -1,0 +1,308 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "EPLQ4GjjJb0",
+  "channel_id": "UC1CfXB_kRs3C-zaeTG3oGyg",
+  "channel_name": "Akai Haato",
+  "group": "JP",
+  "member_status": "active",
+  "title": "歌って気合入れる！！！【魂の叫び歌枠】",
+  "published_at": "2025-09-09T13:32:58Z",
+  "duration_seconds": 4819,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Akai Haato"
+  ],
+  "stream_summary_zh_tw": "本場為赤井心以「魂之吶喊」為主題、為觀眾與自己打氣的歌回直播，穿插「ちゃまお」低音聲線演繹多首熱血與勵志曲目。全場共演唱 11 首歌曲，包含《微笑みの爆弾》、《オリオンをなぞる》、《のびしろ》以及個人原創曲《Who2》與安可壓軸曲《感触》，展現充滿活力與真摯情感的歌聲。",
+  "track_count": 11,
+  "playable_track_count": 11,
+  "talk_chapter_count": 11,
+  "clip_count": 1,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_c85ef5780a",
+      "start_seconds": 471,
+      "end_seconds": 725,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "微笑みの爆弾",
+      "title_canonical": "微笑みの爆弾",
+      "original_artist": "馬渡松子",
+      "singers": [
+        "Akai Haato"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_9400c5666c",
+      "start_seconds": 800,
+      "end_seconds": 1072,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "オリオンをなぞる",
+      "title_canonical": "オリオンをなぞる",
+      "original_artist": "UNISON SQUARE GARDEN",
+      "singers": [
+        "Akai Haato"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_8019244183",
+      "start_seconds": 1220,
+      "end_seconds": 1473,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Universe",
+      "title_canonical": "Universe",
+      "original_artist": "Official髭男dism",
+      "singers": [
+        "Akai Haato"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_3dd82dd649",
+      "start_seconds": 1663,
+      "end_seconds": 1880,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Who2",
+      "title_canonical": "Who2",
+      "original_artist": "赤井はあと",
+      "singers": [
+        "Akai Haato"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_f0353cbb0e",
+      "start_seconds": 2045,
+      "end_seconds": 2248,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "裏切りの夕焼け",
+      "title_canonical": "裏切りの夕焼け",
+      "original_artist": "THEATRE BROOK",
+      "singers": [
+        "Akai Haato"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_3e9b563f3b",
+      "start_seconds": 2420,
+      "end_seconds": 2675,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Happiness",
+      "title_canonical": "Happiness",
+      "original_artist": "嵐",
+      "singers": [
+        "Akai Haato"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_fd10e0d02b",
+      "start_seconds": 2731,
+      "end_seconds": 2958,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "勇気100%",
+      "title_canonical": "勇気100%",
+      "original_artist": "光GENJI",
+      "singers": [
+        "Akai Haato"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_b1870df76b",
+      "start_seconds": 3162,
+      "end_seconds": 3432,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "のびしろ",
+      "title_canonical": "のびしろ",
+      "original_artist": "Creepy Nuts",
+      "singers": [
+        "Akai Haato"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_7a4ba89ac2",
+      "start_seconds": 3661,
+      "end_seconds": 3872,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "かつて天才だった俺たちへ",
+      "title_canonical": "かつて天才だった俺たちへ",
+      "original_artist": "Creepy Nuts",
+      "singers": [
+        "Akai Haato"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_b4ca1417a3",
+      "start_seconds": 4036,
+      "end_seconds": 4298,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "うっせぇわ",
+      "title_canonical": "うっせぇわ",
+      "original_artist": "Ado",
+      "singers": [
+        "Akai Haato"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_62a24dc6e9",
+      "start_seconds": 4393,
+      "end_seconds": 4623,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "感触",
+      "title_canonical": "感触",
+      "original_artist": "赤井はあと",
+      "singers": [
+        "Akai Haato"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 470,
+      "title_zh_tw": "開場 BGM 與雜談：幫觀眾打氣的歌回開場",
+      "summary_zh_tw": "開場播放《Who2》音樂後登場問候，分享想透過這場歌回讓大家重拾元氣的心情，並介紹第一首曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 725,
+      "end_seconds": 799,
+      "title_zh_tw": "曲間雜談：臨時加唱《オリオンをなぞる》",
+      "summary_zh_tw": "唱完《微笑みの爆弾》後突然想起想唱的曲子，決定臨時加唱《オリオンをなぞる》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1072,
+      "end_seconds": 1219,
+      "title_zh_tw": "曲間雜談：找冷氣遙控器與動畫歌接力",
+      "summary_zh_tw": "在房間裡尋找冷氣遙控器降溫，並笑說選曲變成動畫歌接力，決定接著演唱《Universe》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1473,
+      "end_seconds": 1662,
+      "title_zh_tw": "曲間雜談：登山唱《さんぽ》與「ちゃまお」聲線",
+      "summary_zh_tw": "聊起登山時在森林裡唱歌的話題，並分享最近嘗試用「ちゃまお」低音聲線演唱《Who2》的心得。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 1880,
+      "end_seconds": 2044,
+      "title_zh_tw": "曲間雜談：回歸預定歌單與《無頭騎士異聞錄》回憶",
+      "summary_zh_tw": "笑說前面臨時插播了三首歌，接著回到原本安排的歌單，回憶小學時期追《無頭騎士異聞錄 DuRaRaRa!!》的往事。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 2248,
+      "end_seconds": 2419,
+      "title_zh_tw": "曲間雜談：想衝刺的節奏與《Happiness》",
+      "summary_zh_tw": "唱完《裏切りの夕焼け》後想唱更有衝勁的曲子，跳過原本的下一首提前演唱《嵐》的《Happiness》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 2958,
+      "end_seconds": 3161,
+      "title_zh_tw": "中場雜談：偶像的等身大魅力與喝水休息",
+      "summary_zh_tw": "唱完《勇気100%》後分享對偶像角色的想法，希望能帶給觀眾面對困難的勇氣，並喝水休息準備下一首。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 3432,
+      "end_seconds": 3660,
+      "title_zh_tw": "曲間雜談：京都塔酒吧獨旅回憶與壓軸預告",
+      "summary_zh_tw": "聊起東京晴空塔與二十歲初頭獨自去京都旅行、在京都塔酒吧點 Red Eye 的趣事，並預告下一首將作為最後一曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 3872,
+      "end_seconds": 4035,
+      "title_zh_tw": "安可互動：回應觀眾喊聲加唱《うっせぇわ》",
+      "summary_zh_tw": "道別後見留言區紛紛喊起安可，便應觀眾要求重返麥克風前帶來安可曲《うっせぇわ》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 10,
+      "start_seconds": 4298,
+      "end_seconds": 4392,
+      "title_zh_tw": "曲間雜談：準備最終安可曲《感触》",
+      "summary_zh_tw": "唱完《うっせぇわ》後稍作喘息，準備獻上個人新歌《感触》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 11,
+      "start_seconds": 4623,
+      "end_seconds": 4818,
+      "title_zh_tw": "歌回後結語：低音挑戰感想與道別收尾",
+      "summary_zh_tw": "唱完《感触》後笑稱唱出了當天最低的聲音，隨後向觀眾道別結束直播。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "xNsYe-ekPcg",
+      "title": "[hololive] Haachama Speaks After Her Recent Tearful Stream [ Akai Haato / Haachama ]",
+      "channel_name": "Jinyas Zero",
+      "published_at": null,
+      "duration_seconds": 214,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w2-b010",
+  "source_generated_at": "2026-12-13T23:05:00Z"
+}

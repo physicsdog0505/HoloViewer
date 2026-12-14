@@ -1,0 +1,503 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "wyuB5FhZLOA",
+  "channel_id": "UCL_qhgtOy0dy1Agp8vkySQg",
+  "channel_name": "Mori Calliope",
+  "group": "EN",
+  "member_status": "active",
+  "title": "【3D KARAOKE】singing with WHIMSY!! ...with an ANNOUNCEMENT?! #calliolive",
+  "published_at": "2025-09-06T03:00:19Z",
+  "duration_seconds": 6671,
+  "category": "3d_live",
+  "type_bucket": "3d_live",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "Mori Calliope"
+  ],
+  "stream_summary_zh_tw": "本場為 Mori Calliope 採用新動作捕捉技術呈現的隨興 3D 卡拉 OK 直播，全程共演唱 15 首曲目（含 13 首卡拉 OK 伴唱與 2 首清唱）。選曲涵蓋《新世紀福音戰士》、《JoJo 的奇妙冒險》、《鏈鋸人》、《女神異聞錄 3》、《東京喰種》、《航海王》、《灌籃高手》及《【我推的孩子】》等動畫與遊戲名曲，並為愛貓 Tutu 慶祝三歲生日；中段正式發表五週年紀念 VRChat 演唱會「The Story Thus Far」與非官方新 3D 模型消息，最後演唱製作人點播的〈ファタール〉作為安可壓軸。",
+  "track_count": 15,
+  "playable_track_count": 15,
+  "talk_chapter_count": 16,
+  "clip_count": 8,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_be9132c6fa",
+      "start_seconds": 897,
+      "end_seconds": 1150,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Cruel Angel’s Thesis",
+      "title_canonical": "残酷な天使のテーゼ",
+      "original_artist": "高橋洋子",
+      "singers": [
+        "Mori Calliope"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_e5c25680c7",
+      "start_seconds": 1324,
+      "end_seconds": 1580,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Bloody Stream",
+      "title_canonical": "BLOODY STREAM",
+      "original_artist": "Coda",
+      "singers": [
+        "Mori Calliope"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_be2691cfb3",
+      "start_seconds": 1625,
+      "end_seconds": 1883,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Sono Chi no Sadame",
+      "title_canonical": "ジョジョ～その血の運命～",
+      "original_artist": "富永TOMMY弘明",
+      "singers": [
+        "Mori Calliope"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_0029f1c9e8",
+      "start_seconds": 2016,
+      "end_seconds": 2218,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "KICKBACK",
+      "title_canonical": "KICK BACK",
+      "original_artist": "米津玄師",
+      "singers": [
+        "Mori Calliope"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_c8bd243580",
+      "start_seconds": 2309,
+      "end_seconds": 2508,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Tablet",
+      "title_canonical": "錠剤",
+      "original_artist": "TOOBOE",
+      "singers": [
+        "Mori Calliope"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_001f82873c",
+      "start_seconds": 2564,
+      "end_seconds": 2733,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "IT’s Going Down Now",
+      "title_canonical": "It's Going Down Now",
+      "original_artist": "Lotus Juice, 高橋あず美",
+      "singers": [
+        "Mori Calliope"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_e10ff894cb",
+      "start_seconds": 2849,
+      "end_seconds": 3065,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Kawaiikute GOmen",
+      "title_canonical": "可愛くてごめん",
+      "original_artist": "HoneyWorks",
+      "singers": [
+        "Mori Calliope"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_df6422225b",
+      "start_seconds": 3156,
+      "end_seconds": 3393,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Unravel",
+      "title_canonical": "unravel",
+      "original_artist": "TK from 凛として時雨",
+      "singers": [
+        "Mori Calliope"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_04ee965946",
+      "start_seconds": 3488,
+      "end_seconds": 3671,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Shinunoga E-wa",
+      "title_canonical": "死ぬのがいいわ",
+      "original_artist": "藤井風",
+      "singers": [
+        "Mori Calliope"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_6270fd24ae",
+      "start_seconds": 3876,
+      "end_seconds": 3927,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Kamouflage (Acapella)",
+      "title_canonical": "Kamouflage",
+      "original_artist": "Mori Calliope",
+      "singers": [
+        "Mori Calliope"
+      ],
+      "version_note": "清唱（Acapella，改編慶祝愛貓 Tutu 三歲生日）",
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_381d7cf19a",
+      "start_seconds": 4895,
+      "end_seconds": 4902,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Future Island (Acapella)",
+      "title_canonical": "Future Island",
+      "original_artist": "Mori Calliope",
+      "singers": [
+        "Mori Calliope"
+      ],
+      "version_note": "清唱（Acapella 短版）",
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_fc6a537d26",
+      "start_seconds": 4946,
+      "end_seconds": 5195,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Kokoro no Chizu",
+      "title_canonical": "ココロのちず",
+      "original_artist": "BOYSTYLE",
+      "singers": [
+        "Mori Calliope"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_03b7958d62",
+      "start_seconds": 5413,
+      "end_seconds": 5692,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Dai Zero kan",
+      "title_canonical": "第ゼロ感",
+      "original_artist": "10-FEET",
+      "singers": [
+        "Mori Calliope"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_1b0f955bce",
+      "start_seconds": 5788,
+      "end_seconds": 5980,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Shinigami",
+      "title_canonical": "死神",
+      "original_artist": "米津玄師",
+      "singers": [
+        "Mori Calliope"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_3d9a5b1a02",
+      "start_seconds": 6166,
+      "end_seconds": 6392,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Fatal",
+      "title_canonical": "ファタール",
+      "original_artist": "GEMN",
+      "singers": [
+        "Mori Calliope"
+      ],
+      "version_note": "製作人特別點播安可曲（搭配預錄個人和聲）",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 895,
+      "title_zh_tw": "開場技術展示、Tutu 慶生與自製提詞幕後",
+      "summary_zh_tw": "以未穿傳統動捕服的新追蹤技術登場，為愛貓 Tutu 慶祝三歲生日，並分享自己剪輯伴奏與歌詞影片來開隨興 3D 卡拉 OK 的準備過程。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1152,
+      "end_seconds": 1322,
+      "title_zh_tw": "墨鏡造型登場與選曲互動",
+      "summary_zh_tw": "戴上準備好的墨鏡增添隨興感，回應聊天室調侃後挑選下一首高難度歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1582,
+      "end_seconds": 1623,
+      "title_zh_tw": "《JoJo》防雷玩笑與切歌",
+      "summary_zh_tw": "笑稱自己絕對不會劇透《JoJo》第二部，隨後切換到另一首《JoJo》經典片頭曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1885,
+      "end_seconds": 2014,
+      "title_zh_tw": "補水休息與《鏈鋸人》曲目預告",
+      "summary_zh_tw": "喝水喘口氣後聊起《JoJo》戰吼梗，接著準備進入《鏈鋸人》歌曲環節。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 2220,
+      "end_seconds": 2307,
+      "title_zh_tw": "搬椅子坐唱與羅馬拼音字幕自製趣事",
+      "summary_zh_tw": "搬來椅子坐下準備繼續唱《鏈鋸人》曲目，並提到這首歌的羅馬拼音是自己手動輸入的。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 2510,
+      "end_seconds": 2562,
+      "title_zh_tw": "旋轉椅子頭暈與點歌切換",
+      "summary_zh_tw": "坐在椅子上轉圈後直呼頭暈，隨後回應觀眾請求準備演唱《女神異聞錄 3》歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 2735,
+      "end_seconds": 2847,
+      "title_zh_tw": "旋轉椅子玩笑與重大發表預告",
+      "summary_zh_tw": "邊開旋轉椅子酷刑玩笑邊吊觀眾胃口，表示稍後會擇機公開本次的重大消息。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 3067,
+      "end_seconds": 3154,
+      "title_zh_tw": "挑歌小插曲與〈unravel〉挑戰前奏",
+      "summary_zh_tw": "跳過沒練熟的曲目後，決定在「既胡鬧又痛苦」的氛圍下挑戰〈unravel〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 3395,
+      "end_seconds": 3486,
+      "title_zh_tw": "〈unravel〉爆音吐槽與換唱輕鬆曲風",
+      "summary_zh_tw": "自嘲剛才唱出了史上最荒唐的〈unravel〉，決定換唱氣氛較輕鬆的藤井風歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 10,
+      "start_seconds": 3673,
+      "end_seconds": 3874,
+      "title_zh_tw": "邊轉邊唱雜談、秋季動捕與清唱",
+      "summary_zh_tw": "聊到前一天完成兩項秋季新企劃的動作與表情捕捉，並暢談對秋天的期待，隨後清唱自己的曲目〈Kamouflage〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 11,
+      "start_seconds": 3929,
+      "end_seconds": 4893,
+      "title_zh_tw": "五週年演唱會「The Story Thus Far」與新 3D 重大發表",
+      "summary_zh_tw": "先替 Tutu 唱生日歌，接著正式公布 9 月 13 日（JST）舉辦五週年紀念 VRChat 演唱會「The Story Thus Far」、公開非官方新 3D 模型、HoloEN 全體現役成員參與、會後新作與會員限定安可，並分享時差近況。",
+      "clips": []
+    },
+    {
+      "chapter_index": 12,
+      "start_seconds": 4904,
+      "end_seconds": 4944,
+      "title_zh_tw": "《航海王》選曲說明",
+      "summary_zh_tw": "說明無法演唱劇場版《RED》曲目，改挑自己最喜愛的經典片頭曲〈ココロのちず〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 13,
+      "start_seconds": 5197,
+      "end_seconds": 5411,
+      "title_zh_tw": "GIF 讀音爭論與演唱會副標理念",
+      "summary_zh_tw": "與聊天室討論 GIF 的讀音梗，解釋「The Story Thus Far」象徵五年回顧與未完待續，隨後進入《灌籃高手》主題曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 14,
+      "start_seconds": 5694,
+      "end_seconds": 5786,
+      "title_zh_tw": "籃球話題與製作人點歌預告",
+      "summary_zh_tw": "開了籃球與同人圖的玩笑，預告最後還有一首製作人點播的歌曲，並先使用自備伴奏演唱〈死神〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 15,
+      "start_seconds": 5982,
+      "end_seconds": 6164,
+      "title_zh_tw": "假退場安可與〈ファタール〉挑戰說明",
+      "summary_zh_tw": "假裝下播後應「安可」回歸，說明製作人點播的〈ファタール〉難度極高，因此特地預錄了自己的和聲輔助並現場調整音量。",
+      "clips": []
+    },
+    {
+      "chapter_index": 16,
+      "start_seconds": 6394,
+      "end_seconds": 6670,
+      "title_zh_tw": "結尾感想、十月神秘預告與道別",
+      "summary_zh_tw": "表示日後想找朋友正式翻唱〈ファタール〉，再次提醒五週年演唱會時間並預告十月將有重大消息，最後向 Dead Beats 道別結束直播。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "1643gcPHbpI",
+      "title": "😳 TSKR? TKSR!!!!【Mori Calliope】【hololive中文】",
+      "channel_name": "咖哩歐趴糖",
+      "published_at": null,
+      "duration_seconds": 5,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "568bKOwkjyU",
+      "title": "*Calli Casually Asked The HoloEN Members If They Wanted To Join Her 5th Anniversary* HoloEN:",
+      "channel_name": "Aiko Okonomiyaki",
+      "published_at": null,
+      "duration_seconds": 98,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "BrMsLsXuyDM",
+      "title": "😆 跟你介紹一下這我推 又可愛又帥【Mori Calliope】【hololive中文】",
+      "channel_name": "咖哩歐趴糖",
+      "published_at": null,
+      "duration_seconds": 23,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "SnVpwzezX3I",
+      "title": "😻 Tutu生日快樂!【Mori Calliope】【hololive中文】",
+      "channel_name": "咖哩歐趴糖",
+      "published_at": null,
+      "duration_seconds": 12,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "_DcsEkLJpyc",
+      "title": "😆 死神轉圈圈【Mori Calliope】【hololive中文】",
+      "channel_name": "咖哩歐趴糖",
+      "published_at": null,
+      "duration_seconds": 77,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "fsFB_tn34Tc",
+      "title": "Calli的5週年企劃所有現任HoloEN成員都會客串出現?!【Mori Calliope】【Hololive 中文】",
+      "channel_name": "小恐龍烤肉屋【Vtuber中文精華】",
+      "published_at": null,
+      "duration_seconds": 122,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "tszZGOaApzE",
+      "title": "🎵 Sepia但是Tutu版【Mori Calliope】【hololive中文】",
+      "channel_name": "咖哩歐趴糖",
+      "published_at": null,
+      "duration_seconds": 61,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "x2UJAJ0RuM0",
+      "title": "3Dでのカリオペのくしゃみ助かる!【2025/09/06 #shorts  #hololiveenglish  #ホロライブ切り抜き】",
+      "channel_name": "ホロライブの森【ホロライブ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 8,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w2-b010",
+  "source_generated_at": "2026-12-13T23:09:00Z"
+}

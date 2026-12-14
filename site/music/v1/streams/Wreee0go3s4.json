@@ -1,0 +1,361 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "Wreee0go3s4",
+  "channel_id": "UCWQtYtq9EOB4-I5P-3fh8lA",
+  "channel_name": "Otonose Kanade",
+  "group": "DEV_IS",
+  "member_status": "active",
+  "title": "【 縦型歌枠 】楽しく歌いたいなって思っています【音乃瀬奏】#hololiveDEV_IS #ReGLOSS",
+  "published_at": "2025-08-17T15:51:02Z",
+  "duration_seconds": 7302,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Otonose Kanade"
+  ],
+  "stream_summary_zh_tw": "本場為音乃瀨奏的直式歌回，上半場以社群流行與話題曲目為主，包含《愛♡スクリ～ム！》與《お返事まだカナ？おじさん構文！》等；下半場則開放觀眾點歌，涵蓋樂團搖滾、動畫歌曲與 Vocaloid 曲目，並首次完整演唱個人獨唱曲《Cheerful Vibes Echo》。串場期間分享了搭計程車時成員間的趣事、發聲訓練後的音色變化與日常喝水習慣，氣氛輕鬆歡樂。",
+  "track_count": 16,
+  "playable_track_count": 16,
+  "talk_chapter_count": 6,
+  "clip_count": 2,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_f5127ab812",
+      "start_seconds": 390,
+      "end_seconds": 637,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "愛♡スクリ～ム！",
+      "title_canonical": "愛♡スクリ～ム！",
+      "original_artist": "AiScReam",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_c544ac4964",
+      "start_seconds": 850,
+      "end_seconds": 1122,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "お返事まだカナ？おじさん構文！",
+      "title_canonical": "お返事まだカナ？おじさん構文！",
+      "original_artist": "吉本おじさん feat. 雨衣",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_bbdf4d4d68",
+      "start_seconds": 1580,
+      "end_seconds": 1821,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "不可思議のカルテ",
+      "title_canonical": "不可思議のカルテ",
+      "original_artist": "桜島麻衣 他",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_8296e94cbb",
+      "start_seconds": 2045,
+      "end_seconds": 2220,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "フライデー・ナイト",
+      "title_canonical": "フライデー・ナイト",
+      "original_artist": "なとり",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_8c30bbd0e2",
+      "start_seconds": 2376,
+      "end_seconds": 2532,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ずうっといっしょ！",
+      "title_canonical": "ずうっといっしょ！",
+      "original_artist": "キタニタツヤ",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_e50bc40066",
+      "start_seconds": 2775,
+      "end_seconds": 2960,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ラヴィ",
+      "title_canonical": "ラヴィ",
+      "original_artist": "すりぃ",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_f7ddc63ac6",
+      "start_seconds": 3235,
+      "end_seconds": 3435,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "雑魚",
+      "title_canonical": "雑魚",
+      "original_artist": "柊マグネタイト",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_3e1b9310ae",
+      "start_seconds": 3595,
+      "end_seconds": 3780,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Overdose",
+      "title_canonical": "Overdose",
+      "original_artist": "なとり",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_8019244183",
+      "start_seconds": 4245,
+      "end_seconds": 4523,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Universe",
+      "title_canonical": "Universe",
+      "original_artist": "Official髭男dism",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_e373330edc",
+      "start_seconds": 4760,
+      "end_seconds": 5079,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "鱗(うろこ)",
+      "title_canonical": "鱗(うろこ)",
+      "original_artist": "秦基博",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_5e82908a35",
+      "start_seconds": 5255,
+      "end_seconds": 5517,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "群青讃歌",
+      "title_canonical": "群青讃歌",
+      "original_artist": "Eve",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_bf8a36a912",
+      "start_seconds": 5665,
+      "end_seconds": 5908,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "天体観測",
+      "title_canonical": "天体観測",
+      "original_artist": "BUMP OF CHICKEN",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_9400c5666c",
+      "start_seconds": 6030,
+      "end_seconds": 6343,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "オリオンをなぞる",
+      "title_canonical": "オリオンをなぞる",
+      "original_artist": "UNISON SQUARE GARDEN",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_4e3e46f784",
+      "start_seconds": 6375,
+      "end_seconds": 6575,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ラッキーモード",
+      "title_canonical": "ラッキーモード",
+      "original_artist": "音乃瀬奏 & 轟はじめ",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_a2370fa298",
+      "start_seconds": 6715,
+      "end_seconds": 6950,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "星座になれたら",
+      "title_canonical": "星座になれたら",
+      "original_artist": "結束バンド",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_b9ad2509e7",
+      "start_seconds": 6990,
+      "end_seconds": 7203,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Cheerful Vibes Echo (音乃瀬奏 SOLO)",
+      "title_canonical": "Cheerful Vibes Echo (音乃瀬奏 SOLO)",
+      "original_artist": "ReGLOSS",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": "初フル歌唱",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 390,
+      "title_zh_tw": "開場問候、訂閱計數器設定與歌單方向",
+      "summary_zh_tw": "確認直播順利開播與聊天室連線，設定畫面上的訂閱人數顯示並說明本日將以偏流行趨勢的選曲為主。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1122,
+      "end_seconds": 1580,
+      "title_zh_tw": "「大叔構文」互動與計程車司機趣事",
+      "summary_zh_tw": "分享先前將《お返事まだカナ？おじさん構文！》傳給時雨羽衣的有趣對話，並回憶 ReGLOSS 成員搭乘計程車時儒烏風亭螺鈿認真傾聽司機聊歷史，自己卻在旁邊睡著的趣事。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 2532,
+      "end_seconds": 2775,
+      "title_zh_tw": "快嘴歌唱挑戰與 ReGLOSS 分詞趣談",
+      "summary_zh_tw": "感嘆《ずうっといっしょ！》幾乎沒有換氣空間，坦承自己不擅長快嘴與饒舌，並分享 ReGLOSS 成員聽到新曲時總能精準猜出各自負責段落的默契。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 3780,
+      "end_seconds": 4245,
+      "title_zh_tw": "離席拿水、放玄關的礦泉水與聽歌習慣",
+      "summary_zh_tw": "短暫離席去玄關拿取整箱礦泉水並分享不放冰箱直接喝常溫水的習慣，回到座位後聊到播放程式短暫卡頓與日常使用串流平台的聽歌習慣。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 4523,
+      "end_seconds": 4760,
+      "title_zh_tw": "發聲訓練成果與音色變化分享",
+      "summary_zh_tw": "分享自出道以來透過發聲訓練逐漸改變說話與唱歌的共鳴方式，聲音變得更有力量，並說明麥克風設備一直維持不變。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 7203,
+      "end_seconds": 7302,
+      "title_zh_tw": "首度完整演唱個人曲感想與下播宣傳",
+      "summary_zh_tw": "分享首次完整演唱《Cheerful Vibes Echo》的心得，順道宣傳《GREATEST》、《パンダヒーロー》翻唱及官方 LINE 貼圖，最後向結束連假的觀眾加油打氣並道別。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "7l3CRxeAqpM",
+      "title": "ReGLOSS出遊時遇到健談司機奏雖然有猶豫過要救同伴但最後還是聽到睡著ww【音乃瀨奏】【ホロライブ切り抜き】【HOLOLIVE中文】",
+      "channel_name": "Teru ch. 大島輝【翻訳切り抜き】",
+      "published_at": null,
+      "duration_seconds": 187,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "LmDUYDCRtIg",
+      "title": "연휴 끝났으면... 당해야겠지...? [홀로라이브 | 오토노세 카나데]",
+      "channel_name": "클립애호가 Clip Devotee",
+      "published_at": null,
+      "duration_seconds": 107,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w2-b012",
+  "source_generated_at": "2026-12-14T00:01:50Z"
+}

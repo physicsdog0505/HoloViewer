@@ -1,0 +1,222 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "I4FbpwMb78U",
+  "channel_id": "UC1uv2Oq6kNxgATlCiez59hw",
+  "channel_name": "Tokoyami Towa",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【 #常闇トワ生誕祭2025 】超重大発表あり！Sincerely,Towa【 3DLIVE 】",
+  "published_at": "2025-08-08T11:55:28Z",
+  "duration_seconds": 3111,
+  "category": "3d_live",
+  "type_bucket": "3d_live",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "Tokoyami Towa"
+  ],
+  "stream_summary_zh_tw": "本場為「常闇永遠生誕祭 2025」3D 紀念 Live「Sincerely,Towa」，全長約 51 分鐘，全場共演出 7 首曲目且均為常闇永遠個人獨唱（無客串合唱來賓），包含 2 首翻唱曲與 5 首個人原創曲。Live 中段接連公開第 2 張專輯《SHIN》發行、第 2 次個人演唱會「SHINier」登上東京有明競技場，以及 2025 生日紀念周邊等重磅消息，並搶先現場首唱新曲〈ChewyChewy〉。",
+  "track_count": 7,
+  "playable_track_count": 7,
+  "talk_chapter_count": 5,
+  "clip_count": 3,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_d2e967b476",
+      "start_seconds": 117,
+      "end_seconds": 290,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ヨワネハキ ／ MAISONdes",
+      "title_canonical": "ヨワネハキ",
+      "original_artist": "MAISONdes",
+      "singers": [
+        "Tokoyami Towa"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_ec0387cf00",
+      "start_seconds": 291,
+      "end_seconds": 516,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "悪魔の子 ／ ヒグチアイ",
+      "title_canonical": "悪魔の子",
+      "original_artist": "ヒグチアイ",
+      "singers": [
+        "Tokoyami Towa"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_5fd7674323",
+      "start_seconds": 517,
+      "end_seconds": 731,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "S.T.Y. ／ 常闇トワ",
+      "title_canonical": "S.T.Y.",
+      "original_artist": "常闇トワ",
+      "singers": [
+        "Tokoyami Towa"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_2c10203e0f",
+      "start_seconds": 732,
+      "end_seconds": 968,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Present Day ／ 常闇トワ",
+      "title_canonical": "Present Day",
+      "original_artist": "常闇トワ",
+      "singers": [
+        "Tokoyami Towa"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_1b6ffb5bf0",
+      "start_seconds": 1158,
+      "end_seconds": 1391,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "My Abyss ／ 常闇トワ",
+      "title_canonical": "My Abyss",
+      "original_artist": "常闇トワ",
+      "singers": [
+        "Tokoyami Towa"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_885e604503",
+      "start_seconds": 1392,
+      "end_seconds": 1616,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "バズビバザヴ ／ 常闇トワ",
+      "title_canonical": "バズビバザヴ",
+      "original_artist": "常闇トワ",
+      "singers": [
+        "Tokoyami Towa"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_b093b9f61d",
+      "start_seconds": 2087,
+      "end_seconds": 2290,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "chewy chewy ／ 常闇トワ",
+      "title_canonical": "ChewyChewy",
+      "original_artist": "常闇トワ",
+      "singers": [
+        "Tokoyami Towa"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 116,
+      "title_zh_tw": "開場動畫與〈Present Day〉演奏序幕",
+      "summary_zh_tw": "播放以〈Present Day〉改編的開場演奏曲，揭開常闇永遠 2025 生日紀念 3D Live 的序幕。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 969,
+      "end_seconds": 1157,
+      "title_zh_tw": "開場問候、主題標籤介紹與前半場曲目回顧",
+      "summary_zh_tw": "向觀眾打招呼並介紹生誕祭話題標籤，回顧前四首選曲〈ヨワネハキ〉、〈悪魔の子〉、〈S.T.Y.〉與〈Present Day〉，並預告接下來將帶來多項重大消息。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1617,
+      "end_seconds": 2086,
+      "title_zh_tw": "重大發表一：第 2 張專輯《SHIN》與新曲〈ChewyChewy〉",
+      "summary_zh_tw": "公開 10 月 8 日發行第 2 張專輯《SHIN》的消息，介紹完全生產限定版與通常版內容、店鋪特典及豪華創作陣容，並宣布由 nqrse 詞曲創作的新曲〈ChewyChewy〉將於直播後首播 MV。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 2291,
+      "end_seconds": 2739,
+      "title_zh_tw": "重大發表二：第 2 次個人演唱會「SHINier」於有明競技場舉辦",
+      "summary_zh_tw": "驚喜宣布將於 10 月 29 日在有明競技場舉辦第 2 次個人演唱會「Tokoyami Towa 2nd Live \"SHINier\"」，介紹主視覺、場地規模擴大至前次的 2.5 倍、SS 席應援手環特典及海內外購票資訊。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 2740,
+      "end_seconds": 3110,
+      "title_zh_tw": "2025 生日紀念周邊介紹與結尾預告",
+      "summary_zh_tw": "介紹 2025 生日紀念掛軸、大毛巾、外出娃娃鑰匙圈、金屬鑰匙圈與套組特典，提醒專輯先行預購與直播後新曲 MV 首播及門票開賣時間，最後感謝大家並道別。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "9CUctOVriKY",
+      "title": "【熟肉】永遠大人在生日Live上的超級重大發表,新歌、新專輯、2nd演唱會和生日紀念週邊全部一次滿足【常闇トワ/Hololive】",
+      "channel_name": "活著就是為了常闇永遠",
+      "published_at": null,
+      "duration_seconds": 1110,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Wo4GQV72IdE",
+      "title": "【8月8日】ホロライブ草コメントランキング TOP10 Hololive funny moments ※ネタバレあり",
+      "channel_name": "ホロライブの草コメ",
+      "published_at": null,
+      "duration_seconds": 612,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "tEb6UHROhyo",
+      "title": "Devilish Towa Trolls Ticket Scammers On Twitter (Tokoyami Towa / Hololive) [Eng Subs]",
+      "channel_name": "Yura",
+      "published_at": null,
+      "duration_seconds": 76,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w2-b012",
+  "source_generated_at": "2026-12-14T00:07:00Z"
+}

@@ -1,0 +1,355 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "YxLE_AXMEuk",
+  "channel_id": "UC0TXe_LYZ4scaW2XMyi5_kw",
+  "channel_name": "AZKi",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【#あずいろ3Dカラオケ】重大告知あり！あずいろ結成3周年！？歌うよ～～！！！【ホロライブ / AZKi / 風真いろは】",
+  "published_at": "2025-09-17T11:11:25Z",
+  "duration_seconds": 3802,
+  "category": "3d_live",
+  "type_bucket": "3d_live",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "AZKi",
+    "Kazama Iroha"
+  ],
+  "stream_summary_zh_tw": "本場為 AZKi 與風真いろは（あずいろ）為紀念組合結成三週年所舉辦的 3D 卡拉 OK 連動直播，兩人皆以泳裝造型於攝影棚自助 3D 空間開唱。全場共演唱 9 首夏季定番曲、動畫經典、VOCALOID 話題曲與 hololive 團體曲，包含風真いろは獨唱《ビビデバ》以及化身帥氣男聲「ござる君」合唱的趣味橋段。演唱結束後正式發表兩人首支原創合唱單曲《あずいろ BESTIE DAYS》數位上架與 MV 預告。",
+  "track_count": 9,
+  "playable_track_count": 9,
+  "talk_chapter_count": 10,
+  "clip_count": 7,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_fe6510e93b",
+      "start_seconds": 395,
+      "end_seconds": 640,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Whiteberry - 夏祭り",
+      "title_canonical": "夏祭り",
+      "original_artist": "Whiteberry",
+      "singers": [
+        "AZKi",
+        "Kazama Iroha"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_0d287e98c2",
+      "start_seconds": 808,
+      "end_seconds": 1008,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "YUI - SUMMER SONG",
+      "title_canonical": "SUMMER SONG",
+      "original_artist": "YUI",
+      "singers": [
+        "AZKi",
+        "Kazama Iroha"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_98f1806a29",
+      "start_seconds": 1135,
+      "end_seconds": 1305,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "星街すいせい - ビビデバ",
+      "title_canonical": "ビビデバ",
+      "original_artist": "星街すいせい",
+      "singers": [
+        "Kazama Iroha"
+      ],
+      "version_note": "風真いろは獨唱",
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_4c68ac4e45",
+      "start_seconds": 1382,
+      "end_seconds": 1636,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "fripSide - sister's noise",
+      "title_canonical": "sister's noise",
+      "original_artist": "fripSide",
+      "singers": [
+        "AZKi",
+        "Kazama Iroha"
+      ],
+      "version_note": "AZKi 主唱、風真いろは副歌合聲",
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_ad0f04678a",
+      "start_seconds": 1740,
+      "end_seconds": 1964,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "HoneyWorks - 東京サマーセッション",
+      "title_canonical": "東京サマーセッション",
+      "original_artist": "HoneyWorks",
+      "singers": [
+        "AZKi",
+        "Kazama Iroha"
+      ],
+      "version_note": "風真いろは以帥哥男聲「ござる君」角色音色合唱",
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_a16a479c41",
+      "start_seconds": 2045,
+      "end_seconds": 2203,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "弌誠 - モエチャッカファイア",
+      "title_canonical": "モエチャッカファイア",
+      "original_artist": "弌誠",
+      "singers": [
+        "AZKi",
+        "Kazama Iroha"
+      ],
+      "version_note": "風真いろは延續「ござる君」低沉帥氣聲線合唱",
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_cad69e2d32",
+      "start_seconds": 2320,
+      "end_seconds": 2612,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "May'n / 中島愛 - ライオン",
+      "title_canonical": "ライオン",
+      "original_artist": "May'n / 中島愛",
+      "singers": [
+        "AZKi",
+        "Kazama Iroha"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_1aa47a8f60",
+      "start_seconds": 2686,
+      "end_seconds": 2963,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "hololive IDOL PROJECT - Our Bright Parade",
+      "title_canonical": "Our Bright Parade",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "AZKi",
+        "Kazama Iroha"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_f8df3a45a1",
+      "start_seconds": 3040,
+      "end_seconds": 3313,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "hololive IDOL PROJECT - Shiny Smily Story",
+      "title_canonical": "Shiny Smily Story",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "AZKi",
+        "Kazama Iroha"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 394,
+      "title_zh_tw": "開場問候與自助 3D 攝影棚介紹",
+      "summary_zh_tw": "慶祝あずいろ結成三週年，笑談風真いろは因動作太激烈被沒收手持麥克風而改用頸掛麥克風，並預告尾聲將有重大告知。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 641,
+      "end_seconds": 807,
+      "title_zh_tw": "泳裝造型秘辛與選曲討論",
+      "summary_zh_tw": "聊到今年最後一次泳裝直播造型，風真いろは笑稱事先沒注意到服裝主題，接著決定挑戰獨唱橋段。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1009,
+      "end_seconds": 1134,
+      "title_zh_tw": "兩年前「我愛你遊戲」回憶與下首點歌",
+      "summary_zh_tw": "回顧兩年前穿泳裝玩「我愛你遊戲」的記憶，接著為風真いろは挑選她最推的星街すいせい歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1306,
+      "end_seconds": 1381,
+      "title_zh_tw": "獨唱好評與下首曲目準備",
+      "summary_zh_tw": "AZKi 稱讚風真いろは表現精彩，並邀請她一起加入下一首《sister's noise》的副歌。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 1637,
+      "end_seconds": 1739,
+      "title_zh_tw": "變聲帥哥侍衛「ござる君」登場",
+      "summary_zh_tw": "風真いろは切換為低沉帥氣男聲「ござる君」，準備與 AZKi 對唱男女對唱曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 1965,
+      "end_seconds": 2044,
+      "title_zh_tw": "「ござる君」再戰一曲",
+      "summary_zh_tw": "AZKi 大讚「ござる君」帥氣十足，決定延續該角色再合唱一首熱血曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 2204,
+      "end_seconds": 2319,
+      "title_zh_tw": "補水休息與新曲挑戰決定",
+      "summary_zh_tw": "中場喝水休息並討論是否唱抒情歌，最後決定挑戰兩人意外從未合唱過的《ライオン》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 2613,
+      "end_seconds": 2685,
+      "title_zh_tw": "合唱感想與呼喊應援暖身",
+      "summary_zh_tw": "驚訝於第一次正式合唱《ライオン》，補水後請觀眾準備好一起喊 Call。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 2964,
+      "end_seconds": 3039,
+      "title_zh_tw": "初登舞台回憶與壓軸曲決定",
+      "summary_zh_tw": "風真いろは分享《Our Bright Parade》是自己首次站上大型祭典舞台的曲目，隨後決定先唱完壓軸紀念曲再公布重大告知。",
+      "clips": []
+    },
+    {
+      "chapter_index": 10,
+      "start_seconds": 3314,
+      "end_seconds": 3802,
+      "title_zh_tw": "重大告知：首支原創曲《あずいろ BESTIE DAYS》發表與收播",
+      "summary_zh_tw": "正式公開組合首支原創合唱單曲《あずいろ BESTIE DAYS》將於當晚 24 點數位發行，並播放由風真いろは親自製作的預告 MV，最後分享自助 3D 直播心得與道別。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "364jDAHaR4M",
+      "title": "今年最後の水着3Dでてぇてぇ&動きも可愛すぎるあずいろの癒やし空間【AZKi/風真いろは/ホロライブ切り抜き】",
+      "channel_name": "かざま隊 切り抜き侍 / ゆずみかん【ホロライブ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 610,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "FGJ9qAlsOqQ",
+      "title": "AzuIro 3D karaoke best moments I love!!!/あずいろの3Dカラオケ好きなとこまとめ【Kazama iroha/AZKi】[hololive clip]",
+      "channel_name": "GOZAlish (HOLONIKI)",
+      "published_at": null,
+      "duration_seconds": 333,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "IrLPPycyvKU",
+      "title": "168：不是說好唱歌的嗎?為什麼突然要穿泳衣?誒?!這個鏡頭為什麼對著我拍啊!【AZKi x 風真伊呂波】【Hololive中文精華】",
+      "channel_name": "單推AZKiの開拓者",
+      "published_at": null,
+      "duration_seconds": 318,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "L6nCLpnKWNA",
+      "title": "AZKi Puts Camera Shy Iroha In Spotlight (Iroha, AZKi / Hololive) [Eng Subs]",
+      "channel_name": "Yura",
+      "published_at": null,
+      "duration_seconds": 427,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "iHiKH9CU9ws",
+      "title": "7th fes.ライブ後もお互いの裏での様子を暴露という名の致死量のてぇてぇを供給するあずいろ【AZKi/風真いろは/ホロライブ切り抜き/ #あずいろ 】",
+      "channel_name": "かざま隊 切り抜き侍 / ゆずみかん【ホロライブ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 1325,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "k0t5zvaMXGU",
+      "title": "Where did Iroha's mic go…?/ござるさんのマイクはどこへ…?【Kazama iroha/AZKi/風真いろは】[hololive clip] #shorts",
+      "channel_name": "GOZAlish (HOLONIKI)",
+      "published_at": null,
+      "duration_seconds": 32,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "uAFTVZ9etoo",
+      "title": "Iroha being a cute baby with Azki (3D karaoke) EN SUBS",
+      "channel_name": "Random WaEi",
+      "published_at": null,
+      "duration_seconds": 190,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w2-b009",
+  "source_generated_at": "2026-12-13T23:02:00Z"
+}

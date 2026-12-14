@@ -1,0 +1,148 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "f-FNgBMrZow",
+  "channel_id": "UCt9H_RpQzhxzlyBxFqrdHqA",
+  "channel_name": "Fuwawa Abyssgard / Mococo Abyssgard",
+  "group": "EN",
+  "member_status": "active",
+  "title": "【#ホロナツ歌枠リレー｜HOLONATSU SUMMER KARAOKE】fuzzy summertime melodies へそ出し魅惑の番犬 ✨️ #FWMCbeats 【FUWAMOCO】",
+  "published_at": "2025-07-26T07:04:00Z",
+  "duration_seconds": 1526,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "Fuwawa Abyssgard",
+    "Mococo Abyssgard"
+  ],
+  "stream_summary_zh_tw": "本場為 FUWAMOCO 參與「Holonatsu 夏日歌回接力」的直播，兩人以清涼夏日與西瓜造型登場，接連演唱〈Rising Hope〉、〈渚のシンドバッド〉、〈HOT LIMIT〉與〈エアーマンが倒せない〉等熱血與懷舊金曲。曲間除了提醒觀眾夏日防暑補水，也預告了下週即將登場的出道二週年紀念直播與特別企劃，最後在清唱尾丸波爾卡代表曲〈ぽ〉中順利交棒給下一棒成員。",
+  "track_count": 5,
+  "playable_track_count": 5,
+  "talk_chapter_count": 4,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_40d9c6c3aa",
+      "start_seconds": 368,
+      "end_seconds": 618,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Rising Hope",
+      "title_canonical": "Rising Hope",
+      "original_artist": "LiSA",
+      "singers": [
+        "Mococo Abyssgard",
+        "Fuwawa Abyssgard"
+      ],
+      "version_note": "Mococo 主唱、Fuwawa 和聲",
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_6b6aaa0cc7",
+      "start_seconds": 708,
+      "end_seconds": 862,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "渚のシンドバッド (Nagisa no Sindbad)",
+      "title_canonical": "渚のシンドバッド",
+      "original_artist": "PINK LADY",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_f3b781ecda",
+      "start_seconds": 944,
+      "end_seconds": 1165,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "HOT LIMIT",
+      "title_canonical": "HOT LIMIT",
+      "original_artist": "T.M.Revolution",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_39034d2e29",
+      "start_seconds": 1284,
+      "end_seconds": 1509,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "エアーマンが倒せない (Airman ga Taosenai)",
+      "title_canonical": "エアーマンが倒せない",
+      "original_artist": "せらみかる",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_44da0314cc",
+      "start_seconds": 1516,
+      "end_seconds": 1526,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ぽ",
+      "title_canonical": "ぽ",
+      "original_artist": "尾丸ポルカ",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": "短版／接力交棒清唱",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 367,
+      "title_zh_tw": "開場待機與「Moco西瓜」夏日問候",
+      "summary_zh_tw": "開場待機後由 Mococo 率先登場，頂著西瓜造型向觀眾打招呼並分享參加夏日歌回接力的緊張心情，隨後準備演唱第一首曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 619,
+      "end_seconds": 707,
+      "title_zh_tw": "Fuwawa 登場與兩人自我介紹",
+      "summary_zh_tw": "Fuwawa 加入畫面與 Mococo 互動吐槽西瓜造型，兩人以雙胞胎番犬姊妹身分向觀眾自我介紹，並預告接下來將帶來經典夏日懷舊金曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 863,
+      "end_seconds": 943,
+      "title_zh_tw": "夏日防暑提醒與翻唱新作話題",
+      "summary_zh_tw": "兩人提醒觀眾夏天要注意補充水分與預防中暑，提到前一天剛公開 Hololive English -Advent- 的合唱翻唱作品，隨後戴上墨鏡準備下一首熱力歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1166,
+      "end_seconds": 1283,
+      "title_zh_tw": "二週年紀念預告與下週行程分享",
+      "summary_zh_tw": "預告下週即將迎來兩人的出道二週年，包含倒數直播、首次自製 3D 週年紀念直播以及會員限定 ASMR 等特別企劃，接著帶出經典遊戲主題曲。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w2-b014",
+  "source_generated_at": "2026-12-14T00:29:50Z"
+}

@@ -1,0 +1,310 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "zUqGoeVDrBQ",
+  "channel_id": "UC9LSiN9hXI55svYEBrrK-tw",
+  "channel_name": "Isaki Riona",
+  "group": "DEV_IS",
+  "member_status": "active",
+  "title": "【歌枠】デビュー11ヶ月歌っていくぞ〜！【ホロライブ DEV_IS 響咲リオナ】",
+  "published_at": "2025-10-09T16:30:40Z",
+  "duration_seconds": 4070,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Isaki Riona",
+    "Koganei Niko"
+  ],
+  "stream_summary_zh_tw": "本場為響咲リオナ紀念出道 11 個月於錄音室緊急開播的歌回，共演唱 9 首日語流行、動畫與 hololive 團體曲。直播中段虎金妃笑虎因遺落錢包意外現身錄音室，兩人臨時合唱〈紅蓮華〉，尾聲則感性分享出道 11 個月來與 FLOW GLOW 成員及粉絲共同成長的心情。",
+  "track_count": 9,
+  "playable_track_count": 9,
+  "talk_chapter_count": 10,
+  "clip_count": 4,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_1b1dbce839",
+      "start_seconds": 380,
+      "end_seconds": 578,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "浮気したらあかんで / コレサワ",
+      "title_canonical": "浮気したらあかんで",
+      "original_artist": "コレサワ",
+      "singers": [
+        "Isaki Riona"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_dd16b2fbf8",
+      "start_seconds": 665,
+      "end_seconds": 835,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "残響散歌 / Aimer",
+      "title_canonical": "残響散歌",
+      "original_artist": "Aimer",
+      "singers": [
+        "Isaki Riona"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_8842a4fc52",
+      "start_seconds": 1038,
+      "end_seconds": 1218,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "おもかげ (produced by Vaundy) / milet・Aimer・幾田りら",
+      "title_canonical": "おもかげ (produced by Vaundy)",
+      "original_artist": "milet・Aimer・幾田りら",
+      "singers": [
+        "Isaki Riona"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_236f6c6c8c",
+      "start_seconds": 1358,
+      "end_seconds": 1621,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ボーイフレンド / aiko",
+      "title_canonical": "ボーイフレンド",
+      "original_artist": "aiko",
+      "singers": [
+        "Isaki Riona"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_7e0b416681",
+      "start_seconds": 1640,
+      "end_seconds": 1855,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "A Perfect Sky / BONNIE PINK",
+      "title_canonical": "A Perfect Sky",
+      "original_artist": "BONNIE PINK",
+      "singers": [
+        "Isaki Riona"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_45fdc28e65",
+      "start_seconds": 1992,
+      "end_seconds": 2195,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "SAD SONG / ちゃんみな",
+      "title_canonical": "SAD SONG",
+      "original_artist": "ちゃんみな",
+      "singers": [
+        "Isaki Riona"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_1aa47a8f60",
+      "start_seconds": 2330,
+      "end_seconds": 2590,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Our Bright Parade / hololive IDOL PROJECT",
+      "title_canonical": "Our Bright Parade",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "Isaki Riona"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "8BTEv_9c_dw",
+          "title": "【順便貼貼】回公司拿錢包並突襲Riona歌回的笑虎,最後又忘了錢包就回去了【響咲莉歐娜/虎金妃笑虎/hololive中文翻譯】",
+          "channel_name": "響咲小姐讓人想笑",
+          "published_at": null,
+          "duration_seconds": 166,
+          "source_start_seconds": 2330,
+          "attach_type": "track",
+          "track_index": 7,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_4dc526b546",
+      "start_seconds": 2970,
+      "end_seconds": 3200,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "紅蓮華 / LiSA",
+      "title_canonical": "紅蓮華",
+      "original_artist": "LiSA",
+      "singers": [
+        "Isaki Riona",
+        "Koganei Niko"
+      ],
+      "version_note": "與虎金妃笑虎臨時合唱",
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_00e835022b",
+      "start_seconds": 3377,
+      "end_seconds": 3605,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Candy-Go-Round / hololive IDOL PROJECT",
+      "title_canonical": "Candy-Go-Round",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "Isaki Riona"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 379,
+      "title_zh_tw": "開場問候、電腦故障插曲與 11 個月感言",
+      "summary_zh_tw": "向觀眾打招呼並說明因家中電腦故障而臨時借用錄音室開播，笑談早上差點把出道 11 個月誤發成 11 週年的趣事，同時提及 FLOW GLOW 與卡拉OK的鐵人合作及新曲《ONE》公開。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 578,
+      "end_seconds": 664,
+      "title_zh_tw": "對粉絲的心意與喉嚨狀態說明",
+      "summary_zh_tw": "聊到剛才演唱的可愛曲風與對 FLOWMIE 的心意，並坦言近期喉嚨狀況不太穩定，但仍會全力演唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 835,
+      "end_seconds": 1037,
+      "title_zh_tw": "MC 聲線趣談與護喉選曲",
+      "summary_zh_tw": "唱完〈残響散歌〉後略微咳嗽，與聊天室聊到自己主持時會不小心切換成穩重的「大姊姊聲線」，接著挑選對喉嚨較溫和的歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1218,
+      "end_seconds": 1357,
+      "title_zh_tw": "談〈おもかげ〉與新曲《ONE》的連結",
+      "summary_zh_tw": "表示這首充滿愛意的歌曲與當天公開的《ONE》相當呼應，希望能透過歌聲把滿滿的愛傳遞給大家，並帶出下一首輕快曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 1621,
+      "end_seconds": 1639,
+      "title_zh_tw": "首次直播演唱翻唱曲前的緊張心情",
+      "summary_zh_tw": "預告接下來要首次在直播中挑戰先前發布翻唱影片的曲目，坦言心情既害羞又緊張。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 1855,
+      "end_seconds": 1991,
+      "title_zh_tw": "分享〈A Perfect Sky〉翻唱幕後心境",
+      "summary_zh_tw": "感謝觀眾讓翻唱影片突破 10 萬次觀看，並坦白錄音後曾因覺得自己聲線不夠時髦而缺乏自信，大家的稱讚給了她很大的力量。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 2195,
+      "end_seconds": 2329,
+      "title_zh_tw": "11 個月以來的幸福感與感謝",
+      "summary_zh_tw": "感性表示有這麼多聽眾來到歌回並每天聆聽自己的歌曲，讓她覺得非常幸福，決定接著演唱久違的團體曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 2590,
+      "end_seconds": 2969,
+      "title_zh_tw": "虎金妃笑虎意外現身錄音室",
+      "summary_zh_tw": "剛唱完〈Our Bright Parade〉並短暫離席時，虎金妃笑虎因忘記拿錢包回到錄音室；響咲リオナ順勢留住對方一起合唱，兩人決定現場演唱〈紅蓮華〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 3200,
+      "end_seconds": 3376,
+      "title_zh_tw": "與笑虎道別並準備壓軸曲",
+      "summary_zh_tw": "兩人笑談剛剛的合唱默契與喝水趣事，並約定好 10 月 23 日的行程後向笑虎道別；接著因錄音室使用時間將至，準備挑戰壓軸的〈Candy-Go-Round〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 10,
+      "start_seconds": 3605,
+      "end_seconds": 4070,
+      "title_zh_tw": "出道 11 個月真摯感言與結尾道別",
+      "summary_zh_tw": "以歌曲為背景音，回顧這 11 個月來 FLOW GLOW 成員日漸深厚的羈絆與自身的正向轉變，並展望下個月的 1 週年與各項活動，最後向觀眾道晚安。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "5ljbcBIow8U",
+      "title": "RioNiko全集 預告",
+      "channel_name": "響咲小姐讓人想笑",
+      "published_at": null,
+      "duration_seconds": 158,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "HdQp2FEQ1c8",
+      "title": "出道經歷已經有11周年的Riona!?  PON到釣出\"真\"大前輩!www【響咲リオナ/ホロライブ】【hololive】【vtuber中文字幕】",
+      "channel_name": "DD烤烤薑餅人【烤肉man】",
+      "published_at": null,
+      "duration_seconds": 144,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "PkAsFkO7TIE",
+      "title": "【可愛的一面】Miko聊到最近覺得莉歐娜很可愛的場景【Hololive中文】【日本語字幕付き】【さくらみこ/ホロライブ切り抜き 】",
+      "channel_name": "CODE35P【Neo烤肉man】",
+      "published_at": null,
+      "duration_seconds": 327,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w2-b007",
+  "source_generated_at": "2026-12-13T22:06:00Z"
+}

@@ -1,0 +1,252 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "8dcekJBktfA",
+  "channel_id": "UC0TXe_LYZ4scaW2XMyi5_kw",
+  "channel_name": "AZKi",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】しっとり歌います🎤アニソン・J-POP・ボカロ・声優ソング / SINGING STREAM【ホロライブ / AZKi】",
+  "published_at": "2025-10-04T14:49:02Z",
+  "duration_seconds": 6110,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "AZKi"
+  ],
+  "stream_summary_zh_tw": "本場為 AZKi 在個人演唱會「Departure」整日彩排後臨時開啟的突擊抒情歌回，配合秋夜氛圍演唱多首平時較少演出的動畫歌曲、Vocaloid、聲優歌手與 J-POP 曲目。除了多次宣傳 11 月個人演唱會二次先行售票與新 EP 先行試聽外，中後段也真情流露地談及前一日火威青宣布畢業的感觸，並以原創曲〈青い夢〉作結、安可加碼演唱〈月光〉，最後朗讀前日高知 GeoGuessr 聯動與本場直播的 Super Chat。",
+  "track_count": 10,
+  "playable_track_count": 10,
+  "talk_chapter_count": 6,
+  "clip_count": 1,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_74730f1126",
+      "start_seconds": 507,
+      "end_seconds": 815,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "アクアテラリウム",
+      "title_canonical": "アクアテラリウム",
+      "original_artist": "やなぎなぎ",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_2716819167",
+      "start_seconds": 921,
+      "end_seconds": 1205,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "プライド～嘆きの旅",
+      "title_canonical": "プライド〜嘆きの旅",
+      "original_artist": "AKINO",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_cd83490150",
+      "start_seconds": 1333,
+      "end_seconds": 1672,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ウンディーネ",
+      "title_canonical": "ウンディーネ",
+      "original_artist": "牧野由依",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_ac21b1032c",
+      "start_seconds": 1801,
+      "end_seconds": 2125,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "夜明けと蛍",
+      "title_canonical": "夜明けと蛍",
+      "original_artist": "n-buna",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_ec0387cf00",
+      "start_seconds": 2277,
+      "end_seconds": 2520,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "悪魔の子",
+      "title_canonical": "悪魔の子",
+      "original_artist": "ヒグチアイ",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_4dccc3f851",
+      "start_seconds": 2657,
+      "end_seconds": 2917,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "正しくなれない",
+      "title_canonical": "正しくなれない",
+      "original_artist": "ずっと真夜中でいいのに。",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_db0143f796",
+      "start_seconds": 3048,
+      "end_seconds": 3268,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "斜陽",
+      "title_canonical": "斜陽",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_3c40681b67",
+      "start_seconds": 3393,
+      "end_seconds": 3674,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Departures ～あなたにおくるアイの歌～",
+      "title_canonical": "Departures 〜あなたにおくるアイの歌〜",
+      "original_artist": "EGOIST",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_0f05557b84",
+      "start_seconds": 3910,
+      "end_seconds": 4173,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "青い夢",
+      "title_canonical": "青い夢",
+      "original_artist": "AZKi",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "SlqkyRLrivQ",
+          "title": "即使心中充滿不舍和悲傷,我們也要祝福青君有個幸福快樂,健健康康的未來【AZKi x 火威青】【hololive中文】",
+          "channel_name": "單推AZKiの開拓者",
+          "published_at": null,
+          "duration_seconds": 160,
+          "source_start_seconds": 3910,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_b4bd49aa02",
+      "start_seconds": 4556,
+      "end_seconds": 4875,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "月光",
+      "title_canonical": "月光",
+      "original_artist": "鬼束ちひろ",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": "安可曲",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 505,
+      "title_zh_tw": "開場問候、個人演唱會彩排近況與歌單方向說明",
+      "summary_zh_tw": "AZKi 在結束整天的個人演唱會彩排後突擊開台，向觀眾問候並宣傳「Departure」演唱會二次先行售票資訊，說明今晚想配合秋夜氛圍演唱平時較少唱到的抒情曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1205,
+      "end_seconds": 1330,
+      "title_zh_tw": "聊〈創聖的亞庫艾里翁〉曲風與預告治癒系動畫歌",
+      "summary_zh_tw": "分享對〈プライド～嘆きの旅〉民族風編曲的喜愛與懷舊感，並回應觀眾點歌，預告接下來演唱動畫《水星領航員》的治癒系片頭曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 2520,
+      "end_seconds": 2655,
+      "title_zh_tw": "情感張力曲目感想與切換 J-POP 選曲",
+      "summary_zh_tw": "聊起〈悪魔の子〉充滿張力的黑暗抒情氛圍，接著呼應直播標題中的 J-POP 標籤，預告演唱ずっと真夜中でいいのに。的歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 3674,
+      "end_seconds": 3908,
+      "title_zh_tw": "談及火威青畢業消息的感觸與本篇最終曲介紹",
+      "summary_zh_tw": "在演唱完〈Departures〉後提及前一日火威青宣布畢業的消息，表達不捨與想一起玩 GeoGuessr 的遺憾，並祝福對方未來一切順利，隨後介紹本篇最後一首原創曲〈青い夢〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 4173,
+      "end_seconds": 4554,
+      "title_zh_tw": "演唱會與新 EP 宣傳、安可閒聊與月見漢堡話題",
+      "summary_zh_tw": "介紹 11 月 19 日個人演唱會（來賓星街彗星）、數位留言板與新 EP 先行試聽資訊，隨後回應觀眾安可，並因秋夜與滿月話題聊起月見漢堡，決定加碼演唱〈月光〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 4875,
+      "end_seconds": 6110,
+      "title_zh_tw": "安可謝幕、前日高知 GeoGuessr 聯動與本場 Super Chat 感謝",
+      "summary_zh_tw": "感謝觀眾參與突擊歌回並再次提醒演唱會售票時間，接著依序朗讀前一日與響咲リオナ進行高知縣 GeoGuessr 聯動及本場歌回的 Super Chat，暢談各地外景與巡演夢想後道別下播。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w2-b008",
+  "source_generated_at": "2026-12-13T22:55:00Z"
+}

@@ -1,0 +1,529 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "WfGS8QW-b40",
+  "channel_id": "UC9p_lqQ0FEDz327Vgf5JwqA",
+  "channel_name": "Koseki Bijou",
+  "group": "EN",
+  "member_status": "active",
+  "title": "【3D LIVE】LOG IN: GAME START #ROCKINBiboo",
+  "published_at": "2025-11-02T04:18:08Z",
+  "duration_seconds": 4226,
+  "category": "3d_live",
+  "type_bucket": "3d_live",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "Koseki Bijou",
+    "Robocosan",
+    "Ninomae Ina'nis",
+    "IRyS",
+    "Shirakami Fubuki",
+    "Todoroki Hajime",
+    "Amane Kanata",
+    "La+ Darknesss"
+  ],
+  "stream_summary_zh_tw": "本場為古石ビジュー（Koseki Bijou）以「遊戲世界冒險」為主題的 3D Live《LOG IN: GAME START》，講述她被吸入遊戲世界後為了收集金幣回到現實而挑戰各關卡關主的故事。全場共演出 10 首歌曲，邀請蘿蔔子、一伊那爾栖、IRyS、白上吹雪、轟一、天音彼方與拉普拉斯・暗黑等 7 位 Hololive 成員擔任關主合唱，並於最終舞台與「Fake Biboo」對決後首度公開全新原創曲〈ROCK IN!〉。",
+  "track_count": 10,
+  "playable_track_count": 10,
+  "talk_chapter_count": 11,
+  "clip_count": 18,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_e51e494640",
+      "start_seconds": 316,
+      "end_seconds": 602,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "This game",
+      "title_canonical": "This game",
+      "original_artist": "鈴木このみ",
+      "singers": [
+        "Koseki Bijou"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_b4bd7a3688",
+      "start_seconds": 751,
+      "end_seconds": 1063,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "リモコン (Remote Control)",
+      "title_canonical": "リモコン",
+      "original_artist": "じーざすP",
+      "singers": [
+        "Koseki Bijou",
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_a8133c4186",
+      "start_seconds": 1187,
+      "end_seconds": 1434,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "DIAMOND GIRLFRIEND",
+      "title_canonical": "DIAMOND GIRLFRIEND",
+      "original_artist": "IRyS feat. MOTSU",
+      "singers": [
+        "Koseki Bijou",
+        "Ninomae Ina'nis",
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "2rKSzP3iGXA",
+          "title": "3D Live 的車是用紙板做的輪子!?  工作人員在後面幫忙推的 【IRyS】【hololive 烤肉精華】",
+          "channel_name": "HoloPromise 文和烤肉譯站",
+          "published_at": null,
+          "duration_seconds": 120,
+          "source_start_seconds": 1187,
+          "attach_type": "track",
+          "track_index": 3,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "XsomYlmIRc4",
+          "title": "Ina and IRyS are too cool for Biboo【HoloEN】",
+          "channel_name": "Boubon Clipper Ch.",
+          "published_at": null,
+          "duration_seconds": 156,
+          "source_start_seconds": 1187,
+          "attach_type": "track",
+          "track_index": 3,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "j945QtYStGM",
+          "title": "IRyS Can't Give Biboo A Straightforward Answer",
+          "channel_name": "Desu Clip",
+          "published_at": null,
+          "duration_seconds": 122,
+          "source_start_seconds": 1187,
+          "attach_type": "track",
+          "track_index": 3,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_4d3c54a251",
+      "start_seconds": 1540,
+      "end_seconds": 1690,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "テトリス (Tetoris)",
+      "title_canonical": "テトリス",
+      "original_artist": "柊マグネタイト",
+      "singers": [
+        "Koseki Bijou"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_0d2b3b3e4b",
+      "start_seconds": 1797,
+      "end_seconds": 2145,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "LONELY ROLLING STAR",
+      "title_canonical": "LONELY ROLLING STAR",
+      "original_artist": "椛田早紀",
+      "singers": [
+        "Koseki Bijou",
+        "Shirakami Fubuki"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_439315fe54",
+      "start_seconds": 2241,
+      "end_seconds": 2515,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "チルノのパーフェクトさんすう教室 (Cirno's Perfect Math Class)",
+      "title_canonical": "チルノのパーフェクトさんすう教室",
+      "original_artist": "IOSYS",
+      "singers": [
+        "Koseki Bijou",
+        "Todoroki Hajime"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_f70ebc40fa",
+      "start_seconds": 2628,
+      "end_seconds": 2842,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Make It Out Alive",
+      "title_canonical": "Make It Out Alive",
+      "original_artist": "ONE OK ROCK",
+      "singers": [
+        "Koseki Bijou",
+        "Amane Kanata",
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_f4fdbc8111",
+      "start_seconds": 2953,
+      "end_seconds": 3280,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Flow",
+      "title_canonical": "Flow",
+      "original_artist": "祖堅正慶 feat. Amanda Achen",
+      "singers": [
+        "Koseki Bijou"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_03405f90f0",
+      "start_seconds": 3358,
+      "end_seconds": 3695,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Weight of the World / 壊レタ世界ノ歌",
+      "title_canonical": "Weight of the World / 壊レタ世界ノ歌",
+      "original_artist": "岡部啓一 / J'Nique Nicole・河野万里奈",
+      "singers": [
+        "Koseki Bijou"
+      ],
+      "version_note": "與 Fake Biboo（Koseki Bijou 分飾）對唱（英日雙語版）",
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_ddbebb4931",
+      "start_seconds": 3793,
+      "end_seconds": 4010,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ROCK IN!",
+      "title_canonical": "ROCK IN!",
+      "original_artist": "Koseki Bijou",
+      "singers": [
+        "Koseki Bijou"
+      ],
+      "version_note": "新原創曲首演",
+      "clips": [
+        {
+          "clip_video_id": "WXJF9YMRdNg",
+          "title": "新オリジナル曲『ROCK IN!』に込められた本当のメッセージを明かすビブー【ホロライブ切り抜き/古石ビジュー/Koseki Bijou】",
+          "channel_name": "たー【ホロライブわいわい切り抜きch】",
+          "published_at": null,
+          "duration_seconds": 389,
+          "source_start_seconds": 3793,
+          "attach_type": "track",
+          "track_index": 10,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "XFbmhJT-Zj8",
+          "title": "[JP/ENG SUB] みこちの超有名「ステイホーム!」ミームが気になるビブーw (すいません、ミームの動画はありません🙇)/ Mikochi-senpai's meme?【古石ビジュー/切り抜き】",
+          "channel_name": "ホロライブをひとつまみ【holo clips】",
+          "published_at": null,
+          "duration_seconds": 137,
+          "source_start_seconds": 3793,
+          "attach_type": "track",
+          "track_index": 10,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "lwe9ViaS50A",
+          "title": "敢暴打白上吹雪恐怕沒誰了【Koseki Bijou/白上フブキ/ホロライブ切り抜き】#vtuber #hololive #ROCKINBiboo",
+          "channel_name": "陽馬 〈ヨウマ〉",
+          "published_at": null,
+          "duration_seconds": 20,
+          "source_start_seconds": 3793,
+          "attach_type": "track",
+          "track_index": 10,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "surm-EjATBE",
+          "title": "一緒に仕事をしてる周りの人たちが、自分の好みを完全に理解していて感動するビブー【ホロライブ切り抜き/古石ビジュー/Koseki Bijou】",
+          "channel_name": "たー【ホロライブわいわい切り抜きch】",
+          "published_at": null,
+          "duration_seconds": 155,
+          "source_start_seconds": 3793,
+          "attach_type": "track",
+          "track_index": 10,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 315,
+      "title_zh_tw": "開場動畫與遊戲世界召喚劇情",
+      "summary_zh_tw": "以遊戲風格 3D 開場動畫揭開序幕，古石ビジュー發現自己被吸入遊戲世界，面對台下的 Pebbles 決定透過唱歌跳舞尋找回到現實世界的方法。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 603,
+      "end_seconds": 750,
+      "title_zh_tw": "第 1 關結束與進入第 2 關",
+      "summary_zh_tw": "唱完開場曲後發現無法直接回到現實，依循遊戲邏輯展開收集金幣的冒險，傳送至第 2 關並迎戰關主蘿蔔子（Robocosan）。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1064,
+      "end_seconds": 1186,
+      "title_zh_tw": "第 2 關通關與第 3 關一伊那爾栖、IRyS 登場",
+      "summary_zh_tw": "成功取得第一枚金幣後進入第 3 關，一伊那爾栖與 IRyS 現身並要求對戰贏取下一枚金幣。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1435,
+      "end_seconds": 1539,
+      "title_zh_tw": "第 3 關勝利與第 4 關解謎舞台",
+      "summary_zh_tw": "打敗一伊那爾栖與 IRyS 取得金幣後進入第 4 關解謎舞台，發現沒有關主駐守，決定趁機獨自歌舞放鬆。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 1691,
+      "end_seconds": 1796,
+      "title_zh_tw": "舞台 Bug 突發與前往第 5 關",
+      "summary_zh_tw": "舞台突然冒出方塊發生遊戲 Bug，古石ビジュー吐槽開發團隊後使用螺旋槳起飛前往第 5 關，並讚嘆新舞台十分可愛。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 2146,
+      "end_seconds": 2240,
+      "title_zh_tw": "第 5 關通關與第 6 關轟一登場",
+      "summary_zh_tw": "從白上吹雪手中贏得金幣後前往第 6 關，與關主轟一會合並受邀一起熱舞。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 2516,
+      "end_seconds": 2627,
+      "title_zh_tw": "第 6 關通關與第 7 關天音彼方、拉普拉斯・暗黑登場",
+      "summary_zh_tw": "取得金幣並向轟一道別後抵達第 7 關，確認還剩最後兩枚金幣，隨即與天音彼方及拉普拉斯・暗黑展開對決。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 2843,
+      "end_seconds": 2952,
+      "title_zh_tw": "安全區小憩與夢境前奏",
+      "summary_zh_tw": "進入看似安全區的休息舞台確認金幣進度，發現還差最後一枚金幣，因連番激戰感到疲憊而決定小睡片刻。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 3281,
+      "end_seconds": 3357,
+      "title_zh_tw": "夢醒後的最終試煉：Fake Biboo 現身",
+      "summary_zh_tw": "從夢中醒來後再次確認進度，此時神秘分身「Fake Biboo」現身攔路，宣告最後的對手正是她自己。",
+      "clips": []
+    },
+    {
+      "chapter_index": 10,
+      "start_seconds": 3696,
+      "end_seconds": 3792,
+      "title_zh_tw": "擊敗分身、集齊金幣與最終舞台解鎖",
+      "summary_zh_tw": "戰勝 Fake Biboo 並集齊所有金幣後傳送至最終舞台，宣布用金幣解鎖全新原創曲〈ROCK IN!〉並於現場首演。",
+      "clips": []
+    },
+    {
+      "chapter_index": 11,
+      "start_seconds": 4011,
+      "end_seconds": 4225,
+      "title_zh_tw": "片尾工作人員名單與 C Part 彩蛋",
+      "summary_zh_tw": "新曲首演結束後進入片尾工作人員名單；片尾彩蛋中發現自己仍被困在遊戲世界，最後呼籲觀眾收聽即將公開的新曲 MV。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "1DFVoZX_mcs",
+      "title": "マイクを前に赤たんと奇行種が入り混じる様子が可愛いばんちょーww【 #轟はじめ #ホロライブ #ホロライブ切り抜き #regloss 】",
+      "channel_name": "轟はじめ切り抜き【ろきじめ】",
+      "published_at": null,
+      "duration_seconds": 506,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "4e2zSspXtLs",
+      "title": "Bijou gets smug from solving puzzle, lets her guard down (Dead Space 2)  [Hololive/clip]",
+      "channel_name": "Mnicc",
+      "published_at": null,
+      "duration_seconds": 75,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "HXYG_3TLlk4",
+      "title": "Biboo Biboo",
+      "channel_name": "Clozt Hololive Clips Compilations",
+      "published_at": null,
+      "duration_seconds": 55,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "OCmcnUO8YGs",
+      "title": "초전도체 듀오",
+      "channel_name": "약돌 Yakdol",
+      "published_at": null,
+      "duration_seconds": 320,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "SGcxbQQYPaw",
+      "title": "2025 ANIMATION REEL - vensen",
+      "channel_name": "vensen",
+      "published_at": null,
+      "duration_seconds": 90,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "X6-Nv62yaQQ",
+      "title": "3D Gamer Biboo is REAL |  『Hololive』",
+      "channel_name": "Clozt Hololive Clips Compilations",
+      "published_at": null,
+      "duration_seconds": 992,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "_bMcsZ8Pu-g",
+      "title": "Biboo Got Forgotten in the Post-credit Scene...",
+      "channel_name": "TheRealDreik2",
+      "published_at": null,
+      "duration_seconds": 66,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "kTk8zaawMp0",
+      "title": "Koyori試圖調查光頭Biboo之謎但問了俗頭本人之後依然有聽沒有懂ww【博衣こより/博衣Koyori】【ホロライブ切り抜き】",
+      "channel_name": "Teru ch. 大島輝【翻訳切り抜き】",
+      "published_at": null,
+      "duration_seconds": 208,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "p7RMr0VZBEQ",
+      "title": "Biboo's 3D Live CRASH LANDING Compilation",
+      "channel_name": "Virtual Crush",
+      "published_at": null,
+      "duration_seconds": 89,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "rRHGWj-yFH4",
+      "title": "뭔가...하찮고 귀여워...",
+      "channel_name": "Blue Guppy Ch. 青グッピー",
+      "published_at": null,
+      "duration_seconds": 94,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "yKyQ1aj-SUM",
+      "title": "선배공격",
+      "channel_name": "약돌 Yakdol",
+      "published_at": null,
+      "duration_seconds": 669,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w2-b005",
+  "source_generated_at": "2026-12-13T21:55:38Z"
+}

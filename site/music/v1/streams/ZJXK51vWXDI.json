@@ -1,0 +1,558 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "ZJXK51vWXDI",
+  "channel_id": "UCuI_opAVX6qbxZY-a-AxFuQ",
+  "channel_name": "Koganei Niko",
+  "group": "DEV_IS",
+  "member_status": "active",
+  "title": "【歌枠】清楚なニコたん、ここのみぞあり【虎金妃笑虎】",
+  "published_at": "2025-07-02T10:01:31Z",
+  "duration_seconds": 9724,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Koganei Niko"
+  ],
+  "stream_summary_zh_tw": "本場為虎金妃笑虎主打「清純路線」的歌回，從搖滾與松田聖子經典老歌一路唱到 Uru、ヨルシカ 連發與 YOASOBI 曲目，共演唱 28 首歌曲，期間穿插發聲練習心得與幽默自嘲。",
+  "track_count": 28,
+  "playable_track_count": 28,
+  "talk_chapter_count": 10,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_0227c30ab3",
+      "start_seconds": 318,
+      "end_seconds": 609,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Rusty Nail",
+      "title_canonical": "Rusty Nail",
+      "original_artist": "X JAPAN",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_46c590aba7",
+      "start_seconds": 740,
+      "end_seconds": 993,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Wherever you are",
+      "title_canonical": "Wherever you are",
+      "original_artist": "ONE OK ROCK",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_5e3301b7ac",
+      "start_seconds": 1065,
+      "end_seconds": 1322,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "DAYS",
+      "title_canonical": "DAYS",
+      "original_artist": "FLOW",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_810a09aae1",
+      "start_seconds": 1371,
+      "end_seconds": 1560,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "瑠璃色の地球",
+      "title_canonical": "瑠璃色の地球",
+      "original_artist": "松田聖子",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_0054dff777",
+      "start_seconds": 1610,
+      "end_seconds": 1818,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "青い珊瑚礁",
+      "title_canonical": "青い珊瑚礁",
+      "original_artist": "松田聖子",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_311ab49337",
+      "start_seconds": 1875,
+      "end_seconds": 2150,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "あなたに逢いたくて〜Missing You〜",
+      "title_canonical": "あなたに逢いたくて〜Missing You〜",
+      "original_artist": "松田聖子",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_2f700d7b00",
+      "start_seconds": 2262,
+      "end_seconds": 2562,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "瞳をとじて",
+      "title_canonical": "瞳をとじて",
+      "original_artist": "平井堅",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_c97455c07e",
+      "start_seconds": 2689,
+      "end_seconds": 2970,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "手紙 〜拝啓 十五の君へ〜",
+      "title_canonical": "手紙 〜拝啓 十五の君へ〜",
+      "original_artist": "アンジェラ・アキ",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_155181613d",
+      "start_seconds": 3020,
+      "end_seconds": 3270,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "変わらないもの",
+      "title_canonical": "変わらないもの",
+      "original_artist": "奥華子",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_d5042ba3fa",
+      "start_seconds": 3380,
+      "end_seconds": 3650,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "セプテンバーさん",
+      "title_canonical": "セプテンバーさん",
+      "original_artist": "RADWIMPS",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_1cf2a31516",
+      "start_seconds": 3722,
+      "end_seconds": 3970,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ガジュマル ～Heaven in the Rain～",
+      "title_canonical": "ガジュマル ～Heaven in the Rain～",
+      "original_artist": "ReoNa",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_0ae8f37de8",
+      "start_seconds": 4102,
+      "end_seconds": 4345,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ピルグリム",
+      "title_canonical": "ピルグリム",
+      "original_artist": "神崎エルザ starring ReoNa",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_fd89b41a7c",
+      "start_seconds": 4463,
+      "end_seconds": 4755,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ハナミズキ",
+      "title_canonical": "ハナミズキ",
+      "original_artist": "一青窈",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_32ef11b443",
+      "start_seconds": 4819,
+      "end_seconds": 5080,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "プロローグ",
+      "title_canonical": "プロローグ",
+      "original_artist": "Uru",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_e7655736fb",
+      "start_seconds": 5151,
+      "end_seconds": 5420,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "あなたがいることで",
+      "title_canonical": "あなたがいることで",
+      "original_artist": "Uru",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_b6a245f132",
+      "start_seconds": 5492,
+      "end_seconds": 5705,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "振り子",
+      "title_canonical": "振り子",
+      "original_artist": "Uru",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 17,
+      "song_id": "song_a85cb75c58",
+      "start_seconds": 5799,
+      "end_seconds": 6035,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "I believe",
+      "title_canonical": "I believe",
+      "original_artist": "絢香",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 18,
+      "song_id": "song_fd78391795",
+      "start_seconds": 6172,
+      "end_seconds": 6440,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "春泥棒",
+      "title_canonical": "春泥棒",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 19,
+      "song_id": "song_f8bb825de7",
+      "start_seconds": 6455,
+      "end_seconds": 6783,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "靴の花火",
+      "title_canonical": "靴の花火",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 20,
+      "song_id": "song_9c40a38c38",
+      "start_seconds": 6813,
+      "end_seconds": 7045,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "心に穴が空いた",
+      "title_canonical": "心に穴が空いた",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 21,
+      "song_id": "song_77340b24d5",
+      "start_seconds": 7191,
+      "end_seconds": 7420,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "藍二乗",
+      "title_canonical": "藍二乗",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 22,
+      "song_id": "song_156290a608",
+      "start_seconds": 7487,
+      "end_seconds": 7735,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "八月、某、月明かり",
+      "title_canonical": "八月、某、月明かり",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 23,
+      "song_id": "song_99ac0578a5",
+      "start_seconds": 7753,
+      "end_seconds": 8000,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "だから僕は音楽をやめた",
+      "title_canonical": "だから僕は音楽をやめた",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 24,
+      "song_id": "song_10424efe7d",
+      "start_seconds": 8050,
+      "end_seconds": 8300,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "たぶん",
+      "title_canonical": "たぶん",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 25,
+      "song_id": "song_9d5f18c955",
+      "start_seconds": 8365,
+      "end_seconds": 8595,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "あの夢をなぞって",
+      "title_canonical": "あの夢をなぞって",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 26,
+      "song_id": "song_8e4fcdc01e",
+      "start_seconds": 8717,
+      "end_seconds": 8905,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "吉原ラメント",
+      "title_canonical": "吉原ラメント",
+      "original_artist": "亜沙",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 27,
+      "song_id": "song_165ce66611",
+      "start_seconds": 8985,
+      "end_seconds": 9236,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "祈り花",
+      "title_canonical": "祈り花",
+      "original_artist": "平井大",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 28,
+      "song_id": "song_6b0433c4b8",
+      "start_seconds": 9291,
+      "end_seconds": 9641,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "歌鳥風月",
+      "title_canonical": "歌鳥風月",
+      "original_artist": "Aimer",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 317,
+      "title_zh_tw": "招牌開場口號與首曲起音重來",
+      "summary_zh_tw": "以招牌「ニコたん」節奏口號開場炒熱氣氛，隨後準備唱第一首歌時發現音準偏低而緊急喊停重唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 610,
+      "end_seconds": 739,
+      "title_zh_tw": "提到剪輯師與《Wherever you are》抓音重唱",
+      "summary_zh_tw": "提到最近有剪輯師做的《Rusty Nail》歌回切片表現不錯所以特地選唱，準備下一首時因緊張兩度重抓音準。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 994,
+      "end_seconds": 1064,
+      "title_zh_tw": "雙手叉腰姿勢的幕後趣談",
+      "summary_zh_tw": "笑稱因為設定上的「大人的理由」沒辦法把雙手從腰間放開，只好一直維持看起來像在喝牛奶的叉腰姿勢。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 2151,
+      "end_seconds": 2261,
+      "title_zh_tw": "清純氛圍與愛心特效吐槽",
+      "summary_zh_tw": "自信詢問觀眾今天的自己是不是很清純，接著吐槽畫面出現的愛心特效一定是大家太喜歡她才會看到的錯覺。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 2563,
+      "end_seconds": 2688,
+      "title_zh_tw": "雜音排除測試",
+      "summary_zh_tw": "演唱途中出現些微爆音雜訊，透過複製音訊濾鏡並短暫靜音後順利修復。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 3971,
+      "end_seconds": 4101,
+      "title_zh_tw": "再度修復爆音與動畫話題",
+      "summary_zh_tw": "再度動手處理麥克風爆音問題，並提及自己很喜歡《香格里拉・開拓異境》的衛札衛門篇章。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 4346,
+      "end_seconds": 4462,
+      "title_zh_tw": "提及白上吹雪的「淨化作戰」",
+      "summary_zh_tw": "開玩笑提起之前與白上吹雪合吃冰淇淋的事，笑稱自己太得意忘形需要用下一首歌來進行淨化。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 7046,
+      "end_seconds": 7190,
+      "title_zh_tw": "分享發聲訓練與混聲練習心得",
+      "summary_zh_tw": "坦言自己從小就習慣用假音唱高音，最近在歌唱課練習混入真音的混聲技巧，雖然喉嚨還在適應但音域已逐漸拓寬。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 8596,
+      "end_seconds": 8716,
+      "title_zh_tw": "結尾誤唱諧音梗自嘲",
+      "summary_zh_tw": "練習《あの夢をなぞって》時不小心在最後把「好きだよ」唱偏成奇怪尾音，害羞地請大家忘掉剛才的雙手比耶。",
+      "clips": []
+    },
+    {
+      "chapter_index": 10,
+      "start_seconds": 9642,
+      "end_seconds": 9724,
+      "title_zh_tw": "謝幕致謝與輪堂千速生日預告",
+      "summary_zh_tw": "感謝觀眾收聽這場嘗試多首新曲的歌回，最後預告同期成員輪堂千速將於 7 月 8 日舉辦生日直播並引導大家前往。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w2-b018",
+  "source_generated_at": "2026-12-14T01:33:00Z"
+}

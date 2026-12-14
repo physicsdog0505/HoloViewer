@@ -1,0 +1,238 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "GROO1u6YzwU",
+  "channel_id": "UCuI_opAVX6qbxZY-a-AxFuQ",
+  "channel_name": "Koganei Niko",
+  "group": "DEV_IS",
+  "member_status": "active",
+  "title": "【歌枠】セクシー曲縛りでリスナーを魅了！【虎金妃笑虎】",
+  "published_at": "2025-08-10T09:44:29Z",
+  "duration_seconds": 3750,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "Koganei Niko"
+  ],
+  "stream_summary_zh_tw": "本場為虎金妃笑虎以「性感歌曲限定」為主題的個人歌回，於週日晚間輕鬆開唱一小時，共收錄 9 首曲目（含 1 首安可曲）。選曲橫跨南方之星、倖田來未、鈴木雅之、高橋真梨子等經典昭和與平成歌謠，以及《吉原ラメント》、《乙女解剖》、《ラヴィ》與寶鐘瑪琳的《パイパイ仮面でどうかしらん？》等曲目，曲間穿插饒舌創作趣事、聲線模仿與道具互動等輕鬆雜談。",
+  "track_count": 9,
+  "playable_track_count": 9,
+  "talk_chapter_count": 8,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_2de6f6682c",
+      "start_seconds": 221,
+      "end_seconds": 468,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "サザンオールスターズ - エロティカセブン",
+      "title_canonical": "エロティカ・セブン",
+      "original_artist": "サザンオールスターズ",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_1e3d77f331",
+      "start_seconds": 657,
+      "end_seconds": 840,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "倖田來未 - キューティーハニー",
+      "title_canonical": "キューティーハニー",
+      "original_artist": "倖田來未",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_8e4fcdc01e",
+      "start_seconds": 919,
+      "end_seconds": 1140,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "亜沙 - 吉原ラメント",
+      "title_canonical": "吉原ラメント",
+      "original_artist": "亜沙",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_6c01255c9d",
+      "start_seconds": 1370,
+      "end_seconds": 1590,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "DECO*27 - 乙女解剖",
+      "title_canonical": "乙女解剖",
+      "original_artist": "DECO*27",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": "副歌降八度演唱",
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_52d6d1ed27",
+      "start_seconds": 1890,
+      "end_seconds": 2210,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "鈴木雅之 - 恋人",
+      "title_canonical": "恋人",
+      "original_artist": "鈴木雅之",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": "升 4 Key (+4)",
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_edf4406fda",
+      "start_seconds": 2368,
+      "end_seconds": 2590,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "高橋真梨子 - 桃色吐息",
+      "title_canonical": "桃色吐息",
+      "original_artist": "高橋真梨子",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_e50bc40066",
+      "start_seconds": 2605,
+      "end_seconds": 2798,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "すりぃ - ラヴィ",
+      "title_canonical": "ラヴィ",
+      "original_artist": "すりぃ",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_ee14d0361d",
+      "start_seconds": 3075,
+      "end_seconds": 3418,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "宝鐘マリン - パイパイ仮面でどうかしらん？",
+      "title_canonical": "パイパイ仮面でどうかしらん？",
+      "original_artist": "宝鐘マリン",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_be17f5a270",
+      "start_seconds": 3420,
+      "end_seconds": 3682,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "サザンオールスターズ - ミス・ブランニューデイ",
+      "title_canonical": "ミス・ブランニュー・デイ (MISS BRAND-NEW DAY)",
+      "original_artist": "サザンオールスターズ",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": "安可曲 (Encore)",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 220,
+      "title_zh_tw": "開場問候與「にこたん」互動",
+      "summary_zh_tw": "播放開場旋律並與觀眾打招呼、倒數拍照互動，隨後以「性感歌曲限定」作為本次歌回主題揭開序幕。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 468,
+      "end_seconds": 655,
+      "title_zh_tw": "FLOW GLOW 饒舌創作分享與「沒喝醉」澄清",
+      "summary_zh_tw": "演唱《エロティカ・セブン》後分享近期為 FLOW GLOW 撰寫饒舌詞並獲老師稱讚才能的趣事，並吐槽觀眾別再誤以為自己喝醉了。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 840,
+      "end_seconds": 917,
+      "title_zh_tw": "新曲預告與《吉原ラメント》準備",
+      "summary_zh_tw": "自信展示《キューティーハニー》的性感氛圍，預告今天準備了多首初次挑戰的新歌，接著準備進入《吉原ラメント》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1140,
+      "end_seconds": 1368,
+      "title_zh_tw": "配音模仿秀與《乙女解剖》音域說明",
+      "summary_zh_tw": "接續演唱後與觀眾大玩江戶風角色扮演及若本規夫、穴子君聲線模仿，並說明接下來首次挑戰的《乙女解剖》副歌將降八度演唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 1590,
+      "end_seconds": 1888,
+      "title_zh_tw": "素顏微醺感吐槽與母親拿手曲《桃色吐息》話題",
+      "summary_zh_tw": "再次強調自己完全清醒沒喝酒，分享母親在卡拉 OK 最愛唱《桃色吐息》的往事，隨後調整升四個半音準備演唱鈴木雅之的《恋人》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 2210,
+      "end_seconds": 2366,
+      "title_zh_tw": "道具鬍子笑場花絮與墨鏡收納展示",
+      "summary_zh_tw": "因直播畫面上的道具鬍子位置歪掉而邊唱邊笑場，順道炫耀單手帥氣收起墨鏡的動作，接著準備演唱《桃色吐息》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 2798,
+      "end_seconds": 3073,
+      "title_zh_tw": "反差感閒聊、性感手勢挑戰與本篇壓軸預告",
+      "summary_zh_tw": "聊到從《桃色吐息》接續《ラヴィ》的強烈反差，嘗試用右手摸左耳的性感姿勢卻差點抽筋，並預告本篇最後一首將帶來寶鐘瑪琳前輩的歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 3682,
+      "end_seconds": 3749,
+      "title_zh_tw": "安可感謝、明日晨間直播預告與生日周邊宣傳",
+      "summary_zh_tw": "感謝觀眾收看本次性感歌回與熱情安可，預告隔天假日將舉辦早晨直播並宣傳目前販售中的生日周邊後道別。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w2-b012",
+  "source_generated_at": "2026-12-14T00:06:00Z"
+}

@@ -1,0 +1,412 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "GgWwut_K7nY",
+  "channel_id": "UCGzTVXqMQHa4AgJVJIVvtDQ",
+  "channel_name": "Kikirara Vivi",
+  "group": "DEV_IS",
+  "member_status": "active",
+  "title": "【 歌枠 / KARAOKE 】デビュー9ヶ月ありがとう！記念縦型歌枠！【 #綺々羅々ヴィヴィ #hololiveDEV_IS #FLOWGLOW】",
+  "published_at": "2025-08-10T06:01:41Z",
+  "duration_seconds": 10393,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "Kikirara Vivi"
+  ],
+  "stream_summary_zh_tw": "綺々羅々ヴィヴィ舉辦出道9個月紀念直式歌回，一口氣帶來《イケナイ太陽》、《残響散歌》、《ミックスナッツ》、《少女レイ》、《絶対アイドル辞めないで》及《気まぐれロマンティック》等共15首歌曲。演唱之餘分享高價溫泉水體驗、大阪燒配白飯的關西飲食話題與中場差點忘記靜音的小插曲，最後補讀多場直播及本場歌回的超級留言並感謝粉絲9個月來的陪伴。",
+  "track_count": 15,
+  "playable_track_count": 15,
+  "talk_chapter_count": 16,
+  "clip_count": 1,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_b24a12352b",
+      "start_seconds": 274,
+      "end_seconds": 515,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "イケナイ太陽 / ORANGE RANGE",
+      "title_canonical": "イケナイ太陽",
+      "original_artist": "ORANGE RANGE",
+      "singers": [
+        "Kikirara Vivi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_dd16b2fbf8",
+      "start_seconds": 625,
+      "end_seconds": 807,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "残響散歌 / Aimer",
+      "title_canonical": "残響散歌",
+      "original_artist": "Aimer",
+      "singers": [
+        "Kikirara Vivi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_bac5100873",
+      "start_seconds": 1071,
+      "end_seconds": 1284,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ミックスナッツ / Official髭男dism",
+      "title_canonical": "ミックスナッツ",
+      "original_artist": "Official髭男dism",
+      "singers": [
+        "Kikirara Vivi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_8c199ca2c2",
+      "start_seconds": 1439,
+      "end_seconds": 1678,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "シルエット / KANA-BOON",
+      "title_canonical": "シルエット",
+      "original_artist": "KANA-BOON",
+      "singers": [
+        "Kikirara Vivi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_e9f3439bf6",
+      "start_seconds": 1813,
+      "end_seconds": 2106,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "fragile / Every Little Thing",
+      "title_canonical": "fragile",
+      "original_artist": "Every Little Thing",
+      "singers": [
+        "Kikirara Vivi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_155181613d",
+      "start_seconds": 2239,
+      "end_seconds": 2523,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "変わらないもの / 奥華子",
+      "title_canonical": "変わらないもの",
+      "original_artist": "奥華子",
+      "singers": [
+        "Kikirara Vivi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_20e2fe7f10",
+      "start_seconds": 2713,
+      "end_seconds": 2929,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ブルーバード / いきものがかり",
+      "title_canonical": "ブルーバード",
+      "original_artist": "いきものがかり",
+      "singers": [
+        "Kikirara Vivi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_b06c9f7e22",
+      "start_seconds": 2992,
+      "end_seconds": 3252,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "少女レイ / みきとP",
+      "title_canonical": "少女レイ",
+      "original_artist": "みきとP",
+      "singers": [
+        "Kikirara Vivi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_04df1c3141",
+      "start_seconds": 3348,
+      "end_seconds": 3535,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ちゅ、多様性。 / ano",
+      "title_canonical": "ちゅ、多様性。",
+      "original_artist": "ano",
+      "singers": [
+        "Kikirara Vivi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_9ed4c2ec11",
+      "start_seconds": 3837,
+      "end_seconds": 4056,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "廻廻奇譚 / Eve",
+      "title_canonical": "廻廻奇譚",
+      "original_artist": "Eve",
+      "singers": [
+        "Kikirara Vivi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_970893a218",
+      "start_seconds": 4362,
+      "end_seconds": 4596,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "絶対アイドル辞めないで / =LOVE",
+      "title_canonical": "絶対アイドル辞めないで",
+      "original_artist": "=LOVE",
+      "singers": [
+        "Kikirara Vivi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_c607610847",
+      "start_seconds": 4797,
+      "end_seconds": 5043,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "女々しくて / ゴールデンボンバー",
+      "title_canonical": "女々しくて",
+      "original_artist": "ゴールデンボンバー",
+      "singers": [
+        "Kikirara Vivi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_0aa3279141",
+      "start_seconds": 5188,
+      "end_seconds": 5397,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "人生 / コレサワ",
+      "title_canonical": "人生",
+      "original_artist": "コレサワ",
+      "singers": [
+        "Kikirara Vivi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_4723ef089a",
+      "start_seconds": 5520,
+      "end_seconds": 5839,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "奏 / スキマスイッチ",
+      "title_canonical": "奏",
+      "original_artist": "スキマスイッチ",
+      "singers": [
+        "Kikirara Vivi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_ab5df6e50f",
+      "start_seconds": 5989,
+      "end_seconds": 6231,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "気まぐれロマンティック / いきものがかり",
+      "title_canonical": "気まぐれロマンティック",
+      "original_artist": "いきものがかり",
+      "singers": [
+        "Kikirara Vivi"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 274,
+      "title_zh_tw": "出道9個月紀念直式歌回開場",
+      "summary_zh_tw": "感謝觀眾陪伴迎來出道9個月，換上充滿夏日海景的舞台背景，小睡一小時剛醒來開唱並帶來自我介紹。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 515,
+      "end_seconds": 625,
+      "title_zh_tw": "罕見挑戰男聲曲與下首準備",
+      "summary_zh_tw": "表示平常較少唱男生演唱的歌曲，唱完《イケナイ太陽》覺得頗具挑戰性，隨後準備下一首曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 807,
+      "end_seconds": 1071,
+      "title_zh_tw": "高級礦泉水「溫泉水99」與硬水話題",
+      "summary_zh_tw": "笑說平常都買便宜大瓶礦泉水，這次因為店裡只剩美容家常喝的高價「溫泉水99」只好買來喝，也聊到自己喝不習慣硬水的經驗，接著挑戰首次未練習即唱的《ミックスナッツ》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1284,
+      "end_seconds": 1439,
+      "title_zh_tw": "飲品閒聊與個人愛曲預告",
+      "summary_zh_tw": "剛挑戰完《ミックスナッツ》後喘口氣，聊到最近去餐廳很喜歡點薑汁汽水尤其是精釀辛辣款，接著挑選自己很喜歡的動漫曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 1678,
+      "end_seconds": 1813,
+      "title_zh_tw": "《火影忍者》歌詞感觸與懷舊金曲話題",
+      "summary_zh_tw": "讚嘆《シルエット》的歌詞寫得極佳，接著聊到現在流行適合短影音翻跳的曲風，但過去的經典懷舊金曲依然有許多好歌。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 2106,
+      "end_seconds": 2239,
+      "title_zh_tw": "9個月心意傳達與「エモい」閒聊",
+      "summary_zh_tw": "表示這首歌是想獻給大家、象徵邁向第10個月未來的訊息，並好奇大家是從什麼時候開始常用「エモい」這個詞，接著挑選夏日必看的動畫電影名曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 2523,
+      "end_seconds": 2713,
+      "title_zh_tw": "補充礦物質果凍與校園幻想閒聊",
+      "summary_zh_tw": "提到早上還沒吃東西所以吸了一包鐵質礦物質果凍補充能量，也笑著想像如果是學生時代大概會被隔壁班和學長姐跑來看可愛的自己，接著唱弟弟愛看的《火影忍者》歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 2929,
+      "end_seconds": 2992,
+      "title_zh_tw": "生物股長好唱秘訣與點餐玩笑",
+      "summary_zh_tw": "覺得生物股長的歌曲非常適合自己的音域，唱起來十分舒暢，還開玩笑要大家像在KTV一樣幫忙點薯條。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 3252,
+      "end_seconds": 3348,
+      "title_zh_tw": "夏日海浪聲效與曲風轉換",
+      "summary_zh_tw": "感受8月10日盛夏與海浪音效的氛圍，提醒上班族假日好好休息，隨後準備切換氣氛唱首搞怪可愛的歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 10,
+      "start_seconds": 3535,
+      "end_seconds": 3837,
+      "title_zh_tw": "大阪燒配白飯大討論",
+      "summary_zh_tw": "從《鏈鋸人》聊到關西人常被問「大阪燒能不能配白飯」，表示自己家裡不會這樣吃，去大阪燒店反而會多點幾種口味分著吃，免得被白飯佔滿胃袋。",
+      "clips": []
+    },
+    {
+      "chapter_index": 11,
+      "start_seconds": 4056,
+      "end_seconds": 4362,
+      "title_zh_tw": "短影音觀眾互動與選曲猶豫",
+      "summary_zh_tw": "確認直式畫面比例無誤後詢問有沒有從Shorts推薦進來的觀眾，接著在選歌時猶豫了一下，決定改唱之前在Shorts也發過的愛曲《絶対アイドル辞めないで》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 12,
+      "start_seconds": 4596,
+      "end_seconds": 4797,
+      "title_zh_tw": "行程預告與首次挑戰全曲《女々しくて》",
+      "summary_zh_tw": "吸完果凍後提到下播後還有私人行程得馬上出門，所以準備了香蕉當點心，接著挑戰人生第一次完整演唱《女々しくて》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 13,
+      "start_seconds": 5043,
+      "end_seconds": 5188,
+      "title_zh_tw": "歌單驚喜發現コレサワ新歌",
+      "summary_zh_tw": "驚呼人生首次完整唱完《女々しくて》，隨後興奮發現在KTV伴奏清單裡竟然收錄了自己超喜歡的コレサワ歌曲《人生》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 14,
+      "start_seconds": 5397,
+      "end_seconds": 5520,
+      "title_zh_tw": "《人生》愛曲感想與下首挑戰",
+      "summary_zh_tw": "表示終於唱到超符合自己風格的《人生》非常開心，接著挑戰平時較少嘗試的抒情名曲《奏》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 15,
+      "start_seconds": 5839,
+      "end_seconds": 5989,
+      "title_zh_tw": "結尾壓軸曲選定",
+      "summary_zh_tw": "迎來最後一首安可氣氛的壓軸曲，決定再次演唱好唱又熱鬧的生物股長名曲《気まぐれロマンティック》劃下歌回句點。",
+      "clips": []
+    },
+    {
+      "chapter_index": 16,
+      "start_seconds": 6231,
+      "end_seconds": 10392,
+      "title_zh_tw": "9個月感言、離席小插曲與補讀超級留言",
+      "summary_zh_tw": "感謝大家陪伴走過9個月並展望一週年，中途離席去洗手間卻差點忘記靜音引發虛驚；接著依序補讀《大家一起來推理》、恐怖遊戲《凶寓》及本場歌回的超級留言，期間還聊到8月會員限定桌布、夏日職業體驗語音、關西腔與體香噴霧推薦等話題，最後匆忙出門前與觀眾道別。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "sHVrYubdBWE",
+      "title": "久しぶりのヴィヴィのくしゃみ助かる!【2025/08/10 #shorts  #ホロライブ #ホロライブ切り抜き】",
+      "channel_name": "ホロライブの森【ホロライブ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 13,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w2-b012",
+  "source_generated_at": "2026-12-14T00:18:00Z"
+}

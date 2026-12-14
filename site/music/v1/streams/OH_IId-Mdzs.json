@@ -1,0 +1,294 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "OH_IId-Mdzs",
+  "channel_id": "UCDqI2jOz0weumE8s7paEk6g",
+  "channel_name": "Robocosan",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【 縦型/歌枠】NO５.今日はChillll🌃💜 定期歌枠 ➡ Midnight RBmelody  🎶 【ホロライブ/ ロボ子さん #ろぼめろでぃ】",
+  "published_at": "2025-10-12T15:39:42Z",
+  "duration_seconds": 5453,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Robocosan"
+  ],
+  "stream_summary_zh_tw": "本場為 Robocosan 定期深夜企劃「Midnight RBmelody」第 5 回直式歌回，以放鬆療癒與對喉嚨溫和的曲風為主軸，共演唱 9 首抒情、VOCALOID 與動畫歌曲，中後段並穿插化妝趣事、恐怖漫畫、登山遊戲與奇幻設定等輕鬆雜談。",
+  "track_count": 9,
+  "playable_track_count": 9,
+  "talk_chapter_count": 10,
+  "clip_count": 3,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_0350bd005e",
+      "start_seconds": 596,
+      "end_seconds": 800,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "にじいろ / 絢香",
+      "title_canonical": "にじいろ",
+      "original_artist": "絢香",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_dcd75eaa6b",
+      "start_seconds": 988,
+      "end_seconds": 1307,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Rain Stops, Good-bye / におP (ピアノバージョン)",
+      "title_canonical": "Rain Stops, Good-bye",
+      "original_artist": "におP",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": "ピアノバージョン",
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_bd92482deb",
+      "start_seconds": 1488,
+      "end_seconds": 1608,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "酔いどれ知らず / Kanaria",
+      "title_canonical": "酔いどれ知らず",
+      "original_artist": "Kanaria",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_b777af8913",
+      "start_seconds": 2480,
+      "end_seconds": 2723,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "恋だろ / wacci",
+      "title_canonical": "恋だろ",
+      "original_artist": "wacci",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_d5a7df6da5",
+      "start_seconds": 2860,
+      "end_seconds": 3058,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "あなたの恋人になりたい / チョーキューメイ",
+      "title_canonical": "あなたの恋人になりたい",
+      "original_artist": "チョーキューメイ",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_101754d039",
+      "start_seconds": 3136,
+      "end_seconds": 3358,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ピーマン体操 / 有馬かな(CV:潘めぐみ)",
+      "title_canonical": "ピーマン体操",
+      "original_artist": "有馬かな(CV:潘めぐみ)",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_cdededeb1e",
+      "start_seconds": 4025,
+      "end_seconds": 4140,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "その未来へ / RIRIKO",
+      "title_canonical": "その未来へ",
+      "original_artist": "RIRIKO",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_46ed5a8beb",
+      "start_seconds": 4183,
+      "end_seconds": 4255,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "さくらんぼ / 大塚愛",
+      "title_canonical": "さくらんぼ",
+      "original_artist": "大塚愛",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": "ショートVer.",
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_d081b08393",
+      "start_seconds": 4285,
+      "end_seconds": 4375,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Lemon / 米津玄師",
+      "title_canonical": "Lemon",
+      "original_artist": "米津玄師",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": "1番のみ",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 595,
+      "title_zh_tw": "開場問候、近況與泳池日常",
+      "summary_zh_tw": "換上婚紗造型向觀眾打招呼，聊到最近飲食與貧血狀況、定期去游泳池運動的趣事，並說明本次定期歌回以護喉與放鬆曲目為主，同時預告週二麻將直播與下週休養安排。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 800,
+      "end_seconds": 987,
+      "title_zh_tw": "聊天室互動與雨天歌曲介紹",
+      "summary_zh_tw": "回應聊天室對輕鬆氛圍與表情符號的討論，隨後介紹接下來要以鋼琴伴奏版本演唱的懷舊雨天曲目〈Rain Stops, Good-bye〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1307,
+      "end_seconds": 1487,
+      "title_zh_tw": "嘴型 ASMR 話題與音域測試",
+      "summary_zh_tw": "與觀眾開玩笑討論張嘴閉嘴的 ASMR 話題，接著挑戰音域橫跨男女聲線的〈酔いどれ知らず〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1608,
+      "end_seconds": 2479,
+      "title_zh_tw": "網紅妝體驗、祭典烏龍與變裝話題",
+      "summary_zh_tw": "分享日前與朋友付費體驗專業網紅妝後在祭典旁被誤認成表演者的經過，以及警察上前協助處理偷拍路人的插曲；接著聊到想嘗試特殊化妝、女裝技巧與人生清單話題。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 2723,
+      "end_seconds": 2859,
+      "title_zh_tw": "高音狀態調整與短影音曲目介紹",
+      "summary_zh_tw": "表示當天聲音偏高、低音比較難唱，隨即介紹過去透過短影音認識的〈あなたの恋人になりたい〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 3058,
+      "end_seconds": 3135,
+      "title_zh_tw": "青椒與櫛瓜的蔬菜閒聊",
+      "summary_zh_tw": "趁著找到適合高音域的曲子，順道聊起過去家鄉納稅收到大量青椒與近期吃膩櫛瓜的話題，帶出〈ピーマン体操〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 3358,
+      "end_seconds": 4024,
+      "title_zh_tw": "飲食偏好、恐怖漫畫與動畫推薦",
+      "summary_zh_tw": "唱完後笑稱該回到放鬆模式，接著聊起吃生魚片容易肚子痛、切絲器、恐怖漫畫《怪屋》與深呼吸話題，最後熱烈推薦並選唱動畫《泥鯨之子們在沙地上歌唱》片頭曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 4140,
+      "end_seconds": 4182,
+      "title_zh_tw": "水果歌曲聯想銜接",
+      "summary_zh_tw": "提起前一天的「櫻桃」話題，順勢清唱一段大塚愛的〈さくらんぼ〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 4255,
+      "end_seconds": 4284,
+      "title_zh_tw": "從櫻桃切換到檸檬",
+      "summary_zh_tw": "幽默表示今天被選中的水果是檸檬，緊接著演唱〈Lemon〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 10,
+      "start_seconds": 4375,
+      "end_seconds": 5452,
+      "title_zh_tw": "連動登山、生存遊戲與魔法咒語閒聊",
+      "summary_zh_tw": "演唱告一段落後進入睡前雜談，分享《卡比的馭天飛行者》、與成員連動玩登山遊戲《PEAK》的感想，並一路聊到買山維護費、生存遊戲、BB 槍與《哈利波特》咒語及世代稱呼，最後祝大家週一順利並道別。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "nSuB5gqHeyw",
+      "title": "FISH。【蘿蔔子/ロボ子/ROBOCO】【HOLOLIVE中文】",
+      "channel_name": "【時坂】高性能ロボ子烤肉店【復健模式】",
+      "published_at": null,
+      "duration_seconds": 73,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "qCYpxykQnPg",
+      "title": "[hololive] Roboco Is Too Beautiful For Her Own Good [ Roboco San ]",
+      "channel_name": "Jinyas Zero",
+      "published_at": null,
+      "duration_seconds": 325,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "tyXv1C0jkN8",
+      "title": "女生只要畫個濃妝,妳的世界或許就會因此改變,男生化濃妝的話...可能會覺醒一些奇怪的東西w。蘿蔔子：你一生一定要去畫一次濃妝。【蘿蔔子/ロボ子/ROBOCO】【HOLOLIVE中文】",
+      "channel_name": "【時坂】高性能ロボ子烤肉店【復健模式】",
+      "published_at": null,
+      "duration_seconds": 109,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w2-b007",
+  "source_generated_at": "2026-12-13T22:02:00Z"
+}

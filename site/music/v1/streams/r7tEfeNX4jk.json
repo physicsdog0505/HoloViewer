@@ -1,0 +1,230 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "r7tEfeNX4jk",
+  "channel_id": "UC9LSiN9hXI55svYEBrrK-tw",
+  "channel_name": "Isaki Riona",
+  "group": "DEV_IS",
+  "member_status": "active",
+  "title": "【夏曲歌枠】ついにアレを解禁！！最後に告知もあるよ⭐️！【ホロライブ DEV_IS 響咲リオナ】",
+  "published_at": "2025-08-01T11:17:55Z",
+  "duration_seconds": 3630,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Isaki Riona"
+  ],
+  "stream_summary_zh_tw": "本場為響咲リオナ（Isaki Riona）於 2025 年 8 月 1 日舉行的「夏日歌回兼新居直播間初公開」直播，全場共演唱 8 首曲目。歌單以夏日情懷與歌謠曲為主軸，包含 aiko 的《KissHug》、SILENT SIREN 的《八月の夜》與《BANG!BANG!BANG!》、松田聖子的《渚のバルコニー》、小泉今日子的《渚のはいから人魚》，以及柴田淳的《月光浴》、Little Glee Monster 的《夏になって歌え》和南方之星的《真夏の果実》。除了展示全新個人房間與霓虹燈景外，她也在尾聲正式預告並導流至《FG ROADSTER》個人獨唱版首播。",
+  "track_count": 8,
+  "playable_track_count": 8,
+  "talk_chapter_count": 9,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_701ea88e36",
+      "start_seconds": 541,
+      "end_seconds": 863,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "キスハグ",
+      "title_canonical": "KissHug",
+      "original_artist": "aiko",
+      "singers": [
+        "Isaki Riona"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_af8abbaced",
+      "start_seconds": 973,
+      "end_seconds": 1220,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "8月の夜",
+      "title_canonical": "八月の夜",
+      "original_artist": "SILENT SIREN",
+      "singers": [
+        "Isaki Riona"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_c8de5b56b0",
+      "start_seconds": 1290,
+      "end_seconds": 1524,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "渚のバルコニー",
+      "title_canonical": "渚のバルコニー",
+      "original_artist": "松田聖子",
+      "singers": [
+        "Isaki Riona"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_c29c1d9ca3",
+      "start_seconds": 1710,
+      "end_seconds": 1984,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "月光浴",
+      "title_canonical": "月光浴",
+      "original_artist": "柴田淳",
+      "singers": [
+        "Isaki Riona"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_c0c84f0188",
+      "start_seconds": 2091,
+      "end_seconds": 2366,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "夏になって歌え",
+      "title_canonical": "夏になって歌え",
+      "original_artist": "Little Glee Monster",
+      "singers": [
+        "Isaki Riona"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_56f2fe50ff",
+      "start_seconds": 2639,
+      "end_seconds": 2908,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "真夏の果実",
+      "title_canonical": "真夏の果実",
+      "original_artist": "サザンオールスターズ",
+      "singers": [
+        "Isaki Riona"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_34125b5c76",
+      "start_seconds": 3081,
+      "end_seconds": 3321,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "BANG!BANG!BANG!",
+      "title_canonical": "BANG!BANG!BANG!",
+      "original_artist": "SILENT SIREN",
+      "singers": [
+        "Isaki Riona"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_152efdd7a6",
+      "start_seconds": 3373,
+      "end_seconds": 3590,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "渚のはいから人魚",
+      "title_canonical": "渚のはいから人魚",
+      "original_artist": "小泉今日子",
+      "singers": [
+        "Isaki Riona"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 231,
+      "end_seconds": 540,
+      "title_zh_tw": "開場問候、新居直播間初公開與過敏話題",
+      "summary_zh_tw": "開場打招呼並首度公開搬進新家後的個人直播房間，介紹房內的團員照片、吉他與專用麥克風，同時提到近期花粉過敏一直流鼻水，並預告今天準備了三首夏日新歌。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 864,
+      "end_seconds": 972,
+      "title_zh_tw": "嗓音狀態與關燈霓虹特效預告",
+      "summary_zh_tw": "感謝觀眾稱讚今天歌況極佳，並賣關子展示新房間關燈後的霓虹氛圍，迎接八月第一天。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1221,
+      "end_seconds": 1289,
+      "title_zh_tw": "八月感言與歌謠曲挑戰預告",
+      "summary_zh_tw": "開心終於能在八月當天演唱《八月の夜》，開冷氣降溫後預告接下來要挑戰一直很想唱的歌謠曲新曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1525,
+      "end_seconds": 1709,
+      "title_zh_tw": "聊天室互動與預告暗黑系抒情曲",
+      "summary_zh_tw": "回應聊天室留言互動，隨後向觀眾推薦一首風格較陰鬱深沉但自己非常喜愛的抒情曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 1985,
+      "end_seconds": 2090,
+      "title_zh_tw": "母親喜愛的柴田淳與選曲心境",
+      "summary_zh_tw": "分享這是媽媽非常喜歡的歌手柴田淳的名曲，坦言自己的選曲較冷門曾為此煩惱，但很感謝大家支持她唱喜歡的歌，並預告下一首轉為正向風格。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 2367,
+      "end_seconds": 2638,
+      "title_zh_tw": "音樂的力量與夏日熱血歌單許願",
+      "summary_zh_tw": "談到《夏になって歌え》的正向歌詞讓觀眾聽哭感到很榮幸，並與大家聊起未來想辦一場演唱《睡蓮花》、《楽園ベイベー》等嗨歌的夏日歌回。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 2909,
+      "end_seconds": 3080,
+      "title_zh_tw": "忘記把麥克風遞給觀眾與合唱夢想",
+      "summary_zh_tw": "笑著道歉原本說好副歌要遞麥克風給觀眾接唱，結果自己唱得太陶醉完全沒交棒，並談到未來想在現場演唱會與大家大合唱的願望。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 3322,
+      "end_seconds": 3372,
+      "title_zh_tw": "趕時間進入壓軸曲與告知預告",
+      "summary_zh_tw": "因為後面還有重要告知要準時發布，趕緊切換進入今天特別準備的最後一首夏日歌謠曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 3591,
+      "end_seconds": 3630,
+      "title_zh_tw": "重大告知：《FG ROADSTER》SOLO 版公開",
+      "summary_zh_tw": "宣布緊接著將在頻道首播 FLOW GLOW 出道曲《FG ROADSTER》的個人獨唱版，並引導大家一起前往觀看。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w2-b013",
+  "source_generated_at": "2026-12-14T00:10:00Z"
+}

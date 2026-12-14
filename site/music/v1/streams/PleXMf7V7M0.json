@@ -1,0 +1,43 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "PleXMf7V7M0",
+  "channel_id": "UCHsx4Hqa-1ORjQTh9TYDhww",
+  "channel_name": "Takanashi Kiara",
+  "group": "EN",
+  "member_status": "active",
+  "title": "TASTY  - Takanashi Kiara (Acapella Version)",
+  "published_at": "2025-10-30T02:00:06Z",
+  "duration_seconds": 214,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [],
+  "stream_summary_zh_tw": "小鳥遊琪亞拉於 2025 年 10 月 30 日發布的個人原創曲〈TASTY〉純人聲清唱版（Acapella Version）單曲影片，全長約 3 分 33 秒。影片為官方釋出供粉絲混音創作使用的無伴奏人聲版本，全片僅演唱〈TASTY〉一首曲目，未包含 MC 雜談段落。",
+  "track_count": 1,
+  "playable_track_count": 1,
+  "talk_chapter_count": 0,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_e1323114d6",
+      "start_seconds": 5,
+      "end_seconds": 213,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "TASTY",
+      "title_canonical": "TASTY",
+      "original_artist": "Takanashi Kiara",
+      "singers": [
+        "Takanashi Kiara"
+      ],
+      "version_note": "Acapella Version（官方純人聲清唱版，供混音使用）",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [],
+  "clips": [],
+  "source_batch_id": "w2-b006",
+  "source_generated_at": "2026-12-13T21:57:00Z"
+}

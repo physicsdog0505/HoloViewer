@@ -1,0 +1,305 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "ds5XL8MXQXE",
+  "channel_id": "UCuI_opAVX6qbxZY-a-AxFuQ",
+  "channel_name": "Koganei Niko",
+  "group": "DEV_IS",
+  "member_status": "active",
+  "title": "【オフコラボ歌枠】リオニコ歌枠じゃあああい！ぶちあがっていけーー！！【虎金妃笑虎／響咲リオナ】",
+  "published_at": "2025-10-23T11:43:42Z",
+  "duration_seconds": 4110,
+  "category": "collab_karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Koganei Niko",
+    "Isaki Riona"
+  ],
+  "stream_summary_zh_tw": "虎金妃笑虎與響咲リオナ（Riona）於 2025 年 10 月 23 日進行的線下連動卡拉 OK 歌回，全程共合唱 9 首曲目。開場時兩人因忘記按下直播開始鍵而發生在未開播狀態下先唱完一遍〈創聖のアクエリオン〉的小烏龍，隨即重新問候觀眾並正式重唱該曲作為開場。整場演出涵蓋經典動畫熱血曲〈ライオン〉、〈花の塔〉、〈炎〉，VOCALOID 名曲〈ロキ〉、〈あの夏が飽和する〉，以及 hololive 團體與雙人代表曲〈シュガーラッシュ〉與〈Our Bright Parade〉；曲間穿插了即興清唱合聲挑戰、空氣吉他默契、中場短暫休息及隔日連動預告等輕鬆互動。",
+  "track_count": 9,
+  "playable_track_count": 9,
+  "talk_chapter_count": 10,
+  "clip_count": 3,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_89655055d1",
+      "start_seconds": 100,
+      "end_seconds": 371,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "創聖のアクエリオン",
+      "title_canonical": "創聖のアクエリオン",
+      "original_artist": "AKINO",
+      "singers": [
+        "Koganei Niko",
+        "Isaki Riona"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_cad69e2d32",
+      "start_seconds": 540,
+      "end_seconds": 807,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ライオン",
+      "title_canonical": "ライオン",
+      "original_artist": "May'n / 中島愛",
+      "singers": [
+        "Koganei Niko",
+        "Isaki Riona"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_1cc4bc5b2d",
+      "start_seconds": 945,
+      "end_seconds": 1154,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ロキ",
+      "title_canonical": "ロキ",
+      "original_artist": "みきとP feat. 鏡音リン",
+      "singers": [
+        "Koganei Niko",
+        "Isaki Riona"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_26bc7b5d4c",
+      "start_seconds": 1321,
+      "end_seconds": 1558,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "勿忘",
+      "title_canonical": "勿忘",
+      "original_artist": "Awesome City Club",
+      "singers": [
+        "Koganei Niko",
+        "Isaki Riona"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_63799ee32e",
+      "start_seconds": 1755,
+      "end_seconds": 2003,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "花の塔",
+      "title_canonical": "花の塔",
+      "original_artist": "さユり",
+      "singers": [
+        "Koganei Niko",
+        "Isaki Riona"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_7e279fd73d",
+      "start_seconds": 2192,
+      "end_seconds": 2371,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "シュガーラッシュ",
+      "title_canonical": "シュガーラッシュ",
+      "original_artist": "miComet",
+      "singers": [
+        "Koganei Niko",
+        "Isaki Riona"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_1aa47a8f60",
+      "start_seconds": 2620,
+      "end_seconds": 2887,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Our Bright Parade",
+      "title_canonical": "Our Bright Parade",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "Koganei Niko",
+        "Isaki Riona"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "E8t9NVBKB1g",
+          "title": "【歌回貼貼】這是一部關於RioNiko兩人在歌回上各種貼貼的精華【響咲莉歐娜/虎金妃笑虎/hololive中文翻譯】",
+          "channel_name": "響咲小姐讓人想笑",
+          "published_at": null,
+          "duration_seconds": 360,
+          "source_start_seconds": 2620,
+          "attach_type": "track",
+          "track_index": 7,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_f978a508a1",
+      "start_seconds": 2983,
+      "end_seconds": 3298,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "炎",
+      "title_canonical": "炎",
+      "original_artist": "LiSA",
+      "singers": [
+        "Koganei Niko",
+        "Isaki Riona"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_60d70f19c0",
+      "start_seconds": 3530,
+      "end_seconds": 3911,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "あの夏が飽和する",
+      "title_canonical": "あの夏が飽和する",
+      "original_artist": "カンザキイオリ",
+      "singers": [
+        "Koganei Niko",
+        "Isaki Riona"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 99,
+      "title_zh_tw": "開場烏龍與自我介紹",
+      "summary_zh_tw": "開台時忘記按下直播開始鍵，導致〈創聖のアクエリオン〉先唱了一遍，發現後重新向觀眾問候並以此曲作為正式第一首開場。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 372,
+      "end_seconds": 539,
+      "title_zh_tw": "雙麥克風連動閒聊與近況分享",
+      "summary_zh_tw": "聊及剛才忘按開台鍵的烏龍、即將迎來出道一週年，以及初次使用雙麥克風完整舉辦線下歌回的興奮心情。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 808,
+      "end_seconds": 944,
+      "title_zh_tw": "主場緊張感與放鬆鼓勵",
+      "summary_zh_tw": "笑虎坦言在自己頻道開連動時容易感到緊張，莉央奈在旁安慰鼓勵後，兩人準備進入下一首〈ロキ〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1155,
+      "end_seconds": 1320,
+      "title_zh_tw": "空氣吉他默契與合聲約定",
+      "summary_zh_tw": "兩人笑談唱歌時不約而同彈起空氣吉他的默契，並約好在下一首唱完後挑戰即興清唱合聲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 1559,
+      "end_seconds": 1754,
+      "title_zh_tw": "清唱合聲挑戰成功",
+      "summary_zh_tw": "順利以清唱完成〈勿忘〉副歌合聲並互相稱讚，隨後調整心情準備演唱〈花の塔〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 2004,
+      "end_seconds": 2191,
+      "title_zh_tw": "情感共鳴與短劇玩笑",
+      "summary_zh_tw": "分享唱〈花の塔〉時感動到快落淚的心情，穿插一段即興小劇場玩笑並確認剩餘時間後，準備合唱〈シュガーラッシュ〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 2372,
+      "end_seconds": 2619,
+      "title_zh_tw": "雙人曲默契與中場休息",
+      "summary_zh_tw": "大讚〈シュガーラッシュ〉是最強雙人合唱曲，期間整理麥克風線材並短暫離席休息調整狀態。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 2888,
+      "end_seconds": 2982,
+      "title_zh_tw": "假裝炒熱氣氛的反差預告",
+      "summary_zh_tw": "莉央奈先以演唱會口吻熱血喊話帶動氣氛，隨即反轉預告接下來要演唱超抒情歌曲〈炎〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 3299,
+      "end_seconds": 3529,
+      "title_zh_tw": "安可感謝與翻唱短片宣傳",
+      "summary_zh_tw": "感謝觀眾喊安可並提到頻道剛上傳兩人的合唱短片，聊到選唱〈あの夏が飽和する〉前的起音調整與重唱準備。",
+      "clips": []
+    },
+    {
+      "chapter_index": 10,
+      "start_seconds": 3912,
+      "end_seconds": 4105,
+      "title_zh_tw": "曲後感想與隔日連動預告",
+      "summary_zh_tw": "延續歌詞梗開玩笑說要一起逃亡，最後預告隔天下午五、六點的聲線模仿教學企劃並向觀眾道別下播。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "5ljbcBIow8U",
+      "title": "RioNiko全集 預告",
+      "channel_name": "響咲小姐讓人想笑",
+      "published_at": null,
+      "duration_seconds": 158,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "pRHy3X14Dlc",
+      "title": "Just Niko & Riona Being Adorably Funny During Off-Collab Karaoke ૮ ˶ᵔ ᵕ ᵔ˶ ა",
+      "channel_name": "NeetDoStuff",
+      "published_at": null,
+      "duration_seconds": 193,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w2-b006",
+  "source_generated_at": "2026-12-13T21:58:00Z"
+}

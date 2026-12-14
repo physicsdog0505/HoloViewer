@@ -1,0 +1,147 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "_vCzHm4ZQcE",
+  "channel_id": "UC0TXe_LYZ4scaW2XMyi5_kw",
+  "channel_name": "AZKi",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】#ホロクリスマス歌枠リレー / Xmas Singing Stream【ホロライブ / AZKi】",
+  "published_at": "2025-12-24T10:02:47Z",
+  "duration_seconds": 1218,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "AZKi",
+    "Kazama Iroha"
+  ],
+  "stream_summary_zh_tw": "本場為 AZKi 參與的 Hololive 聖誕歌枠接力直播，於風真いろは家中開播。全場共演唱四首冬季與相關曲目，包含《搖曳露營△》片尾曲〈ふゆびより〉、〈Snow halation〉與風真いろは原創曲〈魔法少女まじかる☆ござる〉，最後揭曉躲在雪人後方的特別來賓風真いろは並合唱〈あずいろ BESTIE DAYS〉畫下句點。",
+  "track_count": 4,
+  "playable_track_count": 4,
+  "talk_chapter_count": 3,
+  "clip_count": 2,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_93ecac8b42",
+      "start_seconds": 101,
+      "end_seconds": 384,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ふゆびより",
+      "title_canonical": "ふゆびより",
+      "original_artist": "佐々木恵梨",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_d1bce572dc",
+      "start_seconds": 393,
+      "end_seconds": 660,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Snow halation",
+      "title_canonical": "Snow halation",
+      "original_artist": "μ's",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_9d6cb09142",
+      "start_seconds": 681,
+      "end_seconds": 915,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "魔法少女☆まじかるござる",
+      "title_canonical": "魔法少女まじかる☆ござる",
+      "original_artist": "風真いろは",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": "由風真いろは於旁應援合聲",
+      "clips": [
+        {
+          "clip_video_id": "HNws4tFqedQ",
+          "title": "クリスマスイブに2人で一緒に5回行動するあずいろまとめ【AZKi/風真いろは/ホロライブ切り抜き/ #あずいろ 】",
+          "channel_name": "かざま隊 切り抜き侍 / ゆずみかん【ホロライブ切り抜き】",
+          "published_at": null,
+          "duration_seconds": 1421,
+          "source_start_seconds": 681,
+          "attach_type": "track",
+          "track_index": 3,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "pSsFDRVVVao",
+          "title": "【中文字幕】風真和AZKi在平安夜, 五連貼貼!!!【風真いろは/AZKi/兎田ぺこら/天音かなた/ホロライブ/風真伊呂波/AZKi/兔田佩克拉/天音彼方/Hololive】",
+          "channel_name": "忍者村烤肉機",
+          "published_at": null,
+          "duration_seconds": 673,
+          "source_start_seconds": 681,
+          "attach_type": "track",
+          "track_index": 3,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_f1a7a4a14e",
+      "start_seconds": 988,
+      "end_seconds": 1202,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "あずいろBESTIE DAYS",
+      "title_canonical": "あずいろ BESTIE DAYS",
+      "original_artist": "AZKi×風真いろは",
+      "singers": [
+        "AZKi",
+        "Kazama Iroha"
+      ],
+      "version_note": "AZKi 與風真いろは雙人合唱",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 101,
+      "title_zh_tw": "開場問候與歌回接力說明",
+      "summary_zh_tw": "AZKi 以聖誕裝扮從風真いろは家中開播，向觀眾賀聖誕並說明本次聖誕歌枠接力與四首冬季選曲安排。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 915,
+      "end_seconds": 988,
+      "title_zh_tw": "雪人揭曉與風真いろは登場",
+      "summary_zh_tw": "唱完第三首歌後揭曉躲在雪人後方應援的特別來賓風真いろは，兩人輕鬆互動並預告合唱壓軸曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1202,
+      "end_seconds": 1217,
+      "title_zh_tw": "結尾道謝與交棒下一位成員",
+      "summary_zh_tw": "兩人感謝觀眾收聽，並引導大家前往下一棒綺々羅々ヴィヴィ的直播間繼續接力。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w2-b002",
+  "source_generated_at": "2026-12-13T20:35:00Z"
+}

@@ -1,0 +1,218 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "Jp2AkWjYYYc",
+  "channel_id": "UCp6993wxpyDPHUpavwDFqgg",
+  "channel_name": "Tokino Sora",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【そらミオ】新年のコラボ歌枠！！【ホロライブ/ときのそら/大神ミオ】",
+  "published_at": "2025-01-07T11:20:35Z",
+  "duration_seconds": 4515,
+  "category": "collab_karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "ときのそら",
+    "大神ミオ"
+  ],
+  "stream_summary_zh_tw": "ときのそら與大神ミオ舉辦新年雙人聯動歌回，兩人合唱《KING》、《コネクト》、《打上花火》、《プラネタリウム》、《晴る》與 hololive 團體曲等共 9 首歌曲，展現默契和聲。",
+  "track_count": 9,
+  "playable_track_count": 9,
+  "talk_chapter_count": 1,
+  "clip_count": 2,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_b6ef176af9",
+      "start_seconds": 1,
+      "end_seconds": 120,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "スタースタースタート",
+      "title_canonical": "スタースタースタート",
+      "original_artist": "ときのそら",
+      "singers": [
+        "ときのそら"
+      ],
+      "version_note": "開場曲",
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_637e72c3eb",
+      "start_seconds": 508,
+      "end_seconds": 615,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "KING",
+      "title_canonical": "KING",
+      "original_artist": "Kanaria",
+      "singers": [
+        "ときのそら",
+        "大神ミオ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_a3bffa7d2a",
+      "start_seconds": 820,
+      "end_seconds": 1070,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "コネクト",
+      "title_canonical": "コネクト",
+      "original_artist": "ClariS",
+      "singers": [
+        "ときのそら",
+        "大神ミオ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_4f577b5395",
+      "start_seconds": 1342,
+      "end_seconds": 1580,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "打上花火",
+      "title_canonical": "打上花火",
+      "original_artist": "DAOKO × 米津玄師",
+      "singers": [
+        "ときのそら",
+        "大神ミオ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_711688ee7e",
+      "start_seconds": 1901,
+      "end_seconds": 2156,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "プラネタリウム",
+      "title_canonical": "プラネタリウム",
+      "original_artist": "大塚愛",
+      "singers": [
+        "ときのそら",
+        "大神ミオ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_61b2be0734",
+      "start_seconds": 2340,
+      "end_seconds": 2605,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "晴る",
+      "title_canonical": "晴る",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "ときのそら",
+        "大神ミオ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_1f041d138e",
+      "start_seconds": 2845,
+      "end_seconds": 3095,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "だから僕は音楽を辞めた",
+      "title_canonical": "だから僕は音楽を辞めた",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "ときのそら",
+        "大神ミオ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_1aa47a8f60",
+      "start_seconds": 3287,
+      "end_seconds": 3545,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Our Bright Parade",
+      "title_canonical": "Our Bright Parade",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "ときのそら",
+        "大神ミオ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_f8df3a45a1",
+      "start_seconds": 3840,
+      "end_seconds": 4095,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Shiny Smily Story",
+      "title_canonical": "Shiny Smily Story",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "ときのそら",
+        "大神ミオ"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 120,
+      "end_seconds": 508,
+      "title_zh_tw": "新年問候與聯動開場雜談",
+      "summary_zh_tw": "ときのそら與大神ミオ互相拜年並調整雙人合唱的音準與伴奏音量。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "39uygUISeyU",
+      "title": "【雙媽貼貼】空媽和Mio一起開歌回貼貼氣氛恰到好處的時候感覺吹雪看到就要打自己了w【Hololive中文】(時乃空/大神澪)",
+      "channel_name": "羽月的行動烤肉攤",
+      "published_at": null,
+      "duration_seconds": 329,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "gU58AEtv-3I",
+      "title": "Mio amaze with Aka-chan end remarks",
+      "channel_name": "Imca Ch.櫻井 イムカ",
+      "published_at": null,
+      "duration_seconds": 42,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w2-b031",
+  "source_generated_at": "2026-12-14T01:40:00Z"
+}

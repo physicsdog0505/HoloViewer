@@ -1,0 +1,274 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "q4Zouc3f1KM",
+  "channel_id": "UCQ0UDLQCjY0rmuxCDE38FGg",
+  "channel_name": "Natsuiro Matsuri",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】おうた！！うたうた！！！【ホロライブ/夏色まつり】",
+  "published_at": "2025-11-17T13:18:02Z",
+  "duration_seconds": 4139,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "Natsuiro Matsuri"
+  ],
+  "stream_summary_zh_tw": "本場為夏色祭相隔約兩個月再次舉辦的歌唱直播，全場氣氛輕鬆愉快。她接連演唱了〈モニタリング〉、劇場版《鏈鋸人 蕾潔篇》主題曲〈IRIS OUT〉、〈#あくあ色ぱれっと〉、〈ヒロインオーディション〉、〈ミックスナッツ〉、〈絶対アイドル辞めないで〉與〈ハレ晴レユカイ〉等歌曲，期間還試唱了一段亞綺・羅森塔爾的精靈語歌曲〈シャルイース〉。曲間雜談話題豐富，從 4DX 觀影心得、聲線模仿、老奶奶演技一路聊到懷舊動畫與早期網路宅圈文化。",
+  "track_count": 9,
+  "playable_track_count": 9,
+  "talk_chapter_count": 9,
+  "clip_count": 2,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_27c44d1399",
+      "start_seconds": 465,
+      "end_seconds": 648,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "モニタリング / DECO*27（Monitoring / DECO*27）",
+      "title_canonical": "モニタリング",
+      "original_artist": "DECO*27",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_6d80fe9722",
+      "start_seconds": 756,
+      "end_seconds": 907,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "IRIS OUT / 米津玄師（IRIS OUT / Yonezu Kenshi）",
+      "title_canonical": "IRIS OUT",
+      "original_artist": "米津玄師",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": "初見試唱",
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_a0412ab671",
+      "start_seconds": 1392,
+      "end_seconds": 1668,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "# あくあ色ぱれっと / 湊あくあ（aqua iro palette / Minato Aqua）",
+      "title_canonical": "#あくあ色ぱれっと",
+      "original_artist": "湊あくあ",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "KogpQQ1Z04I",
+          "title": "あてぃしと声の高さや声質が似ているため息の量を増やしていくと声が寄っていくと話すまつりちゃん #shorts  #ホロライブ #切り抜き #vtuber #夏色まつり #湊あくあ #ホロ切り抜き",
+          "channel_name": "あてぃしの!【切り抜きちゃんねる】",
+          "published_at": null,
+          "duration_seconds": 60,
+          "source_start_seconds": 1392,
+          "attach_type": "track",
+          "track_index": 3,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_a3c3f3d2f1",
+      "start_seconds": 1868,
+      "end_seconds": 2065,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ヒロインオーディション / アキ・ローゼンタール（Heroine Audition / Aki Rosenthal）",
+      "title_canonical": "ヒロインオーディション",
+      "original_artist": "アキ・ローゼンタール",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_003fb8d7c3",
+      "start_seconds": 2144,
+      "end_seconds": 2224,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "シャルイース / アキ・ローゼンタール（SHALLYS）",
+      "title_canonical": "シャルイース",
+      "original_artist": "アキ・ローゼンタール",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": "清唱／部分試唱（因精靈語歌詞難度高而中途停止）",
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_bac5100873",
+      "start_seconds": 2545,
+      "end_seconds": 2595,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ミックスナッツ / Official髭男dism（Mixed Nuts / Official Hige Dandism）",
+      "title_canonical": "ミックスナッツ",
+      "original_artist": "Official髭男dism",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": "初次嘗試（+4 Key，因音高過高暫停重唱）",
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_bac5100873",
+      "start_seconds": 2597,
+      "end_seconds": 2814,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ミックスナッツ / Official髭男dism（Mixed Nuts / Official Hige Dandism）",
+      "title_canonical": "ミックスナッツ",
+      "original_artist": "Official髭男dism",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": "降 Key 重唱完整版（+3 Key）",
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_970893a218",
+      "start_seconds": 2955,
+      "end_seconds": 3195,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "絶対アイドル辞めないで / ＝LOVE（Zettai Idol Yamenaide / ＝LOVE）",
+      "title_canonical": "絶対アイドル辞めないで",
+      "original_artist": "＝LOVE",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_1a8b0c051b",
+      "start_seconds": 3597,
+      "end_seconds": 3810,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ハレ晴レユカイ（Hare Hare Yukai）",
+      "title_canonical": "ハレ晴レユカイ",
+      "original_artist": "平野綾・茅原実里・後藤邑子",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 464,
+      "title_zh_tw": "開場問候、尋找伴奏與畫面設定",
+      "summary_zh_tw": "相隔約兩個月再次開歌回，與觀眾打招呼並測試喉嚨狀況。期間嘗試尋找〈ウーニャカ〉的無主唱伴奏未果，接著調整 BOOTH 購買的新聊天室顯示框，並在畫面左上角加上即時歌單。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 649,
+      "end_seconds": 755,
+      "title_zh_tw": "聊聊近期流行曲與《鏈鋸人 蕾潔篇》4DX 觀影心得",
+      "summary_zh_tw": "詢問觀眾近期流行什麼歌曲，分享去看《鏈鋸人 蕾潔篇》電影 4DX 的震撼體驗，決定初次挑戰演唱主題曲〈IRIS OUT〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 908,
+      "end_seconds": 1391,
+      "title_zh_tw": "《鏈鋸人》角色雜談、一口氣吃一整條吐司與選曲",
+      "summary_zh_tw": "延續電影話題，談到對蕾潔與帕瓦等角色的印象，並分享舞蹈課時因一口氣吃掉一整條吐司而讓大家驚訝的趣事。之後提到想找機會學唱〈お兄ちゃんエチケット♡〉，最後決定演唱 Hololive 成員原創曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1669,
+      "end_seconds": 1867,
+      "title_zh_tw": "氣音模仿示範與近況雜談",
+      "summary_zh_tw": "推薦觀眾觀看會員限定 Encore Live 的〈#あくあ色ぱれっと〉演出，並現場示範如何透過調整氣音多寡來模仿湊阿庫婭的唱腔。接著聊到想挑戰《Shadowverse》聲優工作，並關心當天身體微恙的亞綺・羅森塔爾。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 2066,
+      "end_seconds": 2143,
+      "title_zh_tw": "祝福亞綺早日康復與精靈語歌曲試唱前奏",
+      "summary_zh_tw": "祝福亞綺・羅森塔爾早日康復，隨後在觀眾提議下決定挑戰試唱亞綺的原創精靈語歌曲〈シャルイース〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 2225,
+      "end_seconds": 2544,
+      "title_zh_tw": "精靈語歌詞苦戰與「陰角／陽角」選曲雜談",
+      "summary_zh_tw": "表示精靈語歌詞太難而中途停唱，隨後回應觀眾點歌清唱了一小段〈高嶺の花子さん〉，並笑稱自己是不懂「陽角」流行歌的陰角，最後決定演唱〈ミックスナッツ〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 2815,
+      "end_seconds": 2954,
+      "title_zh_tw": "分享升 Key 習慣與低音域苦手",
+      "summary_zh_tw": "提到自己唱歌幾乎都會升 3 到 5 個 Key，坦言較不擅長低音域歌曲，接著準備久違地演唱〈絶対アイドル辞めないで〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 3196,
+      "end_seconds": 3596,
+      "title_zh_tw": "「Hololive Senior」玩笑與老奶奶聲線演技",
+      "summary_zh_tw": "聊到即使變成老奶奶也想繼續當偶像的「Hololive Senior」話題，現場示範老奶奶聲線，並回憶過去擔任角色配音與規劃短影音聲線企劃的趣事。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 3811,
+      "end_seconds": 4138,
+      "title_zh_tw": "懷舊動畫、「嫁與推」宅圈演變與收尾預告",
+      "summary_zh_tw": "笑稱〈ハレ晴レユカイ〉聽得比父母聲音還熟，與觀眾暢聊「以前都說『嫁』而非『推』」的宅圈用語演變及 NicoNico 時代 Vocaloid 回憶，最後預告月底或下月初將有小型發表活動並結束直播。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "DU1ONeEbu68",
+      "title": "馬自立老人講古!以前是沒有「推」的 都是講「嫁」 推這個概念其實是近幾年才有的!?還提到拉普醬就是標準的現代宅宅w【夏色まつり】【hololive中文/精華】",
+      "channel_name": "Dar烤肉!",
+      "published_at": null,
+      "duration_seconds": 242,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w2-b005",
+  "source_generated_at": "2026-12-13T21:53:15Z"
+}

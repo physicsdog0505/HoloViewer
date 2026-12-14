@@ -1,0 +1,182 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "Ar8N97BW_tw",
+  "channel_id": "UCuI_opAVX6qbxZY-a-AxFuQ",
+  "channel_name": "Koganei Niko",
+  "group": "DEV_IS",
+  "member_status": "active",
+  "title": "【#UTANOFES】歌枠リレー盛り上がっていくぞー！！【虎金妃笑虎】UTANO FES!! -WHITE and BLACK- #UTANOFES",
+  "published_at": "2025-10-12T13:36:47Z",
+  "duration_seconds": 1773,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Koganei Niko"
+  ],
+  "stream_summary_zh_tw": "虎金妃笑虎於 2025 年 10 月 12 日參與白玖ウタノ主辦的大型歌回接力企劃「UTANO FES!! -WHITE and BLACK-」DAY.2 BLACK 場次，在約 30 分鐘的接力時段中演唱 6 首歌曲。由於接力時間緊湊，整場幾乎無縫接歌，前半場以〈don't cry anymore〉、〈深い森〉、〈あなたがいることで〉等抒情曲目展現細膩嗓音，後半場則以〈ライオン〉、〈生きるよすが〉炒熱氣氛並與觀眾一同揮舞螢光棒，最後以ヨルシカ的〈斜陽〉溫柔收尾，將接力棒交還給主辦白玖ウタノ。",
+  "track_count": 6,
+  "playable_track_count": 6,
+  "talk_chapter_count": 7,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_2a186f8140",
+      "start_seconds": 100,
+      "end_seconds": 363,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "don't cry anymore",
+      "title_canonical": "don't cry anymore",
+      "original_artist": "miwa",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_2fbbf3336f",
+      "start_seconds": 394,
+      "end_seconds": 622,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "深い森",
+      "title_canonical": "深い森",
+      "original_artist": "Do As Infinity",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_e7655736fb",
+      "start_seconds": 655,
+      "end_seconds": 941,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "あなたがいることで",
+      "title_canonical": "あなたがいることで",
+      "original_artist": "Uru",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_cad69e2d32",
+      "start_seconds": 965,
+      "end_seconds": 1248,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ライオン",
+      "title_canonical": "ライオン",
+      "original_artist": "May'n / 中島愛",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_f629b460f2",
+      "start_seconds": 1268,
+      "end_seconds": 1504,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "生きるよすが",
+      "title_canonical": "生きるよすが",
+      "original_artist": "月詠み",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_db0143f796",
+      "start_seconds": 1532,
+      "end_seconds": 1735,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "斜陽",
+      "title_canonical": "斜陽",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 99,
+      "title_zh_tw": "開場動畫與待機",
+      "summary_zh_tw": "播放原創開場動畫與主題曲，等待直播正式切入並開始演唱第一首歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 364,
+      "end_seconds": 393,
+      "title_zh_tw": "開場問候與選曲方向",
+      "summary_zh_tw": "向觀眾自我介紹並感謝主辦白玖ウタノ的邀請，坦言十分緊張且歌單時間排得很滿，預告今天會演唱較多抒情曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 623,
+      "end_seconds": 654,
+      "title_zh_tw": "彈幕互動與換曲空檔",
+      "summary_zh_tw": "笑稱完全沒有時間講話只能讓觀眾一直刷彈幕，並向初見觀眾說明自己的名字與老虎彈幕由來，隨後在等待前奏時搞笑化解無言空檔。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 942,
+      "end_seconds": 964,
+      "title_zh_tw": "氣氛轉換預告",
+      "summary_zh_tw": "表示前半場比較偏向抒情路線，接下來要一口氣把氣氛炒熱，喊話觀眾準備好一起嗨起來。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 1249,
+      "end_seconds": 1267,
+      "title_zh_tw": "螢光棒互動與時間確認",
+      "summary_zh_tw": "詢問觀眾剛才有沒有一起揮舞螢光棒，確認剩餘接力時間後繼續推進下一首高燃曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 1505,
+      "end_seconds": 1531,
+      "title_zh_tw": "接棒感言與壓軸預告",
+      "summary_zh_tw": "宣告完成〈生きるよすが〉並預告最後一首將以較沉穩的曲風把接力棒交給下一位的白玖ウタノ，再次感謝對方邀請。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 1736,
+      "end_seconds": 1770,
+      "title_zh_tw": "曲末小失誤致歉與接力道別",
+      "summary_zh_tw": "為〈斜陽〉尾聲的小失誤害羞道歉，感謝白玖ウタノ第三次邀請參與企劃，並號召所有觀眾一起前往下一棒同樂後揮手道別。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w2-b007",
+  "source_generated_at": "2026-12-13T22:01:00Z"
+}

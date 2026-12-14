@@ -1,0 +1,615 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "a0UFPrFbuwQ",
+  "channel_id": "UCAWSyEs_Io8MtpY3m-zqILA",
+  "channel_name": "Momosuzu Nene",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【 #ダスピ3Dカラオケ 】トワワ先輩とすいちゃんと歌って楽しむ！【 桃鈴ねね / 常闇トワ / 星街すいせい 】",
+  "published_at": "2025-07-14T12:07:25Z",
+  "duration_seconds": 3875,
+  "category": "3d_live",
+  "type_bucket": "3d_live",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Momosuzu Nene",
+    "Tokoyami Towa",
+    "Hoshimachi Suisei"
+  ],
+  "stream_summary_zh_tw": "本場為桃鈴音音、常闇永遠與星街彗星時隔約四年再度合體的 3D 卡拉 OK 聯動直播。三人以輕鬆搞笑的包廂聚會氣氛接連演唱十一首歌曲，包含各自獨唱、雙人合唱、不看彼此的盲唱接力與三人齊唱，中場穿插流汗搶冰水、角色扮演吐槽與 7 月 19 日新衣裝預告等互動，最後以〈愛♡スクリ～ム！〉熱鬧收尾。",
+  "track_count": 11,
+  "playable_track_count": 11,
+  "talk_chapter_count": 12,
+  "clip_count": 23,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_e9274edeeb",
+      "start_seconds": 427,
+      "end_seconds": 673,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "CANDY TUNE - 倍倍FIGHT!",
+      "title_canonical": "倍倍FIGHT!",
+      "original_artist": "CANDY TUNE",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": "常闇永遠與星街彗星於副歌與應援段加入合唱",
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_9d14188033",
+      "start_seconds": 773,
+      "end_seconds": 1003,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Vaundy - 怪獣の花唄",
+      "title_canonical": "怪獣の花唄",
+      "original_artist": "Vaundy",
+      "singers": [
+        "Tokoyami Towa"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_332e22b0b3",
+      "start_seconds": 1108,
+      "end_seconds": 1310,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "松本梨香 - OK!",
+      "title_canonical": "OK!",
+      "original_artist": "松本梨香",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_a858095488",
+      "start_seconds": 1482,
+      "end_seconds": 1666,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "じん - 夜咄ディセイブ",
+      "title_canonical": "夜咄ディセイブ",
+      "original_artist": "じん",
+      "singers": [
+        "Momosuzu Nene",
+        "Tokoyami Towa",
+        "Hoshimachi Suisei"
+      ],
+      "version_note": "背對螢幕靠默契輪流轉身接唱",
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_f2e8a6ccca",
+      "start_seconds": 1734,
+      "end_seconds": 1933,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ナナヲアカリ - チューリングラブ feat.Sou",
+      "title_canonical": "チューリングラブ feat.Sou",
+      "original_artist": "ナナヲアカリ",
+      "singers": [
+        "Tokoyami Towa",
+        "Hoshimachi Suisei"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_941658bbf3",
+      "start_seconds": 2030,
+      "end_seconds": 2301,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "doriko - ロミオとシンデレラ",
+      "title_canonical": "ロミオとシンデレラ",
+      "original_artist": "doriko",
+      "singers": [
+        "Momosuzu Nene",
+        "Hoshimachi Suisei"
+      ],
+      "version_note": "常闇永遠擔任應援打 Call",
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_1c2d50d5c5",
+      "start_seconds": 2372,
+      "end_seconds": 2562,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "八王子P × Giga - Gimme×Gimme",
+      "title_canonical": "Gimme×Gimme",
+      "original_artist": "八王子P × Giga",
+      "singers": [
+        "Tokoyami Towa",
+        "Hoshimachi Suisei"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_a969969e10",
+      "start_seconds": 2645,
+      "end_seconds": 2895,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "UNISON SQUARE GARDEN - シュガーソングとビターステップ",
+      "title_canonical": "シュガーソングとビターステップ",
+      "original_artist": "UNISON SQUARE GARDEN",
+      "singers": [
+        "Momosuzu Nene",
+        "Tokoyami Towa",
+        "Hoshimachi Suisei"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_45fdc28e65",
+      "start_seconds": 2974,
+      "end_seconds": 3045,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ちゃんみな - SAD SONG",
+      "title_canonical": "SAD SONG",
+      "original_artist": "ちゃんみな",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": "ワンコーラス",
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_98bc06922b",
+      "start_seconds": 3105,
+      "end_seconds": 3371,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "halyosy - Blessing",
+      "title_canonical": "Blessing",
+      "original_artist": "halyosy",
+      "singers": [
+        "Momosuzu Nene",
+        "Tokoyami Towa",
+        "Hoshimachi Suisei"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_f5127ab812",
+      "start_seconds": 3515,
+      "end_seconds": 3768,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "AiScReam - 愛♡スクリ～ム！",
+      "title_canonical": "愛♡スクリ～ム！",
+      "original_artist": "AiScReam",
+      "singers": [
+        "Momosuzu Nene",
+        "Tokoyami Towa",
+        "Hoshimachi Suisei"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 427,
+      "title_zh_tw": "開場問候與時隔四年的重聚閒聊",
+      "summary_zh_tw": "桃鈴音音、常闇永遠與星街彗星在 3D 卡拉 OK 包廂集合開場，聊起距離上次三人 3D 合作已相隔約四年，並回顧早期 2D 歌回趣事，決定由桃鈴音音打頭陣點歌。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 673,
+      "end_seconds": 773,
+      "title_zh_tw": "首曲心得與準備下一首",
+      "summary_zh_tw": "結束〈倍倍FIGHT!〉後分享只有副歌比較熟的趣事，決定下一首由常闇永遠獨唱，桃鈴音音也拿起鈴鼓準備伴奏炒熱氣氛。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1003,
+      "end_seconds": 1108,
+      "title_zh_tw": "唱完〈怪獸的花唄〉後的爆笑插曲",
+      "summary_zh_tw": "桃鈴音音笑稱唱得太興奮差點流鼻水而找衛生紙，眾人也吐槽常闇永遠演唱結尾指向星街彗星的修羅場橋段，接著輪到星街彗星獨唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1310,
+      "end_seconds": 1482,
+      "title_zh_tw": "〈OK!〉熱血氣氛與點冰水降溫",
+      "summary_zh_tw": "調侃星街彗星宛如松本梨香與小智上身、讓大家假裝皮卡丘彈空氣吉他，隨後喊熱點冰水擦汗，並決定下一首三人不看對方、靠默契輪流接唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 1666,
+      "end_seconds": 1734,
+      "title_zh_tw": "盲唱挑戰回顧與決定雙人合唱",
+      "summary_zh_tw": "分享剛剛轉身靠直覺接唱的緊張樂趣，接著決定由常闇永遠與星街彗星挑戰低音域合唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 1933,
+      "end_seconds": 2030,
+      "title_zh_tw": "低音域挑戰感想與下首選曲",
+      "summary_zh_tw": "聊起原曲低音真的很難唱，桃鈴音音提議找人一起合唱，迅速點好歌並分配羅密歐與茱麗葉的角色。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 2301,
+      "end_seconds": 2372,
+      "title_zh_tw": "短暫休息與想唱饒舌的提議",
+      "summary_zh_tw": "大讚合唱表現後桃鈴音音先稍作休息，星街彗星與常闇永遠則聊到想挑戰帥氣的饒舌曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 2562,
+      "end_seconds": 2645,
+      "title_zh_tw": "汗流浹背與三人齊唱決定",
+      "summary_zh_tw": "桃鈴音音笑說流汗讓瀏海整個貼在額頭上，眾人決定接下來由三人一起合唱炒熱氣氛。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 2895,
+      "end_seconds": 2974,
+      "title_zh_tw": "包廂太熱想換抒情慢歌",
+      "summary_zh_tw": "連唱快歌讓大家直呼太熱想冷靜一下，最後由星街彗星挑戰演唱一段副歌版本的抒情曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 10,
+      "start_seconds": 3045,
+      "end_seconds": 3105,
+      "title_zh_tw": "〈SAD SONG〉後準備下一首",
+      "summary_zh_tw": "短暫喘口氣擦汗後，眾人迅速點選下一首曲目並準備開唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 11,
+      "start_seconds": 3371,
+      "end_seconds": 3515,
+      "title_zh_tw": "包廂最後十分鐘通知與新衣裝預告",
+      "summary_zh_tw": "包廂電話通知只剩最後十分鐘並追加五分鐘延長，桃鈴音音順勢宣傳 7 月 19 日晚上八點的新衣裝發表會與牆上聯名海報，接著進入最後一首三人合唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 12,
+      "start_seconds": 3768,
+      "end_seconds": 3874,
+      "title_zh_tw": "謝幕與道別",
+      "summary_zh_tw": "三人演唱完〈愛♡スクリ～ム！〉後向觀眾道謝並拿著麥克風開心道別，結束本次 3D 卡拉 OK 直播。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "0cGXDNOPWrQ",
+      "title": "那一天,人類想起了,曾經被露比醬洗腦的恐懼【 #ダスピ3Dカラオケ 】【星街すいせい/星街彗星/Suisei/常闇永遠/Towa/桃鈴音音/Nene/Dasupi】【hololive中文/精華/烤肉】",
+      "channel_name": "流星烤肉(流れ星) Nagareboshi Ch.【DD・翻訳・切り抜き】",
+      "published_at": null,
+      "duration_seconds": 368,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "4wF4fya7OD4",
+      "title": "hololive版露比醬",
+      "channel_name": "東巴小熊與阿熊雙人烤肉組Little Kuma's Translations",
+      "published_at": null,
+      "duration_seconds": 30,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "5iQgh5SqV1U",
+      "title": "秒でフラれるねねち【ホロライブ切り抜き】",
+      "channel_name": "きりぬき研究所",
+      "published_at": null,
+      "duration_seconds": 58,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "AtCdYWo_Rd8",
+      "title": "不停張開大腿的音音和不停夾緊大腿的Towa大人www【Hololive中文】",
+      "channel_name": "山寨猫 Copy Cat",
+      "published_at": null,
+      "duration_seconds": 81,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "GYuxFrnBXiA",
+      "title": "【2025年7月】アイドルライン越えした下ネタ・センシティブシーン総集編www【ホロライブ切り抜き/マリン/ねねち/ラプラス/おかゆ/みこち/ラミィ/莉々華/総集編】",
+      "channel_name": "ホロライブ切り抜きまとめ💫",
+      "published_at": null,
+      "duration_seconds": 4112,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "HAJICdNp-io",
+      "title": "在彩排卡拉OK的時候彗醬就玩瘋了 ! Towa結束後因為自己氣氛有點冷掉有點消沉 ! 但是這樣的情緒反差才是最棒的 !【星街すいせい/常闇トワ/桃鈴ねね】",
+      "channel_name": "星火(セイカ) Clip",
+      "published_at": null,
+      "duration_seconds": 668,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "K-kLN6GSgjo",
+      "title": "Towa Still Remember When Matsuri Teased Her Chest!!! with Nene and Suisei",
+      "channel_name": "Noises V",
+      "published_at": null,
+      "duration_seconds": 100,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "KFzVGifUhiM",
+      "title": "當偶像TOWA看到NeNe親的不良坐姿時 #vtuber #常闇トワ #桃鈴ねね",
+      "channel_name": "馬鈴薯烤肉屋(pontato clip)",
+      "published_at": null,
+      "duration_seconds": 23,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "PN7LZNbBTpU",
+      "title": "Towa did her best to protect Nene's seisoness 【Hololive】",
+      "channel_name": "Random Tako",
+      "published_at": null,
+      "duration_seconds": 49,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "SAVF9T3apGE",
+      "title": "唱卡拉OK唱到超嗨Nene的汗流不停瀏海都濕透了 ! Towa跟彗醬超想回家洗澡w !【星街すいせい/常闇トワ/桃鈴ねね】",
+      "channel_name": "星火(セイカ) Clip",
+      "published_at": null,
+      "duration_seconds": 439,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "SLwFVYnEX_M",
+      "title": "【2025年7月】月刊ホロライブ腹筋崩壊シーンまとめ前半戦www【ホロライブ切り抜き/かなたん/ころね/みこち/すいせい/マリン/ラミィ/ぺこら/総集編】",
+      "channel_name": "ホロライブ切り抜きまとめ💫",
+      "published_at": null,
+      "duration_seconds": 5170,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "VG5W5XdlaYs",
+      "title": "歌ってるすいちゃんより後ろの2人の会話が気になってしまうダスピカラオケ配信【桃鈴ねね/星街すいせい/常闇トワ/ホロライブ切り抜き】",
+      "channel_name": "しらけんマニア【ホロライブ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 116,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "W1A0d63lohY",
+      "title": "PRIMER AÑO DEL CANAL ¡MUCHAS GRACIAS A TODOS!",
+      "channel_name": "Holodosis",
+      "published_at": null,
+      "duration_seconds": 568,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "aNQ0inZ2rCQ",
+      "title": "I Scream For Towa-Sama【Nenechi, Sui-chan & Towa-sama】",
+      "channel_name": "3FatRick",
+      "published_at": null,
+      "duration_seconds": 125,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "fRAy0GHIZRY",
+      "title": "Suisei & Nene Chaos Sing “Nani ga Suki\" While Towa Regret Her Life Choices【Suisei / Nene / Towa 】",
+      "channel_name": "Yucup Ch",
+      "published_at": null,
+      "duration_seconds": 151,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ghEN5FlVwDg",
+      "title": "쩍벌 네네치",
+      "channel_name": "Blue Guppy Ch. 青グッピー",
+      "published_at": null,
+      "duration_seconds": 92,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "hWhQKweApQU",
+      "title": "Nene's Sweat Leaves Butt-Shaped Mark In DaSuPi Coillab (Nene, Towa & Suisei / Hololive) [Eng Subs]",
+      "channel_name": "Yura",
+      "published_at": null,
+      "duration_seconds": 451,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "iq03LbSt5Po",
+      "title": "Towa Rushes In to Prevent a Nene Incident [Hololive]",
+      "channel_name": "JShay Too",
+      "published_at": null,
+      "duration_seconds": 31,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "kGgzACVem0Y",
+      "title": "腳閉不起來的ねね【hololive /ホロライブ】【常闇トワ/桃鈴ねね/星街すいせい】#shorts",
+      "channel_name": "tako",
+      "published_at": null,
+      "duration_seconds": 19,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "u79aup-l6Ok",
+      "title": "【星街すいせい】カラオケ配信後のトワ様の様子をバラしちゃうすいちゃん【ホロライブ切り抜き/常闇トワ/桃鈴ねね】",
+      "channel_name": "ホロぽい動画",
+      "published_at": null,
+      "duration_seconds": 488,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "v7S_RVVjagA",
+      "title": "Towa protecting us from Nene's seduction",
+      "channel_name": "Whatopia",
+      "published_at": null,
+      "duration_seconds": 54,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "vscUOJQmjQs",
+      "title": "Suisei Exposes Towa's Offstream Moping (Suisei / Hololive) [Eng Subs]",
+      "channel_name": "Yura",
+      "published_at": null,
+      "duration_seconds": 205,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "zzUH7gvi0bA",
+      "title": "使勁騷擾Towa大人的Nene親w【Vtuber遜炮中翻】#星街すいせい #常闇トワ #桃鈴ねね #切り抜き #vtuber中文 #hololive中文 #ホロライブ #ダスピ3Dカラオケ #闇星桃",
+      "channel_name": "NENE社長の遜炮事務所Δ_所長",
+      "published_at": null,
+      "duration_seconds": 55,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w2-b017",
+  "source_generated_at": "2026-12-14T01:26:03Z"
+}

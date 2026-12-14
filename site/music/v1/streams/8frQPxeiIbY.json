@@ -1,0 +1,140 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "8frQPxeiIbY",
+  "channel_id": "UCP0BspO_AMEe3aQqqpo89Dg",
+  "channel_name": "Moona Hoshinova",
+  "group": "ID",
+  "member_status": "active",
+  "title": "【#ホロナツ歌枠リレー】Summer singing time!🏝️【Moona Hoshinova】",
+  "published_at": "2025-07-25T13:06:41Z",
+  "duration_seconds": 1245,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "Moona Hoshinova"
+  ],
+  "stream_summary_zh_tw": "本場為 Moona Hoshinova 參與 HoloSummer 歌回接力的個人棒次，節奏緊湊地連唱五首涵蓋 hololive 夏日團體曲、印尼語原創曲、經典偶像動畫翻唱以及參與演唱的主題曲。全程以輕鬆愉快的接力氛圍進行，並在最後向觀眾道別、引導大家前往下一棒 Sakura Miko 的直播。",
+  "track_count": 5,
+  "playable_track_count": 5,
+  "talk_chapter_count": 2,
+  "clip_count": 1,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_3d1cd09400",
+      "start_seconds": 49,
+      "end_seconds": 228,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "青春アーカイブ",
+      "title_canonical": "青春アーカイブ",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "Moona Hoshinova"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_ddf5d53d40",
+      "start_seconds": 235,
+      "end_seconds": 515,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "All Aboard! viv:ID CRUISE ~Bokura ga kuru kara~",
+      "title_canonical": "All Aboard! viv:ID CRUISE ~Bokura ga kuru kara~",
+      "original_artist": "hololive Indonesia",
+      "singers": [
+        "Moona Hoshinova"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_60f957a94d",
+      "start_seconds": 522,
+      "end_seconds": 725,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Taut Hati",
+      "title_canonical": "Taut Hati",
+      "original_artist": "Moona Hoshinova",
+      "singers": [
+        "Moona Hoshinova"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_90b288a687",
+      "start_seconds": 735,
+      "end_seconds": 994,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Mermaid festa vol.1",
+      "title_canonical": "Mermaid festa vol.1",
+      "original_artist": "μ's",
+      "singers": [
+        "Moona Hoshinova"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_773033c388",
+      "start_seconds": 1009,
+      "end_seconds": 1208,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "story time",
+      "title_canonical": "story time",
+      "original_artist": "Star Flower (星街すいせい, AZKi, Moona Hoshinova, IRyS)",
+      "singers": [
+        "Moona Hoshinova"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 49,
+      "title_zh_tw": "開場問候與準備開唱",
+      "summary_zh_tw": "向觀眾打招呼歡迎來到夏日歌回接力，隨即展開第一首夏日曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1208,
+      "end_seconds": 1245,
+      "title_zh_tw": "結尾道別與下一棒交接",
+      "summary_zh_tw": "完成最後一首演唱後向觀眾致謝道別，並提示大家可前往下一棒 Sakura Miko 的接力直播。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "QFicAIHnEbY",
+      "title": "Sound Horeg pun Pasti Nyerah Dengan Ini, Moona 🤣",
+      "channel_name": "At Da Moment【 RORIN 】",
+      "published_at": null,
+      "duration_seconds": 86,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w2-b015",
+  "source_generated_at": "2026-12-14T00:39:00Z"
+}

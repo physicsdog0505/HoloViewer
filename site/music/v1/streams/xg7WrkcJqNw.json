@@ -1,0 +1,182 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "xg7WrkcJqNw",
+  "channel_id": "UCMwGHR0BTZuLsmjY_NT5Pwg",
+  "channel_name": "Ninomae Ina’nis",
+  "group": "EN",
+  "member_status": "active",
+  "title": "【#ホロナツ歌枠リレー | Summer Relay Karaoke】Good Morning It's Summer!!!!",
+  "published_at": "2025-07-26T00:44:59Z",
+  "duration_seconds": 1878,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "Ninomae Ina'nis"
+  ],
+  "stream_summary_zh_tw": "本場為 Ninomae Ina'nis 於 2025 年 7 月 26 日參與「#ホロナツ歌枠リレー」夏日歌回接力的場次，並因前輩身體不適而與下一棒 Koseki Bijou 共同延長約 10 分鐘代班接力。全場共演唱 6 首曲目，包含練習中的新曲〈百花繚乱〉與〈晩餐歌〉、〈晴る〉、〈丸の内サディスティック〉、洗澡必唱曲〈KICK BACK〉，最後以高難度的〈Synchrogazer〉熱血收尾。",
+  "track_count": 6,
+  "playable_track_count": 6,
+  "talk_chapter_count": 7,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_61b2be0734",
+      "start_seconds": 204,
+      "end_seconds": 481,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "晴る",
+      "title_canonical": "晴る",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Ninomae Ina'nis"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_bd40fdfe1d",
+      "start_seconds": 559,
+      "end_seconds": 767,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "百花繚乱",
+      "title_canonical": "百花繚乱",
+      "original_artist": "幾田りら",
+      "singers": [
+        "Ninomae Ina'nis"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_09e1faec1b",
+      "start_seconds": 801,
+      "end_seconds": 1027,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "丸の内サディスティック",
+      "title_canonical": "丸の内サディスティック",
+      "original_artist": "椎名林檎",
+      "singers": [
+        "Ninomae Ina'nis"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_8147b990c6",
+      "start_seconds": 1089,
+      "end_seconds": 1306,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "晩餐歌",
+      "title_canonical": "晩餐歌",
+      "original_artist": "tuki.",
+      "singers": [
+        "Ninomae Ina'nis"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_0029f1c9e8",
+      "start_seconds": 1342,
+      "end_seconds": 1551,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "KICK BACK",
+      "title_canonical": "KICK BACK",
+      "original_artist": "米津玄師",
+      "singers": [
+        "Ninomae Ina'nis"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_84db1003f6",
+      "start_seconds": 1601,
+      "end_seconds": 1857,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Synchrogazer",
+      "title_canonical": "Synchrogazer",
+      "original_artist": "水樹奈々",
+      "singers": [
+        "Ninomae Ina'nis"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 204,
+      "title_zh_tw": "夏日歌回接力開場與代班說明",
+      "summary_zh_tw": "以「WAH」向觀眾早安問候，笑說雖然喉嚨有點痛但來歌回就是為了玩得開心，並說明因前輩身體不適，自己與 Koseki Bijou 將共同延長約 10 分鐘來代班接力。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 481,
+      "end_seconds": 559,
+      "title_zh_tw": "首曲感想與預告練習中的新曲",
+      "summary_zh_tw": "驚呼唱歌真的很消耗聲帶但今天發聲狀態不錯、更有力量，接著預告下一首是剛練習不久的新歌，請大家包容若不小心唱錯歌詞。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 767,
+      "end_seconds": 801,
+      "title_zh_tw": "確認接棒時間與準備下一曲",
+      "summary_zh_tw": "確認下一棒 Koseki Bijou 的接力時間為日本時間 9:40，隨即切換伴奏進入〈丸の内サディスティック〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1027,
+      "end_seconds": 1089,
+      "title_zh_tw": "估算剩餘時間與挑戰高難度新曲",
+      "summary_zh_tw": "盤算剩下的時間大概還能再唱兩到三首歌，預告下一首是難度很高但近期一直在練習的新歌〈晩餐歌〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 1306,
+      "end_seconds": 1342,
+      "title_zh_tw": "氣息練習心得與「洗澡必唱曲」炒熱氣氛",
+      "summary_zh_tw": "表示音高抓得到但容易換氣不足還需多練，接著為了替下一棒暖場炒熱氣氛，決定獻唱自己的洗澡必唱曲〈KICK BACK〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 1551,
+      "end_seconds": 1601,
+      "title_zh_tw": "最後一首高難度挑戰與演唱會預告",
+      "summary_zh_tw": "表示還有時間再唱最後一首，挑戰全場最難的曲目並提及先前在演唱會上曾唱過、接下來也有現場演出，請大家多多期待。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 1857,
+      "end_seconds": 1877,
+      "title_zh_tw": "收尾道別",
+      "summary_zh_tw": "在〈Synchrogazer〉熱血收尾後向觀眾道別，將接力棒交給下一棒的 Koseki Bijou。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w2-b013",
+  "source_generated_at": "2026-12-14T00:07:33Z"
+}

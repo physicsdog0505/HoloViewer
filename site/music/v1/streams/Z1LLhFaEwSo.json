@@ -1,0 +1,185 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "Z1LLhFaEwSo",
+  "channel_id": "UCDqI2jOz0weumE8s7paEk6g",
+  "channel_name": "Robocosan",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠 】夏の歌枠リベンジTIME✨ 【ホロライブ/ ロボ子さん】",
+  "published_at": "2025-08-10T08:58:24Z",
+  "duration_seconds": 6686,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Robocosan"
+  ],
+  "stream_summary_zh_tw": "本場為蘿蔔子（Robocosan）於 2025 年 8 月 10 日舉行的「夏季歌回雪恥」直播，共演唱 5 首曲目。歌單涵蓋夏戀氛圍的《東京サマーセッション》、木吉他伴奏版本的《ドライフラワー》與《ひまわりの約束》，以及兩首充滿回憶的寶可夢經典歌曲《Together》和《小さきもの》。演唱空檔穿插豐富雜談，包含購買木吉他與報名吉他教室的近況、聲優模仿秀、寶可夢世代話題、夏日祭典美食與貓咪日常。",
+  "track_count": 5,
+  "playable_track_count": 5,
+  "talk_chapter_count": 6,
+  "clip_count": 2,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_ad0f04678a",
+      "start_seconds": 705,
+      "end_seconds": 904,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "東京サマーセッション",
+      "title_canonical": "東京サマーセッション",
+      "original_artist": "HoneyWorks",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_25c6c49a8c",
+      "start_seconds": 1135,
+      "end_seconds": 1398,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ドライフラワー",
+      "title_canonical": "ドライフラワー",
+      "original_artist": "優里",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": "アコースティックver.",
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_fa2f74e440",
+      "start_seconds": 1890,
+      "end_seconds": 2185,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ひまわりの約束",
+      "title_canonical": "ひまわりの約束",
+      "original_artist": "秦基博",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": "アコースティックver.",
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_5a0b4e5f14",
+      "start_seconds": 3320,
+      "end_seconds": 3533,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Together",
+      "title_canonical": "Together",
+      "original_artist": "あきよしふみえ",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_5c14a3e069",
+      "start_seconds": 4025,
+      "end_seconds": 4334,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "小さきもの",
+      "title_canonical": "小さきもの",
+      "original_artist": "林明日香",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 241,
+      "end_seconds": 700,
+      "title_zh_tw": "開場問候、晴天娃娃飾品與夏季歌回企劃",
+      "summary_zh_tw": "蘿蔔子在開場音樂結束後與觀眾打招呼，展示頭上的晴天娃娃新飾品，並說明這場是夏季歌回的雪恥直播，同時討論天氣與近期直播安排。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 905,
+      "end_seconds": 1130,
+      "title_zh_tw": "歌詞料理吐槽與挑選木吉他伴奏曲",
+      "summary_zh_tw": "聊到上一首歌曲歌詞中出現的漢堡排料理話題並吐槽一番，接著說明接下來想挑戰木吉他伴奏風格的曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1400,
+      "end_seconds": 1885,
+      "title_zh_tw": "購買木吉他與報名吉他教室的幕後故事",
+      "summary_zh_tw": "分享自己其實買了木吉他並報名吉他教室上課的經歷，笑談挑選吉他、練按 F 和弦的辛苦過程與老師的教學趣事。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 2188,
+      "end_seconds": 3315,
+      "title_zh_tw": "聲優模仿秀、鬼滅與寶可夢海外活動話題",
+      "summary_zh_tw": "從《ひまわりの約束》聊到各類動畫與聲優模仿，並談及近期《鬼滅之刃》熱潮與海外寶可夢卡牌、世界錦標賽活動，隨後準備進入寶可夢歌曲時間。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 3535,
+      "end_seconds": 4020,
+      "title_zh_tw": "寶可夢世代回憶與卡比獸絨毛玩偶",
+      "summary_zh_tw": "和觀眾對答各自入坑的寶可夢世代與最愛精靈，聊到卡比獸玩偶與劇場版回憶，並銜接下一首電影版經典主題曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 4336,
+      "end_seconds": 6685,
+      "title_zh_tw": "歌回總結、夏日祭典美食與貓咪日常",
+      "summary_zh_tw": "唱完五首歌後搭配片尾音樂與觀眾聊天，分享夏日祭典路邊攤食物、以前發燒撐過直播的往事、家裡貓咪的可愛日常與 Super Chat 感謝。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "-b7jPxk33fc",
+      "title": "蘿蔔子終於買了說了很久的吉他,只是現在她更想要買個鼓來打,但是礙於家裡...。蘿蔔子：我不知道怎麼接上電腦來開台。【蘿蔔子/ロボ子/ROBOCO】【HOLOLIVE中文】",
+      "channel_name": "【時坂】高性能ロボ子烤肉店【復健模式】",
+      "published_at": null,
+      "duration_seconds": 111,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "B9BNSGKnaRY",
+      "title": "由於近期日本太常下雨了,所以蘿蔔子找了個晴天娃娃來掛,只是這個晴天娃娃太好動了一點。蘿蔔子：你有意見?講啊?講出來啊?【蘿蔔子/ロボ子/ROBOCO】【HOLOLIVE中文】",
+      "channel_name": "【時坂】高性能ロボ子烤肉店【復健模式】",
+      "published_at": null,
+      "duration_seconds": 84,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w2-b012",
+  "source_generated_at": "2026-12-14T00:05:00Z"
+}

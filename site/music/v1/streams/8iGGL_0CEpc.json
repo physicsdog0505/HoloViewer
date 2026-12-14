@@ -1,0 +1,638 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "8iGGL_0CEpc",
+  "channel_id": "UCZlDXzGoo7d44bwdNObFacg",
+  "channel_name": "Amane Kanata",
+  "group": "JP",
+  "member_status": "graduated",
+  "title": "【#天音かなた卒業ライブ】「絶対的アイドル」 / Amane Kanata Graduation LIVE \"THE ABSOLUTE IDOL\"【hololive】",
+  "published_at": "2025-12-27T13:14:04Z",
+  "duration_seconds": 4311,
+  "category": "music_live",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Amane Kanata",
+    "AZKi",
+    "Inugami Korone",
+    "Yukihana Lamy"
+  ],
+  "stream_summary_zh_tw": "天音彼方於 2025 年 12 月 27 日舉行的畢業 3D Live《絶対的アイドル》。整場演出以全獨唱形式呈現 20 首歌曲（含 9 首串燒組成的原創曲組曲），涵蓋多首充滿熱血與英雄色彩的翻唱曲、新公開原創曲〈誰も見てない夢を見ろ〉，以及〈世界で一番のアイドル〉、〈特者生存ワンダラダー!!〉等代表作。中場更有 AZKi、戌神沁音與雪花菈米驚喜登場獻花與簽名色紙，最後彼方換回初始服裝獻唱親自作詞作曲的〈キセキ結び〉，為六年偶像生涯畫下感人句點。",
+  "track_count": 20,
+  "playable_track_count": 20,
+  "talk_chapter_count": 6,
+  "clip_count": 18,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_7e2a960c81",
+      "start_seconds": 321,
+      "end_seconds": 595,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "荒野のヒース",
+      "title_canonical": "荒野のヒース",
+      "original_artist": "AKINO",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_cffe91abef",
+      "start_seconds": 600,
+      "end_seconds": 838,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ピースサイン",
+      "title_canonical": "ピースサイン",
+      "original_artist": "米津玄師",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_1f041d138e",
+      "start_seconds": 847,
+      "end_seconds": 1090,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "だから僕は音楽を辞めた",
+      "title_canonical": "だから僕は音楽を辞めた",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "1sTWBmYpTT0",
+          "title": "だから僕は音楽を辞めた - ヨルシカ【天音かなた】【歌詞中文翻譯】",
+          "channel_name": "Fir3k0",
+          "published_at": null,
+          "duration_seconds": 246,
+          "source_start_seconds": 847,
+          "attach_type": "track",
+          "track_index": 3,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_2b9858b2a9",
+      "start_seconds": 1098,
+      "end_seconds": 1335,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Mela!",
+      "title_canonical": "Mela!",
+      "original_artist": "緑黄色社会",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_6b4fafffd4",
+      "start_seconds": 1411,
+      "end_seconds": 1641,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "劣等上等",
+      "title_canonical": "劣等上等",
+      "original_artist": "Giga",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "zQwrJR2yNDk",
+          "title": "劣等上等 - Giga【天音かなた】【歌詞中文翻譯】",
+          "channel_name": "Fir3k0",
+          "published_at": null,
+          "duration_seconds": 237,
+          "source_start_seconds": 1411,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_8cfd3265cd",
+      "start_seconds": 1664,
+      "end_seconds": 1888,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ぼくらの16bit戦争",
+      "title_canonical": "ぼくらの16bit戦争",
+      "original_artist": "sasakure.UK",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_54c755d0de",
+      "start_seconds": 2000,
+      "end_seconds": 2174,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ローリンガール",
+      "title_canonical": "ローリンガール",
+      "original_artist": "wowaka",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_a1467661ff",
+      "start_seconds": 2182,
+      "end_seconds": 2427,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "誰も見ていない夢を見ろ",
+      "title_canonical": "誰も見てない夢を見ろ",
+      "original_artist": "Amane Kanata",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": "直播畫面誤植為「誰も見ていない夢を見ろ」，資訊欄已更正為「誰も見てない夢を見ろ」",
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_d186293221",
+      "start_seconds": 2935,
+      "end_seconds": 2955,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "きゅーぴっど。",
+      "title_canonical": "きゅーぴっど。",
+      "original_artist": "Amane Kanata",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": "原創曲組曲（メドレー）",
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_3839e8af59",
+      "start_seconds": 2955,
+      "end_seconds": 2990,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "インキャララバイ",
+      "title_canonical": "インキャララバイ",
+      "original_artist": "Amane Kanata",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": "原創曲組曲（メドレー）",
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_7a55357868",
+      "start_seconds": 2990,
+      "end_seconds": 3039,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "DA・LI・LA",
+      "title_canonical": "DA・LI・LA",
+      "original_artist": "Amane Kanata",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": "原創曲組曲（メドレー）",
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_a2726cb51e",
+      "start_seconds": 3039,
+      "end_seconds": 3094,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "十万億土",
+      "title_canonical": "十万億土",
+      "original_artist": "Amane Kanata",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": "原創曲組曲（メドレー）",
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_3d09250960",
+      "start_seconds": 3094,
+      "end_seconds": 3134,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "別世界",
+      "title_canonical": "別世界",
+      "original_artist": "Amane Kanata",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": "原創曲組曲（メドレー）",
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_ca99f8c5dd",
+      "start_seconds": 3134,
+      "end_seconds": 3158,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Knock it out!",
+      "title_canonical": "Knock it out!",
+      "original_artist": "Amane Kanata",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": "原創曲組曲（メドレー）",
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_99d8f5fdc2",
+      "start_seconds": 3158,
+      "end_seconds": 3199,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "おらくる",
+      "title_canonical": "おらくる",
+      "original_artist": "Amane Kanata",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": "原創曲組曲（メドレー）",
+      "clips": []
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_e5d55c9183",
+      "start_seconds": 3199,
+      "end_seconds": 3260,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Last-resort",
+      "title_canonical": "Last-resort",
+      "original_artist": "Amane Kanata",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": "原創曲組曲（メドレー）",
+      "clips": []
+    },
+    {
+      "track_index": 17,
+      "song_id": "song_fcb64f901c",
+      "start_seconds": 3260,
+      "end_seconds": 3327,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "片羽",
+      "title_canonical": "片羽",
+      "original_artist": "Amane Kanata",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": "原創曲組曲（メドレー）",
+      "clips": []
+    },
+    {
+      "track_index": 18,
+      "song_id": "song_b26d5f6c07",
+      "start_seconds": 3341,
+      "end_seconds": 3551,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "世界で一番のアイドル",
+      "title_canonical": "世界で一番のアイドル",
+      "original_artist": "Amane Kanata",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 19,
+      "song_id": "song_a261a22255",
+      "start_seconds": 3559,
+      "end_seconds": 3819,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "特者生存ワンダラダー!!",
+      "title_canonical": "特者生存ワンダラダー!!",
+      "original_artist": "Amane Kanata",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 20,
+      "song_id": "song_9d366eb863",
+      "start_seconds": 3978,
+      "end_seconds": 4230,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "キセキ結び",
+      "title_canonical": "キセキ結び",
+      "original_artist": "Amane Kanata",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 1344,
+      "end_seconds": 1411,
+      "title_zh_tw": "第一段 MC：開場感言與英雄主題選曲分享",
+      "summary_zh_tw": "彼方提到開場曲〈荒野のヒース〉原本是初配信猶豫是否演唱的曲目，並分享自己從小就憧憬成為英雄，因此前半段特別挑選了多首英雄主題的歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1898,
+      "end_seconds": 2000,
+      "title_zh_tw": "第二段 MC：搖滾組曲感言與瞬間換裝",
+      "summary_zh_tw": "唱完〈劣等上等〉與〈ぼくらの16bit戦争〉後喝水休息，看到節目衝上趨勢第一感到驚喜，接著展示 VTuber 專屬的 1 秒瞬間換裝並進入下一段演出。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 2439,
+      "end_seconds": 2665,
+      "title_zh_tw": "第三段 MC：新曲介紹與畢業周邊商品展示",
+      "summary_zh_tw": "介紹剛唱完的新原創曲〈誰も見てない夢を見ろ〉將於當晚 24 點上架，並逐一開箱介紹包含雙胞胎壓克力立牌、語音鑰匙圈與究極へい民認定證等畢業紀念周邊。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 2665,
+      "end_seconds": 2930,
+      "title_zh_tw": "驚喜來賓登場：AZKi、戌神沁音、雪花菈米獻花送別",
+      "summary_zh_tw": "原訂不邀請來賓的畢業 Live 中，AZKi、戌神沁音與雪花菈米驚喜現身，送上超大束玫瑰花與三人親筆簽名色紙，場面溫馨感人。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 3837,
+      "end_seconds": 3978,
+      "title_zh_tw": "第四段 MC：原創曲回顧與最後致謝",
+      "summary_zh_tw": "換回經典初始服裝再次自我介紹，感謝へい民、hololive 成員與幕後工作人員六年來的陪伴，並預告當晚 22:10 將公開最後的翻唱〈KING〉，最後獻上親自作詞作曲的〈キセキ結び〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 4230,
+      "end_seconds": 4311,
+      "title_zh_tw": "最終告別：六週年畢業致詞",
+      "summary_zh_tw": "唱完〈キセキ結び〉後含淚致謝，表示作為 hololive 所屬偶像天音彼方的這六年間非常幸福，向一路支持自己的へい民道別。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "4dkTM9HBpWo",
+      "title": "最後はツッコミが逆になってしまったかなころ【ホロライブ切り抜き/Hololive】#vtuber #shorts  #天音かなた #AZKi #戌神ころね #雪花ラミィ",
+      "channel_name": "ホロライブ物語【ホロライブ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 25,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "4qiCD60f88c",
+      "title": "卒業後とある人に向けたポストが最高にカッコ良すぎる天音かなた【ホロライブ 切り抜き】反応集",
+      "channel_name": "ホロライブジュース2",
+      "published_at": null,
+      "duration_seconds": 234,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "83ShMOzdM4w",
+      "title": "진짜 가는구나...",
+      "channel_name": "Blue Guppy Ch. 青グッピー",
+      "published_at": null,
+      "duration_seconds": 92,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "8NAmeYECJdE",
+      "title": "かなたんの卒業ライブにレイドするkson総長+かなたんの卒業ライブを見守り温かく見送るホロメン達【ホロライブ切り抜き/天音かなた/兎田ぺこら/さくらみこ/白銀ノエル/猫又おかゆ/大神ミオ/一条莉々華】",
+      "channel_name": "ホロライ部【ホロライブ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 900,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "BGYLGxuKijk",
+      "title": "【ホロライブ甲子園】白球に懸けた熱い夏!パン屋一家の甲子園!【ホロライブ/切り抜き/天音かなた/戌神ころね/大神ミオ/パワプロ/栄冠ナイン】",
+      "channel_name": "にじさんぷん",
+      "published_at": null,
+      "duration_seconds": 2240,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "C1IMoghb1SM",
+      "title": "在彼方畢業演唱會 作為驚喜登場的三人... 希望這天使 以後能一直幸福地過下去呀【Hololive中文精華】【戌神沁音+AZKi+天音彼方+雪花菈米】",
+      "channel_name": "野生的全熟肉G / 野生のこんがり肉G",
+      "published_at": null,
+      "duration_seconds": 267,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "FZ-o1nRGxCI",
+      "title": "친구에게 써준 졸업곡이 4년 뒤 내 졸업곡이 됐다",
+      "channel_name": "하땃쥐 Hatachi",
+      "published_at": null,
+      "duration_seconds": 35,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "IsMlTuKZqt4",
+      "title": "AZKi Exchanged New Year's Greetings With Kanata (AZKi, Amane Kanata / Hololive) [Eng Subs]",
+      "channel_name": "Yura",
+      "published_at": null,
+      "duration_seconds": 87,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "JMALobMlAiU",
+      "title": "天音かなたの卒業ライブを見た総勢43人の反応・Xのポストまとめ【天音かなた/戌神ころね/AZKi/雪花ラミィ/さくらみこ/一条莉々華/ホロライブ/切り抜き】",
+      "channel_name": "ホロライブ切りトリch【VTuber切り抜き】",
+      "published_at": null,
+      "duration_seconds": 1065,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "O7JO4ODaQJM",
+      "title": "卒業ライブにサプライズ登場するAZkiと戌神ころねと雪花ラミィ【天音かなた ホロライブ 切り抜き】",
+      "channel_name": "ホロライブジュース2",
+      "published_at": null,
+      "duration_seconds": 286,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "RiyYr9o0Rvg",
+      "title": "Miko Thoughts on Kanata's Graduation Live and Others....",
+      "channel_name": "Noises V",
+      "published_at": null,
+      "duration_seconds": 351,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "TOF1xvJZlDE",
+      "title": "誰も見てないない夢を見ろ - 天音かなた【天音彼方/Amane Kanata】【歌詞中文翻譯】",
+      "channel_name": "Fir3k0",
+      "published_at": null,
+      "duration_seconds": 252,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Ul_98pvgNZA",
+      "title": "オリジナル曲メドレー (Original Song Medley) - 天音かなた【天音彼方/Amane Kanata】【歌詞中文翻譯】",
+      "channel_name": "Fir3k0",
+      "published_at": null,
+      "duration_seconds": 404,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "VaKK46Fujow",
+      "title": "Surprise Lamy, Korone, dan AZKi tiba tiba dateng ke Graduation Live nya Kanata【Hololive Clip】🌠",
+      "channel_name": "VSI",
+      "published_at": null,
+      "duration_seconds": 270,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Xm7Yfh13I4k",
+      "title": "Kiseki Knot - Amane Kanata【3D GRADUATION LIVE】",
+      "channel_name": "jibrilia",
+      "published_at": null,
+      "duration_seconds": 259,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "hIyvRyFg13c",
+      "title": "Kanata's final message",
+      "channel_name": "Clipper for Flat Vtubers",
+      "published_at": null,
+      "duration_seconds": 35,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w2-b001",
+  "source_generated_at": "2026-12-13T19:34:55Z"
+}

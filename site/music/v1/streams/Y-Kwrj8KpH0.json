@@ -1,0 +1,469 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "Y-Kwrj8KpH0",
+  "channel_id": "UCdyqAaZDKHXg4Ahi7VENThQ",
+  "channel_name": "Shirogane Noel",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【3D】3期生カラオケ配信！！ライブに向けてコール予習も...？！こりゃ必見太郎ッッ！【白銀ノエル/ホロライブ】",
+  "published_at": "2025-11-18T13:19:10Z",
+  "duration_seconds": 3767,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Shirogane Noel",
+    "Usada Pekora",
+    "Shiranui Flare",
+    "Houshou Marine"
+  ],
+  "stream_summary_zh_tw": "本場為 hololive 三期生全員齊聚的 3D 卡拉 OK 直播，包含白銀諾艾爾、兔田佩克拉、不知火芙蕾雅與寶鐘瑪琳。前半段由四人輪流獨唱並接連帶來熱鬧的四人合唱曲，中後段則配合官方頻道新曲〈きゅる☆ちあ〉MV 首播進行即時同時視聽與演唱會 Call 應援教學，最後一併公開三期生演唱會售票、實體周邊與漫畫連載等多元企劃情報。",
+  "track_count": 7,
+  "playable_track_count": 7,
+  "talk_chapter_count": 10,
+  "clip_count": 18,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_7836820388",
+      "start_seconds": 570,
+      "end_seconds": 904,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "TOKYO通信〜Urbs Communication〜",
+      "title_canonical": "TOKYO通信〜Urbs Communication〜",
+      "original_artist": "SOUL'd OUT",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_d4e2fdf272",
+      "start_seconds": 1045,
+      "end_seconds": 1175,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ドキッ!こういうのが恋なの?",
+      "title_canonical": "ドキッ! こういうのが恋なの?",
+      "original_artist": "えり〜な (キャナァーリ倶楽部)",
+      "singers": [
+        "Usada Pekora"
+      ],
+      "version_note": "其他成員伴隨喊 Call 應援",
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_fb5a9b9eaa",
+      "start_seconds": 1248,
+      "end_seconds": 1470,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Luvly, Merry-Go-Round",
+      "title_canonical": "Luvly, Merry-Go-Round",
+      "original_artist": "ピポ☆エンジェルズ",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_1a8b0c051b",
+      "start_seconds": 1543,
+      "end_seconds": 1754,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ハレ晴レユカイ",
+      "title_canonical": "ハレ晴レユカイ",
+      "original_artist": "平野綾, 茅原実里, 後藤邑子",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": "其他成員伴隨和聲與熱舞",
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_c544ac4964",
+      "start_seconds": 1850,
+      "end_seconds": 2036,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "お返事まだカナ?おじさん構文!",
+      "title_canonical": "お返事まだカナ？おじさん構文！",
+      "original_artist": "吉本おじさん feat. 雨衣",
+      "singers": [
+        "Shirogane Noel",
+        "Usada Pekora",
+        "Shiranui Flare",
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_268dfd1fcb",
+      "start_seconds": 2081,
+      "end_seconds": 2339,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "もってけ!セーラーふく",
+      "title_canonical": "もってけ!セーラーふく",
+      "original_artist": "泉こなた(CV.平野綾), 柊かがみ(CV.加藤英美里), 柊つかさ(CV.福原香織), 高良みゆき(CV.遠藤綾)",
+      "singers": [
+        "Shirogane Noel",
+        "Usada Pekora",
+        "Shiranui Flare",
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_409dc868a5",
+      "start_seconds": 2451,
+      "end_seconds": 2633,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "トウキョウ・シャンディ・ランデヴ",
+      "title_canonical": "トウキョウ・シャンディ・ランデヴ",
+      "original_artist": "MAISONdes feat. 花譜, ツミキ",
+      "singers": [
+        "Shirogane Noel",
+        "Usada Pekora",
+        "Shiranui Flare",
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 182,
+      "title_zh_tw": "待機畫面與專輯試聽 BGM",
+      "summary_zh_tw": "開播前播放白銀諾艾爾個人專輯《のえさんぽ》試聽曲目作為待機背景音樂。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 182,
+      "end_seconds": 570,
+      "title_zh_tw": "開場問候、3D 角色錯位鬧劇與選曲準備",
+      "summary_zh_tw": "三期生四人登場自我介紹，途中玩起身體與聲音錯位梗、調整麥克風與座位距離，並決定由白銀諾艾爾打頭陣點歌。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 904,
+      "end_seconds": 1045,
+      "title_zh_tw": "首曲感想與麥克風音量調整",
+      "summary_zh_tw": "唱完第一首後確認現場音壓與返聽平衡，接著由兔田佩克拉接棒選曲並邀大家一起應援。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1175,
+      "end_seconds": 1248,
+      "title_zh_tw": "無線麥克風收音狀況與佩克拉離席插曲",
+      "summary_zh_tw": "調整 3D 感測器避免麥克風斷訊，不知火芙蕾雅接手點歌，兔田佩克拉則暫時去洗手間。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 1470,
+      "end_seconds": 1543,
+      "title_zh_tw": "寶鐘瑪琳點歌與錯號小插曲",
+      "summary_zh_tw": "寶鐘瑪琳原本想點的編號輸錯成別首，重新輸入正確編號準備帶來經典動畫歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 1754,
+      "end_seconds": 1850,
+      "title_zh_tw": "四人合唱曲挑選與角色分配",
+      "summary_zh_tw": "四人討論接下來要一起合唱的曲目，雖然對歌詞不熟仍決定靠氣勢挑戰，並分配大叔語氣擔當。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 2339,
+      "end_seconds": 2451,
+      "title_zh_tw": "壓軸曲目討論與點歌",
+      "summary_zh_tw": "回顧前一首的搞笑表現後，四人挑選最後一首全員合唱曲作為本場卡拉 OK 的壓軸。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 2633,
+      "end_seconds": 3055,
+      "title_zh_tw": "新曲〈きゅる☆ちあ〉MV 首播同時視聽",
+      "summary_zh_tw": "宣布三期生新曲〈きゅる☆ちあ〉於官方頻道首播，四人因沒有同步聲音而靠畫面即時跟著唱跳與喊 Call，並聊起現場演出的應援難度。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 3055,
+      "end_seconds": 3350,
+      "title_zh_tw": "〈きゅる☆ちあ〉演唱會 Call 應援練習",
+      "summary_zh_tw": "螢幕秀出標註黃色應援詞的歌詞表，四人拿起螢光棒親自示範並帶著觀眾練習演唱會現場的 Call 節奏。",
+      "clips": []
+    },
+    {
+      "chapter_index": 10,
+      "start_seconds": 3350,
+      "end_seconds": 3766,
+      "title_zh_tw": "三期生演唱會周邊、合作漫畫與售票情報總整理與結尾",
+      "summary_zh_tw": "依序宣傳新曲發行紀念語音、官方卡牌遊戲收錄情報、獨立遊戲、三期生連載漫畫與雜誌訪談，以及演唱會二次先行售票與實體周邊，最後相約正式演出見並道別下播。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "3E9azAUasZ0",
+      "title": "時代はぺこフレなんですよマリンさん【不知火フレア/白銀ノエル/兎田ぺこら/宝鐘マリン/ホロライブ/ホロライブ切り抜き】",
+      "channel_name": "しゃぼんへっど【ホロライブ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 64,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "4K9oK7JGBUw",
+      "title": "3rd Gen Karaoke FULL OF HIGHLIGHTS [ENG SUB] Hololive Houshou Marine Usada Pekora Shirogane Noel Shi",
+      "channel_name": "ADKch [Vtuber Translation Clips]",
+      "published_at": null,
+      "duration_seconds": 751,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "MtN50dIdjrY",
+      "title": "Something Wrong with Flare's Body and Suddenly We Got Fan Service with Marine, Pekora, Noel 3D!!!",
+      "channel_name": "Noises V",
+      "published_at": null,
+      "duration_seconds": 103,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "NMKZ_88EGNI",
+      "title": "【11月18日】ホロライブ草コメントランキング TOP10 Hololive funny moments ※ネタバレあり",
+      "channel_name": "ホロライブの草コメ",
+      "published_at": null,
+      "duration_seconds": 612,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "O0QP38CQj3s",
+      "title": "【3D】ぺこらになりきって、マリン船長の心をへし折るフレアwww【ホロライブ切り抜き/3期生/白銀ノエル/不知火フレア/宝鐘マリン/兎田ぺこら】",
+      "channel_name": "ホロライブ日記",
+      "published_at": null,
+      "duration_seconds": 494,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Sf6EtI62GxQ",
+      "title": "Never change Marine Senchou...",
+      "channel_name": "Whatopia",
+      "published_at": null,
+      "duration_seconds": 57,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "XjYDm6C0Ue0",
+      "title": "아줌마 주책이에요",
+      "channel_name": "Blue Guppy Ch. 青グッピー",
+      "published_at": null,
+      "duration_seconds": 88,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Xo_vupxRqYA",
+      "title": "【3D】ぺこら(中身フレア)にヴィヴィを理由に振られるマリン船長w【宝鐘マリン/白銀ノエル/兎田ぺこら/不知火フレア/ホロライブ/切り抜き】",
+      "channel_name": "ホロライブ切りトリch【VTuber切り抜き】",
+      "published_at": null,
+      "duration_seconds": 490,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ZWyKXwx-VAM",
+      "title": "電波障礙造成4人各種骨折w 但佩克拉跟芙蕾雅的靈魂...交換了!?【不知火フレア/白銀ノエル/宝鐘マリン/兎田ぺこら】",
+      "channel_name": "星火(セイカ) Clip",
+      "published_at": null,
+      "duration_seconds": 295,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "d2r0lNOM4pc",
+      "title": "【2025年11月その②】月刊ホロライブ腹筋崩壊シーンまとめwww【ホロライブ切り抜き/スバル/莉々華/マリン/みこち/ぺこら/ねねち/ポルカ/フブキ/かなた/すぅ/ういママ/総集編】",
+      "channel_name": "ホロライブ切り抜きまとめ💫",
+      "published_at": null,
+      "duration_seconds": 6020,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "dCIaTtq6McI",
+      "title": "團長突然開車連船長都嚇一跳w 說什麼合體又抱住人家難怪會被船長當成癡漢啦w【白銀ノエル】【宝鐘マリン】【兎田ぺこら】【不知火フレア】【Hololive中文】【Vtuber精華】",
+      "channel_name": "社畜加班中",
+      "published_at": null,
+      "duration_seconds": 121,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "e-nHp9dl1KQ",
+      "title": "【ホロライブ切り抜き】バグってお互いの体に入ってるフレぺこが面白すぎるw【不知火フレア 兎田ぺこら 宝鐘マリン 白銀ノエル】",
+      "channel_name": "初風",
+      "published_at": null,
+      "duration_seconds": 122,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "j8MVnnIBaWk",
+      "title": "出オチマリン【白金ノエル/宝鐘マリン/不知火フレア/兎田ぺこら】",
+      "channel_name": "ホロライブ切り抜き ホロキリ!",
+      "published_at": null,
+      "duration_seconds": 20,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "jBrdXgxDl6I",
+      "title": "11/18 草コメント数ランキング第1位 #白銀ノエル 0時間31分ごろ",
+      "channel_name": "ホロライブの草コメ",
+      "published_at": null,
+      "duration_seconds": 60,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "lvkEeZh3g2g",
+      "title": "Flare NTR Marine With Pekora's Body【Hololive】",
+      "channel_name": "Pekora Clips",
+      "published_at": null,
+      "duration_seconds": 121,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "pps8XCAuLyE",
+      "title": "Hololive BUTT Wrestling Compilation",
+      "channel_name": "Just Egg-san",
+      "published_at": null,
+      "duration_seconds": 346,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "rKqIDOyK7uY",
+      "title": "ふーたんがイスを下げようと屈んだら「アレ」が見えてしまい至近距離でガン見する船長と大慌てのノエル&ぺこら【不知火フレア/宝鐘マリン/白銀ノエル/兎田ぺこら/ホロライブ切り抜き】",
+      "channel_name": "Flare road LINDA [不知火フレア切り抜き]",
+      "published_at": null,
+      "duration_seconds": 497,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "t_4rVjEYNMY",
+      "title": "久違的3期生卡拉OK連動才開場就混沌到不行w 手腳出BUG又互換靈魂有夠生草w【白銀ノエル】【宝鐘マリン】【兎田ぺこら】【不知火フレア】【Hololive中文】【Vtuber精華】",
+      "channel_name": "社畜加班中",
+      "published_at": null,
+      "duration_seconds": 155,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w2-b005",
+  "source_generated_at": "2026-12-13T21:55:00Z"
+}

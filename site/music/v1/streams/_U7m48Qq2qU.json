@@ -1,0 +1,642 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "_U7m48Qq2qU",
+  "channel_id": "UCAWSyEs_Io8MtpY3m-zqILA",
+  "channel_name": "Momosuzu Nene",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】元気な曲多めで夏ぶっとばす！！！【 桃鈴ねね / hololive 】",
+  "published_at": "2025-08-04T12:20:51Z",
+  "duration_seconds": 10812,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "Momosuzu Nene"
+  ],
+  "stream_summary_zh_tw": "本場為桃鈴音音「用滿滿元氣歌曲吹飛夏日」3 小時熱血歌回，同時在直播尾聲順利達成 YouTube 頻道 130 萬訂閱里程碑。全場共演唱 34 首動畫、Vocaloid、J-POP 與個人原創曲，中段分享與尾丸波爾卡觀看《KING OF PRISM》應援場的趣事及櫻巫女生日禮物與賽馬話題，最後在《生きてこそ》歌聲中突破 130 萬訂閱並預告翌日連動後圓滿落幕。",
+  "track_count": 34,
+  "playable_track_count": 34,
+  "talk_chapter_count": 5,
+  "clip_count": 2,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_dd16b2fbf8",
+      "start_seconds": 204,
+      "end_seconds": 385,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "残響散歌 / Aimer",
+      "title_canonical": "残響散歌",
+      "original_artist": "Aimer",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_bac5100873",
+      "start_seconds": 407,
+      "end_seconds": 615,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ミックスナッツ / Official髭男dism",
+      "title_canonical": "ミックスナッツ",
+      "original_artist": "Official髭男dism",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_b24a12352b",
+      "start_seconds": 671,
+      "end_seconds": 903,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "イケナイ太陽 / ORANGE RANGE",
+      "title_canonical": "イケナイ太陽",
+      "original_artist": "ORANGE RANGE",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_1773939927",
+      "start_seconds": 943,
+      "end_seconds": 1135,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ダーリンダンス / かいりきベア feat. 初音ミク",
+      "title_canonical": "ダーリンダンス",
+      "original_artist": "かいりきベア feat. 初音ミク",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_0bd6a97b93",
+      "start_seconds": 1150,
+      "end_seconds": 1345,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "CHA-LA HEAD-CHA-LA / 影山ヒロノブ",
+      "title_canonical": "CHA-LA HEAD-CHA-LA",
+      "original_artist": "影山ヒロノブ",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_8c199ca2c2",
+      "start_seconds": 1356,
+      "end_seconds": 1588,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "シルエット / KANA-BOON",
+      "title_canonical": "シルエット",
+      "original_artist": "KANA-BOON",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_1d1bbcfcdf",
+      "start_seconds": 1597,
+      "end_seconds": 1734,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "KING / Kanaria feat. GUMI",
+      "title_canonical": "KING",
+      "original_artist": "Kanaria feat. GUMI",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_a3dd6f93de",
+      "start_seconds": 1783,
+      "end_seconds": 2021,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ウィーアー! / きただにひろし",
+      "title_canonical": "ウィーアー!",
+      "original_artist": "きただにひろし",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_9071892fbf",
+      "start_seconds": 2049,
+      "end_seconds": 2253,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "いつも何度でも / 木村弓",
+      "title_canonical": "いつも何度でも",
+      "original_artist": "木村弓",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_81f58f0cfd",
+      "start_seconds": 2305,
+      "end_seconds": 2518,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "アイム・ア・ビリーバー / SPYAIR",
+      "title_canonical": "アイム・ア・ビリーバー",
+      "original_artist": "SPYAIR",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_a9aa6d8a72",
+      "start_seconds": 2541,
+      "end_seconds": 2711,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "イマジネーション / SPYAIR",
+      "title_canonical": "イマジネーション",
+      "original_artist": "SPYAIR",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_2367c6bf2b",
+      "start_seconds": 2724,
+      "end_seconds": 2911,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "サムライハート / SPYAIR",
+      "title_canonical": "サムライハート (Some Like It Hot!!)",
+      "original_artist": "SPYAIR",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_a60f25e5e5",
+      "start_seconds": 2925,
+      "end_seconds": 3092,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Bling-Bang-Bang-Born / Creepy Nuts",
+      "title_canonical": "Bling-Bang-Bang-Born",
+      "original_artist": "Creepy Nuts",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_bf8a36a912",
+      "start_seconds": 3158,
+      "end_seconds": 3411,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "天体観測 / BUMP OF CHICKEN",
+      "title_canonical": "天体観測",
+      "original_artist": "BUMP OF CHICKEN",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_fe6510e93b",
+      "start_seconds": 3492,
+      "end_seconds": 3732,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "夏祭り / Whiteberry",
+      "title_canonical": "夏祭り",
+      "original_artist": "Whiteberry",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_94760424e3",
+      "start_seconds": 4128,
+      "end_seconds": 4322,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "六兆年と一夜物語 / 和楽器バンド",
+      "title_canonical": "六兆年と一夜物語",
+      "original_artist": "和楽器バンド",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 17,
+      "song_id": "song_c607610847",
+      "start_seconds": 4380,
+      "end_seconds": 4625,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "女々しくて / ゴールデンボンバー",
+      "title_canonical": "女々しくて",
+      "original_artist": "ゴールデンボンバー",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 18,
+      "song_id": "song_dcff0541db",
+      "start_seconds": 4699,
+      "end_seconds": 4925,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "オレンジ / SPYAIR",
+      "title_canonical": "オレンジ",
+      "original_artist": "SPYAIR",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 19,
+      "song_id": "song_73218bc4f3",
+      "start_seconds": 5077,
+      "end_seconds": 5360,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "少女レイ / みきとP feat. 初音ミク",
+      "title_canonical": "少女レイ",
+      "original_artist": "みきとP feat. 初音ミク",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 20,
+      "song_id": "song_720d5de257",
+      "start_seconds": 5517,
+      "end_seconds": 5760,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Cagayake!GIRLS / 桜高軽音部",
+      "title_canonical": "Cagayake!GIRLS",
+      "original_artist": "桜高軽音部",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 21,
+      "song_id": "song_4f577b5395",
+      "start_seconds": 5791,
+      "end_seconds": 6056,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "打上花火 / DAOKO×米津玄師",
+      "title_canonical": "打上花火",
+      "original_artist": "DAOKO×米津玄師",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 22,
+      "song_id": "song_4dc526b546",
+      "start_seconds": 6085,
+      "end_seconds": 6323,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "紅蓮華 / LiSA",
+      "title_canonical": "紅蓮華",
+      "original_artist": "LiSA",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 23,
+      "song_id": "song_ad0f04678a",
+      "start_seconds": 6339,
+      "end_seconds": 6560,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "東京サマーセッション / HoneyWorks",
+      "title_canonical": "東京サマーセッション",
+      "original_artist": "HoneyWorks",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 24,
+      "song_id": "song_2556f34b00",
+      "start_seconds": 6591,
+      "end_seconds": 6810,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "チューリングラブ / ナナヲアカリ",
+      "title_canonical": "チューリングラブ",
+      "original_artist": "ナナヲアカリ",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 25,
+      "song_id": "song_48050c149b",
+      "start_seconds": 6855,
+      "end_seconds": 7197,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "君の知らない物語 / Supercell",
+      "title_canonical": "君の知らない物語",
+      "original_artist": "Supercell",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 26,
+      "song_id": "song_61b141b110",
+      "start_seconds": 7506,
+      "end_seconds": 7740,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ふわふわ時間 / 放課後ティータイム",
+      "title_canonical": "ふわふわ時間",
+      "original_artist": "放課後ティータイム",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 27,
+      "song_id": "song_2c4da3a778",
+      "start_seconds": 7753,
+      "end_seconds": 8021,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Don't say \"lazy\" / 桜高軽音部",
+      "title_canonical": "Don't say \"lazy\"",
+      "original_artist": "桜高軽音部",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 28,
+      "song_id": "song_13373ff881",
+      "start_seconds": 8073,
+      "end_seconds": 8320,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "U&I / 放課後ティータイム",
+      "title_canonical": "U&I",
+      "original_artist": "放課後ティータイム",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 29,
+      "song_id": "song_b472cd4c0f",
+      "start_seconds": 8437,
+      "end_seconds": 8672,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ルカルカ★ナイトフィーバー / samfree feat. 巡音ルカ",
+      "title_canonical": "ルカルカ★ナイトフィーバー",
+      "original_artist": "samfree feat. 巡音ルカ",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 30,
+      "song_id": "song_63799ee32e",
+      "start_seconds": 8686,
+      "end_seconds": 8955,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "花の塔 / さユり",
+      "title_canonical": "花の塔",
+      "original_artist": "さユり",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 31,
+      "song_id": "song_4d9bfdc267",
+      "start_seconds": 9081,
+      "end_seconds": 9322,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "アイドルライフスターターパック / ILiFE!",
+      "title_canonical": "アイドルライフスターターパック",
+      "original_artist": "ILiFE!",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 32,
+      "song_id": "song_1b51587152",
+      "start_seconds": 9386,
+      "end_seconds": 9739,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "うたかた花火 / Supercell",
+      "title_canonical": "うたかた花火",
+      "original_artist": "Supercell",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 33,
+      "song_id": "song_11b47541b2",
+      "start_seconds": 9776,
+      "end_seconds": 10021,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ねねちのギラギラファンミーティング / 桃鈴ねね",
+      "title_canonical": "ねねちのギラギラファンミーティング",
+      "original_artist": "桃鈴ねね",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "d2t3u67QCK0",
+          "title": "Miko的\"猜禮物是誰送的\"企劃,有三分之一都像是Nene會送的是否搞錯了什麼? w【さくらみこ /大神ミオ/桃鈴ねね/hololive】【Vtuber遜炮中翻】",
+          "channel_name": "NENE社長の遜炮事務所Δ_所長",
+          "published_at": null,
+          "duration_seconds": 594,
+          "source_start_seconds": 9776,
+          "attach_type": "track",
+          "track_index": 33,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 34,
+      "song_id": "song_fd5289b67a",
+      "start_seconds": 10042,
+      "end_seconds": 10272,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "生きてこそ / Kiroro",
+      "title_canonical": "生きてこそ",
+      "original_artist": "Kiroro",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 204,
+      "title_zh_tw": "開場問候與《鬼滅之刃》主題",
+      "summary_zh_tw": "桃鈴音音以元氣滿滿的開場白迎接觀眾，表示本來想全場唱元氣歌曲，但因為很想看《鬼滅之刃》電影而決定先唱《残響散歌》開場。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 3732,
+      "end_seconds": 4128,
+      "title_zh_tw": "《KING OF PRISM》應援場觀影心得",
+      "summary_zh_tw": "分享與尾丸波爾卡一同前往電影院觀看《KING OF PRISM》應援場的震撼體驗，生動描述現場觀眾自製螢光棒、角色連動揮棒動作與大叔粉絲的熱情。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 5360,
+      "end_seconds": 5517,
+      "title_zh_tw": "中場離席休息與訂閱倒數",
+      "summary_zh_tw": "唱完《少女レイ》後暫時去洗手間休息，回來後感謝觀眾陪伴並持續衝刺 130 萬訂閱數。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 7197,
+      "end_seconds": 7506,
+      "title_zh_tw": "應援場補充與櫻巫女禮物／賽馬話題",
+      "summary_zh_tw": "補充應援場獨特的橫向揮螢光棒方式，接著聊到為櫻巫女挑選生日禮物時曾研究過賽馬命名權價格，並提到受鷹嶺ルイ邀請準備嘗試首次賽馬。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 10272,
+      "end_seconds": 10811,
+      "title_zh_tw": "突破 130 萬訂閱慶祝與明日連動預告",
+      "summary_zh_tw": "慶祝頻道達成 130 萬訂閱里程碑並自豪嗓子連唱 3 小時依然健在，現場發推後立刻收到 YAGOO 回覆祝賀，最後預告隔天晚上 7 點在轟はじめ頻道的 6 人連動後道別下播。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "FwaKZkvaYVE",
+      "title": "130万人突破して運営さんにソロライブアピールするねねち【ホロライブ切り抜き】",
+      "channel_name": "きりぬき研究所",
+      "published_at": null,
+      "duration_seconds": 99,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w2-b015",
+  "source_generated_at": "2026-12-14T00:35:00Z"
+}

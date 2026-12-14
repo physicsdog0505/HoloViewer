@@ -1,0 +1,244 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "Mh0Vo6stuGI",
+  "channel_id": "UCvaTdHTWBGv3MKj3KVqJVCw",
+  "channel_name": "Nekomata Okayu",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【 歌枠 】ホロライブのオリ曲縛りで歌枠ｲｸｿﾞｵｵｵｵｵｵ🎙🔥✦【 猫又おかゆ/ホロライブ 】",
+  "published_at": "2025-08-31T12:07:52Z",
+  "duration_seconds": 3611,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "Nekomata Okayu"
+  ],
+  "stream_summary_zh_tw": "本場為猫又おかゆ進入兩個月長假前的最後一場個人直播，主題為「Hololive 原創曲限定歌回」。她依副帳觀眾票選結果與近期互動，獻唱白上フブキ〈KONKON Beats〉、星街すいせい〈Bluerose〉、鷹嶺ルイ〈ZIG-ZAG〉、ラプラス・ダークネス〈バグラブ〉、大神ミオ〈ドッタバッタ珍道中！〉、〈Suspect〉、角巻わため〈ビリ〉，最後以自己的原創曲〈Lazyroop〉壓軸，共計 8 首曲目。中段與尾聲也分享了《7 Days to Die》活動感想、休假期間與成員聚餐計畫，並預告預計 11 月 1 日回歸。",
+  "track_count": 8,
+  "playable_track_count": 8,
+  "talk_chapter_count": 9,
+  "clip_count": 1,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_29b04f13b4",
+      "start_seconds": 371,
+      "end_seconds": 540,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "KONKON Beats / 白上フブキ",
+      "title_canonical": "KONKON Beats",
+      "original_artist": "白上フブキ",
+      "singers": [
+        "Nekomata Okayu"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_8d46281a7f",
+      "start_seconds": 663,
+      "end_seconds": 890,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Bluerose / 星街すいせい",
+      "title_canonical": "Bluerose",
+      "original_artist": "星街すいせい",
+      "singers": [
+        "Nekomata Okayu"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_ef7a8b274b",
+      "start_seconds": 1042,
+      "end_seconds": 1253,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ZIG-ZAG / 鷹嶺ルイ",
+      "title_canonical": "ZIG-ZAG",
+      "original_artist": "鷹嶺ルイ",
+      "singers": [
+        "Nekomata Okayu"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_8f7607c936",
+      "start_seconds": 1424,
+      "end_seconds": 1600,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "バグラブ / ラプラス・ダークネス",
+      "title_canonical": "バグラブ",
+      "original_artist": "ラプラス・ダークネス",
+      "singers": [
+        "Nekomata Okayu"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_1427c3e47a",
+      "start_seconds": 1793,
+      "end_seconds": 2016,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ドッタバッタ珍道中！ / 大神ミオ feat 白上フブキ、大空スバル、さくらみこ",
+      "title_canonical": "ドッタバッタ珍道中！",
+      "original_artist": "大神ミオ feat. 白上フブキ、大空スバル、さくらみこ",
+      "singers": [
+        "Nekomata Okayu"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "6KWQhWJ9k_s",
+          "title": "【ホロ7DTDハード】2ヶ月に渡る期間の最終日を終えたホロメン11人の感想まとめ「終わっちゃうの寂しい」【ホロライブ 切り抜き/大神ミオ】",
+          "channel_name": "せん【ホロライブ切り抜き】",
+          "published_at": null,
+          "duration_seconds": 689,
+          "source_start_seconds": 1793,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_60a2b6fb87",
+      "start_seconds": 2121,
+      "end_seconds": 2387,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Suspect / hololive IDOL PROJECT",
+      "title_canonical": "Suspect",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "Nekomata Okayu"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_fab83f02fa",
+      "start_seconds": 2600,
+      "end_seconds": 2832,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ビリ / 角巻わため",
+      "title_canonical": "ビリ",
+      "original_artist": "角巻わため",
+      "singers": [
+        "Nekomata Okayu"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_968789d1cc",
+      "start_seconds": 3168,
+      "end_seconds": 3355,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Lazyroop / 猫又おかゆ",
+      "title_canonical": "Lazyroop",
+      "original_artist": "猫又おかゆ",
+      "singers": [
+        "Nekomata Okayu"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 370,
+      "title_zh_tw": "開場 MV、問候與〈KONKON Beats〉試音",
+      "summary_zh_tw": "播放〈ネコカブリーナ〉片頭後，猫又おかゆ以「もぐもぐおかゆー」開場，提到這是進入兩個月長假前的最後一場個人直播，慶幸忙完《7 Days to Die》與近期行程後沒有感冒或閃到腰，並調整回音與音量準備開唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 540,
+      "end_seconds": 662,
+      "title_zh_tw": "首曲感想與〈Bluerose〉介紹",
+      "summary_zh_tw": "唱完〈KONKON Beats〉後表示今天選了許多平時常聽但首次在歌回挑戰的成員原創曲，並調整伴奏音量，接著介紹個人十分有共鳴的星街すいせい名曲〈Bluerose〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 890,
+      "end_seconds": 1041,
+      "title_zh_tw": "忘記開回音小插曲與〈ZIG-ZAG〉介紹",
+      "summary_zh_tw": "笑說〈Bluerose〉開頭忘了開回音只好趕緊補上，並提到本次歌單是從副帳簡易調查的點歌中挑選，接著使用鷹嶺ルイ提供的純伴奏音源演唱〈ZIG-ZAG〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1253,
+      "end_seconds": 1423,
+      "title_zh_tw": "holoX 連發預告與伴奏音量重試",
+      "summary_zh_tw": "讚嘆〈ZIG-ZAG〉難度很高但非常帥氣，順勢接唱同為 holoX 成員的ラプラス・ダークネス歌曲〈バグラブ〉；首次播放時發現伴奏過大，調整音量後重新開唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 1600,
+      "end_seconds": 1792,
+      "title_zh_tw": "近期互動趣談與最熱門點歌〈ドッタバッタ珍道中！〉",
+      "summary_zh_tw": "聊起最近常與ラプラス・ダークネス在節目中互動，分享最近愛用能在瀏覽器上直接標註歌詞記號的 Chrome 擴充功能來練歌，接著為應援即將舉辦個人演唱會的大神ミオ獻唱〈ドッタバッタ珍道中！〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 2016,
+      "end_seconds": 2120,
+      "title_zh_tw": "演唱會期待與〈Suspect〉介紹",
+      "summary_zh_tw": "稱讚〈ドッタバッタ珍道中！〉歌詞可愛又熱血，非常期待大神ミオ的個人演唱會，接著挑選自己一直很喜歡、久違想唱的〈Suspect〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 2387,
+      "end_seconds": 2599,
+      "title_zh_tw": "《BLOOM,》回憶與〈ビリ〉前奏",
+      "summary_zh_tw": "回味昔日《BLOOM,》企劃與其作為 HoloCure 關卡配樂的記憶，希望未來還有機會再舉辦類似的團體企劃；接著介紹最近互動頻繁的角巻わため歌曲〈ビリ〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 2832,
+      "end_seconds": 3167,
+      "title_zh_tw": "「おっさんずにゃむ」夏夜聚會與長假計畫雜談",
+      "summary_zh_tw": "感謝角巻わため前晚深夜仍提供音源，聊起最近「おっさんずにゃむ」的火熱互動、感謝大神ミオ舉辦《7 Days to Die》讓大家與獅白ぼたん等成員變熟，並分享長假期間除了回青森老家外，還想約戌神ころね吃拉麵或燒肉、去鷹嶺ルイ家聚會，最後預告壓軸將獻唱自己的原創曲〈Lazyroop〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 3355,
+      "end_seconds": 3610,
+      "title_zh_tw": "謝幕感言、休假前行程預告與片尾彩蛋",
+      "summary_zh_tw": "回顧去年至今經歷專輯錄製、個人演唱會與超超超超 Gamers 2 等充實行程且平安度過，宣布預計於 11 月 1 日回歸，並預告當晚 20 點將作為嘉賓登場兎田ぺこら紀念直播、22 點進行「神岡家にゃじお」廣播，最後以「完食おかゆー」道別並在片尾附上可愛彩蛋。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w2-b010",
+  "source_generated_at": "2026-12-13T23:16:00Z"
+}

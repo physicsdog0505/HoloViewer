@@ -1,0 +1,340 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "_GcNpYYTi2c",
+  "channel_id": "UC1CfXB_kRs3C-zaeTG3oGyg",
+  "channel_name": "Akai Haato",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌】ずっと、おれ【枠】",
+  "published_at": "2025-08-04T09:22:31Z",
+  "duration_seconds": 4380,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "Akai Haato"
+  ],
+  "stream_summary_zh_tw": "本場為赤井はあと於 2025 年 8 月 4 日以「おれ（ちゃまお）」風格舉辦的夏日午後歌回，設定在陽光下的自動販賣機旁進行街頭演唱。全場共演唱 12 首曲目，涵蓋《鏈鋸人》、《膽大黨》、《咒術迴戰》、《鬼滅之刃》等人氣動畫主題曲、熱血搖滾名曲〈千本桜〉、〈狂乱 Hey Kids!!〉、〈daze〉，以及〈微笑みの爆弾〉、南方之星與藤井風等經典作品；直播中亦公布 8 月 10 日爆誕祭 2025 首位嘉賓為儒烏風亭らでん。",
+  "track_count": 12,
+  "playable_track_count": 12,
+  "talk_chapter_count": 13,
+  "clip_count": 1,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_0029f1c9e8",
+      "start_seconds": 394,
+      "end_seconds": 600,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "KICK BACK",
+      "title_canonical": "KICK BACK",
+      "original_artist": "米津玄師",
+      "singers": [
+        "Akai Haato"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_dd9e6b6e21",
+      "start_seconds": 772,
+      "end_seconds": 960,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "オトノケ",
+      "title_canonical": "オトノケ",
+      "original_artist": "Creepy Nuts",
+      "singers": [
+        "Akai Haato"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_9ed4c2ec11",
+      "start_seconds": 1080,
+      "end_seconds": 1295,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "廻廻奇譚",
+      "title_canonical": "廻廻奇譚",
+      "original_artist": "Eve",
+      "singers": [
+        "Akai Haato"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_4dc526b546",
+      "start_seconds": 1314,
+      "end_seconds": 1530,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "紅蓮華",
+      "title_canonical": "紅蓮華",
+      "original_artist": "LiSA",
+      "singers": [
+        "Akai Haato"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_dd16b2fbf8",
+      "start_seconds": 1589,
+      "end_seconds": 1768,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "残響散歌",
+      "title_canonical": "残響散歌",
+      "original_artist": "Aimer",
+      "singers": [
+        "Akai Haato"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_49e076ac12",
+      "start_seconds": 1862,
+      "end_seconds": 2102,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "千本桜",
+      "title_canonical": "千本桜",
+      "original_artist": "黒うさP feat. 初音ミク",
+      "singers": [
+        "Akai Haato"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_b3b866fb1b",
+      "start_seconds": 2278,
+      "end_seconds": 2525,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "狂乱 Hey Kids!!",
+      "title_canonical": "狂乱 Hey Kids!!",
+      "original_artist": "THE ORAL CIGARETTES",
+      "singers": [
+        "Akai Haato"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_4dfc1e8a09",
+      "start_seconds": 2611,
+      "end_seconds": 2837,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "daze",
+      "title_canonical": "daze",
+      "original_artist": "じん feat.メイリア from GARNiDELiA",
+      "singers": [
+        "Akai Haato"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_c85ef5780a",
+      "start_seconds": 2985,
+      "end_seconds": 3245,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "微笑みの爆弾",
+      "title_canonical": "微笑みの爆弾",
+      "original_artist": "馬渡松子",
+      "singers": [
+        "Akai Haato"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_e035b43f84",
+      "start_seconds": 3296,
+      "end_seconds": 3444,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "TSUNAMI",
+      "title_canonical": "TSUNAMI",
+      "original_artist": "サザンオールスターズ",
+      "singers": [
+        "Akai Haato"
+      ],
+      "version_note": "1番のみ（含 Take2 重唱）",
+      "clips": [
+        {
+          "clip_video_id": "dforuUruYjw",
+          "title": "ちゃまおが歌うTSUNAMIが良かった【ホロライブ切り抜き】",
+          "channel_name": "きりぬき研究所",
+          "published_at": null,
+          "duration_seconds": 60,
+          "source_start_seconds": 3296,
+          "attach_type": "track",
+          "track_index": 10,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_772f984aa8",
+      "start_seconds": 3559,
+      "end_seconds": 3865,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "旅路",
+      "title_canonical": "旅路",
+      "original_artist": "藤井風",
+      "singers": [
+        "Akai Haato"
+      ],
+      "version_note": "含 Take2 調音重唱",
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_283a52c5c7",
+      "start_seconds": 3955,
+      "end_seconds": 4212,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ピースとハイライト",
+      "title_canonical": "ピースとハイライト",
+      "original_artist": "サザンオールスターズ",
+      "singers": [
+        "Akai Haato"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 394,
+      "title_zh_tw": "開場待機與夏日街頭演唱設定",
+      "summary_zh_tw": "開場後笑稱今天要在陽光下的自動販賣機旁舉辦街頭 Live，表示很少在白天曬著太陽開台，並準備以〈KICK BACK〉開啟歌回。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 600,
+      "end_seconds": 772,
+      "title_zh_tw": "首曲感想與調整回音效果",
+      "summary_zh_tw": "坦言唱完有點害羞到棒讀，接著想改唱帶點除靈氣氛的動漫歌曲，調整了較強烈的回音效果後準備演唱〈オトノケ〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 960,
+      "end_seconds": 1080,
+      "title_zh_tw": "沉迷《膽大黨》與進入動漫歌連發",
+      "summary_zh_tw": "笑說自己太入戲差點回不到現實，發現歌單不知不覺變成了《週刊少年Jump》系動漫歌專場，決定順勢接唱〈廻廻奇譚〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1295,
+      "end_seconds": 1314,
+      "title_zh_tw": "確認 8 月 10 日活動時間",
+      "summary_zh_tw": "簡短確認 8 月 10 日 21 時的活動時間後，緊接著進入《鬼滅之刃》主題曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 1530,
+      "end_seconds": 1589,
+      "title_zh_tw": "《鬼滅之刃》電影話題與歌單接續",
+      "summary_zh_tw": "形容剛才就像在深夜卡拉OK用力宣洩壓力，聊到很想看《鬼滅之刃》電影並順勢接唱〈残響散歌〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 1768,
+      "end_seconds": 1862,
+      "title_zh_tw": "澀谷街景回憶與首次挑戰〈千本桜〉",
+      "summary_zh_tw": "表示聽〈残響散歌〉讓心情熱血沸騰，聊到走過澀谷時常會想起這首歌的 MV 畫面，隨後決定挑戰以前很少在直播唱過的〈千本桜〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 2102,
+      "end_seconds": 2278,
+      "title_zh_tw": "「隨心所欲」的人生座右銘與接收點歌",
+      "summary_zh_tw": "分享夏日演唱〈千本桜〉就像祭典般熱鬧，回覆觀眾關於人生格言的提問，認為為了自由而努力後再隨心所欲生活最棒，並接下觀眾點播的〈狂乱 Hey Kids!!〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 2525,
+      "end_seconds": 2611,
+      "title_zh_tw": "嘶吼系搖滾感想與泡茶準備〈daze〉",
+      "summary_zh_tw": "大讚能夠盡情嘶吼的搖滾歌曲非常暢快，隨後想起同期必唱的〈daze〉，邊倒茶潤喉邊準備開唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 2837,
+      "end_seconds": 2985,
+      "title_zh_tw": "《膽大黨》催淚神回感想與〈微笑みの爆弾〉",
+      "summary_zh_tw": "和觀眾聊起最愛的動畫《膽大黨》，大談「身手矯健長髮女」那一回讓他哭得稀里嘩啦，接著挑選適合慢跑時聽的〈微笑みの爆弾〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 10,
+      "start_seconds": 3245,
+      "end_seconds": 3296,
+      "title_zh_tw": "唱完〈微笑みの爆弾〉與挑選南方之星曲目",
+      "summary_zh_tw": "笑稱這首歌像是讓精神復活般充滿元氣，隨後決定試唱南方之星的經典抒情名曲〈TSUNAMI〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 11,
+      "start_seconds": 3444,
+      "end_seconds": 3559,
+      "title_zh_tw": "8 月 10 日爆誕祭首位嘉賓告知",
+      "summary_zh_tw": "整點宣布 8 月 10 日 21 時「赤井はあと爆誕祭 2025」首位嘉賓為儒烏風亭らでん，同時預告今晚 22 時的連動行程，接著準備以〈旅路〉作為壓軸。",
+      "clips": []
+    },
+    {
+      "chapter_index": 12,
+      "start_seconds": 3865,
+      "end_seconds": 3955,
+      "title_zh_tw": "假收播安可與真正壓軸預告",
+      "summary_zh_tw": "笑著說了一句再見假裝收播後又喊肚子餓，決定再加碼演唱南方之星的〈ピースとハイライト〉作為真正的最後一曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 13,
+      "start_seconds": 4212,
+      "end_seconds": 4380,
+      "title_zh_tw": "全場致謝與收播道別",
+      "summary_zh_tw": "感謝新訂閱與全程陪伴的觀眾，笑稱差點忘了唱〈悪魔の子〉但今天已經唱得很滿足，最後向大家道別結束直播。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w2-b013",
+  "source_generated_at": "2026-12-14T00:05:39Z"
+}

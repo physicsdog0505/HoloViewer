@@ -1,0 +1,398 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "H0-zCB99gBY",
+  "channel_id": "UCuI_opAVX6qbxZY-a-AxFuQ",
+  "channel_name": "Koganei Niko",
+  "group": "DEV_IS",
+  "member_status": "active",
+  "title": "【歌枠】ヨルシカさん縛り歌枠するぞ🍂【虎金妃笑虎】",
+  "published_at": "2025-10-19T10:51:56Z",
+  "duration_seconds": 5470,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Koganei Niko"
+  ],
+  "stream_summary_zh_tw": "本場為虎金妃笑虎舉辦的「ヨルシカ（Yorushika）限定歌回」，換上秋意盎然的楓葉背景並接連演唱〈ただ君に晴れ〉、〈雨とカプチーノ〉、〈八月、某、月明かり〉、〈藍二乗〉、〈心に穴が空いた〉、〈だから僕は音楽を辞めた〉、〈春泥棒〉等 16 首ヨルシカ經典曲目（含安可曲〈斜陽〉）。途中除了分享喉嚨保養與假聲唱法心得、爸爸是ヨルシカ鐵粉並收藏《エルマ》／《だから僕は音楽を辞めた》限定版日記的趣事外，也預告隔天起的「歌回週」與合作翻唱 Shorts 行程。",
+  "track_count": 16,
+  "playable_track_count": 16,
+  "talk_chapter_count": 14,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_ba0359d16e",
+      "start_seconds": 290,
+      "end_seconds": 500,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ただ君に晴れ",
+      "title_canonical": "ただ君に晴れ",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_2d010c2948",
+      "start_seconds": 630,
+      "end_seconds": 897,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "雨とカプチーノ",
+      "title_canonical": "雨とカプチーノ",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_ca5a604f8a",
+      "start_seconds": 1022,
+      "end_seconds": 1280,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "あの夏に咲け",
+      "title_canonical": "あの夏に咲け",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_f8bb825de7",
+      "start_seconds": 1288,
+      "end_seconds": 1590,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "靴の花火",
+      "title_canonical": "靴の花火",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_156290a608",
+      "start_seconds": 1700,
+      "end_seconds": 1972,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "八月、某、月明かり",
+      "title_canonical": "八月、某、月明かり",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_68bea94a91",
+      "start_seconds": 1995,
+      "end_seconds": 2250,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "思想犯",
+      "title_canonical": "思想犯",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_77340b24d5",
+      "start_seconds": 2465,
+      "end_seconds": 2704,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "藍二乗",
+      "title_canonical": "藍二乗",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_9c40a38c38",
+      "start_seconds": 2739,
+      "end_seconds": 2991,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "心に穴が空いた",
+      "title_canonical": "心に穴が空いた",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_5689c6db09",
+      "start_seconds": 3080,
+      "end_seconds": 3372,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "パレード",
+      "title_canonical": "パレード",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_d36f3592a0",
+      "start_seconds": 3440,
+      "end_seconds": 3661,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ノーチラス",
+      "title_canonical": "ノーチラス",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_61b2be0734",
+      "start_seconds": 3675,
+      "end_seconds": 3962,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "晴る",
+      "title_canonical": "晴る",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_6f52deb7f7",
+      "start_seconds": 3988,
+      "end_seconds": 4220,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "言って。",
+      "title_canonical": "言って。",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_1f041d138e",
+      "start_seconds": 4242,
+      "end_seconds": 4490,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "だから僕は音楽を辞めた",
+      "title_canonical": "だから僕は音楽を辞めた",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_fbc6af5cbb",
+      "start_seconds": 4500,
+      "end_seconds": 4748,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "花に亡霊",
+      "title_canonical": "花に亡霊",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_fd78391795",
+      "start_seconds": 4785,
+      "end_seconds": 5055,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "春泥棒",
+      "title_canonical": "春泥棒",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_db0143f796",
+      "start_seconds": 5080,
+      "end_seconds": 5301,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "斜陽",
+      "title_canonical": "斜陽",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": "安可曲 (Encore)",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 289,
+      "title_zh_tw": "待機畫面",
+      "summary_zh_tw": "播放待機動畫與音樂，隨後直接以第一首〈ただ君に晴れ〉拉開歌回序幕。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 501,
+      "end_seconds": 629,
+      "title_zh_tw": "開場問候與歌回週行程預告",
+      "summary_zh_tw": "感謝觀眾刷彈幕，提到今天鼻子和喉嚨稍微有些沙啞，接著預告本週將是滿滿唱歌的「歌回週」，包括隔天 19:30 的神祕合作翻唱 Shorts 以及 23 日的合作歌回。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 898,
+      "end_seconds": 1021,
+      "title_zh_tw": "假聲發聲心得與夏日曲目安排",
+      "summary_zh_tw": "說明自己的發聲方式反而用假聲比較不傷喉嚨，並提到雖然今天換上了秋天的楓葉背景，但因為ヨルシカ有許多夏日名曲，決定先唱完夏天的歌。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1591,
+      "end_seconds": 1699,
+      "title_zh_tw": "英文互動與畫面歌單字體吐槽",
+      "summary_zh_tw": "用可愛的英文和海外觀眾打招呼，順便吐槽直播畫面的手寫風字體遇到難字會變成《女神異聞錄》預告信風格。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 1973,
+      "end_seconds": 1994,
+      "title_zh_tw": "歌序銜接",
+      "summary_zh_tw": "讚嘆〈八月、某、月明かり〉很帥氣，表示自己總是習慣接著唱下一首暗黑搖滾曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 2251,
+      "end_seconds": 2464,
+      "title_zh_tw": "爸爸是ヨルシカ鐵粉的童年往事",
+      "summary_zh_tw": "分享自己之所以深入入坑ヨルシカ，其實是被爸爸推坑的；形容中二又臭屁的爸爸不僅收藏了附有給艾咪信件日記的限定版專輯，還曾說以後要一起去聽 BUMP OF CHICKEN 和ヨルシカ的演唱會。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 2705,
+      "end_seconds": 2738,
+      "title_zh_tw": "〈藍二乗〉結尾小失誤感想",
+      "summary_zh_tw": "笑說最後收尾時機沒抓好，在卡拉OK唱這段特別容易抓不到拍子，隨即接唱〈心に穴が空いた〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 2992,
+      "end_seconds": 3079,
+      "title_zh_tw": "「平時搞笑、唱歌變歌姬」的反差話題",
+      "summary_zh_tw": "看到觀眾誇讚自己唱歌很帥氣、彷彿只有唱歌時才像歌姬，笑著反駁自己平時只是因為害羞才刻意搞笑，其實本人超級清純又認真。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 3373,
+      "end_seconds": 3439,
+      "title_zh_tw": "原本想唱〈ルバート〉的小插曲",
+      "summary_zh_tw": "提到今天本來特別學了ヨルシカ的〈ルバート〉，但發現沒有伴奏音源而節奏又太難清唱，只好留待下次再挑戰。",
+      "clips": []
+    },
+    {
+      "chapter_index": 10,
+      "start_seconds": 3963,
+      "end_seconds": 3987,
+      "title_zh_tw": "吃螺絲求饒",
+      "summary_zh_tw": "唱〈晴る〉時不小心吃螺絲，連忙向聊天室撒嬌拜託大家當作沒聽到。",
+      "clips": []
+    },
+    {
+      "chapter_index": 11,
+      "start_seconds": 4221,
+      "end_seconds": 4241,
+      "title_zh_tw": "唱錯段歌詞的自嘲",
+      "summary_zh_tw": "坦承有時候閉著眼睛投入唱歌再睜開眼看歌詞就會接錯段，隨即進入〈だから僕は音楽を辞めた〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 12,
+      "start_seconds": 4749,
+      "end_seconds": 4784,
+      "title_zh_tw": "秋日背景唱春曲",
+      "summary_zh_tw": "預告接下來要唱作為收尾的歌曲，笑說在秋天的背景裡唱〈春泥棒〉也是別有一番風味。",
+      "clips": []
+    },
+    {
+      "chapter_index": 13,
+      "start_seconds": 5056,
+      "end_seconds": 5079,
+      "title_zh_tw": "假裝沒在等安可",
+      "summary_zh_tw": "唱完〈春泥棒〉後嘴巴上說沒關係不用安可，眼神卻暗示著大家喊安可，隨即進入最後一首安可曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 14,
+      "start_seconds": 5302,
+      "end_seconds": 5469,
+      "title_zh_tw": "終場感謝、歌回週再提醒與推歌時間",
+      "summary_zh_tw": "感謝大家來聽這場單一歌手限定歌回，再次提醒隔天 19:30 的合作翻唱 Shorts 與 23 日歌回，並熱烈向觀眾推薦星街すいせい與しぐれうい合作的歌曲，溫馨道別收尾。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w2-b007",
+  "source_generated_at": "2026-12-13T22:05:00Z"
+}

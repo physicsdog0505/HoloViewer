@@ -1,0 +1,312 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "CsU5lWxCDDI",
+  "channel_id": "UCW5uhrG1eCBYditmhL0Ykjw",
+  "channel_name": "Elizabeth Rose Bloodflame",
+  "group": "EN",
+  "member_status": "active",
+  "title": "【KARAOKE】SEVEN! #03 ~! 💄",
+  "published_at": "2025-01-02T23:41:07Z",
+  "duration_seconds": 4875,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Elizabeth Rose Bloodflame"
+  ],
+  "stream_summary_zh_tw": "Elizabeth Rose Bloodflame 舉辦招牌七首歌歌回「SEVEN! #03」，依序演唱《Odyssey》、《津軽海峡・冬景色》、《真夜中のドア〜stay with me》、hololive EN 原創曲與《YONA YONA DANCE》等 7 首曲目，並依傳統在尾聲重唱《Odyssey》作結。",
+  "track_count": 8,
+  "playable_track_count": 8,
+  "talk_chapter_count": 1,
+  "clip_count": 11,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_0a2aebca33",
+      "start_seconds": 194,
+      "end_seconds": 415,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Odyssey",
+      "title_canonical": "Odyssey",
+      "original_artist": "hololive English",
+      "singers": [
+        "Elizabeth Rose Bloodflame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_7ca830d88f",
+      "start_seconds": 957,
+      "end_seconds": 1160,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "津軽海峡・冬景色",
+      "title_canonical": "津軽海峡・冬景色",
+      "original_artist": "石川さゆり",
+      "singers": [
+        "Elizabeth Rose Bloodflame"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "MiUyM4rZfu8",
+          "title": "【English lyrics】津軽海峡冬景色(tsugarukaikyohuyugeshiki)・石川さゆり【ERBloodflame/stream(2025/1/3)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 226,
+          "source_start_seconds": 957,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_fe9382a87d",
+      "start_seconds": 1547,
+      "end_seconds": 1860,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "真夜中のドア〜stay with me",
+      "title_canonical": "真夜中のドア〜stay with me",
+      "original_artist": "松原みき",
+      "singers": [
+        "Elizabeth Rose Bloodflame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_34ad198ee2",
+      "start_seconds": 2232,
+      "end_seconds": 2435,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ABOVE BELOW (Far East Remix)",
+      "title_canonical": "ABOVE BELOW (Far East Remix)",
+      "original_artist": "hololive English -Justice-",
+      "singers": [
+        "Elizabeth Rose Bloodflame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_279c1b5095",
+      "start_seconds": 2725,
+      "end_seconds": 2925,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Meconopsis",
+      "title_canonical": "Meconopsis",
+      "original_artist": "Ninomae Ina'nis",
+      "singers": [
+        "Elizabeth Rose Bloodflame"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "Dl1p3inQ1iY",
+          "title": "【English lyrics】MECONOPSIS・Ninomae Ina'nis【ERBloodflame/stream(2025/1/3)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 217,
+          "source_start_seconds": 2725,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_c44bed3f91",
+      "start_seconds": 3195,
+      "end_seconds": 3425,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Breaking Dimensions",
+      "title_canonical": "Breaking Dimensions",
+      "original_artist": "hololive English",
+      "singers": [
+        "Elizabeth Rose Bloodflame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_880217d6c3",
+      "start_seconds": 3565,
+      "end_seconds": 3765,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "YONA YONA DANCE",
+      "title_canonical": "YONA YONA DANCE",
+      "original_artist": "和田アキ子",
+      "singers": [
+        "Elizabeth Rose Bloodflame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_0a2aebca33",
+      "start_seconds": 4291,
+      "end_seconds": 4525,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Odyssey",
+      "title_canonical": "Odyssey",
+      "original_artist": "hololive English",
+      "singers": [
+        "Elizabeth Rose Bloodflame"
+      ],
+      "version_note": "安可重唱",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 194,
+      "title_zh_tw": "SEVEN! #03 開場與新年問候",
+      "summary_zh_tw": "Elizabeth Rose Bloodflame 開場歡迎觀眾來到新年首場 SEVEN! 歌回並說明七首曲目規則。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "OyY4ufUp2AA",
+      "title": "TOP 10 CANTANTES DE HOLOLIVE (Hololive español)",
+      "channel_name": "Holodosis",
+      "published_at": null,
+      "duration_seconds": 927,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "YXr086QBi-M",
+      "title": "Elizabeth Rose singing 『Breaking Dimensions』 -hololive English (Myth- -Promise-, -Advent-)」",
+      "channel_name": "影子貓精華剪輯",
+      "published_at": null,
+      "duration_seconds": 198,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "YtqjM9k2tRM",
+      "title": "🎵 Odyssey 中英歌詞【Elizabeth Rose Bloodflame】【hololive中文】",
+      "channel_name": "咖哩歐趴糖",
+      "published_at": null,
+      "duration_seconds": 245,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "avdQAwOgBJ4",
+      "title": "【lyrics】Breaking Dimensions・hololive English【ERBloodflame/stream(2025/1/3)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 201,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "dTdi3Cb8csw",
+      "title": "Elizabeth Rose Bloodflame singing 『ABOVE BELOW -FAR EAST REMIX-』(中英翻譯字幕)",
+      "channel_name": "影子貓精華剪輯",
+      "published_at": null,
+      "duration_seconds": 207,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "g3FneHQNW1Y",
+      "title": "【lyrics】Oddysey・hololive English【ERBloodflame/stream(2025/1/3)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 236,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "imdk-Gj4f9o",
+      "title": "Elizabeth Rose Bloodflame singing 『Odyssey【hololive English】』(中英翻譯字幕)",
+      "channel_name": "影子貓精華剪輯",
+      "published_at": null,
+      "duration_seconds": 235,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "l6twGAdvPmg",
+      "title": "holo EN 歌姫によるスーパーロングトーン「Oddysey」【ERBloodflame/stream(2025/1/3)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 45,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "rL0vD6EdAQc",
+      "title": "Elizabeth Rose Bloodflame sings Oddysey [Hololive EN]",
+      "channel_name": "Nina Singson",
+      "published_at": null,
+      "duration_seconds": 236,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w2-b031",
+  "source_generated_at": "2026-12-14T01:41:00Z"
+}

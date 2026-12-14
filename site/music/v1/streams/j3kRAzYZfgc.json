@@ -1,0 +1,305 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "j3kRAzYZfgc",
+  "channel_id": "UCQ0UDLQCjY0rmuxCDE38FGg",
+  "channel_name": "Natsuiro Matsuri",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】失恋ソング縛り💔【ホロライブ/夏色まつり】",
+  "published_at": "2025-12-20T17:34:01Z",
+  "duration_seconds": 3917,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Natsuiro Matsuri"
+  ],
+  "stream_summary_zh_tw": "本場為夏色祭於聖誕節前夕深夜舉辦的「失戀歌曲限定」無伴奏背景音樂歌回，全場共演唱 10 首歌曲。曲風涵蓋《ドライフラワー》、《たばこ》、《楓》、《別の人の彼女になったよ》與《カタオモイ》等經典抒情失戀名曲，也穿插了《Lovers》、《粘着系男子の１５年ネチネチ》、《ラブレター》與《からくりピエロ》等特色曲目，並在曲間與觀眾暢聊記憶中的氣味、戀愛報備觀及對歌詞的獨特見解。",
+  "track_count": 10,
+  "playable_track_count": 10,
+  "talk_chapter_count": 11,
+  "clip_count": 2,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_25c6c49a8c",
+      "start_seconds": 78,
+      "end_seconds": 369,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ドライフラワー",
+      "title_canonical": "ドライフラワー",
+      "original_artist": "優里",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_9f68d52f1d",
+      "start_seconds": 435,
+      "end_seconds": 794,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "たばこ",
+      "title_canonical": "たばこ",
+      "original_artist": "コレサワ",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_69ff15a9bf",
+      "start_seconds": 944,
+      "end_seconds": 1162,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Lovers",
+      "title_canonical": "Lovers",
+      "original_artist": "sumika",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_a63fc8764b",
+      "start_seconds": 1395,
+      "end_seconds": 1593,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "いかないで",
+      "title_canonical": "いかないで",
+      "original_artist": "想太",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_ef8d5134a9",
+      "start_seconds": 1738,
+      "end_seconds": 2090,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "粘着系男子の１５年ネチネチ",
+      "title_canonical": "粘着系男子の１５年ネチネチ",
+      "original_artist": "家の裏でマンボウが死んでるP",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_800976c575",
+      "start_seconds": 2193,
+      "end_seconds": 2451,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ラブレター",
+      "title_canonical": "ラブレター",
+      "original_artist": "内緒のピアス",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_2ee003a8ae",
+      "start_seconds": 2615,
+      "end_seconds": 2879,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "からくりピエロ",
+      "title_canonical": "からくりピエロ",
+      "original_artist": "40mP",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_091e2f2e67",
+      "start_seconds": 2958,
+      "end_seconds": 3284,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "楓",
+      "title_canonical": "楓",
+      "original_artist": "スピッツ",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_39c63b810c",
+      "start_seconds": 3348,
+      "end_seconds": 3649,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "別の人の彼女になったよ",
+      "title_canonical": "別の人の彼女になったよ",
+      "original_artist": "wacci",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_8a5e43cc63",
+      "start_seconds": 3673,
+      "end_seconds": 3882,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "カタオモイ",
+      "title_canonical": "カタオモイ",
+      "original_artist": "Aimer",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 78,
+      "title_zh_tw": "開場問候與失戀歌回主題說明",
+      "summary_zh_tw": "夏色祭表示聖誕節將至，特地選在深夜開一場失戀歌曲限定歌回，並笑著澄清自己並沒有失戀，隨後直接以《ドライフラワー》開場。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 369,
+      "end_seconds": 435,
+      "title_zh_tw": "《ドライフラワー》唱後感想與聊天互動",
+      "summary_zh_tw": "分享自己真的很喜歡失戀歌曲，說明本場刻意不放背景音樂營造深夜抒情氛圍，並與聊天室幽默互動。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 794,
+      "end_seconds": 944,
+      "title_zh_tw": "《たばこ》唱後感想：氣味與聲音的記憶",
+      "summary_zh_tw": "談到人類最後才會忘記的是香水或菸味等氣味記憶，最先忘記的則是聲音，因此希望大家多聽聽她的歌聲不要忘記，接著挑選節奏較輕快的《Lovers》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1162,
+      "end_seconds": 1395,
+      "title_zh_tw": "《Lovers》唱後閒聊：劈腿界線與報備習慣",
+      "summary_zh_tw": "由歌詞延伸討論對劈腿的認定標準，認為「會讓自己想隱瞞的事」就算出界，並分享從小受警察父親影響習慣向母親拍照報備行程的往事。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 1593,
+      "end_seconds": 1738,
+      "title_zh_tw": "《いかないで》唱後閒聊與十年懷舊挑戰",
+      "summary_zh_tw": "解釋是因為睡醒想在聖誕前夕開播才臨時開台，接著提起一首大約十年沒聽的 VOCALOID 曲目《粘着系男子の１５年ネチネチ》，決定即興挑戰演唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 2090,
+      "end_seconds": 2193,
+      "title_zh_tw": "《粘着系男子の１５年ネチネチ》唱後感想與選曲討論",
+      "summary_zh_tw": "表示久違再唱差點在結尾轉折處唱到哽咽，讚嘆這其實是一首純愛歌曲，隨後與觀眾討論起接下來要唱的《ラブレター》與《からくりピエロ》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 2451,
+      "end_seconds": 2615,
+      "title_zh_tw": "《ラブレター》歌詞賞析與 VTuber 視角共鳴",
+      "summary_zh_tw": "深入解析《ラブレター》中描寫愛上實況主卻無法實現、甚至扭曲渴望對方注視自己的歌詞意境，大讚由 VTuber 來詮釋這首歌非常契合。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 2879,
+      "end_seconds": 2958,
+      "title_zh_tw": "《からくりピエロ》唱後致謝與苦情歌偏好",
+      "summary_zh_tw": "感謝新訂閱的觀眾，笑稱自己很喜歡抒情歌或讓人感到揪心難受的曲風，並回應點歌準備演唱《楓》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 3284,
+      "end_seconds": 3348,
+      "title_zh_tw": "《楓》唱後感言與尾聲預告",
+      "summary_zh_tw": "唱完《楓》後表示心靈彷彿被淨化了，預告再唱約兩首歌就會結束直播，雖然明天還有工作仍想多唱一點。",
+      "clips": []
+    },
+    {
+      "chapter_index": 10,
+      "start_seconds": 3649,
+      "end_seconds": 3673,
+      "title_zh_tw": "《別の人の彼女になったよ》唱後與最終曲預告",
+      "summary_zh_tw": "簡短致謝後宣布進入最後一首曲目，挑選大家都很喜歡的《カタオモイ》作為壓軸。",
+      "clips": []
+    },
+    {
+      "chapter_index": 11,
+      "start_seconds": 3882,
+      "end_seconds": 3916,
+      "title_zh_tw": "謝幕道別與再次澄清",
+      "summary_zh_tw": "感謝大家陪伴這場聖誕前夕的深夜失戀歌回，叮囑觀眾早點睡覺並道晚安，關台前再次笑著強調自己沒有失戀。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "XPs5wg6yBts",
+      "title": "Matsuri Talks About Guys Who Ask “Where Does Cheating Start?\"",
+      "channel_name": "Hololive in English and Japanese",
+      "published_at": null,
+      "duration_seconds": 134,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "lSIRM2o0bdA",
+      "title": "이 분 실연당하셨나요?",
+      "channel_name": "벨다",
+      "published_at": null,
+      "duration_seconds": 178,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w2-b003",
+  "source_generated_at": "2026-12-13T20:42:00Z"
+}

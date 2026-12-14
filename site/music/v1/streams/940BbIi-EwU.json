@@ -1,0 +1,438 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "940BbIi-EwU",
+  "channel_id": "UCKMWFR6lAstLa7Vbf5dH7ig",
+  "channel_name": "Rindo Chihaya",
+  "group": "DEV_IS",
+  "member_status": "active",
+  "title": "【 縦型歌枠/KARAOKE】　縦ってこれであってますか・・？【 #輪堂千速 / #hololivedev_is  #FLOWGLOW 】",
+  "published_at": "2025-06-23T12:02:53Z",
+  "duration_seconds": 7094,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Rindo Chihaya"
+  ],
+  "stream_summary_zh_tw": "本場為輪堂千速首度挑戰直式螢幕的雜談歌回，共演唱 18 首曲目，涵蓋 Vocaloid 經典、人氣樂團與動畫歌曲、魚韻與 AKASAKI 等話題新曲，以及前輩寶鐘瑪琳的〈美少女無罪♡パイレーツ〉。開台初期因直式設定導致電腦與 OBS 畫面卡頓，她一邊排除狀況一邊幽默回應觀眾「視線請往上不要一直看大腿」；中後段狀態回穩後不只重唱〈鬼ノ宴〉雪恥，也首次挑戰幾乎憑印象硬唱的〈UNDEAD〉，最後更歡慶頻道突破 39 萬訂閱並預告緊接著緊急參戰連動，熱鬧收尾。",
+  "track_count": 18,
+  "playable_track_count": 18,
+  "talk_chapter_count": 15,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_637e72c3eb",
+      "start_seconds": 234,
+      "end_seconds": 360,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Kanaria - KING",
+      "title_canonical": "KING",
+      "original_artist": "Kanaria",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_797f1e86ee",
+      "start_seconds": 556,
+      "end_seconds": 732,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "DECO*27 - ヴァンパイア",
+      "title_canonical": "ヴァンパイア",
+      "original_artist": "DECO*27",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_69402374c8",
+      "start_seconds": 933,
+      "end_seconds": 1245,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "すりぃ - ジャンキーナイトタウンオーケストラ",
+      "title_canonical": "ジャンキーナイトタウンオーケストラ",
+      "original_artist": "すりぃ",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": "中途重啟Chrome後重唱",
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_7c72d765e9",
+      "start_seconds": 1574,
+      "end_seconds": 1800,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "バルーン - シャルル",
+      "title_canonical": "シャルル",
+      "original_artist": "バルーン",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_f8b5aa6e41",
+      "start_seconds": 1984,
+      "end_seconds": 2259,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "あいみょん - マリーゴールド",
+      "title_canonical": "マリーゴールド",
+      "original_artist": "あいみょん",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_0029f1c9e8",
+      "start_seconds": 2364,
+      "end_seconds": 2540,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "米津玄師 - KICK BACK",
+      "title_canonical": "KICK BACK",
+      "original_artist": "米津玄師",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_d6f0ad73df",
+      "start_seconds": 2608,
+      "end_seconds": 2845,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "スキマスイッチ - 全力少年",
+      "title_canonical": "全力少年",
+      "original_artist": "スキマスイッチ",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_561cfeab3f",
+      "start_seconds": 2905,
+      "end_seconds": 3120,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "YOASOBI - アイドル",
+      "title_canonical": "アイドル",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_cda452da52",
+      "start_seconds": 3241,
+      "end_seconds": 3505,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ずっと真夜中でいいのに。 - お勉強しといてよ",
+      "title_canonical": "お勉強しといてよ",
+      "original_artist": "ずっと真夜中でいいのに。",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_77340b24d5",
+      "start_seconds": 3567,
+      "end_seconds": 3803,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ヨルシカ - 藍二乗",
+      "title_canonical": "藍二乗",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_283012b50d",
+      "start_seconds": 3862,
+      "end_seconds": 4097,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ポルノグラフィティ - サウダージ",
+      "title_canonical": "サウダージ",
+      "original_artist": "ポルノグラフィティ",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_0574f24634",
+      "start_seconds": 4352,
+      "end_seconds": 4600,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "サカナクション - 怪獣",
+      "title_canonical": "怪獣",
+      "original_artist": "サカナクション",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_bd92482deb",
+      "start_seconds": 4872,
+      "end_seconds": 4995,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Kanaria - 酔いどれ知らず",
+      "title_canonical": "酔いどれ知らず",
+      "original_artist": "Kanaria",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_3b219c3135",
+      "start_seconds": 5065,
+      "end_seconds": 5283,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "AKASAKI - Bunny Girl",
+      "title_canonical": "Bunny Girl",
+      "original_artist": "AKASAKI",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_70a48e9bc6",
+      "start_seconds": 5436,
+      "end_seconds": 5790,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "友成空 - 鬼ノ宴",
+      "title_canonical": "鬼ノ宴",
+      "original_artist": "友成空",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": "調高重唱",
+      "clips": []
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_bdc1cb6def",
+      "start_seconds": 5875,
+      "end_seconds": 6100,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "YOASOBI - UNDEAD",
+      "title_canonical": "UNDEAD",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": "初見挑戰",
+      "clips": []
+    },
+    {
+      "track_index": 17,
+      "song_id": "song_d541b66577",
+      "start_seconds": 6253,
+      "end_seconds": 6449,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "UVERworld - シャカビーチ〜Laka Laka La〜",
+      "title_canonical": "シャカビーチ〜Laka Laka La〜",
+      "original_artist": "UVERworld",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 18,
+      "song_id": "song_b484d62b7f",
+      "start_seconds": 6589,
+      "end_seconds": 6800,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "宝鐘マリン - 美少女無罪♡パイレーツ",
+      "title_canonical": "美少女無罪♡パイレーツ",
+      "original_artist": "宝鐘マリン",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": "安可曲",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 234,
+      "title_zh_tw": "直式歌回初體驗與開場問候",
+      "summary_zh_tw": "首度挑戰直式螢幕直播，手忙腳亂調整畫面比例並吐槽觀眾只看大腿，決定先唱〈KING〉暖嗓兼測試音量。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 360,
+      "end_seconds": 556,
+      "title_zh_tw": "排除開台卡頓與直式構圖吐槽",
+      "summary_zh_tw": "發現開了太多直播控制頁面導致電腦卡頓，再度呼籲大家把視線往上移、別一直盯著大腿看，接著準備唱〈ヴァンパイア〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 732,
+      "end_seconds": 933,
+      "title_zh_tw": "持續追查 OBS 卡頓原因",
+      "summary_zh_tw": "介紹自己並感謝初見觀眾，但發現電腦風扇狂轉、畫面仍有點卡頓，一邊笑虧是不是「大腿資料太重」，一邊進入下一首。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1245,
+      "end_seconds": 1574,
+      "title_zh_tw": "檢查工作管理員與編碼器設定",
+      "summary_zh_tw": "開工作管理員確認是 OBS 佔用過高資源，摸索編碼設定後覺得狀況改善不少，決定繼續用 Vocaloid 曲目測試穩定度。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 1800,
+      "end_seconds": 1984,
+      "title_zh_tw": "直式「說了你好」按鈕趣事",
+      "summary_zh_tw": "發現直式直播聊天室會出現「某某說了你好」的按鈕提示，還跟觀眾打賭分辨哪些是「養殖」、哪些是「手動輸入」的問候。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 2259,
+      "end_seconds": 2364,
+      "title_zh_tw": "回應感謝與挑選提神曲目",
+      "summary_zh_tw": "感謝觀眾的超級留言與訂閱支持，詢問大家週一開工需要什麼打氣歌曲後選唱〈KICK BACK〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 2540,
+      "end_seconds": 2608,
+      "title_zh_tw": "再接再厲帶來熱血歌曲",
+      "summary_zh_tw": "覺得〈KICK BACK〉很提神，決定再接唱一首同樣能振奮精神的經典曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 3120,
+      "end_seconds": 3241,
+      "title_zh_tw": "「夜行性」樂團高音挑戰閒聊",
+      "summary_zh_tw": "直呼〈アイドル〉音調超高，聊到常被歸類為「夜行性」的 YOASOBI、ヨルシカ與ずっと真夜中でいいのに。歌曲音域都很高，順勢挑戰ずとまよ。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 4097,
+      "end_seconds": 4352,
+      "title_zh_tw": "色情塗鴉節奏感與〈怪獣〉點歌",
+      "summary_zh_tw": "分享非常喜歡〈サウダージ〉與玉置浩二合作的現場版，也聊到不太跟得上最新流行歌，最後挑了話題熱曲〈怪獣〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 10,
+      "start_seconds": 4600,
+      "end_seconds": 4872,
+      "title_zh_tw": "對魚韻主唱山口一郎的敬佩",
+      "summary_zh_tw": "談到雖然自己是魚韻新粉，但看了主唱山口一郎創作〈怪獣〉的幕後故事後深受感動，並聊起其他喜歡的魚韻曲目，接著選唱流行過一段時間的〈酔いどれ知らず〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 11,
+      "start_seconds": 5283,
+      "end_seconds": 5436,
+      "title_zh_tw": "同時開兩瓶寶特瓶的迷糊奇譚",
+      "summary_zh_tw": "分享昨晚的「恐怖故事」：明明在桌上左右各放了一瓶開過與未開封的水，卻在無意識間把第二瓶也打開並交替喝完，隨後挑戰低音域的〈鬼ノ宴〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 12,
+      "start_seconds": 5790,
+      "end_seconds": 5875,
+      "title_zh_tw": "沒練過〈UNDEAD〉的即興挑戰",
+      "summary_zh_tw": "笑說〈鬼ノ宴〉調高後好唱許多，接著在完全沒練過的情況下，開導唱挑戰 YOASOBI 的〈UNDEAD〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 13,
+      "start_seconds": 6100,
+      "end_seconds": 6253,
+      "title_zh_tw": "預告 3D 跳舞短片與夏日選曲",
+      "summary_zh_tw": "笑稱〈UNDEAD〉完全靠氣勢硬撐，並聊到將來 3D 化後想拍流行舞蹈影片，趁著天氣變熱先來一首夏日感歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 14,
+      "start_seconds": 6449,
+      "end_seconds": 6589,
+      "title_zh_tw": "演唱會與 Switch 2 抽籤全槓龜",
+      "summary_zh_tw": "感嘆最近 Vaundy 演唱會和 Switch 2 抽籤全都落選，看來得多積陰德，接著決定唱完最後一首就收播。",
+      "clips": []
+    },
+    {
+      "chapter_index": 15,
+      "start_seconds": 6800,
+      "end_seconds": 7093,
+      "title_zh_tw": "慶祝 39 萬訂閱與預告緊急參戰連動",
+      "summary_zh_tw": "分享對寶鐘瑪琳前輩歌曲的喜愛，感謝大家讓頻道突破 39 萬訂閱並許願下次挑戰 40 萬耐久歌回，最後緊急宣布晚上九點將參戰《R.E.P.O.》連動後向大家道別。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w2-b018",
+  "source_generated_at": "2026-12-14T01:32:59Z"
+}

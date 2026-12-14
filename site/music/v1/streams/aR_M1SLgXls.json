@@ -1,0 +1,246 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "aR_M1SLgXls",
+  "channel_id": "UCuI_opAVX6qbxZY-a-AxFuQ",
+  "channel_name": "Koganei Niko",
+  "group": "DEV_IS",
+  "member_status": "active",
+  "title": "【歌枠】これがニコたんの本気セトリだ！【虎金妃笑虎】",
+  "published_at": "2025-12-31T07:51:34Z",
+  "duration_seconds": 4163,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Koganei Niko"
+  ],
+  "stream_summary_zh_tw": "本場為虎金妃笑虎（Koganei Niko）於 2025 年跨年夜舉辦的年終「本氣歌單」歌回，共演唱十一首深情與充滿張力的曲目。開場在待機可愛互動後，接連以 tuki. 的『晩餐歌』、クリス・ハート的『I LOVE YOU』、MISIA 的『Everything』、米津玄師與宇多田ヒカル合作的『JANE DOE』以及鬼束ちひろ的『月光』展現細膩唱功；中段獻唱 Kiroro 的『未来へ』後進入高張力的『残響散歌』，並在演唱中島みゆき『地上の星』時即興改詞熱血喊話「大家也是 hololive」。後半段演唱 Uru 的『Remember』與 milet 的『Anytime Anywhere』，唱至後者尾聲時因思念逝去的愛貓情緒潰堤落淚中斷，平復後以『銀の龍の背に乗って』作為壓軸，並於尾聲預告 2025 年最後一首翻唱 MV『宝石になった日』即將公開、向觀眾道謝告別。",
+  "track_count": 11,
+  "playable_track_count": 11,
+  "talk_chapter_count": 5,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_8147b990c6",
+      "start_seconds": 92,
+      "end_seconds": 300,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "晩餐歌",
+      "title_canonical": "晩餐歌",
+      "original_artist": "tuki.",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_25e4e912c5",
+      "start_seconds": 335,
+      "end_seconds": 638,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "I LOVE YOU",
+      "title_canonical": "I LOVE YOU",
+      "original_artist": "クリス・ハート",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_a400f0d541",
+      "start_seconds": 673,
+      "end_seconds": 1068,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Everything",
+      "title_canonical": "Everything",
+      "original_artist": "MISIA",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_9229e135f9",
+      "start_seconds": 1209,
+      "end_seconds": 1419,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "JANE DOE",
+      "title_canonical": "JANE DOE",
+      "original_artist": "米津玄師, 宇多田ヒカル",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_b4bd49aa02",
+      "start_seconds": 1445,
+      "end_seconds": 1744,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "月光",
+      "title_canonical": "月光",
+      "original_artist": "鬼束ちひろ",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_1e7821a915",
+      "start_seconds": 1800,
+      "end_seconds": 2110,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "未来へ",
+      "title_canonical": "未来へ",
+      "original_artist": "Kiroro",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_dd16b2fbf8",
+      "start_seconds": 2155,
+      "end_seconds": 2326,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "残響散歌",
+      "title_canonical": "残響散歌",
+      "original_artist": "Aimer",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_440fc2dfc9",
+      "start_seconds": 2332,
+      "end_seconds": 2586,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "地上の星",
+      "title_canonical": "地上の星",
+      "original_artist": "中島みゆき",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": "間奏與唱詞中融入 hololive 相關即興改詞",
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_da2cbea087",
+      "start_seconds": 2655,
+      "end_seconds": 2978,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Remember",
+      "title_canonical": "remember",
+      "original_artist": "Uru",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_3befe6d3b4",
+      "start_seconds": 3136,
+      "end_seconds": 3360,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Anytime Anywhere",
+      "title_canonical": "Anytime Anywhere",
+      "original_artist": "milet",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": "最後一段因情緒激動落淚而中斷",
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_322b7ceada",
+      "start_seconds": 3520,
+      "end_seconds": 3856,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "銀の龍の背に乗って",
+      "title_canonical": "銀の龍の背に乗って",
+      "original_artist": "中島みゆき",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 91,
+      "title_zh_tw": "待機畫面可愛互動與拍照倒數",
+      "summary_zh_tw": "虎金妃笑虎在片頭動畫期間以可愛撒嬌語氣和觀眾互動，笑說「笑不出來也有這種日子嘛」並倒數拍照後正式進入演唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1069,
+      "end_seconds": 1208,
+      "title_zh_tw": "『Everything』感言、2025 年回顧與迷糊插曲",
+      "summary_zh_tw": "唱完『Everything』後感慨人總是容易羨慕別人卻忘了珍惜自己擁有的事物，接著笑談 2025 年（25＝Niko 年）卻還是很迷糊，昨天預約貼文出錯、甚至把 Shorts 預約發到 2026 年 12 月 29 日，感謝大家始終陪伴在這樣的自己身邊。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 2979,
+      "end_seconds": 3135,
+      "title_zh_tw": "『Remember』歌詞共鳴、緊張爆汗與感謝觀眾安慰",
+      "summary_zh_tw": "唱完『Remember』後表示「記憶中的溫暖」是非常棒的歌詞，笑稱自己緊張到流了一身汗。同時感謝粉絲在愛貓離世後不斷給予溫柔鼓勵，讓身為搞笑擔當的自己反而被大家逗笑。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 3361,
+      "end_seconds": 3519,
+      "title_zh_tw": "落淚致歉與最後一曲預告",
+      "summary_zh_tw": "演唱『Anytime Anywhere』尾段因想起歌詞涵義而忍不住落淚中斷，連聲向大家道歉並自嘲「真令人失望」，平復情緒後預告接下來將帶來最後一首歌曲與重大告知。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 3857,
+      "end_seconds": 4162,
+      "title_zh_tw": "FLOW GLOW 回顧、翻唱『宝石になった日』告知與年終告別",
+      "summary_zh_tw": "在『銀の龍の背に乗って』尾奏後回顧這一年 FLOW GLOW 與自己皆實現 3D 化、成員也一步步朝夢想前進。隨後告知為了讓自己對愛貓的離去稍微釋懷並往前邁進，將在四十分鐘後公開年內最後一首翻唱 MV『宝石になった日』，最後叮嚀大家跨年倒數見並向 2025 年道謝告別。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w2-b001",
+  "source_generated_at": "2026-12-13T19:32:07Z"
+}

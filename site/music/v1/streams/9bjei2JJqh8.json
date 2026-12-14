@@ -1,0 +1,158 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "9bjei2JJqh8",
+  "channel_id": "UCjk2nKmHzgH5Xy-C5qYRd5A",
+  "channel_name": "Mizumiya Su",
+  "group": "DEV_IS",
+  "member_status": "active",
+  "title": "【#ホロクリスマス歌枠リレー】メリークリスマス🎄❕久々のお歌【水宮枢／ホロライブDEV_IS】",
+  "published_at": "2025-12-24T09:21:57Z",
+  "duration_seconds": 1181,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Mizumiya Su"
+  ],
+  "stream_summary_zh_tw": "本場為水宮枢參與「#ホロクリスマス歌枠リレー」的聖誕歌回接力場次，在約十九分鐘的緊湊時段內連唱五首曲風各異的歌曲，從輕快應景的《好き！雪！本気マジック》、帶點病嬌與沉重氛圍的《プロポーズ》與《ロウワー》，一路唱到甜美可愛的《とくべチュ、して》與成熟收尾的《Overdose》，最後準時完成歌單並交棒給不知火フレア。",
+  "track_count": 5,
+  "playable_track_count": 5,
+  "talk_chapter_count": 6,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_1ff77e2730",
+      "start_seconds": 19,
+      "end_seconds": 219,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "好き！雪！本気マジック",
+      "title_canonical": "好き！雪！本気マジック",
+      "original_artist": "Mitchie M feat. 初音ミク",
+      "singers": [
+        "Mizumiya Su"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_3d9edaf0cc",
+      "start_seconds": 243,
+      "end_seconds": 413,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "プロポーズ",
+      "title_canonical": "プロポーズ",
+      "original_artist": "内緒のピアス",
+      "singers": [
+        "Mizumiya Su"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_71fb1ece5d",
+      "start_seconds": 439,
+      "end_seconds": 668,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ロウワー",
+      "title_canonical": "ロウワー",
+      "original_artist": "ぬゆり",
+      "singers": [
+        "Mizumiya Su"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_ba9732c362",
+      "start_seconds": 687,
+      "end_seconds": 926,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "とくべっちゅして",
+      "title_canonical": "とくべチュ、して",
+      "original_artist": "=LOVE",
+      "singers": [
+        "Mizumiya Su"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_3e1b9310ae",
+      "start_seconds": 949,
+      "end_seconds": 1110,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "overdose",
+      "title_canonical": "Overdose",
+      "original_artist": "なとり",
+      "singers": [
+        "Mizumiya Su"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 18,
+      "title_zh_tw": "開場問候與緊湊歌單說明",
+      "summary_zh_tw": "以 FLOW GLOW 宣傳擔當身分向觀眾打招呼，表示本場時間只有約十八分二十秒且歌單排得很滿，會立刻開始演唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 220,
+      "end_seconds": 242,
+      "title_zh_tw": "英文饒舌感想與冬日選曲閒聊",
+      "summary_zh_tw": "詢問觀眾剛剛的英文段落唱得如何，並笑稱原本想挑有冬天氣息的歌曲，但不確定下一首算不算冬日曲風。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 414,
+      "end_seconds": 438,
+      "title_zh_tw": "聖誕夜選曲自嘲與轉場",
+      "summary_zh_tw": "自嘲在平安夜唱「被討厭怎麼辦」實在有點負面，擔心歌單氣氛太暗沉後隨即進入下一首歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 669,
+      "end_seconds": 686,
+      "title_zh_tw": "甜美曲風切換與伴奏小插曲",
+      "summary_zh_tw": "笑說連續兩首較沉重的歌曲後大家應該想聽點甜的，準備切歌時因伴奏沒立刻播放而小慌張了一下。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 927,
+      "end_seconds": 948,
+      "title_zh_tw": "可愛魅力宣言與壓軸成熟曲預告",
+      "summary_zh_tw": "打趣表示剛才那種可愛又帶點沉重的歌剛好能讓大家迷上自己，接著預告將以成熟曲風作為壓軸。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 1111,
+      "end_seconds": 1181,
+      "title_zh_tw": "宣傳短片與交棒不知火フレア",
+      "summary_zh_tw": "慶幸在時間內順利唱完，宣傳當天上傳的《好き！雪！本気マジック》舞蹈 Shorts 並邀請訂閱按讚，最後帶大家提前移動至不知火フレア的接力歌回。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w2-b002",
+  "source_generated_at": "2026-12-13T20:38:00Z"
+}

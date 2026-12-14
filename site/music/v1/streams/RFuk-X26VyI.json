@@ -1,0 +1,268 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "RFuk-X26VyI",
+  "channel_id": "UCP0BspO_AMEe3aQqqpo89Dg",
+  "channel_name": "Moona Hoshinova",
+  "group": "ID",
+  "member_status": "active",
+  "title": "【MoonUtau】Chill for karaoke【Archive】",
+  "published_at": "2025-12-25T17:41:47Z",
+  "duration_seconds": 4361,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Moona Hoshinova"
+  ],
+  "stream_summary_zh_tw": "Moona Hoshinova 於 2025 年 12 月 25 日聖誕夜舉行的全原創曲個人歌回，全長約 72.7 分鐘，共演唱 13 首歌曲。因當時規範暫不演唱日文翻唱曲，Moona 接連帶來首張專輯《PANDORA》與歷年原創單曲，包含〈Lasting Freedom〉、〈100%〉（雙 Moona 演出）、〈Distortion〉、印尼語原創曲〈Taut Hati〉與〈Perisai Jitu〉、唱到微泛淚光的〈Ai no Chiisana Uta〉，以及〈DEJAVU〉、〈Nightmare〉、〈Multiverse〉、〈Who's Toxic ? It's You!〉與代表作〈High Tide〉；有趣的是她中途忘記已唱過〈Lasting Freedom〉而意外重唱一次，唱到後半段才驚覺笑場，最後以抒情曲〈Charade〉溫柔收尾並送上年末祝福。",
+  "track_count": 13,
+  "playable_track_count": 13,
+  "talk_chapter_count": 2,
+  "clip_count": 1,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_3e7138cd5f",
+      "start_seconds": 356,
+      "end_seconds": 627,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Lasting Freedom",
+      "title_canonical": "Lasting Freedom",
+      "original_artist": "Moona Hoshinova",
+      "singers": [
+        "Moona Hoshinova"
+      ],
+      "version_note": "原創曲",
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_ee21a859be",
+      "start_seconds": 738,
+      "end_seconds": 980,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "100%",
+      "title_canonical": "100%",
+      "original_artist": "Moona Hoshinova",
+      "singers": [
+        "Moona Hoshinova"
+      ],
+      "version_note": "原創曲（搭配預錄合音／雙 Moona 演出）",
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_81efc5c624",
+      "start_seconds": 1110,
+      "end_seconds": 1283,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Distortion",
+      "title_canonical": "Distortion",
+      "original_artist": "Moona Hoshinova",
+      "singers": [
+        "Moona Hoshinova"
+      ],
+      "version_note": "原創曲",
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_60f957a94d",
+      "start_seconds": 1403,
+      "end_seconds": 1630,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Taut Hati",
+      "title_canonical": "Taut Hati",
+      "original_artist": "Moona Hoshinova",
+      "singers": [
+        "Moona Hoshinova"
+      ],
+      "version_note": "原創曲",
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_1559652a29",
+      "start_seconds": 1690,
+      "end_seconds": 1898,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Perisai Jitu",
+      "title_canonical": "Perisai Jitu",
+      "original_artist": "Moona Hoshinova",
+      "singers": [
+        "Moona Hoshinova"
+      ],
+      "version_note": "原創曲",
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_5e286b0635",
+      "start_seconds": 2059,
+      "end_seconds": 2337,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Ai no Chiisana Uta",
+      "title_canonical": "Ai no Chiisana Uta",
+      "original_artist": "Moona Hoshinova",
+      "singers": [
+        "Moona Hoshinova"
+      ],
+      "version_note": "原創曲",
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_af9255188c",
+      "start_seconds": 2374,
+      "end_seconds": 2536,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "DEJAVU",
+      "title_canonical": "DEJAVU",
+      "original_artist": "Moona Hoshinova",
+      "singers": [
+        "Moona Hoshinova"
+      ],
+      "version_note": "原創曲",
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_187fa611e7",
+      "start_seconds": 2642,
+      "end_seconds": 2855,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Nightmare",
+      "title_canonical": "Nightmare",
+      "original_artist": "Moona Hoshinova",
+      "singers": [
+        "Moona Hoshinova"
+      ],
+      "version_note": "原創曲",
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_6ded2ee5b5",
+      "start_seconds": 2875,
+      "end_seconds": 3091,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Multiverse",
+      "title_canonical": "Multiverse",
+      "original_artist": "Moona Hoshinova",
+      "singers": [
+        "Moona Hoshinova"
+      ],
+      "version_note": "原創曲",
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_89bcf760e4",
+      "start_seconds": 3129,
+      "end_seconds": 3318,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Who's Toxic ? It's You!",
+      "title_canonical": "Who's Toxic ? It's You!",
+      "original_artist": "Moona Hoshinova",
+      "singers": [
+        "Moona Hoshinova"
+      ],
+      "version_note": "原創曲",
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_de96f7a1fb",
+      "start_seconds": 3350,
+      "end_seconds": 3539,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "High Tide",
+      "title_canonical": "High Tide",
+      "original_artist": "Moona Hoshinova",
+      "singers": [
+        "Moona Hoshinova"
+      ],
+      "version_note": "原創曲",
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_3e7138cd5f",
+      "start_seconds": 3612,
+      "end_seconds": 3868,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Lasting Freedom",
+      "title_canonical": "Lasting Freedom",
+      "original_artist": "Moona Hoshinova",
+      "singers": [
+        "Moona Hoshinova"
+      ],
+      "version_note": "原創曲（第二次演唱，唱到後段才發現與開場曲重複）",
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_c37c0875d3",
+      "start_seconds": 3914,
+      "end_seconds": 4170,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Charade",
+      "title_canonical": "Charade",
+      "original_artist": "Moona Hoshinova",
+      "singers": [
+        "Moona Hoshinova"
+      ],
+      "version_note": "原創曲",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 355,
+      "title_zh_tw": "開場問候與原創曲歌回說明",
+      "summary_zh_tw": "待機畫面結束後開播，Moona Hoshinova 向大家送上聖誕祝福，聊起近來忙碌的生活後終於回歸開唱；並說明因規範暫時無法演唱日文翻唱曲，本場將全數演唱自己的原創曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 4171,
+      "end_seconds": 4359,
+      "title_zh_tw": "結尾感謝與年末跨年行程說明",
+      "summary_zh_tw": "唱完壓軸曲〈Charade〉後感謝觀眾陪伴，提前向大家道別並祝賀新年快樂，同時說明跨年當天沒有參與倒數同時視聽的計畫，最後進入片尾。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "n7bDjIh_6dI",
+      "title": "Sesulit Itukah Lagu Penimpa Jitu Buatmu, Moona? 🤣",
+      "channel_name": "At Da Moment【 RORIN 】",
+      "published_at": null,
+      "duration_seconds": 105,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w2-b001",
+  "source_generated_at": "2026-12-13T19:35:19Z"
+}

@@ -1,0 +1,306 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "mMDPWutdkDM",
+  "channel_id": "UCAoy6rzhSf4ydcYjJw3WoVg",
+  "channel_name": "Airani Iofifteen",
+  "group": "ID",
+  "member_status": "active",
+  "title": "Airani iofifteen Birthday 2025 3D Live, Have a Nice Trip and Dream #iofiLucidDream",
+  "published_at": "2025-07-15T14:08:41Z",
+  "duration_seconds": 3825,
+  "category": "3d_live",
+  "type_bucket": "3d_live",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "Airani Iofifteen",
+    "Tokino Sora",
+    "Rikka",
+    "Minase Rio",
+    "Ayunda Risu",
+    "Moona Hoshinova",
+    "Pia Meraleo"
+  ],
+  "stream_summary_zh_tw": "本場為 Airani Iofifteen 的 2025 年生日 3D Live，以「Have a Nice Trip and Dream」為主題帶來 8 首跨語言與跨世代的抒情及流行曲目。演出包含首次在非會員限定直播中公開吉他自彈自唱印尼語歌曲，並邀請時乃空、律可、水無世燐央、Ayunda Risu、Moona Hoshinova 與 Pia Meraleo 等多位嘉賓輪番合唱與對談，最後以結合手語演出的〈心の坂道〉溫馨落幕。",
+  "track_count": 8,
+  "playable_track_count": 8,
+  "talk_chapter_count": 7,
+  "clip_count": 6,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_5c92808ce5",
+      "start_seconds": 248,
+      "end_seconds": 538,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ヒトリ",
+      "title_canonical": "ヒトリ",
+      "original_artist": "Karin.",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_755843bea6",
+      "start_seconds": 566,
+      "end_seconds": 825,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Lagu Tanpa Huruf R",
+      "title_canonical": "Lagu Tanpa Huruf R",
+      "original_artist": "Nadya Fatira",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": "吉他彈唱",
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_14e87a8f9f",
+      "start_seconds": 973,
+      "end_seconds": 1260,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "THERE IS A REASON",
+      "title_canonical": "THERE IS A REASON",
+      "original_artist": "鈴木このみ",
+      "singers": [
+        "Airani Iofifteen",
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_5f4ca57ab1",
+      "start_seconds": 1552,
+      "end_seconds": 1856,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "幸せになって",
+      "title_canonical": "幸せになって",
+      "original_artist": "まるりとりゅうが",
+      "singers": [
+        "Airani Iofifteen",
+        "Rikka",
+        "Minase Rio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_9d5b656520",
+      "start_seconds": 2151,
+      "end_seconds": 2414,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ぼくらのレットイットビー",
+      "title_canonical": "ぼくらのレットイットビー",
+      "original_artist": "HarryP",
+      "singers": [
+        "Airani Iofifteen",
+        "Ayunda Risu"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_7767d9b11e",
+      "start_seconds": 2432,
+      "end_seconds": 2721,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Pandangan Pertama",
+      "title_canonical": "Pandangan Pertama",
+      "original_artist": "RAN",
+      "singers": [
+        "Airani Iofifteen",
+        "Moona Hoshinova"
+      ],
+      "version_note": null,
+      "clips": [
+        {
+          "clip_video_id": "DlreH_0jNkg",
+          "title": "【悠閒拉滿☆】剛唱完歌結果下一秒就坐在了篝火面前聊天的MC環節讓空媽也忍不住吐槽w,Iofi還忘了自己是主角w【Hololive中文】(時乃空/ときのそら/Airani Iofifteen)",
+          "channel_name": "羽月的行動烤肉攤",
+          "published_at": null,
+          "duration_seconds": 298,
+          "source_start_seconds": 2432,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_1329d82d48",
+      "start_seconds": 2735,
+      "end_seconds": 3012,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Pesawat Kertas 365 Hari",
+      "title_canonical": "Pesawat Kertas 365 Hari",
+      "original_artist": "JKT48",
+      "singers": [
+        "Airani Iofifteen",
+        "Pia Meraleo"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_623ab395b4",
+      "start_seconds": 3551,
+      "end_seconds": 3755,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "心の坂道",
+      "title_canonical": "心の坂道",
+      "original_artist": "HANDSIGN",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": "手語演出／後段 Ayunda Risu、Moona Hoshinova 登場",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 247,
+      "title_zh_tw": "開場動畫與夢境主題揭幕",
+      "summary_zh_tw": "以「Have a Nice Trip and Dream」為主題的開場動畫揭開 2025 生日 3D Live 序幕。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 832,
+      "end_seconds": 960,
+      "title_zh_tw": "開場問候與吉他自彈自唱分享",
+      "summary_zh_tw": "向觀眾打招呼並分享剛才〈Lagu Tanpa Huruf R〉是自己首次在非會員限定直播中公開彈奏吉他，同時預告接下來有多位嘉賓登場。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1271,
+      "end_seconds": 1532,
+      "title_zh_tw": "時乃空嘉賓談話：宇宙營火與抒情歌挑戰",
+      "summary_zh_tw": "與來賓時乃空坐在宇宙舞台的營火旁輕鬆聊天，談及今年以抒情歌為主軸的舞台編排，並約定明年再一起熱鬧唱跳。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1878,
+      "end_seconds": 2135,
+      "title_zh_tw": "律可、水無世燐央嘉賓談話：重逢與樂團企劃",
+      "summary_zh_tw": "與 HOLOSTARS 成員律可、水無世燐央聊起睽違兩年的同台合唱與男女混聲和音的選曲難度，並打趣約定明年要組成樂團演出。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 3024,
+      "end_seconds": 3262,
+      "title_zh_tw": "Pia Meraleo 嘉賓談話：首次 3D 同台與現場趣聊",
+      "summary_zh_tw": "歡迎受邀嘉賓 Pia Meraleo 登場，兩人在舞台上開心分享首度合作演唱的感想與趣味互動。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 3280,
+      "end_seconds": 3550,
+      "title_zh_tw": "2025 生日紀念周邊介紹與壓軸曲預告",
+      "summary_zh_tw": "介紹 2025 年生日紀念周邊（包含毛毯、枕頭套、三語情境語音及 hololive 官方卡牌特典卡），並預告最後一首曲目〈心の坂道〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 3756,
+      "end_seconds": 3825,
+      "title_zh_tw": "片尾致謝與工作人員名單",
+      "summary_zh_tw": "在 Ayunda Risu 與 Moona Hoshinova 登場陪伴下圓滿落幕，並播放片尾致謝畫面。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "3as5nxzwrrM",
+      "title": "鋼琴自彈自唱原來要感謝妹妹?...Live的背後是靠無數次練習堆疊而成【Hololive中文】【iofi】【HoloID】【#iofiLucidDream】",
+      "channel_name": "小畫家的調色盤",
+      "published_at": null,
+      "duration_seconds": 151,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "HSOPg9M8hnM",
+      "title": "多才なイオフィの原動力【2026/04/04 #ホロライブ #ホロライブ切り抜き #iomemes】",
+      "channel_name": "ホロライブの森【ホロライブ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 115,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "lCBH9YTq0Gw",
+      "title": "Collab kecil-kecilan tapi Pia langsung meroasting Yopi 【Hololive SUB INDO】",
+      "channel_name": "Angin Font",
+      "published_at": null,
+      "duration_seconds": 89,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "m3_e9J9CyGU",
+      "title": "Yep, she's shorter",
+      "channel_name": "ICIP iofi",
+      "published_at": null,
+      "duration_seconds": 83,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "yrmo3yzwCJ0",
+      "title": "Akhirnya Collab Kecil-Kecilan Iofi & Pia Jadi Besar",
+      "channel_name": "At Da Moment【 RORIN 】",
+      "published_at": null,
+      "duration_seconds": 176,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w2-b016",
+  "source_generated_at": "2026-12-14T00:42:00Z"
+}

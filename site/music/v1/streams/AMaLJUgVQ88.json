@@ -1,0 +1,508 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "AMaLJUgVQ88",
+  "channel_id": "UCENwRMx5Yh42zWpzURebzTw",
+  "channel_name": "La+ Darknesss",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】SINGING! 歌お〜！🎤 プチお披露目アリ✧︎【ラプラス・ダークネス/ホロライブ】",
+  "published_at": "2025-07-03T15:27:32Z",
+  "duration_seconds": 6679,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "La+ Darknesss"
+  ],
+  "stream_summary_zh_tw": "本場為拉普拉斯・達克尼斯久違約一個月再開的雜談歌回，並穿插全新會員貼圖的小型發表會。整場共演唱 23 首曲目（含多首短版、清唱及趣味模仿版），曲風涵蓋 hololive 成員歌曲、動畫與偶像名曲、Vocaloid、昭和與平成經典，以及懷舊演歌。直播中她不僅分享自家手繪貼圖與短影音近況，也以小八貓風聲線及多位 hololive 成員模仿挑戰熱門曲目，最後以自己人生第一首在卡拉 OK 完整記住的〈涙そうそう〉溫馨收尾。",
+  "track_count": 23,
+  "playable_track_count": 23,
+  "talk_chapter_count": 12,
+  "clip_count": 1,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_f8df3a45a1",
+      "start_seconds": 418,
+      "end_seconds": 678,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "hololive IDOL PROJECT - Shiny Smily Story",
+      "title_canonical": "Shiny Smily Story",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_383025169f",
+      "start_seconds": 1014,
+      "end_seconds": 1186,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "seiza - プラネテス",
+      "title_canonical": "プラネテス",
+      "original_artist": "seiza",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_cf140147b4",
+      "start_seconds": 1386,
+      "end_seconds": 1650,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "RADWIMPS - 前前前世",
+      "title_canonical": "前前前世",
+      "original_artist": "RADWIMPS",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_acdcf15790",
+      "start_seconds": 1708,
+      "end_seconds": 1774,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "RADWIMPS - スパークル",
+      "title_canonical": "スパークル",
+      "original_artist": "RADWIMPS",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": "清唱（1番）",
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_b586542568",
+      "start_seconds": 1824,
+      "end_seconds": 1975,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "吉幾三 - 俺ら東京さ行ぐだ",
+      "title_canonical": "俺ら東京さ行ぐだ",
+      "original_artist": "吉幾三",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_dd99a1863e",
+      "start_seconds": 2064,
+      "end_seconds": 2235,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "岩崎良美 - タッチ",
+      "title_canonical": "タッチ",
+      "original_artist": "岩崎良美",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_73a1b8439f",
+      "start_seconds": 2267,
+      "end_seconds": 2355,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "JUDY AND MARY - そばかす",
+      "title_canonical": "そばかす",
+      "original_artist": "JUDY AND MARY",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": "1番",
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_be2ccbbce0",
+      "start_seconds": 2410,
+      "end_seconds": 2520,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "松田聖子 - SWEET MEMORIES",
+      "title_canonical": "SWEET MEMORIES",
+      "original_artist": "松田聖子",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_9917615f48",
+      "start_seconds": 2612,
+      "end_seconds": 2845,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "德永英明 - レイニー ブルー",
+      "title_canonical": "レイニー ブルー",
+      "original_artist": "德永英明",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_f27f56b9c8",
+      "start_seconds": 2975,
+      "end_seconds": 3005,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "チェッカーズ - ギザギザハートの子守唄",
+      "title_canonical": "ギザギザハートの子守唄",
+      "original_artist": "チェッカーズ",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": "清唱短版",
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_877874cfd2",
+      "start_seconds": 3161,
+      "end_seconds": 3362,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Kobo Kanaeru - HELP!!",
+      "title_canonical": "HELP!!",
+      "original_artist": "Kobo Kanaeru",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_38ee8f317d",
+      "start_seconds": 3428,
+      "end_seconds": 3490,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "鷹嶺ルイ - オーバード",
+      "title_canonical": "オーバード",
+      "original_artist": "鷹嶺ルイ",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": "短版",
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_a1d2f06ac3",
+      "start_seconds": 3535,
+      "end_seconds": 3676,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "さユり - フラレガイガール",
+      "title_canonical": "フラレガイガール",
+      "original_artist": "さユり",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_45389628d3",
+      "start_seconds": 3806,
+      "end_seconds": 3915,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Uru - フリージア",
+      "title_canonical": "フリージア",
+      "original_artist": "Uru",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_27c44d1399",
+      "start_seconds": 4007,
+      "end_seconds": 4265,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "DECO*27 - モニタリング",
+      "title_canonical": "モニタリング",
+      "original_artist": "DECO*27",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": "ハチワレ風モノマネ",
+      "clips": []
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_a16a479c41",
+      "start_seconds": 4311,
+      "end_seconds": 4445,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "弌誠 - モエチャッカファイア",
+      "title_canonical": "モエチャッカファイア",
+      "original_artist": "弌誠",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": "ハチワレ風モノマネ／イケボ混じり",
+      "clips": []
+    },
+    {
+      "track_index": 17,
+      "song_id": "song_30fcce08ce",
+      "start_seconds": 4542,
+      "end_seconds": 4800,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "宝鐘マリン - I'm Your Treasure Box ＊あなたは マリンせんちょうを たからばこからみつけた。",
+      "title_canonical": "I'm Your Treasure Box ＊あなたは マリンせんちょうを たからばこからみつけた。",
+      "original_artist": "宝鐘マリン",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 18,
+      "song_id": "song_ef1530af20",
+      "start_seconds": 5081,
+      "end_seconds": 5135,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "μ's - START:DASH!!",
+      "title_canonical": "START:DASH!!",
+      "original_artist": "μ's",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": "清唱短版",
+      "clips": []
+    },
+    {
+      "track_index": 19,
+      "song_id": "song_c58a6eaa92",
+      "start_seconds": 5352,
+      "end_seconds": 5445,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ワルキューレ - 絶対零度θノヴァティック",
+      "title_canonical": "絶対零度θノヴァティック",
+      "original_artist": "ワルキューレ",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 20,
+      "song_id": "song_74f7878abe",
+      "start_seconds": 5623,
+      "end_seconds": 5784,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "大森靖子 - 絶対彼女",
+      "title_canonical": "絶対彼女",
+      "original_artist": "大森靖子",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 21,
+      "song_id": "song_33c49799c1",
+      "start_seconds": 5894,
+      "end_seconds": 6080,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "wowaka - ワールズエンド・ダンスホール",
+      "title_canonical": "ワールズエンド・ダンスホール",
+      "original_artist": "wowaka",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 22,
+      "song_id": "song_3d9edaf0cc",
+      "start_seconds": 6213,
+      "end_seconds": 6316,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "内緒のピアス - プロポーズ",
+      "title_canonical": "プロポーズ",
+      "original_artist": "内緒のピアス",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": "1番",
+      "clips": []
+    },
+    {
+      "track_index": 23,
+      "song_id": "song_e011d05649",
+      "start_seconds": 6452,
+      "end_seconds": 6662,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "夏川りみ - 涙そうそう",
+      "title_canonical": "涙そうそう",
+      "original_artist": "夏川りみ",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 418,
+      "title_zh_tw": "開場問候、訂閱催票與首曲試音",
+      "summary_zh_tw": "開場後向大家問候，提到這次久違一個月開歌回，並發現頻道過半觀眾還沒訂閱而幽默催票，隨後決定先用最近在短影音常用的〈Shiny Smily Story〉當作暖嗓首曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 678,
+      "end_seconds": 1014,
+      "title_zh_tw": "新會員貼圖小發表會與練習曲預告",
+      "summary_zh_tw": "笑談短影音亂用〈SSS〉造成「風評被害」，接著公開四款全新會員貼圖（包括暗色模式會隱形的自畫豬貼圖），並預告接下來要唱最近練習的新歌。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1186,
+      "end_seconds": 1386,
+      "title_zh_tw": "介紹貼圖繪師與栃木話題",
+      "summary_zh_tw": "介紹其中兩款貼圖的繪師與自己親手繪製的豬和栃木縣圖案，聊到栃木形狀像女性側臉後，準備進入下一首歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1975,
+      "end_seconds": 2064,
+      "title_zh_tw": "鄉村實況吐槽與小吃店金曲",
+      "summary_zh_tw": "感嘆故鄉真的沒有咖啡廳、卡拉 OK 和迪斯可，但託栃木縣政策的福有公車，也有小吃店（Snack），順勢唱起在小吃店超受歡迎的經典曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 2845,
+      "end_seconds": 2975,
+      "title_zh_tw": "音高挑戰與大叔歌單閒聊",
+      "summary_zh_tw": "直呼〈レイニー ブルー〉高音太難，與觀眾聊起大家怎麼都這麼熟「大叔喜歡的老歌」，還清唱了一小段〈ギザギザハートの子守唄〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 3005,
+      "end_seconds": 3161,
+      "title_zh_tw": "挑選 hololive 成員原創曲",
+      "summary_zh_tw": "笑說不能一直唱老歌，決定轉戰 hololive 成員的歌曲，挑選了 Kobo Kanaeru 的〈HELP!!〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 3915,
+      "end_seconds": 4007,
+      "title_zh_tw": "小八貓 8 割模仿歌回發想",
+      "summary_zh_tw": "想起自己之前在短影音發過「聽起來只有八成像的〈モニタリング〉」大受好評，決定挑戰現場用八成似的小八貓聲線完整唱一遍。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 4800,
+      "end_seconds": 5081,
+      "title_zh_tw": "hololive 成員與角色聲線模仿秀",
+      "summary_zh_tw": "唱完〈マリ箱〉後展開一連串聲線模仿，從寶鐘瑪琳、櫻巫女、博衣小夜璃、風真伊羅哈、白銀諾艾爾、常闇永遠、碇真嗣一路模仿到南小鳥，接著清唱一段《Love Live!》曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 5135,
+      "end_seconds": 5352,
+      "title_zh_tw": "Aqours 告別演唱會心得與闇影詩章話題",
+      "summary_zh_tw": "分享看完 Aqours 告別演唱會與 μ's 演唱會的感動，並吐槽自己四年前玩《闇影詩章》卻被觀眾持續監視「不准逃離闇影詩章」，隨後挑戰一人唱《超時空要塞Δ》曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 10,
+      "start_seconds": 6080,
+      "end_seconds": 6213,
+      "title_zh_tw": "合作翻唱宣傳與尾聲選曲",
+      "summary_zh_tw": "宣傳自己與赤見卡爾比合作的〈ワールズエンド・ダンスホール〉翻唱，時間接近深夜十一點半準備進入睡前最後兩首歌。",
+      "clips": []
+    },
+    {
+      "chapter_index": 11,
+      "start_seconds": 6316,
+      "end_seconds": 6452,
+      "title_zh_tw": "決定壓軸曲目",
+      "summary_zh_tw": "唱完第一段〈プロポーズ〉後決定挑一首最適合卡拉 OK 氣氛的壓軸曲來向大家道晚安。",
+      "clips": []
+    },
+    {
+      "chapter_index": 12,
+      "start_seconds": 6662,
+      "end_seconds": 6678,
+      "title_zh_tw": "晚安道別與首支完整學會的歌曲",
+      "summary_zh_tw": "感謝大家前來收看直播並道晚安，透露〈涙そうそう〉是自己人生第一首在卡拉 OK 完整學會唱的歌曲。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "2iA5353L7EY",
+      "title": "열심히 했는데 뭐라 해서 억울한 라프라프땅ㅋㅋㅋㅋㅋㅋㅋㅋㅋ [홀로라이브 | 라플라스 다크니스]",
+      "channel_name": "클립애호가 Clip Devotee",
+      "published_at": null,
+      "duration_seconds": 207,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w2-b018",
+  "source_generated_at": "2026-12-14T01:30:44Z"
+}

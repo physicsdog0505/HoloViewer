@@ -1,0 +1,374 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "RZvfMYz4AuE",
+  "channel_id": "UCKMWFR6lAstLa7Vbf5dH7ig",
+  "channel_name": "Rindo Chihaya",
+  "group": "DEV_IS",
+  "member_status": "active",
+  "title": "【耐久歌枠】遂に50万人目前！一緒に迎えたいです！！！！！【輪堂千速 / #hololivedev_is  #FLOWGLOW 】",
+  "published_at": "2025-12-26T09:37:01Z",
+  "duration_seconds": 5438,
+  "category": "endurance_karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Rindo Chihaya"
+  ],
+  "stream_summary_zh_tw": "輪堂千速（Rindo Chihaya）挑戰於年內達成 YouTube 頻道 50 萬訂閱的耐久歌回直播，全場共演唱 14 首曲目。上半場以 RADWIMPS、TOKOTOKO 與 ONE OK ROCK 的熱血搖滾曲目衝刺，在演唱第 5 首《完全感覚Dreamer》時順利突破 50 萬訂閱里程碑；中後段帶來《いいんですか?》《アイネクライネ》《愛をこめて花束を》《晩餐歌》《灰色と青》等抒情與力量兼具的作品，並穿插《革命道中》《怪獣の花唄》炒熱氣氛；安可獻唱《欲望に満ちた青年団》後，於尾聲分享感言並現場設定該曲 3D 個人舞台正式版首播導流，圓滿收尾。",
+  "track_count": 14,
+  "playable_track_count": 14,
+  "talk_chapter_count": 15,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_87cfc34b65",
+      "start_seconds": 77,
+      "end_seconds": 344,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "会心の一撃",
+      "title_canonical": "会心の一撃",
+      "original_artist": "RADWIMPS",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_52ac0762c3",
+      "start_seconds": 430,
+      "end_seconds": 660,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "夜もすがら君想ふ",
+      "title_canonical": "夜もすがら君想ふ",
+      "original_artist": "TOKOTOKO（西沢さんP） feat. GUMI",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_42a5c804ab",
+      "start_seconds": 776,
+      "end_seconds": 979,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Re:make",
+      "title_canonical": "Re:make",
+      "original_artist": "ONE OK ROCK",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_3282a57a16",
+      "start_seconds": 1020,
+      "end_seconds": 1258,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "キミシダイ列車",
+      "title_canonical": "キミシダイ列車",
+      "original_artist": "ONE OK ROCK",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_325773ec3e",
+      "start_seconds": 1264,
+      "end_seconds": 1512,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "完全感覚Dreamer",
+      "title_canonical": "完全感覚Dreamer",
+      "original_artist": "ONE OK ROCK",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_f49d992d9d",
+      "start_seconds": 1734,
+      "end_seconds": 1987,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "いいんですか?",
+      "title_canonical": "いいんですか?",
+      "original_artist": "RADWIMPS",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_68269379c2",
+      "start_seconds": 2085,
+      "end_seconds": 2382,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "アイネクライネ",
+      "title_canonical": "アイネクライネ",
+      "original_artist": "米津玄師",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_fd445bbcae",
+      "start_seconds": 2406,
+      "end_seconds": 2694,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "愛をこめて花束を",
+      "title_canonical": "愛をこめて花束を",
+      "original_artist": "Superfly",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_8147b990c6",
+      "start_seconds": 2810,
+      "end_seconds": 3024,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "晩餐歌",
+      "title_canonical": "晩餐歌",
+      "original_artist": "tuki.",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_f1057029ee",
+      "start_seconds": 3110,
+      "end_seconds": 3438,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "灰色と青",
+      "title_canonical": "灰色と青",
+      "original_artist": "米津玄師",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_de0242693f",
+      "start_seconds": 3503,
+      "end_seconds": 3765,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "夜永唄",
+      "title_canonical": "夜永唄",
+      "original_artist": "神はサイコロを振らない",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": "途中歌詞を忘れてサビのみ歌唱",
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_78a0d94dbe",
+      "start_seconds": 3828,
+      "end_seconds": 4023,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "革命道中",
+      "title_canonical": "革命道中",
+      "original_artist": "アイナ・ジ・エンド",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_9d14188033",
+      "start_seconds": 4103,
+      "end_seconds": 4323,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "怪獣の花唄",
+      "title_canonical": "怪獣の花唄",
+      "original_artist": "Vaundy",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_167b88c604",
+      "start_seconds": 4414,
+      "end_seconds": 4615,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "欲望に満ちた青年団",
+      "title_canonical": "欲望に満ちた青年団",
+      "original_artist": "ONE OK ROCK",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 77,
+      "title_zh_tw": "開場問候與 50 萬耐久說明",
+      "summary_zh_tw": "向大家打招呼並坦言相當緊張，調整麥克風與畫面後提到先前僅在 45 萬訂閱時開過耐久，希望這次能與大家一起迎來 50 萬訂閱，隨後進入開場曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 344,
+      "end_seconds": 430,
+      "title_zh_tw": "緊張近況與可愛曲風預告",
+      "summary_zh_tw": "笑稱緊張到電腦字卡設定有些混亂，感謝大家按訂閱支持，並預告下一首換唱比較可愛的曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 660,
+      "end_seconds": 776,
+      "title_zh_tw": "高音感想、X 點歌與歌單更新",
+      "summary_zh_tw": "感嘆剛才曲目音域很高，分享移動途中一直在想歌單並參考 X 上的點歌，自嘲緊張到幾乎不經大腦說話，更新畫面歌單後準備演唱《Re:make》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 979,
+      "end_seconds": 1020,
+      "title_zh_tw": "感謝訂閱並接唱 ONE OK ROCK",
+      "summary_zh_tw": "再次感謝觀眾持續訂閱，緊接著挑選下一首《キミシダイ列車》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 1258,
+      "end_seconds": 1264,
+      "title_zh_tw": "直衝《完全感覚Dreamer》",
+      "summary_zh_tw": "結束《キミシダイ列車》後幾乎不停歇地接唱《完全感覚Dreamer》衝刺目標。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 1512,
+      "end_seconds": 1734,
+      "title_zh_tw": "達成 50 萬訂閱感言與轉往抒情曲",
+      "summary_zh_tw": "演唱途中正式突破 50 萬訂閱，激動感謝大家讓她在年內達成重要目標，並承諾未來會更精進歌藝與舞蹈；隨後決定放慢節奏演唱《いいんですか?》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 1987,
+      "end_seconds": 2085,
+      "title_zh_tw": "開播前緊張心情與選唱《アイネクライネ》",
+      "summary_zh_tw": "分享開播前緊張到指尖發抖、甚至做好唱很久的心理準備，感謝新舊觀眾支持後接著演唱《アイネクライネ》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 2382,
+      "end_seconds": 2406,
+      "title_zh_tw": "承接選唱《愛をこめて花束を》",
+      "summary_zh_tw": "表示唱完《アイネクライネ》就會想接著唱這首歌，謙虛表示還不夠熟練但仍全力挑戰《愛をこめて花束を》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 2694,
+      "end_seconds": 2810,
+      "title_zh_tw": "感謝 SC 與真正的抒情曲《晩餐歌》",
+      "summary_zh_tw": "笑說這首非得卯足全力大聲唱不可，感謝大家的 SC 與會員禮物；自嘲每次說要唱慢歌都會被說不夠慢，這次帶來真正的抒情曲《晩餐歌》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 10,
+      "start_seconds": 3024,
+      "end_seconds": 3110,
+      "title_zh_tw": "節奏感想與首次演唱《灰色と青》",
+      "summary_zh_tw": "笑稱原本以為很慢結果節奏意外偏快而稍微慢拍，表示想多嘗試不同歌手的作品，帶來直播首次演唱的《灰色と青》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 11,
+      "start_seconds": 3438,
+      "end_seconds": 3503,
+      "title_zh_tw": "喝水休息與挑戰《夜永唄》",
+      "summary_zh_tw": "喝水潤喉後表示氣氛越來越抒情，接著挑戰久違未唱的《夜永唄》，並先提醒大家途中可能會唱得不太穩。",
+      "clips": []
+    },
+    {
+      "chapter_index": 12,
+      "start_seconds": 3765,
+      "end_seconds": 3828,
+      "title_zh_tw": "忘詞遞麥趣事與披露練習中新曲",
+      "summary_zh_tw": "為自己忘詞道歉並笑說把副歌遞給大家唱，接著表示想再唱一首目前正在練習的新曲《革命道中》，開啟導唱輔助開唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 13,
+      "start_seconds": 4023,
+      "end_seconds": 4103,
+      "title_zh_tw": "感謝莉央奈翻唱助攻與選唱《怪獣の花唄》",
+      "summary_zh_tw": "笑稱多虧隊長響咲莉央奈（リオナ）的翻唱讓她靠平時反覆收聽而順利唱完，接著考量今天同樂團唱太多而改選《怪獣の花唄》炒熱氣氛。",
+      "clips": []
+    },
+    {
+      "chapter_index": 14,
+      "start_seconds": 4323,
+      "end_seconds": 4414,
+      "title_zh_tw": "50 萬訂閱謝幕與安可《欲望に満ちた青年団》",
+      "summary_zh_tw": "感謝今天來場的所有觀眾一起見證 50 萬訂閱，在聊天室安可聲中決定加碼最後一首《欲望に満ちた青年団》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 15,
+      "start_seconds": 4615,
+      "end_seconds": 5438,
+      "title_zh_tw": "50 萬感言與 3D 個人舞台影片首播導流",
+      "summary_zh_tw": "真誠感謝大家並表示 50 萬只是通過點而非終點；原定發布的翻唱因故延後，轉而現場緊急將《欲望に満ちた青年団》3D 個人舞台正式版影片排定於 18:30 首播導流，等待倒數期間分享對這一年與未來吸引更多新觀眾的期許，最後準時帶大家前往首播並以「おつりんど」道別。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w2-b001",
+  "source_generated_at": "2026-12-13T19:35:13Z"
+}

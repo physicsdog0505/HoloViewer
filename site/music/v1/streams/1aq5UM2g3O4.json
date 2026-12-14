@@ -1,0 +1,410 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "1aq5UM2g3O4",
+  "channel_id": "UC1iA6_NT4mtAcIII6ygrvCw",
+  "channel_name": "Todoroki Hajime",
+  "group": "DEV_IS",
+  "member_status": "active",
+  "title": "【歌枠】アルバムでました！！【轟はじめ/ReGLOSS】",
+  "published_at": "2025-11-15T15:24:23Z",
+  "duration_seconds": 8083,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Todoroki Hajime"
+  ],
+  "stream_summary_zh_tw": "本場為轟はじめ慶祝 ReGLOSS 第二張專輯《Snapshot》發行的歌回直播，全場幾乎以 ReGLOSS 團體及個人原創曲目構成，共演唱 13 首曲目（含重唱〈Bangarang〉與安可〈Flashpoint〉）。中後段穿插長篇深夜雜談，分享有明競技場演唱會排練近況、編舞心得與音樂曲風偏好。",
+  "track_count": 13,
+  "playable_track_count": 13,
+  "talk_chapter_count": 10,
+  "clip_count": 7,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_21cc9f7c84",
+      "start_seconds": 330,
+      "end_seconds": 560,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "LAKI MODE",
+      "title_canonical": "LAKI MODE",
+      "original_artist": "ReGLOSS",
+      "singers": [
+        "Todoroki Hajime"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_254dd78a25",
+      "start_seconds": 865,
+      "end_seconds": 1042,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Bangarang",
+      "title_canonical": "Bangarang",
+      "original_artist": "ReGLOSS",
+      "singers": [
+        "Todoroki Hajime"
+      ],
+      "version_note": "初挑戰（後半預告稍後重唱）",
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_76d19e5fea",
+      "start_seconds": 1170,
+      "end_seconds": 1365,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "SKAVLA",
+      "title_canonical": "SKAVLA",
+      "original_artist": "ReGLOSS",
+      "singers": [
+        "Todoroki Hajime"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_f1ac43b9b0",
+      "start_seconds": 1614,
+      "end_seconds": 1780,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "2co1",
+      "title_canonical": "2co1",
+      "original_artist": "ReGLOSS",
+      "singers": [
+        "Todoroki Hajime"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_8c2b0cdca0",
+      "start_seconds": 2025,
+      "end_seconds": 2225,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Flashpoint",
+      "title_canonical": "Flashpoint",
+      "original_artist": "ReGLOSS",
+      "singers": [
+        "Todoroki Hajime"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_a0beaf0513",
+      "start_seconds": 2405,
+      "end_seconds": 2592,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "XOVERLINE",
+      "title_canonical": "XOVERLINE",
+      "original_artist": "ReGLOSS",
+      "singers": [
+        "Todoroki Hajime"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_ccfe9d98f0",
+      "start_seconds": 2950,
+      "end_seconds": 3135,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "アワータイムイエロー",
+      "title_canonical": "アワータイムイエロー",
+      "original_artist": "ReGLOSS",
+      "singers": [
+        "Todoroki Hajime"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_700ab0a6cb",
+      "start_seconds": 3190,
+      "end_seconds": 3490,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ビリラビリラ",
+      "title_canonical": "ビリラビリラ",
+      "original_artist": "轟はじめ",
+      "singers": [
+        "Todoroki Hajime"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_254dd78a25",
+      "start_seconds": 3750,
+      "end_seconds": 3940,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Bangarang",
+      "title_canonical": "Bangarang",
+      "original_artist": "ReGLOSS",
+      "singers": [
+        "Todoroki Hajime"
+      ],
+      "version_note": "リベンジ (Revenge)",
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_14b6a392e5",
+      "start_seconds": 4255,
+      "end_seconds": 4485,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "サクラミラージュ",
+      "title_canonical": "サクラミラージュ",
+      "original_artist": "ReGLOSS",
+      "singers": [
+        "Todoroki Hajime"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_56680bf984",
+      "start_seconds": 4655,
+      "end_seconds": 4890,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ミッドサマーシトラス",
+      "title_canonical": "ミッドサマーシトラス",
+      "original_artist": "ReGLOSS",
+      "singers": [
+        "Todoroki Hajime"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_ed156092cb",
+      "start_seconds": 5218,
+      "end_seconds": 5415,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "SUPER DUPER",
+      "title_canonical": "SUPER DUPER",
+      "original_artist": "ReGLOSS",
+      "singers": [
+        "Todoroki Hajime"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_8c2b0cdca0",
+      "start_seconds": 7800,
+      "end_seconds": 7982,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Flashpoint",
+      "title_canonical": "Flashpoint",
+      "original_artist": "ReGLOSS",
+      "singers": [
+        "Todoroki Hajime"
+      ],
+      "version_note": "安可重唱 (2回目)",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 330,
+      "title_zh_tw": "開場問候與《Snapshot》專輯發行介紹",
+      "summary_zh_tw": "向觀眾打招呼並宣傳 ReGLOSS 第二張專輯《Snapshot》正式發行，聊到當天練習成員對唱曲〈Bangarang〉英文段落的挑戰。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 560,
+      "end_seconds": 865,
+      "title_zh_tw": "練唱音準心得、一番賞話題與〈Bangarang〉練習",
+      "summary_zh_tw": "分享近期每天練唱、注重音準與護喉的習慣，聊到 hololive 一番賞與家人的趣事，隨後練習〈Bangarang〉英文段落。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1365,
+      "end_seconds": 1614,
+      "title_zh_tw": "〈SKAVLA〉曲後感想與和聲推薦",
+      "summary_zh_tw": "分享〈SKAVLA〉的歌曲氛圍與編曲特色，推薦觀眾仔細聆聽成員們的和聲與饒舌段落。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1780,
+      "end_seconds": 2025,
+      "title_zh_tw": "〈2co1〉演唱感想與〈Flashpoint〉MV 宣傳",
+      "summary_zh_tw": "談論〈2co1〉充滿活力的拉丁節奏與分部演唱的樂趣，並宣傳〈Flashpoint〉的 3D MV。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 2592,
+      "end_seconds": 2950,
+      "title_zh_tw": "〈XOVERLINE〉錄音回憶與專輯主題比較",
+      "summary_zh_tw": "分享〈XOVERLINE〉錄音時的感想，並比較 ReGLOSS 第一張專輯與第二張專輯《Snapshot》各自展現的成長與時間軸主題。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 3490,
+      "end_seconds": 3750,
+      "title_zh_tw": "短影音宣傳與〈Bangarang〉再戰準備",
+      "summary_zh_tw": "澄清自己並不睏，宣傳當天發布的舞蹈短影音，並決定再次挑戰演唱〈Bangarang〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 3940,
+      "end_seconds": 4255,
+      "title_zh_tw": "音樂曲風偏好與〈サクラミラージュ〉準備",
+      "summary_zh_tw": "聊到歌詞的可愛誤聽，並分享自己最近發現喜歡 Electro Swing 與 Funk Jazz 曲風，隨後準備挑戰高難度的〈サクラミラージュ〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 4890,
+      "end_seconds": 5218,
+      "title_zh_tw": "全原創曲歌回感慨與〈SUPER DUPER〉挑戰",
+      "summary_zh_tw": "感嘆首次能僅靠團體自己的原創曲就撐起整場歌回，並挑選難度頗高的〈SUPER DUPER〉進行挑戰。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 5415,
+      "end_seconds": 7800,
+      "title_zh_tw": "深夜長篇雜談：演唱會排練、編舞心得與穿搭偏好",
+      "summary_zh_tw": "從「體力王」稱號聊到有明競技場 1st Live 的密集排練與編舞壓力、分享制服與襪子搭配偏好、核心肌群訓練，以及閱讀粉絲暖心留言與日語詞彙表現的感想。",
+      "clips": []
+    },
+    {
+      "chapter_index": 10,
+      "start_seconds": 7982,
+      "end_seconds": 8083,
+      "title_zh_tw": "謝幕與晚安道別",
+      "summary_zh_tw": "感謝觀眾今天的陪伴與留言支持，預告隔天仍會開台並向大家道晚安。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "8NwSNPLBQnI",
+      "title": "制服の話から\"癖(へき)\"を語り出すばんちょー【ホロライブ切り抜き/轟はじめ/ReGLOSS/DEV_IS】",
+      "channel_name": "DEV_ISちょきちょき",
+      "published_at": null,
+      "duration_seconds": 386,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "COOBYDKm7qM",
+      "title": "배에서 나는 소리에 부끄러워 하는 하지메【토도로키 하지메】",
+      "channel_name": "츠유 Tsuyu",
+      "published_at": null,
+      "duration_seconds": 59,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Ed3WBcbgo-M",
+      "title": "オリ曲のみで歌枠をやったばんちょー 【ホロライブ切り抜き/轟はじめ】",
+      "channel_name": "ばんきちゃ【ホロライブ 轟はじめ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 457,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "WHzefBnCOBQ",
+      "title": "「今日体調が悪くて」と終えた配信の週や、真っす組に救われてることを語るばんちょー【 #轟はじめ #ホロライブ #ホロライブ切り抜き #regloss 】",
+      "channel_name": "轟はじめ切り抜き【ろきじめ】",
+      "published_at": null,
+      "duration_seconds": 525,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "d2r0lNOM4pc",
+      "title": "【2025年11月その②】月刊ホロライブ腹筋崩壊シーンまとめwww【ホロライブ切り抜き/スバル/莉々華/マリン/みこち/ぺこら/ねねち/ポルカ/フブキ/かなた/すぅ/ういママ/総集編】",
+      "channel_name": "ホロライブ切り抜きまとめ💫",
+      "published_at": null,
+      "duration_seconds": 6020,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "f5MgfZtxKsA",
+      "title": "スカートの中のパンツが見えてしまった時の気まずさを熱弁するばんちょーwww【 #轟はじめ #ホロライブ #ホロライブ切り抜き #regloss 】",
+      "channel_name": "轟はじめ切り抜き【ろきじめ】",
+      "published_at": null,
+      "duration_seconds": 487,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "mJdl4-Mqvt4",
+      "title": "番長和觀眾討論襪子和褲襪到底哪個比較瑟時番長堅定的站在了襪子派ww【轟一/轟はじめ】【ホロライブ切り抜き】【HOLOLIVE中文】",
+      "channel_name": "Teru ch. 大島輝【翻訳切り抜き】",
+      "published_at": null,
+      "duration_seconds": 226,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w2-b005",
+  "source_generated_at": "2026-12-13T21:55:00Z"
+}

@@ -1,0 +1,201 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "_byghWBFAPE",
+  "channel_id": "UC1iA6_NT4mtAcIII6ygrvCw",
+  "channel_name": "Todoroki Hajime",
+  "group": "DEV_IS",
+  "member_status": "active",
+  "title": "【重大告知あり！】はじめの日！ホロ歌枠🎤✨【轟はじめ/ReGLOSS】 #hololivedev_is",
+  "published_at": "2025-01-11T10:56:25Z",
+  "duration_seconds": 3131,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "partial_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "轟はじめ"
+  ],
+  "stream_summary_zh_tw": "轟はじめ舉辦「はじめの日」紀念歌回暨重大告知直播，以 hololive 成員原創曲為中心演唱 8 首歌曲，並於後半公開 LINE 貼圖、紀念周邊與首支個人原創曲《Countach》MV 首播等三大告知。",
+  "track_count": 8,
+  "playable_track_count": 8,
+  "talk_chapter_count": 2,
+  "clip_count": 2,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_98f1806a29",
+      "start_seconds": 240,
+      "end_seconds": 395,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ビビデバ",
+      "title_canonical": "ビビデバ",
+      "original_artist": "星街すいせい",
+      "singers": [
+        "轟はじめ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_b5472556ff",
+      "start_seconds": 483,
+      "end_seconds": 655,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Wonky Monkey",
+      "title_canonical": "Wonky Monkey",
+      "original_artist": "戌神ころね",
+      "singers": [
+        "轟はじめ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_aa1867e744",
+      "start_seconds": 762,
+      "end_seconds": 930,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "モウドク（待確認）",
+      "title_canonical": "モウドク（待確認）",
+      "original_artist": null,
+      "singers": [
+        "轟はじめ"
+      ],
+      "version_note": "直播中提及「猛毒」相關曲目",
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_3698856015",
+      "start_seconds": 1027,
+      "end_seconds": 1155,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "No Distance",
+      "title_canonical": "No Distance",
+      "original_artist": "癒月ちょこ",
+      "singers": [
+        "轟はじめ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_9676f38bcc",
+      "start_seconds": 1320,
+      "end_seconds": 1475,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ばかばっか",
+      "title_canonical": "ばかばっか",
+      "original_artist": "鷹嶺ルイ",
+      "singers": [
+        "轟はじめ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_a142ef2163",
+      "start_seconds": 1687,
+      "end_seconds": 1860,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "FG ROADSTER",
+      "title_canonical": "FG ROADSTER",
+      "original_artist": "FLOW GLOW",
+      "singers": [
+        "轟はじめ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_0967a4b163",
+      "start_seconds": 2056,
+      "end_seconds": 2225,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "What an amazing swing",
+      "title_canonical": "What an amazing swing",
+      "original_artist": "角巻わため",
+      "singers": [
+        "轟はじめ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_56aa5a31f1",
+      "start_seconds": 2336,
+      "end_seconds": 2435,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "フィーリングラデーション",
+      "title_canonical": "フィーリングラデーション",
+      "original_artist": "ReGLOSS",
+      "singers": [
+        "轟はじめ"
+      ],
+      "version_note": "配合告知時間演唱一段副歌",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 240,
+      "title_zh_tw": "「はじめの日」開場問候",
+      "summary_zh_tw": "轟はじめ於 1 月 11 日紀念日開場，預告將帶來歌唱與三項重大告知。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 2440,
+      "end_seconds": 3130,
+      "title_zh_tw": "三大重大告知發表",
+      "summary_zh_tw": "依序公開個人 LINE 貼圖、紀念周邊商品，以及首支個人原創曲《Countach》MV 首播消息。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "EyT0yyMj4IE",
+      "title": "Hajime Cutely Pins Wrong Comment (Todoroki Hajime /  ReGLOSS / Hololive) [Eng Subs]",
+      "channel_name": "Yura",
+      "published_at": null,
+      "duration_seconds": 162,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "QSyXn5hcX1Y",
+      "title": "우리 하지메 오리지널 곡 나왔어요!  【토도로키 하지메】",
+      "channel_name": "츠유 Tsuyu",
+      "published_at": null,
+      "duration_seconds": 100,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w2-b031",
+  "source_generated_at": "2026-12-14T01:40:00Z"
+}

@@ -1,0 +1,660 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "cOx9pvXhypo",
+  "channel_id": "UCAWSyEs_Io8MtpY3m-zqILA",
+  "channel_name": "Momosuzu Nene",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【 歌枠 】忘年会すっぞ！！！！！！！！！！！！！！【 桃鈴ねね / hololive 】",
+  "published_at": "2025-12-30T15:50:59Z",
+  "duration_seconds": 9453,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Momosuzu Nene"
+  ],
+  "stream_summary_zh_tw": "桃鈴ねね於 2025 年底舉辦的忘年會歌回直播，邊喝著冬日限定香印麝香葡萄口味「ほろよい」、邊挑戰「演唱期間訂閱數沒增加就即刻關台」的刺激規則，目標朝 132 萬訂閱邁進。前半段演唱曲風橫跨 Vocaloid、結束バンド與動畫名曲、偶像歌曲、年末炒熱氣氛神曲及冬季情歌共 25 首（含個人原創曲〈カラカラ！〉與自創「働いて働いて」改詞版〈女々しくて〉）；後半段因發現一直唱歌喝不完酒而轉為純喝酒長篇雜談，分享跨年《ゆくホロ》早班準備、與成員的趣事及年末綜藝心得。",
+  "track_count": 25,
+  "playable_track_count": 25,
+  "talk_chapter_count": 27,
+  "clip_count": 1,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_a858095488",
+      "start_seconds": 753,
+      "end_seconds": 944,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "夜咄ディセイブ",
+      "title_canonical": "夜咄ディセイブ",
+      "original_artist": "じん",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_7e6e5ca07b",
+      "start_seconds": 1052,
+      "end_seconds": 1283,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "サマータイムレコード",
+      "title_canonical": "サマータイムレコード",
+      "original_artist": "じん",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_98912487d0",
+      "start_seconds": 1340,
+      "end_seconds": 1519,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "カラカラ",
+      "title_canonical": "カラカラ！",
+      "original_artist": "桃鈴ねね",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_531bb29421",
+      "start_seconds": 1580,
+      "end_seconds": 1795,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "エクストラパック",
+      "title_canonical": "アイドルライフエクストラパック",
+      "original_artist": "iLiFE!",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_37b40e41e0",
+      "start_seconds": 1867,
+      "end_seconds": 2113,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "君セン！",
+      "title_canonical": "君セン!",
+      "original_artist": "iLiFE!",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_7650540da3",
+      "start_seconds": 2199,
+      "end_seconds": 2401,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "恋のミクル伝説",
+      "title_canonical": "恋のミクル伝説",
+      "original_artist": "朝比奈みくる (CV.後藤邑子)",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_970893a218",
+      "start_seconds": 2504,
+      "end_seconds": 2735,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "絶対アイドル辞めないで",
+      "title_canonical": "絶対アイドル辞めないで",
+      "original_artist": "=LOVE",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_b7f5d268d8",
+      "start_seconds": 2859,
+      "end_seconds": 3034,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "あまのじゃく",
+      "title_canonical": "天ノ弱",
+      "original_artist": "164",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_a3d8b7f267",
+      "start_seconds": 3078,
+      "end_seconds": 3274,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "青春コンプレックス",
+      "title_canonical": "青春コンプレックス",
+      "original_artist": "結束バンド",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_a2370fa298",
+      "start_seconds": 3300,
+      "end_seconds": 3535,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "星座になれたら",
+      "title_canonical": "星座になれたら",
+      "original_artist": "結束バンド",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_4d581ff709",
+      "start_seconds": 3579,
+      "end_seconds": 3806,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ギターと孤独と蒼い惑星",
+      "title_canonical": "ギターと孤独と蒼い惑星",
+      "original_artist": "結束バンド",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_0d0e9f59ee",
+      "start_seconds": 3870,
+      "end_seconds": 4073,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "きゅうくらりん",
+      "title_canonical": "きゅうくらりん",
+      "original_artist": "いよわ",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_e13eed8899",
+      "start_seconds": 4125,
+      "end_seconds": 4383,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ピュアピュアハート",
+      "title_canonical": "ぴゅあぴゅあはーと",
+      "original_artist": "放課後ティータイム",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_48050c149b",
+      "start_seconds": 4432,
+      "end_seconds": 4773,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "君の知らない物語",
+      "title_canonical": "君の知らない物語",
+      "original_artist": "supercell",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_6f50273864",
+      "start_seconds": 4885,
+      "end_seconds": 5215,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "粉雪",
+      "title_canonical": "粉雪",
+      "original_artist": "レミオロメン",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_44ec08cee1",
+      "start_seconds": 5393,
+      "end_seconds": 5664,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "マツケンサンバII",
+      "title_canonical": "マツケンサンバII",
+      "original_artist": "松平健",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 17,
+      "song_id": "song_c607610847",
+      "start_seconds": 5675,
+      "end_seconds": 5916,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "女々しくて",
+      "title_canonical": "女々しくて",
+      "original_artist": "ゴールデンボンバー",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": "parody",
+      "clips": []
+    },
+    {
+      "track_index": 18,
+      "song_id": "song_ed26a02772",
+      "start_seconds": 5933,
+      "end_seconds": 6134,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "初恋サイダー",
+      "title_canonical": "初恋サイダー",
+      "original_artist": "Buono!",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 19,
+      "song_id": "song_fc132b9ebe",
+      "start_seconds": 6198,
+      "end_seconds": 6336,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ヨドバシカメラの歌",
+      "title_canonical": "ヨドバシカメラの歌",
+      "original_artist": "ヨドバシカメラ",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 20,
+      "song_id": "song_d9bf79d588",
+      "start_seconds": 6372,
+      "end_seconds": 6526,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "はいよろこんで",
+      "title_canonical": "はいよろこんで",
+      "original_artist": "こっちのけんと",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 21,
+      "song_id": "song_6d80fe9722",
+      "start_seconds": 6555,
+      "end_seconds": 6576,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "IRIS OUT",
+      "title_canonical": "IRIS OUT",
+      "original_artist": "米津玄師",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": "short",
+      "clips": []
+    },
+    {
+      "track_index": 22,
+      "song_id": "song_9d14188033",
+      "start_seconds": 6677,
+      "end_seconds": 6901,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "怪獣の花唄",
+      "title_canonical": "怪獣の花唄",
+      "original_artist": "Vaundy",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 23,
+      "song_id": "song_19f7834eea",
+      "start_seconds": 7149,
+      "end_seconds": 7348,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Stairway Generation",
+      "title_canonical": "Stairway Generation",
+      "original_artist": "Base Ball Bear",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 24,
+      "song_id": "song_6d51a6342d",
+      "start_seconds": 7360,
+      "end_seconds": 7585,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "雪のツバサ",
+      "title_canonical": "雪のツバサ",
+      "original_artist": "redballoon",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 25,
+      "song_id": "song_99d70ae68b",
+      "start_seconds": 7660,
+      "end_seconds": 7984,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "クリスマスソング",
+      "title_canonical": "クリスマスソング",
+      "original_artist": "back number",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 238,
+      "title_zh_tw": "OP 待機畫面",
+      "summary_zh_tw": "播放 Bistro 風格待機音樂與畫面字幕，等待直播正式開場。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 238,
+      "end_seconds": 753,
+      "title_zh_tw": "開場乾杯與忘年會企劃說明",
+      "summary_zh_tw": "開罐「ほろよい」冬限定香印麝香葡萄口味與觀眾乾杯，說明「演唱期間訂閱數沒增加就即刻關台」的規則，並閒聊個人勢直播趣事與冬コミ話題。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 944,
+      "end_seconds": 1052,
+      "title_zh_tw": "曲間雜談：發聲訓練與低音感想",
+      "summary_zh_tw": "分享近期新發聲訓練的心得與唱低音段落的感想，隨後挑選下一首じん的曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1283,
+      "end_seconds": 1340,
+      "title_zh_tw": "曲間雜談：冬コミ與 3 月活動預告",
+      "summary_zh_tw": "聊到冬コミ與隔年 3 月的活動預告，接著切換演唱自己的原創曲〈カラカラ！〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 1519,
+      "end_seconds": 1580,
+      "title_zh_tw": "曲間雜談：站立開唱與飲酒喉嚨狀況",
+      "summary_zh_tw": "提到決定站起來唱歌並感受喝酒後的喉嚨狀態，接著進入 iLiFE! 偶像曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 1795,
+      "end_seconds": 1867,
+      "title_zh_tw": "曲間雜談：喘息調整與接續選曲",
+      "summary_zh_tw": "唱完高能量曲目後稍微喘口氣，繼續挑選下一首 iLiFE! 的〈君セン!〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 2113,
+      "end_seconds": 2199,
+      "title_zh_tw": "曲間雜談：個人勢話題與選唱動畫名曲",
+      "summary_zh_tw": "與聊天室閒聊觀看個人勢實況主的話題，隨後準備演唱〈恋のミクル伝説〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 2401,
+      "end_seconds": 2504,
+      "title_zh_tw": "曲間雜談：元旦《ゆくホロ》早起集合話題",
+      "summary_zh_tw": "提到翌日元旦特別節目《ゆくホロ》必須早起集合的行程，接著選唱〈絶対アイドル辞めないで〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 2735,
+      "end_seconds": 2859,
+      "title_zh_tw": "曲間雜談：發聲調整與〈天ノ弱〉準備",
+      "summary_zh_tw": "調整發聲位置與麥克風狀態，並與觀眾互動後切入 Vocaloid 經典〈天ノ弱〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 10,
+      "start_seconds": 3034,
+      "end_seconds": 3078,
+      "title_zh_tw": "曲間短談：切換至結束バンド曲目",
+      "summary_zh_tw": "短暫喘息並決定接下來要連唱《孤獨搖滾！》結束バンド的歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 11,
+      "start_seconds": 3274,
+      "end_seconds": 3300,
+      "title_zh_tw": "曲間短談：繼續演唱結束バンド曲目",
+      "summary_zh_tw": "簡單換氣並接續挑選下一首〈星座になれたら〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 12,
+      "start_seconds": 3535,
+      "end_seconds": 3579,
+      "title_zh_tw": "曲間短談：腹肌發力話題與接續選曲",
+      "summary_zh_tw": "笑談唱歌時腹肌很出力，接著進入結束バンド第三首〈ギターと孤独と蒼い惑星〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 13,
+      "start_seconds": 3806,
+      "end_seconds": 3870,
+      "title_zh_tw": "曲間雜談：歡迎新訂閱與選唱〈きゅうくらりん〉",
+      "summary_zh_tw": "感謝訂閱數持續增加並歡迎新觀眾，隨後挑選〈きゅうくらりん〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 14,
+      "start_seconds": 4073,
+      "end_seconds": 4125,
+      "title_zh_tw": "曲間雜談：放課後ティータイム選曲討論",
+      "summary_zh_tw": "與聊天室討論《K-ON!》放課後ティータイム曲目，最後決定演唱〈ぴゅあぴゅあはーと〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 15,
+      "start_seconds": 4383,
+      "end_seconds": 4432,
+      "title_zh_tw": "曲間短談：改唱抒情慢歌〈君の知らない物語〉",
+      "summary_zh_tw": "調整節奏挑選一首抒情慢歌，準備演唱〈君の知らない物語〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 16,
+      "start_seconds": 4773,
+      "end_seconds": 4885,
+      "title_zh_tw": "曲間雜談：挑選冬日經典〈粉雪〉",
+      "summary_zh_tw": "唱完抒情曲後順應年末冬季氣氛，決定挑戰高音經典〈粉雪〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 17,
+      "start_seconds": 5215,
+      "end_seconds": 5393,
+      "title_zh_tw": "曲間雜談：訂閱險些停滯與選唱〈マツケンサンバII〉",
+      "summary_zh_tw": "發現剛才訂閱數差點沒有增加而嚇了一跳，決定挑一首年末炒熱氣氛必唱的〈マツケンサンバII〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 18,
+      "start_seconds": 5664,
+      "end_seconds": 5675,
+      "title_zh_tw": "曲間短談：切入改詞版〈女々しくて〉",
+      "summary_zh_tw": "緊接著將氣氛延續至惡搞改詞「働いて働いて」版本的〈女々しくて〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 19,
+      "start_seconds": 5916,
+      "end_seconds": 5933,
+      "title_zh_tw": "曲間短談：從惡搞切回王道偶像曲",
+      "summary_zh_tw": "笑完改詞惡搞後立刻切換回正統偶像歌〈初恋サイダー〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 20,
+      "start_seconds": 6134,
+      "end_seconds": 6198,
+      "title_zh_tw": "曲間雜談：聊起家電量販店主題曲",
+      "summary_zh_tw": "唱完後不知為何和聊天室聊起日本家電量販店洗腦歌，決定演唱〈ヨドバシカメラの歌〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 21,
+      "start_seconds": 6336,
+      "end_seconds": 6372,
+      "title_zh_tw": "曲間雜談：ヤマダ電機小段子與尋找當年流行曲",
+      "summary_zh_tw": "加碼即興清唱約 12 秒的ヤマダ電機小段子後，開始尋找 2025 年流行曲並選唱〈はいよろこんで〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 22,
+      "start_seconds": 6526,
+      "end_seconds": 6555,
+      "title_zh_tw": "曲間短談：驚覺誤選去年曲目而改唱〈IRIS OUT〉",
+      "summary_zh_tw": "被聊天室提醒才驚覺〈はいよろこんで〉是去年的歌，連忙改唱一段流行曲〈IRIS OUT〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 23,
+      "start_seconds": 6576,
+      "end_seconds": 6677,
+      "title_zh_tw": "曲間雜談：繼續尋找最新流行曲〈怪獣の花唄〉",
+      "summary_zh_tw": "因為〈IRIS OUT〉只唱了副歌短版，繼續在聊天室推薦下找歌並決定演唱〈怪獣の花唄〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 24,
+      "start_seconds": 6901,
+      "end_seconds": 7149,
+      "title_zh_tw": "曲間雜談：誤認新曲趣事與《銀魂》選曲",
+      "summary_zh_tw": "誤以為〈怪獣の花唄〉是最新歌曲被觀眾吐槽，隨後聊起跨年話題並決定演唱《銀魂》片頭曲〈Stairway Generation〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 25,
+      "start_seconds": 7348,
+      "end_seconds": 7360,
+      "title_zh_tw": "曲間短談：挑選《銀魂》冬日片尾曲〈雪のツバサ〉",
+      "summary_zh_tw": "順著《銀魂》與冬日主題，接著挑選另一首片尾曲〈雪のツバサ〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 26,
+      "start_seconds": 7585,
+      "end_seconds": 7660,
+      "title_zh_tw": "曲間雜談：停止更新歌單與最後一首聖誕曲",
+      "summary_zh_tw": "說明畫面右側歌單已停止更新，並挑選〈クリスマスソング〉作為本場最後一首演唱曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 27,
+      "start_seconds": 7984,
+      "end_seconds": 9452,
+      "title_zh_tw": "歌回結束與年末喝酒長篇雜談",
+      "summary_zh_tw": "發現一直唱歌導致手邊的酒完全喝不完，於是宣告結束歌唱環節並轉為純聊天模式；回顧前兩天深夜企劃中的「銀魂底線」與解除限制趣事、分享 Nerissa 學日文稱謂與用 ChatGPT 翻譯英文對話的可愛經驗、大聊年末電視節目《水曜日のダウンタウン》與《名探偵津田》感想、談到隔天《ゆくホロ》早班錄影的便當喜好與おかゆん前輩的擬人化趣事，最後構思年末社群發文並預告元旦過後的開台計畫，向大家道別結束直播。",
+      "clips": []
+    }
+  ],
+  "clips": [
+    {
+      "clip_video_id": "aySo-0slXk8",
+      "title": "ねねちらしい2025年の枠納め【ホロライブ切り抜き】",
+      "channel_name": "きりぬき研究所",
+      "published_at": null,
+      "duration_seconds": 135,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "w2-b001",
+  "source_generated_at": "2026-12-13T19:45:00Z"
+}

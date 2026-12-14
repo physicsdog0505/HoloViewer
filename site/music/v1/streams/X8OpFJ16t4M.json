@@ -1,0 +1,278 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "X8OpFJ16t4M",
+  "channel_id": "UC9LSiN9hXI55svYEBrrK-tw",
+  "channel_name": "Isaki Riona",
+  "group": "DEV_IS",
+  "member_status": "active",
+  "title": "【深夜歌枠】歌いたくなったら、歌う🎵【ホロライブ DEV_IS 響咲リオナ】",
+  "published_at": "2025-08-27T16:34:21Z",
+  "duration_seconds": 4051,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "Isaki Riona"
+  ],
+  "stream_summary_zh_tw": "本場為響咲リオナ於 2025 年 8 月 27 日深夜舉辦的突襲歌回，因為突然很想唱歌而臨時開台。全場共演唱 10 首曲目，前半段涵蓋コレサワ、supercell、安室奈美惠與華原朋美等經典歌曲，後半段則進入早安家族偶像金曲連發，連唱 ℃-ute、モーニング娘。與スマイレージ多首代表作，並分享小時候追星與隔日首次獨自出演外部節目的緊張心情。",
+  "track_count": 10,
+  "playable_track_count": 10,
+  "talk_chapter_count": 11,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_0b06104236",
+      "start_seconds": 370,
+      "end_seconds": 641,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "あたしが＿んでも",
+      "title_canonical": "あたしが死んでも",
+      "original_artist": "コレサワ",
+      "singers": [
+        "Isaki Riona"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_48050c149b",
+      "start_seconds": 727,
+      "end_seconds": 1078,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "君の知らない物語",
+      "title_canonical": "君の知らない物語",
+      "original_artist": "supercell",
+      "singers": [
+        "Isaki Riona"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_eb76075216",
+      "start_seconds": 1240,
+      "end_seconds": 1511,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Body Feels EXIT",
+      "title_canonical": "Body Feels EXIT",
+      "original_artist": "安室奈美恵",
+      "singers": [
+        "Isaki Riona"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_a9042baf52",
+      "start_seconds": 1586,
+      "end_seconds": 1863,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "I'm proud",
+      "title_canonical": "I'm proud",
+      "original_artist": "華原朋美",
+      "singers": [
+        "Isaki Riona"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_ed41981ec0",
+      "start_seconds": 2038,
+      "end_seconds": 2278,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "夢幻クライマックス",
+      "title_canonical": "夢幻クライマックス",
+      "original_artist": "℃-ute",
+      "singers": [
+        "Isaki Riona"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_d915ed7d19",
+      "start_seconds": 2298,
+      "end_seconds": 2545,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "シャボン玉",
+      "title_canonical": "シャボン玉",
+      "original_artist": "モーニング娘。",
+      "singers": [
+        "Isaki Riona"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_906218ca09",
+      "start_seconds": 2593,
+      "end_seconds": 2852,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "One・Two・Three",
+      "title_canonical": "One・Two・Three",
+      "original_artist": "モーニング娘。",
+      "singers": [
+        "Isaki Riona"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_664a87f314",
+      "start_seconds": 2905,
+      "end_seconds": 3110,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "スキちゃん",
+      "title_canonical": "スキちゃん",
+      "original_artist": "スマイレージ",
+      "singers": [
+        "Isaki Riona"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_c88a9b305c",
+      "start_seconds": 3152,
+      "end_seconds": 3408,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "有頂天LOVE",
+      "title_canonical": "有頂天LOVE",
+      "original_artist": "スマイレージ",
+      "singers": [
+        "Isaki Riona"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_bf047bd355",
+      "start_seconds": 3468,
+      "end_seconds": 3755,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "好きよ、純情反抗期。",
+      "title_canonical": "好きよ、純情反抗期。",
+      "original_artist": "スマイレージ",
+      "singers": [
+        "Isaki Riona"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 370,
+      "title_zh_tw": "開場待機與突襲歌回說明",
+      "summary_zh_tw": "在片頭待機後登場向觀眾打招呼，表示因為突然很想唱歌而臨時開台，並聊到前陣子過生日的成員話題與沒有預先排定歌單。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 641,
+      "end_seconds": 727,
+      "title_zh_tw": "開嗓感想與小腿肌肉痠痛",
+      "summary_zh_tw": "驚喜今天聲音狀態比預期更好，笑稱小腿正在肌肉痠痛中，接著想起一首許久未唱的拿手曲目準備挑戰。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1078,
+      "end_seconds": 1240,
+      "title_zh_tw": "唱完〈君の知らない物語〉的悸動與偶像記憶",
+      "summary_zh_tw": "表示投入靈魂演唱到身體發抖，途中清唱了一小段〈Hero〉，並提到因為媽媽喜歡安室奈美惠而從小常聽她的歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1511,
+      "end_seconds": 1586,
+      "title_zh_tw": "談論安室奈美惠的舞台魅力",
+      "summary_zh_tw": "分享小時候看著媽媽播放音樂節目時受到的震撼，表示自己一直很憧憬能成為像安室奈美惠一樣帥氣的表演者。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 1863,
+      "end_seconds": 2038,
+      "title_zh_tw": "歌詞共鳴與開啟早安家族偶像歌單",
+      "summary_zh_tw": "感動分享自己對〈I'm proud〉歌詞的深刻共鳴，隨後順著小室哲哉作品的話題，決定進入早安家族的偶像歌曲時間。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 2278,
+      "end_seconds": 2298,
+      "title_zh_tw": "選唱〈夢幻クライマックス〉的驚喜與切換下一首",
+      "summary_zh_tw": "笑問大家這首是不是很棒、怎麼以前都沒唱過，隨即笑稱半夜要繼續熱舞並接續下一首快節奏曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 2545,
+      "end_seconds": 2593,
+      "title_zh_tw": "爆音插曲與口白橋段趣談",
+      "summary_zh_tw": "笑談剛才耳機裡有點破音，並向以為中間口白是即興演出的觀眾解釋那其實是原曲的經典台詞。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 2852,
+      "end_seconds": 2905,
+      "title_zh_tw": "害羞沒念完的台詞與感謝觀眾聆聽",
+      "summary_zh_tw": "坦承剛才最後那句像台詞的段落因害羞沒念清楚，並感性表示能這樣自由唱自己想唱的歌且有人聆聽非常幸福。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 3110,
+      "end_seconds": 3152,
+      "title_zh_tw": "猶豫最後兩首的偶像曲選擇",
+      "summary_zh_tw": "整理伴奏時猶豫最後要唱哪兩首，最後決定繼續全力展現偶像風格，選唱另一首高人氣代表曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 10,
+      "start_seconds": 3408,
+      "end_seconds": 3468,
+      "title_zh_tw": "小學時期的 S/mileage 追星回憶",
+      "summary_zh_tw": "回憶小學時期看著 4 人時期的 S/mileage 努力練唱練舞，坦言至今依然是那位永遠的本命推，並希望能成為帶給大家同樣力量的存在。",
+      "clips": []
+    },
+    {
+      "chapter_index": 11,
+      "start_seconds": 3755,
+      "end_seconds": 4050,
+      "title_zh_tw": "收播感想、超級留言唱名與明日活動預告",
+      "summary_zh_tw": "表示原本心情有點低落但唱完歌後完全恢復元氣，接著依序念出超級留言感謝名單，預告明天 18 時將首次獨自出演外部節目，最後在放鬆片尾語中道別。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w2-b011",
+  "source_generated_at": "2026-12-13T23:59:53Z"
+}
