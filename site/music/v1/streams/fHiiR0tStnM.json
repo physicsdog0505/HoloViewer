@@ -15,10 +15,10 @@
   "participants": [
     "夏色まつり"
   ],
-  "stream_summary_zh_tw": "夏色まつり的早晨歌回「あさうた」，共演唱 13 首曲目，包含 Hololive 歌曲、ボカロ經典與 J-POP。",
+  "stream_summary_zh_tw": "夏色まつり的突發早晨歌回「あさうた」，邊開台邊接受觀眾點歌，共演唱 13 首橫跨 Hololive、ボカロ、演歌與懷舊動漫／J-POP 的曲目；中場穿插宿醉吐槽、兩個祭打 Call、補水喝蘋果汁、聊超細手指戒圍與童年卡片機台回憶等輕鬆雜談。",
   "track_count": 13,
   "playable_track_count": 13,
-  "talk_chapter_count": 0,
+  "talk_chapter_count": 9,
   "clip_count": 0,
   "tracks": [
     {
@@ -230,7 +230,80 @@
       "clips": []
     }
   ],
-  "talk_chapters": [],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 47,
+      "end_seconds": 131,
+      "title_zh_tw": "突發早安歌回開場與宿醉話題",
+      "summary_zh_tw": "臨時開早安歌回「あさうた」，笑稱歌單都還沒決定、想唱讓人有元氣的歌；被關心宿醉狀況時笑回已經過兩天，再暈就是「三日醉」，隨後選唱《夢色ワンダー》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 429,
+      "end_seconds": 491,
+      "title_zh_tw": "吐槽《夢色ワンダー》難度爆表",
+      "summary_zh_tw": "唱完直呼這首音又高節奏又快、比音遊還難，笑問一個人到底誰唱得下來；接著提到因練舞記熟了，決定接唱ラプラス的《お姉さま♡ラヴコール》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 990,
+      "end_seconds": 1102,
+      "title_zh_tw": "歌單熱量過高與開放觀眾點歌",
+      "summary_zh_tw": "連唱三首高能量曲目後喊熱到想開冷氣、笑稱歌單太濃該稀釋一下，並開放聊天室自由點歌不限主題，挑中《アイドルライフスターターパック》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1336,
+      "end_seconds": 1419,
+      "title_zh_tw": "歌聲擔當與打 Call 擔當「兩個祭」",
+      "summary_zh_tw": "唱完《アイドルライフスターターパック》後笑稱自己其實有兩個人——唱歌擔當的祭與宅男打 Call 擔當的祭，自嘲打 Call 聲音比唱歌本體還大聲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 1647,
+      "end_seconds": 1772,
+      "title_zh_tw": "中場補水與蘋果汁小憩",
+      "summary_zh_tw": "唱完《愛言葉Ⅲ》後暫離去拿水、蘋果汁與擦汗，回來一邊大讚蘋果汁好喝一邊回應點歌，決定挑戰演歌《津軽海峡・冬景色》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 2282,
+      "end_seconds": 2351,
+      "title_zh_tw": "喉嚨喊爆與最愛的すいちゃん曲",
+      "summary_zh_tw": "唱完《シャルル》後笑稱蘋果汁喝光、喉嚨也快爆了，接著選唱自己最喜歡的星街すいせい歌曲《NEXT COLOR PLANET》，一邊擔心高音一邊挑戰。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 3442,
+      "end_seconds": 3599,
+      "title_zh_tw": "聊戒指尺寸與超細手指",
+      "summary_zh_tw": "唱完《しわ》後延伸聊到歌詞裡的戒指，透露自己左手食指只有 7 號、手指細到連想買小指尾戒都常常遇到店裡沒貨的尺寸困擾。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 4159,
+      "end_seconds": 4625,
+      "title_zh_tw": "童年機台《汪達音樂頻道》回憶與其實沒睡覺",
+      "summary_zh_tw": "唱完《SMILY》後大聊童年常玩的卡片機台《ワンタメ ミュージックチャンネル》（穿啦啦隊服跳舞的狗狗）、莉卡娃娃與偶活，隨後坦言自己其實整晚沒睡，準備唱完最後一首就去補眠。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 4827,
+      "end_seconds": 5220,
+      "title_zh_tw": "《戀愛實玖瑠傳說》宅魂台詞與收尾道別",
+      "summary_zh_tw": "唱完收尾曲並一口氣背出《涼宮春日》經典長台詞，大笑「不愧是那個年代的宅宅、背台詞是宅的本能」，最後向觀眾道別結束早晨歌回。",
+      "clips": []
+    }
+  ],
   "clips": [],
   "source_batch_id": "fHiiR0tStnM",
   "source_generated_at": "2026-12-15T03:12:00Z"
