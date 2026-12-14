@@ -158,17 +158,26 @@
                 <div class="mz-share-group">
                   <button id="mzCopyTrackLink" class="mz-btn mz-btn-sm" type="button">分享單曲</button>
                   <button id="mzCopyStreamLink" class="mz-btn mz-btn-sm" type="button">分享整場</button>
-                  <button id="mzMinimizeBtn" class="mz-icon-btn mz-minimize-btn" type="button" title="縮小為迷你播放器（邊聽邊找歌）" aria-label="縮小為迷你播放器">
-                    <svg class="mz-btn-ico" viewBox="0 0 20 20" aria-hidden="true">
-                      <rect x="2" y="3.5" width="16" height="13" rx="2.2" fill="none" stroke="currentColor" stroke-width="1.7"/>
-                      <rect x="9.5" y="9.5" width="6.5" height="4.8" rx="1" fill="currentColor"/>
+                  <button id="mzMinimizeBtn" class="mz-btn mz-btn-sm mz-minimize-btn" type="button" title="縮小為迷你播放器（邊聽邊找歌）" aria-label="縮小為迷你播放器">
+                    <svg class="mz-pip-ico" viewBox="0 0 20 20" aria-hidden="true">
+                      <rect x="2" y="3.5" width="16" height="13" rx="2.4" fill="none" stroke="currentColor" stroke-width="1.9"/>
+                      <rect x="9.5" y="9.2" width="6.6" height="5.2" rx="1.1" fill="currentColor"/>
                     </svg>
+                    <span>縮小</span>
                   </button>
                 </div>
 
                 <div class="mz-mini-actions">
-                  <button id="mzMiniExpandBtn" class="mz-icon-btn" type="button" title="展開播放器" aria-label="展開播放器">⤢</button>
-                  <button id="mzMiniCloseBtn" class="mz-icon-btn" type="button" title="關閉迷你播放器" aria-label="關閉迷你播放器">×</button>
+                  <button id="mzMiniExpandBtn" class="mz-icon-btn mz-mini-expand-btn" type="button" title="展開回完整播放器" aria-label="展開回完整播放器">
+                    <svg class="mz-pip-ico" viewBox="0 0 20 20" aria-hidden="true">
+                      <path d="M12.5 3.5h4v4M16.5 3.5l-5.2 5.2M7.5 16.5h-4v-4M3.5 16.5l5.2-5.2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                  </button>
+                  <button id="mzMiniCloseBtn" class="mz-icon-btn mz-mini-close-btn" type="button" title="關閉迷你播放器" aria-label="關閉迷你播放器">
+                    <svg class="mz-pip-ico" viewBox="0 0 20 20" aria-hidden="true">
+                      <path d="M5 5l10 10M15 5L5 15" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round"/>
+                    </svg>
+                  </button>
                 </div>
               </div>
             </div>
