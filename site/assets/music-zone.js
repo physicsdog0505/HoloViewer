@@ -647,11 +647,44 @@
     return { effectiveStart, fadeStart, hardEnd };
   }
 
+  function buildBrowseUrl(opts) {
+    const o = opts || {};
+    const params = new URLSearchParams();
+    const q = String(o.query || "").trim();
+    if (q) params.set("q", q);
+    const members = Array.isArray(o.members) ? o.members.filter(Boolean) : [];
+    if (members.length > 0) params.set("member", members.join(","));
+    if (members.length > 1 && o.memberMode === "and") params.set("mode", "and");
+    if (o.typeFilter === "karaoke" || o.typeFilter === "3d_live") params.set("type", o.typeFilter);
+    if (o.viewTab === "songs") params.set("tab", "songs");
+    if (o.sortBy === "oldest" || o.sortBy === "tracks") params.set("sort", o.sortBy);
+    const qs = params.toString();
+    return qs ? `/m/?${qs}` : "/m";
+  }
+
+  function parseBrowseParams(search) {
+    const params = new URLSearchParams(String(search || "").replace(/^\?/, ""));
+    const query = (params.get("q") || "").trim();
+    const rawMembers = (params.get("member") || "")
+      .split(",")
+      .map((s) => s.trim())
+      .filter(Boolean);
+    const memberMode = params.get("mode") === "and" ? "and" : "or";
+    const rawType = params.get("type");
+    const typeFilter = rawType === "karaoke" || rawType === "3d_live" ? rawType : "all";
+    const viewTab = params.get("tab") === "songs" ? "songs" : "streams";
+    const rawSort = params.get("sort");
+    const sortBy = rawSort === "oldest" || rawSort === "tracks" ? rawSort : "latest";
+    return { query, members: rawMembers, memberMode, typeFilter, viewTab, sortBy };
+  }
+
   const CORE_API = {
     TRACK_START_PAD_SEC,
     TRACK_END_PAD_SEC,
     TRACK_FADEOUT_SEC,
     computeTrackWindow,
+    buildBrowseUrl,
+    parseBrowseParams,
     normalizeText,
     tokenizeQuery,
     formatTime,
@@ -946,9 +979,68 @@
       } 首曲目 · ${st.song_count || state.songs.length} 首歌`;
     }
 
+    applyBrowseParamsFromUrl(location.search);
     renderMemberChips();
     renderRecentHistory();
     renderBrowseResults();
+  }
+
+  function applyBrowseParamsFromUrl(search) {
+    const parsed = parseBrowseParams(search);
+    state.query = parsed.query;
+    state.memberMode = parsed.memberMode;
+    state.viewTab = parsed.viewTab;
+    state.sortBy = parsed.sortBy;
+    state.selectedTypes = new Set(parsed.typeFilter !== "all" ? [parsed.typeFilter] : []);
+    state.selectedMembers = [];
+    for (const raw of parsed.members) {
+      const norm = normalizeText(raw);
+      const entry = state.memberIndex.byName.get(norm);
+      const label = entry ? entry.canonical_name : raw;
+      const key = normalizeText(label);
+      if (key && !state.selectedMembers.some((m) => m.key === key)) {
+        state.selectedMembers.push({ key, label });
+      }
+    }
+
+    const searchInput = $("mzSearchInput");
+    if (searchInput) searchInput.value = state.query;
+    const clearBtn = $("mzSearchClear");
+    if (clearBtn) clearBtn.hidden = !state.query;
+    const sortSelect = $("mzSortSelect");
+    if (sortSelect) sortSelect.value = state.sortBy;
+    document.querySelectorAll("[data-view-tab]").forEach((b) => {
+      const act = b.dataset.viewTab === state.viewTab;
+      b.classList.toggle("active", act);
+      b.setAttribute("aria-selected", String(act));
+    });
+    document.querySelectorAll("[data-type-filter]").forEach((b) => {
+      const act = state.selectedTypes.has(b.dataset.typeFilter);
+      b.classList.toggle("active", act);
+      b.setAttribute("aria-pressed", String(act));
+    });
+    updateMemberTriggerUI();
+  }
+
+  function currentBrowseUrl() {
+    return buildBrowseUrl({
+      query: state.query,
+      members: state.selectedMembers.map((m) => m.label),
+      memberMode: state.memberMode,
+      typeFilter: effectiveTypeFilter(),
+      viewTab: state.viewTab,
+      sortBy: state.sortBy,
+    });
+  }
+
+  function syncBrowseUrl() {
+    if (state.activeView !== "browse" || state.miniPlayerActive) return;
+    if (parseMusicRoute(location.pathname).mode === "player") return;
+    const target = currentBrowseUrl();
+    const current = `${location.pathname}${location.search}`;
+    if (current !== target) {
+      history.replaceState({ view: "browse" }, "", target);
+    }
   }
 
   async function loadStreamDetail(videoId) {
@@ -1132,6 +1224,7 @@
   }
 
   function renderBrowseResults() {
+    syncBrowseUrl();
     const activeType = effectiveTypeFilter();
     const memberKeys = state.selectedMembers.map((m) => m.key);
     const { matchedStreams, matchedSongs } = searchStreamsAndTracks(
@@ -1486,8 +1579,22 @@
 
   function openBrowseRoute(push, opts) {
     showView("browse", opts);
+    if (state.miniPlayerActive && state.currentStream) {
+      // Keep the playing stream/track URL in the address bar while minimized
+      const track = getCurrentTrack();
+      const startSec = track ? track.start_seconds : 0;
+      history.replaceState(
+        { view: "player", videoId: state.currentStream.video_id, startSeconds: startSec, mini: true },
+        "",
+        buildTrackUrl(state.currentStream.video_id, startSec)
+      );
+      return;
+    }
+    const targetUrl = currentBrowseUrl();
     if (push) {
-      history.pushState({ view: "browse" }, "", "/m");
+      history.pushState({ view: "browse" }, "", targetUrl);
+    } else {
+      history.replaceState({ view: "browse" }, "", targetUrl);
     }
   }
 
@@ -1496,7 +1603,7 @@
     const track = getCurrentTrack();
     const startSec = track ? track.start_seconds : 0;
     showView("player");
-    history.pushState(
+    history.replaceState(
       { view: "player", videoId: state.currentStream.video_id, startSeconds: startSec },
       "",
       buildTrackUrl(state.currentStream.video_id, startSec)
@@ -1507,6 +1614,7 @@
   function closeMiniPlayer() {
     state.miniPlayerActive = false;
     showView("browse", { minimize: false });
+    history.replaceState({ view: "browse" }, "", currentBrowseUrl());
   }
 
   async function openPlayerRoute(videoId, startSeconds, pushHistory, opts) {
@@ -1564,8 +1672,8 @@
     invalidatePrefetch();
 
     const targetUrl = buildTrackUrl(videoId, chosenStart);
-    if (state.activeView === "player") {
-      if (pushHistory) {
+    if (state.activeView === "player" || state.miniPlayerActive) {
+      if (pushHistory && !state.miniPlayerActive) {
         history.pushState({ view: "player", videoId, startSeconds: chosenStart }, "", targetUrl);
       } else {
         history.replaceState({ view: "player", videoId, startSeconds: chosenStart }, "", targetUrl);
@@ -1815,7 +1923,7 @@
       state.currentTrackIndex = matching.track_index;
       invalidatePrefetch();
       restoreFadeVolume();
-      if (state.activeView === "player") {
+      if (state.activeView === "player" || state.miniPlayerActive) {
         history.replaceState(
           { view: "player", videoId: state.currentStream.video_id, startSeconds: matching.start_seconds },
           "",
@@ -1832,7 +1940,7 @@
     state.currentTrackIndex = track.track_index;
     invalidatePrefetch();
     restoreFadeVolume();
-    if (state.activeView === "player") {
+    if (state.activeView === "player" || state.miniPlayerActive) {
       history.replaceState(
         { view: "player", videoId: state.currentStream.video_id, startSeconds: track.start_seconds },
         "",
@@ -2443,6 +2551,39 @@
       const url = `${location.origin}${buildTrackUrl(state.currentStream.video_id, null)}`;
       copyText(url, "已複製整場分享連結");
     };
+    const shareXBtn = $("mzShareXBtn");
+    if (shareXBtn) {
+      shareXBtn.onclick = async () => {
+        if (!state.currentStream) return;
+        const track = getCurrentTrack();
+        const url = `${location.origin}${buildTrackUrl(
+          state.currentStream.video_id,
+          track ? track.start_seconds : 0
+        )}`;
+        const memberName =
+          track && Array.isArray(track.singers) && track.singers.length > 0
+            ? track.singers.map((sg) => resolveMemberDisplayName(state.memberIndex, sg, null)).join("・")
+            : resolveMemberDisplayName(
+                state.memberIndex,
+                state.currentStream.channel_name,
+                state.currentStream.channel_id
+              );
+        const songName = track ? track.title_canonical : state.currentStream.title;
+        const text = `♪ ${songName}／${memberName} #ホロライブ #歌枠`;
+        const isCoarsePointer =
+          typeof window.matchMedia === "function" && window.matchMedia("(pointer: coarse)").matches;
+        if (isCoarsePointer && typeof navigator.share === "function") {
+          try {
+            await navigator.share({ title: `${songName} — ${memberName}`, text, url });
+            return;
+          } catch (err) {
+            if (err && err.name === "AbortError") return;
+          }
+        }
+        const intentUrl = `https://x.com/intent/post?text=${encodeURIComponent(text)}&url=${encodeURIComponent(url)}`;
+        window.open(intentUrl, "_blank", "noopener,noreferrer");
+      };
+    }
 
     // Setlist manual scroll detection + follow-current button
     const setlistScroll = $("mzSetlistScroll");

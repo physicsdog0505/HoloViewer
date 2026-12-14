@@ -457,6 +457,11 @@ code {
   background: var(--surface-2); font-size: 12.5px; font-weight: 700; cursor: pointer;
 }
 .mz-share-group { display: flex; gap: 6px; flex-wrap: wrap; align-items: center; }
+.mz-x-ico { width: 13px; height: 13px; flex-shrink: 0; display: block; }
+.mz-share-x-btn {
+  background: #1d1d1f; color: #fff; border-color: #1d1d1f; gap: 5px; padding: 0 10px;
+}
+.mz-share-x-btn:hover { background: #363639; border-color: #363639; color: #fff; }
 .mz-pip-ico { width: 17px; height: 17px; flex-shrink: 0; }
 .mz-minimize-btn {
   background: var(--accent-soft); color: var(--accent-deep);

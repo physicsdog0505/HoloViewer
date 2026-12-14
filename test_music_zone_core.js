@@ -265,4 +265,25 @@ const memberIndex = core.buildMemberSearchIndex(members);
   assert.strictEqual(w4.hardEnd, null);
 }
 
+// 8. Test browse search/filter URL serialization & parsing
+{
+  assert.strictEqual(core.buildBrowseUrl({}), "/m");
+  const url = core.buildBrowseUrl({
+    query: "ビビデバ",
+    members: ["星街すいせい", "百鬼あやめ"],
+    memberMode: "and",
+    typeFilter: "karaoke",
+    viewTab: "songs",
+    sortBy: "tracks",
+  });
+  assert.ok(url.startsWith("/m/?"));
+  const parsed = core.parseBrowseParams(url.slice(url.indexOf("?")));
+  assert.strictEqual(parsed.query, "ビビデバ");
+  assert.deepStrictEqual(parsed.members, ["星街すいせい", "百鬼あやめ"]);
+  assert.strictEqual(parsed.memberMode, "and");
+  assert.strictEqual(parsed.typeFilter, "karaoke");
+  assert.strictEqual(parsed.viewTab, "songs");
+  assert.strictEqual(parsed.sortBy, "tracks");
+}
+
 console.log("ALL music-zone core tests passed!");
