@@ -15,7 +15,7 @@ def _compact_ja(text: str) -> str:
     return "".join(ch for ch in text if not ch.isspace())
 
 
-def validate_lesson(lesson: dict[str, Any], source_name: str = "<memory>") -> list[str]:
+def validate_lesson(lesson: dict[str, Any], source_name: str = "<memory>", strict_counts: bool = False) -> list[str]:
     errors: list[str] = []
     if lesson.get("version") != 1:
         errors.append(f"{source_name}: version must be 1")
@@ -105,12 +105,21 @@ def validate_lesson(lesson: dict[str, Any], source_name: str = "<memory>") -> li
         if not (has_full or has_legacy):
             errors.append(f"{source_name}: card[{idx}] must include breakdown+grammar (or legacy primary)")
 
+    if cards and strict_counts:
+        actual_vocab = sum(len(c.get("vocab", [])) for c in cards if isinstance(c, dict))
+        actual_grammar = sum(len(c.get("grammar", [])) for c in cards if isinstance(c, dict))
+        if isinstance(meta.get("vocab_count"), int) and meta["vocab_count"] != actual_vocab:
+            errors.append(f"{source_name}: [count] meta.vocab_count ({meta['vocab_count']}) != actual cards vocab ({actual_vocab})")
+        if isinstance(meta.get("grammar_count"), int) and meta["grammar_count"] != actual_grammar:
+            errors.append(f"{source_name}: [count] meta.grammar_count ({meta['grammar_count']}) != actual cards grammar ({actual_grammar})")
+
     return errors
 
 
 def main() -> int:
     parser = argparse.ArgumentParser(description="Validate Japanese learning lesson JSON files.")
     parser.add_argument("paths", nargs="+", type=Path, help="Lesson JSON files or directories containing them")
+    parser.add_argument("--strict-counts", action="store_true", help="Fail if meta.vocab_count/grammar_count differ from card totals")
     args = parser.parse_args()
 
     files: list[Path] = []
@@ -127,7 +136,8 @@ def main() -> int:
         except Exception as exc:
             all_errors.append(f"{path}: invalid JSON ({exc})")
             continue
-        all_errors.extend(validate_lesson(data, path.name))
+        errs = validate_lesson(data, path.name, strict_counts=args.strict_counts)
+        all_errors.extend(errs)
 
     if all_errors:
         for err in all_errors:
