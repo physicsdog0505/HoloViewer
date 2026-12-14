@@ -47,6 +47,10 @@
   color: var(--text);
 }
 
+.tb-progress-strip[hidden] {
+  display: none;
+}
+
 .tb-controls {
   display: grid;
   gap: 10px;
@@ -928,6 +932,10 @@
 }
 
 @media (max-width: 900px) {
+  .tb-topbar .top-status {
+    display: none;
+  }
+
   .tb-shell {
     padding: 16px 14px 96px;
   }
