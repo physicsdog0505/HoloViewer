@@ -1,0 +1,262 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "7sIRGCNLv-A",
+  "channel_id": "UCXTpFs_3PqI41qX2d9tL2Rw",
+  "channel_name": "Murasaki Shion",
+  "group": "JP",
+  "member_status": "graduated",
+  "title": "【歌枠】新年初の癒しの歌枠！！！【ホロライブ/紫咲シオン】",
+  "published_at": "2021-01-06T18:38:13Z",
+  "duration_seconds": 8373,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Murasaki Shion"
+  ],
+  "stream_summary_zh_tw": "紫咲シオン的新年首場療癒歌回，開場聊到前一天頭痛休息與生活趣事後，接連演唱《うっせぇわ》、《Wishing》、《コネクト》、《猫》與《ふわふわ時間》等 12 首曲目，途中還穿插玩氦氣變聲罐與牛丼話題，最後唸讀 Superchat 結束直播。",
+  "track_count": 12,
+  "playable_track_count": 12,
+  "talk_chapter_count": 5,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_b4ca1417a3",
+      "start_seconds": 960,
+      "end_seconds": 1168,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "うっせぇわ",
+      "title_canonical": "うっせぇわ",
+      "original_artist": "Ado",
+      "singers": [
+        "Murasaki Shion"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_279255b113",
+      "start_seconds": 1580,
+      "end_seconds": 1919,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Wishing",
+      "title_canonical": "Wishing",
+      "original_artist": "レム (水瀬いのり)",
+      "singers": [
+        "Murasaki Shion"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_a55f43588d",
+      "start_seconds": 2122,
+      "end_seconds": 2200,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ハム太郎とっとこうた",
+      "title_canonical": "ハム太郎とっとこうた",
+      "original_artist": "ハムちゃんず",
+      "singers": [
+        "Murasaki Shion"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_ba0359d16e",
+      "start_seconds": 2355,
+      "end_seconds": 2605,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ただ君に晴れ",
+      "title_canonical": "ただ君に晴れ",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Murasaki Shion"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_637e72c3eb",
+      "start_seconds": 2816,
+      "end_seconds": 2933,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "KING",
+      "title_canonical": "KING",
+      "original_artist": "Kanaria",
+      "singers": [
+        "Murasaki Shion"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_a3bffa7d2a",
+      "start_seconds": 3351,
+      "end_seconds": 3610,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "コネクト",
+      "title_canonical": "コネクト",
+      "original_artist": "ClariS",
+      "singers": [
+        "Murasaki Shion"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_2cd9ec487e",
+      "start_seconds": 4113,
+      "end_seconds": 4321,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "LOS! LOS! LOS!",
+      "title_canonical": "LOS! LOS! LOS!",
+      "original_artist": "ターニャ・デグレチャフ (悠木碧)",
+      "singers": [
+        "Murasaki Shion"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_1336620345",
+      "start_seconds": 4620,
+      "end_seconds": 4732,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ふ・れ・ん・ど・し・た・い",
+      "title_canonical": "ふ・れ・ん・ど・し・た・い",
+      "original_artist": "学園生活部",
+      "singers": [
+        "Murasaki Shion"
+      ],
+      "version_note": "1番のみ",
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_1e86625ef0",
+      "start_seconds": 5365,
+      "end_seconds": 5619,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "猫",
+      "title_canonical": "猫",
+      "original_artist": "DISH//",
+      "singers": [
+        "Murasaki Shion"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_b155433617",
+      "start_seconds": 5951,
+      "end_seconds": 6151,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "バラライカ",
+      "title_canonical": "バラライカ",
+      "original_artist": "月島きらり starring 久住小春 (モーニング娘。)",
+      "singers": [
+        "Murasaki Shion"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_2fa33209d9",
+      "start_seconds": 6512,
+      "end_seconds": 6702,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "糸",
+      "title_canonical": "糸",
+      "original_artist": "中島みゆき",
+      "singers": [
+        "Murasaki Shion"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_3035e1f51e",
+      "start_seconds": 6740,
+      "end_seconds": 6955,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ふわふわ時間",
+      "title_canonical": "ふわふわ時間",
+      "original_artist": "桜高軽音部",
+      "singers": [
+        "Murasaki Shion"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 237,
+      "end_seconds": 959,
+      "title_zh_tw": "開場問候與近況雜談",
+      "summary_zh_tw": "向觀眾打招呼，聊到前一天因為頭痛休息、朋友話題與枕頭趣事。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1169,
+      "end_seconds": 1579,
+      "title_zh_tw": "手指受傷與髮色話題",
+      "summary_zh_tw": "分享手指割傷的小插曲與染髮顏色的感想。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 2934,
+      "end_seconds": 3350,
+      "title_zh_tw": "氦氣變聲罐玩樂",
+      "summary_zh_tw": "在歌與歌之間玩起氦氣變聲罐並與觀眾一起挑歌。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 3611,
+      "end_seconds": 4112,
+      "title_zh_tw": "起司牛丼與蔥花玉子牛丼話題",
+      "summary_zh_tw": "與觀眾熱烈討論起司牛丼與蔥花玉子牛丼的喜好。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 7029,
+      "end_seconds": 8371,
+      "title_zh_tw": "讀 Superchat 美食趣事雜談",
+      "summary_zh_tw": "唸讀 Superchat 並聊到苦味海膽壽司、過期布丁等日常趣事。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b093",
+  "source_generated_at": "2026-12-14T12:20:00Z"
+}

@@ -1,0 +1,206 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "2DAeMf8PWxY",
+  "channel_id": "UCUKD-uaobj9jiqB-VXt71mA",
+  "channel_name": "Shishiro Botan",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠/song】60万人ありがとうの歌枠！久々なので緊張する～！【獅白ぼたん/ホロライブ】",
+  "published_at": "2021-01-28T13:12:34Z",
+  "duration_seconds": 7035,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "獅白ぼたん"
+  ],
+  "stream_summary_zh_tw": "獅白牡丹慶祝YouTube訂閱突破60萬人的紀念歌回直播，選曲涵蓋懷舊動畫、椎名林檎、東京事變與治癒系抒情曲，最後以〈BLUE CLAPPER〉收尾，共演唱10首曲目。",
+  "track_count": 10,
+  "playable_track_count": 10,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_c9a04e32da",
+      "start_seconds": 270,
+      "end_seconds": 425,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ムーンライト伝説",
+      "title_canonical": "ムーンライト伝説",
+      "original_artist": "DALI",
+      "singers": [
+        "獅白ぼたん"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_cb59bc4ebf",
+      "start_seconds": 551,
+      "end_seconds": 777,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Give a reason",
+      "title_canonical": "Give a reason",
+      "original_artist": "林原めぐみ",
+      "singers": [
+        "獅白ぼたん"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_c4696d2e53",
+      "start_seconds": 871,
+      "end_seconds": 1150,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "secret base 〜君がくれたもの〜",
+      "title_canonical": "secret base 〜君がくれたもの〜",
+      "original_artist": "ZONE",
+      "singers": [
+        "獅白ぼたん"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_9da1bb43b6",
+      "start_seconds": 1225,
+      "end_seconds": 1460,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ミュージック・ファイター",
+      "title_canonical": "ミュージック・ファイター",
+      "original_artist": "D.D.&M",
+      "singers": [
+        "獅白ぼたん"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_4d078ffb22",
+      "start_seconds": 1626,
+      "end_seconds": 1810,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "空が鳴っている",
+      "title_canonical": "空が鳴っている",
+      "original_artist": "東京事変",
+      "singers": [
+        "獅白ぼたん"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_9d676d82ff",
+      "start_seconds": 2017,
+      "end_seconds": 2170,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "茎 (STEM)",
+      "title_canonical": "茎 (STEM)",
+      "original_artist": "椎名林檎",
+      "singers": [
+        "獅白ぼたん"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_cab05754f3",
+      "start_seconds": 2334,
+      "end_seconds": 2490,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "asphyxia",
+      "title_canonical": "asphyxia",
+      "original_artist": "Cö shu Nie",
+      "singers": [
+        "獅白ぼたん"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_aa8fe322a0",
+      "start_seconds": 2656,
+      "end_seconds": 2930,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "テルーの唄",
+      "title_canonical": "テルーの唄",
+      "original_artist": "手嶌葵",
+      "singers": [
+        "獅白ぼたん"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_4974c631b1",
+      "start_seconds": 3041,
+      "end_seconds": 3310,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "やさしい気持ち",
+      "title_canonical": "やさしい気持ち",
+      "original_artist": "Chara",
+      "singers": [
+        "獅白ぼたん"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_2192d7611c",
+      "start_seconds": 3438,
+      "end_seconds": 3686,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "BLUE CLAPPER",
+      "title_canonical": "BLUE CLAPPER",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "獅白ぼたん"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 270,
+      "title_zh_tw": "60萬訂閱感謝開場",
+      "summary_zh_tw": "牡丹感謝粉絲支持達成60萬訂閱，分享久違開歌回的緊張心情。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 3686,
+      "end_seconds": 7035,
+      "title_zh_tw": "歌後雜談與SuperChat感謝",
+      "summary_zh_tw": "演唱完畢後與觀眾聊天並唸讀SuperChat致謝。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b091",
+  "source_generated_at": "2026-12-14T12:00:00Z"
+}

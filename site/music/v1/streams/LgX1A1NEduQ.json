@@ -1,0 +1,366 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "LgX1A1NEduQ",
+  "channel_id": "UCdn5BQ06XqgXoAxIhbqw5Rg",
+  "channel_name": "Shirakami Fubuki",
+  "group": "JP",
+  "member_status": "active",
+  "title": "いろんな曲を歌いたい歌枠【ホロライブ/白上フブキ】",
+  "published_at": "2020-10-10T14:30:39Z",
+  "duration_seconds": 4852,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Shirakami Fubuki"
+  ],
+  "stream_summary_zh_tw": "白上吹雪隨性選曲的多元歌回，演唱了個人原創曲〈Say!ファンファーレ!〉以及〈ペガサス幻想〉、〈空色デイズ〉、〈オリオンをなぞる〉、〈天ノ弱〉、〈ポケモン言えるかな？〉與〈GO! GO! MANIAC〉等共20首完整與清唱片段曲目。",
+  "track_count": 20,
+  "playable_track_count": 20,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_b28bbec828",
+      "start_seconds": 354,
+      "end_seconds": 400,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "嵐の中で輝いて",
+      "title_canonical": "嵐の中で輝いて",
+      "original_artist": "米倉千尋",
+      "singers": [
+        "Shirakami Fubuki"
+      ],
+      "version_note": "清唱・部分",
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_b0a89f6721",
+      "start_seconds": 413,
+      "end_seconds": 455,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ペガサス幻想",
+      "title_canonical": "ペガサス幻想",
+      "original_artist": "MAKE-UP",
+      "singers": [
+        "Shirakami Fubuki"
+      ],
+      "version_note": "測試・部分",
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_b0a89f6721",
+      "start_seconds": 513,
+      "end_seconds": 720,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ペガサス幻想",
+      "title_canonical": "ペガサス幻想",
+      "original_artist": "MAKE-UP",
+      "singers": [
+        "Shirakami Fubuki"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_a874be47a3",
+      "start_seconds": 812,
+      "end_seconds": 1040,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Say!ファンファーレ!",
+      "title_canonical": "Say!ファンファーレ!",
+      "original_artist": "白上フブキ",
+      "singers": [
+        "Shirakami Fubuki"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_aaa2cb58a6",
+      "start_seconds": 1161,
+      "end_seconds": 1425,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "空色デイズ",
+      "title_canonical": "空色デイズ",
+      "original_artist": "中川翔子",
+      "singers": [
+        "Shirakami Fubuki"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_eeeacb7e10",
+      "start_seconds": 1439,
+      "end_seconds": 1660,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ドリドリ",
+      "title_canonical": "ドリドリ",
+      "original_artist": "中川翔子",
+      "singers": [
+        "Shirakami Fubuki"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_9400c5666c",
+      "start_seconds": 1852,
+      "end_seconds": 2110,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "オリオンをなぞる",
+      "title_canonical": "オリオンをなぞる",
+      "original_artist": "UNISON SQUARE GARDEN",
+      "singers": [
+        "Shirakami Fubuki"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_1e304a8c6e",
+      "start_seconds": 2174,
+      "end_seconds": 2455,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "心拍数#0822",
+      "title_canonical": "心拍数#0822",
+      "original_artist": "蝶々P",
+      "singers": [
+        "Shirakami Fubuki"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_923b9dd327",
+      "start_seconds": 2556,
+      "end_seconds": 2800,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "天ノ弱",
+      "title_canonical": "天ノ弱",
+      "original_artist": "164 feat. GUMI",
+      "singers": [
+        "Shirakami Fubuki"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_27592c5ab4",
+      "start_seconds": 2861,
+      "end_seconds": 2955,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ファンサ",
+      "title_canonical": "ファンサ",
+      "original_artist": "mona (CV: 夏川椎菜) / HoneyWorks",
+      "singers": [
+        "Shirakami Fubuki"
+      ],
+      "version_note": "僅第一段",
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_5b03c86798",
+      "start_seconds": 2981,
+      "end_seconds": 3135,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "終端の王と異世界の騎士",
+      "title_canonical": "終端の王と異世界の騎士 〜The Endia & The Knights〜",
+      "original_artist": "Sound Horizon",
+      "singers": [
+        "Shirakami Fubuki"
+      ],
+      "version_note": "清唱・部分",
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_f0306868ed",
+      "start_seconds": 3173,
+      "end_seconds": 3460,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ポケモン言えるかな？",
+      "title_canonical": "ポケモン言えるかな？",
+      "original_artist": "イマクニ?",
+      "singers": [
+        "Shirakami Fubuki"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_c9e3bcfd69",
+      "start_seconds": 3506,
+      "end_seconds": 3605,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "タイプ：ワイルド",
+      "title_canonical": "タイプ：ワイルド",
+      "original_artist": "松本梨香",
+      "singers": [
+        "Shirakami Fubuki"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_53ab4eecda",
+      "start_seconds": 3682,
+      "end_seconds": 3745,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "奈落の花",
+      "title_canonical": "奈落の花",
+      "original_artist": "島みやえい子",
+      "singers": [
+        "Shirakami Fubuki"
+      ],
+      "version_note": "清唱・部分",
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_4791275b9f",
+      "start_seconds": 3816,
+      "end_seconds": 3820,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "レッツゴー！陰陽師",
+      "title_canonical": "レッツゴー！陰陽師",
+      "original_artist": "矢部野彦麿&琴姫 With 坊主ダンサーズ",
+      "singers": [
+        "Shirakami Fubuki"
+      ],
+      "version_note": "清唱短句",
+      "clips": []
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_c09abe256a",
+      "start_seconds": 3821,
+      "end_seconds": 3865,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "I beg you",
+      "title_canonical": "I beg you",
+      "original_artist": "Aimer",
+      "singers": [
+        "Shirakami Fubuki"
+      ],
+      "version_note": "清唱・部分",
+      "clips": []
+    },
+    {
+      "track_index": 17,
+      "song_id": "song_d8ec43e1a8",
+      "start_seconds": 3921,
+      "end_seconds": 3940,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ベリーメロン",
+      "title_canonical": "ベリーメロン〜私の心をつかんだ良いメロン〜",
+      "original_artist": "ビクトリーム (CV: 若本規夫)",
+      "singers": [
+        "Shirakami Fubuki"
+      ],
+      "version_note": "清唱短句",
+      "clips": []
+    },
+    {
+      "track_index": 18,
+      "song_id": "song_ec861178a1",
+      "start_seconds": 3957,
+      "end_seconds": 4125,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "プナイプナイせんそう",
+      "title_canonical": "プナイプナイせんそう",
+      "original_artist": "イロドリミドリ (小仏凪 / CV: 佐倉薫)",
+      "singers": [
+        "Shirakami Fubuki"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 19,
+      "song_id": "song_62ecc1c1dd",
+      "start_seconds": 4286,
+      "end_seconds": 4530,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "GO! GO! MANIAC",
+      "title_canonical": "GO! GO! MANIAC",
+      "original_artist": "放課後ティータイム",
+      "singers": [
+        "Shirakami Fubuki"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 20,
+      "song_id": "song_84c8ca661a",
+      "start_seconds": 4608,
+      "end_seconds": 4635,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ルカルカ★ナイトフィーバー",
+      "title_canonical": "ルカルカ★ナイトフィーバー",
+      "original_artist": "samfree",
+      "singers": [
+        "Shirakami Fubuki"
+      ],
+      "version_note": "清唱短句",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 350,
+      "title_zh_tw": "開場與設備準備",
+      "summary_zh_tw": "吹雪向觀眾打招呼並調整伴奏與麥克風。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 4640,
+      "end_seconds": 4852,
+      "title_zh_tw": "收尾雜談與道別",
+      "summary_zh_tw": "結束演唱後與觀眾聊天道別。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b103",
+  "source_generated_at": "2026-12-14T12:00:20Z"
+}

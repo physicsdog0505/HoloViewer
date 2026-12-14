@@ -1,0 +1,132 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "cpT76L1Y-rE",
+  "channel_id": "UCJFZiqLMntJufDCHc6bQixg",
+  "channel_name": "hololive ホロライブ - VTuber Group",
+  "group": "Official",
+  "member_status": "official_group",
+  "title": "【重大発表あり！】アイドル4人集まってカラオケしたら可愛いし告知も上手くいくはず！【#とまらないホロライブ】",
+  "published_at": "2019-12-27T12:06:09Z",
+  "duration_seconds": 3644,
+  "category": "collab_karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Natsuiro Matsuri",
+    "Akai Haato",
+    "Sakura Miko",
+    "Usada Pekora"
+  ],
+  "stream_summary_zh_tw": "hololive 官方頻道的〈#とまらないホロライブ〉特別節目，由夏色祭、赤井心、櫻巫女與兔田佩克拉進行「最可愛卡拉OK對決」，各自演唱一首《偶像大師》或《我家有個魚乾妹》等可愛偶像曲，最後四人合唱〈Shiny Smily Story〉，並於後半段公開冬季活動與四期生出道等重大告知。",
+  "track_count": 5,
+  "playable_track_count": 5,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_dcc31bdab6",
+      "start_seconds": 1164,
+      "end_seconds": 1413,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "キラメキラリ",
+      "title_canonical": "キラメキラリ",
+      "original_artist": "高槻やよい (CV: 仁後真耶子)",
+      "singers": [
+        "Usada Pekora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_36a8ff32ae",
+      "start_seconds": 1468,
+      "end_seconds": 1680,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "かくしん的☆めたまるふぉ〜ぜっ!",
+      "title_canonical": "かくしん的☆めたまるふぉ〜ぜっ!",
+      "original_artist": "土間うまる (CV: 田中あいみ)",
+      "singers": [
+        "Akai Haato"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_bfcb7a16ef",
+      "start_seconds": 1740,
+      "end_seconds": 1974,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "おねだり Shall We 〜?",
+      "title_canonical": "おねだり Shall We 〜?",
+      "original_artist": "前川みく (CV: 高森奈津美)",
+      "singers": [
+        "Sakura Miko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_c19d0c5123",
+      "start_seconds": 2015,
+      "end_seconds": 2214,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "S(mile)ING!",
+      "title_canonical": "S(mile)ING!",
+      "original_artist": "島村卯月 (CV: 大橋彩香)",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_f8df3a45a1",
+      "start_seconds": 2257,
+      "end_seconds": 2508,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Shiny Smily Story",
+      "title_canonical": "Shiny Smily Story",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "Natsuiro Matsuri",
+        "Akai Haato",
+        "Sakura Miko",
+        "Usada Pekora"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 1160,
+      "title_zh_tw": "開場對決規則說明與第一輪挑戰",
+      "summary_zh_tw": "四位成員開場介紹「勝負由觀眾投票決定，勝者可進行重大告知」，並先進行即興心動台詞對決。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 2515,
+      "end_seconds": 3643,
+      "title_zh_tw": "冬季告知、懲罰台詞與結尾道別",
+      "summary_zh_tw": "公布 C97 冬コミ攤位周邊、年末年始與新春卡拉OK企劃、四期生天音彼方出道等情報，並進行懲罰台詞與全場收尾。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b111",
+  "source_generated_at": "2026-12-14T11:42:00Z"
+}

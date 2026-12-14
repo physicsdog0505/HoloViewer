@@ -1,0 +1,238 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "jqyinvEhLdg",
+  "channel_id": "UCK9V2B22uJYu3N7eR_BT9QA",
+  "channel_name": "Omaru Polka",
+  "group": "JP",
+  "member_status": "active",
+  "title": "味をしめた者の朝歌枠ゲリラ【ホロライブ/尾丸ポルカ】",
+  "published_at": "2020-10-20T00:04:22Z",
+  "duration_seconds": 3501,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "尾丸ポルカ"
+  ],
+  "stream_summary_zh_tw": "尾丸波爾卡的早晨突擊歌回，延續前次歌回的好手感接連演唱12首高能量動畫歌曲與偶像團體經典曲目，展現充滿朝氣的歌聲與互動。",
+  "track_count": 12,
+  "playable_track_count": 12,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_77179301cf",
+      "start_seconds": 161,
+      "end_seconds": 443,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ETERNAL BLAZE",
+      "title_canonical": "ETERNAL BLAZE",
+      "original_artist": "水樹奈々",
+      "singers": [
+        "尾丸ポルカ"
+      ],
+      "version_note": "於 04:25–04:31 誤唱成《青春バスガイド》片段後重新接回本曲。",
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_40d9c6c3aa",
+      "start_seconds": 462,
+      "end_seconds": 698,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Rising Hope",
+      "title_canonical": "Rising Hope",
+      "original_artist": "LiSA",
+      "singers": [
+        "尾丸ポルカ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_20e2fe7f10",
+      "start_seconds": 705,
+      "end_seconds": 908,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ブルーバード",
+      "title_canonical": "ブルーバード",
+      "original_artist": "いきものがかり",
+      "singers": [
+        "尾丸ポルカ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_25c9c2cbb6",
+      "start_seconds": 935,
+      "end_seconds": 1148,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "BLUE BIRD",
+      "title_canonical": "BLUE BIRD",
+      "original_artist": "浜崎あゆみ",
+      "singers": [
+        "尾丸ポルカ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_bb7a438375",
+      "start_seconds": 1169,
+      "end_seconds": 1420,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "カナシミ ブルー",
+      "title_canonical": "カナシミ ブルー",
+      "original_artist": "KinKi Kids",
+      "singers": [
+        "尾丸ポルカ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_bbd3a2b5dc",
+      "start_seconds": 1464,
+      "end_seconds": 1663,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "群青日和",
+      "title_canonical": "群青日和",
+      "original_artist": "東京事変",
+      "singers": [
+        "尾丸ポルカ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_76d506052e",
+      "start_seconds": 1680,
+      "end_seconds": 1940,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "トライアングラー",
+      "title_canonical": "トライアングラー",
+      "original_artist": "坂本真綾",
+      "singers": [
+        "尾丸ポルカ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_e596a8d806",
+      "start_seconds": 1970,
+      "end_seconds": 2200,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "真夏のSounds good!",
+      "title_canonical": "真夏のSounds good!",
+      "original_artist": "AKB48",
+      "singers": [
+        "尾丸ポルカ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_f87e1a3cfa",
+      "start_seconds": 2220,
+      "end_seconds": 2420,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "本気ボンバー!!",
+      "title_canonical": "本気ボンバー!!",
+      "original_artist": "Berryz工房",
+      "singers": [
+        "尾丸ポルカ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_c76726baff",
+      "start_seconds": 2428,
+      "end_seconds": 2675,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ココ☆ナツ",
+      "title_canonical": "ココ☆ナツ",
+      "original_artist": "ももいろクローバー",
+      "singers": [
+        "尾丸ポルカ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_c53c74a0c6",
+      "start_seconds": 2750,
+      "end_seconds": 3025,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "LOVEマシーン",
+      "title_canonical": "LOVEマシーン",
+      "original_artist": "モーニング娘。",
+      "singers": [
+        "尾丸ポルカ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_ad03dec962",
+      "start_seconds": 3152,
+      "end_seconds": 3350,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ようこそジャパリパークへ",
+      "title_canonical": "ようこそジャパリパークへ",
+      "original_artist": "どうぶつビスケッツ×PPP",
+      "singers": [
+        "尾丸ポルカ"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 161,
+      "title_zh_tw": "晨間突擊開場閒聊",
+      "summary_zh_tw": "尾丸波爾卡在早晨驚喜開台，笑稱上次歌回唱得意猶未盡而決定再開一場。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 3350,
+      "end_seconds": 3500,
+      "title_zh_tw": "唱完收尾與早安道別",
+      "summary_zh_tw": "唱完最後一首後感謝早起收聽的觀眾，準備迎接一天的開始並結束直播。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b102",
+  "source_generated_at": "2026-12-14T12:01:12Z"
+}

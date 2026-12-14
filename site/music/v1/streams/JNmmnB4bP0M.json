@@ -1,0 +1,226 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "JNmmnB4bP0M",
+  "channel_id": "UC5CwaMl1eIgY8h02uZw7u8A",
+  "channel_name": "Hoshimachi Suisei",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【3DLIVE】STARt IN THE SCREEEN!【#星街すいせい50万人記念ライブ】",
+  "published_at": "2020-10-19T13:15:21Z",
+  "duration_seconds": 4015,
+  "category": "3d_live",
+  "type_bucket": "3d_live",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "星街すいせい",
+    "天音かなた",
+    "常闇トワ",
+    "夏色まつり",
+    "ときのそら",
+    "AZKi"
+  ],
+  "stream_summary_zh_tw": "星街彗星為紀念YouTube頻道突破50萬訂閱舉辦的3D紀念演唱會，邀請天音彼方、常闇永遠、夏色祭、時乃空與AZKi擔任嘉賓，帶來共10首個人獨唱與合唱舞台。",
+  "track_count": 10,
+  "playable_track_count": 10,
+  "talk_chapter_count": 3,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_27df8db23a",
+      "start_seconds": 129,
+      "end_seconds": 435,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "A DECLARATION OF ×××",
+      "title_canonical": "A DECLARATION OF ×××",
+      "original_artist": "RAISE A SUILEN",
+      "singers": [
+        "星街すいせい"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_0533712e27",
+      "start_seconds": 450,
+      "end_seconds": 717,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "天球、彗星は夜を跨いで",
+      "title_canonical": "天球、彗星は夜を跨いで",
+      "original_artist": "星街すいせい",
+      "singers": [
+        "星街すいせい"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_7b27703586",
+      "start_seconds": 896,
+      "end_seconds": 1166,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "月陽-ツキアカリ-",
+      "title_canonical": "月陽-ツキアカリ-",
+      "original_artist": "みきとP",
+      "singers": [
+        "星街すいせい",
+        "天音かなた"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_bc919a3636",
+      "start_seconds": 1196,
+      "end_seconds": 1440,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "PLATONIC GIRL",
+      "title_canonical": "PLATONIC GIRL",
+      "original_artist": "みきとP",
+      "singers": [
+        "星街すいせい",
+        "常闇トワ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_122ecc7c4f",
+      "start_seconds": 1498,
+      "end_seconds": 1712,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "TRIal HEART ～恋の違反チケット～",
+      "title_canonical": "TRIal HEART ～恋の違反チケット～",
+      "original_artist": "南みれぃ(CV.芹澤優)",
+      "singers": [
+        "星街すいせい",
+        "天音かなた",
+        "常闇トワ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_4dc526b546",
+      "start_seconds": 1870,
+      "end_seconds": 2097,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "紅蓮華",
+      "title_canonical": "紅蓮華",
+      "original_artist": "LiSA",
+      "singers": [
+        "星街すいせい"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_596d6a6a59",
+      "start_seconds": 2252,
+      "end_seconds": 2538,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Believe Again",
+      "title_canonical": "Believe Again",
+      "original_artist": "Saint Snow",
+      "singers": [
+        "星街すいせい",
+        "夏色まつり"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_42456a7561",
+      "start_seconds": 2690,
+      "end_seconds": 2940,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "餞の鳥",
+      "title_canonical": "餞の鳥",
+      "original_artist": "D/Zeal",
+      "singers": [
+        "星街すいせい",
+        "ときのそら"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_0bcca684ac",
+      "start_seconds": 3017,
+      "end_seconds": 3279,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "いのち",
+      "title_canonical": "いのち",
+      "original_artist": "AZKi",
+      "singers": [
+        "星街すいせい",
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_5dc1d6a038",
+      "start_seconds": 3640,
+      "end_seconds": 3969,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ダイアモンド クレバス",
+      "title_canonical": "ダイアモンド クレバス",
+      "original_artist": "シェリル・ノーム starring May'n",
+      "singers": [
+        "星街すいせい"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 129,
+      "title_zh_tw": "50萬訂閱3D紀念演唱會開場",
+      "summary_zh_tw": "演唱會片頭動畫與星街彗星登場，宣告50萬訂閱紀念3D演唱會正式揭幕。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 3279,
+      "end_seconds": 3640,
+      "title_zh_tw": "中場感言與周邊公告",
+      "summary_zh_tw": "與AZKi合唱後進行紀念周邊商品與活動告知，並回顧達成50萬訂閱的心路歷程。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 3969,
+      "end_seconds": 4015,
+      "title_zh_tw": "謝幕道別",
+      "summary_zh_tw": "演唱壓軸曲後向所有觀眾與嘉賓致謝，圓滿結束3D演唱會。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b102",
+  "source_generated_at": "2026-12-14T12:01:12Z"
+}

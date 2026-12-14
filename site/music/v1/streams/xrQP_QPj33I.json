@@ -1,0 +1,238 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "xrQP_QPj33I",
+  "channel_id": "UC7fk0CB07ly8oSl0aqKkqFg",
+  "channel_name": "Nakiri Ayame",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】歌強化するぞぉぉぉぉおぉぉお～～！",
+  "published_at": "2021-01-10T16:23:05Z",
+  "duration_seconds": 7806,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "百鬼あやめ"
+  ],
+  "stream_summary_zh_tw": "百鬼あやめ的歌唱強化練習歌回，共演唱 12 首曲目，包含《空色デイズ》、《タッチ》、《KING》、《シャルル》與《イェイ！イェイ！イェイ！》等動畫與 Vocaloid 曲目。",
+  "track_count": 12,
+  "playable_track_count": 12,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_aaa2cb58a6",
+      "start_seconds": 748,
+      "end_seconds": 985,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "空色デイズ",
+      "title_canonical": "空色デイズ",
+      "original_artist": "中川翔子",
+      "singers": [
+        "百鬼あやめ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_dd99a1863e",
+      "start_seconds": 1137,
+      "end_seconds": 1332,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "タッチ",
+      "title_canonical": "タッチ",
+      "original_artist": "岩崎良美",
+      "singers": [
+        "百鬼あやめ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_c9a04e32da",
+      "start_seconds": 1407,
+      "end_seconds": 1572,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ムーンライト伝説",
+      "title_canonical": "ムーンライト伝説",
+      "original_artist": "DALI",
+      "singers": [
+        "百鬼あやめ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_637e72c3eb",
+      "start_seconds": 1669,
+      "end_seconds": 1802,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "KING",
+      "title_canonical": "KING",
+      "original_artist": "Kanaria",
+      "singers": [
+        "百鬼あやめ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_48ed48a2ee",
+      "start_seconds": 2053,
+      "end_seconds": 2300,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "君がいない未来",
+      "title_canonical": "君がいない未来",
+      "original_artist": "Do As Infinity",
+      "singers": [
+        "百鬼あやめ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_bb9518abe2",
+      "start_seconds": 2412,
+      "end_seconds": 2684,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Q&A リサイタル！",
+      "title_canonical": "Q&A リサイタル！",
+      "original_artist": "戸松遥",
+      "singers": [
+        "百鬼あやめ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_b4ca1417a3",
+      "start_seconds": 3271,
+      "end_seconds": 3360,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "うっせぇわ",
+      "title_canonical": "うっせぇわ",
+      "original_artist": "Ado",
+      "singers": [
+        "百鬼あやめ"
+      ],
+      "version_note": "短版試唱",
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_7c72d765e9",
+      "start_seconds": 3469,
+      "end_seconds": 3703,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "シャルル",
+      "title_canonical": "シャルル",
+      "original_artist": "バルーン",
+      "singers": [
+        "百鬼あやめ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_7dd0f0cdff",
+      "start_seconds": 3850,
+      "end_seconds": 4144,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "星が瞬くこんな夜に",
+      "title_canonical": "星が瞬くこんな夜に",
+      "original_artist": "supercell",
+      "singers": [
+        "百鬼あやめ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_fbb69f85a0",
+      "start_seconds": 4274,
+      "end_seconds": 4458,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ブリキノダンス",
+      "title_canonical": "ブリキノダンス",
+      "original_artist": "日向電工",
+      "singers": [
+        "百鬼あやめ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_25c6c49a8c",
+      "start_seconds": 4593,
+      "end_seconds": 4867,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ドライフラワー",
+      "title_canonical": "ドライフラワー",
+      "original_artist": "優里",
+      "singers": [
+        "百鬼あやめ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_40ccf18cff",
+      "start_seconds": 5015,
+      "end_seconds": 5242,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "イェイ！イェイ！イェイ！",
+      "title_canonical": "イェイ！イェイ！イェイ！",
+      "original_artist": "吉田仁美",
+      "singers": [
+        "百鬼あやめ"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 748,
+      "title_zh_tw": "開場問候與練習目標雜談",
+      "summary_zh_tw": "與觀眾打招呼並聊到本次歌唱強化練習的目標。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 5242,
+      "end_seconds": 7806,
+      "title_zh_tw": "歌後長篇雜談與讀留言收尾",
+      "summary_zh_tw": "演唱結束後與觀眾進行長時間閒聊與讀留言，最後道別收尾。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b092",
+  "source_generated_at": "2026-12-14T11:58:00Z"
+}

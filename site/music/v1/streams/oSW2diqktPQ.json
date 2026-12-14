@@ -1,0 +1,334 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "oSW2diqktPQ",
+  "channel_id": "UCCzUftO8KOVkV4wQG1vkUvg",
+  "channel_name": "Houshou Marine",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌ってみた】アニメソング歌枠♪/Singing Anime Songs【ホロライブ/宝鐘マリン】",
+  "published_at": "2021-01-12T17:01:11Z",
+  "duration_seconds": 10224,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "宝鐘マリン"
+  ],
+  "stream_summary_zh_tw": "寶鐘瑪琳的動畫歌曲主題歌回直播，從〈Catch You Catch Me〉、〈ホームワークが終わらない〉唱到〈残酷な天使のテーゼ〉、〈メリッサ〉、〈創聖のアクエリオン〉、吉卜力組曲，最後以〈Ahoy!! 我ら宝鐘海賊団☆〉作結，共演唱18首曲目。",
+  "track_count": 18,
+  "playable_track_count": 18,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_22f5f4f105",
+      "start_seconds": 385,
+      "end_seconds": 562,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Catch You Catch Me",
+      "title_canonical": "Catch You Catch Me",
+      "original_artist": "グミ",
+      "singers": [
+        "宝鐘マリン"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_f72ad2073c",
+      "start_seconds": 685,
+      "end_seconds": 810,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ホームワークが終わらない",
+      "title_canonical": "ホームワークが終わらない",
+      "original_artist": "馬渡松子",
+      "singers": [
+        "宝鐘マリン"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_be9132c6fa",
+      "start_seconds": 907,
+      "end_seconds": 1127,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "残酷な天使のテーゼ",
+      "title_canonical": "残酷な天使のテーゼ",
+      "original_artist": "高橋洋子",
+      "singers": [
+        "宝鐘マリン"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_ac859d6201",
+      "start_seconds": 1209,
+      "end_seconds": 1455,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ジョジョ〜その血の運命〜",
+      "title_canonical": "ジョジョ〜その血の運命〜",
+      "original_artist": "富永TOMMY弘明",
+      "singers": [
+        "宝鐘マリン"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_332e22b0b3",
+      "start_seconds": 1581,
+      "end_seconds": 1770,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "OK!",
+      "title_canonical": "OK!",
+      "original_artist": "松本梨香",
+      "singers": [
+        "宝鐘マリン"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_0a7e8aee66",
+      "start_seconds": 1846,
+      "end_seconds": 1917,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ノーザンクロス",
+      "title_canonical": "ノーザンクロス",
+      "original_artist": "シェリル・ノーム starring May'n",
+      "singers": [
+        "宝鐘マリン"
+      ],
+      "version_note": "短版",
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_c85ef5780a",
+      "start_seconds": 2019,
+      "end_seconds": 2252,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "微笑みの爆弾",
+      "title_canonical": "微笑みの爆弾",
+      "original_artist": "馬渡松子",
+      "singers": [
+        "宝鐘マリン"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_dd99a1863e",
+      "start_seconds": 2292,
+      "end_seconds": 2516,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "タッチ",
+      "title_canonical": "タッチ",
+      "original_artist": "岩崎良美",
+      "singers": [
+        "宝鐘マリン"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_058a52ed2f",
+      "start_seconds": 2677,
+      "end_seconds": 2866,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ルパン三世のテーマ",
+      "title_canonical": "ルパン三世のテーマ",
+      "original_artist": "ピートマック・ジュニア",
+      "singers": [
+        "宝鐘マリン"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_d1886bcc4c",
+      "start_seconds": 2908,
+      "end_seconds": 3167,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "メリッサ",
+      "title_canonical": "メリッサ",
+      "original_artist": "ポルノグラフィティ",
+      "singers": [
+        "宝鐘マリン"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_4752215de6",
+      "start_seconds": 3193,
+      "end_seconds": 3371,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "V.I.P",
+      "title_canonical": "V.I.P",
+      "original_artist": "シド",
+      "singers": [
+        "宝鐘マリン"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_89655055d1",
+      "start_seconds": 3444,
+      "end_seconds": 3707,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "創聖のアクエリオン",
+      "title_canonical": "創聖のアクエリオン",
+      "original_artist": "AKINO",
+      "singers": [
+        "宝鐘マリン"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_9bb5456042",
+      "start_seconds": 3812,
+      "end_seconds": 4026,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "檄!帝国華撃団",
+      "title_canonical": "檄!帝国華撃団",
+      "original_artist": "真宮寺さくら（横山智佐）＆帝国歌劇団",
+      "singers": [
+        "宝鐘マリン"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_c9a04e32da",
+      "start_seconds": 4089,
+      "end_seconds": 4246,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ムーンライト伝説",
+      "title_canonical": "ムーンライト伝説",
+      "original_artist": "DALI",
+      "singers": [
+        "宝鐘マリン"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_89092a853c",
+      "start_seconds": 4412,
+      "end_seconds": 4621,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "世界の約束",
+      "title_canonical": "世界の約束",
+      "original_artist": "倍賞千恵子",
+      "singers": [
+        "宝鐘マリン"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_a0458c94cb",
+      "start_seconds": 4700,
+      "end_seconds": 4945,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "カントリー・ロード",
+      "title_canonical": "カントリー・ロード",
+      "original_artist": "本名陽子",
+      "singers": [
+        "宝鐘マリン"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 17,
+      "song_id": "song_2f137ab807",
+      "start_seconds": 5126,
+      "end_seconds": 5293,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ルージュの伝言",
+      "title_canonical": "ルージュの伝言",
+      "original_artist": "荒井由実",
+      "singers": [
+        "宝鐘マリン"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 18,
+      "song_id": "song_e290d796dd",
+      "start_seconds": 5339,
+      "end_seconds": 5620,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Ahoy!! 我ら宝鐘海賊団☆",
+      "title_canonical": "Ahoy!! 我ら宝鐘海賊団☆",
+      "original_artist": "宝鐘マリン",
+      "singers": [
+        "宝鐘マリン"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 385,
+      "title_zh_tw": "開場問候",
+      "summary_zh_tw": "瑪琳與觀眾打招呼並準備動畫歌回曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 5620,
+      "end_seconds": 10223,
+      "title_zh_tw": "歌後長篇雜談與SuperChat感謝",
+      "summary_zh_tw": "演唱結束後與觀眾聊天並唸讀SuperChat致謝。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b092",
+  "source_generated_at": "2026-12-14T12:00:00Z"
+}

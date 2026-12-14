@@ -1,0 +1,198 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "DdQm4ajNpQ4",
+  "channel_id": "UCYz_5n-uDuChHtLo7My1HnQ",
+  "channel_name": "Kureiji Ollie",
+  "group": "ID",
+  "member_status": "active",
+  "title": "【KARAOKE】A SINGING ZOMBIE IDOL【Hololive Indonesia 2nd Gen】",
+  "published_at": "2021-01-27T10:06:32Z",
+  "duration_seconds": 5350,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "description",
+  "participants": [
+    "Kureiji Ollie"
+  ],
+  "stream_summary_zh_tw": "Kureiji Ollie 歌回直播，依說明欄曲目與字幕時間軸演唱《魔法少女小圓》〈コネクト〉、〈千本桜〉、〈シャイニンパワー〉、〈ぴゅあぴゅあはーと〉、〈U&I〉、〈恋愛サーキュレーション〉、〈SUNNY DAY SONG〉、〈KING〉、〈Kataomoi〉及〈AIAIAI〉共 10 首歌曲。",
+  "track_count": 10,
+  "playable_track_count": 10,
+  "talk_chapter_count": 1,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_a3bffa7d2a",
+      "start_seconds": 406,
+      "end_seconds": 644,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "コネクト - ClariS",
+      "title_canonical": "コネクト",
+      "original_artist": "ClariS",
+      "singers": [
+        "Kureiji Ollie"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_49e076ac12",
+      "start_seconds": 840,
+      "end_seconds": 1064,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "千本桜 - 黒うさP feat. 初音ミク",
+      "title_canonical": "千本桜",
+      "original_artist": "黒うさP feat. 初音ミク",
+      "singers": [
+        "Kureiji Ollie"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_ac58c94374",
+      "start_seconds": 1260,
+      "end_seconds": 1500,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "シャイニンパワ - Berryz Koubou",
+      "title_canonical": "シャイニンパワー",
+      "original_artist": "Berryz工房",
+      "singers": [
+        "Kureiji Ollie"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_e13eed8899",
+      "start_seconds": 1834,
+      "end_seconds": 2115,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ぴゅあぴゅあはーと - 放課後ティータイム",
+      "title_canonical": "ぴゅあぴゅあはーと",
+      "original_artist": "放課後ティータイム",
+      "singers": [
+        "Kureiji Ollie"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_13373ff881",
+      "start_seconds": 2282,
+      "end_seconds": 2564,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "U&I - 放課後ティータイム",
+      "title_canonical": "U&I",
+      "original_artist": "放課後ティータイム",
+      "singers": [
+        "Kureiji Ollie"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_b9464786db",
+      "start_seconds": 2921,
+      "end_seconds": 3202,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "恋愛サーキュレーション - 花澤 香菜",
+      "title_canonical": "恋愛サーキュレーション",
+      "original_artist": "花澤香菜",
+      "singers": [
+        "Kureiji Ollie"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_a47aaf4c29",
+      "start_seconds": 3402,
+      "end_seconds": 3680,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "SUNNY DAY SONG - μ's",
+      "title_canonical": "SUNNY DAY SONG",
+      "original_artist": "μ's",
+      "singers": [
+        "Kureiji Ollie"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_637e72c3eb",
+      "start_seconds": 3976,
+      "end_seconds": 4117,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "KING - Kanaria",
+      "title_canonical": "KING",
+      "original_artist": "Kanaria",
+      "singers": [
+        "Kureiji Ollie"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_8a5e43cc63",
+      "start_seconds": 4330,
+      "end_seconds": 4610,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Kataomoi - Aimer",
+      "title_canonical": "カタオモイ",
+      "original_artist": "Aimer",
+      "singers": [
+        "Kureiji Ollie"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_3a414bb07e",
+      "start_seconds": 4951,
+      "end_seconds": 5130,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "AIAIAI(feat. 中田ヤスタカ) - キズナアイ",
+      "title_canonical": "AIAIAI (feat. 中田ヤスタカ)",
+      "original_artist": "Kizuna AI",
+      "singers": [
+        "Kureiji Ollie"
+      ],
+      "version_note": "short ver.",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 405,
+      "title_zh_tw": "開場問候與試音準備",
+      "summary_zh_tw": "向觀眾打招呼並調整歌回音效設定。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b091",
+  "source_generated_at": "2026-12-14T11:46:00Z"
+}

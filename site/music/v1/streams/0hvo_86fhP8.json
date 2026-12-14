@@ -1,0 +1,206 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "0hvo_86fhP8",
+  "channel_id": "UCa9Y57gfeY0Zro_noHRVrnw",
+  "channel_name": "Himemori Luna",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】Sing a Song タイム！アニソンとか歌うのら～🎵【姫森ルーナ/ホロライブ】",
+  "published_at": "2020-09-20T10:57:17Z",
+  "duration_seconds": 5958,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Himemori Luna"
+  ],
+  "stream_summary_zh_tw": "姫森ルーナ舉辦的動畫歌與流行歌枠，演唱了〈CHA-LA HEAD-CHA-LA〉、〈太陽曰く燃えよカオス〉、〈ラムのラブソング〉、〈only my railgun〉、〈香水〉、〈檄!帝国華撃団〉與演歌名曲〈天城越え〉等 10 首曲目，最後進行了溫馨的超級留言感謝時間。",
+  "track_count": 10,
+  "playable_track_count": 10,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_0bd6a97b93",
+      "start_seconds": 399,
+      "end_seconds": 592,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "CHA-LA HEAD-CHA-LA",
+      "title_canonical": "CHA-LA HEAD-CHA-LA",
+      "original_artist": "影山ヒロノブ",
+      "singers": [
+        "Himemori Luna"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_80cfb6b917",
+      "start_seconds": 751,
+      "end_seconds": 1000,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "太陽曰く燃えよカオス",
+      "title_canonical": "太陽曰く燃えよカオス",
+      "original_artist": "後ろから這いより隊G",
+      "singers": [
+        "Himemori Luna"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_fb5f9d8e64",
+      "start_seconds": 1208,
+      "end_seconds": 1371,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ラムのラブソング",
+      "title_canonical": "ラムのラブソング",
+      "original_artist": "松谷祐子",
+      "singers": [
+        "Himemori Luna"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_b8d1bac5b9",
+      "start_seconds": 1646,
+      "end_seconds": 1911,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Butter-Fly",
+      "title_canonical": "Butter-Fly",
+      "original_artist": "和田光司",
+      "singers": [
+        "Himemori Luna"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_e52a8ac2f0",
+      "start_seconds": 2241,
+      "end_seconds": 2450,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "JINGO JUNGLE",
+      "title_canonical": "JINGO JUNGLE",
+      "original_artist": "MYTH & ROID",
+      "singers": [
+        "Himemori Luna"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_01fa37e5d4",
+      "start_seconds": 2711,
+      "end_seconds": 2951,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "only my railgun",
+      "title_canonical": "only my railgun",
+      "original_artist": "fripSide",
+      "singers": [
+        "Himemori Luna"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_a4876d4897",
+      "start_seconds": 3193,
+      "end_seconds": 3440,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "香水",
+      "title_canonical": "香水",
+      "original_artist": "瑛人",
+      "singers": [
+        "Himemori Luna"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_0f7e8527b1",
+      "start_seconds": 3702,
+      "end_seconds": 3861,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "檄!帝国華撃団",
+      "title_canonical": "檄!帝国華撃団",
+      "original_artist": "真宮寺さくら & 帝国歌劇団",
+      "singers": [
+        "Himemori Luna"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_ca7bdbbcdd",
+      "start_seconds": 4064,
+      "end_seconds": 4311,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "天城越え",
+      "title_canonical": "天城越え",
+      "original_artist": "石川さゆり",
+      "singers": [
+        "Himemori Luna"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_457d5ebd00",
+      "start_seconds": 4564,
+      "end_seconds": 4821,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "はじめてのチュウ",
+      "title_canonical": "はじめてのチュウ",
+      "original_artist": "あんしんパパ",
+      "singers": [
+        "Himemori Luna"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 399,
+      "title_zh_tw": "開場問候與歌枠準備",
+      "summary_zh_tw": "姫森ルーナ與觀眾親切問候，介紹這次將演唱動畫歌等各種曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 4821,
+      "end_seconds": 5950,
+      "title_zh_tw": "超級留言感謝與結尾雜談",
+      "summary_zh_tw": "演唱結束後唸讀超級留言並感謝觀眾支持，聊日常近況後結束直播。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b104",
+  "source_generated_at": "2026-12-14T12:00:00Z"
+}

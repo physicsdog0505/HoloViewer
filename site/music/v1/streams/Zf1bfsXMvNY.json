@@ -1,0 +1,198 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "Zf1bfsXMvNY",
+  "channel_id": "UCCzUftO8KOVkV4wQG1vkUvg",
+  "channel_name": "Houshou Marine",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【#ホロライブクリスマス】たのしい歌枠リレー！Song Relay【ホロライブ/宝鐘マリン】",
+  "published_at": "2020-12-25T11:34:12Z",
+  "duration_seconds": 1907,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Houshou Marine"
+  ],
+  "stream_summary_zh_tw": "寶鐘瑪琳於 2020 年聖誕節參與 Hololive 聖誕歌回接力，接棒不知火芙蕾雅並交棒給紫咲詩音。考量接力活動受眾廣，船長捨棄昭和老歌改唱七首大眾耳熟能詳的經典金曲，最後以短版原創曲收尾。",
+  "track_count": 7,
+  "playable_track_count": 7,
+  "talk_chapter_count": 7,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_b88df777d3",
+      "start_seconds": 81,
+      "end_seconds": 353,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "広瀬香美 - ロマンスの神様",
+      "title_canonical": "ロマンスの神様",
+      "original_artist": "広瀬香美",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_676161f0ce",
+      "start_seconds": 374,
+      "end_seconds": 620,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "田村ゆかり - fancy baby doll",
+      "title_canonical": "fancy baby doll",
+      "original_artist": "田村ゆかり",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_283012b50d",
+      "start_seconds": 665,
+      "end_seconds": 892,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ポルノグラフィティ - サウダージ",
+      "title_canonical": "サウダージ",
+      "original_artist": "ポルノグラフィティ",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_02253d9119",
+      "start_seconds": 938,
+      "end_seconds": 1246,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "中島美嘉 - 雪の華",
+      "title_canonical": "雪の華",
+      "original_artist": "中島美嘉",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_aaa2cb58a6",
+      "start_seconds": 1285,
+      "end_seconds": 1526,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "中川翔子 - 空色デイズ",
+      "title_canonical": "空色デイズ",
+      "original_artist": "中川翔子",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_a969969e10",
+      "start_seconds": 1550,
+      "end_seconds": 1778,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "UNISON SQUARE GARDEN - シュガーソングとビターステップ",
+      "title_canonical": "シュガーソングとビターステップ",
+      "original_artist": "UNISON SQUARE GARDEN",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_e290d796dd",
+      "start_seconds": 1800,
+      "end_seconds": 1906,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "宝鐘マリン - Ahoy!! 我ら宝鐘海賊団☆",
+      "title_canonical": "Ahoy!! 我ら宝鐘海賊団☆",
+      "original_artist": "宝鐘マリン",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": "ショートバージョン",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 26,
+      "end_seconds": 81,
+      "title_zh_tw": "開場問候與選曲方針說明",
+      "summary_zh_tw": "表示原本想唱昭和歌謠，但顧及接力觀眾改唱大家耳熟能詳的冬季與流行經典。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 353,
+      "end_seconds": 374,
+      "title_zh_tw": "自嘲吐槽與兔田佩克拉印象曲",
+      "summary_zh_tw": "為自己唱到一半的即興吐槽道歉，並表示接下來這首在腦中充滿佩克拉的印象。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 623,
+      "end_seconds": 665,
+      "title_zh_tw": "高音消耗與拿手低音曲切換",
+      "summary_zh_tw": "笑說上一首高音太累人，決定插入拿手的低音經典歌曲喘口氣。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 892,
+      "end_seconds": 938,
+      "title_zh_tw": "冬季抒情經典導入",
+      "summary_zh_tw": "簡單解釋剛剛的即興台詞後，預告接下來要演唱充滿冬日氣息的名曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 1249,
+      "end_seconds": 1285,
+      "title_zh_tw": "拉高情緒的動漫熱血曲預告",
+      "summary_zh_tw": "擔心連唱抒情歌讓氣氛冷下來，宣布改用高昂熱血的經典動畫歌炒熱現場。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 1526,
+      "end_seconds": 1550,
+      "title_zh_tw": "全箱接力共鳴選曲說明",
+      "summary_zh_tw": "強調箱推接力要讓每位成員的粉絲都聽得開心，隨即進入下一首高人氣曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 1782,
+      "end_seconds": 1800,
+      "title_zh_tw": "交棒紫咲詩音與短版原創曲預告",
+      "summary_zh_tw": "預告下一棒是紫咲詩音，並宣布以短版個人原創曲為這場接力劃下句點。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b094",
+  "source_generated_at": "2026-12-14T12:20:00Z"
+}

@@ -1,0 +1,174 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "TBcZYbyhNmM",
+  "channel_id": "UCdyqAaZDKHXg4Ahi7VENThQ",
+  "channel_name": "Shirogane Noel",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】謎の元気が出ると噂の歌枠🍀楽しい1時間にしよ！【白銀ノエル/ホロライブ】",
+  "published_at": "2020-09-21T11:13:07Z",
+  "duration_seconds": 3917,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Shirogane Noel"
+  ],
+  "stream_summary_zh_tw": "白銀ノエル舉辦的一小時活力歌枠，以充滿元氣的曲目為主軸，演唱了〈BOMBER HEAD!〉、〈God knows...〉、〈残酷な天使のテーゼ〉、〈紅蓮華〉、〈完全感覚Dreamer〉與〈バラライカ〉等 8 首熱血動畫歌與搖滾經典。",
+  "track_count": 8,
+  "playable_track_count": 8,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_ddb9c55550",
+      "start_seconds": 385,
+      "end_seconds": 570,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "BOMBER HEAD!",
+      "title_canonical": "BOMBER HEAD!",
+      "original_artist": "m.c.A・T",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_a0bdcb3e9a",
+      "start_seconds": 785,
+      "end_seconds": 1038,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "God knows...",
+      "title_canonical": "God knows...",
+      "original_artist": "涼宮ハルヒ (平野綾)",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_be9132c6fa",
+      "start_seconds": 1221,
+      "end_seconds": 1498,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "残酷な天使のテーゼ",
+      "title_canonical": "残酷な天使のテーゼ",
+      "original_artist": "高橋洋子",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_d541b66577",
+      "start_seconds": 1665,
+      "end_seconds": 1905,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "シャカビーチ〜Laka Laka La〜",
+      "title_canonical": "シャカビーチ〜Laka Laka La〜",
+      "original_artist": "UVERworld",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_4dc526b546",
+      "start_seconds": 2140,
+      "end_seconds": 2375,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "紅蓮華",
+      "title_canonical": "紅蓮華",
+      "original_artist": "LiSA",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_325773ec3e",
+      "start_seconds": 2508,
+      "end_seconds": 2750,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "完全感覚Dreamer",
+      "title_canonical": "完全感覚Dreamer",
+      "original_artist": "ONE OK ROCK",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_b1285be37f",
+      "start_seconds": 3055,
+      "end_seconds": 3286,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "バカサバイバー",
+      "title_canonical": "バカサバイバー",
+      "original_artist": "ウルフルズ",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_7ad6384a43",
+      "start_seconds": 3555,
+      "end_seconds": 3749,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "バラライカ",
+      "title_canonical": "バラライカ",
+      "original_artist": "月島きらり starring 久住小春",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 385,
+      "title_zh_tw": "開場問候與元氣歌枠說明",
+      "summary_zh_tw": "白銀ノエル與觀眾問候，聊到這次一小時歌枠希望能帶給大家滿滿的活力。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 3750,
+      "end_seconds": 3898,
+      "title_zh_tw": "結尾感想與道別",
+      "summary_zh_tw": "感謝觀眾陪伴度過愉快的一小時歌枠並道別。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b104",
+  "source_generated_at": "2026-12-14T12:00:00Z"
+}

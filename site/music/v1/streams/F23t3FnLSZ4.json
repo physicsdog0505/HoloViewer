@@ -1,0 +1,158 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "F23t3FnLSZ4",
+  "channel_id": "UCZlDXzGoo7d44bwdNObFacg",
+  "channel_name": "Amane Kanata",
+  "group": "JP",
+  "member_status": "graduated",
+  "title": "【げつよる歌枠】Good bye★GETSUYOU★【天音かなた/ホロライブ4期生】",
+  "published_at": "2020-10-05T11:58:57Z",
+  "duration_seconds": 6590,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Amane Kanata"
+  ],
+  "stream_summary_zh_tw": "天音彼方於週一夜晚舉辦的歌回直播，共演唱 7 首涵蓋動畫經典與流行曲目的歌曲，後半段則與觀眾進行長時間雜談與感謝互動。",
+  "track_count": 7,
+  "playable_track_count": 7,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_29902556f1",
+      "start_seconds": 283,
+      "end_seconds": 535,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "God knows...",
+      "title_canonical": "God knows...",
+      "original_artist": "平野綾",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_cad69e2d32",
+      "start_seconds": 675,
+      "end_seconds": 958,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ライオン",
+      "title_canonical": "ライオン",
+      "original_artist": "May'n・中島愛",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_fb5f9d8e64",
+      "start_seconds": 1098,
+      "end_seconds": 1253,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ラムのラブソング",
+      "title_canonical": "ラムのラブソング",
+      "original_artist": "松谷祐子",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_8ba2729f1e",
+      "start_seconds": 1372,
+      "end_seconds": 1698,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "星間飛行",
+      "title_canonical": "星間飛行",
+      "original_artist": "ランカ・リー=中島愛",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_3355df1049",
+      "start_seconds": 1770,
+      "end_seconds": 2033,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "感電",
+      "title_canonical": "感電",
+      "original_artist": "米津玄師",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": "高八度演唱（+1 octave）",
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_e290d796dd",
+      "start_seconds": 2200,
+      "end_seconds": 2515,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Ahoy!! 我ら宝鐘海賊団☆",
+      "title_canonical": "Ahoy!! 我ら宝鐘海賊団☆",
+      "original_artist": "宝鐘マリン",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_63331c0df0",
+      "start_seconds": 2777,
+      "end_seconds": 3040,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "アウトサイダー",
+      "title_canonical": "アウトサイダー",
+      "original_artist": "Eve",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": "中間試音後於 47:30 左右重新開唱",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 283,
+      "title_zh_tw": "開場問候與週末近況",
+      "summary_zh_tw": "天音彼方於週一晚間開場，與觀眾閒聊並準備進入歌回環節。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 3040,
+      "end_seconds": 6587,
+      "title_zh_tw": "後半段雜談與結尾謝幕",
+      "summary_zh_tw": "結束 7 首歌曲演唱後，與聊天室進行長時間雜談互動並道別收播。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b103",
+  "source_generated_at": "2026-12-14T12:01:15Z"
+}

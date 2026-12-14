@@ -1,0 +1,222 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "tA36IfruxOw",
+  "channel_id": "UCp-5t9SrOQwXMU7iIjQfARg",
+  "channel_name": "Ookami Mio",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【おうち３D】秋の夜長のド深夜お歌枠【大神ミオ】",
+  "published_at": "2020-10-19T16:37:48Z",
+  "duration_seconds": 5160,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "大神ミオ"
+  ],
+  "stream_summary_zh_tw": "大神澪以居家3D模式進行的深夜秋夜歌回，在溫馨輕鬆的氣氛中演唱了11首以月亮、秋夜與抒情為主題的經典日語歌曲，並穿插與觀眾的深夜閒聊與樂曲調整。",
+  "track_count": 11,
+  "playable_track_count": 11,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_bef89f8baf",
+      "start_seconds": 355,
+      "end_seconds": 655,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Pretender",
+      "title_canonical": "Pretender",
+      "original_artist": "Official髭男dism",
+      "singers": [
+        "大神ミオ"
+      ],
+      "version_note": "演唱中段於 09:00–09:55 左右重新確認旋律並重唱。",
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_4dc526b546",
+      "start_seconds": 855,
+      "end_seconds": 1085,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "紅蓮華",
+      "title_canonical": "紅蓮華",
+      "original_artist": "LiSA",
+      "singers": [
+        "大神ミオ"
+      ],
+      "version_note": "鋼琴伴奏版",
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_276c6f640f",
+      "start_seconds": 1270,
+      "end_seconds": 1538,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "三日月",
+      "title_canonical": "三日月",
+      "original_artist": "絢香",
+      "singers": [
+        "大神ミオ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_b4bd49aa02",
+      "start_seconds": 1688,
+      "end_seconds": 1980,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "月光",
+      "title_canonical": "月光",
+      "original_artist": "鬼束ちひろ",
+      "singers": [
+        "大神ミオ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_dfcdf1c958",
+      "start_seconds": 2118,
+      "end_seconds": 2394,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "月のしずく",
+      "title_canonical": "月のしずく",
+      "original_artist": "RUI (柴咲コウ)",
+      "singers": [
+        "大神ミオ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_8f2194ab2c",
+      "start_seconds": 2540,
+      "end_seconds": 2780,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "First Love",
+      "title_canonical": "First Love",
+      "original_artist": "宇多田ヒカル",
+      "singers": [
+        "大神ミオ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_11b48c0abc",
+      "start_seconds": 2960,
+      "end_seconds": 3245,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "恋文",
+      "title_canonical": "恋文",
+      "original_artist": "Every Little Thing",
+      "singers": [
+        "大神ミオ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_c34816750a",
+      "start_seconds": 3388,
+      "end_seconds": 3734,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Jupiter",
+      "title_canonical": "Jupiter",
+      "original_artist": "平原綾香",
+      "singers": [
+        "大神ミオ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_34151fd1a2",
+      "start_seconds": 3925,
+      "end_seconds": 4170,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "チェリー",
+      "title_canonical": "チェリー",
+      "original_artist": "スピッツ",
+      "singers": [
+        "大神ミオ"
+      ],
+      "version_note": "升6個半音（+6 key）",
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_2f137ab807",
+      "start_seconds": 4410,
+      "end_seconds": 4575,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ルージュの伝言",
+      "title_canonical": "ルージュの伝言",
+      "original_artist": "荒井由実",
+      "singers": [
+        "大神ミオ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_711688ee7e",
+      "start_seconds": 4723,
+      "end_seconds": 4986,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "プラネタリウム",
+      "title_canonical": "プラネタリウム",
+      "original_artist": "大塚愛",
+      "singers": [
+        "大神ミオ"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 355,
+      "title_zh_tw": "深夜開場與居家3D問候",
+      "summary_zh_tw": "大神澪在深夜開啟居家3D歌回，向聽眾問候並說明本次秋夜主題的選曲方向。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 4986,
+      "end_seconds": 5160,
+      "title_zh_tw": "安可話題與收尾道別",
+      "summary_zh_tw": "演唱完壓軸曲後與觀眾閒聊深夜感想，感謝大家陪伴並結束直播。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b102",
+  "source_generated_at": "2026-12-14T12:01:12Z"
+}

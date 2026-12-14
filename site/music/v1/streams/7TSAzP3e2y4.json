@@ -1,0 +1,361 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "7TSAzP3e2y4",
+  "channel_id": "UCvInZx9h3jC2JzsIzoOebWg",
+  "channel_name": "Shiranui Flare",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【お泊りオフ/晩酌歌枠】二人で仲良くほろ酔い気分で歌っちゃう？【宝鐘マリン/不知火フレア/ホロライブ】",
+  "published_at": "2020-09-23T15:46:31Z",
+  "duration_seconds": 8934,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Shiranui Flare",
+    "Houshou Marine"
+  ],
+  "stream_summary_zh_tw": "不知火芙蕾雅與寶鐘瑪琳的線下過夜小酌歌回，兩人在微醺氣氛下默契合唱 19 首動畫、懷舊、Vocaloid 與網路名曲，包含《櫻花大戰》系列、《3年目の浮気》、《創聖のアクエリオン》、《Help me, ERINNNNNN!!》與《ごはんはおかず》等，最後以瑪琳原創曲《Ahoy!! 我ら宝鐘海賊団☆》熱鬧收尾。",
+  "track_count": 19,
+  "playable_track_count": 19,
+  "talk_chapter_count": 1,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_0f7e8527b1",
+      "start_seconds": 429,
+      "end_seconds": 580,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "檄！帝国華撃団",
+      "title_canonical": "檄！帝国華撃団",
+      "original_artist": "真宮寺さくら＆帝国歌劇団",
+      "singers": [
+        "Shiranui Flare",
+        "Houshou Marine"
+      ],
+      "version_note": "06:33の歌い出し後にやり直し、07:09より歌唱",
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_88d21bfddf",
+      "start_seconds": 829,
+      "end_seconds": 1016,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "3年目の浮気",
+      "title_canonical": "3年目の浮気",
+      "original_artist": "ヒロシ&キーボー",
+      "singers": [
+        "Shiranui Flare",
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_c3b67df108",
+      "start_seconds": 1241,
+      "end_seconds": 1471,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ひとりぼっちのハブラシ",
+      "title_canonical": "ひとりぼっちのハブラシ",
+      "original_artist": "桜庭裕一郎",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_2f137ab807",
+      "start_seconds": 1904,
+      "end_seconds": 2046,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ルージュの伝言",
+      "title_canonical": "ルージュの伝言",
+      "original_artist": "荒井由実",
+      "singers": [
+        "Shiranui Flare",
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_65f08e372f",
+      "start_seconds": 2226,
+      "end_seconds": 2398,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ケロッ!とマーチ",
+      "title_canonical": "ケロッ!とマーチ",
+      "original_artist": "角田信朗 & いはたじゅり",
+      "singers": [
+        "Shiranui Flare",
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_8b07dbca37",
+      "start_seconds": 2617,
+      "end_seconds": 2831,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "スクランブル",
+      "title_canonical": "スクランブル",
+      "original_artist": "堀江由衣 with UNSCANDAL",
+      "singers": [
+        "Shiranui Flare",
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_2d6d8d2b68",
+      "start_seconds": 3019,
+      "end_seconds": 3210,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "夜な夜な夜な",
+      "title_canonical": "夜な夜な夜な",
+      "original_artist": "倉橋ヨエコ",
+      "singers": [
+        "Shiranui Flare",
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_d63bcaa5e9",
+      "start_seconds": 3336,
+      "end_seconds": 3505,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "さぁ",
+      "title_canonical": "さぁ",
+      "original_artist": "SURFACE",
+      "singers": [
+        "Shiranui Flare",
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_bb1fa5b3fa",
+      "start_seconds": 3576,
+      "end_seconds": 3797,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "檄!帝国華撃団(改)",
+      "title_canonical": "檄!帝国華撃団(改)",
+      "original_artist": "真宮寺さくら（横山智佐）＆帝国歌劇団",
+      "singers": [
+        "Shiranui Flare",
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_cad69e2d32",
+      "start_seconds": 3966,
+      "end_seconds": 4224,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ライオン",
+      "title_canonical": "ライオン",
+      "original_artist": "May'n / 中島愛",
+      "singers": [
+        "Shiranui Flare",
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_bef89f8baf",
+      "start_seconds": 4378,
+      "end_seconds": 4654,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Pretender",
+      "title_canonical": "Pretender",
+      "original_artist": "Official髭男dism",
+      "singers": [
+        "Shiranui Flare",
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_c689159005",
+      "start_seconds": 5002,
+      "end_seconds": 5164,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ロキ",
+      "title_canonical": "ロキ",
+      "original_artist": "みきとP",
+      "singers": [
+        "Shiranui Flare",
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_89655055d1",
+      "start_seconds": 5256,
+      "end_seconds": 5521,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "創聖のアクエリオン",
+      "title_canonical": "創聖のアクエリオン",
+      "original_artist": "AKINO",
+      "singers": [
+        "Shiranui Flare",
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_73a1b8439f",
+      "start_seconds": 5614,
+      "end_seconds": 5829,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "そばかす",
+      "title_canonical": "そばかす",
+      "original_artist": "JUDY AND MARY",
+      "singers": [
+        "Shiranui Flare",
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_0d02919b79",
+      "start_seconds": 6347,
+      "end_seconds": 6565,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Help me, ERINNNNNN!!",
+      "title_canonical": "Help me, ERINNNNNN!!",
+      "original_artist": "COOL&CREATE",
+      "singers": [
+        "Shiranui Flare",
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_48050c149b",
+      "start_seconds": 6854,
+      "end_seconds": 7191,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "君の知らない物語",
+      "title_canonical": "君の知らない物語",
+      "original_artist": "supercell",
+      "singers": [
+        "Shiranui Flare",
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 17,
+      "song_id": "song_78fe6cf20f",
+      "start_seconds": 7456,
+      "end_seconds": 7879,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ごはんはおかず",
+      "title_canonical": "ごはんはおかず",
+      "original_artist": "放課後ティータイム",
+      "singers": [
+        "Shiranui Flare",
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 18,
+      "song_id": "song_33278f3092",
+      "start_seconds": 7935,
+      "end_seconds": 8213,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ぼうけんのしょがきえました！",
+      "title_canonical": "ぼうけんのしょがきえました！",
+      "original_artist": "じーざすP (ワンダフル☆オポチュニティ！)",
+      "singers": [
+        "Shiranui Flare",
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 19,
+      "song_id": "song_e290d796dd",
+      "start_seconds": 8670,
+      "end_seconds": 8881,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Ahoy!! 我ら宝鐘海賊団☆",
+      "title_canonical": "Ahoy!! 我ら宝鐘海賊団☆",
+      "original_artist": "宝鐘マリン",
+      "singers": [
+        "Shiranui Flare",
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 8214,
+      "end_seconds": 8669,
+      "title_zh_tw": "最後一首歌選曲討論",
+      "summary_zh_tw": "兩人討論最後一首要唱什麼能讓觀眾最滿足，從《天使にふれたよ!》聊到《ウィーアー!》等曲目，最終決定合唱瑪琳的原創曲。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b104",
+  "source_generated_at": "2026-12-14T11:59:31Z"
+}

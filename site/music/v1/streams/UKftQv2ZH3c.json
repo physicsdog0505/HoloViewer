@@ -1,0 +1,222 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "UKftQv2ZH3c",
+  "channel_id": "UC1uv2Oq6kNxgATlCiez59hw",
+  "channel_name": "Tokoyami Towa",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】⛩あけおめ初歌する⛩🎤【ホロライブ/常闇トワ】",
+  "published_at": "2021-01-03T13:51:56Z",
+  "duration_seconds": 6116,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Tokoyami Towa"
+  ],
+  "stream_summary_zh_tw": "常闇永遠於 2021 年 1 月 3 日舉辦的新年初唱直播，演唱《God knows...》、《ピースサイン》、《Rolling star》、《Hearts》、《カタオモイ》、《炎》與《なんでもないや》等 11 首搖滾與抒情曲目，後半段進行 Superchat 感謝與新年問候雜談。",
+  "track_count": 11,
+  "playable_track_count": 11,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_3988f2361b",
+      "start_seconds": 382,
+      "end_seconds": 595,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "God knows... / 涼宮ハルヒ (CV: 平野綾)",
+      "title_canonical": "God knows...",
+      "original_artist": "涼宮ハルヒ (CV: 平野綾)",
+      "singers": [
+        "Tokoyami Towa"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_cffe91abef",
+      "start_seconds": 847,
+      "end_seconds": 1060,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ピースサイン / 米津玄師",
+      "title_canonical": "ピースサイン",
+      "original_artist": "米津玄師",
+      "singers": [
+        "Tokoyami Towa"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_37504c756c",
+      "start_seconds": 1143,
+      "end_seconds": 1320,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Rolling star / YUI",
+      "title_canonical": "Rolling star",
+      "original_artist": "YUI",
+      "singers": [
+        "Tokoyami Towa"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_7dd0f0cdff",
+      "start_seconds": 1520,
+      "end_seconds": 1745,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "星が瞬くこんな夜に / supercell",
+      "title_canonical": "星が瞬くこんな夜に",
+      "original_artist": "supercell",
+      "singers": [
+        "Tokoyami Towa"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_e216bc14ad",
+      "start_seconds": 1901,
+      "end_seconds": 1970,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "脳漿炸裂ガール / れるりり",
+      "title_canonical": "脳漿炸裂ガール",
+      "original_artist": "れるりり",
+      "singers": [
+        "Tokoyami Towa"
+      ],
+      "version_note": "部分演唱／中途停止",
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_20e2fe7f10",
+      "start_seconds": 1975,
+      "end_seconds": 2188,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ブルーバード / いきものがかり",
+      "title_canonical": "ブルーバード",
+      "original_artist": "いきものがかり",
+      "singers": [
+        "Tokoyami Towa"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_afd54f98b4",
+      "start_seconds": 2355,
+      "end_seconds": 2556,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Hearts / niki",
+      "title_canonical": "Hearts",
+      "original_artist": "niki",
+      "singers": [
+        "Tokoyami Towa"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_e84c920498",
+      "start_seconds": 2747,
+      "end_seconds": 2975,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "高嶺の花子さん / back number",
+      "title_canonical": "高嶺の花子さん",
+      "original_artist": "back number",
+      "singers": [
+        "Tokoyami Towa"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_8a5e43cc63",
+      "start_seconds": 3020,
+      "end_seconds": 3235,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "カタオモイ / Aimer",
+      "title_canonical": "カタオモイ",
+      "original_artist": "Aimer",
+      "singers": [
+        "Tokoyami Towa"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_f978a508a1",
+      "start_seconds": 3256,
+      "end_seconds": 3485,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "炎 / LiSA",
+      "title_canonical": "炎",
+      "original_artist": "LiSA",
+      "singers": [
+        "Tokoyami Towa"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_fa117a487d",
+      "start_seconds": 3576,
+      "end_seconds": 3886,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "なんでもないや / RADWIMPS",
+      "title_canonical": "なんでもないや",
+      "original_artist": "RADWIMPS",
+      "singers": [
+        "Tokoyami Towa"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 380,
+      "title_zh_tw": "開場新年問候",
+      "summary_zh_tw": "向觀眾祝賀新年並預告本場新年初唱的曲目安排。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 3900,
+      "end_seconds": 6113,
+      "title_zh_tw": "Superchat 感謝與新年閒聊",
+      "summary_zh_tw": "演唱結束後唸讀 Superchat 並分享新年假期近況與目標。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b093",
+  "source_generated_at": "2026-12-14T12:20:00Z"
+}

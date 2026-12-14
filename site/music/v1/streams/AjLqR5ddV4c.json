@@ -1,0 +1,198 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "AjLqR5ddV4c",
+  "channel_id": "UCZlDXzGoo7d44bwdNObFacg",
+  "channel_name": "Amane Kanata",
+  "group": "JP",
+  "member_status": "graduated",
+  "title": "【げつよる歌枠】⭐LIVE前夜特別編⭐【天音かなた/ホロライブ】",
+  "published_at": "2020-12-20T17:13:02Z",
+  "duration_seconds": 5661,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Amane Kanata"
+  ],
+  "stream_summary_zh_tw": "天音彼方於全體演唱會前夜舉辦的週一特別歌回，穩定發揮清亮嗓音演唱 10 首動畫名曲、J-POP 與 hololive 官方曲目。",
+  "track_count": 10,
+  "playable_track_count": 10,
+  "talk_chapter_count": 1,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_709f2cdbd4",
+      "start_seconds": 407,
+      "end_seconds": 655,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "プラチナ / 坂本真綾",
+      "title_canonical": "プラチナ",
+      "original_artist": "坂本真綾",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_a3bffa7d2a",
+      "start_seconds": 1014,
+      "end_seconds": 1281,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "コネクト / ClariS",
+      "title_canonical": "コネクト",
+      "original_artist": "ClariS",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_5a2c63ecbb",
+      "start_seconds": 1407,
+      "end_seconds": 1667,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "夜に駆ける / YOASOBI",
+      "title_canonical": "夜に駆ける",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_aed98194d8",
+      "start_seconds": 1999,
+      "end_seconds": 2275,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "白日 / King Gnu",
+      "title_canonical": "白日",
+      "original_artist": "King Gnu",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_69b4660e38",
+      "start_seconds": 2747,
+      "end_seconds": 3046,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "明日への手紙 / 手嶌葵",
+      "title_canonical": "明日への手紙",
+      "original_artist": "手嶌葵",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_48050c149b",
+      "start_seconds": 3300,
+      "end_seconds": 3930,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "君の知らない物語 / supercell",
+      "title_canonical": "君の知らない物語",
+      "original_artist": "supercell",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_a5d2d525a0",
+      "start_seconds": 4083,
+      "end_seconds": 4343,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "もっと / aiko",
+      "title_canonical": "もっと",
+      "original_artist": "aiko",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_b8d1bac5b9",
+      "start_seconds": 4504,
+      "end_seconds": 4742,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Butter-Fly / 和田光司",
+      "title_canonical": "Butter-Fly",
+      "original_artist": "和田光司",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_03b286c580",
+      "start_seconds": 4826,
+      "end_seconds": 5061,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "めざせポケモンマスター / 松本梨香",
+      "title_canonical": "めざせポケモンマスター",
+      "original_artist": "松本梨香",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_55e5456aba",
+      "start_seconds": 5271,
+      "end_seconds": 5578,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "キラメキライダー☆ / hololive IDOL PROJECT",
+      "title_canonical": "キラメキライダー☆",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 5579,
+      "end_seconds": 5610,
+      "title_zh_tw": "演唱會前夜問候與結束道別",
+      "summary_zh_tw": "簡短向觀眾道謝並呼籲大家一起期待隔日的全體演唱會。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b095",
+  "source_generated_at": "2026-12-14T12:20:00Z"
+}

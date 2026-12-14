@@ -1,0 +1,262 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "719xsG7V8Pw",
+  "channel_id": "UCFTLzh12_nrtzqBPsTCqenA",
+  "channel_name": "Aki Rosenthal",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】Let's SING !! 40万人ありがとう！！【アキロゼ/ホロライブ】",
+  "published_at": "2021-01-09T16:54:30Z",
+  "duration_seconds": 6076,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Aki Rosenthal"
+  ],
+  "stream_summary_zh_tw": "アキロゼ慶祝 YouTube 頻道訂閱突破 40 萬的紀念歌回，開場與觀眾乾杯致謝後，依序演唱《世界に一つだけの花》、超時空要塞與機械人動畫名曲、ももクロ歌曲以及《紅蓮華》等 12 首歌曲，最後預告後續瑪利歐賽車練習、感謝枠與 Joypolis 合作活動。",
+  "track_count": 12,
+  "playable_track_count": 12,
+  "talk_chapter_count": 5,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_58aa4e28fb",
+      "start_seconds": 574,
+      "end_seconds": 855,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "世界に一つだけの花",
+      "title_canonical": "世界に一つだけの花",
+      "original_artist": "SMAP",
+      "singers": [
+        "Aki Rosenthal"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_7683859650",
+      "start_seconds": 1180,
+      "end_seconds": 1442,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "いけないボーダーライン",
+      "title_canonical": "いけないボーダーライン",
+      "original_artist": "ワルキューレ",
+      "singers": [
+        "Aki Rosenthal"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_20e2fe7f10",
+      "start_seconds": 1711,
+      "end_seconds": 1920,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ブルーバード",
+      "title_canonical": "ブルーバード",
+      "original_artist": "いきものがかり",
+      "singers": [
+        "Aki Rosenthal"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_37504c756c",
+      "start_seconds": 2017,
+      "end_seconds": 2208,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Rolling star",
+      "title_canonical": "Rolling star",
+      "original_artist": "YUI",
+      "singers": [
+        "Aki Rosenthal"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_0bd6a97b93",
+      "start_seconds": 2417,
+      "end_seconds": 2618,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "CHA-LA HEAD-CHA-LA",
+      "title_canonical": "CHA-LA HEAD-CHA-LA",
+      "original_artist": "影山ヒロノブ",
+      "singers": [
+        "Aki Rosenthal"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_3a91fab3eb",
+      "start_seconds": 2784,
+      "end_seconds": 3100,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "猛烈宇宙交響曲・第七楽章「無限の愛」",
+      "title_canonical": "猛烈宇宙交響曲・第七楽章「無限の愛」",
+      "original_artist": "ももいろクローバーZ",
+      "singers": [
+        "Aki Rosenthal"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_9fb4152bb1",
+      "start_seconds": 3420,
+      "end_seconds": 3530,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "マジンガーZ",
+      "title_canonical": "マジンガーZ",
+      "original_artist": "水木一郎",
+      "singers": [
+        "Aki Rosenthal"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_a6e573957f",
+      "start_seconds": 3626,
+      "end_seconds": 3786,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "翔べ! ガンダム",
+      "title_canonical": "翔べ! ガンダム",
+      "original_artist": "池田鴻",
+      "singers": [
+        "Aki Rosenthal"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_be9132c6fa",
+      "start_seconds": 4020,
+      "end_seconds": 4263,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "残酷な天使のテーゼ",
+      "title_canonical": "残酷な天使のテーゼ",
+      "original_artist": "高橋洋子",
+      "singers": [
+        "Aki Rosenthal"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_4dc526b546",
+      "start_seconds": 4556,
+      "end_seconds": 4800,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "紅蓮華",
+      "title_canonical": "紅蓮華",
+      "original_artist": "LiSA",
+      "singers": [
+        "Aki Rosenthal"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_d0fa6d73c7",
+      "start_seconds": 4985,
+      "end_seconds": 5071,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "紅蓮の弓矢",
+      "title_canonical": "紅蓮の弓矢",
+      "original_artist": "Linked Horizon",
+      "singers": [
+        "Aki Rosenthal"
+      ],
+      "version_note": "1番のみ",
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_8894e434b1",
+      "start_seconds": 5274,
+      "end_seconds": 5523,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "奇跡の海",
+      "title_canonical": "奇跡の海",
+      "original_artist": "坂本真綾",
+      "singers": [
+        "Aki Rosenthal"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 117,
+      "end_seconds": 560,
+      "title_zh_tw": "40 萬訂閱慶祝與乾杯",
+      "summary_zh_tw": "開場感謝觀眾陪伴突破 40 萬訂閱，與大家舉杯慶祝並開啟歌回。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 856,
+      "end_seconds": 1179,
+      "title_zh_tw": "祝賀網站與粉絲應援感想",
+      "summary_zh_tw": "感謝粉絲製作 40 萬訂閱祝賀網站與滿滿應援留言。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1443,
+      "end_seconds": 1704,
+      "title_zh_tw": "清唱片段與尋找伴奏",
+      "summary_zh_tw": "邊找伴奏邊清唱一小段《一度だけの恋なら》並與觀眾互動。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 3101,
+      "end_seconds": 3419,
+      "title_zh_tw": "演唱會回憶與 40 萬感想",
+      "summary_zh_tw": "分享觀看ももクロ演唱會的感動與達成 40 萬訂閱的心境。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 5524,
+      "end_seconds": 6074,
+      "title_zh_tw": "結尾預告與活動宣傳",
+      "summary_zh_tw": "說明後續瑪利歐賽車練習、Superchat 感謝枠及 Joypolis 合作活動資訊。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b093",
+  "source_generated_at": "2026-12-14T12:20:00Z"
+}

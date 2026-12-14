@@ -1,0 +1,62 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "dLLC65-iIIc",
+  "channel_id": "UCZlDXzGoo7d44bwdNObFacg",
+  "channel_name": "Amane Kanata",
+  "group": "JP",
+  "member_status": "graduated",
+  "title": "【リハ映像】1周年記念ライブありがとう！【天音かなた/ホロライブ】",
+  "published_at": "2021-01-03T16:07:21Z",
+  "duration_seconds": 6789,
+  "category": "music_live",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Amane Kanata"
+  ],
+  "stream_summary_zh_tw": "天音彼方於 1 週年紀念 3D Live 隔日舉辦的回顧雜談直播，現場播放無聲的彩排影像並分享籌備幕後、延期插曲、嘉賓互動及紀念周邊介紹，尾聲唸讀 Superchat 時為壽星觀眾清唱一段生日快樂歌。",
+  "track_count": 1,
+  "playable_track_count": 1,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_8040faa800",
+      "start_seconds": 6575,
+      "end_seconds": 6592,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Happy Birthday to You / Traditional",
+      "title_canonical": "Happy Birthday to You",
+      "original_artist": "Traditional",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": "生日祝賀清唱（讀 SC 環節）",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 4995,
+      "title_zh_tw": "1 週年 3D Live 彩排影像播放與幕後回顧",
+      "summary_zh_tw": "播放彩排畫面並分享現場演出細節、舞台調整、嘉賓來訪與延期重排的幕後故事。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 4995,
+      "end_seconds": 6780,
+      "title_zh_tw": "Superchat 感謝與繪師／粉絲互動雜談",
+      "summary_zh_tw": "唸讀大量 Superchat 並感謝繪師創作與粉絲應援，尾聲為當日壽星清唱生日歌。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b093",
+  "source_generated_at": "2026-12-14T12:20:00Z"
+}

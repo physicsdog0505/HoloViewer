@@ -1,0 +1,190 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "oGFD1p5TGlA",
+  "channel_id": "UCHsx4Hqa-1ORjQTh9TYDhww",
+  "channel_name": "Takanashi Kiara",
+  "group": "EN",
+  "member_status": "active",
+  "title": "【KIARAxNENE】 O'riends SPECIAL CONCERT【Oレンズです！】#oRiends #Oレンズ",
+  "published_at": "2020-10-23T07:14:30Z",
+  "duration_seconds": 3740,
+  "category": "music_live",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Takanashi Kiara",
+    "Momosuzu Nene"
+  ],
+  "stream_summary_zh_tw": "Takanashi Kiara 與桃鈴音音（Momosuzu Nene）的「O'riends」特別聯動演唱會，兩人輪流與合唱多首動畫與動感名曲，包含《K-ON!》、《火影忍者》、《マクロスF》、《打上花火》與《魔法少女小圓》主題曲，並翻唱了寶鐘瑪琳的原創曲〈Ahoy!! 我ら宝鐘海賊団☆〉，最後以安可曲畫下熱鬧句點。",
+  "track_count": 7,
+  "playable_track_count": 7,
+  "talk_chapter_count": 5,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_61b141b110",
+      "start_seconds": 608,
+      "end_seconds": 863,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ふわふわ時間",
+      "title_canonical": "ふわふわ時間",
+      "original_artist": "放課後ティータイム",
+      "singers": [
+        "Takanashi Kiara",
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_20e2fe7f10",
+      "start_seconds": 1053,
+      "end_seconds": 1279,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ブルーバード",
+      "title_canonical": "ブルーバード",
+      "original_artist": "いきものがかり",
+      "singers": [
+        "Takanashi Kiara",
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_cad69e2d32",
+      "start_seconds": 1617,
+      "end_seconds": 1914,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ライオン",
+      "title_canonical": "ライオン",
+      "original_artist": "May'n / 中島愛",
+      "singers": [
+        "Takanashi Kiara",
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_4f577b5395",
+      "start_seconds": 2190,
+      "end_seconds": 2444,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "打上花火",
+      "title_canonical": "打上花火",
+      "original_artist": "DAOKO × 米津玄師",
+      "singers": [
+        "Takanashi Kiara",
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_e290d796dd",
+      "start_seconds": 2620,
+      "end_seconds": 2907,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Ahoy!! 我ら宝鐘海賊団☆",
+      "title_canonical": "Ahoy!! 我ら宝鐘海賊団☆",
+      "original_artist": "宝鐘マリン",
+      "singers": [
+        "Takanashi Kiara",
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_4f577b5395",
+      "start_seconds": 3038,
+      "end_seconds": 3313,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "打上花火",
+      "title_canonical": "打上花火",
+      "original_artist": "DAOKO × 米津玄師",
+      "singers": [
+        "Takanashi Kiara",
+        "Momosuzu Nene"
+      ],
+      "version_note": "安可重唱",
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_a3bffa7d2a",
+      "start_seconds": 3359,
+      "end_seconds": 3622,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "コネクト",
+      "title_canonical": "コネクト",
+      "original_artist": "ClariS",
+      "singers": [
+        "Takanashi Kiara",
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 608,
+      "title_zh_tw": "開場問候與組合介紹",
+      "summary_zh_tw": "Kiara 與桃鈴音音向觀眾打招呼，介紹「O'riends」特別演唱會企劃並暖場聊天。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 863,
+      "end_seconds": 1053,
+      "title_zh_tw": "曲間談話與日文互動",
+      "summary_zh_tw": "兩人分享剛才合唱〈ふわふわ時間〉的心得，並以活潑互動帶入下一首曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1279,
+      "end_seconds": 1617,
+      "title_zh_tw": "中場聊天與〈ライオン〉準備",
+      "summary_zh_tw": "兩人聊起平時互動與動畫歌話題，為雙人對唱名曲〈ライオン〉做準備。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 2907,
+      "end_seconds": 3038,
+      "title_zh_tw": "安可談話與曲目回顧",
+      "summary_zh_tw": "演唱完〈Ahoy!! 我ら宝鐘海賊団☆〉後與觀眾互動，決定再次合唱〈打上花火〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 3622,
+      "end_seconds": 3740,
+      "title_zh_tw": "謝幕與道別",
+      "summary_zh_tw": "演唱完最終曲〈コネクト〉後感謝觀眾收看，相約下次再一起舉辦演唱會。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b102",
+  "source_generated_at": "2026-12-14T12:05:00Z"
+}

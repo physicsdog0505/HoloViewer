@@ -1,0 +1,366 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "fSmrjBcTXu4",
+  "channel_id": "UC1opHUrw8rvnsadT-iGp7Cg",
+  "channel_name": "Minato Aqua",
+  "group": "JP",
+  "member_status": "graduated",
+  "title": "【歌枠】癒しの深夜！ゲリラでうたうよ～～♪【湊あくあ/ホロライブ】",
+  "published_at": "2021-01-23T18:25:16Z",
+  "duration_seconds": 9681,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "湊あくあ"
+  ],
+  "stream_summary_zh_tw": "湊阿庫婭的深夜突襲療癒歌回直播，從Vocaloid名曲、動畫主題曲唱到水瀨祈與懷舊抒情曲，最後以〈グッバイ宣言〉與〈グランドエスケープ〉作結，共演唱20首曲目。",
+  "track_count": 20,
+  "playable_track_count": 20,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_637e72c3eb",
+      "start_seconds": 651,
+      "end_seconds": 770,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "KING",
+      "title_canonical": "KING",
+      "original_artist": "Kanaria",
+      "singers": [
+        "湊あくあ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_e8d7d7fa87",
+      "start_seconds": 879,
+      "end_seconds": 1134,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Realize",
+      "title_canonical": "Realize",
+      "original_artist": "鈴木このみ",
+      "singers": [
+        "湊あくあ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_6c01255c9d",
+      "start_seconds": 1291,
+      "end_seconds": 1487,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "乙女解剖",
+      "title_canonical": "乙女解剖",
+      "original_artist": "DECO*27",
+      "singers": [
+        "湊あくあ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_cf931b0a88",
+      "start_seconds": 1654,
+      "end_seconds": 2014,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "センパイ。",
+      "title_canonical": "センパイ。",
+      "original_artist": "HoneyWorks meets TrySail",
+      "singers": [
+        "湊あくあ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_1046c9b83b",
+      "start_seconds": 2420,
+      "end_seconds": 2525,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "To see the future",
+      "title_canonical": "To see the future",
+      "original_artist": "レン (楠木ともり)",
+      "singers": [
+        "湊あくあ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_b733cf24f0",
+      "start_seconds": 2661,
+      "end_seconds": 2900,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "青空のラプソディ",
+      "title_canonical": "青空のラプソディ",
+      "original_artist": "fhána",
+      "singers": [
+        "湊あくあ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_576e9ed57e",
+      "start_seconds": 3073,
+      "end_seconds": 3342,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Wonderful Rush",
+      "title_canonical": "Wonderful Rush",
+      "original_artist": "μ's",
+      "singers": [
+        "湊あくあ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_25c6c49a8c",
+      "start_seconds": 3728,
+      "end_seconds": 3997,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ドライフラワー",
+      "title_canonical": "ドライフラワー",
+      "original_artist": "優里",
+      "singers": [
+        "湊あくあ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_f0a3535960",
+      "start_seconds": 4225,
+      "end_seconds": 4453,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "青いベンチ",
+      "title_canonical": "青いベンチ",
+      "original_artist": "サスケ",
+      "singers": [
+        "湊あくあ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_b03d95f58f",
+      "start_seconds": 4666,
+      "end_seconds": 4944,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ANIMA",
+      "title_canonical": "ANIMA",
+      "original_artist": "ReoNa",
+      "singers": [
+        "湊あくあ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_56b937b1b8",
+      "start_seconds": 5123,
+      "end_seconds": 5452,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ダイヤモンド クレバス",
+      "title_canonical": "ダイヤモンド クレバス",
+      "original_artist": "シェリル・ノーム starring May'n",
+      "singers": [
+        "湊あくあ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_520261c389",
+      "start_seconds": 5659,
+      "end_seconds": 5902,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "白い雪のプリンセスは",
+      "title_canonical": "白い雪のプリンセスは",
+      "original_artist": "のぼる↑",
+      "singers": [
+        "湊あくあ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_b2b543e5c8",
+      "start_seconds": 6084,
+      "end_seconds": 6328,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "私のアール",
+      "title_canonical": "私のアール",
+      "original_artist": "くらげP",
+      "singers": [
+        "湊あくあ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_3103543e20",
+      "start_seconds": 6477,
+      "end_seconds": 6720,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "曖昧劣情Lover",
+      "title_canonical": "曖昧劣情Lover",
+      "original_artist": "電ポルP",
+      "singers": [
+        "湊あくあ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_a94c5a9e37",
+      "start_seconds": 6990,
+      "end_seconds": 7260,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "春擬き",
+      "title_canonical": "春擬き",
+      "original_artist": "やなぎなぎ",
+      "singers": [
+        "湊あくあ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_b44eed1474",
+      "start_seconds": 7400,
+      "end_seconds": 7632,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "アイマイモコ",
+      "title_canonical": "アイマイモコ",
+      "original_artist": "水瀬いのり",
+      "singers": [
+        "湊あくあ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 17,
+      "song_id": "song_f52173b8a1",
+      "start_seconds": 7818,
+      "end_seconds": 8016,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "まっすぐに、トウメイに。",
+      "title_canonical": "まっすぐに、トウメイに。",
+      "original_artist": "水瀬いのり",
+      "singers": [
+        "湊あくあ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 18,
+      "song_id": "song_dcd75eaa6b",
+      "start_seconds": 8500,
+      "end_seconds": 8660,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Rain Stops, Good-Bye",
+      "title_canonical": "Rain Stops, Good-Bye",
+      "original_artist": "におP",
+      "singers": [
+        "湊あくあ"
+      ],
+      "version_note": "中途停止",
+      "clips": []
+    },
+    {
+      "track_index": 19,
+      "song_id": "song_ef178c4249",
+      "start_seconds": 8853,
+      "end_seconds": 9030,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "グッバイ宣言",
+      "title_canonical": "グッバイ宣言",
+      "original_artist": "Chinozo",
+      "singers": [
+        "湊あくあ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 20,
+      "song_id": "song_bc4f6b606b",
+      "start_seconds": 9241,
+      "end_seconds": 9615,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "グランドエスケープ",
+      "title_canonical": "グランドエスケープ",
+      "original_artist": "RADWIMPS feat. 三浦透子",
+      "singers": [
+        "湊あくあ"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 651,
+      "title_zh_tw": "深夜突襲開場問候",
+      "summary_zh_tw": "阿庫婭在深夜開台與觀眾閒聊並準備熱唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 8016,
+      "end_seconds": 8500,
+      "title_zh_tw": "後半段雜談與選曲",
+      "summary_zh_tw": "與觀眾聊天休息並挑選最後幾首收尾曲目。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b091",
+  "source_generated_at": "2026-12-14T12:00:00Z"
+}

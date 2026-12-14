@@ -1,0 +1,726 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "AmypTQsLuAs",
+  "channel_id": "UCvInZx9h3jC2JzsIzoOebWg",
+  "channel_name": "Shiranui Flare",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠 】みんなが耐久！？45万人まで歌い続ける🎤Karaoke aiming for 450,000 people【ホロライブ/不知火フレア】",
+  "published_at": "2021-01-08T09:27:46Z",
+  "duration_seconds": 14801,
+  "category": "endurance_karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Shiranui Flare"
+  ],
+  "stream_summary_zh_tw": "不知火芙蕾雅於 2021 年 1 月 8 日舉行的 45 萬訂閱耐久歌回。開場原欲展示新購入的歌唱用麥克風，惟唱完第 3 首後因機材不穩出現雜訊而切換為日常用 AT5047 麥克風繼續熱唱。全場歷時逾 4 小時共演唱 41 首曲目，順利達成 45 萬訂閱目標後持續唱至 18 時前夕收尾。",
+  "track_count": 41,
+  "playable_track_count": 41,
+  "talk_chapter_count": 5,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_61943005f8",
+      "start_seconds": 322,
+      "end_seconds": 591,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "secret base ～君がくれたもの～",
+      "title_canonical": "secret base ～君がくれたもの～",
+      "original_artist": "ZONE",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_89655055d1",
+      "start_seconds": 711,
+      "end_seconds": 987,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "創聖のアクエリオン",
+      "title_canonical": "創聖のアクエリオン",
+      "original_artist": "AKINO",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_48050c149b",
+      "start_seconds": 1110,
+      "end_seconds": 1441,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "君の知らない物語",
+      "title_canonical": "君の知らない物語",
+      "original_artist": "supercell",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_4015e9e559",
+      "start_seconds": 1560,
+      "end_seconds": 2270,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "シャカビーチ～Laka Laka La～",
+      "title_canonical": "シャカビーチ～Laka Laka La～",
+      "original_artist": "UVERworld",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": "前半段新麥克風不穩斷線，34:52 切換為日常用麥克風 (AT5047) 續唱後半段",
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_637e72c3eb",
+      "start_seconds": 2380,
+      "end_seconds": 2511,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "KING",
+      "title_canonical": "KING",
+      "original_artist": "Kanaria",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_69839cf2f0",
+      "start_seconds": 2653,
+      "end_seconds": 2895,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "長い間",
+      "title_canonical": "長い間",
+      "original_artist": "Kiroro",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_5a2c63ecbb",
+      "start_seconds": 3181,
+      "end_seconds": 3456,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "夜に駆ける",
+      "title_canonical": "夜に駆ける",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_bef89f8baf",
+      "start_seconds": 3545,
+      "end_seconds": 3820,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Pretender",
+      "title_canonical": "Pretender",
+      "original_artist": "Official髭男dism",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_f8b5aa6e41",
+      "start_seconds": 3901,
+      "end_seconds": 4172,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "マリーゴールド",
+      "title_canonical": "マリーゴールド",
+      "original_artist": "あいみょん",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_7e1db986cb",
+      "start_seconds": 4317,
+      "end_seconds": 4560,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "夢であるように",
+      "title_canonical": "夢であるように",
+      "original_artist": "DEEN",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_fbc6af5cbb",
+      "start_seconds": 4650,
+      "end_seconds": 4893,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "花に亡霊",
+      "title_canonical": "花に亡霊",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_768d714692",
+      "start_seconds": 4993,
+      "end_seconds": 5211,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "STORM",
+      "title_canonical": "STORM",
+      "original_artist": "JAM Project",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_65f08e372f",
+      "start_seconds": 5358,
+      "end_seconds": 5545,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ケロッ！とマーチ",
+      "title_canonical": "ケロッ！とマーチ",
+      "original_artist": "角田信朗&いはたじゅり",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_73bb275bf7",
+      "start_seconds": 5642,
+      "end_seconds": 5883,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "黒毛和牛上塩タン焼680円",
+      "title_canonical": "黒毛和牛上塩タン焼680円",
+      "original_artist": "大塚愛",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_96714bb3ec",
+      "start_seconds": 5941,
+      "end_seconds": 6203,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "明日への扉",
+      "title_canonical": "明日への扉",
+      "original_artist": "I WiSH",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_058a52ed2f",
+      "start_seconds": 6315,
+      "end_seconds": 6504,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ルパン三世のテーマ",
+      "title_canonical": "ルパン三世のテーマ",
+      "original_artist": "ピートマック・ジュニア",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": "人聲演唱版",
+      "clips": []
+    },
+    {
+      "track_index": 17,
+      "song_id": "song_4dc526b546",
+      "start_seconds": 6596,
+      "end_seconds": 6832,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "紅蓮華",
+      "title_canonical": "紅蓮華",
+      "original_artist": "LiSA",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 18,
+      "song_id": "song_49e076ac12",
+      "start_seconds": 6994,
+      "end_seconds": 7203,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "千本桜",
+      "title_canonical": "千本桜",
+      "original_artist": "黒うさP feat. 初音ミク",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 19,
+      "song_id": "song_4173f9e87a",
+      "start_seconds": 7216,
+      "end_seconds": 7441,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "小さな恋のうた",
+      "title_canonical": "小さな恋のうた",
+      "original_artist": "MONGOL800",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 20,
+      "song_id": "song_1cc4bc5b2d",
+      "start_seconds": 7501,
+      "end_seconds": 7716,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ロキ",
+      "title_canonical": "ロキ",
+      "original_artist": "みきとP feat. 鏡音リン",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 21,
+      "song_id": "song_7e616def9b",
+      "start_seconds": 7970,
+      "end_seconds": 8220,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "アゲハ蝶",
+      "title_canonical": "アゲハ蝶",
+      "original_artist": "ポルノグラフィティ",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 22,
+      "song_id": "song_440fc2dfc9",
+      "start_seconds": 8242,
+      "end_seconds": 8520,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "地上の星",
+      "title_canonical": "地上の星",
+      "original_artist": "中島みゆき",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 23,
+      "song_id": "song_1ff691e142",
+      "start_seconds": 8567,
+      "end_seconds": 8774,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "グロウアップ",
+      "title_canonical": "グロウアップ",
+      "original_artist": "Hysteric Blue",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 24,
+      "song_id": "song_283012b50d",
+      "start_seconds": 8862,
+      "end_seconds": 9084,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "サウダージ",
+      "title_canonical": "サウダージ",
+      "original_artist": "ポルノグラフィティ",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 25,
+      "song_id": "song_14e232de7b",
+      "start_seconds": 9132,
+      "end_seconds": 9378,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "カラフル",
+      "title_canonical": "カラフル",
+      "original_artist": "ClariS",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 26,
+      "song_id": "song_9ba42209ed",
+      "start_seconds": 9491,
+      "end_seconds": 9744,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "I am",
+      "title_canonical": "I am",
+      "original_artist": "hitomi",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 27,
+      "song_id": "song_700c8b664c",
+      "start_seconds": 9820,
+      "end_seconds": 10117,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "手紙 ～拝啓 十五の君へ～",
+      "title_canonical": "手紙 ～拝啓 十五の君へ～",
+      "original_artist": "アンジェラ・アキ",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 28,
+      "song_id": "song_37aaa935f1",
+      "start_seconds": 10197,
+      "end_seconds": 10433,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "月のワルツ",
+      "title_canonical": "月のワルツ",
+      "original_artist": "諫山実生",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 29,
+      "song_id": "song_73a1b8439f",
+      "start_seconds": 10512,
+      "end_seconds": 10739,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "そばかす",
+      "title_canonical": "そばかす",
+      "original_artist": "JUDY AND MARY",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 30,
+      "song_id": "song_5edf55b6d9",
+      "start_seconds": 10828,
+      "end_seconds": 11020,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "resonance",
+      "title_canonical": "resonance",
+      "original_artist": "T.M.Revolution",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 31,
+      "song_id": "song_473da4e940",
+      "start_seconds": 11069,
+      "end_seconds": 11273,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Preserved Roses",
+      "title_canonical": "Preserved Roses",
+      "original_artist": "T.M.Revolution × 水樹奈々",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 32,
+      "song_id": "song_923b9dd327",
+      "start_seconds": 11340,
+      "end_seconds": 11524,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "天ノ弱",
+      "title_canonical": "天ノ弱",
+      "original_artist": "164 feat. GUMI",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 33,
+      "song_id": "song_23780c5971",
+      "start_seconds": 11579,
+      "end_seconds": 11863,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "炉心融解",
+      "title_canonical": "炉心融解",
+      "original_artist": "iroha(sasaki) feat. 鏡音リン",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 34,
+      "song_id": "song_743c8e877b",
+      "start_seconds": 11976,
+      "end_seconds": 12273,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ガーネット",
+      "title_canonical": "ガーネット",
+      "original_artist": "奥華子",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 35,
+      "song_id": "song_27119029de",
+      "start_seconds": 12376,
+      "end_seconds": 12583,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "恋におちたら",
+      "title_canonical": "恋におちたら",
+      "original_artist": "Crystal Kay",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 36,
+      "song_id": "song_beb751b545",
+      "start_seconds": 12641,
+      "end_seconds": 12853,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "熱情のスペクトラム",
+      "title_canonical": "熱情のスペクトラム",
+      "original_artist": "いきものがかり",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 37,
+      "song_id": "song_d1886bcc4c",
+      "start_seconds": 12880,
+      "end_seconds": 13118,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "メリッサ",
+      "title_canonical": "メリッサ",
+      "original_artist": "ポルノグラフィティ",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 38,
+      "song_id": "song_1f041d138e",
+      "start_seconds": 13235,
+      "end_seconds": 13475,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "だから僕は音楽を辞めた",
+      "title_canonical": "だから僕は音楽を辞めた",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 39,
+      "song_id": "song_9400c5666c",
+      "start_seconds": 13633,
+      "end_seconds": 13880,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "オリオンをなぞる",
+      "title_canonical": "オリオンをなぞる",
+      "original_artist": "UNISON SQUARE GARDEN",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 40,
+      "song_id": "song_b2e9018e3b",
+      "start_seconds": 13991,
+      "end_seconds": 14191,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "陽のあたる坂道",
+      "title_canonical": "陽のあたる坂道",
+      "original_artist": "Do As Infinity",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 41,
+      "song_id": "song_a9017236ee",
+      "start_seconds": 14264,
+      "end_seconds": 14513,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "箒星",
+      "title_canonical": "箒星",
+      "original_artist": "Mr.Children",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 321,
+      "title_zh_tw": "開場問候與新麥克風介紹",
+      "summary_zh_tw": "不知火芙蕾雅向觀眾問候，介紹為 45 萬訂閱耐久歌回準備的新麥克風與測試心情。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1620,
+      "end_seconds": 2091,
+      "title_zh_tw": "麥克風斷線處理與切換日常麥克風",
+      "summary_zh_tw": "新麥克風因機材不穩出現斷線與雜訊，緊急切換為日常使用的 AT5047 麥克風後恢復演唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 7717,
+      "end_seconds": 7969,
+      "title_zh_tw": "中場離席休息",
+      "summary_zh_tw": "演唱 20 首後稍作離席補水與休息，並檢查訂閱人數進度。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 13119,
+      "end_seconds": 13234,
+      "title_zh_tw": "達成 45 萬訂閱目標慶祝",
+      "summary_zh_tw": "演唱《メリッサ》期間正式突破 45 萬訂閱，感謝觀眾支持並決定繼續唱到 18 時。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 14514,
+      "end_seconds": 14800,
+      "title_zh_tw": "結尾感言與後續預告",
+      "summary_zh_tw": "感謝大家陪伴長達 4 小時的歌回與大量 Super Chat，預告晚間將於大神澪頻道參與座談並向觀眾道別。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b095",
+  "source_generated_at": "2026-12-14T12:20:00Z"
+}

@@ -1,0 +1,150 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "u8av8uICNtE",
+  "channel_id": "UCQ0UDLQCjY0rmuxCDE38FGg",
+  "channel_name": "Natsuiro Matsuri",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【#ホロライブクリスマス】SINGING!!プレゼントはお歌でどうですか！【ホロライブ/夏色まつり】",
+  "published_at": "2020-12-25T08:03:05Z",
+  "duration_seconds": 1847,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Natsuiro Matsuri"
+  ],
+  "stream_summary_zh_tw": "夏色祭於 2020 年聖誕節參與 Hololive 聖誕歌回接力，在 30 分鐘的時限內接棒アキロゼ並交棒給癒月巧可。選曲橫跨可愛動畫曲、經典冬季抒情與演歌，展現多變的歌唱風格與氣氛切換。",
+  "track_count": 5,
+  "playable_track_count": 5,
+  "talk_chapter_count": 5,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_457d5ebd00",
+      "start_seconds": 206,
+      "end_seconds": 467,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "あんしんパパ - はじめてのチュウ",
+      "title_canonical": "はじめてのチュウ",
+      "original_artist": "あんしんパパ",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_8624e9b17b",
+      "start_seconds": 590,
+      "end_seconds": 869,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "放課後ティータイム - 天使にふれたよ！",
+      "title_canonical": "天使にふれたよ！",
+      "original_artist": "放課後ティータイム",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_5b6fe3bb48",
+      "start_seconds": 909,
+      "end_seconds": 957,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "くみゆき進 feat. 百鬼あやめ - どっちどっちのうた",
+      "title_canonical": "どっちどっちのうた",
+      "original_artist": "くみゆき進 feat. 百鬼あやめ",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_84bc348d6c",
+      "start_seconds": 1062,
+      "end_seconds": 1406,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "SEKAI NO OWARI - Starlight Parade",
+      "title_canonical": "スターライトパレード",
+      "original_artist": "SEKAI NO OWARI",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_7ca830d88f",
+      "start_seconds": 1557,
+      "end_seconds": 1763,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "石川さゆり - 津軽海峡・冬景色",
+      "title_canonical": "津軽海峡・冬景色",
+      "original_artist": "石川さゆり",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 122,
+      "end_seconds": 206,
+      "title_zh_tw": "開場問候與接力感想",
+      "summary_zh_tw": "向觀眾送上聖誕祝福，聊到前一位アキロゼ的歌唱實力與自己睡過頭的趣事。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 467,
+      "end_seconds": 590,
+      "title_zh_tw": "聊姬森璐娜與接續選曲",
+      "summary_zh_tw": "提及非常喜歡姬森璐娜翻唱的ロキ與音樂表現，並預告下一首冬季情感曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 957,
+      "end_seconds": 1062,
+      "title_zh_tw": "可愛歌聲話題與剩餘時間確認",
+      "summary_zh_tw": "自豪完美重現どっちどっちのうた，並確認接力剩下的時間與最後兩首安排。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1406,
+      "end_seconds": 1557,
+      "title_zh_tw": "選曲季節吐槽與訂閱宣傳",
+      "summary_zh_tw": "發現 Starlight Parade 其實偏夏夜風格但歌詞仍有聖夜意象，並預告壓軸是正統冬曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 1763,
+      "end_seconds": 1846,
+      "title_zh_tw": "結尾致謝與交棒癒月巧可",
+      "summary_zh_tw": "感謝觀眾收看聖誕接力，提醒大家訂閱並前往下一棒癒月巧可的直播間。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b094",
+  "source_generated_at": "2026-12-14T12:20:00Z"
+}

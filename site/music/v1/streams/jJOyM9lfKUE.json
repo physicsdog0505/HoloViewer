@@ -1,0 +1,214 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "jJOyM9lfKUE",
+  "channel_id": "UCDqI2jOz0weumE8s7paEk6g",
+  "channel_name": "Robocosan",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】ウタ　ウタウ　たう。【ホロライブ/ロボ子さん】",
+  "published_at": "2020-10-04T15:49:42Z",
+  "duration_seconds": 6027,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Robocosan"
+  ],
+  "stream_summary_zh_tw": "蘿蔔子舉辦的深夜歌回直播，共演唱 10 首動畫與日系流行歌曲，中間曾因伴奏音量調整而中斷重試，並穿插輕鬆雜談與即興清唱片段。",
+  "track_count": 10,
+  "playable_track_count": 10,
+  "talk_chapter_count": 3,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_1a8b0c051b",
+      "start_seconds": 236,
+      "end_seconds": 432,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ハレ晴レユカイ",
+      "title_canonical": "ハレ晴レユカイ",
+      "original_artist": "平野綾・茅原実里・後藤邑子",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_73a1b8439f",
+      "start_seconds": 601,
+      "end_seconds": 693,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "そばかす",
+      "title_canonical": "そばかす",
+      "original_artist": "JUDY AND MARY",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": "因伴奏音量問題中途停止（部分演唱）",
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_708b4e168d",
+      "start_seconds": 1178,
+      "end_seconds": 1357,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "インフェルノ",
+      "title_canonical": "インフェルノ",
+      "original_artist": "Mrs. GREEN APPLE",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_b26dec639a",
+      "start_seconds": 1571,
+      "end_seconds": 1840,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "はなびら",
+      "title_canonical": "はなびら",
+      "original_artist": "back number",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_f376fe82ed",
+      "start_seconds": 1888,
+      "end_seconds": 2193,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "好きな人",
+      "title_canonical": "好きな人",
+      "original_artist": "上野優華",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_72f22d6ccc",
+      "start_seconds": 2306,
+      "end_seconds": 2521,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "火炎",
+      "title_canonical": "火炎",
+      "original_artist": "女王蜂",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_1f3ec03176",
+      "start_seconds": 2822,
+      "end_seconds": 3046,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ビンテージ",
+      "title_canonical": "ビンテージ",
+      "original_artist": "Official髭男dism",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_17a1c527cb",
+      "start_seconds": 3188,
+      "end_seconds": 3395,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "君じゃなきゃダメみたい",
+      "title_canonical": "君じゃなきゃダメみたい",
+      "original_artist": "オーイシマサヨシ",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_ad03dec962",
+      "start_seconds": 3405,
+      "end_seconds": 3610,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ようこそジャパリパークへ",
+      "title_canonical": "ようこそジャパリパークへ",
+      "original_artist": "どうぶつビスケッツ×PPP",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_01fa37e5d4",
+      "start_seconds": 3769,
+      "end_seconds": 4020,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "only my railgun",
+      "title_canonical": "only my railgun",
+      "original_artist": "fripSide",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 236,
+      "title_zh_tw": "開場與聲音設定調整",
+      "summary_zh_tw": "蘿蔔子開場問候觀眾並調整麥克風與伴奏音量。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 693,
+      "end_seconds": 1178,
+      "title_zh_tw": "伴奏調整與喵喵清唱插曲",
+      "summary_zh_tw": "因伴奏問題暫停後與觀眾聊天，期間於 13:47–14:46 即興清唱一小段《ニャースのうた》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 4020,
+      "end_seconds": 6023,
+      "title_zh_tw": "唱後雜談與結尾感謝",
+      "summary_zh_tw": "演唱結束後閱讀留言、感謝觀眾收看並結束直播。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b103",
+  "source_generated_at": "2026-12-14T12:01:15Z"
+}

@@ -1,0 +1,302 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "w8sedls02ks",
+  "channel_id": "UC-hM6YJuNYVAmUWxeIr9FeA",
+  "channel_name": "Sakura Miko",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【 90万人歌枠 】９０万人見届けたいにぇ～～～～！！！【ホロライブ/さくらみこ】",
+  "published_at": "2021-02-28T13:40:38Z",
+  "duration_seconds": 11346,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "partial_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "さくらみこ"
+  ],
+  "stream_summary_zh_tw": "櫻巫女衝刺YouTube訂閱90萬人的紀念歌回直播，以多首hololive原創曲與偶像歌曲為主軸，在演唱原創曲〈サクラカゼ〉前後達成90萬訂閱里程碑並感性致謝，共演唱17首曲目。",
+  "track_count": 16,
+  "playable_track_count": 16,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_ba83b58b19",
+      "start_seconds": 345,
+      "end_seconds": 590,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Dreaming Days",
+      "title_canonical": "Dreaming Days",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "さくらみこ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_b4ca1417a3",
+      "start_seconds": 745,
+      "end_seconds": 930,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "うっせぇわ",
+      "title_canonical": "うっせぇわ",
+      "original_artist": "Ado",
+      "singers": [
+        "さくらみこ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_cea364447a",
+      "start_seconds": 1020,
+      "end_seconds": 1170,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "白金ディスコ",
+      "title_canonical": "白金ディスコ",
+      "original_artist": "阿良々木月火 (井口裕香)",
+      "singers": [
+        "さくらみこ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_45389628d3",
+      "start_seconds": 1429,
+      "end_seconds": 1596,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "フリージア",
+      "title_canonical": "フリージア",
+      "original_artist": "Uru",
+      "singers": [
+        "さくらみこ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_9216843041",
+      "start_seconds": 1880,
+      "end_seconds": 2140,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "赤いスイートピー",
+      "title_canonical": "赤いスイートピー",
+      "original_artist": "松田聖子",
+      "singers": [
+        "さくらみこ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_17a1c527cb",
+      "start_seconds": 2185,
+      "end_seconds": 2340,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "君じゃなきゃダメみたい",
+      "title_canonical": "君じゃなきゃダメみたい",
+      "original_artist": "オーイシマサヨシ",
+      "singers": [
+        "さくらみこ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_3035e1f51e",
+      "start_seconds": 2554,
+      "end_seconds": 2700,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ふわふわ時間",
+      "title_canonical": "ふわふわ時間",
+      "original_artist": "桜高軽音部",
+      "singers": [
+        "さくらみこ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_8624e9b17b",
+      "start_seconds": 2800,
+      "end_seconds": 2950,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "天使にふれたよ！",
+      "title_canonical": "天使にふれたよ！",
+      "original_artist": "放課後ティータイム",
+      "singers": [
+        "さくらみこ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_4dc526b546",
+      "start_seconds": 3271,
+      "end_seconds": 3501,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "紅蓮華",
+      "title_canonical": "紅蓮華",
+      "original_artist": "LiSA",
+      "singers": [
+        "さくらみこ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_f978a508a1",
+      "start_seconds": 4022,
+      "end_seconds": 4183,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "炎",
+      "title_canonical": "炎",
+      "original_artist": "LiSA",
+      "singers": [
+        "さくらみこ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_e16befcc6a",
+      "start_seconds": 4326,
+      "end_seconds": 4530,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "夢見る空へ",
+      "title_canonical": "夢見る空へ",
+      "original_artist": "さくらみこ",
+      "singers": [
+        "さくらみこ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_a874be47a3",
+      "start_seconds": 4800,
+      "end_seconds": 5023,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Say!ファンファーレ!",
+      "title_canonical": "Say!ファンファーレ!",
+      "original_artist": "白上フブキ",
+      "singers": [
+        "さくらみこ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_e290d796dd",
+      "start_seconds": 5261,
+      "end_seconds": 5475,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Ahoy!! 我ら宝鐘海賊団☆",
+      "title_canonical": "Ahoy!! 我ら宝鐘海賊団☆",
+      "original_artist": "宝鐘マリン",
+      "singers": [
+        "さくらみこ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_3aa3f21594",
+      "start_seconds": 5700,
+      "end_seconds": 5835,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "でいり～だいあり～!",
+      "title_canonical": "でいり～だいあり～!",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "さくらみこ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_5889f84d74",
+      "start_seconds": 5883,
+      "end_seconds": 6238,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "サクラカゼ",
+      "title_canonical": "サクラカゼ",
+      "original_artist": "さくらみこ",
+      "singers": [
+        "さくらみこ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_02f7792a40",
+      "start_seconds": 6395,
+      "end_seconds": 6658,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "あすいろClearSky",
+      "title_canonical": "あすいろClearSky",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "さくらみこ"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 345,
+      "title_zh_tw": "開場倒數90萬訂閱",
+      "summary_zh_tw": "巫女說明90萬訂閱紀念歌回企劃，與觀眾一同期待達成目標。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 6238,
+      "end_seconds": 6395,
+      "title_zh_tw": "達成90萬訂閱感言",
+      "summary_zh_tw": "正式突破90萬訂閱，激動感謝粉絲一路以來的支持並展望百萬目標。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b090",
+  "source_generated_at": "2026-12-14T12:00:00Z"
+}

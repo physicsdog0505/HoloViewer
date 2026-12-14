@@ -1,0 +1,222 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "uoEm7ZSo2hc",
+  "channel_id": "UCvInZx9h3jC2JzsIzoOebWg",
+  "channel_name": "Shiranui Flare",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】３０万人行くまで歌い続けろ！【ホロライブ/不知火フレア】",
+  "published_at": "2020-09-22T17:53:06Z",
+  "duration_seconds": 9352,
+  "category": "endurance_karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Shiranui Flare"
+  ],
+  "stream_summary_zh_tw": "不知火芙蕾雅挑戰頻道訂閱突破 30 萬人的紀念耐久歌回。她在前一個小時內接連獻唱《ふわふわ時間》、《おジャ魔女カーニバル!!》、《千本桜》與《カラフル》等 10 首動畫與 Vocaloid 名曲並順利達成 30 萬訂閱；後半段花費約一個半小時逐一感謝來自世界各地的 Super Chat，最後以《こんなに近くで...》作為安可曲溫馨收尾。",
+  "track_count": 11,
+  "playable_track_count": 11,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_3035e1f51e",
+      "start_seconds": 276,
+      "end_seconds": 499,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ふわふわ時間",
+      "title_canonical": "ふわふわ時間",
+      "original_artist": "桜高軽音部",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_768d714692",
+      "start_seconds": 669,
+      "end_seconds": 880,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "STORM",
+      "title_canonical": "STORM",
+      "original_artist": "JAM Project",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_28de26e148",
+      "start_seconds": 961,
+      "end_seconds": 1171,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "おジャ魔女カーニバル!!",
+      "title_canonical": "おジャ魔女カーニバル!!",
+      "original_artist": "MAHO堂",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_8b056096b9",
+      "start_seconds": 1277,
+      "end_seconds": 1571,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "愛しい人へ",
+      "title_canonical": "愛しい人へ",
+      "original_artist": "タイナカサチ",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_4d40c693a5",
+      "start_seconds": 1814,
+      "end_seconds": 2023,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "限界突破×サバイバー",
+      "title_canonical": "限界突破×サバイバー",
+      "original_artist": "氷川きよし",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_caaa1dac7a",
+      "start_seconds": 2135,
+      "end_seconds": 2343,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "千本桜",
+      "title_canonical": "千本桜",
+      "original_artist": "黒うさP",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_89655055d1",
+      "start_seconds": 2456,
+      "end_seconds": 2735,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "創聖のアクエリオン",
+      "title_canonical": "創聖のアクエリオン",
+      "original_artist": "AKINO",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_9400c5666c",
+      "start_seconds": 2835,
+      "end_seconds": 3084,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "オリオンをなぞる",
+      "title_canonical": "オリオンをなぞる",
+      "original_artist": "UNISON SQUARE GARDEN",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_b7f5d268d8",
+      "start_seconds": 3114,
+      "end_seconds": 3298,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "天ノ弱",
+      "title_canonical": "天ノ弱",
+      "original_artist": "164",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_14e232de7b",
+      "start_seconds": 3339,
+      "end_seconds": 3582,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "カラフル",
+      "title_canonical": "カラフル",
+      "original_artist": "ClariS",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_5b0e4fdeb4",
+      "start_seconds": 8970,
+      "end_seconds": 9187,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "こんなに近くで...",
+      "title_canonical": "こんなに近くで...",
+      "original_artist": "Crystal Kay",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": "Encore",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 3753,
+      "end_seconds": 8969,
+      "title_zh_tw": "30 萬訂閱達成感謝與 Super Chat 唸名",
+      "summary_zh_tw": "芙蕾雅感謝來自日本及海外（包含英語、俄語等）エルフレ的祝福，並分享想和大家一起迎接 30 萬訂閱的心情。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 9194,
+      "end_seconds": 9305,
+      "title_zh_tw": "安可後致謝道別",
+      "summary_zh_tw": "演唱完安可曲《こんなに近くで...》後再次向觀眾道謝並結束這場紀念直播。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b104",
+  "source_generated_at": "2026-12-14T11:59:31Z"
+}

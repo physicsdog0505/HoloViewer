@@ -1,0 +1,318 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "_NZqUZ7F2yc",
+  "channel_id": "UCS9uQI-jC3DE0L4IpXyvr6w",
+  "channel_name": "Kiryu Coco",
+  "group": "JP",
+  "member_status": "graduated",
+  "title": "伸びしろ歌枠！！！頑張れ歌え！！🎶＃桐生ココ",
+  "published_at": "2021-01-19T16:45:46Z",
+  "duration_seconds": 11965,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "Kiryu Coco"
+  ],
+  "stream_summary_zh_tw": "桐生可可的成長型練唱雜談歌回，從宇多田光、JUDY AND MARY 到動畫與演歌共演唱 17 首曲目，後半段則是長篇 Superchat 感謝與互動雜談。",
+  "track_count": 17,
+  "playable_track_count": 17,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_be35b72e44",
+      "start_seconds": 228,
+      "end_seconds": 532,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Beautiful World",
+      "title_canonical": "Beautiful World",
+      "original_artist": "宇多田ヒカル",
+      "singers": [
+        "Kiryu Coco"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_cd5b64744e",
+      "start_seconds": 594,
+      "end_seconds": 874,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "This Is Love",
+      "title_canonical": "This Is Love",
+      "original_artist": "宇多田ヒカル",
+      "singers": [
+        "Kiryu Coco"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_a5450b3b1c",
+      "start_seconds": 959,
+      "end_seconds": 1155,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "囚われのBabel",
+      "title_canonical": "囚われのBabel",
+      "original_artist": "水樹奈々",
+      "singers": [
+        "Kiryu Coco"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_a1d006b2d0",
+      "start_seconds": 1301,
+      "end_seconds": 1590,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "アンインストール",
+      "title_canonical": "アンインストール",
+      "original_artist": "石川智晶",
+      "singers": [
+        "Kiryu Coco"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_73a1b8439f",
+      "start_seconds": 1759,
+      "end_seconds": 2018,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "そばかす",
+      "title_canonical": "そばかす",
+      "original_artist": "JUDY AND MARY",
+      "singers": [
+        "Kiryu Coco"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_5a2c63ecbb",
+      "start_seconds": 2111,
+      "end_seconds": 2378,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "夜に駆ける",
+      "title_canonical": "夜に駆ける",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Kiryu Coco"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_7b4f319c89",
+      "start_seconds": 2469,
+      "end_seconds": 2671,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "もののけ姫",
+      "title_canonical": "もののけ姫",
+      "original_artist": "米良美一",
+      "singers": [
+        "Kiryu Coco"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_e244af10d3",
+      "start_seconds": 2774,
+      "end_seconds": 3046,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "千の風になって",
+      "title_canonical": "千の風になって",
+      "original_artist": "秋川雅史",
+      "singers": [
+        "Kiryu Coco"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_904b7c3b79",
+      "start_seconds": 3174,
+      "end_seconds": 3504,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ラッキープール",
+      "title_canonical": "ラッキープール",
+      "original_artist": "JUDY AND MARY",
+      "singers": [
+        "Kiryu Coco"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_dcd5169ad7",
+      "start_seconds": 3648,
+      "end_seconds": 4009,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "LOVER SOUL",
+      "title_canonical": "LOVER SOUL",
+      "original_artist": "JUDY AND MARY",
+      "singers": [
+        "Kiryu Coco"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_4791275b9f",
+      "start_seconds": 4187,
+      "end_seconds": 4502,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "レッツゴー！陰陽師",
+      "title_canonical": "レッツゴー！陰陽師",
+      "original_artist": "矢部野彦麿&琴姫 With 坊主ダンサーズ",
+      "singers": [
+        "Kiryu Coco"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_c689159005",
+      "start_seconds": 4618,
+      "end_seconds": 4860,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ロキ",
+      "title_canonical": "ロキ",
+      "original_artist": "みきとP",
+      "singers": [
+        "Kiryu Coco"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_89655055d1",
+      "start_seconds": 4941,
+      "end_seconds": 5229,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "創聖のアクエリオン",
+      "title_canonical": "創聖のアクエリオン",
+      "original_artist": "AKINO",
+      "singers": [
+        "Kiryu Coco"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_e694ef624d",
+      "start_seconds": 5373,
+      "end_seconds": 5592,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "嫉妬",
+      "title_canonical": "嫉妬",
+      "original_artist": "GLAY",
+      "singers": [
+        "Kiryu Coco"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_6f50273864",
+      "start_seconds": 5662,
+      "end_seconds": 5710,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "粉雪",
+      "title_canonical": "粉雪",
+      "original_artist": "レミオロメン",
+      "singers": [
+        "Kiryu Coco"
+      ],
+      "version_note": "短段試唱",
+      "clips": []
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_3ed60f616c",
+      "start_seconds": 5714,
+      "end_seconds": 5988,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "NEO UNIVERSE",
+      "title_canonical": "NEO UNIVERSE",
+      "original_artist": "L'Arc~en~Ciel",
+      "singers": [
+        "Kiryu Coco"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 17,
+      "song_id": "song_7ca830d88f",
+      "start_seconds": 6166,
+      "end_seconds": 6390,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "津軽海峡・冬景色",
+      "title_canonical": "津軽海峡・冬景色",
+      "original_artist": "石川さゆり",
+      "singers": [
+        "Kiryu Coco"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 16,
+      "end_seconds": 227,
+      "title_zh_tw": "開場雜談",
+      "summary_zh_tw": "桐生可可開場與觀眾寒暄並說明本次練唱歌回主題。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 6400,
+      "end_seconds": 11952,
+      "title_zh_tw": "Superchat 感謝與收尾雜談",
+      "summary_zh_tw": "演唱結束後唸讀所有 Superchat 並與觀眾聊天至直播結束。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b094",
+  "source_generated_at": "2026-12-14T12:20:00Z"
+}

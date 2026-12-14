@@ -1,0 +1,366 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "7NGIDvFOhDE",
+  "channel_id": "UC0TXe_LYZ4scaW2XMyi5_kw",
+  "channel_name": "AZKi",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【AZKi 1周年記念ライブ】NEXT TO U #AZ隣",
+  "published_at": "2019-11-15T12:17:13Z",
+  "duration_seconds": 7810,
+  "category": "music_live",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "AZKi"
+  ],
+  "stream_summary_zh_tw": "本場為 AZKi 活動一週年紀念線上演唱會「NEXT TO U」，以首張專輯《without U》收錄曲與歷代原創曲為主軸，共獻唱 18 首歌曲。前半段由開拓清亮風格的歌曲揭開序幕，中段切換至搖滾曲風並穿插 VTuber 友人的週年驚喜祝福影片，壓軸則以「フロンティアローカス」與出道起點「Creating world」劃下句點，同時宣布 4th Live《REPEAT THiS LiFE WiTH U》一般售票資訊。",
+  "track_count": 18,
+  "playable_track_count": 18,
+  "talk_chapter_count": 6,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_61d844ff07",
+      "start_seconds": 13,
+      "end_seconds": 230,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "虹を駆け抜けて",
+      "title_canonical": "虹を駆け抜けて",
+      "original_artist": "AZKi",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_cdb5f4d582",
+      "start_seconds": 271,
+      "end_seconds": 510,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Starry Regrets",
+      "title_canonical": "Starry Regrets",
+      "original_artist": "AZKi",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_559d964ff7",
+      "start_seconds": 535,
+      "end_seconds": 770,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "さよならヒーロー",
+      "title_canonical": "さよならヒーロー",
+      "original_artist": "AZKi",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_5f400f5d13",
+      "start_seconds": 996,
+      "end_seconds": 1199,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "のんびりと、",
+      "title_canonical": "のんびりと、",
+      "original_artist": "AZKi",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_7a2dc9458a",
+      "start_seconds": 1202,
+      "end_seconds": 1410,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "リアルメランコリー",
+      "title_canonical": "リアルメランコリー",
+      "original_artist": "AZKi",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_b1dd184f26",
+      "start_seconds": 1431,
+      "end_seconds": 1695,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "フェリシア",
+      "title_canonical": "フェリシア",
+      "original_artist": "AZKi",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_0bcca684ac",
+      "start_seconds": 1997,
+      "end_seconds": 2246,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "いのち",
+      "title_canonical": "いのち",
+      "original_artist": "AZKi",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_63f4d970f7",
+      "start_seconds": 2252,
+      "end_seconds": 2555,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "世界は巡り、やがて君のものになる",
+      "title_canonical": "世界は巡り、やがて君のものになる",
+      "original_artist": "AZKi",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_9dee85b7d9",
+      "start_seconds": 2666,
+      "end_seconds": 2870,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Midnight Song",
+      "title_canonical": "Midnight Song",
+      "original_artist": "AZKi",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_b6111fe4d5",
+      "start_seconds": 2886,
+      "end_seconds": 3100,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Reflection.",
+      "title_canonical": "Reflection.",
+      "original_artist": "AZKi",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_10e264e854",
+      "start_seconds": 3273,
+      "end_seconds": 3480,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Fake.Fake.Fake.",
+      "title_canonical": "Fake.Fake.Fake.",
+      "original_artist": "AZKi",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_dc4500b5ec",
+      "start_seconds": 3534,
+      "end_seconds": 3735,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "コトノハ",
+      "title_canonical": "コトノハ",
+      "original_artist": "AZKi",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_0a805467e3",
+      "start_seconds": 3750,
+      "end_seconds": 3930,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "自己アレルギー",
+      "title_canonical": "自己アレルギー",
+      "original_artist": "AZKi",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_6b1b504487",
+      "start_seconds": 3935,
+      "end_seconds": 4185,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "嘘嘘嘘嘘",
+      "title_canonical": "嘘嘘嘘嘘",
+      "original_artist": "AZKi",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_db0421fb96",
+      "start_seconds": 5482,
+      "end_seconds": 5775,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "without U",
+      "title_canonical": "without U",
+      "original_artist": "AZKi",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_c0b5d259d1",
+      "start_seconds": 5777,
+      "end_seconds": 6010,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "from A to Z",
+      "title_canonical": "from A to Z",
+      "original_artist": "AZKi",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 17,
+      "song_id": "song_b07c9c74ce",
+      "start_seconds": 6398,
+      "end_seconds": 6680,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "フロンティアローカス",
+      "title_canonical": "フロンティアローカス",
+      "original_artist": "AZKi",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 18,
+      "song_id": "song_66697064d3",
+      "start_seconds": 6695,
+      "end_seconds": 6944,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Creating world",
+      "title_canonical": "Creating world",
+      "original_artist": "AZKi",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 802,
+      "end_seconds": 995,
+      "title_zh_tw": "開場問候與一週年感言",
+      "summary_zh_tw": "完成前三首開場曲後向觀眾問候，分享迎接活動一週年的心情並預告接下來可愛風格的曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1705,
+      "end_seconds": 1996,
+      "title_zh_tw": "首張專輯《without U》發行談話",
+      "summary_zh_tw": "談論 11 月 12 日發行的首張專輯《without U》與出道初期點滴，並引出下一首歌曲「いのち」。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 2558,
+      "end_seconds": 2668,
+      "title_zh_tw": "喝水休息與年底演唱會預告",
+      "summary_zh_tw": "回顧「いのち」與「世界は巡り、やがて君のものになる」，簡短補充水分與預告 12 月演出後進入時尚曲風段落。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 3104,
+      "end_seconds": 3273,
+      "title_zh_tw": "一週年 24 首原創曲回顧與後半場切換",
+      "summary_zh_tw": "細數一年來累積的 24 首原創作品，表示曲目多到無法單場全數唱完，隨即切換至熱血搖滾的後半場。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 4199,
+      "end_seconds": 5480,
+      "title_zh_tw": "VTuber 友人一週年驚喜祝福影片",
+      "summary_zh_tw": "播放多位 VTuber 友人錄製的一週年祝賀驚喜影片，AZKi 感動落淚並向所有開拓者與夥伴致謝。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 6012,
+      "end_seconds": 6400,
+      "title_zh_tw": "4th Live 一般售票公告與結尾感言",
+      "summary_zh_tw": "宣布 12 月 29 日池袋 harevutai 4th Live《REPEAT THiS LiFE WiTH U》當晚 21 點開放一般售票，並感謝開拓者陪伴邁入第二年。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b111",
+  "source_generated_at": "2026-12-14T11:42:00Z"
+}

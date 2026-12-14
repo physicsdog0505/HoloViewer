@@ -1,0 +1,166 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "GWLry8fC99o",
+  "channel_id": "UCdyqAaZDKHXg4Ahi7VENThQ",
+  "channel_name": "Shirogane Noel",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】ライブ前にリサイタル開催！！！団長の歌をきけぇぇぇぇ🎶【白銀ノエル/ホロライブ】",
+  "published_at": "2020-12-20T08:43:53Z",
+  "duration_seconds": 9081,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Shirogane Noel"
+  ],
+  "stream_summary_zh_tw": "白銀諾艾爾於全體演唱會前夕舉辦的個人歌回，帶來 8 首跨世代流行與動畫經典歌曲，後半段則與騎士團成員進行長篇 Superchat 雜談。",
+  "track_count": 8,
+  "playable_track_count": 8,
+  "talk_chapter_count": 1,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_35c931c845",
+      "start_seconds": 422,
+      "end_seconds": 698,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "新宝島 / サカナクション",
+      "title_canonical": "新宝島",
+      "original_artist": "サカナクション",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_6afab1dd8d",
+      "start_seconds": 1010,
+      "end_seconds": 1185,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "春を告げる / yama",
+      "title_canonical": "春を告げる",
+      "original_artist": "yama",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_227c96b430",
+      "start_seconds": 1342,
+      "end_seconds": 1576,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ロマンティックあげるよ / 橋本潮",
+      "title_canonical": "ロマンティックあげるよ",
+      "original_artist": "橋本潮",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_6f50273864",
+      "start_seconds": 1706,
+      "end_seconds": 1985,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "粉雪 / レミオロメン",
+      "title_canonical": "粉雪",
+      "original_artist": "レミオロメン",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_a786db793c",
+      "start_seconds": 2084,
+      "end_seconds": 2325,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Promise / 広瀬香美",
+      "title_canonical": "Promise",
+      "original_artist": "広瀬香美",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_637e72c3eb",
+      "start_seconds": 2422,
+      "end_seconds": 2550,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "KING / Kanaria",
+      "title_canonical": "KING",
+      "original_artist": "Kanaria",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_d541b66577",
+      "start_seconds": 2898,
+      "end_seconds": 3131,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "シャカビーチ〜Laka Laka La〜 / UVERworld",
+      "title_canonical": "シャカビーチ〜Laka Laka La〜",
+      "original_artist": "UVERworld",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_04ca5db4d2",
+      "start_seconds": 3335,
+      "end_seconds": 3633,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "射手座☆午後九時Don't be late / シェリル・ノーム starring May'n",
+      "title_canonical": "射手座☆午後九時Don't be late",
+      "original_artist": "シェリル・ノーム starring May'n",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 3638,
+      "end_seconds": 9059,
+      "title_zh_tw": "Superchat 感謝時間與前夕雜談",
+      "summary_zh_tw": "演唱結束後進入讀 Superchat 時段，與觀眾輕鬆聊天並為隔日的全體演唱會暖身打氣。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b095",
+  "source_generated_at": "2026-12-14T12:20:00Z"
+}

@@ -1,0 +1,214 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "VejjnJwJxRc",
+  "channel_id": "UCDqI2jOz0weumE8s7paEk6g",
+  "channel_name": "Robocosan",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】遂に過去の歌が全部公開された記念！！歌うウウウウウウウウ【ホロライブ/ロボ子さん】",
+  "published_at": "2020-10-21T16:51:10Z",
+  "duration_seconds": 4501,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Robocosan"
+  ],
+  "stream_summary_zh_tw": "蘿蔔子（Robocosan）為慶祝過去所有歌唱影片重新公開而舉辦的紀念歌回，一口氣熱唱 10 首動畫與經典名曲，包含〈ヒトリゴト〉、〈十六夜涙〉、〈異邦人〉、〈地上の星〉、〈紅蓮華〉、〈空色デイズ〉、〈はなまるぴっぴはよいこだけ〉、〈夢路らびりんす〉、〈あ・え・い・う・え・お・あお!!〉與〈God knows...〉，最後以 Super Chat 感謝作結。",
+  "track_count": 10,
+  "playable_track_count": 10,
+  "talk_chapter_count": 3,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_198d86873a",
+      "start_seconds": 257,
+      "end_seconds": 485,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ヒトリゴト",
+      "title_canonical": "ヒトリゴト",
+      "original_artist": "ClariS",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_e58b1f521b",
+      "start_seconds": 917,
+      "end_seconds": 1148,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "十六夜涙",
+      "title_canonical": "十六夜涙",
+      "original_artist": "吉岡亜衣加",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_45b3dabea8",
+      "start_seconds": 1340,
+      "end_seconds": 1535,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "異邦人",
+      "title_canonical": "異邦人",
+      "original_artist": "久保田早紀",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_440fc2dfc9",
+      "start_seconds": 1690,
+      "end_seconds": 1930,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "地上の星",
+      "title_canonical": "地上の星",
+      "original_artist": "中島みゆき",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_4dc526b546",
+      "start_seconds": 2055,
+      "end_seconds": 2292,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "紅蓮華",
+      "title_canonical": "紅蓮華",
+      "original_artist": "LiSA",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_aaa2cb58a6",
+      "start_seconds": 2430,
+      "end_seconds": 2668,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "空色デイズ",
+      "title_canonical": "空色デイズ",
+      "original_artist": "中川翔子",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_5c5d050f7e",
+      "start_seconds": 2894,
+      "end_seconds": 3095,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "はなまるぴっぴはよいこだけ",
+      "title_canonical": "はなまるぴっぴはよいこだけ",
+      "original_artist": "A応P",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_231ae49fb4",
+      "start_seconds": 3213,
+      "end_seconds": 3365,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "夢路らびりんす",
+      "title_canonical": "夢路らびりんす",
+      "original_artist": "らびりんず",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_ab1ed20e42",
+      "start_seconds": 3507,
+      "end_seconds": 3600,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "あ・え・い・う・え・お・あお!!",
+      "title_canonical": "あ・え・い・う・え・お・あお!!",
+      "original_artist": "劇団ひととせ",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_3988f2361b",
+      "start_seconds": 3705,
+      "end_seconds": 3930,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "God knows...",
+      "title_canonical": "God knows...",
+      "original_artist": "涼宮ハルヒ (CV: 平野綾)",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 257,
+      "title_zh_tw": "開場慶祝過去歌唱影片全面公開",
+      "summary_zh_tw": "蘿蔔子開心地與觀眾分享過去所有歌枠與翻唱影片終於重新公開的好消息。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 485,
+      "end_seconds": 917,
+      "title_zh_tw": "曲間談話與選曲互動",
+      "summary_zh_tw": "唱完〈ヒトリゴト〉後與聊天室互動，聊起懷舊動畫歌並挑選下一首歌。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 4020,
+      "end_seconds": 4500,
+      "title_zh_tw": "Super Chat 感謝與結尾道別",
+      "summary_zh_tw": "演唱完 10 首歌曲後唸出 Super Chat 名單感謝大家支持，並預告後續活動。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b102",
+  "source_generated_at": "2026-12-14T12:05:00Z"
+}

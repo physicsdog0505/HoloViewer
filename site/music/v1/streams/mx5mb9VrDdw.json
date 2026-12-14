@@ -1,0 +1,278 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "mx5mb9VrDdw",
+  "channel_id": "UCvInZx9h3jC2JzsIzoOebWg",
+  "channel_name": "Shiranui Flare",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】テンションあげて盛り上がれ💥Sing and get excited!【ホロライブ/不知火フレア】",
+  "published_at": "2020-10-11T12:28:25Z",
+  "duration_seconds": 8152,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "不知火フレア"
+  ],
+  "stream_summary_zh_tw": "不知火芙蕾雅以拉高情緒、炒熱氣氛為主題的歌回，前半場連唱13首熱血與經典動畫流行名曲，後半場於超級留言感謝後加碼演唱安可曲《奈落之花》，共計14首。",
+  "track_count": 14,
+  "playable_track_count": 14,
+  "talk_chapter_count": 3,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_beb751b545",
+      "start_seconds": 269,
+      "end_seconds": 516,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "熱情のスペクトラム",
+      "title_canonical": "熱情のスペクトラム",
+      "original_artist": "いきものがかり",
+      "singers": [
+        "不知火フレア"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_258f1c1293",
+      "start_seconds": 571,
+      "end_seconds": 837,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "車輪の唄",
+      "title_canonical": "車輪の唄",
+      "original_artist": "BUMP OF CHICKEN",
+      "singers": [
+        "不知火フレア"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_2ee003a8ae",
+      "start_seconds": 898,
+      "end_seconds": 1141,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "からくりピエロ",
+      "title_canonical": "からくりピエロ",
+      "original_artist": "40mP",
+      "singers": [
+        "不知火フレア"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_9fb4152bb1",
+      "start_seconds": 1192,
+      "end_seconds": 1307,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "マジンガーZ",
+      "title_canonical": "マジンガーZ",
+      "original_artist": "水木一郎",
+      "singers": [
+        "不知火フレア"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_4173f9e87a",
+      "start_seconds": 1364,
+      "end_seconds": 1585,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "小さな恋のうた",
+      "title_canonical": "小さな恋のうた",
+      "original_artist": "MONGOL800",
+      "singers": [
+        "不知火フレア"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_f0a3535960",
+      "start_seconds": 1662,
+      "end_seconds": 1889,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "青いベンチ",
+      "title_canonical": "青いベンチ",
+      "original_artist": "サスケ",
+      "singers": [
+        "不知火フレア"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_0b736f28bb",
+      "start_seconds": 1984,
+      "end_seconds": 2140,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "きてよパーマン",
+      "title_canonical": "きてよパーマン",
+      "original_artist": "三輪勝恵",
+      "singers": [
+        "不知火フレア"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_aaa2cb58a6",
+      "start_seconds": 2250,
+      "end_seconds": 2486,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "空色デイズ",
+      "title_canonical": "空色デイズ",
+      "original_artist": "中川翔子",
+      "singers": [
+        "不知火フレア"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_283012b50d",
+      "start_seconds": 2532,
+      "end_seconds": 2730,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "サウダージ",
+      "title_canonical": "サウダージ",
+      "original_artist": "ポルノグラフィティ",
+      "singers": [
+        "不知火フレア"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_89655055d1",
+      "start_seconds": 2796,
+      "end_seconds": 3066,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "創聖のアクエリオン",
+      "title_canonical": "創聖のアクエリオン",
+      "original_artist": "AKINO",
+      "singers": [
+        "不知火フレア"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_cad69e2d32",
+      "start_seconds": 3115,
+      "end_seconds": 3382,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ライオン",
+      "title_canonical": "ライオン",
+      "original_artist": "May'n / 中島愛",
+      "singers": [
+        "不知火フレア"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_20e2fe7f10",
+      "start_seconds": 3446,
+      "end_seconds": 3659,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ブルーバード",
+      "title_canonical": "ブルーバード",
+      "original_artist": "いきものがかり",
+      "singers": [
+        "不知火フレア"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_27119029de",
+      "start_seconds": 3700,
+      "end_seconds": 3941,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "恋におちたら",
+      "title_canonical": "恋におちたら",
+      "original_artist": "Crystal Kay",
+      "singers": [
+        "不知火フレア"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_53ab4eecda",
+      "start_seconds": 7419,
+      "end_seconds": 7720,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "奈落の花",
+      "title_canonical": "奈落の花",
+      "original_artist": "島みやえい子",
+      "singers": [
+        "不知火フレア"
+      ],
+      "version_note": "安可曲；超級留言閱讀期間於 7100–7235 秒另有清唱一小段《睡眠不足》與《その先にあるもの》。",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 269,
+      "title_zh_tw": "開場問候與熱場",
+      "summary_zh_tw": "不知火芙蕾雅以高昂情緒開場，預告將帶來一連串讓人熱血沸騰的歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 3941,
+      "end_seconds": 7419,
+      "title_zh_tw": "超級留言感謝與清唱互動",
+      "summary_zh_tw": "本篇唱畢後進入長時間的超級留言閱讀與雜談，期間還應觀眾話題清唱了歌曲片段。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 7720,
+      "end_seconds": 8151,
+      "title_zh_tw": "安可謝幕與道別",
+      "summary_zh_tw": "演唱完安可曲《奈落之花》後感謝觀眾參與，愉快地結束本次歌回。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b102",
+  "source_generated_at": "2026-12-14T12:01:12Z"
+}

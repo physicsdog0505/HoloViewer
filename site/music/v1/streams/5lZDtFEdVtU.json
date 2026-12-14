@@ -1,0 +1,167 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "5lZDtFEdVtU",
+  "channel_id": "UCFTLzh12_nrtzqBPsTCqenA",
+  "channel_name": "Aki Rosenthal",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【おうち3D歌枠】Acoustic Session Live 2nd【ホロライブ/アキロゼ】",
+  "published_at": "2020-09-30T15:27:49Z",
+  "duration_seconds": 4787,
+  "category": "3d_live",
+  "type_bucket": "3d_live",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Aki Rosenthal",
+    "ASHINO"
+  ],
+  "stream_summary_zh_tw": "亞奇·羅森塔爾與吉他手 ASHINO 合作的居家 3D 不插電現場演出第 2 回「Acoustic Session Live 2nd」，帶來 7 首跨足遊戲配樂、民謠、迪士尼與日系流行的改編曲目。",
+  "track_count": 7,
+  "playable_track_count": 7,
+  "talk_chapter_count": 3,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_17cafebdeb",
+      "start_seconds": 507,
+      "end_seconds": 718,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "WHY",
+      "title_canonical": "Why",
+      "original_artist": "絢香",
+      "singers": [
+        "Aki Rosenthal"
+      ],
+      "version_note": "ASHINO 吉他伴奏",
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_656d9143f1",
+      "start_seconds": 1154,
+      "end_seconds": 1350,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "スカボロー・フェア",
+      "title_canonical": "Scarborough Fair",
+      "original_artist": "Simon & Garfunkel / Traditional",
+      "singers": [
+        "Aki Rosenthal"
+      ],
+      "version_note": "ASHINO 吉他伴奏",
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_5212ca6d34",
+      "start_seconds": 1740,
+      "end_seconds": 2030,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "カチューシャ",
+      "title_canonical": "カチューシャ",
+      "original_artist": "Matvey Blanter / Mikhail Isakovsky",
+      "singers": [
+        "Aki Rosenthal"
+      ],
+      "version_note": "自彈自唱鍵盤與人聲鼓採樣，於 30:44 重開正式演唱",
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_df6bfd4719",
+      "start_seconds": 2366,
+      "end_seconds": 2638,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Good-bye days",
+      "title_canonical": "Good-bye days",
+      "original_artist": "YUI for 雨音薫",
+      "singers": [
+        "Aki Rosenthal"
+      ],
+      "version_note": "ASHINO 吉他伴奏",
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_d0e49b9670",
+      "start_seconds": 3103,
+      "end_seconds": 3356,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Colors of the Wind",
+      "title_canonical": "Colors of the Wind",
+      "original_artist": "Judy Kuhn",
+      "singers": [
+        "Aki Rosenthal"
+      ],
+      "version_note": "ASHINO 吉他伴奏（英文歌詞挑戰）",
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_5a2c63ecbb",
+      "start_seconds": 3747,
+      "end_seconds": 4051,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "夜に駆ける",
+      "title_canonical": "夜に駆ける",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Aki Rosenthal"
+      ],
+      "version_note": "ASHINO 吉他伴奏",
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_aed98194d8",
+      "start_seconds": 4517,
+      "end_seconds": 4650,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "白日",
+      "title_canonical": "白日",
+      "original_artist": "King Gnu",
+      "singers": [
+        "Aki Rosenthal"
+      ],
+      "version_note": "安可曲，ASHINO 吉他伴奏",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 507,
+      "title_zh_tw": "居家 3D 舞台介紹與乾杯開場",
+      "summary_zh_tw": "亞奇·羅森塔爾介紹異世界酒館佈景與吉他手 ASHINO，並與觀眾舉杯乾杯揭開序幕。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 2865,
+      "end_seconds": 3103,
+      "title_zh_tw": "《Colors of the Wind》曲前閒聊與即興吉他段",
+      "summary_zh_tw": "討論英文歌詞挑戰，期間 ASHINO 曾即興彈奏一小段《Smoke on the Water》吉他 riff 炒熱氣氛。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 4650,
+      "end_seconds": 4787,
+      "title_zh_tw": "感謝詞與謝幕",
+      "summary_zh_tw": "安可曲結束後感謝 ASHINO 伴奏與觀眾支持，預告後續合作並結束演出。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b103",
+  "source_generated_at": "2026-12-14T12:01:15Z"
+}

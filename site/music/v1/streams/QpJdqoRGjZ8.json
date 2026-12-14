@@ -1,0 +1,174 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "QpJdqoRGjZ8",
+  "channel_id": "UCCzUftO8KOVkV4wQG1vkUvg",
+  "channel_name": "Houshou Marine",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌ってみた】70万人いきたい！アニソン歌枠【ホロライブ/宝鐘マリン】",
+  "published_at": "2020-10-19T12:42:43Z",
+  "duration_seconds": 5447,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "宝鐘マリン"
+  ],
+  "stream_summary_zh_tw": "寶鐘瑪琳挑戰訂閱數突破70萬人的動畫歌曲歌回，演唱8首橫跨不同年代的經典動畫主題曲並成功達成70萬訂閱目標，後半段則進行感謝與超級留言閱讀。",
+  "track_count": 8,
+  "playable_track_count": 8,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_1df157f3ff",
+      "start_seconds": 395,
+      "end_seconds": 638,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "禁じられた遊び",
+      "title_canonical": "禁じられた遊び",
+      "original_artist": "ALI PROJECT",
+      "singers": [
+        "宝鐘マリン"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_9400c5666c",
+      "start_seconds": 810,
+      "end_seconds": 1065,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "オリオンをなぞる",
+      "title_canonical": "オリオンをなぞる",
+      "original_artist": "UNISON SQUARE GARDEN",
+      "singers": [
+        "宝鐘マリン"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_ba296c0e35",
+      "start_seconds": 1168,
+      "end_seconds": 1440,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "聖少女領域",
+      "title_canonical": "聖少女領域",
+      "original_artist": "ALI PROJECT",
+      "singers": [
+        "宝鐘マリン"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_952b419c41",
+      "start_seconds": 1632,
+      "end_seconds": 1719,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "じゃじゃ馬にさせないで",
+      "title_canonical": "じゃじゃ馬にさせないで",
+      "original_artist": "西尾えつ子",
+      "singers": [
+        "宝鐘マリン"
+      ],
+      "version_note": "畫面歌單顯示為《乱馬ダ☆RANMA》，實際演唱曲目為《じゃじゃ馬にさせないで》。",
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_07de24980a",
+      "start_seconds": 1957,
+      "end_seconds": 2045,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Battle No Limit!",
+      "title_canonical": "Battle No Limit!",
+      "original_artist": "JAM Project",
+      "singers": [
+        "宝鐘マリン"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_9d0cb8b328",
+      "start_seconds": 2362,
+      "end_seconds": 2545,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "おどるポンポコリン",
+      "title_canonical": "おどるポンポコリン",
+      "original_artist": "B.B.クィーンズ",
+      "singers": [
+        "宝鐘マリン"
+      ],
+      "version_note": "曲後於 2678–2706 秒清唱一小段《走れ正直者》。",
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_8768f64d41",
+      "start_seconds": 2736,
+      "end_seconds": 2810,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ブルーウォーター",
+      "title_canonical": "ブルーウォーター",
+      "original_artist": "森川美穂",
+      "singers": [
+        "宝鐘マリン"
+      ],
+      "version_note": "動畫TV尺寸版（アニメサイズ）",
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_ff82d26a62",
+      "start_seconds": 3208,
+      "end_seconds": 3504,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ループ",
+      "title_canonical": "ループ",
+      "original_artist": "坂本真綾",
+      "singers": [
+        "宝鐘マリン"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 395,
+      "title_zh_tw": "70萬訂閱耐久歌回開場",
+      "summary_zh_tw": "寶鐘瑪琳說明本次目標是突破70萬訂閱，並介紹即將演唱的動畫歌曲歌單。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 3504,
+      "end_seconds": 5447,
+      "title_zh_tw": "70萬達成感言與超級留言閱讀",
+      "summary_zh_tw": "成功達成70萬訂閱後感謝粉絲支持，逐一念出超級留言並以原創曲旋律收尾。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b102",
+  "source_generated_at": "2026-12-14T12:01:12Z"
+}

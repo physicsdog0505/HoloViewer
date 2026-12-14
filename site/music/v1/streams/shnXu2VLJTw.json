@@ -1,0 +1,326 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "shnXu2VLJTw",
+  "channel_id": "UCCzUftO8KOVkV4wQG1vkUvg",
+  "channel_name": "Houshou Marine",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌ってみた】それゆけ！アニメソング歌枠！！！【ホロライブ/宝鐘マリン】",
+  "published_at": "2021-01-26T14:41:31Z",
+  "duration_seconds": 11797,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Houshou Marine"
+  ],
+  "stream_summary_zh_tw": "宝鐘マリン使用 Home 3D 模型舉辦的動畫歌曲歌回，開場帶來 Lawson 聯名店員情境劇，接連演唱《Don't say \"lazy\"》、《空へ…》、《聖少女領域》等 16 首經典動畫與特攝歌曲及個人曲，後半段讀 Superchat 聊訂閱破 104 萬與遊戲近況，並以海賊團主題曲收尾。",
+  "track_count": 17,
+  "playable_track_count": 17,
+  "talk_chapter_count": 3,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_2c4da3a778",
+      "start_seconds": 320,
+      "end_seconds": 578,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Don't say \"lazy\"",
+      "title_canonical": "Don't say \"lazy\"",
+      "original_artist": "桜高軽音部",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_40d4f8de28",
+      "start_seconds": 662,
+      "end_seconds": 798,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "空へ…",
+      "title_canonical": "空へ…",
+      "original_artist": "笠原弘子",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_d63bcaa5e9",
+      "start_seconds": 982,
+      "end_seconds": 1143,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "さぁ",
+      "title_canonical": "さぁ",
+      "original_artist": "SURFACE",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_cc4fbdab92",
+      "start_seconds": 1251,
+      "end_seconds": 1436,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "カルマ",
+      "title_canonical": "カルマ",
+      "original_artist": "BUMP OF CHICKEN",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_de9aa806ae",
+      "start_seconds": 1561,
+      "end_seconds": 1785,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "NO,Thank You!",
+      "title_canonical": "NO,Thank You!",
+      "original_artist": "放課後ティータイム",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_ba296c0e35",
+      "start_seconds": 1984,
+      "end_seconds": 2233,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "聖少女領域",
+      "title_canonical": "聖少女領域",
+      "original_artist": "ALI PROJECT",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_f312687ba5",
+      "start_seconds": 2385,
+      "end_seconds": 2585,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "WORLD END",
+      "title_canonical": "WORLD END",
+      "original_artist": "FLOW",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_48050c149b",
+      "start_seconds": 2691,
+      "end_seconds": 3025,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "君の知らない物語",
+      "title_canonical": "君の知らない物語",
+      "original_artist": "supercell",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_09fdc8b367",
+      "start_seconds": 3120,
+      "end_seconds": 3297,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "カサブタ",
+      "title_canonical": "カサブタ",
+      "original_artist": "千綿ヒデノリ",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_5c14a3e069",
+      "start_seconds": 3370,
+      "end_seconds": 3663,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "小さきもの",
+      "title_canonical": "小さきもの",
+      "original_artist": "林明日香",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_95328c6986",
+      "start_seconds": 3834,
+      "end_seconds": 4006,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "やさしさに包まれたなら",
+      "title_canonical": "やさしさに包まれたなら",
+      "original_artist": "荒井由実",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_67264f16e9",
+      "start_seconds": 4242,
+      "end_seconds": 4421,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ド・ン・マ・イ来々少年〜Don't mind lay-lay Boy〜",
+      "title_canonical": "ド・ン・マ・イ来々少年〜Don't mind lay-lay Boy〜",
+      "original_artist": "西尾えつ子",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_20e2fe7f10",
+      "start_seconds": 4571,
+      "end_seconds": 4787,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ブルーバード",
+      "title_canonical": "ブルーバード",
+      "original_artist": "いきものがかり",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_0c8b8c720c",
+      "start_seconds": 4952,
+      "end_seconds": 5065,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Northern lights",
+      "title_canonical": "Northern lights",
+      "original_artist": "林原めぐみ",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_1de0b5496a",
+      "start_seconds": 5294,
+      "end_seconds": 5515,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Life is SHOW TIME",
+      "title_canonical": "Life is SHOW TIME",
+      "original_artist": "鬼龍院翔 from ゴールデンボンバー",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_923dfdc770",
+      "start_seconds": 6025,
+      "end_seconds": 6215,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "キャプテン・マリンのケツアンカー",
+      "title_canonical": "キャプテン・マリンのケツアンカー",
+      "original_artist": "宝鐘マリン",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 17,
+      "song_id": "song_e290d796dd",
+      "start_seconds": 11682,
+      "end_seconds": 11780,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Ahoy!! 我ら宝鐘海賊団☆",
+      "title_canonical": "Ahoy!! 我ら宝鐘海賊団☆",
+      "original_artist": "宝鐘マリン",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": "片尾退場曲",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 319,
+      "title_zh_tw": "開場問候與 Lawson 聯名情境劇",
+      "summary_zh_tw": "使用 Home 3D 模型自我介紹，並演出 Lawson 聯名店員情境劇與觀眾互動。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 5732,
+      "end_seconds": 5805,
+      "title_zh_tw": "短唱《STORM》體驗版",
+      "summary_zh_tw": "在正式選曲空檔中短暫試唱一小段《STORM》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 6240,
+      "end_seconds": 11681,
+      "title_zh_tw": "讀 Superchat 與 104 萬訂閱雜談",
+      "summary_zh_tw": "感謝訂閱突破 104 萬並唸讀 Superchat，聊到《RimWorld》遊戲心得與 Lawson 聯名活動等話題。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b093",
+  "source_generated_at": "2026-12-14T12:20:00Z"
+}
