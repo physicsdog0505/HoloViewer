@@ -1861,7 +1861,7 @@
     $("mzMemberDrawerToggle").onclick = () => {
       state.memberDrawerOpen = !state.memberDrawerOpen;
       updateMemberTriggerUI();
-      if (state.memberDrawerOpen) {
+      if (state.memberDrawerOpen && window.innerWidth > 900) {
         const mq = $("mzMemberQuickFilter");
         if (mq) mq.focus();
       }

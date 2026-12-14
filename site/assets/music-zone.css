@@ -578,6 +578,13 @@ code {
   }
   .mz-stats-pill { display: none; }
   .mz-main { padding: 12px 12px 48px; }
+  /* Prevent iOS Safari automatic zoom on input/select focus (requires >= 16px) */
+  #mzSearchInput,
+  #mzMemberQuickFilter,
+  .mz-sort-label select,
+  .mz-mode-select-wrap select {
+    font-size: 16px;
+  }
   .mz-stream-card { grid-template-columns: 1fr; gap: 10px; }
   .mz-track-row { grid-template-columns: 48px minmax(0, 1fr); gap: 3px 8px; }
   .mz-track-singers { grid-column: 2; max-width: none; text-align: left; }
