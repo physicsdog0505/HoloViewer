@@ -12,18 +12,22 @@ const indexPath = path.join(baseDir, "index.json");
 const unitsDir = path.join(baseDir, "units");
 
 const KANA_READING_RE = /^[\u3040-\u309F\u30A0-\u30FFー・～〜／？！。、…（）\s]+$/;
-const FULL_KATAKANA_RE = /^[\u30A0-\u30FFー・]+$/;
+const HAS_KATAKANA_RE = /[\u30A1-\u30F6]/;
 const VALID_ORIGIN_KINDS = new Set(["loan", "shifted", "wasei", "native"]);
-const FORBIDDEN_SPECIFIC_PATTERNS = [
-  "目標演唱會",
-  "1st Live",
-  "百花繚乱",
-  "AyaFubuMi",
-  "有明アリーナ",
-  "2027/2/13",
-  "2月13日",
-  "聚焦"
-];
+const YEAR_DATE_RE = /20\d{2}[\/年]\d{1,2}/;
+const FORBIDDEN_GENERIC_STRINGS = ["目標演唱會", "1st Live"];
+
+function loadLocalForbiddenStrings() {
+  const localPath = path.resolve(path.dirname(new URL(import.meta.url).pathname), ".forbidden.local.txt");
+  if (!fs.existsSync(localPath)) return [];
+  return fs
+    .readFileSync(localPath, "utf8")
+    .split(/\r?\n/)
+    .map((line) => line.trim())
+    .filter((line) => line && !line.startsWith("#"));
+}
+
+const LOCAL_FORBIDDEN_STRINGS = loadLocalForbiddenStrings();
 
 function validateOrigin(ctx, origin) {
   if (!origin || typeof origin !== "object") {
@@ -47,8 +51,13 @@ function validateOrigin(ctx, origin) {
 }
 
 function checkForbiddenStrings(fileLabel, rawText) {
-  for (const pat of FORBIDDEN_SPECIFIC_PATTERNS) {
-    if (rawText.includes(pat)) {
+  const withoutUpdatedAt = rawText.replace(/"updated_at"\s*:\s*"[^"]*"/g, "");
+  if (YEAR_DATE_RE.test(withoutUpdatedAt)) {
+    const m = withoutUpdatedAt.match(YEAR_DATE_RE);
+    errors.push(`${fileLabel}: contains specific year/date pattern "${m[0]}"`);
+  }
+  for (const pat of FORBIDDEN_GENERIC_STRINGS.concat(LOCAL_FORBIDDEN_STRINGS)) {
+    if (withoutUpdatedAt.includes(pat)) {
       errors.push(`${fileLabel}: contains forbidden specific event/date text "${pat}"`);
     }
   }
@@ -151,7 +160,7 @@ for (const meta of unitsMeta) {
         errors.push(`${uid}: greeting vocab "${item.word}" missing required 'source' field`);
       }
       const isProperNoun = item.pos === "專有名詞";
-      if (!isProperNoun && FULL_KATAKANA_RE.test(String(item.word || ""))) {
+      if (!isProperNoun && HAS_KATAKANA_RE.test(String(item.word || ""))) {
         validateOrigin(`${uid}: vocab "${item.word}"`, item.origin);
       } else if (item.origin) {
         validateOrigin(`${uid}: vocab "${item.word}"`, item.origin);

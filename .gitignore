@@ -9,3 +9,4 @@ __pycache__/
 *.sqlite3
 published_snapshot.json
 .wrangler/
+scripts/.forbidden.local.txt

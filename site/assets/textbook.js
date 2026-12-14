@@ -53,6 +53,18 @@
     });
   }
 
+  function syncTtsButtonsVisibility() {
+    const supported = hasJapaneseTtsVoice();
+    const btns = document.querySelectorAll(".tb-tts-btn");
+    btns.forEach(function (b) {
+      b.hidden = !supported;
+    });
+  }
+
+  if (window.speechSynthesis && "onvoiceschanged" in window.speechSynthesis) {
+    window.speechSynthesis.onvoiceschanged = syncTtsButtonsVisibility;
+  }
+
   function loadProgress() {
     try {
       const raw = window.localStorage.getItem(STORAGE_KEY);
@@ -903,7 +915,12 @@
               top.appendChild(el("span", "tb-unverified-tag", "未驗證"));
             }
             box.appendChild(top);
-            box.appendChild(el("p", "tb-ja-line", r.items));
+            const formatted = Array.isArray(r.items)
+              ? r.items.map(function (it) {
+                return it.kana + " " + it.romaji + "［" + it.ime + "］";
+              }).join("｜")
+              : String(r.items || "");
+            box.appendChild(el("p", "tb-ja-line", formatted));
             box.appendChild(el("p", "tb-note-line", r.note));
             blk.appendChild(box);
           });
@@ -1006,6 +1023,14 @@
 
     const comboBlk = el("section", "tb-block");
     comboBlk.appendChild(el("h2", "", "3. 片假名專用組合與轉換鍵"));
+    if (data.katakana_intro && data.katakana_intro.text) {
+      const kIntro = el("div", "tb-cando-box");
+      kIntro.appendChild(el("span", "", data.katakana_intro.text + " "));
+      if (!data.katakana_intro.verified) {
+        kIntro.appendChild(el("span", "tb-unverified-tag", "未驗證"));
+      }
+      comboBlk.appendChild(kIntro);
+    }
     const cList = el("div", "tb-vocab-grid");
     cList.style.marginTop = "10px";
     (data.katakana_combos || []).forEach(function (c) {
@@ -1129,11 +1154,36 @@
     draw();
   }
 
+  function renderNotFoundRef(refId) {
+    els.catalogView.hidden = true;
+    els.unitView.hidden = true;
+    els.refView.hidden = false;
+    els.refTopTitle.textContent = "找不到速查頁";
+    document.title = "找不到這個速查頁 · HoloDocchi";
+    clearNode(els.refBody);
+    const blk = el("section", "tb-block");
+    blk.appendChild(el("h2", "", "找不到這個速查頁"));
+    blk.appendChild(el("p", "tb-overview-text", "找不到對應的參考頁「" + refId + "」，請從下方選擇現有的速查頁："));
+    const bar = el("div", "tb-ref-bar");
+    const links = [
+      { href: "?ref=kana", label: "假名速查（五十音）" },
+      { href: "?ref=ime", label: "日文輸入法指南" },
+      { href: "?ref=loanwords", label: "高頻外來語速查" }
+    ];
+    links.forEach(function (lk) {
+      const a = el("a", "tb-ref-link", lk.label);
+      a.href = lk.href;
+      bar.appendChild(a);
+    });
+    blk.appendChild(bar);
+    els.refBody.appendChild(blk);
+  }
+
   async function openRef(refId, pushUrl) {
     stopTts();
     const allowed = { kana: true, ime: true, loanwords: true };
     if (!allowed[refId]) {
-      showCatalog(false);
+      renderNotFoundRef(refId);
       return;
     }
     try {
