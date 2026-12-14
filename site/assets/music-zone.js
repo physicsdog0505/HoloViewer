@@ -702,9 +702,28 @@
     }
   }
 
+  function updateMiniModeUI() {
+    const pill = $("mzMiniModeBtn");
+    if (!pill) return;
+    const isFilteredRandom =
+      state.playMode === "random_track" && state.filteredRandomPool && state.filteredRandomPool.length > 0;
+    const map = {
+      site_newest: { label: "↻ 全站最新", cls: "is-seq" },
+      channel_newest: { label: "↻ 同頻道", cls: "is-seq" },
+      stop_after_stream: { label: "⏹ 播完停止", cls: "" },
+      random_stream: { label: "🔀 隨機整場", cls: "is-shuffle" },
+      random_track: { label: isFilteredRandom ? "🔀 搜尋隨機" : "🔀 跨場隨機", cls: "is-shuffle" },
+    };
+    const info = map[state.playMode] || map.site_newest;
+    pill.textContent = info.label;
+    pill.classList.remove("is-seq", "is-shuffle");
+    if (info.cls) pill.classList.add(info.cls);
+  }
+
   function savePlayMode(mode) {
     if (!VALID_PLAY_MODES.has(mode)) return;
     state.playMode = mode;
+    updateMiniModeUI();
     try {
       localStorage.setItem(STORAGE_KEY_MODE, mode);
     } catch {}
@@ -2180,11 +2199,25 @@
 
     const modeSelect = $("mzPlayModeSelect");
     modeSelect.value = state.playMode;
+    updateMiniModeUI();
     modeSelect.addEventListener("change", (e) => {
       if (e.target.value !== "random_track") state.filteredRandomPool = null;
       savePlayMode(e.target.value);
       showToast(`連播模式已切換：${e.target.options[e.target.selectedIndex].text.replace("連播：", "")}`);
     });
+
+    const miniModeBtn = $("mzMiniModeBtn");
+    if (miniModeBtn) {
+      const cycleOrder = ["site_newest", "channel_newest", "random_stream", "random_track", "stop_after_stream"];
+      miniModeBtn.onclick = () => {
+        const idx = cycleOrder.indexOf(state.playMode);
+        const nextMode = cycleOrder[(idx + 1) % cycleOrder.length];
+        if (nextMode !== "random_track") state.filteredRandomPool = null;
+        savePlayMode(nextMode);
+        modeSelect.value = nextMode;
+        showToast(`連播模式：${miniModeBtn.textContent}`);
+      };
+    }
 
     // Share / copy buttons
     $("mzCopyTrackLink").onclick = () => {
