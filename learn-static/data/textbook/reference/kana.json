@@ -799,43 +799,205 @@
       "rows": [
         {
           "group": "ティ・ディ 系",
-          "items": "ティ ti［thi］｜ディ di［dhi］｜テュ tyu［thu］｜デュ dyu［dhu］｜トゥ tu［twu］｜ドゥ du［dwu］",
+          "items": [
+            {
+              "kana": "ティ",
+              "romaji": "ti",
+              "ime": "thi"
+            },
+            {
+              "kana": "ディ",
+              "romaji": "di",
+              "ime": "dhi"
+            },
+            {
+              "kana": "テュ",
+              "romaji": "tyu",
+              "ime": "thu"
+            },
+            {
+              "kana": "デュ",
+              "romaji": "dyu",
+              "ime": "dhu"
+            },
+            {
+              "kana": "トゥ",
+              "romaji": "tu",
+              "ime": "twu"
+            },
+            {
+              "kana": "ドゥ",
+              "romaji": "du",
+              "ime": "dwu"
+            }
+          ],
           "note": "原本日語沒有 ti/di/tu/du 音，外來語才補出來；注意 ti 不是ち，tu 不是つ。",
           "verified": false
         },
         {
           "group": "ファ 系",
-          "items": "ファ fa［fa］｜フィ fi［fi］｜フェ fe［fe］｜フォ fo［fo］｜フュ fyu［fyu］",
+          "items": [
+            {
+              "kana": "ファ",
+              "romaji": "fa",
+              "ime": "fa"
+            },
+            {
+              "kana": "フィ",
+              "romaji": "fi",
+              "ime": "fi"
+            },
+            {
+              "kana": "フェ",
+              "romaji": "fe",
+              "ime": "fe"
+            },
+            {
+              "kana": "フォ",
+              "romaji": "fo",
+              "ime": "fo"
+            },
+            {
+              "kana": "フュ",
+              "romaji": "fyu",
+              "ime": "fyu"
+            }
+          ],
           "note": "嘴唇輕吹，不咬下唇；ファン＝fan。",
           "verified": false
         },
         {
           "group": "ウィ 系",
-          "items": "ウィ wi［wi］｜ウェ we［we］｜ウォ wo［who（備用 u＋xo）］",
+          "items": [
+            {
+              "kana": "ウィ",
+              "romaji": "wi",
+              "ime": "wi"
+            },
+            {
+              "kana": "ウェ",
+              "romaji": "we",
+              "ime": "we"
+            },
+            {
+              "kana": "ウォ",
+              "romaji": "wo",
+              "ime": "who（備用 u＋xo）"
+            }
+          ],
           "note": "ウォ 與 を 的 wo 不同字，輸入法鍵法也不同。",
           "verified": false
         },
         {
           "group": "ヴ 系（v 音）",
-          "items": "ヴァ va［va］｜ヴィ vi［vi］｜ヴ vu［vu］｜ヴェ ve［ve］｜ヴォ vo［vo］",
+          "items": [
+            {
+              "kana": "ヴァ",
+              "romaji": "va",
+              "ime": "va"
+            },
+            {
+              "kana": "ヴィ",
+              "romaji": "vi",
+              "ime": "vi"
+            },
+            {
+              "kana": "ヴ",
+              "romaji": "vu",
+              "ime": "vu"
+            },
+            {
+              "kana": "ヴェ",
+              "romaji": "ve",
+              "ime": "ve"
+            },
+            {
+              "kana": "ヴォ",
+              "romaji": "vo",
+              "ime": "vo"
+            }
+          ],
           "note": "多數人實際唸成 ba/bi/bu/be/bo，ヴ 只是表記上標示原文的 v 音。",
           "verified": false
         },
         {
           "group": "シェ・ジェ・チェ",
-          "items": "シェ she［she / sye］｜ジェ je［je / zye］｜チェ che［che / tye］",
+          "items": [
+            {
+              "kana": "シェ",
+              "romaji": "she",
+              "ime": "she / sye"
+            },
+            {
+              "kana": "ジェ",
+              "romaji": "je",
+              "ime": "je / zye"
+            },
+            {
+              "kana": "チェ",
+              "romaji": "che",
+              "ime": "che / tye"
+            }
+          ],
           "note": "チェック＝check；シェア＝share。",
           "verified": false
         },
         {
           "group": "ツァ 系",
-          "items": "ツァ tsa［tsa］｜ツィ tsi［tsi］｜ツェ tse［tse］｜ツォ tso［tso］",
+          "items": [
+            {
+              "kana": "ツァ",
+              "romaji": "tsa",
+              "ime": "tsa"
+            },
+            {
+              "kana": "ツィ",
+              "romaji": "tsi",
+              "ime": "tsi"
+            },
+            {
+              "kana": "ツェ",
+              "romaji": "tse",
+              "ime": "tse"
+            },
+            {
+              "kana": "ツォ",
+              "romaji": "tso",
+              "ime": "tso"
+            }
+          ],
           "note": "較少見。",
           "verified": false
         },
         {
           "group": "イェ・クァ 系",
-          "items": "イェ ye［ye］｜クァ kwa［kwa］｜クィ kwi［kwi］｜クェ kwe［kwe］｜クォ kwo［kwo］",
+          "items": [
+            {
+              "kana": "イェ",
+              "romaji": "ye",
+              "ime": "ye"
+            },
+            {
+              "kana": "クァ",
+              "romaji": "kwa",
+              "ime": "kwa"
+            },
+            {
+              "kana": "クィ",
+              "romaji": "kwi",
+              "ime": "kwi"
+            },
+            {
+              "kana": "クェ",
+              "romaji": "kwe",
+              "ime": "kwe"
+            },
+            {
+              "kana": "クォ",
+              "romaji": "kwo",
+              "ime": "kwo"
+            }
+          ],
           "note": "較少見。",
           "verified": false
         }
@@ -951,7 +1113,7 @@
     {
       "id": "kana-c5",
       "type": "易混字",
-      "question": "平假名「ぬ」（尾巴有圈）的讀音是？",
+      "question": "平假名「ぬ」的讀音是？",
       "options": [
         "me",
         "nu",
@@ -963,7 +1125,7 @@
     {
       "id": "kana-c6",
       "type": "易混字",
-      "question": "平假名「め」（尾巴沒圈）的讀音是？",
+      "question": "平假名「め」的讀音是？",
       "options": [
         "me",
         "nu",
@@ -1011,7 +1173,7 @@
     {
       "id": "kana-c10",
       "type": "易混字",
-      "question": "平假名「ち」（像數字 5）的讀音是？",
+      "question": "平假名「ち」的讀音是？",
       "options": [
         "sa",
         "chi",

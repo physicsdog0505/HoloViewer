@@ -6,58 +6,686 @@
   "intro": "看到片假名先還原成原文是最省力的記法，但要注意「和製英語（橘色）」、「語意偏移（黃色）」與「非英語來源」的陷阱。本清單獨立於各課 32 詞之外，方便隨時速查。",
   "non_en_tip": "非英語來源的常見詞：アルバイト ← 德語 Arbeit（打工）、アンケート ← 法語 enquête（問卷）、アンコール ← 法語 encore（安可）、ゲリラ ← 西班牙語 guerrilla（突襲）。",
   "traps": [
-    { "ja": "テンション", "looks_like": "tension（緊張）", "actual": "情緒、興致", "english": "mood / energy level / hype" },
-    { "ja": "マンション", "looks_like": "mansion（豪宅）", "actual": "公寓大樓、集合住宅", "english": "apartment / condo" },
-    { "ja": "ペンライト", "looks_like": "penlight（小手電筒）", "actual": "演唱會螢光棒", "english": "light stick / glow stick" },
-    { "ja": "ドンマイ", "looks_like": "don't mind", "actual": "別在意！（安慰用語）", "english": "never mind / don't worry" },
-    { "ja": "アルバイト", "looks_like": "（德語 Arbeit＝工作）", "actual": "打工（簡稱バイト）", "english": "part-time job" },
-    { "ja": "ハイタッチ", "looks_like": "high touch", "actual": "擊掌", "english": "high five" },
-    { "ja": "ライブ", "looks_like": "live（形容詞）", "actual": "現場演出", "english": "live show / concert" }
+    {
+      "ja": "テンション",
+      "looks_like": "tension（緊張）",
+      "actual": "情緒、興致",
+      "english": "mood / energy level / hype"
+    },
+    {
+      "ja": "マンション",
+      "looks_like": "mansion（豪宅）",
+      "actual": "公寓大樓、集合住宅",
+      "english": "apartment / condo"
+    },
+    {
+      "ja": "ペンライト",
+      "looks_like": "penlight（小手電筒）",
+      "actual": "演唱會螢光棒",
+      "english": "light stick / glow stick"
+    },
+    {
+      "ja": "ドンマイ",
+      "looks_like": "don't mind",
+      "actual": "別在意！（安慰用語）",
+      "english": "never mind / don't worry"
+    },
+    {
+      "ja": "アルバイト",
+      "looks_like": "（德語 Arbeit＝工作）",
+      "actual": "打工（簡稱バイト）",
+      "english": "part-time job"
+    },
+    {
+      "ja": "ハイタッチ",
+      "looks_like": "high touch",
+      "actual": "擊掌",
+      "english": "high five"
+    },
+    {
+      "ja": "ライブ",
+      "looks_like": "live（形容詞）",
+      "actual": "現場演出",
+      "english": "live show / concert"
+    }
   ],
   "items": [
-    { "word": "コラボ", "reading": "こらぼ", "meaning": "聯動直播", "tags": ["stream"], "level": 1, "origin": { "kind": "loan", "lang": "en", "word": "collaboration", "short_of": "コラボレーション", "note": "縮略；＝聯動直播" } },
-    { "word": "オフコラボ", "reading": "おふこらぼ", "meaning": "線下見面聯動", "tags": ["stream"], "level": 1, "origin": { "kind": "wasei", "lang": "en", "word": "off + collab", "note": "「off」指線下／面對面；英文不這麼說" } },
-    { "word": "メンバーシップ", "reading": "めんばーしっぷ", "meaning": "頻道會員", "tags": ["stream"], "level": 1, "origin": { "kind": "loan", "lang": "en", "word": "membership", "note": "「メン限」＝メンバー限定（member-only）" } },
-    { "word": "スパチャ", "reading": "すぱちゃ", "meaning": "超級留言（SC）", "tags": ["stream"], "level": 1, "origin": { "kind": "loan", "lang": "en", "word": "super chat", "short_of": "スーパーチャット", "note": "縮略；YouTube 功能名" } },
-    { "word": "チャンネル", "reading": "ちゃんねる", "meaning": "頻道", "tags": ["stream"], "level": 1, "origin": { "kind": "loan", "lang": "en", "word": "channel" } },
-    { "word": "コメント", "reading": "こめんと", "meaning": "留言、聊天室訊息", "tags": ["stream"], "level": 1, "origin": { "kind": "loan", "lang": "en", "word": "comment", "note": "常縮略成「コメ」" } },
-    { "word": "リスナー", "reading": "りすなー", "meaning": "聽眾、觀眾", "tags": ["stream"], "level": 1, "origin": { "kind": "loan", "lang": "en", "word": "listener" } },
-    { "word": "ゲスト", "reading": "げすと", "meaning": "來賓", "tags": ["stream"], "level": 1, "origin": { "kind": "loan", "lang": "en", "word": "guest" } },
-    { "word": "サムネ", "reading": "さむね", "meaning": "縮圖（封面圖）", "tags": ["stream"], "level": 1, "origin": { "kind": "loan", "lang": "en", "word": "thumbnail", "short_of": "サムネイル", "note": "縮略" } },
-    { "word": "フォロー", "reading": "ふぉろー", "meaning": "追蹤", "tags": ["stream"], "level": 1, "origin": { "kind": "loan", "lang": "en", "word": "follow" } },
-    { "word": "ファンアート", "reading": "ふぁんあーと", "meaning": "二創插畫（FA）", "tags": ["stream"], "level": 1, "origin": { "kind": "loan", "lang": "en", "word": "fan art" } },
-    { "word": "ハッシュタグ", "reading": "はっしゅたぐ", "meaning": "主題標籤（#）", "tags": ["stream"], "level": 1, "origin": { "kind": "loan", "lang": "en", "word": "hashtag" } },
-    { "word": "リアタイ", "reading": "りあたい", "meaning": "即時追直播", "tags": ["stream"], "level": 2, "origin": { "kind": "loan", "lang": "en", "word": "real time", "short_of": "リアルタイム", "note": "縮略；＝即時追直播" } },
-    { "word": "ゲリラ", "reading": "げりら", "meaning": "突襲、臨時開台", "tags": ["stream"], "level": 2, "origin": { "kind": "loan", "lang": "es", "word": "guerrilla", "note": "西班牙語；語意偏移＝「突襲、臨時」（ゲリラ配信＝突擊直播）" } },
-    { "word": "アンケート", "reading": "あんけーと", "meaning": "問卷、投票", "tags": ["stream"], "level": 2, "origin": { "kind": "loan", "lang": "fr", "word": "enquête", "note": "法語，不是英文；＝問卷、投票" } },
-    { "word": "ハプニング", "reading": "はぷにんぐ", "meaning": "突發狀況、小意外", "tags": ["stream"], "level": 3, "origin": { "kind": "shifted", "lang": "en", "word": "happening", "note": "日語＝突發狀況、小意外；英文 happening 不這麼用" } },
-    { "word": "ミュート", "reading": "みゅーと", "meaning": "靜音", "tags": ["stream"], "level": 2, "origin": { "kind": "loan", "lang": "en", "word": "mute" } },
-    { "word": "ホラゲー", "reading": "ほらげー", "meaning": "恐怖遊戲", "tags": ["stream"], "level": 3, "origin": { "kind": "loan", "lang": "en", "word": "horror + game", "short_of": "ホラーゲーム", "note": "ホラー←horror 的日本縮略" } },
-
-    { "word": "ライブ", "reading": "らいぶ", "meaning": "現場演出、演唱會", "tags": ["concert"], "level": 0, "origin": { "kind": "shifted", "lang": "en", "word": "live", "note": "英文 live 是形容詞「現場的」；日語當名詞＝現場演出（ライブ配信＝直播）" } },
-    { "word": "MC", "reading": "えむしー", "meaning": "串場談話環節／主持人", "tags": ["concert"], "level": 4, "origin": { "kind": "loan", "lang": "en", "word": "master of ceremonies", "note": "日語的 MC 常指「歌與歌之間的談話環節」，不只是主持人本人" } },
-    { "word": "セトリ", "reading": "せとり", "meaning": "歌單（演出曲目順序）", "tags": ["concert"], "level": 4, "origin": { "kind": "loan", "lang": "en", "word": "set list", "short_of": "セットリスト", "note": "縮略；＝演出曲目順序" } },
-    { "word": "ペンライト", "reading": "ぺんらいと", "meaning": "演唱會螢光棒", "tags": ["concert"], "level": 0, "origin": { "kind": "wasei", "lang": "en", "word": "pen + light", "note": "和製英語。英文 penlight＝筆型小手電筒；螢光棒英文是 light stick／glow stick" } },
-    { "word": "サイリウム", "reading": "さいりうむ", "meaning": "螢光棒（原品牌名）", "tags": ["concert"], "level": 4, "origin": { "kind": "loan", "lang": "en", "word": "Cyalume", "note": "原為螢光棒品牌名，被當成通稱；英文通稱 glow stick", "confidence": "medium" } },
-    { "word": "アンコール", "reading": "あんこーる", "meaning": "安可", "tags": ["concert"], "level": 6, "origin": { "kind": "loan", "lang": "fr", "word": "encore", "note": "法語（英文 encore 也借自法語）" } },
-    { "word": "コール＆レスポンス", "reading": "こーるあんどれすぽんす", "meaning": "台上台下呼應互動", "tags": ["concert"], "level": 5, "origin": { "kind": "loan", "lang": "en", "word": "call and response", "note": "英文音樂術語，意思相同" } },
-    { "word": "ワンマンライブ", "reading": "わんまんらいぶ", "meaning": "專場演唱會", "tags": ["concert"], "level": 6, "origin": { "kind": "wasei", "lang": "en", "word": "one-man + live", "note": "單人（或單團）主辦的演唱會；英文不說 one-man live" } },
-    { "word": "ライブビューイング", "reading": "らいぶびゅーいんぐ", "meaning": "影院轉播", "tags": ["concert"], "level": 6, "origin": { "kind": "wasei", "lang": "en", "word": "live + viewing", "note": "影院轉播；英文不這麼說" } },
-    { "word": "アリーナ", "reading": "ありーな", "meaning": "競技場／搖滾區", "tags": ["concert"], "level": 2, "origin": { "kind": "loan", "lang": "en", "word": "arena" } },
-    { "word": "ドーム", "reading": "どーむ", "meaning": "巨蛋（圓頂體育館）", "tags": ["concert"], "level": 6, "origin": { "kind": "loan", "lang": "en", "word": "dome" } },
-    { "word": "ステージ", "reading": "すてーじ", "meaning": "舞台", "tags": ["concert"], "level": 2, "origin": { "kind": "loan", "lang": "en", "word": "stage" } },
-    { "word": "スクリーン", "reading": "すくりーん", "meaning": "大螢幕", "tags": ["concert"], "level": 2, "origin": { "kind": "loan", "lang": "en", "word": "screen" } },
-    { "word": "メドレー", "reading": "めどれー", "meaning": "組曲串燒", "tags": ["concert"], "level": 4, "origin": { "kind": "loan", "lang": "en", "word": "medley" } },
-    { "word": "カバー", "reading": "かばー", "meaning": "翻唱", "tags": ["concert"], "level": 4, "origin": { "kind": "loan", "lang": "en", "word": "cover", "note": "カバー曲＝翻唱曲" } },
-    { "word": "ユニット", "reading": "ゆにっと", "meaning": "小組合", "tags": ["concert"], "level": 6, "origin": { "kind": "loan", "lang": "en", "word": "unit", "note": "日語偶像用語＝小組合" } },
-    { "word": "オープニング／エンディング", "reading": "おーぷにんぐ／えんでぃんぐ", "meaning": "開場／結尾", "tags": ["concert"], "level": 4, "origin": { "kind": "loan", "lang": "en", "word": "opening / ending" } },
-    { "word": "サプライズ", "reading": "さぷらいず", "meaning": "驚喜", "tags": ["concert"], "level": 5, "origin": { "kind": "loan", "lang": "en", "word": "surprise" } },
-    { "word": "ファンサ", "reading": "ふぁんさ", "meaning": "粉絲福利互動（揮手、比愛心）", "tags": ["concert"], "level": 5, "origin": { "kind": "shifted", "lang": "en", "word": "fan service", "short_of": "ファンサービス", "note": "日語＝偶像對粉絲的互動（揮手、比愛心）；英文 fan service 另有意思，兩者不同" } },
-    { "word": "ハイタッチ", "reading": "はいたっち", "meaning": "擊掌", "tags": ["concert"], "level": 5, "origin": { "kind": "wasei", "lang": "en", "word": "high + touch", "note": "擊掌；英文要說 high five" } },
-    { "word": "フェス", "reading": "ふぇす", "meaning": "音樂祭／大型祭典", "tags": ["concert"], "level": 2, "origin": { "kind": "loan", "lang": "en", "word": "festival", "short_of": "フェスティバル", "note": "縮略" } },
-    { "word": "イベント", "reading": "いべんと", "meaning": "活動", "tags": ["concert"], "level": 2, "origin": { "kind": "loan", "lang": "en", "word": "event" } },
-    { "word": "チケット", "reading": "ちけっと", "meaning": "門票", "tags": ["concert"], "level": 6, "origin": { "kind": "loan", "lang": "en", "word": "ticket" } },
-    { "word": "ツアー", "reading": "つあー", "meaning": "巡迴演出", "tags": ["concert"], "level": 6, "origin": { "kind": "loan", "lang": "en", "word": "tour" } },
-    { "word": "グッズ", "reading": "ぐっず", "meaning": "周邊商品", "tags": ["concert"], "level": 0, "origin": { "kind": "shifted", "lang": "en", "word": "goods", "note": "英文 goods 泛指商品；日語專指周邊商品（ズ 是複數 -s）" } }
+    {
+      "word": "コラボ",
+      "reading": "こらぼ",
+      "meaning": "聯動直播",
+      "tags": [
+        "stream"
+      ],
+      "level": 1,
+      "origin": {
+        "kind": "loan",
+        "lang": "en",
+        "word": "collaboration",
+        "short_of": "コラボレーション",
+        "note": "縮略；＝聯動直播"
+      }
+    },
+    {
+      "word": "オフコラボ",
+      "reading": "おふこらぼ",
+      "meaning": "線下見面聯動",
+      "tags": [
+        "stream"
+      ],
+      "level": 1,
+      "origin": {
+        "kind": "wasei",
+        "lang": "en",
+        "word": "off + collab",
+        "note": "「off」指線下／面對面；英文不這麼說"
+      }
+    },
+    {
+      "word": "メンバーシップ",
+      "reading": "めんばーしっぷ",
+      "meaning": "頻道會員",
+      "tags": [
+        "stream"
+      ],
+      "level": 1,
+      "origin": {
+        "kind": "loan",
+        "lang": "en",
+        "word": "membership",
+        "note": "「メン限」＝メンバー限定（member-only）"
+      }
+    },
+    {
+      "word": "スパチャ",
+      "reading": "すぱちゃ",
+      "meaning": "醒目留言（Super Chat）",
+      "tags": [
+        "stream"
+      ],
+      "level": 1,
+      "origin": {
+        "kind": "loan",
+        "lang": "en",
+        "word": "super chat",
+        "short_of": "スーパーチャット",
+        "note": "縮略；YouTube 功能名"
+      }
+    },
+    {
+      "word": "チャンネル",
+      "reading": "ちゃんねる",
+      "meaning": "頻道",
+      "tags": [
+        "stream"
+      ],
+      "level": 1,
+      "origin": {
+        "kind": "loan",
+        "lang": "en",
+        "word": "channel"
+      }
+    },
+    {
+      "word": "コメント",
+      "reading": "こめんと",
+      "meaning": "留言、聊天室訊息",
+      "tags": [
+        "stream"
+      ],
+      "level": 1,
+      "origin": {
+        "kind": "loan",
+        "lang": "en",
+        "word": "comment",
+        "note": "常縮略成「コメ」"
+      }
+    },
+    {
+      "word": "リスナー",
+      "reading": "りすなー",
+      "meaning": "聽眾、觀眾",
+      "tags": [
+        "stream"
+      ],
+      "level": 1,
+      "origin": {
+        "kind": "loan",
+        "lang": "en",
+        "word": "listener"
+      }
+    },
+    {
+      "word": "ゲスト",
+      "reading": "げすと",
+      "meaning": "來賓",
+      "tags": [
+        "stream"
+      ],
+      "level": 1,
+      "origin": {
+        "kind": "loan",
+        "lang": "en",
+        "word": "guest"
+      }
+    },
+    {
+      "word": "サムネ",
+      "reading": "さむね",
+      "meaning": "縮圖（封面圖）",
+      "tags": [
+        "stream"
+      ],
+      "level": 1,
+      "origin": {
+        "kind": "loan",
+        "lang": "en",
+        "word": "thumbnail",
+        "short_of": "サムネイル",
+        "note": "縮略"
+      }
+    },
+    {
+      "word": "フォロー",
+      "reading": "ふぉろー",
+      "meaning": "追蹤",
+      "tags": [
+        "stream"
+      ],
+      "level": 1,
+      "origin": {
+        "kind": "loan",
+        "lang": "en",
+        "word": "follow"
+      }
+    },
+    {
+      "word": "ファンアート",
+      "reading": "ふぁんあーと",
+      "meaning": "二創插畫（FA）",
+      "tags": [
+        "stream"
+      ],
+      "level": 1,
+      "origin": {
+        "kind": "loan",
+        "lang": "en",
+        "word": "fan art"
+      }
+    },
+    {
+      "word": "ハッシュタグ",
+      "reading": "はっしゅたぐ",
+      "meaning": "主題標籤（#）",
+      "tags": [
+        "stream"
+      ],
+      "level": 1,
+      "origin": {
+        "kind": "loan",
+        "lang": "en",
+        "word": "hashtag"
+      }
+    },
+    {
+      "word": "リアタイ",
+      "reading": "りあたい",
+      "meaning": "即時追直播",
+      "tags": [
+        "stream"
+      ],
+      "level": 2,
+      "origin": {
+        "kind": "loan",
+        "lang": "en",
+        "word": "real time",
+        "short_of": "リアルタイム",
+        "note": "縮略；＝即時追直播"
+      }
+    },
+    {
+      "word": "ゲリラ",
+      "reading": "げりら",
+      "meaning": "突襲、臨時開台",
+      "tags": [
+        "stream"
+      ],
+      "level": 2,
+      "origin": {
+        "kind": "loan",
+        "lang": "es",
+        "word": "guerrilla",
+        "note": "西班牙語；語意偏移＝「突襲、臨時」（ゲリラ配信＝突擊直播）"
+      }
+    },
+    {
+      "word": "アンケート",
+      "reading": "あんけーと",
+      "meaning": "問卷、投票",
+      "tags": [
+        "stream"
+      ],
+      "level": 2,
+      "origin": {
+        "kind": "loan",
+        "lang": "fr",
+        "word": "enquête",
+        "note": "法語，不是英文；＝問卷、投票"
+      }
+    },
+    {
+      "word": "ハプニング",
+      "reading": "はぷにんぐ",
+      "meaning": "突發狀況、小意外",
+      "tags": [
+        "stream"
+      ],
+      "level": 3,
+      "origin": {
+        "kind": "shifted",
+        "lang": "en",
+        "word": "happening",
+        "note": "日語＝突發狀況、小意外；英文 happening 不這麼用"
+      }
+    },
+    {
+      "word": "ミュート",
+      "reading": "みゅーと",
+      "meaning": "靜音",
+      "tags": [
+        "stream"
+      ],
+      "level": 2,
+      "origin": {
+        "kind": "loan",
+        "lang": "en",
+        "word": "mute"
+      }
+    },
+    {
+      "word": "ホラゲー",
+      "reading": "ほらげー",
+      "meaning": "恐怖遊戲",
+      "tags": [
+        "stream"
+      ],
+      "level": 3,
+      "origin": {
+        "kind": "loan",
+        "lang": "en",
+        "word": "horror + game",
+        "short_of": "ホラーゲーム",
+        "note": "ホラー←horror 的日本縮略"
+      }
+    },
+    {
+      "word": "ライブ",
+      "reading": "らいぶ",
+      "meaning": "現場演出、演唱會",
+      "tags": [
+        "concert"
+      ],
+      "level": 0,
+      "origin": {
+        "kind": "shifted",
+        "lang": "en",
+        "word": "live",
+        "note": "英文 live 是形容詞「現場的」；日語當名詞＝現場演出（ライブ配信＝直播）"
+      }
+    },
+    {
+      "word": "MC",
+      "reading": "えむしー",
+      "meaning": "串場談話環節／主持人",
+      "tags": [
+        "concert"
+      ],
+      "level": 4,
+      "origin": {
+        "kind": "loan",
+        "lang": "en",
+        "word": "master of ceremonies",
+        "note": "日語的 MC 常指「歌與歌之間的談話環節」，不只是主持人本人"
+      }
+    },
+    {
+      "word": "セトリ",
+      "reading": "せとり",
+      "meaning": "歌單（演出曲目順序）",
+      "tags": [
+        "concert"
+      ],
+      "level": 4,
+      "origin": {
+        "kind": "loan",
+        "lang": "en",
+        "word": "set list",
+        "short_of": "セットリスト",
+        "note": "縮略；＝演出曲目順序"
+      }
+    },
+    {
+      "word": "ペンライト",
+      "reading": "ぺんらいと",
+      "meaning": "演唱會螢光棒",
+      "tags": [
+        "concert"
+      ],
+      "level": 0,
+      "origin": {
+        "kind": "wasei",
+        "lang": "en",
+        "word": "pen + light",
+        "note": "和製英語。英文 penlight＝筆型小手電筒；螢光棒英文是 light stick／glow stick"
+      }
+    },
+    {
+      "word": "サイリウム",
+      "reading": "さいりうむ",
+      "meaning": "螢光棒（原品牌名）",
+      "tags": [
+        "concert"
+      ],
+      "level": 4,
+      "origin": {
+        "kind": "loan",
+        "lang": "en",
+        "word": "Cyalume",
+        "note": "原為螢光棒品牌名，被當成通稱；英文通稱 glow stick",
+        "confidence": "medium"
+      }
+    },
+    {
+      "word": "アンコール",
+      "reading": "あんこーる",
+      "meaning": "安可",
+      "tags": [
+        "concert"
+      ],
+      "level": 6,
+      "origin": {
+        "kind": "loan",
+        "lang": "fr",
+        "word": "encore",
+        "note": "法語（英文 encore 也借自法語）"
+      }
+    },
+    {
+      "word": "コール＆レスポンス",
+      "reading": "こーるあんどれすぽんす",
+      "meaning": "台上台下呼應互動",
+      "tags": [
+        "concert"
+      ],
+      "level": 5,
+      "origin": {
+        "kind": "loan",
+        "lang": "en",
+        "word": "call and response",
+        "note": "英文音樂術語，意思相同"
+      }
+    },
+    {
+      "word": "ワンマンライブ",
+      "reading": "わんまんらいぶ",
+      "meaning": "專場演唱會",
+      "tags": [
+        "concert"
+      ],
+      "level": 6,
+      "origin": {
+        "kind": "wasei",
+        "lang": "en",
+        "word": "one-man + live",
+        "note": "單人（或單團）主辦的演唱會；英文不說 one-man live"
+      }
+    },
+    {
+      "word": "ライブビューイング",
+      "reading": "らいぶびゅーいんぐ",
+      "meaning": "電影院轉播",
+      "tags": [
+        "concert"
+      ],
+      "level": 6,
+      "origin": {
+        "kind": "wasei",
+        "lang": "en",
+        "word": "live + viewing",
+        "note": "電影院轉播；英文不這麼說"
+      }
+    },
+    {
+      "word": "アリーナ",
+      "reading": "ありーな",
+      "meaning": "競技場（アリーナ席＝場地平面區，可能站席也可能座席）",
+      "tags": [
+        "concert"
+      ],
+      "level": 2,
+      "origin": {
+        "kind": "loan",
+        "lang": "en",
+        "word": "arena"
+      }
+    },
+    {
+      "word": "ドーム",
+      "reading": "どーむ",
+      "meaning": "巨蛋（圓頂體育館）",
+      "tags": [
+        "concert"
+      ],
+      "level": 6,
+      "origin": {
+        "kind": "loan",
+        "lang": "en",
+        "word": "dome"
+      }
+    },
+    {
+      "word": "ステージ",
+      "reading": "すてーじ",
+      "meaning": "舞台",
+      "tags": [
+        "concert"
+      ],
+      "level": 2,
+      "origin": {
+        "kind": "loan",
+        "lang": "en",
+        "word": "stage"
+      }
+    },
+    {
+      "word": "スクリーン",
+      "reading": "すくりーん",
+      "meaning": "大螢幕",
+      "tags": [
+        "concert"
+      ],
+      "level": 2,
+      "origin": {
+        "kind": "loan",
+        "lang": "en",
+        "word": "screen"
+      }
+    },
+    {
+      "word": "メドレー",
+      "reading": "めどれー",
+      "meaning": "組曲串燒",
+      "tags": [
+        "concert"
+      ],
+      "level": 4,
+      "origin": {
+        "kind": "loan",
+        "lang": "en",
+        "word": "medley"
+      }
+    },
+    {
+      "word": "カバー",
+      "reading": "かばー",
+      "meaning": "翻唱",
+      "tags": [
+        "concert"
+      ],
+      "level": 4,
+      "origin": {
+        "kind": "loan",
+        "lang": "en",
+        "word": "cover",
+        "note": "カバー曲＝翻唱曲"
+      }
+    },
+    {
+      "word": "ユニット",
+      "reading": "ゆにっと",
+      "meaning": "小組合",
+      "tags": [
+        "concert"
+      ],
+      "level": 6,
+      "origin": {
+        "kind": "loan",
+        "lang": "en",
+        "word": "unit",
+        "note": "日語偶像用語＝小組合"
+      }
+    },
+    {
+      "word": "オープニング／エンディング",
+      "reading": "おーぷにんぐ／えんでぃんぐ",
+      "meaning": "開場／結尾",
+      "tags": [
+        "concert"
+      ],
+      "level": 4,
+      "origin": {
+        "kind": "loan",
+        "lang": "en",
+        "word": "opening / ending"
+      }
+    },
+    {
+      "word": "サプライズ",
+      "reading": "さぷらいず",
+      "meaning": "驚喜",
+      "tags": [
+        "concert"
+      ],
+      "level": 5,
+      "origin": {
+        "kind": "loan",
+        "lang": "en",
+        "word": "surprise"
+      }
+    },
+    {
+      "word": "ファンサ",
+      "reading": "ふぁんさ",
+      "meaning": "粉絲福利互動（揮手、比愛心）",
+      "tags": [
+        "concert"
+      ],
+      "level": 5,
+      "origin": {
+        "kind": "shifted",
+        "lang": "en",
+        "word": "fan service",
+        "short_of": "ファンサービス",
+        "note": "日語＝偶像對粉絲的互動（揮手、比愛心）；英文 fan service 另有意思，兩者不同"
+      }
+    },
+    {
+      "word": "ハイタッチ",
+      "reading": "はいたっち",
+      "meaning": "擊掌",
+      "tags": [
+        "concert"
+      ],
+      "level": 5,
+      "origin": {
+        "kind": "wasei",
+        "lang": "en",
+        "word": "high + touch",
+        "note": "擊掌；英文要說 high five"
+      }
+    },
+    {
+      "word": "フェス",
+      "reading": "ふぇす",
+      "meaning": "音樂祭／大型祭典",
+      "tags": [
+        "concert"
+      ],
+      "level": 2,
+      "origin": {
+        "kind": "loan",
+        "lang": "en",
+        "word": "festival",
+        "short_of": "フェスティバル",
+        "note": "縮略"
+      }
+    },
+    {
+      "word": "イベント",
+      "reading": "いべんと",
+      "meaning": "活動",
+      "tags": [
+        "concert"
+      ],
+      "level": 2,
+      "origin": {
+        "kind": "loan",
+        "lang": "en",
+        "word": "event"
+      }
+    },
+    {
+      "word": "チケット",
+      "reading": "ちけっと",
+      "meaning": "門票",
+      "tags": [
+        "concert"
+      ],
+      "level": 6,
+      "origin": {
+        "kind": "loan",
+        "lang": "en",
+        "word": "ticket"
+      }
+    },
+    {
+      "word": "ツアー",
+      "reading": "つあー",
+      "meaning": "巡迴演出",
+      "tags": [
+        "concert"
+      ],
+      "level": 6,
+      "origin": {
+        "kind": "loan",
+        "lang": "en",
+        "word": "tour"
+      }
+    },
+    {
+      "word": "グッズ",
+      "reading": "ぐっず",
+      "meaning": "周邊商品",
+      "tags": [
+        "concert"
+      ],
+      "level": 0,
+      "origin": {
+        "kind": "shifted",
+        "lang": "en",
+        "word": "goods",
+        "note": "英文 goods 泛指商品；日語專指周邊商品（ズ 是複數 -s）"
+      }
+    }
   ]
 }
