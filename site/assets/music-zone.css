@@ -65,12 +65,15 @@ code {
   color: #fff; display: grid; place-items: center; font-size: 17px; font-weight: 800;
 }
 .mz-brand-text strong { color: var(--brand); }
-.mz-topbar-actions { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
-.mz-stats-pill {
-  font-size: 12px; font-weight: 700; color: var(--muted);
-  background: var(--surface); border: 1px solid var(--line);
-  padding: 5px 10px; border-radius: 999px;
+.mz-topbar-actions { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+.mz-home-brand {
+  display: inline-flex; align-items: center;
+  font-size: 19px; font-weight: 900; letter-spacing: -0.025em;
+  color: var(--brand); white-space: nowrap;
+  padding: 4px 8px; border-radius: 10px;
+  transition: background .14s ease, opacity .14s ease;
 }
+.mz-home-brand:hover { background: var(--brand-soft); }
 
 /* Buttons */
 .mz-btn {
@@ -572,11 +575,11 @@ code {
   }
   .mz-brand { white-space: nowrap; font-size: 14.5px; gap: 7px; flex-shrink: 0; }
   .mz-brand-badge { width: 28px; height: 28px; font-size: 15px; flex-shrink: 0; }
-  .mz-topbar-actions { flex-wrap: nowrap; gap: 4px; flex-shrink: 0; }
+  .mz-topbar-actions { flex-wrap: nowrap; gap: 6px; flex-shrink: 0; }
   .mz-topbar-actions .mz-btn {
     min-height: 30px; padding: 0 8px; font-size: 12px; white-space: nowrap;
   }
-  .mz-stats-pill { display: none; }
+  .mz-home-brand { font-size: 16px; padding: 3px 6px; }
   .mz-main { padding: 12px 12px 48px; }
   /* Prevent iOS Safari automatic zoom on input/select focus (requires >= 16px) */
   #mzSearchInput,

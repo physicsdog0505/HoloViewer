@@ -706,10 +706,13 @@
     state.members = membersIdx.members || [];
     state.memberIndex = buildMemberSearchIndex(state.members);
 
-    const st = manifest.stats || {};
-    $("mzDatasetStats").textContent = `${st.stream_count || state.streams.length} 場 · ${
-      st.track_count || 0
-    } 首曲目 · ${st.song_count || state.songs.length} 首歌`;
+    const statsEl = $("mzDatasetStats");
+    if (statsEl) {
+      const st = manifest.stats || {};
+      statsEl.textContent = `${st.stream_count || state.streams.length} 場 · ${
+        st.track_count || 0
+      } 首曲目 · ${st.song_count || state.songs.length} 首歌`;
+    }
 
     renderMemberChips();
     renderRecentHistory();
@@ -2022,7 +2025,8 @@
       await loadIndexes();
       await handleCurrentRoute();
     } catch (err) {
-      $("mzDatasetStats").textContent = "載入歌單索引失敗";
+      const statsEl = $("mzDatasetStats");
+      if (statsEl) statsEl.textContent = "載入歌單索引失敗";
       $("mzSearchSummary").textContent = `無法載入 /music/v1/ 索引資料：${err.message}`;
     }
   }
