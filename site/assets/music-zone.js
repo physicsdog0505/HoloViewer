@@ -1400,6 +1400,7 @@
 
   async function openPlayerRoute(videoId, startSeconds, pushHistory, opts) {
     const options = opts || {};
+    const stayMini = Boolean(options.keepMini || (options.fromBrowse && state.miniPlayerActive));
     // Per #589: clicking a specific stream or song from browse/search plays from that track
     // and continues in the original stream's setlist order (never hijacked by random_track).
     if (options.fromBrowse && state.playMode === "random_track") {
@@ -1409,7 +1410,7 @@
       if (modeSelect) modeSelect.value = "site_newest";
     }
 
-    if (!options.keepMini) {
+    if (!stayMini) {
       showView("player");
     }
     $("mzAutoplayGate").hidden = true;
