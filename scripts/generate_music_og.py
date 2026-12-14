@@ -181,6 +181,7 @@ def main() -> None:
     parser.add_argument("--site", type=Path, default=DEFAULT_SITE)
     parser.add_argument("--cache", type=Path, default=DEFAULT_CACHE)
     parser.add_argument("--workers", type=int, default=6)
+    parser.add_argument("--force", action="store_true", help="Re-render all OG collages ignoring cache")
     args = parser.parse_args()
 
     site: Path = args.site
@@ -227,7 +228,38 @@ def main() -> None:
         tcount = sum(s.get("track_count") or len(s.get("tracks") or []) for s in m_streams)
         member_jobs.append((cid, name, vids, len(m_streams), tcount))
 
-    print(f"Fetching up to {len(needed_vids)} thumbnails into {cache_dir}...")
+    state_file = cache_dir / "og-state.json"
+    prev_state: dict = {}
+    if not args.force and state_file.exists():
+        try:
+            prev_state = json.loads(state_file.read_text(encoding="utf-8"))
+        except Exception:
+            prev_state = {}
+    next_state: dict = {"site": prev_state.get("site"), "members": dict(prev_state.get("members") or {})}
+
+    # Filter to only changed members (unless --force or missing output file)
+    site_sig = [s["video_id"] for s in top6]
+    need_site = args.force or prev_state.get("site") != site_sig or not (site / "assets" / "og-music.png").exists()
+
+    pending_members: list[tuple[str, str, list[str], int, int]] = []
+    for job in member_jobs:
+        cid, name, vids, scount, tcount = job
+        sig = {"vids": vids, "name": name}
+        out_jpg = out_members_dir / f"{cid}.jpg"
+        if args.force or prev_state.get("members", {}).get(cid) != sig or not out_jpg.exists():
+            pending_members.append(job)
+
+    if not need_site and not pending_members:
+        print("All OG collages are already up to date (0 changed).")
+        return
+
+    needed_vids = set()
+    if need_site:
+        needed_vids.update(site_sig)
+    for _, _, vids, _, _ in pending_members:
+        needed_vids.update(vids)
+
+    print(f"Incremental OG update: site={need_site}, changed_members={len(pending_members)}/{len(member_jobs)}")
     thumb_map: dict[str, Path] = {}
     with concurrent.futures.ThreadPoolExecutor(max_workers=12) as pool:
         futs = {pool.submit(fetch_thumb, vid, cache_dir): vid for vid in needed_vids}
@@ -241,13 +273,15 @@ def main() -> None:
     with tempfile.TemporaryDirectory() as tmp_str:
         tmp_dir = Path(tmp_str)
         # 1. Site /m/ collage
-        top6_paths = [thumb_map[s["video_id"]] for s in top6 if s["video_id"] in thumb_map]
-        site_html = build_site_html(top6_paths, len(streams))
-        render_png(site_html, site / "assets" / "og-music.png", tmp_dir, "site_og")
-        print(f"Generated {site / 'assets' / 'og-music.png'}")
+        if need_site:
+            top6_paths = [thumb_map[s["video_id"]] for s in top6 if s["video_id"] in thumb_map]
+            site_html = build_site_html(top6_paths, len(streams))
+            render_png(site_html, site / "assets" / "og-music.png", tmp_dir, "site_og")
+            next_state["site"] = site_sig
+            print(f"Generated {site / 'assets' / 'og-music.png'}")
 
-        # 2. All member collages in parallel
-        def render_member(job: tuple[str, str, list[str], int, int]) -> str | None:
+        # 2. Only changed member collages in parallel
+        def render_member(job: tuple[str, str, list[str], int, int]) -> tuple[str, dict] | None:
             cid, name, vids, scount, tcount = job
             paths = [thumb_map[v] for v in vids if v in thumb_map]
             if not paths:
@@ -258,14 +292,18 @@ def main() -> None:
             out_jpg = out_members_dir / f"{cid}.jpg"
             png_to_jpg(tmp_png, out_jpg, quality=84)
             tmp_png.unlink(missing_ok=True)
-            return cid
+            return cid, {"vids": vids, "name": name}
 
         done = 0
         with concurrent.futures.ThreadPoolExecutor(max_workers=args.workers) as pool:
-            for res in pool.map(render_member, member_jobs):
+            for res in pool.map(render_member, pending_members):
                 if res:
+                    cid, sig = res
+                    next_state["members"][cid] = sig
                     done += 1
-        print(f"Generated {done}/{len(member_jobs)} member OG collages in {out_members_dir}")
+        print(f"Generated {done}/{len(pending_members)} changed member OG collages in {out_members_dir}")
+
+    state_file.write_text(json.dumps(next_state, ensure_ascii=False, indent=2), encoding="utf-8")
 
 
 if __name__ == "__main__":
