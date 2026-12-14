@@ -19,7 +19,7 @@
   "track_count": 12,
   "playable_track_count": 11,
   "talk_chapter_count": 3,
-  "clip_count": 0,
+  "clip_count": 5,
   "tracks": [
     {
       "track_index": 1,
@@ -147,7 +147,34 @@
         "Shiranui Flare"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "3k-YfEoUwhk",
+          "title": "【白上フブキ/不知火フレア/角巻わため】バカタレ共でメランコリック(Melancholic)【ホロライブ切り抜き】",
+          "channel_name": "Another One",
+          "published_at": null,
+          "duration_seconds": 220,
+          "source_start_seconds": 2806,
+          "attach_type": "track",
+          "track_index": 8,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "LTGEk1nTUkA",
+          "title": "【歌枠】声だけじゃなく表情変化も可愛いフレアちゃんの\"メランコリック\"【不知火フレア】",
+          "channel_name": "ERAN",
+          "published_at": null,
+          "duration_seconds": 133,
+          "source_start_seconds": 2806,
+          "attach_type": "track",
+          "track_index": 8,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 9,
@@ -179,7 +206,21 @@
         "Shiranui Flare"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "7U-qFDkmJu0",
+          "title": "【Vtuber歌枠切片】Just Be Friends (cover by不知火フレア)【中日字幕】",
+          "channel_name": "朝汐",
+          "published_at": null,
+          "duration_seconds": 298,
+          "source_start_seconds": 3424,
+          "attach_type": "track",
+          "track_index": 10,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 11,
@@ -240,7 +281,34 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "Al2YgjJk9G4",
+      "title": "【不知火フレア】定能飛向天空/空も飛べるはず【歌枠/中文字幕】",
+      "channel_name": "Claudia Li [Holo翻譯站]",
+      "published_at": null,
+      "duration_seconds": 267,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "rHSk70tGVyg",
+      "title": "【Vtuber中字】芙炭和佩克拉的PPAP【兔田佩克拉/不知火芙蕾雅/兎田ぺこら/不知火フレア/Hololive/ホロライブ】",
+      "channel_name": "美兎推し單人翻譯隊",
+      "published_at": null,
+      "duration_seconds": 66,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b099",
   "source_generated_at": "2026-12-14T11:16:00Z"
 }

@@ -19,7 +19,7 @@
   "track_count": 9,
   "playable_track_count": 9,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 19,
   "tracks": [
     {
       "track_index": 1,
@@ -35,7 +35,99 @@
         "湊あくあ"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "2gz05Njp0OY",
+          "title": "【湊あくあ/ホロライブ】KING / Kanaria【湊阿庫婭翻唱】【Vtuber翻譯】",
+          "channel_name": "結城家的NEKO貓",
+          "published_at": null,
+          "duration_seconds": 134,
+          "source_start_seconds": 416,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "dgLUqy7Ij2Q",
+          "title": "KING/Covered by 湊あくあ【歌ってみた風】",
+          "channel_name": "ホロライブ切り抜きしぐれ煮",
+          "published_at": null,
+          "duration_seconds": 135,
+          "source_start_seconds": 416,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "gf3xPWGiGkQ",
+          "title": "【Fan-made PV】才夸八斗『KING』【Hololive/湊あくあ/Sings/中日字幕】",
+          "channel_name": "Cinderella",
+          "published_at": null,
+          "duration_seconds": 134,
+          "source_start_seconds": 416,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "jEeM7i15dHU",
+          "title": "【湊あくあ】あくたんが歌う\"KING\"が可愛い【ホロライブ/hololive/切り抜き】",
+          "channel_name": "ホロライブ切り抜きSAI【Vtuber切り抜き】",
+          "published_at": null,
+          "duration_seconds": 135,
+          "source_start_seconds": 416,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "x885WUuha_Q",
+          "title": "KING - Kanaria 【Cover by 湊あくあ / 湊阿庫婭 / Minato Aqua】【Fan made】",
+          "channel_name": "Fir3k0",
+          "published_at": null,
+          "duration_seconds": 135,
+          "source_start_seconds": 416,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "xOa1fnls6Gs",
+          "title": "【湊あくあ】KING來囉~~~~{羅馬拼英}",
+          "channel_name": "沒有耳膜的烤肉men",
+          "published_at": null,
+          "duration_seconds": 146,
+          "source_start_seconds": 416,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "xsgoSbZCPVw",
+          "title": "鯊皇獻歌『KING』Campfire Ver.【HololiveEN/Gawr Gura/Sings/中日字幕】",
+          "channel_name": "Cinderella",
+          "published_at": null,
+          "duration_seconds": 152,
+          "source_start_seconds": 416,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 2,
@@ -51,7 +143,34 @@
         "湊あくあ"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "dRaQYY6REW0",
+          "title": "【湊あくあ】唱うっせぇわ時忘詞的阿夸!!",
+          "channel_name": "沒有耳膜的烤肉men",
+          "published_at": null,
+          "duration_seconds": 205,
+          "source_start_seconds": 631,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "jeyq7A0WYS8",
+          "title": "【湊あくあ】吵死了/うっせぇわ【歌枠/中日字幕】",
+          "channel_name": "Claudia Li [Holo翻譯站]",
+          "published_at": null,
+          "duration_seconds": 205,
+          "source_start_seconds": 631,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 3,
@@ -83,7 +202,21 @@
         "湊あくあ"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "bV2PZXbq91k",
+          "title": "【湊あくあ】唯有你的晴天/ただ君に晴れ【歌枠/中日字幕】",
+          "channel_name": "Claudia Li [Holo翻譯站]",
+          "published_at": null,
+          "duration_seconds": 201,
+          "source_start_seconds": 1342,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 5,
@@ -184,7 +317,125 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "7aoeGZU1LhQ",
+      "title": "【1/17】ホロライブの昨日の見所まとめてみました【戌神ころね・白銀ノエル・大空スバル・夏色まつり・星街すいせい・兎田ぺこら・宝鐘マリン・湊あくあ・大神ミオ・赤井はあと・/ホロライブ切り抜き】",
+      "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
+      "published_at": null,
+      "duration_seconds": 803,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "EfEO4GUcyNs",
+      "title": "【HAHA】陰キャ笑いが出てしまうあくたんがかわいいw【湊あくあ】【歌枠切り抜き】",
+      "channel_name": "ビーバー【Vtuber切り抜き】",
+      "published_at": null,
+      "duration_seconds": 134,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "GClRVISOEGc",
+      "title": "【湊あくあ】嘗試阻止小粥變成貓的阿夸-猫【vtuber歌枠/中文字幕】",
+      "channel_name": "島灰",
+      "published_at": null,
+      "duration_seconds": 277,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "MDGjzKX7jKM",
+      "title": "【ENG Sub】Aqua's awkward interaction with Lamy - AKUKIN Massive Collab in Minecraft【Hololive】",
+      "channel_name": "holoyume - ホロ夢",
+      "published_at": null,
+      "duration_seconds": 486,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "S6JoOHttucM",
+      "title": "早口言葉が言えないあくあちゃん【湊あくあ/ホロライブ】",
+      "channel_name": "あてぃしの!【切り抜きちゃんねる】",
+      "published_at": null,
+      "duration_seconds": 55,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "g7xjWpqLfyo",
+      "title": "【湊阿庫婭】久違的Aqua-power充能,放大過程中 卻不小心秀出了誠意(胸部)【湊あくあ/ホロライブ】【Vtuber翻譯】",
+      "channel_name": "結城家的NEKO貓",
+      "published_at": null,
+      "duration_seconds": 172,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "lUHenmw7Rlk",
+      "title": "Charge your Aquanium here【Hololive/ENG Sub】",
+      "channel_name": "Hololive are Idols [TL]",
+      "published_at": null,
+      "duration_seconds": 56,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "pSBYMQAvRfc",
+      "title": "【湊あくあ/ホロライブ】湊阿庫婭的繞口令挑戰!/給缺乏阿庫婭能量的人觀看的影片!【Vtuber翻譯】",
+      "channel_name": "結城家的NEKO貓",
+      "published_at": null,
+      "duration_seconds": 73,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "tzo6kjPXqnY",
+      "title": "【ENG Sub】Aqua gets OBSESSED with WATER, turns Underground Empire into WATER CITY-Minecraft【Hololive】",
+      "channel_name": "holoyume - ホロ夢",
+      "published_at": null,
+      "duration_seconds": 853,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b092",
   "source_generated_at": "2026-12-14T11:55:00Z"
 }

@@ -19,7 +19,7 @@
   "track_count": 4,
   "playable_track_count": 4,
   "talk_chapter_count": 4,
-  "clip_count": 0,
+  "clip_count": 4,
   "tracks": [
     {
       "track_index": 1,
@@ -120,7 +120,60 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "4xImANMDWmw",
+      "title": "究極の化学反応が起きる!マッスルんな雪【ホロライブ/白銀ノエル、姫森ルーナ】",
+      "channel_name": "ドラレコ速報",
+      "published_at": null,
+      "duration_seconds": 332,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "LKoGfuP23iU",
+      "title": "아..이게 선물이지 ㅋ [시로가네 노엘,단장][홀로라이브][Hololive]",
+      "channel_name": "지크 Zicc🐢",
+      "published_at": null,
+      "duration_seconds": 216,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "S23i3qKqs2k",
+      "title": "クリスマスが終わると悲しい気持ちになる白銀ノエル【ホロライブ切り抜き】",
+      "channel_name": "ホロライブ切り抜き太郎",
+      "published_at": null,
+      "duration_seconds": 52,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Zo_q_Vg1VXM",
+      "title": "Genius Singing Moments of Noel!【hololive clips】",
+      "channel_name": "hololive clips Ch.",
+      "published_at": null,
+      "duration_seconds": 494,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b031",
   "source_generated_at": "2026-12-14T05:38:00Z"
 }

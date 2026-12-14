@@ -19,7 +19,7 @@
   "track_count": 14,
   "playable_track_count": 14,
   "talk_chapter_count": 3,
-  "clip_count": 0,
+  "clip_count": 1,
   "tracks": [
     {
       "track_index": 1,
@@ -272,7 +272,21 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "ixA2VT52_K0",
+      "title": "【歌回雜談】專輯發售前夜,罕見地說出自己艱辛與不安的空媽【時乃空】【中文字幕】",
+      "channel_name": "ARASI K",
+      "published_at": null,
+      "duration_seconds": 526,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b102",
   "source_generated_at": "2026-12-14T12:05:00Z"
 }

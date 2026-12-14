@@ -19,7 +19,7 @@
   "track_count": 17,
   "playable_track_count": 17,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 1,
   "tracks": [
     {
       "track_index": 1,
@@ -312,7 +312,21 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "N88_Qv4aKXg",
+      "title": "We Are - One Piece OST by Pavolia Reine",
+      "channel_name": "Ninja Shark clips",
+      "published_at": null,
+      "duration_seconds": 131,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b039",
   "source_generated_at": "2026-12-14T07:07:00Z"
 }

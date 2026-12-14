@@ -19,7 +19,7 @@
   "track_count": 8,
   "playable_track_count": 8,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 1,
   "tracks": [
     {
       "track_index": 1,
@@ -168,7 +168,21 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "yrZgy7diAwc",
+      "title": "アキロゼに逆凸し､オリ曲『シャルイース』だいすき勢である事を明かすAZKi【ホロライブ切り抜き/AZKi/アキロゼ/アキ・ローゼンタール/ホロライブ0期生/ホロライブ1期生】",
+      "channel_name": "【ホロライブ切り抜きch】🐧ペンギン",
+      "published_at": null,
+      "duration_seconds": 280,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b052",
   "source_generated_at": "2026-12-14T09:44:02Z"
 }

@@ -19,7 +19,7 @@
   "track_count": 26,
   "playable_track_count": 26,
   "talk_chapter_count": 4,
-  "clip_count": 0,
+  "clip_count": 2,
   "tracks": [
     {
       "track_index": 1,
@@ -472,7 +472,34 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "U26e-zWB7Xg",
+      "title": "【ホロメンとあの頃に戻れる】懐メロシリーズ・Part5〈04年・05年〉",
+      "channel_name": "ホロライブゲーマーズ【切り抜き】",
+      "published_at": null,
+      "duration_seconds": 10030,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "u13fCCnZLI0",
+      "title": "ラミィを“パクって\"再生回数稼ぎを狙うポルカw【#概要欄目次見てね/ホロライブ切り抜き/尾丸ポルカ/パヴォリア・レイネ/雪花ラミィ】",
+      "channel_name": "ホロライブ切り抜き【hololiVlog】",
+      "published_at": null,
+      "duration_seconds": 142,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b026",
   "source_generated_at": "2026-12-14T10:38:35Z"
 }

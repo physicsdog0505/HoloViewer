@@ -25,7 +25,7 @@
   "track_count": 11,
   "playable_track_count": 11,
   "talk_chapter_count": 5,
-  "clip_count": 0,
+  "clip_count": 17,
   "tracks": [
     {
       "track_index": 1,
@@ -177,7 +177,21 @@
         "不知火フレア"
       ],
       "version_note": "3D new outfit reveal during performance",
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "7V11XMOU_9Q",
+          "title": "POP IN 2 - B小町【ホロライブファンタジー/hololive Fantasy】【歌詞中文翻譯】",
+          "channel_name": "Fir3k0",
+          "published_at": null,
+          "duration_seconds": 271,
+          "source_start_seconds": 2346,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 10,
@@ -254,7 +268,216 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "-eQsj7C_TrE",
+      "title": "Are You Winning Flare?",
+      "channel_name": "Whatopia",
+      "published_at": null,
+      "duration_seconds": 55,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "0h5Zey3Uyu0",
+      "title": "【歌詞付き】ALIVE・ClariS【不知火フレア/AZKi/3DLive(2025/4/2)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 220,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "3UTagg5MG_U",
+      "title": "恭喜芙蕾雅成為史上最幸福的小章魚www【Hololive中文】",
+      "channel_name": "山寨猫 Copy Cat",
+      "published_at": null,
+      "duration_seconds": 83,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "7NRuECtx9Ag",
+      "title": "Just Flare's dream comes true【HoloEN】",
+      "channel_name": "Boubon Clipper Ch.",
+      "published_at": null,
+      "duration_seconds": 105,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "8FPgi9bIt9Y",
+      "title": "【lyrics】青く在れ(Aokuare)・不知火フレア&IRyS【不知火フレア/IRyS/3DLive(2025/4/2)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 229,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "B9spaWhj46o",
+      "title": "Ina used Raging Tako Punch. It's not very effective... 【Hololive】",
+      "channel_name": "Random Tako",
+      "published_at": null,
+      "duration_seconds": 49,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "J8rGXZRL1mY",
+      "title": "生誕LIVE披露新3D衣裝 ! 不愧是瑪琳w 知道大家想看什麼XD 【不知火フレア/白銀ノエル/宝鐘マリン/兎田ぺこら】",
+      "channel_name": "星火(セイカ) Clip",
+      "published_at": null,
+      "duration_seconds": 314,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "QRmkiyrNCEQ",
+      "title": "【歌詞付き】ブライダルドリーム(BridalDream)・兎田ぺこら・宝鐘マリン【不知火フレア/Ninomae Ina'nis/3DLive(2025/4/2)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 194,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "TmyGQ3P47Wk",
+      "title": "【ホロライブ切り抜き】『ブライダルドリーム』を歌うイナフレがてぇてぇすぎる【不知火フレア Ninomae Ina'nis】",
+      "channel_name": "初風",
+      "published_at": null,
+      "duration_seconds": 52,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "UCuHzofNaLk",
+      "title": "【歌詞付き】だいしきゅーだいしゅき(DaishikyuDaisyuki)・femme fatale【不知火フレア/IRyS/Ninomae Ina'nis/3DLive(2025/4/2)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 215,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "bowjsi9otxU",
+      "title": "IRyS talks about the performance with Flare and Ina 【Hololive EN】",
+      "channel_name": "Random Tako",
+      "published_at": null,
+      "duration_seconds": 104,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "gd0FnLyshRQ",
+      "title": "【歌詞付き】UNDEAD・YOASOBI【不知火フレア/3DLive(2025/4/2)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 188,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "njNZTZQavI8",
+      "title": "【歌詞付き】Season・瀧川ありさ(Takigawa Alisa)【不知火フレア/3DLive(2025/4/2)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 276,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "qvoTsIY2tIo",
+      "title": "【歌詞付き】UNDEAD・YOASOBI【不知火フレア/3DLive(2025/4/2)】vol+調整",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 188,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "yC1PV5MV4F0",
+      "title": "【歌詞付き】いけないfool logic・UNISON SQUARE GARDEN【不知火フレア/白上フブキ/角巻わため/尾丸ポルカ/3DLive(2025/4/2)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 256,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "y_Wmv0eU3-o",
+      "title": "【ホロライブ切り抜き】不知火フレア3D新衣装お披露目のザックリまとめ【不知火フレア生誕祭2025】",
+      "channel_name": "初風",
+      "published_at": null,
+      "duration_seconds": 144,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "w2-b025",
   "source_generated_at": "2026-12-14T03:38:00Z"
 }

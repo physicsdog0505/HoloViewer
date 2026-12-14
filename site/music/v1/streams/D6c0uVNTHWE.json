@@ -19,7 +19,7 @@
   "track_count": 6,
   "playable_track_count": 6,
   "talk_chapter_count": 3,
-  "clip_count": 0,
+  "clip_count": 2,
   "tracks": [
     {
       "track_index": 1,
@@ -144,7 +144,34 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "1uFYyZKFVsg",
+      "title": "ビームの種類が豊富なトワ様集【切り抜き/常闇トワ】 #shorts",
+      "channel_name": "常闇トワ切り抜きch【ホロライブclipメイン】",
+      "published_at": null,
+      "duration_seconds": 45,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "QpxQ8Q2-QNE",
+      "title": "【作業用BGM】ホロライブ 2022年流行曲メドレー20選【歌枠メドレー】",
+      "channel_name": "サッカーボイス　日本と世界の反応まとめ Soccer Voices",
+      "published_at": null,
+      "duration_seconds": 3957,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b030",
   "source_generated_at": "2026-12-14T11:25:00Z"
 }

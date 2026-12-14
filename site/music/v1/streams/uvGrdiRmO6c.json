@@ -19,7 +19,7 @@
   "track_count": 8,
   "playable_track_count": 8,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 21,
   "tracks": [
     {
       "track_index": 1,
@@ -115,7 +115,21 @@
         "Nekomata Okayu"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "k9nTfEzxbVI",
+          "title": "Boku wa Kuma Okayu !!! [ Hololive Vtuber ซับไทย ]",
+          "channel_name": "แมวพิมพ์ [ Vtuber แปลไทย ]",
+          "published_at": null,
+          "duration_seconds": 141,
+          "source_start_seconds": 2143,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 7,
@@ -147,7 +161,112 @@
         "Nekomata Okayu"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "11qVgCXyfKU",
+          "title": "【猫又おかゆ】怪物【歌枠/中日字幕】",
+          "channel_name": "Claudia Li [Holo翻譯站]",
+          "published_at": null,
+          "duration_seconds": 209,
+          "source_start_seconds": 2741,
+          "attach_type": "track",
+          "track_index": 8,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "7kyu9faVoCQ",
+          "title": "【照】なりきって歌ってたら恥ずかしくなって歌えなくなるおかゆん【猫又おかゆ/ホロライブ切り抜き】",
+          "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
+          "published_at": null,
+          "duration_seconds": 85,
+          "source_start_seconds": 2741,
+          "attach_type": "track",
+          "track_index": 8,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "F-wbOWJXWLc",
+          "title": "【猫又おかゆ】変身してキュートな声を披露するおかゆ【ホロライブ切り抜き】",
+          "channel_name": "切り抜きちゃんねる",
+          "published_at": null,
+          "duration_seconds": 280,
+          "source_start_seconds": 2741,
+          "attach_type": "track",
+          "track_index": 8,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "bHkFra2Gams",
+          "title": "優しい怪物が出てきそうなおかゆんの『怪物』【猫又おかゆ】【歌ってみた】",
+          "channel_name": "ビーバー【Vtuber切り抜き】",
+          "published_at": null,
+          "duration_seconds": 209,
+          "source_start_seconds": 2741,
+          "attach_type": "track",
+          "track_index": 8,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "dHP8x-eny4E",
+          "title": "【猫又おかゆ】音を立ててアメをかみ砕くおかゆ【ホロライブ切り抜き】",
+          "channel_name": "切り抜きちゃんねる",
+          "published_at": null,
+          "duration_seconds": 77,
+          "source_start_seconds": 2741,
+          "attach_type": "track",
+          "track_index": 8,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "dmcfIPeS79g",
+          "title": "上京するまで電車恐怖症だった猫又おかゆ【猫又おかゆ/ホロライブ切り抜き】",
+          "channel_name": "ホロライブLab【切り抜き】",
+          "published_at": null,
+          "duration_seconds": 139,
+          "source_start_seconds": 2741,
+          "attach_type": "track",
+          "track_index": 8,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "ltusKkgv1rI",
+          "title": "【歌まとめ】猫又おかゆの歌枠中の面白可愛い撮れ高名場面まとめ【猫又おかゆ/ホロライブ切り抜き】",
+          "channel_name": "たっくる【ズバッと切り抜き!猫又おかゆch 】",
+          "published_at": null,
+          "duration_seconds": 613,
+          "source_start_seconds": 2741,
+          "attach_type": "track",
+          "track_index": 8,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "rThCOzF3-t0",
+          "title": "【3/30】ホロライブの昨日の見所まとめてみました【雪花ラミィ・不知火フレア・常闇トワ・兎田ぺこら・天音かなた・猫又おかゆ・大神ミオ・湊あくあ/ホロライブ切り抜き】",
+          "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
+          "published_at": null,
+          "duration_seconds": 660,
+          "source_start_seconds": 2741,
+          "attach_type": "track",
+          "track_index": 8,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     }
   ],
   "talk_chapters": [
@@ -168,7 +287,164 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "0vawNJ1ZYLI",
+      "title": "【ホロライブリレー合唱】\"怪物\"【湊あくあ/猫又おかゆ/潤羽るしあ/桃鈴ねね/星街すいせい/ホロライブ 切り抜き/YOASOBI/ホロライブ 歌ってみた】",
+      "channel_name": "ホロライブ切り抜きSAI【Vtuber切り抜き】",
+      "published_at": null,
+      "duration_seconds": 204,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "2fKBN8JT_-k",
+      "title": "[ Hololive Vtuber ซับไทย ] เผย ความลับ อันที่จริง ! โอคายุ ไม่ใช่ แมว แต่เป็น หมี !!?",
+      "channel_name": "แมวพิมพ์ [ Vtuber แปลไทย ]",
+      "published_at": null,
+      "duration_seconds": 124,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "58Cuw0oAXZQ",
+      "title": "Okayu receives a message from a time traveller【Hololive/Eng sub】",
+      "channel_name": "Sushi Clips",
+      "published_at": null,
+      "duration_seconds": 32,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "7eJfz7Y4bD4",
+      "title": "【ギラギラ】猫又おかゆの歌うギラギラがかっこいい!!【ホロライブ/猫又おかゆ】",
+      "channel_name": "Vびより！ 切り抜きch",
+      "published_at": null,
+      "duration_seconds": 271,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "8tnYiMB8IrY",
+      "title": "Okayu \"I'm a Bear\" 【Hololive】",
+      "channel_name": "Neko Hololive",
+      "published_at": null,
+      "duration_seconds": 84,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Oo1mpv3w4vg",
+      "title": "【猫又おかゆ】ギラギラ【vtuber歌枠/中日字幕】",
+      "channel_name": "島灰",
+      "published_at": null,
+      "duration_seconds": 271,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "SmaOWa_KTdA",
+      "title": "[RU SUB] Окаю раньше не знала как выйти из поезда",
+      "channel_name": "Subber Vitalya",
+      "published_at": null,
+      "duration_seconds": 121,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "WcBUF4tkDOQ",
+      "title": "【猫又おかゆ】被生命所厭惡/命に嫌われている【歌枠/中日字幕】",
+      "channel_name": "Claudia Li [Holo翻譯站]",
+      "published_at": null,
+      "duration_seconds": 263,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "c08ZdULKr48",
+      "title": "【猫又おかゆ】おかゆんが歌う\"命に嫌われている\"が心に染みる【カンザキイオリ/ホロライブ 切り抜き/歌ってみた】",
+      "channel_name": "ホロライブ切り抜きSAI【Vtuber切り抜き】",
+      "published_at": null,
+      "duration_seconds": 267,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "e5IBV2UFEjc",
+      "title": "Okayu didn't know how to get off train and got in panic when she was in elementary【Hololive/Eng sub】",
+      "channel_name": "Sushi Clips",
+      "published_at": null,
+      "duration_seconds": 99,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "gilULUy2cAg",
+      "title": "【猫又おかゆ】\"ぼくはくま\"を歌うぼくはねこ【ホロライブ 切り抜き/歌ってみた】",
+      "channel_name": "ホロライブ切り抜きSAI【Vtuber切り抜き】",
+      "published_at": null,
+      "duration_seconds": 145,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ufuGkYTGfVo",
+      "title": "【猫又おかゆ】夜に駆ける/向夜晚奔去【vtuber歌枠/中日字幕】",
+      "channel_name": "島灰",
+      "published_at": null,
+      "duration_seconds": 266,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b085",
   "source_generated_at": "2026-12-14T10:35:00Z"
 }

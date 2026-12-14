@@ -19,7 +19,7 @@
   "track_count": 6,
   "playable_track_count": 6,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 3,
   "tracks": [
     {
       "track_index": 1,
@@ -136,7 +136,47 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "5qX8nkNrjsI",
+      "title": "Bloom,裏話。ライブで何曲でもやりたいと言ったら6曲も歌うことになった夏色まつり【 #花咲くホロライブ /ホロライブ切り抜き】",
+      "channel_name": "Cutting Samurai【VTuber切り抜き】",
+      "published_at": null,
+      "duration_seconds": 180,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "SexhpwIAR9g",
+      "title": "【夏色まつり 歌回精選(二月-五月)】40mins",
+      "channel_name": "Ground Pound兔子洞",
+      "published_at": null,
+      "duration_seconds": 2580,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ep78vWxJ8QM",
+      "title": "【夏色祭】Bloom演唱會前日談【Vtuber精華中翻】",
+      "channel_name": "祭絲com_夏色祭中譯",
+      "published_at": null,
+      "duration_seconds": 259,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b089",
   "source_generated_at": "2026-12-14T10:50:00Z"
 }

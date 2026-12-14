@@ -19,7 +19,7 @@
   "track_count": 16,
   "playable_track_count": 16,
   "talk_chapter_count": 3,
-  "clip_count": 0,
+  "clip_count": 10,
   "tracks": [
     {
       "track_index": 1,
@@ -115,7 +115,34 @@
         "Hakui Koyori"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "PiY8mx74RyM",
+          "title": "[MMDホロライブ]どんぐりころころ/ラプラス・ダークネス",
+          "channel_name": "ドラレコ速報",
+          "published_at": null,
+          "duration_seconds": 28,
+          "source_start_seconds": 2820,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "tzHmwBJRQbc",
+          "title": "団長の前でほめのびを見事に歌うもお腹が鳴っちゃう可愛いこよちゃんｗ【博衣こより/白銀ノエル/holoX/ホロライブ切り抜き】",
+          "channel_name": "ホロライブはさみ",
+          "published_at": null,
+          "duration_seconds": 226,
+          "source_start_seconds": 2820,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 7,
@@ -131,7 +158,21 @@
         "Hakui Koyori"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "kjiUUcnGRWc",
+          "title": "【博衣こより】うっせぇわ 【VTtuber歌枠/中日字幕】",
+          "channel_name": "島灰",
+          "published_at": null,
+          "duration_seconds": 203,
+          "source_start_seconds": 3182,
+          "attach_type": "track",
+          "track_index": 7,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 8,
@@ -259,7 +300,21 @@
         "Hakui Koyori"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "Vn3AUBlr1NU",
+          "title": "Ghost Appeared After Koyori Sings \"Ghost in a Flower - Yorushika\"",
+          "channel_name": "GUSTI SDY",
+          "published_at": null,
+          "duration_seconds": 151,
+          "source_start_seconds": 6290,
+          "attach_type": "track",
+          "track_index": 15,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 16,
@@ -304,7 +359,86 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "1_FtUEEE6Kw",
+      "title": "総勢25名でファンサ+ういビーム【ホロライブ】",
+      "channel_name": "ドラレコ速報",
+      "published_at": null,
+      "duration_seconds": 248,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "UM2417h508o",
+      "title": "【ホロライブMMD】ファンサ【ホロライブ/博衣こより】",
+      "channel_name": "ドラレコ速報",
+      "published_at": null,
+      "duration_seconds": 256,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "_--bBxzbFRo",
+      "title": "【博衣こより歌回剪輯】 hakui koyori - god knows /博衣こより| Hololive Sings",
+      "channel_name": "ハイブリッド焼肉屋",
+      "published_at": null,
+      "duration_seconds": 97,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "d8A6nbOc4Ko",
+      "title": "[ホロライブMMD]ヴァンパイア/沙花叉クロヱ",
+      "channel_name": "ドラレコ速報",
+      "published_at": null,
+      "duration_seconds": 181,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "pQP1JVgqU_c",
+      "title": "Kiss from Koyori",
+      "channel_name": "GUSTI SDY",
+      "published_at": null,
+      "duration_seconds": 9,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "qLizVJt0TPQ",
+      "title": "【歌回】馬兒蹦跳傳說—賽馬娘【博衣こより/Hololive】",
+      "channel_name": "雪花居酒屋",
+      "published_at": null,
+      "duration_seconds": 148,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b064",
   "source_generated_at": "2026-12-14T08:40:00Z"
 }

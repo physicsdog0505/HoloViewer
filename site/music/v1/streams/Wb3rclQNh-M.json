@@ -19,7 +19,7 @@
   "track_count": 6,
   "playable_track_count": 6,
   "talk_chapter_count": 7,
-  "clip_count": 0,
+  "clip_count": 2,
   "tracks": [
     {
       "track_index": 1,
@@ -176,7 +176,34 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "XyAwsmi-X4A",
+      "title": "本店施工中,現無洗手間【アキロゼ/AkiRose/亞綺羅森】【HOLOLIVE中文】【小酒館AKIROSE】",
+      "channel_name": "【時坂】高性能ロボ子烤肉店【復健模式】",
+      "published_at": null,
+      "duration_seconds": 168,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "w-pU9NuyHUo",
+      "title": "【ホロライブ切り抜き/アキ・ローゼンタール】ホロメンと日本酒を・・・配信前にホロメンと飲んだ話を明かすアキロゼ",
+      "channel_name": "ホロライブ面白シーン切り抜きチャンネル【ホロクリップ】",
+      "published_at": null,
+      "duration_seconds": 154,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b042",
   "source_generated_at": "2026-12-14T08:07:00Z"
 }

@@ -19,7 +19,7 @@
   "track_count": 41,
   "playable_track_count": 41,
   "talk_chapter_count": 6,
-  "clip_count": 0,
+  "clip_count": 12,
   "tracks": [
     {
       "track_index": 1,
@@ -675,7 +675,73 @@
         "Takane Lui"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "9gqDyIZUEw8",
+          "title": "【鷹嶺ルイ】男子トイレにルイ姉が?まさかの真相を告白!?【ホロライブ/切り抜き】",
+          "channel_name": "Lumi_AITuber",
+          "published_at": null,
+          "duration_seconds": 142,
+          "source_start_seconds": 16522,
+          "attach_type": "track",
+          "track_index": 41,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "AOYbNWKQe6Y",
+          "title": "EXPOの男子トイレにルイ姉(コスプレニキ)がいた件でツッコみまくるルイ姉【ホロライブ切り抜き/鷹嶺ルイ】",
+          "channel_name": "よぞら",
+          "published_at": null,
+          "duration_seconds": 183,
+          "source_start_seconds": 16522,
+          "attach_type": "track",
+          "track_index": 41,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "E1_ORyuYCI0",
+          "title": "耐久開始直後から順調にPONを重ねていくルイ姉w【ホロライブ切り抜き/鷹嶺ルイ】",
+          "channel_name": "切り抜きルイ姉ch【ホロライブ切り抜き】",
+          "published_at": null,
+          "duration_seconds": 192,
+          "source_start_seconds": 16522,
+          "attach_type": "track",
+          "track_index": 41,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "E3XTVPQIbGE",
+          "title": "【鷹嶺ルイ】男子トイレにルイ姉が?まさかの真相を告白!?【 #ホロライブ  / #切り抜き 】#vtuber #hololive #shorts",
+          "channel_name": "Lumi_AITuber",
+          "published_at": null,
+          "duration_seconds": 59,
+          "source_start_seconds": 16522,
+          "attach_type": "track",
+          "track_index": 41,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "LPhEHcu_Lv8",
+          "title": "【鷹嶺ルイ】男子トイレにルイ姉が?まさかの真相を告白!?【ホロライブ/切り抜き】",
+          "channel_name": "Lumi_AITuber",
+          "published_at": null,
+          "duration_seconds": 142,
+          "source_start_seconds": 16522,
+          "attach_type": "track",
+          "track_index": 41,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     }
   ],
   "talk_chapters": [
@@ -728,7 +794,99 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "U1HEdAfU64I",
+      "title": "61姐 恭喜70萬人達成  還有順便pon了一下 打翻水 忘了開殘響音效 又不小心誤按音效w  【鷹嶺琉衣/hololive】",
+      "channel_name": "半熟未生  C.H. turecolor",
+      "published_at": null,
+      "duration_seconds": 201,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "WensxYzPSY4",
+      "title": "【ホロメンとあの頃に戻れる】懐メロシリーズ・Part3〈00年・01年〉",
+      "channel_name": "ホロライブゲーマーズ【切り抜き】",
+      "published_at": null,
+      "duration_seconds": 7891,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "_DFeG-j2zC0",
+      "title": "【祝70万人】ラストの「TSUBASA」の歌詞に思わずウルッとしてしまうルイ姉【ホロライブ切り抜き/鷹嶺ルイ】",
+      "channel_name": "切り抜きルイ姉ch【ホロライブ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 214,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "m3PsasXxse8",
+      "title": "61姐  觀：cos61姊的人相當多呢 觀：61姐在男廁... 【鷹嶺琉衣/hololive】|CC字幕改正 expo",
+      "channel_name": "半熟未生  C.H. turecolor",
+      "published_at": null,
+      "duration_seconds": 172,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "tT4EVCKiPMU",
+      "title": "琉依姊在FES上被目擊到在男廁排隊!?(並沒有)/ 請不要憋到最後一刻才去上廁所【ロボ子/蘿蔔子/ROBOCO】【鷹嶺ルイ/鷹嶺琉依】【HOLOLIVE中文】",
+      "channel_name": "【時坂】高性能ロボ子烤肉店【復健模式】",
+      "published_at": null,
+      "duration_seconds": 242,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "u4orHJmeDSI",
+      "title": "61姐 大小姐推薦的歌 巧可老師進來點歌w aki前輩也來加油~  70萬【鷹嶺琉衣/癒月巧可/hololive】",
+      "channel_name": "半熟未生  C.H. turecolor",
+      "published_at": null,
+      "duration_seconds": 162,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "xXsNMTRyAjQ",
+      "title": "【ホロメンとあの頃に戻れる】懐メロシリーズ・Part6〈06年・07年〉",
+      "channel_name": "ホロライブゲーマーズ【切り抜き】",
+      "published_at": null,
+      "duration_seconds": 10515,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b024",
   "source_generated_at": "2026-12-14T10:25:00Z"
 }

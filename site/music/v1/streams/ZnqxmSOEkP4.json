@@ -19,7 +19,7 @@
   "track_count": 12,
   "playable_track_count": 12,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 11,
   "tracks": [
     {
       "track_index": 1,
@@ -35,7 +35,21 @@
         "Usada Pekora"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "TCbzJUOqrPM",
+          "title": "[Hayate no gotoku] Pekora singing Shichitenhakki Shijou Shugi!",
+          "channel_name": "InAccurateSubs",
+          "published_at": null,
+          "duration_seconds": 309,
+          "source_start_seconds": 685,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 2,
@@ -83,7 +97,21 @@
         "Usada Pekora"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "mIheLsBsP6o",
+          "title": "[Eromanga sensei]Pekora singing Hitorigoto",
+          "channel_name": "InAccurateSubs",
+          "published_at": null,
+          "duration_seconds": 233,
+          "source_start_seconds": 1843,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 5,
@@ -99,7 +127,21 @@
         "Usada Pekora"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "zx4AfLwhE0U",
+          "title": "【兎田ぺこら】空色時光/空色デイズ【歌枠/中文字幕】",
+          "channel_name": "Claudia Li [Holo翻譯站]",
+          "published_at": null,
+          "duration_seconds": 254,
+          "source_start_seconds": 2194,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 6,
@@ -115,7 +157,21 @@
         "Usada Pekora"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "nkvcF9KnCPU",
+          "title": "【ホロライブリレー合唱】LiSA × Rising Hope(魔法科高校の劣等生OP)【兎田ぺこら/大空スバル/尾丸ポルカ/桃鈴ねね】",
+          "channel_name": "ホロライブ切り抜きSAI【Vtuber切り抜き】",
+          "published_at": null,
+          "duration_seconds": 248,
+          "source_start_seconds": 2608,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 7,
@@ -131,7 +187,34 @@
         "Usada Pekora"
       ],
       "version_note": "於 54:46 後重新調整完整演唱",
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "9m-MUDlv9kA",
+          "title": "【兔田佩克拉】ハロ/ハワユ- Hoehoe-P feat. 初音ミク【歌回】",
+          "channel_name": "Vtuber箱推",
+          "published_at": null,
+          "duration_seconds": 338,
+          "source_start_seconds": 3185,
+          "attach_type": "track",
+          "track_index": 7,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "lvfLXSa7VoM",
+          "title": "Pekora sings Hello How are you",
+          "channel_name": "InAccurateSubs",
+          "published_at": null,
+          "duration_seconds": 349,
+          "source_start_seconds": 3185,
+          "attach_type": "track",
+          "track_index": 7,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 8,
@@ -147,7 +230,21 @@
         "Usada Pekora"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "P8UANSZQM0s",
+          "title": "[Puella Madoka Magica] Pekora singing Connect",
+          "channel_name": "InAccurateSubs",
+          "published_at": null,
+          "duration_seconds": 271,
+          "source_start_seconds": 4117,
+          "attach_type": "track",
+          "track_index": 8,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 9,
@@ -232,7 +329,60 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "63AKGu4GYtY",
+      "title": "Pekora Leans Her Body While Playing Mario Kart / 3D【Hololive/Eng sub】【兎田ぺこら】",
+      "channel_name": "Sushi Clips",
+      "published_at": null,
+      "duration_seconds": 109,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "AxETsO6qwLA",
+      "title": "Pekora's Noodle Timer 「We Will Rock You」【 Usada Pekora / Hololive 】",
+      "channel_name": "Sashimi Clips",
+      "published_at": null,
+      "duration_seconds": 183,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "WvruMIjX9VU",
+      "title": "Pekora will rock you",
+      "channel_name": "InAccurateSubs",
+      "published_at": null,
+      "duration_seconds": 25,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "uAvp3nl5zh8",
+      "title": "【ClariS】\"ヒトリゴト\"を歌うぺこーら長が可愛すぎるぺこ!!【兎田ぺこら × アニソン】",
+      "channel_name": "ホロライブ切り抜きSAI【Vtuber切り抜き】",
+      "published_at": null,
+      "duration_seconds": 230,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b103",
   "source_generated_at": "2026-12-14T12:01:15Z"
 }

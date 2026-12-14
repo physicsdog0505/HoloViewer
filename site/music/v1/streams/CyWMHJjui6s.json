@@ -19,7 +19,7 @@
   "track_count": 13,
   "playable_track_count": 13,
   "talk_chapter_count": 4,
-  "clip_count": 0,
+  "clip_count": 18,
   "tracks": [
     {
       "track_index": 1,
@@ -35,7 +35,21 @@
         "Tsunomaki Watame"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "fBWZlXU7yQE",
+          "title": "Adorable Oveja Causa Estragos Masivos al Corazón",
+          "channel_name": "Holo Subs ES",
+          "published_at": null,
+          "duration_seconds": 112,
+          "source_start_seconds": 809,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 2,
@@ -163,7 +177,138 @@
         "Tsunomaki Watame"
       ],
       "version_note": "First live performance in a karaoke stream",
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "-9ZgZ9NwaAc",
+          "title": "【茶番】アンコール前に帰ろうとするわためいとを食べちゃうわためぇ【角巻わため/ホロライブ切り抜き】",
+          "channel_name": "カットライブ / CutLive",
+          "published_at": null,
+          "duration_seconds": 85,
+          "source_start_seconds": 5075,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "6oaNok1RgFI",
+          "title": "BLに疎くてアンジャッシュしちゃうわためぇ【角巻わため/ホロライブ切り抜き】",
+          "channel_name": "カットライブ / CutLive",
+          "published_at": null,
+          "duration_seconds": 61,
+          "source_start_seconds": 5075,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "9QmqmI3oQoc",
+          "title": "きんに君になる角巻わため【ホロライブ/切り抜き】",
+          "channel_name": "Vtuberで目と耳が幸せ【わため切り抜き】",
+          "published_at": null,
+          "duration_seconds": 42,
+          "source_start_seconds": 5075,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "HuHMCyh-D48",
+          "title": "綿芽一聽說有十連休...馬上就開始擔心起綿友的身體了w【角巻わため】【角卷綿芽】【Vtuber中文翻譯】",
+          "channel_name": "タク-ふーみ專門店",
+          "published_at": null,
+          "duration_seconds": 62,
+          "source_start_seconds": 5075,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "ODq5u2Yvd1I",
+          "title": "【4/28】ホロライブの昨日の見所まとめてみました【夜空メル・不知火フレア・雪花ラミィ・ラプラス・さくらみこ・尾丸ポルカ・常闇トワ・博衣こより・天音かなた・戌神ころね・角巻わため/ホロライブ切り抜き】",
+          "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
+          "published_at": null,
+          "duration_seconds": 1332,
+          "source_start_seconds": 5075,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "QPSL3Ry8wY8",
+          "title": "3連休中に生活リズムが変わり、おばあちゃんみたいになっていたわためw【ホロライブ切り抜き/角巻わため】",
+          "channel_name": "ホロの休憩部屋",
+          "published_at": null,
+          "duration_seconds": 87,
+          "source_start_seconds": 5075,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "SyWg8BhwA3U",
+          "title": "這兩人在火鍋店犯蠢時...還剛好被店員看到了w【角巻わため】【角卷綿芽】【Vtuber中文翻譯】",
+          "channel_name": "タク-ふーみ專門店",
+          "published_at": null,
+          "duration_seconds": 92,
+          "source_start_seconds": 5075,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "YsCpNvoA6wg",
+          "title": "わためいとを食べる角巻わため【ホロライブ/切り抜き】",
+          "channel_name": "Vtuberで目と耳が幸せ【わため切り抜き】",
+          "published_at": null,
+          "duration_seconds": 70,
+          "source_start_seconds": 5075,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "cafE_yeas3g",
+          "title": "渾身のギャグでわためと店員さんを爆笑させたルイ姉【角巻わため/ホロライブ/切り抜き】",
+          "channel_name": "ホロライブ研究所 / ホロライブ切り抜き",
+          "published_at": null,
+          "duration_seconds": 161,
+          "source_start_seconds": 5075,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "yIc5KcTxtTI",
+          "title": "三連休後就是要開到爽阿 說要去睡的給我出來!!【hololive中文】【Vtuber精華】【角巻わため】【角卷綿芽】",
+          "channel_name": "角卷Hippo",
+          "published_at": null,
+          "duration_seconds": 105,
+          "source_start_seconds": 5075,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 10,
@@ -264,7 +409,99 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "263Za_JqocE",
+      "title": "【バラライカ Balalaika】 綿芽的9倍快樂!!【角巻わため】【角卷綿芽】【Vtuber中文翻譯】【Vtuber精華】【hololive中文】",
+      "channel_name": "萌毒的廢片專門店",
+      "published_at": null,
+      "duration_seconds": 222,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "eV1flTSNT4M",
+      "title": "【中日字幕】乙女解剖【角巻わため/角卷綿芽/Tsunomaki Watame/ホロライブ/Hololive】【Vtuber 中文翻譯】",
+      "channel_name": "Fir3k0",
+      "published_at": null,
+      "duration_seconds": 229,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "hFLdUJyKszs",
+      "title": "So many memberships gifting in Watame ch.【Eng sub/Hololive clip】",
+      "channel_name": "【Hololive TL】Holo for you",
+      "published_at": null,
+      "duration_seconds": 191,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "lTn9jMJ37pA",
+      "title": "¡(Mis) Mejores Momentos de Hololive 2022!",
+      "channel_name": "Holo Subs ES",
+      "published_at": null,
+      "duration_seconds": 2284,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "mRWR3T9Uxh0",
+      "title": "EYE - Kanaria【角巻わため/角卷綿芽/Tsunomaki Watame/ホロライブ/Hololive】【Vtuber 中文翻譯/中日字幕】",
+      "channel_name": "Fir3k0",
+      "published_at": null,
+      "duration_seconds": 135,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "uUVmNWcVCmg",
+      "title": "【ホロメンとあの頃に戻れる】懐メロシリーズ・Part10〈14年・15年〉",
+      "channel_name": "ホロライブゲーマーズ【切り抜き】",
+      "published_at": null,
+      "duration_seconds": 9019,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "xloRS4ShaKg",
+      "title": "Face Dancing Watame【Eng sub/Hololive clip】 #shorts",
+      "channel_name": "【Hololive TL】Holo for you",
+      "published_at": null,
+      "duration_seconds": 16,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b049",
   "source_generated_at": "2026-12-14T09:42:00Z"
 }

@@ -19,7 +19,7 @@
   "track_count": 9,
   "playable_track_count": 9,
   "talk_chapter_count": 3,
-  "clip_count": 0,
+  "clip_count": 10,
   "tracks": [
     {
       "track_index": 1,
@@ -35,7 +35,21 @@
         "響咲リオナ"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "uwOGgNl-VNU",
+          "title": "【歌詞付き】ファンサ(fansa)・mona【響咲リオナ/歌枠(2024/11/27)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 246,
+          "source_start_seconds": 224,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 2,
@@ -51,7 +65,21 @@
         "響咲リオナ"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "aJyYzBYVO60",
+          "title": "【歌詞付き】君と夏フェス(KimitoNatsufesu)・SHISHAMO【響咲リオナ/歌枠(2024/11/27)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 223,
+          "source_start_seconds": 602,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 3,
@@ -67,7 +95,21 @@
         "響咲リオナ"
       ],
       "version_note": "中間有重新調整並重唱",
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "ahqMOwxQ1O4",
+          "title": "【歌詞付き】What an amazing swing・角巻わため(TsunomakiWatame)【響咲リオナ/歌枠(2024/11/27)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 183,
+          "source_start_seconds": 1095,
+          "attach_type": "track",
+          "track_index": 3,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 4,
@@ -83,7 +125,21 @@
         "響咲リオナ"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "IbPZRw7FDkY",
+          "title": "歌声で心に響く「たばこ」、癒しの時間をどうぞ #響咲リオナ #hololive #shorts",
+          "channel_name": "無職烤肉(mushoniku)",
+          "published_at": null,
+          "duration_seconds": 60,
+          "source_start_seconds": 1946,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 5,
@@ -99,7 +155,21 @@
         "響咲リオナ"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "zjOS9gizx54",
+          "title": "【歌詞付き】10月無口な君を忘れる(jugatsunomukuchinakimiwowasureru)・あたらよ(Atarayo)【響咲リオナ/歌枠(2024/11/27)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 334,
+          "source_start_seconds": 2410,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 6,
@@ -115,7 +185,21 @@
         "響咲リオナ"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "0ur9JKi-i68",
+          "title": "【歌詞付き】secret base~君がくれたもの(Kimi ga Kureta Mono)~・ZONE【響咲リオナ/歌枠(2024/11/27)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 294,
+          "source_start_seconds": 2861,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 7,
@@ -163,7 +247,21 @@
         "響咲リオナ"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "e7eGOZiK5FU",
+          "title": "【歌詞付き】Good-bye days・YUI【響咲リオナ/歌枠(2024/11/27)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 268,
+          "source_start_seconds": 4741,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     }
   ],
   "talk_chapters": [
@@ -192,7 +290,47 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "8VVIr3D-Aj4",
+      "title": "【歌詞付き】たばこ(tabako)・コレサワ(koresawa)【響咲リオナ/歌枠(2024/11/27)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 365,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "VMBVtD88JJ4",
+      "title": "【歌詞付き】NAO・HY【響咲リオナ/歌枠(2024/11/27)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 364,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "jGyyHf2pZgA",
+      "title": "【歌詞付き】あたしが死んでも(Atashigahindemo)・コレサワ(koresawa)【響咲リオナ/歌枠(2024/11/27)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 269,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "w3-b005",
   "source_generated_at": "2026-12-13T19:40:00Z"
 }

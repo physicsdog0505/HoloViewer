@@ -19,7 +19,7 @@
   "track_count": 12,
   "playable_track_count": 12,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 24,
   "tracks": [
     {
       "track_index": 1,
@@ -99,7 +99,21 @@
         "沙花叉クロヱ"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "a907y_X2DPg",
+          "title": "【沙花叉クロヱ】完全感覚Dreamerを歌うさかまた【切り抜き】【ホロライブ】#shorts",
+          "channel_name": "切り抜きするか【雨海ルカ切り抜き】",
+          "published_at": null,
+          "duration_seconds": 32,
+          "source_start_seconds": 1832,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 6,
@@ -211,7 +225,73 @@
         "沙花叉クロヱ"
       ],
       "version_note": "挑戰曲，搭配雙聲線與口白演繹",
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "6s0pYTtKCDk",
+          "title": "【10/18】ホロライブの昨日の見所まとめてみました【博衣こより・桃鈴ねね・ラプラス・姫森ルーナ・宝鐘マリン・白上フブキ・雪花ラミィ・沙花叉クロヱ・兎田ぺこら・不知火フレア/ホロライブ切り抜き】",
+          "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
+          "published_at": null,
+          "duration_seconds": 1452,
+          "source_start_seconds": 4352,
+          "attach_type": "track",
+          "track_index": 12,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "9WZ3g3oOzaw",
+          "title": "【10/18】夜空メルスペース沙花叉マリ箱の話【ホロライブ切り抜き/夜空メル/沙花叉クロヱ/博衣こより】#shorts",
+          "channel_name": "こより情報局【ホロライブ切り抜き】",
+          "published_at": null,
+          "duration_seconds": 35,
+          "source_start_seconds": 4352,
+          "attach_type": "track",
+          "track_index": 12,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "MzPGEIbhUqk",
+          "title": "【TSKR版】虎鯨寶箱|I'm Your Treasure Box  你在寶箱中找到了虎鯨【沙花叉クロヱ】【hololive精華】",
+          "channel_name": "沙花叉の可愛飼育員",
+          "published_at": null,
+          "duration_seconds": 337,
+          "source_start_seconds": 4352,
+          "attach_type": "track",
+          "track_index": 12,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "WUfMoT3KpIA",
+          "title": "すいせいと沙花叉が一緒に『マリ箱』を歌ったら…【星街すいせい/沙花叉クロヱ/I'm Your Treasure Box/ホロライブ切り抜き】",
+          "channel_name": "ホロぎり!【ホロライブ切り抜き】",
+          "published_at": null,
+          "duration_seconds": 253,
+          "source_start_seconds": 4352,
+          "attach_type": "track",
+          "track_index": 12,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "t0sv32ds9rE",
+          "title": "【ホロライブ切り抜き/沙花叉クロヱ】沙花叉の喘ぎ声は○○みたい?配信前に喘ぎ過ぎた原因は宝鐘マリン?【歌枠/マリ箱/ホロライブ6期生(holoX)】",
+          "channel_name": "見たことないホロライブ切り抜き【あすまる】",
+          "published_at": null,
+          "duration_seconds": 147,
+          "source_start_seconds": 4352,
+          "attach_type": "track",
+          "track_index": 12,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     }
   ],
   "talk_chapters": [
@@ -232,7 +312,242 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "1mvQCgj9JrY",
+      "title": "全ての男性必見!女の子と喧嘩した時の解決方法を伝授する沙花叉クロヱ【ホロライブ/切り抜き】",
+      "channel_name": "VTuber速報",
+      "published_at": null,
+      "duration_seconds": 175,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "6V0ygkeCXdw",
+      "title": "【ホロメンとあの頃に戻れる】懐メロシリーズ・Part8〈10年・11年〉",
+      "channel_name": "ホロライブゲーマーズ【切り抜き】",
+      "published_at": null,
+      "duration_seconds": 9710,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ASmGsK-6qu8",
+      "title": "【沙花叉クロヱ】 自らが出したイヌに立場を取られかけるさかまた【切り抜き】【ホロライブ】",
+      "channel_name": "切り抜きするか【雨海ルカ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 108,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "HL-hpK9MIX0",
+      "title": "語弊しかない一言を放つさかまた【ホロライブ6期生/沙花叉クロヱ/切り抜き】",
+      "channel_name": "ばさみ",
+      "published_at": null,
+      "duration_seconds": 127,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "KC0IUCsXXc4",
+      "title": "ただ謝るだけでは不十分!女の子に謝る時に気を付ける点を教えてくれる沙花叉【ホロライブ/切り抜き/Vtuber/ 沙花叉クロヱ 】",
+      "channel_name": "ホロライブ切り抜き・憩いのひととき",
+      "published_at": null,
+      "duration_seconds": 143,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "QpxQ8Q2-QNE",
+      "title": "【作業用BGM】ホロライブ 2022年流行曲メドレー20選【歌枠メドレー】",
+      "channel_name": "サッカーボイス　日本と世界の反応まとめ Soccer Voices",
+      "published_at": null,
+      "duration_seconds": 3957,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "SygwkyHElqQ",
+      "title": "【沙花叉クロヱ】仲直りするには誠実に謝るか〇〇に訴えかけるといいと伝授するさかまた【切り抜き】【ホロライブ】#shorts",
+      "channel_name": "切り抜きするか【雨海ルカ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 52,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "VZviAMfqNsA",
+      "title": "【沙花叉クロヱ/沙花叉克蘿】因為觀眾在稱讚自己的吉祥物而開始忌妒並施壓的虎鯨?!?!?【hololive中文​​​​】",
+      "channel_name": "沒有耳膜的烤肉men",
+      "published_at": null,
+      "duration_seconds": 106,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "W-4GJrMw0kI",
+      "title": "【沙花叉クロヱ】仲直りするには誠実に謝るか〇〇に訴えかけるといいと伝授するさかまた【切り抜き】【ホロライブ】",
+      "channel_name": "切り抜きするか【雨海ルカ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 151,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "XCenr-PyR70",
+      "title": "【沙花叉クロヱ】 自らが出したイヌに立場を取られかけるさかまた【切り抜き】【ホロライブ】#shorts",
+      "channel_name": "切り抜きするか【雨海ルカ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 41,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Y0inYOuZ9N4",
+      "title": "【釈迦叉】女子と喧嘩したら絶対こうすべき ➡ 1番危険な行動まで教え説く沙花叉クロヱ【ホロライブ,切り抜き】",
+      "channel_name": "さかまた水族館【沙花叉クロヱ🎣,ホロライブ,切り抜き】",
+      "published_at": null,
+      "duration_seconds": 190,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "__ujULC72dg",
+      "title": "Chloe gets angry at Inu because he steals her viewers' attention【Hololive】",
+      "channel_name": "PuniPuniClips",
+      "published_at": null,
+      "duration_seconds": 43,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ayC5lhRTlHs",
+      "title": "チェンソーマンの話題から●●に「やめろでしゃばるな」と圧をかける沙花叉クロヱ【ホロライブ,切り抜き】",
+      "channel_name": "さかまた水族館【沙花叉クロヱ🎣,ホロライブ,切り抜き】",
+      "published_at": null,
+      "duration_seconds": 138,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ayYbjc_bN3Q",
+      "title": "Viewers start to worry after Chloe saying \"Dangerous Sakamata Smell\"【Hololive】",
+      "channel_name": "PuniPuniClips",
+      "published_at": null,
+      "duration_seconds": 68,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "e5eu45GrTp8",
+      "title": "『イヌ逃げて!!』立場を奪われかけて、嫉妬する【沙花叉クロヱ】",
+      "channel_name": "ホロステップ",
+      "published_at": null,
+      "duration_seconds": 74,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "szlh_3wT6SA",
+      "title": "嫉妬する【沙花叉クロヱ】が可愛い #shorts",
+      "channel_name": "ホロステップ",
+      "published_at": null,
+      "duration_seconds": 13,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "uQOHYZ69REg",
+      "title": "사카마타에게 마리바코가 어려운 이유",
+      "channel_name": "카테고리8 Ch.08",
+      "published_at": null,
+      "duration_seconds": 115,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "yJ2RRrlQuMY",
+      "title": "【釈迦叉】女子と喧嘩したら絶対こうすべき ➡ 1番危険な行動まで教え説く沙花叉クロヱ【ホロライブ,切り抜き】",
+      "channel_name": "さかまた水族館【沙花叉クロヱ🎣,ホロライブ,切り抜き】",
+      "published_at": null,
+      "duration_seconds": 195,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b036",
   "source_generated_at": "2026-12-14T06:05:00Z"
 }

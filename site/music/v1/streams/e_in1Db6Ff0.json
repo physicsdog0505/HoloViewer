@@ -19,7 +19,7 @@
   "track_count": 9,
   "playable_track_count": 9,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 8,
   "tracks": [
     {
       "track_index": 1,
@@ -184,7 +184,112 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "CiBHlQi3WKU",
+      "title": "Ollie is Happy To See Her Hololive ID Senpais Featured in Hololive ALT 2nd Teaser",
+      "channel_name": "Kiriku Translation",
+      "published_at": null,
+      "duration_seconds": 160,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "CiadCAyxQyk",
+      "title": "Ollie afirma que Hololive y Cover continúan siendo confiables | Hololive ID | Sub. Español",
+      "channel_name": "Haru (Sub Español)",
+      "published_at": null,
+      "duration_seconds": 156,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Dh1CTohPYMs",
+      "title": "This one socialbuzz killed many zomrades.",
+      "channel_name": "Karl's Clips",
+      "published_at": null,
+      "duration_seconds": 94,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "HGnI2mOYjR8",
+      "title": "Story behind the Ollie-Fuma collab thumbnail",
+      "channel_name": "byong",
+      "published_at": null,
+      "duration_seconds": 213,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "HtHElwc0Kw0",
+      "title": "オルタナティブのPVに出演したIDの先輩たちの姿を見て号泣してしまったオリー【ホロライブID切り抜き/クレイジー・オリー/日本語翻訳】",
+      "channel_name": "ホロライブ翻訳切り抜き忍者",
+      "published_at": null,
+      "duration_seconds": 150,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "tU0ImFIfUYs",
+      "title": "Ollie lloró de alegría al ver el 2do teaser de Hololive Alternative | Hololive ID | Sub. Español",
+      "channel_name": "Haru (Sub Español)",
+      "published_at": null,
+      "duration_seconds": 134,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "vCtBtM20fTo",
+      "title": "Ollie reassures chat about hololive and cover corp",
+      "channel_name": "Karl's Clips",
+      "published_at": null,
+      "duration_seconds": 197,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "xRCiWfm4vCc",
+      "title": "12 Members' Reactions to Hololive Alternative PV 2【ENG Sub】",
+      "channel_name": "Holo Master",
+      "published_at": null,
+      "duration_seconds": 853,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b045",
   "source_generated_at": "2026-12-14T09:06:00Z"
 }

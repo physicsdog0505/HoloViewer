@@ -19,7 +19,7 @@
   "track_count": 7,
   "playable_track_count": 7,
   "talk_chapter_count": 4,
-  "clip_count": 0,
+  "clip_count": 6,
   "tracks": [
     {
       "track_index": 1,
@@ -168,7 +168,86 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "1QJiKd8issY",
+      "title": "Matsuri got confessed by her male friend like TV Drama when she was in primary school",
+      "channel_name": "とうふとらっぺ",
+      "published_at": null,
+      "duration_seconds": 64,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "SXx9yG3oQqI",
+      "title": "La Confesión de Amor de la que Matsuri escapó - Hololive",
+      "channel_name": "Waifus Virtuales para Todos",
+      "published_at": null,
+      "duration_seconds": 97,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "U9gV9_UCV5U",
+      "title": "【恋ばな】ドラマみたいな告白された夏色まつりとまつりすと恋愛話【ホロライブ切り抜き】",
+      "channel_name": "ホロライブンブンブン",
+      "published_at": null,
+      "duration_seconds": 334,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "cGPusBkg0q8",
+      "title": "2週內分手不算數? 就跟STEAM的退款規定一樣w&被A君告白的經驗 讓まつり嚇到直接逃離現場【hololive/夏色まつり】",
+      "channel_name": "lol HotDog",
+      "published_at": null,
+      "duration_seconds": 196,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "jYXxmPBNA_Q",
+      "title": "Matsuri ran away when she got confessed by her friend IRL [Hololive Eng Sub]",
+      "channel_name": "PuniPuniClips",
+      "published_at": null,
+      "duration_seconds": 92,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "nh6uYlnp8oA",
+      "title": "【手描き】小学生の頃男友達に思わせぶりな事を言ってしまい漫画みたいな告白をされたまつりちゃん【ホロライブ ももじゃー】",
+      "channel_name": "ももじゃー【ホロ好きな人】",
+      "published_at": null,
+      "duration_seconds": 64,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b020",
   "source_generated_at": "2026-12-14T09:36:14Z"
 }

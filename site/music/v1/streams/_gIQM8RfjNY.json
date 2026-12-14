@@ -19,7 +19,7 @@
   "track_count": 23,
   "playable_track_count": 23,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 12,
   "tracks": [
     {
       "track_index": 1,
@@ -339,7 +339,47 @@
         "戌神ころね"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "7MCGNv9unZk",
+          "title": "【7/5】ホロライブの昨日の見所まとめてみました【白上フブキ・雪花ラミィ・兎田ぺこら・さくらみこ・戌神ころね・宝鐘マリン・桃鈴ねね・猫又おかゆ・獅白ぼたん・ロボ子・角巻わため/ホロライブ切り抜き】",
+          "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
+          "published_at": null,
+          "duration_seconds": 771,
+          "source_start_seconds": 7523,
+          "attach_type": "track",
+          "track_index": 20,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "TYfvpzH8YEs",
+          "title": "戌神沁音 洗腦片段【戌神沁音】【Hololive烤肉架】#shorts",
+          "channel_name": "Hololive烤肉架",
+          "published_at": null,
+          "duration_seconds": 13,
+          "source_start_seconds": 7523,
+          "attach_type": "track",
+          "track_index": 20,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "eY2unSD1otM",
+          "title": "【さくらみこ/戌神ころね/猫又おかゆ】3人でころねの最凶天災☆わんだふぉー❤わーるど(TENSAI WANDERFUL WORLD of KORONE)【ホロライブ切り抜き】",
+          "channel_name": "Another One",
+          "published_at": null,
+          "duration_seconds": 223,
+          "source_start_seconds": 7523,
+          "attach_type": "track",
+          "track_index": 20,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 21,
@@ -408,7 +448,125 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "3a-0amaJonY",
+      "title": "Rap God Korone Sings the PokeRap (JP Version) [Hololive]",
+      "channel_name": "JShay Translations (ジェイ・シェイ)",
+      "published_at": null,
+      "duration_seconds": 279,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "5Z5ax0zI-gI",
+      "title": "【にじホロ】にんげんっていいなの違い【戌神ころね/町田ちま/矢車りね/ホロライブ/にじさんじ/切り抜き】",
+      "channel_name": "あいらV【Vtuber切り抜き】",
+      "published_at": null,
+      "duration_seconds": 16,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Bnmvjypii1s",
+      "title": "【さくらみこ/戌神ころね】みっころねでシル・ヴ・プレジデント【ホロライブ切り抜き】",
+      "channel_name": "Another One",
+      "published_at": null,
+      "duration_seconds": 198,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "JjCex0mzAjA",
+      "title": "It's Shohei Ohtani's birthday today, Korone celebrates it【hololive/ENG SUB/Clips】",
+      "channel_name": "Vtuber Clips",
+      "published_at": null,
+      "duration_seconds": 114,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "SzMK-wdTCL0",
+      "title": "【MLB】發現大谷翔平的生日是今天而慶祝的沁音【hololive中文】",
+      "channel_name": "hololive clips 中文 Vtuber",
+      "published_at": null,
+      "duration_seconds": 115,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "URWOp1lu3Qg",
+      "title": "ホロライブ 90年代ジャンプアニソンメドレー",
+      "channel_name": "ホロライブゲーマーズ【切り抜き】",
+      "published_at": null,
+      "duration_seconds": 4283,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "dGUith62f5E",
+      "title": "【耐久】みこちvsアンパンマン(?)と仲間たち!アンパンマンガチ勢みこちがすごい※ホロメンの歌、各キャラソングも付き【ホロライブ切り抜き/さくらみこ/ソウルキャリバー/戌神ころね/大神ミオ/桃鈴ねね】",
+      "channel_name": "のんびりホロぴっく【ホロライブ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 2039,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "eAOa69t2TjE",
+      "title": "【にじホロ】戌神ころねと矢車りね(with町田ちま)のにんげんっていいなの違い【ホロライブ/にじさんじ/切り抜き】",
+      "channel_name": "あいらV【Vtuber切り抜き】",
+      "published_at": null,
+      "duration_seconds": 23,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "uqCeekGvU6w",
+      "title": "【白上フブキ/戌神ころね/宝鐘マリン/不知火フレア】ロマンス歌い出し比較【ホロライブ切り抜き】",
+      "channel_name": "Another One",
+      "published_at": null,
+      "duration_seconds": 227,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b076",
   "source_generated_at": "2026-12-14T09:45:00Z"
 }

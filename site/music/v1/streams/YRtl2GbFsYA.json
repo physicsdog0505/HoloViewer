@@ -19,7 +19,7 @@
   "track_count": 32,
   "playable_track_count": 32,
   "talk_chapter_count": 3,
-  "clip_count": 0,
+  "clip_count": 21,
   "tracks": [
     {
       "track_index": 1,
@@ -35,7 +35,34 @@
         "Amane Kanata"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "RDhcCOgeTls",
+          "title": "【天音かなた】Lemon/米津玄師【歌枠切り抜き】歌回剪輯【天音彼方】中日羅字幕",
+          "channel_name": "天宮まや音楽盒",
+          "published_at": null,
+          "duration_seconds": 260,
+          "source_start_seconds": 415,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "RLTC6PQ3Xhw",
+          "title": "【天音かなた】Lemon / 米津玄師【歌枠】",
+          "channel_name": "404 Not Found",
+          "published_at": null,
+          "duration_seconds": 258,
+          "source_start_seconds": 415,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 2,
@@ -195,7 +222,21 @@
         "Amane Kanata"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "v7MOnr86rwE",
+          "title": "【天音かなた】First Love/宇多田ヒカル(魔女の条件主題曲)【歌枠切り抜き】歌回剪輯【天音彼方】中日羅字幕",
+          "channel_name": "天宮まや音楽盒",
+          "published_at": null,
+          "duration_seconds": 257,
+          "source_start_seconds": 3591,
+          "attach_type": "track",
+          "track_index": 11,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 12,
@@ -307,7 +348,21 @@
         "Amane Kanata"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "_hHt22tT8os",
+          "title": "【天音かなた】乙女解剖(少女解剖)/DECO*27 【歌枠切り抜き】(歌回剪輯)【天音彼方】中日字幕",
+          "channel_name": "天宮まや音楽盒",
+          "published_at": null,
+          "duration_seconds": 232,
+          "source_start_seconds": 6110,
+          "attach_type": "track",
+          "track_index": 18,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 19,
@@ -355,7 +410,21 @@
         "Amane Kanata"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "-sR-TEjfdEM",
+          "title": "[Vtuber歌回剪輯]アディショナルメモリー_天音かなた[中日字慕]",
+          "channel_name": "上吐下瀉翻譯組【救回來了】",
+          "published_at": null,
+          "duration_seconds": 238,
+          "source_start_seconds": 7101,
+          "attach_type": "track",
+          "track_index": 21,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 22,
@@ -483,7 +552,21 @@
         "Amane Kanata"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "palj1eGxJJg",
+          "title": "【天音かなた】ロキ(Roki)/みきとP feat.鏡音リン【歌枠切り抜き】(歌回剪輯)【天音彼方】中日字幕",
+          "channel_name": "天宮まや音楽盒",
+          "published_at": null,
+          "duration_seconds": 227,
+          "source_start_seconds": 9573,
+          "attach_type": "track",
+          "track_index": 29,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 30,
@@ -531,7 +614,60 @@
         "Amane Kanata"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "DrqwvTHQn2w",
+          "title": "【天音かなた】ーKING/Kanaria 【歌枠切り抜き】(歌回剪輯)【天音彼方】中日字幕",
+          "channel_name": "天宮まや音楽盒",
+          "published_at": null,
+          "duration_seconds": 135,
+          "source_start_seconds": 10645,
+          "attach_type": "track",
+          "track_index": 32,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "ShEaUEgwQSA",
+          "title": "Hololive 4th Generation KINGs",
+          "channel_name": "礫川美玖の夫 かっこかりYDWDWDHDaegor 鋤田「すきだ」剣",
+          "published_at": null,
+          "duration_seconds": 140,
+          "source_start_seconds": 10645,
+          "attach_type": "track",
+          "track_index": 32,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "fTAqDnzecsg",
+          "title": "【天音かなた】KING【歌枠】",
+          "channel_name": "404 Not Found",
+          "published_at": null,
+          "duration_seconds": 135,
+          "source_start_seconds": 10645,
+          "attach_type": "track",
+          "track_index": 32,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "o7uBGY5Qkd4",
+          "title": "Recopilación de hololive cantando KING [23 voces] + karaoke | Hololive en español",
+          "channel_name": "holoducciones — hololive en español [RETIRADO]",
+          "published_at": null,
+          "duration_seconds": 3303,
+          "source_start_seconds": 10645,
+          "attach_type": "track",
+          "track_index": 32,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     }
   ],
   "talk_chapters": [
@@ -560,7 +696,151 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "2UklXAXj8hg",
+      "title": "【天音かなた】紅蓮華/LiSA【歌枠切り抜き】歌回剪輯【天音彼方】中日羅字幕",
+      "channel_name": "天宮まや音楽盒",
+      "published_at": null,
+      "duration_seconds": 237,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "AfPovuEbbU8",
+      "title": "【天音メドレー】天音かなた 歌枠メドレV.1【1hour作業用BGM】(歌回剪輯)【天音彼方】",
+      "channel_name": "天宮まや音楽盒",
+      "published_at": null,
+      "duration_seconds": 3840,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "IhogDBG8YyA",
+      "title": "【天音かなた】白日/King Gnu【歌枠切り抜き】(歌回剪輯)【天音彼方】中日字幕",
+      "channel_name": "天宮まや音楽盒",
+      "published_at": null,
+      "duration_seconds": 281,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "JOcFTfW4wms",
+      "title": "【天音メドレー】登録者50万人 げつよる歌枠(星期一晚上歌回合集)【作業用BGM】歌回剪輯【天音彼方】(2020/11/24)",
+      "channel_name": "天宮まや音楽盒",
+      "published_at": null,
+      "duration_seconds": 7601,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "QuSFzyFPnzc",
+      "title": "Kanata introduces herself as a Gorilla【Hololive/Eng sub】【Amane Kanata】",
+      "channel_name": "Sushi Clips",
+      "published_at": null,
+      "duration_seconds": 88,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Qw6JnRjNA9M",
+      "title": "【天音彼方】50萬人耐久 PP天使秀英文",
+      "channel_name": "Skylive - Vtuber翻譯頻道",
+      "published_at": null,
+      "duration_seconds": 81,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "S5YyF-ROtOk",
+      "title": "【ホロメンとあの頃に戻れる】懐メロシリーズ・Part4〈02年・03年〉",
+      "channel_name": "ホロライブゲーマーズ【切り抜き】",
+      "published_at": null,
+      "duration_seconds": 7434,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "kgkAWNYVnqs",
+      "title": "【天音かなた】夜明けと蛍/n buna(feat 初音ミク)【歌枠切り抜き】歌回剪輯【天音彼方】中日羅字幕",
+      "channel_name": "天宮まや音楽盒",
+      "published_at": null,
+      "duration_seconds": 310,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "xs8NIaEB_4c",
+      "title": "【天音かなた】God knows.../平野綾【歌枠切り抜き】(歌回剪輯)【天音彼方】中日字幕",
+      "channel_name": "天宮まや音楽盒",
+      "published_at": null,
+      "duration_seconds": 281,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "yFrEMEOdqdU",
+      "title": "彗醬~生日快樂!お誕生日おめでとう~【Hololive無印/星街すいせい】",
+      "channel_name": "Cinderella",
+      "published_at": null,
+      "duration_seconds": 267,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "yMLwddfrgFc",
+      "title": "Real life Amane Kanata 50kg handgrip【Nice to muweet yow】",
+      "channel_name": "Clozt Hololive Clips Compilations",
+      "published_at": null,
+      "duration_seconds": 28,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b098",
   "source_generated_at": "2026-12-14T10:50:00Z"
 }

@@ -19,7 +19,7 @@
   "track_count": 10,
   "playable_track_count": 10,
   "talk_chapter_count": 4,
-  "clip_count": 0,
+  "clip_count": 2,
   "tracks": [
     {
       "track_index": 1,
@@ -115,7 +115,21 @@
         "Juufuutei Raden"
       ],
       "version_note": "清唱",
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "XxCGp3FKseA",
+          "title": "【リグロス】脳漿炸裂ガールを完璧に歌い切る番長&平沢進の地球ネコをアカペラで歌うらでん【轟はじめ/儒烏風亭らでん/ホロライブ切り抜き】",
+          "channel_name": "ホロライブ切りトリch【VTuber切り抜き】",
+          "published_at": null,
+          "duration_seconds": 451,
+          "source_start_seconds": 2085,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 7,
@@ -131,7 +145,21 @@
         "Juufuutei Raden"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "8YcDxhhmxEo",
+          "title": "【歌枠】すみれ September Love /儒烏風亭らでん  (一風堂)",
+          "channel_name": "青ヤギ BlueNovel 【小説紹介】",
+          "published_at": null,
+          "duration_seconds": 230,
+          "source_start_seconds": 2272,
+          "attach_type": "track",
+          "track_index": 7,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 8,

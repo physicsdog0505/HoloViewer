@@ -19,7 +19,7 @@
   "track_count": 21,
   "playable_track_count": 21,
   "talk_chapter_count": 3,
-  "clip_count": 0,
+  "clip_count": 6,
   "tracks": [
     {
       "track_index": 1,
@@ -195,7 +195,21 @@
         "Hakos Baelz"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "Sh3fIcSb0Ss",
+          "title": "Ten Holomen sang I'm Your Treasure Box [hololive/ Eng sub]",
+          "channel_name": "Matu [hololive clips]",
+          "published_at": null,
+          "duration_seconds": 251,
+          "source_start_seconds": 4224,
+          "attach_type": "track",
+          "track_index": 11,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 12,
@@ -384,7 +398,73 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "0eMk4lbgOhE",
+      "title": "Bae writing an essay",
+      "channel_name": "Kanauru",
+      "published_at": null,
+      "duration_seconds": 17,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "3n0qrRVaSyg",
+      "title": "Chat is Down Bad to Hear Bae's 𝐁𝐋𝐄𝐒𝐒𝐄𝐃 𝐍𝐎𝐈𝐒𝐄𝐒 【Hakos Baelz / HololiveEN】",
+      "channel_name": "Sashimi Clips",
+      "published_at": null,
+      "duration_seconds": 41,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "6OLy6927aR4",
+      "title": "냉혹한 땃쥐의 \"영업전략\" ㄷㄷㄷㄷ [홀로라이브 하코스 벨즈]",
+      "channel_name": "클립애호가 Clip Devotee",
+      "published_at": null,
+      "duration_seconds": 91,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "VfislgsNbUs",
+      "title": "The Stellar Stellar of Hololive 【Compilation】",
+      "channel_name": "Onion Dealer [TL]",
+      "published_at": null,
+      "duration_seconds": 258,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "tdzXM6atZ74",
+      "title": "【Hakos Baelz】剛講完加入會員就可以聽到完整版瑪琳藏寶箱,馬上就湧入大量會員人潮【HololiveEN中文翻譯】",
+      "channel_name": "Kayama-混沌老鼠的烤起司攤 Bae’s Cheese Vendor",
+      "published_at": null,
+      "duration_seconds": 108,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b035",
   "source_generated_at": "2026-12-14T06:05:00Z"
 }

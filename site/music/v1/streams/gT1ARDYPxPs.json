@@ -19,7 +19,7 @@
   "track_count": 53,
   "playable_track_count": 53,
   "talk_chapter_count": 7,
-  "clip_count": 0,
+  "clip_count": 4,
   "tracks": [
     {
       "track_index": 1,
@@ -867,7 +867,21 @@
         "Otonose Kanade"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "4Ds-ZfJ7h60",
+          "title": "竟出現比星期一嘲諷還有效的嘲諷!?這小奏是真的皮!才剛上七十萬訂閱就敢進行Swtich2嘲諷 在訂閱數大量減少前 就先一步閃人了w【音乃瀬奏】【hololive中文/翻譯】",
+          "channel_name": "Dar烤肉!",
+          "published_at": null,
+          "duration_seconds": 127,
+          "source_start_seconds": 18294,
+          "attach_type": "track",
+          "track_index": 53,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     }
   ],
   "talk_chapters": [
@@ -928,7 +942,47 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "5in4A5aVjGw",
+      "title": "Kanade's Moms Were Secretly Planning Her Future (ft.Subaru)【Hololive JP】(ENG SUB)",
+      "channel_name": "Omaera Clips【Otonose Kanade's Clips】",
+      "published_at": null,
+      "duration_seconds": 452,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "E5xIXzYGOL0",
+      "title": "ママたちが自分の教育方針について会議していることを知った奏ちゃんww【ホロライブ切り抜き/音乃瀬奏/大空スバル/鷹嶺ルイ/ReGLOSS/DEV_IS】",
+      "channel_name": "DEV_ISちょきちょき",
+      "published_at": null,
+      "duration_seconds": 663,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "YTIlVW7_E3Y",
+      "title": "【面白まとめ70選】庇護欲をかき立てられて母性が爆発してしまうホロメンまとめww【ホロライブ切り抜き/❤️ぺこらマミー/👑ミオママ/ノエル/マリン/ういママ/スバル/ラプラス/奏/総集編】",
+      "channel_name": "ホロライブ切り抜きまとめ💫",
+      "published_at": null,
+      "duration_seconds": 5608,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "w2-b026",
   "source_generated_at": "2026-12-14T03:50:00Z"
 }

@@ -19,7 +19,7 @@
   "track_count": 7,
   "playable_track_count": 7,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 3,
   "tracks": [
     {
       "track_index": 1,
@@ -152,7 +152,47 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "FZ3dCgHCs2Y",
+      "title": "在巧可老師的死纏爛打下,蘿蔔子終於騰出時間跟她一起去吃飯了,只是沒想到還有其他要求。電池君：你很喜歡巧可老師齁。蘿蔔子：......嘶~~~。【蘿蔔子/癒月巧可】 【HOLOLIVE中文】",
+      "channel_name": "【時坂】高性能ロボ子烤肉店【復健模式】",
+      "published_at": null,
+      "duration_seconds": 139,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "hukSNRuzGAQ",
+      "title": "蘿蔔有個大紙箱,她從來不處理~ 有天巧可想上廁所,被紙箱卡住~ 蘿蔔子：每次我擠過去的時候,恰恰總會一臉厭世的看著我。【蘿蔔子/ロボ子/ROBOCO】【癒月ちょこ/癒月巧可】【HOLOLIVE中文】",
+      "channel_name": "【時坂】高性能ロボ子烤肉店【復健模式】",
+      "published_at": null,
+      "duration_seconds": 110,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "sbR0ZayYS90",
+      "title": "蘿蔔子用她的想法解釋為何公司換了新工作室、3D技術提升、成員增加,結果全身3D卻反而越做越少。蘿蔔子：明年的生日3D正持續穩定地準備中。【蘿蔔子/ロボ子/ROBOCO】【HOLOLIVE中文】",
+      "channel_name": "【時坂】高性能ロボ子烤肉店【復健模式】",
+      "published_at": null,
+      "duration_seconds": 113,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "w3-b003",
   "source_generated_at": "2026-12-14T02:43:00Z"
 }

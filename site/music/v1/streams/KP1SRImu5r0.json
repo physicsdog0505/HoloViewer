@@ -19,7 +19,7 @@
   "track_count": 10,
   "playable_track_count": 10,
   "talk_chapter_count": 3,
-  "clip_count": 0,
+  "clip_count": 15,
   "tracks": [
     {
       "track_index": 1,
@@ -35,7 +35,21 @@
         "Hakos Baelz"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "5mVfpcFdgH0",
+          "title": "[하코스 벨즈]  No Way To Say - 하마사키 아유미 (노래방자막)",
+          "channel_name": "돈땃쥐미(Shrew)",
+          "published_at": null,
+          "duration_seconds": 286,
+          "source_start_seconds": 603,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 2,
@@ -51,7 +65,21 @@
         "Hakos Baelz"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "rMgNFGOkNss",
+          "title": "[하코스 벨즈]  三月九日 삼월구일 - 레미오로멘 (노래방자막)",
+          "channel_name": "돈땃쥐미(Shrew)",
+          "published_at": null,
+          "duration_seconds": 266,
+          "source_start_seconds": 1415,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 3,
@@ -67,7 +95,21 @@
         "Hakos Baelz"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "lguJhTkGZaY",
+          "title": "[하코스 벨즈]  Voyage - 하마사키 아유미 (노래방자막)",
+          "channel_name": "돈땃쥐미(Shrew)",
+          "published_at": null,
+          "duration_seconds": 309,
+          "source_start_seconds": 2148,
+          "attach_type": "track",
+          "track_index": 3,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 4,
@@ -99,7 +141,21 @@
         "Hakos Baelz"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "6td1N2KnY3w",
+          "title": "[하코스 벨즈] Heaven - 하마사키 아유미 (노래방자막)",
+          "channel_name": "돈땃쥐미(Shrew)",
+          "published_at": null,
+          "duration_seconds": 257,
+          "source_start_seconds": 3575,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 6,
@@ -115,7 +171,21 @@
         "Hakos Baelz"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "fr9NlcE3l5A",
+          "title": "[하코스 벨즈] カワキヲアメク 도메스틱한그녀 OP - minami (노래방자막)",
+          "channel_name": "돈땃쥐미(Shrew)",
+          "published_at": null,
+          "duration_seconds": 261,
+          "source_start_seconds": 4038,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 7,
@@ -208,7 +278,138 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "HtYNR6A6z2w",
+      "title": "【ホロライブ切り抜き】知ってる?ときのそらの意外な絡みpart.2【ときのそら/ハコス・ベールズ/七詩ムメイ/大神ミオ/宝鐘マリン】",
+      "channel_name": "クロミドリ",
+      "published_at": null,
+      "duration_seconds": 566,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "NJQz4CN6YLA",
+      "title": "【ホロライブ切り抜き】昔日本語を学んでる時の話をするべーちゃん【ハコス・ベールズ】",
+      "channel_name": "初風",
+      "published_at": null,
+      "duration_seconds": 133,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "S5YyF-ROtOk",
+      "title": "【ホロメンとあの頃に戻れる】懐メロシリーズ・Part4〈02年・03年〉",
+      "channel_name": "ホロライブゲーマーズ【切り抜き】",
+      "published_at": null,
+      "duration_seconds": 7434,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "TQOnA5dgELk",
+      "title": "벨즈의 일본어 배웠을 적 이야기 [홀로라이브/하코스 벨즈]",
+      "channel_name": "맛있는 보리차",
+      "published_at": null,
+      "duration_seconds": 141,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "V44OsId1sMs",
+      "title": "노래 방송중 유튜브가 터져서 당황한 베이",
+      "channel_name": "버튜버 팬박스",
+      "published_at": null,
+      "duration_seconds": 62,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "_eByWf8BHZs",
+      "title": "日本語を勉強中だったベールズがアニソンを通して覚えた言葉【ホロライブEN切り抜き/ハコス・ベールズ/日本語翻訳】",
+      "channel_name": "ホロライブ切り抜き / くのいち翻訳",
+      "published_at": null,
+      "duration_seconds": 156,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "cBQBgcpf_jk",
+      "title": "새 별명이 마음에 안드는 베이컨 땃쥐",
+      "channel_name": "버튜버 팬박스",
+      "published_at": null,
+      "duration_seconds": 103,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "n09QtHQoPbY",
+      "title": "[하코스 벨즈 ] 僕が死のうと思ったのは 내가 죽으려고 생각한 것은  - 나카시마미카",
+      "channel_name": "돈땃쥐미(Shrew)",
+      "published_at": null,
+      "duration_seconds": 371,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "nWBo-g29SVc",
+      "title": "【Hakos Baelz】開個歌回也能新綽號Get...?【HololiveEN中文翻譯】",
+      "channel_name": "Kayama-混沌老鼠的烤起司攤 Bae’s Cheese Vendor",
+      "published_at": null,
+      "duration_seconds": 150,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "rOWJiOIxuSs",
+      "title": "【ホロライブ切り抜き】美味しそうなあだ名をつけられたべーちゃん【ハコス・ベールズ】",
+      "channel_name": "初風",
+      "published_at": null,
+      "duration_seconds": 131,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b058",
   "source_generated_at": "2026-12-14T10:20:00Z"
 }

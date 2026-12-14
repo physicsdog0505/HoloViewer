@@ -19,7 +19,7 @@
   "track_count": 10,
   "playable_track_count": 10,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 9,
   "tracks": [
     {
       "track_index": 1,
@@ -200,7 +200,125 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "6eugvEzuwys",
+      "title": "【アキロゼ】「結婚してください?どうせ他の女の人にも言ってるんでしょ!?」→",
+      "channel_name": "Vを切り抜きたい",
+      "published_at": null,
+      "duration_seconds": 92,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "AsnMvxUNp-w",
+      "title": "A daily dose of Akirose #43 (with lots of honey)",
+      "channel_name": "Murasaki Ringo Vtuber Events & Collabs",
+      "published_at": null,
+      "duration_seconds": 152,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Kn9TQ8abpU0",
+      "title": "Rushia Accepted Her Fate that She's Pettan, Botan when Runs Out of Ammo, Akiroze Sensitive Stream",
+      "channel_name": "subartapov",
+      "published_at": null,
+      "duration_seconds": 238,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "PeXtjJHX9PY",
+      "title": "【9/9】ホロライブの昨日の見所まとめてみました【雪花ラミィ・潤羽るしあ・尾丸ポルカ・宝鐘マリン・獅白ぼたん・紫咲シオン・不知火フレア・アキロゼ・白銀ノエル】",
+      "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
+      "published_at": null,
+      "duration_seconds": 564,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Qz1OcFoGi70",
+      "title": "【Clip】Aki Rosenthal singing in Ikemen voice - Kitasakeba",
+      "channel_name": "kairo",
+      "published_at": null,
+      "duration_seconds": 227,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "dX01EE9nFOA",
+      "title": "Donated my first Red SuperChat to Aki Rosenthal! Good Girls SIMP FOR AKI! (ENG SUB)",
+      "channel_name": "Vikanya",
+      "published_at": null,
+      "duration_seconds": 141,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "h9D5Wgz2K4A",
+      "title": "Next Ara Ara 👏👏 [Akirose, Hololive]",
+      "channel_name": "Murasaki Ringo Vtuber Events & Collabs",
+      "published_at": null,
+      "duration_seconds": 61,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "k2bcfcA8BMk",
+      "title": "A daily dose of Akirose #126 (Mukirose at a Bar in the North)",
+      "channel_name": "Murasaki Ringo Vtuber Events & Collabs",
+      "published_at": null,
+      "duration_seconds": 226,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "xFhq2JO933U",
+      "title": "Aki Does Have A Nose",
+      "channel_name": "Gaki",
+      "published_at": null,
+      "duration_seconds": 144,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b105",
   "source_generated_at": "2026-12-14T11:00:00Z"
 }

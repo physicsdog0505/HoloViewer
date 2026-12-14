@@ -19,7 +19,7 @@
   "track_count": 9,
   "playable_track_count": 9,
   "talk_chapter_count": 4,
-  "clip_count": 0,
+  "clip_count": 2,
   "tracks": [
     {
       "track_index": 1,
@@ -83,7 +83,21 @@
         "Natsuiro Matsuri"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "8LWvfL_BW0s",
+          "title": "【にじホロ】あいうえおにぎりの違い【夏色まつり/周央サンゴ/レオス・ヴィンセント/ホロライブ/にじさんじ/切り抜き】",
+          "channel_name": "あいらV【Vtuber切り抜き】",
+          "published_at": null,
+          "duration_seconds": 23,
+          "source_start_seconds": 1443,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 5,
@@ -200,7 +214,21 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "9lGz9_T7wQ8",
+      "title": "【にじホロ】夏色まつりと周央サンゴ(withレオス・ヴィンセント)のあ・い・う・え・おにぎりの違い【ホロライブ/にじさんじ/切り抜き】",
+      "channel_name": "あいらV【Vtuber切り抜き】",
+      "published_at": null,
+      "duration_seconds": 23,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b029",
   "source_generated_at": "2026-12-14T11:28:00Z"
 }

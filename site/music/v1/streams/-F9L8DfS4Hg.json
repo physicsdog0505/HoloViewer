@@ -19,7 +19,7 @@
   "track_count": 6,
   "playable_track_count": 6,
   "talk_chapter_count": 5,
-  "clip_count": 0,
+  "clip_count": 8,
   "tracks": [
     {
       "track_index": 1,
@@ -115,7 +115,34 @@
         "AZKi"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "-kGVeueQEnA",
+          "title": "Cute Bikini Diva AZKi  [Hololive Summer 23]",
+          "channel_name": "Murasaki Ringo Vtuber Events & Collabs",
+          "published_at": null,
+          "duration_seconds": 193,
+          "source_start_seconds": 1488,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "eA66G3tE5sA",
+          "title": "【歌詞付き】猫ならばいける(nekonarabaikeru)・AZKi【AZKi/歌枠(2023/7/30)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 247,
+          "source_start_seconds": 1488,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     }
   ],
   "talk_chapters": [
@@ -160,7 +187,86 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "8niPMdse0IA",
+      "title": "【歌詞付き】可愛くてごめん(kawaikutegomen)・HoneyWorks【AZKi/歌枠(2023/7/30)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 217,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "D7FPmS03Oqw",
+      "title": "【歌詞付き】少女レイ(Shojo Rei)・みきとP(mikitop)【AZKi/歌枠(2023/7/30)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 281,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ENEYRNNbPw8",
+      "title": "【歌詞付き】花に亡霊(hananibourei)・ヨルシカ(yorushika)【AZKi/歌枠(2023/7/30)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 244,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "RdB8SdSV1Go",
+      "title": "【歌詞付き】金魚花火(kingyohanabi)・大塚愛(otsukaai)【AZKi/歌枠(2023/7/30)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 272,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "YNWutY3Z-jc",
+      "title": "いろんな場面で聴きたいホロサマ歌枠2023",
+      "channel_name": "ホロライブ切り抜き【満月印】",
+      "published_at": null,
+      "duration_seconds": 7223,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "tgPFiYC2TUs",
+      "title": "【歌詞付き】HOT LIMIT・T.M.Revolution【AZKi/歌枠(2023/7/30)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 216,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b017",
   "source_generated_at": "2026-12-14T09:15:00Z"
 }

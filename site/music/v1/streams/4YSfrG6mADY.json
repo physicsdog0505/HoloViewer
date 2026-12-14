@@ -19,7 +19,7 @@
   "track_count": 14,
   "playable_track_count": 14,
   "talk_chapter_count": 1,
-  "clip_count": 0,
+  "clip_count": 1,
   "tracks": [
     {
       "track_index": 1,
@@ -256,7 +256,21 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "GGmiP559PJM",
+      "title": "「表裏ラバーズ」を超高音と圧倒的滑舌で歌い上げるポルカがすごすぎる件!!!【尾丸ポルカ/ホロライブ切り抜き】",
+      "channel_name": "- yoy-",
+      "published_at": null,
+      "duration_seconds": 200,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b083",
   "source_generated_at": "2026-12-14T10:22:00Z"
 }

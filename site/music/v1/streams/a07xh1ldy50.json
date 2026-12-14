@@ -19,7 +19,7 @@
   "track_count": 7,
   "playable_track_count": 7,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 14,
   "tracks": [
     {
       "track_index": 1,
@@ -35,7 +35,21 @@
         "Nekomata Okayu"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "48868c5zOCo",
+          "title": "【猫又おかゆ】海の声(Umi no koe)・BEGIN【歌枠(2022/8/1)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 226,
+          "source_start_seconds": 289,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 2,
@@ -51,7 +65,21 @@
         "Nekomata Okayu"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "C3IOD3YYXCA",
+          "title": "【猫又おかゆ】ハレンチ(Harenchi)・ちゃんみな(CHANMINA)【歌枠(2022/8/1)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 213,
+          "source_start_seconds": 646,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 3,
@@ -67,7 +95,21 @@
         "Nekomata Okayu"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "pR68s0IkcmI",
+          "title": "【猫又おかゆ】丸ノ内サディスティック(Marunouchi Sadistic)・椎名林檎(SEENA Ringo)【歌枠(2022/8/1)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 232,
+          "source_start_seconds": 1018,
+          "attach_type": "track",
+          "track_index": 3,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 4,
@@ -83,7 +125,21 @@
         "Nekomata Okayu"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "dUJm-CCuOcg",
+          "title": "【猫又おかゆ】カブトムシ(Kabutomushi)・aiko【歌枠(2022/8/1)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 310,
+          "source_start_seconds": 1331,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 5,
@@ -99,7 +155,21 @@
         "Nekomata Okayu"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "U0i-yE1oA_8",
+          "title": "【猫又おかゆ】夏祭り(Natsu matsuri)・Whiteberry【歌枠(2022/8/1)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 223,
+          "source_start_seconds": 1722,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 6,
@@ -115,7 +185,21 @@
         "Nekomata Okayu"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "q48DqX3_zNQ",
+          "title": "【猫又おかゆ】secret base~君がくれたもの(Kimi ga Kureta Mono)~・ZONE【歌枠(2022/8/1)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 321,
+          "source_start_seconds": 2065,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 7,
@@ -131,7 +215,21 @@
         "Nekomata Okayu"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "qotmJyhmQfY",
+          "title": "【猫又おかゆ】ルカルカ☆ナイトフィーバー(Luka Luka☆Night Fever)・Samfree【歌枠(2022/8/1)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 245,
+          "source_start_seconds": 2540,
+          "attach_type": "track",
+          "track_index": 7,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     }
   ],
   "talk_chapters": [
@@ -152,7 +250,99 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "0GTtSOftDUw",
+      "title": "【えちえちショッピング】再販決定したおっぱいマウスパッドを紹介するおかゆんががえちち過ぎる...【猫又おかゆ ホロライブ切り抜き】",
+      "channel_name": "ホロライブジュース",
+      "published_at": null,
+      "duration_seconds": 89,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "3NSZdTKG1tE",
+      "title": "大人になって全てを理解した猫又おかゆ...宿題のコツはこうだ!【ホロライブ/切り抜き】",
+      "channel_name": "myn",
+      "published_at": null,
+      "duration_seconds": 99,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "4OTP73b7j18",
+      "title": "막상 해당자는 공감 안 해줄 팁 방출  【홀로라이브 // 네코마타 오카유】",
+      "channel_name": "논리폭탄 LogicBomb",
+      "published_at": null,
+      "duration_seconds": 110,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "QSdduvcImU4",
+      "title": "자꾸 단어를 생략하는 요망한 고양이 【홀로라이브 // 네코마타 오카유】",
+      "channel_name": "논리폭탄 LogicBomb",
+      "published_at": null,
+      "duration_seconds": 114,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ZugN7LeYbNE",
+      "title": "歌い終わった後のおかゆんの一言が可愛すぎる【猫又おかゆ】#shorts",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 27,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ciZ68AriEyA",
+      "title": "【ホロニュース8/2】昨日の見どころ!【ホロライブ切り抜き/HOLONEWS】",
+      "channel_name": "笑えるホロライブ",
+      "published_at": null,
+      "duration_seconds": 574,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "xlbaNiR5DiY",
+      "title": "今回限り再販されたおっぱいマウスパッドの売れ行きがすごい件【猫又おかゆ/ホロライブ切り抜き】",
+      "channel_name": "たっくる【ズバッと切り抜き!猫又おかゆch 】",
+      "published_at": null,
+      "duration_seconds": 282,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b042",
   "source_generated_at": "2026-12-14T08:07:00Z"
 }

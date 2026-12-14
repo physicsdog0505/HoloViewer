@@ -19,7 +19,7 @@
   "track_count": 8,
   "playable_track_count": 8,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 19,
   "tracks": [
     {
       "track_index": 1,
@@ -51,7 +51,21 @@
         "Shirogane Noel"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "7quS6Nd5q0Y",
+          "title": "【白銀諾艾爾】團長朗讀班-\"解読不能\"(朗讀可能)雙字幕【Hololive/ホロライブ】 | 歌曲翻譯剪輯",
+          "channel_name": "R.P.S. Channel",
+          "published_at": null,
+          "duration_seconds": 204,
+          "source_start_seconds": 871,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 3,
@@ -168,7 +182,242 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "-KaWLmGcdvw",
+      "title": "團長覺得自己絕對過不了現在的甄選 加油啊!妳的歌聲是獨一無二的【hololive/白銀ノエル】",
+      "channel_name": "貼貼",
+      "published_at": null,
+      "duration_seconds": 63,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "8GK6Iu39K-E",
+      "title": "最近ココ会長とオフで会って元気そうだったと話す団長【ホロライブ切り抜き/白銀ノエル/桐生ココ】",
+      "channel_name": "ば一ちゃるこれくしょん",
+      "published_at": null,
+      "duration_seconds": 94,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "8wllopMLDrs",
+      "title": "단쵸 특: 크게하고 압박하면 무서운줄 알고있음 [시로가네 노엘][홀로라이브][Hololive]",
+      "channel_name": "지크 Zicc🐢",
+      "published_at": null,
+      "duration_seconds": 41,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "97R4bUbHlVo",
+      "title": "ルルーシュ・ヴィ・ブリタニアが命じる!みこちはPONしろッ!※ギアス、ボイス、ノエマリの主題歌付き!【ホロライブ切り抜き/さくらみこ/ソウルキャリバー6/コードギアス/宝鐘マリン/白銀ノエル/35p】",
+      "channel_name": "のんびりホロぴっく【ホロライブ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 156,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "CwBTVYW3RWY",
+      "title": "Noel wants holoX members to clean her room【Hololive Clips/Noel Shirogane】",
+      "channel_name": "VRoom / Hololive Clips",
+      "published_at": null,
+      "duration_seconds": 80,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "G6UUEzpQAbQ",
+      "title": "Danchou is watching [Hololive ENG Sub - Shirogane Noel]",
+      "channel_name": "Virtualyzm",
+      "published_at": null,
+      "duration_seconds": 95,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Jsn-dXgKfdw",
+      "title": "캐릭 크게하는것에 재미들린 단쵸♥ [시로가네 노엘][홀로라이브][Hololive]",
+      "channel_name": "지크 Zicc🐢",
+      "published_at": null,
+      "duration_seconds": 50,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "KhfiN_hDXWo",
+      "title": "【Hololive】 團長聽了六期生們唱歌 覺得如果參加的是現在的試鏡肯定落選w【白銀諾艾爾/白銀ノエル】",
+      "channel_name": "米凱胡烤起來【ミケフ切り抜きch】",
+      "published_at": null,
+      "duration_seconds": 86,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "MukMlrD0n0s",
+      "title": "단쵸 특: 크게하면 귀여움도 비례하는줄 알고있음 [시로가네 노엘][홀로라이브][Hololive]",
+      "channel_name": "지크 Zicc🐢",
+      "published_at": null,
+      "duration_seconds": 86,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "VgqNbW7l2xE",
+      "title": "マイクで鼻ほじほじ芸をしてくれたり、ガチ恋距離で圧をかける団長ｗｗ【白銀ノエル/クリ抜き太郎/ホロライブ切り抜き】",
+      "channel_name": "ホロライブはさみ",
+      "published_at": null,
+      "duration_seconds": 184,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "axUzjpiEcdY",
+      "title": "Danchou 1.0 face is too lewd [Hololive ENG Sub - Shirogane Noel]",
+      "channel_name": "Virtualyzm",
+      "published_at": null,
+      "duration_seconds": 51,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "dTg9NX8ncQc",
+      "title": "其實最近才和可可會長見過面的團長~!【白銀諾艾爾/桐生可可/白銀ノエル/桐生ココ】",
+      "channel_name": "美兎推し單人翻譯隊",
+      "published_at": null,
+      "duration_seconds": 103,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "eMdJzLL_CR0",
+      "title": "6期生の歌枠のレベルの高すぎて、ホロライブがアイドルグループだった事を思い出す白銀ノエル【ホロライブ切り抜き】",
+      "channel_name": "ホロライブ切り抜き速報",
+      "published_at": null,
+      "duration_seconds": 82,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "hAYgAdpTaak",
+      "title": "Danchou suffering from success [Hololive ENG Sub - Shirogane Noel]",
+      "channel_name": "Virtualyzm",
+      "published_at": null,
+      "duration_seconds": 87,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "lbX6e2bYXX0",
+      "title": "【白銀ノエル】もしギアスが使えたら〇〇が欲しいノエル【ホロライブ切り抜き】",
+      "channel_name": "週末の3期生切り抜きch",
+      "published_at": null,
+      "duration_seconds": 75,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "qHNRpXFQ5jM",
+      "title": "本物を追求したノエル団長のお風呂ASMR「全裸で録ってんのよ!」【切り抜き/ホロライブ】",
+      "channel_name": "ホロライブこれくしょん",
+      "published_at": null,
+      "duration_seconds": 119,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "suNV7bN-7bs",
+      "title": "Danchou heard that Chloe can't do cleaning and her room is dirty [Hololive ENG Sub - Shirogane Noel]",
+      "channel_name": "Virtualyzm",
+      "published_at": null,
+      "duration_seconds": 74,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "vWv1Nf484EQ",
+      "title": "Danchou starting to believe that Hololive is an Idol Group [Hololive ENG Sub - Shirogane Noel]",
+      "channel_name": "Virtualyzm",
+      "published_at": null,
+      "duration_seconds": 94,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b064",
   "source_generated_at": "2026-12-14T08:40:00Z"
 }

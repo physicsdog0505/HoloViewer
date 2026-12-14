@@ -19,7 +19,7 @@
   "track_count": 9,
   "playable_track_count": 9,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 2,
   "tracks": [
     {
       "track_index": 1,
@@ -184,7 +184,34 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "0Z7jqbgJYKs",
+      "title": "一個人怎麼玩Pocky遊戲?請拿出歐派滑鼠墊,跟著蘿蔔子一步一步做。蘿蔔子：你們就把頭靠近滑鼠墊,然後...電池君：歐派滑鼠墊居然有這種用法!?【蘿蔔子/ロボ子/ROBOCO】【HOLOLIVE中文】",
+      "channel_name": "【時坂】高性能ロボ子烤肉店【復健模式】",
+      "published_at": null,
+      "duration_seconds": 86,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "B36d4lA06l0",
+      "title": "品嘗美味的甜點時,也伴隨著巨大的負擔,一口一口吃不停,脂肪也一層一層的疊加。蘿蔔子：雖然知道了真相,但是我還是會繼續吃!因為很好吃嘛!【蘿蔔子/ロボ子/ROBOCO】【HOLOLIVE中文】",
+      "channel_name": "【時坂】高性能ロボ子烤肉店【復健模式】",
+      "published_at": null,
+      "duration_seconds": 103,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "w3-b008",
   "source_generated_at": "2026-12-14T03:55:00Z"
 }

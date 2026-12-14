@@ -19,7 +19,7 @@
   "track_count": 12,
   "playable_track_count": 12,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 4,
   "tracks": [
     {
       "track_index": 1,
@@ -232,7 +232,60 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "1qSofK55pRI",
+      "title": "Hakos Baelz sings HOLOSTARS's Pentas [EN + Romaji Lyrics]",
+      "channel_name": "Noodlebrain's TLs",
+      "published_at": null,
+      "duration_seconds": 203,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "W1EDkWzrET4",
+      "title": "Bae sings Pentas at her 500k celebration! 【Hakos Baelz / Hololive EN】",
+      "channel_name": "celine [セリーヌ]",
+      "published_at": null,
+      "duration_seconds": 230,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "m-rm4Ph9l9E",
+      "title": "Bae sings Journey to find stars for her 500k celebration! 【Hakos Baelz / Hololive EN/ EN sub】",
+      "channel_name": "celine [セリーヌ]",
+      "published_at": null,
+      "duration_seconds": 262,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "sKpt5JgIteM",
+      "title": "[하코스 벨즈] 50만 구독 기념 우타와꾸 논스톱 연속재생",
+      "channel_name": "돈땃쥐미(Shrew)",
+      "published_at": null,
+      "duration_seconds": 2784,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b052",
   "source_generated_at": "2026-12-14T09:44:02Z"
 }

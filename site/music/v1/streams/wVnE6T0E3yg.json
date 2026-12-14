@@ -19,7 +19,7 @@
   "track_count": 14,
   "playable_track_count": 14,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 16,
   "tracks": [
     {
       "track_index": 1,
@@ -35,7 +35,21 @@
         "Momosuzu Nene"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "sxdlGijtd0o",
+          "title": "【ホロライブ/桃鈴ねね🍑】Again  BY 桃鈴ねね🍑",
+          "channel_name": "重大OuO",
+          "published_at": null,
+          "duration_seconds": 250,
+          "source_start_seconds": 278,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 2,
@@ -67,7 +81,21 @@
         "Momosuzu Nene"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "GvSms-KiBPc",
+          "title": "ホロライブ BLEACH主題歌メドレー",
+          "channel_name": "ホロライブゲーマーズ【切り抜き】",
+          "published_at": null,
+          "duration_seconds": 4037,
+          "source_start_seconds": 1060,
+          "attach_type": "track",
+          "track_index": 3,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 4,
@@ -264,7 +292,190 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "2LksN8juylY",
+      "title": "ホロライブ 2000年代ジャンプアニソンメドレー",
+      "channel_name": "ホロライブゲーマーズ【切り抜き】",
+      "published_at": null,
+      "duration_seconds": 6765,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "2fHqg2k-VsI",
+      "title": "[Eng Sub] Nene: \"B*obs are dreams and hopes\" (Momosuzu Nene) [Hololive]",
+      "channel_name": "Vtuber Collection",
+      "published_at": null,
+      "duration_seconds": 115,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "6dKdooaMB5I",
+      "title": "【Hololive中英翻譯】對歐派的見解和生病海豹Nene | Insights on Oppai and Sick Seal Nene【桃鈴ねね】",
+      "channel_name": "MyDD Clips",
+      "published_at": null,
+      "duration_seconds": 273,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "8A1elgjzHO4",
+      "title": "Un año de Nene [Hololive][Sub-Español]",
+      "channel_name": "Im ITC",
+      "published_at": null,
+      "duration_seconds": 2563,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "GJjVNxLMN5Y",
+      "title": "[Hololive] Ultimate Pikachu Compilation",
+      "channel_name": "Docchi Docchi",
+      "published_at": null,
+      "duration_seconds": 74,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "SA2nHbSXD64",
+      "title": "Груди - наши желания и мечты [HOLOLIVE RU SUB]",
+      "channel_name": "Mistrin",
+      "published_at": null,
+      "duration_seconds": 137,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Ty3cWXjahxo",
+      "title": "Kecil atau Besar, Semuanya Sama Penting!",
+      "channel_name": "Alice Ch。",
+      "published_at": null,
+      "duration_seconds": 149,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "U26e-zWB7Xg",
+      "title": "【ホロメンとあの頃に戻れる】懐メロシリーズ・Part5〈04年・05年〉",
+      "channel_name": "ホロライブゲーマーズ【切り抜き】",
+      "published_at": null,
+      "duration_seconds": 10030,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "X6guwFgybJk",
+      "title": "【桃鈴ねね】止まらないおっぺぇ談義「おっぺぇは存在が素晴らしいからサイズ感なんてどうでもいい!」【切り抜き/ホロライブ】",
+      "channel_name": "ホロライブこれくしょん",
+      "published_at": null,
+      "duration_seconds": 140,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "YKKJsX3lqAk",
+      "title": "🌈 【 ホロライブ 】と【 にじさんじ 】の 違い 7 切り抜き にじホロ ぺこら るしあ マリン ころね すいせい あくあ スバル 葛葉 剣持 ASMR 3D コラボ ライブ APEX マイクラ 歌",
+      "channel_name": "RobBot AI",
+      "published_at": null,
+      "duration_seconds": 675,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ZL50AGc9reM",
+      "title": "Nene habla sobre su nueva crema y su olor[Sub-Español][Hololive]",
+      "channel_name": "Im ITC",
+      "published_at": null,
+      "duration_seconds": 144,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "jBuScLshOhw",
+      "title": "Momosuzu Nene's Oppai Philosophy",
+      "channel_name": "Hololive Clips",
+      "published_at": null,
+      "duration_seconds": 143,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "rE6yMQS9T0w",
+      "title": "[Hololive] Nene -  Oppai Is Dream and Hope [English Sub]",
+      "channel_name": "DV Translation",
+      "published_at": null,
+      "duration_seconds": 139,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "y2DeqIbahfI",
+      "title": "\"Las Oppais son algo maravilloso\"- Momosuzu Nene",
+      "channel_name": "Waifus Virtuales para Todos",
+      "published_at": null,
+      "duration_seconds": 57,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b086",
   "source_generated_at": "2026-12-14T10:35:00Z"
 }

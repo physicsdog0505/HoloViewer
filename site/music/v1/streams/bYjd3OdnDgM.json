@@ -19,7 +19,7 @@
   "track_count": 34,
   "playable_track_count": 34,
   "talk_chapter_count": 3,
-  "clip_count": 0,
+  "clip_count": 9,
   "tracks": [
     {
       "track_index": 1,
@@ -51,7 +51,21 @@
         "Momosuzu Nene"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "sQAyYIVEI2U",
+          "title": "Nene用中文祝大家新年快樂!! 現在會說新年快樂、生日快樂、謝謝、我愛你..等等【hololive中文】【Vtuber精華】【桃鈴ねね】【MomosuzuNene】【桃鈴音音】",
+          "channel_name": "角卷綿羊x赤井心豚牧場",
+          "published_at": null,
+          "duration_seconds": 82,
+          "source_start_seconds": 760,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 3,
@@ -259,7 +273,21 @@
         "Momosuzu Nene"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "8U8iLS_fkgs",
+          "title": "【ねねちの可愛くてごめん】最後のサビ部分 #shorts #桃鈴ねね #ホロライブ #ねねち",
+          "channel_name": "ホロライブ切り抜き【満月印】",
+          "published_at": null,
+          "duration_seconds": 44,
+          "source_start_seconds": 4137,
+          "attach_type": "track",
+          "track_index": 15,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 16,
@@ -592,7 +620,99 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "56OeeGoeT-E",
+      "title": "桃鈴ねねがただ飴を食べる動画 #shorts #桃鈴ねね #ホロライブ",
+      "channel_name": "ホロライブ切り抜き【満月印】",
+      "published_at": null,
+      "duration_seconds": 41,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "82ZMOCLvJ7c",
+      "title": "컴퓨터 사려다 궁전을 사게된 네네치",
+      "channel_name": "시로쿠마 Shirokuma",
+      "published_at": null,
+      "duration_seconds": 573,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "94hqCOKA6IE",
+      "title": "パソコン購入予定でグラボに4090入れてピガピガ全力スペックにしたら●●●万円して驚愕する桃鈴ねね【ホロライブ切り抜き】",
+      "channel_name": "ホロライブ切り抜き速報",
+      "published_at": null,
+      "duration_seconds": 106,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Gv5QQX2ZqCI",
+      "title": "holo成員用中文祝福大家恭喜發財 新年快樂🧧【Hololive中文】",
+      "channel_name": "東巴小熊與阿熊雙人烤肉組Little Kuma's Translations",
+      "published_at": null,
+      "duration_seconds": 195,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Ns3DVnhjlmc",
+      "title": "ねねちマウント取る為に深く考えず全部最高スペックPCを見積ったら大変な事に…【 桃鈴ねね/ホロライブ 切り抜き】",
+      "channel_name": "ホロりんご",
+      "published_at": null,
+      "duration_seconds": 511,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "OW8BvokrbkU",
+      "title": "Nenechi swaying left and right to the rhythm[Momosuzu Nene / Hololive][Eng Sub]",
+      "channel_name": "HOLO TSKR / Hololive Clips",
+      "published_at": null,
+      "duration_seconds": 106,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "zODFpckAS3A",
+      "title": "【桃鈴ねね】用中文說謝謝的超可愛ねね【廢片】",
+      "channel_name": "KKS 酷克斯",
+      "published_at": null,
+      "duration_seconds": 11,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b028",
   "source_generated_at": "2026-12-14T11:30:00Z"
 }

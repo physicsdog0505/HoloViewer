@@ -19,7 +19,7 @@
   "track_count": 12,
   "playable_track_count": 12,
   "talk_chapter_count": 7,
-  "clip_count": 0,
+  "clip_count": 5,
   "tracks": [
     {
       "track_index": 1,
@@ -99,7 +99,21 @@
         "Kazama Iroha"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "s6JWpXHWL5A",
+          "title": "夜に駆ける 밤을 달리다 [ 라플라스 다크니스 / 카자마 이로하 / 홀로라이브 ]",
+          "channel_name": "라플라스最強伝説🛸💜",
+          "published_at": null,
+          "duration_seconds": 260,
+          "source_start_seconds": 1698,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 6,
@@ -272,7 +286,60 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "CkeFlBjfhjw",
+      "title": "Losing my Clipping Sense So Here A few secs of Jan Jakajan [Kazama Iroha / Hololive]",
+      "channel_name": "NextD the Sloth",
+      "published_at": null,
+      "duration_seconds": 54,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Js1GDvqGC_8",
+      "title": "ホロライブ 2010年代ジャンプ系列アニソンメドレー",
+      "channel_name": "ホロライブゲーマーズ【切り抜き】",
+      "published_at": null,
+      "duration_seconds": 5629,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "saPewvpRXwk",
+      "title": "【Hololive中文翻譯】在準備唱歌前設備疑似出問題調整不好的忍忍 不知道要怎麼辦但總之先唱就是了",
+      "channel_name": "阿尼ch.【烤肉Man&VTyper】",
+      "published_at": null,
+      "duration_seconds": 125,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "vwUSgM53ndo",
+      "title": "別說是V家老人會啊!無所不在的拉風糖 拉普拉斯趁亂留言自己想聽的 風真小天使就替總帥錄製好了  感覺風真隊士很喜歡古老的V家(VOCALOID)歌曲【風真伊呂波 hololive 中文 精華】",
+      "channel_name": "YESYMD【Vtuber剪輯頻道與烤肉精華】",
+      "published_at": null,
+      "duration_seconds": 109,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b018",
   "source_generated_at": "2026-12-14T09:30:00Z"
 }

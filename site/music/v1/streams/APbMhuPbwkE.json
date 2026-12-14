@@ -19,7 +19,7 @@
   "track_count": 12,
   "playable_track_count": 12,
   "talk_chapter_count": 4,
-  "clip_count": 0,
+  "clip_count": 4,
   "tracks": [
     {
       "track_index": 1,
@@ -211,7 +211,21 @@
         "Tokoyami Towa"
       ],
       "version_note": "新原創曲初披露",
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "H76HNH0S-vk",
+          "title": "永遠大人跳舞可愛的地方 #hololive #常闇トワ4周年記念LIVE",
+          "channel_name": "活著就是為了常闇永遠",
+          "published_at": null,
+          "duration_seconds": 46,
+          "source_start_seconds": 3039,
+          "attach_type": "track",
+          "track_index": 12,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     }
   ],
   "talk_chapters": [
@@ -248,7 +262,47 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "-KidXXsOhJY",
+      "title": "Towas Deep Voice Is Something Else 🙏",
+      "channel_name": "Mira",
+      "published_at": null,
+      "duration_seconds": 148,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "i2jKqs5EeUE",
+      "title": "トワ様のメフィスト!!【トワ様/メフィスト/常闇トワ/ホロライブ/切り抜き】#shorts #常闇トワ4周年記念LIVE #推しの子",
+      "channel_name": "tokotokoloveトワ様切り抜きch",
+      "published_at": null,
+      "duration_seconds": 44,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "mK0vWroX3_M",
+      "title": "【 メフィスト  / ORIO 】 ( 常闇トワ / 天音かなた ) #メフィスト #常闇トワ  #天音かなた #hololive #shorts",
+      "channel_name": "星火(セイカ) Clip",
+      "published_at": null,
+      "duration_seconds": 60,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b003",
   "source_generated_at": "2026-12-14T05:15:00Z"
 }

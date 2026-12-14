@@ -19,7 +19,7 @@
   "track_count": 12,
   "playable_track_count": 12,
   "talk_chapter_count": 7,
-  "clip_count": 0,
+  "clip_count": 6,
   "tracks": [
     {
       "track_index": 1,
@@ -272,7 +272,86 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "Bzzr78P6xWw",
+      "title": "[Hololive Compilation] Ritore's Translator Choice #56 [8/15]",
+      "channel_name": "subartapov",
+      "published_at": null,
+      "duration_seconds": 643,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "VmK4_-MhEQg",
+      "title": "[Wholesome] Ollie Doubting Herself If She Worthy Of Our Support...  (Hololive)",
+      "channel_name": "Whatopia",
+      "published_at": null,
+      "duration_seconds": 122,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "jdbG5MfFs20",
+      "title": "Ollie is Fooling Her Viewer by Changing the Superchat Name [Hololive ENG Sub]",
+      "channel_name": "subartapov",
+      "published_at": null,
+      "duration_seconds": 59,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "l-XR71lX1r4",
+      "title": "Pandangan Ollie atas dukungan dari zomrades dan dia yang akan hiatus [Hololive Sub Indonesia]",
+      "channel_name": "saitori0",
+      "published_at": null,
+      "duration_seconds": 111,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "xLTmKrGSxnI",
+      "title": "I DON'T THINK OLLIE CAN LIVE AFTER SAYING THIS... (Hololive)",
+      "channel_name": "Whatopia",
+      "published_at": null,
+      "duration_seconds": 69,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "xM5L0U0-ntY",
+      "title": "Ollie being SUS with her Foreshadowing...【Hololive Eng Sub】",
+      "channel_name": "Shirai Clipper",
+      "published_at": null,
+      "duration_seconds": 81,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b073",
   "source_generated_at": "2026-12-14T09:30:00Z"
 }

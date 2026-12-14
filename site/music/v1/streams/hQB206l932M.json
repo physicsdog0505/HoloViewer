@@ -21,7 +21,7 @@
   "track_count": 10,
   "playable_track_count": 10,
   "talk_chapter_count": 5,
-  "clip_count": 0,
+  "clip_count": 22,
   "tracks": [
     {
       "track_index": 1,
@@ -39,7 +39,21 @@
         "Tsunomaki Watame"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "kd8lbUcriPg",
+          "title": "【ホロライブ切り抜き】ノリノリでオペラ調なバカタレ共【不知火フレア/白上フブキ/角巻わため/#バカタレ2周年記念LIVE】",
+          "channel_name": "ERAN",
+          "published_at": null,
+          "duration_seconds": 34,
+          "source_start_seconds": 89,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 2,
@@ -176,7 +190,21 @@
         "Tsunomaki Watame"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "sKLudJrmuvc",
+          "title": "Eiyuu - Doa Ultraman Nexus opening cover by Fubuki, Watame and Flare",
+          "channel_name": "Bayu Hololive Clip",
+          "published_at": null,
+          "duration_seconds": 200,
+          "source_start_seconds": 2926,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 10,
@@ -239,7 +267,268 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "-BIrTbu1uXU",
+      "title": "Fubuki, Watame, and Flare start suspecting they are each other's business friend",
+      "channel_name": "Bayu Hololive Clip",
+      "published_at": null,
+      "duration_seconds": 38,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "2xAUamPhGdw",
+      "title": "【ホロライブ切り抜き】わための歌に乱入して、わためが歌ってる間に後ろで乱闘するフブフレ",
+      "channel_name": "初風",
+      "published_at": null,
+      "duration_seconds": 134,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "EH3Q0lFgoUY",
+      "title": "Watame Riding A Horse Looks Kinda YABAI 【ENG Sub/Hololive】",
+      "channel_name": "Vtube Tengoku",
+      "published_at": null,
+      "duration_seconds": 58,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "FcszCX4rB8s",
+      "title": "Bakatare members start suspecting they are each other's business friend [Hololive/Eng sub]",
+      "channel_name": "Sushi Clips",
+      "published_at": null,
+      "duration_seconds": 33,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "FtGU7lJHyvw",
+      "title": "ホロライブ 特撮ソングメドレー",
+      "channel_name": "ホロライブゲーマーズ【切り抜き】",
+      "published_at": null,
+      "duration_seconds": 5067,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "KD1v_YLx3Eo",
+      "title": "Bakatare members suddenly start singing like opera [Hololive/Eng sub]",
+      "channel_name": "Sushi Clips",
+      "published_at": null,
+      "duration_seconds": 32,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "P0ILzU1Ebfo",
+      "title": "Bakatare members suddenly start dancing in perfect harmony [Hololive/Eng sub]",
+      "channel_name": "Sushi Clips",
+      "published_at": null,
+      "duration_seconds": 35,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "RBZ5_u53o-c",
+      "title": "Fubuki, Watame, and Flare suddenly start dancing in perfect harmony",
+      "channel_name": "Bayu Hololive Clip",
+      "published_at": null,
+      "duration_seconds": 40,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "U26e-zWB7Xg",
+      "title": "【ホロメンとあの頃に戻れる】懐メロシリーズ・Part5〈04年・05年〉",
+      "channel_name": "ホロライブゲーマーズ【切り抜き】",
+      "published_at": null,
+      "duration_seconds": 10030,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "VPiQrcAl_HY",
+      "title": "【ホロメンとあの頃に戻れる】懐メロシリーズ・Part1〈96年・97年〉",
+      "channel_name": "ホロライブゲーマーズ【切り抜き】",
+      "published_at": null,
+      "duration_seconds": 6170,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "XRKButvGWXs",
+      "title": "【笨蛋組2周年Q&A(幾乎)全熟】\"笨蛋組\"的來源?吹雪是笨蛋?有哪些開心的回憶?各種貼貼?明年請多指教啦!!【不知火芙蕾雅/白上吹雪/角卷綿芽】",
+      "channel_name": "星火(セイカ) Clip",
+      "published_at": null,
+      "duration_seconds": 1152,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "bSarsgb-yIk",
+      "title": "Fubuki, Watame, and Flare suddenly start singing like opera",
+      "channel_name": "Bayu Hololive Clip",
+      "published_at": null,
+      "duration_seconds": 39,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "fv9gZUeuiw4",
+      "title": "Naik ̶K̶u̶d̶a̶ Domba Di Atas Panggung【Hololive JP Sub Indo】",
+      "channel_name": "Riansa",
+      "published_at": null,
+      "duration_seconds": 69,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "iaVH0q8R4Oo",
+      "title": "【笨蛋組】開場就秀新生草道具的笨蛋組...啊怎麼WTM就妳的坐騎最特別w【白上吹雪/不知火芙蕾雅/角卷綿芽】【Hololive中文精華】",
+      "channel_name": "白的烤肉頻道",
+      "published_at": null,
+      "duration_seconds": 140,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "oFc4jzQ_PBQ",
+      "title": "3Dでやたらセンシティブな腰振りをしていたのに、「そういう目で見れない」というリスナーが多かった角巻わため【ホロライブ切り抜き】",
+      "channel_name": "ホロライブ速報【切り抜きch】",
+      "published_at": null,
+      "duration_seconds": 218,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "oV62TmTpXss",
+      "title": "Flare Jam",
+      "channel_name": "Mira",
+      "published_at": null,
+      "duration_seconds": 11,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "pZaUFc4Fvw4",
+      "title": "笨蛋組不只是說說而已~居然真的騎馬上台了www【hololive/ホロライブ】【白上フブキ/不知火フレア/角巻わため】【VTuber中文字幕】",
+      "channel_name": "偶像撿到槍【じぇんだうちゃん】翻訳切り抜き",
+      "published_at": null,
+      "duration_seconds": 153,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "tXwRNz_DTpU",
+      "title": "【2/24】ホロライブの昨日の見所まとめてみました【博衣こより・桃鈴ねね・大神ミオ・常闇トワ・癒月ちょこ・白上フブキ・大空スバル・赤井はあと・風真いろは・さくらみこ・アキロゼ/ホロライブ切り抜き】",
+      "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
+      "published_at": null,
+      "duration_seconds": 1145,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "x8HJGn6VFMk",
+      "title": "Watame被觀眾說了\"騎馬的動作有點瑟情\" 自搜卻發現九成的人都說\"沒辦法用那種眼光看她呢...\"【hololive精華 角巻わため】",
+      "channel_name": "一夜Kazuya",
+      "published_at": null,
+      "duration_seconds": 99,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "xXsNMTRyAjQ",
+      "title": "【ホロメンとあの頃に戻れる】懐メロシリーズ・Part6〈06年・07年〉",
+      "channel_name": "ホロライブゲーマーズ【切り抜き】",
+      "published_at": null,
+      "duration_seconds": 10515,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b055",
   "source_generated_at": "2026-12-14T10:05:00Z"
 }

@@ -19,7 +19,7 @@
   "track_count": 4,
   "playable_track_count": 4,
   "talk_chapter_count": 4,
-  "clip_count": 0,
+  "clip_count": 3,
   "tracks": [
     {
       "track_index": 1,
@@ -51,7 +51,34 @@
         "Shirogane Noel"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "4BT3RM3_BA8",
+          "title": "クリスマス当日に『IN MY DREAM』を歌うも、曲の途中で悲惨なセリフが漏れ出す白銀ノエル【ホロライブ切り抜き】",
+          "channel_name": "ホロライブ速報【切り抜きch】",
+          "published_at": null,
+          "duration_seconds": 335,
+          "source_start_seconds": 475,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "rcdZ3wQuP0k",
+          "title": "【白銀諾艾爾】從歌曲聽出了聖誕節的心酸~\"In My Dream\"(機動神腦主題曲)⚔【Hololive/ホロライブ/白銀ノエル】 | 歌曲翻譯剪輯",
+          "channel_name": "R.P.S. Channel",
+          "published_at": null,
+          "duration_seconds": 304,
+          "source_start_seconds": 475,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 3,
@@ -120,7 +147,21 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "0obka8UTVjw",
+      "title": "【#ホロクリスマス歌枠リレー】セミ乱入でときのそらに爆笑される青くゆ【#火威青 #ホロライブ切り抜き #regloss  】",
+      "channel_name": "無名",
+      "published_at": null,
+      "duration_seconds": 481,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b004",
   "source_generated_at": "2026-12-14T06:00:00Z"
 }

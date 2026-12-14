@@ -19,7 +19,7 @@
   "track_count": 14,
   "playable_track_count": 14,
   "talk_chapter_count": 3,
-  "clip_count": 0,
+  "clip_count": 5,
   "tracks": [
     {
       "track_index": 1,
@@ -272,7 +272,73 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "5uYqBuatkIs",
+      "title": "*𝗥𝗶𝘀𝘂 𝗥𝗲𝗹𝗲𝗮𝘀𝗲 𝗡𝗦𝗙𝗪 𝗩𝗲𝗿𝘀𝗶𝗼𝗻 𝗢𝗳 𝗥𝗮𝗯𝗯𝗶𝘁 𝗛𝗼𝗹𝗲 𝗠𝗩* 𝙇𝙞𝙫𝙚 𝙎𝙩𝙧𝙚𝙖𝙢𝙚𝙧 𝙍𝙚𝙖𝙘𝙩𝙞𝙤𝙣:",
+      "channel_name": "Enya Clips",
+      "published_at": null,
+      "duration_seconds": 271,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "6oKi7Ln1kFs",
+      "title": "Liz Loves Hanging Out In All Of Her Senpai's Karaokes【Elizabeth Rose Bloodflame | holoJustice】",
+      "channel_name": "Rayzorexe [2]",
+      "published_at": null,
+      "duration_seconds": 190,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "GLno7sXLDG0",
+      "title": "Risu Sings 1:15 AM During the Karaoke Stream | Ayunda Risu | Hololive Indonesia",
+      "channel_name": "EMUL Clips",
+      "published_at": null,
+      "duration_seconds": 320,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "RSkiGeYuRWg",
+      "title": "This is Why You Shouldn't Wait Any Longer to Join Risu's Membership! | Ayunda Risu | Hololive ID",
+      "channel_name": "EMUL Clips",
+      "published_at": null,
+      "duration_seconds": 221,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "WYO8jeCQ6vA",
+      "title": "【lyrics】ALiCE&u・Ayunda Risu【Ayunda Risu/stream(2024/6/30)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 276,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "w3-b015",
   "source_generated_at": "2026-12-14T05:42:00Z"
 }

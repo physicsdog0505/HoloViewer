@@ -19,7 +19,7 @@
   "track_count": 25,
   "playable_track_count": 25,
   "talk_chapter_count": 21,
-  "clip_count": 0,
+  "clip_count": 12,
   "tracks": [
     {
       "track_index": 1,
@@ -147,7 +147,21 @@
         "Koganei Niko"
       ],
       "version_note": "含調音重唱",
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "q3GdZcz7VTE",
+          "title": "【歌詞付き】四季刻歌(Shikikokuka)・綿飴(Wataame)【虎金妃笑虎/縦型歌枠(2025/4/12)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 230,
+          "source_start_seconds": 2262,
+          "attach_type": "track",
+          "track_index": 8,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 9,
@@ -163,7 +177,21 @@
         "Koganei Niko"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "nB7nyXDoDGQ",
+          "title": "【歌詞付き】吉原ラメント(YoshiwaraLament)・亜沙(Asa)【虎金妃笑虎/縦型歌枠(2025/4/12)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 224,
+          "source_start_seconds": 2582,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 10,
@@ -195,7 +223,21 @@
         "Koganei Niko"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "6hLWTpHa-bE",
+          "title": "【歌詞付き】366日(Sanbyakurokujurokunichi)・HY【虎金妃笑虎/縦型歌枠(2025/4/12)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 348,
+          "source_start_seconds": 3233,
+          "attach_type": "track",
+          "track_index": 11,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 12,
@@ -243,7 +285,21 @@
         "Koganei Niko"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "wwaPzit0CqI",
+          "title": "【歌詞付き】エルフ(Elf)・Ado【虎金妃笑虎/縦型歌枠(2025/4/12)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 259,
+          "source_start_seconds": 4256,
+          "attach_type": "track",
+          "track_index": 14,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 15,
@@ -339,7 +395,21 @@
         "Koganei Niko"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "DOvRyWepwIY",
+          "title": "【歌詞付き】Hope・安室奈美恵(AmuroNamie)【虎金妃笑虎/縦型歌枠(2025/4/12)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 246,
+          "source_start_seconds": 6177,
+          "attach_type": "track",
+          "track_index": 20,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 21,
@@ -355,7 +425,21 @@
         "Koganei Niko"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "yRNr5wTolx0",
+          "title": "【歌詞付き】プライド革命(Pride revolution)・CHiCO with HoneyWorks【虎金妃笑虎/縦型歌枠(2025/4/12)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 233,
+          "source_start_seconds": 6471,
+          "attach_type": "track",
+          "track_index": 21,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 22,
@@ -419,7 +503,21 @@
         "Koganei Niko"
       ],
       "version_note": "安可曲",
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "UPFLt3Aihaw",
+          "title": "【歌詞付き】SPARK-AGAIN・Aimer【虎金妃笑虎/縦型歌枠(2025/4/12)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 239,
+          "source_start_seconds": 7802,
+          "attach_type": "track",
+          "track_index": 25,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     }
   ],
   "talk_chapters": [
@@ -592,7 +690,73 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "0LVCycAvw18",
+      "title": "【歌詞付き】地上の星(Chijo no Hoshi)・中島みゆき(Nakajima Miyuki)【虎金妃笑虎/縦型歌枠(2025/4/12)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 273,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "37NkCD-eBMI",
+      "title": "【歌詞付き】プロローグ(prologue)・Uru【虎金妃笑虎/縦型歌枠(2025/4/12)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 292,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "9NCMF3WGSL8",
+      "title": "【歌詞付き】アンビバレント(ambivalent)・Uru【虎金妃笑虎/縦型歌枠(2025/4/12)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 243,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Z14kVUcNZu0",
+      "title": "【歌詞付き】時代(Jidai)・中島みゆき(Nakajima Miyuki)【虎金妃笑虎/縦型歌枠(2025/4/12)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 264,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "gPs2MhQQyqk",
+      "title": "【歌詞付き】思想犯(Thoughtcrime)・ヨルシカ(yorushika)【虎金妃笑虎/縦型歌枠(2025/4/12)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 252,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "w2-b024",
   "source_generated_at": "2026-12-14T03:38:00Z"
 }

@@ -19,7 +19,7 @@
   "track_count": 10,
   "playable_track_count": 0,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 2,
   "tracks": [
     {
       "track_index": 1,
@@ -200,7 +200,34 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "lx9wz5Lc2PU",
+      "title": "伸びしろしかない『怪物』桐生ココ!!【歌ってみた】",
+      "channel_name": "ビーバー【Vtuber切り抜き】",
+      "published_at": null,
+      "duration_seconds": 211,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "uPCyQSTwqJg",
+      "title": "Kiryu Coco Karaoke Playlist 2021 - Best Japanese Songs Collection 【桐生ココ】2021歌枠ベスト28曲",
+      "channel_name": "Felix172【Coco Clips Only】",
+      "published_at": null,
+      "duration_seconds": 7213,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b081",
   "source_generated_at": "2026-12-14T10:15:00Z"
 }

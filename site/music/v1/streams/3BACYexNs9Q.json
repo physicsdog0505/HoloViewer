@@ -19,7 +19,7 @@
   "track_count": 13,
   "playable_track_count": 13,
   "talk_chapter_count": 13,
-  "clip_count": 0,
+  "clip_count": 7,
   "tracks": [
     {
       "track_index": 1,
@@ -336,7 +336,99 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "4BOcOuC2au8",
+      "title": "Mio Won't Stop Sneezing & Superchat Rain Won't Stop Either【Hololive | Eng Sub】",
+      "channel_name": "OtakMori Clips",
+      "published_at": null,
+      "duration_seconds": 105,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "93hadP3j_NY",
+      "title": "噴嚏連發幫大忙! 咪歐：你們是不是都在監視我甚麼時候打噴嚏…【大神澪】【Hololive 中文】【熟肉】",
+      "channel_name": "單推Ina的烤餅乾工房",
+      "published_at": null,
+      "duration_seconds": 148,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "O-M1kg9prAA",
+      "title": "[ 7 Aug 2021 ] Mio Asks How Much Do We Get Paid Per Sneeze [ Ookami Mio / Eng Subs ]",
+      "channel_name": "Major Arcana #310 Big God Mion",
+      "published_at": null,
+      "duration_seconds": 130,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "_xj9UlFLibo",
+      "title": "狼媽直播中噴嚏打不停...聊天室瞬間充滿大量「幫大忙SC」(ﾟ∀ﾟ;)【大神澪】【Hololive/ホロライブ】【vtuber中文字幕】",
+      "channel_name": "Hololive大好き台湾勢",
+      "published_at": null,
+      "duration_seconds": 132,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "jR6BSDaZXCo",
+      "title": "Mio Bersin dan Mendapatkan Hujan Superchat【 Ookami Mio/Hololive JP 】",
+      "channel_name": "Zephlyn · Hololive Clips",
+      "published_at": null,
+      "duration_seconds": 110,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "om87Hwdv-OA",
+      "title": "[ Hololive ] Мио придумала бизнес-план по... [ RuSub ]",
+      "channel_name": "Yogurt",
+      "published_at": null,
+      "duration_seconds": 65,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "xZed-9OwXh4",
+      "title": "【歌枠精華】優しい彗星/YOASOBI【 ホロライブ / 大神ミオ 】",
+      "channel_name": "リンユエ",
+      "published_at": null,
+      "duration_seconds": 235,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b073",
   "source_generated_at": "2026-12-14T09:30:00Z"
 }

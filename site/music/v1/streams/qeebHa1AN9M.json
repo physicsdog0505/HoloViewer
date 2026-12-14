@@ -19,7 +19,7 @@
   "track_count": 3,
   "playable_track_count": 3,
   "talk_chapter_count": 4,
-  "clip_count": 0,
+  "clip_count": 1,
   "tracks": [
     {
       "track_index": 1,
@@ -104,7 +104,21 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "LOIYurvxFpg",
+      "title": "ラプちゃんが自分の事が大好きで眷属だという事を知ってしまったトワ様w【ホロライブ切り抜き/常闇トワ/ラプラス・ダークネス】",
+      "channel_name": "ば一ちゃるこれくしょん",
+      "published_at": null,
+      "duration_seconds": 63,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b060",
   "source_generated_at": "2026-12-14T10:20:13Z"
 }

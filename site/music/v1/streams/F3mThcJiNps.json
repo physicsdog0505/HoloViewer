@@ -19,7 +19,7 @@
   "track_count": 8,
   "playable_track_count": 8,
   "talk_chapter_count": 1,
-  "clip_count": 0,
+  "clip_count": 4,
   "tracks": [
     {
       "track_index": 1,
@@ -115,7 +115,21 @@
         "Kazama Iroha"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "3RWOEeDkqsE",
+          "title": "【ホロライブ切り抜き】風真君での歌ういろはちゃんのシャルルがイケボでかっこいい【風真いろは】",
+          "channel_name": "みにホロ!",
+          "published_at": null,
+          "duration_seconds": 276,
+          "source_start_seconds": 2481,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 7,
@@ -160,7 +174,47 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "VE2tjNsX3Go",
+      "title": "우아아아아아아!!",
+      "channel_name": "Chegoda",
+      "published_at": null,
+      "duration_seconds": 6,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "uUVmNWcVCmg",
+      "title": "【ホロメンとあの頃に戻れる】懐メロシリーズ・Part10〈14年・15年〉",
+      "channel_name": "ホロライブゲーマーズ【切り抜き】",
+      "published_at": null,
+      "duration_seconds": 9019,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "wvbkwpxEHJY",
+      "title": "[ 카자마 2월 넷째 주 노래모음!! ]",
+      "channel_name": "Chegoda",
+      "published_at": null,
+      "duration_seconds": 1778,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b054",
   "source_generated_at": "2026-12-14T09:45:00Z"
 }

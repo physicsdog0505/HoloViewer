@@ -19,7 +19,7 @@
   "track_count": 12,
   "playable_track_count": 12,
   "talk_chapter_count": 5,
-  "clip_count": 0,
+  "clip_count": 8,
   "tracks": [
     {
       "track_index": 1,
@@ -51,7 +51,21 @@
         "Koganei Niko"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "zQgDkRT2Akw",
+          "title": "【歌詞付き】プラチナ(platinum)・坂本真綾(Sakamoto Maaya)【虎金妃笑虎/歌枠(2025/4/30)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 256,
+          "source_start_seconds": 645,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 3,
@@ -67,7 +81,21 @@
         "Koganei Niko"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "JSE6jczInro",
+          "title": "【歌詞付き】深い森(FukaiMori)・Do As Infinity【虎金妃笑虎/歌枠(2025/4/30)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 237,
+          "source_start_seconds": 910,
+          "attach_type": "track",
+          "track_index": 3,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 4,
@@ -99,7 +127,21 @@
         "Koganei Niko"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "_GnNfHtH7II",
+          "title": "【歌詞付き】悪魔の子(akumanoko)・ヒグチアイ(higuchiai)【虎金妃笑虎/歌枠(2025/4/30)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 224,
+          "source_start_seconds": 1571,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 6,
@@ -131,7 +173,21 @@
         "Koganei Niko"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "XaYcOpD96KA",
+          "title": "【歌詞付き】私がオバさんになっても(WatashigaObasanniNattemo)・森高千里(MoritakaChisato)【虎金妃笑虎/歌枠(2025/4/30)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 253,
+          "source_start_seconds": 2130,
+          "attach_type": "track",
+          "track_index": 7,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 8,
@@ -163,7 +219,21 @@
         "Koganei Niko"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "1CMkIaZl9_o",
+          "title": "【歌詞付き】林檎売りの泡沫少女(RingourinoUtakatashojo)・Yukkedoluce【虎金妃笑虎/歌枠(2025/4/30)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 360,
+          "source_start_seconds": 2786,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 10,
@@ -179,7 +249,21 @@
         "Koganei Niko"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "W5kVflAbWeA",
+          "title": "【歌詞付き】シリョクケンサ(Shiryokukensa)・40㍍P(40mp)【虎金妃笑虎/歌枠(2025/4/30)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 266,
+          "source_start_seconds": 3168,
+          "attach_type": "track",
+          "track_index": 10,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 11,
@@ -256,7 +340,34 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "Em22L-CDx50",
+      "title": "【歌詞付き】会いたくて(Aitakute)・Ado【虎金妃笑虎/歌枠(2025/4/30)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 287,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "uThDPL2kxGY",
+      "title": "【歌詞付き】心という名の不可解(KokoroToIuNanoFukakai)・Ado【虎金妃笑虎/歌枠(2025/4/30)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 268,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "w2-b023",
   "source_generated_at": "2026-12-14T03:28:03Z"
 }

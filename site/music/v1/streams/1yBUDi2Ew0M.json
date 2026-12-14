@@ -20,7 +20,7 @@
   "track_count": 12,
   "playable_track_count": 12,
   "talk_chapter_count": 13,
-  "clip_count": 0,
+  "clip_count": 8,
   "tracks": [
     {
       "track_index": 1,
@@ -333,7 +333,112 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "FiUBU-JXULU",
+      "title": "【lyrics】最強パレパレード(saikyoupareparade)・平野綾, 茅原実里, 後藤邑子【FUWAMOCO/stream(2025/5/2)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 255,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "P5fhZcxDxMc",
+      "title": "【lyrics】シカ色デイズ(Shikairo Days)・シカ部(DeerClub)【FUWAMOCO/stream(2025/5/2)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 205,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "V066F0YUaUc",
+      "title": "ФУВАМОКО осваивают HoloEarth [Hololive RU SUB / FUWAMOCO]",
+      "channel_name": "Munpin Ch.",
+      "published_at": null,
+      "duration_seconds": 223,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Y3rHBj9DyEc",
+      "title": "Fuwawa got sneezed on by a deer! [Hololive/FuwaMoco] [EngSub]",
+      "channel_name": "Yabaii Ch.",
+      "published_at": null,
+      "duration_seconds": 128,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "egbHV2o-pfY",
+      "title": "【lyrics】手紙~拝啓 十五の君へ~(Tegami~HaikeiJugonoKimie~)・アンジェラ・アキ(AngelaAki)【FUWAMOCO/stream(2025/5/2)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 306,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "nGj28IG1cmY",
+      "title": "【lyrics】You & Me・田村ゆかり(tamurayukari)【FUWAMOCO/stream(2025/5/2)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 236,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "u-6RdJE9Ta8",
+      "title": "Moco-chan Accidentally INSULTS Viewer at Their Birthday!",
+      "channel_name": "Alpha.K",
+      "published_at": null,
+      "duration_seconds": 133,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "xA8m0Yog8e8",
+      "title": "【lyrics】空耳ケーキ(Soramimi Cake)・Oranges & Lemons【FUWAMOCO/stream(2025/5/2)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 210,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "w2-b026",
   "source_generated_at": "2026-12-14T03:43:34Z"
 }

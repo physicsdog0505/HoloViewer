@@ -19,7 +19,7 @@
   "track_count": 2,
   "playable_track_count": 2,
   "talk_chapter_count": 3,
-  "clip_count": 0,
+  "clip_count": 2,
   "tracks": [
     {
       "track_index": 1,
@@ -80,7 +80,34 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "GZnTZcmi9qI",
+      "title": "先輩の偉大さに改めて気付く鷹嶺ルイと沙花叉クロヱ【鷹嶺ルイ/沙花叉クロヱ切り抜き】",
+      "channel_name": "ほろこれ[ホロライブ切り抜き]",
+      "published_at": null,
+      "duration_seconds": 111,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "LOIYurvxFpg",
+      "title": "ラプちゃんが自分の事が大好きで眷属だという事を知ってしまったトワ様w【ホロライブ切り抜き/常闇トワ/ラプラス・ダークネス】",
+      "channel_name": "ば一ちゃるこれくしょん",
+      "published_at": null,
+      "duration_seconds": 63,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b061",
   "source_generated_at": "2026-12-14T08:25:00Z"
 }

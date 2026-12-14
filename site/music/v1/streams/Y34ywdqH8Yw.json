@@ -19,7 +19,7 @@
   "track_count": 11,
   "playable_track_count": 11,
   "talk_chapter_count": 6,
-  "clip_count": 0,
+  "clip_count": 9,
   "tracks": [
     {
       "track_index": 1,
@@ -195,7 +195,21 @@
         "Hakos Baelz"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "POyWJLgRA8Q",
+          "title": "Silhouette / KANA-BOON | Cover by Nanashi Mumei & Hakos Baelz",
+          "channel_name": "Moonia",
+          "published_at": null,
+          "duration_seconds": 238,
+          "source_start_seconds": 5340,
+          "attach_type": "track",
+          "track_index": 11,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     }
   ],
   "talk_chapters": [
@@ -248,7 +262,112 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "2LksN8juylY",
+      "title": "ホロライブ 2000年代ジャンプアニソンメドレー",
+      "channel_name": "ホロライブゲーマーズ【切り抜き】",
+      "published_at": null,
+      "duration_seconds": 6765,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "5OqdBwy7QDw",
+      "title": "[하코스 벨즈] 나루토 가라오케 방송을 한 이유?",
+      "channel_name": "돈땃쥐미(Shrew)",
+      "published_at": null,
+      "duration_seconds": 65,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "6V0ygkeCXdw",
+      "title": "【ホロメンとあの頃に戻れる】懐メロシリーズ・Part8〈10年・11年〉",
+      "channel_name": "ホロライブゲーマーズ【切り抜き】",
+      "published_at": null,
+      "duration_seconds": 9710,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "6hsaFN6XBMM",
+      "title": "The Moomsuke Revenge Arc, but she FAILS to channel her HATRED! | Mumei, Bae【GETTING OVER IT】",
+      "channel_name": "BluezKaito",
+      "published_at": null,
+      "duration_seconds": 97,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Js1GDvqGC_8",
+      "title": "ホロライブ 2010年代ジャンプ系列アニソンメドレー",
+      "channel_name": "ホロライブゲーマーズ【切り抜き】",
+      "published_at": null,
+      "duration_seconds": 5629,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Ra0gZqA4WbI",
+      "title": "𝐁𝐚𝐞 𝐞𝐱𝐩𝐨𝐬𝐞𝐬 𝐡𝐞𝐫𝐬𝐞𝐥𝐟 𝐣𝐮𝐬𝐭 𝐚 𝐥𝐢𝐭𝐭𝐥𝐞 𝐛𝐢𝐭",
+      "channel_name": "TheRealDreik2",
+      "published_at": null,
+      "duration_seconds": 57,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "nMDu-GNrR6E",
+      "title": "解釈一致で盛り上がるベールズとファウナの壺男疾風伝【ホロライブEN/切り抜き/日本語翻訳】",
+      "channel_name": "ホロライブEN翻訳切り抜き / MIYA",
+      "published_at": null,
+      "duration_seconds": 138,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "p4NnfZoJXPo",
+      "title": "Fauna, Bae, and Mumei wants to start a Naruto Anime Arc with the CouncilRyS! | 【Getting Over It】",
+      "channel_name": "BluezKaito",
+      "published_at": null,
+      "duration_seconds": 164,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b041",
   "source_generated_at": "2026-12-14T08:07:00Z"
 }

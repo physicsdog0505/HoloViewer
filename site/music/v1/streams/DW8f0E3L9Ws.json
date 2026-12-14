@@ -19,7 +19,7 @@
   "track_count": 14,
   "playable_track_count": 0,
   "talk_chapter_count": 1,
-  "clip_count": 0,
+  "clip_count": 13,
   "tracks": [
     {
       "track_index": 1,
@@ -147,7 +147,21 @@
         "常闇トワ"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "q__xP_B-m9Y",
+          "title": "【Romaji lyrics】シルエット(Silhouette)・KANA-BOON【TokoyamiTowa/stream(2024/6/6)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 238,
+          "source_start_seconds": 3425,
+          "attach_type": "track",
+          "track_index": 8,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 9,
@@ -227,7 +241,21 @@
         "常闇トワ"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "gIbeODlA_7A",
+          "title": "【Romaji lyrics】-ERROR・niki【TokoyamiTowa/stream(2024/6/6)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 237,
+          "source_start_seconds": 5782,
+          "attach_type": "track",
+          "track_index": 13,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 14,
@@ -256,7 +284,151 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "4K6sWSTfYIU",
+      "title": "【熟肉】看到會員資格50個月可以當爺爺的老眷屬,說明要怎樣才能有成為眷屬的資格的永遠大人【常闇トワ/Hololive】",
+      "channel_name": "活著就是為了常闇永遠",
+      "published_at": null,
+      "duration_seconds": 252,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "8Dbj1MhZenk",
+      "title": "【歌詞付き】W/X/Y・Tani Yuuki【常闇トワ/歌枠(2024/6/6)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 273,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "IekH7Zuj0gE",
+      "title": "【歌詞付き】LOVE & ROLL・supercell【常闇トワ/歌枠(2024/6/6)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 291,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "KaJAO5a5zHI",
+      "title": "【歌詞付き】ハレンチ(Harenchi)・ちゃんみな(Chanmina)【常闇トワ/歌枠(2024/6/6)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 197,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "MnPkvSh-x5E",
+      "title": "久しぶりのパチンコトークと競馬トークで視聴者と大盛り上がりする常闇トワ【ホロライブ/切り抜き/鷹嶺ルイ】",
+      "channel_name": "VTuber速報",
+      "published_at": null,
+      "duration_seconds": 287,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "O0Xu-ryt0iE",
+      "title": "【歌詞付き】たばこ(tabako)・コレサワ(koresawa)【常闇トワ/歌枠(2024/6/6)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 355,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "OxQGfnNg6F0",
+      "title": "【歌詞付き】拍手喝采歌合(Hakushu Kassai Uta Awase)・supercell【常闇トワ/歌枠(2024/6/6)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 233,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "UtRcnMF3FOc",
+      "title": "【歌詞付き】青のすみか(Where Our Blue Is)・キタニタツヤ(KitaniTatsuya)【常闇トワ/歌枠(2024/6/6)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 195,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "agXUvAfTvOM",
+      "title": "【歌詞付き】魁(Sakigake)・常闇トワ(TokoyamiTowa)【常闇トワ/歌枠(2024/6/6)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 205,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "lOjjK4JyCv0",
+      "title": "競馬に興味が出てきて有識者のルイ姉に教えて貰い挑戦してみるか迷うトワ様【ホロライブ/常闇トワ/切り抜き】",
+      "channel_name": "こやっち",
+      "published_at": null,
+      "duration_seconds": 349,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "sNQWVUJhaJg",
+      "title": "Towa Brrrrrrrrrrrrrrrrr",
+      "channel_name": "Mira",
+      "published_at": null,
+      "duration_seconds": 85,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "w3-b017",
   "source_generated_at": "2026-12-14T06:43:00Z"
 }

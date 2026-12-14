@@ -19,7 +19,7 @@
   "track_count": 16,
   "playable_track_count": 16,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 11,
   "tracks": [
     {
       "track_index": 1,
@@ -296,7 +296,151 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "1vxGc0ua1EQ",
+      "title": "【さくらみこ】Dreaming Days【Vtuber歌枠/中日字幕】",
+      "channel_name": "島灰",
+      "published_at": null,
+      "duration_seconds": 248,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "3YubHrDinog",
+      "title": "【止まるんじゃねぇぞ】フリージア/Uru【さくらみこ】【歌ってみた】",
+      "channel_name": "ビーバー【Vtuber切り抜き】",
+      "published_at": null,
+      "duration_seconds": 333,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "6ozvVi-Tgf4",
+      "title": "【さくらみこ】みこちが歌う\"うっせぇわ\"が可愛すぎる!!【ホロライブ切り抜き】",
+      "channel_name": "ホロライブ切り抜きSAI【Vtuber切り抜き】",
+      "published_at": null,
+      "duration_seconds": 192,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Ct54YdmqVas",
+      "title": "Sakura Miko Fan service for the SIMPS【Hololive】Eng Sub Vtuber Clips",
+      "channel_name": "Saki Subs",
+      "published_at": null,
+      "duration_seconds": 256,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "NVYzfZt2Zks",
+      "title": "【ホロライブ切り抜き】さくらみこ登録者数100万人への軌跡~2年8ヵ月の歩み~【サクラカゼ】",
+      "channel_name": "ホロライブ切り抜きヤマト",
+      "published_at": null,
+      "duration_seconds": 231,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ZWrPisSRDFM",
+      "title": "會長最後的推文,以及大家的祝福!【Hololive/桐生ココ/中文字幕】",
+      "channel_name": "Cinderella",
+      "published_at": null,
+      "duration_seconds": 206,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "eEHoacJ6swI",
+      "title": "ある曲を歌うためにリスナーに喧嘩を売ってもらうさくらみこ【ホロライブ切り抜き】",
+      "channel_name": "ホロライブ速報【切り抜きch】",
+      "published_at": null,
+      "duration_seconds": 95,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "nEnX0-EPc4c",
+      "title": "わざとリスナーと喧嘩を始めるみこち【さくらみこ】【切り抜き】",
+      "channel_name": "ビーバー【Vtuber切り抜き】",
+      "published_at": null,
+      "duration_seconds": 110,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "oFu8ujwL7Hc",
+      "title": "【Vtuber中文】Miko發放粉絲福利~卻被說成是小寶寶在吸奶【さくらみこ】",
+      "channel_name": "煞氣a單推人",
+      "published_at": null,
+      "duration_seconds": 199,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "qkvCsz37VyM",
+      "title": "【Vtuber 中字】越來越像某藍色女神(智障)的櫻巫女 Hololive(櫻巫女 / さくらみこ)",
+      "channel_name": "製樂鯊魚",
+      "published_at": null,
+      "duration_seconds": 220,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "tkEYC0WO8i0",
+      "title": "【さくらみこ】全然圧を感じないふにゃふにゃ\"うっせぇわ\"を歌うさくらみこ【ホロライブ切り抜き/hololive】",
+      "channel_name": "さくらみこ切り抜き隊",
+      "published_at": null,
+      "duration_seconds": 211,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b090",
   "source_generated_at": "2026-12-14T12:00:00Z"
 }

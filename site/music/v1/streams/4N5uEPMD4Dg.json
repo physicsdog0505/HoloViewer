@@ -19,7 +19,7 @@
   "track_count": 7,
   "playable_track_count": 7,
   "talk_chapter_count": 8,
-  "clip_count": 0,
+  "clip_count": 3,
   "tracks": [
     {
       "track_index": 1,
@@ -200,7 +200,47 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "A19gGV-zRbs",
+      "title": "【生誕ライブ告知】ずっと憧れてた“主役\"について語る番長【 #ろきじめ #轟はじめ #ホロライブ #ホロライブ切り抜き #hololivedev_is #新人vtuber #regloss 】",
+      "channel_name": "轟はじめ切り抜き【ろきじめ】",
+      "published_at": null,
+      "duration_seconds": 579,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "so-yP3TVUsA",
+      "title": "6月7日の生誕3Dライブへの思いを語る番長【ホロライブ切り抜き/轟はじめ】",
+      "channel_name": "ばんきちゃ【ホロライブ 轟はじめ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 678,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ychwMyaDYkM",
+      "title": "轟はじめ3D生誕ライブを\"\"絶対見るべき\"\"ってなりそうな話をするばんちょー【ホロライブ切り抜き/轟はじめ/ReGLOSS/DEV_IS】",
+      "channel_name": "DEV_ISちょきちょき",
+      "published_at": null,
+      "duration_seconds": 493,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "w2-b020",
   "source_generated_at": "2026-12-14T02:21:00Z"
 }

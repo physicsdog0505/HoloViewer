@@ -19,7 +19,7 @@
   "track_count": 18,
   "playable_track_count": 18,
   "talk_chapter_count": 0,
-  "clip_count": 0,
+  "clip_count": 2,
   "tracks": [
     {
       "track_index": 1,
@@ -311,7 +311,34 @@
     }
   ],
   "talk_chapters": [],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "OccENB2jhkM",
+      "title": "El Porqué Laplus esta Haciendo Menos Directos en Twitch Últimamente | [hololive/CC]",
+      "channel_name": "K-Capo2000, El Loro Más Gordo del Za Warudo 🦜🌍",
+      "published_at": null,
+      "duration_seconds": 438,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Q7QXguVimwA",
+      "title": "초창기 시절과 확연히 달라진 노래 실력 [ 라플라스 다크니스 / 홀로라이브 ]",
+      "channel_name": "라플라스最強伝説🛸💜",
+      "published_at": null,
+      "duration_seconds": 118,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "w3-b009",
   "source_generated_at": "2026-12-14T04:01:00Z"
 }

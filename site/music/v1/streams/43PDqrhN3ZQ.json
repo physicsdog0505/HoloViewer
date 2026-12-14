@@ -19,7 +19,7 @@
   "track_count": 18,
   "playable_track_count": 0,
   "talk_chapter_count": 0,
-  "clip_count": 0,
+  "clip_count": 2,
   "tracks": [
     {
       "track_index": 1,
@@ -163,7 +163,21 @@
         "Ookami Mio"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "KQU-2W0L_fE",
+          "title": "Ookami Mio - Uchiage Hanabi(cover)//Sub. Español y Romaji",
+          "channel_name": "Beori Ch. ベオリ",
+          "published_at": null,
+          "duration_seconds": 283,
+          "source_start_seconds": 3266,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 10,
@@ -311,7 +325,21 @@
     }
   ],
   "talk_chapters": [],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "nZuyuA-fJno",
+      "title": "說出神奇食記的天音彼方",
+      "channel_name": "Vtuber箱推",
+      "published_at": null,
+      "duration_seconds": 226,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b109",
   "source_generated_at": "2026-12-14T11:10:00Z"
 }

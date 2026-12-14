@@ -26,7 +26,7 @@
   "track_count": 12,
   "playable_track_count": 12,
   "talk_chapter_count": 5,
-  "clip_count": 0,
+  "clip_count": 23,
   "tracks": [
     {
       "track_index": 1,
@@ -123,7 +123,21 @@
         "Todoroki Hajime"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "lm6scsNRzDk",
+          "title": "CH4NGE Giga【cover】#amanekanata #todorokihajime #hololive",
+          "channel_name": "jack the clipper",
+          "published_at": null,
+          "duration_seconds": 28,
+          "source_start_seconds": 1262,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 7,
@@ -209,7 +223,34 @@
         "Amane Kanata"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "aVePPWHUZpk",
+          "title": "【歌詞付き】きゅーぴっど。(Cupid)・天音かなた(AmaneKanata)【天音かなた/3DLive(2025/4/22)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 197,
+          "source_start_seconds": 2390,
+          "attach_type": "track",
+          "track_index": 11,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "jgJCqQlfp50",
+          "title": "Thank you, Amane Kanata! 【Tribute MV】",
+          "channel_name": "Boubon Clipper Ch.",
+          "published_at": null,
+          "duration_seconds": 199,
+          "source_start_seconds": 2390,
+          "attach_type": "track",
+          "track_index": 11,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 12,
@@ -270,7 +311,268 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "5HeJO9u91aw",
+      "title": "【lyrics】Preserved Roses・T.M.Revolution×水樹奈々(mizuki nana)【天音かなた/Ayunda Risu/3DLive(2025/4/22)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 215,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "9AQZl2mruzA",
+      "title": "【歌詞付き】CH4NGE・Giga【天音かなた/轟はじめ/3DLive(2025/4/22)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 135,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ETSSEX4LWas",
+      "title": "【歌詞付き】花になって(HananiNatte)・緑黄色社会(ryokuoushokushakai)【天音かなた/3DLive(2025/4/22)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 202,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "HcqA3-o2DS4",
+      "title": "【歌詞付き】U・millennium parade【天音かなた/3DLive(2025/4/22)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 186,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Hh8lEK1sF2s",
+      "title": "㋰責任集合体 - マサラダ【天音かなた/戌神ころね/大神ミオ】【歌詞中文翻譯】",
+      "channel_name": "Fir3k0",
+      "published_at": null,
+      "duration_seconds": 218,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Mr0iL4xfJoQ",
+      "title": "【歌詞付き】ずうっといっしょ!(Always be with you)・キタニタツヤ(KitaniTatsuya)【天音かなた/AZKi/百鬼あやめ/雪花ラミィ/3DLive(2025/4/22)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 182,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Q7elLSLWmTM",
+      "title": "ずうっといっしょ! - キタニタツヤ【天音かなた/百鬼あやめ/AZKi/雪花ラミィ】【歌詞中文翻譯】",
+      "channel_name": "Fir3k0",
+      "published_at": null,
+      "duration_seconds": 183,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "TPGxLh_hZWI",
+      "title": "CH4NGE - Giga【天音かなた/轟はじめ】【歌詞中文翻譯】",
+      "channel_name": "Fir3k0",
+      "published_at": null,
+      "duration_seconds": 135,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "TQaLOzy5YOU",
+      "title": "UNDEAD - YOASOBI【天音かなた】【歌詞中文翻譯】",
+      "channel_name": "Fir3k0",
+      "published_at": null,
+      "duration_seconds": 188,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "XuobizHHthE",
+      "title": "花になって - 緑黄色社会【天音かなた】【歌詞中文翻譯】",
+      "channel_name": "Fir3k0",
+      "published_at": null,
+      "duration_seconds": 201,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ZJruQgdmc7A",
+      "title": "すずめ - RADWIMPS【天音かなた】【歌詞中文翻譯】",
+      "channel_name": "Fir3k0",
+      "published_at": null,
+      "duration_seconds": 247,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "d3yc3NYQkrY",
+      "title": "【歌詞付き】UNDEAD・YOASOBI【天音かなた/3DLive(2025/4/22)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 186,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "fkCa12tj3GY",
+      "title": "ロストワンの号哭 - Neru【天音かなた】【歌詞中文翻譯】",
+      "channel_name": "Fir3k0",
+      "published_at": null,
+      "duration_seconds": 218,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "h-KwR3Q5XC0",
+      "title": "【歌詞付き】なにやってもうまくいかない(naniyattemoumakuikanai)・meiyo【天音かなた/3DLive(2025/4/22)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 152,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "oF7hkPx6p6U",
+      "title": "【歌詞付き】酔いどれ知らず(yoidoreshirazu)・Kanaria【天音かなた/3DLive(2025/4/22)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 136,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ot-TzfwE5RA",
+      "title": "【歌詞付き】ロストワンの号哭(Lost One's Weeping)・Neru【天音かなた/3DLive(2025/4/22)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 218,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "pWbFaIerOTw",
+      "title": "【歌詞付き】すずめ(suzume)・RADWIMPS【天音かなた/3DLive(2025/4/22)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 250,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "q559sJonvNA",
+      "title": "【ラミィちゃん誕生日記念2025】ここ1年で歌ったお歌まとめ【雪花ラミィ/切り抜き】",
+      "channel_name": "松ぼっくりタケシ",
+      "published_at": null,
+      "duration_seconds": 1560,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "qy0w_0EGShk",
+      "title": "酔いどれ知らず - Kanaria【天音かなた】【歌詞中文翻譯】",
+      "channel_name": "Fir3k0",
+      "published_at": null,
+      "duration_seconds": 138,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "vQvnH31d25Q",
+      "title": "【#holoRUST】全チャでオフ会の募集をし会場を設営するもまさかのオフ会0人で黒歴史を抹消する為に会場をミサイルで爆破するぺこらw【ホロライブ切り抜き/兎田ぺこら/AZKi】",
+      "channel_name": "ホロライ部【ホロライブ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 642,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "w2-b023",
   "source_generated_at": "2026-12-14T03:35:00Z"
 }

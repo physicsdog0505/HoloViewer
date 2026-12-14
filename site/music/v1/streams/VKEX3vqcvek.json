@@ -19,7 +19,7 @@
   "track_count": 17,
   "playable_track_count": 17,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 17,
   "tracks": [
     {
       "track_index": 1,
@@ -275,7 +275,34 @@
         "Houshou Marine"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "2Sk_buXLQis",
+          "title": "宝鐘マリン17歳がホロメンとリスナーに伝えたいこと+おまけ",
+          "channel_name": "きりぬきまる",
+          "published_at": null,
+          "duration_seconds": 303,
+          "source_start_seconds": 5441,
+          "attach_type": "track",
+          "track_index": 16,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "vcgvB2WpWkk",
+          "title": "【宝鐘マリン】目元に皺が出来て発狂するマリン船長(17)",
+          "channel_name": "Vを切り抜きたい",
+          "published_at": null,
+          "duration_seconds": 113,
+          "source_start_seconds": 5441,
+          "attach_type": "track",
+          "track_index": 16,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 17,
@@ -291,7 +318,47 @@
         "Houshou Marine"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "0ej9jHOOy5c",
+          "title": "乾燥で目元のしわが限界を迎え、団長に嘆くマリン船長【ホロライブ切り抜き】",
+          "channel_name": "ホロライブ切り抜き【Marine Times】",
+          "published_at": null,
+          "duration_seconds": 174,
+          "source_start_seconds": 5971,
+          "attach_type": "track",
+          "track_index": 17,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "1r7DJsG9XEI",
+          "title": "ホロライブメンバーの「はにゃ?」っぽいもの集めてみた【ホロライブ切り抜き】 #Shorts",
+          "channel_name": "ホロライブ切り抜き あ～るす",
+          "published_at": null,
+          "duration_seconds": 13,
+          "source_start_seconds": 5971,
+          "attach_type": "track",
+          "track_index": 17,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "MepYAwVc9Nk",
+          "title": "ホロライブメンバーの「はにゃ?」と「はにゃ」っぽいもの集めてみた【ホロライブ切り抜き】",
+          "channel_name": "ホロライブ切り抜き あ～るす",
+          "published_at": null,
+          "duration_seconds": 367,
+          "source_start_seconds": 5971,
+          "attach_type": "track",
+          "track_index": 17,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     }
   ],
   "talk_chapters": [
@@ -312,7 +379,164 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "5AvFNSeeEhM",
+      "title": "お肌の曲がり角が気になりだした船長【ホロライブ/宝鐘マリン/切り抜き】",
+      "channel_name": "ホロライブ切り抜き ホロキリ!",
+      "published_at": null,
+      "duration_seconds": 181,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "7a8Z6JtJNE4",
+      "title": "保湿を怠り1日で3才老けてキレ散らかすマリン船長【ホロライブ切り抜き】【宝鐘マリン】",
+      "channel_name": "マリアージュ【V切り抜きch】",
+      "published_at": null,
+      "duration_seconds": 181,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ATW_tQ8dmkM",
+      "title": "【ホロライブ】マリン船長の歌うシャルル!【宝鐘マリン】",
+      "channel_name": "Vびより！ 切り抜きch",
+      "published_at": null,
+      "duration_seconds": 237,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "IMiY-K9TWFI",
+      "title": "[Eng Sub] The wrinkles around eyes drive Marine crazy (Houshou Marine)[Hololive]",
+      "channel_name": "Vtuber Collection",
+      "published_at": null,
+      "duration_seconds": 155,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "KmpmDySu6y8",
+      "title": "【ホロライブ】消えないシワに動揺して叫き散らかすマリン船長【宝鐘マリン/切り抜き】",
+      "channel_name": "毎日マリン!![宝鐘マリン切り抜き]",
+      "published_at": null,
+      "duration_seconds": 234,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "T8QOWdfIONw",
+      "title": "17歳の設定を超えていくマリン船長まとめ【ホロライブ切り抜き】【宝鐘マリン】",
+      "channel_name": "マリアージュ【V切り抜きch】",
+      "published_at": null,
+      "duration_seconds": 682,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "WSGQu7wAg1M",
+      "title": "【宝鐘マリン】Butter-fly / 和田光司 【日中字幕/寶鐘瑪琳】",
+      "channel_name": "ウルトラP的毛球烘焙屋",
+      "published_at": null,
+      "duration_seconds": 290,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ZCqn39B8gUg",
+      "title": "〇〇歳だよね?と言われたマリン船長の反応まとめ【ホロライブ切り抜き/宝鐘マリン/無限17歳編】",
+      "channel_name": "ゴトー",
+      "published_at": null,
+      "duration_seconds": 427,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "_K1XbjBFjuA",
+      "title": "サムネで「宝鐘マリン(78歳)」に会えると思っていたリスナーを釣ってしまう宝鐘マリン【ホロライブ切り抜き】",
+      "channel_name": "ホロライブ速報【切り抜きch】",
+      "published_at": null,
+      "duration_seconds": 208,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "hp5nNQ_UFyc",
+      "title": "【4/13】ホロライブの昨日の見所まとめてみました【天音かなた・さくらみこ・大空スバル・桃鈴ねね・戌神ころね・ときのそら・宝鐘マリン・兎田ぺこら・角巻わため・白銀ノエル/ホロライブ切り抜き】",
+      "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
+      "published_at": null,
+      "duration_seconds": 752,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "mZl1p8f_K38",
+      "title": "マリン醬進化(? (歌回Butterfly)【ホロライブ/宝鐘マリン】",
+      "channel_name": "ぶなか",
+      "published_at": null,
+      "duration_seconds": 262,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "tPHf8nMh7r8",
+      "title": "【Hololive中文精華】沒有受男人歡迎過的船長 但是卻很受OO的歡迎【宝鐘マリン】",
+      "channel_name": "UF烤肉莊【ゆーエフ切り抜き莊】",
+      "published_at": null,
+      "duration_seconds": 49,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b084",
   "source_generated_at": "2026-12-14T10:22:00Z"
 }

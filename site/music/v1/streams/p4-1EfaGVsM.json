@@ -19,7 +19,7 @@
   "track_count": 8,
   "playable_track_count": 8,
   "talk_chapter_count": 0,
-  "clip_count": 0,
+  "clip_count": 4,
   "tracks": [
     {
       "track_index": 1,
@@ -151,7 +151,60 @@
     }
   ],
   "talk_chapters": [],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "7026tzC80TA",
+      "title": "miko有要玩7日殺嗎?【櫻巫女/さくらみこ】【hololive​​/ホロライブ】#ホロ7DTD",
+      "channel_name": "阿咽鼻咽35P",
+      "published_at": null,
+      "duration_seconds": 101,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "TFDazC60pJo",
+      "title": "ミオしゃの新企画を楽しみにし、さっそくあじまるシミュレーターを起動するわためぇ【角巻わため/ホロライブ切り抜き】",
+      "channel_name": "カットライブ / CutLive",
+      "published_at": null,
+      "duration_seconds": 336,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "c0-8YYt-njo",
+      "title": "【角巻わため】ミオしゃ主催の企画に呼ばれて嬉しいわため【ホロライブ切り抜き】",
+      "channel_name": "わための研究室",
+      "published_at": null,
+      "duration_seconds": 667,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "t-FnegYakrg",
+      "title": "ホロ鯖7days to dieの詳細なお話ところねが箱ゲーに来てくれて嬉しいわためのスバルとの生活を想像する話【角巻わため/ホロライブ】",
+      "channel_name": "ホロDEV_ISの部屋",
+      "published_at": null,
+      "duration_seconds": 550,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "w3-b012",
   "source_generated_at": "2026-12-14T04:29:00Z"
 }

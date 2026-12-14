@@ -19,7 +19,7 @@
   "track_count": 11,
   "playable_track_count": 11,
   "talk_chapter_count": 3,
-  "clip_count": 0,
+  "clip_count": 1,
   "tracks": [
     {
       "track_index": 1,
@@ -35,7 +35,21 @@
         "Tokino Sora"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "rLLemdTFdlA",
+          "title": "【ときのそら】雀斑/そばかす【歌枠/中文字幕】",
+          "channel_name": "Claudia Li [Holo翻譯站]",
+          "published_at": null,
+          "duration_seconds": 256,
+          "source_start_seconds": 255,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 2,

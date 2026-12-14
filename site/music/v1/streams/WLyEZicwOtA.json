@@ -19,7 +19,7 @@
   "track_count": 22,
   "playable_track_count": 22,
   "talk_chapter_count": 1,
-  "clip_count": 0,
+  "clip_count": 43,
   "tracks": [
     {
       "track_index": 1,
@@ -83,7 +83,21 @@
         "星街すいせい"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "npRm__WLC9Q",
+          "title": "【English lyrics】メリッサ(melissa)・ポルノグラフィティ(pornograffitti)【HoshimachiSuisei/stream(2021/1/16)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 266,
+          "source_start_seconds": 1053,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 5,
@@ -99,7 +113,21 @@
         "星街すいせい"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "NetE7dLIZyc",
+          "title": "【Romaji lyrics】again・YUI【HoshimachiSuisei/stream(2021/1/16)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 249,
+          "source_start_seconds": 1393,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 6,
@@ -195,7 +223,34 @@
         "星街すいせい"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "jXZb8hsiYaw",
+          "title": "【星の彼方】秒針を噛む 雙人合唱【雙聲道版本】",
+          "channel_name": "Vtuber中譯精華存放倉庫",
+          "published_at": null,
+          "duration_seconds": 255,
+          "source_start_seconds": 3262,
+          "attach_type": "track",
+          "track_index": 11,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "mFAAx6YQ1G4",
+          "title": "【Romaji lyrics】秒針を噛む(Byoushin wo Hamu)・ずっと真夜中でいいのに。【HoshimachiSuisei/stream(2021/1/16)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 257,
+          "source_start_seconds": 3262,
+          "attach_type": "track",
+          "track_index": 11,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 12,
@@ -291,7 +346,21 @@
         "星街すいせい"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "dBqVa2FJ7Xk",
+          "title": "【Romaji lyrics】愛を伝えたいだとか(Ai o tsutaetaidatoka)・あいみょん(aimyong)【HoshimachiSuisei/stream(2021/1/16)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 233,
+          "source_start_seconds": 5145,
+          "attach_type": "track",
+          "track_index": 17,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 18,
@@ -339,7 +408,21 @@
         "星街すいせい"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "pms9PzCYS_A",
+          "title": "【Romaji lyrics】unravel・TK from 凛として時雨(TK from Lingtositesigure)【HoshimachiSuisei/stream(2021/1/16)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 243,
+          "source_start_seconds": 5920,
+          "attach_type": "track",
+          "track_index": 20,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 21,
@@ -355,7 +438,21 @@
         "星街すいせい"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "pSNOKJBWWVw",
+          "title": "【Romaji lyrics】The Everlasting Guilty Crown・EGOIST【HoshimachiSuisei/stream(2021/1/16)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 326,
+          "source_start_seconds": 6228,
+          "attach_type": "track",
+          "track_index": 21,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 22,
@@ -371,7 +468,151 @@
         "星街すいせい"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "ChO05Vu1ItE",
+          "title": "The moment Hoshimachi Suisei reached 2 million subscribers",
+          "channel_name": "tsurumi Ch.",
+          "published_at": null,
+          "duration_seconds": 66,
+          "source_start_seconds": 6642,
+          "attach_type": "track",
+          "track_index": 22,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "HImfseHVKjo",
+          "title": "【歌詞付き】恋になりたいAQUARIUM(KoininaritaiAquarium)・Aqours【星街すいせい/歌枠(2021/1/16)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 303,
+          "source_start_seconds": 6642,
+          "attach_type": "track",
+          "track_index": 22,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "PPsM30DiQi8",
+          "title": "Hoshimachi Suisei's nickname collection Part2【hololive/clip/Eng sub】",
+          "channel_name": "hololive clipland EN",
+          "published_at": null,
+          "duration_seconds": 567,
+          "source_start_seconds": 6642,
+          "attach_type": "track",
+          "track_index": 22,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "_1j4B7EkHfU",
+          "title": "【歌詞付き】行くぜっ!怪盗少女(Ikuze!KaitouShoujo)・ももいろクローバーZ(MomoiroCloverZ)【星街すいせい/歌枠(2021/1/16)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 224,
+          "source_start_seconds": 6642,
+          "attach_type": "track",
+          "track_index": 22,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "i_P9zYwThOc",
+          "title": "すいちゃんが歌う『ハッピバースデー』が独特すぎるw【星街すいせい】【切り抜き】",
+          "channel_name": "ビーバー【Vtuber切り抜き】",
+          "published_at": null,
+          "duration_seconds": 26,
+          "source_start_seconds": 6642,
+          "attach_type": "track",
+          "track_index": 22,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "rHAWZr8uQe8",
+          "title": "【星街すいせい】群青【vtuber歌枠/中日字幕】",
+          "channel_name": "島灰",
+          "published_at": null,
+          "duration_seconds": 246,
+          "source_start_seconds": 6642,
+          "attach_type": "track",
+          "track_index": 22,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "s8_S_7trD3Q",
+          "title": "【作業用BGM】星街すいせい2021歌枠精選☄️【星街すいせい/Hololive/ホロライブ】",
+          "channel_name": "美兎推し單人翻譯隊",
+          "published_at": null,
+          "duration_seconds": 5280,
+          "source_start_seconds": 6642,
+          "attach_type": "track",
+          "track_index": 22,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "u-WT9BTCbL0",
+          "title": "すいちゃんは今日もかわいい!【Hololive Animation | 星街すいせい】",
+          "channel_name": "Reiruka れいるか",
+          "published_at": null,
+          "duration_seconds": 22,
+          "source_start_seconds": 6642,
+          "attach_type": "track",
+          "track_index": 22,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "vJLccWx5BFw",
+          "title": "【Hololive/星街彗星】恋になりたい AQUARIUM 70萬這天我要成為學園偶像!【歌枠/中日字幕】【ホロライブ】",
+          "channel_name": "Hololive台灣應援烤肉屋",
+          "published_at": null,
+          "duration_seconds": 311,
+          "source_start_seconds": 6642,
+          "attach_type": "track",
+          "track_index": 22,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "vrs8HTdGu5E",
+          "title": "【星街すいせい】群青(歌枠切り抜き)",
+          "channel_name": "白菜【はくさい】小烤肉攤",
+          "published_at": null,
+          "duration_seconds": 251,
+          "source_start_seconds": 6642,
+          "attach_type": "track",
+          "track_index": 22,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "wi9KY13qVoY",
+          "title": "【歌詞付き】気まぐれロマンティック(kimagureromantic)・いきものがかり(ikimonogakari)【星街すいせい/歌枠(2021/1/16)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 240,
+          "source_start_seconds": 6642,
+          "attach_type": "track",
+          "track_index": 22,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     }
   ],
   "talk_chapters": [
@@ -384,7 +625,333 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "0uUHFd1HtWw",
+      "title": "【星街すいせい】海の幽霊【歌枠/中日字幕】",
+      "channel_name": "Claudia Li [Holo翻譯站]",
+      "published_at": null,
+      "duration_seconds": 239,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "16TRxYti9bU",
+      "title": "【歌詞付き】イジワルしないで抱きしめてよ(Don't be spiteful, but embrace me)・Juice=Juice【星街すいせい/歌枠(2021/1/16)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 241,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "1FDUJz3xgUk",
+      "title": "【HololiveJP】星街すいせい / Pretender【Singing Clip】【CHINESE/JAPANESE SUBS】",
+      "channel_name": "Xenitism 仙草- 「ジェニチスム」",
+      "published_at": null,
+      "duration_seconds": 321,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "3OgIeQB8Edw",
+      "title": "【歌詞付き】変わらないもの(kawaranaimono)・奥華子(okunhanako)【星街すいせい/歌枠(2021/1/16)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 277,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "4-X3fFlwNzg",
+      "title": "【にじホロ】ラフメイカーの違い【星街すいせい/雨森小夜/ホロライブ/にじさんじ/切り抜き】",
+      "channel_name": "あいらV【Vtuber切り抜き】",
+      "published_at": null,
+      "duration_seconds": 14,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "4q1K0YwqFdY",
+      "title": "【歌詞付き】君じゃなきゃダメみたい(KimijyanakyaDamemitai)・オーイシマサヨシ(oishimasayoshi)【星街すいせい/歌枠(2021/1/16)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 229,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "6V0ygkeCXdw",
+      "title": "【ホロメンとあの頃に戻れる】懐メロシリーズ・Part8〈10年・11年〉",
+      "channel_name": "ホロライブゲーマーズ【切り抜き】",
+      "published_at": null,
+      "duration_seconds": 9710,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "B6xx4fTOw_U",
+      "title": "【歌詞付き】夜に駆ける(yorunikakeru)・YOASOBI【星街すいせい/歌枠(2021/1/16)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 259,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "E2Jhw3u03Qk",
+      "title": "【星街すいせい】すいちゃんが歌う\"変わらないもの\"がエモすぎる。。。【ホロライブ/hololive/切り抜き】",
+      "channel_name": "ホロライブ切り抜きSAI【Vtuber切り抜き】",
+      "published_at": null,
+      "duration_seconds": 280,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "F4Kg3MJRFQo",
+      "title": "[EN] Sui-chan singing Happy Birthday",
+      "channel_name": "Tanegi Honeydew",
+      "published_at": null,
+      "duration_seconds": 56,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "IVrmJ_Y7hQQ",
+      "title": "【歌詞付き】群青(gunjou)・YOASOBI【星街すいせい/歌枠(2021/1/16)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 246,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ODq-di8_qY0",
+      "title": "【星街すいせい】unravel【vtuber歌枠/中文字幕】",
+      "channel_name": "島灰",
+      "published_at": null,
+      "duration_seconds": 244,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "OFeSXP-NFKw",
+      "title": "【Romaji lyrics】海の幽霊(uminoyuurei)・米津玄師(YonezuKenshi)【HoshimachiSuisei/stream(2021/1/16)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 234,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "RkrXkiCv5MI",
+      "title": "【歌詞付き】ラフ・メイカー(Laugh Maker)・BUMP OF CHICKEN【星街すいせい/歌枠(2021/1/16)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 223,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "TXSJGNqMbSc",
+      "title": "【にじホロ】星街すいせいと不破湊の夜に駆けるの違い【ホロライブ/にじさんじ/切り抜き】",
+      "channel_name": "あいらV【Vtuber切り抜き】",
+      "published_at": null,
+      "duration_seconds": 12,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "WTVaDn0p09w",
+      "title": "【歌詞付き】馬と鹿(Uma to Shika)・米津玄師(YonezuKenshi)【星街すいせい/歌枠(2021/1/16)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 264,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ZJjo4Sm3jIw",
+      "title": "【にじホロ】星街すいせいと雨森小夜のラフメイカーの違い【ホロライブ/にじさんじ/切り抜き】",
+      "channel_name": "あいらV【Vtuber切り抜き】",
+      "published_at": null,
+      "duration_seconds": 14,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "aToUIKFDtxw",
+      "title": "【歌詞付き】砂の惑星(Suna no Wakusei)・米津玄師(YonezuKenshi)【星街すいせい/歌枠(2021/1/16)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 239,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "aVNnKvHp4T8",
+      "title": "【歌詞付き】全力☆Summer!(Zenryoku☆Summer)・angela【星街すいせい/歌枠(2021/1/16)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 229,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "fqjUYYnojY8",
+      "title": "【歌詞付き】asphyxia・Cö shu Nie【星街すいせい/歌枠(2021/1/16)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 177,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "iO67HDqFXAA",
+      "title": "🌈【爆笑シーンまとめ】10分で分かるにじさんじとホロライブの違いpart7【宝鐘マリン/葛葉/さくらみこ/剣持刀也/百鬼あやめ/叶/三枝明那/花畑チャイカ/白銀ノエル/切り抜き】",
+      "channel_name": "あいらV【Vtuber切り抜き】",
+      "published_at": null,
+      "duration_seconds": 574,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "jnFdmD22SFM",
+      "title": "【星街すいせい】Pretender/Official髭男dism 【中日字幕】",
+      "channel_name": "總長家の備用烤肉架",
+      "published_at": null,
+      "duration_seconds": 319,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "lvaYff0CoWQ",
+      "title": "【歌詞付き】タマシイレボリューション(Tamashii Revolution)・Superfly【星街すいせい/歌枠(2021/1/16)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 221,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "xmVsORfqb_k",
+      "title": "【歌詞付き】Pretender・Official髭男dism(Official HIGE DANdism)【星街すいせい/歌枠(2021/1/16)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 320,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "zoJsVexVjXM",
+      "title": "Suisei: I LOVE YOU ❤",
+      "channel_name": "GUSTI SDY",
+      "published_at": null,
+      "duration_seconds": 6,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b092",
   "source_generated_at": "2026-12-14T11:52:00Z"
 }

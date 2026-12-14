@@ -19,7 +19,7 @@
   "track_count": 9,
   "playable_track_count": 9,
   "talk_chapter_count": 9,
-  "clip_count": 0,
+  "clip_count": 3,
   "tracks": [
     {
       "track_index": 1,
@@ -240,7 +240,47 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "Cz2Xkx6von8",
+      "title": "[Vtuber精華]日常的歌回日常的空媽遜【Hololive中文】(時乃空/ときのそら)",
+      "channel_name": "羽月的行動烤肉攤",
+      "published_at": null,
+      "duration_seconds": 193,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "nyL16Hy5tiw",
+      "title": "Sora is quick to respond to fan requests.【Hololive/English subtitles】",
+      "channel_name": "Hololover 切り抜き(Hololive Clips)",
+      "published_at": null,
+      "duration_seconds": 137,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "rcsMJY4ZylE",
+      "title": "Tokino Sora, 2022's all clips 【Hololive/English subtitles】",
+      "channel_name": "Hololover 切り抜き(Hololive Clips)",
+      "published_at": null,
+      "duration_seconds": 4468,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b038",
   "source_generated_at": "2026-12-14T07:07:00Z"
 }

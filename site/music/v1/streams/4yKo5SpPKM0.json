@@ -19,7 +19,7 @@
   "track_count": 7,
   "playable_track_count": 7,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 14,
   "tracks": [
     {
       "track_index": 1,
@@ -51,7 +51,21 @@
         "儒烏風亭らでん"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "Yq88ZOghpR4",
+          "title": "【歌枠】フィーリングラデーション/儒烏風亭らでん(ReGLOOS)",
+          "channel_name": "青ヤギ BlueNovel 【小説紹介】",
+          "published_at": null,
+          "duration_seconds": 234,
+          "source_start_seconds": 375,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 3,
@@ -152,7 +166,177 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "0eJIbK_JdI8",
+      "title": "【90万人耐久歌枠】90万人達成の瞬間! Joy!!/儒烏風亭らでん(SMAP)  【らでん/儒烏風亭らでん/ホロライブ/切り抜き/リグロス】",
+      "channel_name": "青ヤギ BlueNovel 【小説紹介】",
+      "published_at": null,
+      "duration_seconds": 262,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "1ClYy_t2IJg",
+      "title": "Over 900,000 Subscribers! The Singing Stream of Jurou Fuu Tei Raden is Too Amazing!",
+      "channel_name": "hololive-translate-clips",
+      "published_at": null,
+      "duration_seconds": 341,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "9wTxppMP6UM",
+      "title": "【感動】Moment of Reaching 900,000 Subscribers for Juroufutei Raden!",
+      "channel_name": "hololive-translate-clips",
+      "published_at": null,
+      "duration_seconds": 349,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "AsUfraUtm78",
+      "title": "自分の知らないうちに\"まいたけダンス\"が『オリ曲として正式リリース』されたことに驚愕するらでんちゃんw【ホロライブ切り抜き/儒烏風亭らでん】",
+      "channel_name": "ホロライブ切り抜きSAI【Vtuber切り抜き】",
+      "published_at": null,
+      "duration_seconds": 494,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Hljwrv-wGaM",
+      "title": "【感動】儒烏風亭らでんが90万人達成!",
+      "channel_name": "hololive-translate-clips",
+      "published_at": null,
+      "duration_seconds": 342,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Oj2BQ3wRGYA",
+      "title": "[Achieved 900,000 Subscribers] The Singing Stream of Juruwu Futei Raden is Too Amazing!",
+      "channel_name": "hololive-translate-clips",
+      "published_at": null,
+      "duration_seconds": 346,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Qs3Ssr2qDVk",
+      "title": "※衝撃発表※デビュー史上初のオリジナル曲\"まいたけダンス\"が正式リリースし作詞家になる\"らでんちゃん\"【ホロライブ/儒烏風亭らでん/ReGLOSS/切り抜き】",
+      "channel_name": "儒烏風亭らでんの楽屋(毎日切り抜き)",
+      "published_at": null,
+      "duration_seconds": 555,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Uuhw0-PZYTI",
+      "title": "【破天荒舞菇舞】沒想到太忙請人弄個妥當,結果變成原創曲還意外達成\"填詞人\"成就了www【儒烏風亭らでん】【尾丸座中文翻譯】",
+      "channel_name": "雨宮澪【洗波の屋根裏】",
+      "published_at": null,
+      "duration_seconds": 360,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "XsYf1R2AWZc",
+      "title": "儒烏風亭螺鈿90萬訂閱啦!恭喜恭喜!香菇舞要正式發行了但是本人卻一頭霧水www【儒烏風亭螺鈿/儒烏風亭らでん/ホロライブ/hololive中文/ReGLOSS】",
+      "channel_name": "哈利 CH. ハリー燒肉屋",
+      "published_at": null,
+      "duration_seconds": 495,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "_5woKDq66gc",
+      "title": "【Emotional】 Yurufuwatei Raden's Singing Stream Surpasses 900,000 Viewers!",
+      "channel_name": "hololive-translate-clips",
+      "published_at": null,
+      "duration_seconds": 276,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "cmFqOAQhocg",
+      "title": "Achieving 900,000: The Singing Stream of Juroufutei Raden is Too Amazing!",
+      "channel_name": "hololive-translate-clips",
+      "published_at": null,
+      "duration_seconds": 312,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "u483OXQkp5c",
+      "title": "大バズりした『まいたけダンス』が思わぬ形なったことを発表するらでんちゃんw【ホロライブ切り抜き/儒烏風亭らでん/ReGLOSS/DEV_IS】",
+      "channel_name": "DEV_ISちょきちょき",
+      "published_at": null,
+      "duration_seconds": 237,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "wr8WMymaoSs",
+      "title": "【耐久】らでんちゃん90万人突破の瞬間!",
+      "channel_name": "hololive-translate-clips",
+      "published_at": null,
+      "duration_seconds": 350,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "w3-b008",
   "source_generated_at": "2026-12-14T03:50:00Z"
 }

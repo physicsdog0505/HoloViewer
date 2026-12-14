@@ -19,7 +19,7 @@
   "track_count": 8,
   "playable_track_count": 8,
   "talk_chapter_count": 5,
-  "clip_count": 0,
+  "clip_count": 10,
   "tracks": [
     {
       "track_index": 1,
@@ -147,7 +147,34 @@
         "Shirogane Noel"
       ],
       "version_note": "安可曲",
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "IW6-Zt-8ggU",
+          "title": "【総集編】エッッなセンシティブ発言をするホロメンまとめ【ホロライブ 切り抜き、作業用】",
+          "channel_name": "マリアージュ【V切り抜きch】",
+          "published_at": null,
+          "duration_seconds": 3015,
+          "source_start_seconds": 4070,
+          "attach_type": "track",
+          "track_index": 8,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "g1bJ3maoFfk",
+          "title": "【手描き】ホロライブ2024総集編②【かたくりこ/ホロライブ切り抜き/切り抜き漫画】Best of Hololive 2024: The CUTEST Moments",
+          "channel_name": "かたくりこ",
+          "published_at": null,
+          "duration_seconds": 897,
+          "source_start_seconds": 4070,
+          "attach_type": "track",
+          "track_index": 8,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     }
   ],
   "talk_chapters": [
@@ -192,7 +219,112 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "6LoRKDjEhWY",
+      "title": "【手描き】食べまくるノエル #shorts 【白銀ノエル/火威青/ホロライブ切り抜き/切り抜き漫画】",
+      "channel_name": "かたくりこ",
+      "published_at": null,
+      "duration_seconds": 59,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "7sQGsvi87Nk",
+      "title": "【ホロライブ】理想のデートについて話している最中に調子に乗ったコメントをするリスナーに現実を突きつける団長【ホロライブ切り抜き/白銀ノエル】",
+      "channel_name": "白銀聖騎士団広報部【白銀ノエル切り抜き】",
+      "published_at": null,
+      "duration_seconds": 215,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "9DwLyNwKaeY",
+      "title": "단쵸랑 데이트하면 팍 식는 이유",
+      "channel_name": "레잔의 홀로클립",
+      "published_at": null,
+      "duration_seconds": 143,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "S7NHm6FWdMM",
+      "title": "自分のハート目に対してとんでもないことを言い出す団長 #hololive #vtuber #白銀ノエル #ホロライブ",
+      "channel_name": "白銀聖騎士団広報部【白銀ノエル切り抜き】",
+      "published_at": null,
+      "duration_seconds": 18,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "SbgUPATTEGM",
+      "title": "いい事を言っているのに、最後が締まらない団長 #hololive #vtuber  #白銀ノエル #ホロライブ",
+      "channel_name": "白銀聖騎士団広報部【白銀ノエル切り抜き】",
+      "published_at": null,
+      "duration_seconds": 51,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "p0dcRWgHWOs",
+      "title": "유튜브가 감히 우리 단장님 기를 죽여!? [ 홀로라이브 / 시로가네 노엘 ]",
+      "channel_name": "여우무침",
+      "published_at": null,
+      "duration_seconds": 141,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ti24bkJwEtA",
+      "title": "【ホロライブ切り抜き】白銀ノエル2024年(+α)の言い間違い、失言まとめ",
+      "channel_name": "白銀聖騎士団広報部【白銀ノエル切り抜き】",
+      "published_at": null,
+      "duration_seconds": 1380,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "y9rvGU4fvLo",
+      "title": "【手描き】デートで食べまくるノエル【白銀ノエル/火威青/ホロライブ切り抜き/切り抜き漫画】",
+      "channel_name": "かたくりこ",
+      "published_at": null,
+      "duration_seconds": 91,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b006",
   "source_generated_at": "2026-12-14T06:00:00Z"
 }

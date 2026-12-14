@@ -19,7 +19,7 @@
   "track_count": 12,
   "playable_track_count": 12,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 2,
   "tracks": [
     {
       "track_index": 1,
@@ -232,7 +232,34 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "jthiwAN2LAQ",
+      "title": "【#尾丸ポルカ】不是小丑 是連小丑都可以使喚的座長【尾丸座中文翻譯】",
+      "channel_name": "雨宮澪【洗波の屋根裏】",
+      "published_at": null,
+      "duration_seconds": 28,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "nolsoEpmmu8",
+      "title": "【尾丸ポルカ】カラオケで隣の客と同じ曲を歌って対抗した結果w【ホロライブ/切り抜き/Vtuber】",
+      "channel_name": "ホロライブ切り抜き・憩いのひととき",
+      "published_at": null,
+      "duration_seconds": 68,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b069",
   "source_generated_at": "2026-12-14T09:15:00Z"
 }

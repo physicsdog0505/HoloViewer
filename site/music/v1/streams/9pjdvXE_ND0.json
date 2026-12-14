@@ -19,7 +19,7 @@
   "track_count": 12,
   "playable_track_count": 12,
   "talk_chapter_count": 3,
-  "clip_count": 0,
+  "clip_count": 21,
   "tracks": [
     {
       "track_index": 1,
@@ -115,7 +115,21 @@
         "La+ Darknesss"
       ],
       "version_note": "以寶寶腔調演唱",
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "ktB64yFkocA",
+          "title": "【ラプラス・ダークネス&YMB Cover】神っぽいな",
+          "channel_name": "ああがう_陳阿搞",
+          "published_at": null,
+          "duration_seconds": 222,
+          "source_start_seconds": 1693,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 7,
@@ -211,7 +225,21 @@
         "La+ Darknesss"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "_0cHjRfhPDA",
+          "title": "【中日字幕】愛して愛して愛して【拉普拉斯・達克妮絲/ラプラス・ダークネス/Laplus Darknesss/ホロライブ/Hololive】【Vtuber 中文翻譯】",
+          "channel_name": "Fir3k0",
+          "published_at": null,
+          "duration_seconds": 252,
+          "source_start_seconds": 3420,
+          "attach_type": "track",
+          "track_index": 12,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     }
   ],
   "talk_chapters": [
@@ -240,7 +268,255 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "8wh_dS5brYs",
+      "title": "【超嬰波】雖說唱歌要有自己的味道,但含奶嘴的『粉雪』也太重口味了www【La+ Darknesss】【hololive/ホロライブ】【VTuber中文字幕】",
+      "channel_name": "偶像撿到槍【じぇんだうちゃん】翻訳切り抜き",
+      "published_at": null,
+      "duration_seconds": 115,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "CdLOMjCF_LA",
+      "title": "Laplus starts streaming with her pacifier that makes her so adorable [Hololive/Eng sub]",
+      "channel_name": "Sushi Clips",
+      "published_at": null,
+      "duration_seconds": 60,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "D7wRRElMXP8",
+      "title": "【総集編】これまでのラプラスダークネス切り抜き!!【㊗登録者一万人記念🎉】",
+      "channel_name": "ラプ抜き | ラプラスダークネス切り抜き",
+      "published_at": null,
+      "duration_seconds": 68,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "DrpgX5afpJc",
+      "title": "Laplus hablando y cantando con el chupón【Hololive Sub Español】",
+      "channel_name": "Yogurt Clips",
+      "published_at": null,
+      "duration_seconds": 90,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "GATCKR1l_R0",
+      "title": "初コラボなのに遠慮なく殴り合う2人に「刮目せよ」な、ゆるゆる大騒ぎマイクラ【紫咲シオン/ラプラス・ダークネス/ホロライブ切り抜き】",
+      "channel_name": "【新】紫咲シオン 切り抜きちゃんねる",
+      "published_at": null,
+      "duration_seconds": 165,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "NReakz2tfYg",
+      "title": "Laplus即將開放會員!超可愛會員專屬貼圖搶先看!【hololive中文】 【Vtuber精華】【Laplus】 【拉普拉斯】【holoX】【ラプラス・ダークネス】",
+      "channel_name": "角卷綿羊x赤井心豚牧場",
+      "published_at": null,
+      "duration_seconds": 76,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "QtgEwFAKC70",
+      "title": "【RUS SUB】Лаплас провела стрим с соской во рту【Hololive JP 6】",
+      "channel_name": "Shrimp Subs",
+      "published_at": null,
+      "duration_seconds": 72,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "R4FhEUSyPac",
+      "title": "不曉得彩排了多少次,總算看到最完美的holoX五人帥氣登場!最後給觀眾們的訊息...沙花叉妳的字真的是好難懂啊٩(ŏ﹏ŏ、)۶【hololive】【VTuber中文字幕】",
+      "channel_name": "偶像撿到槍【じぇんだうちゃん】翻訳切り抜き",
+      "published_at": null,
+      "duration_seconds": 80,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "TVz4gp9exaE",
+      "title": "山田(寶寶)總帥的『粉雪』史上最草翻唱版本-直接唱到限界化?! **音量注意**【拉普拉斯達克尼斯/ラプラス・ダークネス/La+/ホロライブ】hololive精華歌回",
+      "channel_name": "KenSanけんさん",
+      "published_at": null,
+      "duration_seconds": 170,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "TsfB6bpwREY",
+      "title": "放飛自我的holo baby們 歡迎來到holo育兒院【Laplus Darknesss / ラプラス ダークネス / 宝鐘マリン / さくらみこ / 姫森ルーナ】【hololive中文】",
+      "channel_name": "鯊魚的深海烤肉店",
+      "published_at": null,
+      "duration_seconds": 63,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "WGMTZ-PPtXU",
+      "title": "おしゃぶりをくわえると落ち着く、ほろべいびー期待の新人バブバブ・ダークネス様!おしゃぶり赤ちゃんまとめ【ラプラス・ダークネス/ホロライブ切り抜き】",
+      "channel_name": "【毎日ルーナ姫切り抜き】うまいささみ",
+      "published_at": null,
+      "duration_seconds": 133,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "d86GW02viYg",
+      "title": "矇上拉普醬的眼睛給她摸奶嘴,提示是「平常就在用的東西」,好像也沒說錯?【hololive】【holoX】【VTuber中文字幕】",
+      "channel_name": "偶像撿到槍【じぇんだうちゃん】翻訳切り抜き",
+      "published_at": null,
+      "duration_seconds": 100,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "i582FNc8F-A",
+      "title": "【12/21】ホロライブの昨日の見所まとめてみました【博衣こより・風真いろは・鷹嶺ルイ・大神ミオ・大空スバル・桃鈴ねね・ときのそら・猫又おかゆ・ラプラス・兎田ぺこら・天音かなた/ホロライブ切り抜き】",
+      "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
+      "published_at": null,
+      "duration_seconds": 1062,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "l93kTQUAlmA",
+      "title": "ぷらすめいと100人に聞いた ラプ様迷シーン集 【#ラプラス総帥1周年記念 /ホロライブ/ラプラスダークネス/切り抜き】",
+      "channel_name": "切り抜きたいやき",
+      "published_at": null,
+      "duration_seconds": 611,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "q0PWYAR-GuM",
+      "title": "おしゃぶりを咥えた幼女ラプラスのばぶばぶ配信マジでかわいい!【ラプラスダークネス/ホロライブ/切り抜き】",
+      "channel_name": "毎日ラプラス！【ホロライブ６期生ラプラス・ダークネス切り抜き】",
+      "published_at": null,
+      "duration_seconds": 293,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "rPAE4yxYeGQ",
+      "title": "もう何してても可愛いお子ちゃまラプラス総まとめ【ホロライブ切り抜きまとめ/Vtuber/ラプ様】",
+      "channel_name": "Vすこちゃんねる",
+      "published_at": null,
+      "duration_seconds": 484,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "rZjIvqZlQHI",
+      "title": "雖說唱歌要有自己的味道,但含奶嘴的超音波『粉雪』也太重口味了www【La+ Darknesss】【hololive/ホロライブ】【VTuber中文字幕】",
+      "channel_name": "偶像撿到槍【じぇんだうちゃん】翻訳切り抜き",
+      "published_at": null,
+      "duration_seconds": 115,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "rpM3cD1lac0",
+      "title": "Laplus Talking & Singing With Pacifier On Is The Cutest Thing Ever【Hololive | Eng Sub】",
+      "channel_name": "OtakMori Clips",
+      "published_at": null,
+      "duration_seconds": 84,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "vCsJJ6wYrhM",
+      "title": "【かわいい】ラプラスダークネスの萌え声が多種多様だったのでまとめてみた!【ホロライブ切り抜き】",
+      "channel_name": "ラプ抜き | ラプラスダークネス切り抜き",
+      "published_at": null,
+      "duration_seconds": 735,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b062",
   "source_generated_at": "2026-12-14T08:20:00Z"
 }

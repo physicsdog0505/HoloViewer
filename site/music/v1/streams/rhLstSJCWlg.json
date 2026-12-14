@@ -19,7 +19,7 @@
   "track_count": 9,
   "playable_track_count": 9,
   "talk_chapter_count": 6,
-  "clip_count": 0,
+  "clip_count": 12,
   "tracks": [
     {
       "track_index": 1,
@@ -35,7 +35,21 @@
         "AZKi"
       ],
       "version_note": "ピアノ伴奏",
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "_oHsyYEXtsc",
+          "title": "【歌詞付き】夜に駆ける(yorunikakeru)・YOASOBI【AZKi/歌枠(2022/10/29)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 259,
+          "source_start_seconds": 256,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 2,
@@ -51,7 +65,21 @@
         "AZKi"
       ],
       "version_note": "ピアノ伴奏",
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "NZj3wpn9WKs",
+          "title": "【Romaji lyrics】ドライフラワー(Dried flower)・優里(yuuri)【AZKi/stream(2022/10/29)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 284,
+          "source_start_seconds": 623,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 3,
@@ -67,7 +95,21 @@
         "AZKi"
       ],
       "version_note": "ピアノ伴奏",
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "UWIAZOLgT5Q",
+          "title": "【歌詞付き】Lemon・米津玄師(Yonezu Kenshi)【AZKi/歌枠(2022/10/29)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 254,
+          "source_start_seconds": 975,
+          "attach_type": "track",
+          "track_index": 3,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 4,
@@ -83,7 +125,21 @@
         "AZKi"
       ],
       "version_note": "movie ver. / ピアノ伴奏",
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "mGMI0yAxQ5Q",
+          "title": "【Romaji lyrics】なんでもないや(Nandemonaiya)・RADWIMPS【AZKi/stream(2022/10/29)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 320,
+          "source_start_seconds": 1337,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 5,
@@ -147,7 +203,21 @@
         "AZKi"
       ],
       "version_note": "ピアノ伴奏",
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "Ln6tcqyhRK0",
+          "title": "【歌詞付き】千本桜(senbonsakura)・黒うさP(kurousap)【AZKi/歌枠(2022/10/29)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 241,
+          "source_start_seconds": 2932,
+          "attach_type": "track",
+          "track_index": 8,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 9,
@@ -163,7 +233,21 @@
         "AZKi"
       ],
       "version_note": "ピアノ伴奏",
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "adHljn5NW5g",
+          "title": "【歌詞付き】月のワルツ(The moon walt)・諫山実生(isayamamio)【AZKi/歌枠(2022/10/29)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 275,
+          "source_start_seconds": 3374,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     }
   ],
   "talk_chapters": [
@@ -216,7 +300,86 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "EBLeCPfVEzI",
+      "title": "【Romaji lyrics】紅蓮華(Gurenge)・LiSA【AZKi/stream(2022/10/29)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 234,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "WWEoCbvQoRU",
+      "title": "Holo GTA讓AZKi人生首次被YT黃標了www看來YT也接受不了如此巨大改變的AZKiwww【AZKi x 風真伊呂波 x 寶鍾瑪琳】【Hololive中文精華】",
+      "channel_name": "單推AZKiの開拓者",
+      "published_at": null,
+      "duration_seconds": 453,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "b0Vi3aCIkmk",
+      "title": "AZKi現場大吸一口168的味道!和大家詳細說明了168的氣味~【AZKi x 風真伊呂波】【Hololive中文精華】",
+      "channel_name": "單推AZKiの開拓者",
+      "published_at": null,
+      "duration_seconds": 338,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "evAg3TV6QNA",
+      "title": "在炮火連天,火海燎原的人間煉獄中,AZKi和168攜手逃跑,去看屬於她們最漂亮的煙花~【AZKi x 風真伊呂波】【Hololive中文精華】",
+      "channel_name": "單推AZKiの開拓者",
+      "published_at": null,
+      "duration_seconds": 246,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "qcURssEIQhs",
+      "title": "【歌詞付き】炎(homura)・LiSA【AZKi/歌枠(2022/10/29)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 269,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "wnRMY_driyc",
+      "title": "為了和168進行2天一夜的新婚(?旅行,AZKi從2023年就開始計劃了!下一個目的地就是168的村子!【AZKi x 風真伊呂波】【Hololive中文精華】",
+      "channel_name": "單推AZKiの開拓者",
+      "published_at": null,
+      "duration_seconds": 374,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b036",
   "source_generated_at": "2026-12-14T06:05:00Z"
 }

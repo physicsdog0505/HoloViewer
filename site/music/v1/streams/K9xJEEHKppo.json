@@ -19,7 +19,7 @@
   "track_count": 14,
   "playable_track_count": 14,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 3,
   "tracks": [
     {
       "track_index": 1,
@@ -243,7 +243,21 @@
         "Tsunomaki Watame"
       ],
       "version_note": "アンコール",
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "8dhn1OSYpHU",
+          "title": "【360°】わためとわためいとが100年一緒にいられる曲【角巻わため】【ホロライブ】",
+          "channel_name": "ヨーヘーニュース",
+          "published_at": null,
+          "duration_seconds": 346,
+          "source_start_seconds": 7275,
+          "attach_type": "track",
+          "track_index": 14,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     }
   ],
   "talk_chapters": [
@@ -264,7 +278,34 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "Sbectm9HD1Q",
+      "title": "【歌枠剪輯】わため獻上一首名曲  残酷な天使のテーゼ /中日字幕【角巻わため】",
+      "channel_name": "lol HotDog",
+      "published_at": null,
+      "duration_seconds": 289,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "xXsNMTRyAjQ",
+      "title": "【ホロメンとあの頃に戻れる】懐メロシリーズ・Part6〈06年・07年〉",
+      "channel_name": "ホロライブゲーマーズ【切り抜き】",
+      "published_at": null,
+      "duration_seconds": 10515,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b107",
   "source_generated_at": "2026-12-14T11:00:00Z"
 }

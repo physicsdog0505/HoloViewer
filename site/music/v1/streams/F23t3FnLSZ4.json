@@ -19,7 +19,7 @@
   "track_count": 7,
   "playable_track_count": 7,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 20,
   "tracks": [
     {
       "track_index": 1,
@@ -83,7 +83,21 @@
         "Amane Kanata"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "KJRBj9DDfwU",
+          "title": "【天音かなた】星間飛行【歌枠/中文字幕】",
+          "channel_name": "Claudia Li [Holo翻譯站]",
+          "published_at": null,
+          "duration_seconds": 237,
+          "source_start_seconds": 1372,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 5,
@@ -115,7 +129,47 @@
         "Amane Kanata"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "0oF_2yh7qa0",
+          "title": "[Amane Kanata] Ahoy!! Warera Houshou Kaizokudan☆ (Cover) | + Senpai's name in Kanji?!?!",
+          "channel_name": "M-F-D",
+          "published_at": null,
+          "duration_seconds": 426,
+          "source_start_seconds": 2200,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "4KaGv62-RcY",
+          "title": "ホロライブ4人のAhoy!! 我ら宝鐘海賊団☆を重ねてみた【宝鐘マリン/天音かたな/桃鈴ねね/小鳥遊キアラ/ホロライブ切り抜き】",
+          "channel_name": "うさぎの切り抜き",
+          "published_at": null,
+          "duration_seconds": 310,
+          "source_start_seconds": 2200,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "Fe9u6zUg5-8",
+          "title": "【10/5】ホロライブの昨日の見所まとめてみました【桃鈴ねね・宝鐘マリン・不知火フレア・天音かなた・獅白ぼたん・角巻わため・兎田ぺこら・湊あくあ/ホロライブ切り抜き】",
+          "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
+          "published_at": null,
+          "duration_seconds": 723,
+          "source_start_seconds": 2200,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 7,
@@ -152,7 +206,216 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "7UmknKDfExQ",
+      "title": "Kanata Meets A Kid And Awakens Her Maternal Instinct",
+      "channel_name": "Hololive etc Cuts",
+      "published_at": null,
+      "duration_seconds": 134,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "8Q0FqBOcgio",
+      "title": "[Hololive] Kanata prints out and files her Super Chat messages [ENG sub]",
+      "channel_name": "antieye555",
+      "published_at": null,
+      "duration_seconds": 83,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "CKpS8aVfg0E",
+      "title": "ギャルママの子供と目が合い母性が目覚めるかなたん【ホロライブ切り抜き】",
+      "channel_name": "ば一ちゃるこれくしょん",
+      "published_at": null,
+      "duration_seconds": 140,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ChgGvXRorrE",
+      "title": "【エゴサでファンの動向をチェック、コメントを印刷して保存‥】ファンをストーキングするアイドル、自分のリスナーに対する愛情を隠せないかなたん【ゆっくり休んでね天使】",
+      "channel_name": "ヨーヘーニュース",
+      "published_at": null,
+      "duration_seconds": 222,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "D4vJcb5g3KQ",
+      "title": "Amane Kanata Recently Hasn't Been Wearing her Pantsu [ENG]",
+      "channel_name": "CMT",
+      "published_at": null,
+      "duration_seconds": 118,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "J37a9z5RBc0",
+      "title": "【Vtuber中文精華】我不穿內褲啦!嘿民!【天音かなた】",
+      "channel_name": "天界學園媒體部地上分部",
+      "published_at": null,
+      "duration_seconds": 75,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "JAzqI9yL87M",
+      "title": "【天音かなた】三角戀情/トライアングラー【歌枠/中文字幕】",
+      "channel_name": "Claudia Li [Holo翻譯站]",
+      "published_at": null,
+      "duration_seconds": 299,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "KZd56mu9yGo",
+      "title": "【ENG SUB】Kanata wants grandchildren【hololive】",
+      "channel_name": "BestScenes Vtuber",
+      "published_at": null,
+      "duration_seconds": 94,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "No3TYBTJdsY",
+      "title": "【天音かなた】BLのディープな話題に震え上がるあくたんとかなたん【ホロライブ切り抜き】",
+      "channel_name": "ホロぽい動画",
+      "published_at": null,
+      "duration_seconds": 183,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "OQA-oiNUOA0",
+      "title": "【切り抜き】姉街と船長のBL談話の勢いがすごすぎる!!【天音かなた/ホロライブ】",
+      "channel_name": "Vの切り抜き工房",
+      "published_at": null,
+      "duration_seconds": 189,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "QD3g9vHYSQE",
+      "title": "【桐生ココ|天音カナタ】天使的特殊癖好,即使肚子會痛還是不穿!【Vtuber中文字幕】",
+      "channel_name": "失去推的頻道",
+      "published_at": null,
+      "duration_seconds": 324,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "RQcDiJ8gLXM",
+      "title": "【Hololive】姊街帶來BL本 瑪琳搶著看",
+      "channel_name": "Hololive箱推虎",
+      "published_at": null,
+      "duration_seconds": 114,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Zuyg3ULD5eI",
+      "title": "【ﾊﾟ❍ﾂ事情】せっかくノー◯ン報告するもリスナーにあまり歓迎されず不満なかなた【天音かなた/ホロライブ切り抜き】",
+      "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
+      "published_at": null,
+      "duration_seconds": 107,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "b-OSINqUpLI",
+      "title": "Kanata Isn't Wearing Pantsu and Listeners Aren't Happy About It",
+      "channel_name": "Hololive etc Cuts",
+      "published_at": null,
+      "duration_seconds": 94,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "jDVJ6KBv5D4",
+      "title": "【天音メドレー】げつよる歌枠​(星期一晚上歌回合集)【作業用BGM】歌回剪輯【天音彼方】(2020/10/05)",
+      "channel_name": "天宮まや音楽盒",
+      "published_at": null,
+      "duration_seconds": 1719,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "pgejeu1xQOo",
+      "title": "【Vtuber中文精華】毫不隱藏對觀眾的愛的 PP 天使【天音かなた】",
+      "channel_name": "天界學園媒體部地上分部",
+      "published_at": null,
+      "duration_seconds": 451,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b103",
   "source_generated_at": "2026-12-14T12:01:15Z"
 }

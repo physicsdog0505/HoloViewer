@@ -19,7 +19,7 @@
   "track_count": 17,
   "playable_track_count": 17,
   "talk_chapter_count": 1,
-  "clip_count": 0,
+  "clip_count": 18,
   "tracks": [
     {
       "track_index": 1,
@@ -83,7 +83,21 @@
         "Inugami Korone"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "ffj9fpFDBo8",
+          "title": "Small Compilation of Kousui Versions [Hololive/EN Subbed]",
+          "channel_name": "IonXepH",
+          "published_at": null,
+          "duration_seconds": 340,
+          "source_start_seconds": 1366,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 5,
@@ -115,7 +129,21 @@
         "Inugami Korone"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "KQ9v7k6U7Ss",
+          "title": "Korone Sings Naruto Opening 2, \"Haruka Kanata\" [romaji lyrics/hololive]",
+          "channel_name": "JShay Translations (ジェイ・シェイ)",
+          "published_at": null,
+          "duration_seconds": 277,
+          "source_start_seconds": 2015,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 7,
@@ -179,7 +207,34 @@
         "Inugami Korone"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "4fgm6Re0x4s",
+          "title": "Unravel 【叫びあり】【戌神沁音】",
+          "channel_name": "b",
+          "published_at": null,
+          "duration_seconds": 241,
+          "source_start_seconds": 3710,
+          "attach_type": "track",
+          "track_index": 10,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "grprIqAavO0",
+          "title": "【戌神ころね】Unravel【vtuber歌枠】",
+          "channel_name": "島灰",
+          "published_at": null,
+          "duration_seconds": 238,
+          "source_start_seconds": 3710,
+          "attach_type": "track",
+          "track_index": 10,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 11,
@@ -275,7 +330,21 @@
         "Inugami Korone"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "NO6nl0FiR9s",
+          "title": "【戌神ころね】一同起舞吧! SUNNY DAY SONG 【vtuber歌枠/中文字幕】",
+          "channel_name": "島灰",
+          "published_at": null,
+          "duration_seconds": 280,
+          "source_start_seconds": 6132,
+          "attach_type": "track",
+          "track_index": 16,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 17,
@@ -304,7 +373,177 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "-CU9E9yw2iQ",
+      "title": "【ホロライブ切り抜き】なんかいい感じの香水【戌神ころね/歌枠/雑炊】",
+      "channel_name": "ホロライブ切り抜き/ホロ切り",
+      "published_at": null,
+      "duration_seconds": 256,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "2LksN8juylY",
+      "title": "ホロライブ 2000年代ジャンプアニソンメドレー",
+      "channel_name": "ホロライブゲーマーズ【切り抜き】",
+      "published_at": null,
+      "duration_seconds": 6765,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "A_XW0hshSNo",
+      "title": "【MAD】欲望を抑えることも大事。",
+      "channel_name": "激レア倉庫",
+      "published_at": null,
+      "duration_seconds": 359,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "DFJfQfcHyZs",
+      "title": "ころさんが歌う『香水』がもはや新曲【戌神ころね】【歌枠切り抜き】",
+      "channel_name": "ビーバー【Vtuber切り抜き】",
+      "published_at": null,
+      "duration_seconds": 249,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Hx41zWUZwMU",
+      "title": "唱了「香水」意外發現沁音是作曲天才!?【戌神沁音】",
+      "channel_name": "Rasa mia",
+      "published_at": null,
+      "duration_seconds": 375,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "O6yoocDYZ00",
+      "title": "【12/20】ホロライブの昨日の見所まとめてみました【桐生ココ・大空スバル・白銀ノエル・兎田ぺこら・常闇トワ・さくらみこ・夏色まつり・天音かなた・百鬼あやめ・角巻わため・湊あくあ/ホロライブ切り抜き】",
+      "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
+      "published_at": null,
+      "duration_seconds": 809,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "VmCoUE9EOLU",
+      "title": "【ホロライブ】戌神ころね切り抜き総集編【2020年12月第4週目】",
+      "channel_name": "にじさんじ・ホロライブ切り抜き",
+      "published_at": null,
+      "duration_seconds": 517,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Z0RjvFGQyYE",
+      "title": "Korone Teaches you Japanese in...【Japanese Study Time!】 [ENG]",
+      "channel_name": "CMT",
+      "published_at": null,
+      "duration_seconds": 224,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "pKc5IrF1EkM",
+      "title": "沁音說了對自己唱歌聲音的看法and沁音my melody模仿show",
+      "channel_name": "Korone推hololive烤肉",
+      "published_at": null,
+      "duration_seconds": 129,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "rLVUrkfAE3g",
+      "title": "[戌神沁音]聽完回不去!!Korone牌香水",
+      "channel_name": "KE Ch.",
+      "published_at": null,
+      "duration_seconds": 257,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ucHd597YDXE",
+      "title": "【ライブ直前】各ホロメンの心境とエモい話【兎田ぺこら/湊あくあ/宝鐘マリン/白銀ノエル/夏色まつり/百鬼あやめ/戌神ころね/白上フブキ/天音かなた/角巻わため/桐生ココ/ホロライブ/切り抜き】",
+      "channel_name": "ホロライブ研究所 / ホロライブ切り抜き",
+      "published_at": null,
+      "duration_seconds": 907,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "uryRIFthxiw",
+      "title": "Korone teaches her viewers the Japanese word “Shiwasu.\"",
+      "channel_name": "Hololive in English and Japanese",
+      "published_at": null,
+      "duration_seconds": 165,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "zsqtTFxARfU",
+      "title": "戌神ころねのサビしか知らない「香水」が、笑ってしまう程、芸術的すぎた!!",
+      "channel_name": "ドラレコ速報",
+      "published_at": null,
+      "duration_seconds": 283,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b095",
   "source_generated_at": "2026-12-14T12:20:00Z"
 }

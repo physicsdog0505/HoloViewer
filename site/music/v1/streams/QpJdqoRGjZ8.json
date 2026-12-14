@@ -19,7 +19,7 @@
   "track_count": 8,
   "playable_track_count": 8,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 6,
   "tracks": [
     {
       "track_index": 1,
@@ -168,7 +168,86 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "160vhfSmj-Y",
+      "title": "【宝鐘マリン】若い頃の話かと思ったらちびまる子ガチ勢だった船長【ホロライブ 切り抜き】",
+      "channel_name": "切り抜けホロにじ",
+      "published_at": null,
+      "duration_seconds": 351,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "2Uth2wUDQ04",
+      "title": "【ホロライブ切り抜き】こよりでくしゃみを出せないマリン船長がかわいい【宝鐘マリン】",
+      "channel_name": "ホロライブ切り抜き【Marine Times】",
+      "published_at": null,
+      "duration_seconds": 128,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "9q-nC7DCmfk",
+      "title": "ホロライブ毎日切り抜きランキング【2020年10月19日】/Daily Hololive Ranking",
+      "channel_name": "ほぼ日刊ホロライブ",
+      "published_at": null,
+      "duration_seconds": 946,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "PomlNiddJ2E",
+      "title": "【ホロライブ】若い頃ショタコン極まってたマリン船長が語る「良いショタ」「悪いショタ」【宝鐘マリン】",
+      "channel_name": "V切り抜き大王",
+      "published_at": null,
+      "duration_seconds": 163,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ij3T4sooSaU",
+      "title": "【10/19】ホロライブの昨日の見所まとめてみました【紫咲シオン・戌神ころね・雪花ラミィ・姫森ルーナ・宝鐘マリン・桐生ココ・猫又おかゆ・兎田ぺこら・ロボ子】",
+      "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
+      "published_at": null,
+      "duration_seconds": 610,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "nVUWQeiJYYM",
+      "title": "【Vtuber翻譯/日中字幕】船長搔癢難耐地想要把\"那個\"給打出來【ホロライブ/宝鐘マリン】",
+      "channel_name": "茶菓南サカナ",
+      "published_at": null,
+      "duration_seconds": 242,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b102",
   "source_generated_at": "2026-12-14T12:01:12Z"
 }

@@ -19,7 +19,7 @@
   "track_count": 13,
   "playable_track_count": 13,
   "talk_chapter_count": 3,
-  "clip_count": 0,
+  "clip_count": 5,
   "tracks": [
     {
       "track_index": 1,
@@ -211,7 +211,21 @@
         "Kureiji Ollie"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "atvhpXSfCZE",
+          "title": "Ollie reveals her secret perfect diet【Kureiji Ollie】",
+          "channel_name": "Phalnoa Ch",
+          "published_at": null,
+          "duration_seconds": 99,
+          "source_start_seconds": 6716,
+          "attach_type": "track",
+          "track_index": 12,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 13,
@@ -256,7 +270,60 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "D2y_yHHmqRg",
+      "title": "[ Hololive sub indo ] Reaksi ollie dibilang cantik sama moona senpai !!",
+      "channel_name": "Nero id",
+      "published_at": null,
+      "duration_seconds": 92,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Z0XwPXH6KPM",
+      "title": "Ollie talks about the Moona clip that said she's gotten prettier",
+      "channel_name": "Karl's Clips",
+      "published_at": null,
+      "duration_seconds": 98,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "s6jO3obgptA",
+      "title": "What's Ollie's, Iofi's and GreatMoonAroma's new years resolution",
+      "channel_name": "Karl's Clips",
+      "published_at": null,
+      "duration_seconds": 96,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "uPfSpoeydBk",
+      "title": "Олли была зарикролена русским фанатом! [RUS SUB]",
+      "channel_name": "Emotional Nito",
+      "published_at": null,
+      "duration_seconds": 47,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b030",
   "source_generated_at": "2026-12-14T11:30:39Z"
 }

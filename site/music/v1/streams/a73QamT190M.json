@@ -19,7 +19,7 @@
   "track_count": 10,
   "playable_track_count": 10,
   "talk_chapter_count": 3,
-  "clip_count": 0,
+  "clip_count": 14,
   "tracks": [
     {
       "track_index": 1,
@@ -35,7 +35,21 @@
         "Shirakami Fubuki"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "18bhmn0o-bU",
+          "title": "細かすぎるリレー合唱 可愛くてごめん【ホロライブ切り抜き(白上フブキ/夏色まつり/湊あくあ/紫咲シオン/猫又おかゆ/IRyS)】",
+          "channel_name": "Another One",
+          "published_at": null,
+          "duration_seconds": 218,
+          "source_start_seconds": 462,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 2,
@@ -83,7 +97,21 @@
         "Shirakami Fubuki"
       ],
       "version_note": "無伴奏清唱",
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "zKjL9mKhntU",
+          "title": "WE ARE JAPANESE GOBLIN 후부키 리믹스 2022ver(?)",
+          "channel_name": "여우무침",
+          "published_at": null,
+          "duration_seconds": 55,
+          "source_start_seconds": 1490,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 5,
@@ -115,7 +143,21 @@
         "Shirakami Fubuki"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "7NfwKSbe7AU",
+          "title": "뭔가 이상한 후부키의 \"KICK BACK\" [ 홀로라이브 / 시라카미 후부키 ]",
+          "channel_name": "여우무침",
+          "published_at": null,
+          "duration_seconds": 37,
+          "source_start_seconds": 2108,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 7,
@@ -179,7 +221,21 @@
         "Shirakami Fubuki"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "PC5yZ-qTWUo",
+          "title": "恋情詩歌裏話をする白上フブキ【白上フブキホロライブ切り抜き】",
+          "channel_name": "ほろこれ[ホロライブ切り抜き]",
+          "published_at": null,
+          "duration_seconds": 63,
+          "source_start_seconds": 3600,
+          "attach_type": "track",
+          "track_index": 10,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     }
   ],
   "talk_chapters": [
@@ -208,7 +264,138 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "1tl7OplqUqk",
+      "title": "3個字  超級可愛|【ホロライブ / Hololive】【白上フブキ / 白上吹雪】",
+      "channel_name": "亥華です",
+      "published_at": null,
+      "duration_seconds": 224,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "2FsblaQ7ztQ",
+      "title": "ホワブリに脱獄され神父様で懺悔をし、聖夜を満喫して蕎麦をすすって新年へと差し掛かる、見所満載の2022年12月の白上フブキさん振り返り【白上フブキ/切り抜き/ホロライブ】",
+      "channel_name": "ホロのすこんな切り抜き部【ホロライブ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 920,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "7KhSwynb5bs",
+      "title": "お風呂配信みたいになるフブちゃんのエコーW【白上フブキ/shirakamifubuki/ホロライブ/切り抜き】#shorts",
+      "channel_name": "ホロライブ切り抜き【hololive cutout】",
+      "published_at": null,
+      "duration_seconds": 46,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "8mfY4ktnwVM",
+      "title": "【白上フブキ】破壊力抜群の音響やアカペラにメン限でも見れなかった見た目チェンジで、すこん部を終始ドキドキさせてやまない晴れ着で舞い降りた白上さん【切り抜き/ホロライブ】",
+      "channel_name": "ホロのすこんな切り抜き部【ホロライブ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 218,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "9EyoReGKqP8",
+      "title": "ふぶちゃんのお正月衣装が可愛すぎる!【白上フブキ/shirakamifubuki/ホロライブ/切り抜き】#shorts",
+      "channel_name": "ホロライブ切り抜き【hololive cutout】",
+      "published_at": null,
+      "duration_seconds": 21,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Q2YcTqxK3nA",
+      "title": "마린:\"그야 물론 엣찌한 짓들을...\" [홀로라이브/호쇼 마린]",
+      "channel_name": "여우무침",
+      "published_at": null,
+      "duration_seconds": 93,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "n7N1ePPTpl4",
+      "title": "お正月衣装で色々な髪型を披露してくれるフブちゃん【白上フブキ /ホロライブ切り抜き】",
+      "channel_name": "Ch. MEMO CLIP",
+      "published_at": null,
+      "duration_seconds": 485,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "sxQj9k6LMXA",
+      "title": "最新のお正月verを披露し可愛さが限界突破した白上フブキ【ホロライブ/切り抜き】",
+      "channel_name": "VTuber速報",
+      "published_at": null,
+      "duration_seconds": 195,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "y7CtHqV-XWs",
+      "title": "白上吹雪的正月衣裝模組更新!【hololive中文字幕精華】",
+      "channel_name": "えりっくEric",
+      "published_at": null,
+      "duration_seconds": 241,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "yJeamvcGtpI",
+      "title": "好久不見的正月衣裝!圓眼鏡、齊瀏海、居然還有FubuMio貼貼?|【ホロライブ/Hololive】【白上フブキ/白上吹雪】",
+      "channel_name": "Noki_ch.",
+      "published_at": null,
+      "duration_seconds": 227,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b030",
   "source_generated_at": "2026-12-14T11:25:00Z"
 }

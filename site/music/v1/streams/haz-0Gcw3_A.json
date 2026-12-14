@@ -19,7 +19,7 @@
   "track_count": 16,
   "playable_track_count": 16,
   "talk_chapter_count": 6,
-  "clip_count": 0,
+  "clip_count": 4,
   "tracks": [
     {
       "track_index": 1,
@@ -328,7 +328,60 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "BK5-IKkuAy8",
+      "title": "When it comes to \"MASS and VOLUME\" Ollie always catching stray bullet...",
+      "channel_name": "Ninja Zombie ch",
+      "published_at": null,
+      "duration_seconds": 63,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "GCO5TRka4D0",
+      "title": "Simple, Tapi Ollie Mana Bisa?",
+      "channel_name": "At Da Moment【 RORIN 】",
+      "published_at": null,
+      "duration_seconds": 82,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "fYNomtZuhq0",
+      "title": "Menjadi Imut Tidak Membuat Iofi Bebas Dari Roasting",
+      "channel_name": "At Da Moment【 RORIN 】",
+      "published_at": null,
+      "duration_seconds": 196,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ssd2HqCGmdg",
+      "title": "Iofi Poses Fiercely Using 3D",
+      "channel_name": "BaliAga Ch.",
+      "published_at": null,
+      "duration_seconds": 62,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "w2-b020",
   "source_generated_at": "2026-12-14T02:22:00Z"
 }

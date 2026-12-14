@@ -19,7 +19,7 @@
   "track_count": 10,
   "playable_track_count": 10,
   "talk_chapter_count": 10,
-  "clip_count": 0,
+  "clip_count": 8,
   "tracks": [
     {
       "track_index": 1,
@@ -35,7 +35,21 @@
         "Minato Aqua"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "nifh1r2-TME",
+          "title": "【ホロライブ 】『夜に駆ける』歌ってみたメドレー【歌枠切り抜き】",
+          "channel_name": "ビーバー【Vtuber切り抜き】",
+          "published_at": null,
+          "duration_seconds": 3315,
+          "source_start_seconds": 590,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 2,
@@ -99,7 +113,21 @@
         "Minato Aqua"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "Tarma3diuhY",
+          "title": "【hololive 湊あくあ 歌枠中文】115万キロのフィルム Official髭男dism 【vtuber中文字幕】",
+          "channel_name": "最喜歡呼吸的烤肉初心者",
+          "published_at": null,
+          "duration_seconds": 318,
+          "source_start_seconds": 2550,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 6,
@@ -163,7 +191,21 @@
         "Minato Aqua"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "2xDroUBCdeM",
+          "title": "Aqua Singing ORION get ONION'ED by Viewers",
+          "channel_name": "GUSTI SDY",
+          "published_at": null,
+          "duration_seconds": 432,
+          "source_start_seconds": 4668,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 10,
@@ -264,7 +306,73 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "2Y-Au5jNHgk",
+      "title": "【湊あくあ】當女僕拿下了頭上的衛生紙 【中文字幕】",
+      "channel_name": "結城家的NEKO貓",
+      "published_at": null,
+      "duration_seconds": 44,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "8rmG3ljlO5U",
+      "title": "The Adventure of 44.5 and Minato Aqua",
+      "channel_name": "Daily Dose of Vtuber",
+      "published_at": null,
+      "duration_seconds": 286,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "KxbuVkmefPo",
+      "title": "【hololive 湊あくあ 歌枠中文】GodKnows 【vtuber中文字幕】",
+      "channel_name": "最喜歡呼吸的烤肉初心者",
+      "published_at": null,
+      "duration_seconds": 275,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "oT1WwNB5aro",
+      "title": "【ホロメンとあの頃に戻れる】懐メロシリーズ・Part7〈08年・09年〉",
+      "channel_name": "ホロライブゲーマーズ【切り抜き】",
+      "published_at": null,
+      "duration_seconds": 10514,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "wxvgIf84SiA",
+      "title": "【ホロライブリレー合唱】ヨルシカ × ただ君に晴れ【ときのそら/湊あくあ/兎田ぺこら/猫又おかゆ/紫咲シオン/大空スバル/不知火フレア】",
+      "channel_name": "ホロライブ切り抜きSAI【Vtuber切り抜き】",
+      "published_at": null,
+      "duration_seconds": 205,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b106",
   "source_generated_at": "2026-12-14T11:00:00Z"
 }

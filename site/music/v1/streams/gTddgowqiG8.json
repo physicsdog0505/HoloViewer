@@ -19,7 +19,7 @@
   "track_count": 15,
   "playable_track_count": 15,
   "talk_chapter_count": 5,
-  "clip_count": 0,
+  "clip_count": 1,
   "tracks": [
     {
       "track_index": 1,
@@ -115,7 +115,21 @@
         "Natsuiro Matsuri"
       ],
       "version_note": "使用電音（ケロケロ）效果，中途升降 Key 調整",
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "PtZ-yCoxQSg",
+          "title": "聴くと元気になれる「ハッピーシンセサイザ」まとめ【ホロライブ切り抜き】",
+          "channel_name": "ホロライブ切り抜き隊",
+          "published_at": null,
+          "duration_seconds": 236,
+          "source_start_seconds": 1641,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 7,

@@ -19,7 +19,7 @@
   "track_count": 9,
   "playable_track_count": 9,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 5,
   "tracks": [
     {
       "track_index": 1,
@@ -35,7 +35,21 @@
         "Amane Kanata"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "xU86_JfPncI",
+          "title": "【天音かなた】掀起革命吧!革命機Valvrave】OP「革命デュアリズム」【vtuber歌枠/中文字幕】",
+          "channel_name": "島灰",
+          "published_at": null,
+          "duration_seconds": 239,
+          "source_start_seconds": 115,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 2,
@@ -184,7 +198,60 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "26zCQwsihlc",
+      "title": "【12/7】ホロライブの昨日の見所まとめてみました【桃鈴ねね・潤羽るしあ・常闇トワ・白銀ノエル・大神ミオ・大空スバル・戌神ころね・天音かなた・紫咲シオン・湊あくあ・さくらみこ/ホロライブ切り抜き】",
+      "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
+      "published_at": null,
+      "duration_seconds": 1002,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "3kxerwAefaw",
+      "title": "ダンスレッスンでの踊り方がついついゴリラ化してしまうかなたん【天音かなた】【ホロライブ】",
+      "channel_name": "ヨーヘーニュース",
+      "published_at": null,
+      "duration_seconds": 255,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "LpQs2WrGa7c",
+      "title": "【天音メドレー】げつよる歌枠​(星期一晚上歌回合集)【作業用BGM】歌回剪輯【天音彼方】(2020/12/07)",
+      "channel_name": "天宮まや音楽盒",
+      "published_at": null,
+      "duration_seconds": 2222,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "g5I8V5VfeLc",
+      "title": "猩猩天使練舞時被老師一語點醒【天音かなた/ホロライブ】",
+      "channel_name": "ぶなか",
+      "published_at": null,
+      "duration_seconds": 112,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b097",
   "source_generated_at": "2026-12-14T10:50:00Z"
 }

@@ -19,7 +19,7 @@
   "track_count": 22,
   "playable_track_count": 22,
   "talk_chapter_count": 22,
-  "clip_count": 0,
+  "clip_count": 6,
   "tracks": [
     {
       "track_index": 1,
@@ -35,7 +35,21 @@
         "Isaki Riona"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "xOy-ISr-u7g",
+          "title": "【歌詞付き】わたしの一番かわいいところ(Watashi no Ichiban Kawaiitokoro)・FRUITS ZIPPER【響咲リオナ/縦型歌枠(2025/5/6)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 251,
+          "source_start_seconds": 255,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 2,
@@ -131,7 +145,21 @@
         "Isaki Riona"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "GnCBDMShKxo",
+          "title": "【歌詞付き】わたがし(Watagashi)・back number【響咲リオナ/縦型歌枠(2025/5/6)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 260,
+          "source_start_seconds": 2220,
+          "attach_type": "track",
+          "track_index": 7,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 8,
@@ -163,7 +191,21 @@
         "Isaki Riona"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "iSpWKrhtdqU",
+          "title": "【歌詞付き】花火(hanabi)・aiko【響咲リオナ/縦型歌枠(2025/5/6)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 276,
+          "source_start_seconds": 2932,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 10,
@@ -552,7 +594,47 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "QvZM_rMoj1s",
+      "title": "【歌詞付き】妄想税(Mousouzei)・DECO*27【響咲リオナ/縦型歌枠(2025/5/6)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 222,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "nnnCb16TUSY",
+      "title": "【歌詞付き】ヒカリへ(Hhikarie)・miwa【響咲リオナ/縦型歌枠(2025/5/6)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 292,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ump-dM3L_xk",
+      "title": "【歌詞付き】仮装狂騒曲(Fancy dress party)・初星学園(HatsuboshiGakuen)【響咲リオナ/縦型歌枠(2025/5/6)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 189,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "w2-b022",
   "source_generated_at": "2026-12-14T02:35:00Z"
 }

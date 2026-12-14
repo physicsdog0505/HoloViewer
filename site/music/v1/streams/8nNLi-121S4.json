@@ -19,7 +19,7 @@
   "track_count": 18,
   "playable_track_count": 18,
   "talk_chapter_count": 5,
-  "clip_count": 0,
+  "clip_count": 2,
   "tracks": [
     {
       "track_index": 1,
@@ -352,7 +352,34 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "KymllnFZxZo",
+      "title": "초저기압을 거스르려 하는 폴카",
+      "channel_name": "레잔의 홀로클립",
+      "published_at": null,
+      "duration_seconds": 83,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "cQ6KaS03RvU",
+      "title": "敵を煽った結果完全に○○になる兎田ぺこら他Top18【10月15日】ホロライブ全配信の1分間草コメント数ランキング",
+      "channel_name": "ホロライブの草コメ",
+      "published_at": null,
+      "duration_seconds": 1083,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b011",
   "source_generated_at": "2026-12-14T08:00:00Z"
 }

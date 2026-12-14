@@ -19,7 +19,7 @@
   "track_count": 5,
   "playable_track_count": 5,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 16,
   "tracks": [
     {
       "track_index": 1,
@@ -99,7 +99,99 @@
         "Ayunda Risu"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "2nVp9eUCemU",
+          "title": "【HololiveID 翻譯 | Ayunda Risu】感動流淚的 Risu | HoloID 一週年的感言【中英字幕】",
+          "channel_name": "Cappucino奇諾",
+          "published_at": null,
+          "duration_seconds": 240,
+          "source_start_seconds": 2192,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "3FrQ-L-TmYM",
+          "title": "【Ayunda Risu】Risu sing id:entity voices - hololive ID 【#365hariholoID​】",
+          "channel_name": "Avla Ch",
+          "published_at": null,
+          "duration_seconds": 255,
+          "source_start_seconds": 2192,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "6XEcBW38KSQ",
+          "title": "[ Hololive ID ] Risu Berterima Kasih Kepada Kalian Semua",
+          "channel_name": "Deskitex",
+          "published_at": null,
+          "duration_seconds": 171,
+          "source_start_seconds": 2192,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "aQUrrzeT3Do",
+          "title": "Risu habla sobre el primer año de HoloID y el significado de id:entity | Hololive ID | Sub. Español",
+          "channel_name": "Haru (Sub Español)",
+          "published_at": null,
+          "duration_seconds": 217,
+          "source_start_seconds": 2192,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "iSoGlzIZ4Nc",
+          "title": "【#365hariholoID​】id:entity voices - hololive ID [Original Song - Karaoke Version] : 6 Member HoloID",
+          "channel_name": "Zephlyn · Hololive Clips",
+          "published_at": null,
+          "duration_seconds": 245,
+          "source_start_seconds": 2192,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "jktSDjrK2pU",
+          "title": "【Indo CC】Risu explain the meaning of the Id:entity lyric and the \"Ada Tv\" CC [getting emotional]",
+          "channel_name": "Ninja Shark clips",
+          "published_at": null,
+          "duration_seconds": 227,
+          "source_start_seconds": 2192,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "tJzWKBzHt-w",
+          "title": "#365hariholoid - Wishes And Behind The Scene Stories【HololiveID English Sub】",
+          "channel_name": "Kiriku Translation",
+          "published_at": null,
+          "duration_seconds": 910,
+          "source_start_seconds": 2192,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     }
   ],
   "talk_chapters": [
@@ -120,7 +212,125 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "1-x2x0Dt-9Q",
+      "title": "Ayunda Risu canta Shallys - Risu & Ayunda Version [Sub-Español/English/Japanese][HololiveID][VTuber]",
+      "channel_name": "Otsalia",
+      "published_at": null,
+      "duration_seconds": 546,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "90KMzy5eVzg",
+      "title": "Risu got Emotional during the relay karaoke stream and Cry",
+      "channel_name": "Noises V",
+      "published_at": null,
+      "duration_seconds": 172,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "9vm6SaxtnSw",
+      "title": "ホロID1周年記念配信で感情を揺さぶられ思わず泣いてしまうリス【ホロライブID切り抜き/アユンダ・リス/日本語翻訳】",
+      "channel_name": "ホロライブ翻訳切り抜き忍者",
+      "published_at": null,
+      "duration_seconds": 200,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ErRTkQnESTY",
+      "title": "【Ayunda Risu】Ayunda Sing \"Shallys\"",
+      "channel_name": "Immo",
+      "published_at": null,
+      "duration_seconds": 265,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Z2vcgU0htX0",
+      "title": "[Hololive][Sub EN & ID] Risu Sing Ahoy! Song on Karaoke Relay Stream",
+      "channel_name": "Square Ch.",
+      "published_at": null,
+      "duration_seconds": 302,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "bzgIYQiWftk",
+      "title": "【Ayunda Risu​】Risu (Ayunda Mode) sing Ahoy - Houshou marine【#365hariholoID​】",
+      "channel_name": "Avla Ch",
+      "published_at": null,
+      "duration_seconds": 305,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "eSyxarhv4mo",
+      "title": "完全ダイジェスト!ホロライブインドネシア1周年記念カラオケ歌枠リレー配信まとめ【ホロライブID切り抜き/オリー/レイネ/イオフィ/ムーナ/アーニャ/リス/日本語翻訳】",
+      "channel_name": "ホロライブ翻訳切り抜き忍者",
+      "published_at": null,
+      "duration_seconds": 963,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "kmbCv_-WY2k",
+      "title": "【Ayunda Risu】Ayunda Sing \"Ahoy!!\"",
+      "channel_name": "Immo",
+      "published_at": null,
+      "duration_seconds": 302,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "rLltip5O3fY",
+      "title": "Risu's Feeling about 1 Year of The Journey in HololiveID and There is a TV?",
+      "channel_name": "GUSTI SDY",
+      "published_at": null,
+      "duration_seconds": 247,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b085",
   "source_generated_at": "2026-12-14T10:31:16Z"
 }

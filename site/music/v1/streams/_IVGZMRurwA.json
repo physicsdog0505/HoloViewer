@@ -19,7 +19,7 @@
   "track_count": 11,
   "playable_track_count": 11,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 19,
   "tracks": [
     {
       "track_index": 1,
@@ -67,7 +67,21 @@
         "湊あくあ"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "nFkkeAwoGFg",
+          "title": "【中日字幕】This game【湊あくあ/湊阿庫婭/Minato Aqua/ホロライブ/Hololive】【Vtuber 中文翻譯】",
+          "channel_name": "Fir3k0",
+          "published_at": null,
+          "duration_seconds": 295,
+          "source_start_seconds": 2318,
+          "attach_type": "track",
+          "track_index": 3,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 4,
@@ -163,7 +177,21 @@
         "湊あくあ"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "vgM0LyQKbME",
+          "title": "【7/4】ホロライブの昨日の見所まとめてみました【白銀ノエル・不知火フレア・ときのそら・兎田ぺこら・天音かなた・大空スバル・潤羽るしあ・さくらみこ・宝鐘マリン・湊あくあ/ホロライブ切り抜き】",
+          "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
+          "published_at": null,
+          "duration_seconds": 837,
+          "source_start_seconds": 4636,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 10,
@@ -216,7 +244,229 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "5ep0IHTtRPM",
+      "title": "【湊あくあ】ふぁいと1時間耐久【ホロライブ/耐久】",
+      "channel_name": "推し切り抜きチャンネル",
+      "published_at": null,
+      "duration_seconds": 3602,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "BL_tyNsVKzE",
+      "title": "不想去醫院但非去不可的洋蔥開始瘋狂撒嬌,回神後發現這會變成黑歷史 揚言要變成刪檔歌回www【湊阿庫婭】【Vtuber翻譯】",
+      "channel_name": "結城家的NEKO貓",
+      "published_at": null,
+      "duration_seconds": 148,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "CVyWgb4E8Kc",
+      "title": "マイクを切り忘れて独り言を言いそうになる湊あくあ",
+      "channel_name": "切り抜きすぎて",
+      "published_at": null,
+      "duration_seconds": 60,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Cwqi-ui4QVY",
+      "title": "英語の歌詞が言えなくてあくあ語になるあくあちゃん【湊あくあ/ホロライブ】",
+      "channel_name": "あてぃしの!【切り抜きちゃんねる】",
+      "published_at": null,
+      "duration_seconds": 180,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Gma1mo_GrC8",
+      "title": "【7月第2週】今週のホロライブセンシティブまとめ【2021年7月4日(日)〜7月10日(土)/hololive】",
+      "channel_name": "Vつべの助かる切り抜き",
+      "published_at": null,
+      "duration_seconds": 838,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Kb4TBL1-De4",
+      "title": "【湊あくあ】湊あくあ目撃情報の中で唯一許せないモノを見つけ圧をかける湊あくあ【ホロライブ/ホロライブ切り抜き】",
+      "channel_name": "ホロライブの部屋【切り抜きch】",
+      "published_at": null,
+      "duration_seconds": 225,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "KmpqZ_OOxlc",
+      "title": "Aqua Realizes She's Famous. Immediately Gets Seen in the Worst Possible Place. [EN Subs/Hololive]",
+      "channel_name": "Raiko Translations",
+      "published_at": null,
+      "duration_seconds": 95,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "KsmVu8esWTs",
+      "title": "自曝自己其實非常清楚的湊阿庫婭!!要求大家做成一小時耐久版的Fight語音!!!【湊阿庫婭】【Vtuber翻譯】",
+      "channel_name": "結城家的NEKO貓",
+      "published_at": null,
+      "duration_seconds": 157,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "QA8H84KSU0U",
+      "title": "湊あくあ⚓️禁断の親父ギャグ100連発【黒歴史の掘り起こし】",
+      "channel_name": "切り抜きすぎて",
+      "published_at": null,
+      "duration_seconds": 600,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "RpDp76Qcb3M",
+      "title": "ラノベ案件の紹介でヒロインの胸について語り、笑い方がアレなあくおじが出てきてしまうあくたんかわいい【ホロライブ切り抜き/湊あくあ】",
+      "channel_name": "ホロライブ切り抜き_VtuberVideos",
+      "published_at": null,
+      "duration_seconds": 54,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "d3bvFnCMwyc",
+      "title": "ドライヤー配信する約束を忘れているあくあちゃん【湊あくあ/ホロライブ】",
+      "channel_name": "あてぃしの!【切り抜きちゃんねる】",
+      "published_at": null,
+      "duration_seconds": 69,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "dBOBVgLEuzk",
+      "title": "Vtuber職業病「逆流性食道炎」とホロメンの関係まとめ【ホロライブ】",
+      "channel_name": "Vtuberで目と耳が幸せ【わため切り抜き】",
+      "published_at": null,
+      "duration_seconds": 1040,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "lm8I2o39yVI",
+      "title": "落ち着いたら料理配信がやりたいあくあちゃん【湊あくあ/ホロライブ】",
+      "channel_name": "あてぃしの!【切り抜きちゃんねる】",
+      "published_at": null,
+      "duration_seconds": 150,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "qa_Krp8oeiU",
+      "title": "主人公の説明をしていたら内なるあてぃしが出てきてしまうあくおじ【湊あくあ/ホロライブ】",
+      "channel_name": "あてぃしの!【切り抜きちゃんねる】",
+      "published_at": null,
+      "duration_seconds": 199,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "x4Ka8avfZ0s",
+      "title": "スパチャのお礼が雑になった湊あくあ",
+      "channel_name": "切り抜きすぎて",
+      "published_at": null,
+      "duration_seconds": 60,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "z8Lq4XR3mpw",
+      "title": "実は年齢不詳のあくあちゃん【湊あくあ/ホロライブ】",
+      "channel_name": "あてぃしの!【切り抜きちゃんねる】",
+      "published_at": null,
+      "duration_seconds": 117,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "z8j-zEssk3s",
+      "title": "深夜テンションでバグってるあくあちゃんがかわいい【湊あくあ/ホロライブ】",
+      "channel_name": "あてぃしの!【切り抜きちゃんねる】",
+      "published_at": null,
+      "duration_seconds": 391,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b076",
   "source_generated_at": "2026-12-14T09:45:00Z"
 }

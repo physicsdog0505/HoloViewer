@@ -19,7 +19,7 @@
   "track_count": 12,
   "playable_track_count": 12,
   "talk_chapter_count": 3,
-  "clip_count": 0,
+  "clip_count": 5,
   "tracks": [
     {
       "track_index": 1,
@@ -240,7 +240,73 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "EG0lQ31lPzo",
+      "title": "【ホロライブ切り抜き】楽しくバカタレ共の旅行話をするフレアちゃんかわいい【不知火フレア/白上フブキ/角巻わため】",
+      "channel_name": "初風",
+      "published_at": null,
+      "duration_seconds": 184,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "J6WPOxDL6mM",
+      "title": "【ホロライブ切り抜き/角巻わため】臭くない!?わためぇの匂いを嗅いだわためいとの反応は!?【不知火フレア/白上フブキ】",
+      "channel_name": "ホロライブ面白シーン切り抜きチャンネル【ホロクリップ】",
+      "published_at": null,
+      "duration_seconds": 132,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "N-FaSVLgYXc",
+      "title": "【ホロライブ切り抜き】22年1月21日・歌枠セトリダイジェスト【不知火フレア/歌枠】",
+      "channel_name": "ERAN",
+      "published_at": null,
+      "duration_seconds": 133,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "NjGQrXjL52A",
+      "title": "【ホロライブ切り抜き/角巻わため】ホロライブの妹枠!?わためぇはバカタレ二人に奢りたい!!【不知火フレア】",
+      "channel_name": "ホロライブ面白シーン切り抜きチャンネル【ホロクリップ】",
+      "published_at": null,
+      "duration_seconds": 128,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "W8BXZCEr5KA",
+      "title": "笨蛋組的休假日-洗羊又吃肉,好不開心啊【不知火芙蕾雅/白上吹雪/角卷綿芽】",
+      "channel_name": "星火(セイカ) Clip",
+      "published_at": null,
+      "duration_seconds": 201,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b058",
   "source_generated_at": "2026-12-14T10:20:00Z"
 }

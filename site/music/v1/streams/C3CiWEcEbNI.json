@@ -19,7 +19,7 @@
   "track_count": 13,
   "playable_track_count": 13,
   "talk_chapter_count": 3,
-  "clip_count": 0,
+  "clip_count": 13,
   "tracks": [
     {
       "track_index": 1,
@@ -211,7 +211,60 @@
         "Tsunomaki Watame"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "HtvnpEPpx6g",
+          "title": "真不愧是大叔羊...自己家被外星人侵略了居然還想著這種事w【角巻わため】【角卷綿芽】【Vtuber中文翻譯】",
+          "channel_name": "タク-ふーみ專門店",
+          "published_at": null,
+          "duration_seconds": 63,
+          "source_start_seconds": 6601,
+          "attach_type": "track",
+          "track_index": 12,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "R4oRusD02Fw",
+          "title": "這羊皮好像又癢了w居然想模仿狗狗混進Gamers?!【角巻わため】【角卷綿芽】【Vtuber中文翻譯】",
+          "channel_name": "タク-ふーみ專門店",
+          "published_at": null,
+          "duration_seconds": 90,
+          "source_start_seconds": 6601,
+          "attach_type": "track",
+          "track_index": 12,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "RPvVM1aq-Qo",
+          "title": "角卷綿芽的噴嚏真香, SC都踴躍的噴進來了( ﾟ∀ﾟ)o彡ﾟ【角巻わため】【角卷綿芽】【Vtuber中文翻譯】【Vtuber精華】",
+          "channel_name": "萌毒的廢片專門店",
+          "published_at": null,
+          "duration_seconds": 71,
+          "source_start_seconds": 6601,
+          "attach_type": "track",
+          "track_index": 12,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "qoXo_dF3ziE",
+          "title": "這算是風評...沒有被害?? 連綿芽小朋友也覺得...拉普醬根本就是小孩子!!!【角巻わため】【角卷綿芽】【Vtuber中文翻譯】",
+          "channel_name": "タク-ふーみ專門店",
+          "published_at": null,
+          "duration_seconds": 87,
+          "source_start_seconds": 6601,
+          "attach_type": "track",
+          "track_index": 12,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 13,
@@ -227,7 +280,47 @@
         "Tsunomaki Watame"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "djN0r_n2caI",
+          "title": "【くしゃみ】ホロメンのくしゃみを眺めるだけの動画【ホロライブ切り抜き/2022年09月】",
+          "channel_name": "V-EGAO",
+          "published_at": null,
+          "duration_seconds": 486,
+          "source_start_seconds": 7064,
+          "attach_type": "track",
+          "track_index": 13,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "hNpc7Kjltpc",
+          "title": "Watame Perfectly Imitates Korone's Accent [Hololive]",
+          "channel_name": "JShay Translations (ジェイ・シェイ)",
+          "published_at": null,
+          "duration_seconds": 210,
+          "source_start_seconds": 7064,
+          "attach_type": "track",
+          "track_index": 13,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "wikteK-lmag",
+          "title": "What are you doing in membership stream, Watame??【Eng sub/Hololive clip】",
+          "channel_name": "【Hololive TL】Holo for you",
+          "published_at": null,
+          "duration_seconds": 166,
+          "source_start_seconds": 7064,
+          "attach_type": "track",
+          "track_index": 13,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     }
   ],
   "talk_chapters": [
@@ -256,7 +349,86 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "HsirA9jXVNE",
+      "title": "おねえさんぶるも、敗北してしまうわためぇ【角巻わため/ホロライブ切り抜き】",
+      "channel_name": "カットライブ / CutLive",
+      "published_at": null,
+      "duration_seconds": 70,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "M3dNcfJgLIY",
+      "title": "Watame Sneeze/ 綿芽的噴嚏【角巻わため】【角卷綿芽】【Vtuber中文翻譯】【Vtuber精華】#shorts  #hololive #vtuber精華",
+      "channel_name": "萌毒的廢片專門店",
+      "published_at": null,
+      "duration_seconds": 45,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "OLnhNBvM1L0",
+      "title": "公式お料理配信で、ラプラス式コロッケを食べさせられた時の事を語る角巻わため【ホロライブ切り抜き】",
+      "channel_name": "ホロライブ切り抜き速報",
+      "published_at": null,
+      "duration_seconds": 72,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "SueGEomBoWo",
+      "title": "わためが事前に調べずに遠出したがそこで頼んだものがみんなと少し違っていて後悔した話【角巻わため/ホロライブ/ホロライブ切り抜き】",
+      "channel_name": "ホロつべ(ホロライブ切り抜き)",
+      "published_at": null,
+      "duration_seconds": 174,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "dWRmsueIrzs",
+      "title": "ころねの声マネをしたら訛り方が完全に一致してしまうわためw【ホロライブ 切り抜き/角巻わため】",
+      "channel_name": "アイスティ",
+      "published_at": null,
+      "duration_seconds": 271,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "qRkPO03p3BI",
+      "title": "台風が来たからコロッケを買ってきた、古のネタを知る角巻わため【ホロライブ切り抜き】",
+      "channel_name": "ホロライブ切り抜き速報",
+      "published_at": null,
+      "duration_seconds": 47,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b039",
   "source_generated_at": "2026-12-14T07:07:00Z"
 }

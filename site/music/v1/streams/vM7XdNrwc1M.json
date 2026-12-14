@@ -19,7 +19,7 @@
   "track_count": 12,
   "playable_track_count": 12,
   "talk_chapter_count": 4,
-  "clip_count": 0,
+  "clip_count": 7,
   "tracks": [
     {
       "track_index": 1,
@@ -211,7 +211,21 @@
         "不知火フレア"
       ],
       "version_note": "安可曲",
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "i97jpfHm1sw",
+          "title": "Sound Horizon - <ハジマリ>のChronicle  芙蕾雅的歌聲真的讓烤肉MAN直接起飛...又戀愛了 【不知火フレア/不知火芙蕾雅】",
+          "channel_name": "星火(セイカ) Clip",
+          "published_at": null,
+          "duration_seconds": 61,
+          "source_start_seconds": 4215,
+          "attach_type": "track",
+          "track_index": 12,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     }
   ],
   "talk_chapters": [
@@ -248,7 +262,86 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "9DwYkm7XfQA",
+      "title": "【ホロライブ切り抜き】エルフレの期待感高まる3周年記念ライブ告知をするフレアちゃん【不知火フレア】",
+      "channel_name": "ERAN",
+      "published_at": null,
+      "duration_seconds": 140,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "VVkzm9D15oc",
+      "title": "ぺこら200万人達成配信を語るノエルフレアわためルイ姉の反応まとめ【兎田ぺこら/白銀ノエル/不知火フレア/角巻わため/鷹嶺ルイ/ホロライブ 切り抜き】",
+      "channel_name": "ホロりんご",
+      "published_at": null,
+      "duration_seconds": 256,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "dPugosamHCY",
+      "title": "大体!!週刊不知火フレア(7月31日~8月6) 【不知火フレア】",
+      "channel_name": "しゃぼんへっど【ホロライブ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 516,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "fqPglLe96Nk",
+      "title": "最了解芙蕾雅的是誰? 當然會是諾艾爾了吧... 應該吧??【Hololive中文精華】【不知火芙蕾雅】",
+      "channel_name": "野生的全熟肉G / 野生のこんがり肉G",
+      "published_at": null,
+      "duration_seconds": 80,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "fuhggwmY5Rs",
+      "title": "【ノエフレ】ノエフレの絆でノエルがわかりて1位になってくてると信じてるフレア【ホロライブ切り抜き/不知火フレア】",
+      "channel_name": "週末の3期生切り抜きch",
+      "published_at": null,
+      "duration_seconds": 64,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "xuqgzsitm7o",
+      "title": "フレアのわかりてになる為に全てを捧げるノエル団長",
+      "channel_name": "ホロライブ切り抜き ホロキリ!",
+      "published_at": null,
+      "duration_seconds": 88,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b041",
   "source_generated_at": "2026-12-14T08:07:00Z"
 }

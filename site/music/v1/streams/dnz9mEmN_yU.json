@@ -19,7 +19,7 @@
   "track_count": 5,
   "playable_track_count": 5,
   "talk_chapter_count": 6,
-  "clip_count": 0,
+  "clip_count": 7,
   "tracks": [
     {
       "track_index": 1,
@@ -35,7 +35,21 @@
         "Hiodoshi Ao"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "q7iOzhY0lt4",
+          "title": "【歌詞付き】FACT・常闇トワ(Tokoyami Towa)【火威青/歌枠(2024/1/21)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 191,
+          "source_start_seconds": 338,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 2,
@@ -51,7 +65,21 @@
         "Hiodoshi Ao"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "5ezdyj_jCkg",
+          "title": "【歌詞付き】メイジ・オブ・ヴァイオレット(mageofviolet)・紫咲シオン(murasakishion)【火威青/歌枠(2024/1/21)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 180,
+          "source_start_seconds": 813,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 3,
@@ -67,7 +95,21 @@
         "Hiodoshi Ao"
       ],
       "version_note": "降八度演唱（オク下）",
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "lAEqN0TaRus",
+          "title": "【歌詞付き】ぺこらんだむぶれいん!(Pekorandamuburein!)・兎田ぺこら(usadapekora)【火威青/歌枠(2024/1/21)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 248,
+          "source_start_seconds": 1274,
+          "attach_type": "track",
+          "track_index": 3,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 4,
@@ -99,7 +141,34 @@
         "Hiodoshi Ao"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "9Y5ejC2Ewrs",
+          "title": "【歌詞付き】I'm Your Treasure Box*あなたは マリンせんちょうを たからばこからみつけた。・宝鐘マリン(Houshou Marine)【火威青/歌枠(2024/1/21)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 248,
+          "source_start_seconds": 2848,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "FRA717ymaGc",
+          "title": "火威青の歌うマリ箱のセリフパートが完璧過ぎたw【ホロライブ切り抜き/I'm Your Treasure Box/青くゆ】",
+          "channel_name": "ddd",
+          "published_at": null,
+          "duration_seconds": 46,
+          "source_start_seconds": 2848,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     }
   ],
   "talk_chapters": [
@@ -152,7 +221,34 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "3Z7H4iJgHak",
+      "title": "『まだ自分の事をカッコイイと想ってくれてる先輩はいる』と臆面もなく主張するも努力家な一面は普通にカッコイイと思う青くん【ホロライブ/火威青】",
+      "channel_name": "V切り抜き大王",
+      "published_at": null,
+      "duration_seconds": 275,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "rgd6j-7SUJA",
+      "title": "青くんによる天才的(?!)なセトリの文字配置【火威青(2024/1/21)】#shorts",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 43,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b002",
   "source_generated_at": "2026-12-14T05:02:00Z"
 }

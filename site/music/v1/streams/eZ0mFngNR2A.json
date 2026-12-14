@@ -20,7 +20,7 @@
   "track_count": 13,
   "playable_track_count": 13,
   "talk_chapter_count": 14,
-  "clip_count": 0,
+  "clip_count": 10,
   "tracks": [
     {
       "track_index": 1,
@@ -37,7 +37,21 @@
         "Mococo Abyssgard"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "OHiE-fCQS2w",
+          "title": "【English lyrics】バレンタイン・キッス(Valentine'sKiss)・国生さゆり(KokushoSayuri)【FUWAMOCO/stream(2025/2/13)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 219,
+          "source_start_seconds": 484,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 2,
@@ -88,7 +102,21 @@
         "Mococo Abyssgard"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "s5_gMxyE6v8",
+          "title": "【English lyrics】桃色片想い(momoirokataomoi)・松浦亜弥(matsuuraaya)【FUWAMOCO/stream(2025/2/13)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 254,
+          "source_start_seconds": 1869,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 5,
@@ -122,7 +150,21 @@
         "Mococo Abyssgard"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "wZNMq840o5c",
+          "title": "【English lyrics】オレンジ(orange)・釘宮理恵(kugimiyarie)【FUWAMOCO/stream(2025/2/13)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 275,
+          "source_start_seconds": 2819,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 7,
@@ -190,7 +232,21 @@
         "Mococo Abyssgard"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "BlvjTF4HgU8",
+          "title": "【English lyrics】素敵だね(Sutekidane)・RIKKI【FUWAMOCO/stream(2025/2/13)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 327,
+          "source_start_seconds": 4532,
+          "attach_type": "track",
+          "track_index": 10,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 11,
@@ -224,7 +280,21 @@
         "Mococo Abyssgard"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "SxLzaW5GW7M",
+          "title": "【English lyrics】はじめてのチュウ(Hajimete no Chuu)・あんしんパパ(AnshinPapaS)【FUWAMOCO/stream(2025/2/13)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 256,
+          "source_start_seconds": 5370,
+          "attach_type": "track",
+          "track_index": 12,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 13,
@@ -358,7 +428,73 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "XQYHinbFoXA",
+      "title": "Fuwawa got replaced by ADO??? [Hololive/FuwaMoco] [EngSub]",
+      "channel_name": "Yabaii Ch.",
+      "published_at": null,
+      "duration_seconds": 123,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Xnb6a1SNKOY",
+      "title": "Fuwawa's Genuine Reaction When The Ruffians Prefer AdoMoco Over FuwaMoco",
+      "channel_name": "Desu Clip",
+      "published_at": null,
+      "duration_seconds": 99,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "YShaNazdO2E",
+      "title": "Mococo challenged Ruffians to show their love???  [Hololive/FuwaMoco] [EngSub]",
+      "channel_name": "Yabaii Ch.",
+      "published_at": null,
+      "duration_seconds": 77,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "oBKIY2FyZN8",
+      "title": "Mococo thought this Valentine date was aimed towards her...",
+      "channel_name": "Reivus ch. 【FWMC Clips】",
+      "published_at": null,
+      "duration_seconds": 67,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "sU6krZKieoI",
+      "title": "Mococo以為自己被觀眾表白,但是卻迎來失望的結果![Fuwawa Mococo Haachama] [Hololive-EN]",
+      "channel_name": "玄武烤肉屋",
+      "published_at": null,
+      "duration_seconds": 72,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "w2-b029",
   "source_generated_at": "2026-12-14T04:40:00Z"
 }

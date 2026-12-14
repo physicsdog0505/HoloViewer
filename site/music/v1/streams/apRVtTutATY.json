@@ -19,7 +19,7 @@
   "track_count": 22,
   "playable_track_count": 22,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 3,
   "tracks": [
     {
       "track_index": 1,
@@ -392,7 +392,47 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "MFJOxZ1Sghc",
+      "title": "【10/16】脱出ゲームとバックルームの話/こんこよするまつりちゃん【ホロライブ切り抜き/夏色まつり/ときのそら/白上フブキ/博衣こより】",
+      "channel_name": "こより情報局【ホロライブ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 136,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "oTzsPbdBFy4",
+      "title": "まだまだ新人なときのそら【ときのそらホロライブ切り抜き】",
+      "channel_name": "ほろこれ[ホロライブ切り抜き]",
+      "published_at": null,
+      "duration_seconds": 67,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "pSfuUJSCoOg",
+      "title": "【ホロライブ切り抜き/ときのそら】まだまだ気持ちは新人!!ときのそらちゃんが意外なVtuberの上下関係を語る",
+      "channel_name": "ホロライブ面白シーン切り抜きチャンネル【ホロクリップ】",
+      "published_at": null,
+      "duration_seconds": 187,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b037",
   "source_generated_at": "2026-12-14T07:07:00Z"
 }

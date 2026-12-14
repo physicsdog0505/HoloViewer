@@ -19,7 +19,7 @@
   "track_count": 5,
   "playable_track_count": 5,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 1,
   "tracks": [
     {
       "track_index": 1,
@@ -99,7 +99,21 @@
         "Amane Kanata"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "uHRt0lr_bwY",
+          "title": "彼方的重大告知...卻被官方搶先發推特了...讓她感到難過....【天音彼方】【Vtuber精華】 【hololive中文】",
+          "channel_name": "角卷綿羊x赤井心豚牧場",
+          "published_at": null,
+          "duration_seconds": 109,
+          "source_start_seconds": 1582,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     }
   ],
   "talk_chapters": [

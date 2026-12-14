@@ -19,7 +19,7 @@
   "track_count": 7,
   "playable_track_count": 7,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 34,
   "tracks": [
     {
       "track_index": 1,
@@ -35,7 +35,21 @@
         "Nekomata Okayu"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "A4Y4y8Y_Ba8",
+          "title": "【猫又おかゆ】キューティーハニー(Cutie Honey)・前川陽子(maekawayouko)【歌枠(2023/1/17)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 183,
+          "source_start_seconds": 140,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 2,
@@ -51,7 +65,21 @@
         "Nekomata Okayu"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "WHtpVKo2MfE",
+          "title": "【猫又おかゆ】もってけ!セーラーふく(motteke!sailorfuku)・らき☆すた(rakisuta)【歌枠(2023/1/17)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 261,
+          "source_start_seconds": 499,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 3,
@@ -67,7 +95,47 @@
         "Nekomata Okayu"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "5iYDtVvS4pc",
+          "title": "【湊あくあ/猫又おかゆ】あくおかでちゅ、多様性。【ホロライブ】 #shorts",
+          "channel_name": "名無し",
+          "published_at": null,
+          "duration_seconds": 26,
+          "source_start_seconds": 951,
+          "attach_type": "track",
+          "track_index": 3,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "FQr3ypVI6kg",
+          "title": "可愛すぎる『ちゅ、多様性。』【#猫又おかゆ #白上フブキ 】",
+          "channel_name": "ホロステップ",
+          "published_at": null,
+          "duration_seconds": 26,
+          "source_start_seconds": 951,
+          "attach_type": "track",
+          "track_index": 3,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "T1xdU8N2xQ8",
+          "title": "【猫又おかゆ】ちゅ、多様性。(Chu,Tayousei)・ano【歌枠(2023/1/17)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 185,
+          "source_start_seconds": 951,
+          "attach_type": "track",
+          "track_index": 3,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 4,
@@ -83,7 +151,21 @@
         "Nekomata Okayu"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "LTFrDBDs_dE",
+          "title": "【猫又おかゆ】ブルーバード(Blue Bird)・いきものがかり(ikimonogakari)【歌枠(2023/1/17)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 219,
+          "source_start_seconds": 1343,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 5,
@@ -99,7 +181,34 @@
         "Nekomata Okayu"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "pNTZIwSUed8",
+          "title": "【猫又おかゆ】ギターと孤独と青い惑星(Guitar, Loneliness and Blue Planet)・結束バンド(kessokuband)【歌枠(2023/1/17)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 229,
+          "source_start_seconds": 1727,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "pkr-BUw0IZw",
+          "title": "ぼっち・ざ・ろっく!を全話観てあまりの感動に泣いてしまった猫又おかゆ 感想まとめ【ホロライブ/切り抜き/アニメ】",
+          "channel_name": "VTuber速報",
+          "published_at": null,
+          "duration_seconds": 213,
+          "source_start_seconds": 1727,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 6,
@@ -115,7 +224,21 @@
         "Nekomata Okayu"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "MEgexx9Y7ZI",
+          "title": "【猫又おかゆ】君の知らない物語(kiminoshiranaimonogatari)・supercell【歌枠(2023/1/17)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 343,
+          "source_start_seconds": 2263,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 7,
@@ -131,7 +254,21 @@
         "Nekomata Okayu"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "NNruJr94lk8",
+          "title": "【猫又おかゆ】創聖のアクエリオン(genesis of aquarion)・AKINO from bless4【歌枠(2023/1/17)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 285,
+          "source_start_seconds": 3149,
+          "attach_type": "track",
+          "track_index": 7,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     }
   ],
   "talk_chapters": [
@@ -152,7 +289,320 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "1-Sktl6sU2o",
+      "title": "【1/17】ホロライブの昨日の見所まとめてみました【夏色まつり・桃鈴ねね・博衣こより・猫又おかゆ・白上フブキ・大空スバル・星街すいせい・沙花叉クロヱ・白銀ノエル・AZKi/ホロライブ切り抜き】",
+      "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
+      "published_at": null,
+      "duration_seconds": 1383,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "6f2om4wZBCg",
+      "title": "Viewers' attention get stolen by Okayu's Le*d photo [Hololive Eng Sub]",
+      "channel_name": "PuniPuniClips",
+      "published_at": null,
+      "duration_seconds": 58,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "9INTS7dnnx8",
+      "title": "物語シリーズの最推しを語りその後のヒロイン癖も暴露する猫又おかゆ 感想まとめ【ホロライブ/切り抜き/アニメ】",
+      "channel_name": "VTuber速報",
+      "published_at": null,
+      "duration_seconds": 181,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "AcFow7cyoOs",
+      "title": "初詣でおみくじを引いたら、BGM(大神ミオ)の占いと同じ結果が出てしまう猫又おかゆ【ホロライブ切り抜き】",
+      "channel_name": "ホロライブ切り抜き速報",
+      "published_at": null,
+      "duration_seconds": 87,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ArZ0Ze4t1so",
+      "title": "リスナーのために作ったスケジュール表がえちちイラストに乗っ取られてしまったおかゆん【猫又おかゆ/ホロライブ切り抜き】",
+      "channel_name": "【ホロライブ切り抜き】うーにょんch",
+      "published_at": null,
+      "duration_seconds": 136,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "DMkuJhjA4TU",
+      "title": "今まで言わなかった猫又おかゆの今一番推してるにじさんじメンバーへの愛が深い【猫又おかゆ/ホロライブ切り抜き】",
+      "channel_name": "たっくる【ズバッと切り抜き!猫又おかゆch 】",
+      "published_at": null,
+      "duration_seconds": 185,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "EyVM5-AibAU",
+      "title": "從箱推到喜多推!小粥的孤獨搖滾補番過程,最終回真是太棒了!【貓又小粥/猫又おかゆ 】【Hololive/ホロライブ】【Hololive中文字幕】",
+      "channel_name": "Berg ch.",
+      "published_at": null,
+      "duration_seconds": 512,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "I0i5gbZbbHA",
+      "title": "夢と欲望が叶いすぎてテンションがおかしくなる猫又おかゆ生誕祭ゲストパートまとめw【猫又おかゆ/ホロライブ/にじさんじ/切り抜き】",
+      "channel_name": "たっくる【ズバッと切り抜き!猫又おかゆch 】",
+      "published_at": null,
+      "duration_seconds": 488,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "I14bOYg0GC0",
+      "title": "ここ半年間ハマっている「にじさんじの推し」について話す猫又おかゆ【ホロライブ/切り抜き/猫又おかゆ】",
+      "channel_name": "いろはす【ホロライブ切り抜きch】",
+      "published_at": null,
+      "duration_seconds": 184,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "JmymDh-NDT0",
+      "title": "今まで言わなかった猫又おかゆの今一番推してるにじさんじメンバー【猫又おかゆ/ホロライブ切り抜き】",
+      "channel_name": "たっくる【ズバッと切り抜き!猫又おかゆch 】",
+      "published_at": null,
+      "duration_seconds": 185,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "JtbYiCP4gE0",
+      "title": "【猫又おかゆ】二度にわたって「詐欺に注意しろ」と忠告されるおかゆ【ホロライブ切り抜き】",
+      "channel_name": "切り抜きちゃんねる",
+      "published_at": null,
+      "duration_seconds": 98,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "JuBu-pgiRx8",
+      "title": "【猫又おかゆ】えちえちなイラストを表示すると話を聞いてもらえない事に気付くおかゆ【ホロライブ切り抜き】",
+      "channel_name": "切り抜きちゃんねる",
+      "published_at": null,
+      "duration_seconds": 132,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "OUAL3y-sWIo",
+      "title": "可愛いフリーズ #Shorts #ホロライブ #猫又おかゆ",
+      "channel_name": "切り抜きちゃんねる",
+      "published_at": null,
+      "duration_seconds": 31,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "UODY_rOJZ_w",
+      "title": "【鳩は絶対ダメ】ここ半年のメンシまで入るほどの推しを語るがガチすぎてどもってしまう猫又おかゆw【切り抜き/ホロライブ】",
+      "channel_name": "ホロライブこれくしょん",
+      "published_at": null,
+      "duration_seconds": 227,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "UymwV6nnmOo",
+      "title": "Onigirya can't focus on schedulle because of lewd okayu picture",
+      "channel_name": "The Roti Vtuber Clip Channel",
+      "published_at": null,
+      "duration_seconds": 52,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Vv41rkGHAQU",
+      "title": "【猫又おかゆ】大好きなおにぎりゃーのためにつかれていても頑張ってくれるおかゆんが素敵すぎる【切り抜き(2023/1/17)】#shorts",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 51,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "_gWSgY2jIrQ",
+      "title": "【この反応...ガチだ...!!】かなり前からにじさんじの意外なメンバーを推していることを明かす、猫又おかゆ【ホロライブ切り抜き】",
+      "channel_name": "ホロライブジュース",
+      "published_at": null,
+      "duration_seconds": 244,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "hU9sD5hAQX0",
+      "title": "【猫又おかゆ】物語シリーズの○○○に歪められてしまった事を告白するおかゆん【切り抜き(2023/1/17)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 203,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "mFSKFNZUao4",
+      "title": "일정 따위는 눈에 들어오지 않게 만드는 바니걸 오카유",
+      "channel_name": "홀로스터딩",
+      "published_at": null,
+      "duration_seconds": 98,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "nYEnuYVvJJY",
+      "title": "【猫又おかゆ】初告白!!実は半年前からにじさんじの〇〇推しだったことを教えてくれるおかゆん【切り抜き(2023/1/17)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 196,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "pPvg9xDOJoA",
+      "title": "小粥沒對人說過的這半年來私底下超級無敵喜歡的對象【貓又小粥】【Hololive中文】",
+      "channel_name": "阿喵喵粉烤肉窩",
+      "published_at": null,
+      "duration_seconds": 132,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "sdIXQmTWNO0",
+      "title": "由於放出來的圖片實在太色了,導致觀眾完全沒有辦法專心聽小粥在講話www【貓又小粥】【Hololive/ホロライブ】【vtuber中文字幕】",
+      "channel_name": "Hololive大好き台湾勢",
+      "published_at": null,
+      "duration_seconds": 109,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "u_VJJO9VLzc",
+      "title": "おかゆんのスケジュールがドスケベジュールすぎて何も頭に入ってこないおにぎりゃー【2023.01.17/猫又おかゆ/ホロライブ切り抜き】",
+      "channel_name": "ホロライブ切り抜き/なめたけ",
+      "published_at": null,
+      "duration_seconds": 219,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "v46eRDYT1LA",
+      "title": "【貓又小粥】認真做了行程表,結果發現大家的注意力都在...的插圖上的小粥【Hololive中文】",
+      "channel_name": "Su",
+      "published_at": null,
+      "duration_seconds": 114,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b029",
   "source_generated_at": "2026-12-14T11:20:00Z"
 }

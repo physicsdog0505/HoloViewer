@@ -19,7 +19,7 @@
   "track_count": 8,
   "playable_track_count": 8,
   "talk_chapter_count": 7,
-  "clip_count": 0,
+  "clip_count": 17,
   "tracks": [
     {
       "track_index": 1,
@@ -83,7 +83,60 @@
         "Kazama Iroha"
       ],
       "version_note": "為祝賀白上吹雪釣到金色鯉魚王而演唱",
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "7OgZ31Msmpk",
+          "title": "Iroha canta King - Kanaria [Hololive Sub Esp] [Hololive Sub Eng]",
+          "channel_name": "Zeth [Clips vtubers Sub-Esp]",
+          "published_at": null,
+          "duration_seconds": 136,
+          "source_start_seconds": 2174,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "DZ0ispLIMXs",
+          "title": "[風真いろは]KING/FansMV",
+          "channel_name": "歌雜牌烤肉",
+          "published_at": null,
+          "duration_seconds": 36,
+          "source_start_seconds": 2174,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "Ro0ECySh0ys",
+          "title": "Recopilación de hololive cantando KING PARTE 2 [+9 voces] + karaoke | Hololive en español",
+          "channel_name": "holoducciones — hololive en español [RETIRADO]",
+          "published_at": null,
+          "duration_seconds": 1250,
+          "source_start_seconds": 2174,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "ZZsmZej6V_I",
+          "title": "【歌回剪輯】You·Are·King!!!-KING【中文歌詞】【風真いろは/Kazama Iroha】【hololive/ホロライブ】【Vtuber精華】",
+          "channel_name": "【再D一個就好】DDKayoの雑魚翻訳ch.",
+          "published_at": null,
+          "duration_seconds": 135,
+          "source_start_seconds": 2174,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 5,
@@ -115,7 +168,21 @@
         "Kazama Iroha"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "Lg_WokxTO-M",
+          "title": "【中日字幕】炎 (Homura)【風真いろは/Kazama Iroha/ホロライブ/Hololive】【Vtuber 中文翻譯】",
+          "channel_name": "Fir3k0",
+          "published_at": null,
+          "duration_seconds": 271,
+          "source_start_seconds": 2744,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 7,
@@ -208,7 +275,164 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "1EeUGk7Yy_E",
+      "title": "루시아로부터 콜라보 초대를 받은 카자마",
+      "channel_name": "Chegoda",
+      "published_at": null,
+      "duration_seconds": 332,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "2KTY7kta7OY",
+      "title": "【清楚コラボ】憧れの先輩るしあと初めてのコラボが決まって限界化するいろはちゃんw【ホロライブ切り抜き/風真いろは/潤羽るしあ】",
+      "channel_name": "ば一ちゃるこれくしょん",
+      "published_at": null,
+      "duration_seconds": 224,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "5r2KS4Piq8g",
+      "title": "【感動MAD】ホロライブが好きな全ての人へ 心に残る台詞・名言集【ホロライブ/切り抜き/変わらないもの/星街すいせい/セリフ入り】",
+      "channel_name": "VTuber速報",
+      "published_at": null,
+      "duration_seconds": 286,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "7iCMDRepQSU",
+      "title": "【両視点】憧れのるしあ先輩とのコラボの誘いに、動揺を隠せないいろはちゃんのやりとりまとめ【潤羽るしあ/風真いろは】",
+      "channel_name": "ホロライブ切り抜き / 灯clip",
+      "published_at": null,
+      "duration_seconds": 530,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "GojmpfWP-Is",
+      "title": "初期から見ていた大好きなるしあ先輩からコラボお誘いで感極まって泣いてただのホロリスになる風真いろは【切り抜き/ホロライブ】",
+      "channel_name": "ホロライブこれくしょん",
+      "published_at": null,
+      "duration_seconds": 283,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "M5zsPbpBVy4",
+      "title": "Iroha, tearfully happy when invited to a collab with Rushia【Hololive Clip/Iroha Kazama/Rushia Uruha】",
+      "channel_name": "VRoom / Hololive Clips",
+      "published_at": null,
+      "duration_seconds": 174,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "PS1-VFamw5A",
+      "title": "先輩として引っ張っていきたい潤羽るしあと大好きな先輩のお誘いに慌てふためく風真いろはw【潤羽るしあ/風真いろは切り抜き】",
+      "channel_name": "ほろこれ[ホロライブ切り抜き]",
+      "published_at": null,
+      "duration_seconds": 292,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "_0UP7xiFbtM",
+      "title": "【号泣】ホロライブの先輩から初めてコラボに誘われ、嬉しくて号泣するいろはちゃん【風真いろは/潤羽るしあ/ホロライブ切り抜き/holoX】",
+      "channel_name": "ホロライブ切り抜きSAI【Vtuber切り抜き】",
+      "published_at": null,
+      "duration_seconds": 317,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "cBTPx5s5hU0",
+      "title": "風真的寵物Pokobe怎麼跑到船長的直播了!? 原來是船長覺得牠傻傻的很可愛,很想保護牠【hololive中文】 【Vtuber精華】 【holoX】【風真いろは】【寶鐘瑪琳】",
+      "channel_name": "角卷綿羊x赤井心豚牧場",
+      "published_at": null,
+      "duration_seconds": 119,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "iXNlqNng_CM",
+      "title": "【雙視角】風真小天使剛開播就變身小迷妹,被憧憬的前輩邀請連動了啊啊啊【hololive/ホロライブ】【潤羽るしあ/Rushia】【風真いろは/Kazama Iroha】 【VTuber中文字幕】",
+      "channel_name": "偶像撿到槍【じぇんだうちゃん】翻訳切り抜き",
+      "published_at": null,
+      "duration_seconds": 170,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "oWYRHXD6v7I",
+      "title": "Iroha Is Excited When Rushia Asked Her to Do a Seiso Collab Stream【Hololive Eng Sub】",
+      "channel_name": "Kiriku Translation",
+      "published_at": null,
+      "duration_seconds": 208,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "usvIZDGttdU",
+      "title": "카자마 1월 1일 첫주째 노래 모음!",
+      "channel_name": "Chegoda",
+      "published_at": null,
+      "duration_seconds": 1759,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b059",
   "source_generated_at": "2026-12-14T10:20:00Z"
 }

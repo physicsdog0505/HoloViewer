@@ -19,7 +19,7 @@
   "track_count": 10,
   "playable_track_count": 10,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 7,
   "tracks": [
     {
       "track_index": 1,
@@ -200,7 +200,99 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "-KXyT0F4lvM",
+      "title": "お酒強い=ラミィちゃんの考えになってる団長【白銀ノエル切り抜き】",
+      "channel_name": "V Lover【Vtuber切り抜きチャンネル】",
+      "published_at": null,
+      "duration_seconds": 69,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "1iPE5pOx2e0",
+      "title": "【まとめ】悪気なく飛び火をさせちゃったホロメンまとめ【ホロライブ切り抜き/ノエル/みこち/トワ様/シオン/クロヱ/ポルカ/フレア/ねねち/メルちゃん】",
+      "channel_name": "ホロライブ切り抜きまとめ💫",
+      "published_at": null,
+      "duration_seconds": 1221,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "20XzezyrsI4",
+      "title": "Danchou threatens her viewers [Hololive ENG Sub - Shirogane Noel]",
+      "channel_name": "Virtualyzm",
+      "published_at": null,
+      "duration_seconds": 41,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "FKdFjJ2JNHk",
+      "title": "ノエル マリン海賊団の副船長だった【白銀ノエル/宝鐘マリン/ホロライブ/切り抜き】",
+      "channel_name": "ホロりんご",
+      "published_at": null,
+      "duration_seconds": 127,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "uvBqTaTrDtk",
+      "title": "【白銀ノエル】歌枠中に突然、ガチ恋距離で圧をかける団長w【ホロライブ/切り抜き/Vtuber】",
+      "channel_name": "ホロライブ切り抜き・憩いのひととき",
+      "published_at": null,
+      "duration_seconds": 53,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "vut7OZLLGZY",
+      "title": "【Clips】The surprise is Revealed when she accidentally Slips up!【hololive】",
+      "channel_name": "Best clips hololive!",
+      "published_at": null,
+      "duration_seconds": 202,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "wJltFIKjaIM",
+      "title": "【白銀ノエル/白銀諾艾爾】唱歌唱到一半突然開始施壓的團長?!?!?大家不可以花心喔~【hololive中文​​​​】",
+      "channel_name": "沒有耳膜的烤肉men",
+      "published_at": null,
+      "duration_seconds": 64,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b047",
   "source_generated_at": "2026-12-14T09:30:00Z"
 }

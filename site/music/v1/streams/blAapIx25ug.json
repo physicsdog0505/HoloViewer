@@ -19,7 +19,7 @@
   "track_count": 8,
   "playable_track_count": 8,
   "talk_chapter_count": 5,
-  "clip_count": 0,
+  "clip_count": 3,
   "tracks": [
     {
       "track_index": 1,
@@ -192,7 +192,47 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "1acRJsZzTZI",
+      "title": "冬祭登場!可愛的馬自立馴鹿【夏色まつり】",
+      "channel_name": "桐生會無料案內所(活動終止)",
+      "published_at": null,
+      "duration_seconds": 185,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "B-8NbbltZg4",
+      "title": "God Matsuri's New Christmas Costume ǀ Hololive",
+      "channel_name": "ZoroZaki clip",
+      "published_at": null,
+      "duration_seconds": 246,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Bp5-6Ljhbvk",
+      "title": "[ Hololive ] Saya suka kostum baju natal~",
+      "channel_name": "Zuhri id.Tukang clip",
+      "published_at": null,
+      "duration_seconds": 70,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b063",
   "source_generated_at": "2026-12-14T08:15:00Z"
 }

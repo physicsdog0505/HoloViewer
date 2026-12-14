@@ -19,7 +19,7 @@
   "track_count": 7,
   "playable_track_count": 7,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 12,
   "tracks": [
     {
       "track_index": 1,
@@ -35,7 +35,21 @@
         "猫又おかゆ"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "PzJtNnG9Afg",
+          "title": "【猫又おかゆ】ロウアー(Lower)・ぬゆり(nuyuri)【歌枠(2022/5/8)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 235,
+          "source_start_seconds": 364,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 2,
@@ -51,7 +65,21 @@
         "猫又おかゆ"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "6x1WFbuUhDU",
+          "title": "【猫又おかゆ】いかないで(Ikanaide)・想太(Sohta)【歌枠(2022/5/8)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 197,
+          "source_start_seconds": 842,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 3,
@@ -67,7 +95,21 @@
         "猫又おかゆ"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "-S28bJQmn2s",
+          "title": "【猫又おかゆ】桜の時(Sakura no toki)・aiko【歌枠(2022/5/8)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 262,
+          "source_start_seconds": 1296,
+          "attach_type": "track",
+          "track_index": 3,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 4,
@@ -83,7 +125,21 @@
         "猫又おかゆ"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "Dguq-Gi8oyI",
+          "title": "【猫又おかゆ】キャットラビング(Cat Rubbing)・香椎モイミ(Kashii Moimi)【歌枠(2022/5/8)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 115,
+          "source_start_seconds": 1806,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 5,
@@ -99,7 +155,21 @@
         "猫又おかゆ"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "j3J7-vV1UIw",
+          "title": "【猫又おかゆ】ワールドイズマイン(World is Mine)・ryo(supercell)【歌枠(2022/5/8)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 261,
+          "source_start_seconds": 2143,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 6,
@@ -115,7 +185,21 @@
         "猫又おかゆ"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "5ErNqloLJ8s",
+          "title": "【猫又おかゆ】モザイクロール(Mosaic Roll)・DECO*27【歌枠(2022/5/8)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 185,
+          "source_start_seconds": 2714,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 7,
@@ -131,7 +215,21 @@
         "猫又おかゆ"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "CWzuOpKu2xg",
+          "title": "【猫又おかゆ】メランコリック(Melancholic)・Junky【歌枠(2022/5/8)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 222,
+          "source_start_seconds": 3081,
+          "attach_type": "track",
+          "track_index": 7,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     }
   ],
   "talk_chapters": [
@@ -152,7 +250,73 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "3q8_qp9CJIg",
+      "title": "【Hololive】觀眾：如果想要貓狗兩隻一起ASMR,有這個可能嗎?小粥的看法是...【貓又小粥/おかころ/貓狗貼貼/沁粥貼貼/OkaKoro】",
+      "channel_name": "RainLove雨雨",
+      "published_at": null,
+      "duration_seconds": 83,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Q_zd8qeuO4k",
+      "title": "【Hololive】貓貓最近的煩惱,因為是以感情為優先,所以在唱歌時情緒上來的話,會把眼睛給閉起來,結果就唱錯歌詞啦哈w【貓又小粥/猫又おかゆ/Okayu】",
+      "channel_name": "RainLove雨雨",
+      "published_at": null,
+      "duration_seconds": 124,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "QpxQ8Q2-QNE",
+      "title": "【作業用BGM】ホロライブ 2022年流行曲メドレー20選【歌枠メドレー】",
+      "channel_name": "サッカーボイス　日本と世界の反応まとめ Soccer Voices",
+      "published_at": null,
+      "duration_seconds": 3957,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "bAhOTN85W88",
+      "title": "【Hololive】什麼!?小粥這週竟然會有兩天不開台?啊,原來是要跟沁音去度假呀,好...好耶!【貓又小粥/おかころ/戌神沁音/貓狗貼貼/沁粥貼貼/OkaKoro】",
+      "channel_name": "RainLove雨雨",
+      "published_at": null,
+      "duration_seconds": 92,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "zn-U-FB3Lvc",
+      "title": "Okayu sends her grandma cheesecake for Mother's Day【Nekomata Okayu / hololive】",
+      "channel_name": "Huzz",
+      "published_at": null,
+      "duration_seconds": 57,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b048",
   "source_generated_at": "2026-12-14T09:30:00Z"
 }

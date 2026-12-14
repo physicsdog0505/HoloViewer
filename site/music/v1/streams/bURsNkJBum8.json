@@ -19,7 +19,7 @@
   "track_count": 9,
   "playable_track_count": 9,
   "talk_chapter_count": 10,
-  "clip_count": 0,
+  "clip_count": 5,
   "tracks": [
     {
       "track_index": 1,
@@ -248,7 +248,73 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "8eMEgxi1E9k",
+      "title": "邊歌回邊披露3.0~開場即皮皮火w 然後4周年紀念Live是平成初期令人懷念的動畫歌曲唷!! 不知火フレア/不知火芙蕾雅】",
+      "channel_name": "星火(セイカ) Clip",
+      "published_at": null,
+      "duration_seconds": 448,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "9YjACpQS3W4",
+      "title": "【ホロライブ切り抜き】不知火フレアLive2D 3.0お披露目のここ好きまとめ",
+      "channel_name": "初風",
+      "published_at": null,
+      "duration_seconds": 140,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "B01JIeuMwdA",
+      "title": "【ホロライブ切り抜き】まさかの縦読みを仕込んだフレアちゃん4周年記念ライブ告知歌枠ダイジェスト【不知火フレア】",
+      "channel_name": "ERAN",
+      "published_at": null,
+      "duration_seconds": 209,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Eyyn6YBqVQw",
+      "title": "어딘가 위험해 보이는 후레아 3.0",
+      "channel_name": "엘새 エルセ",
+      "published_at": null,
+      "duration_seconds": 193,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "NTkQEmNb9hA",
+      "title": "浮気をしたエルフレを氷のような冷たい目で見つめる不知火フレア【不知火フレア/ホロライブ切り抜き】",
+      "channel_name": "Flare road LINDA [不知火フレア切り抜き]",
+      "published_at": null,
+      "duration_seconds": 238,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b013",
   "source_generated_at": "2026-12-14T08:50:00Z"
 }

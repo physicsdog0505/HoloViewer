@@ -19,7 +19,7 @@
   "track_count": 11,
   "playable_track_count": 11,
   "talk_chapter_count": 3,
-  "clip_count": 0,
+  "clip_count": 1,
   "tracks": [
     {
       "track_index": 1,
@@ -224,7 +224,21 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "FoQTHtoSUF0",
+      "title": "はあちゃまが歌うはあちゃまはあちゃまっちゃま【ホロライブ切り抜き】",
+      "channel_name": "ば一ちゃるこれくしょん",
+      "published_at": null,
+      "duration_seconds": 86,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b109",
   "source_generated_at": "2026-12-14T11:10:00Z"
 }

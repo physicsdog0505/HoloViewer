@@ -22,7 +22,7 @@
   "track_count": 8,
   "playable_track_count": 8,
   "talk_chapter_count": 3,
-  "clip_count": 0,
+  "clip_count": 19,
   "tracks": [
     {
       "track_index": 1,
@@ -137,7 +137,34 @@
         "hololive 2nd Gen"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "KqRtLg-3MFM",
+          "title": "The second-generation members singing 'Blessing'. #shorts",
+          "channel_name": "Clips Video Hololive JP",
+          "published_at": null,
+          "duration_seconds": 60,
+          "source_start_seconds": 2976,
+          "attach_type": "track",
+          "track_index": 7,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "mgiEvGtrJvk",
+          "title": "ホロライブ2期生が歌うBlessingが最高すぎる",
+          "channel_name": "きりぬきまる",
+          "published_at": null,
+          "duration_seconds": 52,
+          "source_start_seconds": 2976,
+          "attach_type": "track",
+          "track_index": 7,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 8,
@@ -153,7 +180,21 @@
         "紫咲シオン"
       ],
       "version_note": "原創生日新曲初披露",
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "kkTysJwta1A",
+          "title": "シオンが生誕ライブであくしお匂わせシーンを入れたことについて嬉しそうに話すあくたん【ホロライブ切り抜き/湊あくあ/紫咲シオン/大空スバル/癒月ちょこ/百鬼あやめ】",
+          "channel_name": "Vtuber切り抜き / 茶マフ",
+          "published_at": null,
+          "duration_seconds": 461,
+          "source_start_seconds": 3510,
+          "attach_type": "track",
+          "track_index": 8,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     }
   ],
   "talk_chapters": [
@@ -182,7 +223,216 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "0OQ1TPu9wP0",
+      "title": "I can't handle this cute idol. Shion is amazing!",
+      "channel_name": "Tama タマ - Hololive clipper",
+      "published_at": null,
+      "duration_seconds": 50,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "1lmayhkR158",
+      "title": "超激レア2期生集合の姿を見て感動するプロ格ゲーマー・小路KOG【SF6 / ストリートファイター6】【小路KOG 切り抜き】",
+      "channel_name": "ばななもーめんと",
+      "published_at": null,
+      "duration_seconds": 547,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "7vyZY2sxNz8",
+      "title": "Shion Goes Skydiving IRL for the First Time, Will She be Afraid or Not? [Hololive]",
+      "channel_name": "HoloLover",
+      "published_at": null,
+      "duration_seconds": 316,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "CNm-v5ih0Eg",
+      "title": "Da da da da da!【紫咲詩音 / 湊阿庫婭 / 百鬼綾目 / 大空昴 / 癒月巧可】",
+      "channel_name": "亥華です",
+      "published_at": null,
+      "duration_seconds": 20,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "GYoLtT6ZOP8",
+      "title": "ﾀﾞﾝﾀﾞﾝﾀﾞﾝﾀﾞﾝﾀﾞﾝ 百鬼あやめかわ余!",
+      "channel_name": "ああがう_陳阿搞",
+      "published_at": null,
+      "duration_seconds": 4,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "HeGAP0ro-h8",
+      "title": "Blessing - halyosy【紫咲シオン/湊あくあ/百鬼あやめ/癒月ちょこ/大空スバル】【歌詞中文翻譯】",
+      "channel_name": "Fir3k0",
+      "published_at": null,
+      "duration_seconds": 273,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Ji3xwB9wyOA",
+      "title": "Shion tries skydiving in real life but it was different from what she imagined",
+      "channel_name": "Bayu Hololive Clip",
+      "published_at": null,
+      "duration_seconds": 204,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Mih77P0N-Uw",
+      "title": "Thank you, Murasaki Shion! 【Tribute MV】",
+      "channel_name": "Boubon Clipper Ch.",
+      "published_at": null,
+      "duration_seconds": 228,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "PrY5EHgM7G4",
+      "title": "Shion and her staff eat fish ball soup and other seafood on restaurant in real life",
+      "channel_name": "Bayu Hololive Clip",
+      "published_at": null,
+      "duration_seconds": 85,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "UqEsdZEJRm0",
+      "title": "Shion tries skydiving IRL but it was different from what she imagined【Hololive】",
+      "channel_name": "PuniPuniClips",
+      "published_at": null,
+      "duration_seconds": 113,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "VOvmaonJaD0",
+      "title": "千羽師匠に牌譜を見てもらうプロ格ゲーマー・小路KOG【SF6 / ストリートファイター6】【小路KOG 切り抜き】",
+      "channel_name": "ばななもーめんと",
+      "published_at": null,
+      "duration_seconds": 506,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "YVA3jCo3ZP4",
+      "title": "【12月8日】ホロライブ爆笑シーンランキング TOP10",
+      "channel_name": "ホロライブの草コメ",
+      "published_at": null,
+      "duration_seconds": 611,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ZQMl2N3fNKE",
+      "title": "Shion and her staff eat fried crab on restaurant in real life",
+      "channel_name": "Bayu Hololive Clip",
+      "published_at": null,
+      "duration_seconds": 144,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "kJ_XT0fw7fM",
+      "title": "第一次乘飛機 就是去跳傘!? 這個小學生也真的是太勇了吧www【Hololive中文精華】【紫咲詩音】",
+      "channel_name": "野生的全熟肉G / 野生のこんがり肉G",
+      "published_at": null,
+      "duration_seconds": 418,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "qmgFPZGOhnc",
+      "title": "Shion and her staff eat lobster shrimp, oysters, fish ball soup and other on restaurant in real life",
+      "channel_name": "Bayu Hololive Clip",
+      "published_at": null,
+      "duration_seconds": 163,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "sjDfb6rMdtk",
+      "title": "【談錢傷感情】關於生日紀念LIVE上的煙火秀,是詩音醬想送給大家一起看的回憶･*･:≡( ε:)[Hololive 中文]",
+      "channel_name": "NaCl fish",
+      "published_at": null,
+      "duration_seconds": 210,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b006",
   "source_generated_at": "2026-12-14T06:00:00Z"
 }

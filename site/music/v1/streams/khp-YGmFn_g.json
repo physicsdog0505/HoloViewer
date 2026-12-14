@@ -19,7 +19,7 @@
   "track_count": 9,
   "playable_track_count": 9,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 9,
   "tracks": [
     {
       "track_index": 1,
@@ -184,7 +184,125 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "-eRciaT8Mlw",
+      "title": "【夏色まつり】「可愛い」と言われるようにリスナーを洗脳するまつり【ホロライブ切り抜き】",
+      "channel_name": "切り抜きちゃんねる",
+      "published_at": null,
+      "duration_seconds": 68,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "3Rm0wly8yf8",
+      "title": "【夏色まつり】リスナーにお願いされて地声で褒めるまつり【ホロライブ切り抜き】",
+      "channel_name": "切り抜きちゃんねる",
+      "published_at": null,
+      "duration_seconds": 63,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "SAfalkdiu2M",
+      "title": "マジでいらない #Shorts #ホロライブ #夏色まつり",
+      "channel_name": "切り抜きちゃんねる",
+      "published_at": null,
+      "duration_seconds": 7,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "TUwupqQMAW4",
+      "title": "【夏色まつり/夏色祭】被觀眾要求能不能用本嗓稱讚他 馬自立直接毫無保留的滿足他了!!!!!!【hololive翻譯】",
+      "channel_name": "沒有耳膜的烤肉men",
+      "published_at": null,
+      "duration_seconds": 61,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "fvZNKffd-Fw",
+      "title": "【夏色まつり/夏色祭】發現最近觀眾很少說自己可愛而開始執行洗腦行動的馬自立!!!!!!【hololive翻譯】",
+      "channel_name": "沒有耳膜的烤肉men",
+      "published_at": null,
+      "duration_seconds": 72,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "gAoOV5EOci0",
+      "title": "Matsuri Using Her Real Voice to Bless Her Viewers【Hololive】",
+      "channel_name": "Vtuber Addict",
+      "published_at": null,
+      "duration_seconds": 78,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "hsPlonZmLkU",
+      "title": "V最協S5の意気込みとチームメンバーについて語るまつりちゃん！【夏色まつり/える/藍沢エマ/APEX/ホロライブ/切り抜き】",
+      "channel_name": "ホロライブはさみ",
+      "published_at": null,
+      "duration_seconds": 229,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "mI54pcFL-b4",
+      "title": "當Bae出現在馬自立的聊天室 [夏色まつり/夏色祭][Hakos Baelz][vtuber/hololive中文]",
+      "channel_name": "Ppacppc",
+      "published_at": null,
+      "duration_seconds": 60,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ujwbG5S0gv8",
+      "title": "V最協のメンバーについて話す夏色まつり【ホロライブ/夏色まつり】",
+      "channel_name": "Sakura [Vtuber切り抜き翻訳]",
+      "published_at": null,
+      "duration_seconds": 147,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b025",
   "source_generated_at": "2026-12-14T10:40:00Z"
 }

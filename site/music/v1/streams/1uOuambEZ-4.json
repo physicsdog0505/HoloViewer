@@ -20,7 +20,7 @@
   "track_count": 7,
   "playable_track_count": 7,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 1,
   "tracks": [
     {
       "track_index": 1,
@@ -36,7 +36,21 @@
         "Aki Rosenthal"
       ],
       "version_note": "Acoustic ver.",
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "ciZsQ90mGGc",
+          "title": "Let's learn and practice LISA's Homura with Hololive's Aki Rosenthal! reference link in description",
+          "channel_name": "Vikanya",
+          "published_at": null,
+          "duration_seconds": 506,
+          "source_start_seconds": 771,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 2,

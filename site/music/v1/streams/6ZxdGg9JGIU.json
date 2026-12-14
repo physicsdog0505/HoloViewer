@@ -19,7 +19,7 @@
   "track_count": 6,
   "playable_track_count": 6,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 6,
   "tracks": [
     {
       "track_index": 1,
@@ -136,7 +136,86 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "D-UMLGxWtXk",
+      "title": "鳥羽水族館で因縁の相手に出会って居たはじめばんちょー【ホロライブ切り抜き/轟はじめ】",
+      "channel_name": "ばんきちゃ【ホロライブ 轟はじめ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 406,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "dxEte9GCVqQ",
+      "title": "番長の体重が35キロなわけねえだろ!!【 #ろきじめ #轟はじめ #ホロライブ #ホロライブ切り抜き #hololivedev_is #新人vtuber #regloss 】",
+      "channel_name": "轟はじめ切り抜き【ろきじめ】",
+      "published_at": null,
+      "duration_seconds": 30,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "fp1LFyRxmPg",
+      "title": "자신을 응애 취급하는 게 이해가 안 가는 하지메",
+      "channel_name": "레잔의 홀로클립",
+      "published_at": null,
+      "duration_seconds": 95,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "spmzrp55kjg",
+      "title": "Hajime Casually Reveals Her IRL Weight Like It's Nothing[Hololive/EngSub/JpSub]",
+      "channel_name": "Hect / Hololive Clips[ENG & JP Sub]",
+      "published_at": null,
+      "duration_seconds": 124,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "tByF3jR504s",
+      "title": "後輩ちゃんのデビュー曲の難しさに物申すはじめばんちょー【ホロライブ切り抜き/轟はじめ】",
+      "channel_name": "ばんきちゃ【ホロライブ 轟はじめ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 229,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "wuQcUiUGJ1w",
+      "title": "サラっと自分の体重を公開するばんちょー【ホロライブ切り抜き/轟はじめ/ReGLOSS/DEV_IS】",
+      "channel_name": "DEV_ISちょきちょき",
+      "published_at": null,
+      "duration_seconds": 226,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "w3-b004",
   "source_generated_at": "2026-12-13T19:25:00Z"
 }

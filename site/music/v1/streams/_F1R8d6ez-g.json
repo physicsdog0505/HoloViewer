@@ -19,7 +19,7 @@
   "track_count": 9,
   "playable_track_count": 9,
   "talk_chapter_count": 4,
-  "clip_count": 0,
+  "clip_count": 5,
   "tracks": [
     {
       "track_index": 1,
@@ -200,7 +200,73 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "6CJogMMwwAA",
+      "title": "ついに配信中にもクラッシャーぶりを発揮してしまうも、無事(?)修理に成功する風真いろはw【ホロライブ切り抜き/風真いろは】",
+      "channel_name": "ホロライブ切り抜き物語【hololive clip】",
+      "published_at": null,
+      "duration_seconds": 246,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "IbYWmEbTq7I",
+      "title": "【ドS侍w】みんなにサイコな選択肢を迫るいろはw【風真いろは 切り抜き/かざまいろは/ホロライブ6期生/holoX】",
+      "channel_name": "風真いろは 切り抜き隊【ホロライブ】",
+      "published_at": null,
+      "duration_seconds": 152,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "_I5R2b9QUUM",
+      "title": "또.. 또 기재를 파괴한 카자마 【 holoX / 카자마 이로하 】",
+      "channel_name": "Chegoda",
+      "published_at": null,
+      "duration_seconds": 121,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "fjwN4ZqoH_M",
+      "title": "【風真いろは】またへんな言葉を生み出してしまう風真いろは【ホロライブ切り抜き】",
+      "channel_name": "Vを切り抜きたい",
+      "published_at": null,
+      "duration_seconds": 61,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "syDpn5GYhTo",
+      "title": "【ホロライブ切り抜き】歌枠でケロケロボイスのつまみを破壊する風真いろは【風真いろは】",
+      "channel_name": "ASTRO / 切り抜き師",
+      "published_at": null,
+      "duration_seconds": 89,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b042",
   "source_generated_at": "2026-12-14T08:07:00Z"
 }

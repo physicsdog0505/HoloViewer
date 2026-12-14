@@ -19,7 +19,7 @@
   "track_count": 6,
   "playable_track_count": 5,
   "talk_chapter_count": 3,
-  "clip_count": 0,
+  "clip_count": 4,
   "tracks": [
     {
       "track_index": 1,
@@ -35,7 +35,21 @@
         "Hoshimachi Suisei"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "MpGuQRyAorQ",
+          "title": "【Vtuber歌枠】星街すいせい/女々しくて【星街彗星/星街すいせい/Hololive/ホロライブ】",
+          "channel_name": "美兎推し單人翻譯隊",
+          "published_at": null,
+          "duration_seconds": 251,
+          "source_start_seconds": 214,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 2,
@@ -51,7 +65,21 @@
         "Hoshimachi Suisei"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "iamfPBuqg0w",
+          "title": "【星街すいせい】すいちゃんの上手さが一際輝く\"PLATONIC GIRL\"がカッコ良すぎる【ホロライブ/hololive/みきとP/わーすた】",
+          "channel_name": "ホロライブ切り抜きSAI【Vtuber切り抜き】",
+          "published_at": null,
+          "duration_seconds": 254,
+          "source_start_seconds": 591,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 3,
@@ -99,7 +127,21 @@
         "Hoshimachi Suisei"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "Q7Hg43VXhKU",
+          "title": "【ときのそろ/星街すいせい】彗星ハネムーン【ホロライブ切り抜き】",
+          "channel_name": "Another One",
+          "published_at": null,
+          "duration_seconds": 212,
+          "source_start_seconds": 1611,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 6,
@@ -144,7 +186,21 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "s8_S_7trD3Q",
+      "title": "【作業用BGM】星街すいせい2021歌枠精選☄️【星街すいせい/Hololive/ホロライブ】",
+      "channel_name": "美兎推し單人翻譯隊",
+      "published_at": null,
+      "duration_seconds": 5280,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b093",
   "source_generated_at": "2026-12-14T12:20:00Z"
 }

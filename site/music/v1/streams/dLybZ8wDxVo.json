@@ -24,7 +24,7 @@
   "track_count": 11,
   "playable_track_count": 11,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 6,
   "tracks": [
     {
       "track_index": 1,
@@ -226,7 +226,86 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "L1C1K_U_kII",
+      "title": "ルイ姉生誕ライブで、おかゆ伝家の宝刀\"誇張ものまね\"が出るホロホーク、 2人の感想w【ホロライブ 切り抜き】【鷹嶺ルイ 猫又おかゆ】",
+      "channel_name": "ホロ切り抜きクエスト",
+      "published_at": null,
+      "duration_seconds": 197,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "QlNxuoXI-KQ",
+      "title": "61姐跟小粥合唱的部份 有一段小粥模仿的很像呢 【 猫又おかゆ/ 鷹嶺ルイ 】",
+      "channel_name": "半熟未生  C.H. turecolor",
+      "published_at": null,
+      "duration_seconds": 157,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "S8kvjMF2ixI",
+      "title": "【Vspo Eng】 Takane Lui Appears in the Comments 【Yakumo Beni】 #八雲べに #鷹嶺ルイ",
+      "channel_name": "Yashiro Ch.",
+      "published_at": null,
+      "duration_seconds": 146,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "nMJV4QbTa04",
+      "title": "61姐生日快樂 Calli訪談  【 鷹嶺ルイ /  森カリオペ】哈哈↑",
+      "channel_name": "半熟未生  C.H. turecolor",
+      "published_at": null,
+      "duration_seconds": 147,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "pwNU0YplIjk",
+      "title": "おかゆ社長のルイっぽい歌い方を見て思わずダジャレツッコミが出ちゃったルイ姉w【ホロライブ/鷹嶺ルイ/猫又おかゆ/切り抜き】",
+      "channel_name": "切り抜きルイ姉ch【ホロライブ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 106,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ucrBxF4UOR8",
+      "title": "Takane Lui & Nekomata Okayu - ホロホーク (HoloHawk) 【Lui's 3D LIVE】",
+      "channel_name": "Rayzorexe",
+      "published_at": null,
+      "duration_seconds": 205,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "w3-b016",
   "source_generated_at": "2026-12-14T05:45:00Z"
 }

@@ -19,7 +19,7 @@
   "track_count": 28,
   "playable_track_count": 28,
   "talk_chapter_count": 7,
-  "clip_count": 0,
+  "clip_count": 2,
   "tracks": [
     {
       "track_index": 1,
@@ -528,7 +528,34 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "nFQhvhg9QSk",
+      "title": "Concierto Hololive (cover) [Sub-Español] [Hololive] [VTuber]",
+      "channel_name": "Otsalia",
+      "published_at": null,
+      "duration_seconds": 15462,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "wxvgIf84SiA",
+      "title": "【ホロライブリレー合唱】ヨルシカ × ただ君に晴れ【ときのそら/湊あくあ/兎田ぺこら/猫又おかゆ/紫咲シオン/大空スバル/不知火フレア】",
+      "channel_name": "ホロライブ切り抜きSAI【Vtuber切り抜き】",
+      "published_at": null,
+      "duration_seconds": 205,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b111",
   "source_generated_at": "2026-12-14T11:42:00Z"
 }

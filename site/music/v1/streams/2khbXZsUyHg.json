@@ -19,7 +19,7 @@
   "track_count": 14,
   "playable_track_count": 14,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 1,
   "tracks": [
     {
       "track_index": 1,
@@ -35,7 +35,21 @@
         "Hakos Baelz"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "5eE088A2AGo",
+          "title": "Bae's Ghost in a flower broke hearts as she sounds like......",
+          "channel_name": "Satsumaimo Ch.",
+          "published_at": null,
+          "duration_seconds": 82,
+          "source_start_seconds": 461,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 2,

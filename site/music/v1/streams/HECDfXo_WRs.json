@@ -19,7 +19,7 @@
   "track_count": 4,
   "playable_track_count": 4,
   "talk_chapter_count": 5,
-  "clip_count": 0,
+  "clip_count": 3,
   "tracks": [
     {
       "track_index": 1,
@@ -128,7 +128,47 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "CVyWgb4E8Kc",
+      "title": "マイクを切り忘れて独り言を言いそうになる湊あくあ",
+      "channel_name": "切り抜きすぎて",
+      "published_at": null,
+      "duration_seconds": 60,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Ze3FzfGzJ7c",
+      "title": "【中日字幕】群青【湊あくあ/湊阿庫婭/Minato Aqua/ホロライブ/Hololive】【Vtuber 中文翻譯】",
+      "channel_name": "Fir3k0",
+      "published_at": null,
+      "duration_seconds": 252,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "pZiMGvUVCKE",
+      "title": "Aqua getting nervous during the intro play 【Hololive/ENG Sub】",
+      "channel_name": "Hololive are Idols [TL]",
+      "published_at": null,
+      "duration_seconds": 50,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b061",
   "source_generated_at": "2026-12-14T08:25:00Z"
 }

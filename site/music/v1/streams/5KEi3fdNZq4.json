@@ -19,7 +19,7 @@
   "track_count": 16,
   "playable_track_count": 16,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 9,
   "tracks": [
     {
       "track_index": 1,
@@ -163,7 +163,21 @@
         "Sakamata Chloe"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "DEk_QQ4hZ4g",
+          "title": "すずめ - RADWIMPS【沙花叉クロヱ/Sakamata Chloe】【歌回中文翻譯/中日歌詞】【すずめの戸締まり】",
+          "channel_name": "Fir3k0",
+          "published_at": null,
+          "duration_seconds": 238,
+          "source_start_seconds": 3535,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 10,
@@ -195,7 +209,21 @@
         "Sakamata Chloe"
       ],
       "version_note": "包含開頭重唱一次，改詞為クロエスメル",
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "aGXzFhRrdec",
+          "title": "【マリ箱】マリン船長のオリ曲｢I'm Your Treasure Box｣を歌うホロメンのセリフまとめw【ホロライブ切り抜き/宝鐘マリン/マリ箱】",
+          "channel_name": "ddd",
+          "published_at": null,
+          "duration_seconds": 552,
+          "source_start_seconds": 4253,
+          "attach_type": "track",
+          "track_index": 11,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 12,
@@ -296,7 +324,99 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "T1XcPBQPkHg",
+      "title": "【百鬼あやめ】今度遊ぶ約束まで発展!➡仲良くなった爆笑な流れまとめ【沙花叉クロヱ,ホロライブ,切り抜き】",
+      "channel_name": "さかまた水族館【沙花叉クロヱ🎣,ホロライブ,切り抜き】",
+      "published_at": null,
+      "duration_seconds": 723,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "eS3hHtS68OE",
+      "title": "Chloe happily tells us that she's getting closer to Ayame【Hololive】",
+      "channel_name": "PuniPuniClips",
+      "published_at": null,
+      "duration_seconds": 31,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "flfOk4ALMt0",
+      "title": "【雑談】度々マイクに加湿器の蒸気をダイレクトアタックしていた沙花叉クロヱ【ホロライブ切り抜き】",
+      "channel_name": "aaa11",
+      "published_at": null,
+      "duration_seconds": 74,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "gT3L8O6c-rY",
+      "title": "今天也喜歡虎鯨?那你來蓋手印!【沙花叉クロヱ】【hololive精華】",
+      "channel_name": "沙花叉の可愛飼育員",
+      "published_at": null,
+      "duration_seconds": 137,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "uBPDEAi7CEQ",
+      "title": "フォニィ【おかゆ✕ラプラス✕クロヱ✕伊那尓栖】 #shorts #猫又おかゆ #ラプラスダークネス #沙花又クロヱ #イナニス #ホロライブ切り抜き",
+      "channel_name": "ホロライブ切り抜き【満月印】",
+      "published_at": null,
+      "duration_seconds": 25,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "w6cdxWRb4w8",
+      "title": "実は最近、お嬢との距離を徐々に縮めてる沙花叉【ホロライブ/切り抜き/VTuber/ 沙花叉クロヱ / 百鬼あやめ 】",
+      "channel_name": "ホロライブ切り抜き・憩いのひととき",
+      "published_at": null,
+      "duration_seconds": 74,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "x7keh7scd0Q",
+      "title": "フォニィ合唱【おかゆ×ラプラス×クロヱ×伊那尓栖】",
+      "channel_name": "ホロライブ切り抜き【満月印】",
+      "published_at": null,
+      "duration_seconds": 192,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b032",
   "source_generated_at": "2026-12-14T05:38:00Z"
 }

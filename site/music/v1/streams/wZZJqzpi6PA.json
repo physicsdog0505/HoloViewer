@@ -19,7 +19,7 @@
   "track_count": 4,
   "playable_track_count": 4,
   "talk_chapter_count": 0,
-  "clip_count": 0,
+  "clip_count": 3,
   "tracks": [
     {
       "track_index": 1,
@@ -35,7 +35,21 @@
         "Shishiro Botan"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "C4lr8TL6Ig8",
+          "title": "【Hololive歌回】《White Love》cover by——獅白ぼたん",
+          "channel_name": "為己[ためき]",
+          "published_at": null,
+          "duration_seconds": 341,
+          "source_start_seconds": 199,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 2,
@@ -87,7 +101,34 @@
     }
   ],
   "talk_chapters": [],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "fY53ou8iQ2A",
+      "title": "【Hololive】回到最初的原點  YAGOO的夢想實現了?年末的聖誕節12小時歌回接力!【歌枠/純切片】【ホロライブ】",
+      "channel_name": "Hololive台灣應援烤肉屋",
+      "published_at": null,
+      "duration_seconds": 6947,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "pdzmWqdKDnU",
+      "title": "ホロライブクリスマス歌リレー配信まとめ【ホロライブ切り抜き】",
+      "channel_name": "ば一ちゃるこれくしょん",
+      "published_at": null,
+      "duration_seconds": 327,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b094",
   "source_generated_at": "2026-12-14T12:20:00Z"
 }

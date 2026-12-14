@@ -19,7 +19,7 @@
   "track_count": 5,
   "playable_track_count": 5,
   "talk_chapter_count": 3,
-  "clip_count": 0,
+  "clip_count": 10,
   "tracks": [
     {
       "track_index": 1,
@@ -51,7 +51,21 @@
         "Hakos Baelz"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "9fZp5muKKdU",
+          "title": "【ホロライブ/Hakos Baelz🎲】Moments  BY Hakos Baelz🎲",
+          "channel_name": "重大OuO",
+          "published_at": null,
+          "duration_seconds": 336,
+          "source_start_seconds": 921,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 3,
@@ -128,7 +142,125 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "3fbL_RrhYj0",
+      "title": "Калли зашла немного не вовремя на стрим【 HololiveEN  | Hololive RU SUB】",
+      "channel_name": "tba543f87",
+      "published_at": null,
+      "duration_seconds": 74,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "6queD70BN-Y",
+      "title": "칼리 발냄새 맡게 해줘! [홀로라이브EN 클립]",
+      "channel_name": "MelonCoffee",
+      "published_at": null,
+      "duration_seconds": 97,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "E316d7pdfVA",
+      "title": "𝐁𝐚𝐞 𝐝𝐢𝐝𝐧'𝐭 𝐞𝐱𝐩𝐞𝐜𝐭 𝐂𝐚𝐥𝐥𝐢 𝐭𝐨 𝐬𝐡𝐨𝐰 𝐮𝐩 |Hololive EN|",
+      "channel_name": "Gomi Simpington Ch.",
+      "published_at": null,
+      "duration_seconds": 72,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "P-_VHaxHh4U",
+      "title": "Calli Let Me SMELL Your Feet -Hakos Baelz 2022 #hololive #vtuber #hololiveen",
+      "channel_name": "Siel Ch.",
+      "published_at": null,
+      "duration_seconds": 49,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Spb31MfiJuQ",
+      "title": "死神提起她看勞贖台遇到的趣事  種種巧合讓琉依姐笑到不行w【Hololive森美聲x鷹嶺琉依】",
+      "channel_name": "用肝在翻譯【青桐高校分部】",
+      "published_at": null,
+      "duration_seconds": 124,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "boRtDo8XS90",
+      "title": "How To Traumatise Mori 101",
+      "channel_name": "Vadur",
+      "published_at": null,
+      "duration_seconds": 17,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "by-FOIpAP1U",
+      "title": "[CC英文字幕]Baelz要聞死神的腳 死神表示:WTF?【Hako Baelz/HoloEN中文】",
+      "channel_name": "Celi",
+      "published_at": null,
+      "duration_seconds": 109,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "tyupddyDUnk",
+      "title": "【ホロライブ/Hakos Baelz🎲】僕が死のうと思ったのわ  BY Hakos Baelz🎲",
+      "channel_name": "重大OuO",
+      "published_at": null,
+      "duration_seconds": 375,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "unDco2DowEk",
+      "title": "勞贖唸了一個SC的名字叫「Calli讓我聞你的腳」,結果真的被死神聽到...慌張到不行的勞贖有夠可愛www【Hakos Baelz】【Hololive/ホロライブ】【vtuber中文字幕】",
+      "channel_name": "Hololive大好き台湾勢",
+      "published_at": null,
+      "duration_seconds": 94,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b058",
   "source_generated_at": "2026-12-14T10:20:00Z"
 }

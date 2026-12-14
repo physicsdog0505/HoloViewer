@@ -19,7 +19,7 @@
   "track_count": 13,
   "playable_track_count": 13,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 1,
   "tracks": [
     {
       "track_index": 1,
@@ -248,7 +248,21 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "UNFcmUblfxY",
+      "title": "唱個歌都可以こよクロ!對未來個人演唱會可以做的準備與一些想法【博衣こより/Hakui Koyori】【博衣小夜璃中文翻譯精華】",
+      "channel_name": "千小火龍",
+      "published_at": null,
+      "duration_seconds": 222,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "w3-b008",
   "source_generated_at": "2026-12-14T03:50:00Z"
 }

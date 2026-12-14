@@ -19,7 +19,7 @@
   "track_count": 5,
   "playable_track_count": 5,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 4,
   "tracks": [
     {
       "track_index": 1,
@@ -83,7 +83,21 @@
         "音乃瀬奏"
       ],
       "version_note": "第一次誤清唱無伴奏後重開伴奏重唱",
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "7jqOLzZvegc",
+          "title": "무반주로 스이세이 Ghost 부르고 부끄러워하는 카나데ㅋㅋㅋㅋㅋㅋㅋㅋ [홀로라이브 | 오토노세 카나데]",
+          "channel_name": "클립애호가 Clip Devotee",
+          "published_at": null,
+          "duration_seconds": 285,
+          "source_start_seconds": 1617,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 5,
@@ -120,7 +134,47 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "5EuLc3gMrLA",
+      "title": "Kanade realized that she sang without music and got embarassed",
+      "channel_name": "Clipper for Flat Vtubers",
+      "published_at": null,
+      "duration_seconds": 76,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Kpr-UC2LVrU",
+      "title": "【歌詞付き】GHOST・星街すいせい(Hoshimachi Suisei)【音乃瀬奏/縦型歌枠(2024/11/15)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 281,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "rQSp4_PAKIs",
+      "title": "奏ちゃんが歌う『FG ROADSTER』かっこいい【ホロライブ切り抜き/ReGLOSS/FLOW GLOW/DEV_IS】#shorts",
+      "channel_name": "DEV_ISちょきちょき",
+      "published_at": null,
+      "duration_seconds": 42,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "w3-b006",
   "source_generated_at": "2026-12-13T19:45:00Z"
 }

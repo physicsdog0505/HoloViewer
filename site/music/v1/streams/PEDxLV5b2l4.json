@@ -19,7 +19,7 @@
   "track_count": 4,
   "playable_track_count": 4,
   "talk_chapter_count": 3,
-  "clip_count": 0,
+  "clip_count": 1,
   "tracks": [
     {
       "track_index": 1,
@@ -112,7 +112,21 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "ga760uJEAjk",
+      "title": "【12/8】ホロライブの昨日の見所まとめてみました【ラプラス・鷹嶺ルイ・大神ミオ・角巻わため・博衣こより・紫咲シオン・桃鈴ねね・常闇トワ・兎田ぺこら・大空スバル・風真いろは/ホロライブ切り抜き】",
+      "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
+      "published_at": null,
+      "duration_seconds": 887,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b063",
   "source_generated_at": "2026-12-14T08:15:00Z"
 }

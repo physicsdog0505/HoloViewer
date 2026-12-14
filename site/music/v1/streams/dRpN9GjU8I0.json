@@ -19,7 +19,7 @@
   "track_count": 9,
   "playable_track_count": 9,
   "talk_chapter_count": 6,
-  "clip_count": 0,
+  "clip_count": 2,
   "tracks": [
     {
       "track_index": 1,
@@ -35,7 +35,21 @@
         "ときのそら"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "Y7o-xkP1xEA",
+          "title": "[Vtuber精華]只用了兩個小時就拼死記住了Happy Meowthday舞步的空媽【Hololive中文】(時乃空/ときのそら)",
+          "channel_name": "羽月的行動烤肉攤",
+          "published_at": null,
+          "duration_seconds": 138,
+          "source_start_seconds": 290,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 2,
@@ -216,7 +230,21 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "RPNsnDCqiPI",
+      "title": "【時乃空】空媽演唱米希亞經典情歌-\"Everything\"(2000大和拜金女主題曲)雙字幕【Hololive/ホロライブ/ときのそら】 | 歌曲翻譯剪輯",
+      "channel_name": "R.P.S. Channel",
+      "published_at": null,
+      "duration_seconds": 412,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b041",
   "source_generated_at": "2026-12-14T08:07:00Z"
 }

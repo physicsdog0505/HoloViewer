@@ -19,7 +19,7 @@
   "track_count": 9,
   "playable_track_count": 9,
   "talk_chapter_count": 10,
-  "clip_count": 0,
+  "clip_count": 7,
   "tracks": [
     {
       "track_index": 1,
@@ -51,7 +51,21 @@
         "Isaki Riona"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "qLI0eJO6Mrk",
+          "title": "【歌詞付き】惑星ループ(Planet Loop)・ナユタン星人(NayutalieN)【響咲リオナ/歌枠(2025/5/18)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 207,
+          "source_start_seconds": 829,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 3,
@@ -83,7 +97,21 @@
         "Isaki Riona"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "uzfL2Vw6swA",
+          "title": "【歌詞付き】メズマライザー(Mesmerizer)・サツキ(Satsuki)【響咲リオナ/歌枠(2025/5/18)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 157,
+          "source_start_seconds": 1717,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 5,
@@ -147,7 +175,21 @@
         "Isaki Riona"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "A5sHse71tik",
+          "title": "【歌詞付き】ワールドイズマイン(World is Mine)・ryo(supercell)【響咲リオナ/歌枠(2025/5/18)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 254,
+          "source_start_seconds": 3360,
+          "attach_type": "track",
+          "track_index": 8,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 9,
@@ -248,7 +290,60 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "Dw-RHUUkaCc",
+      "title": "【歌詞付き】ヒバナ(hibana)・DECO*27【響咲リオナ/歌枠(2025/5/18)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 206,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "LJLrZ4qEox8",
+      "title": "【歌詞付き】ゴーストルール(Ghost Rule)・DECO*27【響咲リオナ/歌枠(2025/5/18)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 210,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Uf8YKqBfDys",
+      "title": "【歌詞付き】KING・Kanaria【響咲リオナ/歌枠(2025/5/18)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 135,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "bkzfcwK5V9U",
+      "title": "【歌詞付き】酔いどれ知らず(yoidoreshirazu)・Kanaria【響咲リオナ/歌枠(2025/5/18)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 136,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "w2-b022",
   "source_generated_at": "2026-12-14T02:29:00Z"
 }

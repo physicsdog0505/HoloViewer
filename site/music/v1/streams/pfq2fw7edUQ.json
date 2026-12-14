@@ -19,7 +19,7 @@
   "track_count": 6,
   "playable_track_count": 6,
   "talk_chapter_count": 4,
-  "clip_count": 0,
+  "clip_count": 6,
   "tracks": [
     {
       "track_index": 1,
@@ -152,7 +152,86 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "-oqM870q5lk",
+      "title": "雙手不能動了,客人請在店裡幫忙【アキロゼ/AkiRose/亞綺羅森】【HOLOLIVE中文】【小酒館AKIROSE】",
+      "channel_name": "【時坂】高性能ロボ子烤肉店【復健模式】",
+      "published_at": null,
+      "duration_seconds": 168,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "KERQpk4V0ks",
+      "title": "媽媽的存在就是為了這種時候【アキロゼ/AkiRose/亞綺羅森】【HOLOLIVE中文】【小酒館AKIROSE】",
+      "channel_name": "【時坂】高性能ロボ子烤肉店【復健模式】",
+      "published_at": null,
+      "duration_seconds": 212,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "OEjrrzA1B0w",
+      "title": "[ENG SUB/Hololive] IRyS likes Aki Senpai's Ara~ara voice",
+      "channel_name": "The Arrow 🎥 草 Clipper",
+      "published_at": null,
+      "duration_seconds": 60,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "XjZDzYULbfw",
+      "title": "Baby Rosetai asks Mama Aki for advice on how to be able to sleep soundly [Hololive/ENG Sub]",
+      "channel_name": "tripmode the 2nd [Vtuber clips]",
+      "published_at": null,
+      "duration_seconds": 140,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "boJD06tddLU",
+      "title": "Akirose has a wine-red heart #shorts",
+      "channel_name": "Murasaki Ringo Vtuber Events & Collabs",
+      "published_at": null,
+      "duration_seconds": 49,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "fVc_n7owJ0I",
+      "title": "這就是鋼彈的力量! 源源不絕的讚美跟SC!【アキロゼ/AkiRose/亞綺羅森】【HOLOLIVE中文】【小酒館AKIROSE】",
+      "channel_name": "【時坂】高性能ロボ子烤肉店【復健模式】",
+      "published_at": null,
+      "duration_seconds": 347,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b036",
   "source_generated_at": "2026-12-14T06:05:00Z"
 }

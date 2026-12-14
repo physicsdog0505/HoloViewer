@@ -19,7 +19,7 @@
   "track_count": 14,
   "playable_track_count": 14,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 5,
   "tracks": [
     {
       "track_index": 1,
@@ -243,7 +243,34 @@
         "IRyS"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "rRtLKwP29u4",
+          "title": "IRyS【短片】反正就很可愛|wink發送拿非利信號😉✨| 你各位快cue我EN-core🥺【中文字幕】",
+          "channel_name": "Evan W.《IRyS Only》",
+          "published_at": null,
+          "duration_seconds": 94,
+          "source_start_seconds": 6984,
+          "attach_type": "track",
+          "track_index": 14,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "uJDgj4SoJo8",
+          "title": "日本のアイスのサイズに言いたいことがあるアイリス【アイリス /IRyS /切り抜き/ホロライブ】",
+          "channel_name": "俺的ココ好き丸",
+          "published_at": null,
+          "duration_seconds": 108,
+          "source_start_seconds": 6984,
+          "attach_type": "track",
+          "track_index": 14,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     }
   ],
   "talk_chapters": [
@@ -264,7 +291,47 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "FcGZqfETIDM",
+      "title": "시청자를 쥐락펴락하는 아이리스",
+      "channel_name": "Anthi7💎",
+      "published_at": null,
+      "duration_seconds": 286,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "OFLn3EThLnQ",
+      "title": "The CUTEST THING you wont EXPERIENCE on other Vtubers",
+      "channel_name": "IRySimp 【Vtuber Animations】",
+      "published_at": null,
+      "duration_seconds": 183,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "sQP_m4Pz44k",
+      "title": "아이스크림처럼 달콤한 아이리스의 사랑의 행방은...",
+      "channel_name": "Anthi7💎",
+      "published_at": null,
+      "duration_seconds": 171,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b040",
   "source_generated_at": "2026-12-14T08:07:00Z"
 }

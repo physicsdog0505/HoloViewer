@@ -19,7 +19,7 @@
   "track_count": 14,
   "playable_track_count": 14,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 2,
   "tracks": [
     {
       "track_index": 1,
@@ -211,7 +211,21 @@
         "桐生ココ"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "RUxvAlfcl1o",
+          "title": "【桐生ココ】Ievan Polkka",
+          "channel_name": "阿崙的熟肉製所",
+          "published_at": null,
+          "duration_seconds": 66,
+          "source_start_seconds": 4081,
+          "attach_type": "track",
+          "track_index": 12,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 13,
@@ -264,7 +278,21 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "L_XyBY4M_Wk",
+      "title": "Kiryu Coco Karaoke Playlist 2020 - Best Japanese Songs Collection 【桐生ココ】2020歌枠ベスト40曲",
+      "channel_name": "Felix172【Coco Clips Only】",
+      "published_at": null,
+      "duration_seconds": 10540,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b100",
   "source_generated_at": "2026-12-14T11:15:00Z"
 }

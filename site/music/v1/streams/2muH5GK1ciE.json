@@ -19,7 +19,7 @@
   "track_count": 10,
   "playable_track_count": 10,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 3,
   "tracks": [
     {
       "track_index": 1,
@@ -179,7 +179,21 @@
         "綺々羅々ヴィヴィ"
       ],
       "version_note": "達成20萬訂閱",
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "8OjstPlQWtQ",
+          "title": "ヴィヴィマリンに初めて会った時エッなニットしか着てなくて…【綺々羅々ヴィヴィ/ホロライブ】",
+          "channel_name": "ホロDEV_ISの部屋",
+          "published_at": null,
+          "duration_seconds": 505,
+          "source_start_seconds": 7667,
+          "attach_type": "track",
+          "track_index": 10,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     }
   ],
   "talk_chapters": [
@@ -200,7 +214,34 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "PSkpfX3qhYs",
+      "title": "NNNNNNNNNN VIVI!!!!!【Hololive Animation|綺々羅々ヴィヴィ 】",
+      "channel_name": "Reiruka れいるか",
+      "published_at": null,
+      "duration_seconds": 11,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "nz0QweXKMOo",
+      "title": "Vivi Gets Emotional Singing Aqua iro Palette 😭【Hololive】",
+      "channel_name": "Sanest Tamanegi",
+      "published_at": null,
+      "duration_seconds": 246,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "w2-b035",
   "source_generated_at": "2026-12-14T02:15:00Z"
 }

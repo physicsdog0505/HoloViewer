@@ -19,7 +19,7 @@
   "track_count": 9,
   "playable_track_count": 9,
   "talk_chapter_count": 8,
-  "clip_count": 0,
+  "clip_count": 5,
   "tracks": [
     {
       "track_index": 1,
@@ -232,7 +232,73 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "5j38j4O8LMQ",
+      "title": "胃腸炎でお休み中家が騒がしくて休めなかった話やVIO脱毛の話をするねねち【ホロライブ/桃鈴ねね/切り抜き】",
+      "channel_name": "ホロ活【桃鈴ねね切り抜き】",
+      "published_at": null,
+      "duration_seconds": 566,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "LCmVmfESt7I",
+      "title": "アソコの毛の話で突然盛り上がり出しリスナーに大丈夫か心配される桃鈴ねねホロライブ/ホロライブ切り抜き】",
+      "channel_name": "ホロライブの部屋【切り抜きch】",
+      "published_at": null,
+      "duration_seconds": 423,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "UUZF0HKN3zU",
+      "title": "大好きなあてぃし先輩のあてぃし色ぱれっとを歌うねねち【ホロライブ切り抜き】",
+      "channel_name": "きりぬき研究所",
+      "published_at": null,
+      "duration_seconds": 365,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ZWK2QV-EZWk",
+      "title": "康復回歸!?向大家說明得腸胃炎狀況的Nene~ 真的好險不是若羅病毒!【桃鈴ねね/hololive】【Vtuber遜炮中翻】",
+      "channel_name": "NENE社長の遜炮事務所Δ_所長",
+      "published_at": null,
+      "duration_seconds": 312,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "k9Unt7YFqPs",
+      "title": "探討對於\"後輩\"和\"箱推\"的定義?到現在還充滿後輩感的Nene!?【桃鈴ねね/hololive 】【Vtuber遜炮中翻】",
+      "channel_name": "NENE社長の遜炮事務所Δ_所長",
+      "published_at": null,
+      "duration_seconds": 554,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "w2-b024",
   "source_generated_at": "2026-12-14T03:38:00Z"
 }

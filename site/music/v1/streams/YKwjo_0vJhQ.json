@@ -19,7 +19,7 @@
   "track_count": 7,
   "playable_track_count": 7,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 3,
   "tracks": [
     {
       "track_index": 1,
@@ -152,7 +152,47 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "BvEHHzJHxJs",
+      "title": "スパチャの新機能に懸念点がある夏色まつり  #vtuber #ホロライブ  #ホロライブ切り抜き #夏色まつり #夏色まつり切り抜き",
+      "channel_name": "推しを切り抜くちゃんねる",
+      "published_at": null,
+      "duration_seconds": 56,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "KGVvgZTx0Qo",
+      "title": "歌枠は罠だったかもしれない夏色まつり #vtuber #ホロライブ  #ホロライブ切り抜き #夏色まつり #夏色まつり切り抜き",
+      "channel_name": "推しを切り抜くちゃんねる",
+      "published_at": null,
+      "duration_seconds": 35,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "xdgxIT2l-JY",
+      "title": "【夏色祭】祭丝都是跟不上潮流的大叔吗",
+      "channel_name": "mana ita",
+      "published_at": null,
+      "duration_seconds": 210,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "w3-b017",
   "source_generated_at": "2026-12-14T06:40:00Z"
 }

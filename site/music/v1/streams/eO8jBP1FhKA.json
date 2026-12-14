@@ -19,7 +19,7 @@
   "track_count": 11,
   "playable_track_count": 11,
   "talk_chapter_count": 3,
-  "clip_count": 0,
+  "clip_count": 4,
   "tracks": [
     {
       "track_index": 1,
@@ -35,7 +35,21 @@
         "桃鈴ねね"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "RXlhZeQkxRs",
+          "title": "Momosuzu Nene - Chu! 可愛くてごめん /Kawaikute Gomen Cover~",
+          "channel_name": "Yogi Agenta.",
+          "published_at": null,
+          "duration_seconds": 225,
+          "source_start_seconds": 243,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 2,
@@ -224,7 +238,47 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "-SY1aPy9OtU",
+      "title": "ソロライブへの道を模索して少しずつ動き始めているねねち【桃鈴ねね/ホロライブ/切り抜き】",
+      "channel_name": "ホロライブをひとつまみ【holo clips】",
+      "published_at": null,
+      "duration_seconds": 176,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "IVE7BTN74Mk",
+      "title": "雑談の流れで突如前職のことを話し始めるねねちw【ホロライブ/切り抜き/VTuber/ 桃鈴ねね 】",
+      "channel_name": "ホロライブ切り抜き・憩いのひととき",
+      "published_at": null,
+      "duration_seconds": 540,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "YZdweHcjNVI",
+      "title": "Nene talks about what the content of her members-only stream is like.",
+      "channel_name": "Hololive in English and Japanese",
+      "published_at": null,
+      "duration_seconds": 196,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "w3-b022",
   "source_generated_at": "2026-12-14T07:22:00Z"
 }

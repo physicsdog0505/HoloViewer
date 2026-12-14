@@ -19,7 +19,7 @@
   "track_count": 9,
   "playable_track_count": 9,
   "talk_chapter_count": 7,
-  "clip_count": 0,
+  "clip_count": 4,
   "tracks": [
     {
       "track_index": 1,
@@ -224,7 +224,60 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "CtCr5NYQEII",
+      "title": "【ホロライブ切り抜き/夏色まつり】まつりちゃんがぺこーらとやり取りをした結果【兎田ぺこら】",
+      "channel_name": "ホロライブ面白シーン切り抜きチャンネル【ホロクリップ】",
+      "published_at": null,
+      "duration_seconds": 94,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "gowQoSDVvzE",
+      "title": "\"K-팬\"들의 유행이 되고싶은 마츠리",
+      "channel_name": "호소이누 Hosoinu",
+      "published_at": null,
+      "duration_seconds": 81,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ssxcMcKjKb0",
+      "title": "【ホロメンとあの頃に戻れる】懐メロシリーズ・Part2〈98年・99年〉",
+      "channel_name": "ホロライブゲーマーズ【切り抜き】",
+      "published_at": null,
+      "duration_seconds": 6335,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ymsLV56oBUY",
+      "title": "Matsuri Says \"I Like You\" In Indonesian (Natsuiro Matsuri / Hololive) [Eng Subs]",
+      "channel_name": "Yura",
+      "published_at": null,
+      "duration_seconds": 83,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b042",
   "source_generated_at": "2026-12-14T08:07:00Z"
 }

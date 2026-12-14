@@ -19,7 +19,7 @@
   "track_count": 13,
   "playable_track_count": 13,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 4,
   "tracks": [
     {
       "track_index": 1,
@@ -248,7 +248,60 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "1Wkth3Ds-Pk",
+      "title": "ムーナ、新衣装をしれっとお披露目【ホロライブID切り抜き/日本語翻訳】",
+      "channel_name": "ホロライブ翻訳切り抜き忍者",
+      "published_at": null,
+      "duration_seconds": 144,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "A8-KEviXfp8",
+      "title": "Moona dapet Outfit baru DARKMODE",
+      "channel_name": "Alice Ch。",
+      "published_at": null,
+      "duration_seconds": 43,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ILCn7r3LIog",
+      "title": "Moona's new outfit turns her into Darkmode !!!!",
+      "channel_name": "Ninja Shark clips",
+      "published_at": null,
+      "duration_seconds": 61,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "tc5Pr7mLo-k",
+      "title": "一首歌將你拉回15年前!女王與Moona合唱犬夜叉ED【ERBx Moona】 #hololive中文  #holoen #holoid  #moonutau #elizabeth",
+      "channel_name": "Sour",
+      "published_at": null,
+      "duration_seconds": 255,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b055",
   "source_generated_at": "2026-12-14T10:05:00Z"
 }

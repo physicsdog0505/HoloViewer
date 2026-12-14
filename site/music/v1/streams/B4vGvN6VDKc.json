@@ -19,7 +19,7 @@
   "track_count": 6,
   "playable_track_count": 6,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 16,
   "tracks": [
     {
       "track_index": 1,
@@ -35,7 +35,21 @@
         "Hoshimachi Suisei"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "4GrCc5BX8Z0",
+          "title": "Dixie Flatline - Just be friends [홀로라이브/호시마치 스이세이]",
+          "channel_name": "맛있는 보리차",
+          "published_at": null,
+          "duration_seconds": 301,
+          "source_start_seconds": 175,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 2,
@@ -67,7 +81,112 @@
         "Hoshimachi Suisei"
       ],
       "version_note": "-4キー",
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "4kEdBCDIU0c",
+          "title": "【Fanmade MV】神っぽいな / 星街すいせい (Cover) 中文歌詞版【星街彗星】",
+          "channel_name": "祭絲觀星中",
+          "published_at": null,
+          "duration_seconds": 203,
+          "source_start_seconds": 674,
+          "attach_type": "track",
+          "track_index": 3,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "Y-2jJ4CH4Io",
+          "title": "【MV Teaser】Kamippoi na / 神っぽいな - Hoshimachi Suisei",
+          "channel_name": "a chewin gum",
+          "published_at": null,
+          "duration_seconds": 8,
+          "source_start_seconds": 674,
+          "attach_type": "track",
+          "track_index": 3,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "_R7GzsBcHhY",
+          "title": "【Fanmade MV】Kamippoi na / 神っぽいな - Hoshimachi Suisei",
+          "channel_name": "a chewin gum",
+          "published_at": null,
+          "duration_seconds": 205,
+          "source_start_seconds": 674,
+          "attach_type": "track",
+          "track_index": 3,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "boUxVF22grI",
+          "title": "神っぽいな / 星街すいせい(Cover)【MVつけてみた/うたまち】【歌ってみた】",
+          "channel_name": "サッカーボイス　日本と世界の反応まとめ Soccer Voices",
+          "published_at": null,
+          "duration_seconds": 205,
+          "source_start_seconds": 674,
+          "attach_type": "track",
+          "track_index": 3,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "gljm9446Z40",
+          "title": "神っぽいな (God-ish) / 星街すいせい [FanmadeMV]",
+          "channel_name": "Yunaユナ Ch",
+          "published_at": null,
+          "duration_seconds": 105,
+          "source_start_seconds": 674,
+          "attach_type": "track",
+          "track_index": 3,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "ifCbrTH7OdI",
+          "title": "【Fanmade MV】Kamippoi na / 神っぽいな - Hoshimachi Suisei",
+          "channel_name": "a chewin gum",
+          "published_at": null,
+          "duration_seconds": 205,
+          "source_start_seconds": 674,
+          "attach_type": "track",
+          "track_index": 3,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "jB-jUtaDjA0",
+          "title": "【Fanmade MV】神っぽいな / 星街すいせい (Cover)【星街彗星】",
+          "channel_name": "祭絲觀星中",
+          "published_at": null,
+          "duration_seconds": 203,
+          "source_start_seconds": 674,
+          "attach_type": "track",
+          "track_index": 3,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "owm3m65vkNA",
+          "title": "神っぽいな / 星街すいせい(cover)【MVつけてみた/ファンメイドMV】",
+          "channel_name": "マリアージュ【V切り抜きch】",
+          "published_at": null,
+          "duration_seconds": 205,
+          "source_start_seconds": 674,
+          "attach_type": "track",
+          "track_index": 3,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 4,
@@ -83,7 +202,21 @@
         "Hoshimachi Suisei"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "AiIMogkvaPo",
+          "title": "【Fanmade MV】炉心融解 / Meltdown - Hoshimachi Suisei",
+          "channel_name": "a chewin gum",
+          "published_at": null,
+          "duration_seconds": 327,
+          "source_start_seconds": 951,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 5,
@@ -136,7 +269,86 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "ClC08ugeAqA",
+      "title": "【Hololive/星街彗星】彗星觀測未解之謎:RMT TT RMT",
+      "channel_name": "馬的齁又贏",
+      "published_at": null,
+      "duration_seconds": 17,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Jz99QH0Iy9U",
+      "title": "【第2回】星街すいせい歌枠試聽回!",
+      "channel_name": "Claudia Li [Holo翻譯站]",
+      "published_at": null,
+      "duration_seconds": 99,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "P2UxWUiyjN8",
+      "title": "【Hololive/星街彗星】彗醬小合輯:眨眼+ASMR+可愛聲音",
+      "channel_name": "馬的齁又贏",
+      "published_at": null,
+      "duration_seconds": 34,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "kRZFyX0a9I4",
+      "title": "(附歌詞)星街彗星 2021下半年 歌枠精選 【星街彗星/星街すいせい】",
+      "channel_name": "美兎推し單人翻譯隊",
+      "published_at": null,
+      "duration_seconds": 3715,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "oT1WwNB5aro",
+      "title": "【ホロメンとあの頃に戻れる】懐メロシリーズ・Part7〈08年・09年〉",
+      "channel_name": "ホロライブゲーマーズ【切り抜き】",
+      "published_at": null,
+      "duration_seconds": 10514,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "pMwI7PaqdH8",
+      "title": "【精華】突擊V家短歌回 ! 彗醬今天要來飆高音 !【星街すいせい/星街彗星】",
+      "channel_name": "星火(セイカ) Clip",
+      "published_at": null,
+      "duration_seconds": 176,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b062",
   "source_generated_at": "2026-12-14T08:18:00Z"
 }

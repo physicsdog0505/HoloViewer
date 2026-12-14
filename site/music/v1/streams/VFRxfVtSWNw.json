@@ -19,7 +19,7 @@
   "track_count": 5,
   "playable_track_count": 5,
   "talk_chapter_count": 1,
-  "clip_count": 0,
+  "clip_count": 5,
   "tracks": [
     {
       "track_index": 1,
@@ -35,7 +35,21 @@
         "火威青"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "UcJfW2y2xOs",
+          "title": "【English lyrics】高嶺の花子さん(takanenohanakosan)・back number【HiodoshiAo/stream(2024/8/27)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 291,
+          "source_start_seconds": 131,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 2,
@@ -51,7 +65,21 @@
         "火威青"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "P2ypHU0bSgc",
+          "title": "【歌詞付き】泡沫メイビー(Utakata Maybe)・ReGLOSS【火威青/歌枠(2024/8/27)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 172,
+          "source_start_seconds": 500,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 3,
@@ -67,7 +95,21 @@
         "火威青"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "IFyWqRmMFRU",
+          "title": "【English lyrics】YONA YONA DANCE・和田アキ子(WadaAkiko)【HiodoshiAo/stream(2024/8/27)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 225,
+          "source_start_seconds": 760,
+          "attach_type": "track",
+          "track_index": 3,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 4,
@@ -83,7 +125,21 @@
         "火威青"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "0Jps3JoWixo",
+          "title": "【歌詞付き】アイドル(idol)・YOASOBI【火威青/歌枠(2024/8/27)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 213,
+          "source_start_seconds": 1040,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 5,
@@ -112,7 +168,21 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "RNlt5wsXfEI",
+      "title": "【歌詞付き】イェイ!イェイ!イェイ!(Yay! Yay! Yay!)・吉田仁美(yoshida hitomi)【火威青/歌枠(2024/8/27)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 227,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "w3-b011",
   "source_generated_at": "2026-12-14T04:24:00Z"
 }

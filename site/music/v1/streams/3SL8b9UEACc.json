@@ -19,7 +19,7 @@
   "track_count": 7,
   "playable_track_count": 7,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 15,
   "tracks": [
     {
       "track_index": 1,
@@ -35,7 +35,34 @@
         "Nekomata Okayu"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "FLQiPpL1KME",
+          "title": "【猫又おかゆ】相遇天使/天使にふれたよ【歌枠/中文字幕】",
+          "channel_name": "Claudia Li [Holo翻譯站]",
+          "published_at": null,
+          "duration_seconds": 273,
+          "source_start_seconds": 373,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "RgZ66mlrA-o",
+          "title": "【歌詞付き】天使にふれたよ!(TenshiniFuretayo!)・放課後ティータイム(hokagoteatime)【猫又おかゆ/歌枠(2020/8/26)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 269,
+          "source_start_seconds": 373,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 2,
@@ -51,7 +78,34 @@
         "Nekomata Okayu"
       ],
       "version_note": "-5 key",
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "21v9QOLo_jI",
+          "title": "【Romaji lyrics】カブトムシ(Kabutomushi)・aiko【Nekomata Okayu/stream(2020/8/26)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 308,
+          "source_start_seconds": 821,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "HazcNJDi9CA",
+          "title": "【猫又おかゆ】獨角仙 /カブトムシ【歌枠/中文字幕】",
+          "channel_name": "Claudia Li [Holo翻譯站]",
+          "published_at": null,
+          "duration_seconds": 315,
+          "source_start_seconds": 821,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 3,
@@ -67,7 +121,21 @@
         "Nekomata Okayu"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "rjriMWD-R_c",
+          "title": "【歌詞付き】ネオメロドラマティック(NeoMeloDramatic)・ポルノグラフィティ(pornograffitti)【猫又おかゆ/歌枠(2020/8/26)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 229,
+          "source_start_seconds": 1281,
+          "attach_type": "track",
+          "track_index": 3,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 4,
@@ -83,7 +151,34 @@
         "Nekomata Okayu"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "g5zGUIddwpY",
+          "title": "【歌詞付き】ゴールデンタイムラバー(GoldenTimeRubber)・スキマスイッチ(SukimaSwitch)【猫又おかゆ/歌枠(2020/8/26)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 324,
+          "source_start_seconds": 2060,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "p9d-2_RzMOc",
+          "title": "【猫又おかゆ】ゴールデンタイムラバー(Golden Time Lover)【ホロライブ】(hololive 歌枠 切り抜き)",
+          "channel_name": "ホロライブ切り抜き隊",
+          "published_at": null,
+          "duration_seconds": 319,
+          "source_start_seconds": 2060,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 5,
@@ -99,7 +194,21 @@
         "Nekomata Okayu"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "JZJeOCKT7pU",
+          "title": "【歌詞付き】タッチ(Touch)・岩崎良美(IwasakiYoshimi)【猫又おかゆ/歌枠(2020/8/26)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 188,
+          "source_start_seconds": 2481,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 6,
@@ -131,7 +240,21 @@
         "Nekomata Okayu"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "gCdE71AjMVE",
+          "title": "【歌詞付き】キセキ(Kiseki)・GReeeeN【猫又おかゆ/歌枠(2020/8/26)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 272,
+          "source_start_seconds": 3298,
+          "attach_type": "track",
+          "track_index": 7,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     }
   ],
   "talk_chapters": [
@@ -152,7 +275,86 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "FjGe6n72jds",
+      "title": "【猫又おかゆ】あんまりすぎるリスナーへのエサやりまとめ【ホロライブ】",
+      "channel_name": "ホロライブ切り抜き/なめたけ",
+      "published_at": null,
+      "duration_seconds": 253,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "O2xaPWJrowg",
+      "title": "[Hololive][Holostars] Weekly Idol Behaviour#10",
+      "channel_name": "Ponkotsu Subs",
+      "published_at": null,
+      "duration_seconds": 616,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ZWrPisSRDFM",
+      "title": "會長最後的推文,以及大家的祝福!【Hololive/桐生ココ/中文字幕】",
+      "channel_name": "Cinderella",
+      "published_at": null,
+      "duration_seconds": 206,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "gOvt1N00OJo",
+      "title": "【8/26】ホロライブの昨日の見所まとめてみました【戌神ころね・白銀ノエル・桃鈴ねね・姫森ルーナ・常闇トワ・猫又おかゆ・潤羽るしあ・尾丸ポルカ・角巻わため・兎田ぺこら】",
+      "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
+      "published_at": null,
+      "duration_seconds": 787,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "nFQhvhg9QSk",
+      "title": "Concierto Hololive (cover) [Sub-Español] [Hololive] [VTuber]",
+      "channel_name": "Otsalia",
+      "published_at": null,
+      "duration_seconds": 15462,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "vcF_fa08VSQ",
+      "title": "Every Dinner Made by Okayu【EN SUB】【Hololive】",
+      "channel_name": "Daily Dose of Vtuber",
+      "published_at": null,
+      "duration_seconds": 302,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b107",
   "source_generated_at": "2026-12-14T11:00:00Z"
 }

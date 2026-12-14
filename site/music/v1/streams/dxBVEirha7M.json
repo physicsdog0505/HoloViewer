@@ -19,7 +19,7 @@
   "track_count": 14,
   "playable_track_count": 14,
   "talk_chapter_count": 4,
-  "clip_count": 0,
+  "clip_count": 2,
   "tracks": [
     {
       "track_index": 1,
@@ -280,7 +280,34 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "DpEBmoaBays",
+      "title": "太過分了!! 奪走綿友們的樂趣還喝(偽)紅酒嘲諷的綿芽【角巻わため】【角卷綿芽】【hololive中文】【Vtuber精華】",
+      "channel_name": "角卷Hippo",
+      "published_at": null,
+      "duration_seconds": 123,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "olQvev_ODbE",
+      "title": "歌舞くわためぇ #角巻わため #ギリわる #わたわた動画 #ドドドライブ #ホロライブ #ホロライブ切り抜き #shorts",
+      "channel_name": "ホロライブショートCLIPチャンネル",
+      "published_at": null,
+      "duration_seconds": 6,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "w3-b015",
   "source_generated_at": "2026-12-14T05:38:00Z"
 }

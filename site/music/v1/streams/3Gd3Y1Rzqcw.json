@@ -19,7 +19,7 @@
   "track_count": 14,
   "playable_track_count": 0,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 18,
   "tracks": [
     {
       "track_index": 1,
@@ -35,7 +35,21 @@
         "沙花叉クロヱ"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "sRV-8etXgDs",
+          "title": "【歌詞付き】左右盲(Left-Right Confusion)・ヨルシカ(yorushika)【沙花叉クロヱ/歌枠(2024/8/2)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 272,
+          "source_start_seconds": 641,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 2,
@@ -99,7 +113,21 @@
         "沙花叉クロヱ"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "tVASseQRioI",
+          "title": "【歌詞付き】Good-bye days・YUI【沙花叉クロヱ/歌枠(2024/8/2)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 272,
+          "source_start_seconds": 2602,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 6,
@@ -115,7 +143,21 @@
         "沙花叉クロヱ"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "hp91JM4Uxbg",
+          "title": "【歌詞付き】罪と罰(TsumitoBatsu)・椎名林檎(shiinaringo)【沙花叉クロヱ/歌枠(2024/8/2)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 278,
+          "source_start_seconds": 3300,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 7,
@@ -195,7 +237,21 @@
         "沙花叉クロヱ"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "CJ4XN9_Ssco",
+          "title": "【歌詞付き】ヴァンパイア(Vampire)・DECO*27【沙花叉クロヱ/歌枠(2024/8/2)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 179,
+          "source_start_seconds": 6101,
+          "attach_type": "track",
+          "track_index": 11,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 12,
@@ -227,7 +283,21 @@
         "沙花叉クロヱ"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "es7tgN-MYpU",
+          "title": "【歌詞付き】瞬間センチメンタル(Shunkan Sentimental)・SCANDAL【沙花叉クロヱ/歌枠(2024/8/2)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 220,
+          "source_start_seconds": 6737,
+          "attach_type": "track",
+          "track_index": 13,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 14,
@@ -264,7 +334,177 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "-B1oek5RHTQ",
+      "title": "ロリ神の最後の「ほんっとうに…」【沙花叉クロヱ/さかまたクロエ/切り抜き/ホロライブ/hololive/holoX】#shorts",
+      "channel_name": "切り抜きするか【雨海ルカ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 30,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "2wFSzv3KCF8",
+      "title": "【歌詞付き】たぶん(tabun)・YOASOBI【沙花叉クロヱ/歌枠(2024/8/2)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 257,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "88ETfz-akkA",
+      "title": "一句話讓聊天室精神錯亂：可愛!(握拳!【沙花叉クロヱ】【hololive精華】",
+      "channel_name": "沙花叉の可愛飼育員",
+      "published_at": null,
+      "duration_seconds": 89,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Taz8nG8Ktmk",
+      "title": "風呂に入りだした沙花叉【2024/08/02 #ホロライブ切り抜き #ホロライブ #沙花叉クロヱ 】",
+      "channel_name": "ホロライブの森【ホロライブ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 142,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "XWh5w5SNA_A",
+      "title": "【歌詞付き】ラブレター(Love Letter)・YOASOBI【沙花叉クロヱ/歌枠(2024/8/2)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 208,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "YQ8qZRPD6pA",
+      "title": "귀여우면 모든 게 용서된다는 걸 실감한 사카마타",
+      "channel_name": "레잔의 홀로클립",
+      "published_at": null,
+      "duration_seconds": 67,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ghPLcYVaqUo",
+      "title": "【歌詞付き】モノクロのキス(monokuro no kiss)・シド(sid)【沙花叉クロヱ/歌枠(2024/8/2)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 237,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "kz2Z4QUEZF8",
+      "title": "【歌詞付き】This ls Love・宇多田ヒカル(utadahikaru)【沙花叉クロヱ/歌枠(2024/8/2)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 275,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "l-Sb7zP6eW4",
+      "title": "結果說了20次喜歡,賺翻了!【沙花叉クロヱ】【hololive精華】",
+      "channel_name": "沙花叉の可愛飼育員",
+      "published_at": null,
+      "duration_seconds": 71,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "tVtEjPEpbcI",
+      "title": "飼：要我睡覺還是要我清醒?妳搞得我好亂啊!【沙花叉クロヱ】【hololive精華】",
+      "channel_name": "沙花叉の可愛飼育員",
+      "published_at": null,
+      "duration_seconds": 86,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "vDFnBeVpJ7U",
+      "title": "ぽえぽえと歌声とドレインキッス【沙花叉クロヱ/さかまたクロエ/切り抜き/ホロライブ/hololive/holoX】#shorts",
+      "channel_name": "切り抜きするか【雨海ルカ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 24,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "xgUlFFI1gCQ",
+      "title": "세상 억울한 사카마타",
+      "channel_name": "레잔의 홀로클립",
+      "published_at": null,
+      "duration_seconds": 80,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "yWhzpspw_4o",
+      "title": "【歌詞付き】Beautiful World・宇多田ヒカル(utadahikaru)【沙花叉クロヱ/歌枠(2024/8/2)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 299,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "w3-b017",
   "source_generated_at": "2026-12-14T06:40:00Z"
 }

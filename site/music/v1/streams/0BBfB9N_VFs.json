@@ -19,7 +19,7 @@
   "track_count": 7,
   "playable_track_count": 7,
   "talk_chapter_count": 3,
-  "clip_count": 0,
+  "clip_count": 10,
   "tracks": [
     {
       "track_index": 1,
@@ -99,7 +99,21 @@
         "Tokoyami Towa"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "5PN4_ypQoHE",
+          "title": "觀眾用紅SC投了超長文噁心(?)內容,讓Towa直接說感到噁心ww【hololive中文】 【Vtuber精華】 【常闇永遠】",
+          "channel_name": "角卷綿羊x赤井心豚牧場",
+          "published_at": null,
+          "duration_seconds": 99,
+          "source_start_seconds": 2660,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 6,
@@ -160,7 +174,125 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "-xWMagQ4aD4",
+      "title": "マドロミ裏話!【常闇トワ切り抜き】",
+      "channel_name": "ほろこれ[ホロライブ切り抜き]",
+      "published_at": null,
+      "duration_seconds": 63,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "GtwCJgDnD7s",
+      "title": "ネット民へマジレスで忠告するもモロにブーメランを食らう常闇トワ【ホロライブ/ホロライブ切り抜き】",
+      "channel_name": "ホロライブの部屋【切り抜きch】",
+      "published_at": null,
+      "duration_seconds": 131,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "IB1OxRoB3mY",
+      "title": "ネットのノリをリアルに持ち込まないよう努力するトワ様【切り抜き/常闇トワ】 #shorts",
+      "channel_name": "常闇トワ切り抜きch【ホロライブclipメイン】",
+      "published_at": null,
+      "duration_seconds": 23,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "J7y8OSjWX9Q",
+      "title": "Това объясняет, какие слова не нужно использовать ИРЛ【Hololive RU sub】",
+      "channel_name": "Kusa 【Hololive RU sub】",
+      "published_at": null,
+      "duration_seconds": 99,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "KHHOYzrHNCY",
+      "title": "【切り抜き/常闇トワ】トワ様と眷属の個人的に好きなやり取りダイジェスト②【まとめ】",
+      "channel_name": "常闇トワ切り抜きch【ホロライブclipメイン】",
+      "published_at": null,
+      "duration_seconds": 487,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "R7y3SVrf7ho",
+      "title": "Towa Warns Viewers About Using Internet Slang IRL 【ENG Sub/Hololive】",
+      "channel_name": "Vtube Tengoku",
+      "published_at": null,
+      "duration_seconds": 96,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "dg2KgYRbPOg",
+      "title": "リスナさんはトワ様に\"いつこのハロウィン月にホラーゲームをやるの\"を聞いた時...【常闇トワ】【CH/EN SUBS】",
+      "channel_name": "カイ翻譯 / Kai Translation",
+      "published_at": null,
+      "duration_seconds": 85,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "oFHHP4XKmNs",
+      "title": "【常闇トワ/常闇永遠】Towa喜歡與不擅長的運動【Hololive精華/中日字幕】",
+      "channel_name": "猫やんけ",
+      "published_at": null,
+      "duration_seconds": 164,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "qdpIW-ndWwk",
+      "title": "Towa tells you something about internet culture [Hololive/ENG SUB]",
+      "channel_name": "Abraham Biaggie",
+      "published_at": null,
+      "duration_seconds": 107,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b068",
   "source_generated_at": "2026-12-14T09:10:00Z"
 }

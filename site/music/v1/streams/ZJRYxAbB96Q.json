@@ -19,7 +19,7 @@
   "track_count": 22,
   "playable_track_count": 22,
   "talk_chapter_count": 3,
-  "clip_count": 0,
+  "clip_count": 3,
   "tracks": [
     {
       "track_index": 1,
@@ -211,7 +211,21 @@
         "Omaru Polka"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "LVjJQpNy3b0",
+          "title": "【尾丸ポルカ】強 座長 強【Lovers】【中日雙字】",
+          "channel_name": "つきみ新幹線",
+          "published_at": null,
+          "duration_seconds": 222,
+          "source_start_seconds": 3577,
+          "attach_type": "track",
+          "track_index": 12,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 13,
@@ -227,7 +241,21 @@
         "Omaru Polka"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "fGzCh3ZB4mM",
+          "title": "【尾丸ポルカ】尾丸ポルカ的消失【初音未來的消失】【中日雙字】",
+          "channel_name": "つきみ新幹線",
+          "published_at": null,
+          "duration_seconds": 287,
+          "source_start_seconds": 3700,
+          "attach_type": "track",
+          "track_index": 13,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 14,
@@ -400,7 +428,21 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "lzDUjVsFLBM",
+      "title": "ホロライブ毎日切り抜きランキング【2020年10月30日】/Daily Hololive Ranking",
+      "channel_name": "ほぼ日刊ホロライブ",
+      "published_at": null,
+      "duration_seconds": 733,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b101",
   "source_generated_at": "2026-12-14T11:10:00Z"
 }

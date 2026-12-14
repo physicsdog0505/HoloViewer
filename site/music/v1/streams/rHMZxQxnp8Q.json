@@ -21,7 +21,7 @@
   "track_count": 10,
   "playable_track_count": 10,
   "talk_chapter_count": 5,
-  "clip_count": 0,
+  "clip_count": 3,
   "tracks": [
     {
       "track_index": 1,
@@ -228,7 +228,47 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "E_ITBZkDFDQ",
+      "title": "Kiara Achieved All Her Debut Goals",
+      "channel_name": "Kowkarot",
+      "published_at": null,
+      "duration_seconds": 484,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "qAdV_P_vBxs",
+      "title": "Yagoo는 AKB48같은 아이돌회사를 꿈꿨다 - Heavy Rotation",
+      "channel_name": "GaHwaYang🍬(ガワヤン)",
+      "published_at": null,
+      "duration_seconds": 113,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "vwsMzpX8VDk",
+      "title": "【HOLOLIVE中譯】猶如一家三口的可愛互動!Takamori和Gura的3D演唱會問答 【Takanashi Kiara/ Mori Calliope/ Gawr Gura】",
+      "channel_name": "IcedLemonTea 凍0T少甜",
+      "published_at": null,
+      "duration_seconds": 466,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b042",
   "source_generated_at": "2026-12-14T08:07:00Z"
 }

@@ -19,7 +19,7 @@
   "track_count": 10,
   "playable_track_count": 10,
   "talk_chapter_count": 4,
-  "clip_count": 0,
+  "clip_count": 22,
   "tracks": [
     {
       "track_index": 1,
@@ -51,7 +51,34 @@
         "Hoshimachi Suisei"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "URtE_wtMLhY",
+          "title": "[Hololive/Karaoke] Suisei - Usseewa (うっせえわ) by Ado | (re)monetization celebration",
+          "channel_name": "Docchi Docchi",
+          "published_at": null,
+          "duration_seconds": 206,
+          "source_start_seconds": 724,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "eBxW7WCxkcM",
+          "title": "DD人生『うっせぇわ』無印+INNK Music ver.【Hololive/さくらみこ/ときのそら/AZKi/星街すいせい/ロボ子さん/Sings/中日字幕】",
+          "channel_name": "Cinderella",
+          "published_at": null,
+          "duration_seconds": 203,
+          "source_start_seconds": 724,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 3,
@@ -67,7 +94,21 @@
         "Hoshimachi Suisei"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "kM3XO2ruW5g",
+          "title": "[Hololive/Karaoke] Suisei - Rule by Ayumi Hamasaki | (re)monetization celebration",
+          "channel_name": "Docchi Docchi",
+          "published_at": null,
+          "duration_seconds": 246,
+          "source_start_seconds": 948,
+          "attach_type": "track",
+          "track_index": 3,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 4,
@@ -83,7 +124,21 @@
         "Hoshimachi Suisei"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "-wbDJg4gh6A",
+          "title": "[Hololive/Karaoke] Suisei - GETCHA! by Giga and KIRA | (re)monetization celebration",
+          "channel_name": "Docchi Docchi",
+          "published_at": null,
+          "duration_seconds": 231,
+          "source_start_seconds": 1317,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 5,
@@ -115,7 +170,47 @@
         "Hoshimachi Suisei"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "QJp9-MmXr74",
+          "title": "[Hololive/Karaoke] Suisei - Kaikai Kitan (廻廻奇譚) Eve (Jujutsu Kaisen) | (re)monetization celebration",
+          "channel_name": "Docchi Docchi",
+          "published_at": null,
+          "duration_seconds": 220,
+          "source_start_seconds": 2004,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "TKhJZ7DFB6A",
+          "title": "【星街すいせい/歌枠】收益化復活祭!!咒術迴戰OP-廻廻奇譚【中日文字幕】",
+          "channel_name": "Hoshihan星ハン",
+          "published_at": null,
+          "duration_seconds": 225,
+          "source_start_seconds": 2004,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "i9LftU0-VK4",
+          "title": "【Hololive Event】Hololive New Year's Cup: A Mario Kart Tournament【EN SUB】",
+          "channel_name": "Mechanico (Fan Productions)",
+          "published_at": null,
+          "duration_seconds": 20056,
+          "source_start_seconds": 2004,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 7,
@@ -131,7 +226,21 @@
         "Hoshimachi Suisei"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "1_xR9wNBbts",
+          "title": "[Hololive/Karaoke] Suisei - Thought Crime (思想犯) by Yorushika (ヨルシカ) | (re)monetization celebration",
+          "channel_name": "Docchi Docchi",
+          "published_at": null,
+          "duration_seconds": 253,
+          "source_start_seconds": 2267,
+          "attach_type": "track",
+          "track_index": 7,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 8,
@@ -147,7 +256,21 @@
         "Hoshimachi Suisei"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "BccpHEKS820",
+          "title": "[Hololive/Karaoke] Suisei - Gunjou Biyori (群青日和), Tokyo Jihen (東京事変) | (re)monetization celebration",
+          "channel_name": "Docchi Docchi",
+          "published_at": null,
+          "duration_seconds": 211,
+          "source_start_seconds": 2499,
+          "attach_type": "track",
+          "track_index": 8,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 9,
@@ -163,7 +286,21 @@
         "Hoshimachi Suisei"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "8VQIqeYcx90",
+          "title": "[Hololive/Karaoke] Suisei - In this unstable world, Yoshiko Tsushima | (re)monetization celebration",
+          "channel_name": "Docchi Docchi",
+          "published_at": null,
+          "duration_seconds": 244,
+          "source_start_seconds": 2945,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 10,
@@ -216,7 +353,164 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "4W_yorI85_4",
+      "title": "어처구니 없지만 납득되는 버튜버의 수익화 정지 사유",
+      "channel_name": "하땃쥐 Hatachi",
+      "published_at": null,
+      "duration_seconds": 44,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "CTX9G7VfDMI",
+      "title": "[星街彗星]百聽不厭!!甜蜜歌曲與苦澀舞步~",
+      "channel_name": "KE Ch.",
+      "published_at": null,
+      "duration_seconds": 253,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "GWlRh1rbvto",
+      "title": "Suisei Gets Back Her Monetization【Hololive | Hoshimachi Suisei】",
+      "channel_name": "Osekkaiおせっかい",
+      "published_at": null,
+      "duration_seconds": 206,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Gl0DYwwCK9M",
+      "title": "Sincerity & Schadenfreude [Hoshimachi Suisei/Hololive & Asumi Sena/Vspo]",
+      "channel_name": "Leveret Translations",
+      "published_at": null,
+      "duration_seconds": 266,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "JBEXWWb9ONU",
+      "title": "【Vtuber中文】收益化回來了很開心~但因為別的事情和營運吵架的星街彗星【星街すいせい】",
+      "channel_name": "煞氣a單推人",
+      "published_at": null,
+      "duration_seconds": 214,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "L5ek00yO0JE",
+      "title": "【星街すいせい】YT吃完換COVER想吃我巨斧彗星的斧頭484",
+      "channel_name": "秋元カイ",
+      "published_at": null,
+      "duration_seconds": 183,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "WHjjhycuAHk",
+      "title": "【星街すいせい】2/26歌回精華 收益化復活! / 跟營運吵架? 救贖警告!",
+      "channel_name": "Ernst",
+      "published_at": null,
+      "duration_seconds": 583,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "XrhMeXZMNbk",
+      "title": "カッコいい『GETCHA』を歌うがラップはふにゃふにゃなすいちゃんw【星街すいせい】【歌枠切り抜き】",
+      "channel_name": "ビーバー【Vtuber切り抜き】",
+      "published_at": null,
+      "duration_seconds": 230,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Zgz0oml04zE",
+      "title": "収益化が復活してウキウキだったのに、別件で運営にブチ切れる星街すいせい【ホロライブ切り抜き】",
+      "channel_name": "ホロライブ速報【切り抜きch】",
+      "published_at": null,
+      "duration_seconds": 247,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "s8_S_7trD3Q",
+      "title": "【作業用BGM】星街すいせい2021歌枠精選☄️【星街すいせい/Hololive/ホロライブ】",
+      "channel_name": "美兎推し單人翻譯隊",
+      "published_at": null,
+      "duration_seconds": 5280,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "sY800OLQmVI",
+      "title": "【Hololive中文/ENG SUB】星街原本想做假會限雜談/Suichan wanted to have fake member-only talk stream【星街すいせい】",
+      "channel_name": "カイ翻譯 / Kai Translation",
+      "published_at": null,
+      "duration_seconds": 85,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "zrlzFNuqNeQ",
+      "title": "Hoshimachi Suisei - Channel is Monetized Again【ENG Sub/Hololive】",
+      "channel_name": "Vtube Tengoku",
+      "published_at": null,
+      "duration_seconds": 124,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b088",
   "source_generated_at": "2026-12-14T10:50:00Z"
 }

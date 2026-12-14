@@ -19,7 +19,7 @@
   "track_count": 11,
   "playable_track_count": 11,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 21,
   "tracks": [
     {
       "track_index": 1,
@@ -35,7 +35,21 @@
         "猫又おかゆ"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "lte69YVd7w0",
+          "title": "【ホロライブ】おかゆんの歌うからくりピエロ!【猫又おかゆ】",
+          "channel_name": "Vびより！ 切り抜きch",
+          "published_at": null,
+          "duration_seconds": 255,
+          "source_start_seconds": 430,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 2,
@@ -147,7 +161,21 @@
         "猫又おかゆ"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "A3KPa63RAwo",
+          "title": "【Vtuber翻譯】貓又家今天的晚餐 - 米津Lemon佐\"嗚欸\"【Hololive / 猫又おかゆ】",
+          "channel_name": "TaC剪輯實驗室",
+          "published_at": null,
+          "duration_seconds": 99,
+          "source_start_seconds": 2754,
+          "attach_type": "track",
+          "track_index": 8,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 9,
@@ -163,7 +191,60 @@
         "猫又おかゆ"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "DkrXPHYDy50",
+          "title": "Nekomata Okayu sings KING / Kanaria (eng sub)",
+          "channel_name": "a chewin gum",
+          "published_at": null,
+          "duration_seconds": 134,
+          "source_start_seconds": 3145,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "_YroviWwCIk",
+          "title": "【猫又おかゆ】おかゆんの\"KING\"が高すぎ可愛すぎぃ【ホロライブ/hololive】",
+          "channel_name": "ホロライブ切り抜きSAI【Vtuber切り抜き】",
+          "published_at": null,
+          "duration_seconds": 134,
+          "source_start_seconds": 3145,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "o7uBGY5Qkd4",
+          "title": "Recopilación de hololive cantando KING [23 voces] + karaoke | Hololive en español",
+          "channel_name": "holoducciones — hololive en español [RETIRADO]",
+          "published_at": null,
+          "duration_seconds": 3303,
+          "source_start_seconds": 3145,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "p0J0aEyt4Sg",
+          "title": "【ホロライブ切り抜き】クッキングシミュレーターで大炎上を起こしたおかゆん",
+          "channel_name": "初風",
+          "published_at": null,
+          "duration_seconds": 86,
+          "source_start_seconds": 3145,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 10,
@@ -179,7 +260,21 @@
         "猫又おかゆ"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "3Y53R-0mxTU",
+          "title": "Okayu and the Past Okayu Singing 'LiSA - Homura (Demon Slayer Movie Song)' [Hololive/ENG Sub]",
+          "channel_name": "subartapov",
+          "published_at": null,
+          "duration_seconds": 242,
+          "source_start_seconds": 3541,
+          "attach_type": "track",
+          "track_index": 10,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 11,
@@ -216,7 +311,190 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "0tC_3Wq0QwQ",
+      "title": "思わぬトラブルで過去の自分に二度敗北する猫又おかゆ【ホロライブ切り抜き】",
+      "channel_name": "ホロライブ切り抜き/なめたけ",
+      "published_at": null,
+      "duration_seconds": 239,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "9eafwbH5FWY",
+      "title": "【猫又おかゆ】小粥幫小粥合聲狀況不斷!先炎上後熄火【Hololive精華/中日字幕】",
+      "channel_name": "猫やんけ",
+      "published_at": null,
+      "duration_seconds": 186,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "LjQbkre-tCM",
+      "title": "Okayu Gets Betrayed by Her Past Self [Hololive/EN Subbed]",
+      "channel_name": "IonXepH",
+      "published_at": null,
+      "duration_seconds": 160,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "NTmYUoIy3pM",
+      "title": "Nekomata Okayu singing Ahoy!! 我ら宝鐘海賊団☆",
+      "channel_name": "SakiE",
+      "published_at": null,
+      "duration_seconds": 350,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "OLJ6O0HViGA",
+      "title": "自分の動画にハモろうとしたら過去の自分に裏切られたおかゆ【炎 歌枠 猫又おかゆ 切り抜き ホロライブ】",
+      "channel_name": "ホロライブ切り抜き戦士",
+      "published_at": null,
+      "duration_seconds": 231,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "QbtKDduREJ8",
+      "title": "【ホロライブ切り抜き】過去の自分に二回も裏切られたおかゆん【猫又おかゆ】",
+      "channel_name": "初風",
+      "published_at": null,
+      "duration_seconds": 252,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "WrU6XSMItI0",
+      "title": "船長對貓咪的愛溢粗來拉!【宝鐘マリン/猫又おかゆ】",
+      "channel_name": "船長兔子雙推人-いきみや",
+      "published_at": null,
+      "duration_seconds": 228,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "e1maK7qXbn0",
+      "title": "【戌神ころね】APEX吃雞後打給小粥邀合作慘遭拒絕!?【おかころ】",
+      "channel_name": "Rasa mia",
+      "published_at": null,
+      "duration_seconds": 152,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "g7pZkSa1bN4",
+      "title": "O",
+      "channel_name": "TEMARI VÍRUS",
+      "published_at": null,
+      "duration_seconds": 23,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "iNjEDIqMHfU",
+      "title": "【Vtuber 中字】Ahoy!!我ら宝鐘海賊団☆/宝鐘マリン船長也來看(Coverd by 猫又おかゆ)",
+      "channel_name": "製樂鯊魚",
+      "published_at": null,
+      "duration_seconds": 317,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ltusKkgv1rI",
+      "title": "【歌まとめ】猫又おかゆの歌枠中の面白可愛い撮れ高名場面まとめ【猫又おかゆ/ホロライブ切り抜き】",
+      "channel_name": "たっくる【ズバッと切り抜き!猫又おかゆch 】",
+      "published_at": null,
+      "duration_seconds": 613,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "pzt00uNEG7I",
+      "title": "おかゆちゃんが歌う「Ahoy!! 我ら宝鐘海賊団☆」のセリフパートが可愛すぎる【猫又おかゆ/ホロライブ切り抜き】",
+      "channel_name": "初風",
+      "published_at": null,
+      "duration_seconds": 106,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "vogka3LkzWQ",
+      "title": "Korone Calls Okayu Mid-Stream, Then Gets Rejected [Eng Subs/Hololive]",
+      "channel_name": "JShay Translations (ジェイ・シェイ)",
+      "published_at": null,
+      "duration_seconds": 92,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "yrUgTCDjhEo",
+      "title": "Ahoy!!我ら宝鐘海賊団☆【猫又おかゆ】",
+      "channel_name": "船長兔子雙推人-いきみや",
+      "published_at": null,
+      "duration_seconds": 342,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b092",
   "source_generated_at": "2026-12-14T11:52:00Z"
 }

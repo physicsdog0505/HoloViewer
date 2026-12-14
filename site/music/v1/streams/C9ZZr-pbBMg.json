@@ -22,7 +22,7 @@
   "track_count": 12,
   "playable_track_count": 2,
   "talk_chapter_count": 1,
-  "clip_count": 0,
+  "clip_count": 8,
   "tracks": [
     {
       "track_index": 1,
@@ -84,7 +84,21 @@
         "星街すいせい"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "Nh4WMkRlImo",
+          "title": "suisei sings \"what rockNroll is\" 【ロックンロールなんですの】",
+          "channel_name": "ねえええCABI",
+          "published_at": null,
+          "duration_seconds": 250,
+          "source_start_seconds": 1055,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 5,
@@ -98,7 +112,60 @@
       "original_artist": "back number",
       "singers": [],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "5TSF1Acn7os",
+          "title": "猫又おかゆのハッピーエンドを聞いて号泣する戌神ころね",
+          "channel_name": "ホロライブ切り抜き /みーちゃ",
+          "published_at": null,
+          "duration_seconds": 298,
+          "source_start_seconds": 1362,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "B88va7llVjw",
+          "title": "【Vtuber歌回精華】沁音聽了小粥的ハッピーエンド忍不住爆哭【中文字幕】",
+          "channel_name": "Vtuber貼貼布",
+          "published_at": null,
+          "duration_seconds": 341,
+          "source_start_seconds": 1362,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "BpeyTpGVA5Y",
+          "title": "【OkaKoro】 Korone cries when Okayu sings \"Happy End\"",
+          "channel_name": "Iroha Translation",
+          "published_at": null,
+          "duration_seconds": 298,
+          "source_start_seconds": 1362,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "xDDGuUOhE0Q",
+          "title": "Nekomata Okayu - Happy End [ENG SUB]",
+          "channel_name": "JK_Lucian",
+          "published_at": null,
+          "duration_seconds": 303,
+          "source_start_seconds": 1362,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 6,
@@ -186,7 +253,21 @@
         "星街すいせい"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "_wCeFqxR41Q",
+          "title": "Korone and Okayu Are So In Sync That They Became the Same Person When Suisei Sings 'Tryst of Stars'",
+          "channel_name": "JShay Translations (ジェイ・シェイ)",
+          "published_at": null,
+          "duration_seconds": 122,
+          "source_start_seconds": 2976,
+          "attach_type": "track",
+          "track_index": 11,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 12,
@@ -200,7 +281,21 @@
       "original_artist": "修二と彰",
       "singers": [],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "tW64FXS8K0Q",
+          "title": "Nekomata Okayu & Inugami Korone - Seishun Amigo [ENG SUB]",
+          "channel_name": "JK_Lucian",
+          "published_at": null,
+          "duration_seconds": 289,
+          "source_start_seconds": 3168,
+          "attach_type": "track",
+          "track_index": 12,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     }
   ],
   "talk_chapters": [
@@ -213,7 +308,21 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "oqn3EUmXef0",
+      "title": "【号泣】思いやりがあるから涙が出る 急に泣いちゃう猫又おかゆまとめ おまけで戌神ころねも号泣",
+      "channel_name": "ヨーヘーニュース",
+      "published_at": null,
+      "duration_seconds": 330,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b111",
   "source_generated_at": "2026-12-14T11:42:00Z"
 }

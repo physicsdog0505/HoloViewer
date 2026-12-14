@@ -19,7 +19,7 @@
   "track_count": 8,
   "playable_track_count": 8,
   "talk_chapter_count": 3,
-  "clip_count": 0,
+  "clip_count": 1,
   "tracks": [
     {
       "track_index": 1,
@@ -176,7 +176,21 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "3LHBbrvdehE",
+      "title": "【05/22】Dream Not Dream【Natsuiro Matsuri 夏色まつり hololive ENGSUB】",
+      "channel_name": "[HMSCF] ピタ君ch.",
+      "published_at": null,
+      "duration_seconds": 58,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b046",
   "source_generated_at": "2026-12-14T09:26:00Z"
 }

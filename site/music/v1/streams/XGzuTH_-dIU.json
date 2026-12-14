@@ -19,7 +19,7 @@
   "track_count": 9,
   "playable_track_count": 9,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 50,
   "tracks": [
     {
       "track_index": 1,
@@ -35,7 +35,60 @@
         "IRyS"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "Jc6HPegrgus",
+          "title": "Silhouette / IRyS Sings / HoloLive EN Songs",
+          "channel_name": "HoloLive Sings",
+          "published_at": null,
+          "duration_seconds": 238,
+          "source_start_seconds": 274,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "PIrccpH_MNo",
+          "title": "IRyS Sings 'Silhouette' | Hololive Clips",
+          "channel_name": "Kami Clips",
+          "published_at": null,
+          "duration_seconds": 249,
+          "source_start_seconds": 274,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "tn0CUGQwkOc",
+          "title": "IRyS Sings Silhouette - Naruto Opening",
+          "channel_name": "Flameium Ch.",
+          "published_at": null,
+          "duration_seconds": 249,
+          "source_start_seconds": 274,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "vtRupzARbU8",
+          "title": "IRyS Sings Silhouette (Area 51 Raid Theme)【IRyS / Hololive EN】",
+          "channel_name": "Pudding Ch.",
+          "published_at": null,
+          "duration_seconds": 241,
+          "source_start_seconds": 274,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 2,
@@ -51,7 +104,47 @@
         "IRyS"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "6NIa2SRyCRs",
+          "title": "IRyS Sings Orion【IRyS / Hololive EN】",
+          "channel_name": "Pudding Ch.",
+          "published_at": null,
+          "duration_seconds": 283,
+          "source_start_seconds": 695,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "b46tC21Guoc",
+          "title": "【HololiveEN】米津玄師 - orion Cover. by IRyS/開口就暈了,這就是天使的聲音!【中日字幕】【IRyS/Vsinger】",
+          "channel_name": "Emiwoo的鼻涕蛋",
+          "published_at": null,
+          "duration_seconds": 280,
+          "source_start_seconds": 695,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "g-1cpukhFcs",
+          "title": "Orion / IRyS Sings / HoloLive EN Songs",
+          "channel_name": "HoloLive Sings",
+          "published_at": null,
+          "duration_seconds": 279,
+          "source_start_seconds": 695,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 3,
@@ -67,7 +160,60 @@
         "IRyS"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "JK9VJWlsyNs",
+          "title": "IRyS Sings I Beg You【IRyS / Hololive EN】",
+          "channel_name": "Pudding Ch.",
+          "published_at": null,
+          "duration_seconds": 278,
+          "source_start_seconds": 1175,
+          "attach_type": "track",
+          "track_index": 3,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "ZIISEyc2TcQ",
+          "title": "IRyS Sings 'I Beg You' | Hololive Clips",
+          "channel_name": "Kami Clips",
+          "published_at": null,
+          "duration_seconds": 288,
+          "source_start_seconds": 1175,
+          "attach_type": "track",
+          "track_index": 3,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "lTL16yt9msk",
+          "title": "再次甦醒『I beg you』【HololiveEN/IRyS/Sings/中日羅字幕】",
+          "channel_name": "Cinderella",
+          "published_at": null,
+          "duration_seconds": 277,
+          "source_start_seconds": 1175,
+          "attach_type": "track",
+          "track_index": 3,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "rFXcz2qF2rk",
+          "title": "I beg you / IRyS Sings / HoloLive EN Songs",
+          "channel_name": "HoloLive Sings",
+          "published_at": null,
+          "duration_seconds": 275,
+          "source_start_seconds": 1175,
+          "attach_type": "track",
+          "track_index": 3,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 4,
@@ -83,7 +229,34 @@
         "IRyS"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "QLIp4cXqzXo",
+          "title": "No doubt / IRyS Sings / HoloLive EN Songs",
+          "channel_name": "HoloLive Sings",
+          "published_at": null,
+          "duration_seconds": 200,
+          "source_start_seconds": 1722,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "wBLBgMJ_f-s",
+          "title": "IRyS Sings No Doubt【IRyS / Hololive EN】",
+          "channel_name": "Pudding Ch.",
+          "published_at": null,
+          "duration_seconds": 203,
+          "source_start_seconds": 1722,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 5,
@@ -99,7 +272,47 @@
         "IRyS"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "OjwlnyAtW-M",
+          "title": "IRyS Sings 'Choucho Musubi' | Hololive Clips",
+          "channel_name": "Kami Clips",
+          "published_at": null,
+          "duration_seconds": 297,
+          "source_start_seconds": 2128,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "jBkcA_bb2Rs",
+          "title": "Choucho Musubi / IRyS Sings / HoloLive EN Songs",
+          "channel_name": "HoloLive Sings",
+          "published_at": null,
+          "duration_seconds": 285,
+          "source_start_seconds": 2128,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "sM0rDo3VYoU",
+          "title": "IRyS Sings Chouchou Musubi【IRyS / Hololive EN】",
+          "channel_name": "Pudding Ch.",
+          "published_at": null,
+          "duration_seconds": 290,
+          "source_start_seconds": 2128,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 6,
@@ -115,7 +328,86 @@
         "IRyS"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "G3-UKDbv5us",
+          "title": "IRyS - Lisa /『炎』",
+          "channel_name": "TOKI HoloEn Clips",
+          "published_at": null,
+          "duration_seconds": 270,
+          "source_start_seconds": 2674,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "PHIOn67MQcw",
+          "title": "Homura / IRyS Sings / HoloLive EN Songs",
+          "channel_name": "HoloLive Sings",
+          "published_at": null,
+          "duration_seconds": 272,
+          "source_start_seconds": 2674,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "SiSNOjC5YO8",
+          "title": "『Hololive EN組 - IRyS 歌回』Lisa - Homura炎 Cover.【中.日.羅字幕】",
+          "channel_name": "繆君『HololiveEN翻譯與精華』",
+          "published_at": null,
+          "duration_seconds": 269,
+          "source_start_seconds": 2674,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "awNLqqC6jUE",
+          "title": "IRyS canta Homura - Lisa [Sub-Español/English] [Hololive EN] [VSinger]",
+          "channel_name": "Otsalia",
+          "published_at": null,
+          "duration_seconds": 279,
+          "source_start_seconds": 2674,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "hCBoN7AIZq8",
+          "title": "[아이리스/하코스 벨즈] Lisa - 炎(호무라)",
+          "channel_name": "돈땃쥐미(Shrew)",
+          "published_at": null,
+          "duration_seconds": 271,
+          "source_start_seconds": 2674,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "uryQizfFMkw",
+          "title": "IRyS Sings Homura【IRyS / Hololive EN】",
+          "channel_name": "Pudding Ch.",
+          "published_at": null,
+          "duration_seconds": 277,
+          "source_start_seconds": 2674,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 7,
@@ -131,7 +423,34 @@
         "IRyS"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "Z-XCY2D19hM",
+          "title": "IRyS Sings Kasa【IRyS / Hololive EN】",
+          "channel_name": "Pudding Ch.",
+          "published_at": null,
+          "duration_seconds": 203,
+          "source_start_seconds": 3130,
+          "attach_type": "track",
+          "track_index": 7,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "y3pAD06kwE4",
+          "title": "Kasa / IRyS Sings / HoloLive EN Songs",
+          "channel_name": "HoloLive Sings",
+          "published_at": null,
+          "duration_seconds": 199,
+          "source_start_seconds": 3130,
+          "attach_type": "track",
+          "track_index": 7,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 8,
@@ -147,7 +466,86 @@
         "IRyS"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "MvtD2-_QOWg",
+          "title": "再次甦醒『ガーネット』【HololiveEN/IRyS/Sings/中日羅字幕】",
+          "channel_name": "Cinderella",
+          "published_at": null,
+          "duration_seconds": 316,
+          "source_start_seconds": 3570,
+          "attach_type": "track",
+          "track_index": 8,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "Oo7QmsdpZ9U",
+          "title": "Garnet / IRyS Sings / HoloLive EN Songs",
+          "channel_name": "HoloLive Sings",
+          "published_at": null,
+          "duration_seconds": 314,
+          "source_start_seconds": 3570,
+          "attach_type": "track",
+          "track_index": 8,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "UY_FEQnEhKM",
+          "title": "IRyS canta Garnet - Hanako Oku [Sub-Español/English] [Hololive EN] [VSinger]",
+          "channel_name": "Otsalia",
+          "published_at": null,
+          "duration_seconds": 322,
+          "source_start_seconds": 3570,
+          "attach_type": "track",
+          "track_index": 8,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "aaZD7F84Scc",
+          "title": "IRyS / ガーネット",
+          "channel_name": "TOKI HoloEn Clips",
+          "published_at": null,
+          "duration_seconds": 318,
+          "source_start_seconds": 3570,
+          "attach_type": "track",
+          "track_index": 8,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "hTTcYxVV1T4",
+          "title": "IRyS Sings Garnet【IRyS / Hololive EN】",
+          "channel_name": "Pudding Ch.",
+          "published_at": null,
+          "duration_seconds": 323,
+          "source_start_seconds": 3570,
+          "attach_type": "track",
+          "track_index": 8,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "iQN7LKUKuxI",
+          "title": "IRyS sings - Garnet【Hololive EN】",
+          "channel_name": "Alpha.K",
+          "published_at": null,
+          "duration_seconds": 330,
+          "source_start_seconds": 3570,
+          "attach_type": "track",
+          "track_index": 8,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 9,
@@ -163,7 +561,21 @@
         "IRyS"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "cOZJCGhurMI",
+          "title": "Tada Kimi Ni Hare / IRyS Sings / HoloLive EN Songs",
+          "channel_name": "HoloLive Sings",
+          "published_at": null,
+          "duration_seconds": 206,
+          "source_start_seconds": 4121,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     }
   ],
   "talk_chapters": [
@@ -184,7 +596,255 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "6NGDI5Kzx4w",
+      "title": "IRyS Voice BLEW Everyone away on her First Live Karaoke【IRyS / HololiveEN】",
+      "channel_name": "Sashimi Clips",
+      "published_at": null,
+      "duration_seconds": 64,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "7mISuBDIhsw",
+      "title": "IRyS random stuff while singing loves something long 【Favorite Anime character Archer Fate UBW】",
+      "channel_name": "Clozt Hololive Clips Compilations",
+      "published_at": null,
+      "duration_seconds": 121,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "DztazBuqYvQ",
+      "title": "[Vtuber精華]試圖萌混過關掩飾自己唱歌遜豹口胡的IRyS【Hololive中文】(Irys)",
+      "channel_name": "羽月的行動烤肉攤",
+      "published_at": null,
+      "duration_seconds": 53,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "JqKIOnrqPsw",
+      "title": "【IRyS/singing stream/歌枠】繼吊扇恐懼症之後,還有雨傘恐懼症?IRyS：看到那麼尖銳的傘尖我就....Σ(‼❍ฺω❍ฺ‼)",
+      "channel_name": "自由な男",
+      "published_at": null,
+      "duration_seconds": 99,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "O3kNI6CCASc",
+      "title": "IRyS初の歌枠で歌ってくれた『炎』が上手すぎる!!【歌ってみた】",
+      "channel_name": "ビーバー【Vtuber切り抜き】",
+      "published_at": null,
+      "duration_seconds": 272,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Rydqcvqjohc",
+      "title": "IRyS very First Out of Context Clip, 𝙊𝙝 𝙉𝙤【IRyS / HololiveEN】",
+      "channel_name": "Sashimi Clips",
+      "published_at": null,
+      "duration_seconds": 77,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "UejtGkC5TdM",
+      "title": "【IRyS/singing stream/歌枠】我每次都很好奇,到底是怎麼把禮物包得這麼漂亮的...",
+      "channel_name": "自由な男",
+      "published_at": null,
+      "duration_seconds": 148,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "V3bPbXbe9oc",
+      "title": "IRyS - Aimer / I beg you",
+      "channel_name": "TOKI HoloEn Clips",
+      "published_at": null,
+      "duration_seconds": 278,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "XTWL1Ywhmlg",
+      "title": "𝑰𝑹𝒀𝑺 𝑩𝑨𝑵 𝑷𝑨𝑵𝑻𝑺, 𝑷𝑹𝑨𝑰𝑺𝑬 𝑺𝑨𝑵𝑻𝑨!!!",
+      "channel_name": "Holozilla",
+      "published_at": null,
+      "duration_seconds": 43,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "bGewIKQ_5hc",
+      "title": "【IRyS】IRyS想換容量大的手機打FGO,SC海嘯無情再度來襲!【Hololive精華/中文翻譯】【IRyS/Vtuber】",
+      "channel_name": "Nicholas",
+      "published_at": null,
+      "duration_seconds": 192,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "eI7nUNTuuYw",
+      "title": "[Playlist] 홀로라이브의 희망!!! IRyS 노래 모음",
+      "channel_name": "오리고기 ORIGOGI",
+      "published_at": null,
+      "duration_seconds": 4253,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "gytKZP_FMIY",
+      "title": "【ホロライブ/切り抜き】Singing Stream - Digest【IRyS】",
+      "channel_name": "ひなん【ホロライブ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 139,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ke_sFb9kj48",
+      "title": "IRyS Sings Tada Kimi Ni【IRyS / Hololive EN】",
+      "channel_name": "Pudding Ch.",
+      "published_at": null,
+      "duration_seconds": 209,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "mQSVYh0cTYI",
+      "title": "【IRyS】天籟美聲的第一次歌唱直播! YAGOO出院啦!!!【Vsinger】【歌曲精華】【HololiveEN】",
+      "channel_name": "角卷波貼chi",
+      "published_at": null,
+      "duration_seconds": 322,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "moa_ffwDd7c",
+      "title": "Chat Gives IRyS Phone Funds【IRyS / Hololive EN】",
+      "channel_name": "Pudding Ch.",
+      "published_at": null,
+      "duration_seconds": 148,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "mrqyfypGjjI",
+      "title": "𝑰'𝑴 𝑵𝑶𝑻 '𝑨-𝑪𝑼𝑷' 𝑺𝑬𝑵𝑷𝑨𝑰 ! ! !",
+      "channel_name": "Holozilla",
+      "published_at": null,
+      "duration_seconds": 53,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ufhqJ2qhGmw",
+      "title": "Irys Compilación de covers / Hololive Música",
+      "channel_name": "Chunni Vtubers Clips ES",
+      "published_at": null,
+      "duration_seconds": 3716,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "xjoovc2oOnM",
+      "title": "IRyS Stream Ending Talks #2 - Nervous",
+      "channel_name": "Vadur",
+      "published_at": null,
+      "duration_seconds": 14,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "xv4kxX8Y4pc",
+      "title": "IRyS canta Chouchou Musubi - Aimer [Sub-Español/English] [Hololive EN] [VSinger]",
+      "channel_name": "Otsalia",
+      "published_at": null,
+      "duration_seconds": 296,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b075",
   "source_generated_at": "2026-12-14T09:30:00Z"
 }

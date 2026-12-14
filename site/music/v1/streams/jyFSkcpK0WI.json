@@ -19,7 +19,7 @@
   "track_count": 12,
   "playable_track_count": 0,
   "talk_chapter_count": 0,
-  "clip_count": 0,
+  "clip_count": 7,
   "tracks": [
     {
       "track_index": 1,
@@ -51,7 +51,86 @@
         "天音かなた"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "5idnkpTzis8",
+          "title": "【天音かなた / 常闇トワ】Towa大人也被嚇到!!! 這天使的狂氣笑聲居然能嚇到惡魔w",
+          "channel_name": "阿崙的熟肉製所",
+          "published_at": null,
+          "duration_seconds": 48,
+          "source_start_seconds": 1,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "F0iVI6KPpOk",
+          "title": "【ホロライブ切り抜き/夜空メル/天音かなた】メルちゃんとのダンス頑張ったから絶対見てと伝えるかなたん",
+          "channel_name": "ホロライブ切り抜きまとめ💫",
+          "published_at": null,
+          "duration_seconds": 104,
+          "source_start_seconds": 1,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "TDicvqGLH-w",
+          "title": "【天音かなた】50萬的PC!!? 終於決心要換一台好電腦的天使",
+          "channel_name": "阿崙的熟肉製所",
+          "published_at": null,
+          "duration_seconds": 127,
+          "source_start_seconds": 1,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "dHDk_n_IGFA",
+          "title": "【ホロライブ切り抜き】遂にケチを捨てて高額パソコンを買う決意を宣言したかなたん【天音かなた】",
+          "channel_name": "みにホロ!",
+          "published_at": null,
+          "duration_seconds": 178,
+          "source_start_seconds": 1,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "fa8yzLGuj1w",
+          "title": "【ホロライブ切り抜き/天音かなた】かなたんの高音ボイスがどれくらい高いのか解析してみた",
+          "channel_name": "ホロライブ切り抜きまとめ💫",
+          "published_at": null,
+          "duration_seconds": 83,
+          "source_start_seconds": 1,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "m8P6zB4D-p0",
+          "title": "度重なるPCのブルスク落ちでついにケチるのをやめPCに投資する事を宣言したかなたんw【ホロライブ切り抜き/天音かなた】",
+          "channel_name": "ば一ちゃるこれくしょん",
+          "published_at": null,
+          "duration_seconds": 150,
+          "source_start_seconds": 1,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 3,
@@ -215,7 +294,21 @@
     }
   ],
   "talk_chapters": [],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "i8FeqkRFk80",
+      "title": "【ホロライブ切り抜き/天音かなた】iDOLLAの間奏でトラウマを語り始めるかなたん",
+      "channel_name": "ホロライブ切り抜きまとめ💫",
+      "published_at": null,
+      "duration_seconds": 109,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b066",
   "source_generated_at": "2026-12-14T08:36:27Z"
 }

@@ -19,7 +19,7 @@
   "track_count": 10,
   "playable_track_count": 10,
   "talk_chapter_count": 1,
-  "clip_count": 0,
+  "clip_count": 21,
   "tracks": [
     {
       "track_index": 1,
@@ -35,7 +35,47 @@
         "Oozora Subaru"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "XR1knu6JqrY",
+          "title": "【歌詞付き】ヒトリゴト(hotorigoto)・ClariS【大空スバル/歌枠(2020/8/23)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 231,
+          "source_start_seconds": 185,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "ep4lO8YS18s",
+          "title": "【ClariS】\"ヒトリゴト\"を歌うスバルちゃんは完全にアイドル【大空スバル】",
+          "channel_name": "ホロライブ切り抜きSAI【Vtuber切り抜き】",
+          "published_at": null,
+          "duration_seconds": 230,
+          "source_start_seconds": 185,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "yaFHe_KbCLM",
+          "title": "【大空スバル】我的推推是忘詞萌鴨—ヒトリゴト【中日字幕】",
+          "channel_name": "麟慨雞",
+          "published_at": null,
+          "duration_seconds": 231,
+          "source_start_seconds": 185,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 2,
@@ -67,7 +107,21 @@
         "Oozora Subaru"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "_EfCl6VUgIs",
+          "title": "【歌詞付き】ロキ(roki)・みきとP(mikitop)【大空スバル/歌枠(2020/8/23)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 225,
+          "source_start_seconds": 844,
+          "attach_type": "track",
+          "track_index": 3,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 4,
@@ -83,7 +137,21 @@
         "Oozora Subaru"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "vlnwCG48YPw",
+          "title": "【歌詞付き】100万回の「I love you」(100mankainoIloveyou)・Rake【大空スバル/歌枠(2020/8/23)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 237,
+          "source_start_seconds": 1222,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 5,
@@ -99,7 +167,60 @@
         "Oozora Subaru"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "-JSyazJajTM",
+          "title": "Ookami Mio y Oozora Subaru cantando Sorairo Days (sub eng cc) (sub español cc) (karaoke)",
+          "channel_name": "Sirius Danen Vlade",
+          "published_at": null,
+          "duration_seconds": 255,
+          "source_start_seconds": 1614,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "0GBwEYsSuds",
+          "title": "【歌詞付き】空色デイズ(sorairodays)・中川翔子(nakagawa syoko)【大空スバル/歌枠(2020/8/23)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 250,
+          "source_start_seconds": 1614,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "86c1UH8uweM",
+          "title": "【大空スバル】天元突破 蔚藍鴨鴨—空色デイズ【中日字幕】",
+          "channel_name": "麟慨雞",
+          "published_at": null,
+          "duration_seconds": 254,
+          "source_start_seconds": 1614,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "vFtLSgBGbok",
+          "title": "【ホロライブリレー合唱】空色デイズ(天元突破グレンラガンOP)【湊あくあ/大空スバル/尾丸ポルカ/桃鈴ねね × 中川翔子】",
+          "channel_name": "ホロライブ切り抜きSAI【Vtuber切り抜き】",
+          "published_at": null,
+          "duration_seconds": 251,
+          "source_start_seconds": 1614,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 6,
@@ -115,7 +236,60 @@
         "Oozora Subaru"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "4YI0waTloo4",
+          "title": "【大空スバル】魔法少女昴葉—ETERNAL BLAZE【中日字幕】",
+          "channel_name": "麟慨雞",
+          "published_at": null,
+          "duration_seconds": 312,
+          "source_start_seconds": 2033,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "EMr512xTwVU",
+          "title": "【歌詞付き】ETERNAL BLAZE・水樹奈々(mizuki nana)【大空スバル/歌枠(2020/8/23)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 315,
+          "source_start_seconds": 2033,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "ZwXh4aUd50M",
+          "title": "歌うと別人!ギャップが凄い大空スバルの『ETERNAL BLAZE』【大空スバル/歌枠(2020/8/23)】#shorts",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 39,
+          "source_start_seconds": 2033,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "zkcU3W1TfVI",
+          "title": "【大空スバル】ETERNAL BLAZE【歌枠/中文字幕】",
+          "channel_name": "Claudia Li [Holo翻譯站]",
+          "published_at": null,
+          "duration_seconds": 321,
+          "source_start_seconds": 2033,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 7,
@@ -131,7 +305,21 @@
         "Oozora Subaru"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "odv3QfHG1W4",
+          "title": "【歌詞付き】Honey♥Come!!・小倉唯(ogurayui)【大空スバル/歌枠(2020/8/23)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 243,
+          "source_start_seconds": 2410,
+          "attach_type": "track",
+          "track_index": 7,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 8,
@@ -147,7 +335,21 @@
         "Oozora Subaru"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "r4iM-IrVcUc",
+          "title": "Ozora Subaru cantando Rising hope (Eng sub cc) (Sub. Español cc)",
+          "channel_name": "Sirius Danen Vlade",
+          "published_at": null,
+          "duration_seconds": 260,
+          "source_start_seconds": 2899,
+          "attach_type": "track",
+          "track_index": 8,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 9,
@@ -163,7 +365,47 @@
         "Oozora Subaru"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "JDxLtl2uSKQ",
+          "title": "【さくらみこ】菁英回歸!一起朝夢想前進吧—夢見る空へ with 大空スバル【中日字幕】",
+          "channel_name": "麟慨雞",
+          "published_at": null,
+          "duration_seconds": 278,
+          "source_start_seconds": 3272,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "Sk5dVdwHCCg",
+          "title": "[Hololive] Why Oozora Subaru Tries Her Best Singing [EN Subs]",
+          "channel_name": "Gundamfinal translator",
+          "published_at": null,
+          "duration_seconds": 229,
+          "source_start_seconds": 3272,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "jNoace6vsgA",
+          "title": "【歌詞付き】夢見る空へ(yumemirusorahe)・hololive IDOL PROJECT【大空スバル/歌枠(2020/8/23)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 237,
+          "source_start_seconds": 3272,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 10,
@@ -192,7 +434,47 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "YIvtlNp4DuA",
+      "title": "【歌詞付き】Rising Hope・LiSA【大空スバル/歌枠(2020/8/23)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 246,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "nkvcF9KnCPU",
+      "title": "【ホロライブリレー合唱】LiSA × Rising Hope(魔法科高校の劣等生OP)【兎田ぺこら/大空スバル/尾丸ポルカ/桃鈴ねね】",
+      "channel_name": "ホロライブ切り抜きSAI【Vtuber切り抜き】",
+      "published_at": null,
+      "duration_seconds": 248,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "o_qlKtEwugY",
+      "title": "【歌詞付き】だってアタシのヒーロー。(datteatashinohero)・LiSA【大空スバル/歌枠(2020/8/23)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 228,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b107",
   "source_generated_at": "2026-12-14T11:00:00Z"
 }

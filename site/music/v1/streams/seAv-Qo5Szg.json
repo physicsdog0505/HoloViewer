@@ -19,7 +19,7 @@
   "track_count": 8,
   "playable_track_count": 8,
   "talk_chapter_count": 4,
-  "clip_count": 0,
+  "clip_count": 2,
   "tracks": [
     {
       "track_index": 1,
@@ -35,7 +35,34 @@
         "Natsuiro Matsuri"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "l4oyFAulaEc",
+          "title": "【4/4】ホロライブの昨日の見所まとめてみました【夏色まつり・桃鈴ねね・博衣こより・大神ミオ・天音かなた・ラプラス・沙花叉クロヱ・猫又おかゆ・白銀ノエル・百鬼あやめ・戌神ころねホロライブ切り抜き】",
+          "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
+          "published_at": null,
+          "duration_seconds": 1672,
+          "source_start_seconds": 300,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "mblieOwWXmM",
+          "title": "過去に監獄居酒屋(ナース服)で働いてた事を告白し大爆笑する夏色まつり【ホロライブ/切り抜き】",
+          "channel_name": "VTuber速報",
+          "published_at": null,
+          "duration_seconds": 108,
+          "source_start_seconds": 300,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 2,

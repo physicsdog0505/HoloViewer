@@ -19,7 +19,7 @@
   "track_count": 10,
   "playable_track_count": 10,
   "talk_chapter_count": 3,
-  "clip_count": 0,
+  "clip_count": 3,
   "tracks": [
     {
       "track_index": 1,
@@ -208,7 +208,47 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "78qs3Y3KBBc",
+      "title": "[ 15 Jul 2022 ] Mio Teases Us The Return Of Hololive Summer [ Ookami Mio / Eng Subs ]",
+      "channel_name": "Major Arcana #310 Big God Mion",
+      "published_at": null,
+      "duration_seconds": 80,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "8m6U8Sraycs",
+      "title": "【速報】ついに『ホロライブサマー』が帰って来る!!件ついて話すみこちとミオしゃ【ホロライブ切り抜き/さくらみこ/大神ミオ】",
+      "channel_name": "ホロライブ切り抜きSAI【Vtuber切り抜き】",
+      "published_at": null,
+      "duration_seconds": 187,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "R_tvdCs2NJY",
+      "title": "那個夏天終於要回來了喇! 會是大家所期待的Hololive summer嗎? 【Hololive中文精華】【大神澪】",
+      "channel_name": "野生的全熟肉G / 野生のこんがり肉G",
+      "published_at": null,
+      "duration_seconds": 86,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b043",
   "source_generated_at": "2026-12-14T09:06:00Z"
 }

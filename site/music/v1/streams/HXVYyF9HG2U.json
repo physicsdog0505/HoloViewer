@@ -19,7 +19,7 @@
   "track_count": 12,
   "playable_track_count": 12,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 9,
   "tracks": [
     {
       "track_index": 1,
@@ -232,7 +232,125 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "4vC9SPdw9eA",
+      "title": "Iroha's ability to get lost comes from her family's gene - Kazama Iroha",
+      "channel_name": "NextD the Sloth",
+      "published_at": null,
+      "duration_seconds": 131,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "5OA_flQqgwQ",
+      "title": "【7/15】ホロライブの昨日の見所まとめてみました【博衣こより・風真いろは・夏色まつり・さくらみこ・白銀ノエル・宝鐘マリン・沙花叉クロヱ・角巻わため/ホロライブ切り抜き】",
+      "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
+      "published_at": null,
+      "duration_seconds": 1263,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "6KrRrx4pHVo",
+      "title": "Getting Lost Runs In The Family (Kazama Iroha / Hololive) [Eng Subs]",
+      "channel_name": "Yura",
+      "published_at": null,
+      "duration_seconds": 86,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "77Ljf9RsV08",
+      "title": "【なんでぇ〜】久々の歌枠でPONするいろはが可愛いw【風真いろは 切り抜き/かざまいろは/ホロライブ6期生/holoX】",
+      "channel_name": "風真いろは 切り抜き隊【ホロライブ】",
+      "published_at": null,
+      "duration_seconds": 199,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "8erdb56fJCM",
+      "title": "【新事実発覚】都会で家族と待ち合わせて、なぜか安心したいろはw【風真いろは 切り抜き/かざまいろは/ホロライブ6期生/holoX】",
+      "channel_name": "風真いろは 切り抜き隊【ホロライブ】",
+      "published_at": null,
+      "duration_seconds": 102,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Av0X9NxY7cM",
+      "title": "感動したマネちゃんからチャットが来る風真いろは【風真いろはホロライブ切り抜き】",
+      "channel_name": "ほろこれ[ホロライブ切り抜き]",
+      "published_at": null,
+      "duration_seconds": 35,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "CZThAA7J5ao",
+      "title": "風真發現自己的家人跟自己一樣會迷路...知道是遺傳後讓風真瞬間安心了起來www【風真いろは】【Hololive/ホロライブ】【vtuber中文字幕】",
+      "channel_name": "Hololive大好き台湾勢",
+      "published_at": null,
+      "duration_seconds": 101,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "XJHH37u_Gto",
+      "title": "Iroha Makes Chat & Manager-chan Cry (Kazama Iroha / Hololive) [Eng Subs]",
+      "channel_name": "Yura",
+      "published_at": null,
+      "duration_seconds": 102,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ZHPqUsmNJxo",
+      "title": "家族とお出かけした結果、風真一家の悲しい現実が判明してしまう…【風真いろは切り抜き/ホロライブ/6期生/切り抜き/holoX】",
+      "channel_name": "かざま隊 切り抜き侍 / ゆずみかん【ホロライブ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 147,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b043",
   "source_generated_at": "2026-12-14T09:06:00Z"
 }

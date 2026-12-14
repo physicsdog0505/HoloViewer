@@ -19,7 +19,7 @@
   "track_count": 9,
   "playable_track_count": 9,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 2,
   "tracks": [
     {
       "track_index": 1,
@@ -184,7 +184,34 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "B6vqXY3_9D0",
+      "title": "[ 1 Jul 2022 ] Mio Wants To Sing Older Songs But Roulette-kun Says Otherwise [ Eng Subs ]",
+      "channel_name": "Major Arcana #310 Big God Mion",
+      "published_at": null,
+      "duration_seconds": 159,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "pcT7rrUlEoE",
+      "title": "狼媽帽T終於發售了!!! 耗時一年以上,泉彩爸爸監修完全再現的Mio帽T【大神澪】【中文字幕】",
+      "channel_name": "ふみ / Fumi",
+      "published_at": null,
+      "duration_seconds": 87,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b044",
   "source_generated_at": "2026-12-14T09:06:00Z"
 }

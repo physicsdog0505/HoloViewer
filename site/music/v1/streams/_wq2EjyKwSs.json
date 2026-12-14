@@ -19,7 +19,7 @@
   "track_count": 11,
   "playable_track_count": 11,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 5,
   "tracks": [
     {
       "track_index": 1,
@@ -147,7 +147,21 @@
         "Natsuiro Matsuri"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "_zgTFnN6qgo",
+          "title": "くるみ☆ぽんちお 自重なしver.を歌う夏色まつり【ホロライブ切り抜き】#shorts",
+          "channel_name": "コアラの街【ホロライブ切り抜き】",
+          "published_at": null,
+          "duration_seconds": 60,
+          "source_start_seconds": 3522,
+          "attach_type": "track",
+          "track_index": 8,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 9,
@@ -216,7 +230,60 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "67OOW4_B2vA",
+      "title": "止まらないセンシティブ連発で昔の姿が帰ってきたと大絶賛される夏色まつり【ホロライブ/ホロライブ切り抜き】",
+      "channel_name": "ホロライブの部屋【切り抜きch】",
+      "published_at": null,
+      "duration_seconds": 370,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "AM4k6gzCi_o",
+      "title": "【03/22】That Time Natsuiro Matsuri Was Hijacked By Someone Else (jk【夏色まつり hololive ENGSUB】",
+      "channel_name": "[HMSCF] ピタ君ch.",
+      "published_at": null,
+      "duration_seconds": 125,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "FIGcbkmIPR0",
+      "title": "【夏色まつり】清楚な声が早見さんにも能登さんにも似ているまつり【ホロライブ切り抜き】",
+      "channel_name": "切り抜きちゃんねる",
+      "published_at": null,
+      "duration_seconds": 154,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Qhb9gkEFZYk",
+      "title": "【夏色まつり/夏色祭】馬自立清楚的聲音意外地跟早見沙織有極高的相似度?!?!?!?【hololive翻譯】",
+      "channel_name": "沒有耳膜的烤肉men",
+      "published_at": null,
+      "duration_seconds": 100,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b054",
   "source_generated_at": "2026-12-14T09:45:00Z"
 }

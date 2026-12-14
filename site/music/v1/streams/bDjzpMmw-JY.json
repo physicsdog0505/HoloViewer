@@ -29,7 +29,7 @@
   "track_count": 9,
   "playable_track_count": 9,
   "talk_chapter_count": 10,
-  "clip_count": 0,
+  "clip_count": 17,
   "tracks": [
     {
       "track_index": 1,
@@ -149,7 +149,34 @@
         "Mococo Abyssgard"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "-BEeK4Gv7-M",
+          "title": "Mumei and Fuwamoco Singing \"Hajimete no Chuu\" Are Just TOO CUTE (Lyrics)",
+          "channel_name": "Osekkaiおせっかい",
+          "published_at": null,
+          "duration_seconds": 258,
+          "source_start_seconds": 3885,
+          "attach_type": "track",
+          "track_index": 7,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "lZ61EmrCDPY",
+          "title": "【ホロライブ切り抜き】FUWAMOCOとMumeiの『はじめてのチュウ』が可愛すぎるてやばい【ホロライブEN】",
+          "channel_name": "初風",
+          "published_at": null,
+          "duration_seconds": 88,
+          "source_start_seconds": 3885,
+          "attach_type": "track",
+          "track_index": 7,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 8,
@@ -268,7 +295,203 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "-hxElW-ApEE",
+      "title": "Mumei和Kobo合唱YOASOBI的\"怪物\",結果唱到一半兩人都忘詞了…【Hololive中文 | Nanashi Mumei | Kobo Kanaeru】",
+      "channel_name": "東巴小熊與阿熊雙人烤肉組Little Kuma's Translations",
+      "published_at": null,
+      "duration_seconds": 111,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "70rC_Mpbehs",
+      "title": "Абсолютный Чад Кобо ворвалась на день рождения Мумей [Hololive RU SUB]",
+      "channel_name": "Chotto!",
+      "published_at": null,
+      "duration_seconds": 85,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "APTWk0yrdbc",
+      "title": "Mumei ngakak karna Kobo tiba-tiba menggonggong",
+      "channel_name": "Alice Ch。",
+      "published_at": null,
+      "duration_seconds": 67,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "CY9vwls1lVI",
+      "title": "𝘒𝘰𝘣𝘰 𝘴𝘶𝘥𝘥𝘦𝘯𝘭𝘺 𝘣𝘢𝘳𝘬𝘴 𝘸𝘩𝘪𝘭𝘦 𝘴𝘩𝘦 𝘪𝘴 𝘴𝘪𝘯𝘨𝘪𝘯𝘨 𝘸𝘪𝘵𝘩 𝘔𝘶𝘮𝘦𝘪 [𝘏𝘰𝘭𝘰 𝘌𝘕 𝘚𝘶𝘣]",
+      "channel_name": "Lmao Clip",
+      "published_at": null,
+      "duration_seconds": 149,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "DwCLvFMTw8Y",
+      "title": "[ENG SUB/Hololive] Mumei has been infected with \"Bau Bau\" virus and made Animal jealous",
+      "channel_name": "The Arrow 🎥 草 Clipper",
+      "published_at": null,
+      "duration_seconds": 87,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Hn63vugXEqw",
+      "title": "Mumei absolutely loses it when Kobo starts BARKING in the middle of singing...",
+      "channel_name": "Ninja Zombie ch",
+      "published_at": null,
+      "duration_seconds": 70,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "JJ8mxBLBC_8",
+      "title": "【Nanashi Mumei】Mumei 原創新歌發表 「mumei」!!!!【HololiveEN精華/中文翻譯】",
+      "channel_name": "胖海豹烤肉",
+      "published_at": null,
+      "duration_seconds": 56,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "MCTVf4z4V2Y",
+      "title": "Penjelasan Tentang Rekaman Karaoke di Stream Mumei",
+      "channel_name": "BaliAga Ch.",
+      "published_at": null,
+      "duration_seconds": 107,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "OTHHvSu8if0",
+      "title": "Kaela's Cuteness Is Too Powerful For Mumei To Handle【Hololive】",
+      "channel_name": "Owlcean Ch.",
+      "published_at": null,
+      "duration_seconds": 132,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "TlnN7mKJ7zI",
+      "title": "Mumei and Kobo Forgot Their Part and Started Singing in Confusion 【Hololive】",
+      "channel_name": "Sashimi Clips",
+      "published_at": null,
+      "duration_seconds": 56,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "VdvnodQY-b4",
+      "title": "可愛到犯規的Kaela讓Mumei再也忍不住了!【Hololive中文】",
+      "channel_name": "飛鼠工坊 Owlcean's Ratbirb【Hololive中文烤肉】",
+      "published_at": null,
+      "duration_seconds": 132,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "WyI_1rNVCRY",
+      "title": "Mumei learn this song from risu",
+      "channel_name": "HoloChips Ch.",
+      "published_at": null,
+      "duration_seconds": 78,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Y3ryIG_fxjQ",
+      "title": "Mumei bilang \"i love you\" ke Kaela karena suara nyanyinya imut banget [Hololive ID Clips]",
+      "channel_name": "Sekay Ch",
+      "published_at": null,
+      "duration_seconds": 137,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "jd-1t8zoFTQ",
+      "title": "𝗠𝘂𝗺𝗲𝗶 𝗳𝘁 𝗞𝗮𝗲𝗹𝗮 𝘀𝗶𝗻𝗴𝘀 𝗧𝗮𝗯𝘂𝗻 𝗯𝘆 𝗬𝗢𝗔𝗦𝗢𝗕𝗜【HololiveEN】",
+      "channel_name": "smkTKJ",
+      "published_at": null,
+      "duration_seconds": 260,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "pv8-dtJk9YA",
+      "title": "КОБО КУСОГАКИ ДАЖЕ НА ДНЕ РОЖДЕНИЯ МУМЕЙ [Hololive RU Sub]",
+      "channel_name": "MoonRee Clips🍑",
+      "published_at": null,
+      "duration_seconds": 66,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b011",
   "source_generated_at": "2026-12-14T08:00:00Z"
 }

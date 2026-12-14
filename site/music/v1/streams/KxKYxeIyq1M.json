@@ -19,7 +19,7 @@
   "track_count": 6,
   "playable_track_count": 6,
   "talk_chapter_count": 1,
-  "clip_count": 0,
+  "clip_count": 4,
   "tracks": [
     {
       "track_index": 1,
@@ -128,7 +128,60 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "26Nani19j6s",
+      "title": "自稱喜歡上咖啡的蘿蔔子,在一個半月後說出了她喝咖啡的真正理由。蘿蔔子：星冰樂都超好喝!。電池君：熱量啊!蘿蔔子：要吃美食就不要去想什麼熱量!【蘿蔔子/ロボ子/ROBOCO】【HOLOLIVE中文】",
+      "channel_name": "【時坂】高性能ロボ子烤肉店【復健模式】",
+      "published_at": null,
+      "duration_seconds": 116,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "sgLg_LAevXs",
+      "title": "Just a Short but Blessed Message from Roboco",
+      "channel_name": "High-Spec Robotto-san",
+      "published_at": null,
+      "duration_seconds": 36,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "sxyVMfp9oaM",
+      "title": "ろぼさーに向けて嬉しいひとこと",
+      "channel_name": "High-Spec Robotto-san",
+      "published_at": null,
+      "duration_seconds": 36,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "wpJ5OWBe6AY",
+      "title": "蘿蔔子對著在一旁睡覺的貓咪練習英文,把人家吵醒之後還抓起來吸。蘿蔔子：為什麼貓咪可以這麼香,我媽都說我很臭耶?【蘿蔔子/ロボ子/ROBOCO】【HOLOLIVE中文】",
+      "channel_name": "【時坂】高性能ロボ子烤肉店【復健模式】",
+      "published_at": null,
+      "duration_seconds": 120,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "w3-b005",
   "source_generated_at": "2026-12-13T19:33:00Z"
 }

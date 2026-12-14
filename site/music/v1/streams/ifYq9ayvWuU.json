@@ -19,7 +19,7 @@
   "track_count": 4,
   "playable_track_count": 4,
   "talk_chapter_count": 4,
-  "clip_count": 0,
+  "clip_count": 9,
   "tracks": [
     {
       "track_index": 1,
@@ -120,7 +120,125 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "8cmqN4Sb5Y0",
+      "title": "𝗜𝗻𝗮 𝘄𝗮𝘀 𝘀𝗼 𝗣𝗢𝗡 𝗱𝘂𝗿𝗶𝗻𝗴 𝘁𝗵𝗲 𝗞𝗮𝗿𝗮𝗼𝗸𝗲 𝗿𝗲𝗹𝗮𝘆【HololiveEN】",
+      "channel_name": "smkTKJ",
+      "published_at": null,
+      "duration_seconds": 55,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "AXGaJFdQN0Q",
+      "title": "君が…(※一発ネタ)【一伊那尓栖(ニノマエイナニス)/ホロライブ切り抜き/#ホロサマ歌枠リレー】#Shorts",
+      "channel_name": "【 Vtuber Clips 】んまった",
+      "published_at": null,
+      "duration_seconds": 10,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "MJowyZxUyps",
+      "title": "Ina shows her Back in a 𝙎𝙀𝙓𝙔 𝙎𝙬𝙞𝙢𝙨𝙪𝙞𝙩",
+      "channel_name": "Zell Ch.",
+      "published_at": null,
+      "duration_seconds": 43,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ObWMP1Xmxs0",
+      "title": "Ina can't find the hidden Tako",
+      "channel_name": "Vaan Ch.",
+      "published_at": null,
+      "duration_seconds": 52,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "VvK2gzje54w",
+      "title": "In case you accidentally forgot Ina's swimsuit",
+      "channel_name": "RandomY VTuber Clips",
+      "published_at": null,
+      "duration_seconds": 93,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "YNWutY3Z-jc",
+      "title": "いろんな場面で聴きたいホロサマ歌枠2023",
+      "channel_name": "ホロライブ切り抜き【満月印】",
+      "published_at": null,
+      "duration_seconds": 7223,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "j1HtN7p-GsQ",
+      "title": "Lưng của Ina khiến Takodachi căng hết cả mắt!!!【Hololive Vietsub】",
+      "channel_name": "YunaLiv Ch.",
+      "published_at": null,
+      "duration_seconds": 63,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "tOd_H-trTr4",
+      "title": "Ina歌回時的各種可愛偷笑時刻 同場加映: Ina親身傳授她練高音的方法!【Ninomae Ina'nis】【Hololive 中文】",
+      "channel_name": "Kahng",
+      "published_at": null,
+      "duration_seconds": 259,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "zFzxCNyJj4k",
+      "title": "Ina 也展示了她的夏日泳裝!謝謝我好了!【Ninomae Ina'nis】【Hololive 中文精華】",
+      "channel_name": "單推的DD烤肉Man",
+      "published_at": null,
+      "duration_seconds": 85,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b017",
   "source_generated_at": "2026-12-14T09:15:00Z"
 }

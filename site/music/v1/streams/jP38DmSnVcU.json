@@ -19,7 +19,7 @@
   "track_count": 10,
   "playable_track_count": 10,
   "talk_chapter_count": 5,
-  "clip_count": 0,
+  "clip_count": 12,
   "tracks": [
     {
       "track_index": 1,
@@ -147,7 +147,21 @@
         "Amane Kanata"
       ],
       "version_note": "途中で音声トラブルにより中断",
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "s1lf3uYtrYc",
+          "title": "【ホロライブ】かなたんが\"星座になれたら\"を歌唱中、あのタイミングで珍事件が起こり一同困惑w「バンド組んでないから誰も助けてくれなかったw」【切り抜き/天音かなた】",
+          "channel_name": "せん【ホロライブ切り抜き】",
+          "published_at": null,
+          "duration_seconds": 145,
+          "source_start_seconds": 2589,
+          "attach_type": "track",
+          "track_index": 8,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 9,
@@ -179,7 +193,47 @@
         "Amane Kanata"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "cpRP0yHWw1g",
+          "title": "獨唱“キセキ結び\"時回想起4年發生不少事情而哽咽的彼方【天音かなた/天音彼方】",
+          "channel_name": "淡雪字幕組【アワユキ】",
+          "published_at": null,
+          "duration_seconds": 339,
+          "source_start_seconds": 3222,
+          "attach_type": "track",
+          "track_index": 10,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "gDPtX9WtApk",
+          "title": "4周年記念の歌枠で「キセキ結び」を歌い、感極まってしまう天音かなた【天音かなた/ホロライブ切り抜き】",
+          "channel_name": "日々ホロライブ",
+          "published_at": null,
+          "duration_seconds": 253,
+          "source_start_seconds": 3222,
+          "attach_type": "track",
+          "track_index": 10,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "woUFMzEVok8",
+          "title": "【4周年】キセキ結びを歌唱中に色んな事を思い出し感極まって泣いてしまうかなたん【ホロライブ/天音かなた/切り抜き】",
+          "channel_name": "ば一ちゃるこれくしょん",
+          "published_at": null,
+          "duration_seconds": 192,
+          "source_start_seconds": 3222,
+          "attach_type": "track",
+          "track_index": 10,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     }
   ],
   "talk_chapters": [
@@ -224,7 +278,112 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "-fY2srlyyIM",
+      "title": "念願のスタンドマイクが実装されるも即握り潰してしまうかなたん【ホロライブ切り抜き/天音かなた】",
+      "channel_name": "★切り抜きかなたん★",
+      "published_at": null,
+      "duration_seconds": 166,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "1BnhDXbV8Dk",
+      "title": "Kanata cries while singing a song that was created for Coco【Hololive/Eng sub】",
+      "channel_name": "Sushi Clips",
+      "published_at": null,
+      "duration_seconds": 125,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "2OMjqJLTrJc",
+      "title": "노래 부르다 울고 잘?못된 정보로 자화자찬하는 카나타 ㅋㅋ [아마네 카나타]",
+      "channel_name": "츠유 Tsuyu",
+      "published_at": null,
+      "duration_seconds": 81,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "CBeoQpzm-Xo",
+      "title": "剛出場就即退場? 抱歉 PPT真的是太強了 她甚至還沒拿出全力(拖【Hololive中文精華】【天音彼方】",
+      "channel_name": "野生的全熟肉G / 野生のこんがり肉G",
+      "published_at": null,
+      "duration_seconds": 121,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "MXczHmziuK4",
+      "title": "スタンドマイクをお披露目したのに直後にマイクを握りつぶしてミュートになっちゃう天音かなたw【切り抜き/ホロライブ】",
+      "channel_name": "ホロライブこれくしょん",
+      "published_at": null,
+      "duration_seconds": 321,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "dnGjTsytnu8",
+      "title": "주간 홀로라이브 하이라이트 [23년 12월 4주차]",
+      "channel_name": "츠유 Tsuyu",
+      "published_at": null,
+      "duration_seconds": 1411,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "gIkJ94S6C9E",
+      "title": "Kanata Struggling To Say Glamorous",
+      "channel_name": "Mira",
+      "published_at": null,
+      "duration_seconds": 13,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "mMkrHrfXQl8",
+      "title": "千言万語、一曲に及ばず【ホロライフ四期生4周年/天音かなた】",
+      "channel_name": "ああがう_陳阿搞",
+      "published_at": null,
+      "duration_seconds": 340,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b004",
   "source_generated_at": "2026-12-14T06:00:00Z"
 }

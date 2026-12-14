@@ -19,7 +19,7 @@
   "track_count": 12,
   "playable_track_count": 12,
   "talk_chapter_count": 3,
-  "clip_count": 0,
+  "clip_count": 12,
   "tracks": [
     {
       "track_index": 1,
@@ -51,7 +51,21 @@
         "戌神ころね"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "UziFGRBhC8s",
+          "title": "ロマンスの神様 verみっころね(ゴールデン・エッグス風)【さくらみこ/戌神ころね/ホロライブ】",
+          "channel_name": "RAY35LEM",
+          "published_at": null,
+          "duration_seconds": 28,
+          "source_start_seconds": 811,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 3,
@@ -240,7 +254,151 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "FtGU7lJHyvw",
+      "title": "ホロライブ 特撮ソングメドレー",
+      "channel_name": "ホロライブゲーマーズ【切り抜き】",
+      "published_at": null,
+      "duration_seconds": 5067,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "IslYFkJWt6Y",
+      "title": "【Hololive】麵包狗才信誓旦旦地說親簽很多份不用著急 開賣秒殺讓她整個傻眼【戌神沁音/戌神ころね】",
+      "channel_name": "米凱胡烤起來【ミケフ切り抜きch】",
+      "published_at": null,
+      "duration_seconds": 206,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "U26e-zWB7Xg",
+      "title": "【ホロメンとあの頃に戻れる】懐メロシリーズ・Part5〈04年・05年〉",
+      "channel_name": "ホロライブゲーマーズ【切り抜き】",
+      "published_at": null,
+      "duration_seconds": 10030,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "VQZ0fEDNvVw",
+      "title": "Korone Can't Believe That Her Merch Sold Out Within 1 Minute [Hololive]",
+      "channel_name": "JShay Translations (ジェイ・シェイ)",
+      "published_at": null,
+      "duration_seconds": 190,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ZdMymQc17G4",
+      "title": "Korone Trying to Imitate Stitch is Pure Magic [Hololive]",
+      "channel_name": "JShay Translations (ジェイ・シェイ)",
+      "published_at": null,
+      "duration_seconds": 75,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ZpEGrPlHnCE",
+      "title": "開始直後の放送事故で言い訳しようとするも直ぐに諦めてごめんなさいしちゃう素直なころさん【ホロライブ切り抜き/戌神ころね】",
+      "channel_name": "ホロの休憩部屋",
+      "published_at": null,
+      "duration_seconds": 179,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "_7Jhokv_9TQ",
+      "title": "言ってることは可愛いのにその理由が真逆で恐ろしいころさんw【ホロライブ切り抜き/戌神ころね】",
+      "channel_name": "ホロの休憩部屋",
+      "published_at": null,
+      "duration_seconds": 125,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "pg9A3OqrlHU",
+      "title": "はなうた♪",
+      "channel_name": "おとうふさん / Otoufu-san",
+      "published_at": null,
+      "duration_seconds": 8,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "uZCS0teCPKs",
+      "title": "狗狗不在的日子你是否花心了?(沁音ED小劇場)【戌神沁音/戌神ころね】【ホロライブ切り抜き】【HOLOLIVE中文】",
+      "channel_name": "Teru ch. 大島輝【翻訳切り抜き】",
+      "published_at": null,
+      "duration_seconds": 127,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "uvqXtmfVWrA",
+      "title": "Korone Hits the Mute Button Just In Time to Prevent a Natural Disaster [Hololive]",
+      "channel_name": "JShay Translations (ジェイ・シェイ)",
+      "published_at": null,
+      "duration_seconds": 65,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ydFsD3d7o4U",
+      "title": "Korone Chooses Violence, Even When Sad [Hololive]",
+      "channel_name": "JShay Translations (ジェイ・シェイ)",
+      "published_at": null,
+      "duration_seconds": 183,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b041",
   "source_generated_at": "2026-12-14T08:07:00Z"
 }

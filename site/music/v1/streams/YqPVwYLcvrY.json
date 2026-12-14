@@ -23,7 +23,7 @@
   "track_count": 10,
   "playable_track_count": 10,
   "talk_chapter_count": 7,
-  "clip_count": 0,
+  "clip_count": 6,
   "tracks": [
     {
       "track_index": 1,
@@ -248,7 +248,86 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "AwtRs7c1K8M",
+      "title": "ゲーマーズの絆 ライン小足 #ホロライブ #大神ミオ #白上フブキ #猫又おかゆ #戌神ころね #shorts",
+      "channel_name": "おまめくん",
+      "published_at": null,
+      "duration_seconds": 26,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "NNFkeYojKVo",
+      "title": "Sirius - 大神ミオ【大神澪/Ookami Mio】【歌詞中文翻譯】",
+      "channel_name": "Fir3k0",
+      "published_at": null,
+      "duration_seconds": 286,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "dH4S2oY9Dxo",
+      "title": "夜光通信 - 大神ミオ【大神澪/Ookami Mio】【歌詞中文翻譯】",
+      "channel_name": "Fir3k0",
+      "published_at": null,
+      "duration_seconds": 219,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "s82DDk2QrKA",
+      "title": "夜と雨 feat.百鬼あやめ - 大神ミオ【大神澪/百鬼綾目】【歌詞中文翻譯】",
+      "channel_name": "Fir3k0",
+      "published_at": null,
+      "duration_seconds": 236,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "uzvax85Ds1s",
+      "title": "幽霊東京 - Ayase【大神ミオ/大神澪】【歌詞中文翻譯】",
+      "channel_name": "Fir3k0",
+      "published_at": null,
+      "duration_seconds": 208,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "wjkZG5YPL9U",
+      "title": "深く紺になる - 大神ミオ【大神澪/Ookami Mio】【歌詞中文翻譯】",
+      "channel_name": "Fir3k0",
+      "published_at": null,
+      "duration_seconds": 264,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b007",
   "source_generated_at": "2026-12-14T06:40:00Z"
 }

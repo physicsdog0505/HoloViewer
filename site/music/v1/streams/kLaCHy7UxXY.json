@@ -19,7 +19,7 @@
   "track_count": 8,
   "playable_track_count": 8,
   "talk_chapter_count": 4,
-  "clip_count": 0,
+  "clip_count": 1,
   "tracks": [
     {
       "track_index": 1,
@@ -184,7 +184,21 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "15dctHDx2yI",
+      "title": "Perhaps out of happiness, Sora wants to tell details of anniv event.【Hololive/English subtitles】",
+      "channel_name": "Hololover 切り抜き(Hololive Clips)",
+      "published_at": null,
+      "duration_seconds": 189,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b028",
   "source_generated_at": "2026-12-14T11:20:00Z"
 }

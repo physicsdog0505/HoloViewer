@@ -19,7 +19,7 @@
   "track_count": 9,
   "playable_track_count": 9,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 26,
   "tracks": [
     {
       "track_index": 1,
@@ -83,7 +83,21 @@
         "Shirogane Noel"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "z_ORuwRWKAM",
+          "title": "Uchiage Hanabi - Noel ft NOEL DELUXE",
+          "channel_name": "Alice Ch。",
+          "published_at": null,
+          "duration_seconds": 67,
+          "source_start_seconds": 1435,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 5,
@@ -147,7 +161,60 @@
         "Shirogane Noel"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "DyXO4EcdYSM",
+          "title": "呪術廻戦のOP「廻廻奇譚」を歌った結果、特急呪物化してしまったノエルの歌枠w(朗読会)【白銀ノエル/ホロライブ/切り抜き】",
+          "channel_name": "あいらV【Vtuber切り抜き】",
+          "published_at": null,
+          "duration_seconds": 252,
+          "source_start_seconds": 2955,
+          "attach_type": "track",
+          "track_index": 8,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "ugE1XaiKqoU",
+          "title": "もはや才能とまで言える白銀ノエルの歌枠(朗読会)【廻廻奇譚編/呪術廻戦/ホロライブ/切り抜き】",
+          "channel_name": "あいらV【Vtuber切り抜き】",
+          "published_at": null,
+          "duration_seconds": 39,
+          "source_start_seconds": 2955,
+          "attach_type": "track",
+          "track_index": 8,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "wO61YCGptgg",
+          "title": "【廻廻奇譚】どうしても歌詞がカタカナに聞こえてしまう団長の歌【白銀ノエル/切り抜き】",
+          "channel_name": "ホロライブ日記",
+          "published_at": null,
+          "duration_seconds": 223,
+          "source_start_seconds": 2955,
+          "attach_type": "track",
+          "track_index": 8,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "yYDrEyLZV9k",
+          "title": "【白銀ノエル】(24/4/21歌回)Eve - 廻廻奇譚 團長再次挑戰那首困難的歌!/ hololive中文",
+          "channel_name": "KWUSケーウス",
+          "published_at": null,
+          "duration_seconds": 262,
+          "source_start_seconds": 2955,
+          "attach_type": "track",
+          "track_index": 8,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 9,
@@ -184,7 +251,281 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "1iLMKUlYHH4",
+      "title": "Noel Wants You to Be Her Husband!! You Better Get Ready!![ Hololiveclip/EngSub ]",
+      "channel_name": "Hololive Flat",
+      "published_at": null,
+      "duration_seconds": 63,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "3zIsnLtwWWo",
+      "title": "Holo成員也會怕撞車嗎?【白銀諾艾爾】【Hololive 烤肉】",
+      "channel_name": "單推Ina的烤餅乾工房",
+      "published_at": null,
+      "duration_seconds": 205,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "5A1MCPmBQeE",
+      "title": "Hololive: Recommendation",
+      "channel_name": "Jihuu Translation.",
+      "published_at": null,
+      "duration_seconds": 1094,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "99CBm-D9WQU",
+      "title": "Nenechi is here, Noel Recommendation about Holo Member, the usual Matsuri, TMT helping a stuck lion",
+      "channel_name": "subartapov",
+      "published_at": null,
+      "duration_seconds": 264,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "9TKqg3Qghpw",
+      "title": "【白銀諾艾爾】挑釁兄貴再臨peko!!假借讀書之名,行peko之實【Hololive/ホロライブ】【vtuber中文字幕】",
+      "channel_name": "Hololive大好き台湾勢",
+      "published_at": null,
+      "duration_seconds": 135,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "FM6cP4KruzY",
+      "title": "[RU SUB] Ноэль сразу поняла, что зритель идёт смотреть Пекору",
+      "channel_name": "Subber Vitalya",
+      "published_at": null,
+      "duration_seconds": 46,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "KKIfpZ0fRzo",
+      "title": "【Hololive】【白銀諾艾爾】團長聊聊關於三期生行程表的安排",
+      "channel_name": "Capslock.",
+      "published_at": null,
+      "duration_seconds": 158,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "KVkVzpApXIs",
+      "title": "圧倒的圧で一人推しをゲットだぜする団長【白銀ノエル/ホロライブ】",
+      "channel_name": "ホロライブ切り抜き ホロキリ!",
+      "published_at": null,
+      "duration_seconds": 74,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "LVDrPnrZWzg",
+      "title": "Noel can read viewer's mind \"I'm going to study PEKO\"【Hololive/Eng sub】",
+      "channel_name": "Sushi Clips",
+      "published_at": null,
+      "duration_seconds": 45,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "NT3d9hiJZjo",
+      "title": "【白銀諾艾爾】團長7分鐘瑟瑟合集【Hololive/ホロライブ】【vtuber中文字幕】",
+      "channel_name": "Hololive大好き台湾勢",
+      "published_at": null,
+      "duration_seconds": 422,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "QB2DIO04nxU",
+      "title": "【面白まとめ53選】「初見です(?)」「おすすめのホロメンは?」に対するホロメンの返答まとめ【ホロライブ切り抜き/ノエル/ミオ/ぺこら/みこち/ぺこら/青くん/ういママ/ラプラス/フブキ/総集編】",
+      "channel_name": "ホロライブ切り抜きまとめ💫",
+      "published_at": null,
+      "duration_seconds": 3666,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "UzCabZCVMO4",
+      "title": "推しがまだ決まらないリスナーに一番のおすすめを教えてくれるホロメン19人の回答まとめ【ホロライブ切り抜き】",
+      "channel_name": "みんと",
+      "published_at": null,
+      "duration_seconds": 720,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "WFm1vI-Tj2Q",
+      "title": "「ホロでおすすめの子を教えて欲しい」というスパチャに猛アピールする白銀ノエル【ホロライブ切り抜き】",
+      "channel_name": "ホロライブ速報【切り抜きch】",
+      "published_at": null,
+      "duration_seconds": 87,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "YApu1brKRaI",
+      "title": "Palpatine visits Noel while streaming [Hololive]",
+      "channel_name": "Murasaki Ringo Vtuber Events & Collabs",
+      "published_at": null,
+      "duration_seconds": 35,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "j-CbK8lq6Oc",
+      "title": "ホロライブ3期生スケジュール管理の秘密【白銀ノエル】",
+      "channel_name": "きりぬきまる",
+      "published_at": null,
+      "duration_seconds": 194,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "k5gCCJD91No",
+      "title": "My face is chubby? [Hololive ENG Sub - Shirogane Noel]",
+      "channel_name": "Virtualyzm",
+      "published_at": null,
+      "duration_seconds": 79,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "lQV410FItFE",
+      "title": "どのホロメンを推せばいいか悩んでる人へ",
+      "channel_name": "ホロライブ切り抜き/なめたけ",
+      "published_at": null,
+      "duration_seconds": 124,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "s1Rxqn_Uj2Y",
+      "title": "リスナーの心を瞬時に読む白銀ノエル【ホロライブ切り抜き】",
+      "channel_name": "ホロライブ切り抜きCH・ゆにーん",
+      "published_at": null,
+      "duration_seconds": 77,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "t1vq2kEaTHk",
+      "title": "【伝説】白銀ノエルの唯一無二すぎる爆笑朗読会まとめpart1【作業用BGM/ホロライブ/切り抜き】",
+      "channel_name": "あいらV【Vtuber切り抜き】",
+      "published_at": null,
+      "duration_seconds": 2827,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "upf2tqnNsuA",
+      "title": "【白銀諾艾爾】hololive數一數二的『存.在.感』!看完之後你們都會變成團長的真愛粉【hololive中文】",
+      "channel_name": "偶像撿到槍【じぇんだうちゃん】翻訳切り抜き",
+      "published_at": null,
+      "duration_seconds": 129,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "yn0ZOv8VsgA",
+      "title": "Pipi Shirogane Noel Bengkak, jadi dia membuat suara mulut dan merasa malu【ID CLIP】",
+      "channel_name": "Alice Ch。",
+      "published_at": null,
+      "duration_seconds": 94,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b083",
   "source_generated_at": "2026-12-14T10:22:00Z"
 }

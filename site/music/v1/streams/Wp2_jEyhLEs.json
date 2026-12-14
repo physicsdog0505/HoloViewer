@@ -19,7 +19,7 @@
   "track_count": 10,
   "playable_track_count": 10,
   "talk_chapter_count": 5,
-  "clip_count": 0,
+  "clip_count": 2,
   "tracks": [
     {
       "track_index": 1,
@@ -224,7 +224,34 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "DgPdKYbYSWU",
+      "title": "英語で配信する理由を語るレイネ【ホロライブ切り抜き / Pavolia Reine】",
+      "channel_name": "がるぜん",
+      "published_at": null,
+      "duration_seconds": 188,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Xa8-oE0ZkbU",
+      "title": "The reason why Reine mostly speak English on her stream rather than ID",
+      "channel_name": "Kuuri Ch.",
+      "published_at": null,
+      "duration_seconds": 168,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b007",
   "source_generated_at": "2026-12-14T06:40:00Z"
 }

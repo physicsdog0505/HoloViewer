@@ -20,7 +20,7 @@
   "track_count": 14,
   "playable_track_count": 14,
   "talk_chapter_count": 3,
-  "clip_count": 0,
+  "clip_count": 1,
   "tracks": [
     {
       "track_index": 1,
@@ -273,7 +273,21 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "8GpUBQkW2u0",
+      "title": "【AZki】3D Live LAST V STANDiNG vol.3 -\"Creating World\"(創造世界) 雙字幕【Hololive/ホロライブ】 | 歌曲翻譯剪輯",
+      "channel_name": "R.P.S. Channel",
+      "published_at": null,
+      "duration_seconds": 271,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b079",
   "source_generated_at": "2026-12-14T10:05:00Z"
 }

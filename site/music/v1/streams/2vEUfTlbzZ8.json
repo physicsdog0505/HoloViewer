@@ -23,7 +23,7 @@
   "track_count": 6,
   "playable_track_count": 6,
   "talk_chapter_count": 7,
-  "clip_count": 0,
+  "clip_count": 18,
   "tracks": [
     {
       "track_index": 1,
@@ -90,7 +90,34 @@
         "IRyS"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "f63YhaCBNzA",
+          "title": "RIP IRyS | Missing Promise (BTS)",
+          "channel_name": "VTuber-Lounge",
+          "published_at": null,
+          "duration_seconds": 50,
+          "source_start_seconds": 1605,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "wXISQFBWBc4",
+          "title": "【lyrics】Missing Promise・鈴木このみ(SuzukiKonomi)【NerissaRavencroft/IRyS/3DLive(2025/5/25)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 257,
+          "source_start_seconds": 1605,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 5,
@@ -107,7 +134,34 @@
         "Mori Calliope"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "XTj8EC78x3U",
+          "title": "ボッカデラベリタ (Bocca della Verità) - 柊キライ【Nerissa Ravencroft / Mori Calliope】【歌詞中文翻譯】",
+          "channel_name": "Fir3k0",
+          "published_at": null,
+          "duration_seconds": 202,
+          "source_start_seconds": 2231,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "hZOs0rBlEW4",
+          "title": "【lyrics】ボッカデラベリタ(Bocca della Verita)・柊キライ【NerissaRavencroft/MoriCalliope/3DLive(2025/5/25)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 202,
+          "source_start_seconds": 2231,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 6,
@@ -123,7 +177,34 @@
         "Nerissa Ravencroft"
       ],
       "version_note": "English ver.",
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "6AK9AYqRVbY",
+          "title": "炉心融解 (meltdown) - iroha (sasaki)【Nerissa Ravencroft】【歌詞中文翻譯】",
+          "channel_name": "Fir3k0",
+          "published_at": null,
+          "duration_seconds": 341,
+          "source_start_seconds": 2481,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "FRZU8U5aB0s",
+          "title": "【lyrics】炉心融解(meltdown)・iroha【NerissaRavencroft/3DLive(2025/5/25)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 338,
+          "source_start_seconds": 2481,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     }
   ],
   "talk_chapters": [
@@ -184,7 +265,164 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "42TVRW4TELs",
+      "title": "Behind the scenes 【3D CONCERT】#RequiemforLove3D - A JukeBox Musical",
+      "channel_name": "VTuber-Lounge",
+      "published_at": null,
+      "duration_seconds": 722,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "5T3qfdzojMQ",
+      "title": "Gigi Just Can't Stop Gushing Over Nerissa's 3D Concert",
+      "channel_name": "Kazuki ICh. 【Ame Clip】",
+      "published_at": null,
+      "duration_seconds": 127,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "DK_FalGJ0H0",
+      "title": "Nerissa's Hamburger Motivation",
+      "channel_name": "SJtree",
+      "published_at": null,
+      "duration_seconds": 56,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "LQu21Ri6jNU",
+      "title": "Kiara getting creamed by Nerissa",
+      "channel_name": "Mostly HoloEN Clips",
+      "published_at": null,
+      "duration_seconds": 94,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "M4SIhQuA-_M",
+      "title": "Why Calli and Kiara HAD to be in Nerissa's 3D concert [Hololive EN]",
+      "channel_name": "HOLOLIVE-STARS D-Lay Days",
+      "published_at": null,
+      "duration_seconds": 165,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "PDvXbMJnO3s",
+      "title": "BaldRissa didn't make it into the MV 😭",
+      "channel_name": "VTuber-Lounge",
+      "published_at": null,
+      "duration_seconds": 64,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "RrNFR9PkCnc",
+      "title": "Everyone Goes Crazy Over Nerissa and Kiara's Sexy Dance【Hololive EN】",
+      "channel_name": "Aiko Okonomiyaki",
+      "published_at": null,
+      "duration_seconds": 52,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "hdGGPqFhMmU",
+      "title": "건담이 된 아이리스",
+      "channel_name": "Blue Guppy Ch. 青グッピー",
+      "published_at": null,
+      "duration_seconds": 103,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "qNxM_Tyg6tw",
+      "title": "Calli being AWESOME #RequiemforLove3D",
+      "channel_name": "VTuber-Lounge",
+      "published_at": null,
+      "duration_seconds": 61,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "uklzKLiCifE",
+      "title": "Final Form? Nerissa showcases her Wings! #RequiemforLove3D",
+      "channel_name": "Arashi-kun Ch.",
+      "published_at": null,
+      "duration_seconds": 243,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "wPD2sgj6Ij4",
+      "title": "Nerissa表示,在拍攝 #RequiemforLove3D 期間沒有任何Hololive成員受到傷害【Nerissa Ravencroft 】【Hololive EN】",
+      "channel_name": "R-YONG的DD烤肉頻道",
+      "published_at": null,
+      "duration_seconds": 130,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "yalIfQq1tbM",
+      "title": "【HOLOLIVE  EN】Nerissa Super Cool and Beautiful!!!!!!",
+      "channel_name": "O2 Clips",
+      "published_at": null,
+      "duration_seconds": 38,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "w2-b021",
   "source_generated_at": "2026-12-14T02:26:00Z"
 }

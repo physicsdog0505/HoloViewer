@@ -19,7 +19,7 @@
   "track_count": 8,
   "playable_track_count": 8,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 33,
   "tracks": [
     {
       "track_index": 1,
@@ -51,7 +51,47 @@
         "Elizabeth Rose Bloodflame"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "DgSVt16BPJs",
+          "title": "【Elizabeth Rose Bloodflame】 Hololive En Elizabeth Rose singing 「DADDY DADDY DO - 鈴木雅之」karaoke中字翻譯",
+          "channel_name": "影子貓精華剪輯",
+          "published_at": null,
+          "duration_seconds": 252,
+          "source_start_seconds": 800,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "_kCW4RiZbWo",
+          "title": "【English lyrics】DADDY!DADDY!DO!feat.鈴木愛理・鈴木雅之(suzukimasayuki)【ERBloodflame/stream(2024/6/24)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 253,
+          "source_start_seconds": 800,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "u_q6m9Skl24",
+          "title": "【歌枠】圧倒的な歌唱力でアニソンを歌うホロライブEN新メンバーのエリザベス・ローズ・ブラッドフレイム!【かぐや様は告らせたい/DADDY ! DADDY ! DO /ホロライブ切り抜き】",
+          "channel_name": "ddd",
+          "published_at": null,
+          "duration_seconds": 56,
+          "source_start_seconds": 800,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 3,
@@ -83,7 +123,21 @@
         "Elizabeth Rose Bloodflame"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "WuPgsnK3SXU",
+          "title": "【Romaji lyrics】世界の約束(Promise of the world)・倍賞千恵子(BaishoChieko)【ERBloodflame/stream(2024/6/24)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 261,
+          "source_start_seconds": 1675,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 5,
@@ -99,7 +153,21 @@
         "Elizabeth Rose Bloodflame"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "Sg9ZfBAGSO0",
+          "title": "聽到女王一口氣唱完Rebellion的開場Fuwawa激動地把Moco醬叫醒了?! 是怪物啊!【FuwaMoco】【Elizabeth Rose Bloodflame】【Hololive 中文精華】",
+          "channel_name": "單推的DD烤肉Man",
+          "published_at": null,
+          "duration_seconds": 134,
+          "source_start_seconds": 2125,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 6,
@@ -131,7 +199,73 @@
         "Elizabeth Rose Bloodflame"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "-ZWlqYgG_GM",
+          "title": "唱著唱著就把前輩的歌變成了自己的歌的Liz【ERB歌曲翻譯】 #elizabeth  #hololive中文  #holoen #holostars",
+          "channel_name": "Sour",
+          "published_at": null,
+          "duration_seconds": 314,
+          "source_start_seconds": 3080,
+          "attach_type": "track",
+          "track_index": 7,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "8-aYPeNRNr8",
+          "title": "【Elizabeth】 HoloEN 新人 Elizabeth 看來要多了解一下可愛的前輩們喔!!【HololiveEN精華/中文翻譯】",
+          "channel_name": "胖海豹烤肉",
+          "published_at": null,
+          "duration_seconds": 70,
+          "source_start_seconds": 3080,
+          "attach_type": "track",
+          "track_index": 7,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "965pTVkAOKM",
+          "title": "【lyrics】Connect The World・hololive English【ERBloodflame/stream(2024/6/24)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 223,
+          "source_start_seconds": 3080,
+          "attach_type": "track",
+          "track_index": 7,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "W5i0817QwNw",
+          "title": "【Elizabeth Rose Bloodflame】 「Connect the World歌曲-hololive English ​​ 」karaoke clip  hololive English",
+          "channel_name": "影子貓精華剪輯",
+          "published_at": null,
+          "duration_seconds": 225,
+          "source_start_seconds": 3080,
+          "attach_type": "track",
+          "track_index": 7,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "k5b8MUwrW1M",
+          "title": "Connect the World - hololive English【Elizabeth Rose Bloodflame】【歌回中文翻譯】",
+          "channel_name": "Fir3k0",
+          "published_at": null,
+          "duration_seconds": 224,
+          "source_start_seconds": 3080,
+          "attach_type": "track",
+          "track_index": 7,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 8,
@@ -168,7 +302,307 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "-dK8VlMNr3I",
+      "title": "【lyrics】unlucky・Gavis Bettel【ERBloodflame/stream(2024/6/24)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 254,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "-ixYv_kDwQ0",
+      "title": "Elizabeth Sudden Takamori Impression PART 2! #hololive #holojustice #takamori #elizabeth #shorts",
+      "channel_name": "V-Echoes [VTuber Clips]",
+      "published_at": null,
+      "duration_seconds": 22,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "5aJjP1BsE3w",
+      "title": "Elizabeth got confused what is the purposed of Senpai Tax and UwU |  『Hololive』",
+      "channel_name": "Clozt Hololive Clips Compilations",
+      "published_at": null,
+      "duration_seconds": 76,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "6wrrpDAzLN8",
+      "title": "【Elizabeth Rose Bloodflame】 「Rebellion - hololive English -Advent- ​​ 」karaoke clip",
+      "channel_name": "影子貓精華剪輯",
+      "published_at": null,
+      "duration_seconds": 218,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "DOGdgFAqj-E",
+      "title": "【lyrics】ABOVE BELOW・hololive English -Justice-【ERBloodflame/stream(2024/6/24)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 200,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "GvlAsyaSHBw",
+      "title": "【Elizabeth Rose Bloodflame】 「ABOVE BELOW​ ​​ 」karaoke clip  hololive English -Justice- Original Song",
+      "channel_name": "影子貓精華剪輯",
+      "published_at": null,
+      "duration_seconds": 191,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "L7NCbfRs61s",
+      "title": "𝗟𝗶𝘇 𝗜𝘀 𝗦𝘂𝗰𝗵 𝗔 𝗧𝗿𝗼𝗹𝗹, 𝗟𝗶𝘇 𝗣𝘂𝗹𝗹 𝗔 𝗗𝗲𝗲𝘇 𝗡𝘂𝘁𝘀 𝗝𝗼𝗸𝗲 𝗢𝗻 𝗖𝗵𝗮𝘁 / 𝗧𝗵𝗲 𝗣𝗲𝗿𝗳𝗲𝗰𝘁 𝗤𝘂𝗲𝗲𝗻",
+      "channel_name": "RisaKura Rsws Ch.",
+      "published_at": null,
+      "duration_seconds": 308,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "P2xDaU4nErk",
+      "title": "一個人把Rebellion整首唱完的女王🔥🔥🔥🔥🔥【ERB歌曲翻譯】 #elizabeth  #hololive中文  #holoen #holojustice #hololive中文翻譯",
+      "channel_name": "Sour",
+      "published_at": null,
+      "duration_seconds": 246,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "RaPEXBk7khA",
+      "title": "Elisabeth impressed FuwaMoco with her singing skills",
+      "channel_name": "Tama タマ - Hololive clipper",
+      "published_at": null,
+      "duration_seconds": 87,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "SmYHqjc2_8E",
+      "title": "寝てるモコちゃんを起こすレベルでエリザベスの歌唱力に驚いたフワワ【ホロライブ切り抜き/FUWAMOCO/フワモコ】",
+      "channel_name": "たー【ホロライブわいわい切り抜きch】",
+      "published_at": null,
+      "duration_seconds": 144,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "VFsaHr-z2uw",
+      "title": "Mommy? Sorry, Mommy? Sorry...",
+      "channel_name": "Hakichu",
+      "published_at": null,
+      "duration_seconds": 32,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Ym9ojY6NdnI",
+      "title": "Elizabeth Wanted To Make A Deez Nut Joke 【Elizabeth Rose Bloodflame | holoJustice】",
+      "channel_name": "Rayzorexe",
+      "published_at": null,
+      "duration_seconds": 29,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ZdAyKjIJDos",
+      "title": "【Elizabeth Rose Bloodflame】 「世界の約束-倍賞千惠子 ​​ 」karaoke clip  hololive English",
+      "channel_name": "影子貓精華剪輯",
+      "published_at": null,
+      "duration_seconds": 260,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "_9kK1RnemRU",
+      "title": "女王Elizabeth首次歌回直播!唱到一半突然耍PON感覺唱錯歌詞了?完美高音和低沉聲線讓觀眾都忍不住叫媽媽了【Elizabeth Rose Bloodflame】【Hololive 中文精華】",
+      "channel_name": "單推的DD烤肉Man",
+      "published_at": null,
+      "duration_seconds": 208,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "d2X001_Jk9I",
+      "title": "Chat went zooming when Elizabeth asked about the Forbidden Magic and Senpai tax 【holoJustice】",
+      "channel_name": "SleeplessClipper",
+      "published_at": null,
+      "duration_seconds": 107,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "hHYT7IPlSOU",
+      "title": "スレッタがデータストームでマーキュリー三銃士を連れてきたよ!みこち勝てるか?【ホロライブ切り抜き/さくらみこ/風真いろは/エリザベス/アメリア/ソウルキャリバー6/ガンダム/ジークアクス/水星の魔女】",
+      "channel_name": "のんびりホロぴっく【ホロライブ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 272,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ik9Jj7zEAAI",
+      "title": "[hololive EN] Elizabeth Rose sings「unlucky / Gavis Bettel 」karaoke clip 中字翻譯",
+      "channel_name": "影子貓精華剪輯",
+      "published_at": null,
+      "duration_seconds": 254,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "n-gQdWX3qaE",
+      "title": "Elizabeth Sings Unlucky By Gavis Bettel | Bettel Drops By | Sings It Again",
+      "channel_name": "Rayzorexe [2]",
+      "published_at": null,
+      "duration_seconds": 240,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ngZxcLKmwYg",
+      "title": "Rebellion - hololive English -Advent-【Elizabeth Rose Bloodflame】【歌回中文翻譯】",
+      "channel_name": "Fir3k0",
+      "published_at": null,
+      "duration_seconds": 228,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "pXgWWtDY0wg",
+      "title": "unlucky - Gavis Bettel【Elizabeth Rose Bloodflame】【歌回中文翻譯】",
+      "channel_name": "Fir3k0",
+      "published_at": null,
+      "duration_seconds": 255,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "rlhnNDeih1Y",
+      "title": "𝗘𝗹𝗶𝘇𝗮𝗯𝗲𝘁𝗵 𝗰𝗮𝗹𝗹𝗲𝗱 𝗕𝗲𝘁𝘁𝗲𝗹 𝗶𝗻 𝗕𝗿𝗶𝘁𝗶𝘀𝗵 𝗮𝗰𝗰𝗲𝗻𝘁 𝗮𝗻𝗱 𝘀𝗮𝗻𝗴 𝗵𝗶𝘀 𝘀𝗼𝗻𝗴【Hololive EN】",
+      "channel_name": "smkTKJ",
+      "published_at": null,
+      "duration_seconds": 99,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "w671uVqJE60",
+      "title": "【English lyrics】Rebellion・hololive English -Advent-【ERBloodflame/stream(2024/6/24)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 226,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "xt9CBOA-N0U",
+      "title": "😆 還來啊! ERB的Takamori小劇場part2!【Elizabeth Rose Bloodflame】",
+      "channel_name": "咖哩歐趴糖",
+      "published_at": null,
+      "duration_seconds": 19,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "w3-b015",
   "source_generated_at": "2026-12-14T05:40:00Z"
 }

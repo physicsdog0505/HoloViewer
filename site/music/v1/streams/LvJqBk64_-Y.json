@@ -19,7 +19,7 @@
   "track_count": 6,
   "playable_track_count": 0,
   "talk_chapter_count": 1,
-  "clip_count": 0,
+  "clip_count": 6,
   "tracks": [
     {
       "track_index": 1,
@@ -35,7 +35,21 @@
         "Hiodoshi Ao"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "MmnBpQR0cTY",
+          "title": "【歌詞付き】Bling-Bang-Bang-Born・Creepy Nuts【火威青/歌枠(2024/5/5)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 170,
+          "source_start_seconds": 164,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 2,
@@ -51,7 +65,21 @@
         "Hiodoshi Ao"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "R6Ng6LTVoxk",
+          "title": "【歌詞付き】Overdose・なとり(natori)【火威青/歌枠(2024/5/5)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 192,
+          "source_start_seconds": 430,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 3,
@@ -67,7 +95,21 @@
         "Hiodoshi Ao"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "YJAgyePu9Uc",
+          "title": "【Romaji lyrics】ソングオブザデッド(Song of the Dead)・KANA-BOON【HiodoshiAo/stream(2024/5/5)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 196,
+          "source_start_seconds": 763,
+          "attach_type": "track",
+          "track_index": 3,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 4,
@@ -83,7 +125,21 @@
         "Hiodoshi Ao"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "5vRKHZOKMk4",
+          "title": "【歌詞付き】KICK BACK・米津玄師(YonezuKenshi)【火威青/歌枠(2024/5/5)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 184,
+          "source_start_seconds": 1065,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 5,
@@ -99,7 +155,21 @@
         "Hiodoshi Ao"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "oDiX6sgsNus",
+          "title": "【歌詞付き】ミックスナッツ(mixednuts)・Official髭男dism【火威青/歌枠(2024/5/5)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 210,
+          "source_start_seconds": 1320,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 6,
@@ -115,7 +185,21 @@
         "Hiodoshi Ao"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "awALmoDHvB0",
+          "title": "【歌詞付き】シンメトリー(Symmetry)・ReGLOSS【火威青/歌枠(2024/5/5)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 207,
+          "source_start_seconds": 1587,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     }
   ],
   "talk_chapters": [

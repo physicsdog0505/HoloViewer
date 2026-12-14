@@ -19,7 +19,7 @@
   "track_count": 13,
   "playable_track_count": 13,
   "talk_chapter_count": 13,
-  "clip_count": 0,
+  "clip_count": 5,
   "tracks": [
     {
       "track_index": 1,
@@ -336,7 +336,73 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "4XlTO9Y-D28",
+      "title": "【角巻わため/切り抜き】矛盾点をツッコまれ笑顔で怒るわため【ホロライブ】#Shorts #角巻わため #vtuber  #ホロライブ切り抜き",
+      "channel_name": "わための研究室",
+      "published_at": null,
+      "duration_seconds": 41,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "6AhFOJO0fxI",
+      "title": "【いっき見】2023年8月面白人気切り抜き17選総集編【ホロライブ切り抜き / 角巻わため】",
+      "channel_name": "わための研究室",
+      "published_at": null,
+      "duration_seconds": 3318,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "JWv_crz0Nb8",
+      "title": "アイドルと褒められ嬉しくなり替え歌を披露するわためw【ホロライブ/切り抜き/推しの子】",
+      "channel_name": "VTuber速報",
+      "published_at": null,
+      "duration_seconds": 105,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "gz8wJAzMKok",
+      "title": "もしも京風オールバックを歌ってみたらこうなる【角巻わため/ホロライブ切り抜き】",
+      "channel_name": "わための研究室",
+      "published_at": null,
+      "duration_seconds": 56,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "kgRUK11nJkA",
+      "title": "【最新版】\"こらっ\"と怒るわためまとめ【角巻わため/ホロライブ切り抜き】",
+      "channel_name": "わための研究室",
+      "published_at": null,
+      "duration_seconds": 870,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b019",
   "source_generated_at": "2026-12-14T09:44:00Z"
 }

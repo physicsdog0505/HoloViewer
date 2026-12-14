@@ -19,7 +19,7 @@
   "track_count": 11,
   "playable_track_count": 11,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 6,
   "tracks": [
     {
       "track_index": 1,
@@ -51,7 +51,21 @@
         "IRyS"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "xQ2Ywap1doM",
+          "title": "Hololive and Holostars sing Shin Takarajima/新宝島 (Sakanaction) [20 VTubers Mashup]",
+          "channel_name": "tsurumi Ch.",
+          "published_at": null,
+          "duration_seconds": 301,
+          "source_start_seconds": 1410,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 3,
@@ -195,7 +209,47 @@
         "IRyS"
       ],
       "version_note": "片尾清唱片段",
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "10Cjek7hVLw",
+          "title": "IRyS才剛拆完聖誕老人,Ollie馬上回來再做!原來Ollie來En伺服器做聖誕老人要變成常態了!?【HoloID/HoloEn/Ollie/IRyS】",
+          "channel_name": "自由な男",
+          "published_at": null,
+          "duration_seconds": 358,
+          "source_start_seconds": 8567,
+          "attach_type": "track",
+          "track_index": 11,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "2WYp_59kpO4",
+          "title": "IRyS can't stop saying C-T-R-L",
+          "channel_name": "Myth CH",
+          "published_at": null,
+          "duration_seconds": 51,
+          "source_start_seconds": 8567,
+          "attach_type": "track",
+          "track_index": 11,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "fqIK5CoiZF4",
+          "title": "IRySoda汽水配方完全公開!【IRyS】【中文字幕】【HololiveEN】",
+          "channel_name": "みらくる",
+          "published_at": null,
+          "duration_seconds": 22,
+          "source_start_seconds": 8567,
+          "attach_type": "track",
+          "track_index": 11,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     }
   ],
   "talk_chapters": [
@@ -216,7 +270,34 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "_fesJBTPGd8",
+      "title": "WE LOVE YOU!",
+      "channel_name": "Myth CH",
+      "published_at": null,
+      "duration_seconds": 8,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "cqeRTdn4JIk",
+      "title": "【歌回精選】なんでもないや / RADWIMPS【HololiveEN / IRyS / 中日字幕】",
+      "channel_name": "七年起步 - Vtuber中文烤肉",
+      "published_at": null,
+      "duration_seconds": 319,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b070",
   "source_generated_at": "2026-12-14T09:20:00Z"
 }

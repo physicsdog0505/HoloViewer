@@ -19,7 +19,7 @@
   "track_count": 7,
   "playable_track_count": 7,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 13,
   "tracks": [
     {
       "track_index": 1,
@@ -51,7 +51,34 @@
         "Nekomata Okayu"
       ],
       "version_note": "鋼琴伴奏版",
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "IOEqfQx-4lI",
+          "title": "HOLO QUIZ!Who sings this? 【ハナミズキ】",
+          "channel_name": "ふみ / Fumi",
+          "published_at": null,
+          "duration_seconds": 283,
+          "source_start_seconds": 710,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "uJ4kFXGlqOU",
+          "title": "ハナミズキ限定 hololive聽歌猜人【第五回】",
+          "channel_name": "ふみ / Fumi",
+          "published_at": null,
+          "duration_seconds": 283,
+          "source_start_seconds": 710,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 3,
@@ -152,7 +179,151 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "04rPUXYYCbQ",
+      "title": "【猫又おかゆ】心のリプライをたくさん送っていることに気付いて欲しいおかゆ【ホロライブ切り抜き】",
+      "channel_name": "切り抜きちゃんねる",
+      "published_at": null,
+      "duration_seconds": 180,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "IcFQVduXWoA",
+      "title": "好きと言う気持ちについて素敵な考え方を持つ猫又おかゆ【猫又おかゆホロライブ切り抜き】",
+      "channel_name": "ほろこれ[ホロライブ切り抜き]",
+      "published_at": null,
+      "duration_seconds": 73,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "LAb3tjsNYOQ",
+      "title": "【猫又おかゆ】リスナーを本気で罵倒するおかゆ【ホロライブ切り抜き】",
+      "channel_name": "切り抜きちゃんねる",
+      "published_at": null,
+      "duration_seconds": 123,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "PmvgguV3NFg",
+      "title": "意図せずひろゆきになってしまう猫又おかゆw【ホロライブ切り抜き/猫又おかゆ】",
+      "channel_name": "ホロライブ切り抜き物語【hololive clip】",
+      "published_at": null,
+      "duration_seconds": 91,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "RZX_G_B9HmI",
+      "title": "【ホロライブ切り抜き】猫又おかゆによる罵倒セリフにて自分で精神的ダメージを負ってしまう優しきおかゆん",
+      "channel_name": "てぇてぇch /ホロライブ切り抜き",
+      "published_at": null,
+      "duration_seconds": 137,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "clFgUWEaxGI",
+      "title": "【貓又小粥/猫又おかゆ】抖M福利!!!!平時溫柔的小粥今天拿出真本事來罵倒了?!?!?!?!?【​​​hololive中文​​​​​​】",
+      "channel_name": "沒有耳膜的烤肉men",
+      "published_at": null,
+      "duration_seconds": 105,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "eMnE9u9mUzg",
+      "title": "アキちゃんへのキスとガチ罵倒とえっちなお店に対抗するおかゆんｗ【猫又おかゆ/おに切り/ホロライブ切り抜き】",
+      "channel_name": "ホロライブはさみ",
+      "published_at": null,
+      "duration_seconds": 164,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "iCDOUs90LRw",
+      "title": "【Hololive】小粥你的記憶...飯糰很高興的提到去年今天的事,但本人好像一點印象都沒有,到底是怎麼一回事呢【貓又小粥/おかころ/貓狗貼貼/沁粥貼貼/OkaKoro】",
+      "channel_name": "RainLove雨雨",
+      "published_at": null,
+      "duration_seconds": 66,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "lFmYHzIEkDg",
+      "title": "ホロライブ・最強「論破王」選手権【兎田ぺこら/さくらみこ/猫又おかゆ/宝鐘マリン/尾丸ポルカ/ホロライブ切り抜きまとめ】",
+      "channel_name": "Vすこちゃんねる",
+      "published_at": null,
+      "duration_seconds": 514,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "nUFAMc0Jmb4",
+      "title": "【猫又おかゆ】リスナーがエッチなお店に行くと思いやきもちを焼くおかゆ【ホロライブ切り抜き】",
+      "channel_name": "切り抜きちゃんねる",
+      "published_at": null,
+      "duration_seconds": 93,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "qTScG1iyv0A",
+      "title": "人に対して怒る事が難しい猫又おかゆ【猫又おかゆホロライブ切り抜き】",
+      "channel_name": "ほろこれ[ホロライブ切り抜き]",
+      "published_at": null,
+      "duration_seconds": 80,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b053",
   "source_generated_at": "2026-12-14T09:42:00Z"
 }

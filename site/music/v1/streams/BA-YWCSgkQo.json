@@ -24,7 +24,7 @@
   "track_count": 10,
   "playable_track_count": 10,
   "talk_chapter_count": 7,
-  "clip_count": 0,
+  "clip_count": 20,
   "tracks": [
     {
       "track_index": 1,
@@ -40,7 +40,60 @@
         "Robocosan"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "3J14CaAPAz4",
+          "title": "因為名字的關係,綠仙成了蘿蔔子為期一天的青梅竹馬。【蘿蔔子/ロボ子/ROBOCO】【綠仙】【彩虹社中文】【HOLOLIVE中文】",
+          "channel_name": "【時坂】高性能ロボ子烤肉店【復健模式】",
+          "published_at": null,
+          "duration_seconds": 256,
+          "source_start_seconds": 264,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "cWgntEeRZ_I",
+          "title": "【にじホロ】ルンルンとロボ子さんのダジャレの違い【ホロライブ/にじさんじ/切り抜き】",
+          "channel_name": "あいらV【Vtuber切り抜き】",
+          "published_at": null,
+          "duration_seconds": 28,
+          "source_start_seconds": 264,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "d_IY5hEWvFI",
+          "title": "就算變成肖像畫還是點燃全場的女王與高性能機器人🔥【HoloEN|中文翻譯】#hololive中文  #robocosan #holoen #elizabethrosebloodflame",
+          "channel_name": "Sour",
+          "published_at": null,
+          "duration_seconds": 168,
+          "source_start_seconds": 264,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "l0VLEOnFyzc",
+          "title": "【ホロライブ切り抜き/さくらみこ/ロボ子さん/AZKi】ロボ子さんの新衣装を見てホロライブの最近の新衣装の流行に爆笑するみこちとあずきちw",
+          "channel_name": "ホロライブ面白シーン切り抜きチャンネル【ホロクリップ】",
+          "published_at": null,
+          "duration_seconds": 565,
+          "source_start_seconds": 264,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 2,
@@ -73,7 +126,34 @@
         "Elizabeth Rose Bloodflame"
       ],
       "version_note": "with Elizabeth Rose Bloodflame",
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "2lzwGFtXGPQ",
+          "title": "🎵 モエチャッカファイア 中日歌詞【ロボ子🤖 x Elizabeth Rose Bloodflame💄】【hololive中文】",
+          "channel_name": "咖哩歐趴糖",
+          "published_at": null,
+          "duration_seconds": 166,
+          "source_start_seconds": 996,
+          "attach_type": "track",
+          "track_index": 3,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "xBPom6J7Re4",
+          "title": "【歌詞付き】モエチャッカファイア(MoeChakkaFire)・弌誠(issey)【ロボ子/Elizabeth Rose Bloodflame/3DLive(2025/5/23)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 160,
+          "source_start_seconds": 996,
+          "attach_type": "track",
+          "track_index": 3,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 4,
@@ -107,7 +187,34 @@
         "Robocosan"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "eny_oC0yzTo",
+          "title": "Roboco New 3D Outfit is TOO ADORABLE! (Hololive)",
+          "channel_name": "Whatopia",
+          "published_at": null,
+          "duration_seconds": 62,
+          "source_start_seconds": 1343,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "fHf-SzM1Qk4",
+          "title": "【歌詞付き】踊(odo)・Ado【ロボ子/3DLive(2025/5/23)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 215,
+          "source_start_seconds": 1343,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 6,
@@ -189,7 +296,21 @@
         "Robocosan"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "8Sl9GoH7ikI",
+          "title": "【歌詞付き】DAN DAN 心魅かれてく(DanDanKokoroHikareteku)・FIELD OF VIEW【ロボ子/3DLive(2025/5/23)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 218,
+          "source_start_seconds": 3710,
+          "attach_type": "track",
+          "track_index": 10,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     }
   ],
   "talk_chapters": [
@@ -250,7 +371,151 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "Ct0XblWYpjE",
+      "title": "【lyrics】G4L・Giga【ロボ子/3DLive(2025/5/23)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 185,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "OnwuJQecyiQ",
+      "title": "회사가 생기기도 전부터 존재했던 버튜버",
+      "channel_name": "하땃쥐 Hatachi",
+      "published_at": null,
+      "duration_seconds": 28,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "TQLRibcLqMU",
+      "title": "【UNDERTALE】(※ネタバレあり)トリエル戦でまさかのゲームオーバーとなるあずきち【ホロライブ/AZKi】",
+      "channel_name": "開拓者-ホロメガネ 【Hololive_clip】",
+      "published_at": null,
+      "duration_seconds": 191,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "UNCv757HasY",
+      "title": "진짜 왕만두네",
+      "channel_name": "Blue Guppy Ch. 青グッピー",
+      "published_at": null,
+      "duration_seconds": 74,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "mZNz087buDU",
+      "title": "Wait, our cute high-spec Roboco can't be this cool! 😲",
+      "channel_name": "Tama タマ - Hololive clipper",
+      "published_at": null,
+      "duration_seconds": 60,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "mgwiTvG3dyU",
+      "title": "3Dモデルなしで3Dライブに出る方法",
+      "channel_name": "High-Spec Robotto-san",
+      "published_at": null,
+      "duration_seconds": 59,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "mi1qVLQKBok",
+      "title": "有名歌うまゲスト達が生誕ライブに登場し驚くリスナー達と新衣装で可愛すぎるロボ子【ゲストまとめ】【ホロライブ 切り抜き Vtuber ロボ子 緑仙 春茶 】",
+      "channel_name": "Vの記憶",
+      "published_at": null,
+      "duration_seconds": 487,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "obR9OeU8TMM",
+      "title": "Roboco Compares Thighs With Ryushen (Roboco / Hololive) (Ryushen / Nijisanji) [Eng Sub]",
+      "channel_name": "Yura",
+      "published_at": null,
+      "duration_seconds": 268,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "rr0MSL_V0qQ",
+      "title": "逐漸變成惡勢力的0期生...? 要是AZ變成魔王的話 恐怕一眾開拓者會受不住呀!!【Hololive中文精華】【AZKi】",
+      "channel_name": "野生的全熟肉G / 野生のこんがり肉G",
+      "published_at": null,
+      "duration_seconds": 207,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ybrEQyi3oN8",
+      "title": "【2025.05.24】みこちの金コイ耐久凸待ちここすき2【ホロライブ切り抜き】",
+      "channel_name": "ホロライブ切り抜き/なめたけ",
+      "published_at": null,
+      "duration_seconds": 555,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "z1G1mybLM-Q",
+      "title": "【G4L】見てると癖になる三人の腰ダンス【ロボ子さん/ラプラス・ダークネス/森カリオペ/ホロライブ/切り抜き】",
+      "channel_name": "あいらV【Vtuber切り抜き】",
+      "published_at": null,
+      "duration_seconds": 19,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "w2-b021",
   "source_generated_at": "2026-12-14T02:29:00Z"
 }

@@ -19,7 +19,7 @@
   "track_count": 4,
   "playable_track_count": 4,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 5,
   "tracks": [
     {
       "track_index": 1,
@@ -104,7 +104,73 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "7TzKmpibvAo",
+      "title": "FLOWGLOWデビュー前日 直属の後輩との接し方に悩むはじめばんちょー【ホロライブ切り抜き/轟はじめ/】",
+      "channel_name": "ばんきちゃ【ホロライブ 轟はじめ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 372,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "GYaV4rtfDGU",
+      "title": "ばんちょーとこよちゃんと時々朝こよ【ホロライブ切り抜き/博衣こより/轟はじめ】",
+      "channel_name": "ばんきちゃ【ホロライブ 轟はじめ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 1520,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "RuKR6mz8XaA",
+      "title": "こよちゃんと遊んだお話と、とある理由で夏までに引越したいはじめばんちょー【ホロライブ切り抜き/轟はじめ/博衣こより】",
+      "channel_name": "ばんきちゃ【ホロライブ 轟はじめ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 717,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "YwQrl4Y794U",
+      "title": "역대급 버튜버 방송사고 랭킹 TOP4",
+      "channel_name": "하땃쥐 Hatachi",
+      "published_at": null,
+      "duration_seconds": 50,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "xpV2VYTcePQ",
+      "title": "【FLOW GLOW】新人デビュー前に接し方の予行練習が始まってしまう番長www【 #ろきじめ #轟はじめ #ホロライブ #ホロライブ切り抜き #番長 #新人vtuber 】",
+      "channel_name": "轟はじめ切り抜き【ろきじめ】",
+      "published_at": null,
+      "duration_seconds": 490,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "w3-b007",
   "source_generated_at": "2026-12-14T03:46:00Z"
 }

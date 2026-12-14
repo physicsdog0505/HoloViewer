@@ -19,7 +19,7 @@
   "track_count": 12,
   "playable_track_count": 12,
   "talk_chapter_count": 13,
-  "clip_count": 0,
+  "clip_count": 2,
   "tracks": [
     {
       "track_index": 1,
@@ -320,7 +320,34 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "3xNnKnBgMKE",
+      "title": "情人節快樂! 大家的巧克力..要全部吃完喲?【AZKi/雪花ラミィ/兎田ぺこら/ロボ子/博衣こより/八雲べに/大空スバル/宝鐘マリン/不知火フレア/ときのそら/Kson】【Vtuber中文】",
+      "channel_name": "千夜Chiya",
+      "published_at": null,
+      "duration_seconds": 214,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "7R7_VdwnSK8",
+      "title": "【新衣裝幫大忙了!】空媽親自當模特展示周邊T恤的上身效果還把自己給逗笑了w【Hololive中文】(時乃空/ときのそら)",
+      "channel_name": "羽月的行動烤肉攤",
+      "published_at": null,
+      "duration_seconds": 172,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b001",
   "source_generated_at": "2026-12-14T04:53:10Z"
 }

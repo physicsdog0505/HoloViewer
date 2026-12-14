@@ -20,7 +20,7 @@
   "track_count": 15,
   "playable_track_count": 15,
   "talk_chapter_count": 1,
-  "clip_count": 0,
+  "clip_count": 24,
   "tracks": [
     {
       "track_index": 1,
@@ -229,7 +229,47 @@
         "Amane Kanata"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "1_FtUEEE6Kw",
+          "title": "総勢25名でファンサ+ういビーム【ホロライブ】",
+          "channel_name": "ドラレコ速報",
+          "published_at": null,
+          "duration_seconds": 248,
+          "source_start_seconds": 3034,
+          "attach_type": "track",
+          "track_index": 13,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "ShaiaE4ftJQ",
+          "title": "【ホロライブ】ファンサ ホロメンが繋げる 感動のライブメドレー!!",
+          "channel_name": "diavloz",
+          "published_at": null,
+          "duration_seconds": 268,
+          "source_start_seconds": 3034,
+          "attach_type": "track",
+          "track_index": 13,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "USXoC7mCHS4",
+          "title": "【ファンサ】2番のオリジナルビームまとめてみた【ホロライブ切り抜き/FANSA/3D】",
+          "channel_name": "ホロライブ切り抜きch / V沼のシュバ元",
+          "published_at": null,
+          "duration_seconds": 390,
+          "source_start_seconds": 3034,
+          "attach_type": "track",
+          "track_index": 13,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 14,
@@ -261,7 +301,21 @@
         "Amane Kanata"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "0b1-bVCQf4w",
+          "title": "天音彼方2周年Live回顧片段、感性小影片【Hololive / 天音彼方  / 中文字幕】",
+          "channel_name": "七年起步 - Vtuber中文烤肉",
+          "published_at": null,
+          "duration_seconds": 52,
+          "source_start_seconds": 3546,
+          "attach_type": "track",
+          "track_index": 15,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     }
   ],
   "talk_chapters": [
@@ -274,7 +328,268 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "4p-zZwknqzQ",
+      "title": "かなたんの2周年liveを永遠にカッコよかったと褒めちぎるこよりちゃんとラプちゃん【ホロライブ切り抜き/博衣こより/ラプラス・ダークネス】",
+      "channel_name": "ホロライブ切り抜きまとめ💫",
+      "published_at": null,
+      "duration_seconds": 134,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "6idsiKSKUhk",
+      "title": "【天音彼方】2周年3DLive-自由切換聲線的天使\"火炎(FIRE)\"/女王蜂【Hololive/ホロライブ/天音かなた】 | 歌曲翻譯剪輯",
+      "channel_name": "R.P.S. Channel",
+      "published_at": null,
+      "duration_seconds": 219,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "7IRzfuLdXhE",
+      "title": "ライン越え発言で切り抜き師に警告するも時すでに遅し、本人に聞かれてしまうスバおか【ホロライブ 切り抜き動画 大空スバル 猫又おかゆ】",
+      "channel_name": "ホロライブ切り抜き戦士",
+      "published_at": null,
+      "duration_seconds": 162,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "9mAYi6RSecw",
+      "title": "【#天音かなた2周年LIVE】2周年3DLive歌回生肉【作業用BGM】歌回剪輯【天音彼方】",
+      "channel_name": "天宮まや音楽盒",
+      "published_at": null,
+      "duration_seconds": 3511,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "DZ3vuQfifD4",
+      "title": "3周年記念ライブに関する告知をしてくれるかなたん【ホロライブ切り抜き/天音かなた】",
+      "channel_name": "★切り抜きかなたん★",
+      "published_at": null,
+      "duration_seconds": 364,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "DeLlBiZwttY",
+      "title": "【中日字幕】ファンサ (Live ver.)【天音かなた/天音彼方/Amane Kanata/ホロライブ/Hololive】【Vtuber 中文剪輯】",
+      "channel_name": "Fir3k0",
+      "published_at": null,
+      "duration_seconds": 280,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "IWV3GHwJ_Yc",
+      "title": "かなたんの2周年liveを見て『プロデュースぢから』に感銘し、自身の誕生日liveに意気込むポルカちゃん！【ホロライブ切り抜き/尾丸ポルカ/天音かなた】",
+      "channel_name": "ホロライブ切り抜きまとめ💫",
+      "published_at": null,
+      "duration_seconds": 217,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "S2FCSIPWbno",
+      "title": "🌈 【 ホロライブ 】と【 にじさんじ 】の 違い 8 切り抜き にじホロ 剣持刀也 ぺこら るしあ マリン 葛葉 ライブ 歌ってみた ころね すいせい くろのわ 叶 ASMR 3D コラボ まとめ",
+      "channel_name": "RobBot AI",
+      "published_at": null,
+      "duration_seconds": 1055,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "UF8ujraSmXs",
+      "title": "【Hololive原創曲】天使のagape (Live.ver) 歌詞中文翻譯【天音彼方】",
+      "channel_name": "祭絲觀星中",
+      "published_at": null,
+      "duration_seconds": 227,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "U_2PXmPkHoU",
+      "title": "【天音かなた】飛舞降下的天使-二周年感言【中文翻譯/hololive/ホロライブ切り抜き】",
+      "channel_name": "um0 Holo翻譯剪輯．ホロライブ切り抜き",
+      "published_at": null,
+      "duration_seconds": 83,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "VqIjUIEGRvM",
+      "title": "【#天音かなた2周年LIVE】ファンサ/ Amane Kanata COVER【天音かなた/ホロライブ】",
+      "channel_name": "PekoMiko大股東",
+      "published_at": null,
+      "duration_seconds": 278,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "XWrvxHFol6I",
+      "title": "[교차편집] 각성 - 호시마치 스이세이 & 아마네 카나타 [ 홀로라이브 / 3D live ]",
+      "channel_name": "네네의 당근",
+      "published_at": null,
+      "duration_seconds": 257,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "YWVEGl-bsSE",
+      "title": "【ホロライブ解説】「ホロライブに入ったきっかけは?」にエモい回答をする4人まとめ【ホロライブ/湊あくあ/天音かなた/兎田ぺこら/宝鐘マリン】",
+      "channel_name": "にぇ!!にぇ!!にぇ!!",
+      "published_at": null,
+      "duration_seconds": 791,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "eRSO6crRUfA",
+      "title": "【雑談まとめ】ダンスの先生に褒められて恥ずかしくなっちゃうかなたんw他8本【ホロライブ切り抜き/天音かなた】",
+      "channel_name": "ホロライブ切り抜きまとめ💫",
+      "published_at": null,
+      "duration_seconds": 829,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "gB305JyyJ3k",
+      "title": "【原曲比較あり】大体合ってるけど\"なんか違う...\"うろ覚えの歌を本人に聞かせる船長w【切り抜き 天音かなた/宝鐘マリン ホロライブ 】",
+      "channel_name": "ホロライブboX 【ホロライブ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 279,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "kSVdCKAB__I",
+      "title": "【中日字幕】天使のagape (Live ver.)【天音かなた/天音彼方/Amane Kanata/ホロライブ/Hololive】【Vtuber 中文剪輯】",
+      "channel_name": "Fir3k0",
+      "published_at": null,
+      "duration_seconds": 229,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "kl5GFhwgonU",
+      "title": "かなたんのイケボまとめ3:14【ホロライブ切り抜き/天音彼方/天音かなた】",
+      "channel_name": "ホロライブ切り抜きまとめ💫",
+      "published_at": null,
+      "duration_seconds": 194,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "swOZPrt_6E0",
+      "title": "ホロプロ並べてみた 3Dライブ編 Part4【ホロライブ/ホロスターズ切り抜き】",
+      "channel_name": "Sammy-ホロプロ切り抜き",
+      "published_at": null,
+      "duration_seconds": 466,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "uUVmNWcVCmg",
+      "title": "【ホロメンとあの頃に戻れる】懐メロシリーズ・Part10〈14年・15年〉",
+      "channel_name": "ホロライブゲーマーズ【切り抜き】",
+      "published_at": null,
+      "duration_seconds": 9019,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "wGelbHzhsNU",
+      "title": "かなたんが伝えてくれた愛まとめ💫【天音かなた/ホロライブ切り抜き】",
+      "channel_name": "カットライブ / CutLive",
+      "published_at": null,
+      "duration_seconds": 112,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b060",
   "source_generated_at": "2026-12-14T10:30:00Z"
 }

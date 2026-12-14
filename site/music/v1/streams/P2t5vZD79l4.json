@@ -19,7 +19,7 @@
   "track_count": 9,
   "playable_track_count": 9,
   "talk_chapter_count": 10,
-  "clip_count": 0,
+  "clip_count": 4,
   "tracks": [
     {
       "track_index": 1,
@@ -248,7 +248,60 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "27RPtvIklU4",
+      "title": "スバルの新衣装が来るかもと突然早口になりアヒる白銀ノエル【ホロライブ/切り抜き/大空スバル】",
+      "channel_name": "VTuber速報",
+      "published_at": null,
+      "duration_seconds": 124,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "NlqulWxX2NI",
+      "title": "配信前にとんでもない格好で寝ていてお腹を冷やしすぎちゃったノエル団長【ホロライブ/白銀ノエル】",
+      "channel_name": "Bankicha【Holo Clips】",
+      "published_at": null,
+      "duration_seconds": 88,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "X0NDxC59d8s",
+      "title": "hololive friends with uすいちゃん争奪戦に勝利した団長【ホロライブ/白銀ノエル】",
+      "channel_name": "Bankicha【Holo Clips】",
+      "published_at": null,
+      "duration_seconds": 73,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "xIWvCwdnfpI",
+      "title": "【白銀ノエル】相変わらずグッズ戦争に強いノエル【ホロライブ切り抜き/風真いろは】",
+      "channel_name": "週末の3期生切り抜きch",
+      "published_at": null,
+      "duration_seconds": 74,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b024",
   "source_generated_at": "2026-12-14T10:30:00Z"
 }

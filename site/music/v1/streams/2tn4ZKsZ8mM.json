@@ -19,7 +19,7 @@
   "track_count": 8,
   "playable_track_count": 8,
   "talk_chapter_count": 4,
-  "clip_count": 0,
+  "clip_count": 3,
   "tracks": [
     {
       "track_index": 1,
@@ -184,7 +184,47 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "5V9EE7v2iPM",
+      "title": "心豚福利 ♥ 在直播中來不及(?)靜音的心心【Hololive / 赤井はあと / 中文字幕】",
+      "channel_name": "七年起步 - Vtuber中文烤肉",
+      "published_at": null,
+      "duration_seconds": 166,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "MMfyDqKM-XA",
+      "title": "【8/19】ホロライブの昨日の見所まとめてみました【夏色まつり・猫又おかゆ・大空スバル・大神ミオ・天音かなた・宝鐘マリン・白銀ノエル・鷹嶺ルイ・赤井はあと・沙花叉クロヱ/ホロライブ切り抜き】",
+      "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
+      "published_at": null,
+      "duration_seconds": 1206,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "sNdIub-EbI0",
+      "title": "H̶a̶a̶c̶h̶a̶m̶a̶  Akai Haato Sneezes and Ends Stream...? 【Hololive/Eng Sub】",
+      "channel_name": "Charlotte Does Translations! 【Haachama Clips】",
+      "published_at": null,
+      "duration_seconds": 153,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b040",
   "source_generated_at": "2026-12-14T08:07:00Z"
 }

@@ -20,7 +20,7 @@
   "track_count": 7,
   "playable_track_count": 7,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 14,
   "tracks": [
     {
       "track_index": 1,
@@ -37,7 +37,21 @@
         "一条莉々華"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "ps0dGjzOiag",
+          "title": "【歌詞付き】オリオンをなぞる(Orion wo Nazoru)・UNISON SQUARE GARDEN【ときのそら/一条莉々華/歌枠(2024/6/27)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 262,
+          "source_start_seconds": 373,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 2,
@@ -54,7 +68,21 @@
         "一条莉々華"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "fImra8l73FM",
+          "title": "【歌詞付き】メリッサ(melissa)・ポルノグラフィティ(pornograffitti)【ときのそら/一条莉々華/歌枠(2024/6/27)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 272,
+          "source_start_seconds": 775,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 3,
@@ -71,7 +99,21 @@
         "一条莉々華"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "Tz2SnLSdMbw",
+          "title": "【歌詞付き】ETERNAL BLAZE・水樹奈々(mizuki nana)【ときのそら/一条莉々華/歌枠(2024/6/27)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 315,
+          "source_start_seconds": 1367,
+          "attach_type": "track",
+          "track_index": 3,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 4,
@@ -88,7 +130,21 @@
         "一条莉々華"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "0MESF_diX3c",
+          "title": "【歌詞付き】だから僕は音楽を辞めた(moonlight)・ヨルシカ(yorushika)【ときのそら/一条莉々華/歌枠(2024/6/27)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 251,
+          "source_start_seconds": 2232,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 5,
@@ -105,7 +161,21 @@
         "一条莉々華"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "uxqin6WGsCw",
+          "title": "【歌詞付き】世界は恋に落ちている(Sekai wa koi ni ochiteiru)・CHiCO【ときのそら/一条莉々華/歌枠(2024/6/27)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 309,
+          "source_start_seconds": 2760,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 6,
@@ -122,7 +192,21 @@
         "一条莉々華"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "a0bsMRRnew0",
+          "title": "【歌詞付き】コネクト(connect)・ClariS【ときのそら/一条莉々華/歌枠(2024/6/27)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 271,
+          "source_start_seconds": 3320,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 7,
@@ -139,7 +223,21 @@
         "一条莉々華"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "qaB6m4SfP68",
+          "title": "【歌詞付き】君の知らない物語(kiminoshiranaimonogatari)・supercell【ときのそら/一条莉々華/歌枠(2024/6/27)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 337,
+          "source_start_seconds": 4104,
+          "attach_type": "track",
+          "track_index": 7,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     }
   ],
   "talk_chapters": [
@@ -160,7 +258,99 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "4_com2t0Xbc",
+      "title": "Sora-chan Encourages Ririka That She Can Achieve Her Dreams With Effort and Let Hololive Support Her",
+      "channel_name": "Kiriku Translation",
+      "published_at": null,
+      "duration_seconds": 163,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "MPhn3yPBe_8",
+      "title": "A girl in a black hat who can sing well【 Hololive ▷ Eng sub】",
+      "channel_name": "Holo FAV clip",
+      "published_at": null,
+      "duration_seconds": 31,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "OtRQztfD4d8",
+      "title": "Sora's dancing is genius【 Hololive ▷ Eng sub】",
+      "channel_name": "Holo FAV clip",
+      "published_at": null,
+      "duration_seconds": 119,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "QmxKIUwhAfU",
+      "title": "Ririka say Sora black cap is good singer",
+      "channel_name": "Bayu Hololive Clip",
+      "published_at": null,
+      "duration_seconds": 34,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ly6eWFTgA2w",
+      "title": "【六人團!】莉莉華邀請空媽參與ReGLOSS的歌回,差不多要變成ReGLOSS第六人了w【Hololive中文】(時乃空/一條莉莉華/ときのそら/一条莉々華)",
+      "channel_name": "羽月的行動烤肉攤",
+      "published_at": null,
+      "duration_seconds": 388,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "n3lbLCrREPo",
+      "title": "Ririka found Sora dancing is genius",
+      "channel_name": "Bayu Hololive Clip",
+      "published_at": null,
+      "duration_seconds": 129,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "sBkuFf847qU",
+      "title": "Ririka found out Sora didn't learn dance last year",
+      "channel_name": "Bayu Hololive Clip",
+      "published_at": null,
+      "duration_seconds": 74,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "w3-b015",
   "source_generated_at": "2026-12-14T05:40:00Z"
 }

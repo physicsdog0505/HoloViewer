@@ -19,7 +19,7 @@
   "track_count": 5,
   "playable_track_count": 5,
   "talk_chapter_count": 5,
-  "clip_count": 0,
+  "clip_count": 5,
   "tracks": [
     {
       "track_index": 1,
@@ -144,7 +144,73 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "47I2UB7DxDQ",
+      "title": "這是壓倒YAGOO的最後一根稻草? 空媽本來是稱他谷鄉社長...現在好像改叫YAGOO社長了(*´･д･)?【hololive】 【Vtuber精華】【時乃空】【ときのそら】",
+      "channel_name": "角卷綿羊x赤井心豚牧場",
+      "published_at": null,
+      "duration_seconds": 92,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "SiXB5TGKqYo",
+      "title": "喉が強すぎて先生を困惑させるときのそら【ときのそらホロライブ切り抜き】",
+      "channel_name": "ほろこれ[ホロライブ切り抜き]",
+      "published_at": null,
+      "duration_seconds": 51,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "lf04jOgNtkA",
+      "title": "【Shortsまとめ】歌うホロメンが究極で完璧なアイドルすぎるw【兎田ぺこら/宝鐘マリン/さくらみこ/ときのそら/大空スバル/湊あくあ/白銀ノエル/桃鈴ねね/holoXほか/ホロライブ切り抜き】",
+      "channel_name": "ホロぎり!【ホロライブ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 585,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "oUZwDpKFSS8",
+      "title": "『ピッとして!マーマレード』はやっぱり名曲なのよ!【ときのそら/ホロライブ切り抜き】#Shorts",
+      "channel_name": "ホロぎり!【ホロライブ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 18,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "qbP-qGnNgSg",
+      "title": "ときのそら：YAGOO社長(!?)",
+      "channel_name": "ああがう_陳阿搞",
+      "published_at": null,
+      "duration_seconds": 50,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b037",
   "source_generated_at": "2026-12-14T07:07:00Z"
 }

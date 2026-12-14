@@ -19,7 +19,7 @@
   "track_count": 5,
   "playable_track_count": 5,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 3,
   "tracks": [
     {
       "track_index": 1,
@@ -120,7 +120,47 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "A35kVTl-5LQ",
+      "title": "Natsuiro Matsuri – Study Buddy",
+      "channel_name": "lyger VTuber translations",
+      "published_at": null,
+      "duration_seconds": 234,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "UAh7iMuepKw",
+      "title": "【Vtuber精華】夏色祭淺談自己工業高中的逸話【中文字幕】",
+      "channel_name": "Vtuber貼貼布",
+      "published_at": null,
+      "duration_seconds": 310,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "k9E1FolnZd0",
+      "title": "夏色まつり歌枠メドレーVol.2【ホロライブ切り抜き】",
+      "channel_name": "コアラの街【ホロライブ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 2629,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b109",
   "source_generated_at": "2026-12-14T11:10:00Z"
 }

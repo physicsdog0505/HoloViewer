@@ -19,7 +19,7 @@
   "track_count": 7,
   "playable_track_count": 0,
   "talk_chapter_count": 0,
-  "clip_count": 0,
+  "clip_count": 2,
   "tracks": [
     {
       "track_index": 1,
@@ -135,7 +135,34 @@
     }
   ],
   "talk_chapters": [],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "Mq7Kx8z4q80",
+      "title": "Watame's Sunglasses are maybe trending【Eng sub/Hololive clip】",
+      "channel_name": "【Hololive TL】Holo for you",
+      "published_at": null,
+      "duration_seconds": 63,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "P-_rqtFV-Xo",
+      "title": "【11月第1週】今週のホロライブセンシティブまとめ【2021年10月31日(日)〜11月6日(土)】",
+      "channel_name": "Vつべの助かる切り抜き",
+      "published_at": null,
+      "duration_seconds": 838,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b066",
   "source_generated_at": "2026-12-14T08:36:27Z"
 }

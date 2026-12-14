@@ -19,7 +19,7 @@
   "track_count": 15,
   "playable_track_count": 15,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 8,
   "tracks": [
     {
       "track_index": 1,
@@ -67,7 +67,34 @@
         "Momosuzu Nene"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "U6XANyZW5ok",
+          "title": "【桃鈴ねね】天之弱/天ノ弱【歌枠/中文字幕】",
+          "channel_name": "Claudia Li [Holo翻譯站]",
+          "published_at": null,
+          "duration_seconds": 195,
+          "source_start_seconds": 419,
+          "attach_type": "track",
+          "track_index": 3,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "z_XNvtVNbhY",
+          "title": "【歌ってみた】ねねちゃんが歌う\"天ノ弱\"の音域の幅が広くてすごい!!【桃鈴ねね ボカロ】",
+          "channel_name": "ホロライブ切り抜きSAI【Vtuber切り抜き】",
+          "published_at": null,
+          "duration_seconds": 191,
+          "source_start_seconds": 419,
+          "attach_type": "track",
+          "track_index": 3,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 4,
@@ -99,7 +126,21 @@
         "Momosuzu Nene"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "TFUu4rbIe40",
+          "title": "【桃鈴ねね】諷刺/アイロニ【歌枠/中文字幕】",
+          "channel_name": "Claudia Li [Holo翻譯站]",
+          "published_at": null,
+          "duration_seconds": 259,
+          "source_start_seconds": 942,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 6,
@@ -115,7 +156,34 @@
         "Momosuzu Nene"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "41b9otNlAaY",
+          "title": "【桃鈴ねね】ハッピーシンセサイザ・抒情版",
+          "channel_name": "ぺこXマリン入門ねね押し",
+          "published_at": null,
+          "duration_seconds": 255,
+          "source_start_seconds": 1281,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "GBRS8BgBFpc",
+          "title": "【ホロライブ】桃鈴ねねのハッピーシンセサイザに心が震える!!【歌詞あり】",
+          "channel_name": "さくらみこ切り抜き隊",
+          "published_at": null,
+          "duration_seconds": 265,
+          "source_start_seconds": 1281,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 7,
@@ -147,7 +215,21 @@
         "Momosuzu Nene"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "KoI1NTrQEsI",
+          "title": "【中文字幕】奏(かなで)[Cover:桃鈴ねね]",
+          "channel_name": "水水怪的烤肉同好",
+          "published_at": null,
+          "duration_seconds": 302,
+          "source_start_seconds": 1855,
+          "attach_type": "track",
+          "track_index": 8,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 9,
@@ -280,7 +362,34 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "7PmEAMIkCaw",
+      "title": "桃鈴ねねのセンシティブまとめ【ホロライブ切り抜き】",
+      "channel_name": "Vつべの助かる切り抜き",
+      "published_at": null,
+      "duration_seconds": 502,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "vFWUKmx7eRY",
+      "title": "【新規向】ホロライブ5期生まとめ 10分でわかる【雪花ラミィ/桃鈴ねね/獅白ぼたん/尾丸ポルカ/ねぽらぼ/ホロライブ切り抜き】",
+      "channel_name": "Vつべの助かる切り抜き",
+      "published_at": null,
+      "duration_seconds": 655,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b101",
   "source_generated_at": "2026-12-14T11:10:00Z"
 }

@@ -19,7 +19,7 @@
   "track_count": 17,
   "playable_track_count": 17,
   "talk_chapter_count": 5,
-  "clip_count": 0,
+  "clip_count": 3,
   "tracks": [
     {
       "track_index": 1,
@@ -336,7 +336,47 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "RkbfsSv6XEM",
+      "title": "STOP DOXING (Turn On CC)",
+      "channel_name": "ICIP iofi",
+      "published_at": null,
+      "duration_seconds": 332,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Y-G94APfnTc",
+      "title": "Iofi's New Mic Can Do THIS?",
+      "channel_name": "ICIP iofi",
+      "published_at": null,
+      "duration_seconds": 170,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ZjWwpbdQUPw",
+      "title": "Iofi Tes Mic Baru Nyanyi Lagu Idol   yoasobi, Abis itu Udahan",
+      "channel_name": "BaliAga Ch.",
+      "published_at": null,
+      "duration_seconds": 195,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b021",
   "source_generated_at": "2026-12-14T10:00:00Z"
 }

@@ -19,7 +19,7 @@
   "track_count": 10,
   "playable_track_count": 10,
   "talk_chapter_count": 5,
-  "clip_count": 0,
+  "clip_count": 9,
   "tracks": [
     {
       "track_index": 1,
@@ -224,7 +224,125 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "2_enmdxWRvw",
+      "title": "ちゅ、多様性。【赤井はあと/さくらみこ】(ホロライブ切り抜き/歌枠切り抜き/はあみこ)",
+      "channel_name": "ホロライブ切り抜き隊",
+      "published_at": null,
+      "duration_seconds": 184,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "30fd1lCMONA",
+      "title": "粛聖!! ロリ神レクイエム☆を歌ったら登録者が5000人増えてしまうはあちゃまw【ホロライブ切り抜き/赤井はあと】",
+      "channel_name": "ホロライブ切り抜き隊",
+      "published_at": null,
+      "duration_seconds": 334,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "7sZ2auk_jJo",
+      "title": "Haachama在唱了羽衣媽媽的\"蘿莉神鎮魂曲\"後親自體驗到蘿莉控們的力量!【Hololive中文】【Haachama/赤井心】",
+      "channel_name": "山寨猫 Copy Cat",
+      "published_at": null,
+      "duration_seconds": 127,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "G_E16na5hts",
+      "title": "Haachama Doesn't Get The Whole \"Spiderchama\" Thing... 【ENG Sub Hololive】",
+      "channel_name": "holoyume - ホロ夢",
+      "published_at": null,
+      "duration_seconds": 83,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Gxiaptr2IjA",
+      "title": "ホロメン5人の「本当に気持ち悪い」",
+      "channel_name": "きりぬきまる",
+      "published_at": null,
+      "duration_seconds": 11,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Q14MCNCxSh4",
+      "title": "Haachama cerita kenapa Akai Haato lebih Boing-Boing dibanding Haachama!【HOLOLIVE SUB INDO】",
+      "channel_name": "Radhikch",
+      "published_at": null,
+      "duration_seconds": 53,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "iU_wprkdNGk",
+      "title": "辛辣なツッコミの土台にはお互いへの想いが詰まっているちゃまたんなのら【ちゃまたんなのら/赤井はあと/天音かなた/姫森ルーナ/ホロライブ切り抜き】",
+      "channel_name": "【毎日ルーナ姫切り抜き】うまいささみ",
+      "published_at": null,
+      "duration_seconds": 675,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "nAAFifialYQ",
+      "title": "Haachama Talks About The Pig Squeal In Her Song, BUTA【Hololive ENG Sub】",
+      "channel_name": "o2 curry clips",
+      "published_at": null,
+      "duration_seconds": 170,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "phHK8Q85Zj4",
+      "title": "The result of Haachama singing UI mama's Loli God's Requiem【Hololive/Eng sub】",
+      "channel_name": "Sushi Clips",
+      "published_at": null,
+      "duration_seconds": 123,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b009",
   "source_generated_at": "2026-12-14T06:40:00Z"
 }

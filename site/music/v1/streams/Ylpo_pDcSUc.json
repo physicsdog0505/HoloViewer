@@ -19,7 +19,7 @@
   "track_count": 13,
   "playable_track_count": 13,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 6,
   "tracks": [
     {
       "track_index": 1,
@@ -99,7 +99,21 @@
         "Tsunomaki Watame"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "BngfldTAAmc",
+          "title": "【久遠たま、角巻わため】魂のルフラン 雙人合唱【雙聲道版本】",
+          "channel_name": "Vtuber中譯精華存放倉庫",
+          "published_at": null,
+          "duration_seconds": 323,
+          "source_start_seconds": 2485,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 6,
@@ -115,7 +129,21 @@
         "Tsunomaki Watame"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "ElZQ656Klt8",
+          "title": "【戌神ころね/角巻わため/尾丸ポルカ】ようこそジャパリパークへ【ホロライブ切り抜き】",
+          "channel_name": "Another One",
+          "published_at": null,
+          "duration_seconds": 202,
+          "source_start_seconds": 2964,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 7,
@@ -131,7 +159,21 @@
         "Tsunomaki Watame"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "jibM0QrJeFU",
+          "title": "【久遠たま、角巻わため】トライアングラー 雙人合唱【雙聲道版本】",
+          "channel_name": "Vtuber中譯精華存放倉庫",
+          "published_at": null,
+          "duration_seconds": 282,
+          "source_start_seconds": 3336,
+          "attach_type": "track",
+          "track_index": 7,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 8,
@@ -195,7 +237,21 @@
         "Tsunomaki Watame"
       ],
       "version_note": "含やらないか改編梗",
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "263Za_JqocE",
+          "title": "【バラライカ Balalaika】 綿芽的9倍快樂!!【角巻わため】【角卷綿芽】【Vtuber中文翻譯】【Vtuber精華】【hololive中文】",
+          "channel_name": "萌毒的廢片專門店",
+          "published_at": null,
+          "duration_seconds": 222,
+          "source_start_seconds": 5470,
+          "attach_type": "track",
+          "track_index": 11,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 12,
@@ -248,7 +304,34 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "HELkPRvg5uM",
+      "title": "I added SFX to Watame's Henshin in her 3D Debut Stream [Hololive] [Eng Sub]",
+      "channel_name": "Pebo-kun TL ぺぼ",
+      "published_at": null,
+      "duration_seconds": 61,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "V1GpusWyYnw",
+      "title": "[Hololive][Holostars] Weekly Idol Behaviour#9",
+      "channel_name": "Ponkotsu Subs",
+      "published_at": null,
+      "duration_seconds": 494,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b107",
   "source_generated_at": "2026-12-14T11:00:00Z"
 }

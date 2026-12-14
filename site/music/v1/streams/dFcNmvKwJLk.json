@@ -19,7 +19,7 @@
   "track_count": 17,
   "playable_track_count": 17,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 26,
   "tracks": [
     {
       "track_index": 1,
@@ -259,7 +259,21 @@
         "Kobo Kanaeru"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "VfislgsNbUs",
+          "title": "The Stellar Stellar of Hololive 【Compilation】",
+          "channel_name": "Onion Dealer [TL]",
+          "published_at": null,
+          "duration_seconds": 258,
+          "source_start_seconds": 7031,
+          "attach_type": "track",
+          "track_index": 15,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 16,
@@ -275,7 +289,21 @@
         "Kobo Kanaeru"
       ],
       "version_note": "Restarted at 02:05:25 after first attempt",
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "7oIBzHKgkLM",
+          "title": "𝑰𝑹𝒚𝑺 𝒊𝒔 𝒂 𝒑𝒓𝒐𝒖𝒅 𝒔𝒆𝒏𝒑𝒂𝒊 𝒂𝒇𝒕𝒆𝒓 𝑲𝒐𝒃𝒐 𝒔𝒊𝒏𝒈𝒔 𝑪𝒂𝒆𝒔𝒖𝒓𝒂 𝒐𝒇 𝑫𝒆𝒔𝒑𝒂𝒊𝒓",
+          "channel_name": "Holozilla",
+          "published_at": null,
+          "duration_seconds": 35,
+          "source_start_seconds": 7525,
+          "attach_type": "track",
+          "track_index": 16,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 17,
@@ -291,7 +319,99 @@
         "Kobo Kanaeru"
       ],
       "version_note": "Acoustic guitar version",
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "E1408FjAHQ8",
+          "title": "在歌回展現不同聲線的Kobo【Kobo Kanaeru】【hololive中文精華】",
+          "channel_name": "鯊魚的深海烤肉店",
+          "published_at": null,
+          "duration_seconds": 70,
+          "source_start_seconds": 7933,
+          "attach_type": "track",
+          "track_index": 17,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "E1ElI_qUNHQ",
+          "title": "Kobo Shota Voice 【Kobo Kanaeru Clip】",
+          "channel_name": "Qmr",
+          "published_at": null,
+          "duration_seconds": 63,
+          "source_start_seconds": 7933,
+          "attach_type": "track",
+          "track_index": 17,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "EVyTUYzT87s",
+          "title": "Mantra Hujan with Shouta Kobo-kun voice [ID/EN lyric]",
+          "channel_name": "Ninja Shark clips",
+          "published_at": null,
+          "duration_seconds": 141,
+          "source_start_seconds": 7933,
+          "attach_type": "track",
+          "track_index": 17,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "N0q--frbSYE",
+          "title": "Kobo 歌回的時候媽咪全程坐在後面聽? 超緊張超壓力的! 【Kobo Kanaeru】【Hololive 中文精華】",
+          "channel_name": "單推的DD烤肉Man",
+          "published_at": null,
+          "duration_seconds": 70,
+          "source_start_seconds": 7933,
+          "attach_type": "track",
+          "track_index": 17,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "cXXPg566yxU",
+          "title": "Kobo nyanyi \"MANTRA HUJAN\" tapi Pake Suara ONEE-SAN..",
+          "channel_name": "Fukazi Ch•",
+          "published_at": null,
+          "duration_seconds": 90,
+          "source_start_seconds": 7933,
+          "attach_type": "track",
+          "track_index": 17,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "pdA70al__7A",
+          "title": "Kobo nyanyi mantera hujan gunain suara \"shota\" 【Kobo Kanaeru】",
+          "channel_name": "KatsuiRiku Ch",
+          "published_at": null,
+          "duration_seconds": 114,
+          "source_start_seconds": 7933,
+          "attach_type": "track",
+          "track_index": 17,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "v3Bqwne2ztQ",
+          "title": "Ternyata mami kobo ada dibelakang kobo nontonin dia nyanyi ! 【Kobo Kanaeru】",
+          "channel_name": "KatsuiRiku Ch",
+          "published_at": null,
+          "duration_seconds": 73,
+          "source_start_seconds": 7933,
+          "attach_type": "track",
+          "track_index": 17,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     }
   ],
   "talk_chapters": [
@@ -312,7 +432,229 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "0BnHjSNKp20",
+      "title": "見た目とのギャップが凄い、日本の楽曲を歌うホロIDの歌姫メドレー【ホロライブ切り抜き/アユンダ・リス/ムーナ・ホシノヴァ/こぼ・かなえる】",
+      "channel_name": "つなげるVTube【切り抜きch】",
+      "published_at": null,
+      "duration_seconds": 372,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "3BCveKOgY3c",
+      "title": "Kobo Kanaeru - Aqua iro Palette 【Hololive】",
+      "channel_name": "Hololive are Idols [TL]",
+      "published_at": null,
+      "duration_seconds": 270,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "4HoIMf0pnIc",
+      "title": "아이고 여러분.. 코보 랩하는거 들어보세요...",
+      "channel_name": "오리고기 ORIGOGI",
+      "published_at": null,
+      "duration_seconds": 72,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "712WgkMvUFw",
+      "title": "Kobo Kanaeru Sing \"いじめっ子Bully\" by Mori Calliope + Lyrics 【Lofi Version】",
+      "channel_name": "imyu Ch",
+      "published_at": null,
+      "duration_seconds": 327,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "AEiVOfVH18Q",
+      "title": "【Kobo Kanaeru / hololive ID】Sparks - Takanashi Kiara",
+      "channel_name": "FayBee ch [Vtubers Clips]",
+      "published_at": null,
+      "duration_seconds": 227,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "KJoMIYupvzk",
+      "title": "구독자 4,000명(?)ㅋ을 찍어서 기쁜 코보",
+      "channel_name": "오리고기 ORIGOGI",
+      "published_at": null,
+      "duration_seconds": 81,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "LgvQPIz7ZyI",
+      "title": "ホロメンによる Stellar Stellar【星街すいせい/さくらみこ/アユンダ・リス/AZKi/天音かなた/博衣こより/こぼ・かなえる/クレイジー・オリー/白銀ノエル/沙花叉クロヱ/えーちゃん】",
+      "channel_name": "ホロタロの切り抜き置場",
+      "published_at": null,
+      "duration_seconds": 2843,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "M27ja5m6ti8",
+      "title": "남목으로 노래 불러주는 코보",
+      "channel_name": "오리고기 ORIGOGI",
+      "published_at": null,
+      "duration_seconds": 122,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "N9r5WEXboO8",
+      "title": "Like \"mommy\" like daughter",
+      "channel_name": "Smurfi",
+      "published_at": null,
+      "duration_seconds": 93,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "U_jq8fAzGQQ",
+      "title": "미즈노 코큐! #shorts",
+      "channel_name": "MelonCoffee",
+      "published_at": null,
+      "duration_seconds": 4,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Wz01lrL1S7k",
+      "title": "【ホロライブ切り抜き】楽しく『Ahoy!! 我ら宝鐘海賊団☆』を歌うKobo Kanaeruちゃんかわいい",
+      "channel_name": "初風",
+      "published_at": null,
+      "duration_seconds": 57,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "bsQi7cTquKQ",
+      "title": "【Kobo Kanaeru / hololive ID】Ahoy!! - Houshou Marine",
+      "channel_name": "FayBee ch [Vtubers Clips]",
+      "published_at": null,
+      "duration_seconds": 343,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "nMItXZTF_UE",
+      "title": "【Kobo Kanaeru / hololive ID】Mogu Mogu Yummy - Okayu",
+      "channel_name": "FayBee ch [Vtubers Clips]",
+      "published_at": null,
+      "duration_seconds": 208,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "rownq3XQcLA",
+      "title": "목소리 깔고.. 노래 부르는 코보눈나...",
+      "channel_name": "오리고기 ORIGOGI",
+      "published_at": null,
+      "duration_seconds": 76,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ukajE7lZpK8",
+      "title": "Kobo RECREATE Moona's \"Nani Mitendayo Pettanko\" to Ollie",
+      "channel_name": "Holy Shrimp Ch.",
+      "published_at": null,
+      "duration_seconds": 35,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "xpP3cWioKOg",
+      "title": "ホロメンによる Stellar Stellar【星街すいせい/常闇トワ/湊あくあ/さくらみこ/アユンダ・リス/AZKi/天音かなた/博衣こより/こぼ・かなえる/クレイジー・オリー/白銀ノエル】",
+      "channel_name": "ホロタロの切り抜き置場",
+      "published_at": null,
+      "duration_seconds": 2846,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "zN15Ue2DgHo",
+      "title": "Pavolia Reine & Kobo Kanaeru singing 𝗦𝗣𝗔𝗥𝗞𝗦",
+      "channel_name": "Kowkarot",
+      "published_at": null,
+      "duration_seconds": 250,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b049",
   "source_generated_at": "2026-12-14T09:40:00Z"
 }

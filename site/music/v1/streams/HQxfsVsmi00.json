@@ -19,7 +19,7 @@
   "track_count": 17,
   "playable_track_count": 17,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 10,
   "tracks": [
     {
       "track_index": 1,
@@ -35,7 +35,21 @@
         "Momosuzu Nene"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "5EIprxvvX4M",
+          "title": "【桃鈴ねね/歌枠】就算唱錯歌詞,能然繼續享受唱歌的捏捏 !!\"Catch the Moment\" 【Vtuber中文】",
+          "channel_name": "NENE社長の遜炮事務所Δ_所長",
+          "published_at": null,
+          "duration_seconds": 303,
+          "source_start_seconds": 125,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 2,
@@ -99,7 +113,21 @@
         "Momosuzu Nene"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "5KTA28sHUMI",
+          "title": "【桃鈴ねね】相遇天使/天使にふれたよ【歌枠/中文字幕】",
+          "channel_name": "Claudia Li [Holo翻譯站]",
+          "published_at": null,
+          "duration_seconds": 280,
+          "source_start_seconds": 1431,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 6,
@@ -115,7 +143,21 @@
         "Momosuzu Nene"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "-BRMFp-crvs",
+          "title": "【桃鈴ねね/獅白ぼたん】恋愛サーキュレーション【ホロライブ切り抜き】",
+          "channel_name": "Another One",
+          "published_at": null,
+          "duration_seconds": 258,
+          "source_start_seconds": 1786,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 7,
@@ -131,7 +173,21 @@
         "Momosuzu Nene"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "KoWC3kOilhc",
+          "title": "【桃鈴ねね】花水木/ハナミズキ【歌枠/中文字幕】",
+          "channel_name": "Claudia Li [Holo翻譯站]",
+          "published_at": null,
+          "duration_seconds": 305,
+          "source_start_seconds": 2086,
+          "attach_type": "track",
+          "track_index": 7,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 8,
@@ -163,7 +219,21 @@
         "Momosuzu Nene"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "_ePi6BKR2_s",
+          "title": "【やらないか♂】ねねちゃんが歌う\"バラライカ\"が可愛い!!なお\"やらないか\"は知らない模様...これは清楚【桃鈴ねね】",
+          "channel_name": "ホロライブ切り抜きSAI【Vtuber切り抜き】",
+          "published_at": null,
+          "duration_seconds": 216,
+          "source_start_seconds": 2773,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 10,
@@ -312,7 +382,73 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "2OBj8YzOJY8",
+      "title": "【hololive】Momosuzu Nene was laughed at Takanashi Kiara when she told her favorite movies/dramas.【eng",
+      "channel_name": "miyuu【hololive ENG translation Vtuber clips】",
+      "published_at": null,
+      "duration_seconds": 175,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "XxBQ154s17c",
+      "title": "【vtuber中文】被火鸡嘲笑了的音音“你看的都是小女孩才喜欢的\"【桃铃音音】【Hololive 五期生】",
+      "channel_name": "ArcadeGrey",
+      "published_at": null,
+      "duration_seconds": 150,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ZWrPisSRDFM",
+      "title": "會長最後的推文,以及大家的祝福!【Hololive/桐生ココ/中文字幕】",
+      "channel_name": "Cinderella",
+      "published_at": null,
+      "duration_seconds": 206,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "anYIByolRQQ",
+      "title": "[Hololive] \"Балалайка\" в исполнении Ватаме, Марин, Аква, Шион, Нене, Каната и Олли.",
+      "channel_name": "holo fragments",
+      "published_at": null,
+      "duration_seconds": 237,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "g9whChKGDl0",
+      "title": "ホロライブ毎日切り抜きランキング【2020年10月25日】/Daily Hololive Ranking",
+      "channel_name": "ほぼ日刊ホロライブ",
+      "published_at": null,
+      "duration_seconds": 562,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b101",
   "source_generated_at": "2026-12-14T11:15:00Z"
 }

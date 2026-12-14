@@ -19,7 +19,7 @@
   "track_count": 6,
   "playable_track_count": 6,
   "talk_chapter_count": 3,
-  "clip_count": 0,
+  "clip_count": 1,
   "tracks": [
     {
       "track_index": 1,
@@ -115,7 +115,21 @@
         "夏色まつり"
       ],
       "version_note": "動畫版短版",
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "Og13QtoyQqo",
+          "title": "Matsuri Sings Shimoneta ED \"Inner Urge\"",
+          "channel_name": "[HMSCF] ピタ君ch.",
+          "published_at": null,
+          "duration_seconds": 88,
+          "source_start_seconds": 3161,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     }
   ],
   "talk_chapters": [

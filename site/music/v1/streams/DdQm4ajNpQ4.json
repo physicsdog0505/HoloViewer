@@ -19,7 +19,7 @@
   "track_count": 10,
   "playable_track_count": 10,
   "talk_chapter_count": 1,
-  "clip_count": 0,
+  "clip_count": 4,
   "tracks": [
     {
       "track_index": 1,
@@ -115,7 +115,21 @@
         "Kureiji Ollie"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "fAG6zjPiXOA",
+          "title": "Idol Zombie singing Renai Circulation [with lyric]",
+          "channel_name": "Ninja Shark clips",
+          "published_at": null,
+          "duration_seconds": 81,
+          "source_start_seconds": 2921,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 7,
@@ -131,7 +145,21 @@
         "Kureiji Ollie"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "Q7Qv7iyReHw",
+          "title": "【Kureiji Ollie】Sunny day song【Vtuber歌枠/中日字幕】",
+          "channel_name": "島灰",
+          "published_at": null,
+          "duration_seconds": 283,
+          "source_start_seconds": 3402,
+          "attach_type": "track",
+          "track_index": 7,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 8,
@@ -192,7 +220,34 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "5O3Uq8kjcb8",
+      "title": "【音量注意】配信中、ぽち先生のコメントに気付いたオリーの反応【クレイジー・オリー/Kureiji Ollie】",
+      "channel_name": "きりぬきまる",
+      "published_at": null,
+      "duration_seconds": 58,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "muN1ovdJBjg",
+      "title": "【ENG Sub】Ollie and Astel APEX Legends - ASTEL HARD CARRY 3k DMG【Hololive】",
+      "channel_name": "holoyume - ホロ夢",
+      "published_at": null,
+      "duration_seconds": 1564,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b091",
   "source_generated_at": "2026-12-14T11:46:00Z"
 }

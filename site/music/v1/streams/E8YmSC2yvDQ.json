@@ -19,7 +19,7 @@
   "track_count": 15,
   "playable_track_count": 15,
   "talk_chapter_count": 3,
-  "clip_count": 0,
+  "clip_count": 15,
   "tracks": [
     {
       "track_index": 1,
@@ -67,7 +67,21 @@
         "Tokoyami Towa"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "4UwQVXY0Hyc",
+          "title": "Tokoyami Towa canta The Reason Why I Thought I'd Die - Amazarashi [Sub-Español] [Hololive] [VTuber]",
+          "channel_name": "Otsalia",
+          "published_at": null,
+          "duration_seconds": 377,
+          "source_start_seconds": 1195,
+          "attach_type": "track",
+          "track_index": 3,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 4,
@@ -227,7 +241,21 @@
         "Tokoyami Towa"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "vygZ8tdSP9k",
+          "title": "【vtuber中文】在演唱Lemon中迎来自己30万订阅的Towa大人~【常暗永远】【Hololive】",
+          "channel_name": "ArcadeGrey",
+          "published_at": null,
+          "duration_seconds": 367,
+          "source_start_seconds": 4910,
+          "attach_type": "track",
+          "track_index": 13,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 14,
@@ -288,7 +316,177 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "6fII0rSkn14",
+      "title": "Towa llega a los 300.000 suscriptores! [Tokoyami Towa] [Holo live] [Sub-Español]",
+      "channel_name": "HOLO TRADUCCIONES",
+      "published_at": null,
+      "duration_seconds": 140,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "IPx5d9E8LEo",
+      "title": "Towa song list 1/4 A~F    Link to original stream【常闇トワ】【ホロライブ】【CUTOWA】【hololive】【Tokoyami Towa】",
+      "channel_name": "some",
+      "published_at": null,
+      "duration_seconds": 164,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "N1tkeRYDweY",
+      "title": "Towa achieved her year's goals as a result of her hard work【Hololive/Eng sub】【Tokoyami Towa】",
+      "channel_name": "Sushi Clips",
+      "published_at": null,
+      "duration_seconds": 116,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "OUF76wnNkT8",
+      "title": "ハ~ワ行 トワ様歌リスト3/4 本配信へのリンク【トワイライヴ】【常闇トワ】【ホロライブ】【CUTOWA】",
+      "channel_name": "some",
+      "published_at": null,
+      "duration_seconds": 85,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Os0nQUyfwbk",
+      "title": "【Hololive】Towa Plays a Game Against Someone Named YAGOO",
+      "channel_name": "Kaflet",
+      "published_at": null,
+      "duration_seconds": 134,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "TbKNm4BmyX8",
+      "title": "ア・カ行 トワ様歌リスト1/4 本配信へのリンク【トワイライヴ】【常闇トワ】【ホロライブ】【CUTOWA】",
+      "channel_name": "some",
+      "published_at": null,
+      "duration_seconds": 164,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "U4tIg-hgbSI",
+      "title": "A~Z トワ様歌リスト4/4 本配信へのリンク【トワイライヴ】【常闇トワ】【ホロライブ】【CUTOWA】",
+      "channel_name": "some",
+      "published_at": null,
+      "duration_seconds": 161,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "X7-aYam3Jmo",
+      "title": "【Hololive/ Eng Sub】Towa and Korone's Diamond Count Misunderstanding",
+      "channel_name": "Kaflet",
+      "published_at": null,
+      "duration_seconds": 117,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ZxMQEDtsl6I",
+      "title": "Towa song list 4/4 S~Z    Link to original stream 【常闇トワ】【ホロライブ】【CUTOWA】【hololive】【Tokoyami Towa】",
+      "channel_name": "some",
+      "published_at": null,
+      "duration_seconds": 161,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ajHRbBxg2RM",
+      "title": "Towa song list 2/4 G~L    Link to original stream 【常闇トワ】【ホロライブ】【CUTOWA】【hololive】【Tokoyami Towa】",
+      "channel_name": "some",
+      "published_at": null,
+      "duration_seconds": 101,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "i11G8eIxiYM",
+      "title": "サ~ナ行 トワ様歌リスト2/4 本配信へのリンク【トワイライヴ】【常闇トワ】【ホロライブ】【CUTOWA】",
+      "channel_name": "some",
+      "published_at": null,
+      "duration_seconds": 101,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "kGn91jr9MJY",
+      "title": "Towa song list 3/4  M~R    Link to original stream【常闇トワ】【ホロライブ】【CUTOWA】【hololive】【Tokoyami Towa】",
+      "channel_name": "some",
+      "published_at": null,
+      "duration_seconds": 85,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "kudBLwY591c",
+      "title": "【常闇トワ】僕がしのうと思ったのは(歌枠切り抜き)",
+      "channel_name": "白菜【はくさい】小烤肉攤",
+      "published_at": null,
+      "duration_seconds": 374,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b102",
   "source_generated_at": "2026-12-14T12:05:00Z"
 }

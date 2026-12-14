@@ -19,7 +19,7 @@
   "track_count": 4,
   "playable_track_count": 4,
   "talk_chapter_count": 5,
-  "clip_count": 0,
+  "clip_count": 12,
   "tracks": [
     {
       "track_index": 1,
@@ -35,7 +35,21 @@
         "Sakamata Chloe"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "JrIcWb5KrR8",
+          "title": "【歌詞付き】なんでもないや(Nandemonaiya)・RADWIMPS【沙花叉クロヱ/歌枠(2023/7/30)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 321,
+          "source_start_seconds": 117,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 2,
@@ -51,7 +65,21 @@
         "Sakamata Chloe"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "IThyEhPCXkg",
+          "title": "【歌詞付き】花火(hanabi)・aiko【沙花叉クロヱ/歌枠(2023/7/30)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 279,
+          "source_start_seconds": 456,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 3,
@@ -67,7 +95,34 @@
         "Sakamata Chloe"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "JHDQ3_moBXI",
+          "title": "【歌詞付き】ただ君に晴れ(tadakiminihare)・ヨルシカ(yorushika)【沙花叉クロヱ/歌枠(2023/7/30)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 204,
+          "source_start_seconds": 760,
+          "attach_type": "track",
+          "track_index": 3,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "g3t5oJwAcAo",
+          "title": "ただ君に晴れ (僅予以你的晴天) - ヨルシカ【沙花叉クロヱ/Sakamata Chloe】【歌回中文翻譯/中日字幕】",
+          "channel_name": "Fir3k0",
+          "published_at": null,
+          "duration_seconds": 205,
+          "source_start_seconds": 760,
+          "attach_type": "track",
+          "track_index": 3,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 4,
@@ -83,7 +138,47 @@
         "Sakamata Chloe"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "3_NKx_CLFyc",
+          "title": "【歌詞付き】高嶺の花子さん(takanenohanakosan)・back number【沙花叉クロヱ/歌枠(2023/7/30)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 292,
+          "source_start_seconds": 984,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "m85BXEuXm9U",
+          "title": "しっかり怒られろ!沙花叉!となった名曲『高嶺の花子さん』を歌唱中にあの曲を・・・【沙花叉クロヱ/歌枠(2023/7/30)】#shorts",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 28,
+          "source_start_seconds": 984,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "zyyeLfAg5Ak",
+          "title": "高嶺の花子さん (高不可攀的女孩) - back number【沙花叉クロヱ/Sakamata Chloe】【歌回中文翻譯/中日字幕】",
+          "channel_name": "Fir3k0",
+          "published_at": null,
+          "duration_seconds": 293,
+          "source_start_seconds": 984,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     }
   ],
   "talk_chapters": [
@@ -128,7 +223,73 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "-wcJddPJMa8",
+      "title": "臨時設備出問題!還好有前輩們和營運非常親切幫忙協調,狀況排除!【沙花叉クロヱ】【hololive精華】",
+      "channel_name": "沙花叉の可愛飼育員",
+      "published_at": null,
+      "duration_seconds": 95,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "87SzfBddOAE",
+      "title": "公式の歌枠リレー企画で配信出来ない状況になるも、先輩たちの神フォローで無事救われる沙花叉クロヱ【アキロゼ/不知火フレア/ホロライブ切り抜き】",
+      "channel_name": "ホロライブ速報【切り抜きch】",
+      "published_at": null,
+      "duration_seconds": 394,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Eflf9BmI7g4",
+      "title": "途絶えかけたバトンが繋がれた物語 #ホロサマ歌枠リレー 【アキ・ローゼンタール/不知火フレア/沙花叉クロヱ/ホロライブ】",
+      "channel_name": "ホロファミ",
+      "published_at": null,
+      "duration_seconds": 440,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "F_9o6TaFI5I",
+      "title": "【かわいい?】機材トラブルで遅れながらもフレア先輩からのバトンを受け継いで歌枠リレーをするさかまた【沙花叉クロヱ/不知火フレア/切り抜き/ホロライブ/hololive/holoX】#shorts",
+      "channel_name": "切り抜きするか【雨海ルカ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 52,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "YNWutY3Z-jc",
+      "title": "いろんな場面で聴きたいホロサマ歌枠2023",
+      "channel_name": "ホロライブ切り抜き【満月印】",
+      "published_at": null,
+      "duration_seconds": 7223,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b017",
   "source_generated_at": "2026-12-14T09:15:00Z"
 }

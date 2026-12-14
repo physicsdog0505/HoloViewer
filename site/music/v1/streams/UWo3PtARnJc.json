@@ -19,7 +19,7 @@
   "track_count": 7,
   "playable_track_count": 7,
   "talk_chapter_count": 8,
-  "clip_count": 0,
+  "clip_count": 1,
   "tracks": [
     {
       "track_index": 1,
@@ -115,7 +115,21 @@
         "Hakui Koyori"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "WyRK8klr75w",
+          "title": "昔から染みついているとあるトラウマがポルカと莉々華のある行動で解消される博衣こより【尾丸ポルカ 一条莉々華 ホロライブ 切り抜き】",
+          "channel_name": "ホロライブジュース2",
+          "published_at": null,
+          "duration_seconds": 486,
+          "source_start_seconds": 2916,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 7,

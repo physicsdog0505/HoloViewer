@@ -19,7 +19,7 @@
   "track_count": 8,
   "playable_track_count": 8,
   "talk_chapter_count": 0,
-  "clip_count": 0,
+  "clip_count": 9,
   "tracks": [
     {
       "track_index": 1,
@@ -51,7 +51,34 @@
         "Elizabeth Rose Bloodflame"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "5zeYRFx8LK0",
+          "title": "【Hololive En】 Elizabeth Rose singing 「Sleep Talking - Takanashi Kiara」karaoke中字翻譯",
+          "channel_name": "影子貓精華剪輯",
+          "published_at": null,
+          "duration_seconds": 216,
+          "source_start_seconds": 1070,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "i4CjyyC2Imc",
+          "title": "【lyrics】Sleep Talking・Takanashi Kiara【ERBloodflame/stream(2024/8/19)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 215,
+          "source_start_seconds": 1070,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 3,
@@ -115,7 +142,21 @@
         "Elizabeth Rose Bloodflame"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "-8k4-0W-GrQ",
+          "title": "Liz's Cute Little Fumble of Connect The World 【Elizabeth Rose Bloodflame | holoJustice】",
+          "channel_name": "Rayzorexe [2]",
+          "published_at": null,
+          "duration_seconds": 51,
+          "source_start_seconds": 4680,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 7,
@@ -151,7 +192,86 @@
     }
   ],
   "talk_chapters": [],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "1RZlLlzvrOQ",
+      "title": "【Hololive En】 Elizabeth Rose singing 「Every Heart  - BoA」karaoke中字翻譯",
+      "channel_name": "影子貓精華剪輯",
+      "published_at": null,
+      "duration_seconds": 268,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "873VJ00_c5E",
+      "title": "【Hololive EN 中字】Eliz女王 的菲律賓話",
+      "channel_name": "追加一盤▶烤肉麵",
+      "published_at": null,
+      "duration_seconds": 60,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "C6P29pcsUZA",
+      "title": "𝗖𝗵𝗮𝘁 𝗠𝗮𝗱𝗲 𝗟𝗶𝘇 𝗦𝗮𝗶𝗱 𝗧𝗵𝗶𝘀, 𝗟𝗶𝘇 𝗡𝗼𝘄 𝗞𝗻𝗼𝘄𝘀 𝗛𝗼𝘄 𝗧𝗼 𝗦𝘂𝗺𝗺𝗼𝗻 𝗙𝗶𝗹𝗶𝗽𝗶𝗻𝗼𝘀",
+      "channel_name": "RisaKura Rsws Ch.",
+      "published_at": null,
+      "duration_seconds": 129,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "_0JoeqESEJ4",
+      "title": "【Elizabeth Rose Bloodflame】唱到一半忘詞或遇到不會唱怎麼辦? Liz直接用XXXXX蓋過!!!",
+      "channel_name": "DD-Spades5 [ Vtuber 烤肉頻道 ]",
+      "published_at": null,
+      "duration_seconds": 95,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "huLMLkGkroA",
+      "title": "Elizabeth has trust issues when learning filipino words now...",
+      "channel_name": "Chaser Clips 【HoloEN Justice English Sub】",
+      "published_at": null,
+      "duration_seconds": 60,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "jC_viBr4F8Y",
+      "title": "【lyrics】Every Heart・Boa【ERBloodflame/stream(2024/8/19)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 269,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "w3-b012",
   "source_generated_at": "2026-12-14T04:26:00Z"
 }

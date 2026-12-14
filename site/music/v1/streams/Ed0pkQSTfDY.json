@@ -19,7 +19,7 @@
   "track_count": 7,
   "playable_track_count": 7,
   "talk_chapter_count": 6,
-  "clip_count": 0,
+  "clip_count": 1,
   "tracks": [
     {
       "track_index": 1,
@@ -184,7 +184,21 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "aK3OVk-PkOo",
+      "title": "配信が「きゅうり」まみれになる博衣こより【博衣こより/ホロライブ切り抜き】",
+      "channel_name": "博衣こより全力切り抜き【博衣こより切り抜き】",
+      "published_at": null,
+      "duration_seconds": 162,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b061",
   "source_generated_at": "2026-12-14T08:15:00Z"
 }

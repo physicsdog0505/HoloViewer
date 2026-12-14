@@ -19,7 +19,7 @@
   "track_count": 14,
   "playable_track_count": 14,
   "talk_chapter_count": 7,
-  "clip_count": 0,
+  "clip_count": 6,
   "tracks": [
     {
       "track_index": 1,
@@ -304,7 +304,86 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "09w7YwVRCMs",
+      "title": "【ホロライブ切り抜き】『もぐもぐYUMMY!』を歌うミオちゃんかわいい【大神ミオ】",
+      "channel_name": "初風",
+      "published_at": null,
+      "duration_seconds": 208,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "YowBqGz75tA",
+      "title": "【ホロライブ切り抜き】大神ミオx猫又おかゆ『もぐもぐYUMMY!』",
+      "channel_name": "初風",
+      "published_at": null,
+      "duration_seconds": 197,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "b61dc4rGfSU",
+      "title": "【3/1】ホロライブの昨日の見所まとめてみました【兎田ぺこら・姫森ルーナ・雪花ラミィ・大神ミオ・常闇トワ・潤羽るしあ・桃鈴ねね・桐生ココ・不知火フレア・天音かなた・猫又おかゆ/ホロライブ切り抜き】",
+      "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
+      "published_at": null,
+      "duration_seconds": 674,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "fB1rq95JUJA",
+      "title": "Ookami Mio cantando Mogu Mogu Yummy (sub. español) (Cancion original de Okayu)",
+      "channel_name": "Sirius Danen Vlade",
+      "published_at": null,
+      "duration_seconds": 219,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "hucfz__33NU",
+      "title": "【大神ミオ】気付いたら口ずさむレベルにまで洗脳が進んだ「ぺこらんだむぶれいん」【切り抜き/ホロライブ】",
+      "channel_name": "ホロライブこれくしょん",
+      "published_at": null,
+      "duration_seconds": 316,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "qD_FT-dfwDY",
+      "title": "【大神ミオ/猫又おかゆ/戌神ころね】3人でもぐもぐYUMMY!(MOGU MOGU YUMMY)【ホロライブ切り抜き】",
+      "channel_name": "Another One",
+      "published_at": null,
+      "duration_seconds": 198,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b088",
   "source_generated_at": "2026-12-14T10:50:00Z"
 }

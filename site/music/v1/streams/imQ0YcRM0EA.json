@@ -19,7 +19,7 @@
   "track_count": 10,
   "playable_track_count": 10,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 7,
   "tracks": [
     {
       "track_index": 1,
@@ -51,7 +51,21 @@
         "Nekomata Okayu"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "PtZ-yCoxQSg",
+          "title": "聴くと元気になれる「ハッピーシンセサイザ」まとめ【ホロライブ切り抜き】",
+          "channel_name": "ホロライブ切り抜き隊",
+          "published_at": null,
+          "duration_seconds": 236,
+          "source_start_seconds": 710,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 3,
@@ -179,7 +193,34 @@
         "Nekomata Okayu"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "UW4Qlsj2hcI",
+          "title": "戌神ころねが完全復活してとっても嬉しい猫又おかゆ【猫又おかゆ/ホロライブ切り抜き】",
+          "channel_name": "たっくる【ズバッと切り抜き!猫又おかゆch 】",
+          "published_at": null,
+          "duration_seconds": 89,
+          "source_start_seconds": 3438,
+          "attach_type": "track",
+          "track_index": 10,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "bfR_eSjvdkA",
+          "title": "図らずとも心がシンクロしてしまうおかころがてぇてぇ【猫又おかゆ・戌神ころね/ホロライブ切り抜き】",
+          "channel_name": "R A",
+          "published_at": null,
+          "duration_seconds": 257,
+          "source_start_seconds": 3438,
+          "attach_type": "track",
+          "track_index": 10,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     }
   ],
   "talk_chapters": [
@@ -200,7 +241,60 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "4K98EejgcLg",
+      "title": "OkaKoro: Singing Stream Relay",
+      "channel_name": "Pentao ⬠",
+      "published_at": null,
+      "duration_seconds": 595,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "9mSlZ2KYXQQ",
+      "title": "【ホロライブ切り抜き】ころさんに向けて思い出のある曲を歌うおかゆん【おかころ】",
+      "channel_name": "初風",
+      "published_at": null,
+      "duration_seconds": 126,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "M3o_cPR08_Y",
+      "title": "OkaKoro is TeeTee! [Korone's Return]",
+      "channel_name": "TeeTee Clipper [💛]",
+      "published_at": null,
+      "duration_seconds": 180,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "S73me7OIpGo",
+      "title": "Okayu Sings Meteor / メテオ [Nekomata Okayu]",
+      "channel_name": "TeeTee Clipper [💛]",
+      "published_at": null,
+      "duration_seconds": 186,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b079",
   "source_generated_at": "2026-12-14T10:15:00Z"
 }

@@ -19,7 +19,7 @@
   "track_count": 12,
   "playable_track_count": 12,
   "talk_chapter_count": 3,
-  "clip_count": 0,
+  "clip_count": 11,
   "tracks": [
     {
       "track_index": 1,
@@ -211,7 +211,21 @@
         "Amane Kanata"
       ],
       "version_note": "安可曲，低音女中音（アルト）演唱",
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "hI-e--Lljts",
+          "title": "Kanata's Kimi wo Nosete | Castle in the Sky",
+          "channel_name": "floti",
+          "published_at": null,
+          "duration_seconds": 199,
+          "source_start_seconds": 3964,
+          "attach_type": "track",
+          "track_index": 12,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     }
   ],
   "talk_chapters": [
@@ -240,7 +254,138 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "7WCOfZXTUh0",
+      "title": "【Vtuber中字】天音彼方：我才不要YAGOO的LINE【天音かなた/Hololive/ホロライブ】",
+      "channel_name": "美兎推し單人翻譯隊",
+      "published_at": null,
+      "duration_seconds": 78,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "9wAu0O5QzrA",
+      "title": "【ガチ天使】五臓六腑に染み渡る優しさを見せる、天音かなた",
+      "channel_name": "ホロライブジュース",
+      "published_at": null,
+      "duration_seconds": 256,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "DdeBDmxA9jM",
+      "title": "【天音メドレー】げつよる歌枠​(星期一晚上歌回合集)【作業用BGM】歌回剪輯【天音彼方】(2020/09/15)",
+      "channel_name": "天宮まや音楽盒",
+      "published_at": null,
+      "duration_seconds": 2724,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "DzZA7x_X_eI",
+      "title": "【Vtuber中文精華】病嬌天使【天音かなた】【自肥警報】",
+      "channel_name": "天界學園媒體部地上分部",
+      "published_at": null,
+      "duration_seconds": 94,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Ep5PsAJlkZ4",
+      "title": "【ホロメンとあの頃に戻れる】懐メロシリーズ・Part9〈12年・13年〉",
+      "channel_name": "ホロライブゲーマーズ【切り抜き】",
+      "published_at": null,
+      "duration_seconds": 9898,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "HtSZE0BtiW4",
+      "title": "【天音かなた】会長が足の毛を剃ってないことをバラすかなたん【ホロライブ切り抜き】",
+      "channel_name": "ば一ちゃるこれくしょん",
+      "published_at": null,
+      "duration_seconds": 249,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "N5PLav_u1h0",
+      "title": "【Vtuber中文精華】投懷送抱(?)的PP天使【天音かなた/桐生ココ/星街すいせい】【字幕修正版】",
+      "channel_name": "天界學園媒體部地上分部",
+      "published_at": null,
+      "duration_seconds": 236,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Rv8KdKpFBM0",
+      "title": "【かなココ】初めて同じベッドで寝た会長とかなたん【ホロライブ切り抜き】",
+      "channel_name": "ば一ちゃるこれくしょん",
+      "published_at": null,
+      "duration_seconds": 192,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "V-X6OvEwzjA",
+      "title": "Amane Kanata is a Gacha Game Addict",
+      "channel_name": "floti",
+      "published_at": null,
+      "duration_seconds": 241,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "mY3727OhBHU",
+      "title": "[Hololive][Holostars] Weekly Idol Behavior #13 Sept. 14 to Sept. 20 2020",
+      "channel_name": "Ponkotsu Subs",
+      "published_at": null,
+      "duration_seconds": 565,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b105",
   "source_generated_at": "2026-12-14T11:00:00Z"
 }

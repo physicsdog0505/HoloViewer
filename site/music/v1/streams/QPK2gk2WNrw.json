@@ -20,7 +20,7 @@
   "track_count": 10,
   "playable_track_count": 10,
   "talk_chapter_count": 11,
-  "clip_count": 0,
+  "clip_count": 8,
   "tracks": [
     {
       "track_index": 1,
@@ -105,7 +105,34 @@
         "Milky Queen"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "4-aZ6NL3i5I",
+          "title": "【vtuber中文】死神說漏嘴,承認她和Kiara是柏拉圖式的愛情【Calli/Milky】【hololive EN】",
+          "channel_name": "ArcadeGrey",
+          "published_at": null,
+          "duration_seconds": 61,
+          "source_start_seconds": 2360,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "QCnLc44ikq8",
+          "title": "【Calli/Milky】不小心進到身體裏?妳們初次見面就在講什麼啦!【Hololive精華/中文翻譯】【森美聲/Milky Queen/Vtuber】",
+          "channel_name": "Nicholas",
+          "published_at": null,
+          "duration_seconds": 58,
+          "source_start_seconds": 2360,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 6,
@@ -156,7 +183,34 @@
         "Milky Queen"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "Fo2BukFJ1p0",
+          "title": "Calliope Mori & Milky Queen x IRyS Sing - Again by YUI / FMAB Opening (Karaoke 8/14/21)",
+          "channel_name": "Flameium Ch.",
+          "published_at": null,
+          "duration_seconds": 247,
+          "source_start_seconds": 3820,
+          "attach_type": "track",
+          "track_index": 8,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "YT1EoSJJoKU",
+          "title": "Calliope Mori x Milky Queen sing - Again by YUI / FMAB Opening (Karaoke 8/14/21)",
+          "channel_name": "Flameium Ch.",
+          "published_at": null,
+          "duration_seconds": 249,
+          "source_start_seconds": 3820,
+          "attach_type": "track",
+          "track_index": 8,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 9,
@@ -283,7 +337,60 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "Bve-2xIBFJU",
+      "title": "Calli y Milky Queen aman a Kiara | HoloEN | Sub Español",
+      "channel_name": "KFP y Basuras Varias [Sub Esp]",
+      "published_at": null,
+      "duration_seconds": 65,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Ff1xXZCH5tk",
+      "title": "Calliope Mori x Milky Queen sing / Cruel Angel's Thesis / Evangelion (Karaoke 8/14/21)",
+      "channel_name": "Flameium Ch.",
+      "published_at": null,
+      "duration_seconds": 250,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "rvT8p-bIOmo",
+      "title": "『사신의 꿈』 모리 칼리오페 - 열정이 성공에 이르기까지",
+      "channel_name": "요리사 클립 Yorisa",
+      "published_at": null,
+      "duration_seconds": 876,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "w60hZRT0rKI",
+      "title": "Calli and Milky Queen Were Sharing ONE Headphone and ONE Stool During their Karaoke Collab Streams!",
+      "channel_name": "TeeTee Clipper [💛]",
+      "published_at": null,
+      "duration_seconds": 93,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b072",
   "source_generated_at": "2026-12-14T09:15:00Z"
 }

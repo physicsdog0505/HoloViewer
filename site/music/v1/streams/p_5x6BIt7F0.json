@@ -19,7 +19,7 @@
   "track_count": 20,
   "playable_track_count": 20,
   "talk_chapter_count": 4,
-  "clip_count": 0,
+  "clip_count": 19,
   "tracks": [
     {
       "track_index": 1,
@@ -83,7 +83,21 @@
         "Amane Kanata"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "MNEzWG7Wn9Q",
+          "title": "【天音かなた、常闇トワ】Butter-Fly 雙人合唱【雙聲道版本】",
+          "channel_name": "Vtuber中譯精華存放倉庫",
+          "published_at": null,
+          "duration_seconds": 260,
+          "source_start_seconds": 1139,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 5,
@@ -99,7 +113,21 @@
         "Amane Kanata"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "4c2InE4cJw4",
+          "title": "[Vtuber歌回剪輯]flamingo_天音かなた[中日字幕]",
+          "channel_name": "上吐下瀉翻譯組【救回來了】",
+          "published_at": null,
+          "duration_seconds": 189,
+          "source_start_seconds": 1465,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 6,
@@ -115,7 +143,21 @@
         "Amane Kanata"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "aVct6yf4zYU",
+          "title": "Kanata's Jiyuu No Tsubasa | AoT OP2",
+          "channel_name": "floti",
+          "published_at": null,
+          "duration_seconds": 377,
+          "source_start_seconds": 1779,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 7,
@@ -131,7 +173,21 @@
         "Amane Kanata"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "OGaiX3gBOZk",
+          "title": "Kanata's Sono Chi No Sadame | JoJo OP1",
+          "channel_name": "floti",
+          "published_at": null,
+          "duration_seconds": 305,
+          "source_start_seconds": 2205,
+          "attach_type": "track",
+          "track_index": 7,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 8,
@@ -376,7 +432,203 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "2d5XeWPzgvM",
+      "title": "ぶっちゃけ何一つ不自由のない生活を送ってるホロメンたちの結婚願望について..(+将来の旦那に求める条件)【ホロライブ 切り抜き まとめ】",
+      "channel_name": "毎日ホロライブ",
+      "published_at": null,
+      "duration_seconds": 527,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "4lRfdkrmK_c",
+      "title": "[Amane Kanata] DadadadaPPTenshi Compilation (Cover)",
+      "channel_name": "M-F-D",
+      "published_at": null,
+      "duration_seconds": 218,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "6YBPMfQudu0",
+      "title": "かなた「ぼく一生結婚しないかも」天音ママ「あんたレズなの?」【天音かなた/ホロライブ切り抜き】",
+      "channel_name": "あかりんきりぬき部",
+      "published_at": null,
+      "duration_seconds": 142,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "6qBb-DEi_k4",
+      "title": "Kanata on when parents ask insensitive questions",
+      "channel_name": "floti",
+      "published_at": null,
+      "duration_seconds": 217,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "D2lA9JxMwrs",
+      "title": "(ENG SUB) The reaction when Kanata told to her mom that  she won't get married",
+      "channel_name": "Iroha Translation",
+      "published_at": null,
+      "duration_seconds": 65,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "I9FoiFnw1hE",
+      "title": "【天音かなた】結婚しない宣言で母親にレズだと思われている【amane kanata】",
+      "channel_name": "ホロライブ切り抜きしぐれ煮",
+      "published_at": null,
+      "duration_seconds": 104,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "NWHJqlKYiAE",
+      "title": "【天音かなた】Letters/宇多田ヒカル【歌枠切り抜き】歌回剪輯【天音彼方】中日字幕",
+      "channel_name": "天宮まや音楽盒",
+      "published_at": null,
+      "duration_seconds": 259,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "RyDNkWC7wc0",
+      "title": "Kanata's early anime influences",
+      "channel_name": "floti",
+      "published_at": null,
+      "duration_seconds": 157,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Thrnt3C34mE",
+      "title": "[Vtuber歌回剪輯]渡月橋~君 想ふ~_天音かなた[中日字幕]",
+      "channel_name": "上吐下瀉翻譯組【救回來了】",
+      "published_at": null,
+      "duration_seconds": 240,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "U26e-zWB7Xg",
+      "title": "【ホロメンとあの頃に戻れる】懐メロシリーズ・Part5〈04年・05年〉",
+      "channel_name": "ホロライブゲーマーズ【切り抜き】",
+      "published_at": null,
+      "duration_seconds": 10030,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "V1GpusWyYnw",
+      "title": "[Hololive][Holostars] Weekly Idol Behaviour#9",
+      "channel_name": "Ponkotsu Subs",
+      "published_at": null,
+      "duration_seconds": 494,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "WcWa0cH8qiA",
+      "title": "Amane Kanata's Mom Thinks she's Lesbian [ENG]",
+      "channel_name": "CMT",
+      "published_at": null,
+      "duration_seconds": 144,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "XhkYv0_Y6sw",
+      "title": "(ENG SUB) Kanata talks about \"fatherless family\"",
+      "channel_name": "Iroha Translation",
+      "published_at": null,
+      "duration_seconds": 143,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "nFQhvhg9QSk",
+      "title": "Concierto Hololive (cover) [Sub-Español] [Hololive] [VTuber]",
+      "channel_name": "Otsalia",
+      "published_at": null,
+      "duration_seconds": 15462,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "rV6QFjGyIX4",
+      "title": "【天音メドレー】げつよる歌枠​(星期一晚上歌回合集)【作業用BGM】歌回剪輯【天音彼方】(2020/08/17)",
+      "channel_name": "天宮まや音楽盒",
+      "published_at": null,
+      "duration_seconds": 4882,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b107",
   "source_generated_at": "2026-12-14T11:00:00Z"
 }

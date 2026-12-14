@@ -19,7 +19,7 @@
   "track_count": 9,
   "playable_track_count": 9,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 2,
   "tracks": [
     {
       "track_index": 1,
@@ -184,7 +184,34 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "CRpQRqw_Aqc",
+      "title": "【博衣小夜璃/角巻綿芽】唱歌時身體會隨之搖擺...之我也沒辦法【博衣こより/角巻わため】",
+      "channel_name": "【WD】Weilo",
+      "published_at": null,
+      "duration_seconds": 138,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "GCb7UjTEjqo",
+      "title": "굉장한 기록을 달성한 코요리 [홀로라이브/하쿠이 코요리] [한글자막]",
+      "channel_name": "하땃쥐 Hatachi",
+      "published_at": null,
+      "duration_seconds": 76,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b057",
   "source_generated_at": "2026-12-14T10:05:00Z"
 }

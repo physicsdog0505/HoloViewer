@@ -19,7 +19,7 @@
   "track_count": 11,
   "playable_track_count": 11,
   "talk_chapter_count": 4,
-  "clip_count": 0,
+  "clip_count": 2,
   "tracks": [
     {
       "track_index": 1,
@@ -232,7 +232,34 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "5RehjcDMixw",
+      "title": "祝福你 bless you【赤井はあと】【哈洽馬】【Akaihaato はあちゃま切り抜き】",
+      "channel_name": "哈洽馬研究所",
+      "published_at": null,
+      "duration_seconds": 15,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "hZPIyRr_3ek",
+      "title": "『はあちゃま』と『はあとん』の絆まとめ【ホロライブ/赤井はあと/切り抜き】",
+      "channel_name": "ホロライブ切り抜き隊",
+      "published_at": null,
+      "duration_seconds": 678,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b099",
   "source_generated_at": "2026-12-14T11:15:00Z"
 }

@@ -19,7 +19,7 @@
   "track_count": 10,
   "playable_track_count": 10,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 10,
   "tracks": [
     {
       "track_index": 1,
@@ -83,7 +83,21 @@
         "天音かなた"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "QzrRXuIl7-0",
+          "title": "【天音かなた】鬼滅之刃劇場版 無限列車篇主題曲『炎』【歌枠/中日字幕】【天音彼方】",
+          "channel_name": "Claudia Li [Holo翻譯站]",
+          "published_at": null,
+          "duration_seconds": 268,
+          "source_start_seconds": 1198,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 5,
@@ -99,7 +113,21 @@
         "天音かなた"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "KRtNotNLiUc",
+          "title": "【天音かなた】Do As Infinity『TAO』【歌枠/中日字幕】【天音彼方】",
+          "channel_name": "Claudia Li [Holo翻譯站]",
+          "published_at": null,
+          "duration_seconds": 271,
+          "source_start_seconds": 1536,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 6,
@@ -200,7 +228,112 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "CXpfiPV47NE",
+      "title": "寝付けないので朝方かなココハウスに遊びに来ていたマリン船長【ホロライブ切り抜き】",
+      "channel_name": "ば一ちゃるこれくしょん",
+      "published_at": null,
+      "duration_seconds": 82,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "WNWMir8PNhM",
+      "title": "Marine船長在會長畢業後第一天就不堪寂寞,一大清早跑到天龍家玩【hololive 中文】【寶鐘瑪琳/天音彼方】",
+      "channel_name": "hololive 露西婭監視中",
+      "published_at": null,
+      "duration_seconds": 62,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "_ww02llirEk",
+      "title": "ココ会長に「また会いに行きます!」とメッセージを送った翌朝にかなココハウスに行き、かなたの部屋でネギをこぼす宝鐘マリン【ホロライブ切り抜き】",
+      "channel_name": "ホロライブ速報【切り抜きch】",
+      "published_at": null,
+      "duration_seconds": 388,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "lTIwebua-W0",
+      "title": "Марине не смогла уснуть и пришла в гости к Канате? [Hololive/RUS SUB] Marine | Kanata",
+      "channel_name": "Eucliwood.Clip【VTubers RU sub】",
+      "published_at": null,
+      "duration_seconds": 49,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "mK11rGtXROQ",
+      "title": "【Hololive中文】彼方因為瑪琳睡不著就找他來家裡玩",
+      "channel_name": "Hololive箱推虎",
+      "published_at": null,
+      "duration_seconds": 56,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "pa-kHneKn5I",
+      "title": "มารีน นอนไม่หลับเลยไปบุก บ้าน คานะโคโค่ แต่เช้าตรู่ !! [ Vtuber Hololive ซับไทย ]",
+      "channel_name": "แมวพิมพ์ [ Vtuber แปลไทย ]",
+      "published_at": null,
+      "duration_seconds": 48,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "pol8Ux9MEKw",
+      "title": "【天音メドレー】げつよる歌枠(星期一晚上歌回合集)【作業用BGM】歌回剪輯【天音彼方】",
+      "channel_name": "天宮まや音楽盒",
+      "published_at": null,
+      "duration_seconds": 2724,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "xz-R-S-rI8Q",
+      "title": "Marine could not sleep and visited Kanata's house [Hololive/Eng sub]",
+      "channel_name": "Sushi Clips",
+      "published_at": null,
+      "duration_seconds": 37,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b077",
   "source_generated_at": "2026-12-14T09:50:00Z"
 }

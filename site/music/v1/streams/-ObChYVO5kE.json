@@ -19,7 +19,7 @@
   "track_count": 11,
   "playable_track_count": 11,
   "talk_chapter_count": 1,
-  "clip_count": 0,
+  "clip_count": 3,
   "tracks": [
     {
       "track_index": 1,
@@ -195,7 +195,21 @@
         "Houshou Marine"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "UAnzsRlSWGU",
+          "title": "【サクラ大戦】神宮寺マリンがやって来た!みこちは帝国華劇団に入れるか?※船長の歌、後半に帝国華劇団キャラものまね解説付き【ホロライブ切り抜き/さくらみこ/ソウルキャリバー6/宝鐘マリン/サクラ大戦】",
+          "channel_name": "のんびりホロぴっく【ホロライブ切り抜き】",
+          "published_at": null,
+          "duration_seconds": 291,
+          "source_start_seconds": 3434,
+          "attach_type": "track",
+          "track_index": 11,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     }
   ],
   "talk_chapters": [
@@ -208,7 +222,34 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "-SbgElKXN4c",
+      "title": "Marine sings a Boomer Song【HoloLive / Eng Sub】",
+      "channel_name": "Hensei Clips",
+      "published_at": null,
+      "duration_seconds": 274,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "BkOKXxYqe0g",
+      "title": "【宝鐘マリン】ミサトさんで魂のルフランを歌うマリン船長",
+      "channel_name": "Vを切り抜きたい",
+      "published_at": null,
+      "duration_seconds": 129,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b106",
   "source_generated_at": "2026-12-14T11:00:00Z"
 }

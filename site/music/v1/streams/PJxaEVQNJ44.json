@@ -20,7 +20,7 @@
   "track_count": 7,
   "playable_track_count": 7,
   "talk_chapter_count": 0,
-  "clip_count": 0,
+  "clip_count": 12,
   "tracks": [
     {
       "track_index": 1,
@@ -122,7 +122,34 @@
         "桐生ココ"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "cqkK5S9G1eg",
+          "title": "ノエココによる伸びしろしかない朗読『シャカビーチ』【白銀ノエル/桐生ココ】【歌ってみた】",
+          "channel_name": "ビーバー【Vtuber切り抜き】",
+          "published_at": null,
+          "duration_seconds": 213,
+          "source_start_seconds": 2767,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "hT58ADxPX84",
+          "title": "【Noel Coco】シャカビーチ(Shaka Beach)~Laka Laka La~【ENG SUB/ROMAJI】",
+          "channel_name": "Felix172【Coco Clips Only】",
+          "published_at": null,
+          "duration_seconds": 243,
+          "source_start_seconds": 2767,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 7,
@@ -143,7 +170,138 @@
     }
   ],
   "talk_chapters": [],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "652EPeKNuZA",
+      "title": "Kiryu Coco sings ETERNAL WIND~ほほえみは光る風の中~",
+      "channel_name": "Felix172【Coco Clips Only】",
+      "published_at": null,
+      "duration_seconds": 283,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "8cUJ_jzpuhY",
+      "title": "Double Muscle Metronomes Basilisk Time【Hololive/Kiryuu Coco/Shirogane Noel】",
+      "channel_name": "Sushi Clips",
+      "published_at": null,
+      "duration_seconds": 33,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "97PmcegNOkE",
+      "title": "甲賀忍法帖でダブルマッスルメトロノームを披露する桐生ココと白銀ノエル【歌ってみた/ホロライブ切り抜き】",
+      "channel_name": "Cutting Samurai【VTuber切り抜き】",
+      "published_at": null,
+      "duration_seconds": 277,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "GzT0z2n7ZEg",
+      "title": "[Hololive廢片] 甲賀生草帖 Badonkadonk Time",
+      "channel_name": "猴樓燒肉",
+      "published_at": null,
+      "duration_seconds": 65,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "UVdqmc4Ul4Y",
+      "title": "【Hololive中文】為了想跟團長一起唱她喜歡的歌,特別去調查的可可會長!!! 【白銀ノエル / 白銀諾艾爾 & 桐生ココ / 桐生可可】",
+      "channel_name": "花心大叔的Holo廚房",
+      "published_at": null,
+      "duration_seconds": 83,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "a50dmnuPP5U",
+      "title": "酔った勢いで会長のアレ事情を暴露するノエル他【白銀ノエル/ホロライブ切り抜き】",
+      "channel_name": "ホロライブ切り抜き/なめたけ",
+      "published_at": null,
+      "duration_seconds": 177,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "lwYO3UngJm0",
+      "title": "【4/19】ホロライブの昨日の見所まとめてみました【桃鈴ねね・雪花ラミィ・白銀ノエル・星街すいせい・宝鐘マリン・猫又おかゆ・常闇トワ・兎田ぺこら・夏色まつり/ホロライブ切り抜き】",
+      "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
+      "published_at": null,
+      "duration_seconds": 824,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "rCeZDJt4Wss",
+      "title": "Noel and Coco living Yagoo's Idol dream",
+      "channel_name": "Murasaki Ringo Vtuber Events & Collabs",
+      "published_at": null,
+      "duration_seconds": 234,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "yCdZ3bpnk6o",
+      "title": "団長の新しいガンギマリ顔がガチでヤバいことになってる件【白銀ノエル】",
+      "channel_name": "きりぬきまる",
+      "published_at": null,
+      "duration_seconds": 102,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "zzPuVfU51Ww",
+      "title": "【初次歌回聯動】關於團長在同人作品中總是領便當的事/激烈地跳了甲賀忍法帖【白銀ノエル/桐生ココ】",
+      "channel_name": "桐生會無料案內所(活動終止)",
+      "published_at": null,
+      "duration_seconds": 213,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b083",
   "source_generated_at": "2026-12-14T10:20:00Z"
 }

@@ -21,7 +21,7 @@
   "track_count": 6,
   "playable_track_count": 6,
   "talk_chapter_count": 7,
-  "clip_count": 0,
+  "clip_count": 9,
   "tracks": [
     {
       "track_index": 1,
@@ -174,7 +174,125 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "-vTFC2MG_tI",
+      "title": "\"Ollie vs. YAGOO: Speak Louder, CEO!\" #hololiveclip #kureijiollie #yagoo",
+      "channel_name": "jack the clipper",
+      "published_at": null,
+      "duration_seconds": 59,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "JpFmxjPs_PU",
+      "title": "Matsuri, Laplus, and Haachama talk about Kanata's Lame Fashion Sense 【Hololive/ENG SUB】",
+      "channel_name": "DomibabaTL",
+      "published_at": null,
+      "duration_seconds": 181,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "PNCkixDkYEk",
+      "title": "かなたの私服を褒める姿がオタクに優しいギャルみたいなまちゅに総帥のツッコミが炸裂していたｴｯﾎｴｯﾎアレルギーなラプ様がこよを探すリハの裏話【赤井はあと/夏色まつり/ラプラス・ダークネス/ホロライブ】",
+      "channel_name": "ホロ番長",
+      "published_at": null,
+      "duration_seconds": 548,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ZNzaNS4ECyk",
+      "title": "\"Ollie vs. YAGOO: Speak Louder, CEO!\" 【hololiveclip】【eng/sub】",
+      "channel_name": "jack the clipper",
+      "published_at": null,
+      "duration_seconds": 220,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "dtjXrITBV3c",
+      "title": "偷講YAGOO壞話被抓包的彼方還被暴露新衣服一如既往地俗ww【夏色祭/赤井心/拉普拉斯】【ホロライブ切り抜き】【HOLOLIVE中文】",
+      "channel_name": "Teru ch. 大島輝【翻訳切り抜き】",
+      "published_at": null,
+      "duration_seconds": 241,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "g_SxuB6tk64",
+      "title": "【面白まとめ65選】ダサい?可愛い?意外すぎるホロメンの私服事情まとめw【ホロライブ切り抜き/👑かなたん/ラミィ/ころね/スバル/マリン/ニコたん/ラプラス/おかゆ/ぺこら/みこち/】",
+      "channel_name": "ホロライブ切り抜きまとめ💫",
+      "published_at": null,
+      "duration_seconds": 6080,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "iFGqbBgAqcE",
+      "title": "【悲報】YAGOOが声が小さくて影が薄くて、不憫すぎるww【ラプラス・ダークネス/赤井はあと/夏色まつり ホロライブ切り抜き】",
+      "channel_name": "ラプ抜き | ラプラスダークネス切り抜き",
+      "published_at": null,
+      "duration_seconds": 40,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "pimrU6NIjmQ",
+      "title": "フェスリハ裏のかなたそのダサ過ぎる私服について好き放題話す夏色まつり達w【ホロライブ 切り抜き Vtuber 夏色まつり ラプラスダークネス 赤井はあと】",
+      "channel_name": "Vの記憶",
+      "published_at": null,
+      "duration_seconds": 375,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "zgg08stw3Is",
+      "title": "Raora Mamma Come To Kiara Stream At The WRONG Time【Hololive】",
+      "channel_name": "Perrino Ch.",
+      "published_at": null,
+      "duration_seconds": 194,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "w2-b027",
   "source_generated_at": "2026-12-14T03:50:00Z"
 }

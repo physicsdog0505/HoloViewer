@@ -19,7 +19,7 @@
   "track_count": 10,
   "playable_track_count": 0,
   "talk_chapter_count": 0,
-  "clip_count": 0,
+  "clip_count": 8,
   "tracks": [
     {
       "track_index": 1,
@@ -67,7 +67,21 @@
         "Mori Calliope"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "VhOp9pzpH6w",
+          "title": "【Calliope Mori】 盼了許久的Live版【Cursed Night】",
+          "channel_name": "つきみ新幹線",
+          "published_at": null,
+          "duration_seconds": 176,
+          "source_start_seconds": 782,
+          "attach_type": "track",
+          "track_index": 3,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 4,
@@ -99,7 +113,21 @@
         "Mori Calliope"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "vwdrwM6Bsbo",
+          "title": "【Vtuber中字】差點在社歌裡説出F-word的死神【Calliope Mori/森美聲】",
+          "channel_name": "つきみ新幹線",
+          "published_at": null,
+          "duration_seconds": 33,
+          "source_start_seconds": 1338,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 6,
@@ -115,7 +143,21 @@
         "Mori Calliope"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "WNXGNeS8CJ0",
+          "title": "配信中にマイクを食べようとするカリ【日本語/ホロライブen/切り抜き】",
+          "channel_name": "【活動休止】春雨 / ホロライブENを和訳切り抜きch",
+          "published_at": null,
+          "duration_seconds": 172,
+          "source_start_seconds": 1859,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 7,
@@ -183,7 +225,73 @@
     }
   ],
   "talk_chapters": [],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "-tXRCTUkf6c",
+      "title": "Setsuna Yamai / Mori Calliope Sings / HoloLive EN Songs",
+      "channel_name": "HoloLive Sings",
+      "published_at": null,
+      "duration_seconds": 212,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "3LCsUoHwz6U",
+      "title": "【Mori Calliope】想用新房角度唱歌的死神凹不到想要的角度只好吃麥克風拖時間【vtuber中文翻譯】",
+      "channel_name": "無情烤肉中心",
+      "published_at": null,
+      "duration_seconds": 108,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "BzgGrt2KZpM",
+      "title": "[Mori Calliope/森 美聲] 天啊~這是甚麼好東西 (vtuber中文翻譯)",
+      "channel_name": "Karasgee",
+      "published_at": null,
+      "duration_seconds": 161,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "N-XMqq7UCas",
+      "title": "Mori Calliope goes to the bathroom and non-stop blue Superchat rain starts",
+      "channel_name": "Aiko Okonomiyaki",
+      "published_at": null,
+      "duration_seconds": 227,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "tyDsIElTo9Q",
+      "title": "【Mori Calliope】第一次聽到Mori唱SSS,就確定Yagoo的夢想仍舊遙遠【vtuber中文翻譯】",
+      "channel_name": "無情烤肉中心",
+      "published_at": null,
+      "duration_seconds": 227,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b098",
   "source_generated_at": "2026-12-14T10:52:00Z"
 }

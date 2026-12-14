@@ -19,7 +19,7 @@
   "track_count": 24,
   "playable_track_count": 24,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 3,
   "tracks": [
     {
       "track_index": 1,
@@ -211,7 +211,21 @@
         "Shiranui Flare"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "-xsB9ZBrr2k",
+          "title": "フレアちゃんのマリーゴールドエフェクト有無比較MIX【不知火フレア】",
+          "channel_name": "ERAN",
+          "published_at": null,
+          "duration_seconds": 132,
+          "source_start_seconds": 3538,
+          "attach_type": "track",
+          "track_index": 12,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 13,
@@ -424,7 +438,34 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "7RCZsBfeAN4",
+      "title": "出勤前や登校前に元気が出る動画!【ホロライブ/切り抜き】",
+      "channel_name": "ホロライブ切り抜き隊",
+      "published_at": null,
+      "duration_seconds": 105,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "GUmTEADI-lU",
+      "title": "Shiranui Flare sniffing Noel from afar",
+      "channel_name": "meriya",
+      "published_at": null,
+      "duration_seconds": 60,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b107",
   "source_generated_at": "2026-12-14T11:00:00Z"
 }

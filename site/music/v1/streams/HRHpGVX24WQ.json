@@ -19,7 +19,7 @@
   "track_count": 3,
   "playable_track_count": 3,
   "talk_chapter_count": 4,
-  "clip_count": 0,
+  "clip_count": 3,
   "tracks": [
     {
       "track_index": 1,
@@ -35,7 +35,34 @@
         "Sakamata Chloe"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "jxcDPpBZIGk",
+          "title": "ほぼ単語単位でリレー合唱 ロマンスの神様【ホロライブ切り抜き(大神ミオ/不知火フレア/宝鐘マリン/桐生ココ/桃鈴ねね/沙花叉クロエ)】",
+          "channel_name": "Another One",
+          "published_at": null,
+          "duration_seconds": 271,
+          "source_start_seconds": 67,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "mJcEFikvLE0",
+          "title": "【にじホロ】沙花叉クロヱと町田ちまのロマンスの神様の違い【ホロライブ/にじさんじ/切り抜き】",
+          "channel_name": "あいらV【Vtuber切り抜き】",
+          "published_at": null,
+          "duration_seconds": 34,
+          "source_start_seconds": 67,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 2,
@@ -104,7 +131,21 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "PC24XdAu8DI",
+      "title": "【Sakamata Chloe】Karaoke Medley 106 Songs - December-January Collections",
+      "channel_name": "GUSTI SDY",
+      "published_at": null,
+      "duration_seconds": 25575,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b061",
   "source_generated_at": "2026-12-14T08:25:00Z"
 }

@@ -19,7 +19,7 @@
   "track_count": 4,
   "playable_track_count": 4,
   "talk_chapter_count": 5,
-  "clip_count": 0,
+  "clip_count": 3,
   "tracks": [
     {
       "track_index": 1,
@@ -128,7 +128,47 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "a0RhbVsb8KM",
+      "title": "연기될 뻔한 고자루의 2번째 생일 라이브 [ 홀로라이브 / 카자마 이로하 ]",
+      "channel_name": "라플라스最強伝説🛸💜",
+      "published_at": null,
+      "duration_seconds": 137,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "nZCy7FwJzik",
+      "title": "風真得知\"星街即將上電視\"時..吵著要等她看完才開台! 任性風真太可愛了! 居然還要錄影保存ww【hololive中文】 【Vtuber精華】 【holoX】【風真いろは】",
+      "channel_name": "角卷綿羊x赤井心豚牧場",
+      "published_at": null,
+      "duration_seconds": 174,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "qj-EtyfXhtM",
+      "title": "お誕生日カウントダウン配信であることをぶっちゃけるいろは【ホロライブ切り抜き/風真いろは】",
+      "channel_name": "ホロライブ Museum of art【切り抜きch】",
+      "published_at": null,
+      "duration_seconds": 341,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b020",
   "source_generated_at": "2026-12-14T09:36:14Z"
 }

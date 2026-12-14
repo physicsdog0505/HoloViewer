@@ -19,7 +19,7 @@
   "track_count": 11,
   "playable_track_count": 11,
   "talk_chapter_count": 1,
-  "clip_count": 0,
+  "clip_count": 2,
   "tracks": [
     {
       "track_index": 1,
@@ -147,7 +147,21 @@
         "Minato Aqua"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "9i5Z8WParms",
+          "title": "【湊あくあ】創聖的大天使/創聖のアクエリオン【歌枠/中日字幕】",
+          "channel_name": "Claudia Li [Holo翻譯站]",
+          "published_at": null,
+          "duration_seconds": 285,
+          "source_start_seconds": 3145,
+          "attach_type": "track",
+          "track_index": 8,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 9,
@@ -179,7 +193,21 @@
         "Minato Aqua"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "O57Hm4ppfOo",
+          "title": "【湊あくあ】オレンジ(Orange)/とらドラ!【歌枠】",
+          "channel_name": "404 Not Found",
+          "published_at": null,
+          "duration_seconds": 275,
+          "source_start_seconds": 4069,
+          "attach_type": "track",
+          "track_index": 10,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 11,

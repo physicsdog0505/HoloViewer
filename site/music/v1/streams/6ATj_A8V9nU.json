@@ -19,7 +19,7 @@
   "track_count": 10,
   "playable_track_count": 10,
   "talk_chapter_count": 3,
-  "clip_count": 0,
+  "clip_count": 3,
   "tracks": [
     {
       "track_index": 1,
@@ -208,7 +208,47 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "607hX2bEEzg",
+      "title": "星街すいせいや博衣こよりとプライベートで遊ぶことが増えた大神ミオ【大神ミオホロライブ切り抜き】",
+      "channel_name": "ほろこれ[ホロライブ切り抜き]",
+      "published_at": null,
+      "duration_seconds": 100,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "WuTaxr_WMkc",
+      "title": "[ 8 Jul 2023 ] Mio's 3D hands but it's bugging a lot [ Eng Subs ]",
+      "channel_name": "Major Arcana #310 Big God Mion",
+      "published_at": null,
+      "duration_seconds": 105,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "auERgYKQNvc",
+      "title": "【ホロライブ切り抜き】すいちゃんとこよちゃんと一緒に脱出ゲームに行った時の裏話を話す大神ミオ",
+      "channel_name": "初風",
+      "published_at": null,
+      "duration_seconds": 121,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b018",
   "source_generated_at": "2026-12-14T09:30:00Z"
 }

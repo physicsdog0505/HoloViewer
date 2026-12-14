@@ -19,7 +19,7 @@
   "track_count": 8,
   "playable_track_count": 8,
   "talk_chapter_count": 3,
-  "clip_count": 0,
+  "clip_count": 8,
   "tracks": [
     {
       "track_index": 1,
@@ -35,7 +35,21 @@
         "Shirogane Noel"
       ],
       "version_note": "中段曾短暫暫停處理鼻水後繼續",
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "ywKaZ9KjrTc",
+          "title": "白銀ノエルの9シャカビーチを重ねてみたら朗読会じゃなくなった?【白銀ノエル/ホロライブ切り抜き】",
+          "channel_name": "うさぎの切り抜き",
+          "published_at": null,
+          "duration_seconds": 240,
+          "source_start_seconds": 661,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 2,
@@ -67,7 +81,21 @@
         "Shirogane Noel"
       ],
       "version_note": "僅演唱第一段主副歌",
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "tceZC2ns658",
+          "title": "【白銀ノエル】把紅蓮の弓矢唱到變成朗讀會的諾艾爾團長w",
+          "channel_name": "阿崙的熟肉製所",
+          "published_at": null,
+          "duration_seconds": 163,
+          "source_start_seconds": 1649,
+          "attach_type": "track",
+          "track_index": 3,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 4,
@@ -176,7 +204,86 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "LxwhyCuMuAU",
+      "title": "奇行種を披露する天音かなた #shorts #天音かなた #ホロライブ #ホロライブ切り抜き",
+      "channel_name": "ホロライブ切り抜き【満月印】",
+      "published_at": null,
+      "duration_seconds": 16,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "hFp5lSolkhQ",
+      "title": "Mio begins crying because Subaru says what she wanted to say first.[Animated Hololive/Eng sub]",
+      "channel_name": "Yan_noka[EN]",
+      "published_at": null,
+      "duration_seconds": 164,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "hUiwsNviuYY",
+      "title": "【白銀ノエル】団長の歌うライオンがもはや芸術の域【ライオン(マクロスF)歌枠より】",
+      "channel_name": "ぶいてぇちゃんねる",
+      "published_at": null,
+      "duration_seconds": 305,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "mY3727OhBHU",
+      "title": "[Hololive][Holostars] Weekly Idol Behavior #13 Sept. 14 to Sept. 20 2020",
+      "channel_name": "Ponkotsu Subs",
+      "published_at": null,
+      "duration_seconds": 565,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "nFQhvhg9QSk",
+      "title": "Concierto Hololive (cover) [Sub-Español] [Hololive] [VTuber]",
+      "channel_name": "Otsalia",
+      "published_at": null,
+      "duration_seconds": 15462,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "uLfPTqD_T2I",
+      "title": "【ホロライブ】難易度が高過ぎる団長のイントロ(?)クイズ【白銀ノエル】",
+      "channel_name": "TaGの推し事部屋",
+      "published_at": null,
+      "duration_seconds": 255,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b105",
   "source_generated_at": "2026-12-14T11:00:00Z"
 }

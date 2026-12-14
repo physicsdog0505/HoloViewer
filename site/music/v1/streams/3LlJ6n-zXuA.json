@@ -19,7 +19,7 @@
   "track_count": 7,
   "playable_track_count": 7,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 23,
   "tracks": [
     {
       "track_index": 1,
@@ -35,7 +35,21 @@
         "猫又おかゆ"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "PMPEAf3PEJI",
+          "title": "【歌詞付き】言って。(itte)・ヨルシカ(yorushika)【猫又おかゆ/歌枠(2022/4/5)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 242,
+          "source_start_seconds": 279,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 2,
@@ -51,7 +65,21 @@
         "猫又おかゆ"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "fxCgILp12bY",
+          "title": "【歌詞付き】EYE・Kanaria【猫又おかゆ/歌枠(2022/4/5)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 135,
+          "source_start_seconds": 683,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 3,
@@ -67,7 +95,21 @@
         "猫又おかゆ"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "S3ph1wGPq0o",
+          "title": "【歌詞付き】少女レイ(Shojo Rei)・みきとP(mikitop)【猫又おかゆ/歌枠(2022/4/5)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 289,
+          "source_start_seconds": 1036,
+          "attach_type": "track",
+          "track_index": 3,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 4,
@@ -83,7 +125,34 @@
         "猫又おかゆ"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "V5w6xiK7c-E",
+          "title": "【歌詞付き】フォニイ(phony)・ツミキ(Tsumiki)【猫又おかゆ/歌枠(2022/4/5)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 194,
+          "source_start_seconds": 1487,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "tAguB7Lbx0g",
+          "title": "かみかみで恥ずかしがるおかゆんが可愛い『フォニイ』【猫又おかゆ/歌枠(2022/4/5)】#shorts",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 46,
+          "source_start_seconds": 1487,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 5,
@@ -99,7 +168,21 @@
         "猫又おかゆ"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "at1qP-6c2cA",
+          "title": "【歌詞付き】踊(odo)・Ado【猫又おかゆ/歌枠(2022/4/5)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 220,
+          "source_start_seconds": 1815,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 6,
@@ -115,7 +198,34 @@
         "猫又おかゆ"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "6xd1eq4vfMQ",
+          "title": "【歌詞付き】神っぽいな(kamippoina)・ピノキオピー(pinokiop)【猫又おかゆ/歌枠(2022/4/5)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 204,
+          "source_start_seconds": 2182,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "Mfm231-0lbM",
+          "title": "イケボで聞かせるおかゆんの『神っぽいな』が最高にカッコいい!【猫又おかゆ/歌枠(2022/4/5)】#shorts",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 45,
+          "source_start_seconds": 2182,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 7,
@@ -131,7 +241,21 @@
         "猫又おかゆ"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "BX8Z1lIbKeY",
+          "title": "【歌詞付き】ロウワー(lower)・ぬゆり(nuyuri)【猫又おかゆ/歌枠(2022/4/5)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 234,
+          "source_start_seconds": 2685,
+          "attach_type": "track",
+          "track_index": 7,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     }
   ],
   "talk_chapters": [
@@ -152,7 +276,190 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "04jKXfgzu-A",
+      "title": "湊あくあから歌の好みを把握されている猫又おかゆw【猫又おかゆホロライブ切り抜き】",
+      "channel_name": "ほろこれ[ホロライブ切り抜き]",
+      "published_at": null,
+      "duration_seconds": 135,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "5BLPPOa3zl8",
+      "title": "Okayu receives a video letter from Hikakin (One of the most famous Japanese Youtubers) [Hololive]",
+      "channel_name": "Sushi Clips",
+      "published_at": null,
+      "duration_seconds": 74,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "8XG_eq9BG84",
+      "title": "【猫又おかゆ】口の中が狭いことで声が軽くなることを説明するおかゆ【ホロライブ切り抜き】",
+      "channel_name": "切り抜きちゃんねる",
+      "published_at": null,
+      "duration_seconds": 114,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "CmISJ3K2coo",
+      "title": "【Hololive】欸你講就講,用不著一直示範吧!如果小粥說話的聲音,跟唱歌一樣性感的話【貓又小粥/猫又おかゆ/Okayu】",
+      "channel_name": "RainLove雨雨",
+      "published_at": null,
+      "duration_seconds": 79,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "DQLuRMAugJc",
+      "title": "「緊張した」と言いながら最高の歌声を聞かせてくれるおかゆん『踊』【猫又おかゆ/歌枠(2022/4/5)】#shorts",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 47,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "MqVF81X47rk",
+      "title": "【ホロライブ切り抜き】おかゆんのかわいいシーンまとめ(2022.04.15)【猫又おかゆ】",
+      "channel_name": "初風",
+      "published_at": null,
+      "duration_seconds": 64,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "N_0MJkSDvqo",
+      "title": "【Hololive】唱完歌後覺得鬆了一口氣的小粥,發覺自己這一瞬間好像Chikawa,於是開始學了起來,好可愛【貓又小粥/猫又おかゆ/Okayu】",
+      "channel_name": "RainLove雨雨",
+      "published_at": null,
+      "duration_seconds": 72,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "OxrMrtPNbnk",
+      "title": "【4/5】ホロライブの昨日の見所まとめてみました【桃鈴ねね・博衣こより・猫又おかゆ・ラプラス・兎田ぺこら・星街すいせい・沙花叉クロヱ・戌神ころね・赤井はあと・大空スバル/ホロライブ切り抜き】",
+      "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
+      "published_at": null,
+      "duration_seconds": 1226,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "RpkZU1_lm-E",
+      "title": "Okayu talks the way she sings and ends up very sexy [Hololive/Eng sub]",
+      "channel_name": "Sushi Clips",
+      "published_at": null,
+      "duration_seconds": 57,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "hqJL1ormVlU",
+      "title": "마린 선장과 오카유 논란 (홀로라이브 / 네코마타 오카유)",
+      "channel_name": "로딩",
+      "published_at": null,
+      "duration_seconds": 215,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "lTyjExjEEA0",
+      "title": "最後の一言に艶っぽさが滲むおかゆんの『EYE』がサイコー【猫又おかゆ/歌枠(2022/4/5)】#shorts",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 49,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "q21f9eo57qc",
+      "title": "【猫又おかゆ】マリンとセンシティブな通話をすることを妄想するおかゆ【ホロライブ切り抜き】",
+      "channel_name": "切り抜きちゃんねる",
+      "published_at": null,
+      "duration_seconds": 189,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "rXDWaftEEI0",
+      "title": "【猫又おかゆ】今年は「おかころ」ではなく「ころおか」になるかもしれないと思うおかゆ【ホロライブ切り抜き】",
+      "channel_name": "切り抜きちゃんねる",
+      "published_at": null,
+      "duration_seconds": 146,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "yTlEKhHCV-4",
+      "title": "【Hololive】貓狗時代已過,現在是狗x貓的時代?小粥請大家持續看著她們未來一年的變化【貓又小粥/おかころ/戌神沁音/貓狗貼貼/沁粥貼貼/OkaKoro】",
+      "channel_name": "RainLove雨雨",
+      "published_at": null,
+      "duration_seconds": 122,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b051",
   "source_generated_at": "2026-12-14T09:35:00Z"
 }

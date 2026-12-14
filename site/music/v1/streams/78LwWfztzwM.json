@@ -19,7 +19,7 @@
   "track_count": 11,
   "playable_track_count": 11,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 2,
   "tracks": [
     {
       "track_index": 1,
@@ -195,7 +195,21 @@
         "Shiranui Flare"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "iQ4Poox6kgI",
+          "title": "[Hololive][Holostars] Weekly Highlights #5 Idols being Idols pt. 5",
+          "channel_name": "Ponkotsu Subs",
+          "published_at": null,
+          "duration_seconds": 353,
+          "source_start_seconds": 3398,
+          "attach_type": "track",
+          "track_index": 11,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     }
   ],
   "talk_chapters": [
@@ -216,7 +230,21 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "q2rZ7GeyVUY",
+      "title": "【不知火フレア】20万人記念歌枠ダイジェスト(フェード)【歌枠】",
+      "channel_name": "ERAN",
+      "published_at": null,
+      "duration_seconds": 138,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b108",
   "source_generated_at": "2026-12-14T11:10:00Z"
 }

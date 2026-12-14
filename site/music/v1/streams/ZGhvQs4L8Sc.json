@@ -19,7 +19,7 @@
   "track_count": 12,
   "playable_track_count": 12,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 7,
   "tracks": [
     {
       "track_index": 1,
@@ -35,7 +35,21 @@
         "Shirogane Noel"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "ffj9fpFDBo8",
+          "title": "Small Compilation of Kousui Versions [Hololive/EN Subbed]",
+          "channel_name": "IonXepH",
+          "published_at": null,
+          "duration_seconds": 340,
+          "source_start_seconds": 439,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 2,
@@ -232,7 +246,86 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "1QiaTuR3lSo",
+      "title": "The Disappearance of Noel Shirogane('s Voice Coach)",
+      "channel_name": "S-Panda VTuber Translations",
+      "published_at": null,
+      "duration_seconds": 88,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "90EQvhqR234",
+      "title": "Boing boing Vtuber compilation Part 1 ボインボイン Vtuber まとめ",
+      "channel_name": "akarineko kari 明かり猫 佳里",
+      "published_at": null,
+      "duration_seconds": 884,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "AaZ9_WL80Us",
+      "title": "【hololive】今週一番聴かれた曲は?ホロライブ歌ってみた週間ランキング 50 most viewed song this week(2020/12/12~12/19)【毎週配信】",
+      "channel_name": "ホロ歌は癒しの万能薬hololive songs",
+      "published_at": null,
+      "duration_seconds": 1052,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "MQbmzf9AqA4",
+      "title": "音程が変化球すぎて聴いてる側が、\"原曲の面影が無くなる\"と失笑させるキセキの歌姫が2年ぶりに香水を歌ったらまさかの結果にwww【ホロライブ 切り抜き 白銀ノエル 歌枠】",
+      "channel_name": "毎日ホロライブ",
+      "published_at": null,
+      "duration_seconds": 324,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "OFO552ZCr14",
+      "title": "マリン船長が歌う「香水」がホロライブメンバーでいちばんテキトーだった【ホロライブ 切り抜き】",
+      "channel_name": "はやこじ",
+      "published_at": null,
+      "duration_seconds": 73,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "SXOLSgHsSag",
+      "title": "[Hololive] [Holostars] Weekly Idol Highlights #6",
+      "channel_name": "Ponkotsu Subs",
+      "published_at": null,
+      "duration_seconds": 396,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b108",
   "source_generated_at": "2026-12-14T11:10:00Z"
 }

@@ -19,7 +19,7 @@
   "track_count": 12,
   "playable_track_count": 12,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 27,
   "tracks": [
     {
       "track_index": 1,
@@ -51,7 +51,21 @@
         "Sakura Miko"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "CwrimQwAYy4",
+          "title": "ホロライブでチェンソーマンOP『KICK BACK』【ホロライブMAD】",
+          "channel_name": "ホロライブ速報【切り抜きch】",
+          "published_at": null,
+          "duration_seconds": 284,
+          "source_start_seconds": 870,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 3,
@@ -115,7 +129,34 @@
         "Sakura Miko"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "Sh3fIcSb0Ss",
+          "title": "Ten Holomen sang I'm Your Treasure Box [hololive/ Eng sub]",
+          "channel_name": "Matu [hololive clips]",
+          "published_at": null,
+          "duration_seconds": 251,
+          "source_start_seconds": 2286,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "aGXzFhRrdec",
+          "title": "【マリ箱】マリン船長のオリ曲｢I'm Your Treasure Box｣を歌うホロメンのセリフまとめw【ホロライブ切り抜き/宝鐘マリン/マリ箱】",
+          "channel_name": "ddd",
+          "published_at": null,
+          "duration_seconds": 552,
+          "source_start_seconds": 2286,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 7,
@@ -147,7 +188,164 @@
         "Sakura Miko"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "7DDQJGkWWls",
+          "title": "スタジオで収録した自分の声が可愛いと気付き機材を新調するさくらみこ【切り抜き/ホロライブ】",
+          "channel_name": "ホロライブこれくしょん",
+          "published_at": null,
+          "duration_seconds": 152,
+          "source_start_seconds": 3060,
+          "attach_type": "track",
+          "track_index": 8,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "B3KsX12g12A",
+          "title": "櫻巫女看船長的MV~是懷抱著偷瞄H本的心情來看的ww【hololive】 【Vtuber精華】【櫻巫女】",
+          "channel_name": "角卷綿羊x赤井心豚牧場",
+          "published_at": null,
+          "duration_seconds": 100,
+          "source_start_seconds": 3060,
+          "attach_type": "track",
+          "track_index": 8,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "Im1gqK5qQ3Q",
+          "title": "収録スタジオでのビジネスモードな自分を完全再現するみこち【ホロライブ切り抜き/さくらみこ】",
+          "channel_name": "ゴトー",
+          "published_at": null,
+          "duration_seconds": 359,
+          "source_start_seconds": 3060,
+          "attach_type": "track",
+          "track_index": 8,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "LG4TQAVigXE",
+          "title": "「原來Miko的聲音其實超可愛 !?」用了錄音室的專業麥克風,決定更新器材的Miko親w【櫻巫女】【hololive中文】",
+          "channel_name": "貓壞掉【VTuber剪輯翻譯】",
+          "published_at": null,
+          "duration_seconds": 138,
+          "source_start_seconds": 3060,
+          "attach_type": "track",
+          "track_index": 8,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "OORJOeSMTnw",
+          "title": "In the studio, Miko transforms into a more polished version.【Sakura Miko】",
+          "channel_name": "Hololive in English and Japanese",
+          "published_at": null,
+          "duration_seconds": 147,
+          "source_start_seconds": 3060,
+          "attach_type": "track",
+          "track_index": 8,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "VbXge8bwgmw",
+          "title": "【11/15】ねねこよ逆凸とデ○ズニーほか【さくらみこ/桃鈴ねね/ラプラス・ダークネス/風真いろは/博衣こより/ホロライブ切り抜き】",
+          "channel_name": "こより情報局【ホロライブ切り抜き】",
+          "published_at": null,
+          "duration_seconds": 197,
+          "source_start_seconds": 3060,
+          "attach_type": "track",
+          "track_index": 8,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "aliXPro5TQI",
+          "title": "櫻巫女論枕頭的重要性~有了好枕頭,終於能一覺到天亮了!【櫻巫女】【hololive中文】",
+          "channel_name": "貓壞掉【VTuber剪輯翻譯】",
+          "published_at": null,
+          "duration_seconds": 93,
+          "source_start_seconds": 3060,
+          "attach_type": "track",
+          "track_index": 8,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "ereoZ5nc5Q4",
+          "title": "枕の大事さを語るみこち【ホロライブ切り抜き/さくらみこ】",
+          "channel_name": "切り抜き阿鼻叫喚",
+          "published_at": null,
+          "duration_seconds": 96,
+          "source_start_seconds": 3060,
+          "attach_type": "track",
+          "track_index": 8,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "nd-_mZt1dhs",
+          "title": "まるで別人?よそ行きの声で配信するさくらみこ【ホロライブ切り抜き】",
+          "channel_name": "ホロライブ切り抜きch　くろな",
+          "published_at": null,
+          "duration_seconds": 60,
+          "source_start_seconds": 3060,
+          "attach_type": "track",
+          "track_index": 8,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "xqfWD5BjnXs",
+          "title": "秒でバレる嘘をつくよそ行きみこちが可愛すぎるwww【ホロライブ切り抜き/ さくらみこ 】",
+          "channel_name": "あてぃしは可愛いにぇ 【ホロライブ・さくらみこ切り抜きCh.】",
+          "published_at": null,
+          "duration_seconds": 120,
+          "source_start_seconds": 3060,
+          "attach_type": "track",
+          "track_index": 8,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "zCI-xlmseYU",
+          "title": "最近、枕を買い替えた話しをするみこち【さくらみこ切り抜き/Sakura Miko Clips】【ホロライブ切り抜き】",
+          "channel_name": "さくらみこ切り抜き隊",
+          "published_at": null,
+          "duration_seconds": 93,
+          "source_start_seconds": 3060,
+          "attach_type": "track",
+          "track_index": 8,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "zY_kkHXLP0c",
+          "title": "彗醬的新歌有練了喔 ! 但是真的太難了沒辦法唱啦 ! 不要再點歌了 !【さくらみこ/星街すいせい】",
+          "channel_name": "星火(セイカ) Clip",
+          "published_at": null,
+          "duration_seconds": 229,
+          "source_start_seconds": 3060,
+          "attach_type": "track",
+          "track_index": 8,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 9,
@@ -232,7 +430,164 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "0Pz2XRxQ6vc",
+      "title": "みこちの歌声で船長のダンスを堪能する(歌詞つき)【さくらみこ/宝鐘マリン/ホロライブ切り抜き/マリ箱/I'm Your Treasure Box】",
+      "channel_name": "ホロタロの切り抜き置場",
+      "published_at": null,
+      "duration_seconds": 251,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "HLr0irdLqks",
+      "title": "【KICK BACK】よねちごめんだ余【ホロライブ切り抜き/さくらみこ】 #shorts",
+      "channel_name": "Holopon【ホロライブ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 21,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "HcW5gcWMG14",
+      "title": "Miko shares her unique sense on why she watches Marine's music video again [hololive/ Eng sub]",
+      "channel_name": "Matu [hololive clips]",
+      "published_at": null,
+      "duration_seconds": 88,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "IOho63lFQs4",
+      "title": "「終わってんね」に力を入れるホロメン達【ホロライブ/切り抜き】 #shorts",
+      "channel_name": "名無し",
+      "published_at": null,
+      "duration_seconds": 19,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Id6LOYyevm4",
+      "title": "\"비빗또밧또붓또시떼\" 를 연습하고 있는 미코ㅋㅋㅋㅋㅋ [홀로라이브 사쿠라 미코]",
+      "channel_name": "클립애호가 Clip Devotee",
+      "published_at": null,
+      "duration_seconds": 111,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Nasckdhj7yQ",
+      "title": "KICKBACKを歌の最中ひき逃げされたみこち【さくらみこ/星街すいせい】【ホロライブミーム】",
+      "channel_name": "エリック上田【地脈の民】",
+      "published_at": null,
+      "duration_seconds": 22,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "RzNEtjlyD1o",
+      "title": "みこちの人生リセットボタンぽちーw【さくらみこ/ホロライブ/hololive】#shorts",
+      "channel_name": "RAY35LEM",
+      "published_at": null,
+      "duration_seconds": 18,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "gtNbzQtbej4",
+      "title": "【いつもの】みこちのうろ覚えなウルトラソウル!【ホロライブ切り抜き/さくらみこ】",
+      "channel_name": "ホロぴっく【ホロライブ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 41,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "jdn5xkEUlvs",
+      "title": "【KICK BACK】百鬼あやめにぶつかり本家MVの様に飛んでいくさくらみこw【ホロライブ/チェンソーマン/米津玄師】",
+      "channel_name": "ddd",
+      "published_at": null,
+      "duration_seconds": 14,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "wBpzOIUac9k",
+      "title": "Miko mentions about she can't change her Twitter name【Hololive】",
+      "channel_name": "PuniPuniClips",
+      "published_at": null,
+      "duration_seconds": 38,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "yMgb0HPQwHY",
+      "title": "Horrorlive【Hololive】",
+      "channel_name": "3FatRick",
+      "published_at": null,
+      "duration_seconds": 30,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "z2R3hhfpIXY",
+      "title": "ご機嫌にチェンソーマンのOPを歌っていたら余の超級覇王電影弾に轢かれるさくらみこ【#shorts /ホロライブ切り抜き】",
+      "channel_name": "ホロライブ速報【切り抜きch】",
+      "published_at": null,
+      "duration_seconds": 35,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b034",
   "source_generated_at": "2026-12-14T06:05:00Z"
 }

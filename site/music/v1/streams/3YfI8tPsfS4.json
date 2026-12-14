@@ -19,7 +19,7 @@
   "track_count": 7,
   "playable_track_count": 7,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 3,
   "tracks": [
     {
       "track_index": 1,
@@ -152,7 +152,47 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "RsA7etk8qBk",
+      "title": "[ Hololive ] pon Tokino Sora forgot to turn bgm ON and singing in acapella [ Eng Sub ]",
+      "channel_name": "Yukira ch.",
+      "published_at": null,
+      "duration_seconds": 368,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "hRg9lu6bbDo",
+      "title": "【貴重アカペラ】そらちゃんBGMがかかってると思いアカペラになってしまう【ホロライブ切り抜き/ときのそら】#shorts",
+      "channel_name": "ナメクジ勇者Games",
+      "published_at": null,
+      "duration_seconds": 20,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "z9nuOZcWMGA",
+      "title": "慣れてないPCで音が無く気付かずにアカペラで歌ってしまっていたそらちゃんが可愛いすぎる【ホロライブ/ときのそら/切り抜き】",
+      "channel_name": "ナメクジ勇者Games",
+      "published_at": null,
+      "duration_seconds": 113,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b057",
   "source_generated_at": "2026-12-14T10:05:00Z"
 }

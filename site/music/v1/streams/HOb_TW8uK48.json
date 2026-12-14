@@ -23,7 +23,7 @@
   "track_count": 12,
   "playable_track_count": 12,
   "talk_chapter_count": 3,
-  "clip_count": 0,
+  "clip_count": 8,
   "tracks": [
     {
       "track_index": 1,
@@ -56,7 +56,21 @@
         "戌神ころね"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "AIrZgpiQky4",
+          "title": "㊗DB40周年!【悟空、ピッコロ、フリーザ】がやって来た!みこちはZ戦士になれるか?ボイス、必殺技付き【ホロライブ切り抜き/さくらみこ/ソウルキャリバー6/ドラゴンボール/宝鐘マリン/白銀ノエル】",
+          "channel_name": "のんびりホロぴっく【ホロライブ切り抜き】",
+          "published_at": null,
+          "duration_seconds": 730,
+          "source_start_seconds": 537,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 3,
@@ -219,7 +233,21 @@
         "Murasaki Shion"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "o5lKRFAcFIE",
+          "title": "12/8 草コメント数ランキング第6位 #紫咲シオン 0時間22分ごろ",
+          "channel_name": "ホロライブの草コメ",
+          "published_at": null,
+          "duration_seconds": 60,
+          "source_start_seconds": 3424,
+          "attach_type": "track",
+          "track_index": 12,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     }
   ],
   "talk_chapters": [
@@ -248,7 +276,86 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "G4AlE8-uW-I",
+      "title": "【歌詞付き】限界突破×サバイバー(GenkaitppaSurvivor)・氷川きよし(HikawaKiyoshi)【紫咲シオン/3DLive(2024/12/8)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 233,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Ky8gPsNgvfg",
+      "title": "【12月8日】ホロライブ草コメントランキング TOP10 Hololive funny moments ※ネタバレあり",
+      "channel_name": "ホロライブの草コメ",
+      "published_at": null,
+      "duration_seconds": 611,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Mih77P0N-Uw",
+      "title": "Thank you, Murasaki Shion! 【Tribute MV】",
+      "channel_name": "Boubon Clipper Ch.",
+      "published_at": null,
+      "duration_seconds": 228,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "NlqJo1u4c6k",
+      "title": "【歌詞付き】Snow halation・μ's【紫咲シオン/兎田ぺこら/沙花叉クロヱ/Gawr Gura/3DLive(2024/12/8)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 259,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "VRGjVLnc-nQ",
+      "title": "무라사키 시온....졸업...",
+      "channel_name": "Blue Guppy Ch. 青グッピー",
+      "published_at": null,
+      "duration_seconds": 109,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "wKh5Xiz_3wI",
+      "title": "Snow halation - μ's【紫咲シオン/兎田ぺこら/Gawr Gura/沙花叉クロヱ】【歌詞中文翻譯】",
+      "channel_name": "Fir3k0",
+      "published_at": null,
+      "duration_seconds": 260,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "w3-b004",
   "source_generated_at": "2026-12-13T19:35:00Z"
 }

@@ -19,7 +19,7 @@
   "track_count": 11,
   "playable_track_count": 11,
   "talk_chapter_count": 12,
-  "clip_count": 0,
+  "clip_count": 18,
   "tracks": [
     {
       "track_index": 1,
@@ -35,7 +35,21 @@
         "AZKi"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "_T6FS8MaeAM",
+          "title": "【歌詞付き】悲しみの向こうへ(KanashiminoMukoue)・いとうかなこ(ItouKanako)【AZKi/歌枠(2025/2/15)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 257,
+          "source_start_seconds": 490,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 2,
@@ -51,7 +65,21 @@
         "AZKi"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "IT71mf6AEGw",
+          "title": "【歌詞付き】それが、愛でしょう(Sorega,Aideshou)・下川みくに(ShimokawaMikuni)【AZKi/歌枠(2025/2/15)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 312,
+          "source_start_seconds": 903,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 3,
@@ -67,7 +95,21 @@
         "AZKi"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "vxD7OsNAyIk",
+          "title": "【歌詞付き】荒野のヒース(Koya no Heath)・AKINO from bless4【AZKi/歌枠(2025/2/15)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 337,
+          "source_start_seconds": 1371,
+          "attach_type": "track",
+          "track_index": 3,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 4,
@@ -99,7 +141,21 @@
         "AZKi"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "0RmFJFGtuGc",
+          "title": "【歌詞付き】Trust in you・sweet ARMS【AZKi/歌枠(2025/2/15)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 267,
+          "source_start_seconds": 2285,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 6,
@@ -115,7 +171,21 @@
         "AZKi"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "PnyJEYAAv6Q",
+          "title": "【歌詞付き】破滅の純情(Hametsunojunjou)・ワルキューレ(walkure)【AZKi/歌枠(2025/2/15)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 264,
+          "source_start_seconds": 2723,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 7,
@@ -131,7 +201,21 @@
         "AZKi"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "oGWe9XIl31E",
+          "title": "【歌詞付き】DISCOTHEQUE・水樹奈々(mizuki nana)【AZKi/歌枠(2025/2/15)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 236,
+          "source_start_seconds": 3229,
+          "attach_type": "track",
+          "track_index": 7,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 8,
@@ -147,7 +231,21 @@
         "AZKi"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "xDF6AB6Taqo",
+          "title": "【歌詞付き】恋は渾沌の隷也(Koi wa Kaosu no Shimobe nari)・後ろから這いより隊G(UshirokarahaiyoritaiG)【AZKi/歌枠(2025/2/15)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 243,
+          "source_start_seconds": 3576,
+          "attach_type": "track",
+          "track_index": 8,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 9,
@@ -163,7 +261,47 @@
         "AZKi"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "_m7E7ZxX31Q",
+          "title": "【歌詞付き】恋愛サーキュレーション(renai circulation)・千石撫子(sengokunadeko)【AZKi/歌枠(2025/2/15)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 252,
+          "source_start_seconds": 3970,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "ict0FvJkMKY",
+          "title": "1時間耐久!AZKiちゃんが歌う「恋愛サーキュレーション」のささやき部分をひたすらループする【AZKi/歌枠(2025/2/15)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 4129,
+          "source_start_seconds": 3970,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "pHKE_eTdnTE",
+          "title": "恋愛サーキュレーション - 千石撫子(花澤香菜)【AZKi】【歌回中文翻譯】",
+          "channel_name": "Fir3k0",
+          "published_at": null,
+          "duration_seconds": 254,
+          "source_start_seconds": 3970,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 10,
@@ -179,7 +317,21 @@
         "AZKi"
       ],
       "version_note": "アンコール",
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "Cjq10A-jCTY",
+          "title": "【歌詞付き】恋せよ女の子(koiseyoonnnanoko)・田村ゆかり(tamurayukari)【AZKi/歌枠(2025/2/15)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 258,
+          "source_start_seconds": 4447,
+          "attach_type": "track",
+          "track_index": 10,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 11,
@@ -195,7 +347,34 @@
         "AZKi"
       ],
       "version_note": "アンコール",
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "OXUtMudHqYQ",
+          "title": "【歌詞付き】オレンジ(orange)・釘宮理恵(kugimiyarie)【AZKi/歌枠(2025/2/15)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 276,
+          "source_start_seconds": 4788,
+          "attach_type": "track",
+          "track_index": 11,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "qEUKbdrU9x8",
+          "title": "オレンジ - 逢坂大河/櫛枝実乃梨/川嶋亜美【AZKi】【歌回中文翻譯】",
+          "channel_name": "Fir3k0",
+          "published_at": null,
+          "duration_seconds": 278,
+          "source_start_seconds": 4788,
+          "attach_type": "track",
+          "track_index": 11,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     }
   ],
   "talk_chapters": [
@@ -296,7 +475,73 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "5JT7NB3l8ec",
+      "title": "悟空的私生子?得知少年的父母是誰後486發出了難以形容的慘叫聲|Subaru：弗力札你帶家長一起來也太扯了吧?|捨棄詠唱的龜派氣功?|生化人篇【PM Park Vtuber剪輯】【大空スバル】",
+      "channel_name": "PM Park【Vtuber剪輯】",
+      "published_at": null,
+      "duration_seconds": 1491,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "OOBg0rT_Lfk",
+      "title": "不是戀愛歌回嗎?!怎麼一開場就出現了伊藤處刑曲?!我們姓氏不是伊藤啊!!!【AZKi x 博衣小夜璃 】【Hololive中文】",
+      "channel_name": "單推AZKiの開拓者",
+      "published_at": null,
+      "duration_seconds": 338,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "QHrtqbQXFps",
+      "title": "失戀的味道…486的悲傷五階段?沮喪/接受/否認?…隨著劇情發展Subaru發現主推的妹子疑似有交往對象…!?|不死的「曉」【PM Park Vtuber剪輯】【大空スバル】",
+      "channel_name": "PM Park【Vtuber剪輯】",
+      "published_at": null,
+      "duration_seconds": 876,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "T7KQiKntqeI",
+      "title": "偷偷約會!|AZKi帶著愉快的心情參加兔子緊急舉辦的大賽、不料隨著比賽進行結果卻跟當初想的完全不同…?|開始搞事?熟悉的兔田最對味!【PM Park Vtuber剪輯】【AZKi/兎田ぺこら】",
+      "channel_name": "PM Park【Vtuber剪輯】",
+      "published_at": null,
+      "duration_seconds": 555,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "gHYyOnBArBg",
+      "title": "holoXのずのーを取り戻す為、あずきちと3本勝負に挑むこよちゃん【博衣こより/AZKi】【ホロライブ切り抜き】",
+      "channel_name": "V-EGAO",
+      "published_at": null,
+      "duration_seconds": 708,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "w2-b028",
   "source_generated_at": "2026-12-14T03:57:00Z"
 }

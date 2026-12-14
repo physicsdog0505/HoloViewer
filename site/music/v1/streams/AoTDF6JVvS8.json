@@ -19,7 +19,7 @@
   "track_count": 8,
   "playable_track_count": 8,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 5,
   "tracks": [
     {
       "track_index": 1,
@@ -147,7 +147,21 @@
         "轟はじめ"
       ],
       "version_note": "Solo",
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "YDyiTb2BDAY",
+          "title": "らでんちゃんのバズってる「まいたけダンス」について気づいたことを話すばんちょーwww【ホロライブ切り抜き/轟はじめ/儒烏風亭らでん/DEV_IS/ReGLOSS】",
+          "channel_name": "DEV_ISちょきちょき",
+          "published_at": null,
+          "duration_seconds": 93,
+          "source_start_seconds": 3864,
+          "attach_type": "track",
+          "track_index": 8,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     }
   ],
   "talk_chapters": [
@@ -168,7 +182,60 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "ArIsJSw3yuQ",
+      "title": "저도 오늘부터 \"어떡해\"가 좋아하는 한글입니다. 【토도로키 하지메】",
+      "channel_name": "츠유 Tsuyu",
+      "published_at": null,
+      "duration_seconds": 63,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ImzWbgUP-WQ",
+      "title": "이 한국말 대테 뭐야?",
+      "channel_name": "호소이누 Hosoinu",
+      "published_at": null,
+      "duration_seconds": 80,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "kDO3wJo3zJE",
+      "title": "はじめ番長の中のヤンデレ像 ○意高すぎる【ホロライブ切り抜き/轟はじめ】",
+      "channel_name": "ばんきちゃ【ホロライブ 轟はじめ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 598,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "xSv18rzf89w",
+      "title": "TikTokにBANCHOが流れてくる度に番長に報告する奏ちゃん【ホロライブ切り抜き/音乃瀬奏/轟はじめ】",
+      "channel_name": "ばんきちゃ【ホロライブ 轟はじめ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 176,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "w3-b014",
   "source_generated_at": "2026-12-14T05:26:00Z"
 }

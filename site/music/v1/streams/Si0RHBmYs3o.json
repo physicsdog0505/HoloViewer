@@ -19,7 +19,7 @@
   "track_count": 9,
   "playable_track_count": 9,
   "talk_chapter_count": 3,
-  "clip_count": 0,
+  "clip_count": 9,
   "tracks": [
     {
       "track_index": 1,
@@ -115,7 +115,47 @@
         "Akai Haato"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "AwhyXj62_8c",
+          "title": "【hololive】What did Akai Haato do on her three week break?【Haachama Vtuber translation, Eng Sub】",
+          "channel_name": "miyuu【hololive ENG translation Vtuber clips】",
+          "published_at": null,
+          "duration_seconds": 197,
+          "source_start_seconds": 2174,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "E3sgQdM3oaw",
+          "title": "毎日ホロメンにだる絡みをしていたはあちゃま【赤井はあと/ホロライブ】",
+          "channel_name": "ホロライブ切り抜き隊",
+          "published_at": null,
+          "duration_seconds": 170,
+          "source_start_seconds": 2174,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "I4fTCO5kSLs",
+          "title": "【hololive】Akai Haato can now wink. 【Haachama Vtuber translation, Eng Sub】",
+          "channel_name": "miyuu【hololive ENG translation Vtuber clips】",
+          "published_at": null,
+          "duration_seconds": 13,
+          "source_start_seconds": 2174,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 7,
@@ -163,7 +203,21 @@
         "Akai Haato"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "bGr1WFypd2E",
+          "title": "【赤井はあと/Haachama】夜に駆ける【中日字幕】",
+          "channel_name": "チェーン",
+          "published_at": null,
+          "duration_seconds": 266,
+          "source_start_seconds": 3440,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     }
   ],
   "talk_chapters": [
@@ -192,7 +246,73 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "NIbu823WSsE",
+      "title": "[湊あくあ] 跟著阿夸一起扁安德 (Vtuber中文翻譯)",
+      "channel_name": "Karasgee",
+      "published_at": null,
+      "duration_seconds": 111,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "XddVbIVNGQk",
+      "title": "[赤井はあと]哈洽馬與露娜的章魚燒(Vtuber中文翻譯)",
+      "channel_name": "Karasgee",
+      "published_at": null,
+      "duration_seconds": 185,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "_sJCuDKwYYE",
+      "title": "[潤羽るしあ]男恐的粽子及善良的蜘蛛君(Vtuber中文翻譯)",
+      "channel_name": "Karasgee",
+      "published_at": null,
+      "duration_seconds": 81,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "pqeHmJObpYg",
+      "title": "[Vtuber 中文翻譯]   我 嚇我自己   (赤井はあと/Haachama)",
+      "channel_name": "Karasgee",
+      "published_at": null,
+      "duration_seconds": 242,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "x7fNze2h7nY",
+      "title": "[赤井はあと]有史以來最酷的宣傳片(Vtuber中文翻譯)",
+      "channel_name": "Karasgee",
+      "published_at": null,
+      "duration_seconds": 80,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b102",
   "source_generated_at": "2026-12-14T12:05:00Z"
 }

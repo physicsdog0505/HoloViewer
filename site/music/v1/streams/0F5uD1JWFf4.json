@@ -23,7 +23,7 @@
   "track_count": 6,
   "playable_track_count": 6,
   "talk_chapter_count": 5,
-  "clip_count": 0,
+  "clip_count": 7,
   "tracks": [
     {
       "track_index": 1,
@@ -75,7 +75,21 @@
         "Momosuzu Nene"
       ],
       "version_note": "由大空昴、白上吹雪、大神澪、桃鈴音音擔任背景合聲與呼喊",
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "e2WMaZfDKNQ",
+          "title": "学園天国with大空合唱団【常闇トワ/ホロライブ4期生】#shorts",
+          "channel_name": "ホロライブンブンブン",
+          "published_at": null,
+          "duration_seconds": 54,
+          "source_start_seconds": 1295,
+          "attach_type": "track",
+          "track_index": 3,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 4,
@@ -176,7 +190,86 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "1iPOUZhn8F8",
+      "title": "5 members are packed tightly in Towa's 2-tatami mat-sized soundproof room [Hololive Eng Sub]",
+      "channel_name": "PuniPuniClips",
+      "published_at": null,
+      "duration_seconds": 70,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "AHaVZbPZmEA",
+      "title": "Towa Having a Blast Singing with Subaru, Fubuki, Mio and Nene as Her Backing Singers at Her Place",
+      "channel_name": "Kiriku Translation",
+      "published_at": null,
+      "duration_seconds": 186,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "J8Lxy8QyVFo",
+      "title": "歌枠にホロメンが大集結した結果、ギッチギチの防音室でカラオケ会が始まる常闇トワ【ホロライブ切り抜き】",
+      "channel_name": "ホロライブ速報【切り抜きch】",
+      "published_at": null,
+      "duration_seconds": 373,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "NOxlJAFDkSs",
+      "title": "【7/17】ホロライブの昨日の見所まとめてみました【兎田ぺこら・常闇トワ・ときのそら・博衣こより・宝鐘マリン・不知火フレア・紫咲シオン/ホロライブ切り抜き】",
+      "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
+      "published_at": null,
+      "duration_seconds": 2186,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "RSGWWwaTXzg",
+      "title": "【大空合唱部】Towa大人歌回,突然變成線下5人合唱團,超爆笑歡樂氣氛【常闇トワ/白上フブキ/大空スバル/大神ミオ/桃鈴ねね】",
+      "channel_name": "KenSanけんさん",
+      "published_at": null,
+      "duration_seconds": 377,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "xzxQj7sKr58",
+      "title": "歌回突發線下五人合唱團...害Towa的房間都被塞滿了w【常闇トワ】【常闇永遠】【白上フブキ/大空スバル/大神ミオ/桃鈴ねね】【Vtuber中文翻譯】",
+      "channel_name": "タク-ふーみ專門店",
+      "published_at": null,
+      "duration_seconds": 87,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b018",
   "source_generated_at": "2026-12-14T09:30:00Z"
 }

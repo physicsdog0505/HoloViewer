@@ -19,7 +19,7 @@
   "track_count": 23,
   "playable_track_count": 23,
   "talk_chapter_count": 3,
-  "clip_count": 0,
+  "clip_count": 13,
   "tracks": [
     {
       "track_index": 1,
@@ -387,7 +387,60 @@
         "湊あくあ"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "TuiW86fIvO8",
+          "title": "阿夸炭新衣裝!!這絕對可愛啊!!!只是夸寶貼出的剪影 怎麼和披露的縮圖不太一樣...似乎露出洗波了耶?【湊あくあ】【hololive中文/精華】",
+          "channel_name": "Dar烤肉!",
+          "published_at": null,
+          "duration_seconds": 149,
+          "source_start_seconds": 10680,
+          "attach_type": "track",
+          "track_index": 23,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "VMZzWQpRuxI",
+          "title": "古き良き平成のテレビ番組の話でコメ欄と大盛り上がりする湊あくあw【ホロライブ/切り抜き】",
+          "channel_name": "VTuber速報",
+          "published_at": null,
+          "duration_seconds": 388,
+          "source_start_seconds": 10680,
+          "attach_type": "track",
+          "track_index": 23,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "gqiVFuJeZIA",
+          "title": "【10分まとめ】湊あくあ 名言集 100選",
+          "channel_name": "切り抜きすぎて",
+          "published_at": null,
+          "duration_seconds": 600,
+          "source_start_seconds": 10680,
+          "attach_type": "track",
+          "track_index": 23,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "yljQlf3GSGg",
+          "title": "新衣装のシルエットで告知で出してない「しっぽ」を出してしまい焦り散らかす湊あくあw【切り抜き/ホロライブ】",
+          "channel_name": "ホロライブこれくしょん",
+          "published_at": null,
+          "duration_seconds": 207,
+          "source_start_seconds": 10680,
+          "attach_type": "track",
+          "track_index": 23,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     }
   ],
   "talk_chapters": [
@@ -416,7 +469,125 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "7lao7CeWTo0",
+      "title": "Aqua announce her new outfit! [Hololive Clip]",
+      "channel_name": "Still Onion TL",
+      "published_at": null,
+      "duration_seconds": 74,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "H0cve8CG1XI",
+      "title": "【歌詞付き】Fantastic future・田村ゆかり(tamurayukari)【湊あくあ/歌枠(2024/6/12)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 252,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Lg6v8ciGMkI",
+      "title": "【歌詞付き】motto☆派手にね!(mottoHadenine)・戸松遥(tomatsuharuka)【湊あくあ/歌枠(2024/6/12)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 277,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "QyMh_JPPJNg",
+      "title": "【歌詞付き】ブルーバード(Blue Bird)・いきものがかり(ikimonogakari)【湊あくあ/歌枠(2024/6/12)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 214,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "SFm98GTv11E",
+      "title": "【歌詞付き】雪、無音、窓辺にて。(Yuki,Muon,Madobenite)・茅原実里(ChiharaMinori)【湊あくあ/歌枠(2024/6/12)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 262,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "UqsTiP9URG4",
+      "title": "【歌詞付き】This game・鈴木このみ(SuzukiKonomi)【湊あくあ/歌枠(2024/6/12)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 282,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "_sPs9Kh1qG4",
+      "title": "(조금 절어도)노래 부르는게 신나는 아쿠아 [홀로라이브 / 미나토 아쿠아]",
+      "channel_name": "칭찬은 메이드를 춤추게 한다",
+      "published_at": null,
+      "duration_seconds": 304,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "cBKZPSCRQ0c",
+      "title": "【歌詞付き】DISCOTHEQUE・水樹奈々(mizuki nana)【湊あくあ/歌枠(2024/6/12)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 236,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "gRtVrKJeCPk",
+      "title": "【歌詞付き】Rising Hope・LiSA【湊あくあ/歌枠(2024/6/12)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 250,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "w3-b020",
   "source_generated_at": "2026-12-14T07:30:00Z"
 }

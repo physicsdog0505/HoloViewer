@@ -26,7 +26,7 @@
   "track_count": 11,
   "playable_track_count": 11,
   "talk_chapter_count": 1,
-  "clip_count": 0,
+  "clip_count": 12,
   "tracks": [
     {
       "track_index": 1,
@@ -58,7 +58,21 @@
         "Ninomae Ina'nis"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "Jr9YldOQtjI",
+          "title": "Ina Sings - Idol (YOASOBI / Oshi No Ko)",
+          "channel_name": "Flameium Ch.",
+          "published_at": null,
+          "duration_seconds": 214,
+          "source_start_seconds": 341,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 3,
@@ -193,7 +207,21 @@
         "Ninomae Ina'nis"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "ridZWpGWhEg",
+          "title": "𝗜𝗻𝗮 𝗶𝘀 𝗯𝗲𝗶𝗻𝗴 𝗴𝗼𝗼𝗳𝘆 𝘄𝗶𝘁𝗵 𝗲𝘃𝗲𝗿𝘆𝗼𝗻𝗲 𝗮𝗳𝘁𝗲𝗿 𝘁𝗵𝗲 𝟯𝗗 𝗹𝗶𝘃𝗲",
+          "channel_name": "Vaan Ch.",
+          "published_at": null,
+          "duration_seconds": 161,
+          "source_start_seconds": 2597,
+          "attach_type": "track",
+          "track_index": 10,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 11,
@@ -209,7 +237,21 @@
         "Ninomae Ina'nis"
       ],
       "version_note": "新原創曲首次公開演唱",
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "rpzPWLC5l5E",
+          "title": "🎵 バグ 中日歌詞【Ninomae Ina'nis🐙 x Gawr Gura🔱 x 宝鐘マリン🏴‍☠️ x 桃鈴ねね🍑🥟 x 雪花ラミィ☃】【hololive中文】",
+          "channel_name": "咖哩歐趴糖",
+          "published_at": null,
+          "duration_seconds": 181,
+          "source_start_seconds": 2933,
+          "attach_type": "track",
+          "track_index": 11,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     }
   ],
   "talk_chapters": [
@@ -222,7 +264,125 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "-zzw875JTbY",
+      "title": "Ina couldn't have done the 3D Live without Bae? 【Hololive EN】",
+      "channel_name": "Random Tako",
+      "published_at": null,
+      "duration_seconds": 176,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "GjUhi1iorag",
+      "title": "They gave Ina and Calli too much power 【Hololive EN】",
+      "channel_name": "Random Tako",
+      "published_at": null,
+      "duration_seconds": 33,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "IYmHPZwIp-c",
+      "title": "日本の曲だけが許されてる大人の事情を話すIRyS【ホロライブ切り抜き / 英語解説】",
+      "channel_name": "がるぜん",
+      "published_at": null,
+      "duration_seconds": 215,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "VQg3zVdpMxc",
+      "title": "Flare got her dream comes true【HoloEN】",
+      "channel_name": "Boubon Clipper Ch.",
+      "published_at": null,
+      "duration_seconds": 92,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "blUNm84Ft4U",
+      "title": "IRyS finally gets revenge on Ina after 2 months 【Hololive EN】",
+      "channel_name": "Random Tako",
+      "published_at": null,
+      "duration_seconds": 43,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "cLmtASY70lE",
+      "title": "【IRyS】【Ina】3D演唱會小彩蛋,2個月後IRyS的復仇【hololive 烤肉精華】",
+      "channel_name": "HoloPromise 文和烤肉譯站",
+      "published_at": null,
+      "duration_seconds": 74,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "mBNj0mf-Ncs",
+      "title": "【ホロライブ切り抜き】『俺のイナ』のライブに出演した感想を語りながら限界化する不知火フレアw【Ninomae Ina'nis】",
+      "channel_name": "初風",
+      "published_at": null,
+      "duration_seconds": 198,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "q559sJonvNA",
+      "title": "【ラミィちゃん誕生日記念2025】ここ1年で歌ったお歌まとめ【雪花ラミィ/切り抜き】",
+      "channel_name": "松ぼっくりタケシ",
+      "published_at": null,
+      "duration_seconds": 1560,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "wVGZ1GUwXck",
+      "title": "【ホロライブ切り抜き】フレアちゃんを記念ライブに誘った理由を語るイナちゃん【不知火フレア / Ninomae Ina'nis】",
+      "channel_name": "初風",
+      "published_at": null,
+      "duration_seconds": 150,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "w3-b001",
   "source_generated_at": "2026-12-14T02:25:00Z"
 }

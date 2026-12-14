@@ -19,7 +19,7 @@
   "track_count": 15,
   "playable_track_count": 15,
   "talk_chapter_count": 3,
-  "clip_count": 0,
+  "clip_count": 3,
   "tracks": [
     {
       "track_index": 1,
@@ -115,7 +115,21 @@
         "Airani Iofifteen"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "qnmyQH6JObE",
+          "title": "What iofi do after holofest",
+          "channel_name": "ICIP iofi",
+          "published_at": null,
+          "duration_seconds": 61,
+          "source_start_seconds": 2465,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 7,
@@ -195,7 +209,21 @@
         "Airani Iofifteen"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "qAdV_P_vBxs",
+          "title": "Yagoo는 AKB48같은 아이돌회사를 꿈꿨다 - Heavy Rotation",
+          "channel_name": "GaHwaYang🍬(ガワヤン)",
+          "published_at": null,
+          "duration_seconds": 113,
+          "source_start_seconds": 4635,
+          "attach_type": "track",
+          "track_index": 11,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 12,
@@ -288,7 +316,21 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "AbV5kHeH8cs",
+      "title": "Airani Iofifteen - Heavy Rotation (AKB48 Cover)",
+      "channel_name": "Virtual Crush",
+      "published_at": null,
+      "duration_seconds": 284,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b001",
   "source_generated_at": "2026-12-14T04:55:00Z"
 }

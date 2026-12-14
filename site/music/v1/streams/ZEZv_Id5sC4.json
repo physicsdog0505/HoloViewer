@@ -19,7 +19,7 @@
   "track_count": 9,
   "playable_track_count": 9,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 1,
   "tracks": [
     {
       "track_index": 1,
@@ -184,7 +184,21 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "R8gLLGt9Oac",
+      "title": "【#尾丸ポルカ】聖誕老人座長來啦~ 座員變成樹啦~|全配件會變成可疑人士呢...【尾丸座中文翻譯】",
+      "channel_name": "雨宮澪【洗波の屋根裏】",
+      "published_at": null,
+      "duration_seconds": 347,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b061",
   "source_generated_at": "2026-12-14T08:15:00Z"
 }

@@ -19,7 +19,7 @@
   "track_count": 12,
   "playable_track_count": 12,
   "talk_chapter_count": 3,
-  "clip_count": 0,
+  "clip_count": 7,
   "tracks": [
     {
       "track_index": 1,
@@ -211,7 +211,47 @@
         "La+ Darknesss"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "0HEjfcd2JEI",
+          "title": "【中日字幕】合縁事変【拉普拉斯・達克妮絲/ラプラス・ダークネス/Laplus Darknesss/ホロライブ/Hololive】【Vtuber 中文翻譯】",
+          "channel_name": "Fir3k0",
+          "published_at": null,
+          "duration_seconds": 211,
+          "source_start_seconds": 3634,
+          "attach_type": "track",
+          "track_index": 12,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "NtLwWlQpctw",
+          "title": "【ラプラス・ダークネス】風真いろはの3D告知を見て自分のことのようにはしゃぐ総帥が可愛すぎたw【ホロライブ/切り抜き/Vtuber】",
+          "channel_name": "ホロライブ切り抜き・憩いのひととき",
+          "published_at": null,
+          "duration_seconds": 67,
+          "source_start_seconds": 3634,
+          "attach_type": "track",
+          "track_index": 12,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "hRmUgo9bpeA",
+          "title": "在歌回使出超帥死腔的拉普(自認),卻被觀眾說是在模仿不爽的狗W【ラプラス・ダークネス】",
+          "channel_name": "Yen",
+          "published_at": null,
+          "duration_seconds": 68,
+          "source_start_seconds": 3634,
+          "attach_type": "track",
+          "track_index": 12,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     }
   ],
   "talk_chapters": [
@@ -240,7 +280,60 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "D-oAez8aEg8",
+      "title": "ベノム - かいりきベア【拉普拉斯・達克妮絲/ラプラス・ダークネス/Laplus Darknesss/ホロライブ/Hololive】【Vtuber 中文翻譯】",
+      "channel_name": "Fir3k0",
+      "published_at": null,
+      "duration_seconds": 196,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "GKJK2gybJtY",
+      "title": "風真いろはの3D化を自分の事のように喜びまくるラプラスダークネス【ラプラスダークネス/風真いろは/ホロライブ/切り抜き】",
+      "channel_name": "毎日ラプラス！【ホロライブ６期生ラプラス・ダークネス切り抜き】",
+      "published_at": null,
+      "duration_seconds": 157,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Y9_h5NCsykk",
+      "title": "ラプラスが地声だけで歌うチューリングラブが可愛すぎる!【ホロライブ切り抜き/ラプラス・ダークネス】",
+      "channel_name": "ASTRO / 切り抜き師",
+      "published_at": null,
+      "duration_seconds": 119,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "tg7aVcLfprI",
+      "title": "【Hololive中翻精華】同時觀看幫大忙! 直播中也不忘叫觀眾 去看部下重大告知的總帥【Laplus Darknesss】",
+      "channel_name": "野生的全熟肉G / 野生のこんがり肉G",
+      "published_at": null,
+      "duration_seconds": 143,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b046",
   "source_generated_at": "2026-12-14T09:26:00Z"
 }

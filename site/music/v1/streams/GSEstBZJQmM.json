@@ -19,7 +19,7 @@
   "track_count": 16,
   "playable_track_count": 16,
   "talk_chapter_count": 16,
-  "clip_count": 0,
+  "clip_count": 3,
   "tracks": [
     {
       "track_index": 1,
@@ -163,7 +163,21 @@
         "Airani Iofifteen"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "1ebrkNnbzUs",
+          "title": "Iofi Can't Hold Her Laugh as Viewer Says \"Rasengan\" When Iofi Sings \"Blue Bird\" Song.",
+          "channel_name": "BaliAga Ch.",
+          "published_at": null,
+          "duration_seconds": 169,
+          "source_start_seconds": 1908,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 10,
@@ -408,7 +422,34 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "gXq9pPJDIJY",
+      "title": "Niko became the victim of the project, dying from sliding up.",
+      "channel_name": "BaliAga Ch.",
+      "published_at": null,
+      "duration_seconds": 173,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ra0vUwGAyWY",
+      "title": "只是唱著歌就被聊天室的螺旋丸戳中笑穴的iofi【Hololive中文】【iofi】",
+      "channel_name": "小畫家的調色盤",
+      "published_at": null,
+      "duration_seconds": 233,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "w2-b026",
   "source_generated_at": "2026-12-14T03:46:00Z"
 }

@@ -19,7 +19,7 @@
   "track_count": 6,
   "playable_track_count": 6,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 32,
   "tracks": [
     {
       "track_index": 1,
@@ -35,7 +35,34 @@
         "星街すいせい"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "LtaSE2LeaZc",
+          "title": "【中日字幕】Fallen Angel【星街すいせい/星街彗星/Hoshimati Suisei/ホロライブ/Hololive】【Vtuber 中文翻譯】",
+          "channel_name": "Fir3k0",
+          "published_at": null,
+          "duration_seconds": 273,
+          "source_start_seconds": 300,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "w9bwdlkex6Q",
+          "title": "【lyrics】Fallen Angel feat. Aimee B・Lisa & Mitsunori Ikeda【HoshimachiSuisei/歌枠(2022/5/9)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 261,
+          "source_start_seconds": 300,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 2,
@@ -51,7 +78,21 @@
         "星街すいせい"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "nOT7qS8bqOk",
+          "title": "【歌詞付き】ベノム(Venom)・かいりきベア(kairikibear)【星街すいせい/歌枠(2022/5/9)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 197,
+          "source_start_seconds": 673,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 3,
@@ -67,7 +108,34 @@
         "星街すいせい"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "55IlzO8bCfM",
+          "title": "【歌詞付き】Ready Steady・Giga【星街すいせい/歌枠(2022/5/9)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 208,
+          "source_start_seconds": 976,
+          "attach_type": "track",
+          "track_index": 3,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "nXvuiDEbERk",
+          "title": "【星街すいせい】Ready Steady【VTuber歌枠/中日字幕】",
+          "channel_name": "島灰",
+          "published_at": null,
+          "duration_seconds": 209,
+          "source_start_seconds": 976,
+          "attach_type": "track",
+          "track_index": 3,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 4,
@@ -83,7 +151,34 @@
         "星街すいせい"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "KxUhsnCe0pU",
+          "title": "【星街すいせい】いかないで - 想太 feat.歌愛ユキ【Hololive】【歌回剪輯中文翻譯】",
+          "channel_name": "Fir3k0",
+          "published_at": null,
+          "duration_seconds": 197,
+          "source_start_seconds": 1222,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "Z0uqFV-mxc4",
+          "title": "【歌詞付き】いかないで(Ikanaide)・想太(Sohta)【星街すいせい/歌枠(2022/5/9)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 192,
+          "source_start_seconds": 1222,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 5,
@@ -99,7 +194,60 @@
         "星街すいせい"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "2pd7fI-gnkQ",
+          "title": "【歌詞付き】ミックスナッツ(mixednuts)・Official髭男dism(Official HIGE DANdism)【星街すいせい/歌枠(2022/5/9)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 211,
+          "source_start_seconds": 1548,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "OIy8POViiuA",
+          "title": "Hoshimachi Suisei - Mixed Nuts(cover)//Sub Español y Romaji",
+          "channel_name": "Beori Ch. ベオリ",
+          "published_at": null,
+          "duration_seconds": 211,
+          "source_start_seconds": 1548,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "RMDwA_BYoUs",
+          "title": "【中日字幕】ミックスナッツ (Mixed Nuts)【星街すいせい/星街彗星/Hoshimati Suisei/ホロライブ/Hololive】【Vtuber 中文翻譯】",
+          "channel_name": "Fir3k0",
+          "published_at": null,
+          "duration_seconds": 213,
+          "source_start_seconds": 1548,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "mpEQg0EHvmk",
+          "title": "イケボになりがちミックスナッツ【ホロライブ】#shors",
+          "channel_name": "名無し",
+          "published_at": null,
+          "duration_seconds": 37,
+          "source_start_seconds": 1548,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 6,
@@ -115,7 +263,47 @@
         "星街すいせい"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "YnMML6VlHso",
+          "title": "【中日字幕】喜劇 (Comedy) - 星野源【星街すいせい/星街彗星/Hoshimati Suisei/ホロライブ/Hololive】【Vtuber 中文翻譯】",
+          "channel_name": "Fir3k0",
+          "published_at": null,
+          "duration_seconds": 234,
+          "source_start_seconds": 1941,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "kNn9OYxgYKs",
+          "title": "Hoshimachi Suisei - Kigeki(cover)//Sub Español y Romaji",
+          "channel_name": "Beori Ch. ベオリ",
+          "published_at": null,
+          "duration_seconds": 232,
+          "source_start_seconds": 1941,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "v-V1_U4ZPW4",
+          "title": "【歌詞付き】喜劇(Kigeki)・星野源(HoshinoGen)【星街すいせい/歌枠(2022/5/9)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 231,
+          "source_start_seconds": 1941,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     }
   ],
   "talk_chapters": [
@@ -136,7 +324,242 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "4B2-iT1tmrI",
+      "title": "星街宣佈從明天(5/10~)開始要休一個月左右的長假,這陣子真的辛苦了,好好休息吧【星街すいせい/Suisei】【hololive/ホロライブ】【VTuber中文字幕】",
+      "channel_name": "偶像撿到槍【じぇんだうちゃん】翻訳切り抜き",
+      "published_at": null,
+      "duration_seconds": 82,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "5VORaitkQXE",
+      "title": "ハイテンションでピーナッツの解説をするすいちゃん【星街すいせい/ホロライブ】",
+      "channel_name": "あてぃしの!【切り抜きちゃんねる】",
+      "published_at": null,
+      "duration_seconds": 144,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "6xeX0jAE4jg",
+      "title": "【星街すいせい】喜劇【VTuber歌枠/中日字幕】",
+      "channel_name": "島灰",
+      "published_at": null,
+      "duration_seconds": 234,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "EPDrbFW9uRY",
+      "title": "BUSINESS×FAMILY / miComet【Sakura Miko/Hoshimachi Suisei】",
+      "channel_name": "Dark Pobre",
+      "published_at": null,
+      "duration_seconds": 15,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "EtY5jfp909A",
+      "title": "Suisei Will Be Taking A 1-Month Break Due to...【Hololive | Eng Sub】",
+      "channel_name": "OtakMori Clips",
+      "published_at": null,
+      "duration_seconds": 104,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "GrbUZ-1UA28",
+      "title": "【Hoshimachi Suisei】Небольшие новости",
+      "channel_name": "Xoukai c[UK]razy [Vtubers sub]",
+      "published_at": null,
+      "duration_seconds": 28,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "NaUH5DV_cpU",
+      "title": "Suisei Takes A Break, Membership Stronks Go Up (Hoshimachi Suisei / Hololive) [Eng Subs]",
+      "channel_name": "Yura",
+      "published_at": null,
+      "duration_seconds": 190,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "QTGzSwCJdJw",
+      "title": "【SPYxFAMILY/間諜家家酒ED】喜劇-星野源【星街すいせい/星街彗星】【中日字幕】",
+      "channel_name": "キズナナkizunana.羊大",
+      "published_at": null,
+      "duration_seconds": 234,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "QpxQ8Q2-QNE",
+      "title": "【作業用BGM】ホロライブ 2022年流行曲メドレー20選【歌枠メドレー】",
+      "channel_name": "サッカーボイス　日本と世界の反応まとめ Soccer Voices",
+      "published_at": null,
+      "duration_seconds": 3957,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "RcCMWcOqYl0",
+      "title": "How it felt when Suisei ended her stream",
+      "channel_name": "tsurumi Ch.",
+      "published_at": null,
+      "duration_seconds": 51,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Rd8BkuXW8i0",
+      "title": "All about Suisei's Stellar Into The Galaxy Blu-ray Disc Package【Hololive | Eng Sub】",
+      "channel_name": "Yunaユナ Ch",
+      "published_at": null,
+      "duration_seconds": 464,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "_ZqBVjg8Nlo",
+      "title": "長休長達一個月 ! 彗醬要回歸普通的女孩子一個月 !【 星街すいせい / 星街彗星 】",
+      "channel_name": "星火(セイカ) Clip",
+      "published_at": null,
+      "duration_seconds": 348,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "aZTgFrjXmDU",
+      "title": "【Suisei 星街彗星】喜劇 - 星野源 (SPY×FAMILY 間諜家家酒 片尾曲)  星街すいせい 歌回  中日字幕",
+      "channel_name": "【兔月露璐的秘密音樂盒】",
+      "published_at": null,
+      "duration_seconds": 233,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "lS64FWBYIRI",
+      "title": "Suisei shouts Calli's name because the song is too hard [Hololive/ENG SUB]",
+      "channel_name": "Abraham Biaggie",
+      "published_at": null,
+      "duration_seconds": 60,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "lev5LRO6WSM",
+      "title": "Suisei's Age Gets More Convoluted (Hoshimachi Suisei / Hololive) [Eng Subs]",
+      "channel_name": "Yura",
+      "published_at": null,
+      "duration_seconds": 66,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "lyh7nAOdQpM",
+      "title": "等了超過半年 !! 彗醬Sololive BD 終於要發售啦!!! 還有機會抽親筆簽名 !!【 星街すいせい / 星街彗星 】",
+      "channel_name": "星火(セイカ) Clip",
+      "published_at": null,
+      "duration_seconds": 452,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "mgEyUb3IohI",
+      "title": "[5월 1,2주차] 주간 홀로라이브 하이라이트",
+      "channel_name": "하땃쥐 Hatachi",
+      "published_at": null,
+      "duration_seconds": 1634,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "q_SwtQHE2tc",
+      "title": "What happens when Suisei goes on break...",
+      "channel_name": "tsurumi Ch.",
+      "published_at": null,
+      "duration_seconds": 120,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b048",
   "source_generated_at": "2026-12-14T09:25:00Z"
 }

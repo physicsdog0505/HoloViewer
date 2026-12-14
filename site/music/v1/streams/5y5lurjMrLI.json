@@ -19,7 +19,7 @@
   "track_count": 10,
   "playable_track_count": 10,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 6,
   "tracks": [
     {
       "track_index": 1,
@@ -200,7 +200,86 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "-payiGkBIVk",
+      "title": "Viewer le pide a Matsuri que sea su San Valentín - Hololive",
+      "channel_name": "Waifus Virtuales para Todos",
+      "published_at": null,
+      "duration_seconds": 86,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "2qe0SlAZ39w",
+      "title": "【ホロライブ切り抜き】バレンタインにライン越えするホロメン達まとめ【大空スバル 鷹嶺ルイ 戌神ころね 夏色まつり】",
+      "channel_name": "ホロライブ切り抜き太郎",
+      "published_at": null,
+      "duration_seconds": 281,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "4MQAyXgSGpA",
+      "title": "【02/22】Valentine's Day【Natsuiro Matsuri 夏色まつり hololive ENG】",
+      "channel_name": "[HMSCF] ピタ君ch.",
+      "published_at": null,
+      "duration_seconds": 78,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "GjhocZbNWKI",
+      "title": "バレンタインにリスナーの心をえぐる夏色まつり【ホロライブ切り抜き】",
+      "channel_name": "コアラの街【ホロライブ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 71,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "QytSblm0WOY",
+      "title": "Matsuri-chan being asked out in English (ENG SUB) hololive clips Natsuiro Matsuri",
+      "channel_name": "ADKch [Vtuber Translation Clips]",
+      "published_at": null,
+      "duration_seconds": 100,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "f7Ncfegp6TA",
+      "title": "【夏色祭】约会?睡觉吧,梦里啥都有(中文翻译)",
+      "channel_name": "mana ita",
+      "published_at": null,
+      "duration_seconds": 121,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b056",
   "source_generated_at": "2026-12-14T10:05:00Z"
 }

@@ -19,7 +19,7 @@
   "track_count": 9,
   "playable_track_count": 9,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 8,
   "tracks": [
     {
       "track_index": 1,
@@ -131,7 +131,21 @@
         "白銀ノエル"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "5WPSaJ30e5A",
+          "title": "うっせぇわ合唱【白銀ノエル/角巻わため】",
+          "channel_name": "b",
+          "published_at": null,
+          "duration_seconds": 220,
+          "source_start_seconds": 2728,
+          "attach_type": "track",
+          "track_index": 7,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 8,
@@ -184,7 +198,99 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "-dnvT3TCq0c",
+      "title": "【BLEACH 千年血戦篇放送記念】懐かしのブリーチメドレー朗読調で歌ってみたまとめ【ホロライブ 切り抜き 白銀ノエル アスタリスク アフターダーク Roling star マイペース 少女S】",
+      "channel_name": "毎日ホロライブ",
+      "published_at": null,
+      "duration_seconds": 549,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "C5g4X4JPzeo",
+      "title": "ホロライブ 銀魂主題歌メドレー",
+      "channel_name": "ホロライブゲーマーズ【切り抜き】",
+      "published_at": null,
+      "duration_seconds": 3149,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "OVmBX8FVgkE",
+      "title": "宝鐘海賊団",
+      "channel_name": "きりぬきまる",
+      "published_at": null,
+      "duration_seconds": 128,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "U07ZHfo84Wc",
+      "title": "【 Hololive/兔田佩克拉/兎田ぺこら】兔田建設即將加入新的合作夥伴?!【Minecraft】【vtube中文字幕】",
+      "channel_name": "千遙",
+      "published_at": null,
+      "duration_seconds": 190,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "UIjVb1DbzKE",
+      "title": "小5のクソガキからスパチャを貰って若さを羨むも、「ホロライブが青春だから」と語る白銀ノエル【ホロライブ切り抜き】",
+      "channel_name": "ホロライブ速報【切り抜きch】",
+      "published_at": null,
+      "duration_seconds": 149,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "nzoD9yo4S88",
+      "title": "【ホロライブ切り抜き】兎田建設が麵屋に続き牛丼屋がチェーン展開か!?【白銀ノエル/hololive】",
+      "channel_name": "ぺこ抜きチャンネル",
+      "published_at": null,
+      "duration_seconds": 252,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "xOtYaz7SwN4",
+      "title": "【ホロライブ切り抜き】兎田建設に牛丼屋が参入へ 社長が認める【兎田ぺこら/白銀ノエル/hololive】",
+      "channel_name": "ぺこ抜きチャンネル",
+      "published_at": null,
+      "duration_seconds": 266,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b091",
   "source_generated_at": "2026-12-14T11:45:00Z"
 }

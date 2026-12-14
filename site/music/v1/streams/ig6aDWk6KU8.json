@@ -19,7 +19,7 @@
   "track_count": 14,
   "playable_track_count": 14,
   "talk_chapter_count": 15,
-  "clip_count": 0,
+  "clip_count": 6,
   "tracks": [
     {
       "track_index": 1,
@@ -51,7 +51,34 @@
         "Ookami Mio"
       ],
       "version_note": "確認音高並重開後完整演唱",
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "MT8B1CKuuvQ",
+          "title": "ookami mio sing robinson by spitz",
+          "channel_name": "Holo Translation",
+          "published_at": null,
+          "duration_seconds": 258,
+          "source_start_seconds": 840,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "sRSJ-jpBpH0",
+          "title": "ookami mio sing robinson by spitz",
+          "channel_name": "Holo Translation",
+          "published_at": null,
+          "duration_seconds": 44,
+          "source_start_seconds": 840,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 3,
@@ -115,7 +142,34 @@
         "Ookami Mio"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "IxZwezamtkY",
+          "title": "Ookami mio sing Marunouchi Sadistic",
+          "channel_name": "Holo Translation",
+          "published_at": null,
+          "duration_seconds": 50,
+          "source_start_seconds": 2576,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "boqD9ZPH--0",
+          "title": "Ookami mio sing Marunouchi Sadistic",
+          "channel_name": "Holo Translation",
+          "published_at": null,
+          "duration_seconds": 249,
+          "source_start_seconds": 2576,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 7,
@@ -243,7 +297,21 @@
         "Ookami Mio"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "pj-nTehXn04",
+          "title": "Ookami mio sing Mikuni Eki",
+          "channel_name": "Holo Translation",
+          "published_at": null,
+          "duration_seconds": 308,
+          "source_start_seconds": 6745,
+          "attach_type": "track",
+          "track_index": 14,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     }
   ],
   "talk_chapters": [
@@ -368,7 +436,21 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "pHLMiTJqMDI",
+      "title": "Ookami mio sing zankoku no tenshi",
+      "channel_name": "Holo Translation",
+      "published_at": null,
+      "duration_seconds": 267,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "w2-b025",
   "source_generated_at": ""
 }

@@ -19,7 +19,7 @@
   "track_count": 10,
   "playable_track_count": 10,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 3,
   "tracks": [
     {
       "track_index": 1,
@@ -200,7 +200,47 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "Ogx4_Cmu4o4",
+      "title": "【赤井はあと】はあちゃまが歌う「炎」「紅蓮華」【鬼滅の刃】",
+      "channel_name": "Cutting Samurai【VTuber切り抜き】",
+      "published_at": null,
+      "duration_seconds": 536,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "WperiKQe_2Y",
+      "title": "【Hololive/赤井心】Los! Los! Los!     幼女戰記ED【歌枠/中日字幕】【ホロライブ】",
+      "channel_name": "Hololive台灣應援烤肉屋",
+      "published_at": null,
+      "duration_seconds": 217,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "XGjuSEXbBDA",
+      "title": "【Hololive/赤井心】Only my railgun     科学超電磁砲OP【歌枠/中日字幕】【ホロライブ】",
+      "channel_name": "Hololive台灣應援烤肉屋",
+      "published_at": null,
+      "duration_seconds": 255,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b100",
   "source_generated_at": "2026-12-14T11:15:00Z"
 }

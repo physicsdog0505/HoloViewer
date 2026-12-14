@@ -19,7 +19,7 @@
   "track_count": 6,
   "playable_track_count": 6,
   "talk_chapter_count": 0,
-  "clip_count": 0,
+  "clip_count": 3,
   "tracks": [
     {
       "track_index": 1,
@@ -99,7 +99,21 @@
         "Koseki Bijou"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "c_5ZEe7ZV7Y",
+          "title": "Biboo Loses It After She Got Trapped..【Koseki Bijou / HoloEN】",
+          "channel_name": "Rei Clips HololiveEn",
+          "published_at": null,
+          "duration_seconds": 69,
+          "source_start_seconds": 6621,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 6,
@@ -119,7 +133,34 @@
     }
   ],
   "talk_chapters": [],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "UFBtscV7pTI",
+      "title": "俗投魔法少女七形態!同一場直播出包了兩次w【Koseki Bijou】【hololive-EN】【中英字幕】",
+      "channel_name": "DD烤肉MAN",
+      "published_at": null,
+      "duration_seconds": 391,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ptgsu4T3LMs",
+      "title": "Koseki Bijou Sings - Sorairo Days (Tengen Toppa Gurren Lagann)",
+      "channel_name": "Flameium Ch.",
+      "published_at": null,
+      "duration_seconds": 260,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "w3-b009",
   "source_generated_at": "2026-12-14T04:01:00Z"
 }

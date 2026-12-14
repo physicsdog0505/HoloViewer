@@ -19,7 +19,7 @@
   "track_count": 9,
   "playable_track_count": 9,
   "talk_chapter_count": 6,
-  "clip_count": 0,
+  "clip_count": 3,
   "tracks": [
     {
       "track_index": 1,
@@ -163,7 +163,47 @@
         "Shiranui Flare"
       ],
       "version_note": "新オリジナル曲初披露",
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "8Y7VG9kxy24",
+          "title": "【ホロライブ切り抜き】フレアちゃんの新曲『Funfair』のコールについて【不知火フレア】",
+          "channel_name": "ERAN",
+          "published_at": null,
+          "duration_seconds": 137,
+          "source_start_seconds": 3174,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "I0nmZM7LqlA",
+          "title": "這時間點出新歌...就是那個意思! 芙蕾雅什麼都沒說喔w 想跟大家一起唱一起嗨【不知火フレア/不知火芙蕾雅】",
+          "channel_name": "星火(セイカ) Clip",
+          "published_at": null,
+          "duration_seconds": 298,
+          "source_start_seconds": 3174,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "M47kK9Yru74",
+          "title": "Flare's Fun Fair Fanfare For FES [Shiranui Flare/不知火フレア]",
+          "channel_name": "NuiGuruMiniClips",
+          "published_at": null,
+          "duration_seconds": 179,
+          "source_start_seconds": 3174,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     }
   ],
   "talk_chapters": [

@@ -19,7 +19,7 @@
   "track_count": 14,
   "playable_track_count": 14,
   "talk_chapter_count": 3,
-  "clip_count": 0,
+  "clip_count": 3,
   "tracks": [
     {
       "track_index": 1,
@@ -131,7 +131,21 @@
         "桐生ココ"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "rT97q9D0vfU",
+          "title": "明日への扉【ホロライブ】#shorts",
+          "channel_name": "名無し",
+          "published_at": null,
+          "duration_seconds": 44,
+          "source_start_seconds": 2827,
+          "attach_type": "track",
+          "track_index": 7,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 8,
@@ -272,7 +286,34 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "0IF8h117SsU",
+      "title": "Flare Imitate Coco, Coco and Kodomo Dragon, Marine Almost Break Watame, Koro-san Imitate Era",
+      "channel_name": "subartapov",
+      "published_at": null,
+      "duration_seconds": 370,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "6TJolWP_0Ek",
+      "title": "【7/4】ホロライブの昨日の見所まとめてみました【不知火フレア・桐生ココ・大神ミオ・宝鐘マリン・夏色まつり・潤羽るしあ・戌神ころね】",
+      "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
+      "published_at": null,
+      "duration_seconds": 579,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b109",
   "source_generated_at": "2026-12-14T11:10:00Z"
 }

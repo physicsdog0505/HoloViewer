@@ -19,7 +19,7 @@
   "track_count": 7,
   "playable_track_count": 7,
   "talk_chapter_count": 8,
-  "clip_count": 0,
+  "clip_count": 14,
   "tracks": [
     {
       "track_index": 1,
@@ -131,7 +131,21 @@
         "Kazama Iroha"
       ],
       "version_note": "ゴザロイド（ボイスエフェクター使用）",
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "HHjG6LyR5H4",
+          "title": "風真いろはのエフェクトを使いこなした愛言葉ⅲが凄すぎて感動【風真いろは/ホロライブ/切り抜き】",
+          "channel_name": "毎日ラプラス！【ホロライブ６期生ラプラス・ダークネス切り抜き】",
+          "published_at": null,
+          "duration_seconds": 262,
+          "source_start_seconds": 3780,
+          "attach_type": "track",
+          "track_index": 7,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     }
   ],
   "talk_chapters": [
@@ -200,7 +214,177 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "41U75DYB5gQ",
+      "title": "\"취급설명서\"",
+      "channel_name": "Chegoda",
+      "published_at": null,
+      "duration_seconds": 266,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ApJ7Mke5V0U",
+      "title": "사무라이의 귀여운 '휘파람' [ 카자마 이로하 ]",
+      "channel_name": "라플라스最強伝説🛸💜",
+      "published_at": null,
+      "duration_seconds": 57,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "JtBTs3zqfBo",
+      "title": "오늘은 60만 내구방송을 합니다... 어라?",
+      "channel_name": "Chegoda",
+      "published_at": null,
+      "duration_seconds": 99,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "N0vQ1YFqiNI",
+      "title": "風真剛說完『訂閱數很像戰鬥力』...觀眾就開始退訂閱...試圖降低她的戰鬥力(ﾟ∀。)【hololive中文】 【Vtuber精華】 【holoX】【風真いろは】",
+      "channel_name": "角卷綿羊x赤井心豚牧場",
+      "published_at": null,
+      "duration_seconds": 110,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "P6ljYWLuq0A",
+      "title": "60万人達成が嬉しすぎて高音ボイスになっちゃう風真殿が可愛すぎる【ホロライブ/切り抜き/Vtuber/風真いろは】",
+      "channel_name": "ホロライブ切り抜き・憩いのひととき",
+      "published_at": null,
+      "duration_seconds": 130,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Q3OqyKPU5G4",
+      "title": "그야... 귀여우니까",
+      "channel_name": "호소이누 Hosoinu",
+      "published_at": null,
+      "duration_seconds": 103,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "gY1a7MlHaXM",
+      "title": "風真の扱い方3選を発表するも完全に植物になってしまう風真いろはw【ホロライブ切り抜き/風真いろは】",
+      "channel_name": "ホロライブ切り抜き物語【hololive clip】",
+      "published_at": null,
+      "duration_seconds": 89,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "gwDqmmsdYKs",
+      "title": "【祝60万人】達成の瞬間が素敵ないろは【風真いろは/切り抜き/かざまいろは/チャンネル登録者数/ホロライブ6期生/holoX】",
+      "channel_name": "風真いろは 切り抜き隊【ホロライブ】",
+      "published_at": null,
+      "duration_seconds": 164,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "mt2ozv3-SI0",
+      "title": "誰的窗戶忘了關了嗎!??歐~原來是風真的口哨聲阿...【風真いろは】【vtuber中文字幕】",
+      "channel_name": "DD烤烤薑餅人【烤肉man】",
+      "published_at": null,
+      "duration_seconds": 65,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "npa06cmFV6w",
+      "title": "終於達到60萬訂閱的風真有些話想和大家說【風真いろは】【Hololive】",
+      "channel_name": "kita的黑白人生",
+      "published_at": null,
+      "duration_seconds": 138,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "r4sILPTMt3g",
+      "title": "Iroha does whistling, but viewers believe it's a draft sound [Hololive/Eng sub]",
+      "channel_name": "Sushi Clips",
+      "published_at": null,
+      "duration_seconds": 58,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "sRfXYNLzSds",
+      "title": "Iroha Starts Panicking Like Crazy After People Won't Stop Unsubscribing",
+      "channel_name": "Hololive Clips",
+      "published_at": null,
+      "duration_seconds": 102,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "tmGQQFur_ww",
+      "title": "突然的推特音效更新,讓風真意外地躺槍!!....【風真いろは】【大空スバル 】【vtuber中文字幕】",
+      "channel_name": "DD烤烤薑餅人【烤肉man】",
+      "published_at": null,
+      "duration_seconds": 40,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b042",
   "source_generated_at": "2026-12-14T08:07:00Z"
 }

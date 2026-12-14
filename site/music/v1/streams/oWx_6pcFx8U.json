@@ -19,7 +19,7 @@
   "track_count": 15,
   "playable_track_count": 15,
   "talk_chapter_count": 0,
-  "clip_count": 0,
+  "clip_count": 6,
   "tracks": [
     {
       "track_index": 1,
@@ -263,7 +263,86 @@
     }
   ],
   "talk_chapters": [],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "4ZL2h7aZxoo",
+      "title": "ホロメンをハガレンのキャラに当てはめていくハコ太郎。フワモコが〇〇という意見にトラウマシーンが甦る...【ホロライブ切り抜き/ハコス・ベールズ/Hakos Baelz】",
+      "channel_name": "たー【ホロライブわいわい切り抜きch】",
+      "published_at": null,
+      "duration_seconds": 183,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "DnlwgJA646o",
+      "title": "Nanashi Mumei & Hakos Baelz - LET IT OUT 【Song Mash Up】| Fullmetal Alchemist Brotherhood ED2",
+      "channel_name": "Rayzorexe",
+      "published_at": null,
+      "duration_seconds": 255,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "JcZLK2jA9is",
+      "title": "Bae when finding out Edward Elric's height is the same with her...",
+      "channel_name": "jibrilia",
+      "published_at": null,
+      "duration_seconds": 39,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "L3xxMO8hJhw",
+      "title": "【Hakos Baelz】發現愛德華居然跟自己一樣高的Bae...以及FuwaMoco是妮娜!?【HololiveEN中文翻譯】",
+      "channel_name": "Kayama-混沌老鼠的烤起司攤 Bae’s Cheese Vendor",
+      "published_at": null,
+      "duration_seconds": 152,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Uk1K8U80fmc",
+      "title": "※淚崩注意※孵到精神崩潰!Pekora終於壞掉了…?魔物獵人熱潮下線上僅剩兔田一人..「明明昨天還那麼熱鬧的呀..」兔田開始幻想出「不存在的朋友」【PM Park Vtuber剪輯】【兎田ぺこら】",
+      "channel_name": "PM Park【Vtuber剪輯】",
+      "published_at": null,
+      "duration_seconds": 554,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "aW2T2kqZs7o",
+      "title": "𝗕𝗮𝗲 𝗰𝗮𝗻'𝘁 𝘂𝗻𝘀𝗲𝗲 𝗙𝗨𝗪𝗔𝗠𝗢𝗖𝗢 𝗮𝘀 𝗡𝗶𝗻𝗮 𝗙𝗠𝗔 𝗡𝗼𝘄 𝗕𝗲𝗰𝗮𝘂𝘀𝗲 𝗼𝗳 𝗧𝗵𝗶𝘀 【Hololive】",
+      "channel_name": "HoloSimper Ch.",
+      "published_at": null,
+      "duration_seconds": 138,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "w3-b009",
   "source_generated_at": "2026-12-14T04:01:00Z"
 }

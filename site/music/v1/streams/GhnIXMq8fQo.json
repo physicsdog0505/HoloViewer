@@ -19,7 +19,7 @@
   "track_count": 9,
   "playable_track_count": 9,
   "talk_chapter_count": 4,
-  "clip_count": 0,
+  "clip_count": 3,
   "tracks": [
     {
       "track_index": 1,
@@ -115,7 +115,21 @@
         "Takanashi Kiara"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "NsPzjTxTSbA",
+          "title": "[Hololive] [Holomyth] [Sub. Español] \"Blue Bird\" (Cover) por Takanashi Kiara",
+          "channel_name": "Augenblick Subs Español",
+          "published_at": null,
+          "duration_seconds": 222,
+          "source_start_seconds": 2755,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 7,
@@ -163,7 +177,21 @@
         "Takanashi Kiara"
       ],
       "version_note": "安可曲",
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "lRLq37Z_d4Q",
+          "title": "Takanashi Kiara Sings / Interstellar Flight / HoloLive EN Songs",
+          "channel_name": "HoloLive Sings",
+          "published_at": null,
+          "duration_seconds": 225,
+          "source_start_seconds": 3877,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     }
   ],
   "talk_chapters": [
@@ -200,7 +228,21 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "mY3727OhBHU",
+      "title": "[Hololive][Holostars] Weekly Idol Behavior #13 Sept. 14 to Sept. 20 2020",
+      "channel_name": "Ponkotsu Subs",
+      "published_at": null,
+      "duration_seconds": 565,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b105",
   "source_generated_at": "2026-12-14T11:00:00Z"
 }

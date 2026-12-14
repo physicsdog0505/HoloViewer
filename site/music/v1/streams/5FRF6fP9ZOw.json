@@ -19,7 +19,7 @@
   "track_count": 8,
   "playable_track_count": 8,
   "talk_chapter_count": 9,
-  "clip_count": 0,
+  "clip_count": 1,
   "tracks": [
     {
       "track_index": 1,
@@ -224,7 +224,21 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "tMHwgVC7S20",
+      "title": "歌唱中に心拍数がとんでもないことになってしまったフレアさん【不知火フレア/ホロライブ/ホロライブ切り抜き】#不知火フレア #ホロライブ #ホロライブ切り抜き",
+      "channel_name": "しゃぼんへっど【ホロライブ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 49,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "w2-b025",
   "source_generated_at": ""
 }

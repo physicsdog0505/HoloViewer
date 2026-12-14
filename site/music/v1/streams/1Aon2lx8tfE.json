@@ -19,7 +19,7 @@
   "track_count": 10,
   "playable_track_count": 10,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 8,
   "tracks": [
     {
       "track_index": 1,
@@ -35,7 +35,34 @@
         "白銀ノエル"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "G2PaCDmrAjs",
+          "title": "【Hololive】【白銀諾艾爾】在情人節獻唱ASMR版戀愛循環的團長",
+          "channel_name": "Capslock.",
+          "published_at": null,
+          "duration_seconds": 251,
+          "source_start_seconds": 222,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "uEyK8e-lCnU",
+          "title": "Shirogane Noel Sings - Renai Circulation [Hololive - Shirogane Noel]",
+          "channel_name": "Zephlyn · Hololive Clips",
+          "published_at": null,
+          "duration_seconds": 92,
+          "source_start_seconds": 222,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 2,
@@ -179,7 +206,21 @@
         "白銀ノエル"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "sf6Z5HmexGE",
+          "title": "Shirogane Noel Sings - Koi/恋 [Hololive ID Sub - Shirogane Noel]",
+          "channel_name": "Zephlyn · Hololive Clips",
+          "published_at": null,
+          "duration_seconds": 266,
+          "source_start_seconds": 3306,
+          "attach_type": "track",
+          "track_index": 10,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     }
   ],
   "talk_chapters": [
@@ -200,7 +241,73 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "AzRVVL-9Fvc",
+      "title": "【ホロライブ切り抜き】ホロメンによる個性豊かなバレンタイン配信2021【23名】",
+      "channel_name": "ホロライブ切り抜きヤマト",
+      "published_at": null,
+      "duration_seconds": 611,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "cbHEUkDNDS0",
+      "title": "【Vtuber Sub Indo】Valentine Day Kiss",
+      "channel_name": "VSI",
+      "published_at": null,
+      "duration_seconds": 152,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "nv2FnIAydO0",
+      "title": "NOEL Te Canta Bien Delicioso Al OIDO! [Hololive Sub Español]",
+      "channel_name": "Chistesote",
+      "published_at": null,
+      "duration_seconds": 414,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "o5YWaXfLtxQ",
+      "title": "atatatatatatatataatatatatatatatatatatatat [Hololive ENG Sub - Shirogane Noel]",
+      "channel_name": "Virtualyzm",
+      "published_at": null,
+      "duration_seconds": 80,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "sOV2_SmXl6U",
+      "title": "失恋中の団長が香水を歌うとこうなる...【白銀ノエル 切り抜き ホロライブ 瑛人】",
+      "channel_name": "ホロライブ切り抜き戦士",
+      "published_at": null,
+      "duration_seconds": 268,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b089",
   "source_generated_at": "2026-12-14T10:55:00Z"
 }

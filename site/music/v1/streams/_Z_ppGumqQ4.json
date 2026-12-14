@@ -19,7 +19,7 @@
   "track_count": 9,
   "playable_track_count": 9,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 5,
   "tracks": [
     {
       "track_index": 1,
@@ -163,7 +163,21 @@
         "IRyS"
       ],
       "version_note": "安可曲",
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "SR-yhYL9tzw",
+          "title": "IRyS sings INNOCENCE by Eir Aoi",
+          "channel_name": "Myth CH",
+          "published_at": null,
+          "duration_seconds": 279,
+          "source_start_seconds": 5130,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     }
   ],
   "talk_chapters": [
@@ -184,7 +198,60 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "TJY4RhUghy0",
+      "title": "IRyS doesn't feel like a Senpai - [IRyS - hololiveEN]",
+      "channel_name": "Myth CH",
+      "published_at": null,
+      "duration_seconds": 48,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Uq1-uEsWj7g",
+      "title": "[Playlist] 아이리스의 감미로운 라이브, 21곡 모음 [J-pop 위주]",
+      "channel_name": "타카모리짱",
+      "published_at": null,
+      "duration_seconds": 5133,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "eFIWD0KQ8DQ",
+      "title": "突然遊戯王の話を始める海外ニキに戸惑うアイリス【ホロライブ切り抜き / IRyS(アイリス)】",
+      "channel_name": "がるぜん",
+      "published_at": null,
+      "duration_seconds": 250,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "r8XUWmMa7M0",
+      "title": "SenpaIRyS feeling?",
+      "channel_name": "Clozt Hololive Clips Compilations",
+      "published_at": null,
+      "duration_seconds": 37,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b072",
   "source_generated_at": "2026-12-14T09:20:00Z"
 }

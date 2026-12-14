@@ -19,7 +19,7 @@
   "track_count": 7,
   "playable_track_count": 7,
   "talk_chapter_count": 5,
-  "clip_count": 0,
+  "clip_count": 2,
   "tracks": [
     {
       "track_index": 1,
@@ -176,7 +176,34 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "IieU9RcW58c",
+      "title": "Ina Super Cute YAY",
+      "channel_name": "Takomachi Ch.",
+      "published_at": null,
+      "duration_seconds": 62,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "sM5CEeyjeJY",
+      "title": "新年快樂!祭司大人的新年願望是...?【Ninomae Ina'nis】【Hololive 中文】【熟肉】",
+      "channel_name": "單推Ina的烤餅乾工房",
+      "published_at": null,
+      "duration_seconds": 119,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b059",
   "source_generated_at": "2026-12-14T10:20:00Z"
 }

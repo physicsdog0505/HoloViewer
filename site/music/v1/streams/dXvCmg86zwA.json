@@ -19,7 +19,7 @@
   "track_count": 8,
   "playable_track_count": 8,
   "talk_chapter_count": 9,
-  "clip_count": 0,
+  "clip_count": 2,
   "tracks": [
     {
       "track_index": 1,
@@ -147,7 +147,21 @@
         "Amane Kanata"
       ],
       "version_note": "アカペラ",
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "-a8XNubn1PM",
+          "title": "【天音彼方 / 天音かなた】無翻譯：彼方清唱哈姆太郎主題曲",
+          "channel_name": "九七【K村へい民】",
+          "published_at": null,
+          "duration_seconds": 83,
+          "source_start_seconds": 3449,
+          "attach_type": "track",
+          "track_index": 8,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     }
   ],
   "talk_chapters": [
@@ -224,7 +238,21 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "8McPK4-T8vE",
+      "title": "卒業したさかまたを労いファンの1人としてしっかりフルセットを購入しているかなたん #shorts #天音かなた #沙花叉クロヱ  #ホロライブ #切り抜き #vtuber",
+      "channel_name": "あてぃしの!【切り抜きちゃんねる】",
+      "published_at": null,
+      "duration_seconds": 59,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "w2-b029",
   "source_generated_at": "2026-12-14T04:40:00Z"
 }

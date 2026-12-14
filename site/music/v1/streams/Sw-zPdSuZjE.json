@@ -19,7 +19,7 @@
   "track_count": 56,
   "playable_track_count": 56,
   "talk_chapter_count": 4,
-  "clip_count": 0,
+  "clip_count": 6,
   "tracks": [
     {
       "track_index": 1,
@@ -899,7 +899,47 @@
         "博衣こより"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "do1Iu6zOiwc",
+          "title": "Koyori hit 600k subscriber while singing 54th song Fansa, while streaming roughly 5hrs 40min Eng Sub",
+          "channel_name": "余Dayo [Hololive Eng Sub / Ch Sub]",
+          "published_at": null,
+          "duration_seconds": 108,
+          "source_start_seconds": 20026,
+          "attach_type": "track",
+          "track_index": 55,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "jvU4Bjuyxq4",
+          "title": "【博衣こより】5個半小時的耐久 居然在ファンサ時達到目標!【中文翻譯/hololive精華/ホロライブ切り抜き】",
+          "channel_name": "um0 Holo翻譯剪輯．ホロライブ切り抜き",
+          "published_at": null,
+          "duration_seconds": 254,
+          "source_start_seconds": 20026,
+          "attach_type": "track",
+          "track_index": 55,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "zfcStdPcL4M",
+          "title": "【耐久歌枠】54(こよ)曲目の5時間40分と奇跡のタイミングで60万人突破!【ファンサ/博衣こより/ホロライブ切り抜き】",
+          "channel_name": "こよライブ研究所【ホロライブ・博衣こより切り抜き】",
+          "published_at": null,
+          "duration_seconds": 259,
+          "source_start_seconds": 20026,
+          "attach_type": "track",
+          "track_index": 55,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 56,
@@ -952,7 +992,47 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "Sqa0mGpiaw8",
+      "title": "60万人まであと1000人に迫り荒ぶる博衣こより【博衣こより/ホロライブ切り抜き】",
+      "channel_name": "博衣こより全力切り抜き【博衣こより切り抜き】",
+      "published_at": null,
+      "duration_seconds": 122,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Z8sa-iN2v2I",
+      "title": "完全に平野綾が憑依した博衣こよりのLost my music【ホロライブ切り抜き/博衣こより】",
+      "channel_name": "つなげるVTube【切り抜きch】",
+      "published_at": null,
+      "duration_seconds": 133,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "n5XLTnfaFKc",
+      "title": "코요리의 60만 도전기",
+      "channel_name": "카테고리8 Ch.08",
+      "published_at": null,
+      "duration_seconds": 96,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b048",
   "source_generated_at": "2026-12-14T09:25:00Z"
 }

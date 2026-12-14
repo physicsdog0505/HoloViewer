@@ -20,7 +20,7 @@
   "track_count": 7,
   "playable_track_count": 7,
   "talk_chapter_count": 3,
-  "clip_count": 0,
+  "clip_count": 43,
   "tracks": [
     {
       "track_index": 1,
@@ -37,7 +37,21 @@
         "Calliope Mori"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "ui2Ofsz7eik",
+          "title": "Kiara & Calli Sing Sorairo Days - Tengen Toppa Gurren Lagann Op (HoloLiveEN)",
+          "channel_name": "Flameium Ch.",
+          "published_at": null,
+          "duration_seconds": 255,
+          "source_start_seconds": 172,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 2,
@@ -53,7 +67,21 @@
         "Takanashi Kiara"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "gwgsWYqial4",
+          "title": "Uchiage Hanabi / TakaMori Sings / HoloLive EN Songs",
+          "channel_name": "HoloLive Sings",
+          "published_at": null,
+          "duration_seconds": 271,
+          "source_start_seconds": 708,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 3,
@@ -70,7 +98,21 @@
         "Calliope Mori"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "b6dNUCQC8pY",
+          "title": "Lion / TakaMori Sings / HoloLive EN Songs",
+          "channel_name": "HoloLive Sings",
+          "published_at": null,
+          "duration_seconds": 293,
+          "source_start_seconds": 1089,
+          "attach_type": "track",
+          "track_index": 3,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 4,
@@ -87,7 +129,73 @@
         "Mori Calliope"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "4Hg7Bs6c0rI",
+          "title": "A Takamori documentary by Takanashi Kiara | Hololive EN",
+          "channel_name": "Yuriko Kun",
+          "published_at": null,
+          "duration_seconds": 86,
+          "source_start_seconds": 1554,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "VN8T9NkC37A",
+          "title": "Kiara's letter to Calli【Takanashi Kiara / Mori Calliope / Hololive EN】",
+          "channel_name": "Pudding Ch.",
+          "published_at": null,
+          "duration_seconds": 276,
+          "source_start_seconds": 1554,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "fOoRZJb5iLU",
+          "title": "一封離別信,送給我最愛最愛的你!by Kiara【HololiveEN/Takanashi Kiara/Mori Calliope/中文字幕】",
+          "channel_name": "Cinderella",
+          "published_at": null,
+          "duration_seconds": 276,
+          "source_start_seconds": 1554,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "i8mz2hrN-nU",
+          "title": "【TAKAMORI】Kiara's Farewell Message To Calli Before Leaving Japan【Takanashi Kiara/Mori Calliope】",
+          "channel_name": "FlurryWow【Vtuber Clips】",
+          "published_at": null,
+          "duration_seconds": 278,
+          "source_start_seconds": 1554,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "vKKRsgI-BrY",
+          "title": "Hinotori (Duet) / TakaMori Sings / HoloLive EN Songs",
+          "channel_name": "HoloLive Sings",
+          "published_at": null,
+          "duration_seconds": 233,
+          "source_start_seconds": 1554,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 5,
@@ -103,7 +211,21 @@
         "Takanashi Kiara"
       ],
       "version_note": "森美聲獨唱，小鳥遊琪亞拉伴唱合聲",
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "tR9VnfZUHFs",
+          "title": "God Knows / TakaMori Sings / HoloLive EN Songs",
+          "channel_name": "HoloLive Sings",
+          "published_at": null,
+          "duration_seconds": 284,
+          "source_start_seconds": 1902,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 6,
@@ -119,7 +241,21 @@
         "Takanashi Kiara"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "fkS9jbj6tQU",
+          "title": "Live Again / TakaMori Sings / HoloLive EN Songs",
+          "channel_name": "HoloLive Sings",
+          "published_at": null,
+          "duration_seconds": 196,
+          "source_start_seconds": 2845,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 7,
@@ -135,7 +271,21 @@
         "Takanashi Kiara"
       ],
       "version_note": "安可曲",
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "s6hxs3epCo8",
+          "title": "Excuse My Rudeness, But Could You Please RIP? / TakaMori Sings / HoloLive EN Songs",
+          "channel_name": "HoloLive Sings",
+          "published_at": null,
+          "duration_seconds": 183,
+          "source_start_seconds": 3186,
+          "attach_type": "track",
+          "track_index": 7,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     }
   ],
   "talk_chapters": [
@@ -164,7 +314,424 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "0X8W_MSoWVM",
+      "title": "日本を離れるキアラからカリオペに別れの手紙【森カリオペ、小鳥遊キアラ】【ホロライブEN切り抜き】",
+      "channel_name": "Translator Aki",
+      "published_at": null,
+      "duration_seconds": 315,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "1iObwazd6Xo",
+      "title": "[RU SUB] Киара забыла включить музыку для зрителей",
+      "channel_name": "Subber Vitalya",
+      "published_at": null,
+      "duration_seconds": 57,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "1ui56hjdwyI",
+      "title": "Kiara le lee a Calli su Carta de Despedida (Sub Español) #TakaMori",
+      "channel_name": "Novella Clips",
+      "published_at": null,
+      "duration_seconds": 408,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "46R8L-FOqQo",
+      "title": "【hololive】貼貼!火雞離開日本前給死神的一封信【Kiara/ Calliope Mori】【vtuber 中文】",
+      "channel_name": "Hololive Vtuber 中譯與精華",
+      "published_at": null,
+      "duration_seconds": 269,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "5c3ceDAtDzY",
+      "title": "【HololiveEN】Kiara's Farewell Message to Calli【Kiara Takanashi】【Mori Calliope】【ENGLISH / CHINESE SUB】",
+      "channel_name": "Xenitism 仙草- 「ジェニチスム」",
+      "published_at": null,
+      "duration_seconds": 336,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "6RZyBM-1nbM",
+      "title": "Kiara Lee una Carta de Despedida a Calli | Hololive Español",
+      "channel_name": "KikiClips",
+      "published_at": null,
+      "duration_seconds": 354,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "6rhMpb4ayNg",
+      "title": "【vtuber中文】其實死神早就看過火雞新歌的MV了,只是害羞不知道說什麼好【Calliope/Kiara】【hololive EN】【Takamori】",
+      "channel_name": "ArcadeGrey",
+      "published_at": null,
+      "duration_seconds": 87,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "8cm5R9awA0M",
+      "title": "Calli comforts Kiara after singing her special song",
+      "channel_name": "HoloCrumb Ch.",
+      "published_at": null,
+      "duration_seconds": 76,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "CbvylcHsF4I",
+      "title": "Calli takes her revenge and exposes Kiara",
+      "channel_name": "Aiko Okonomiyaki",
+      "published_at": null,
+      "duration_seconds": 78,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Ed2OqLAl-LI",
+      "title": "Brazaletes de la amistad/ amor- TAKAMORI sub español",
+      "channel_name": "ZETHA | Hololive Sub español",
+      "published_at": null,
+      "duration_seconds": 92,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "FkmMQjS57w4",
+      "title": "[HololiveEN] 死神看了火雞的情人節MV 徹底被攻略了",
+      "channel_name": "炸雞大好き",
+      "published_at": null,
+      "duration_seconds": 67,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "IV-NZ6CmcVw",
+      "title": "Calli suddenly confessed her feeling",
+      "channel_name": "Zell Ch.",
+      "published_at": null,
+      "duration_seconds": 57,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Icu2KFyFrC0",
+      "title": "Kiara's Letter To Calli",
+      "channel_name": "Gaki",
+      "published_at": null,
+      "duration_seconds": 278,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Il9n875x_cM",
+      "title": "DON'T CLIP THIS! OR I'LL KILL YOU!!!",
+      "channel_name": "Rizulix",
+      "published_at": null,
+      "duration_seconds": 47,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Ous2p27sD9o",
+      "title": "La carta de despedida de Kiara a Calli - Takamori (Hololive EN) (Sub Español)",
+      "channel_name": "Aldo Translations",
+      "published_at": null,
+      "duration_seconds": 346,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "RC47AWdVS1E",
+      "title": "Please don't kill me",
+      "channel_name": "Sashimi Clips",
+      "published_at": null,
+      "duration_seconds": 44,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "RQDHCUDPNEo",
+      "title": "[RU SUB] Калиопа наконец-то призналась... | hololive ru",
+      "channel_name": "Boing-Boing coming",
+      "published_at": null,
+      "duration_seconds": 74,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "VHmMw480zjA",
+      "title": "TakaMori Duel Excuse My Rudeness, But Could You Please RIP",
+      "channel_name": "Zero Kanao Ch.",
+      "published_at": null,
+      "duration_seconds": 184,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "VkyXdpOud_8",
+      "title": "방송사고 내버린 키아라 - \"영상 따가면 널 죽일거야\"",
+      "channel_name": "오리고기 ORIGOGI",
+      "published_at": null,
+      "duration_seconds": 70,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "YgaAgH2kVMI",
+      "title": "Just Takamori being the best cou... FRIENDS | Hololive EN",
+      "channel_name": "Yuriko Kun",
+      "published_at": null,
+      "duration_seconds": 140,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "bj1dYG164rw",
+      "title": "Kiara will make French Toast in her next collab",
+      "channel_name": "Emma Usui",
+      "published_at": null,
+      "duration_seconds": 18,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "cXBXSHUSdMg",
+      "title": "【厳選】タカモリてえてえまとめ②【日本語/ホロライブ/切り抜き】",
+      "channel_name": "【活動休止】春雨 / ホロライブENを和訳切り抜きch",
+      "published_at": null,
+      "duration_seconds": 503,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "d_gNrsDqpj8",
+      "title": "Takamori- Kiara lee su carta de despedida a Calli sub español",
+      "channel_name": "ZETHA | Hololive Sub español",
+      "published_at": null,
+      "duration_seconds": 358,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ewgMxVF-PF4",
+      "title": "Kiara wants to get into Calli's bed in the middle of the night",
+      "channel_name": "Aiko Okonomiyaki",
+      "published_at": null,
+      "duration_seconds": 66,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "fR9Rj2x8dJE",
+      "title": "【Kiara/Calli】死神面臨闌尾危機,被迫割掉闌尾辛酸過去流出!【Hololive精華/中文翻譯】【琪亞拉/森美聲/Vtuber】",
+      "channel_name": "Nicholas",
+      "published_at": null,
+      "duration_seconds": 114,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "iWZb51p2d_s",
+      "title": "[Hololive] TakaMori Concert - Kiara reads her farewell letter to Calli",
+      "channel_name": "Docchi Docchi",
+      "published_at": null,
+      "duration_seconds": 337,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "k7OS3ViZVQE",
+      "title": "Kiara's Goodbye letter to Calli...【HololiveEN】",
+      "channel_name": "Sashimi Clips",
+      "published_at": null,
+      "duration_seconds": 374,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "lGhWDX16Q5U",
+      "title": "【vtuber中文】火雞死神放話：誰敢剪輯這段就殺了他!【Calliope/Kiara】【hololive EN】【Takamori】",
+      "channel_name": "ArcadeGrey",
+      "published_at": null,
+      "duration_seconds": 72,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "nXjGEg1z0HU",
+      "title": "[RUSUB] КАЛЛИ ОЧЕНЬ БЛАГОДАРНА ЗА \"ТО САМОЕ\" ОТ КИАРЫ",
+      "channel_name": "V-TransLeter",
+      "published_at": null,
+      "duration_seconds": 56,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "s8LmZ05gkFE",
+      "title": "이별을 앞둔 타카모리",
+      "channel_name": "사신치킨탐정🌿",
+      "published_at": null,
+      "duration_seconds": 423,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "uxDWfophqJw",
+      "title": "[Hololive] TakaMori Concert - Tsundere Calli admits that she already watched Kiaras Valentines song",
+      "channel_name": "Docchi Docchi",
+      "published_at": null,
+      "duration_seconds": 44,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "xsSFPC6Zckk",
+      "title": "Kiara Lee a Calli una Carta de Despedida | Hololive Español",
+      "channel_name": "KikiClips",
+      "published_at": null,
+      "duration_seconds": 354,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b089",
   "source_generated_at": "2026-12-14T10:50:00Z"
 }

@@ -19,7 +19,7 @@
   "track_count": 16,
   "playable_track_count": 16,
   "talk_chapter_count": 16,
-  "clip_count": 0,
+  "clip_count": 19,
   "tracks": [
     {
       "track_index": 1,
@@ -227,7 +227,21 @@
         "Takanashi Kiara"
       ],
       "version_note": "獻給九十九佐命的致意曲 3（5249 秒短暫重開，5321 秒起完整演唱）",
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "qXdvS7MvOUs",
+          "title": "🎵츠쿠모 사나 - Astrogirl (7인 서라운드 매쉬업)",
+          "channel_name": "요리사 클립 Yorisa",
+          "published_at": null,
+          "duration_seconds": 191,
+          "source_start_seconds": 5249,
+          "attach_type": "track",
+          "track_index": 13,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 14,
@@ -408,7 +422,242 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "-gsZDOLxQkk",
+      "title": "Kobo is Really Proud of Her Mommy Kiwawa. [Kiara Takanashi/Kobo Kanaeru]",
+      "channel_name": "Satsumaimo Ch.",
+      "published_at": null,
+      "duration_seconds": 81,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "2HEirxfPxuM",
+      "title": "Oh no Kiara Has the Anime Mom hair Style Now... (Hololive)",
+      "channel_name": "Whatopia",
+      "published_at": null,
+      "duration_seconds": 49,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "5-G715Ycnq4",
+      "title": "Kiara's NEW Mommy Hairstyle Has KFP Worried...",
+      "channel_name": "Alpha.K",
+      "published_at": null,
+      "duration_seconds": 83,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "66ngml2n4Bg",
+      "title": "Takamori - Mantra Hujan by Kobo Kanaeru (Mommy Kiwawa x Mori Uncle Dad) [ID/EN Lyric]",
+      "channel_name": "Ninja Shark clips",
+      "published_at": null,
+      "duration_seconds": 109,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "78AgoVI2bv8",
+      "title": "NGL Kiara's New Hairstyle Looks Her More Mommy! | Best Of Takanashi Kiara #4",
+      "channel_name": "AceQrown",
+      "published_at": null,
+      "duration_seconds": 1520,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "7EGoUETtncM",
+      "title": "𝐎𝐡 𝐠𝐨𝐝 𝐦𝐨𝐦𝐦𝐲 𝐊𝐢𝐰𝐚𝐰𝐚",
+      "channel_name": "Aiko Okonomiyaki",
+      "published_at": null,
+      "duration_seconds": 40,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "H_aY_fELKxA",
+      "title": "단명...이 아니라 여신컷 키아라!!",
+      "channel_name": "하땃쥐 Hatachi",
+      "published_at": null,
+      "duration_seconds": 96,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "L0RVXIJ9GKA",
+      "title": "HoloEN Moments That Make Me Lose MORE Braincells... - HoloCap #10",
+      "channel_name": "Alpha.K",
+      "published_at": null,
+      "duration_seconds": 1240,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Qn9t-oNXbjk",
+      "title": "Kiara sings Kobo's song [Mantra Hujan] in front of Kobo",
+      "channel_name": "Pamomi",
+      "published_at": null,
+      "duration_seconds": 167,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Silw_YNu-7M",
+      "title": "Make Use of the Time You Have With People",
+      "channel_name": "KFP y Basuras Varias [Sub Esp]",
+      "published_at": null,
+      "duration_seconds": 142,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "TXhBt5yfJ7s",
+      "title": "[7월 3주차] 주간 홀로라이브 하이라이트",
+      "channel_name": "하땃쥐 Hatachi",
+      "published_at": null,
+      "duration_seconds": 1157,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "aeOIxZDcV1c",
+      "title": "𝙒𝙝𝙚𝙣 𝙔𝙤𝙪 𝘿𝙤𝙣'𝙩 𝙉𝙤𝙩𝙞𝙘𝙚 𝙃𝙚𝙧 𝙉𝙚𝙬 𝙃𝙖𝙞𝙧𝙨𝙩𝙮𝙡𝙚【Takanashi Kiara / Hololive EN】",
+      "channel_name": "Pudding Ch.",
+      "published_at": null,
+      "duration_seconds": 91,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "bhrft8tMzyw",
+      "title": "Kiara Surprised Everyone with her Mommy Hairstyle 【Takanashi Kiara / HololiveEN】",
+      "channel_name": "Sashimi Clips",
+      "published_at": null,
+      "duration_seconds": 49,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ePlAD0_w_GM",
+      "title": "【 Hololive 中文精華】火雞的新髮型 ! 可以復活的Kiara 換上死亡媽媽髮型 ? 【 HololiveEN】【Takanashi Kiara】",
+      "channel_name": "Holoの回転する烤🍖機",
+      "published_at": null,
+      "duration_seconds": 126,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "lQ-zWZHCc_4",
+      "title": "新髮型讓Kiara直接變成人妻,雖然很漂亮但觀眾都認為這髮型有那麼一點「死亡Flag」的味道(ﾟ∀ﾟ;)【Kiara】【Hololive/ホロライブ】【vtuber中文字幕】",
+      "channel_name": "Hololive大好き台湾勢",
+      "published_at": null,
+      "duration_seconds": 90,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "mBQ3HWiV6JQ",
+      "title": "점장님의 새로운 헤어스타일 공개!!",
+      "channel_name": "도샤메 DO_SHA-MEH",
+      "published_at": null,
+      "duration_seconds": 223,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "wNsQK-GbMts",
+      "title": "キアラ 新髪型を披露するもファンからの意外な反応に困惑【ホロライブEN切り抜き/翻訳/小鳥遊キアラ】",
+      "channel_name": "ホロペペローニ(Holo Pepeloni)ホロライブEN・ホロスタEN翻訳切り抜き",
+      "published_at": null,
+      "duration_seconds": 124,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "yBveoAAG6L8",
+      "title": "Kiara's New Hairstyle Is A Death Flag?!",
+      "channel_name": "Another Hololive Clip Channel",
+      "published_at": null,
+      "duration_seconds": 81,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b043",
   "source_generated_at": "2026-12-14T09:06:00Z"
 }

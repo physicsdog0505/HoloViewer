@@ -19,7 +19,7 @@
   "track_count": 7,
   "playable_track_count": 7,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 5,
   "tracks": [
     {
       "track_index": 1,
@@ -152,7 +152,73 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "ExpBCjBtOxo",
+      "title": "Aqua teaches some English words for her viewer who wants to make a speech about her [Hololive]",
+      "channel_name": "Sushi Clips",
+      "published_at": null,
+      "duration_seconds": 67,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "QA8H84KSU0U",
+      "title": "湊あくあ⚓️禁断の親父ギャグ100連発【黒歴史の掘り起こし】",
+      "channel_name": "切り抜きすぎて",
+      "published_at": null,
+      "duration_seconds": 600,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "S-ImuDJSWdg",
+      "title": "学校のスピーチ用に自己紹介するあくあちゃん【湊あくあ/ホロライブ】",
+      "channel_name": "あてぃしの!【切り抜きちゃんねる】",
+      "published_at": null,
+      "duration_seconds": 96,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "r3hr4ArVpqs",
+      "title": "一発芸「くまだあくあ」【湊あくあ/ホロライブ】",
+      "channel_name": "あてぃしの!【切り抜きちゃんねる】",
+      "published_at": null,
+      "duration_seconds": 82,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "rU822cwZLSw",
+      "title": "【中日字幕】あの夢をなぞって【湊あくあ/湊阿庫婭/Minato Aqua/ホロライブ/Hololive】【Vtuber 中文翻譯】",
+      "channel_name": "Fir3k0",
+      "published_at": null,
+      "duration_seconds": 247,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b064",
   "source_generated_at": "2026-12-14T08:40:00Z"
 }

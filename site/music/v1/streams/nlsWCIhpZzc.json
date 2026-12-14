@@ -19,7 +19,7 @@
   "track_count": 6,
   "playable_track_count": 6,
   "talk_chapter_count": 5,
-  "clip_count": 0,
+  "clip_count": 7,
   "tracks": [
     {
       "track_index": 1,
@@ -35,7 +35,21 @@
         "Tokoyami Towa"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "QigTLE_ckjs",
+          "title": "【English lyrics】踊(odo)・Ado【TokoyamiTowa/stream(2025/3/1)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 212,
+          "source_start_seconds": 425,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 2,
@@ -160,7 +174,86 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "JNiR3TGgeRM",
+      "title": "【歌詞付き】なんでもないや(Nandemonaiya)・RADWIMPS【常闇トワ/歌枠(2025/3/1)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 303,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "aiJRzTIftiM",
+      "title": "実費で“限定\"3D新衣装も｡ トワ様がMV制作に投資する理由 | My Abyss / 常闇トワ / ホロライブ切り抜き",
+      "channel_name": "【ホロライブ切り抜きch】🐧ペンギン",
+      "published_at": null,
+      "duration_seconds": 117,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "gyxVO51UhoU",
+      "title": "【歌詞付き】I'm a mess・MY FIRST STORY【常闇トワ/歌枠(2025/3/1)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 248,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "hiYtEoMqB9w",
+      "title": "【歌詞付き】GIRAFFE BLUES・ワルキューレ(walkure)【常闇トワ/歌枠(2025/3/1)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 309,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "jQHiKjq6IJA",
+      "title": "【熟肉】不怎麼開歌回的原因,為了新MV特地自費做3D服的永遠大人【常闇トワ/Hololive】",
+      "channel_name": "活著就是為了常闇永遠",
+      "published_at": null,
+      "duration_seconds": 200,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "w9uX8ODsPdA",
+      "title": "【歌詞付き】S.T.Y.・常闇トワ(Tokoyami Towa)【常闇トワ/歌枠(2025/3/1)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 208,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "w2-b027",
   "source_generated_at": "2026-12-14T03:56:00Z"
 }

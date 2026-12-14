@@ -19,7 +19,7 @@
   "track_count": 11,
   "playable_track_count": 11,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 8,
   "tracks": [
     {
       "track_index": 1,
@@ -83,7 +83,21 @@
         "天音かなた"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "d2rHWnJIkDY",
+          "title": "【Hololive/天音彼方】目標是寶可夢大師!   精靈寶可夢/神奇寶貝【歌枠/中文字幕】【ホロライブ】",
+          "channel_name": "Hololive台灣應援烤肉屋",
+          "published_at": null,
+          "duration_seconds": 239,
+          "source_start_seconds": 1486,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 5,
@@ -99,7 +113,21 @@
         "天音かなた"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "7kPxt4z7S5w",
+          "title": "【Hololive/天音彼方】ジョジョ 〜その血の運命〜    JoJo的奇妙冒險【歌枠/中文字幕】【ホロライブ】",
+          "channel_name": "Hololive台灣應援烤肉屋",
+          "published_at": null,
+          "duration_seconds": 289,
+          "source_start_seconds": 1739,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 6,
@@ -163,7 +191,21 @@
         "天音かなた"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "RtDjMjvcUHU",
+          "title": "Suisei/Towa/Kanata/Irys sings ikenai borderline [Eurobeat Remix]",
+          "channel_name": "Kyosan Holo Clips",
+          "published_at": null,
+          "duration_seconds": 303,
+          "source_start_seconds": 3218,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 10,
@@ -195,7 +237,21 @@
         "天音かなた"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "6A-SIbtzMWc",
+          "title": "【Hololive/天音彼方】你各位跟著天使一起跳起來啊『U.S.A.』【歌枠/中日字幕】【ホロライブ】",
+          "channel_name": "Hololive台灣應援烤肉屋",
+          "published_at": null,
+          "duration_seconds": 229,
+          "source_start_seconds": 3817,
+          "attach_type": "track",
+          "track_index": 11,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     }
   ],
   "talk_chapters": [
@@ -216,7 +272,60 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "OeGl_RgmQh0",
+      "title": "【Hololive】看Vtuber學ABC第二集!!! 《Hololive alphabet》(迷因廢片)",
+      "channel_name": "阿崙的熟肉製所",
+      "published_at": null,
+      "duration_seconds": 331,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "kWk3TGt8xUA",
+      "title": "【Vtuber中文清華】忘記光線!!!【天音かなた】",
+      "channel_name": "天界學園媒體部地上分部",
+      "published_at": null,
+      "duration_seconds": 69,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "oXcSpU9Ns7M",
+      "title": "【天音メドレー】げつよる歌枠​(星期一晚上歌回合集)【作業用BGM】歌回剪輯【天音彼方】(2020/11/09)",
+      "channel_name": "天宮まや音楽盒",
+      "published_at": null,
+      "duration_seconds": 2946,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "yjvqewTyz2o",
+      "title": "The unclipped side of Amane Kanata's mother, Sayuri",
+      "channel_name": "yamete kudasubs",
+      "published_at": null,
+      "duration_seconds": 1017,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b100",
   "source_generated_at": "2026-12-14T11:15:00Z"
 }

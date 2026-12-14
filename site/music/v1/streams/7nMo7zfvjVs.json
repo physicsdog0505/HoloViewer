@@ -19,7 +19,7 @@
   "track_count": 18,
   "playable_track_count": 18,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 1,
   "tracks": [
     {
       "track_index": 1,
@@ -328,7 +328,21 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "JFaTr2nbwu8",
+      "title": "昼間から限界オタクと化した尾丸ポルカの激熱ライブ【ホロライブ切り抜き/尾丸ポルカ】",
+      "channel_name": "つなげるVTube【切り抜きch】",
+      "published_at": null,
+      "duration_seconds": 689,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b050",
   "source_generated_at": "2026-12-14T09:35:00Z"
 }

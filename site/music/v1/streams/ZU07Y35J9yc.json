@@ -19,7 +19,7 @@
   "track_count": 6,
   "playable_track_count": 6,
   "talk_chapter_count": 3,
-  "clip_count": 0,
+  "clip_count": 20,
   "tracks": [
     {
       "track_index": 1,
@@ -99,7 +99,21 @@
         "Takanashi Kiara"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "c0OSzZCiwNg",
+          "title": "4周年でデビュー当時と現在の思いを吐露するキアラ【英語解説】【日英両字幕】",
+          "channel_name": "ホロガイドン 英語解説チャンネル",
+          "published_at": null,
+          "duration_seconds": 246,
+          "source_start_seconds": 2780,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 6,
@@ -144,7 +158,255 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "1foOTiPq0g0",
+      "title": "[YTP] Kiara's 4th Anniversary But We Are Obsessed With Her Butt【Takanashi Kiara / Hololive EN】",
+      "channel_name": "Pudding Ch.",
+      "published_at": null,
+      "duration_seconds": 48,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "3P0uV5gejIE",
+      "title": "The Chimkin's Choice Awards",
+      "channel_name": "Pudding Ch.",
+      "published_at": null,
+      "duration_seconds": 1645,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "4c2cwjG9dRw",
+      "title": "Kiara Can You Do Jumping Jacks? 【Hololive EN】",
+      "channel_name": "Aiko Okonomiyaki",
+      "published_at": null,
+      "duration_seconds": 45,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "8ertODtfzD8",
+      "title": "SAY IT OLLIE!! SAY WHATS ON YOUR MIND!",
+      "channel_name": "Ninja Zombie ch",
+      "published_at": null,
+      "duration_seconds": 79,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "C0GoiVwe4iY",
+      "title": "Kiara's Heartwarming Anniversary Speech",
+      "channel_name": "KFP y Basuras Varias [Sub Esp]",
+      "published_at": null,
+      "duration_seconds": 708,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "CB81kusW7Bo",
+      "title": "Takanashi Kiara tiene un botón lunático para su trasero. [Hololive Sub Español]",
+      "channel_name": "Genki Damas y mas. [Clips de Vtubers Diarios]",
+      "published_at": null,
+      "duration_seconds": 134,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "CFV3iuz4u48",
+      "title": "夢は言葉にしていこう【小鳥遊キアラ/ホロライブ】",
+      "channel_name": "ホロファミ",
+      "published_at": null,
+      "duration_seconds": 315,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "CIeviM_yOQI",
+      "title": "All Hololive Winner REACTIONS from the VTUBER AWARDS 2024【Clip Compilation】",
+      "channel_name": "KevKrieger32",
+      "published_at": null,
+      "duration_seconds": 982,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "F_c3RlgV4pk",
+      "title": "When Kiara Talks About Carpenters",
+      "channel_name": "Kowkarot",
+      "published_at": null,
+      "duration_seconds": 93,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "FpfQadfpuuw",
+      "title": "Kiara shows off her Butt, Thighs and Chest SLIDERS of her Updated 3D Outfit",
+      "channel_name": "TheRealDreik2",
+      "published_at": null,
+      "duration_seconds": 256,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "MfFPS_HPdNg",
+      "title": "BANCHO&&Takanashi Kiara【#ホロライブ #Takanashi Kiara #轟はじめ】",
+      "channel_name": "ホロライブの森【ホロライブ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 14,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "NzMg0zXyy_U",
+      "title": "Kiara rebota sus activos. [Hololive Sub Español]",
+      "channel_name": "Genki Damas y mas. [Clips de Vtubers Diarios]",
+      "published_at": null,
+      "duration_seconds": 151,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "PCsIukpSiUU",
+      "title": "Kiara這3D緊身瑜珈服真的是在挑戰YouTube君的底線和觀眾們的理性...【Hololive中文】【小鳥遊琪亞拉】",
+      "channel_name": "山寨猫 Copy Cat",
+      "published_at": null,
+      "duration_seconds": 97,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "SBhdbrdhFpI",
+      "title": "𝗞𝗶𝗮𝗿𝗮'𝘀 𝗙𝗲𝘃𝗲𝗿 𝗡𝗶𝗴𝗵𝘁 𝟯𝗗 𝗼𝘂𝘁𝗳𝗶𝘁 𝗴𝗼𝘁 𝗮 𝗻𝗲𝘄 𝘂𝗽𝗱𝗮𝘁𝗲, 𝗮𝗻𝗱 𝗝𝗲𝘀𝘂𝘀... |Hololive|",
+      "channel_name": "Gomi Simpington Ch.",
+      "published_at": null,
+      "duration_seconds": 147,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "W6SZM3MKXKo",
+      "title": "Kiara lo vuelve a hacer, esta vez con un nuevo color | Hololive",
+      "channel_name": "Kuy Ch. - Vtubers Traducidas",
+      "published_at": null,
+      "duration_seconds": 167,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "YWIp3xxEbEI",
+      "title": "잘 익었잔아....",
+      "channel_name": "Blue Guppy Ch. 青グッピー",
+      "published_at": null,
+      "duration_seconds": 84,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "eHh19WZhBhs",
+      "title": "Kiara的3D更新可以調整歐派大腿屁股大小?怎麼變得更YABE了...會被BAN嗎?【Takanashi Kiara】【Hololive 中文】",
+      "channel_name": "小恐龍烤肉屋【Vtuber中文精華】",
+      "published_at": null,
+      "duration_seconds": 189,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "p7-rmNOl2yE",
+      "title": "Kiara這四年來的成長與蛻變,無可取代的神話組!【Takanashi Kiara】【hololive-EN】【中英字幕】",
+      "channel_name": "DD烤肉MAN",
+      "published_at": null,
+      "duration_seconds": 540,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "xa-nX-E0My8",
+      "title": "Kiara Found The Toggles To Increase Her 𝘼𝙨𝙨𝙚𝙩𝙨",
+      "channel_name": "VP Ch.",
+      "published_at": null,
+      "duration_seconds": 168,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "w3-b010",
   "source_generated_at": "2026-12-14T04:06:00Z"
 }

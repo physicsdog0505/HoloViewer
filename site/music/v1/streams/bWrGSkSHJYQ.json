@@ -22,7 +22,7 @@
   "track_count": 8,
   "playable_track_count": 8,
   "talk_chapter_count": 3,
-  "clip_count": 0,
+  "clip_count": 9,
   "tracks": [
     {
       "track_index": 1,
@@ -116,7 +116,21 @@
         "Kobo Kanaeru"
       ],
       "version_note": "輪唱，開頭曾重來一次",
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "hebHbG9MYFA",
+          "title": "#1 Alice & u by Kobo Hits Different || #animatedhololive  #vtuber #kobo_kanaeru",
+          "channel_name": "Qmr",
+          "published_at": null,
+          "duration_seconds": 27,
+          "source_start_seconds": 2505,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 7,
@@ -149,7 +163,21 @@
         "Kobo Kanaeru"
       ],
       "version_note": "Indonesian Ver.",
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "cIIvEu7wmQI",
+          "title": "Lama Kelamaan Studio Moona Jadi Basecamp HoloID (Risu, Moona, Kobo, Reine)",
+          "channel_name": "BaliAga Ch.",
+          "published_at": null,
+          "duration_seconds": 74,
+          "source_start_seconds": 4049,
+          "attach_type": "track",
+          "track_index": 8,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     }
   ],
   "talk_chapters": [
@@ -178,7 +206,99 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "5DI0Nl2Ug40",
+      "title": "[ Hololive sub indo ] Reine geli karena tiba-tiba pada jadi mode seiso!!",
+      "channel_name": "Nero id",
+      "published_at": null,
+      "duration_seconds": 50,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "FtHrTT8eywI",
+      "title": "Hari Hari Kobo diajak 𝙇𝙤𝙜𝙞𝙣 sama Risu [Kobo Kanaeru | Hololive]",
+      "channel_name": "Chisei Ch.",
+      "published_at": null,
+      "duration_seconds": 76,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "K0G3gatXblk",
+      "title": "Ngakak! Kobo Risu Meniru Meme I Need More Boolets",
+      "channel_name": "Serenity",
+      "published_at": null,
+      "duration_seconds": 40,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "TQW1EhsyXmI",
+      "title": "Kelakuan lucu Kobo Risu Reine Offcolab bareng",
+      "channel_name": "Alice Ch。",
+      "published_at": null,
+      "duration_seconds": 59,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "fF_n19rZRUc",
+      "title": "Tidak Perlu Kenalan Karena Sudah Kenal Semua (Risu, Moona, Kobo, Reine)",
+      "channel_name": "BaliAga Ch.",
+      "published_at": null,
+      "duration_seconds": 80,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "t1HAbvb3SME",
+      "title": "Menahan Stand Mic Agar tidak Jatuh Saat Karaoke (Risu, Moona, Kobo, Reine)",
+      "channel_name": "BaliAga Ch.",
+      "published_at": null,
+      "duration_seconds": 111,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "xLN6T-4UkU0",
+      "title": "Kobo was in tears when she found out she would be getting a 3D avatar model for the concert",
+      "channel_name": "Bayu Hololive Clip",
+      "published_at": null,
+      "duration_seconds": 102,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b014",
   "source_generated_at": "2026-12-14T08:50:00Z"
 }

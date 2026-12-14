@@ -19,7 +19,7 @@
   "track_count": 9,
   "playable_track_count": 9,
   "talk_chapter_count": 5,
-  "clip_count": 0,
+  "clip_count": 12,
   "tracks": [
     {
       "track_index": 1,
@@ -35,7 +35,21 @@
         "Todoroki Hajime"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "pLq6t6nLeFg",
+          "title": "【プリプリ】キューティーハニーについて語る番長 【 #轟はじめ #ホロライブ #ReGLOSS #はじめ武勇伝  #hololivedev_is #ホロライブ切り抜き #新人Vtuber 】",
+          "channel_name": "轟はじめ切り抜き【ろきじめ】",
+          "published_at": null,
+          "duration_seconds": 44,
+          "source_start_seconds": 200,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 2,
@@ -83,7 +97,21 @@
         "Todoroki Hajime"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "05iYAWTkiG4",
+          "title": "愛して愛して愛して - Kikuo【轟はじめ/轟一/Todoroki Hajime】【歌回中文翻譯】",
+          "channel_name": "Fir3k0",
+          "published_at": null,
+          "duration_seconds": 253,
+          "source_start_seconds": 1591,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 5,
@@ -131,7 +159,21 @@
         "Todoroki Hajime"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "bqEreLgq_DY",
+          "title": "酔いどれ知らず - Kanaria【轟はじめ/轟一/Todoroki Hajime】【歌回中文翻譯】",
+          "channel_name": "Fir3k0",
+          "published_at": null,
+          "duration_seconds": 136,
+          "source_start_seconds": 2687,
+          "attach_type": "track",
+          "track_index": 7,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 8,
@@ -163,7 +205,21 @@
         "Todoroki Hajime"
       ],
       "version_note": "encore",
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "oWpWRns6Rq8",
+          "title": "フォニイ (Phony) - ツミキ【轟はじめ/轟一/Todoroki Hajime】【歌回中文翻譯】",
+          "channel_name": "Fir3k0",
+          "published_at": null,
+          "duration_seconds": 196,
+          "source_start_seconds": 3215,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     }
   ],
   "talk_chapters": [
@@ -208,7 +264,112 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "6Pfn1AyU-jY",
+      "title": "轟はじめ強風ﾊｯﾊｰ↑",
+      "channel_name": "ばんきちゃ【ホロライブ 轟はじめ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 7,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "93LWDQAa18E",
+      "title": "小学生ぐらいから てくてぃー に目覚めていた轟はじめ【ホロライブ 切り抜き/轟はじめ】",
+      "channel_name": "VTuber切り抜きch / ねぎとろちゃん",
+      "published_at": null,
+      "duration_seconds": 84,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "EWLrH1f56WA",
+      "title": "【可愛い】歌枠で緊張してぷるぷるしちゃう新人Vtubver 【 #轟はじめ #ホロライブ #ReGLOSS #はじめ武勇伝  #hololivedev_is #ホロライブ切り抜き 】",
+      "channel_name": "轟はじめ切り抜き【ろきじめ】",
+      "published_at": null,
+      "duration_seconds": 20,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "HpHriqClovA",
+      "title": "キノピオ投げキッス番長【ホロライブ切り抜き/轟はじめ】#shorts",
+      "channel_name": "ホロライブ切り抜き",
+      "published_at": null,
+      "duration_seconds": 22,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "gZYcZAXJ1Es",
+      "title": "【手描き】歌の入りが分からないばんちょー【ホロライブ切り抜き/轟はじめ/ReGLOSS】#ホロライブ #hololive #shorts",
+      "channel_name": "みぎ_Migi",
+      "published_at": null,
+      "duration_seconds": 25,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "iEk4zvgBfqY",
+      "title": "【Emotional】The Moment When Hajime Todoroki's Live Singing Strikes the Heart!",
+      "channel_name": "hololive-translate-clips",
+      "published_at": null,
+      "duration_seconds": 24,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "mit2nel6fkE",
+      "title": "【モノマネ】東京03が好きで、モノマネしちゃう可愛い番長 【 #轟はじめ #ホロライブ #ReGLOSS #はじめ武勇伝  #hololivedev_is #ホロライブ切り抜き 】",
+      "channel_name": "轟はじめ切り抜き【ろきじめ】",
+      "published_at": null,
+      "duration_seconds": 48,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "z2sq3xS22pk",
+      "title": "小狼くんへの愛が溢れキャラソンを口ずさむはじめ番長 【ホロライブ切り抜き/轟はじめ】",
+      "channel_name": "ばんきちゃ【ホロライブ 轟はじめ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 120,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b011",
   "source_generated_at": "2026-12-14T08:00:00Z"
 }

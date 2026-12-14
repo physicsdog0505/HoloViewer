@@ -19,7 +19,7 @@
   "track_count": 7,
   "playable_track_count": 7,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 10,
   "tracks": [
     {
       "track_index": 1,
@@ -67,7 +67,21 @@
         "Aki Rosenthal"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "b4qkKY1OtdU",
+          "title": "A daily dose of Akirose #148 (Connect)",
+          "channel_name": "Murasaki Ringo Vtuber Events & Collabs",
+          "published_at": null,
+          "duration_seconds": 272,
+          "source_start_seconds": 1539,
+          "attach_type": "track",
+          "track_index": 3,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 4,
@@ -83,7 +97,21 @@
         "Aki Rosenthal"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "RTiT_0DjDkE",
+          "title": "A daily dose of Akirose #59 (Secret Base)",
+          "channel_name": "Murasaki Ringo Vtuber Events & Collabs",
+          "published_at": null,
+          "duration_seconds": 297,
+          "source_start_seconds": 1998,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 5,
@@ -131,7 +159,73 @@
         "Aki Rosenthal"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "UOHo9wDon08",
+          "title": "Bad boy Rosetai wants to replace Aki's nose with an apple [Aki Rosenthal] [Hololive/ENG Sub]",
+          "channel_name": "tripmode the 2nd [Vtuber clips]",
+          "published_at": null,
+          "duration_seconds": 150,
+          "source_start_seconds": 3662,
+          "attach_type": "track",
+          "track_index": 7,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "XoxWysre0M8",
+          "title": "#shorts 【亞綺·羅森塔爾】羅森隊的福利真好~不只被踩~亞綺甚至在上面跳舞呢🍎【Hololive/ホロライブ/アキロゼAkirose】 | 渣翻譯Vtuber",
+          "channel_name": "R.P.S. Channel",
+          "published_at": null,
+          "duration_seconds": 47,
+          "source_start_seconds": 3662,
+          "attach_type": "track",
+          "track_index": 7,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "hGuSvgCvYr4",
+          "title": "Rosetai wants to become Aki's pet [Aki Rosenthal] [Hololive/ENG Sub]",
+          "channel_name": "tripmode the 2nd [Vtuber clips]",
+          "published_at": null,
+          "duration_seconds": 44,
+          "source_start_seconds": 3662,
+          "attach_type": "track",
+          "track_index": 7,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "vJrLQNnt8Es",
+          "title": "#shorts 【亞綺·羅森塔爾】大家比較想成為亞綺姊姊的寵物而不是老公呢~!?🍎【Hololive/ホロライブ/アキロゼAkirose】 | 渣翻譯Vtuber",
+          "channel_name": "R.P.S. Channel",
+          "published_at": null,
+          "duration_seconds": 39,
+          "source_start_seconds": 3662,
+          "attach_type": "track",
+          "track_index": 7,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "yNM2WHNXxGs",
+          "title": "Yagoo named Aki \"Aki Rosenthal\" after an anime character [Hololive/Eng sub]",
+          "channel_name": "Sushi Clips",
+          "published_at": null,
+          "duration_seconds": 65,
+          "source_start_seconds": 3662,
+          "attach_type": "track",
+          "track_index": 7,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     }
   ],
   "talk_chapters": [
@@ -152,7 +246,47 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "Ebq-cVKMjBk",
+      "title": "Okay! Touch my Boing boing! [Hololive Aki Rose​]",
+      "channel_name": "Clozt Hololive Clips Compilations",
+      "published_at": null,
+      "duration_seconds": 80,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "e46avYm6oX0",
+      "title": "Aki-chan step on me",
+      "channel_name": "Clozt Hololive Clips Compilations",
+      "published_at": null,
+      "duration_seconds": 46,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "fWm0PVsp0MM",
+      "title": "Akiroze repeatedly stamps on her viewer【Hololive/Eng sub】",
+      "channel_name": "Sushi Clips",
+      "published_at": null,
+      "duration_seconds": 45,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b081",
   "source_generated_at": "2026-12-14T10:15:00Z"
 }

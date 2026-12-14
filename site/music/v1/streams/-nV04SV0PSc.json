@@ -19,7 +19,7 @@
   "track_count": 10,
   "playable_track_count": 10,
   "talk_chapter_count": 11,
-  "clip_count": 0,
+  "clip_count": 3,
   "tracks": [
     {
       "track_index": 1,
@@ -179,7 +179,21 @@
         "Robocosan"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "7JXTBgoHDD8",
+          "title": "對於詩音的畢業,蘿蔔子認為現在的情況是處在一個分歧點上。蘿蔔子：沒想到公司現在會變得如此壯大、只是隨著公司壯大,各種的聲音也會越來越多...【蘿蔔子/ロボ子/ROBOCO】【HOLOLIVE中文】",
+          "channel_name": "【時坂】高性能ロボ子烤肉店【復健模式】",
+          "published_at": null,
+          "duration_seconds": 96,
+          "source_start_seconds": 7162,
+          "attach_type": "track",
+          "track_index": 10,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     }
   ],
   "talk_chapters": [
@@ -272,7 +286,34 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "9-F13DQRqN0",
+      "title": "Roboco: Do Pathetic Looking Pictures of Robocosan Even Exist?",
+      "channel_name": "High-Spec Robotto-san",
+      "published_at": null,
+      "duration_seconds": 128,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "akrZBqIKH74",
+      "title": "ロボ子「情けないロボ子さんの写真とかってあるんですか?」ろぼさー「シュババ」",
+      "channel_name": "High-Spec Robotto-san",
+      "published_at": null,
+      "duration_seconds": 128,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "w2-b023",
   "source_generated_at": "2026-12-14T03:32:00Z"
 }

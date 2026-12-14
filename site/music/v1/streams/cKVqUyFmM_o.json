@@ -19,7 +19,7 @@
   "track_count": 7,
   "playable_track_count": 7,
   "talk_chapter_count": 4,
-  "clip_count": 0,
+  "clip_count": 6,
   "tracks": [
     {
       "track_index": 1,
@@ -168,7 +168,86 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "5oV0QTiw8eo",
+      "title": "ホロのグッズ売り場でこっそり売れ行きを監視するも結果に衝撃を受ける白銀ノエル【ホロライブ/ホロライブ切り抜き】",
+      "channel_name": "ホロライブの部屋【切り抜きch】",
+      "published_at": null,
+      "duration_seconds": 410,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "L8nzjmo9hhU",
+      "title": "Noel OBSERVA si compran su peluche o no (Hololive español)",
+      "channel_name": "Holodosis",
+      "published_at": null,
+      "duration_seconds": 119,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Z08B80se2_Y",
+      "title": "Noel Sneaked Into a Store in Shibuya and Was Observing Hololive Fans【Hololive】",
+      "channel_name": "Hololive Addict",
+      "published_at": null,
+      "duration_seconds": 79,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "kfXr2YAhfEs",
+      "title": "團長就在你我身邊!?偷跑到澀谷賣holo玩偶的店 躲在陰影處觀察著大家都買誰的玩偶 雖然隔空施加了電波 但最後還是沒人買w【白銀ノエル】【hololive中文/精華】",
+      "channel_name": "Dar烤肉!",
+      "published_at": null,
+      "duration_seconds": 238,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "lRXUo_ehK2M",
+      "title": "ノエル団長はなるべく長くホロライブにいたいと思う話【白銀ノエル/ホロライブ】",
+      "channel_name": "ホロDEV_ISの部屋",
+      "published_at": null,
+      "duration_seconds": 550,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "qsFeNXtQS6g",
+      "title": "公式のショートや一部から熱狂的人気を誇る自らの歌需要が全く理解できない団長w【ホロライブ/白銀ノエル/切り抜き】",
+      "channel_name": "ホロライブ戦記【切り抜き】",
+      "published_at": null,
+      "duration_seconds": 189,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "w2-b035",
   "source_generated_at": "2026-12-14T02:15:00Z"
 }

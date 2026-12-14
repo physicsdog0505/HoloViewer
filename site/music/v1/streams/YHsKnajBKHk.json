@@ -19,7 +19,7 @@
   "track_count": 5,
   "playable_track_count": 5,
   "talk_chapter_count": 5,
-  "clip_count": 0,
+  "clip_count": 7,
   "tracks": [
     {
       "track_index": 1,
@@ -144,7 +144,99 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "HdMIkte0R5Y",
+      "title": "星川サラと相性のいい理由を分析するはあちゃま【ホロライブ 切り抜き/赤井はあと/星川サラ/にじさんじ】",
+      "channel_name": "the モータースポーツ",
+      "published_at": null,
+      "duration_seconds": 144,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ICp0urqhkJ8",
+      "title": "尾丸ポルカに服を買ってもらいラプラス・ダークネスに化粧を教わろうとするはあちゃま【赤井はあとホロライブ切り抜き】",
+      "channel_name": "ほろこれ[ホロライブ切り抜き]",
+      "published_at": null,
+      "duration_seconds": 65,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "KnTLrjsD1pA",
+      "title": "はあちゃまの「なんでー」が可愛い【赤井はあと/akaihaato/ホロライブ/切り抜き】#shorts",
+      "channel_name": "ホロライブ切り抜き【hololive cutout】",
+      "published_at": null,
+      "duration_seconds": 10,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "MeBWrLeWnNo",
+      "title": "スピリチュアルはあちゃま【赤井はあと/akaihaato/ホロライブ/切り抜き】#shorts",
+      "channel_name": "ホロライブ切り抜き【hololive cutout】",
+      "published_at": null,
+      "duration_seconds": 82,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Ob-e3ArspT8",
+      "title": "会話のキャッチボールは苦手【赤井はあと/akaihaato/ホロライブ/切り抜き】#shorts",
+      "channel_name": "ホロライブ切り抜き【hololive cutout】",
+      "published_at": null,
+      "duration_seconds": 26,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "YH5bCjHQRi4",
+      "title": "【10/4】ホロライブの昨日の見所まとめてみました【夏色まつり・赤井はあと・ラプラス・風真いろは・大空スバル・天音かなた・獅白ぼたん・白上フブキ・猫又おかゆ・沙花叉クロヱ/ホロライブ切り抜き】",
+      "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
+      "published_at": null,
+      "duration_seconds": 1449,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "z4JZFfkFxRk",
+      "title": "星川の家に遊びに行った際に服装が似てる事をツッコまれるはあちゃまw【ホロライブ切り抜き/赤井はあと/星川サラ/尾丸ポルカ】",
+      "channel_name": "ば一ちゃるこれくしょん",
+      "published_at": null,
+      "duration_seconds": 179,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b037",
   "source_generated_at": "2026-12-14T07:07:00Z"
 }

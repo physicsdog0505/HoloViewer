@@ -19,7 +19,7 @@
   "track_count": 10,
   "playable_track_count": 10,
   "talk_chapter_count": 3,
-  "clip_count": 0,
+  "clip_count": 6,
   "tracks": [
     {
       "track_index": 1,
@@ -35,7 +35,34 @@
         "Hakui Koyori"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "_8EjHt0qf_w",
+          "title": "Rare! Koyori's good-looking Deep Voice! [Eng sub/Hololive clip/Koyori]",
+          "channel_name": "Banzai【Hololive / Eng sub】",
+          "published_at": null,
+          "duration_seconds": 82,
+          "source_start_seconds": 472,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "sQSbc62T3pM",
+          "title": "Rare! Koyori's good-looking Deep Voice! [Eng sub/Hololive clip/Koyori]",
+          "channel_name": "Banzai【Hololive / Eng sub】",
+          "published_at": null,
+          "duration_seconds": 82,
+          "source_start_seconds": 472,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 2,
@@ -208,7 +235,60 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "VfislgsNbUs",
+      "title": "The Stellar Stellar of Hololive 【Compilation】",
+      "channel_name": "Onion Dealer [TL]",
+      "published_at": null,
+      "duration_seconds": 258,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "YcRyWGf_SAc",
+      "title": "可愛い容姿から想像がつかない位の野太い声を出すこよりに困惑するリスナーw【ホロライブ 6期生 切り抜き/博衣こより/holoX】",
+      "channel_name": "アイスティ",
+      "published_at": null,
+      "duration_seconds": 337,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Yqyzz_n27d4",
+      "title": "#Shorts【博衣小悠璃】讓粉紅郊狼幫各位助手君加油吧~~!!🧪【Hololive/ホロライブ/holoX/博衣こより/博衣小夜璃】 | 渣翻譯Vtuber",
+      "channel_name": "R.P.S. Channel",
+      "published_at": null,
+      "duration_seconds": 17,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "q_kJQhUkmNY",
+      "title": "【シンデレラ(仙杜瑞拉灰姑娘)-兔田佩克拉x湊阿庫婭x博衣小夜璃】特效MMD LivePV 中日字幕(ホロライブMMD Hololive Pekora Aqua Koyori Cinderella)",
+      "channel_name": "【兔月露璐的秘密音樂盒】",
+      "published_at": null,
+      "duration_seconds": 144,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b037",
   "source_generated_at": "2026-12-14T07:07:00Z"
 }

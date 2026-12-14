@@ -19,7 +19,7 @@
   "track_count": 11,
   "playable_track_count": 11,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 17,
   "tracks": [
     {
       "track_index": 1,
@@ -35,7 +35,125 @@
         "Houshou Marine"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "0eixIBiBivM",
+          "title": "Houshou Marine - Please give me satisfaction!",
+          "channel_name": "ヤキュウノワダイ",
+          "published_at": null,
+          "duration_seconds": 31,
+          "source_start_seconds": 251,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "NJbn9LHauYs",
+          "title": "【ホロライブ切り抜き】海外ニキからのヘン◯イ赤スパに興奮が収まらなくなるマリン船長【宝鐘マリン】",
+          "channel_name": "ホロライブ切り抜き【Marine Times】",
+          "published_at": null,
+          "duration_seconds": 212,
+          "source_start_seconds": 251,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "W_J4EaSMtMM",
+          "title": "ホロとにじ、赤いトークの女王の爆笑トークまとめ【ホロライブ切り抜き】【にじさんじ切り抜き】【宝鐘マリン アンジュ・カトリーナ】",
+          "channel_name": "マリアージュ【V切り抜きch】",
+          "published_at": null,
+          "duration_seconds": 752,
+          "source_start_seconds": 251,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "dGW9Yrvre20",
+          "title": "中學生船長被辣妹調戲!?【ホロライブ/宝鐘マリン】",
+          "channel_name": "ぶなか",
+          "published_at": null,
+          "duration_seconds": 125,
+          "source_start_seconds": 251,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "qcxHkAAkQUw",
+          "title": "ろくでもない求婚に性〇満足で打ち返すマリン船長【ホロライブ切り抜き】【宝鐘マリン】",
+          "channel_name": "マリアージュ【V切り抜きch】",
+          "published_at": null,
+          "duration_seconds": 183,
+          "source_start_seconds": 251,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "r7rqADp6e84",
+          "title": "【‥船長の声なんて好きな人いるの?】ギャルに植え付けられたトラウマから自分の声に全く自信が持てなかった宝鐘マリン",
+          "channel_name": "ヨーヘーニュース",
+          "published_at": null,
+          "duration_seconds": 197,
+          "source_start_seconds": 251,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "rzeayqgb5UU",
+          "title": "【ホロライブ切り抜き】ギャルに歌声を馬鹿にされたのがトラウマになっていた宝鐘マリン",
+          "channel_name": "Vtuber切り抜き海賊",
+          "published_at": null,
+          "duration_seconds": 121,
+          "source_start_seconds": 251,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "ucHd597YDXE",
+          "title": "【ライブ直前】各ホロメンの心境とエモい話【兎田ぺこら/湊あくあ/宝鐘マリン/白銀ノエル/夏色まつり/百鬼あやめ/戌神ころね/白上フブキ/天音かなた/角巻わため/桐生ココ/ホロライブ/切り抜き】",
+          "channel_name": "ホロライブ研究所 / ホロライブ切り抜き",
+          "published_at": null,
+          "duration_seconds": 907,
+          "source_start_seconds": 251,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "xNevdGtEeGg",
+          "title": "【宝鐘マリン】果然Ahoy是鳥叫聲w Ahoy的青鳥【vtuber歌枠/中文字幕】",
+          "channel_name": "島灰",
+          "published_at": null,
+          "duration_seconds": 224,
+          "source_start_seconds": 251,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 2,
@@ -216,7 +334,112 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "8V0GNtSaA-E",
+      "title": "【宝鐘マリン】はじめてのチュウ(歌枠切り抜き)",
+      "channel_name": "白菜【はくさい】小烤肉攤",
+      "published_at": null,
+      "duration_seconds": 263,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "C96VfewFdvE",
+      "title": "Discord is Watching Hololive【ENG SUB】【Hololive】",
+      "channel_name": "Daily Dose of Vtuber",
+      "published_at": null,
+      "duration_seconds": 79,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "FbDiHX9WHXA",
+      "title": "Marine speaks a little bit of spanish (sub eng)",
+      "channel_name": "Aiko Okonomiyaki",
+      "published_at": null,
+      "duration_seconds": 50,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "O6yoocDYZ00",
+      "title": "【12/20】ホロライブの昨日の見所まとめてみました【桐生ココ・大空スバル・白銀ノエル・兎田ぺこら・常闇トワ・さくらみこ・夏色まつり・天音かなた・百鬼あやめ・角巻わため・湊あくあ/ホロライブ切り抜き】",
+      "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
+      "published_at": null,
+      "duration_seconds": 809,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "OR_GsUy1fSg",
+      "title": "ディスコード公式に凸されるホロライブ【Discord watching Hololive】",
+      "channel_name": "切り抜きすぎて",
+      "published_at": null,
+      "duration_seconds": 60,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "e63gD3i1N-8",
+      "title": "Subaru Mama and Luna Baby, Just Pekora, Coco and Subaru Meme, Marine",
+      "channel_name": "subartapov",
+      "published_at": null,
+      "duration_seconds": 316,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "k29-Oh0h7no",
+      "title": "Marine Is Shocked by Ichimi's Honesty",
+      "channel_name": "Hololive in English and Japanese",
+      "published_at": null,
+      "duration_seconds": 55,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "uTRVFI-2kRk",
+      "title": "Итак, вы решили взять Марин в жёны [Hololive RU SUB]",
+      "channel_name": "Chotto!",
+      "published_at": null,
+      "duration_seconds": 159,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b095",
   "source_generated_at": "2026-12-14T12:20:00Z"
 }

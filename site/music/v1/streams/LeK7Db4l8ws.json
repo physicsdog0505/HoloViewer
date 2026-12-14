@@ -21,7 +21,7 @@
   "track_count": 14,
   "playable_track_count": 14,
   "talk_chapter_count": 0,
-  "clip_count": 0,
+  "clip_count": 5,
   "tracks": [
     {
       "track_index": 1,
@@ -221,7 +221,73 @@
     }
   ],
   "talk_chapters": [],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "3d2kUzlc4ho",
+      "title": "[Hololive.ID]  Anya revealed Reine's SECRET, Why Holo.ID 2nd Gen keep talk about this??!",
+      "channel_name": "ganryu clipper",
+      "published_at": null,
+      "duration_seconds": 130,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "46K9k9nMLfg",
+      "title": "Dimas sipaling cinta kak Ollie【Anya & Ollie】📎",
+      "channel_name": "VSI",
+      "published_at": null,
+      "duration_seconds": 118,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "9cwK00b9eJQ",
+      "title": "JUST ID GEN 2 WIERD NOISES (Hololive ID)",
+      "channel_name": "Whatopia",
+      "published_at": null,
+      "duration_seconds": 34,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "XXwmNT-ak7Q",
+      "title": "Ollie died again then got RESURRECTED by Reine and Anya to become more powerfull than ever!!!",
+      "channel_name": "Noises V",
+      "published_at": null,
+      "duration_seconds": 148,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "bHxetQR3fdQ",
+      "title": "Anya is SLEEPY in the middle of Karaoke Collab【hololiveID 2nd generation】",
+      "channel_name": "Holy Shrimp Ch.",
+      "published_at": null,
+      "duration_seconds": 107,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b094",
   "source_generated_at": "2026-12-14T12:20:00Z"
 }

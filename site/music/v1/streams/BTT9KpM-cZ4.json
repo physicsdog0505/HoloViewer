@@ -19,7 +19,7 @@
   "track_count": 7,
   "playable_track_count": 7,
   "talk_chapter_count": 4,
-  "clip_count": 0,
+  "clip_count": 13,
   "tracks": [
     {
       "track_index": 1,
@@ -35,7 +35,21 @@
         "Moona Hoshinova"
       ],
       "version_note": "僅演唱前段後中止",
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "O7Vl6N1yVNA",
+          "title": "Moona Hoshinova - unlasting (short ver. cover Romaji subs)",
+          "channel_name": "Aisarin",
+          "published_at": null,
+          "duration_seconds": 90,
+          "source_start_seconds": 400,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 2,
@@ -51,7 +65,21 @@
         "Moona Hoshinova"
       ],
       "version_note": "movie ver. / 女性キー(+4)",
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "9GErE_iqemg",
+          "title": "[HololiveID] Moona sings Nandemonaiya movie version by RADWIMPS  [Engsub/Romajisub/JPsub]",
+          "channel_name": "Ponkotsu Subs",
+          "published_at": null,
+          "duration_seconds": 340,
+          "source_start_seconds": 630,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 3,
@@ -83,7 +111,34 @@
         "Moona Hoshinova"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "H513twqsd7k",
+          "title": "[HololiveID] Moona sings Yoru ni kakeru by YOASOBI    [Engsub/Romajisub/JPsub]",
+          "channel_name": "Ponkotsu Subs",
+          "published_at": null,
+          "duration_seconds": 246,
+          "source_start_seconds": 2420,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "NXCpcQpVqYE",
+          "title": "[HololiveID] Moona sings Yoru ni Kakeru by YOASOBI   [Engsub/Romajisub/JPsub]",
+          "channel_name": "Ponkotsu Subs",
+          "published_at": null,
+          "duration_seconds": 246,
+          "source_start_seconds": 2420,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 5,
@@ -99,7 +154,34 @@
         "Moona Hoshinova"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "LzcnQ84IPFA",
+          "title": "Moona可不是只會蓋房子 唱功也很了得 難道Yagoo的偶像夢有救了嗎?(君の知らない物語cover by Moona Hoshinova)中文字幕",
+          "channel_name": "島灰",
+          "published_at": null,
+          "duration_seconds": 347,
+          "source_start_seconds": 2870,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "X1Yc8g2Fe5I",
+          "title": "[HololiveID] Moona sings Kimi no shiranai monogatari by Supercell   [Engsub/Romajisub/JPsub]",
+          "channel_name": "Ponkotsu Subs",
+          "published_at": null,
+          "duration_seconds": 321,
+          "source_start_seconds": 2870,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 6,
@@ -168,7 +250,99 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "16g3zJ2s3q8",
+      "title": "中二病をこじらせたイキリトあくあが閃光のフレアと共闘するウィザー戦(歌：ムーナ)【ホロライブ/湊あくあ/不知火フレア】(hololive Minecraft 切り抜き)",
+      "channel_name": "ホロライブ切り抜き隊",
+      "published_at": null,
+      "duration_seconds": 103,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "D_XoSeRl6EU",
+      "title": "[HololiveID] Moona sings Unlasting by LISA [Engsub/Romajisub/JPsub]",
+      "channel_name": "Ponkotsu Subs",
+      "published_at": null,
+      "duration_seconds": 86,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "H2CvGCRxMRo",
+      "title": "【vtuber中翻精華】兔田建設社員的唱功【Moona Hoshinova】",
+      "channel_name": "野生的全熟肉G / 野生のこんがり肉G",
+      "published_at": null,
+      "duration_seconds": 196,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "MPT2I4hzRVU",
+      "title": "ついに本物のキリトとアスナと一緒に三人でスイッチをする湊あくあ【ホロライブ切り抜き/SAOLR/ラスコレ】",
+      "channel_name": "ホロライブ切り抜き隊",
+      "published_at": null,
+      "duration_seconds": 602,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Vc_rXoWT2Gk",
+      "title": "【Moona&櫻巫女】趁老闆下線把對方給綠了的Moona 兔田佩克拉PEKOMIKO 兔田重工 菁英櫻語【Vtuber中文】",
+      "channel_name": "托尼貝爾トニベルVtuber剪輯翻譯&白雪深白單推人",
+      "published_at": null,
+      "duration_seconds": 653,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Z5ckHlEjess",
+      "title": "[HololiveID] Moona sings Mabataki by Back Number   [Engsub/Romajisub/JPsub]",
+      "channel_name": "Ponkotsu Subs",
+      "published_at": null,
+      "duration_seconds": 301,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "mY3727OhBHU",
+      "title": "[Hololive][Holostars] Weekly Idol Behavior #13 Sept. 14 to Sept. 20 2020",
+      "channel_name": "Ponkotsu Subs",
+      "published_at": null,
+      "duration_seconds": 565,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b105",
   "source_generated_at": "2026-12-14T11:00:00Z"
 }

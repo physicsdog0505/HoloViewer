@@ -19,7 +19,7 @@
   "track_count": 14,
   "playable_track_count": 14,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 28,
   "tracks": [
     {
       "track_index": 1,
@@ -51,7 +51,21 @@
         "Sakamata Chloe"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "P7NT-qvvo28",
+          "title": "【ホロライブ切り抜き】すいちゃんクロたんのMovin' on without youを妄想してみた【星街すいせい/沙花叉クロヱ】",
+          "channel_name": "みにホロ!",
+          "published_at": null,
+          "duration_seconds": 277,
+          "source_start_seconds": 1009,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 3,
@@ -131,7 +145,21 @@
         "Sakamata Chloe"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "F-Vg7D422jM",
+          "title": "【ホロライブ/沙花叉クロヱ🎣】アイネクライネ COVER BY 沙花叉クロヱ🎣",
+          "channel_name": "重大OuO",
+          "published_at": null,
+          "duration_seconds": 289,
+          "source_start_seconds": 3472,
+          "attach_type": "track",
+          "track_index": 7,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 8,
@@ -264,7 +292,346 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "0bZEcBAk-F8",
+      "title": "Хлоя показала кое-что ВАЖНОЕ и засмущалась 😏 [Hololive RU SUB]",
+      "channel_name": "Chotto!",
+      "published_at": null,
+      "duration_seconds": 72,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "5PnzeWOQWPk",
+      "title": "Ketec Chloe Wangy Wangy HuHa【Hololive JP Sub Indo】",
+      "channel_name": "Riansa",
+      "published_at": null,
+      "duration_seconds": 85,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "5VBZFjP9WE0",
+      "title": "𝐃𝐎 𝐘𝐎𝐔 𝐆𝐔𝐘𝐒 𝐎𝐍𝐋𝐘 𝐖𝐀𝐓𝐂𝐇 𝐌𝐄 𝐅𝐎𝐑 𝐌𝐘 𝐎𝐏𝐏𝐀𝐈?",
+      "channel_name": "Hololive Clips",
+      "published_at": null,
+      "duration_seconds": 114,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "816j_IsQEMc",
+      "title": "【2/9】ホロライブの昨日の見所まとめてみました【雪花ラミィ・大神ミオ・常闇トワ・大空スバル・さくらみこ・白銀ノエル・兎田ぺこら・博衣こより・百鬼あやめ・沙花叉クロヱ・夜空メル/ホロライブ切り抜き】",
+      "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
+      "published_at": null,
+      "duration_seconds": 1117,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "8QhVOSSqBDs",
+      "title": "何だかんだ言いながらも、変○赤スパにも応えちゃう沙花叉クロヱ【holox/ホロックス/6期生/ホロライブ/切り抜き】",
+      "channel_name": "【ホロライブ6期生切り抜き】ヌキックス-nukiX-【holoX専門】",
+      "published_at": null,
+      "duration_seconds": 110,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "9MaxgNnWEJM",
+      "title": "【ホロライブ切り抜き】久しぶりのぽえぽえぽえで飼育員の期待にしっかり応えるクロエ【沙花叉クロヱ/ホロライブ/holoX】",
+      "channel_name": "ホロの休憩部屋",
+      "published_at": null,
+      "duration_seconds": 154,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "9uWxUo-AEMU",
+      "title": "First Thing Chloe want to do on 3D Debut",
+      "channel_name": "Yumemi Translations",
+      "published_at": null,
+      "duration_seconds": 61,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "DrRJEQX8kSg",
+      "title": "可愛虎鯨妹妹!對著全世界的葛格們加油打氣~【hololive中文】 【Vtuber精華】【沙花叉クロヱ】【holoX】【沙花叉】",
+      "channel_name": "角卷綿羊x赤井心豚牧場",
+      "published_at": null,
+      "duration_seconds": 81,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Ft54oNf6hsg",
+      "title": "向觀眾誘惑的沙花叉【沙花叉クロヱ 沙花叉克蘿耶】【Hololive/ホロライブ】",
+      "channel_name": "克巴の翻譯 - 烤肉屋",
+      "published_at": null,
+      "duration_seconds": 62,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ItTW6-10oV8",
+      "title": "沙花叉露出腋下給觀眾看!還露出大腿!【hololive中文】 【Vtuber精華】【沙花叉クロヱ】【holoX】【沙花叉】",
+      "channel_name": "角卷綿羊x赤井心豚牧場",
+      "published_at": null,
+      "duration_seconds": 79,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "JmBx_oyxG2E",
+      "title": "3Dになってしたい事が下心丸出しな沙花叉クロヱw【ホロライブ切り抜き/沙花叉クロヱ】",
+      "channel_name": "ホロライブ切り抜きCH・ゆにーん",
+      "published_at": null,
+      "duration_seconds": 274,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "K03MbNnL_HE",
+      "title": "โคลเอ้ อยากโดนพี่ลุย จับมัด แล้วแขวนด้วยเชือก !! [ Vtuber Hololive ซับไทย ]",
+      "channel_name": "แมวพิมพ์ [ Vtuber แปลไทย ]",
+      "published_at": null,
+      "duration_seconds": 74,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "LlL5-zIu1pE",
+      "title": "【ホロライブ切り抜き沙花叉クロヱ】月1しか風呂に入ってないのかと思われてるのかと焦る沙花叉クロヱ【ホロライブ6期生】",
+      "channel_name": "見たことないホロライブ切り抜き【あすまる】",
+      "published_at": null,
+      "duration_seconds": 104,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "NKxr776fMwM",
+      "title": "嗯?是不是有味道?近距離腋下特寫、葛格語音一次滿足【沙花叉クロヱ/Sakamata Chloe】 【hololive/ホロライブ】【VTuber中文字幕】",
+      "channel_name": "偶像撿到槍【じぇんだうちゃん】翻訳切り抜き",
+      "published_at": null,
+      "duration_seconds": 127,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "O93_0DEfmyE",
+      "title": "기대가 되면서도 무서운 범고래의 3D 방송 (홀로라이브 / 사카마타 클로에)",
+      "channel_name": "로딩",
+      "published_at": null,
+      "duration_seconds": 169,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "UNP1AtVpOas",
+      "title": "群青限定 hololive聽歌猜人【第三回】",
+      "channel_name": "ふみ / Fumi",
+      "published_at": null,
+      "duration_seconds": 248,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "VOmjtmmvoWQ",
+      "title": "Sakamata Chloe - Tottoko Hamutaro",
+      "channel_name": "Bakatare Subs",
+      "published_at": null,
+      "duration_seconds": 131,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "YNGXKudF0CA",
+      "title": "A Fans Asking Chloe to Show Her Armpit, But She Feel Embarrassed After [Hololive / Eng Sub]",
+      "channel_name": "Hota Ch •",
+      "published_at": null,
+      "duration_seconds": 80,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Z_TfJ9-jg90",
+      "title": "【面白まとめ】完全に子ども扱いされて反応が可愛すぎるホロメンまとめw【水宮枢/ラプラス/リオナ/あくあ/はじめ/リオナ/みこち/ぼたん/かなた/総集編】",
+      "channel_name": "ホロライブ切り抜きまとめ💫",
+      "published_at": null,
+      "duration_seconds": 3839,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "amSe2hv014E",
+      "title": "能曲能伸、能S也能M,想踐踏飼育員也想被Lui姐綑綁,幾近完美的虎鯨【沙花叉クロヱ/Sakamata Chloe】 【hololive/ホロライブ】【VTuber中文字幕】",
+      "channel_name": "偶像撿到槍【じぇんだうちゃん】翻訳切り抜き",
+      "published_at": null,
+      "duration_seconds": 145,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ftwHTR0TPr8",
+      "title": "Kaki Chloe Wangy Wangy Hu Ha【Hololive JP Sub Indo】",
+      "channel_name": "Riansa",
+      "published_at": null,
+      "duration_seconds": 64,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "gYOVa4Ua_No",
+      "title": "下心丸出しな沙花叉の3Dになって叶えたいお願いがこちらw【ホロライブ切り抜き/沙花叉クロヱ/鷹嶺ルイ】",
+      "channel_name": "ば一ちゃるこれくしょん",
+      "published_at": null,
+      "duration_seconds": 120,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "pBoBomvqQPc",
+      "title": "ルイねぇのお家に行くときにあるものを買って行ったら笑われた沙花叉クロヱ【ホロライブ切り抜き/沙花叉クロヱ】",
+      "channel_name": "ホロライブ切り抜き物語【hololive clip】",
+      "published_at": null,
+      "duration_seconds": 67,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "s4qeJnqT9KQ",
+      "title": "【ホロライブ切り抜き/沙花叉クロヱ】小悪魔の自覚がないと言いつつ、直後に小悪魔ムーブするw【ぶりっ子のおまけ付き(過去配信より)】",
+      "channel_name": "見たことないホロライブ切り抜き【あすまる】",
+      "published_at": null,
+      "duration_seconds": 142,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "sJVsv_-JuVg",
+      "title": "同棲予定の高嶺ルイに大好物を笑われてしまった沙花叉クロヱ【ホロライブ切り抜き】",
+      "channel_name": "ホロライブ雑談まとめ",
+      "published_at": null,
+      "duration_seconds": 58,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "wcaU69tpO3k",
+      "title": "【ホロライブ切り抜き沙花叉クロヱ】子供扱いが嫌で背伸びした結果、歳を取り過ぎる沙花叉【ホロライブ6期生】",
+      "channel_name": "見たことないホロライブ切り抜き【あすまる】",
+      "published_at": null,
+      "duration_seconds": 147,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b056",
   "source_generated_at": "2026-12-14T10:00:00Z"
 }

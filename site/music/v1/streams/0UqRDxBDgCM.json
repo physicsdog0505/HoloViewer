@@ -19,7 +19,7 @@
   "track_count": 5,
   "playable_track_count": 5,
   "talk_chapter_count": 3,
-  "clip_count": 0,
+  "clip_count": 1,
   "tracks": [
     {
       "track_index": 1,
@@ -128,7 +128,21 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "AeY3HMHIj-g",
+      "title": "Sora had no clue about the lyrics in Ifuudoudou… [Hololive Eng Sub | Tokino Sora]",
+      "channel_name": "HoloResort Translations (Hololive Resort Subs)",
+      "published_at": null,
+      "duration_seconds": 312,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b037",
   "source_generated_at": "2026-12-14T07:07:00Z"
 }

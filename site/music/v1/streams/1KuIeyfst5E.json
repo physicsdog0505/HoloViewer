@@ -22,7 +22,7 @@
   "track_count": 9,
   "playable_track_count": 9,
   "talk_chapter_count": 10,
-  "clip_count": 0,
+  "clip_count": 12,
   "tracks": [
     {
       "track_index": 1,
@@ -170,7 +170,60 @@
         "Juufuutei Raden"
       ],
       "version_note": "新全體曲初公開",
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "D6SS2cGEdcE",
+          "title": "Koseki Bijou, Matsuri And Raden Run In 3D Was So Adorable [Hololive]",
+          "channel_name": "VClips Ch",
+          "published_at": null,
+          "duration_seconds": 81,
+          "source_start_seconds": 2881,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "YZJmexz1b38",
+          "title": "[ENG SUB/Hololive] Biboo was too excited in an official Hololive stream and hurts her knee",
+          "channel_name": "The Arrow 🎥 草 Clipper",
+          "published_at": null,
+          "duration_seconds": 91,
+          "source_start_seconds": 2881,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "dqXjT3_gUx8",
+          "title": "Biboo Falls Down And Dies 【Hololive】",
+          "channel_name": "HoloSimper Ch.",
+          "published_at": null,
+          "duration_seconds": 168,
+          "source_start_seconds": 2881,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "qM53djFNBNU",
+          "title": "Bae and Biboo is an Absolute MENACE to Matsuri and Raden! (Hololive)",
+          "channel_name": "Whatopia",
+          "published_at": null,
+          "duration_seconds": 106,
+          "source_start_seconds": 2881,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     }
   ],
   "talk_chapters": [
@@ -255,7 +308,112 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "284uYMVtsLs",
+      "title": "3D配信で最高に面白いことをするホロメンまとめ【ホロライブ/切り抜き/VTuber】",
+      "channel_name": "ホロライブ切り抜き・憩いのひととき",
+      "published_at": null,
+      "duration_seconds": 945,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "BIvc12NXZQo",
+      "title": "HoloJP Can't Resist Biboo's Brainrot and Cuteness",
+      "channel_name": "Itchytaka",
+      "published_at": null,
+      "duration_seconds": 722,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Gy125aA-_AE",
+      "title": "Bae and Biboo are copying Lucky Star's OP dance",
+      "channel_name": "Just Egg-san",
+      "published_at": null,
+      "duration_seconds": 61,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "RSaj5dF_r9s",
+      "title": "Biboo does Naruto Run and falls down on the official stream 【Hololive】",
+      "channel_name": "Random Tako",
+      "published_at": null,
+      "duration_seconds": 46,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Vu2Su9wE3Cg",
+      "title": "아니글쎄공식채널에비부가나왔다고",
+      "channel_name": "약돌 Yakdol",
+      "published_at": null,
+      "duration_seconds": 308,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "YliEzsQ6iCw",
+      "title": "돌같은 샤우팅",
+      "channel_name": "Blue Guppy Ch. 青グッピー",
+      "published_at": null,
+      "duration_seconds": 105,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "n-a1f30FXVs",
+      "title": "可愛3D Biboo在節目上火影忍者跑結果不小心跌倒?! 又學到新日文?各種可愛瞬間心臟暴擊啊!【Koseki Bijou】【Hololive 中文】",
+      "channel_name": "小恐龍烤肉屋【Vtuber中文精華】",
+      "published_at": null,
+      "duration_seconds": 154,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "peYF3MZ21Uk",
+      "title": "Biboo Runs Like Naruto and Falls Down While Bae Sings The Best Opening [Hololive EN/JP 3D]",
+      "channel_name": "Mithra | · Д ·) ノ",
+      "published_at": null,
+      "duration_seconds": 25,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "w2-b028",
   "source_generated_at": "2026-12-14T03:52:24Z"
 }

@@ -19,7 +19,7 @@
   "track_count": 12,
   "playable_track_count": 12,
   "talk_chapter_count": 3,
-  "clip_count": 0,
+  "clip_count": 16,
   "tracks": [
     {
       "track_index": 1,
@@ -179,7 +179,60 @@
         "Tsunomaki Watame"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "070IW3g7O4I",
+          "title": "【ホロライブ】ロリわためを配信中に誘拐し、美味しく食べてしまう白上フブキ【ホロライブ/角巻わため/白上フブキ/切り抜き】",
+          "channel_name": "動画投稿終了します",
+          "published_at": null,
+          "duration_seconds": 152,
+          "source_start_seconds": 3439,
+          "attach_type": "track",
+          "track_index": 10,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "5sbr0KF1dbs",
+          "title": "白上吹雪把綿芽吃掉了!?【hololive中文】【角巻わため】 【Vtuber精華】【角卷綿芽】",
+          "channel_name": "角卷綿羊x赤井心豚牧場",
+          "published_at": null,
+          "duration_seconds": 114,
+          "source_start_seconds": 3439,
+          "attach_type": "track",
+          "track_index": 10,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "LnRbDKRrWiw",
+          "title": "【角巻わため】白上のおねーさんから面白い〇〇があると聞いて、ホイホイついていった結果【衝撃】",
+          "channel_name": "わための研究室",
+          "published_at": null,
+          "duration_seconds": 256,
+          "source_start_seconds": 3439,
+          "attach_type": "track",
+          "track_index": 10,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "dbafKkQhE_E",
+          "title": "蘿莉WTM被狐狸拐走之後.....【Hololive翻譯剪輯/ホロライブ切り抜き​​​​​​​​】【角巻わため/角卷綿芽】",
+          "channel_name": "meno咩肉",
+          "published_at": null,
+          "duration_seconds": 142,
+          "source_start_seconds": 3439,
+          "attach_type": "track",
+          "track_index": 10,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 11,
@@ -240,7 +293,164 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "5pV2_6tJvz8",
+      "title": "ホロライブ ロリまとめ【11分でわかる切り抜き】",
+      "channel_name": "ホロまとめ",
+      "published_at": null,
+      "duration_seconds": 701,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "7yRxTgNdCZ8",
+      "title": "โลลิ วาตาเมะ โดน ฟุบุกิ จับกิน คาสตรีม !!! [ Vtuber Hololive ซับไทย ]",
+      "channel_name": "แมวพิมพ์ [ Vtuber แปลไทย ]",
+      "published_at": null,
+      "duration_seconds": 106,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "DEvemx4Gn6Y",
+      "title": "Loli Watame Got Eaten By Lolicon Fubuki【Hololive | Eng Sub】",
+      "channel_name": "OtakMori Clips",
+      "published_at": null,
+      "duration_seconds": 106,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "FV38sMjWa1c",
+      "title": "Лоликонщица Фубуки съедает лоли Ватаме [Hololive RU SUB]",
+      "channel_name": "Subber Vitalya",
+      "published_at": null,
+      "duration_seconds": 123,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "GJ_tKJsT2uk",
+      "title": "Watame se convierte en loli【Hololive Sub Español】",
+      "channel_name": "Yogurt Clips",
+      "published_at": null,
+      "duration_seconds": 58,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "GyzaBTUS2xA",
+      "title": "How could you do this to WataLoli...",
+      "channel_name": "Kenshi Ch.",
+      "published_at": null,
+      "duration_seconds": 106,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "IT9rYynEd98",
+      "title": "Watame becomes Loli [Hololive/Eng sub]",
+      "channel_name": "Sushi Clips",
+      "published_at": null,
+      "duration_seconds": 61,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "WumpkhF-WpY",
+      "title": "Loli Watame got kidnapped by Fubuki [Hololive/EngSub]",
+      "channel_name": "Cinema HoloClipper",
+      "published_at": null,
+      "duration_seconds": 107,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ZXckOSDgjIk",
+      "title": "【ロリライブ】ロリボでも撮れ高だらけのホロメン30人分まとめ【ホロライブ切り抜き/hololive】",
+      "channel_name": "Vつべの助かる切り抜き",
+      "published_at": null,
+      "duration_seconds": 977,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "mSJtf8oFkKI",
+      "title": "【9月第2週】今週のホロライブセンシティブまとめ【2021年9月5日(日)〜9月11日(土)】",
+      "channel_name": "Vつべの助かる切り抜き",
+      "published_at": null,
+      "duration_seconds": 975,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ns3VJtbvDss",
+      "title": "aaaaaaaaa♫",
+      "channel_name": "Stem Nekuro Ch.",
+      "published_at": null,
+      "duration_seconds": 9,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "rtn8swjuxvU",
+      "title": "【角巻わため/角卷綿芽】幼女大叔羊的NightFever!!卻唱了老到不行的哆啦A夢主題曲XD【歌枠/中文字幕】【hololive/ホロライブ】【Vtuber精華】",
+      "channel_name": "【再D一個就好】DDKayoの雑魚翻訳ch.",
+      "published_at": null,
+      "duration_seconds": 180,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b071",
   "source_generated_at": "2026-12-14T01:25:00Z"
 }

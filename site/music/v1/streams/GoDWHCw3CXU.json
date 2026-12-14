@@ -19,7 +19,7 @@
   "track_count": 15,
   "playable_track_count": 15,
   "talk_chapter_count": 16,
-  "clip_count": 0,
+  "clip_count": 3,
   "tracks": [
     {
       "track_index": 1,
@@ -195,7 +195,21 @@
         "Ookami Mio"
       ],
       "version_note": "原創曲首度現場演唱",
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "YVlTMneH8mk",
+          "title": "メルちゃんとのけじめをつけ前を向いて生きていく事を決心するミオしゃ【ホロライブ/大神ミオ/夜空メル/切り抜き】",
+          "channel_name": "ば一ちゃるこれくしょん",
+          "published_at": null,
+          "duration_seconds": 166,
+          "source_start_seconds": 4146,
+          "attach_type": "track",
+          "track_index": 11,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 12,
@@ -392,7 +406,34 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "EAMFwQsue0M",
+      "title": "Mio Promises That She Will Not Cry Anymore 【Native Japanese Translation】",
+      "channel_name": "Hololive Flat",
+      "published_at": null,
+      "duration_seconds": 76,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "RwxjWdUcQ90",
+      "title": "Anuncios del Canal #2 [NO ES NADA MALO] (Torneo Mario Kart)",
+      "channel_name": "Holo Subs ES",
+      "published_at": null,
+      "duration_seconds": 19,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b002",
   "source_generated_at": "2026-12-14T05:03:00Z"
 }

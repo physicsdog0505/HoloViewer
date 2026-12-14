@@ -19,7 +19,7 @@
   "track_count": 11,
   "playable_track_count": 11,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 17,
   "tracks": [
     {
       "track_index": 1,
@@ -35,7 +35,21 @@
         "天音かなた"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "LkxRiTbsP7A",
+          "title": "君をのせて【ホロライブ/桐生ココ、天音かなた】",
+          "channel_name": "ドラレコ速報",
+          "published_at": null,
+          "duration_seconds": 198,
+          "source_start_seconds": 158,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 2,
@@ -115,7 +129,21 @@
         "天音かなた"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "55WTQn02Chw",
+          "title": "【天音かなた】破滅の純情/ワルキューレ(超時空要塞ΔED2)【歌枠切り抜き】歌回剪輯【天音彼方】中日字幕 (2021/1/13)",
+          "channel_name": "天宮まや音楽盒",
+          "published_at": null,
+          "duration_seconds": 263,
+          "source_start_seconds": 1749,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 7,
@@ -131,7 +159,21 @@
         "天音かなた"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "H_G6R9f7sEQ",
+          "title": "【天音かなた】天城越え/石川さゆり【歌枠切り抜き】歌回剪輯【天音彼方】中日字幕 (2021/1/13)",
+          "channel_name": "天宮まや音楽盒",
+          "published_at": null,
+          "duration_seconds": 284,
+          "source_start_seconds": 2128,
+          "attach_type": "track",
+          "track_index": 7,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 8,
@@ -163,7 +205,21 @@
         "天音かなた"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "uMoEFRQc2KE",
+          "title": "【天音かなた】白日/King Gnu(Innocence 冤罪律師的主題曲)【歌枠切り抜き】歌回剪輯【天音彼方】中日字幕 (2021/1/13)",
+          "channel_name": "天宮まや音楽盒",
+          "published_at": null,
+          "duration_seconds": 279,
+          "source_start_seconds": 2880,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 10,
@@ -179,7 +235,34 @@
         "天音かなた"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "9oveyZAKk9c",
+          "title": "【天音かなた】ジョジョ(JOJO op1)その血の運命~/富永TOMMY弘明【歌枠切り抜き】歌回剪輯【天音彼方】中日字幕",
+          "channel_name": "天宮まや音楽盒",
+          "published_at": null,
+          "duration_seconds": 263,
+          "source_start_seconds": 3233,
+          "attach_type": "track",
+          "track_index": 10,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "iXunHaBDxjA",
+          "title": "【初号機/JOJO】かなたのガチ咆哮がヤバすぎる ※音量注意【天音かなた/ホロライブ切り抜き】",
+          "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
+          "published_at": null,
+          "duration_seconds": 117,
+          "source_start_seconds": 3233,
+          "attach_type": "track",
+          "track_index": 10,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 11,
@@ -195,7 +278,60 @@
         "天音かなた"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "4RrkR0P5DSk",
+          "title": "Kanata's Gorilla Screams Wake up Houshou Marine [ENG]",
+          "channel_name": "CMT",
+          "published_at": null,
+          "duration_seconds": 106,
+          "source_start_seconds": 3627,
+          "attach_type": "track",
+          "track_index": 11,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "S0m23wz35-c",
+          "title": "マリン船長がかなたんの歌枠に突如乱入!天音かなたが歌う「Ahoy!!我ら宝鐘海賊団☆」with宝鐘マリン",
+          "channel_name": "きりぬきまる",
+          "published_at": null,
+          "duration_seconds": 525,
+          "source_start_seconds": 3627,
+          "attach_type": "track",
+          "track_index": 11,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "bLFwW7SiSss",
+          "title": "【ホロライブ】お腹空いて眠れない船長が可愛い【天音かなた・宝鐘マリン】",
+          "channel_name": "V切り抜き大王",
+          "published_at": null,
+          "duration_seconds": 180,
+          "source_start_seconds": 3627,
+          "attach_type": "track",
+          "track_index": 11,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "dUorKchp4Q8",
+          "title": "剛睡醒的船長向かなたん媽媽討飯吃【ホロライブ/天音かなた/宝鐘マリン】",
+          "channel_name": "ぶなか",
+          "published_at": null,
+          "duration_seconds": 497,
+          "source_start_seconds": 3627,
+          "attach_type": "track",
+          "track_index": 11,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     }
   ],
   "talk_chapters": [
@@ -216,7 +352,99 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "1clKu3tL7_I",
+      "title": "【音量注意】成長した初号機を聞かせるかなたん【天音かなた/ホロライブ切り抜き】",
+      "channel_name": "ホロライブ切り抜きマスカット",
+      "published_at": null,
+      "duration_seconds": 116,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "CeOkm6th4ws",
+      "title": "初号機るしあにまた一歩近づいたかなたんの咆哮【ホロライブ切り抜き】",
+      "channel_name": "ば一ちゃるこれくしょん",
+      "published_at": null,
+      "duration_seconds": 178,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "LYOXyNs9Pp4",
+      "title": "Angel's Roar",
+      "channel_name": "subartapov",
+      "published_at": null,
+      "duration_seconds": 53,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "NWQnN8dZa0g",
+      "title": "【Hololive】瑪琳肚子餓醒來 向彼方媽媽討飯吃(超可愛",
+      "channel_name": "Hololive箱推虎",
+      "published_at": null,
+      "duration_seconds": 218,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "VPiQrcAl_HY",
+      "title": "【ホロメンとあの頃に戻れる】懐メロシリーズ・Part1〈96年・97年〉",
+      "channel_name": "ホロライブゲーマーズ【切り抜き】",
+      "published_at": null,
+      "duration_seconds": 6170,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "WInPE32mtMM",
+      "title": "【1/13】ホロライブの昨日の見所まとめてみました【雪花ラミィ・赤井はあと・常闇トワ・潤羽るしあ・星街すいせい・天音かなた・夏色まつり・猫又おかゆ・兎田ぺこら・白銀ノエル/ホロライブ切り抜き】",
+      "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
+      "published_at": null,
+      "duration_seconds": 759,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "hxEVneWQsKE",
+      "title": "當你被某名死靈法師上身之後【Hololive短片】",
+      "channel_name": "山寨猫 Copy Cat",
+      "published_at": null,
+      "duration_seconds": 13,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b092",
   "source_generated_at": "2026-12-14T11:55:00Z"
 }

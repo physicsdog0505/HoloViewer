@@ -19,7 +19,7 @@
   "track_count": 38,
   "playable_track_count": 38,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 15,
   "tracks": [
     {
       "track_index": 1,
@@ -291,7 +291,21 @@
         "Shirogane Noel"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "PNtmLzgX7TE",
+          "title": "Noel sing GO!!! - FLOW 【Music Archive】",
+          "channel_name": "Avla Ch",
+          "published_at": null,
+          "duration_seconds": 235,
+          "source_start_seconds": 7200,
+          "attach_type": "track",
+          "track_index": 17,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 18,
@@ -579,7 +593,21 @@
         "Shirogane Noel"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "Xtajf4QGTJw",
+          "title": "【白銀諾艾爾】團長130萬歌回-\"ゲッターロボ!\"(蓋特機器人)雙字幕【Hololive/ホロライブ】 | 歌曲翻譯剪輯",
+          "channel_name": "R.P.S. Channel",
+          "published_at": null,
+          "duration_seconds": 195,
+          "source_start_seconds": 14143,
+          "attach_type": "track",
+          "track_index": 35,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 36,
@@ -627,7 +655,21 @@
         "Shirogane Noel"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "1R7fVdxSOoE",
+          "title": "【9/12】ホロライブの昨日の見所まとめてみました【角巻わため・白銀ノエル・大空スバル・ロボ子・兎田ぺこら・宝鐘マリン・潤羽るしあ・桃鈴ねね・角巻わため・不知火フレア・紫咲シオン/ホロライブ切り抜き】",
+          "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
+          "published_at": null,
+          "duration_seconds": 646,
+          "source_start_seconds": 15147,
+          "attach_type": "track",
+          "track_index": 38,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     }
   ],
   "talk_chapters": [
@@ -648,7 +690,164 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "-dnvT3TCq0c",
+      "title": "【BLEACH 千年血戦篇放送記念】懐かしのブリーチメドレー朗読調で歌ってみたまとめ【ホロライブ 切り抜き 白銀ノエル アスタリスク アフターダーク Roling star マイペース 少女S】",
+      "channel_name": "毎日ホロライブ",
+      "published_at": null,
+      "duration_seconds": 549,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "0eVsJE2TWiM",
+      "title": "ホロライブメンバー全員参戦 9月11日12日",
+      "channel_name": "ホロライブ切り抜き ホロキリ!",
+      "published_at": null,
+      "duration_seconds": 113,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "4n-TDTMqYYU",
+      "title": "Youtube以外の配信サイトにめちゃくちゃ詳しい白銀ノエル",
+      "channel_name": "きりぬきまる",
+      "published_at": null,
+      "duration_seconds": 139,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "66IQ8n5sgKg",
+      "title": "Danchou puts some pressure to her viewers [Hololive ENG Sub - Shirogane Noel]",
+      "channel_name": "Virtualyzm",
+      "published_at": null,
+      "duration_seconds": 96,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "7MtjLP8AUig",
+      "title": "wah",
+      "channel_name": "Virtualyzm",
+      "published_at": null,
+      "duration_seconds": 19,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "FuYOtJw6H20",
+      "title": "Noel Deluxe is... [Hololive ENG Sub - Shirogane Noel]",
+      "channel_name": "Virtualyzm",
+      "published_at": null,
+      "duration_seconds": 40,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "bC33E8RP80Y",
+      "title": "코로네 압박과는 다른 단쵸의 압박.. 그저 귀여울뿐..♥  [시로가네 노엘] [홀로라이브] [Hololive]",
+      "channel_name": "지크 Zicc🐢",
+      "published_at": null,
+      "duration_seconds": 106,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ddIpjrZ9HfA",
+      "title": "【白銀諾艾爾/角巻綿芽】這樣的換氣沒問題嗎?綿芽召喚曲",
+      "channel_name": "【WD】Weilo",
+      "published_at": null,
+      "duration_seconds": 287,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ecrbAO98THE",
+      "title": "白銀ノエルが考える何かが違う3期生ライブ",
+      "channel_name": "きりぬきまる",
+      "published_at": null,
+      "duration_seconds": 60,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "q9nH3sA733k",
+      "title": "【白銀ノエル】団長の『踊』が可愛すぎてお遊戯会のダンスのお歌w【歌ってみた】",
+      "channel_name": "ビーバー【Vtuber切り抜き】",
+      "published_at": null,
+      "duration_seconds": 219,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "sIVTixqFChg",
+      "title": "슈퍼챗에 의해 고장난 단쵸ㅋㅋ [시로가네 노엘] [홀로라이브] [Hololive]",
+      "channel_name": "지크 Zicc🐢",
+      "published_at": null,
+      "duration_seconds": 50,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "xe6QF2ThGP4",
+      "title": "Ayame's Request for Clippers【ENG Sub】【Nakiri Ayame/Hololive】",
+      "channel_name": "Holo Master",
+      "published_at": null,
+      "duration_seconds": 137,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b070",
   "source_generated_at": "2026-12-14T09:20:00Z"
 }

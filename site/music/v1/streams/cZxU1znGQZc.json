@@ -19,7 +19,7 @@
   "track_count": 5,
   "playable_track_count": 5,
   "talk_chapter_count": 6,
-  "clip_count": 0,
+  "clip_count": 1,
   "tracks": [
     {
       "track_index": 1,
@@ -83,7 +83,21 @@
         "Natsuiro Matsuri"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "XJlM8KNI2gU",
+          "title": "【二人合唱】【中日字幕】『名為喜歡的純情』Snow halation/µ's【hololive/兎田ぺこら/夏色まつり】",
+          "channel_name": "Ground Pound兔子洞",
+          "published_at": null,
+          "duration_seconds": 253,
+          "source_start_seconds": 752,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 5,

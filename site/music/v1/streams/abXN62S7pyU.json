@@ -28,7 +28,7 @@
   "track_count": 8,
   "playable_track_count": 8,
   "talk_chapter_count": 6,
-  "clip_count": 0,
+  "clip_count": 42,
   "tracks": [
     {
       "track_index": 1,
@@ -67,7 +67,21 @@
         "Omaru Polka"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "HRPHDbI6its",
+          "title": "總帥二週年 異次元fes大使拉普 收到萬代南夢宮娛樂 偶像大師演唱會活動製作人 梅木馨的留言 參與到自己很喜歡的偶大的工作 哪怕只有一丁點也很滿足了【拉普拉斯 hololive 中文】",
+          "channel_name": "葬送的YESYMD烤肉精華攤oO切り抜きチャンネル",
+          "published_at": null,
+          "duration_seconds": 210,
+          "source_start_seconds": 600,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 3,
@@ -100,7 +114,60 @@
         "沙花叉クロヱ"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "2Ug-ESlMTZw",
+          "title": "Hololive 2023: The holoX Meta",
+          "channel_name": "KnightCrown",
+          "published_at": null,
+          "duration_seconds": 473,
+          "source_start_seconds": 1136,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "DGRaI9P5ln4",
+          "title": "HOLOX - 두근거림 라비린스ドキドキラビリンス",
+          "channel_name": "라플라스最強伝説🛸💜",
+          "published_at": null,
+          "duration_seconds": 249,
+          "source_start_seconds": 1136,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "WJDFIMeqI3k",
+          "title": "總帥二週年 holoX MC環節 宣傳同期Live 不忘自肥的總帥WWW 風真：你缺乏的偶像元素是身高 【拉普拉斯 鷹嶺琉衣 沙花叉克蘿伊 博衣小夜璃 風真伊呂波 hololive 中文】",
+          "channel_name": "葬送的YESYMD烤肉精華攤oO切り抜きチャンネル",
+          "published_at": null,
+          "duration_seconds": 192,
+          "source_start_seconds": 1136,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "dayV7GB2be4",
+          "title": "holoX全員で歌う「ドキドキラビリンス」【ホロライブ/ラプラスダークネス/鷹嶺ルイ/博衣こより/沙花叉クロヱ/風真いろは】",
+          "channel_name": "切り抜きたいやき",
+          "published_at": null,
+          "duration_seconds": 240,
+          "source_start_seconds": 1136,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 5,
@@ -117,7 +184,34 @@
         "HIMEHINA"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "ntvc1xU0-_Q",
+          "title": "總帥二週年(劣等上等之後)姬雛MC回 大前輩雖然是藝人 但平時是這樣子www   【拉普拉斯 HIMEHINA hololive 中文】",
+          "channel_name": "葬送的YESYMD烤肉精華攤oO切り抜きチャンネル",
+          "published_at": null,
+          "duration_seconds": 249,
+          "source_start_seconds": 1703,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "oW7bz-l_0Co",
+          "title": "總帥二週年 劣等上等 cover (作詞:Reol 作曲:Giga)【拉普拉斯 HIMEHINA hololive】",
+          "channel_name": "YESYMD ALTER",
+          "published_at": null,
+          "duration_seconds": 236,
+          "source_start_seconds": 1703,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 6,
@@ -135,7 +229,47 @@
         "Kaga Sumire"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "EOlKWWQbAbE",
+          "title": "【EMA振り返りPV】「Mela!」ラプラスダークネス×勇気ちひろ×花芽すみれ【エピセンだ!道をあけろ/ホロライブ切り抜き/3DLIVE】",
+          "channel_name": "ぶち抜きっ!!!!",
+          "published_at": null,
+          "duration_seconds": 460,
+          "source_start_seconds": 2191,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "QK51w4Q_vjA",
+          "title": "總帥二周年 Mela! /緑黄色社会 Ryokuoushoku Shakai【拉普拉斯 花芽すみれ 勇氣千尋 vtuber 精華 hololive VSPO 彩虹社 中文】",
+          "channel_name": "YESYMD ALTER",
+          "published_at": null,
+          "duration_seconds": 242,
+          "source_start_seconds": 2191,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "yqF2un44iKM",
+          "title": "Mela! - 라플라스 / 스미레 / 치히로 / 홀로라이브",
+          "channel_name": "라플라스最強伝説🛸💜",
+          "published_at": null,
+          "duration_seconds": 241,
+          "source_start_seconds": 2191,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 7,
@@ -220,7 +354,424 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "-Yvz60cgOL0",
+      "title": "總帥週年LIVE小劇場2：身為偶像該有的元素【拉普拉斯.達克尼絲】",
+      "channel_name": "祭絲觀星中",
+      "published_at": null,
+      "duration_seconds": 139,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "0P4zOIsERNc",
+      "title": "2주년 기념 전력 덕질 라이브 [ 라플라스 다크니스 - 메르헨 데뷔 ]",
+      "channel_name": "라플라스最強伝説🛸💜",
+      "published_at": null,
+      "duration_seconds": 290,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "1USw1LJYa5I",
+      "title": "總帥週年LIVE小劇場1：拉普總帥也想辦週年LIVE【拉普拉斯.達克尼絲】",
+      "channel_name": "祭絲觀星中",
+      "published_at": null,
+      "duration_seconds": 168,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "2oVkEAZermc",
+      "title": "목소리도 얼굴도 서투른 점도 다 좋아! [ 홀로라이브 / 라플라스 / 하쨔마 / 토키노 소라 ]",
+      "channel_name": "라플라스最強伝説🛸💜",
+      "published_at": null,
+      "duration_seconds": 205,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "CJPdRrKYGxU",
+      "title": "라플라스 & 히메히나 - 열등상등",
+      "channel_name": "라플라스最強伝説🛸💜",
+      "published_at": null,
+      "duration_seconds": 263,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "D992PluuehY",
+      "title": "Laplus has some crazy moves #shorts",
+      "channel_name": "Virtual Jigoku",
+      "published_at": null,
+      "duration_seconds": 17,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "DX1cnAeI_Rc",
+      "title": "アイドル全開のラプ様による「メルヘンデビュー」【ホロライブ/ラプラスダークネス】",
+      "channel_name": "切り抜きたいやき",
+      "published_at": null,
+      "duration_seconds": 270,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Ds_5UKTSkVw",
+      "title": "やったりますかー!",
+      "channel_name": "きりぬきまる",
+      "published_at": null,
+      "duration_seconds": 3,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "EUrsZFeHTsA",
+      "title": "진심으로 하는 소리에요!? [ 홀로라이브 / 라플라스 / 마츠리 / 스바루 / 와타메 / 루이 / 코요리 ]",
+      "channel_name": "라플라스最強伝説🛸💜",
+      "published_at": null,
+      "duration_seconds": 142,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "EldfAAGELtM",
+      "title": "오랜만에 모인 EMA팀 [ 홀로라이브 / 라플라스 / 카가 스미레 / 유우키 치히로 ]",
+      "channel_name": "라플라스最強伝説🛸💜",
+      "published_at": null,
+      "duration_seconds": 186,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "KlZMrjzoaXY",
+      "title": "【周年劇場】拉普醬心中的完美偶像才不是馬自立那種\"清楚\"的偶像！【Hololive中文】【Vtuber中文】【ラプラス・ダークネス｜白上フブキ｜桃鈴ねね】",
+      "channel_name": "Pororin肉肉精華攤",
+      "published_at": null,
+      "duration_seconds": 499,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "NXZT8tz-yMA",
+      "title": "清楚担当にアイドルを学ぶラプラス・ダークネス#hololive #ホロライブ #ホロライブ切り抜き #ラプラスダークネス",
+      "channel_name": "推しが尊い【ホロライブ大好き】",
+      "published_at": null,
+      "duration_seconds": 35,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "P2nLsXtnXTk",
+      "title": "總帥二周年 V最協後的EMA集合 MC回 【拉普拉斯 花芽すみれ 勇氣千尋 vtuber 精華 hololive VSPO 彩虹社 中文】",
+      "channel_name": "YESYMD【Vtuber剪輯頻道與烤肉精華】",
+      "published_at": null,
+      "duration_seconds": 171,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "PYadwvw7maE",
+      "title": "라플라스 아이돌 승화 대작전!! [ Signalize! / 夕映えプレゼント ]",
+      "channel_name": "라플라스最強伝説🛸💜",
+      "published_at": null,
+      "duration_seconds": 242,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "RJcmH-ZFM70",
+      "title": "¿Qué es ser una Idol? 2ndo Aniversario de Laplus Darknesss - [SUBTITULADO]  (TODAS LAS CINEMÁTICAS)",
+      "channel_name": "K-Capo2000, El Loro Más Gordo del Za Warudo 🦜🌍",
+      "published_at": null,
+      "duration_seconds": 448,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "WhchRuBBQY0",
+      "title": "家族とバイバイして1人が寂しくなりフブポルの凸待ちに現れる酔っぱらってキャラが定まっていないラプ様w【ホロライブ 切り抜き ラプラス・ダークネス 白上フブキ 尾丸ポルカ クリスマス】",
+      "channel_name": "ホロライブ切り抜き戦士",
+      "published_at": null,
+      "duration_seconds": 377,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "XhV_UZhtki4",
+      "title": "總帥二週年 拉普式推銷 2023 連帽衫【拉普拉斯 Laplus darknesss hololive 中文】",
+      "channel_name": "YESYMD【Vtuber剪輯頻道與烤肉精華】",
+      "published_at": null,
+      "duration_seconds": 96,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "YZ3pKF90UCU",
+      "title": "Laplus' idol intro is too cute! #shorts",
+      "channel_name": "Virtual Jigoku",
+      "published_at": null,
+      "duration_seconds": 43,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "d1jSbYLty-o",
+      "title": "拉普醬,對妳來說偶像是什麼呢?【Hololive中文】",
+      "channel_name": "羽月的行動烤肉攤",
+      "published_at": null,
+      "duration_seconds": 21,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "dXKJ1tBmXeY",
+      "title": "Three Members of EMA Gather For the First Time in a While [Hololive/Nijisanji/VSPO!/Laplus Darkness]",
+      "channel_name": "Nazhura ch.",
+      "published_at": null,
+      "duration_seconds": 172,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "fXr6d1kk3x0",
+      "title": "歌って踊れるアイドル「ラプラスダークネス」3Dライブ厳選サビメドレー【ホロライブ/ラプラスダークネス/切り抜き】",
+      "channel_name": "切り抜きたいやき",
+      "published_at": null,
+      "duration_seconds": 511,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "gHw2__af14Y",
+      "title": "Laplus Is A Little Gremlin",
+      "channel_name": "Mira",
+      "published_at": null,
+      "duration_seconds": 65,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "jYeaRfvAs84",
+      "title": "總帥週年LIVE小劇場3：偶像究竟是什麼呢?【拉普拉斯.達克尼絲】",
+      "channel_name": "祭絲觀星中",
+      "published_at": null,
+      "duration_seconds": 134,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "lPWZ2g3tsjA",
+      "title": "【陪睡凸待】將空媽的立繪擺到床上後擔心這畫面會被本人看到結果本人早就盯著直播好久了w【Hololive中文】(時乃空/赤井心/哈洽瑪)",
+      "channel_name": "羽月的行動烤肉攤",
+      "published_at": null,
+      "duration_seconds": 894,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "mEZEGg6Lo8k",
+      "title": "【Top10】ホロライブ爆笑シーンランキング【11月26日】",
+      "channel_name": "ホロライブの草コメ",
+      "published_at": null,
+      "duration_seconds": 611,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "mb7fwsDqyRg",
+      "title": "ラプ様の2周年ライブで数カ月ぶりに集るEMAの3人【ホロライブ/にじさんじ/ぶいすぽ/ラプラス/勇気ちひろ/花芽すみれ 】",
+      "channel_name": "ば一ちゃるこれくしょん",
+      "published_at": null,
+      "duration_seconds": 170,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "qlEVAFQuKQg",
+      "title": "225日振りに全員3Dで集まったエピセンだ道を開けろ【ラプラス・ダークネス/勇気ちひろ/花芽すみれ/ホロライブ/にじさんじ/ぶいすぽ/切り抜き】",
+      "channel_name": "ここすきカカポ",
+      "published_at": null,
+      "duration_seconds": 183,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "qtZFIfVXP3w",
+      "title": "恭喜總帥二週年!只要能征服世界,當偶像也沒有問題!【沙花叉クロヱ】【hololive精華】",
+      "channel_name": "沙花叉の可愛飼育員",
+      "published_at": null,
+      "duration_seconds": 146,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "rhdkTotnhR4",
+      "title": "Sora-chan giving a life lesson to Laplus",
+      "channel_name": "Imca Ch.櫻井 イムカ",
+      "published_at": null,
+      "duration_seconds": 100,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "rtsf61_CdF4",
+      "title": "코요쿠로는 안돼요~ [ 홀로라이브 / 라플라스 / 루이 / 코요리 / 클로에 / 이로하 ]",
+      "channel_name": "라플라스最強伝説🛸💜",
+      "published_at": null,
+      "duration_seconds": 199,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "sjYu28_KqeI",
+      "title": "날이면 날마다 오는 굿즈가 아니야~ [ 홀로라이브 / 라플라스 다크니스 ]",
+      "channel_name": "라플라스最強伝説🛸💜",
+      "published_at": null,
+      "duration_seconds": 90,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "zjkgxT_UMdI",
+      "title": "總帥二週年夕映えプレゼント(晚霞的禮物) 偶像大師灰姑娘女孩 ed2【拉普拉斯 時乃空 AZKi 尾丸波爾卡 桃鈴音音 不知火芙蕾雅 hololive】",
+      "channel_name": "YESYMD ALTER",
+      "published_at": null,
+      "duration_seconds": 250,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b008",
   "source_generated_at": "2026-12-14T06:45:00Z"
 }

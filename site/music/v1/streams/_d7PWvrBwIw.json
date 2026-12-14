@@ -19,7 +19,7 @@
   "track_count": 9,
   "playable_track_count": 9,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 13,
   "tracks": [
     {
       "track_index": 1,
@@ -163,7 +163,99 @@
         "猫又おかゆ"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "2Qx1dqZaV9E",
+          "title": "【猫又おかゆ】ルイが隣にいるのに30分もアレクサとしりとりをしていたおかゆ【ホロライブ切り抜き】",
+          "channel_name": "切り抜きちゃんねる",
+          "published_at": null,
+          "duration_seconds": 135,
+          "source_start_seconds": 3413,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "GDRTWJvxo1g",
+          "title": "【猫又おかゆ】外では恥ずかしくても何も出来なかったおかゆ【ホロライブ切り抜き】",
+          "channel_name": "切り抜きちゃんねる",
+          "published_at": null,
+          "duration_seconds": 125,
+          "source_start_seconds": 3413,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "LjrQ0H6W7vE",
+          "title": "リスナーを置き去りにして歌いだすおかゆん #ホロライブ切り抜き #vtuber #ホロライブ #猫又おかゆ  #猫又おかゆ",
+          "channel_name": "推しを切り抜くちゃんねる",
+          "published_at": null,
+          "duration_seconds": 24,
+          "source_start_seconds": 3413,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "QrnEj1bV3tI",
+          "title": "【English lyrics】ネコカブリーナ(Nekocabrina)・猫又おかゆ(nekomata okayu)【Nekomata Okayu/stream(2024/10/23)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 187,
+          "source_start_seconds": 3413,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "VdGxbs6aDxs",
+          "title": "【ホロライブ切り抜き/猫又おかゆ/戌神ころね】僕もコトモと喋りたい!!ころさんに神回となったコトモちゃんコラボの感想を聞くおかゆん",
+          "channel_name": "ホロライブ面白シーン切り抜きチャンネル【ホロクリップ】",
+          "published_at": null,
+          "duration_seconds": 401,
+          "source_start_seconds": 3413,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "Xu5kHNFZKPs",
+          "title": "おしっこに砂かけた? #Shorts #ホロライブ #猫又おかゆ",
+          "channel_name": "切り抜きちゃんねる",
+          "published_at": null,
+          "duration_seconds": 26,
+          "source_start_seconds": 3413,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "mlOrh-K3qhM",
+          "title": "変態は恥だが役に立つ #Shorts #ホロライブ #猫又おかゆ",
+          "channel_name": "切り抜きちゃんねる",
+          "published_at": null,
+          "duration_seconds": 54,
+          "source_start_seconds": 3413,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     }
   ],
   "talk_chapters": [
@@ -184,7 +276,86 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "DVbanPMASmo",
+      "title": "【English lyrics】そばかす(Sobakasu)・JUDY AND MARY【Nekomata Okayu/stream(2024/10/23)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 249,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "jbgDsb96JRA",
+      "title": "【歌詞付き】ミュージック・アワー(Music Hour)・ポルノグラフィティ(pornograffitti)【猫又おかゆ/歌枠(2024/10/23)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 272,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "k8W-SvX8zW8",
+      "title": "【歌詞付き】もう恋なんてしない(MouKoinanteshinai)・槇原敬之(MakiharaNoriyuki)【猫又おかゆ/歌枠(2024/10/23)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 269,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "lwNYQXmOzhc",
+      "title": "【歌詞付き】心絵(Kokoroe)・ロードオブメジャー(ROAD of MAJOR)【猫又おかゆ/歌枠(2024/10/23)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 251,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "mNjqjia4L5k",
+      "title": "【歌詞付き】フライングゲット(Flying Get)・AKB48【猫又おかゆ/歌枠(2024/10/23)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 249,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "t5d9CFN8h6w",
+      "title": "【English lyrics】恋(Koi)・星野源(HoshinoGen)【Nekomata Okayu/stream(2024/10/23)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 248,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "w3-b008",
   "source_generated_at": "2026-12-14T03:50:00Z"
 }

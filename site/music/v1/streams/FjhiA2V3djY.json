@@ -19,7 +19,7 @@
   "track_count": 6,
   "playable_track_count": 6,
   "talk_chapter_count": 5,
-  "clip_count": 0,
+  "clip_count": 2,
   "tracks": [
     {
       "track_index": 1,
@@ -160,7 +160,34 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "PD31pvcVh_M",
+      "title": "Roboco Story Of Getting Scared On Disney Roller Coaster And The Truth About Mascots「HoloLive/EngSub」",
+      "channel_name": "Jihuu Translation.",
+      "published_at": null,
+      "duration_seconds": 170,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "kWtYa-CWueM",
+      "title": "Spring in Japan, temperatures will be rising with each rainfall.",
+      "channel_name": "S-duck  [Hololive clips] [DeepL]",
+      "published_at": null,
+      "duration_seconds": 100,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b022",
   "source_generated_at": "2026-12-14T10:08:00Z"
 }

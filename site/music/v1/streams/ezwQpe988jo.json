@@ -19,7 +19,7 @@
   "track_count": 9,
   "playable_track_count": 9,
   "talk_chapter_count": 10,
-  "clip_count": 0,
+  "clip_count": 10,
   "tracks": [
     {
       "track_index": 1,
@@ -35,7 +35,21 @@
         "Nekomata Okayu"
       ],
       "version_note": "鋼琴伴奏版",
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "1fQydmJ_HF0",
+          "title": "【歌詞付き】炎(homura)・LiSA【猫又おかゆ/歌枠(2021/9/25)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 265,
+          "source_start_seconds": 294,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 2,
@@ -99,7 +113,21 @@
         "Nekomata Okayu"
       ],
       "version_note": "鋼琴伴奏版",
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "cWKJzlq0B9E",
+          "title": "【歌詞付き】さよならエレジー(SayonaraElegy)・菅田将暉(SudaMasaki)【猫又おかゆ/歌枠(2021/9/25)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 252,
+          "source_start_seconds": 2001,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 6,
@@ -131,7 +159,21 @@
         "Nekomata Okayu"
       ],
       "version_note": "鋼琴伴奏版",
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "CvpTZoEWdF4",
+          "title": "【Romaji lyrics】春を告げる(Announce spring)・yama【Nekomata Okayu/stream(2021/9/25)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 195,
+          "source_start_seconds": 2876,
+          "attach_type": "track",
+          "track_index": 7,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 8,
@@ -147,7 +189,21 @@
         "Nekomata Okayu"
       ],
       "version_note": "鋼琴伴奏版・1番のみ",
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "xHm2qWk0rDI",
+          "title": "【歌詞付き】ふたりごと short ver.(Futarigoto)・RADWIMPS【猫又おかゆ/歌枠(2021/9/25)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 115,
+          "source_start_seconds": 3295,
+          "attach_type": "track",
+          "track_index": 8,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 9,
@@ -163,7 +219,21 @@
         "Nekomata Okayu"
       ],
       "version_note": "鋼琴伴奏版",
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "YqgsP1ChVhk",
+          "title": "【Romaji lyrics】夜に駆ける(yorunikakeru)・YOASOBI【Nekomata Okayu/stream(2021/9/25)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 259,
+          "source_start_seconds": 3574,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     }
   ],
   "talk_chapters": [
@@ -248,7 +318,73 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "1h9nunaXATY",
+      "title": "【Romaji lyrics】高嶺の花子さん(takanenohanakosan)・back number【Nekomata Okayu/stream(2021/9/25)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 294,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "RethrS6hkkA",
+      "title": "【Romaji lyrics】ハッピーエンド(happyend)・back number【Nekomata Okayu/stream(2021/9/25)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 311,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "k7yDJE7T9bA",
+      "title": "【9/25】ホロライブの昨日の見所まとめてみました【大空スバル・猫又おかゆ・桃鈴ねね・獅白ぼたん・尾丸ポルカ・雪花ラミィ・不知火フレア・常闇トワ・夏色まつり・角巻わため/ホロライブ切り抜き】",
+      "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
+      "published_at": null,
+      "duration_seconds": 773,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "u4ucr7Kv_NY",
+      "title": "【Hololive】小粥想學沁音施壓,但好像哪裡不對,搞得飯糰一頭霧水w【貓又小粥/戌神沁音/猫又おかゆ/戌神ころね】",
+      "channel_name": "RainLove雨雨",
+      "published_at": null,
+      "duration_seconds": 85,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "uU0kyAK0lNs",
+      "title": "【Hololive】小粥在想,沁音會跟什麼樣的人結婚,以及自己...結果爆發飯糰屋集體求婚事件!?【貓又小粥/沁粥貼貼/貓狗貼貼/OkaKoro/おかころ】",
+      "channel_name": "RainLove雨雨",
+      "published_at": null,
+      "duration_seconds": 165,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b069",
   "source_generated_at": "2026-12-14T09:11:00Z"
 }

@@ -19,7 +19,7 @@
   "track_count": 13,
   "playable_track_count": 13,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 4,
   "tracks": [
     {
       "track_index": 1,
@@ -248,7 +248,60 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "H8O0C2XCEcg",
+      "title": "ししろんのドレインキッスまとめ PART3 Botan Kiss Compilation PART3【獅白ぼたん/ホロライブ】",
+      "channel_name": "Raskolnikkori_ししろん切り抜きCh.",
+      "published_at": null,
+      "duration_seconds": 582,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "KzNDSNIXJvU",
+      "title": "【Vtuber精華xHololive中文】你各位要講只能趁現在啦!大獅在八月之後可就不一樣囉!!【歌回x獅白ぼたん】",
+      "channel_name": "DD的燒肉屋台",
+      "published_at": null,
+      "duration_seconds": 159,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "LiZqUxjf2gY",
+      "title": "ホロライブメンバー全員参戦 7月29日30日【ホロライブ切り抜き】",
+      "channel_name": "ホロライブ切り抜き ホロキリ!",
+      "published_at": null,
+      "duration_seconds": 120,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "mGxYFWhOhA8",
+      "title": "【ホロライブ】90万人達成して1つの大きな決断をする獅白ぼたん【ホロライブ/獅白ぼたん/切り抜き】",
+      "channel_name": "動画投稿終了します",
+      "published_at": null,
+      "duration_seconds": 117,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b074",
   "source_generated_at": "2026-12-14T09:30:00Z"
 }

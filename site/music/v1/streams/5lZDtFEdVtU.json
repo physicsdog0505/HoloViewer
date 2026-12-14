@@ -20,7 +20,7 @@
   "track_count": 7,
   "playable_track_count": 7,
   "talk_chapter_count": 3,
-  "clip_count": 0,
+  "clip_count": 10,
   "tracks": [
     {
       "track_index": 1,
@@ -52,7 +52,21 @@
         "Aki Rosenthal"
       ],
       "version_note": "ASHINO 吉他伴奏",
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "XL30TEONpWA",
+          "title": "Scarborough Fair sung by Aki Rosenthal",
+          "channel_name": "einnashu",
+          "published_at": null,
+          "duration_seconds": 187,
+          "source_start_seconds": 1154,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 3,
@@ -68,7 +82,34 @@
         "Aki Rosenthal"
       ],
       "version_note": "自彈自唱鍵盤與人聲鼓採樣，於 30:44 重開正式演唱",
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "Be6Qo4GIAxk",
+          "title": "The Red Army becomes the Rose Army [Aki Rosenthal - Katyusha/Катюша]",
+          "channel_name": "Vtuber Shietposts",
+          "published_at": null,
+          "duration_seconds": 21,
+          "source_start_seconds": 1740,
+          "attach_type": "track",
+          "track_index": 3,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "oWWQHFEcHH4",
+          "title": "【ENG Sub】Aki sings Katyusha (катюша)",
+          "channel_name": "kairo",
+          "published_at": null,
+          "duration_seconds": 186,
+          "source_start_seconds": 1740,
+          "attach_type": "track",
+          "track_index": 3,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 4,
@@ -100,7 +141,21 @@
         "Aki Rosenthal"
       ],
       "version_note": "ASHINO 吉他伴奏（英文歌詞挑戰）",
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "IDiihWtUmRo",
+          "title": "A daily dose of Akirose #91 (Pocahontas)",
+          "channel_name": "Murasaki Ringo Vtuber Events & Collabs",
+          "published_at": null,
+          "duration_seconds": 266,
+          "source_start_seconds": 3103,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 6,
@@ -161,7 +216,86 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "5d9FOm2NQg0",
+      "title": "Ashino-san's Akiano! (Aki Rosenthal/アシノ)",
+      "channel_name": "Vikanya",
+      "published_at": null,
+      "duration_seconds": 58,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "UZ6mZZaV8yo",
+      "title": "Катюся #хололайв #hololive",
+      "channel_name": "Chotto!",
+      "published_at": null,
+      "duration_seconds": 49,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "adFIpVDQ3zc",
+      "title": "Витуберы поют на РУССКОМ | Витуберы поют РУССКИЕ песни | [Коко, Ньяннерс, Энни, Аки Розенталь] #2",
+      "channel_name": "Eucliwood.Clip【VTubers RU sub】",
+      "published_at": null,
+      "duration_seconds": 940,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "bXGlahd12CA",
+      "title": "A daily dose of Akirose #92 (Basketball)",
+      "channel_name": "Murasaki Ringo Vtuber Events & Collabs",
+      "published_at": null,
+      "duration_seconds": 87,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "na93rcT6ByA",
+      "title": "Aki singing classics,Aqua being socially awkward,Artia: Ark HoloID collab feat.Kiryu Coco,MukiRose",
+      "channel_name": "Elite Subber",
+      "published_at": null,
+      "duration_seconds": 601,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "sSiSg1nXpy0",
+      "title": "Aki Rosenthal talks about the hardships of being among the first Hololive Vtubers [Eng Sub]",
+      "channel_name": "Dran Ch.",
+      "published_at": null,
+      "duration_seconds": 237,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b103",
   "source_generated_at": "2026-12-14T12:01:15Z"
 }

@@ -19,7 +19,7 @@
   "track_count": 13,
   "playable_track_count": 13,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 20,
   "tracks": [
     {
       "track_index": 1,
@@ -35,7 +35,21 @@
         "Minato Aqua"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "4NNuFqnYcoM",
+          "title": "【湊あくあ】 『ダダダダ天使』【中文字幕】",
+          "channel_name": "つきみ新幹線",
+          "published_at": null,
+          "duration_seconds": 219,
+          "source_start_seconds": 689,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 2,
@@ -51,7 +65,21 @@
         "Minato Aqua"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "TwS1iPV5o7M",
+          "title": "【湊あくあ】 『愛言葉』【中文字幕】",
+          "channel_name": "つきみ新幹線",
+          "published_at": null,
+          "duration_seconds": 322,
+          "source_start_seconds": 1085,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 3,
@@ -67,7 +95,21 @@
         "Minato Aqua"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "PD4iMVI-Irw",
+          "title": "【湊あくあ】 『花に亡霊』【中文字幕】",
+          "channel_name": "つきみ新幹線",
+          "published_at": null,
+          "duration_seconds": 249,
+          "source_start_seconds": 1769,
+          "attach_type": "track",
+          "track_index": 3,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 4,
@@ -83,7 +125,21 @@
         "Minato Aqua"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "_HjTetRbGRw",
+          "title": "【湊あくあ】 『PONPONPON』【中文字幕】",
+          "channel_name": "つきみ新幹線",
+          "published_at": null,
+          "duration_seconds": 248,
+          "source_start_seconds": 2215,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 5,
@@ -99,7 +155,34 @@
         "Minato Aqua"
       ],
       "version_note": "Piano ver.",
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "BeR3E5fAQPQ",
+          "title": "【湊あくあ】Lemon【歌枠/中文字幕】",
+          "channel_name": "Claudia Li [Holo翻譯站]",
+          "published_at": null,
+          "duration_seconds": 275,
+          "source_start_seconds": 2808,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "CxfzgtiH8Og",
+          "title": "【湊あくあ】 Onimon 『Lemon』【中文字幕】",
+          "channel_name": "つきみ新幹線",
+          "published_at": null,
+          "duration_seconds": 264,
+          "source_start_seconds": 2808,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 6,
@@ -115,7 +198,21 @@
         "Minato Aqua"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "HOJYP8vqeEA",
+          "title": "【湊あくあ】 『空色デイズ』【中文字幕】",
+          "channel_name": "つきみ新幹線",
+          "published_at": null,
+          "duration_seconds": 256,
+          "source_start_seconds": 3160,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 7,
@@ -131,7 +228,47 @@
         "Minato Aqua"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "M8gAphStjkk",
+          "title": "【VTB歌枠】Crossing Field [湊あくあ] (中日羅字幕)",
+          "channel_name": "用肝在翻譯【TW】",
+          "published_at": null,
+          "duration_seconds": 241,
+          "source_start_seconds": 3720,
+          "attach_type": "track",
+          "track_index": 7,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "TY1TdqrQbDc",
+          "title": "【作業用BGM】刀劍神域系列組曲【湊あくあ】",
+          "channel_name": "Vtuber精華存放區暫定",
+          "published_at": null,
+          "duration_seconds": 1791,
+          "source_start_seconds": 3720,
+          "attach_type": "track",
+          "track_index": 7,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "YXsVWBtw7BA",
+          "title": "【湊あくあ】 『Crossing Field』【中文字幕】",
+          "channel_name": "つきみ新幹線",
+          "published_at": null,
+          "duration_seconds": 251,
+          "source_start_seconds": 3720,
+          "attach_type": "track",
+          "track_index": 7,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 8,
@@ -147,7 +284,21 @@
         "Minato Aqua"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "y4UVEggrlUc",
+          "title": "【湊あくあ】 『天ノ弱』【中文字幕】",
+          "channel_name": "つきみ新幹線",
+          "published_at": null,
+          "duration_seconds": 192,
+          "source_start_seconds": 4160,
+          "attach_type": "track",
+          "track_index": 8,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 9,
@@ -163,7 +314,21 @@
         "Minato Aqua"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "HOiNZJrFkNY",
+          "title": "【湊あくあ】 OH MY GOD English『Only My Railgun』【中文字幕】",
+          "channel_name": "つきみ新幹線",
+          "published_at": null,
+          "duration_seconds": 249,
+          "source_start_seconds": 4642,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 10,
@@ -179,7 +344,47 @@
         "Minato Aqua"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "LUUiHLohv7o",
+          "title": "【百鬼あやめ、湊あくあ】コネクト雙人合唱【雙聲道版本】",
+          "channel_name": "Vtuber中譯精華存放倉庫",
+          "published_at": null,
+          "duration_seconds": 269,
+          "source_start_seconds": 5167,
+          "attach_type": "track",
+          "track_index": 10,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "Uj8zwUKrZrc",
+          "title": "【湊あくあ】魔法少女阿夸~ 『コネクト』【中文字幕】",
+          "channel_name": "つきみ新幹線",
+          "published_at": null,
+          "duration_seconds": 269,
+          "source_start_seconds": 5167,
+          "attach_type": "track",
+          "track_index": 10,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "p-1_OWDGgSg",
+          "title": "【百鬼あやめ、湊あくあ】コネクト雙人合唱【單聲道版本】",
+          "channel_name": "Vtuber中譯精華存放倉庫",
+          "published_at": null,
+          "duration_seconds": 271,
+          "source_start_seconds": 5167,
+          "attach_type": "track",
+          "track_index": 10,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 11,
@@ -195,7 +400,21 @@
         "Minato Aqua"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "3l8EohRE5TM",
+          "title": "【湊あくあ】 『紅蓮華』【中文字幕】",
+          "channel_name": "つきみ新幹線",
+          "published_at": null,
+          "duration_seconds": 236,
+          "source_start_seconds": 5708,
+          "attach_type": "track",
+          "track_index": 11,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 12,
@@ -211,7 +430,21 @@
         "Minato Aqua"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "TzZtGsqpqzc",
+          "title": "【湊あくあ】 L!O!V!E!『ファンサ 』【中文字幕】",
+          "channel_name": "つきみ新幹線",
+          "published_at": null,
+          "duration_seconds": 249,
+          "source_start_seconds": 6311,
+          "attach_type": "track",
+          "track_index": 12,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 13,
@@ -227,7 +460,34 @@
         "Minato Aqua"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "0JFLieILSnE",
+          "title": "【湊あくあ】ShainySmailyStory 『Shiny Smily Story』【中文字幕】",
+          "channel_name": "つきみ新幹線",
+          "published_at": null,
+          "duration_seconds": 254,
+          "source_start_seconds": 7362,
+          "attach_type": "track",
+          "track_index": 13,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "8L-kB7sJSH0",
+          "title": "Minato Aqua: 100K to 1M Celebration Compilation【ENG SUB】【Hololive】",
+          "channel_name": "Daily Dose of Vtuber",
+          "published_at": null,
+          "duration_seconds": 727,
+          "source_start_seconds": 7362,
+          "attach_type": "track",
+          "track_index": 13,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     }
   ],
   "talk_chapters": [
@@ -248,7 +508,21 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "Bya2l9q0Y8M",
+      "title": "Aqua English (eng sub cc) (sub. español)",
+      "channel_name": "Sirius Danen Vlade",
+      "published_at": null,
+      "duration_seconds": 355,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b104",
   "source_generated_at": "2026-12-14T11:59:31Z"
 }

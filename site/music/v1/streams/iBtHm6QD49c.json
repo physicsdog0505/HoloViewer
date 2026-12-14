@@ -19,7 +19,7 @@
   "track_count": 7,
   "playable_track_count": 7,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 9,
   "tracks": [
     {
       "track_index": 1,
@@ -35,7 +35,21 @@
         "獅白ぼたん"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "XBL7YTkmv3s",
+          "title": "【猫又おかゆ/獅白ぼたん】ネコ科の2人で創聖のアクエリオン【ホロライブ切り抜き】",
+          "channel_name": "Another One",
+          "published_at": null,
+          "duration_seconds": 282,
+          "source_start_seconds": 342,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 2,
@@ -83,7 +97,21 @@
         "獅白ぼたん"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "fpwpr7zw8gU",
+          "title": "Shishiro Botan - Naraku no Hana / Shimamiya Eiko",
+          "channel_name": "SkyFreedom",
+          "published_at": null,
+          "duration_seconds": 303,
+          "source_start_seconds": 1773,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 5,
@@ -115,7 +143,21 @@
         "獅白ぼたん"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "MebcEveQ-pY",
+          "title": "【猫又おかゆ/獅白ぼたん】ネコ科の2人でpromise(ゲッダンを添えて)【ホロライブ切り抜き】",
+          "channel_name": "Another One",
+          "published_at": null,
+          "duration_seconds": 280,
+          "source_start_seconds": 2840,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 7,
@@ -131,7 +173,21 @@
         "獅白ぼたん"
       ],
       "version_note": "安可曲",
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "Uq3boTgP6N8",
+          "title": "【天空の城ラピュタ】ししろんが歌う\"君をのせて\"が心に染みる...バルス!!【獅白ぼたん × ジブリ】",
+          "channel_name": "ホロライブ切り抜きSAI【Vtuber切り抜き】",
+          "published_at": null,
+          "duration_seconds": 199,
+          "source_start_seconds": 3324,
+          "attach_type": "track",
+          "track_index": 7,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     }
   ],
   "talk_chapters": [
@@ -152,7 +208,73 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "D6yF-WQ2HEU",
+      "title": "[ENG SUBS] Botan Delves into the Machinations of Gacha",
+      "channel_name": "S-Panda VTuber Translations",
+      "published_at": null,
+      "duration_seconds": 118,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "JDWCjBd9UuU",
+      "title": "【獅白ぼたん】想要被記住?那就挑戰獅白的命名水準吧!【中日字幕】",
+      "channel_name": "猫やんけ",
+      "published_at": null,
+      "duration_seconds": 157,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ebWuw0T4Wcw",
+      "title": "【11/6】ホロライブの昨日の見所まとめてみました【桃鈴ねね・姫森ルーナ・宝鐘マリン・天音かなた・湊あくあ・獅白ぼたん・常闇トワ・桃鈴ねね・さくらみこ・猫又おかゆ】",
+      "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
+      "published_at": null,
+      "duration_seconds": 666,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "f8HH0Oc7308",
+      "title": "Shishiro Botan Reveals her Preference Between Xbox and Playstation [ENG]",
+      "channel_name": "CMT",
+      "published_at": null,
+      "duration_seconds": 164,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "nGOg_Bl2PJ0",
+      "title": "Luna \"I'm Sorry\", Kanata Misunderstand, Aqua Okayu, Botan Being Left Out by Her Fans",
+      "channel_name": "subartapov",
+      "published_at": null,
+      "duration_seconds": 270,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b100",
   "source_generated_at": "2026-12-14T11:15:00Z"
 }

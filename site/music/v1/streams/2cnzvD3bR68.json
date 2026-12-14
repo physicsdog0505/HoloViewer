@@ -19,7 +19,7 @@
   "track_count": 10,
   "playable_track_count": 10,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 5,
   "tracks": [
     {
       "track_index": 1,
@@ -83,7 +83,21 @@
         "Amane Kanata"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "L_kE5iqB0yI",
+          "title": "Kanata sing The Vampire - Deco*27  【Music Archive】",
+          "channel_name": "Avla Ch",
+          "published_at": null,
+          "duration_seconds": 181,
+          "source_start_seconds": 1469,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 5,
@@ -99,7 +113,21 @@
         "Amane Kanata"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "p0WbW_Odsiw",
+          "title": "Kanata sing ロキ / ROKI  【Music Archive】",
+          "channel_name": "Avla Ch",
+          "published_at": null,
+          "duration_seconds": 225,
+          "source_start_seconds": 1751,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 6,
@@ -131,7 +159,21 @@
         "Amane Kanata"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "CNQ7WjF02w4",
+          "title": "【天音かなた/ホロライブ切り抜き】天音かなたが歌う『踊』がかっこよすぎる",
+          "channel_name": "ホロライブ切り抜きマスカット",
+          "published_at": null,
+          "duration_seconds": 228,
+          "source_start_seconds": 2431,
+          "attach_type": "track",
+          "track_index": 7,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 8,
@@ -200,7 +242,34 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "WjfMkSyc57M",
+      "title": "Kanata sing Mogu Mogu Yummy 【Music Archive】",
+      "channel_name": "Avla Ch",
+      "published_at": null,
+      "duration_seconds": 196,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "inE_wqiYhao",
+      "title": "【天音メドレー】げつよる歌枠(星期一晚上歌回合集)【作業用BGM】歌回剪輯【天音彼方】",
+      "channel_name": "天宮まや音楽盒",
+      "published_at": null,
+      "duration_seconds": 2311,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b076",
   "source_generated_at": "2026-12-14T09:50:00Z"
 }

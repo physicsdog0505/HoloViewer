@@ -19,7 +19,7 @@
   "track_count": 10,
   "playable_track_count": 10,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 1,
   "tracks": [
     {
       "track_index": 1,
@@ -200,7 +200,21 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "MltIh0uffn4",
+      "title": "【3/3】ホロライブの昨日の見所まとめてみました【夜空メル・夏色まつり・博衣こより・赤井はあと・沙花叉クロヱ・兎田ぺこら・アキロゼ・白上フブキ・さくらみこ・大神ミオ・雪花ラミィ/ホロライブ切り抜き】",
+      "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
+      "published_at": null,
+      "duration_seconds": 1298,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b054",
   "source_generated_at": "2026-12-14T09:50:00Z"
 }

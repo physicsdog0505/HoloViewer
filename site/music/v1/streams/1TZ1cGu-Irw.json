@@ -19,7 +19,7 @@
   "track_count": 8,
   "playable_track_count": 8,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 15,
   "tracks": [
     {
       "track_index": 1,
@@ -131,7 +131,21 @@
         "猫又おかゆ"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "kx4PwUXALew",
+          "title": "【8月第3週】今週のホロライブセンシティブまとめ【2021年8月15日(日)〜8月21日(土)】",
+          "channel_name": "Vつべの助かる切り抜き",
+          "published_at": null,
+          "duration_seconds": 875,
+          "source_start_seconds": 3000,
+          "attach_type": "track",
+          "track_index": 7,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 8,
@@ -147,7 +161,21 @@
         "猫又おかゆ"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "VaWyaiS6W-Y",
+          "title": "對小學生全肯定的小粥【貓又小粥/猫又おかゆ】",
+          "channel_name": "ブルーバードグゥイ",
+          "published_at": null,
+          "duration_seconds": 82,
+          "source_start_seconds": 3350,
+          "attach_type": "track",
+          "track_index": 8,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     }
   ],
   "talk_chapters": [
@@ -168,7 +196,177 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "1BSH7T5aPvY",
+      "title": "【紫咲詩音/紫咲シオン】3周年3D企劃及原創曲裏話【貓又小粥/猫又おかゆ】",
+      "channel_name": "ブルーバードグゥイ",
+      "published_at": null,
+      "duration_seconds": 223,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "45sDmJclkeM",
+      "title": "Okayu Confess She's a Subaru Fan [Hololive/ENG Sub]",
+      "channel_name": "Gundamfinal translator",
+      "published_at": null,
+      "duration_seconds": 204,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "4AYv78i-dfk",
+      "title": "[Surprise] Oshio-mom is Very Excited about Her Favorite Okayu (+ a later story)[HololiveJP/Kanata]",
+      "channel_name": "Meowth /Hololive clips",
+      "published_at": null,
+      "duration_seconds": 240,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "9Lsth8D3KAo",
+      "title": "【Hololive】小粥最近有個洗完澡赤裸裸練舞的習慣?【貓又小粥/大空昴/大神澪/戌神沁音/SMOK】",
+      "channel_name": "RainLove雨雨",
+      "published_at": null,
+      "duration_seconds": 161,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ML_TGz_0UMQ",
+      "title": "自分のオリ曲をすぐに歌っていたおかゆにアドバイスするキッズ【紫咲シオン/猫又おかゆ/ホロライブ】",
+      "channel_name": "あてぃしの!【切り抜きちゃんねる】",
+      "published_at": null,
+      "duration_seconds": 212,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "OtAH0C04RU8",
+      "title": "紫咲シオンをダダ褒めして「すげぇー」しか言えない猫又おかゆ【ホロライブ/切り抜き】",
+      "channel_name": "【新】紫咲シオン 切り抜きちゃんねる",
+      "published_at": null,
+      "duration_seconds": 114,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "R5qqWj8kroo",
+      "title": "「太陽少女」があまりにも眩しすぎた自称泥沼猫の猫又おかゆ【猫又おかゆ/ホロライブ切り抜き】",
+      "channel_name": "たっくる【ズバッと切り抜き!猫又おかゆch 】",
+      "published_at": null,
+      "duration_seconds": 126,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "VhDypvLX3DE",
+      "title": "【ホロライブ切り抜き】おしおママドッキリ配信の裏話をするおかゆん【猫又おかゆ】",
+      "channel_name": "初風",
+      "published_at": null,
+      "duration_seconds": 157,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Wm3pJlaKcps",
+      "title": "スバルが熱心にアイドルステップを指導してくれたことが忘れられず、今も練習しているおかゆ【猫又おかゆ/大空スバル/ホロライブ/切り抜き】",
+      "channel_name": "Vtuber切り抜き / 茶マフ",
+      "published_at": null,
+      "duration_seconds": 150,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "fNwkLLZoOAs",
+      "title": "【Hololive】小粥談論上次給おしお老師驚喜(?)的事...倒底誰才是親女兒www【貓又小粥/貓又おかゆ/Okayu】",
+      "channel_name": "RainLove雨雨",
+      "published_at": null,
+      "duration_seconds": 171,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "gxzCWmabINA",
+      "title": "Okayu learned an idol step from Subaru and passionately practices it every day [Hololive/Eng sub]",
+      "channel_name": "Sushi Clips",
+      "published_at": null,
+      "duration_seconds": 82,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "hsvDMyfst44",
+      "title": "【星街すいせい/紫咲シオン/猫又おかゆ】3人でメイジ・オブ・ヴァイオレット(MAGE OF VIOLET)【ホロライブ切り抜き】",
+      "channel_name": "Another One",
+      "published_at": null,
+      "duration_seconds": 182,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "lH1uxTLpCho",
+      "title": "紫咲シオンをダダ褒めして「すげぇー」しか言えない猫又おかゆ【ホロライブ/切り抜き】",
+      "channel_name": "【新】紫咲シオン 切り抜きちゃんねる",
+      "published_at": null,
+      "duration_seconds": 114,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b072",
   "source_generated_at": "2026-12-14T09:20:00Z"
 }

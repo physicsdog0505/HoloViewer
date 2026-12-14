@@ -19,7 +19,7 @@
   "track_count": 10,
   "playable_track_count": 10,
   "talk_chapter_count": 3,
-  "clip_count": 0,
+  "clip_count": 3,
   "tracks": [
     {
       "track_index": 1,
@@ -208,7 +208,47 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "-TdvkGZUJXc",
+      "title": "【ホロライブ切り抜き】マネちゃんや運営さん、lack先生、みんなに感謝しながらメイン衣装変更のお知らせをするフレアちゃん(With English subtitles)【不知火フレア】",
+      "channel_name": "ERAN",
+      "published_at": null,
+      "duration_seconds": 239,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Dn-Q7J59I_E",
+      "title": "【ホロライブ切り抜き】不知火フレア、メイン衣装の変更が決定しました!【不知火フレア】",
+      "channel_name": "初風",
+      "published_at": null,
+      "duration_seconds": 140,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "He_5TlQYkoM",
+      "title": "【重大消息】主要衣裝重製,12月12號公開【 不知火芙蕾雅 / 不知火フレア 】",
+      "channel_name": "星火(セイカ) Clip",
+      "published_at": null,
+      "duration_seconds": 377,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b063",
   "source_generated_at": "2026-12-14T08:15:00Z"
 }

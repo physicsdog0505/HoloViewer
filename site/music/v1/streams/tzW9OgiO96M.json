@@ -19,7 +19,7 @@
   "track_count": 19,
   "playable_track_count": 19,
   "talk_chapter_count": 5,
-  "clip_count": 0,
+  "clip_count": 5,
   "tracks": [
     {
       "track_index": 1,
@@ -83,7 +83,21 @@
         "Airani Iofifteen"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "b6eHsGMpjpA",
+          "title": "[ Hololive sub indo ] Risdu tremor waktu ketemu sesepuhnya para sepuh di hololive!!",
+          "channel_name": "Nero id",
+          "published_at": null,
+          "duration_seconds": 73,
+          "source_start_seconds": 1987,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 5,
@@ -291,7 +305,21 @@
         "Airani Iofifteen"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "F1DHLnEo4GM",
+          "title": "Iofi finally sing Alice&U",
+          "channel_name": "ICIP iofi",
+          "published_at": null,
+          "duration_seconds": 115,
+          "source_start_seconds": 5940,
+          "attach_type": "track",
+          "track_index": 17,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 18,
@@ -368,7 +396,47 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "MS4U_vXJ25c",
+      "title": "𝙋𝙊𝙑: \"𝙔𝙤𝙪 𝙏𝙤𝙤 𝙈𝙪𝙘𝙝 𝙇𝙤𝙫𝙚 𝙛𝙤𝙧 𝙄𝙤𝙛𝙞\"",
+      "channel_name": "Bruh Ch. 【Main】",
+      "published_at": null,
+      "duration_seconds": 41,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "gorO-4yfOUs",
+      "title": "Iofi cerita kalau dia baru pertama kali coba kerokan dan hasilnya merah semua 😲 【holo id clip】",
+      "channel_name": "imyu Ch",
+      "published_at": null,
+      "duration_seconds": 101,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "lARF5oKDsFA",
+      "title": "スタジオでホロライブの大先輩・そらちゃんとの初対面を果たしたリスちゃん【ホロライブID切り抜き/アイラニ・イオフィフティーン/ときのそら/アユンダ・リス/日本語翻訳】",
+      "channel_name": "ホロライブ翻訳切り抜き忍者【新】",
+      "published_at": null,
+      "duration_seconds": 226,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b018",
   "source_generated_at": "2026-12-14T09:30:00Z"
 }

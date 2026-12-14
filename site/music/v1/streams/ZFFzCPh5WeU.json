@@ -19,7 +19,7 @@
   "track_count": 8,
   "playable_track_count": 0,
   "talk_chapter_count": 0,
-  "clip_count": 0,
+  "clip_count": 5,
   "tracks": [
     {
       "track_index": 1,
@@ -115,7 +115,21 @@
         "Tokino Sora"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "hqoHUGV7gcU",
+          "title": "【時乃空】童年回憶-魔法騎士雷阿斯\"ゆずれない願い\"(無法割捨的願望)雙字幕【Hololive/ホロライブ】 | 歌曲翻譯剪輯",
+          "channel_name": "R.P.S. Channel",
+          "published_at": null,
+          "duration_seconds": 235,
+          "source_start_seconds": 2796,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 7,
@@ -151,7 +165,60 @@
     }
   ],
   "talk_chapters": [],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "Y9b9xYyep4Y",
+      "title": "【ホロライブ切り抜き】12月もそらちゃんかわいい見どころまとめ【ときのそら/湊あくあ】",
+      "channel_name": "クロミドリ",
+      "published_at": null,
+      "duration_seconds": 584,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "YH5fzw2COuY",
+      "title": "[Vtuber精華]關於Koyori推特解凍後去和空媽打招呼讓空媽心怦怦跳那檔事【Hololive中文】(時乃空/ときのそら)",
+      "channel_name": "羽月的行動烤肉攤",
+      "published_at": null,
+      "duration_seconds": 114,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "bIHDB730SB4",
+      "title": "自分にツッコミを入れてしまうときのそらw【ときのそら切り抜き】",
+      "channel_name": "ほろこれ[ホロライブ切り抜き]",
+      "published_at": null,
+      "duration_seconds": 129,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "hoY3Dpq-6Ac",
+      "title": "【第1回】ときのそら歌枠試聽回!",
+      "channel_name": "Claudia Li [Holo翻譯站]",
+      "published_at": null,
+      "duration_seconds": 131,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b063",
   "source_generated_at": "2026-12-14T08:15:00Z"
 }

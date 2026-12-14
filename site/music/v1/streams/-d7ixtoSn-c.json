@@ -19,7 +19,7 @@
   "track_count": 9,
   "playable_track_count": 9,
   "talk_chapter_count": 3,
-  "clip_count": 0,
+  "clip_count": 7,
   "tracks": [
     {
       "track_index": 1,
@@ -192,7 +192,99 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "4vGDp_CNlnA",
+      "title": "¡Matsuri muestra el ombligo de su modelo 2.0! - Hololive",
+      "channel_name": "Waifus Virtuales para Todos",
+      "published_at": null,
+      "duration_seconds": 116,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "B5aSH58lod8",
+      "title": "プレジデント夏色の変革【夏色まつり】",
+      "channel_name": "がるたんch",
+      "published_at": null,
+      "duration_seconds": 53,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "D7igeYae9o0",
+      "title": "【夏色まつり】えちえちな部屋着をノリノリで披露するまつり【ホロライブ切り抜き】",
+      "channel_name": "切り抜きちゃんねる",
+      "published_at": null,
+      "duration_seconds": 161,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "XtARpUop3pc",
+      "title": "ギリギリすぎる言い間違いをする夏色まつり【ホロライブ切り抜き/部屋着2.0】",
+      "channel_name": "コアラの街【ホロライブ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 81,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ih9disWluOU",
+      "title": "Natsuiro Matsuri's Showing Her Sleepwear 2.0 That Is Insanely Cute【Hololive Eng Sub】",
+      "channel_name": "Kiriku Translation",
+      "published_at": null,
+      "duration_seconds": 104,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "tEfkU4kEYgI",
+      "title": "🏮[烤肉影片]遊走在黃標邊緣 還硬要展示給祭絲",
+      "channel_name": "桃源三橘義",
+      "published_at": null,
+      "duration_seconds": 92,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "tM4Lsv0MzSI",
+      "title": "홀로라이브 청초 담담의 아슬아슬 신의상 (홀로라이브 / 나츠이로 마츠리)",
+      "channel_name": "로딩",
+      "published_at": null,
+      "duration_seconds": 151,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b056",
   "source_generated_at": "2026-12-14T10:05:00Z"
 }

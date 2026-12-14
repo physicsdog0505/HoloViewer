@@ -19,7 +19,7 @@
   "track_count": 20,
   "playable_track_count": 20,
   "talk_chapter_count": 5,
-  "clip_count": 0,
+  "clip_count": 6,
   "tracks": [
     {
       "track_index": 1,
@@ -384,7 +384,86 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "JTRw4ICFokY",
+      "title": "Polka Starts to See a Pattern After Looking at Subaru's new outfit",
+      "channel_name": "DazNeko",
+      "published_at": null,
+      "duration_seconds": 110,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "KMfuNfVnhrA",
+      "title": "座長感覺大家的新衣服越來越打擦邊球,結果被觀眾吐槽自己也是裸體圍裙ww【尾丸波爾卡/兔田佩可拉】【ホロライブ切り抜き】【HOLOLIVE中文】",
+      "channel_name": "Teru ch. 大島輝【翻訳切り抜き】",
+      "published_at": null,
+      "duration_seconds": 159,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "OFOlEkq-osw",
+      "title": "ぺこらに送ったAI小説と同じ設定で生成したら面白い結果になる尾丸ポルカ【ホロライブ切り抜き/兎田ぺこら】",
+      "channel_name": "Vtuber切り抜き / 茶マフ",
+      "published_at": null,
+      "duration_seconds": 604,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "_TBkPjcphzY",
+      "title": "大空スバルの新衣装からホロライブの新衣装ラインの変化を感じる尾丸ポルカ【ホロライブ切り抜き】",
+      "channel_name": "Holocli Ch.-ほろくり-【ホロライブ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 168,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "jny9ZZXBah4",
+      "title": "ホロメンの新衣装がどんどん過激になり全部下着に見える尾丸ポルカw【ホロライブ/切り抜き/大空スバル/雪花ラミィ】",
+      "channel_name": "VTuber速報",
+      "published_at": null,
+      "duration_seconds": 145,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "xFBWge52qCI",
+      "title": "【5/27】ホロライブの昨日の見所まとめてみました【大空スバル・白上フブキ・ラプラス・常闇トワ・鷹嶺ルイ・博衣こより・さくらみこ・大神ミオ・天音かなた・猫又おかゆ・戌神ころね/ホロライブ切り抜き】",
+      "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
+      "published_at": null,
+      "duration_seconds": 1775,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b021",
   "source_generated_at": "2026-12-14T09:54:00Z"
 }

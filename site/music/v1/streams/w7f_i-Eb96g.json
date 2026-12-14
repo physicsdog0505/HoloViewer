@@ -19,7 +19,7 @@
   "track_count": 14,
   "playable_track_count": 14,
   "talk_chapter_count": 3,
-  "clip_count": 0,
+  "clip_count": 3,
   "tracks": [
     {
       "track_index": 1,
@@ -272,7 +272,47 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "1L-uEQNFJ-I",
+      "title": "재롱잔치하는 노엘과 한 수 알려주는 와타메",
+      "channel_name": "슈퍼네네치",
+      "published_at": null,
+      "duration_seconds": 131,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Hrawux662Xc",
+      "title": "Watame wants to buy Noel's Boing mouse pad【Hololive/Eng sub】【Tsunomaki Watame】",
+      "channel_name": "Sushi Clips",
+      "published_at": null,
+      "duration_seconds": 93,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "n_6EUgypldU",
+      "title": "想買團長的歐派滑鼠墊卻不小心忘記密碼【hololive/角巻わため】",
+      "channel_name": "貼貼",
+      "published_at": null,
+      "duration_seconds": 100,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b098",
   "source_generated_at": "2026-12-14T10:50:00Z"
 }

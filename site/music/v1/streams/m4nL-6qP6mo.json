@@ -19,7 +19,7 @@
   "track_count": 8,
   "playable_track_count": 8,
   "talk_chapter_count": 4,
-  "clip_count": 0,
+  "clip_count": 3,
   "tracks": [
     {
       "track_index": 1,
@@ -35,7 +35,21 @@
         "Hakui Koyori"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "OF_pJaC6VIk",
+          "title": "We Are! the Singing Hololive Members.(MAD)",
+          "channel_name": "Clips Video Hololive JP",
+          "published_at": null,
+          "duration_seconds": 240,
+          "source_start_seconds": 480,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 2,
@@ -184,7 +198,34 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "9gzPNExYecI",
+      "title": "すいちゃんに暴露されたダンスレッスンに早く来ていた理由が自分の周年記念のレッスンからハシゴしていた博衣こよりw【切り抜き/ホロライブ】",
+      "channel_name": "ホロライブこれくしょん",
+      "published_at": null,
+      "duration_seconds": 124,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "RPGWWGEX2dY",
+      "title": "兩大告知給與助手君滿滿的幸福!單人solo桃鐵百年企劃啟動!【博衣こより/Hakui Koyori】【博衣小夜璃中文翻譯】",
+      "channel_name": "千小火龍",
+      "published_at": null,
+      "duration_seconds": 197,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b008",
   "source_generated_at": "2026-12-14T06:40:00Z"
 }

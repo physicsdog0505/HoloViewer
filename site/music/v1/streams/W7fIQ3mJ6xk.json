@@ -19,7 +19,7 @@
   "track_count": 9,
   "playable_track_count": 9,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 7,
   "tracks": [
     {
       "track_index": 1,
@@ -184,7 +184,99 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "2zruAyGcyJo",
+      "title": "Accidental Akipella Part 2 - Usseewa by Ado [Akirose, Hololive]",
+      "channel_name": "Murasaki Ringo Vtuber Events & Collabs",
+      "published_at": null,
+      "duration_seconds": 150,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "4NJbxI9NG78",
+      "title": "Aki Rosenthal - Counts to 100 in english",
+      "channel_name": "Holosubs",
+      "published_at": null,
+      "duration_seconds": 142,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Ep2wba6hjqM",
+      "title": "A daily dose of Akirose #133 (Old McDonalds one-sided love)",
+      "channel_name": "Murasaki Ringo Vtuber Events & Collabs",
+      "published_at": null,
+      "duration_seconds": 241,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "FpVl6vBmfhs",
+      "title": "Aki Rosenthal - Cute reaction after realizing accidental acapella 【Hololive/Eng sub】",
+      "channel_name": "Holosubs",
+      "published_at": null,
+      "duration_seconds": 108,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "K1eEJKGReVg",
+      "title": "Aki PSA Compilation [Aki Rosenthal] [Hololive/ENG Sub]",
+      "channel_name": "tripmode the 2nd [Vtuber clips]",
+      "published_at": null,
+      "duration_seconds": 486,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "R4hVf9R596I",
+      "title": "A daily dose of Akirose #50 (🤨)",
+      "channel_name": "Murasaki Ringo Vtuber Events & Collabs",
+      "published_at": null,
+      "duration_seconds": 222,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Y8FAOWo3BAw",
+      "title": "Aki Rosenthal shares her thoughts about smoking [Hololive/ENG sub]",
+      "channel_name": "tripmode the 2nd [Vtuber clips]",
+      "published_at": null,
+      "duration_seconds": 450,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b082",
   "source_generated_at": "2026-12-14T10:30:00Z"
 }

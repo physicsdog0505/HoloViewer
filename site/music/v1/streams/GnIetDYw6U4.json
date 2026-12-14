@@ -19,7 +19,7 @@
   "track_count": 8,
   "playable_track_count": 8,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 10,
   "tracks": [
     {
       "track_index": 1,
@@ -83,7 +83,21 @@
         "Sakura Miko"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "Bnmvjypii1s",
+          "title": "【さくらみこ/戌神ころね】みっころねでシル・ヴ・プレジデント【ホロライブ切り抜き】",
+          "channel_name": "Another One",
+          "published_at": null,
+          "duration_seconds": 198,
+          "source_start_seconds": 1254,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 5,
@@ -168,7 +182,125 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "_IJubDoSmsU",
+      "title": "Miko's nerfed are back [Hololive/Eng sub]",
+      "channel_name": "Sushi Clips",
+      "published_at": null,
+      "duration_seconds": 45,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "bHL-5cmoshc",
+      "title": "【ホロライブ切り抜き】ナーフされたみこちの紐が帰って来るらしい【さくらみこ】",
+      "channel_name": "みにホロ!",
+      "published_at": null,
+      "duration_seconds": 149,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "fAN3Z_ypBpE",
+      "title": "綁帶胖次(限定)復活!真期待見到實物【hololive/ホロライブ】【櫻巫女/さくらみこ】",
+      "channel_name": "偶像撿到槍【じぇんだうちゃん】翻訳切り抜き",
+      "published_at": null,
+      "duration_seconds": 108,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "hJ6DJ32ALGQ",
+      "title": "ナーフされた\"アレ\"がフィギュアに実装してもらったことを報告するさくらみこ【さくらみこ切り抜き/Sakura Miko Clips】【ホロライブ切り抜き】",
+      "channel_name": "さくらみこ切り抜き隊",
+      "published_at": null,
+      "duration_seconds": 117,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "jGYvPDa8_Wc",
+      "title": "【Hololive】MIKO被Nerf的那個東西居然回來了!!!【櫻巫女/さくらみこ】",
+      "channel_name": "米凱胡烤起來【ミケフ切り抜きch】",
+      "published_at": null,
+      "duration_seconds": 65,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "kTpfqrKjJEs",
+      "title": "【7/29】ホロライブの昨日の見所まとめてみました【兎田ぺこら・不知火フレア・さくらみこ・宝鐘マリン・天音かなた・湊あくあ・ときのそら・戌神ころね・獅白ぼたん/ホロライブ切り抜き】",
+      "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
+      "published_at": null,
+      "duration_seconds": 735,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "swjcMkLpWXw",
+      "title": "【Hololive精華/星街すいせい】彗醬會是櫻巫女的三周年演唱會來賓!?讓彗醬本人來告訴你~",
+      "channel_name": "Hoshihan星ハン",
+      "published_at": null,
+      "duration_seconds": 88,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "voqavSuTvrI",
+      "title": "みこち生誕祭ゲスト出演かと思いきや出ねえよ告知をしてしまうすいちゃん【ホロライブ切り抜き/星街すいせい】",
+      "channel_name": "ば一ちゃるこれくしょん",
+      "published_at": null,
+      "duration_seconds": 94,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "wwDlOiR41To",
+      "title": "直訴してフィギュアのナーフ解除に成功するさくらみこ【ホロライブ/切り抜き】",
+      "channel_name": "てぇてぇ部",
+      "published_at": null,
+      "duration_seconds": 93,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b074",
   "source_generated_at": "2026-12-14T09:30:00Z"
 }

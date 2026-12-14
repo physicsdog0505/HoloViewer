@@ -20,7 +20,7 @@
   "track_count": 6,
   "playable_track_count": 6,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 1,
   "tracks": [
     {
       "track_index": 1,
@@ -143,7 +143,21 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "xQk_1QVFh98",
+      "title": "【討厭夏天二人組】空媽意識到夏天時蟬經常會飛到自己手上讓祭不禁覺得空媽的身體是不是會分泌蜜汁【Hololive中文】(時乃空/夏色祭)",
+      "channel_name": "羽月的行動烤肉攤",
+      "published_at": null,
+      "duration_seconds": 378,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "w3-b013",
   "source_generated_at": "2026-12-14T04:40:00Z"
 }

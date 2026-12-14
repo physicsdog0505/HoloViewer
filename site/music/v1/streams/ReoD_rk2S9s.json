@@ -19,7 +19,7 @@
   "track_count": 4,
   "playable_track_count": 4,
   "talk_chapter_count": 4,
-  "clip_count": 0,
+  "clip_count": 2,
   "tracks": [
     {
       "track_index": 1,
@@ -51,7 +51,21 @@
         "Todoroki Hajime"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "0Zqu95pOdfk",
+          "title": "からくりピエロ (活動小丑) - 40mP(40㍍)【轟はじめ/轟一/Todoroki Hajime】【歌回中文翻譯】",
+          "channel_name": "Fir3k0",
+          "published_at": null,
+          "duration_seconds": 254,
+          "source_start_seconds": 526,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 3,
@@ -67,7 +81,21 @@
         "Todoroki Hajime"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "eiK_sv0t2gk",
+          "title": "不可思議のカルテ - 青春ブタ野郎はバニーガール先輩の夢を見ないED【轟はじめ/轟一/Todoroki Hajime】【歌回中文翻譯】",
+          "channel_name": "Fir3k0",
+          "published_at": null,
+          "duration_seconds": 236,
+          "source_start_seconds": 765,
+          "attach_type": "track",
+          "track_index": 3,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 4,

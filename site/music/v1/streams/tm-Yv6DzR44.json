@@ -19,7 +19,7 @@
   "track_count": 5,
   "playable_track_count": 5,
   "talk_chapter_count": 6,
-  "clip_count": 0,
+  "clip_count": 3,
   "tracks": [
     {
       "track_index": 1,
@@ -152,7 +152,47 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "Ml__qmF-jfw",
+      "title": "역대급 방송 사고가 터진 시온을 구한 \"그 고래\"",
+      "channel_name": "시로쿠마 Shirokuma",
+      "published_at": null,
+      "duration_seconds": 180,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "WjiUt71kCyY",
+      "title": "Mio appreciated Chloe following up when Shion's stream was down [Hololive]",
+      "channel_name": "HOLOLIVE TODAY / Hololive clips",
+      "published_at": null,
+      "duration_seconds": 59,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "kPTclQNBWxo",
+      "title": "Momentos Random de Hololive 16",
+      "channel_name": "Holo Subs ES",
+      "published_at": null,
+      "duration_seconds": 624,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b030",
   "source_generated_at": "2026-12-14T11:35:00Z"
 }

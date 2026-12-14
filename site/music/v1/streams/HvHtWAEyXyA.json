@@ -19,7 +19,7 @@
   "track_count": 10,
   "playable_track_count": 10,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 4,
   "tracks": [
     {
       "track_index": 1,
@@ -51,7 +51,21 @@
         "Nekomata Okayu"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "j5ogGPUhRGM",
+          "title": "大神ミオ x 猫又おかゆ『優しい彗星』(1コーラス)【ホロライブ切り抜き】",
+          "channel_name": "初風",
+          "published_at": null,
+          "duration_seconds": 89,
+          "source_start_seconds": 685,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 3,
@@ -200,7 +214,47 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "UNP1AtVpOas",
+      "title": "群青限定 hololive聽歌猜人【第三回】",
+      "channel_name": "ふみ / Fumi",
+      "published_at": null,
+      "duration_seconds": 248,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "YAebDrWjohI",
+      "title": "【猫又おかゆ】優しい彗星-YOASOBI【vtuber歌枠/中日字幕】",
+      "channel_name": "島灰",
+      "published_at": null,
+      "duration_seconds": 216,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "esLQ6hj8lgQ",
+      "title": "Okayu Sings【Hololive Animation | 猫又おかゆ 】",
+      "channel_name": "Reiruka れいるか",
+      "published_at": null,
+      "duration_seconds": 38,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b082",
   "source_generated_at": "2026-12-14T10:30:00Z"
 }

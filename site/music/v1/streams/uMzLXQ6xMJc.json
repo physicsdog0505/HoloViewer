@@ -19,7 +19,7 @@
   "track_count": 7,
   "playable_track_count": 7,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 3,
   "tracks": [
     {
       "track_index": 1,
@@ -152,7 +152,47 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "4KaGv62-RcY",
+      "title": "ホロライブ4人のAhoy!! 我ら宝鐘海賊団☆を重ねてみた【宝鐘マリン/天音かたな/桃鈴ねね/小鳥遊キアラ/ホロライブ切り抜き】",
+      "channel_name": "うさぎの切り抜き",
+      "published_at": null,
+      "duration_seconds": 310,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "EHc3qsi_3Ps",
+      "title": "[Hololive] [Holostars] Weekly Idol Highlights #7",
+      "channel_name": "Ponkotsu Subs",
+      "published_at": null,
+      "duration_seconds": 404,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Qpyy_e_laqc",
+      "title": "マリン船長を震え上がらせる変態コメントまとめpart2【宝鐘マリン/ホロライブ切り抜き】",
+      "channel_name": "毎日マリン!![宝鐘マリン切り抜き]",
+      "published_at": null,
+      "duration_seconds": 488,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b107",
   "source_generated_at": "2026-12-14T11:00:00Z"
 }

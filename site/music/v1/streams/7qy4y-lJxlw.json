@@ -19,7 +19,7 @@
   "track_count": 13,
   "playable_track_count": 13,
   "talk_chapter_count": 3,
-  "clip_count": 0,
+  "clip_count": 4,
   "tracks": [
     {
       "track_index": 1,
@@ -115,7 +115,21 @@
         "Shirogane Noel"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "xa-F6hC_KC8",
+          "title": "【癒やし】ノエル団長が歌う「ハロ/ハワユ」でめちゃくちゃ癒やされる件",
+          "channel_name": "shortsライブ.ch【ホロ切り抜き】",
+          "published_at": null,
+          "duration_seconds": 282,
+          "source_start_seconds": 2442,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 7,
@@ -227,7 +241,21 @@
         "Shirogane Noel"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "UNP1AtVpOas",
+          "title": "群青限定 hololive聽歌猜人【第三回】",
+          "channel_name": "ふみ / Fumi",
+          "published_at": null,
+          "duration_seconds": 248,
+          "source_start_seconds": 5591,
+          "attach_type": "track",
+          "track_index": 13,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     }
   ],
   "talk_chapters": [
@@ -256,7 +284,34 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "CuPIoH9nj_U",
+      "title": "神っぽいな【白銀ノエル合唱団】NGシーン #shorts #白銀ノエル #ホロライブ #歌枠切り抜き",
+      "channel_name": "ホロライブ切り抜き【満月印】",
+      "published_at": null,
+      "duration_seconds": 39,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "jvEXO-GPqlQ",
+      "title": "神っぽいな【白銀ノエル合唱団】",
+      "channel_name": "ホロライブ切り抜き【満月印】",
+      "published_at": null,
+      "duration_seconds": 204,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b059",
   "source_generated_at": "2026-12-14T10:20:00Z"
 }

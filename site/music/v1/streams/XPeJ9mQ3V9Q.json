@@ -19,7 +19,7 @@
   "track_count": 10,
   "playable_track_count": 10,
   "talk_chapter_count": 3,
-  "clip_count": 0,
+  "clip_count": 11,
   "tracks": [
     {
       "track_index": 1,
@@ -131,7 +131,60 @@
         "戌神ころね"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "-eKdGhMfkVQ",
+          "title": "【厳選】最高の面白さと神がかったタイミングで出てしまうころさんのクシャミ名シーン8選【 戌神ころね ホロライブ切り抜き】",
+          "channel_name": "ころね一択【戌神ころね切り抜きch】",
+          "published_at": null,
+          "duration_seconds": 199,
+          "source_start_seconds": 2387,
+          "attach_type": "track",
+          "track_index": 7,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "7ORfmrIQy90",
+          "title": "くしゃみを連発し鼻先もかゆいが、花粉症を認めないころさんw【ホロライブ切り抜き/戌神ころね】",
+          "channel_name": "ホロライブ切り抜き物語【hololive clip】",
+          "published_at": null,
+          "duration_seconds": 91,
+          "source_start_seconds": 2387,
+          "attach_type": "track",
+          "track_index": 7,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "PX4sHR2STnA",
+          "title": "【戌神ころね/戌神沁音】歌回時伴奏出來 一開口第一句不是歌詞而是打噴嚏的可愛狗狗?!?!?!?【​​​hololive中文​​​​​​】",
+          "channel_name": "沒有耳膜的烤肉men",
+          "published_at": null,
+          "duration_seconds": 71,
+          "source_start_seconds": 2387,
+          "attach_type": "track",
+          "track_index": 7,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "n_esrdXVkSg",
+          "title": "沁音的花粉症精神勝利法【戌神沁音/戌神ころね】【ホロライブ切り抜き】【HOLOLIVE中文】",
+          "channel_name": "Teru ch. 大島輝【翻訳切り抜き】",
+          "published_at": null,
+          "duration_seconds": 93,
+          "source_start_seconds": 2387,
+          "attach_type": "track",
+          "track_index": 7,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 8,
@@ -208,7 +261,99 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "FtGU7lJHyvw",
+      "title": "ホロライブ 特撮ソングメドレー",
+      "channel_name": "ホロライブゲーマーズ【切り抜き】",
+      "published_at": null,
+      "duration_seconds": 5067,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "MAmnUGDpBSo",
+      "title": "방송의 신이 도와주는 예술적인 타이밍 [이누가미 코로네][홀로라이브][Hololive]",
+      "channel_name": "지크 Zicc🐢",
+      "published_at": null,
+      "duration_seconds": 70,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "MkRYCpDohI4",
+      "title": "ころね先輩から熱いキッスをしてもらって絶頂するリスちゃん【ホロライブID切り抜き/日本語翻訳】",
+      "channel_name": "ホロライブ翻訳切り抜き忍者",
+      "published_at": null,
+      "duration_seconds": 308,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "QpxQ8Q2-QNE",
+      "title": "【作業用BGM】ホロライブ 2022年流行曲メドレー20選【歌枠メドレー】",
+      "channel_name": "サッカーボイス　日本と世界の反応まとめ Soccer Voices",
+      "published_at": null,
+      "duration_seconds": 3957,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "WqAThJ747XY",
+      "title": "Korone Sneezes at the Perfect Time 【ENG Sub/Hololive】",
+      "channel_name": "Vtube Tengoku",
+      "published_at": null,
+      "duration_seconds": 31,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "X7ZAU8xV3Zc",
+      "title": "Korone's Perfectly Timed Sneeze Right When She's About to Start Singing [Hololive]",
+      "channel_name": "JShay Translations (ジェイ・シェイ)",
+      "published_at": null,
+      "duration_seconds": 78,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "iRrIXALkD4U",
+      "title": "Korone Kisses Risu When She Visited Korone's Stream [Hololive]",
+      "channel_name": "JShay Translations (ジェイ・シェイ)",
+      "published_at": null,
+      "duration_seconds": 170,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b048",
   "source_generated_at": "2026-12-14T09:30:00Z"
 }

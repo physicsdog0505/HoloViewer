@@ -20,7 +20,7 @@
   "track_count": 4,
   "playable_track_count": 4,
   "talk_chapter_count": 5,
-  "clip_count": 0,
+  "clip_count": 8,
   "tracks": [
     {
       "track_index": 1,
@@ -133,7 +133,112 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "86MUqK5jLS4",
+      "title": "キアラが語る、海外組のダンスレッスン事情【ホロライブEN切り抜き/常闇トワ/小鳥遊キアラ/日本語翻訳】",
+      "channel_name": "ホロライブ切り抜き / くのいち翻訳",
+      "published_at": null,
+      "duration_seconds": 190,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "9qbSPhUmcv0",
+      "title": "Towa doesn't know that much about overseas music and shows",
+      "channel_name": "RandomY VTuber Clips",
+      "published_at": null,
+      "duration_seconds": 153,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "OCQAncXy_h4",
+      "title": "HoloEN Moments To Watch While Sick. - HoloCap #44",
+      "channel_name": "Alpha.K",
+      "published_at": null,
+      "duration_seconds": 2466,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "U0ur3-ETTpg",
+      "title": "Kiara Eagerly Appeals to \"This\" Side of Towa - Off-Collab Talk [Hololive]",
+      "channel_name": "HoloLover",
+      "published_at": null,
+      "duration_seconds": 124,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "lk5NGt1KoqY",
+      "title": "【小鳥遊キアラ】ドイツ語、英語、日本語に続いて韓国語まで習得しようとしているキアラ【ホロライブ切り抜き】",
+      "channel_name": "切り抜きちゃんねる",
+      "published_at": null,
+      "duration_seconds": 177,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "pHq4z4pWfwY",
+      "title": "「ココ」というワードに過剰反応を示すディズニーミリ知ら民達【ホロライブ切り抜き / 常闇トワ / 小鳥遊キアラ / 桐生ココ】",
+      "channel_name": "がるぜん",
+      "published_at": null,
+      "duration_seconds": 116,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "sCjkFKeBl_M",
+      "title": "𝐓𝐨𝐰𝐚 𝐢𝐬 𝐩𝐫𝐨𝐛𝐚𝐛𝐥𝐲 𝐢𝐧𝐭𝐨 𝐭𝐡𝐚𝐭 𝐊𝐢𝐚𝐫𝐚...",
+      "channel_name": "HoloSimper Ch.",
+      "published_at": null,
+      "duration_seconds": 65,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "yvHEd-EMiuM",
+      "title": "토와의 넷플릭스 버튼을 눌러버린 키아라  [토와,키아라]",
+      "channel_name": "츠유 Tsuyu",
+      "published_at": null,
+      "duration_seconds": 61,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b025",
   "source_generated_at": "2026-12-14T10:34:15Z"
 }

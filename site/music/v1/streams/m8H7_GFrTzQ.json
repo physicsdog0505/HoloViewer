@@ -19,7 +19,7 @@
   "track_count": 11,
   "playable_track_count": 11,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 7,
   "tracks": [
     {
       "track_index": 1,
@@ -99,7 +99,21 @@
         "湊あくあ"
       ],
       "version_note": "不插電/鋼琴版",
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "7qrqZVvfjEw",
+          "title": "【千と千尋の神隠し】あくあちゃんが歌う\"いのちの名前\"がエモすぎる【湊あくあ/ホロライブ(hololive)】",
+          "channel_name": "ホロライブ切り抜きSAI【Vtuber切り抜き】",
+          "published_at": null,
+          "duration_seconds": 226,
+          "source_start_seconds": 2566,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 6,
@@ -115,7 +129,21 @@
         "湊あくあ"
       ],
       "version_note": "鋼琴編曲版",
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "pMrgUPZdMDU",
+          "title": "【Hololive/Eng Subs】Minato Aqua/湊あくあ - Karakuri Pierrot/からくりピエロ MV/PV",
+          "channel_name": "Hololive are Idols [TL]",
+          "published_at": null,
+          "duration_seconds": 292,
+          "source_start_seconds": 2916,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 7,
@@ -163,7 +191,21 @@
         "湊あくあ"
       ],
       "version_note": "鋼琴編曲版",
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "7KJmgieXLas",
+          "title": "【湊あくあ】阿夸的戀愛循環! 這麼甜誰忍得住!(恋爱サーキュレーション)【vtuber歌枠/中文字幕】",
+          "channel_name": "島灰",
+          "published_at": null,
+          "duration_seconds": 256,
+          "source_start_seconds": 4336,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 10,
@@ -216,7 +258,60 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "19lBvUuXQlM",
+      "title": "【Minato Aqua/Hololive】Aqua's Theory of Happiness【Eng Subs】",
+      "channel_name": "Hololive are Idols [TL]",
+      "published_at": null,
+      "duration_seconds": 334,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "6v_XR2u9BHw",
+      "title": "玉ねぎと言われすぎて自分を見失いつつあるあくあちゃん【湊あくあ/ホロライブ】",
+      "channel_name": "あてぃしの!【切り抜きちゃんねる】",
+      "published_at": null,
+      "duration_seconds": 85,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Zc9mpLErMu4",
+      "title": "Quiet Aqua Songs to Cry and/or Phase Out to",
+      "channel_name": "floti",
+      "published_at": null,
+      "duration_seconds": 853,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "yBj4LIEIHWQ",
+      "title": "ホロライブ毎日切り抜きランキング【2020年12月6日】/Daily Hololive Ranking",
+      "channel_name": "ほぼ日刊ホロライブ",
+      "published_at": null,
+      "duration_seconds": 450,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b097",
   "source_generated_at": "2026-12-14T10:50:00Z"
 }

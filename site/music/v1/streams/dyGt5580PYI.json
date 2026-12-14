@@ -19,7 +19,7 @@
   "track_count": 9,
   "playable_track_count": 9,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 13,
   "tracks": [
     {
       "track_index": 1,
@@ -115,7 +115,21 @@
         "Kiryu Coco"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "1MU8cQ98cYU",
+          "title": "【桐生ココ】黄泉路 主題曲『月のしずく』【歌枠/中日字幕】【桐生可可】",
+          "channel_name": "Claudia Li [Holo翻譯站]",
+          "published_at": null,
+          "duration_seconds": 283,
+          "source_start_seconds": 2071,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 7,
@@ -184,7 +198,164 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "CzhTcLSs-N4",
+      "title": "【Vtuber精華中字】如果桐生可可是你老婆?【桐生ココ/Hololive/ホロライブ】",
+      "channel_name": "美兎推し單人翻譯隊",
+      "published_at": null,
+      "duration_seconds": 121,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "KdXqEgcOkRs",
+      "title": "妙な金の流れを作るとクレジットカード会社に目を付けられるぞと警告する桐生組組長桐生ココ",
+      "channel_name": "ばーちゃるチャンネル",
+      "published_at": null,
+      "duration_seconds": 96,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "L_XyBY4M_Wk",
+      "title": "Kiryu Coco Karaoke Playlist 2020 - Best Japanese Songs Collection 【桐生ココ】2020歌枠ベスト40曲",
+      "channel_name": "Felix172【Coco Clips Only】",
+      "published_at": null,
+      "duration_seconds": 10540,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "O2xaPWJrowg",
+      "title": "[Hololive][Holostars] Weekly Idol Behaviour#10",
+      "channel_name": "Ponkotsu Subs",
+      "published_at": null,
+      "duration_seconds": 616,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Ol7J78rRj2s",
+      "title": "【切り抜き】リスナーにトイレに行くことを強要される会長【桐生ココ】",
+      "channel_name": "Vの切り抜き工房",
+      "published_at": null,
+      "duration_seconds": 285,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ZUeCNooo5es",
+      "title": "トイレ水流しスパチャでついにスパチャが遡れなくなってしまう世界一位の女【桐生ココ】【ホロライブ】",
+      "channel_name": "ヨーヘーニュース",
+      "published_at": null,
+      "duration_seconds": 390,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "cGLZRM25NS0",
+      "title": "ホロライブ 爆笑スパチャまとめ【8分でわかる切り抜き】",
+      "channel_name": "ホロまとめ",
+      "published_at": null,
+      "duration_seconds": 520,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "d-xu5ojskoc",
+      "title": "【桐生ココ】上廁所期間被觀眾的SC猛烈轟炸w (慶祝吧!!!因為明天會長要回歸啦!!! )",
+      "channel_name": "阿崙的熟肉製所",
+      "published_at": null,
+      "duration_seconds": 115,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "fN9_Jb6GHaA",
+      "title": "【世界一のスパチャ芸】桐生ココ会長を世界一に導いたリスナーによるスパチャ芸まとめ【犬山たまき/佃煮のりお/ホロライブ/切り抜き/スーパーチャット/スパチャ読み/初配信/水流し/トイレ/#たまココ】",
+      "channel_name": "鬱",
+      "published_at": null,
+      "duration_seconds": 520,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "u6Lm9YctJO8",
+      "title": "【Hololive】Kiryu Coco gives listeners the best thighs in the world【ENG SUB】",
+      "channel_name": "HoloLive EngSub Cuts",
+      "published_at": null,
+      "duration_seconds": 67,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "vLmEgCN_fkg",
+      "title": "Man gets caught simping VTubers by wife; roasting ensues",
+      "channel_name": "blubsubs",
+      "published_at": null,
+      "duration_seconds": 226,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "y6VKIvpFyWY",
+      "title": "【Hololive/Eng sub】Coco goes to bathroom and non-stop Blue Superchat rain starts",
+      "channel_name": "Sushi Clips",
+      "published_at": null,
+      "duration_seconds": 85,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b106",
   "source_generated_at": "2026-12-14T11:00:00Z"
 }

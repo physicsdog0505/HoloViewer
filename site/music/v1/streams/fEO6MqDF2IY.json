@@ -19,7 +19,7 @@
   "track_count": 10,
   "playable_track_count": 10,
   "talk_chapter_count": 1,
-  "clip_count": 0,
+  "clip_count": 4,
   "tracks": [
     {
       "track_index": 1,
@@ -192,7 +192,60 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "ENmNkr23O6Q",
+      "title": "拉普大人聽到自家弟弟在聽自己知道的熱門曲 當場唱了起來 卻被嫌吵要她別唱www現在的小孩也太辛辣...【ラプラス・ダークネス 】【Laplus Darknesss】【hololive中文/精華】",
+      "channel_name": "Dar烤肉!",
+      "published_at": null,
+      "duration_seconds": 157,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Q7QXguVimwA",
+      "title": "초창기 시절과 확연히 달라진 노래 실력 [ 라플라스 다크니스 / 홀로라이브 ]",
+      "channel_name": "라플라스最強伝説🛸💜",
+      "published_at": null,
+      "duration_seconds": 118,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Ss8B4s9jZyw",
+      "title": "ビビデバ (비비디바) - Laplus Darknesss [ 홀로라이브 ]",
+      "channel_name": "라플라스最強伝説🛸💜",
+      "published_at": null,
+      "duration_seconds": 163,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "iR9p_G-Vldc",
+      "title": "Laplus Habla Sobre la Graduación de Aqua y el Meme Viral que se Parece a su Voz | [hololive/Subt.]",
+      "channel_name": "K-Capo2000, El Loro Más Gordo del Za Warudo 🦜🌍",
+      "published_at": null,
+      "duration_seconds": 245,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "w3-b011",
   "source_generated_at": "2026-12-14T04:22:00Z"
 }

@@ -19,7 +19,7 @@
   "track_count": 10,
   "playable_track_count": 10,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 11,
   "tracks": [
     {
       "track_index": 1,
@@ -179,7 +179,21 @@
         "Himemori Luna"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "zK1DncBDivQ",
+          "title": "姫森ルーナで「はじめてのチュウ」5人合唱【ホロライブ】",
+          "channel_name": "ドラレコ速報",
+          "published_at": null,
+          "duration_seconds": 265,
+          "source_start_seconds": 4564,
+          "attach_type": "track",
+          "track_index": 10,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     }
   ],
   "talk_chapters": [
@@ -200,7 +214,138 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "2A8DBjgofwY",
+      "title": "ルーナ姫好きすぎラミィちゃんまとめ【雪花ラミィ/姫森ルーナ/ホロライブ切り抜き】",
+      "channel_name": "ホロライブ切り抜き あ～るす",
+      "published_at": null,
+      "duration_seconds": 1159,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "5dQMSgMbZGo",
+      "title": "Himemori Luna sings Taiyou Iwaku Moe yo Chaos Karaoke Sub Eng/Jap (Romanji)",
+      "channel_name": "Cain chin",
+      "published_at": null,
+      "duration_seconds": 101,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "HIig9iem4no",
+      "title": "語尾を失いツッコミが鋭くなる姫森さんまとめ #1【ホロライブ切り抜き】",
+      "channel_name": "Vつべの助かる切り抜き",
+      "published_at": null,
+      "duration_seconds": 644,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "RNmtCF6J7ug",
+      "title": "【姉森さん】ギャップが凄まじいルーナ姫のセ●シーお姉さんボイスまとめ!【姫森ルーナ】 #3Dアニメch #ホロライブ切り抜き",
+      "channel_name": "3Dアニメch 【ホロまとめ】",
+      "published_at": null,
+      "duration_seconds": 270,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "T3pGps86TaM",
+      "title": "Anemori Luna appears!",
+      "channel_name": "Cain chin",
+      "published_at": null,
+      "duration_seconds": 31,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "bC7sTv35vx8",
+      "title": "big luna",
+      "channel_name": "wow?",
+      "published_at": null,
+      "duration_seconds": 16,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "cSN3uNGOvqw",
+      "title": "実はルーナ姫の配信をしっかり観ていたビジュー【ホロライブEN翻訳切り抜き / Advent】",
+      "channel_name": "えびかに【ホロライブEN切り抜き】",
+      "published_at": null,
+      "duration_seconds": 117,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "mY3727OhBHU",
+      "title": "[Hololive][Holostars] Weekly Idol Behavior #13 Sept. 14 to Sept. 20 2020",
+      "channel_name": "Ponkotsu Subs",
+      "published_at": null,
+      "duration_seconds": 565,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "sT_nK9ij4kg",
+      "title": "200色ボイスがあるというルーナ姫の色々な声【姫森ルーナ/ホロライブ切り抜き】",
+      "channel_name": "ホロライブ切り抜き あ～るす",
+      "published_at": null,
+      "duration_seconds": 532,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "wo8PrrlczAQ",
+      "title": "【hololive clip】Luna's narration is so good that Anemori has become more popular than Luna?!【Eng sub】",
+      "channel_name": "hololive collection",
+      "published_at": null,
+      "duration_seconds": 146,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b104",
   "source_generated_at": "2026-12-14T12:00:00Z"
 }

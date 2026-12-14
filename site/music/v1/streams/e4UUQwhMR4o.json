@@ -25,7 +25,7 @@
   "track_count": 3,
   "playable_track_count": 3,
   "talk_chapter_count": 0,
-  "clip_count": 0,
+  "clip_count": 6,
   "tracks": [
     {
       "track_index": 1,
@@ -83,7 +83,86 @@
     }
   ],
   "talk_chapters": [],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "-658iyv646o",
+      "title": "Haachama Noises",
+      "channel_name": "Mira",
+      "published_at": null,
+      "duration_seconds": 63,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "96-CmfKB4FM",
+      "title": "🎵 失礼しますが、RIP♡ 中英日歌詞【赤井はあと❤️ x Mori Calliope💀】【hololive中文】",
+      "channel_name": "咖哩歐趴糖",
+      "published_at": null,
+      "duration_seconds": 197,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "CU4iFMjvDIE",
+      "title": "DJラプ様【ホロライブ切り抜き/赤井はあと/ラプラス・ダークネス/creepy nuts】#ラップ #shorts",
+      "channel_name": "ばさみ",
+      "published_at": null,
+      "duration_seconds": 44,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "UKA4UjA1Ln8",
+      "title": "【オフコラボ】ししろんに嫉妬した話やお互いの良いところを褒め合うはあちゃまとわため【ホロライブ切り抜き/角巻わため/赤井はあと】",
+      "channel_name": "【めろん】🍈わためにちょっとお時間下さい🐏【ホロライブ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 840,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "cjchFHBuI4s",
+      "title": "はあちゃまとぽるぽるのPERFECT HUMANが面白すぎるw【赤井はあと/尾丸ポルカ/ホロライブ/切り抜き】",
+      "channel_name": "あいらV【Vtuber切り抜き】",
+      "published_at": null,
+      "duration_seconds": 40,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "fja0D_ZpHXc",
+      "title": "「パトラ」「はあちゃま」「トワ様」の生誕祭ゲスト出演裏話を語り歓喜する白上フブキw まとめ【ホロライブ/切り抜き/ 周防パトラ/赤井はあと/常闇トワ】",
+      "channel_name": "VTuber速報",
+      "published_at": null,
+      "duration_seconds": 487,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "w3-b012",
   "source_generated_at": "2026-12-14T04:29:00Z"
 }

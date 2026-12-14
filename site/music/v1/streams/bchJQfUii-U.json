@@ -19,7 +19,7 @@
   "track_count": 8,
   "playable_track_count": 8,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 12,
   "tracks": [
     {
       "track_index": 1,
@@ -35,7 +35,21 @@
         "Amane Kanata"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "1htV03djYnk",
+          "title": "【ホロライブ切り抜き/天音かなた/マドロミ】レート7000まで耐久中、レートがおちておちていくかなたんのダイジェスト…だから僕はマドロミをBGMにしました",
+          "channel_name": "ホロライブ切り抜きまとめ💫",
+          "published_at": null,
+          "duration_seconds": 426,
+          "source_start_seconds": 474,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 2,
@@ -99,7 +113,21 @@
         "Amane Kanata"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "3L4TJCV97wU",
+          "title": "【中日字幕】天球、彗星は夜を跨いで(天球,彗星劃過了夜空)Cover【天音かなた/天音彼方/Amane Kanata/ホロライブ/Hololive】【Vtuber 中文剪輯】",
+          "channel_name": "Fir3k0",
+          "published_at": null,
+          "duration_seconds": 255,
+          "source_start_seconds": 2045,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 6,
@@ -168,7 +196,138 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "FNaaZsRCeXk",
+      "title": "當彼方的親生母親來到天龍宿舍...(難道這就是所謂的見家長嗎!ww)【天音彼方】【Vtuber精華】 【hololive中文】【桐生可可】",
+      "channel_name": "角卷綿羊x赤井心豚牧場",
+      "published_at": null,
+      "duration_seconds": 114,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "PtyxeKk6LVo",
+      "title": "【10/14】ホロライブの昨日の見所まとめてみました【天音かなた・潤羽るしあ・大空スバル・夏色まつり・獅白ぼたん・桃鈴ねね・キアラ・兎田ぺこら・さくらみこ/ホロライブ切り抜き】",
+      "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
+      "published_at": null,
+      "duration_seconds": 777,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Qt9oCZhK0CA",
+      "title": "Madoromi Deep Insanity ASYLUM-Amane Kanata and Tokoyami Towa cover by Amane Kanata",
+      "channel_name": "Bayu Hololive Clip",
+      "published_at": null,
+      "duration_seconds": 294,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ROZsGueoFkc",
+      "title": "Kanata's Mother Tries Not to Get In Between Kanata and Coco [Hololive Clip]",
+      "channel_name": "Hololive etc Cuts",
+      "published_at": null,
+      "duration_seconds": 94,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "VItb9CayRQk",
+      "title": "家に来たさゆりに会長を紹介しようと思うも気を使われすぐに帰ってしまい紹介できなかったかなたん【ホロライブ切り抜き/天音かなた/桐生ココ】",
+      "channel_name": "ば一ちゃるこれくしょん",
+      "published_at": null,
+      "duration_seconds": 93,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ZbuKXmiU-js",
+      "title": "Kanata's actual mom visits KanaCoco house【Hololive | Eng Sub】",
+      "channel_name": "Yunaユナ Ch",
+      "published_at": null,
+      "duration_seconds": 82,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "a5YyBWKHkZI",
+      "title": "【ホロライブ切り抜き】ココ会長に東京リベンジャーズを勧めるかなたん【天音かなた/桐生ココ】",
+      "channel_name": "みにホロ!",
+      "published_at": null,
+      "duration_seconds": 86,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "limVhDZfTnE",
+      "title": "【ホロライブ切り抜き/猫又おかゆ/天音かなた】かなたんとすごした日の夜は肌5倍つやつやで眠れるおかゆんｗｗ",
+      "channel_name": "ホロライブ切り抜きまとめ💫",
+      "published_at": null,
+      "duration_seconds": 225,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ybicilSjXLI",
+      "title": "Kanata just Know Coco Loves Tokyo Revengers, Rushia Menhera, Subaru Instant Karma, Matsuri No Luck",
+      "channel_name": "subartapov",
+      "published_at": null,
+      "duration_seconds": 246,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "yjvqewTyz2o",
+      "title": "The unclipped side of Amane Kanata's mother, Sayuri",
+      "channel_name": "yamete kudasubs",
+      "published_at": null,
+      "duration_seconds": 1017,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b068",
   "source_generated_at": "2026-12-14T09:10:00Z"
 }

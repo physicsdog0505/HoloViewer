@@ -19,7 +19,7 @@
   "track_count": 14,
   "playable_track_count": 14,
   "talk_chapter_count": 3,
-  "clip_count": 0,
+  "clip_count": 9,
   "tracks": [
     {
       "track_index": 1,
@@ -272,7 +272,125 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "-iXv4Yaa8n0",
+      "title": "愛はお金で買えるのか?意外とねっこは買える派が多いのかな【ホロライブ/桃鈴ねね】",
+      "channel_name": "ホロライブンブンブン",
+      "published_at": null,
+      "duration_seconds": 225,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "3Vu9SJol-Z8",
+      "title": "Nene不禁讚嘆每年五期週年的慶祝都準備的超用心!【桃鈴ねね/ホロライブ】【Vtuber遜炮中翻】",
+      "channel_name": "NENE社長の遜炮事務所Δ_所長",
+      "published_at": null,
+      "duration_seconds": 125,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "9uTLU906_1Y",
+      "title": "愛はお金で買えるか論争をしていたら究極の答えに辿り着く 桃鈴ねね【ホロライブ切り抜き/桃鈴ねね】",
+      "channel_name": "ホロライブ切り抜き /みーちゃ",
+      "published_at": null,
+      "duration_seconds": 162,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Fh08oXFZeHw",
+      "title": "【廢片】POV: 你是泳池,有隻海豹在憋氣【桃鈴ねね】",
+      "channel_name": "HansoTaku",
+      "published_at": null,
+      "duration_seconds": 22,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Pyf__31UAJU",
+      "title": "数字ですら面白くしてしまうねねちの数にまつわる小ネタとエピソード集",
+      "channel_name": "きりぬき研究所",
+      "published_at": null,
+      "duration_seconds": 937,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "QYdn3CusLT0",
+      "title": "Nene對於活動進入第4年所訂定的目標!【桃鈴ねね/ホロライブ】【Vtuber遜炮中翻】",
+      "channel_name": "NENE社長の遜炮事務所Δ_所長",
+      "published_at": null,
+      "duration_seconds": 181,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "_BPQwFvB51k",
+      "title": "3周年もいつものカウントダウンで迎えるねねち【桃鈴ねね/ホロライブ/切り抜き】",
+      "channel_name": "【ホロライブ切り抜き】水餅ベア",
+      "published_at": null,
+      "duration_seconds": 665,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "fV9e8Wlj6iA",
+      "title": "【桃鈴ねね】你聽我說 Nene 真的是一種樂器【Hololive】",
+      "channel_name": "HansoTaku",
+      "published_at": null,
+      "duration_seconds": 131,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "y8E51HoUEck",
+      "title": "用錢能買愛?老公的回答 讓ねね不想面對 結果上網找答案後發現 網路的回答更加真實w【hololive/桃鈴ねね】",
+      "channel_name": "lol HotDog",
+      "published_at": null,
+      "duration_seconds": 186,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b015",
   "source_generated_at": "2026-12-14T08:53:00Z"
 }

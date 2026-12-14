@@ -19,7 +19,7 @@
   "track_count": 21,
   "playable_track_count": 21,
   "talk_chapter_count": 5,
-  "clip_count": 0,
+  "clip_count": 9,
   "tracks": [
     {
       "track_index": 1,
@@ -400,7 +400,125 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "20G-Ptnvsko",
+      "title": "Kaela Confused When IRyS's Soulless Version Of 'Gravity' Played Suddenly In Game【HololiveID】",
+      "channel_name": "Owlcean Ch.",
+      "published_at": null,
+      "duration_seconds": 81,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Eq138vUoaMc",
+      "title": "みこちのGTA鬼ごっこを見て天才企画だと思ったアイリス【ホロライブEN切り抜き/アイリス/さくらみこ】",
+      "channel_name": "ホロで英語  [和訳切り抜き]",
+      "published_at": null,
+      "duration_seconds": 93,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "IOAmTTzN5P4",
+      "title": "IRyS plays DDR",
+      "channel_name": "Kanauru",
+      "published_at": null,
+      "duration_seconds": 11,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Jg7GxVroCV4",
+      "title": "아~아~ 음량체크~ 음량체크~",
+      "channel_name": "Anthi7💎",
+      "published_at": null,
+      "duration_seconds": 134,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Q7jKSSZnTH4",
+      "title": "#Shorts【IRyS】當妳的重力不太夠的時候...💎【hololive-EN/アイリス/Promise】 | 渣翻譯Vtuber",
+      "channel_name": "R.P.S. Channel",
+      "published_at": null,
+      "duration_seconds": 39,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "TMOXTwMeFas",
+      "title": "7시간이 만들어낸 2분의 기적",
+      "channel_name": "Anthi7💎",
+      "published_at": null,
+      "duration_seconds": 146,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "UwdThvO2O54",
+      "title": "IRyS sings Gravity in a tired voice (she's just doing an audio check)  [Hololive/clip]",
+      "channel_name": "Mnicc",
+      "published_at": null,
+      "duration_seconds": 63,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "l8QV8KwDxlI",
+      "title": "IRyS singing Gravity (Sound Check ver.)",
+      "channel_name": "Rayzorexe",
+      "published_at": null,
+      "duration_seconds": 62,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "n47FuirM7zY",
+      "title": "【IRyS】\"No Power\"版《Gravity》試音|聽著聽著拳頭就硬了(X【90萬訂閱耐久】【中文字幕】【hololive剪輯翻譯】",
+      "channel_name": "Evan W.《IRyS Only》",
+      "published_at": null,
+      "duration_seconds": 95,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b033",
   "source_generated_at": "2026-12-14T05:38:00Z"
 }

@@ -19,7 +19,7 @@
   "track_count": 7,
   "playable_track_count": 0,
   "talk_chapter_count": 1,
-  "clip_count": 0,
+  "clip_count": 2,
   "tracks": [
     {
       "track_index": 1,
@@ -35,7 +35,21 @@
         "Todoroki Hajime"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "g2IGMKo7iIg",
+          "title": "【歌詞付き】Bling-Bang-Bang-Born・Creepy Nuts【轟はじめ/歌枠(2024/5/5)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 168,
+          "source_start_seconds": 110,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 2,
@@ -144,7 +158,21 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "zII63HBTUH4",
+      "title": "YOYOYO",
+      "channel_name": "Mira",
+      "published_at": null,
+      "duration_seconds": 71,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "w3-b018",
   "source_generated_at": "2026-12-14T06:48:00Z"
 }

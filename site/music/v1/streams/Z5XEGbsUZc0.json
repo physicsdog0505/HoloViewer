@@ -19,7 +19,7 @@
   "track_count": 28,
   "playable_track_count": 28,
   "talk_chapter_count": 4,
-  "clip_count": 0,
+  "clip_count": 3,
   "tracks": [
     {
       "track_index": 1,
@@ -131,7 +131,21 @@
         "ラプラス・ダークネス"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "s6JWpXHWL5A",
+          "title": "夜に駆ける 밤을 달리다 [ 라플라스 다크니스 / 카자마 이로하 / 홀로라이브 ]",
+          "channel_name": "라플라스最強伝説🛸💜",
+          "published_at": null,
+          "duration_seconds": 260,
+          "source_start_seconds": 2165,
+          "attach_type": "track",
+          "track_index": 7,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 8,
@@ -504,7 +518,34 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "UerZlY-uey0",
+      "title": "跟觀眾告白? 想都別想 (ﾟ∀。) #hololive  #ラプラスダークネス #拉普拉斯",
+      "channel_name": "Hamburger 拉普總帥愛吃漢堡排 ch.",
+      "published_at": null,
+      "duration_seconds": 29,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "o3m9D6PjEQM",
+      "title": "【にじホロ】ラプラス・ダークネスと剣持刀也のボイスの違い【ホロライブ/にじさんじ/切り抜き】",
+      "channel_name": "あいらV【Vtuber切り抜き】",
+      "published_at": null,
+      "duration_seconds": 26,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "w3-b015",
   "source_generated_at": "2026-12-14T05:42:00Z"
 }

@@ -19,7 +19,7 @@
   "track_count": 8,
   "playable_track_count": 8,
   "talk_chapter_count": 4,
-  "clip_count": 0,
+  "clip_count": 14,
   "tracks": [
     {
       "track_index": 1,
@@ -35,7 +35,21 @@
         "Otonose Kanade"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "iH_wwFVnH4E",
+          "title": "【歌詞付き】花に亡霊(hananibourei)・ヨルシカ(yorushika)【音乃瀬奏/歌枠(2023/11/1)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 239,
+          "source_start_seconds": 286,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 2,
@@ -51,7 +65,21 @@
         "Otonose Kanade"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "vkC8DZodyqI",
+          "title": "【歌詞付き】青のすみか(Where Our Blue Is)・キタニタツヤ(KitaniTatsuya)【音乃瀬奏/歌枠(2023/11/1)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 195,
+          "source_start_seconds": 756,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 3,
@@ -67,7 +95,21 @@
         "Otonose Kanade"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "5m5qLUDEphY",
+          "title": "【歌詞付き】勘冴えて悔しいわ(KanSaeteKuyashiiwa)・ずっと真夜中でいいのに。(zuttomayonakadeiinoni)【音乃瀬奏/歌枠(2023/11/1)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 235,
+          "source_start_seconds": 1240,
+          "attach_type": "track",
+          "track_index": 3,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 4,
@@ -83,7 +125,21 @@
         "Otonose Kanade"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "9fYwwjhUYL0",
+          "title": "【Romaji lyrics】Mela!・緑黄色社会(ryokuoushokushakai)【OtonoseKanade/stream(2023/11/1)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 238,
+          "source_start_seconds": 1617,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 5,
@@ -99,7 +155,21 @@
         "Otonose Kanade"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "mosCmIuG-5Q",
+          "title": "【歌詞付き】U・millennium parade【音乃瀬奏/歌枠(2023/11/1)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 181,
+          "source_start_seconds": 1935,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 6,
@@ -115,7 +185,21 @@
         "Otonose Kanade"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "PLMEEA6Cj-E",
+          "title": "【歌詞付き】Pretender・Official髭男dism(Official HIGE DANdism)【音乃瀬奏/歌枠(2023/11/1)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 323,
+          "source_start_seconds": 2485,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 7,
@@ -131,7 +215,21 @@
         "Otonose Kanade"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "T5lJDqAoeIg",
+          "title": "【歌詞付き】secret base~君がくれたもの(Kimi ga Kureta Mono)~・ZONE【音乃瀬奏/歌枠(2023/11/1)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 312,
+          "source_start_seconds": 2863,
+          "attach_type": "track",
+          "track_index": 7,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 8,
@@ -147,7 +245,21 @@
         "Otonose Kanade"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "lvoAyuiZ21s",
+          "title": "【歌詞付き】なんでもないや(Nandemonaiya)・RADWIMPS【音乃瀬奏/歌枠(2023/11/1)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 339,
+          "source_start_seconds": 3237,
+          "attach_type": "track",
+          "track_index": 8,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     }
   ],
   "talk_chapters": [
@@ -184,7 +296,86 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "CdWDsB0zxs4",
+      "title": "카나데! 중대공지?",
+      "channel_name": "Anthi7💎",
+      "published_at": null,
+      "duration_seconds": 232,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "FQRwlwn-71g",
+      "title": "카나데가 알려주고 싶은 게 있다고?! [홀로라이브 오토노세 카나데]",
+      "channel_name": "클립애호가 Clip Devotee",
+      "published_at": null,
+      "duration_seconds": 179,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "NTjc-RJoi8I",
+      "title": "些細な告知のはずが、どんどんハードルが上がっていく音乃瀬奏wwww【ホロライブ切り抜き/ReGLOSS/DEV_IS】",
+      "channel_name": "DEV_ISちょきちょき",
+      "published_at": null,
+      "duration_seconds": 206,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Qgl-8O9UjiY",
+      "title": "些細な告知がしたい音乃瀬奏と夢がでかいおまえらw #ホロライブ #ホロライブ切り抜き #音乃瀬奏 #ReGLOSS",
+      "channel_name": "リコーダー【音乃瀬奏切り抜きチャンネル】",
+      "published_at": null,
+      "duration_seconds": 206,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "TEfJXgEuyZk",
+      "title": "비겁한 변명입니다 [ 홀로라이브 / 오토노세 카나데 ]",
+      "channel_name": "라플라스最強伝説🛸💜",
+      "published_at": null,
+      "duration_seconds": 75,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "_YiqIWdhneY",
+      "title": "【1時間耐久 / 作業用BGM】音乃瀬奏の歌枠メドレー Vol.1【ホロライブ】",
+      "channel_name": "WiTo",
+      "published_at": null,
+      "duration_seconds": 3727,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b009",
   "source_generated_at": "2026-12-14T06:40:00Z"
 }

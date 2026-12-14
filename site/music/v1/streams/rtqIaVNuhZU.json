@@ -19,7 +19,7 @@
   "track_count": 11,
   "playable_track_count": 11,
   "talk_chapter_count": 5,
-  "clip_count": 0,
+  "clip_count": 8,
   "tracks": [
     {
       "track_index": 1,
@@ -179,7 +179,21 @@
         "Tsunomaki Watame"
       ],
       "version_note": "アンコール",
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "ypedQlnQC2E",
+          "title": "【Comparison】Watame's Renai Circulation at the debut and two years later",
+          "channel_name": "【Hololive TL】Holo for you",
+          "published_at": null,
+          "duration_seconds": 110,
+          "source_start_seconds": 6692,
+          "attach_type": "track",
+          "track_index": 10,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 11,
@@ -240,7 +254,99 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "90WxZAH-ZRI",
+      "title": "要被吹雪醬做成烤全羊了【Hololive翻譯剪輯/ホロライブ切り抜き​​​​​​​​】【角巻わため/角卷綿芽】",
+      "channel_name": "meno咩肉",
+      "published_at": null,
+      "duration_seconds": 120,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Ig7HpLBR0ts",
+      "title": "天音かなたに伝えたかったけど伝わらなかったことを悔やむ角巻わため【ホロライブ/切り抜き】",
+      "channel_name": "Vtuberで目と耳が幸せ【わため切り抜き】",
+      "published_at": null,
+      "duration_seconds": 139,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "b_I8FLwR6sw",
+      "title": "わためのどこが変わったのか見比べてみよう!【ホロライブ切り抜き/角巻わため】",
+      "channel_name": "【めろん】🍈わためにちょっとお時間下さい🐏【ホロライブ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 769,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "diHKvVrVWrE",
+      "title": "【角巻わため】恥ずかしい経験まとめ【ホロライブ切り抜き】",
+      "channel_name": "わための研究室",
+      "published_at": null,
+      "duration_seconds": 331,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ouSBP5dwbxg",
+      "title": "ノエマリ温泉ASMRを勧められたわためぇの回答【角巻わため/ホロライブ切り抜き】",
+      "channel_name": "カットライブ / CutLive",
+      "published_at": null,
+      "duration_seconds": 117,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ve4uP-h-Cuo",
+      "title": "噴出來!わため!2021最後一個噴嚏【Hololive翻譯剪輯/ホロライブ切り抜き​​​​​​​​】【角巻わため/角卷綿芽】",
+      "channel_name": "meno咩肉",
+      "published_at": null,
+      "duration_seconds": 16,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "wAYzBYcB77U",
+      "title": "又偷偷求婚!!這次還用紅地毯?!【角巻わため】【角卷綿芽】【Vtuber中文翻譯】",
+      "channel_name": "タク-ふーみ專門店",
+      "published_at": null,
+      "duration_seconds": 120,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b060",
   "source_generated_at": "2026-12-14T10:30:00Z"
 }

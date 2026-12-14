@@ -19,7 +19,7 @@
   "track_count": 11,
   "playable_track_count": 11,
   "talk_chapter_count": 5,
-  "clip_count": 0,
+  "clip_count": 3,
   "tracks": [
     {
       "track_index": 1,
@@ -83,7 +83,21 @@
         "Ookami Mio"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "QdN1UvR9bdE",
+          "title": "優しい彗星 - YOASOBI【大神ミオ/大神澪/Ookami Mio】【歌詞中文翻譯/中日字幕】",
+          "channel_name": "Fir3k0",
+          "published_at": null,
+          "duration_seconds": 218,
+          "source_start_seconds": 1270,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 5,
@@ -163,7 +177,21 @@
         "Ookami Mio"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "U7mOFV7G3k0",
+          "title": "初めてのファンサ歌唱でミオビームを披露するミオしゃと沸き立つミオファ！【大神ミオ/ミオかわいい/ホロライブ切り抜き】",
+          "channel_name": "ホロライブはさみ",
+          "published_at": null,
+          "duration_seconds": 155,
+          "source_start_seconds": 3074,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 10,
@@ -195,7 +223,21 @@
         "Ookami Mio"
       ],
       "version_note": "鋼琴伴奏版",
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "m-W0XDE2c6k",
+          "title": "灰色と青 - 米津玄師【大神ミオ/大神澪/Ookami Mio】【歌詞中文翻譯/中日字幕】",
+          "channel_name": "Fir3k0",
+          "published_at": null,
+          "duration_seconds": 333,
+          "source_start_seconds": 3861,
+          "attach_type": "track",
+          "track_index": 11,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     }
   ],
   "talk_chapters": [

@@ -19,7 +19,7 @@
   "track_count": 5,
   "playable_track_count": 5,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 18,
   "tracks": [
     {
       "track_index": 1,
@@ -35,7 +35,21 @@
         "Natsuiro Matsuri"
       ],
       "version_note": "療癒抒情風編曲",
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "t8u4O_KpwYk",
+          "title": "🏮[歌回翻譯]となりのトトロ-夏色まつり",
+          "channel_name": "桃源三橘義",
+          "published_at": null,
+          "duration_seconds": 170,
+          "source_start_seconds": 369,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 2,
@@ -83,7 +97,21 @@
         "Natsuiro Matsuri"
       ],
       "version_note": "不插電抒情編曲",
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "3eqV_2rL60I",
+          "title": "【夏色まつり】からくりピエロ 【vtuber歌枠/中日字幕】",
+          "channel_name": "島灰",
+          "published_at": null,
+          "duration_seconds": 247,
+          "source_start_seconds": 2579,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 5,
@@ -120,7 +148,216 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "3ZbeG1uFm14",
+      "title": "[Hololive][Sub. Español] ¡Matsuri te aconseja de como ser aún más feliz siendo su fan!",
+      "channel_name": "Augenblick Subs Español",
+      "published_at": null,
+      "duration_seconds": 114,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "5RkPPCgSJD4",
+      "title": "Matsuri's Genius Way to Achieve Happiness【Hololive | Natsuiro Matsuri】",
+      "channel_name": "Osekkaiおせっかい",
+      "published_at": null,
+      "duration_seconds": 102,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ApmzrmbQ_RI",
+      "title": "[夏色まつり切り抜き]夏色まつりが可愛すぎるときの対処法[ホロライブ切り抜き]",
+      "channel_name": "Izna [夏色まつり切り抜きまとめCh]",
+      "published_at": null,
+      "duration_seconds": 73,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "IGFOH_UzmZc",
+      "title": "Matsuri te enseña como ser un Simp [Hololive Español] [Vtuber]",
+      "channel_name": "Chistesote",
+      "published_at": null,
+      "duration_seconds": 108,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "JtGegNAunWM",
+      "title": "🏮[烤肉影片]雪花拉米?雪花托席?",
+      "channel_name": "桃源三橘義",
+      "published_at": null,
+      "duration_seconds": 161,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "KeiKqcXC8Is",
+      "title": "【夏色まつり】北斗の拳のトキとラミィちゃんを見間違えるまつり【ホロライブ切り抜き】",
+      "channel_name": "切り抜きちゃんねる",
+      "published_at": null,
+      "duration_seconds": 108,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "PNtfW9aXvCQ",
+      "title": "【夏色祭】偉大的神正在告訴我們脫離苦痛的方法【Vtuber精華中翻】",
+      "channel_name": "祭絲com_夏色祭中譯",
+      "published_at": null,
+      "duration_seconds": 144,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "UOsbMwspTMQ",
+      "title": "Matsuri mistakes Lamy for Toki from The Fist of the North Star【Hololive/Eng sub】",
+      "channel_name": "Sushi Clips",
+      "published_at": null,
+      "duration_seconds": 65,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "VgCEVb7wL_A",
+      "title": "[ Hololive Vtuber ซับไทย ] มัตสึริ กับ ลามี่ ที่เปลี่ยนไป !!!! แข็งแกร่ง !!!",
+      "channel_name": "แมวพิมพ์ [ Vtuber แปลไทย ]",
+      "published_at": null,
+      "duration_seconds": 121,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "WOR1RYoBnpM",
+      "title": "【雪花トキィ】北斗の拳のトキと雪花ラミィを見間違えてしまう夏色まつり【ホロライブ 夏色まつり】",
+      "channel_name": "ホロライブ切り抜き速報",
+      "published_at": null,
+      "duration_seconds": 151,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "_ABsuv3cNDg",
+      "title": "【Hololive中文】突破自身體能極限!!體育成績很差的祭終於能快速做出反覆橫跳(?)【夏色まつり / 夏色祭】",
+      "channel_name": "花心大叔的Holo廚房",
+      "published_at": null,
+      "duration_seconds": 103,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "gDEwen-rleo",
+      "title": "雪花ラミィとトキを見間違えてしまった夏色まつり【ホロライブ切り抜き】",
+      "channel_name": "コアラの街【ホロライブ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 124,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "jIOY1JJXfbI",
+      "title": "【3/2】ホロライブの昨日の見所まとめてみました【雪花ラミィ・星街すいせい・兎田ぺこら・夏色まつり・白上フブキ・さくらみこ・潤羽るしあ・宝鐘マリン・尾丸ポルカ/ホロライブ切り抜き】",
+      "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
+      "published_at": null,
+      "duration_seconds": 680,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "sLLzsNyHV4c",
+      "title": "【vtuber中文】錯把北斗之拳的Toki看成菈米的夏哥(我一直以為夏哥是靠歐派認人的)【夏色祭】【hololive】",
+      "channel_name": "ArcadeGrey",
+      "published_at": null,
+      "duration_seconds": 76,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "x6Ms9CfGlck",
+      "title": "【猫又おかゆ】てまにゃんを尻目にメタルシャワーで絶叫するおかゆ【ホロライブ切り抜き】",
+      "channel_name": "切り抜きちゃんねる",
+      "published_at": null,
+      "duration_seconds": 239,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "zdGNIQiwfM0",
+      "title": "【ホロライブ切り抜き】夏色まつり名言集Vol.7【10分でわかる夏色まつり】",
+      "channel_name": "コアラの街【ホロライブ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 616,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b088",
   "source_generated_at": "2026-12-14T10:50:00Z"
 }

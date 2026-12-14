@@ -19,7 +19,7 @@
   "track_count": 4,
   "playable_track_count": 4,
   "talk_chapter_count": 3,
-  "clip_count": 0,
+  "clip_count": 8,
   "tracks": [
     {
       "track_index": 1,
@@ -83,7 +83,21 @@
         "Shirakami Fubuki"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "bxh54cJ2FfM",
+          "title": "わ! わ! わ! わ! #shorts 【トウキョウ・シャンディ・ランデヴ】【白上フブキ/星街すいせい/AZKi/角巻わため/白銀ノエル】",
+          "channel_name": "CLAP",
+          "published_at": null,
+          "duration_seconds": 36,
+          "source_start_seconds": 1492,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     }
   ],
   "talk_chapters": [
@@ -112,7 +126,99 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "BIFUxIY82kY",
+      "title": "就算是節分也請大家注意不要對著綾目醬丟豆子她百分之百會哭的|【ホロライブ / Hololive】【白上フブキ / 白上吹雪】",
+      "channel_name": "亥華です",
+      "published_at": null,
+      "duration_seconds": 102,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "DgYDnTVTTWc",
+      "title": "学生には優しいが、社会人には厳しい白上ずんだもん【白上フブキ/ホロライブ切り抜き】#shorts",
+      "channel_name": "にぇ!!にぇ!!にぇ!!",
+      "published_at": null,
+      "duration_seconds": 47,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "GS5p8FcH4_Q",
+      "title": "正しい節分の作法を教えてくれるフブちゃん【白上フブキ /ホロライブ切り抜き】",
+      "channel_name": "Ch. MEMO CLIP",
+      "published_at": null,
+      "duration_seconds": 63,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Kvyc0g88JGg",
+      "title": "歌の途中でゆっくり白上【白上フブキ/shirakamifubuki/ホロライブ/切り抜き】#shorts",
+      "channel_name": "ホロライブ切り抜き【hololive cutout】",
+      "published_at": null,
+      "duration_seconds": 49,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "PZhGN34GB6I",
+      "title": "【にじホロ】白上フブキと樋口楓の学生と社会人に対する違い【ホロライブ/にじさんじ/切り抜き】",
+      "channel_name": "あいらV【Vtuber切り抜き】",
+      "published_at": null,
+      "duration_seconds": 22,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "h5emdfXPFvY",
+      "title": "【聴いた耳が得する】寝起きフブちゃんの歌声が控えめに言って天使👍【白上フブキ/ホロライブ切り抜き】",
+      "channel_name": "ホロぎり!【ホロライブ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 95,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "pVLmlxFf2Bw",
+      "title": "【にじホロ】学生と社会人に対する違い【白上フブキ/樋口楓/ホロライブ/にじさんじ/切り抜き】",
+      "channel_name": "あいらV【Vtuber切り抜き】",
+      "published_at": null,
+      "duration_seconds": 22,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b028",
   "source_generated_at": "2026-12-14T11:00:00Z"
 }

@@ -19,7 +19,7 @@
   "track_count": 7,
   "playable_track_count": 7,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 8,
   "tracks": [
     {
       "track_index": 1,
@@ -35,7 +35,21 @@
         "音乃瀬奏"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "iVRFe-h1gDM",
+          "title": "【歌詞付き】プラネタリウム(Planetarium)・大塚愛(otsukaai)【音乃瀬奏/歌枠(2024/7/7)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 305,
+          "source_start_seconds": 238,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 2,
@@ -51,7 +65,34 @@
         "音乃瀬奏"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "PJHpZ8CE5KQ",
+          "title": "ベテルギウス - 優里【音乃瀬奏】【歌回中文翻譯】",
+          "channel_name": "Fir3k0",
+          "published_at": null,
+          "duration_seconds": 237,
+          "source_start_seconds": 603,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "oq5bckQk6SY",
+          "title": "【Romaji lyrics】ベテルギウス(Betelgeuse)・優里(yuuri)【OtonoseKanade/stream(2024/7/7)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 232,
+          "source_start_seconds": 603,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 3,
@@ -67,7 +108,21 @@
         "音乃瀬奏"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "XdtS_uCZXn0",
+          "title": "【歌詞付き】ホシアイ(Hoshiai)・レフティーモンスターP(LeftyMonsterP)【音乃瀬奏/歌枠(2024/7/7)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 308,
+          "source_start_seconds": 901,
+          "attach_type": "track",
+          "track_index": 3,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 4,
@@ -83,7 +138,21 @@
         "音乃瀬奏"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "fnRAvc2raGI",
+          "title": "【歌詞付き】ソワレ(soiree)・星街すいせい(HoshimachiSuisei)【音乃瀬奏/歌枠(2024/7/7)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 229,
+          "source_start_seconds": 1257,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 5,
@@ -99,7 +168,21 @@
         "音乃瀬奏"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "ULuAvqYk7zo",
+          "title": "【歌詞付き】天体観測(Tentaikansoku)・BUMP OF CHICKEN【音乃瀬奏/歌枠(2024/7/7)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 256,
+          "source_start_seconds": 1557,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 6,
@@ -131,7 +214,21 @@
         "音乃瀬奏"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "9xqpl2Nuw6g",
+          "title": "【歌詞付き】オリオンをなぞる(Orion wo Nazoru)・UNISON SQUARE GARDEN【音乃瀬奏/歌枠(2024/7/7)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 263,
+          "source_start_seconds": 2170,
+          "attach_type": "track",
+          "track_index": 7,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     }
   ],
   "talk_chapters": [
@@ -152,7 +249,21 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "sLOsFuemm8U",
+      "title": "【1時間耐久 / 作業用BGM】音乃瀬奏の歌枠メドレー Vol.3【ホロライブ】",
+      "channel_name": "WiTo",
+      "published_at": null,
+      "duration_seconds": 3833,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "w3-b014",
   "source_generated_at": "2026-12-14T05:30:00Z"
 }

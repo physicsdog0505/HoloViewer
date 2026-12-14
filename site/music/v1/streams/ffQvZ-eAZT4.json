@@ -19,7 +19,7 @@
   "track_count": 13,
   "playable_track_count": 13,
   "talk_chapter_count": 5,
-  "clip_count": 0,
+  "clip_count": 12,
   "tracks": [
     {
       "track_index": 1,
@@ -35,7 +35,21 @@
         "Juufuutei Raden"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "MjhYffeaL74",
+          "title": "【歌詞付き】シュガーソングとビターステップ(Sugar song and Bitter step)・UNISON SQUARE GARDEN【儒烏風亭らでん/歌枠(2023/9/26)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 253,
+          "source_start_seconds": 130,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 2,
@@ -67,7 +81,21 @@
         "Juufuutei Raden"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "HbrMs0Zwm5w",
+          "title": "【歌詞付き】トンデモワンダーズ(Tondemo Wonders)・sasakureUK【儒烏風亭らでん/歌枠(2023/9/26)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 195,
+          "source_start_seconds": 704,
+          "attach_type": "track",
+          "track_index": 3,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 4,
@@ -99,7 +127,21 @@
         "Juufuutei Raden"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "6rNIDh3HS7U",
+          "title": "【歌詞付き】酔いどれ知らず(yoidoreshirazu)・Kanaria【儒烏風亭らでん/歌枠(2023/10/12)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 136,
+          "source_start_seconds": 1528,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 6,
@@ -131,7 +173,21 @@
         "Juufuutei Raden"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "a-jAT6xaGhg",
+          "title": "【歌詞付き】God knows...・平野綾(hirano aya)【儒烏風亭らでん/歌枠(2023/9/26)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 277,
+          "source_start_seconds": 2160,
+          "attach_type": "track",
+          "track_index": 7,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 8,
@@ -147,7 +203,21 @@
         "Juufuutei Raden"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "dvToQiIFqow",
+          "title": "【歌詞付き】錠剤(tablet)・TOOBOE【儒烏風亭らでん/歌枠(2023/9/26)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 205,
+          "source_start_seconds": 2470,
+          "attach_type": "track",
+          "track_index": 8,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 9,
@@ -179,7 +249,21 @@
         "Juufuutei Raden"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "q6DWObqONg0",
+          "title": "【歌詞付き】プラネタリウム(Planetarium)・大塚愛(otsukaai)【儒烏風亭らでん/歌枠(2023/10/12)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 305,
+          "source_start_seconds": 3187,
+          "attach_type": "track",
+          "track_index": 10,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 11,
@@ -211,7 +295,21 @@
         "Juufuutei Raden"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "RDN1FLP5a2Y",
+          "title": "【歌詞付き】糸(Ito)・中島みゆき(NakajimaMiyuki)【儒烏風亭らでん/歌枠(2023/9/26)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 268,
+          "source_start_seconds": 3875,
+          "attach_type": "track",
+          "track_index": 12,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 13,
@@ -272,7 +370,73 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "GVb_NkCTl7o",
+      "title": "自分のことを\"ホロライブっぽくない\"と考えているが、その活動方針について自分の信念を強く持っている儒烏風亭らでん【ホロライブ切り抜き/ReGLOSS】",
+      "channel_name": "ホロライブ切り抜きSAI【Vtuber切り抜き】",
+      "published_at": null,
+      "duration_seconds": 235,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "b-m-YOg23u0",
+      "title": "【歌詞付き】オレンジ(orange)・SMAP【儒烏風亭らでん/歌枠(2023/10/12)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 298,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "iIjmntcN2-I",
+      "title": "【hololiveDEV_IS】ReGLOSS歌枠メドレー誰が好き?【ホロライブ/切り抜き】#shors",
+      "channel_name": "名無し",
+      "published_at": null,
+      "duration_seconds": 61,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "k5oDFqlzcSE",
+      "title": "【歌詞付き】神のまにまに(KaminoManimani)・れるりり(Reruriri)【儒烏風亭らでん/歌枠(2023/10/12)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 253,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "vkIixAH8Xo4",
+      "title": "【歌詞付き】空色デイズ(sorairodays)・中川翔子(nakagawa syoko)【儒烏風亭らでん/歌枠(2023/10/12)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 255,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b012",
   "source_generated_at": "2026-12-14T08:00:00Z"
 }

@@ -19,7 +19,7 @@
   "track_count": 12,
   "playable_track_count": 12,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 12,
   "tracks": [
     {
       "track_index": 1,
@@ -115,7 +115,34 @@
         "Hakui Koyori"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "5ycNMfSnIz4",
+          "title": "【ホロライブ切り抜き/博衣こより】なぜか説明がエッッになる水樹奈々オタクこより【ホロライブ6期生(holoX)】",
+          "channel_name": "見たことないホロライブ切り抜き【あすまる】",
+          "published_at": null,
+          "duration_seconds": 162,
+          "source_start_seconds": 2721,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "wCEvxBVR7no",
+          "title": "【博衣こより歌回剪輯】 Hakui Koyori - 魔法少女奈葉主題曲—ETERNAL BLAZE  博衣こより| Hololive Sings【中日羅馬拼音字幕】",
+          "channel_name": "ハイブリッド焼肉屋",
+          "published_at": null,
+          "duration_seconds": 333,
+          "source_start_seconds": 2721,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 7,
@@ -195,7 +222,21 @@
         "Hakui Koyori"
       ],
       "version_note": "演唱途中中斷並切換曲目",
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "MltIh0uffn4",
+          "title": "【3/3】ホロライブの昨日の見所まとめてみました【夜空メル・夏色まつり・博衣こより・赤井はあと・沙花叉クロヱ・兎田ぺこら・アキロゼ・白上フブキ・さくらみこ・大神ミオ・雪花ラミィ/ホロライブ切り抜き】",
+          "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
+          "published_at": null,
+          "duration_seconds": 1298,
+          "source_start_seconds": 4186,
+          "attach_type": "track",
+          "track_index": 11,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 12,
@@ -232,7 +273,125 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "9Ka1W76jfB8",
+      "title": "【ホロライブ】地声がバレたホロメン7選【ゆっくり解説】",
+      "channel_name": "V界隈情報局 (ホロ推し)",
+      "published_at": null,
+      "duration_seconds": 913,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "SWGtLYM-o7M",
+      "title": "長かった引っ越し休みが終わってウキウキで復帰配信をする博衣こより【ホロライブ切り抜き】",
+      "channel_name": "ホロライブ速報【切り抜きch】",
+      "published_at": null,
+      "duration_seconds": 166,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ShXtA-cwZK0",
+      "title": "Koyori's hands are trembling because she can't stream for one single day [Hololive Eng Sub]",
+      "channel_name": "余Dayo [Hololive Eng Sub / Ch Sub]",
+      "published_at": null,
+      "duration_seconds": 88,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ZRREiZ_Wtbk",
+      "title": "【Hololive JP】When Koyori's room is too empty...【Eng Sub】",
+      "channel_name": "Vtuber Galaxy",
+      "published_at": null,
+      "duration_seconds": 341,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "pERd_Pt07-M",
+      "title": "段ボールしかない新居で『リアルすぎる生活音』を垂れ流す博衣こよりw【ホロライブ 6期生 切り抜き/博衣こより/holoX】",
+      "channel_name": "アイスティ",
+      "published_at": null,
+      "duration_seconds": 210,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "r4oDyRRRVT4",
+      "title": "Koyo搬家後初次直播就破功：出道以來第一次忘了靜音【博衣こより/Hakui Koyori】【hololive/ホロライブ】【VTuber中文字幕】",
+      "channel_name": "偶像撿到槍【じぇんだうちゃん】翻訳切り抜き",
+      "published_at": null,
+      "duration_seconds": 295,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "r57KSa25afk",
+      "title": "搬家只休息了1天,就開始出現直播戒斷症狀的拚命郊狼!見不到大家好寂寞呀QQ【博衣小夜璃】【hololive中文】",
+      "channel_name": "貓壞掉【VTuber剪輯翻譯】",
+      "published_at": null,
+      "duration_seconds": 111,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "rGA2eizaL6E",
+      "title": "【面白まとめ】ハマって中毒・禁断症状で配信を盛り上げるホロメンまとめ【ホロライブ切り抜き/天音かなた/白上フブキ/兎田ぺこら/AZKi/尾丸ポルカ】",
+      "channel_name": "ホロライブ切り抜きまとめ💫",
+      "published_at": null,
+      "duration_seconds": 2340,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "u_J8Xp1PTsM",
+      "title": "引っ越し後1発目の配信で初のミュート忘れをしてしまう博衣こよりw【ホロライブ切り抜き/博衣こより】",
+      "channel_name": "ホロライブ切り抜き物語【hololive clip】",
+      "published_at": null,
+      "duration_seconds": 125,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b054",
   "source_generated_at": "2026-12-14T09:50:00Z"
 }

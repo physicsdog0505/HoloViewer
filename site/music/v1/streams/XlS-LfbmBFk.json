@@ -19,7 +19,7 @@
   "track_count": 22,
   "playable_track_count": 22,
   "talk_chapter_count": 7,
-  "clip_count": 0,
+  "clip_count": 4,
   "tracks": [
     {
       "track_index": 1,
@@ -432,7 +432,60 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "ATjykBUCcOY",
+      "title": "【Hakos Baelz】第一次遇見Bae的Jurard把她誤認成馬內醬...還跟她大聊特聊了自己的腎結石...XD【Jurard T Rexford】【Hololive中文翻譯】",
+      "channel_name": "Kayama-混沌老鼠的烤起司攤 Bae’s Cheese Vendor",
+      "published_at": null,
+      "duration_seconds": 438,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "NwpIYytgoA8",
+      "title": "Bae Met Jurard IRL But He Didn't Know It Was Her (3 POV)",
+      "channel_name": "Osekkaiおせっかい",
+      "published_at": null,
+      "duration_seconds": 499,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "VyaVdFfiVTw",
+      "title": "Bae Gets A Visit From Jurard In Chat.. [Hakos Baelz | holoPromise]",
+      "channel_name": "Rayzorexe [2]",
+      "published_at": null,
+      "duration_seconds": 208,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "W39GUPZpL1Y",
+      "title": "Bae Couldn't Believe Gigi Went Full Photographer Mode Just for Her",
+      "channel_name": "UffUff",
+      "published_at": null,
+      "duration_seconds": 213,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "w2-b026",
   "source_generated_at": "2026-12-14T03:43:36Z"
 }

@@ -19,7 +19,7 @@
   "track_count": 8,
   "playable_track_count": 8,
   "talk_chapter_count": 5,
-  "clip_count": 0,
+  "clip_count": 1,
   "tracks": [
     {
       "track_index": 1,
@@ -51,7 +51,21 @@
         "Natsuiro Matsuri"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "j5TBInJYc4g",
+          "title": "Natsuiro Matsuri canta Kimi no Shiranai Monogatari / Supercell - Hololive SubEspañol/KaraokeSubs",
+          "channel_name": "ProyectoSimp [Subs]",
+          "published_at": null,
+          "duration_seconds": 340,
+          "source_start_seconds": 692,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 3,

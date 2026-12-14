@@ -19,7 +19,7 @@
   "track_count": 5,
   "playable_track_count": 5,
   "talk_chapter_count": 5,
-  "clip_count": 0,
+  "clip_count": 4,
   "tracks": [
     {
       "track_index": 1,
@@ -144,7 +144,60 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "UcPuWSpdCxU",
+      "title": "【イケボ】騎士?ナイト?キング?ノエルさんの声に聞き惚れる動画/段々戻ります【白銀ノエル/ホロライブ】",
+      "channel_name": "ホロファミ",
+      "published_at": null,
+      "duration_seconds": 311,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "YNWutY3Z-jc",
+      "title": "いろんな場面で聴きたいホロサマ歌枠2023",
+      "channel_name": "ホロライブ切り抜き【満月印】",
+      "published_at": null,
+      "duration_seconds": 7223,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "eucWtK7zIIc",
+      "title": "驚きのカメラワークで禁断の果実がドアップになるノエルのホロサマ歌枠リレー【ホロライブ切り抜き】",
+      "channel_name": "みにホロ!",
+      "published_at": null,
+      "duration_seconds": 296,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "rRf2k0SBRvo",
+      "title": "水量で夏の訪れを教えてくれるノエル団長 #ホロライブ #ホロライブ切り抜き #白銀ノエル",
+      "channel_name": "推しが尊い【ホロライブ大好き】",
+      "published_at": null,
+      "duration_seconds": 33,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b016",
   "source_generated_at": "2026-12-14T09:10:00Z"
 }

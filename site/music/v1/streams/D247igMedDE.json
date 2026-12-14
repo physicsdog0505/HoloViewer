@@ -19,7 +19,7 @@
   "track_count": 17,
   "playable_track_count": 17,
   "talk_chapter_count": 18,
-  "clip_count": 0,
+  "clip_count": 44,
   "tracks": [
     {
       "track_index": 1,
@@ -35,7 +35,21 @@
         "Sakamata Chloe"
       ],
       "version_note": "Acapella (no echo)",
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "2VrTqeMtovQ",
+          "title": "【歌詞付き】オトナブルー(otonablue)・新しい学校のリーダーズ(ATARASHII GAKKO!)【沙花叉クロヱ/歌枠(2023/7/24)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 183,
+          "source_start_seconds": 785,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 2,
@@ -51,7 +65,21 @@
         "Sakamata Chloe"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "V7vixUdxCtE",
+          "title": "【歌詞付き】きゅうくらりん(kyuukurarin)・いよわ(iyowa)【沙花叉クロヱ/歌枠(2023/7/24)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 214,
+          "source_start_seconds": 1085,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 3,
@@ -67,7 +95,21 @@
         "Sakamata Chloe"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "nj9_is4MXQI",
+          "title": "【歌詞付き】強風オールバック(Kyofuallback)・ゆこぴ(yukopi)【沙花叉クロヱ/歌枠(2023/7/24)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 136,
+          "source_start_seconds": 1453,
+          "attach_type": "track",
+          "track_index": 3,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 4,
@@ -83,7 +125,21 @@
         "Sakamata Chloe"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "pX9igN74yPY",
+          "title": "【歌詞付き】Overdose・なとり(natori)【沙花叉クロヱ/歌枠(2023/7/24)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 192,
+          "source_start_seconds": 1695,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 5,
@@ -99,7 +155,21 @@
         "Sakamata Chloe"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "hU28bwQx8hM",
+          "title": "【歌詞付き】ロウワー(lower)・ぬゆり(nuyuri)【沙花叉クロヱ/歌枠(2023/7/24)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 235,
+          "source_start_seconds": 2000,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 6,
@@ -115,7 +185,21 @@
         "Sakamata Chloe"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "Yig2MCz-8w4",
+          "title": "【歌詞付き】少女レイ(Shojo Rei)・みきとP(mikitop)【沙花叉クロヱ/歌枠(2023/7/24)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 281,
+          "source_start_seconds": 2425,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 7,
@@ -147,7 +231,21 @@
         "Sakamata Chloe"
       ],
       "version_note": "Acapella",
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "RObrffCF8gE",
+          "title": "【歌詞付き】ブレーメン(bremen)・ヨルシカ(yorushika)【沙花叉クロヱ/歌枠(2023/7/24)】※アカペラ",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 219,
+          "source_start_seconds": 3307,
+          "attach_type": "track",
+          "track_index": 8,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 9,
@@ -163,7 +261,21 @@
         "Sakamata Chloe"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "pxzJVU3foY4",
+          "title": "【歌詞付き】だいしきゅーだいしゅき(daishikyudaisyuki)・femme fatale【沙花叉クロヱ/歌枠(2023/7/24)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 210,
+          "source_start_seconds": 3642,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 10,
@@ -179,7 +291,21 @@
         "Sakamata Chloe"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "6yFuo-8hOew",
+          "title": "【歌詞付き】リルビ(little bit)・ロボ子(Roboco)【沙花叉クロヱ/歌枠(2023/7/24)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 196,
+          "source_start_seconds": 3970,
+          "attach_type": "track",
+          "track_index": 10,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 11,
@@ -211,7 +337,21 @@
         "Sakamata Chloe"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "fEAdGwZbOcs",
+          "title": "【歌詞付き】ベノム(Venom)・かいりきベア(kairikibear)【沙花叉クロヱ/歌枠(2023/7/24)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 197,
+          "source_start_seconds": 4785,
+          "attach_type": "track",
+          "track_index": 12,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 13,
@@ -227,7 +367,21 @@
         "Sakamata Chloe"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "SeBAZjTLgUI",
+          "title": "【歌詞付き】踊(odo)・Ado【沙花叉クロヱ/歌枠(2023/7/24)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 216,
+          "source_start_seconds": 5085,
+          "attach_type": "track",
+          "track_index": 13,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 14,
@@ -243,7 +397,21 @@
         "Sakamata Chloe"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "uhRWJwoGGUM",
+          "title": "【歌詞付き】melt bitter・さとうもか(satomoka)【沙花叉クロヱ/歌枠(2023/7/24)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 317,
+          "source_start_seconds": 5583,
+          "attach_type": "track",
+          "track_index": 14,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 15,
@@ -259,7 +427,21 @@
         "Sakamata Chloe"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "e7QM3ZcCHJk",
+          "title": "【歌詞付き】God knows...・平野綾(hirano aya)【沙花叉クロヱ/歌枠(2023/7/24)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 277,
+          "source_start_seconds": 6055,
+          "attach_type": "track",
+          "track_index": 15,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 16,
@@ -275,7 +457,21 @@
         "Sakamata Chloe"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "vUG1DlGPWrs",
+          "title": "【歌詞付き】フォニイ(phony)・ツミキ(Tsumiki)【沙花叉クロヱ/歌枠(2023/7/24)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 193,
+          "source_start_seconds": 6535,
+          "attach_type": "track",
+          "track_index": 16,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 17,
@@ -291,7 +487,34 @@
         "Sakamata Chloe"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "Q0tRrIHQPY0",
+          "title": "【歌詞付き】アイドル(idol)・YOASOBI【沙花叉クロヱ/歌枠(2023/7/24)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 213,
+          "source_start_seconds": 6865,
+          "attach_type": "track",
+          "track_index": 17,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "VpqR-uvH2-A",
+          "title": "自分で歌ったアイドルのコーラス部分を他のホロメンに配ろうとするも「いらない」と断られちゃう天音かなたw【切り抜き/ホロライブ】",
+          "channel_name": "ホロライブこれくしょん",
+          "published_at": null,
+          "duration_seconds": 85,
+          "source_start_seconds": 6865,
+          "attach_type": "track",
+          "track_index": 17,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     }
   ],
   "talk_chapters": [
@@ -440,7 +663,372 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "0ZAyuZoKDOM",
+      "title": "Официально: у Хлои ДЛИННЮЩИЙ язык в реале 😳 [Hololive RU SUB]",
+      "channel_name": "Chotto!",
+      "published_at": null,
+      "duration_seconds": 141,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "19w8k7LYrlw",
+      "title": "【当然の結果】暑い日に美容院に行ったがとあるPONのせいで意味が無かったさかまた【沙花叉クロヱ/切り抜き/ホロライブ/hololive/holoX】",
+      "channel_name": "切り抜きするか【雨海ルカ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 202,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "40xLUcfFWgs",
+      "title": "【通報案件】海で〇〇の毒に気が付かなかったり幼児退行したり明らかにニャオハだと再認識させてくれるさかまた【沙花叉クロヱ/切り抜き/ホロライブ/hololive/holoX】",
+      "channel_name": "切り抜きするか【雨海ルカ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 265,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "4oGs-b7G7qE",
+      "title": "【歌詞付き】ヒバナ(hibana)・DECO*27【沙花叉クロヱ/歌枠(2023/7/24)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 205,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "6dZ10tI5Zgg",
+      "title": "稱讚狗勾不能忍!跟自己的寵物爭風吃醋的虎鯨太可愛了【沙花叉クロヱ】【hololive精華】",
+      "channel_name": "沙花叉の可愛飼育員",
+      "published_at": null,
+      "duration_seconds": 91,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "E0abFy6TyPA",
+      "title": "Chloe's Extremely Long Tongue Makes Her Chat Go Speed...",
+      "channel_name": "Hololive Clips",
+      "published_at": null,
+      "duration_seconds": 131,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "EzDhnDdN2lg",
+      "title": "【面倒な女のアレ】邪魔者は排除するさかまた【沙花叉クロヱ/切り抜き/ホロライブ/hololive/holoX】#shorts",
+      "channel_name": "切り抜きするか【雨海ルカ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 55,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "FulwSAvaYDs",
+      "title": "「配信者」と「付き合う」事の大変さを語る､沙花叉w【ホロライブ/切り抜き/沙花叉クロヱ】",
+      "channel_name": "ホロ抜きニキ / ホロライブ切り抜き",
+      "published_at": null,
+      "duration_seconds": 105,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "LMR3EUywe7s",
+      "title": "虎鯨雖然沒有虎鯨水,香噴噴鯨腿倒是沒問題w【沙花叉クロヱ】【hololive精華】",
+      "channel_name": "沙花叉の可愛飼育員",
+      "published_at": null,
+      "duration_seconds": 92,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "OaN6bq54iWU",
+      "title": "【手洗いは〇〇】コメント欄に現れたかなた先輩を上手いこと利用するさかまた【沙花叉クロヱ/天音かなた/切り抜き/ホロライブ/hololive/holoX】#shorts",
+      "channel_name": "切り抜きするか【雨海ルカ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 58,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "RXoHv1XkDkQ",
+      "title": "【完全に一致】サブリミナルニャオハ芸をしてくれるさかまた【沙花叉クロヱ/切り抜き/ホロライブ/hololive/holoX】#shorts",
+      "channel_name": "切り抜きするか【雨海ルカ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 14,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Rd0YBrb9JCY",
+      "title": "【7/24】ホロライブの昨日の見所まとめてみました【沙花叉クロヱ・常闇トワ・鷹嶺ルイ・兎田ぺこら・風真いろは・不知火フレア・AZKi・猫又おかゆ・角巻わため/ホロライブ切り抜き】",
+      "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
+      "published_at": null,
+      "duration_seconds": 1843,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "SLADsWvncdU",
+      "title": "対人だとダメダメなお姉さん感が出てしまうさかまた【沙花叉クロヱ/切り抜き/ホロライブ/hololive/holoX】#shorts",
+      "channel_name": "切り抜きするか【雨海ルカ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 40,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "TfIididZOFg",
+      "title": "●●の長さに悩むさかまた【ホロライブ6期生/沙花叉クロヱ/切り抜き】",
+      "channel_name": "ばさみ",
+      "published_at": null,
+      "duration_seconds": 243,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "aqbLgSEymFE",
+      "title": "【当然の結果】暑い日に美容院に行ったがとあるPONのせいで意味が無かったさかまた【沙花叉クロヱ/切り抜き/ホロライブ/hololive/holoX】#shorts",
+      "channel_name": "切り抜きするか【雨海ルカ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 60,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "eP4MYIbT6k4",
+      "title": "【幼稚園児出現】リスナーの一言で幼児退行するさかまた【沙花叉クロヱ/切り抜き/ホロライブ/hololive/holoX】#shorts",
+      "channel_name": "切り抜きするか【雨海ルカ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 60,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "f-esG1oys8c",
+      "title": "難怪虎鯨的歌聲這麼「有味道」!【沙花叉クロヱ】【hololive精華】",
+      "channel_name": "沙花叉の可愛飼育員",
+      "published_at": null,
+      "duration_seconds": 68,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "h3iVdgAZ8nw",
+      "title": "【歌詞付き】妄想感傷代償連盟(mousoukansyoudaisyourenmei)・DECO*27【沙花叉クロヱ/歌枠(2023/7/24)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 263,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "jBNrgl5krpc",
+      "title": "【リアルな姿判明】舌の長さを見せるためにべーっとするさかまた【沙花叉クロヱ/天音かなた/切り抜き/ホロライブ/hololive/holoX】#shorts",
+      "channel_name": "切り抜きするか【雨海ルカ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 47,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "knZ1eje7w6E",
+      "title": "虎鯨歡迎各位踴躍建議鍛鍊舌頭的好方法w【沙花叉クロヱ】【hololive精華】",
+      "channel_name": "沙花叉の可愛飼育員",
+      "published_at": null,
+      "duration_seconds": 81,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "nSyeQkoxZMU",
+      "title": "【リアルな姿判明】舌の長さを見せるためにべーっとしたりコメント欄に現れたかなた先輩を上手いこと利用する沙花叉【沙花叉クロヱ/天音かなた/切り抜き/ホロライブ/hololive/holoX】",
+      "channel_name": "切り抜きするか【雨海ルカ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 132,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "qopYobmqWrE",
+      "title": "【沙花叉クロヱ/沙花叉克蘿耶】狠起來連自己寵物都●!!!!因為忌妒狗勾而把牠處理掉的虎鯨!!!!!【hololive翻譯】",
+      "channel_name": "沒有耳膜的烤肉men",
+      "published_at": null,
+      "duration_seconds": 76,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "t8tE52k0D7s",
+      "title": "【歌詞付き】サマータイムレコード(summertime record)・じん(jin)【沙花叉クロヱ/歌枠(2023/7/24)】※アカペラ",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 219,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "vrDki3GoN-8",
+      "title": "ベロが顎の下に届くほど長い沙花叉に、驚いたり閃いたりするリスナー達【ホロライブ切り抜き/沙花叉クロヱ】",
+      "channel_name": "ホロライブ切り抜きCH・ゆにーん",
+      "published_at": null,
+      "duration_seconds": 361,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "wW-kehPovyw",
+      "title": "【ご褒美】なぁぜなぁぜっていうさかまたがかわいい【沙花叉クロヱ/切り抜き/ホロライブ/hololive/holoX】#shorts",
+      "channel_name": "切り抜きするか【雨海ルカ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 18,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "xWvJPPT4Rsw",
+      "title": "【通報案件】海で〇〇の毒に気が付かなかったさかまた【沙花叉クロヱ/切り抜き/ホロライブ/hololive/holoX】#shorts",
+      "channel_name": "切り抜きするか【雨海ルカ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 60,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "yY2CgVsBhJ8",
+      "title": "ガチ恋?リアコ?ごめんなさい!無理です!!!!!!!!【沙花叉クロヱ/ホロライブ】",
+      "channel_name": "ホロライブンブンブン",
+      "published_at": null,
+      "duration_seconds": 317,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "zEL5SRsRbpk",
+      "title": "【沙花叉クロヱ/沙花叉克蘿耶】面對觀眾的訴苦 虎鯨使出了可愛靈魂拷問!!!!【hololive翻譯】",
+      "channel_name": "沒有耳膜的烤肉men",
+      "published_at": null,
+      "duration_seconds": 78,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b017",
   "source_generated_at": "2026-12-14T09:35:00Z"
 }

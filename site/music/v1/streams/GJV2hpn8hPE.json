@@ -19,7 +19,7 @@
   "track_count": 15,
   "playable_track_count": 15,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 27,
   "tracks": [
     {
       "track_index": 1,
@@ -35,7 +35,21 @@
         "沙花叉クロヱ"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "48gNT5nEVn0",
+          "title": "【Romaji lyrics】チェリー(Cherry)・スピッツ(Spitz)【Sakamata Chloe/stream(2024/8/14)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 258,
+          "source_start_seconds": 661,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 2,
@@ -51,7 +65,21 @@
         "沙花叉クロヱ"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "fMkQjGHNBdA",
+          "title": "【Romaji lyrics】トウキョウ・シャンディ・ランデヴ(tokyo shandy rendezvous)・MAISONdes【Sakamata Chloe/stream(2024/8/14)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 184,
+          "source_start_seconds": 1065,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 3,
@@ -115,7 +143,21 @@
         "沙花叉クロヱ"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "_El1j-WHxb4",
+          "title": "【歌詞付き】悪魔の子(akumanoko)・ヒグチアイ(higuchiai)【沙花叉クロヱ/歌枠(2024/8/14)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 221,
+          "source_start_seconds": 2917,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 7,
@@ -147,7 +189,21 @@
         "沙花叉クロヱ"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "Z-Lo53wi9zY",
+          "title": "【歌詞付き】ピースサインshort ver.(peace sign)・米津玄師(Yonezu Kenshi)【沙花叉クロヱ/歌枠(2024/8/14)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 95,
+          "source_start_seconds": 3793,
+          "attach_type": "track",
+          "track_index": 8,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 9,
@@ -179,7 +235,21 @@
         "沙花叉クロヱ"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "R1cOnVagwjQ",
+          "title": "【歌詞付き】晴る(Haru)・ヨルシカ(yorushika)【沙花叉クロヱ/歌枠(2024/8/14)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 271,
+          "source_start_seconds": 4236,
+          "attach_type": "track",
+          "track_index": 10,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 11,
@@ -195,7 +265,21 @@
         "沙花叉クロヱ"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "7D0YeT_B4TE",
+          "title": "【歌詞付き】別の人の彼女になったよ(Betsunohitonokanojoninattayo)・wacci【沙花叉クロヱ/歌枠(2024/8/14)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 302,
+          "source_start_seconds": 4714,
+          "attach_type": "track",
+          "track_index": 11,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 12,
@@ -259,7 +343,21 @@
         "沙花叉クロヱ"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "QWJiw8TOLco",
+          "title": "【English lyrics】群青(gunjou)・YOASOBI【Sakamata Chloe/stream(2024/8/14)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 244,
+          "source_start_seconds": 6733,
+          "attach_type": "track",
+          "track_index": 15,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     }
   ],
   "talk_chapters": [
@@ -280,7 +378,268 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "-WhC3gK31cI",
+      "title": "鯨：不要玩具!要真的才好!【沙花叉クロヱ】【hololive精華】",
+      "channel_name": "沙花叉の可愛飼育員",
+      "published_at": null,
+      "duration_seconds": 108,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "0j4vcvGu5tA",
+      "title": "說好的露天個人演唱,一言不合就變路邊擺攤賣壺!【沙花叉クロヱ】【hololive精華】",
+      "channel_name": "沙花叉の可愛飼育員",
+      "published_at": null,
+      "duration_seconds": 111,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "1MoJWZ3dIz8",
+      "title": "鯨：喜歡NTR的你們才有問題!【沙花叉クロヱ】【hololive精華】",
+      "channel_name": "沙花叉の可愛飼育員",
+      "published_at": null,
+      "duration_seconds": 96,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "4BdoCeig_Fs",
+      "title": "【歌詞付き】RE:I AM・Aimer【沙花叉クロヱ/歌枠(2024/8/14)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 344,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "62rL8GNQdcQ",
+      "title": "【歌詞付き】 LAST STARDUST・Aimer【沙花叉クロヱ/歌枠(2024/8/14)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 309,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "7Cbhv__VmvM",
+      "title": "【歌詞付き】ギターと孤独と青い惑星(Guitar, Loneliness and Blue Planet)・結束バンド(kessokuband)【沙花叉クロヱ/歌枠(2024/8/14)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 226,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "AAOnZ3O2WSw",
+      "title": "一般人只會嫌臭,飼育員是好重口味,我們不一樣【沙花叉クロヱ】【hololive精華】",
+      "channel_name": "沙花叉の可愛飼育員",
+      "published_at": null,
+      "duration_seconds": 92,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "B9NYRcfCzEA",
+      "title": "原來不喜歡NTR的才是少數派嗎... 等等 所以說為什麼你都那麼清楚DLsite的排名啊?【Hololive中文精華】【沙花叉庫洛艾】",
+      "channel_name": "野生的全熟肉G / 野生のこんがり肉G",
+      "published_at": null,
+      "duration_seconds": 210,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "BvE_q5p02eQ",
+      "title": "【Romaji lyrics】一途(ichizu)・King Gnu【Sakamata Chloe/stream(2024/8/14)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 186,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "DJ98Nsw-h28",
+      "title": "虎鯨伸了舌頭....一瞬間以為聽到我家小狗在喘!【沙花叉クロヱ】【hololive精華】",
+      "channel_name": "沙花叉の可愛飼育員",
+      "published_at": null,
+      "duration_seconds": 66,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "IV0427Wzgdg",
+      "title": "【Romaji lyrics】ビビデバ(BIBBIDIBA)・星街すいせい(HoshimachiSuisei)【Sakamata Chloe/stream(2024/8/14)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 164,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "KLuDQ6UJ-vE",
+      "title": "【Romaji lyrics】SPECIALZ・King Gnu【Sakamata Chloe/stream(2024/8/14)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 236,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Mwba8ZgV10o",
+      "title": "Sakamata doesn't like NTR; she talks about the genres she prefers.",
+      "channel_name": "Hololive in English and Japanese",
+      "published_at": null,
+      "duration_seconds": 222,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "W4ritEAChRU",
+      "title": "素直でいい子【沙花叉クロヱ/さかまたクロエ/切り抜き/ホロライブ/hololive/holoX】#shorts",
+      "channel_name": "切り抜きするか【雨海ルカ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 22,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "gVRUxI-0tlk",
+      "title": "鯨：平時不做虧心事,半夜不怕鯨敲門!【沙花叉クロヱ】【hololive精華】",
+      "channel_name": "沙花叉の可愛飼育員",
+      "published_at": null,
+      "duration_seconds": 73,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "i5--S7wMn_k",
+      "title": "ざっしゅが!!!!【沙花叉クロヱ/さかまたクロエ/切り抜き/ホロライブ/hololive/holoX】#shorts",
+      "channel_name": "切り抜きするか【雨海ルカ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 11,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ldupdQSs4sc",
+      "title": "【歌詞付き】逆夢(Sakayume)・King Gnu【沙花叉クロヱ/歌枠(2024/8/14)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 309,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "szSPH-qeBS0",
+      "title": "【Romaji lyrics】I beg you・Aimer【Sakamata Chloe/stream(2024/8/14)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 269,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "tNImizE9c0k",
+      "title": "NTRについて語るさかまた【ホロライブ切り抜き/沙花叉クロヱ/秘密結社holoX】",
+      "channel_name": "ばさみ",
+      "published_at": null,
+      "duration_seconds": 257,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "u40sANu5Y50",
+      "title": "Chloe Saw Japan's R-18 Site's Ranking And It's Wild...",
+      "channel_name": "Hololive Clips",
+      "published_at": null,
+      "duration_seconds": 153,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "w3-b016",
   "source_generated_at": "2026-12-14T05:47:00Z"
 }

@@ -27,7 +27,7 @@
   "track_count": 11,
   "playable_track_count": 11,
   "talk_chapter_count": 6,
-  "clip_count": 0,
+  "clip_count": 7,
   "tracks": [
     {
       "track_index": 1,
@@ -272,7 +272,99 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "3FRViFV6jhg",
+      "title": "バースデーライブでの悔しかったことや、ししラミの圧倒的フォローなど裏話を話してくれる新衣装ねねち【ホロライブ/桃鈴ねね/切り抜き】",
+      "channel_name": "ホロ活【桃鈴ねね切り抜き】",
+      "published_at": null,
+      "duration_seconds": 658,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "TQ_A-zkEEmQ",
+      "title": "テンパった時のねねちとぺこら【ホロライブ切り抜き】",
+      "channel_name": "きりぬき研究所",
+      "published_at": null,
+      "duration_seconds": 757,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "_CYOC80Bi9M",
+      "title": "生誕LIVEで予定とは違う曲がセットされるトラブルが起きた時、舞台袖からししラミの応援があって救われたことを話すねねち【ホロライブ/切り抜き/VTuber/ 桃鈴ねね / 雪花ラミィ / 獅白ぼたん】",
+      "channel_name": "ホロライブ切り抜き・憩いのひととき",
+      "published_at": null,
+      "duration_seconds": 568,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "q559sJonvNA",
+      "title": "【ラミィちゃん誕生日記念2025】ここ1年で歌ったお歌まとめ【雪花ラミィ/切り抜き】",
+      "channel_name": "松ぼっくりタケシ",
+      "published_at": null,
+      "duration_seconds": 1560,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "v3uZFE9isrQ",
+      "title": "[ENG SUB] ライブでのトラブルも皆の助けに感謝するねねち Thanks for the trouble help!【桃鈴ねね/雪花ラミィ/獅白ぼたん/ホロライブ/切り抜き】",
+      "channel_name": "ホロライブをひとつまみ【holo clips】",
+      "published_at": null,
+      "duration_seconds": 486,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "w0JJBoHPnK4",
+      "title": "線上線下的反差太可愛,讓Nene決定一定要找兔子當生日Live的嘉賓!【桃鈴ねね/hololive 】【Vtuber遜炮中翻】",
+      "channel_name": "NENE社長の遜炮事務所Δ_所長",
+      "published_at": null,
+      "duration_seconds": 523,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "waf5ja6PTok",
+      "title": "ねねち誕生日ライブの人選の真実とんなたんをもっと好きになるみこち【さくらみこ/桃鈴ねね/姫森ルーナ/ホロライブ切り抜き】",
+      "channel_name": "にぇのP【ホロライブ切り抜きch】",
+      "published_at": null,
+      "duration_seconds": 391,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "w2-b025",
   "source_generated_at": "2026-12-14T03:38:43Z"
 }

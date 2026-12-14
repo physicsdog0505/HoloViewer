@@ -19,7 +19,7 @@
   "track_count": 31,
   "playable_track_count": 31,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 16,
   "tracks": [
     {
       "track_index": 1,
@@ -51,7 +51,34 @@
         "Amane Kanata"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "1WasOzO3gms",
+          "title": "【天音かなた】天使の歌声を持つ『ヴァンパイア』が可愛い!!【歌ってみた】",
+          "channel_name": "ビーバー【Vtuber切り抜き】",
+          "published_at": null,
+          "duration_seconds": 182,
+          "source_start_seconds": 730,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "JkQ0I3ME-DA",
+          "title": "【天音かなた/ホロライブ切り抜き】かなたんが歌う『ヴァンパイア』",
+          "channel_name": "ホロライブ切り抜きマスカット",
+          "published_at": null,
+          "duration_seconds": 207,
+          "source_start_seconds": 730,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 3,
@@ -291,7 +318,21 @@
         "Amane Kanata"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "gkUkcip0NKg",
+          "title": "【天音かなた】天使の歌ってくれた『グッバイ宣言』【歌ってみた】",
+          "channel_name": "ビーバー【Vtuber切り抜き】",
+          "published_at": null,
+          "duration_seconds": 173,
+          "source_start_seconds": 5504,
+          "attach_type": "track",
+          "track_index": 17,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 18,
@@ -307,7 +348,21 @@
         "Amane Kanata"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "gHV6MVEOBUo",
+          "title": "【星街すいせいx天音かなた】踊 (Odo) / Ado",
+          "channel_name": "Ernst",
+          "published_at": null,
+          "duration_seconds": 217,
+          "source_start_seconds": 5702,
+          "attach_type": "track",
+          "track_index": 18,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 19,
@@ -371,7 +426,21 @@
         "Amane Kanata"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "9lv92Sjri40",
+          "title": "Kanata - Pretender [Official髭男dism/Hololive ENG Sub]",
+          "channel_name": "subartapov",
+          "published_at": null,
+          "duration_seconds": 322,
+          "source_start_seconds": 7376,
+          "attach_type": "track",
+          "track_index": 22,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 23,
@@ -499,7 +568,21 @@
         "Amane Kanata"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "eGg7xAuTJoM",
+          "title": "【ホロライブ切り抜き】Ahoyで完璧にフラグ回収する天才かなたん【天音かなた】",
+          "channel_name": "みにホロ!",
+          "published_at": null,
+          "duration_seconds": 209,
+          "source_start_seconds": 10144,
+          "attach_type": "track",
+          "track_index": 30,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 31,
@@ -536,7 +619,138 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "-3okP332P7c",
+      "title": "歌枠で唐突に湊あくあのモノマネをしてリスナーを喜ばせるかなた【天音かなた】【湊あくあ】【歌枠】【ホロライブ切り抜き】",
+      "channel_name": "切り抜キング",
+      "published_at": null,
+      "duration_seconds": 92,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "3ewD9LI_kTQ",
+      "title": "【ENG Sub】Kanata's PERFECT IMPERSONATION of AQUA!! Atishi no koto suki sugi!? 【Hololive】",
+      "channel_name": "holoyume - ホロ夢",
+      "published_at": null,
+      "duration_seconds": 25,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "BTqiIB21LO4",
+      "title": "【6月第3週】今週のホロライブセンシティブまとめ【2021年6月13日(日)〜6月19日(土)】",
+      "channel_name": "Vつべの助かる切り抜き",
+      "published_at": null,
+      "duration_seconds": 895,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "FKrP3_FzeuI",
+      "title": "【31人の大好き♡】ホロライブ告白まとめ【切り抜き/hololive】",
+      "channel_name": "Vつべの助かる切り抜き",
+      "published_at": null,
+      "duration_seconds": 643,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "TyypEo94Vl8",
+      "title": "【天音メドレー】90万人耐久歌回(星期一晚上歌回合集)【作業用BGM】歌回剪輯【天音彼方】",
+      "channel_name": "天宮まや音楽盒",
+      "published_at": null,
+      "duration_seconds": 7882,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "XyG56BwJAxg",
+      "title": "歌枠なのに「踏んでください」って言うリスナーがいて困惑するかなた【天音かなた】【歌枠】【ホロライブ切り抜き】",
+      "channel_name": "切り抜キング",
+      "published_at": null,
+      "duration_seconds": 68,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "vtsp98o2B_k",
+      "title": "PP天使覺得自己很有品味!惡魔TOWA不這麼認為!【hololive中文】 【Vtuber精華】【天音彼方】 【常闇永遠】",
+      "channel_name": "角卷綿羊x赤井心豚牧場",
+      "published_at": null,
+      "duration_seconds": 190,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "wGelbHzhsNU",
+      "title": "かなたんが伝えてくれた愛まとめ💫【天音かなた/ホロライブ切り抜き】",
+      "channel_name": "カットライブ / CutLive",
+      "published_at": null,
+      "duration_seconds": 112,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "xBbHuOTvYs8",
+      "title": "(請開CC字幕)TOWA聽到天使模仿可可,也跟著模仿了一段大空昴!意外的很像!?【hololive中文】 【Vtuber精華】【天音彼方】 【常闇永遠】",
+      "channel_name": "角卷綿羊x赤井心豚牧場",
+      "published_at": null,
+      "duration_seconds": 235,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "xN7IFT2gvjU",
+      "title": "立場反轉!惡魔TOWA向天使彼方請教!該如何當個惡魔?!【hololive中文】 【Vtuber精華】【天音彼方】 【常闇永遠】",
+      "channel_name": "角卷綿羊x赤井心豚牧場",
+      "published_at": null,
+      "duration_seconds": 268,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b079",
   "source_generated_at": "2026-12-14T10:05:00Z"
 }

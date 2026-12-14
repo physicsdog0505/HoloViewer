@@ -19,7 +19,7 @@
   "track_count": 10,
   "playable_track_count": 10,
   "talk_chapter_count": 8,
-  "clip_count": 0,
+  "clip_count": 6,
   "tracks": [
     {
       "track_index": 1,
@@ -35,7 +35,21 @@
         "Sakamata Chloe"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "JUwjZK7I8FU",
+          "title": "【歌詞付き】テトリス(TETORIS)・柊マグネタイト(HiiragiMagnetite)【沙花叉クロヱ/歌枠(2025/1/23)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 142,
+          "source_start_seconds": 443,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 2,
@@ -99,7 +113,21 @@
         "Sakamata Chloe"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "sEbDOZCV4A4",
+          "title": "【歌詞付き】The Everlasting Guilty Crown・EGOIST【沙花叉クロヱ/歌枠(2025/1/23)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 320,
+          "source_start_seconds": 1940,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 6,
@@ -115,7 +143,21 @@
         "Sakamata Chloe"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "fUzH5CUfvd0",
+          "title": "【歌詞付き】唱(Show)・Ado【沙花叉クロヱ/歌枠(2025/1/23)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 198,
+          "source_start_seconds": 2434,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 7,
@@ -131,7 +173,21 @@
         "Sakamata Chloe"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "kZCu1k-AbqM",
+          "title": "【歌詞付き】だいしきゅーだいしゅき(DaishikyuDaisyuki)・femme fatale【沙花叉クロヱ/歌枠(2025/1/23)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 210,
+          "source_start_seconds": 2695,
+          "attach_type": "track",
+          "track_index": 7,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 8,
@@ -248,7 +304,34 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "7sbG_41-OjM",
+      "title": "【歌詞付き】だから僕は音楽を辞めた(moonlight)・ヨルシカ(yorushika)【沙花叉クロヱ/歌枠(2025/1/23)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 244,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "tRacpmm4NSs",
+      "title": "【歌詞付き】左右盲(Left-Right Confusion)・ヨルシカ(yorushika)【沙花叉クロヱ/歌枠(2025/1/23)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 272,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "w2-b030",
   "source_generated_at": "2026-12-14T04:46:00Z"
 }

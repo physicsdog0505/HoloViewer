@@ -19,7 +19,7 @@
   "track_count": 16,
   "playable_track_count": 16,
   "talk_chapter_count": 3,
-  "clip_count": 0,
+  "clip_count": 16,
   "tracks": [
     {
       "track_index": 1,
@@ -99,7 +99,21 @@
         "Tokoyami Towa"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "ghaPxzuwHhw",
+          "title": "摩訶不思議アドベンチャー (Makafushigi Adventure)  - 高橋洋樹 (Takahashi Hiroki) | Towa & Astel Mashup",
+          "channel_name": "Xanek / ザンネク Secondary Ch.",
+          "published_at": null,
+          "duration_seconds": 232,
+          "source_start_seconds": 1689,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 6,
@@ -131,7 +145,47 @@
         "Tokoyami Towa"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "ShEaUEgwQSA",
+          "title": "Hololive 4th Generation KINGs",
+          "channel_name": "礫川美玖の夫 かっこかりYDWDWDHDaegor 鋤田「すきだ」剣",
+          "published_at": null,
+          "duration_seconds": 140,
+          "source_start_seconds": 2433,
+          "attach_type": "track",
+          "track_index": 7,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "Ti8GfvW-1Xo",
+          "title": "KING - Kanaria | Towa & Astel Mashup",
+          "channel_name": "Xanek / ザンネク Secondary Ch.",
+          "published_at": null,
+          "duration_seconds": 147,
+          "source_start_seconds": 2433,
+          "attach_type": "track",
+          "track_index": 7,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "o7uBGY5Qkd4",
+          "title": "Recopilación de hololive cantando KING [23 voces] + karaoke | Hololive en español",
+          "channel_name": "holoducciones — hololive en español [RETIRADO]",
+          "published_at": null,
+          "duration_seconds": 3303,
+          "source_start_seconds": 2433,
+          "attach_type": "track",
+          "track_index": 7,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 8,
@@ -147,7 +201,99 @@
         "Tokoyami Towa"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "IPx5d9E8LEo",
+          "title": "Towa song list 1/4 A~F    Link to original stream【常闇トワ】【ホロライブ】【CUTOWA】【hololive】【Tokoyami Towa】",
+          "channel_name": "some",
+          "published_at": null,
+          "duration_seconds": 164,
+          "source_start_seconds": 2850,
+          "attach_type": "track",
+          "track_index": 8,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "Nn4palzSHTQ",
+          "title": "【35萬歌回/熟肉】對幼稚園園長歌聲著迷的小惡魔【常闇トワ/白銀ノエル/Hololive】",
+          "channel_name": "活著就是為了常闇永遠",
+          "published_at": null,
+          "duration_seconds": 177,
+          "source_start_seconds": 2850,
+          "attach_type": "track",
+          "track_index": 8,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "OUF76wnNkT8",
+          "title": "ハ~ワ行 トワ様歌リスト3/4 本配信へのリンク【トワイライヴ】【常闇トワ】【ホロライブ】【CUTOWA】",
+          "channel_name": "some",
+          "published_at": null,
+          "duration_seconds": 85,
+          "source_start_seconds": 2850,
+          "attach_type": "track",
+          "track_index": 8,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "TbKNm4BmyX8",
+          "title": "ア・カ行 トワ様歌リスト1/4 本配信へのリンク【トワイライヴ】【常闇トワ】【ホロライブ】【CUTOWA】",
+          "channel_name": "some",
+          "published_at": null,
+          "duration_seconds": 164,
+          "source_start_seconds": 2850,
+          "attach_type": "track",
+          "track_index": 8,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "U4tIg-hgbSI",
+          "title": "A~Z トワ様歌リスト4/4 本配信へのリンク【トワイライヴ】【常闇トワ】【ホロライブ】【CUTOWA】",
+          "channel_name": "some",
+          "published_at": null,
+          "duration_seconds": 161,
+          "source_start_seconds": 2850,
+          "attach_type": "track",
+          "track_index": 8,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "ajHRbBxg2RM",
+          "title": "Towa song list 2/4 G~L    Link to original stream 【常闇トワ】【ホロライブ】【CUTOWA】【hololive】【Tokoyami Towa】",
+          "channel_name": "some",
+          "published_at": null,
+          "duration_seconds": 101,
+          "source_start_seconds": 2850,
+          "attach_type": "track",
+          "track_index": 8,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "kGn91jr9MJY",
+          "title": "Towa song list 3/4  M~R    Link to original stream【常闇トワ】【ホロライブ】【CUTOWA】【hololive】【Tokoyami Towa】",
+          "channel_name": "some",
+          "published_at": null,
+          "duration_seconds": 85,
+          "source_start_seconds": 2850,
+          "attach_type": "track",
+          "track_index": 8,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 9,
@@ -227,7 +373,21 @@
         "Tokoyami Towa"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "fVY3LGqpnbw",
+          "title": "Tokoyami Towa canta Sakura - Ikimono Gakari [Sub-Español] [Hololive] [VTuber]",
+          "channel_name": "Otsalia",
+          "published_at": null,
+          "duration_seconds": 364,
+          "source_start_seconds": 5146,
+          "attach_type": "track",
+          "track_index": 13,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 14,
@@ -275,7 +435,21 @@
         "Tokoyami Towa"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "pNSThwfOz_8",
+          "title": "Towa-sama Sing 明日への手紙/手嶌葵  / Letter to tomorrow by Teshima aoi",
+          "channel_name": "Square Ch.",
+          "published_at": null,
+          "duration_seconds": 383,
+          "source_start_seconds": 6595,
+          "attach_type": "track",
+          "track_index": 16,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     }
   ],
   "talk_chapters": [
@@ -304,7 +478,47 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "GJjVNxLMN5Y",
+      "title": "[Hololive] Ultimate Pikachu Compilation",
+      "channel_name": "Docchi Docchi",
+      "published_at": null,
+      "duration_seconds": 74,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ffj9fpFDBo8",
+      "title": "Small Compilation of Kousui Versions [Hololive/EN Subbed]",
+      "channel_name": "IonXepH",
+      "published_at": null,
+      "duration_seconds": 340,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "x9KIjNBcaJk",
+      "title": "Tokoyami Towa canta Ashita e no tegami - Teshima Aoi [Sub-Español] [Hololive] [VTuber]",
+      "channel_name": "Otsalia",
+      "published_at": null,
+      "duration_seconds": 294,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b099",
   "source_generated_at": "2026-12-14T11:18:00Z"
 }

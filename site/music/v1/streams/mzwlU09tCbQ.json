@@ -19,7 +19,7 @@
   "track_count": 6,
   "playable_track_count": 6,
   "talk_chapter_count": 6,
-  "clip_count": 0,
+  "clip_count": 7,
   "tracks": [
     {
       "track_index": 1,
@@ -168,7 +168,99 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "1TejJZDj8_4",
+      "title": "【2023 新年占卜】狼媽根據AKI醬的卦象,掐指算出今年將會是非常忙碌的一年。【大神ミオ/大神澪】【アキロゼ/AkiRose/亞綺羅森】【HOLOLIVE中文】【HOLOLIVE中文】",
+      "channel_name": "【時坂】高性能ロボ子烤肉店【復健模式】",
+      "published_at": null,
+      "duration_seconds": 189,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Fr7skvPi1Pc",
+      "title": "AKI媽媽疑似喝醉失言了~ (部分內容煽情)【アキロゼ/AkiRose/亞綺羅森】【HOLOLIVE中文】【小酒館AKIROSE】",
+      "channel_name": "【時坂】高性能ロボ子烤肉店【復健模式】",
+      "published_at": null,
+      "duration_seconds": 137,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Qv_PLg2sT8I",
+      "title": "【10/25】ホロライブの昨日の見所まとめてみました【博衣こより・赤井はあと・ラプラス・戌神ころね・アキロゼ・白銀ノエル・さくらみこ/ホロライブ切り抜き】",
+      "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
+      "published_at": null,
+      "duration_seconds": 1255,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "S5AyRA5FCWA",
+      "title": "【アキロゼ】ホストのルイスを巡って場外乱闘まで始めるアキママとホワブリ【白上フブキ/鷹嶺ルイ/ホロライブ切り抜き】",
+      "channel_name": "Vを切り抜きたい",
+      "published_at": null,
+      "duration_seconds": 131,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "d2isofG_uFs",
+      "title": "Akirose will be always waiting #shorts",
+      "channel_name": "Murasaki Ringo Vtuber Events & Collabs",
+      "published_at": null,
+      "duration_seconds": 58,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "dTnTa-Hy37M",
+      "title": "アキちゃんがあるもののせいで配信ができず苦戦していた話【アキ・ローゼンタール/Aki Rosenthal/アキロゼ/ホロライブ/ホロライブ切り抜き】",
+      "channel_name": "ホロつべ(ホロライブ切り抜き)",
+      "published_at": null,
+      "duration_seconds": 152,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "uu8qj2-ZhVE",
+      "title": "媽媽光顧新開張的俱樂部,卻有隻貓娘在...【アキロゼ/AkiRose/亞綺羅森】【HOLOLIVE中文】【小酒館AKIROSE】",
+      "channel_name": "【時坂】高性能ロボ子烤肉店【復健模式】",
+      "published_at": null,
+      "duration_seconds": 234,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b036",
   "source_generated_at": "2026-12-14T06:05:00Z"
 }

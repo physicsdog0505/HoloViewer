@@ -20,7 +20,7 @@
   "track_count": 9,
   "playable_track_count": 9,
   "talk_chapter_count": 3,
-  "clip_count": 0,
+  "clip_count": 11,
   "tracks": [
     {
       "track_index": 1,
@@ -202,7 +202,151 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "3WEEG4HD-AA",
+      "title": "【歌詞付き】いかないで(Ikanaide)・想太(Sohta)【AZKi/HACHI/歌枠(2022/8/17)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 192,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "HqcFTNEQCFg",
+      "title": "【歌詞付き】光の向こうへ(HikarinoMukoue)・HACHI【AZKi/HACHI/歌枠(2022/8/17)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 328,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Ohf-uIOYb1A",
+      "title": "【歌詞付き】secret base~君がくれたもの(Kimi ga Kureta Mono)~・ZONE【AZKi/HACHI/歌枠(2022/8/17)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 319,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ZSS9TG91xRM",
+      "title": "【歌詞付き】いのち(inochi)・AZKi【AZKi/HACHI/歌枠(2022/8/17)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 271,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "c6E08k-9stQ",
+      "title": "【歌詞付き】The Everlasting Guilty Crown・EGOIST【AZKi/HACHI/歌枠(2022/8/17)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 325,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "iTsAkDHASK4",
+      "title": "當你的推其實很推你【Azki/hachi】【中文字幕】",
+      "channel_name": "ふみ / Fumi",
+      "published_at": null,
+      "duration_seconds": 76,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "jpV42LUUsRk",
+      "title": "【歌詞付き】春泥棒(harudorobou)・ヨルシカ(yorushika)【AZKi/HACHI/歌枠(2022/8/17)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 287,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "kXtnHXyQssI",
+      "title": "【歌詞付き】パレード(Parade)・ヨルシカ(yorushika)【AZKi/HACHI/歌枠(2022/8/17)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 300,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "lWu7cygYxLk",
+      "title": "【歌詞付き】変わらないもの(kawaranaimono)・奥華子(okunhanako)【AZKi/HACHI/歌枠(2022/8/17)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 281,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "q8MtP5RdYmM",
+      "title": "【Vtuber / 切り抜き】推しとのコラボ歌枠で限界化するはちたやかわいい【AZKi / HACHI】",
+      "channel_name": "初風",
+      "published_at": null,
+      "duration_seconds": 130,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "tePOLnB_EYY",
+      "title": "【歌詞付き】奈落の花(Naraku no Hana)・島みやえい子(ShimamiyaEiko)【AZKi/HACHI/歌枠(2022/8/17)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 302,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b040",
   "source_generated_at": "2026-12-14T08:07:00Z"
 }

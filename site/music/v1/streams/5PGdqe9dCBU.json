@@ -19,7 +19,7 @@
   "track_count": 7,
   "playable_track_count": 7,
   "talk_chapter_count": 1,
-  "clip_count": 0,
+  "clip_count": 6,
   "tracks": [
     {
       "track_index": 1,
@@ -115,7 +115,21 @@
         "Natsuiro Matsuri"
       ],
       "version_note": "個人委託製作偶像曲",
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "8a14BYgLy8g",
+          "title": "夏色まつりに3回もフラれるまつりす【ホロライブ切り抜き】",
+          "channel_name": "コアラの街【ホロライブ切り抜き】",
+          "published_at": null,
+          "duration_seconds": 106,
+          "source_start_seconds": 2910,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 7,
@@ -144,7 +158,73 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "-2Am_h7Yx8o",
+      "title": "【夏色まつり】心做し【歌枠】",
+      "channel_name": "404 Not Found",
+      "published_at": null,
+      "duration_seconds": 267,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "J0-NMMy7wug",
+      "title": "【夏色まつり】心理作用/心做し【歌枠/中日字幕】",
+      "channel_name": "Claudia Li [Holo翻譯站]",
+      "published_at": null,
+      "duration_seconds": 267,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "_QykEauP-0s",
+      "title": "🏮[烤肉影片]祭絲受到了三重打擊 已經被擊飛",
+      "channel_name": "桃源三橘義",
+      "published_at": null,
+      "duration_seconds": 141,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "tWIgn17cGw4",
+      "title": "[Vtuber歌回剪輯]心做し_夏色まつり[中日字幕](內有まつり給祭絲們的2020感謝)",
+      "channel_name": "上吐下瀉翻譯組【救回來了】",
+      "published_at": null,
+      "duration_seconds": 276,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "vFqU4caQuQA",
+      "title": "【白上吹雪/夏色祭】穿越時空的愛!就如同歌詞一般,2人居然因為意外奇蹟合唱創聖アクエリオン!?【左右聲道】【歌枠/中文字幕】【ホロライブ】",
+      "channel_name": "Hololive台灣應援烤肉屋",
+      "published_at": null,
+      "duration_seconds": 281,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b094",
   "source_generated_at": "2026-12-14T12:20:00Z"
 }

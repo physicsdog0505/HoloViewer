@@ -19,7 +19,7 @@
   "track_count": 24,
   "playable_track_count": 0,
   "talk_chapter_count": 0,
-  "clip_count": 0,
+  "clip_count": 31,
   "tracks": [
     {
       "track_index": 1,
@@ -35,7 +35,34 @@
         "Usada Pekora"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "W3Yd6jxZ0FA",
+          "title": "【MMD】キリトリセン (Cut-off Line/Kiritorisen) Short ver. - 40mP【兎田ぺこら】【歌詞中文翻譯】",
+          "channel_name": "Fir3k0",
+          "published_at": null,
+          "duration_seconds": 96,
+          "source_start_seconds": 677,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "rz85QatUEWM",
+          "title": "【中日字幕】キリトリセン【兎田ぺこら/兔田佩克拉/Usada Pekora/ホロライブ/Hololive】【Vtuber 中文翻譯】",
+          "channel_name": "Fir3k0",
+          "published_at": null,
+          "duration_seconds": 234,
+          "source_start_seconds": 677,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 2,
@@ -67,7 +94,21 @@
         "Usada Pekora"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "dwLyef77xMY",
+          "title": "AimerさんがTHE FIRST TAKEで歌った「カタオモイ」を大絶賛する、兎田ぺこら【ホロライブ切り抜き】",
+          "channel_name": "兎田ぺこら切り抜き製作所",
+          "published_at": null,
+          "duration_seconds": 65,
+          "source_start_seconds": 1494,
+          "attach_type": "track",
+          "track_index": 3,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 4,
@@ -83,7 +124,21 @@
         "Usada Pekora"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "9Sy2Y5aeTnY",
+          "title": "【Pekora 兔田佩克拉】踊 - Ado 秀了一下族長擅長的彈舌 最後忘詞開始即興亂唱  中日歌詞  (Hololive 兎田ぺこら/Usada Pekora/兔田佩可拉 歌枠)",
+          "channel_name": "【兔月露璐的秘密音樂盒】",
+          "published_at": null,
+          "duration_seconds": 137,
+          "source_start_seconds": 1838,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 5,
@@ -131,7 +186,21 @@
         "Usada Pekora"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "RguVmkQb9Rk",
+          "title": "【中日字幕】恋におちて【兎田ぺこら/兔田佩克拉/Usada Pekora/ホロライブ/Hololive】【Vtuber 中文翻譯】",
+          "channel_name": "Fir3k0",
+          "published_at": null,
+          "duration_seconds": 313,
+          "source_start_seconds": 2816,
+          "attach_type": "track",
+          "track_index": 7,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 8,
@@ -147,7 +216,21 @@
         "Usada Pekora"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "yNd-tthF2VA",
+          "title": "【中日字幕】One Last Kiss【兎田ぺこら/兔田佩克拉/Usada Pekora/ホロライブ/Hololive】【Vtuber 中文翻譯】",
+          "channel_name": "Fir3k0",
+          "published_at": null,
+          "duration_seconds": 256,
+          "source_start_seconds": 3229,
+          "attach_type": "track",
+          "track_index": 8,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 9,
@@ -195,7 +278,21 @@
         "Usada Pekora"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "7y4s_5wI9K4",
+          "title": "【中日字幕】Diamonds / PRINCESS PRINCESS【兎田ぺこら/兔田佩克拉/Usada Pekora/ホロライブ/Hololive】【Vtuber 中文翻譯】",
+          "channel_name": "Fir3k0",
+          "published_at": null,
+          "duration_seconds": 298,
+          "source_start_seconds": 4782,
+          "attach_type": "track",
+          "track_index": 11,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 12,
@@ -227,7 +324,21 @@
         "Usada Pekora"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "v66ftZ8WYto",
+          "title": "【Pekora 兔田佩克拉】Oath Sign (誓約之印) - LiSA《Fate/Zero》OP1  中日歌詞  (Hololive 兎田ぺこら/Usada Pekora/兔田佩可拉 歌枠)",
+          "channel_name": "【兔月露璐的秘密音樂盒】",
+          "published_at": null,
+          "duration_seconds": 240,
+          "source_start_seconds": 6172,
+          "attach_type": "track",
+          "track_index": 13,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 14,
@@ -275,7 +386,34 @@
         "Usada Pekora"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "Kp5GWBPJ9qY",
+          "title": "【中日字幕】LIFE / YUI【兎田ぺこら/兔田佩克拉/Usada Pekora/ホロライブ/Hololive】【Vtuber 中文翻譯】",
+          "channel_name": "Fir3k0",
+          "published_at": null,
+          "duration_seconds": 243,
+          "source_start_seconds": 7210,
+          "attach_type": "track",
+          "track_index": 16,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "w7DPKWWbeDo",
+          "title": "【ホロライブ切り抜き】YUIの「LIFE」を歌い、るしあが好きな曲だったことを思い出すぺこら【兎田ぺこら/hololive】",
+          "channel_name": "ぺこ抜きチャンネル",
+          "published_at": null,
+          "duration_seconds": 61,
+          "source_start_seconds": 7210,
+          "attach_type": "track",
+          "track_index": 16,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 17,
@@ -307,7 +445,21 @@
         "Usada Pekora"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "X2x3T86DFCQ",
+          "title": "【hololive歌】兔田佩克拉 唱: 千綿ヒデノリ「カサブタ」【兔田佩克拉/兎田ぺこら】",
+          "channel_name": "倫也君的烤肉生活【Hololive翻譯】",
+          "published_at": null,
+          "duration_seconds": 156,
+          "source_start_seconds": 7987,
+          "attach_type": "track",
+          "track_index": 18,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 19,
@@ -323,7 +475,21 @@
         "Usada Pekora"
       ],
       "version_note": "流田Project版",
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "o8w0H86d5ls",
+          "title": "【Pekora 兔田佩可拉】Butter-Fly 和田光司《數碼寶貝》第一季OP  回憶向  中日歌詞 (Hololive 兎田ぺこら Butterfly)",
+          "channel_name": "【兔月露璐的秘密音樂盒】",
+          "published_at": null,
+          "duration_seconds": 256,
+          "source_start_seconds": 8437,
+          "attach_type": "track",
+          "track_index": 19,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 20,
@@ -387,7 +553,34 @@
         "Usada Pekora"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "LgGe13VmCf0",
+          "title": "【中日字幕】明日への扉【兎田ぺこら/兔田佩克拉/Usada Pekora/ホロライブ/Hololive】【Vtuber 中文翻譯】",
+          "channel_name": "Fir3k0",
+          "published_at": null,
+          "duration_seconds": 295,
+          "source_start_seconds": 10021,
+          "attach_type": "track",
+          "track_index": 23,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "rT97q9D0vfU",
+          "title": "明日への扉【ホロライブ】#shorts",
+          "channel_name": "名無し",
+          "published_at": null,
+          "duration_seconds": 44,
+          "source_start_seconds": 10021,
+          "attach_type": "track",
+          "track_index": 23,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 24,
@@ -403,11 +596,234 @@
         "Usada Pekora"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "7Thnd-Ks8ZQ",
+          "title": "【中日字幕】月のワルツ【兎田ぺこら/兔田佩克拉/Usada Pekora/ホロライブ/Hololive】【Vtuber 中文翻譯】",
+          "channel_name": "Fir3k0",
+          "published_at": null,
+          "duration_seconds": 280,
+          "source_start_seconds": 10470,
+          "attach_type": "track",
+          "track_index": 24,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     }
   ],
   "talk_chapters": [],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "-IE9zWmxboU",
+      "title": "'神っぽいな'っぽい【ぺこら音頭】がクセになる!",
+      "channel_name": "Vtuber Clips",
+      "published_at": null,
+      "duration_seconds": 29,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "0789oSSFqTg",
+      "title": "何かクセになるぺこらの「神っぽいな」【ホロライブ切り抜き】",
+      "channel_name": "兎田ぺこら切り抜き製作所",
+      "published_at": null,
+      "duration_seconds": 57,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "3WxZSmZCr5Q",
+      "title": "リスナーにリクエストを募るも曲が食い違う、兎田ぺこら【ホロライブ切り抜き】",
+      "channel_name": "兎田ぺこら切り抜き製作所",
+      "published_at": null,
+      "duration_seconds": 90,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "3rl0F1s8lVo",
+      "title": "【あっそれ】兎田ぺこら節、\"神っぽいな\"がなんか癖になる#shorts【ホロライブ/切り抜き】【歌枠】",
+      "channel_name": "【切り抜き】兎田ぺこらをもっと広め隊",
+      "published_at": null,
+      "duration_seconds": 24,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "6vL4fA6jGn4",
+      "title": "佩克拉音頭：神っぽいな【兔田佩克拉】【Hololive中文翻譯】#Shorts",
+      "channel_name": "PEKO CUT",
+      "published_at": null,
+      "duration_seconds": 34,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "9_C5V9aG8k0",
+      "title": "オリジナリティがすご過ぎてリスナーを驚愕させた兎田ぺこらの神っぽいな【ホロライブ/ホロライブ切り抜き】",
+      "channel_name": "ホロライブの部屋【切り抜きch】",
+      "published_at": null,
+      "duration_seconds": 149,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "DAdC0zne5Kg",
+      "title": "노래를 부르다가 루시아가 떠올라 재차 언급해주는 페코라",
+      "channel_name": "페코마리しか勝たん!",
+      "published_at": null,
+      "duration_seconds": 64,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "StEL4xt-HCs",
+      "title": "ハモネプ大好きっ子だった、兎田ぺこら【ホロライブ切り抜き】",
+      "channel_name": "兎田ぺこら切り抜き製作所",
+      "published_at": null,
+      "duration_seconds": 123,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "URWOp1lu3Qg",
+      "title": "ホロライブ 90年代ジャンプアニソンメドレー",
+      "channel_name": "ホロライブゲーマーズ【切り抜き】",
+      "published_at": null,
+      "duration_seconds": 4283,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "VUJByaRwv1c",
+      "title": "【兎田ぺこら】沒電了",
+      "channel_name": "Xsou",
+      "published_at": null,
+      "duration_seconds": 104,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "firH8MXCe-E",
+      "title": "【Pekora 兔田佩克拉】The Biggest Dreamer 中日歌詞 #shorts",
+      "channel_name": "【兔月露璐的秘密音樂盒】",
+      "published_at": null,
+      "duration_seconds": 16,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "kBpk0IcROLE",
+      "title": "自分はアイドルと宣言するがその言葉に自分自身で笑ってしまう兎田ぺこら【ホロライブ/切り抜き】",
+      "channel_name": "VTuber速報",
+      "published_at": null,
+      "duration_seconds": 88,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "nD1sv8emQO8",
+      "title": "【面白まとめ】突如爆笑と照れを誘い出すホロメンのアカペラまとめ15選【ホロライブ切り抜き/湊あくあ/大神ミオ/姫森ルーナ/宝鐘マリン/兎田ぺこら/さくらみこ/天音かなた/SMOK】",
+      "channel_name": "ホロライブ切り抜きまとめ💫",
+      "published_at": null,
+      "duration_seconds": 1114,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "pQYa4Pau4CE",
+      "title": "Pekora 'God-ish'  ぺこらの「神っぽいな」っぽい【ぺこら音頭】がクセになる!",
+      "channel_name": "Vtuber Clips",
+      "published_at": null,
+      "duration_seconds": 43,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "xhUzwanx0a4",
+      "title": "Pekora already decided her starter for new Pokemon [ENG SUB] Usada Pekora clips",
+      "channel_name": "ADKch [Vtuber Translation Clips]",
+      "published_at": null,
+      "duration_seconds": 162,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "y1hkJI1eHLg",
+      "title": "【超難問】ほぼノーヒントで兎田ぺこらが思い出したいアニメを\"的中させる\"野うさぎが凄すぎるw【ホロライブ/切り抜き】【歌枠】",
+      "channel_name": "【切り抜き】兎田ぺこらをもっと広め隊",
+      "published_at": null,
+      "duration_seconds": 62,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b055",
   "source_generated_at": "2026-12-14T10:05:00Z"
 }

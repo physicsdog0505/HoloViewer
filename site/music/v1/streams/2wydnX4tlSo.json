@@ -19,7 +19,7 @@
   "track_count": 15,
   "playable_track_count": 15,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 1,
   "tracks": [
     {
       "track_index": 1,
@@ -280,7 +280,21 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "7iSjTz-jU_8",
+      "title": "深夜歌枠なのに替え歌ニコニコ老人会が始まってしまう尾丸ポルカ 【ホロライブ切り抜き/尾丸ポルカ】",
+      "channel_name": "ホロライブ切り抜き /みーちゃ",
+      "published_at": null,
+      "duration_seconds": 164,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b047",
   "source_generated_at": "2026-12-14T09:30:00Z"
 }

@@ -22,7 +22,7 @@
   "track_count": 13,
   "playable_track_count": 0,
   "talk_chapter_count": 0,
-  "clip_count": 0,
+  "clip_count": 6,
   "tracks": [
     {
       "track_index": 1,
@@ -208,7 +208,86 @@
     }
   ],
   "talk_chapters": [],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "Jy_iiZYPNBU",
+      "title": "【Part 2】 Hololive 3D Collabs in a Nutshell ~ ⭐️【Hololive/3D】",
+      "channel_name": "Yamu Ch。やむ",
+      "published_at": null,
+      "duration_seconds": 132,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Qc4AgWSI86M",
+      "title": "スバルとロボ子さんがイチャイチャしてるアーカイブを発掘してきました【大空スバル/ロボ子さん/ホロライブ切り抜き】",
+      "channel_name": "はやこじ2nd",
+      "published_at": null,
+      "duration_seconds": 71,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "WlFTkhZJNyU",
+      "title": "【Part 3】 Hololive 3D Collabs in a Nutshell~ ⭐️ 【Hololive/3D】",
+      "channel_name": "Yamu Ch。やむ",
+      "published_at": null,
+      "duration_seconds": 152,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "fBVZgty_4Gw",
+      "title": "シオンの謎の合いの手が面白すぎてツボるお嬢【紫咲シオン/百鬼あやめ/大空スバル/ロボ子さん/ホロライブ切り抜き】",
+      "channel_name": "はやこじ",
+      "published_at": null,
+      "duration_seconds": 60,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "otQM226eSjY",
+      "title": "Some Vtuber Clips #1",
+      "channel_name": "JK_Lucian",
+      "published_at": null,
+      "duration_seconds": 212,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "pnQCQiorNfY",
+      "title": "シオンの謎の合いの手が面白すぎてツボるお嬢【紫咲シオン/百鬼あやめ/大空スバル/ロボ子さん/ホロライブ切り抜き】",
+      "channel_name": "はやこじ2nd",
+      "published_at": null,
+      "duration_seconds": 68,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b111",
   "source_generated_at": "2026-12-14T11:42:00Z"
 }

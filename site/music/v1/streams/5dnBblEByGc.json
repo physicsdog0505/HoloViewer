@@ -19,7 +19,7 @@
   "track_count": 9,
   "playable_track_count": 9,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 5,
   "tracks": [
     {
       "track_index": 1,
@@ -35,7 +35,21 @@
         "赤井はあと"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "QJd_H8Z25RQ",
+          "title": "赤井はあと(Haachama) 夜に駆ける",
+          "channel_name": "島灰",
+          "published_at": null,
+          "duration_seconds": 274,
+          "source_start_seconds": 330,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 2,
@@ -131,7 +145,21 @@
         "赤井はあと"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "w9E0-BTAmGY",
+          "title": "【Hololive/赤井心】(米津玄師 + 菅田将暉) - 灰色と青 【歌枠/中日字幕】【ホロライブ】",
+          "channel_name": "Hololive台灣應援烤肉屋",
+          "published_at": null,
+          "duration_seconds": 330,
+          "source_start_seconds": 2654,
+          "attach_type": "track",
+          "track_index": 7,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 8,
@@ -184,7 +212,47 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "B-pgOwPOvtA",
+      "title": "【11/11】ホロライブの昨日の見所まとめてみました【桃鈴ねね・獅白ぼたん・姫森ルーナ・湊あくあ・尾丸ポルカ・赤井はあと・兎田ぺこら・夏色まつり・星街すいせい・宝鐘マリン・さくらみこ】",
+      "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
+      "published_at": null,
+      "duration_seconds": 642,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "SfkGZhgzjoo",
+      "title": "【ENG Sub】Akai Haato: First Employee of Haachama Construction【Hololive】",
+      "channel_name": "holoyume - ホロ夢",
+      "published_at": null,
+      "duration_seconds": 536,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "uWdSoNbOJlE",
+      "title": "【#4】今週のホロライブ面白シーン全員参戦!【11/7~11/13】",
+      "channel_name": "あーもんど ホロライブ切り抜き",
+      "published_at": null,
+      "duration_seconds": 78,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b100",
   "source_generated_at": "2026-12-14T11:15:00Z"
 }

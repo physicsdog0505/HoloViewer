@@ -19,7 +19,7 @@
   "track_count": 12,
   "playable_track_count": 0,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 9,
   "tracks": [
     {
       "track_index": 1,
@@ -99,7 +99,21 @@
         "湊あくあ"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "Qvs55QemJYQ",
+          "title": "多く語らないあくたんだが、このタイミングでシルシを選曲するところがエモい【ホロライブ切り抜き】",
+          "channel_name": "きりぬき研究所",
+          "published_at": null,
+          "duration_seconds": 37,
+          "source_start_seconds": 1682,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 6,
@@ -232,7 +246,112 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "0ihN9aIACTA",
+      "title": "소곤소곤 말하는 아쿠아 [홀로라이브 / 미나토 아쿠아]",
+      "channel_name": "칭찬은 메이드를 춤추게 한다",
+      "published_at": null,
+      "duration_seconds": 73,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ALxkHMjBUDA",
+      "title": "우파~ 우파~ [홀로라이브 / 미나토 아쿠아]",
+      "channel_name": "칭찬은 메이드를 춤추게 한다",
+      "published_at": null,
+      "duration_seconds": 31,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "U0Nle3-akw0",
+      "title": "レア回!?ASMRみたいな囁き声のあてぃし #shorts  #ホロライブ #湊あくあ #切り抜き  #切り抜きあくたん  #vtuber",
+      "channel_name": "あてぃしの!【切り抜きちゃんねる】",
+      "published_at": null,
+      "duration_seconds": 41,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Yv81YQuXXFw",
+      "title": "配信者には欠かせないの喉のケアについて話すあくたん【湊あくあ/ホロライブ】",
+      "channel_name": "あてぃしの!【切り抜きちゃんねる】",
+      "published_at": null,
+      "duration_seconds": 149,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Z5uPS-0HuhM",
+      "title": "World's Number 1 Cutest - Kagura Mea",
+      "channel_name": "GUSTI SDY",
+      "published_at": null,
+      "duration_seconds": 237,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "r6y6GaRncjs",
+      "title": "ホロ鯖ロスでマイクラニュースが待ち遠しい湊あくあと今回の企画への想いを語る兎田ぺこら【ホロライブ切り抜き】",
+      "channel_name": "Holocli Ch.-ほろくり-【ホロライブ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 808,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "uSw7Z8_GaoQ",
+      "title": "진짜 귀여운 아쿠땅의 신의상 [홀로라이브 / 미나토 아쿠아]",
+      "channel_name": "칭찬은 메이드를 춤추게 한다",
+      "published_at": null,
+      "duration_seconds": 249,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ygWC7q_ufEY",
+      "title": "【あくぺこまとめ】湊あくあと兎田ぺこらの短くて長くて濃い沢山の思い出【ホロライブ切り抜き】",
+      "channel_name": "Holocli Ch.-ほろくり-【ホロライブ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 10410,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "w3-b017",
   "source_generated_at": "2026-12-14T06:41:00Z"
 }

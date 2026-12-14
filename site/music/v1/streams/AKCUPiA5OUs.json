@@ -19,7 +19,7 @@
   "track_count": 10,
   "playable_track_count": 10,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 9,
   "tracks": [
     {
       "track_index": 1,
@@ -179,7 +179,21 @@
         "Takanashi Kiara"
       ],
       "version_note": "Fan-made chill remix by Umi Bisi, Encore",
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "GF22DtQUP6o",
+          "title": "【中文字幕】靜止的汽車也能傷人,火鷄店長親身經歷小心車門【Holol-EN/Takanashi Kiara/小鳥遊キアラ】",
+          "channel_name": "HoloClipper",
+          "published_at": null,
+          "duration_seconds": 148,
+          "source_start_seconds": 5300,
+          "attach_type": "track",
+          "track_index": 10,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     }
   ],
   "talk_chapters": [
@@ -200,7 +214,112 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "Ba7fH1IZ-Jk",
+      "title": "Kiara Sings HINOTORI Bossa Nova Version | Hololive EN",
+      "channel_name": "Yuriko Kun",
+      "published_at": null,
+      "duration_seconds": 192,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "O2k4yHqFpsI",
+      "title": "Kiara tells how a car almost made her lose her eye",
+      "channel_name": "Shoki",
+      "published_at": null,
+      "duration_seconds": 213,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "OQdJYXVDEko",
+      "title": "差點就失去了一隻眼睛的店長【Takanashi Kiara】 【hololiveEN】 【hololive中文字幕】",
+      "channel_name": "DD烤肉MAN",
+      "published_at": null,
+      "duration_seconds": 163,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "aG7YLTUzraI",
+      "title": "언제든지 듣기 좋은 키아라 노래모음 (Lo-fi & Bossa-nova Remix)",
+      "channel_name": "타카모리짱",
+      "published_at": null,
+      "duration_seconds": 3570,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "fPTR3lJ_N38",
+      "title": "Kiara Said Something That She Shouldn't have 【HololiveEN / Takanashi Kiara】",
+      "channel_name": "Flameium Ch.",
+      "published_at": null,
+      "duration_seconds": 124,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "rMMSofYBal0",
+      "title": "What's behind you? #shorts",
+      "channel_name": "AceQrown",
+      "published_at": null,
+      "duration_seconds": 27,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ww78ifiD6n4",
+      "title": "I Worry About Kiara...【Takanashi Kiara / Hololive EN】",
+      "channel_name": "Pudding Ch.",
+      "published_at": null,
+      "duration_seconds": 180,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ziWdBL0yvCg",
+      "title": "【Hey Gura】I just found out I'm adopted... LETS GOOO!【HololiveEN】",
+      "channel_name": "Ranivus Ch",
+      "published_at": null,
+      "duration_seconds": 56,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b073",
   "source_generated_at": "2026-12-14T09:40:00Z"
 }

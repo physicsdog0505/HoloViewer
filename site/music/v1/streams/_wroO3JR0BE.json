@@ -19,7 +19,7 @@
   "track_count": 4,
   "playable_track_count": 4,
   "talk_chapter_count": 5,
-  "clip_count": 0,
+  "clip_count": 7,
   "tracks": [
     {
       "track_index": 1,
@@ -35,7 +35,34 @@
         "Usada Pekora"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "XJlM8KNI2gU",
+          "title": "【二人合唱】【中日字幕】『名為喜歡的純情』Snow halation/µ's【hololive/兎田ぺこら/夏色まつり】",
+          "channel_name": "Ground Pound兔子洞",
+          "published_at": null,
+          "duration_seconds": 253,
+          "source_start_seconds": 210,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "yI7UwjnZr44",
+          "title": "【中日字幕】Snow Halation (雪色光暈)【兎田ぺこら/兔田佩克拉/Usada Pekora/ホロライブ/Hololive】【Vtuber 中文翻譯】【音源重製/Remastered】",
+          "channel_name": "Fir3k0",
+          "published_at": null,
+          "duration_seconds": 254,
+          "source_start_seconds": 210,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 2,
@@ -83,7 +110,21 @@
         "Usada Pekora"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "CDdh2cSlmV0",
+          "title": "Moonlight Densetsu (Pekoraoke)",
+          "channel_name": "Bakatare Subs",
+          "published_at": null,
+          "duration_seconds": 173,
+          "source_start_seconds": 1042,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     }
   ],
   "talk_chapters": [
@@ -128,7 +169,60 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "0BBSZ7rn6D8",
+      "title": "【ホロライブ切り抜き】心配されてた12/24に配信がなかった理由を話すぺこら【兎田ぺこら/hololive】",
+      "channel_name": "ぺこ抜きチャンネル",
+      "published_at": null,
+      "duration_seconds": 61,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "3Xmg7HKDUWQ",
+      "title": "【兎田ぺこら/兔田佩可拉】Peko醬聖誕夜晚上沒開台的真相..【Hololive中文】",
+      "channel_name": "【まる君】神奇圈 一人炙燒屋",
+      "published_at": null,
+      "duration_seconds": 71,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "DqpMPbML00o",
+      "title": "【兎田ぺこら】關於PEKO醬平安夜沒開台的原因。",
+      "channel_name": "秋元カイ",
+      "published_at": null,
+      "duration_seconds": 69,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ulyinw5kYOI",
+      "title": "被野兔質問聖誕夜為何沒開台,有口難言的佩克拉【兔田佩克拉】【Hololive中文翻譯】",
+      "channel_name": "PEKO CUT",
+      "published_at": null,
+      "duration_seconds": 54,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b060",
   "source_generated_at": "2026-12-14T10:15:00Z"
 }

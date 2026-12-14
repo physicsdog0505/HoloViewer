@@ -19,7 +19,7 @@
   "track_count": 6,
   "playable_track_count": 6,
   "talk_chapter_count": 4,
-  "clip_count": 0,
+  "clip_count": 5,
   "tracks": [
     {
       "track_index": 1,
@@ -152,7 +152,73 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "JcXAe2T5ipo",
+      "title": "𝐭𝐡𝐞 𝐦𝐨𝐦𝐞𝐧𝐭 𝐈𝐧𝐚 𝐭𝐮𝐫𝐧𝐬 𝐢𝐧𝐭𝐨 𝐀𝐦𝐞...",
+      "channel_name": "Kazuki ICh. 【Ame Clip】",
+      "published_at": null,
+      "duration_seconds": 50,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "RhnSVucaTT0",
+      "title": "So Basically Ame was Born with a Really High Ping!!!",
+      "channel_name": "Kazuki ICh. 【Ame Clip】",
+      "published_at": null,
+      "duration_seconds": 55,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "poyOlpFEe0U",
+      "title": "𝐀𝐦𝐞 : \"𝐈 𝐖𝐢𝐥𝐥 𝐃𝐨 𝐊𝐚𝐫𝐚𝐨𝐤𝐞 𝐈𝐟 𝐈 𝐋𝐨𝐬𝐭\", 𝐀𝐥𝐬𝐨 𝐀𝐦𝐞 𝐅𝐞𝐰 𝐌𝐢𝐧𝐮𝐭𝐞𝐬 𝐋𝐚𝐭𝐞𝐫 :",
+      "channel_name": "Kazuki ICh. 【Ame Clip】",
+      "published_at": null,
+      "duration_seconds": 57,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "qgottGCu8HU",
+      "title": "𝐈 𝐰𝐨𝐧𝐝𝐞𝐫 𝐰𝐡𝐞𝐫𝐞 𝐈𝐫𝐲𝐬 𝐥𝐞𝐚𝐫𝐧𝐞𝐝 𝐭𝐡𝐢𝐬 𝐟𝐫𝐨𝐦?",
+      "channel_name": "Kazuki ICh. 【Ame Clip】",
+      "published_at": null,
+      "duration_seconds": 48,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "v0vlQp6JFL0",
+      "title": "𝐀𝐦𝐞 : \"𝐒𝐚𝐧𝐝 𝐈𝐬 𝐖𝐚𝐲 𝐁𝐞𝐭𝐭𝐞𝐫\"",
+      "channel_name": "Kazuki ICh. 【Ame Clip】",
+      "published_at": null,
+      "duration_seconds": 50,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b028",
   "source_generated_at": "2026-12-14T11:00:00Z"
 }

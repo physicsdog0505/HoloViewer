@@ -27,7 +27,7 @@
   "track_count": 12,
   "playable_track_count": 12,
   "talk_chapter_count": 5,
-  "clip_count": 0,
+  "clip_count": 4,
   "tracks": [
     {
       "track_index": 1,
@@ -272,7 +272,60 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "2bKYIYC8-eo",
+      "title": "Moona says she sold her soul to sing for us",
+      "channel_name": "Karl's Clips",
+      "published_at": null,
+      "duration_seconds": 312,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "OyY4ufUp2AA",
+      "title": "TOP 10 CANTANTES DE HOLOLIVE (Hololive español)",
+      "channel_name": "Holodosis",
+      "published_at": null,
+      "duration_seconds": 927,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "h6ZDG0v5Tqw",
+      "title": "Akhirnya Moona 3D Lagi dan Gak Ekspek Member ID \"Eaa Eaa\" 😭",
+      "channel_name": "At Da Moment【 RORIN 】",
+      "published_at": null,
+      "duration_seconds": 178,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "wDPZlPH6QZ8",
+      "title": "【lyrics】Maze Town・A・ZU・NA【Moona Hoshinova/角巻わため/音乃瀬奏/3DLive(2025/2/15)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 263,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "w2-b028",
   "source_generated_at": "2026-12-14T03:58:00Z"
 }

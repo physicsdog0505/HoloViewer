@@ -19,7 +19,7 @@
   "track_count": 5,
   "playable_track_count": 5,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 17,
   "tracks": [
     {
       "track_index": 1,
@@ -83,7 +83,21 @@
         "儒烏風亭らでん"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "lYmCUisBsBM",
+          "title": "【歌枠】メトロポリタン美術館/儒烏風亭らでん(大貫  妙子)",
+          "channel_name": "Blue Novel【小説紹介】",
+          "published_at": null,
+          "duration_seconds": 137,
+          "source_start_seconds": 786,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 5,
@@ -120,7 +134,216 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "0CAykJlTZLk",
+      "title": "【Emotional】 Christmas Singing Session at Juroufuutei Raden!",
+      "channel_name": "hololive-translate-clips",
+      "published_at": null,
+      "duration_seconds": 160,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "75ajQYSXS-4",
+      "title": "【歌枠】死神/儒烏風亭らでん(米津 玄師)",
+      "channel_name": "Blue Novel【小説紹介】",
+      "published_at": null,
+      "duration_seconds": 187,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "A6c9QM2DJ8k",
+      "title": "The Song of Jurufutei Raden is Too Great for Christmas!",
+      "channel_name": "hololive-translate-clips",
+      "published_at": null,
+      "duration_seconds": 316,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "I-CTPFkh9W0",
+      "title": "[Christmas] The Singing Stream of Juroufuutei Raden is Amazing!",
+      "channel_name": "hololive-translate-clips",
+      "published_at": null,
+      "duration_seconds": 232,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "NcDuE27aTkg",
+      "title": "The Best Singing Voice of Juroufuutei Raden at Christmas!",
+      "channel_name": "hololive-translate-clips",
+      "published_at": null,
+      "duration_seconds": 233,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "PACpX3Uuqq4",
+      "title": "Singing: Christmas Song Stream by Jurufutei Raden!",
+      "channel_name": "hololive-translate-clips",
+      "published_at": null,
+      "duration_seconds": 284,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "TtSuMD_c1ls",
+      "title": "The Song of Juroufuutei Raden is Too Amazing for Christmas!",
+      "channel_name": "hololive-translate-clips",
+      "published_at": null,
+      "duration_seconds": 64,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Ua2EHJUbm9I",
+      "title": "【クリスマス】儒烏風亭らでんの歌がヤバすぎる!!",
+      "channel_name": "hololive-translate-clips",
+      "published_at": null,
+      "duration_seconds": 172,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "V8Sd5rSdhNo",
+      "title": "The Singing of Jurufutei Raden is Too Amazing for Christmas!",
+      "channel_name": "hololive-translate-clips",
+      "published_at": null,
+      "duration_seconds": 173,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "YORIfdAy_5Q",
+      "title": "The Best Singing Voice of Juroufuutei Raden for Christmas!",
+      "channel_name": "hololive-translate-clips",
+      "published_at": null,
+      "duration_seconds": 201,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "hQdhXyazFw4",
+      "title": "【Emotional】 Christmas Singing Stream by Juroufuutei Raden",
+      "channel_name": "hololive-translate-clips",
+      "published_at": null,
+      "duration_seconds": 226,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "iguWC0VthSY",
+      "title": "【クリスマス】The Song of Jurufuutei Raden is Amazing!",
+      "channel_name": "hololive-translate-clips",
+      "published_at": null,
+      "duration_seconds": 114,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "jEYATsl3800",
+      "title": "The Song of Juroufuutei Raden is Too Amazing for Christmas!",
+      "channel_name": "hololive-translate-clips",
+      "published_at": null,
+      "duration_seconds": 123,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "n2yHCmqyUMw",
+      "title": "【Emotional】 Christmas Singing Stream by Juruwufutei Raden!",
+      "channel_name": "hololive-translate-clips",
+      "published_at": null,
+      "duration_seconds": 140,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "piBw7wyIRIU",
+      "title": "Christmas: The Singing Voice of Jurufutei Raden is Amazing!",
+      "channel_name": "hololive-translate-clips",
+      "published_at": null,
+      "duration_seconds": 298,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "uJ9q7-1ob7E",
+      "title": "The Best Song by Raden from Jurufuutei for Christmas!",
+      "channel_name": "hololive-translate-clips",
+      "published_at": null,
+      "duration_seconds": 327,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "w3-b001",
   "source_generated_at": "2026-12-14T02:23:00Z"
 }

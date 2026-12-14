@@ -19,7 +19,7 @@
   "track_count": 12,
   "playable_track_count": 12,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 2,
   "tracks": [
     {
       "track_index": 1,
@@ -232,7 +232,34 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "7huxsO95PEg",
+      "title": "【IRyS】出道三週年大快樂!!!|時隔一年 這次限量親簽套組又秒殺!?【中文字幕】【hololive剪輯翻譯】",
+      "channel_name": "Evan W.《IRyS Only》",
+      "published_at": null,
+      "duration_seconds": 107,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "zqBWFJZiFBs",
+      "title": "IRyS talks about the BL Manga made by IRyStocrats【IRyS】",
+      "channel_name": "Myth CH",
+      "published_at": null,
+      "duration_seconds": 70,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "w3-b014",
   "source_generated_at": "2026-12-14T05:40:00Z"
 }

@@ -19,7 +19,7 @@
   "track_count": 5,
   "playable_track_count": 5,
   "talk_chapter_count": 5,
-  "clip_count": 0,
+  "clip_count": 1,
   "tracks": [
     {
       "track_index": 1,
@@ -144,7 +144,21 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "0LHc_ZwAETw",
+      "title": "점점 세뇌가 풀려가는 아쿠아 [홀로라이브 / 미나토 아쿠아]",
+      "channel_name": "칭찬은 메이드를 춤추게 한다",
+      "published_at": null,
+      "duration_seconds": 76,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b004",
   "source_generated_at": "2026-12-14T05:55:00Z"
 }

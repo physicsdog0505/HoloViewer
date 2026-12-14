@@ -19,7 +19,7 @@
   "track_count": 14,
   "playable_track_count": 14,
   "talk_chapter_count": 3,
-  "clip_count": 0,
+  "clip_count": 5,
   "tracks": [
     {
       "track_index": 1,
@@ -163,7 +163,21 @@
         "Hakos Baelz"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "YINd8Zidsmo",
+          "title": "Hakos Baelz Sings Suisei's 灼熱にて純情/Shakunetsu Nite Junjou(wii-wii-woo)",
+          "channel_name": "Rayzorexe",
+          "published_at": null,
+          "duration_seconds": 227,
+          "source_start_seconds": 4546,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 10,
@@ -272,7 +286,60 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "JR_LwXBCeB8",
+      "title": "생일 라이브 공지하다가 울음터진 감동땃쥐",
+      "channel_name": "뭄메이 물적분할",
+      "published_at": null,
+      "duration_seconds": 169,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Ry2ALb6yMHQ",
+      "title": "[Бейраль, день 24] Бей стала настоящим айдолом! [RUS SUB]",
+      "channel_name": "Emotional Nito",
+      "published_at": null,
+      "duration_seconds": 170,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "V373uu6tPsU",
+      "title": "念願の3D誕生日ライブの告知をして想いを語るハコ太郎【日英両字幕】",
+      "channel_name": "ホロガイドン 英語解説チャンネル",
+      "published_at": null,
+      "duration_seconds": 173,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "kYvElHPpvzE",
+      "title": "Bae dancing in the kitchen",
+      "channel_name": "Kanauru",
+      "published_at": null,
+      "duration_seconds": 13,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "w3-b022",
   "source_generated_at": "2026-12-14T07:28:00Z"
 }

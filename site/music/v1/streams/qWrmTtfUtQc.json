@@ -19,7 +19,7 @@
   "track_count": 7,
   "playable_track_count": 7,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 6,
   "tracks": [
     {
       "track_index": 1,
@@ -115,7 +115,21 @@
         "桐生ココ"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "eLT7Rq4A9Pw",
+          "title": "【Kiryu Coco】Sings YOASOBI Racing into the Night",
+          "channel_name": "RexxDroid [Vtuber Clips]",
+          "published_at": null,
+          "duration_seconds": 283,
+          "source_start_seconds": 2850,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 7,
@@ -152,7 +166,73 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "AIONFRAqiYc",
+      "title": "Coco's Feet Compilation: The Sequel",
+      "channel_name": "Rizulix",
+      "published_at": null,
+      "duration_seconds": 40,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Qf80nrst0hQ",
+      "title": "【Kiryu Coco】Minecraft Villager impersonation",
+      "channel_name": "RexxDroid [Vtuber Clips]",
+      "published_at": null,
+      "duration_seconds": 35,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "T2P7phHB0Mk",
+      "title": "【Kiryu Coco Dragon Noises】19.Epic Gamer Moment",
+      "channel_name": "Felix172【Coco Clips Only】",
+      "published_at": null,
+      "duration_seconds": 3,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "iRDDrgR9Vv8",
+      "title": "【Kiryu Coco】Feet Compilation 2021",
+      "channel_name": "Felix172【Coco Clips Only】",
+      "published_at": null,
+      "duration_seconds": 28,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "uPCyQSTwqJg",
+      "title": "Kiryu Coco Karaoke Playlist 2021 - Best Japanese Songs Collection 【桐生ココ】2021歌枠ベスト28曲",
+      "channel_name": "Felix172【Coco Clips Only】",
+      "published_at": null,
+      "duration_seconds": 7213,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b084",
   "source_generated_at": "2026-12-14T10:25:00Z"
 }

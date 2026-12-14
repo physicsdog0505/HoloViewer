@@ -19,7 +19,7 @@
   "track_count": 9,
   "playable_track_count": 9,
   "talk_chapter_count": 3,
-  "clip_count": 0,
+  "clip_count": 2,
   "tracks": [
     {
       "track_index": 1,
@@ -131,7 +131,21 @@
         "Kazama Iroha"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "4tCqXBPT4y8",
+          "title": "【いろはス】いーあーるふぁんくらぶ 1 2 fanclub 中日字幕【風真いろは/ラブラス・ダークネス  ホロライブ 歌ってみた】",
+          "channel_name": "YESYMD ALTER",
+          "published_at": null,
+          "duration_seconds": 241,
+          "source_start_seconds": 3137,
+          "attach_type": "track",
+          "track_index": 7,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 8,
@@ -192,7 +206,21 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "Ep5PsAJlkZ4",
+      "title": "【ホロメンとあの頃に戻れる】懐メロシリーズ・Part9〈12年・13年〉",
+      "channel_name": "ホロライブゲーマーズ【切り抜き】",
+      "published_at": null,
+      "duration_seconds": 9898,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b020",
   "source_generated_at": "2026-12-14T09:49:00Z"
 }

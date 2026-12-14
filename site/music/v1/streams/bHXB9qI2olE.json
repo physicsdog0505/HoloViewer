@@ -23,7 +23,7 @@
   "track_count": 10,
   "playable_track_count": 10,
   "talk_chapter_count": 4,
-  "clip_count": 0,
+  "clip_count": 14,
   "tracks": [
     {
       "track_index": 1,
@@ -190,7 +190,21 @@
         "AZKi"
       ],
       "version_note": "新曲預告片段",
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "Vqolek72Xe8",
+          "title": "AZKi女王施壓瞬間  #hololive #hololive精華 #vtuber中文 #hololive中文  #AZKi",
+          "channel_name": "ふみ / Fumi",
+          "published_at": null,
+          "duration_seconds": 39,
+          "source_start_seconds": 3570,
+          "attach_type": "track",
+          "track_index": 10,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     }
   ],
   "talk_chapters": [
@@ -227,7 +241,177 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "2wCBkYm0NG8",
+      "title": "千本桜 - 黒うさP【AZKi】【歌詞中文翻譯】",
+      "channel_name": "Fir3k0",
+      "published_at": null,
+      "duration_seconds": 251,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "37fOxFrQ83o",
+      "title": "【歌詞付き】夢想歌(Musouka)・Suara【AZKi/白上フブキ/3DLive(2024/11/15)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 248,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "GnLCrYAG4Lc",
+      "title": "晩餐歌 - tuki.【AZKi】【歌詞中文翻譯】",
+      "channel_name": "Fir3k0",
+      "published_at": null,
+      "duration_seconds": 219,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "JCEwLy_ErF8",
+      "title": "【歌詞付き】ネコカブリーナ(Nekocabrina)・猫又おかゆ(nekomata okayu)【AZKi/猫又おかゆ/3DLive(2024/11/15)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 187,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ONONLrqwX4Q",
+      "title": "夢想歌 - Suara【AZKi/白上フブキ】【歌詞中文翻譯】",
+      "channel_name": "Fir3k0",
+      "published_at": null,
+      "duration_seconds": 252,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "PYJyiAyRxns",
+      "title": "【歌詞付き】ぺこらんだむぶれいん!(Pekorandamuburein!)・兎田ぺこら(usadapekora)【AZKi/兎田ぺこら/3DLive(2024/11/15)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 248,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "QKGQFnd7gsU",
+      "title": "【歌詞付き】千本桜(senbonsakura)・黒うさP(kurousap)【AZKi/3DLive(2024/11/15)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 241,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "dr-Ja4CfUyY",
+      "title": "【歌詞付き】晩餐歌(Bansanka)・tuki.【AZKi/3DLive(2024/11/15)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 216,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "f4p5G4xQ8Jw",
+      "title": "【歌詞付き】神っぽいな(kamippoina)・ピノキオピー(pinokiop)【AZKi/猫又おかゆ/兎田ぺこら/3DLive(2024/11/15)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 202,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "fxTSuqH1uko",
+      "title": "【歌詞付き】檄!帝国華撃団(geki!teikokukagekidan)・真宮寺さくら(shingujisakura)【AZKi/3DLive(2024/11/15)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 180,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "qDRiUdheQvs",
+      "title": "【歌詞付き】渡月橋〜君想ふ〜(Togetsukyou〜KimiOmofu〜)・倉木麻衣(KurakiMai)【AZKi/3DLive(2024/11/15)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 243,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "r87fKTD0ki8",
+      "title": "【歌詞付き】回レ!雪月花(Maware!Setsugestuka)・歌組雪月花(UtagumiSetsugestuka)【AZKi/白上フブキ/宝鐘マリン/3DLive(2024/11/15)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 232,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "vnkqPaFtK3U",
+      "title": "【11月15日】ホロライブ草コメントランキング TOP10 Hololive funny moments ※ネタバレあり",
+      "channel_name": "ホロライブの草コメ",
+      "published_at": null,
+      "duration_seconds": 611,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "w3-b006",
   "source_generated_at": "2026-12-13T19:50:00Z"
 }

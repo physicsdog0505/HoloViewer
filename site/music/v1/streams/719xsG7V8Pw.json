@@ -19,7 +19,7 @@
   "track_count": 12,
   "playable_track_count": 12,
   "talk_chapter_count": 5,
-  "clip_count": 0,
+  "clip_count": 7,
   "tracks": [
     {
       "track_index": 1,
@@ -35,7 +35,21 @@
         "Aki Rosenthal"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "qQl7i6i2QAE",
+          "title": "Sekai ni hitotsu dake no hana with MC (Romaji and ENG sub) Aki Rosenthal / Hololive",
+          "channel_name": "Vikanya",
+          "published_at": null,
+          "duration_seconds": 353,
+          "source_start_seconds": 574,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 2,
@@ -131,7 +145,21 @@
         "Aki Rosenthal"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "1Yb4tQ_ESu8",
+          "title": "マジンガーZvsみこち、ぺこら、メルメル※セリフ、必殺技、ホロメンの歌付き【ホロライブ切り抜き/さくらみこ/兎田ぺこら/夜空メル/ソウルキャリバー/マジンガーZ/ころね/フレア/アキロゼ/フワモコ】",
+          "channel_name": "のんびりホロぴっく【ホロライブ切り抜き】",
+          "published_at": null,
+          "duration_seconds": 557,
+          "source_start_seconds": 3420,
+          "attach_type": "track",
+          "track_index": 7,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 8,
@@ -256,7 +284,73 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "5d9FOm2NQg0",
+      "title": "Ashino-san's Akiano! (Aki Rosenthal/アシノ)",
+      "channel_name": "Vikanya",
+      "published_at": null,
+      "duration_seconds": 58,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Zq2tVERupjc",
+      "title": "A daily dose of Akirose #62 (Sea of Miracles)",
+      "channel_name": "Murasaki Ringo Vtuber Events & Collabs",
+      "published_at": null,
+      "duration_seconds": 256,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "bQYVVHfVghA",
+      "title": "Two times Ringo-chan crashed Aki's stream during critical moments feat Tora-kun the \"Dog\" (Hololive)",
+      "channel_name": "Vikanya",
+      "published_at": null,
+      "duration_seconds": 190,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ouppJzlhG4E",
+      "title": "A daily dose of Akirose #44 (500k special)",
+      "channel_name": "Murasaki Ringo Vtuber Events & Collabs",
+      "published_at": null,
+      "duration_seconds": 213,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "pjwJgpC0R0g",
+      "title": "A daily dose of Akirose #25",
+      "channel_name": "Murasaki Ringo Vtuber Events & Collabs",
+      "published_at": null,
+      "duration_seconds": 282,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b093",
   "source_generated_at": "2026-12-14T12:20:00Z"
 }

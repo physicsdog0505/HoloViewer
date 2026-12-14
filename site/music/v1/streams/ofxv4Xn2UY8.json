@@ -19,7 +19,7 @@
   "track_count": 10,
   "playable_track_count": 10,
   "talk_chapter_count": 5,
-  "clip_count": 0,
+  "clip_count": 20,
   "tracks": [
     {
       "track_index": 1,
@@ -115,7 +115,21 @@
         "湊あくあ"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "6KAPC5FaGy0",
+          "title": "Blend S Suisei's Surprise",
+          "channel_name": "Hololive Omnifarious",
+          "published_at": null,
+          "duration_seconds": 14,
+          "source_start_seconds": 2511,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 7,
@@ -179,7 +193,177 @@
         "湊あくあ"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "1bUtjO_AOnE",
+          "title": "阿夸畢業紀念影片 最後的調色盤 #あくあ色ぱれっと 2020-2024【湊あくあ】【湊阿庫婭】【ホロライブ】【Hololive中文精華】",
+          "channel_name": "銀河翻譯Man[三個単推し]",
+          "published_at": null,
+          "duration_seconds": 281,
+          "source_start_seconds": 4258,
+          "attach_type": "track",
+          "track_index": 10,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "4rqPYdGb2Y0",
+          "title": "落ち込んでいたけどみんなのリプライを見て元気づけられ感謝するあくあちゃん【湊あくあ/ホロライブ】",
+          "channel_name": "あてぃしの!【切り抜きちゃんねる】",
+          "published_at": null,
+          "duration_seconds": 166,
+          "source_start_seconds": 4258,
+          "attach_type": "track",
+          "track_index": 10,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "8rmG3ljlO5U",
+          "title": "The Adventure of 44.5 and Minato Aqua",
+          "channel_name": "Daily Dose of Vtuber",
+          "published_at": null,
+          "duration_seconds": 286,
+          "source_start_seconds": 4258,
+          "attach_type": "track",
+          "track_index": 10,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "CPIBb6rkAb8",
+          "title": "D4DJ手遊連動被廠商玩體重梗,讓洋蔥氣噗噗【hololive/湊あくあ】",
+          "channel_name": "lol HotDog",
+          "published_at": null,
+          "duration_seconds": 235,
+          "source_start_seconds": 4258,
+          "attach_type": "track",
+          "track_index": 10,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "EO4LEnrAerM",
+          "title": "【湊あくあ】あくあ色ぱれっと【歌枠/中日字幕】",
+          "channel_name": "Claudia Li [Holo翻譯站]",
+          "published_at": null,
+          "duration_seconds": 274,
+          "source_start_seconds": 4258,
+          "attach_type": "track",
+          "track_index": 10,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "H9gebz7ABiE",
+          "title": "配信後もずっとチャット欄にいる湊あくあ",
+          "channel_name": "切り抜きすぎて",
+          "published_at": null,
+          "duration_seconds": 600,
+          "source_start_seconds": 4258,
+          "attach_type": "track",
+          "track_index": 10,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "R3svHFdedlU",
+          "title": "5億年ぶりにホログラに出演した感想を語るあくあちゃん【湊あくあ/ホロライブ】",
+          "channel_name": "あてぃしの!【切り抜きちゃんねる】",
+          "published_at": null,
+          "duration_seconds": 117,
+          "source_start_seconds": 4258,
+          "attach_type": "track",
+          "track_index": 10,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "bSY9yo_IYL0",
+          "title": "【にじホロ】湊あくあと月ノ美兎の恋の違い【ホロライブ/にじさんじ/切り抜き】",
+          "channel_name": "あいらV【Vtuber切り抜き】",
+          "published_at": null,
+          "duration_seconds": 14,
+          "source_start_seconds": 4258,
+          "attach_type": "track",
+          "track_index": 10,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "dopy9WU5ocI",
+          "title": "バレンタインボイスを聞かれたくないあくあちゃん【湊あくあ/ホロライブ】",
+          "channel_name": "あてぃしの!【切り抜きちゃんねる】",
+          "published_at": null,
+          "duration_seconds": 307,
+          "source_start_seconds": 4258,
+          "attach_type": "track",
+          "track_index": 10,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "kKYUkwLm8YI",
+          "title": "【ホロライブ切り抜き】勝手にデュエットにさせて頂いた【湊あくあ/紫咲シオン】#あくあ色パレット",
+          "channel_name": "ホロライブ切り抜きヤマト",
+          "published_at": null,
+          "duration_seconds": 271,
+          "source_start_seconds": 4258,
+          "attach_type": "track",
+          "track_index": 10,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "m4juNDx9EN0",
+          "title": "みんながあてぃしのこと好きすぎなんだけど!(思い込みの狂気)【湊あくあ/ホロライブ】",
+          "channel_name": "あてぃしの!【切り抜きちゃんねる】",
+          "published_at": null,
+          "duration_seconds": 432,
+          "source_start_seconds": 4258,
+          "attach_type": "track",
+          "track_index": 10,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "s50mg4Mg8L4",
+          "title": "【 歌 】 ⚓ 湊あくあ x 🌙 紫咲シオン 「 #あくあ色ぱれっと / #むらさき色ぱれっと 」  VTuber | ホロライブ | 切り抜き | てぃてぃ | 歌ってみた | コラボ | あくシオ",
+          "channel_name": "RobBot AI",
+          "published_at": null,
+          "duration_seconds": 284,
+          "source_start_seconds": 4258,
+          "attach_type": "track",
+          "track_index": 10,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "tN-RUMq4Qy4",
+          "title": "コラボしたゲームでも体重をいじられるあくあちゃん【湊あくあ/ホロライブ】",
+          "channel_name": "あてぃしの!【切り抜きちゃんねる】",
+          "published_at": null,
+          "duration_seconds": 177,
+          "source_start_seconds": 4258,
+          "attach_type": "track",
+          "track_index": 10,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     }
   ],
   "talk_chapters": [
@@ -224,7 +408,86 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "-NrNMv1505s",
+      "title": "【ENG Sub】Aqua's comeback stream - Rollercoaster of emotions【Hololive】",
+      "channel_name": "holoyume - ホロ夢",
+      "published_at": null,
+      "duration_seconds": 1091,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "4ao2dWpTSyo",
+      "title": "Everyone likes Aqua too much!!! 【Hololive/ENG Sub】",
+      "channel_name": "Hololive are Idols [TL]",
+      "published_at": null,
+      "duration_seconds": 95,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "AzRVVL-9Fvc",
+      "title": "【ホロライブ切り抜き】ホロメンによる個性豊かなバレンタイン配信2021【23名】",
+      "channel_name": "ホロライブ切り抜きヤマト",
+      "published_at": null,
+      "duration_seconds": 611,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "OLUBzbK5aec",
+      "title": "【ENG Sub】Iofi does FULL COMBO Aqua song in rythm game + FULL AQUA REACTION - D4DJ【Hololive】",
+      "channel_name": "holoyume - ホロ夢",
+      "published_at": null,
+      "duration_seconds": 237,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "cbHEUkDNDS0",
+      "title": "【Vtuber Sub Indo】Valentine Day Kiss",
+      "channel_name": "VSI",
+      "published_at": null,
+      "duration_seconds": 152,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "uXz-4WsfFis",
+      "title": "【湊あくあ】幻化成風/風になる【歌枠/中日字幕】",
+      "channel_name": "Claudia Li [Holo翻譯站]",
+      "published_at": null,
+      "duration_seconds": 282,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b089",
   "source_generated_at": "2026-12-14T10:55:00Z"
 }

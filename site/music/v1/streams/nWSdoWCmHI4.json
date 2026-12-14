@@ -19,7 +19,7 @@
   "track_count": 10,
   "playable_track_count": 10,
   "talk_chapter_count": 11,
-  "clip_count": 0,
+  "clip_count": 26,
   "tracks": [
     {
       "track_index": 1,
@@ -67,7 +67,21 @@
         "Mori Calliope"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "66ngml2n4Bg",
+          "title": "Takamori - Mantra Hujan by Kobo Kanaeru (Mommy Kiwawa x Mori Uncle Dad) [ID/EN Lyric]",
+          "channel_name": "Ninja Shark clips",
+          "published_at": null,
+          "duration_seconds": 109,
+          "source_start_seconds": 1661,
+          "attach_type": "track",
+          "track_index": 3,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 4,
@@ -83,7 +97,34 @@
         "Mori Calliope"
       ],
       "version_note": "獻給九十九佐命的致意演唱",
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "ZJd6Odn4IqA",
+          "title": "Calli Sings Astrogirl by Tsukumo Sana",
+          "channel_name": "P1XLE",
+          "published_at": null,
+          "duration_seconds": 192,
+          "source_start_seconds": 1889,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "qXdvS7MvOUs",
+          "title": "🎵츠쿠모 사나 - Astrogirl (7인 서라운드 매쉬업)",
+          "channel_name": "요리사 클립 Yorisa",
+          "published_at": null,
+          "duration_seconds": 191,
+          "source_start_seconds": 1889,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 5,
@@ -147,7 +188,21 @@
         "Mori Calliope"
       ],
       "version_note": "Lo-Fi ver.",
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "bn2_qwM4rYs",
+          "title": "𝐃𝐞𝐚𝐝𝐛𝐞𝐚𝐭𝐬 𝐰𝐚𝐧𝐭 𝐭𝐨 𝐛𝐮𝐲 𝐂𝐚𝐥𝐥𝐢𝐨𝐩𝐞 𝐌𝐞𝐫𝐜𝐡 𝐀𝐬𝐤𝐢𝐧𝐠 𝐃𝐚𝐝 𝐂𝐫𝐞𝐝𝐢𝐭 𝐂𝐚𝐫𝐝",
+          "channel_name": "Clozt Hololive Clips Compilations",
+          "published_at": null,
+          "duration_seconds": 50,
+          "source_start_seconds": 3660,
+          "attach_type": "track",
+          "track_index": 8,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 9,
@@ -272,7 +327,294 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "08zn8O9A17k",
+      "title": "ホロスターズENデビューを控えて森カリオペから真面目なお願い",
+      "channel_name": "TOKI HoloEn Clips",
+      "published_at": null,
+      "duration_seconds": 47,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "6CwoCtltTwE",
+      "title": "코보의 채팅을 발견하자 흥분하는 칼리",
+      "channel_name": "오리고기 ORIGOGI",
+      "published_at": null,
+      "duration_seconds": 65,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "6npVoQICSS8",
+      "title": "Wait Calli, I've seen this tweet before...",
+      "channel_name": "HoloSimper Ch.",
+      "published_at": null,
+      "duration_seconds": 44,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "8bIg_4uy-JQ",
+      "title": "又一夜 迷上Rapper唱抒情歌[Mori Calliope][森 美聲][Hololive EN]",
+      "channel_name": "回家訂你頻道",
+      "published_at": null,
+      "duration_seconds": 58,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "9QMBy-CdhyY",
+      "title": "Please Explain This Tweet Calli! 【Mori Calliope / HololiveEN】",
+      "channel_name": "Sashimi Clips",
+      "published_at": null,
+      "duration_seconds": 32,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "9qov2zNtVns",
+      "title": "Kobo dateng ke karaoke daddy Calli imut banget ... 【Mori x Kobo】",
+      "channel_name": "imyu Ch",
+      "published_at": null,
+      "duration_seconds": 115,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "C7wnPM6D73Q",
+      "title": "【 Hololive 】Kobo出現在聊天室,讓Calli把拔大興奮【中/英字幕】",
+      "channel_name": "I am DD ( Dad's Deadbeat )",
+      "published_at": null,
+      "duration_seconds": 76,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "CcScrHHKPa8",
+      "title": "【中英字幕】完全成為爸爸的Calli點評EN新男團 解釋推特失言風波、喜歡TEMPUS風格的原因、對Holo成員CP的看法  / Calli On holoTEMPUS",
+      "channel_name": "OX 死神烤肉",
+      "published_at": null,
+      "duration_seconds": 207,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "D-AGeNu74Rg",
+      "title": "海外ニキが騒然としたカリオペのツイートがヤバ過ぎる理由【ホロライブ 切り抜き/森カリオペ】",
+      "channel_name": "ホロライブスタジオ",
+      "published_at": null,
+      "duration_seconds": 104,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "EgeuRssr5ak",
+      "title": "HoloEN Reacts To Sana's Graduation Announcement.",
+      "channel_name": "Alpha.K",
+      "published_at": null,
+      "duration_seconds": 1090,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "FHNCHwE07g8",
+      "title": "【HololiveEN | Mori Calliope】對於Holo Tempus男V即將出道,死神鄭重地對聊天室說明兩件事!【中文翻譯】",
+      "channel_name": "OJ亂翻譯",
+      "published_at": null,
+      "duration_seconds": 136,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "H-t9I_DHhgo",
+      "title": "Mori Calliope sing Mantra Hujan - Kobo Kanaeru",
+      "channel_name": "Arisu Ch。",
+      "published_at": null,
+      "duration_seconds": 128,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "L0RVXIJ9GKA",
+      "title": "HoloEN Moments That Make Me Lose MORE Braincells... - HoloCap #10",
+      "channel_name": "Alpha.K",
+      "published_at": null,
+      "duration_seconds": 1240,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "TXhBt5yfJ7s",
+      "title": "[7월 3주차] 주간 홀로라이브 하이라이트",
+      "channel_name": "하땃쥐 Hatachi",
+      "published_at": null,
+      "duration_seconds": 1157,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "UzflYD0iWU8",
+      "title": "Why Calli doesn't want to be Ship with The HoloStars 【Mori Calliope / HololiveEN】",
+      "channel_name": "Sashimi Clips",
+      "published_at": null,
+      "duration_seconds": 44,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "h0uYrXjw2_g",
+      "title": "Calli Talks About Shipping and Collabs With the New HoloStars EN",
+      "channel_name": "Another Hololive Clip Channel",
+      "published_at": null,
+      "duration_seconds": 131,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "hgkmTcSwVcc",
+      "title": "Mori Calliope sings \"Mantra Hujan\" by Kobo Kanaeru 🔥🔥",
+      "channel_name": "Bruh Ch. 【Main】",
+      "published_at": null,
+      "duration_seconds": 111,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "mYXjKj8TW8Q",
+      "title": "Mori Calliope at Your Service",
+      "channel_name": "Celpon Ceha.",
+      "published_at": null,
+      "duration_seconds": 16,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "o-KLGq-LniI",
+      "title": "𝐂𝐚𝐥𝐥𝐢𝐨𝐩𝐞 𝐡𝐞𝐫 𝐫𝐮𝐥𝐞𝐬 𝐰𝐢𝐭𝐡 𝐮𝐩𝐜𝐨𝐦𝐢𝐧𝐠 𝐇𝐨𝐥𝐨𝐬𝐭𝐚𝐫𝐬 𝐄𝐍 𝐓𝐞𝐦𝐩𝐮𝐬",
+      "channel_name": "Clozt Hololive Clips Compilations",
+      "published_at": null,
+      "duration_seconds": 63,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "sdP-XlRta9Y",
+      "title": "Calli Get a Little Too Excited When Kobo Come To Her Stream",
+      "channel_name": "Holy Shrimp Ch.",
+      "published_at": null,
+      "duration_seconds": 73,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "xVM1OiDHJSs",
+      "title": "Calli?? Can You Please EXPLAIN This Tweet??",
+      "channel_name": "Alpha.K",
+      "published_at": null,
+      "duration_seconds": 60,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "xju56DtB0ac",
+      "title": "영락없이 코보 딸바보가 돼버린 칼리아빠",
+      "channel_name": "하땃쥐 Hatachi",
+      "published_at": null,
+      "duration_seconds": 85,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b043",
   "source_generated_at": "2026-12-14T09:06:00Z"
 }

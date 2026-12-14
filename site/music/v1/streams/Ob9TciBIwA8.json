@@ -19,7 +19,7 @@
   "track_count": 4,
   "playable_track_count": 4,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 12,
   "tracks": [
     {
       "track_index": 1,
@@ -35,7 +35,34 @@
         "Pavolia Reine"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "U9pYfdYzDvM",
+          "title": "聊天室你們都讓偶像學了什麼?這個不乖的學生請在放學後來我的房間…辦公室!| 大型學校霸凌現場,Reine老師被學生懷疑是火雞…【Hololive中文 | Pavolia Reine | 尾丸波爾卡】",
+          "channel_name": "東巴小熊與阿熊雙人烤肉組Little Kuma's Translations",
+          "published_at": null,
+          "duration_seconds": 273,
+          "source_start_seconds": 423,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "ymQwqFg1zVk",
+          "title": "Reine唱《HOLOGRAM CIRCUS》ft. 座長の卡祖笛(日羅字幕)【Hololive中文 | Pavolia Reine】",
+          "channel_name": "東巴小熊與阿熊雙人烤肉組Little Kuma's Translations",
+          "published_at": null,
+          "duration_seconds": 101,
+          "source_start_seconds": 423,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 2,
@@ -83,7 +110,47 @@
         "Pavolia Reine"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "Ob8kjO7Oa6o",
+          "title": "【Pavolia Reine】Reine sing ID:Entity Voices - Hololive ID 【#365hariholoID】",
+          "channel_name": "Avla Ch",
+          "published_at": null,
+          "duration_seconds": 244,
+          "source_start_seconds": 1560,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "iSoGlzIZ4Nc",
+          "title": "【#365hariholoID​】id:entity voices - hololive ID [Original Song - Karaoke Version] : 6 Member HoloID",
+          "channel_name": "Zephlyn · Hololive Clips",
+          "published_at": null,
+          "duration_seconds": 245,
+          "source_start_seconds": 1560,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "tJzWKBzHt-w",
+          "title": "#365hariholoid - Wishes And Behind The Scene Stories【HololiveID English Sub】",
+          "channel_name": "Kiriku Translation",
+          "published_at": null,
+          "duration_seconds": 910,
+          "source_start_seconds": 1560,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     }
   ],
   "talk_chapters": [
@@ -104,7 +171,99 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "4CwaajywY3o",
+      "title": "Reine react to Jojo Reference Henry Stickmin",
+      "channel_name": "Avla Ch",
+      "published_at": null,
+      "duration_seconds": 118,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "7ROwAnGKhb0",
+      "title": "【Pavolia Reine】Reine sing Heart Challenger - Takanashi Kiara【#365hariholoID​​】",
+      "channel_name": "Avla Ch",
+      "published_at": null,
+      "duration_seconds": 296,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "A4WbYnnC_Lc",
+      "title": "【Pavolia Reine】Reine sing Hologram Circus - Omaru Polka 【#365hariholoID​​】",
+      "channel_name": "Avla Ch",
+      "published_at": null,
+      "duration_seconds": 274,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Y0iM2co28iM",
+      "title": "【Pavolia Reine】Reine sing Ahoy - Houshou Marine【#365hariholoID​​】",
+      "channel_name": "Avla Ch",
+      "published_at": null,
+      "duration_seconds": 302,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "YLnlt7UPPtA",
+      "title": "Reine react MLG 360 NO SCOPE Henry Stickmin",
+      "channel_name": "Avla Ch",
+      "published_at": null,
+      "duration_seconds": 36,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "eSyxarhv4mo",
+      "title": "完全ダイジェスト!ホロライブインドネシア1周年記念カラオケ歌枠リレー配信まとめ【ホロライブID切り抜き/オリー/レイネ/イオフィ/ムーナ/アーニャ/リス/日本語翻訳】",
+      "channel_name": "ホロライブ翻訳切り抜き忍者",
+      "published_at": null,
+      "duration_seconds": 963,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "syRipv5gCvI",
+      "title": "Reine cannot hold laugh when chat memeing \"ADA TV\" on livestream karaoke",
+      "channel_name": "Ninja Shark clips",
+      "published_at": null,
+      "duration_seconds": 15,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b085",
   "source_generated_at": "2026-12-14T10:31:16Z"
 }

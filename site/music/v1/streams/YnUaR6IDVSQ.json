@@ -19,7 +19,7 @@
   "track_count": 14,
   "playable_track_count": 14,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 4,
   "tracks": [
     {
       "track_index": 1,
@@ -195,7 +195,21 @@
         "Shiranui Flare"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "YFh_oTvsMwQ",
+          "title": "新旧機材・音比較「きみがいるなら」(勇者ヨシヒコED)【不知火フレア】",
+          "channel_name": "ERAN",
+          "published_at": null,
+          "duration_seconds": 139,
+          "source_start_seconds": 3281,
+          "attach_type": "track",
+          "track_index": 11,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 12,
@@ -227,7 +241,21 @@
         "Shiranui Flare"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "382aKy9VZhE",
+          "title": "【歌枠】フレアちゃんの教室モノクローム short ver【不知火フレア】",
+          "channel_name": "ERAN",
+          "published_at": null,
+          "duration_seconds": 138,
+          "source_start_seconds": 3987,
+          "attach_type": "track",
+          "track_index": 13,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 14,
@@ -264,7 +292,34 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "B362GPvdwa4",
+      "title": "【30人】ホロライブのガチ恋距離まとめ【切り抜き/hololive】",
+      "channel_name": "Vつべの助かる切り抜き",
+      "published_at": null,
+      "duration_seconds": 642,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "FI2S7-AyTm8",
+      "title": "フレアちゃんの「あんたバカァ?」&「Are you fool ?」with English subtitles【不知火フレア】",
+      "channel_name": "ERAN",
+      "published_at": null,
+      "duration_seconds": 29,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b103",
   "source_generated_at": "2026-12-14T12:01:15Z"
 }

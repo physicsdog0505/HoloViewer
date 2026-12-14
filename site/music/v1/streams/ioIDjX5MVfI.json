@@ -20,7 +20,7 @@
   "track_count": 8,
   "playable_track_count": 8,
   "talk_chapter_count": 3,
-  "clip_count": 0,
+  "clip_count": 16,
   "tracks": [
     {
       "track_index": 1,
@@ -71,7 +71,34 @@
         "Kazama Iroha"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "QzquZ14h634",
+          "title": "【歌詞付き】KING・Kanaria【AZKi/風真いろは/歌枠(2022/10/2)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 128,
+          "source_start_seconds": 1216,
+          "attach_type": "track",
+          "track_index": 3,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "iMLKR688nV0",
+          "title": "KING - Kanaria【AZKi / 風真いろは】【ホロライブ/Hololive】【中文翻譯/中日歌詞】",
+          "channel_name": "Fir3k0",
+          "published_at": null,
+          "duration_seconds": 135,
+          "source_start_seconds": 1216,
+          "attach_type": "track",
+          "track_index": 3,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 4,
@@ -88,7 +115,34 @@
         "Kazama Iroha"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "aQMIbNUP3Lk",
+          "title": "【AZKi/風真伊呂波】兩人靈魂枯竭的吶喊歌聲~\"ERROR\"(雙字幕)【Hololive/ホロライブ/風真いろは】| 歌曲翻譯剪輯",
+          "channel_name": "R.P.S. Channel",
+          "published_at": null,
+          "duration_seconds": 248,
+          "source_start_seconds": 1435,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "vufWJXJtDz8",
+          "title": "【歌詞付き】-ERROR・niki【AZKi/風真いろは/歌枠(2022/10/2)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 233,
+          "source_start_seconds": 1435,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 5,
@@ -139,7 +193,21 @@
         "Kazama Iroha"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "4Xk1_16fCR8",
+          "title": "【歌詞付き】創聖のアクエリオン(genesis of aquarion)・AKINO from bless4【AZKi/風真いろは/歌枠(2022/10/2)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 280,
+          "source_start_seconds": 2997,
+          "attach_type": "track",
+          "track_index": 7,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 8,
@@ -156,7 +224,21 @@
         "Kazama Iroha"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "vtQBHVdUI4Y",
+          "title": "【歌詞付き】愛言葉Ⅲ(aikotoba)・DECO*27【AZKi/風真いろは/歌枠(2022/10/2)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 245,
+          "source_start_seconds": 3500,
+          "attach_type": "track",
+          "track_index": 8,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     }
   ],
   "talk_chapters": [
@@ -185,7 +267,138 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "8O2rJL2W_xg",
+      "title": "【歌詞付き】Good-bye days・YUI【AZKi/風真いろは/歌枠(2022/10/2)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 271,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "IzMaxpfMHGM",
+      "title": "AZKi and IRyS Are Happy When Bae Appears in Chat and IRyS Complimenting Bae's Singing Voice",
+      "channel_name": "Kiriku Translation",
+      "published_at": null,
+      "duration_seconds": 91,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "W9nvOurKCYE",
+      "title": "【歌詞付き】センパイ。(Senpai)・HoneyWorks meets TrySail【AZKi/風真いろは/歌枠(2022/10/2)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 313,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "aTQ1E52MJEg",
+      "title": "ホロライブ0期生の「ばか」がこんな可愛いわけがない【ホロライブ切り抜き】 #Shorts",
+      "channel_name": "ホロライブ切り抜き あ～るす",
+      "published_at": null,
+      "duration_seconds": 16,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ag5-hjqRBXQ",
+      "title": "【歌詞付き】東京サマーセッション(Tokyo Summer Session)・HoneyWorks【AZKi/風真いろは/歌枠(2022/10/2)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 229,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "iIBQ8dP-mmc",
+      "title": "\"사랑의 말 Ⅲ\" 【Azki X 카자마 이로하】",
+      "channel_name": "Chegoda",
+      "published_at": null,
+      "duration_seconds": 250,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "nFCq3EpwlsI",
+      "title": "잊지 말아줘, 아즈아즈 [ 아즈키 / 이로하 ]",
+      "channel_name": "라플라스最強伝説🛸💜",
+      "published_at": null,
+      "duration_seconds": 105,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "uLC8QmFZo0Q",
+      "title": "Iroha Panics When AZKi Forgot That She's a Samurai Who is Also Supposed to be a Cool Character",
+      "channel_name": "Kiriku Translation",
+      "published_at": null,
+      "duration_seconds": 65,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "yxgEhSty6cY",
+      "title": "【エモい】AZKiと風真いろはのコラボが実現!仲良くなったきっかけとは?【風真いろは/切り抜き/AZKi/ホロライブ6期生/holoX】",
+      "channel_name": "風真いろは 切り抜き隊【ホロライブ】",
+      "published_at": null,
+      "duration_seconds": 223,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "zjGTpmoy8D0",
+      "title": "【歌詞付き】again・YUI【AZKi/風真いろは/歌枠(2022/10/2)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 248,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b038",
   "source_generated_at": "2026-12-14T07:07:00Z"
 }

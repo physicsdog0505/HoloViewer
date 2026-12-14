@@ -19,7 +19,7 @@
   "track_count": 13,
   "playable_track_count": 13,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 3,
   "tracks": [
     {
       "track_index": 1,
@@ -51,7 +51,34 @@
         "Moona Hoshinova"
       ],
       "version_note": "A cappella",
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "Sf3fS8ShwrI",
+          "title": "Hoshinova Moona canta Snow Halation Acapella [HoloLiveID] [Romaji-Kanji-Español]",
+          "channel_name": "MiraiClips Ch.",
+          "published_at": null,
+          "duration_seconds": 285,
+          "source_start_seconds": 966,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "ZxdpOkMAx-I",
+          "title": "【Pekora 兔田佩可拉】Pekora隨口問了一個問題 卻被大家嘲笑/片尾月兔虛空合唱 Snow halation 中文字幕(Hololive 兎田ぺこら/常闇トワ/Moona Hoshinova)",
+          "channel_name": "【兔月露璐的秘密音樂盒】",
+          "published_at": null,
+          "duration_seconds": 94,
+          "source_start_seconds": 966,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 3,
@@ -248,7 +275,21 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "ULLpHGBe2T8",
+      "title": "【MoonaHoshinova】沒有音樂也能唱的Moona!(輝夜の城で踊りたいcover by Hoshinova Moona)【Vtuber切リ抜き】中文字幕",
+      "channel_name": "島灰",
+      "published_at": null,
+      "duration_seconds": 270,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b098",
   "source_generated_at": "2026-12-14T10:50:00Z"
 }

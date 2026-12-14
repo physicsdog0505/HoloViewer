@@ -19,7 +19,7 @@
   "track_count": 10,
   "playable_track_count": 10,
   "talk_chapter_count": 5,
-  "clip_count": 0,
+  "clip_count": 7,
   "tracks": [
     {
       "track_index": 1,
@@ -51,7 +51,21 @@
         "Hoshimachi Suisei"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "jJPmr36DpEc",
+          "title": "【星街彗星】馬と鹿 / 米津玄師 / 20201216歌回",
+          "channel_name": "卯紗やき【星街すいせい単推し】",
+          "published_at": null,
+          "duration_seconds": 271,
+          "source_start_seconds": 609,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 3,
@@ -115,7 +129,21 @@
         "Hoshimachi Suisei"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "qhaIFak0ywE",
+          "title": "【Hololive六人合唱歌回翻譯】心血來潮的浪漫 気まぐれロマンティック【Hololive精華/中文翻譯】【兔田ぺこら/湊あくあ/紫咲シオン/百鬼あやめ/星街すいせい/桃鈴ねね/Vtuber】",
+          "channel_name": "Nicholas",
+          "published_at": null,
+          "duration_seconds": 244,
+          "source_start_seconds": 2195,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 7,
@@ -163,7 +191,21 @@
         "Hoshimachi Suisei"
       ],
       "version_note": "練習中 Beta版",
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "skuHYro_JxI",
+          "title": "【星街すいせい】不會唸歌名也能唱的很好!(這樣母街會生氣吧?)紫羅蘭永恆花園OP-Sincerely【vtuber歌枠/中文字幕】",
+          "channel_name": "島灰",
+          "published_at": null,
+          "duration_seconds": 294,
+          "source_start_seconds": 3209,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 10,
@@ -179,7 +221,21 @@
         "Hoshimachi Suisei"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "95oMsRd4nVM",
+          "title": "【星街すいせい】星姐的超強唱功! まもりたい ~White Wishes~ 【vtuber歌枠/中文字幕】",
+          "channel_name": "島灰",
+          "published_at": null,
+          "duration_seconds": 211,
+          "source_start_seconds": 3655,
+          "attach_type": "track",
+          "track_index": 10,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     }
   ],
   "talk_chapters": [
@@ -224,7 +280,47 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "NKd3TI6xe0Q",
+      "title": "[Vtuber歌回剪輯]群青_星街すいせい[中日字幕]",
+      "channel_name": "上吐下瀉翻譯組【救回來了】",
+      "published_at": null,
+      "duration_seconds": 255,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "fQ9v96QfdSI",
+      "title": "【星街すいせい】馬と鹿【歌枠/中文字幕】",
+      "channel_name": "Claudia Li [Holo翻譯站]",
+      "published_at": null,
+      "duration_seconds": 269,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "g2WLrYxpglw",
+      "title": "【Hololive/星街彗星】馬と鹿 唱到一半被嘴胸部小的星姐【歌枠/中日字幕】【ホロライブ】",
+      "channel_name": "Hololive台灣應援烤肉屋",
+      "published_at": null,
+      "duration_seconds": 269,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b096",
   "source_generated_at": "2026-12-14T10:50:00Z"
 }

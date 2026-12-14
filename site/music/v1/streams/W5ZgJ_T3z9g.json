@@ -19,7 +19,7 @@
   "track_count": 13,
   "playable_track_count": 13,
   "talk_chapter_count": 3,
-  "clip_count": 0,
+  "clip_count": 6,
   "tracks": [
     {
       "track_index": 1,
@@ -179,7 +179,73 @@
         "Robocosan"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "3aqEsa6fWkU",
+          "title": "YT把蘿蔔子判定為兒童頻道了嗎【ロボ子/蘿蔔子/ROBOCO】【HOLOLIVE中文】",
+          "channel_name": "【時坂】高性能ロボ子烤肉店【復健模式】",
+          "published_at": null,
+          "duration_seconds": 150,
+          "source_start_seconds": 3811,
+          "attach_type": "track",
+          "track_index": 10,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "K8zgvfoYbGo",
+          "title": "鯛魚、竹筴魚傻傻分不清楚【ロボ子/蘿蔔子/ROBOCO】【HOLOLIVE中文】",
+          "channel_name": "【時坂】高性能ロボ子烤肉店【復健模式】",
+          "published_at": null,
+          "duration_seconds": 154,
+          "source_start_seconds": 3811,
+          "attach_type": "track",
+          "track_index": 10,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "KRXnVU1wPWQ",
+          "title": "【廢片】這隻高性能皮卡丘有種會漏電的感覺【ロボ子/蘿蔔子/ROBOCO】【HOLOLIVE中文】",
+          "channel_name": "【時坂】高性能ロボ子烤肉店【復健模式】",
+          "published_at": null,
+          "duration_seconds": 76,
+          "source_start_seconds": 3811,
+          "attach_type": "track",
+          "track_index": 10,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "as2CoXAfD00",
+          "title": "酒醉高性能清唱逆光【ロボ子/蘿蔔子/ROBOCO】【HOLOLIVE中文】",
+          "channel_name": "【時坂】高性能ロボ子烤肉店【復健模式】",
+          "published_at": null,
+          "duration_seconds": 92,
+          "source_start_seconds": 3811,
+          "attach_type": "track",
+          "track_index": 10,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "u9qixg9RVJ8",
+          "title": "【廢片】喝醉就是很多怪聲但是還挺有韻味的【ロボ子/蘿蔔子/ROBOCO】【HOLOLIVE中文】",
+          "channel_name": "【時坂】高性能ロボ子烤肉店【復健模式】",
+          "published_at": null,
+          "duration_seconds": 81,
+          "source_start_seconds": 3811,
+          "attach_type": "track",
+          "track_index": 10,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 11,
@@ -256,7 +322,21 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "0zSVRKpOqHw",
+      "title": "有食物就有紐特&清唱水平線【ロボ子/蘿蔔子/ROBOCO】【HOLOLIVE中文】",
+      "channel_name": "【時坂】高性能ロボ子烤肉店【復健模式】",
+      "published_at": null,
+      "duration_seconds": 218,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b039",
   "source_generated_at": "2026-12-14T07:07:00Z"
 }

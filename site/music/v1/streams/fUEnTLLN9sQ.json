@@ -19,7 +19,7 @@
   "track_count": 14,
   "playable_track_count": 14,
   "talk_chapter_count": 11,
-  "clip_count": 0,
+  "clip_count": 9,
   "tracks": [
     {
       "track_index": 1,
@@ -115,7 +115,21 @@
         "Ninomae Ina'nis"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "8GCwzy5zpbs",
+          "title": "「即使世界很殘酷,我也依然愛著祭司」Ina歌回演唱悪魔の子【Ninomae Ina'nis/一伊那爾栖】KK十字A",
+          "channel_name": "KK十字A",
+          "published_at": null,
+          "duration_seconds": 252,
+          "source_start_seconds": 1744,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 7,
@@ -243,7 +257,21 @@
         "Ninomae Ina'nis"
       ],
       "version_note": "安可曲",
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "Be5VUmuaTGA",
+          "title": "Ina tells the reason why is it an Archived Karaoke 【Hololive EN】",
+          "channel_name": "Random Tako",
+          "published_at": null,
+          "duration_seconds": 32,
+          "source_start_seconds": 4300,
+          "attach_type": "track",
+          "track_index": 14,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     }
   ],
   "talk_chapters": [
@@ -336,7 +364,99 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "-dppEtTUKEI",
+      "title": "Ina Goes Brrrr",
+      "channel_name": "Takomachi Ch.",
+      "published_at": null,
+      "duration_seconds": 12,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "1u_p_0bmIaE",
+      "title": "Ina's \"Nyu\" is Super Cute",
+      "channel_name": "Takomachi Ch.",
+      "published_at": null,
+      "duration_seconds": 14,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "FqOh_xKQOyk",
+      "title": "Ina's King Nyu is Super Cute",
+      "channel_name": "Takomachi Ch.",
+      "published_at": null,
+      "duration_seconds": 44,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "HMWVyEPp-J4",
+      "title": "It's A FUN SING TO SONG !! | Hololive EN",
+      "channel_name": "Takomachi Ch.",
+      "published_at": null,
+      "duration_seconds": 87,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "SZHOvgewfrc",
+      "title": "Ina Said That It's a Fun Sing to Song !",
+      "channel_name": "Takomachi Ch.",
+      "published_at": null,
+      "duration_seconds": 39,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "j8_Rx8oC1iQ",
+      "title": "Ina goes brrrrrrr 【Hololive EN】",
+      "channel_name": "Random Tako",
+      "published_at": null,
+      "duration_seconds": 9,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "tOd_H-trTr4",
+      "title": "Ina歌回時的各種可愛偷笑時刻 同場加映: Ina親身傳授她練高音的方法!【Ninomae Ina'nis】【Hololive 中文】",
+      "channel_name": "Kahng",
+      "published_at": null,
+      "duration_seconds": 259,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b019",
   "source_generated_at": "2026-12-14T09:46:00Z"
 }

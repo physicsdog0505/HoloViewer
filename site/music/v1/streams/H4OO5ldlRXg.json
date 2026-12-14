@@ -19,7 +19,7 @@
   "track_count": 11,
   "playable_track_count": 11,
   "talk_chapter_count": 3,
-  "clip_count": 0,
+  "clip_count": 3,
   "tracks": [
     {
       "track_index": 1,
@@ -195,7 +195,21 @@
         "Kureiji Ollie"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "1A0VtmLOUZ8",
+          "title": "被觀眾問到為什麼自己胸前有一塊砧板的Ollie,馬上搬出大奶來打觀眾的臉…【Hololive中文 | Kureiji Ollie】",
+          "channel_name": "東巴小熊與阿熊雙人烤肉組Little Kuma's Translations",
+          "published_at": null,
+          "duration_seconds": 85,
+          "source_start_seconds": 5595,
+          "attach_type": "track",
+          "track_index": 11,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     }
   ],
   "talk_chapters": [
@@ -224,7 +238,34 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "D8BUCWQSJb4",
+      "title": "𝙂𝙤𝙨𝙝... 𝙊𝙡𝙡𝙞𝙚 𝙬𝙞𝙩𝙝 𝙗𝙤𝙤𝙗𝙖𝙨 𝙞𝙨 𝙨𝙤 𝙘𝙪𝙧𝙨𝙚𝙙...",
+      "channel_name": "Rickchama ch.",
+      "published_at": null,
+      "duration_seconds": 70,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Tu9qc98-g8k",
+      "title": "Ollie drops it like its hot 🔥",
+      "channel_name": "Karl's Clips",
+      "published_at": null,
+      "duration_seconds": 5,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b040",
   "source_generated_at": "2026-12-14T08:07:00Z"
 }

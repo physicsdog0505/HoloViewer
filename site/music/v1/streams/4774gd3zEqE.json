@@ -19,7 +19,7 @@
   "track_count": 12,
   "playable_track_count": 12,
   "talk_chapter_count": 4,
-  "clip_count": 0,
+  "clip_count": 14,
   "tracks": [
     {
       "track_index": 1,
@@ -163,7 +163,21 @@
         "Nanashi Mumei"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "XyjgiJPQshQ",
+          "title": "Mumei - Secret Base ( Cover ) [ Hololive ]",
+          "channel_name": "Nyaa Clips",
+          "published_at": null,
+          "duration_seconds": 305,
+          "source_start_seconds": 4610,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 10,
@@ -248,7 +262,177 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "0GfXpMI3k4I",
+      "title": "Mumei Talks Why She Hasn't Been Streaming Lately 【Hololive EN】",
+      "channel_name": "HoloSimper Ch.",
+      "published_at": null,
+      "duration_seconds": 94,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "1015ET-A-og",
+      "title": "Mumei success to make Bae got emotional damage",
+      "channel_name": "Holoclip Archiver",
+      "published_at": null,
+      "duration_seconds": 71,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "1E7_dXb3cQ0",
+      "title": "#Shorts【Nanashi Mumei】就算是小魔怪的木莓也超級可愛的啦🪶【HoloCouncil/hololive-EN/七詩無名/七詩ムメイ】 | 渣翻譯Vtuber",
+      "channel_name": "R.P.S. Channel",
+      "published_at": null,
+      "duration_seconds": 39,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "CI20rsjZ8gc",
+      "title": "「わたし、かわいい~?」「がわ゛い゛い゛~!?」【七詩ムメイ/ホロライブ切り抜き/歌枠】#Shorts #vtuber #hololive",
+      "channel_name": "【 Vtuber Clips 】んまった",
+      "published_at": null,
+      "duration_seconds": 14,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Cjti24gfCKU",
+      "title": "しばらく配信してなかった理由と今後について語るムメイ【日英両字幕】",
+      "channel_name": "ホロガイドン 英語解説チャンネル",
+      "published_at": null,
+      "duration_seconds": 118,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "E_UDWRoCtUw",
+      "title": "Mumei explains why she didn't win Mario Kart Tournament",
+      "channel_name": "ShiroClips Ch.",
+      "published_at": null,
+      "duration_seconds": 72,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "L1UcbAVEl3k",
+      "title": "𝗠𝘂𝗺𝗲𝗶 𝗰𝗹𝗮𝗿𝗶𝗳𝗶𝗲𝘀 𝘁𝗵𝗮𝘁 𝘀𝗵𝗲 𝗶𝘀 𝗻𝗼𝘁 𝗯𝗮𝗰𝗸 𝘁𝗼 𝗻𝗼𝗿𝗺𝗮𝗹 𝘀𝘁𝗿𝗲𝗮𝗺𝗶𝗻𝗴 𝘆𝗲𝘁【HololiveEN】",
+      "channel_name": "smkTKJ",
+      "published_at": null,
+      "duration_seconds": 99,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "SbShOeX1EFM",
+      "title": "[ENG SUB/Hololive] even JP niki understand how cute Mumei is in gremlin mode",
+      "channel_name": "The Arrow 🎥 草 Clipper",
+      "published_at": null,
+      "duration_seconds": 89,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "T_hTNRgV6MM",
+      "title": "Mumei restarted the stream because of this #nanashimumei #hololive #hololiveen",
+      "channel_name": "zurc ズーク",
+      "published_at": null,
+      "duration_seconds": 19,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ZzCKo6BBgLg",
+      "title": "Mumei restarted the stream because of this [hololive / nanashimumei]",
+      "channel_name": "zurc ズーク",
+      "published_at": null,
+      "duration_seconds": 52,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "d8B3OY1Vhto",
+      "title": "일이 잘 해결되고 빠른시일 내 복귀했으면 좋겠네요",
+      "channel_name": "뭄메이 물적분할",
+      "published_at": null,
+      "duration_seconds": 136,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "htg6BVdVReE",
+      "title": "Mumei Gives an Update and Why She Hasn't been Streaming Yet 【Nanashi Mumei / HololiveEN】",
+      "channel_name": "Sashimi Clips",
+      "published_at": null,
+      "duration_seconds": 102,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "qcqdR7pTA4I",
+      "title": "Mumei 解釋關於她還不能回來正常地直播... 但是沒關係! Mumei我們會等你的!【Nanashi Mumei】【Hololive 中文精華】",
+      "channel_name": "單推的DD烤肉Man",
+      "published_at": null,
+      "duration_seconds": 138,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b003",
   "source_generated_at": "2026-12-14T05:05:00Z"
 }

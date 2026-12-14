@@ -19,7 +19,7 @@
   "track_count": 20,
   "playable_track_count": 20,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 16,
   "tracks": [
     {
       "track_index": 1,
@@ -179,7 +179,34 @@
         "湊あくあ"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "uFnIS43Fd7Y",
+          "title": "【湊あくあ】阿夸ANIMA中羅拼音!!!(內附可愛中二台詞)",
+          "channel_name": "沒有耳膜的烤肉men",
+          "published_at": null,
+          "duration_seconds": 274,
+          "source_start_seconds": 4666,
+          "attach_type": "track",
+          "track_index": 10,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "ySNnF6th3n0",
+          "title": "【湊あくあ】你的靈魂 是什麼顏色呢?ANIMA【vtuber歌枠/中文字幕】",
+          "channel_name": "島灰",
+          "published_at": null,
+          "duration_seconds": 274,
+          "source_start_seconds": 4666,
+          "attach_type": "track",
+          "track_index": 10,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 11,
@@ -360,7 +387,190 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "4LZTlKKktqc",
+      "title": "【1/23】ホロライブの昨日の見所まとめてみました【大空スバル・天音かなた・大神ミオ・潤羽るしあ・さくらみこ・桃鈴ねね・夏色まつり・常闇トワ・湊あくあ/ホロライブ切り抜き】",
+      "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
+      "published_at": null,
+      "duration_seconds": 845,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "DglKGOBTRdA",
+      "title": "大人気声優、水瀬いのりからお祝いメッセージが来たと喜ぶ狂気の湊あくあ 【ホロライブ 湊あくあ】",
+      "channel_name": "ホロライブ切り抜き速報",
+      "published_at": null,
+      "duration_seconds": 149,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "H9gebz7ABiE",
+      "title": "配信後もずっとチャット欄にいる湊あくあ",
+      "channel_name": "切り抜きすぎて",
+      "published_at": null,
+      "duration_seconds": 600,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "UmvqeZhSw6g",
+      "title": "【湊あくあ】Dry Flower/ドライフラワー【歌枠/中日字幕】",
+      "channel_name": "Claudia Li [Holo翻譯站]",
+      "published_at": null,
+      "duration_seconds": 283,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "V5SDT54EKZ8",
+      "title": "【湊あくあ】阿夸純歌回~~(作業遊戲向)",
+      "channel_name": "沒有耳膜的烤肉men",
+      "published_at": null,
+      "duration_seconds": 5272,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "XF-ESNVg9V0",
+      "title": "從自己喜歡的聲優那收到了生日祝賀【hololive/湊あくあ】",
+      "channel_name": "lol HotDog",
+      "published_at": null,
+      "duration_seconds": 152,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "cag7R9Jl0Do",
+      "title": "Aqua got a Message from Minase Inori【ENG SUB】【Hololive】",
+      "channel_name": "Daily Dose of Vtuber",
+      "published_at": null,
+      "duration_seconds": 127,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "cxuT9Kw4l_U",
+      "title": "【湊あくあ】LEVEL5 Judgelight【歌枠/中日字幕】",
+      "channel_name": "Claudia Li [Holo翻譯站]",
+      "published_at": null,
+      "duration_seconds": 267,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "dK3gnsvwzVU",
+      "title": "水瀬いのりさんから写真付きメッセージをもらってた湊あくあ【ホロライブ切り抜き】",
+      "channel_name": "ば一ちゃるこれくしょん",
+      "published_at": null,
+      "duration_seconds": 143,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "d_W-sXINC2M",
+      "title": "【ホロライブ切り抜き】声優水瀬いのりからのメッセージを自慢する湊あくあ",
+      "channel_name": "ホロライブ切り抜きヤマト",
+      "published_at": null,
+      "duration_seconds": 105,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "f7OfgjlkKPs",
+      "title": "【vtuber中翻精華】男孩子的興趣【湊阿庫婭】",
+      "channel_name": "野生的全熟肉G / 野生のこんがり肉G",
+      "published_at": null,
+      "duration_seconds": 235,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "gqiVFuJeZIA",
+      "title": "【10分まとめ】湊あくあ 名言集 100選",
+      "channel_name": "切り抜きすぎて",
+      "published_at": null,
+      "duration_seconds": 600,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "n7MHaJDHu5c",
+      "title": "【ホロライブ切り抜き】湊あくあがノエル団長風に香水を歌ってみた【湊あくあ/白銀ノエル】",
+      "channel_name": "みにホロ!",
+      "published_at": null,
+      "duration_seconds": 83,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "rQm3i3eGieQ",
+      "title": "【悲報】あくたんは思い込みの狂気と化してしまった【ホロライブ切り抜き/湊あくあ】",
+      "channel_name": "みにホロ!",
+      "published_at": null,
+      "duration_seconds": 299,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b091",
   "source_generated_at": "2026-12-14T12:00:00Z"
 }

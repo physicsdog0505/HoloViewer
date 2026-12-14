@@ -19,7 +19,7 @@
   "track_count": 11,
   "playable_track_count": 11,
   "talk_chapter_count": 3,
-  "clip_count": 0,
+  "clip_count": 9,
   "tracks": [
     {
       "track_index": 1,
@@ -35,7 +35,21 @@
         "La+ Darknesss"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "_k3sP3R2XE4",
+          "title": "【お姉さん】ラプラス・ダークネスが歌うSWEET MEMORIES【#laplus_great】",
+          "channel_name": "shortsライブ.ch【ホロ切り抜き】",
+          "published_at": null,
+          "duration_seconds": 265,
+          "source_start_seconds": 234,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 2,
@@ -224,7 +238,112 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "4x1CF5q7NdQ",
+      "title": "拉普總帥展現出脆弱的一面!網路太爛真的影響到心理層面了【hololive中文】 【Vtuber精華】【Laplus】 【拉普拉斯】【holoX】【ラプラス・ダークネス】",
+      "channel_name": "角卷綿羊x赤井心豚牧場",
+      "published_at": null,
+      "duration_seconds": 168,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "CTURDB3rqc0",
+      "title": "ホロライブでホットペッパーCM",
+      "channel_name": "ホロライブ速報【切り抜きch】",
+      "published_at": null,
+      "duration_seconds": 284,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "V72El7FwIYk",
+      "title": "Laplus Might Have to Stop Streaming Due to...【Hololive | Eng Sub】",
+      "channel_name": "OtakMori Clips",
+      "published_at": null,
+      "duration_seconds": 95,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "a6C6p9Z0iqA",
+      "title": "引っ越しまでの期間の無料Wi-Fi君への攻略法を見つけたラプラス・ダークネス【ホロライブ 切り抜き動画 】",
+      "channel_name": "ホロライブ切り抜き戦士",
+      "published_at": null,
+      "duration_seconds": 135,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "aJ8aG8Oz13I",
+      "title": "Laplus podría dejar de hacer stream debido a esto【Hololive Sub Español】",
+      "channel_name": "Yogurt Clips",
+      "published_at": null,
+      "duration_seconds": 83,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "f2Zt_NCp1kU",
+      "title": "【ホロライブ切り抜きラプラス・ダークネス】ラプ様が回線不調で拗ねる姿が可愛いw【ホロライブ6期生/holoX】",
+      "channel_name": "見たことないホロライブ切り抜き【あすまる】",
+      "published_at": null,
+      "duration_seconds": 99,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "hTAj05SQq5k",
+      "title": "방송을 당분간 그만둬야 하나... [ 홀로라이브 / 라플라스 다크니스 ]",
+      "channel_name": "라플라스最強伝説🛸💜",
+      "published_at": null,
+      "duration_seconds": 209,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "yaLuYQZvWi8",
+      "title": "回線が悪すぎた結果、 珍しくガチ目にテンションが下がってしまうラプ様【ラプラス・ダークネス/holox/ホロックス/6期生/ホロライブ/切り抜き】",
+      "channel_name": "【ホロライブ6期生切り抜き】ヌキックス-nukiX-【holoX専門】",
+      "published_at": null,
+      "duration_seconds": 110,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b057",
   "source_generated_at": "2026-12-14T10:15:00Z"
 }

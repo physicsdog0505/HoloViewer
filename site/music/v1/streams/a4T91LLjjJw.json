@@ -28,7 +28,7 @@
   "track_count": 11,
   "playable_track_count": 11,
   "talk_chapter_count": 4,
-  "clip_count": 0,
+  "clip_count": 7,
   "tracks": [
     {
       "track_index": 1,
@@ -263,7 +263,99 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "OSkqKynQHI0",
+      "title": "【歌詞付き】チュチュ・バレリーナ・もな・ななせ from AIKATSU☆STARS!【尾丸ポルカ/和央パリン/姫乃みえる/凛堂たいむ/真未夢メエ/3DLive(2025/1/30)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 113,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "V3g49oeFIEM",
+      "title": "【歌詞付き】唱(Show)・Ado【尾丸ポルカ/白上フブキ/不知火フレア/角巻わため/3DLive(2025/1/30)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 197,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "dBNRdWGkZn8",
+      "title": "【歌詞付き】Our Bright Parade・hololive IDOL PROJECT【尾丸ポルカ/FUWAMOCO/3DLive(2025/1/30)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 275,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "lAOoUxKwXoc",
+      "title": "【歌詞付き】fashion check!・わか・ふうり・すなお・れみ・もえ from STAR☆ANIS【尾丸ポルカ/和央パリン/姫乃みえる/凛堂たいむ/真未夢メエ/3DLive(2025/1/30)",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 114,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "m4lERGm2WHk",
+      "title": "【歌詞付き】スタートライン!(StartLine)・せな・りえ from AIKATSU☆STARS!【尾丸ポルカ/和央パリン/姫乃みえる/凛堂たいむ/真未夢メエ/3DLive(2025/1/30)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 111,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "mmNR6f4TZqU",
+      "title": "【歌詞付き】HAPPY REFLECTION・アイカツアカデミー!【尾丸ポルカ/和央パリン/姫乃みえる/凛堂たいむ/真未夢メエ/3DLive(2025/1/30)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 244,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "th8awhg3o1o",
+      "title": "唱 (Show) - Ado【尾丸ポルカ/角巻わため/不知火フレア/白上フブキ】【歌詞中文翻譯】",
+      "channel_name": "Fir3k0",
+      "published_at": null,
+      "duration_seconds": 197,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "w2-b029",
   "source_generated_at": "2026-12-14T04:41:00Z"
 }

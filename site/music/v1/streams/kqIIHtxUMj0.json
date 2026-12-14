@@ -19,7 +19,7 @@
   "track_count": 17,
   "playable_track_count": 17,
   "talk_chapter_count": 16,
-  "clip_count": 0,
+  "clip_count": 1,
   "tracks": [
     {
       "track_index": 1,
@@ -35,7 +35,21 @@
         "Robocosan"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "Txa5VLZZmTI",
+          "title": "蘿蔔子打算在情人節親手做餅乾送給國外的朋友們,但是嚴格上來說好像不能算是她做的?蘿蔔子：機場海關會抓唷?電池君：怕你偷藏白色粉末啊!【蘿蔔子/ロボ子/ROBOCO】【HOLOLIVE中文】",
+          "channel_name": "【時坂】高性能ロボ子烤肉店【復健模式】",
+          "published_at": null,
+          "duration_seconds": 166,
+          "source_start_seconds": 0,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 2,

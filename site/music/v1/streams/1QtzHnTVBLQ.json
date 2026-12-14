@@ -19,7 +19,7 @@
   "track_count": 3,
   "playable_track_count": 3,
   "talk_chapter_count": 4,
-  "clip_count": 0,
+  "clip_count": 5,
   "tracks": [
     {
       "track_index": 1,
@@ -104,7 +104,73 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "1yGzIeK1y5A",
+      "title": "歌枠リレーで機材トラブルになり駄々っ子みたいになってしまうラプ様【ラプラス・ダークネス/ホロライブ】",
+      "channel_name": "ホロライブンブンブン",
+      "published_at": null,
+      "duration_seconds": 302,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "GcANxgs2wBE",
+      "title": "光速のラプラスダークネス #ホロライブ #ホロライブ切り抜き #ラプラスダークネス",
+      "channel_name": "推しが尊い【ホロライブ大好き】",
+      "published_at": null,
+      "duration_seconds": 13,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "IrhomaejZKQ",
+      "title": "수영복 릴레이 방송에 기계와 투닥거린 총수 [ 홀로라이브 / 라플라스 다크니스 ]",
+      "channel_name": "라플라스最強伝説🛸💜",
+      "published_at": null,
+      "duration_seconds": 225,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "YNWutY3Z-jc",
+      "title": "いろんな場面で聴きたいホロサマ歌枠2023",
+      "channel_name": "ホロライブ切り抜き【満月印】",
+      "published_at": null,
+      "duration_seconds": 7223,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "xv7takPeGJI",
+      "title": "機械トラブルが発生していることをオープニングで伝えてくるラプラスダークネス【ラプラスダークネス/ホロライブ/切り抜き】",
+      "channel_name": "毎日ラプラス！【ホロライブ６期生ラプラス・ダークネス切り抜き】",
+      "published_at": null,
+      "duration_seconds": 293,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b017",
   "source_generated_at": "2026-12-14T09:15:00Z"
 }

@@ -19,7 +19,7 @@
   "track_count": 11,
   "playable_track_count": 11,
   "talk_chapter_count": 1,
-  "clip_count": 0,
+  "clip_count": 5,
   "tracks": [
     {
       "track_index": 1,
@@ -195,7 +195,60 @@
         "Shirakami Fubuki"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "A-keDnoJt2s",
+          "title": "【Hololive中文】給黑上吹雪大人求婚的結果是...?",
+          "channel_name": "山寨猫 Copy Cat",
+          "published_at": null,
+          "duration_seconds": 72,
+          "source_start_seconds": 3789,
+          "attach_type": "track",
+          "track_index": 11,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "goLQ1Q58cuU",
+          "title": "降臨する度にラインが緩くなっていく、毒と刺激に溢れた黒上フブキ様のこれまでまとめ【黒上フブキ/白上フブキ/切り抜き/ホロライブ】",
+          "channel_name": "ホロのすこんな切り抜き部【ホロライブ切り抜き】",
+          "published_at": null,
+          "duration_seconds": 567,
+          "source_start_seconds": 3789,
+          "attach_type": "track",
+          "track_index": 11,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "u1BmNWc6vuI",
+          "title": "【Hololive English】What happens when you ask Kuro Sama to be your WAIFU...?",
+          "channel_name": "山寨猫 Copy Cat",
+          "published_at": null,
+          "duration_seconds": 72,
+          "source_start_seconds": 3789,
+          "attach_type": "track",
+          "track_index": 11,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "v9qwsYwN2X0",
+          "title": "【ENG SUB】Kuro sama gets a proposal of marriage from an overseas fan【hololive】",
+          "channel_name": "BestScenes Vtuber",
+          "published_at": null,
+          "duration_seconds": 60,
+          "source_start_seconds": 3789,
+          "attach_type": "track",
+          "track_index": 11,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     }
   ],
   "talk_chapters": [
@@ -208,7 +261,21 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "FimV9nJOSy4",
+      "title": "【vtuber中翻精華】FBK的一眾好朋友【白上吹雪】",
+      "channel_name": "野生的全熟肉G / 野生のこんがり肉G",
+      "published_at": null,
+      "duration_seconds": 89,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b106",
   "source_generated_at": "2026-12-14T11:00:00Z"
 }

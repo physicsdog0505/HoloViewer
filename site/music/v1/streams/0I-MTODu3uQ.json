@@ -19,7 +19,7 @@
   "track_count": 10,
   "playable_track_count": 10,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 5,
   "tracks": [
     {
       "track_index": 1,
@@ -200,7 +200,73 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "BRNdBpIgt-Y",
+      "title": "Polka Goes Off On Bae When She Denies Her Heritage【Hololive】",
+      "channel_name": "Vtube Tengoku",
+      "published_at": null,
+      "duration_seconds": 131,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "FzvQYQW5F40",
+      "title": "【神対応】闇堕ちリスナーと向き合うポルカ【 ホロライブ切り抜き/尾丸ポルカ 】",
+      "channel_name": "ホロライブboX 【ホロライブ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 253,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "_IsqAJKpKBo",
+      "title": "弱っている人がいれば否定することなく寄り添うポルカ【ホロライブ切り抜き】",
+      "channel_name": "きりぬき研究所",
+      "published_at": null,
+      "duration_seconds": 951,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "k0OsGWOBBGM",
+      "title": "べーちゃんの素晴らしさを語り突然古参マウントを取る尾丸ポルカw【ホロライブ/切り抜き/ハコス・ベールズ】",
+      "channel_name": "VTuber速報",
+      "published_at": null,
+      "duration_seconds": 149,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "xHX9K2iY9_c",
+      "title": "ライブチケットの抽選が外れて傷心の赤スパに対して語りかけるようにゆっくり話すポルカ【ホロライブ切り抜き】",
+      "channel_name": "きりぬき研究所",
+      "published_at": null,
+      "duration_seconds": 492,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b019",
   "source_generated_at": "2026-12-14T09:35:00Z"
 }

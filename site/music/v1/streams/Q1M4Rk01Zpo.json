@@ -19,7 +19,7 @@
   "track_count": 8,
   "playable_track_count": 8,
   "talk_chapter_count": 6,
-  "clip_count": 0,
+  "clip_count": 1,
   "tracks": [
     {
       "track_index": 1,
@@ -200,7 +200,21 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "4VKqw_1Aw6s",
+      "title": "【#ホロライブ /夏色まつり】「※超音量注意※」アンパンマァァァァァーン!#shorts",
+      "channel_name": "ホロライブ Museum of art【切り抜きch】",
+      "published_at": null,
+      "duration_seconds": 8,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b011",
   "source_generated_at": "2026-12-14T08:00:00Z"
 }

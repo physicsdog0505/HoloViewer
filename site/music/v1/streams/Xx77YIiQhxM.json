@@ -19,7 +19,7 @@
   "track_count": 15,
   "playable_track_count": 3,
   "talk_chapter_count": 6,
-  "clip_count": 0,
+  "clip_count": 2,
   "tracks": [
     {
       "track_index": 1,
@@ -243,7 +243,34 @@
         "Airani Iofifteen"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "CyDKpeglh4A",
+          "title": "ID: Entity (Versi Ngambek + ngantuk) Airani Iofifteen 《VTuber Hololive Clip ID - Sub Indonesia》 #31",
+          "channel_name": "Anahita Aozora Ch.",
+          "published_at": null,
+          "duration_seconds": 275,
+          "source_start_seconds": 5828,
+          "attach_type": "track",
+          "track_index": 14,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "hP2s5MWVDHc",
+          "title": "Aku sukanya Monhun, harus gimana? - Airani Iofifteen 《VTuber Hololive Clip ID - Sub Indonesia》 #35",
+          "channel_name": "Anahita Aozora Ch.",
+          "published_at": null,
+          "duration_seconds": 137,
+          "source_start_seconds": 5828,
+          "attach_type": "track",
+          "track_index": 14,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 15,

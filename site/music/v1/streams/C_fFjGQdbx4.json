@@ -19,7 +19,7 @@
   "track_count": 12,
   "playable_track_count": 12,
   "talk_chapter_count": 5,
-  "clip_count": 0,
+  "clip_count": 17,
   "tracks": [
     {
       "track_index": 1,
@@ -195,7 +195,203 @@
         "Tsunomaki Watame"
       ],
       "version_note": "安可第1首（誤播含人聲版本）",
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "3Kj5m0PXu3o",
+          "title": "【角巻わため】歌声と雑談配信等のギャップがすごいと言われるわためまとめ【ホロライブ切り抜き】",
+          "channel_name": "わための研究室",
+          "published_at": null,
+          "duration_seconds": 505,
+          "source_start_seconds": 6092,
+          "attach_type": "track",
+          "track_index": 11,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "3ne1CgCL5PA",
+          "title": "わためNight Fever後雑談(スパチャ読み)に入ったら、肩が外れていることに気付くわため【角巻わため/ホロライブ/切り抜き】",
+          "channel_name": "ホロライブ切り抜き裏番長",
+          "published_at": null,
+          "duration_seconds": 158,
+          "source_start_seconds": 6092,
+          "attach_type": "track",
+          "track_index": 11,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "7SdKOD4xfxI",
+          "title": "かわいい狼の口をつけるも視聴者からツッコミされるわため【角巻わため/ホロライブ切り抜き】#Shorts #hololive #vtuber #ホロライブ切り抜き #角巻わため",
+          "channel_name": "わための研究室",
+          "published_at": null,
+          "duration_seconds": 46,
+          "source_start_seconds": 6092,
+          "attach_type": "track",
+          "track_index": 11,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "IjIaY4iEN6k",
+          "title": "運動会練習の配信前に珍しくスベってしまったわためぇ【角巻わため/ホロライブ切り抜き】",
+          "channel_name": "カットライブ / CutLive",
+          "published_at": null,
+          "duration_seconds": 86,
+          "source_start_seconds": 6092,
+          "attach_type": "track",
+          "track_index": 11,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "MTBW-rLcO0k",
+          "title": "【ホロライブ切り抜き/角巻わため/兎田ぺこら】ぺこちゃんすいちゃんと・・・ホロライブ運動会合同練習で嬉しかったことを語るわためぇ【星街すいせい/常闇トワ】",
+          "channel_name": "ホロライブ面白シーン切り抜きチャンネル【ホロクリップ】",
+          "published_at": null,
+          "duration_seconds": 269,
+          "source_start_seconds": 6092,
+          "attach_type": "track",
+          "track_index": 11,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "OYChA2dhw9s",
+          "title": "ぼいんぼいんわためぇ #ホロライブ #角巻わため #shorts",
+          "channel_name": "おまめくん",
+          "published_at": null,
+          "duration_seconds": 11,
+          "source_start_seconds": 6092,
+          "attach_type": "track",
+          "track_index": 11,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "RIPaSacBCLQ",
+          "title": "大運動会の配信外で●●をしてすべってしまい、配信で常闇トワまで影響の余波がいってしまう角巻わため【ホロライブ切り抜き】",
+          "channel_name": "ホロライブ切り抜き速報",
+          "published_at": null,
+          "duration_seconds": 111,
+          "source_start_seconds": 6092,
+          "attach_type": "track",
+          "track_index": 11,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "VjuiPuBvdTs",
+          "title": "綿芽遇到身份危機?!角卷綿芽可能要變成...【角巻わため】【角卷綿芽】【Vtuber中文翻譯】",
+          "channel_name": "タク-ふーみ專門店",
+          "published_at": null,
+          "duration_seconds": 86,
+          "source_start_seconds": 6092,
+          "attach_type": "track",
+          "track_index": 11,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "YzLFogp9Iiw",
+          "title": "超大棒棒糖麥克風 綿芽邊舔邊開唱啦~【角巻わため】【角卷綿芽】【hololive中文】【Vtuber精華】",
+          "channel_name": "角卷Hippo",
+          "published_at": null,
+          "duration_seconds": 123,
+          "source_start_seconds": 6092,
+          "attach_type": "track",
+          "track_index": 11,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "ekvpGtDu7HA",
+          "title": "突然「角巻わため」終了の危機に陥ってしまうわためぇ【角巻わため/ホロライブ切り抜き】",
+          "channel_name": "カットライブ / CutLive",
+          "published_at": null,
+          "duration_seconds": 111,
+          "source_start_seconds": 6092,
+          "attach_type": "track",
+          "track_index": 11,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "fcoZRUxYhZk",
+          "title": "ベトベトいけない角巻わため【角巻わためホロライブ切り抜き】",
+          "channel_name": "ほろこれ[ホロライブ切り抜き]",
+          "published_at": null,
+          "duration_seconds": 128,
+          "source_start_seconds": 6092,
+          "attach_type": "track",
+          "track_index": 11,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "mCFmMOor4IY",
+          "title": "綿芽想裝成大野狼嚇唬綿友 結果慘遭無情吐槽..【角巻わため】【角卷綿芽】【hololive中文】【Vtuber精華】",
+          "channel_name": "角卷Hippo",
+          "published_at": null,
+          "duration_seconds": 130,
+          "source_start_seconds": 6092,
+          "attach_type": "track",
+          "track_index": 11,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "xavby9mpbK8",
+          "title": "打算要這樣黏著大獅?!最近連獅白都覺得會被妒忌w 綿芽要被酒瓶襲擊啦!(x【角巻わため】【角卷綿芽】【Vtuber中文翻譯】",
+          "channel_name": "タク-ふーみ專門店",
+          "published_at": null,
+          "duration_seconds": 128,
+          "source_start_seconds": 6092,
+          "attach_type": "track",
+          "track_index": 11,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "xiUki0saknM",
+          "title": "最近ししろんと一緒に居ることが多い為、ラミィちゃんの存在を恐れるわためぇw【ホロライブ/切り抜き/Vtuber/ 角巻わため / 獅白ぼたん / 雪花ラミィ 】",
+          "channel_name": "ホロライブ切り抜き・憩いのひととき",
+          "published_at": null,
+          "duration_seconds": 205,
+          "source_start_seconds": 6092,
+          "attach_type": "track",
+          "track_index": 11,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "yuIWxv7eyo4",
+          "title": "【角巻わため】さわやかハンバーグのソースに悔やむわためまとめ【ホロライブ切り抜き】",
+          "channel_name": "わための研究室",
+          "published_at": null,
+          "duration_seconds": 318,
+          "source_start_seconds": 6092,
+          "attach_type": "track",
+          "track_index": 11,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 12,
@@ -256,7 +452,34 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "0Ybe1Jk-a18",
+      "title": "Watame worries if Lamy will get jealous because she is always with Botan 【Hololive】",
+      "channel_name": "PuniPuniClips",
+      "published_at": null,
+      "duration_seconds": 41,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "VN1JrIcMpUI",
+      "title": "fragile - Every Little Thing【角巻わため/角卷綿芽/Tsunomaki Watame】【歌回中文翻譯/中日字幕】",
+      "channel_name": "Fir3k0",
+      "published_at": null,
+      "duration_seconds": 292,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b035",
   "source_generated_at": "2026-12-14T06:05:00Z"
 }

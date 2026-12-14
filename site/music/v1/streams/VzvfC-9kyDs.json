@@ -19,7 +19,7 @@
   "track_count": 10,
   "playable_track_count": 10,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 2,
   "tracks": [
     {
       "track_index": 1,
@@ -200,7 +200,34 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "0BnHjSNKp20",
+      "title": "見た目とのギャップが凄い、日本の楽曲を歌うホロIDの歌姫メドレー【ホロライブ切り抜き/アユンダ・リス/ムーナ・ホシノヴァ/こぼ・かなえる】",
+      "channel_name": "つなげるVTube【切り抜きch】",
+      "published_at": null,
+      "duration_seconds": 372,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "oK80s-WqhAo",
+      "title": "Moona try to Dance during her Singing Stream",
+      "channel_name": "Arisu Ch。",
+      "published_at": null,
+      "duration_seconds": 45,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b050",
   "source_generated_at": "2026-12-14T09:35:00Z"
 }

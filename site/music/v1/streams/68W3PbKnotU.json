@@ -19,7 +19,7 @@
   "track_count": 11,
   "playable_track_count": 11,
   "talk_chapter_count": 1,
-  "clip_count": 0,
+  "clip_count": 5,
   "tracks": [
     {
       "track_index": 1,
@@ -83,7 +83,21 @@
         "不知火フレア"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "3tubB9pAnUY",
+          "title": "【不知火フレア】ふーたんが歌う\"KING\"がカッコ良すぎて聴き惚れる【ホロライブ/hololive/切り抜き】",
+          "channel_name": "ホロライブ切り抜きSAI【Vtuber切り抜き】",
+          "published_at": null,
+          "duration_seconds": 135,
+          "source_start_seconds": 1231,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 5,
@@ -115,7 +129,21 @@
         "不知火フレア"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "zOwrNWYZArk",
+          "title": "【ENG Sub】You've NEVER seen Flare like THIS - GTA V Exposes another Holomember's DARK SIDE【Hololive】",
+          "channel_name": "holoyume - ホロ夢",
+          "published_at": null,
+          "duration_seconds": 623,
+          "source_start_seconds": 1778,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 7,
@@ -163,7 +191,21 @@
         "不知火フレア"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "KhOvHv3pLYw",
+          "title": "今回はソロで!不知火フレアが歌う「Ahoy!! 我ら宝鐘海賊団」",
+          "channel_name": "きりぬきまる",
+          "published_at": null,
+          "duration_seconds": 318,
+          "source_start_seconds": 2797,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 10,
@@ -208,7 +250,34 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "5HLu5HUDoAs",
+      "title": "【ENG Sub】Flare Cute and Funny Moments GTA V【Hololive】",
+      "channel_name": "holoyume - ホロ夢",
+      "published_at": null,
+      "duration_seconds": 501,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "X0TKnuUohkI",
+      "title": "【ENG Sub】Flare makes celebrity kitchen - AKUKIN Massive Collab in Minecraft PART 2 Flare【Hololive】",
+      "channel_name": "holoyume - ホロ夢",
+      "published_at": null,
+      "duration_seconds": 782,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b091",
   "source_generated_at": "2026-12-14T12:00:00Z"
 }

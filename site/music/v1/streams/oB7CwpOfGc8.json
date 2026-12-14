@@ -19,7 +19,7 @@
   "track_count": 7,
   "playable_track_count": 7,
   "talk_chapter_count": 5,
-  "clip_count": 0,
+  "clip_count": 6,
   "tracks": [
     {
       "track_index": 1,
@@ -176,7 +176,86 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "7k5mBVv0nNI",
+      "title": "火威青!!自転車も漕げて歌えるアイドル!!【2023/11/14 #ホロライブ切り抜き】",
+      "channel_name": "ホロライブの森【ホロライブ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 206,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "BwUOuzjIDwg",
+      "title": "聊天室欠調教只好...|為了挽回火女醬開了帥氣直播結果?|邊騎腳踏車邊唱歌,這就是偶像嗎...【火威青】【hololive 中文】【Vtuber精華】【ReGLOSS】",
+      "channel_name": "夢女製造姫 Yohime ch.",
+      "published_at": null,
+      "duration_seconds": 282,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Q96US1wjKs0",
+      "title": "【まとめ】青くゆがおかゆの後継者と知り逃げ場を無くすスバルの『ボーイッシュ対談』面白トークまとめ【大空スバル/猫又おかゆ/火威青/ホロライブ切り抜き】",
+      "channel_name": "あひるだっく",
+      "published_at": null,
+      "duration_seconds": 1021,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "VAR2oZQjc6M",
+      "title": "疲労でだんだん言動がおかしくなり、同期に隠したい一面をバッチリ同期に聞かれてしまう青くゆ【ホロライブ/火威青】",
+      "channel_name": "V切り抜き大王",
+      "published_at": null,
+      "duration_seconds": 431,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Vkp1tCnqsH4",
+      "title": "【神回】エアロバイク漕ぎながら歌枠をし、リスナーの腹筋を崩壊させて伝説になる青くん【ホロライブ切り抜き/火威青】",
+      "channel_name": "ホロライブ切りトリch【VTuber切り抜き】",
+      "published_at": null,
+      "duration_seconds": 348,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "qP84UENB4JU",
+      "title": "【火威青】マリン船長 “どうしてこうなっちゃったんだろうね\"【ホロライブ切り抜き/宝鐘マリン/ロボ子さん/鷹嶺ルイ】",
+      "channel_name": "【ホロライブ切り抜きch】🐧ペンギン",
+      "published_at": null,
+      "duration_seconds": 99,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b009",
   "source_generated_at": "2026-12-14T06:40:00Z"
 }

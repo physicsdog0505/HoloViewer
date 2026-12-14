@@ -21,7 +21,7 @@
   "track_count": 9,
   "playable_track_count": 9,
   "talk_chapter_count": 5,
-  "clip_count": 20,
+  "clip_count": 21,
   "tracks": [
     {
       "track_index": 1,
@@ -452,6 +452,19 @@
       "channel_name": "HoloPromise 文和烤肉譯站",
       "published_at": null,
       "duration_seconds": 693,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "piaUDk1qFU0",
+      "title": "카운슬리스에서 프로미스까지 돌아보는 5년 [홀로라이브 EN]",
+      "channel_name": "하땃쥐 Hatachi",
+      "published_at": null,
+      "duration_seconds": 144,
       "source_start_seconds": null,
       "attach_type": "stream",
       "track_index": null,

@@ -19,7 +19,7 @@
   "track_count": 9,
   "playable_track_count": 9,
   "talk_chapter_count": 5,
-  "clip_count": 0,
+  "clip_count": 6,
   "tracks": [
     {
       "track_index": 1,
@@ -35,7 +35,34 @@
         "雪花ラミィ"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "1_FtUEEE6Kw",
+          "title": "総勢25名でファンサ+ういビーム【ホロライブ】",
+          "channel_name": "ドラレコ速報",
+          "published_at": null,
+          "duration_seconds": 248,
+          "source_start_seconds": 92,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "ShaiaE4ftJQ",
+          "title": "【ホロライブ】ファンサ ホロメンが繋げる 感動のライブメドレー!!",
+          "channel_name": "diavloz",
+          "published_at": null,
+          "duration_seconds": 268,
+          "source_start_seconds": 92,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 2,
@@ -51,7 +78,21 @@
         "雪花ラミィ"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "Ro0ECySh0ys",
+          "title": "Recopilación de hololive cantando KING PARTE 2 [+9 voces] + karaoke | Hololive en español",
+          "channel_name": "holoducciones — hololive en español [RETIRADO]",
+          "published_at": null,
+          "duration_seconds": 1250,
+          "source_start_seconds": 540,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 3,
@@ -208,7 +249,47 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "0fYP5lyAjXI",
+      "title": "ホロプロ並べてみた 3Dライブ編 Part3【ホロライブ/ホロスターズ切り抜き】",
+      "channel_name": "Sammy-ホロプロ切り抜き",
+      "published_at": null,
+      "duration_seconds": 421,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "JztgIYfrTBw",
+      "title": "Lamy Laughing at Her Own DAD PUN Before Even Saying It 【HOLOLIVE】【ENG SUB】",
+      "channel_name": "V Clip n' Subs",
+      "published_at": null,
+      "duration_seconds": 61,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Osl3SH6oJOU",
+      "title": "Polka has become just a Lamy simp...【Hololive/English subtitles】",
+      "channel_name": "Hololover 切り抜き(Hololive Clips)",
+      "published_at": null,
+      "duration_seconds": 99,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b041",
   "source_generated_at": "2026-12-14T08:07:00Z"
 }

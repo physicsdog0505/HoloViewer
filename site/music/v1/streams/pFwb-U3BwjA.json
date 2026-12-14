@@ -19,7 +19,7 @@
   "track_count": 11,
   "playable_track_count": 11,
   "talk_chapter_count": 3,
-  "clip_count": 0,
+  "clip_count": 15,
   "tracks": [
     {
       "track_index": 1,
@@ -99,7 +99,21 @@
         "Minato Aqua"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "BylsJu8bWjQ",
+          "title": "Aqua singing ”The Cat Ruturns”",
+          "channel_name": "ゆっくり仮想通貨",
+          "published_at": null,
+          "duration_seconds": 312,
+          "source_start_seconds": 2863,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 6,
@@ -115,7 +129,21 @@
         "Minato Aqua"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "cZy_vTSMuiQ",
+          "title": "湊あくあ minato aqua sings kabutomushi",
+          "channel_name": "akarineko kari 明かり猫 佳里",
+          "published_at": null,
+          "duration_seconds": 29,
+          "source_start_seconds": 3234,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 7,
@@ -131,7 +159,21 @@
         "Minato Aqua"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "zLLAw9EWrkQ",
+          "title": "【湊あくあ】想哭的我戴上了洋蔥的面具『花に亡霊』【中文字幕】",
+          "channel_name": "つきみ新幹線",
+          "published_at": null,
+          "duration_seconds": 249,
+          "source_start_seconds": 3713,
+          "attach_type": "track",
+          "track_index": 7,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 8,
@@ -147,7 +189,21 @@
         "Minato Aqua"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "TY1TdqrQbDc",
+          "title": "【作業用BGM】刀劍神域系列組曲【湊あくあ】",
+          "channel_name": "Vtuber精華存放區暫定",
+          "published_at": null,
+          "duration_seconds": 1791,
+          "source_start_seconds": 4316,
+          "attach_type": "track",
+          "track_index": 8,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 9,
@@ -224,7 +280,151 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "2BdBfCsNcJk",
+      "title": "【ヨルシカ(n-buna)】あくあちゃんが歌う\"夜明けと蛍\"がエモすぎる...PV付き!!【湊あくあ ボカロ 歌ってみた】",
+      "channel_name": "ホロライブ切り抜きSAI【Vtuber切り抜き】",
+      "published_at": null,
+      "duration_seconds": 322,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "H9gebz7ABiE",
+      "title": "配信後もずっとチャット欄にいる湊あくあ",
+      "channel_name": "切り抜きすぎて",
+      "published_at": null,
+      "duration_seconds": 600,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ItVcNeUMaKU",
+      "title": "[Hololive][Holostars] Weekly Idol Behaviour #12",
+      "channel_name": "Ponkotsu Subs",
+      "published_at": null,
+      "duration_seconds": 897,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "SMrcBTlT3sY",
+      "title": "九九を言えれば褒めてもらえる疑惑が出たのでホロメンの九九知識について確認してみた【ホロライブ/切り抜き/博衣こより/湊あくあ/夏色まつり/潤羽るしあ/角巻わため/さくらみこ/桃鈴ねね/尾丸ポルカ】",
+      "channel_name": "ホロの箱抜き",
+      "published_at": null,
+      "duration_seconds": 261,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ZPq571IDdsE",
+      "title": "ヤカンみたいな笑い方をする湊あくあ。少し癖のあるあなたの声。耳を傾け深い安らぎ酔いしれる、、、、、生涯忘れることはないでしょう。生涯忘れることはないでしょう。",
+      "channel_name": "切り抜きすぎて",
+      "published_at": null,
+      "duration_seconds": 60,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "_VHBG8eGPbU",
+      "title": "焼肉→パンケーキ→焼肉の3連コンボをするフードファイターめあくあ【神楽めあ/湊あくあ/めあくあ】",
+      "channel_name": "あてぃしの!【切り抜きちゃんねる】",
+      "published_at": null,
+      "duration_seconds": 58,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "d3Srt2ElhR0",
+      "title": "Minato Aqua And Her Last 3 Brain Cells Learning About Marvel and DC",
+      "channel_name": "VtuberHQ",
+      "published_at": null,
+      "duration_seconds": 463,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ewoaEY6XOtI",
+      "title": "しれっとかけ算を間違え飼い猫にかじられる湊あくあ【ホロライブ】",
+      "channel_name": "Vtuberで目と耳が幸せ【わため切り抜き】",
+      "published_at": null,
+      "duration_seconds": 68,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "hVlDn-B5te8",
+      "title": "【湊あくあ】未來有望的阿夸久美子聯動 【中文字幕】",
+      "channel_name": "結城家的NEKO貓",
+      "published_at": null,
+      "duration_seconds": 159,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "mE3B66zY2wY",
+      "title": "【湊あくあ】『白日』【中文字幕】",
+      "channel_name": "つきみ新幹線",
+      "published_at": null,
+      "duration_seconds": 276,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "nqIPYUM_dIk",
+      "title": "自分のようにならないように学生を救いたい湊あくあ",
+      "channel_name": "切り抜きすぎて",
+      "published_at": null,
+      "duration_seconds": 60,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b105",
   "source_generated_at": "2026-12-14T11:00:00Z"
 }

@@ -19,7 +19,7 @@
   "track_count": 20,
   "playable_track_count": 20,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 7,
   "tracks": [
     {
       "track_index": 1,
@@ -360,7 +360,99 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "-7QASqAHRH4",
+      "title": "Houshou Marine, Shiranui Flare - Rouge no Dengon ルージュの伝言 (Theme of Kiki's Delivery Service)",
+      "channel_name": "meriya",
+      "published_at": null,
+      "duration_seconds": 175,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "3NrHeLWODqM",
+      "title": "あなたとマリンが結婚した時の歌\"部屋とYシャツと私\"がエモすぎる...ババシャツじゃないよ【宝鐘マリン】",
+      "channel_name": "ホロライブ切り抜きSAI【Vtuber切り抜き】",
+      "published_at": null,
+      "duration_seconds": 305,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "5GrqIGJqCsM",
+      "title": "【ホロライブ切り抜き】歌ってみた「部屋と\"ババシャツ\"と私」(おしがま)【宝鐘マリン】",
+      "channel_name": "ホロライブ切り抜き【Marine Times】",
+      "published_at": null,
+      "duration_seconds": 348,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Aq_kl78U7K0",
+      "title": "【船歌】津軽海峡・冬景色【宝鐘マリン】",
+      "channel_name": "宝鍾マリン保護協会",
+      "published_at": null,
+      "duration_seconds": 228,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "H-Jya5QtfPo",
+      "title": "たこやきマントマンをアカペラで歌うマリン船長【ホロライブ切り抜き/宝鐘マリン】",
+      "channel_name": "ホロぴっく【ホロライブ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 7,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "O2xaPWJrowg",
+      "title": "[Hololive][Holostars] Weekly Idol Behaviour#10",
+      "channel_name": "Ponkotsu Subs",
+      "published_at": null,
+      "duration_seconds": 616,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "rQ0e-UyRmVw",
+      "title": "ヒイロ・ユイが任務完了!つづく…をしにやって来た!みこち勝てるか?※ボイス、マリン船長歌、デデン、ブッピガン付き!【ホロライブ切り抜き/さくらみこ/ソウルキャリバー6/ガンダムw/宝鐘マリン/35p】",
+      "channel_name": "のんびりホロぴっく【ホロライブ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 241,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b107",
   "source_generated_at": "2026-12-14T11:00:00Z"
 }

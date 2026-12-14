@@ -19,7 +19,7 @@
   "track_count": 11,
   "playable_track_count": 0,
   "talk_chapter_count": 0,
-  "clip_count": 0,
+  "clip_count": 2,
   "tracks": [
     {
       "track_index": 1,
@@ -35,7 +35,34 @@
         "不知火フレア"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "1U3trCw-1-c",
+          "title": "【告知歌回】和聲超大超容易被釣走的啊ww 【#不知火フレア/ホロライブ】",
+          "channel_name": "イリンの翻訳小部屋",
+          "published_at": null,
+          "duration_seconds": 421,
+          "source_start_seconds": 19,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "7Ph44-spW00",
+          "title": "芙蕾雅生日LIVE 2024 即時翻譯台預告片【#不知火フレア/ホロライブ】",
+          "channel_name": "イリンの翻訳小部屋",
+          "published_at": null,
+          "duration_seconds": 51,
+          "source_start_seconds": 19,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 2,

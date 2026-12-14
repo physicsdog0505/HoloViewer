@@ -19,7 +19,7 @@
   "track_count": 18,
   "playable_track_count": 18,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 7,
   "tracks": [
     {
       "track_index": 1,
@@ -195,7 +195,34 @@
         "La+ Darknesss"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "uBPDEAi7CEQ",
+          "title": "フォニィ【おかゆ✕ラプラス✕クロヱ✕伊那尓栖】 #shorts #猫又おかゆ #ラプラスダークネス #沙花又クロヱ #イナニス #ホロライブ切り抜き",
+          "channel_name": "ホロライブ切り抜き【満月印】",
+          "published_at": null,
+          "duration_seconds": 25,
+          "source_start_seconds": 2840,
+          "attach_type": "track",
+          "track_index": 11,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "x7keh7scd0Q",
+          "title": "フォニィ合唱【おかゆ×ラプラス×クロヱ×伊那尓栖】",
+          "channel_name": "ホロライブ切り抜き【満月印】",
+          "published_at": null,
+          "duration_seconds": 192,
+          "source_start_seconds": 2840,
+          "attach_type": "track",
+          "track_index": 11,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 12,
@@ -259,7 +286,21 @@
         "La+ Darknesss"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "zcAYFmbEwmY",
+          "title": "I'm Your Treasure Box *あなたは マリンせんちょうを たからばこからみつけた。【ラプラス・ダークネス/Laplus Darknesss】【歌回中文翻譯/中日字幕】",
+          "channel_name": "Fir3k0",
+          "published_at": null,
+          "duration_seconds": 252,
+          "source_start_seconds": 3918,
+          "attach_type": "track",
+          "track_index": 15,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 16,
@@ -307,7 +348,34 @@
         "La+ Darknesss"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "56FQGzgutgI",
+          "title": "忘れじの言の葉【ラプラス・ダークネス】",
+          "channel_name": "ホロライブ切り抜き【満月印】",
+          "published_at": null,
+          "duration_seconds": 226,
+          "source_start_seconds": 4884,
+          "attach_type": "track",
+          "track_index": 18,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "6tA1j9VmXRU",
+          "title": "忘れじの言の葉 - 未来古代楽団【ラプラス・ダークネス/拉普拉斯・達克妮絲/Laplus Darknesss】【歌回中文翻譯/中日字幕】",
+          "channel_name": "Fir3k0",
+          "published_at": null,
+          "duration_seconds": 241,
+          "source_start_seconds": 4884,
+          "attach_type": "track",
+          "track_index": 18,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     }
   ],
   "talk_chapters": [
@@ -328,7 +396,34 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "34qefCw-n7k",
+      "title": "Laplus Spilled Water On Herself On Stream (Again)「HoloLive/EngSub」",
+      "channel_name": "Jihuu Translation.",
+      "published_at": null,
+      "duration_seconds": 78,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "xKeuzWha54I",
+      "title": "歌えないp.h.を口ずさむラプラスダークネス【ラプラスダークネス/ホロライブ/切り抜き】",
+      "channel_name": "毎日ラプラス！【ホロライブ６期生ラプラス・ダークネス切り抜き】",
+      "published_at": null,
+      "duration_seconds": 102,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b023",
   "source_generated_at": "2026-12-14T10:18:00Z"
 }

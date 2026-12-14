@@ -19,7 +19,7 @@
   "track_count": 13,
   "playable_track_count": 13,
   "talk_chapter_count": 14,
-  "clip_count": 0,
+  "clip_count": 6,
   "tracks": [
     {
       "track_index": 1,
@@ -344,7 +344,86 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "Bs-jhKi62-Y",
+      "title": "ねねちポルカがあっさりswitch2当選してたのを知りポルカの家でやろうとする【桃鈴ねね/尾丸ポルカ/ホロライブ】",
+      "channel_name": "ホロDEV_ISの部屋",
+      "published_at": null,
+      "duration_seconds": 539,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ZsLgJuk8xaA",
+      "title": "【ねねち大全】下ネタは好きじゃないと言いながら誰より楽しそうな桃鈴ねねの爆笑まとめ113連発ww【ホロライブ切り抜き/桃鈴ねね/総集編】",
+      "channel_name": "ホロライブ切り抜きまとめ💫",
+      "published_at": null,
+      "duration_seconds": 3774,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "hY3_vUWkAII",
+      "title": "ねねアンチのアンチになるねねち + 夢女子の生態について語るねねち【ホロライブ/桃鈴ねね/切り抜き】",
+      "channel_name": "ホロ活【桃鈴ねね切り抜き】",
+      "published_at": null,
+      "duration_seconds": 443,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "m9ulhMJD7to",
+      "title": "初見觀眾請NENE親推薦成員【桃鈴ねね】【Hololive/ホロライブ】【vtuber中文字幕】",
+      "channel_name": "馬鈴薯烤肉屋(pontato clip)",
+      "published_at": null,
+      "duration_seconds": 70,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "rtWPvWi5KJc",
+      "title": "ツイ廃系ねねちに告白されるシチュエーションをChatGPTに欲してしまうねねち【ホロライブ切り抜き】",
+      "channel_name": "きりぬき研究所",
+      "published_at": null,
+      "duration_seconds": 116,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "werPF4DSjKc",
+      "title": "【面白まとめ130選】予想外の爆笑言い間違いをするホロメンまとめwww【ホロライブ切り抜き/👑みこち/ころね/ノエル/まつり/スバル/こより/ういママ/AZKi/かなた】",
+      "channel_name": "ホロライブ切り抜きまとめ💫",
+      "published_at": null,
+      "duration_seconds": 3481,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "w2-b021",
   "source_generated_at": "2026-12-14T02:29:00Z"
 }

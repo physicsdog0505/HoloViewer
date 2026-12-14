@@ -19,7 +19,7 @@
   "track_count": 9,
   "playable_track_count": 9,
   "talk_chapter_count": 6,
-  "clip_count": 0,
+  "clip_count": 14,
   "tracks": [
     {
       "track_index": 1,
@@ -131,7 +131,86 @@
         "Hakui Koyori"
       ],
       "version_note": "因忘記開啟Loopback意外成為無伴奏清唱版",
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "5Pu_B8E_5Ys",
+          "title": "【放送事故】船長のオリ曲『マリ箱』を歌おうとするも地獄と化してしまうこよちゃん【ホロライブ/博衣こより/アカペラ/切り抜き】",
+          "channel_name": "ばさみ",
+          "published_at": null,
+          "duration_seconds": 182,
+          "source_start_seconds": 2607,
+          "attach_type": "track",
+          "track_index": 7,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "M0nd9PzOOOI",
+          "title": "マリ箱を「アカペラ」で歌ってしまうこより【博衣こより/ホロライブ切り抜き】",
+          "channel_name": "博衣こより全力切り抜き【博衣こより切り抜き】",
+          "published_at": null,
+          "duration_seconds": 122,
+          "source_start_seconds": 2607,
+          "attach_type": "track",
+          "track_index": 7,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "aGXzFhRrdec",
+          "title": "【マリ箱】マリン船長のオリ曲｢I'm Your Treasure Box｣を歌うホロメンのセリフまとめw【ホロライブ切り抜き/宝鐘マリン/マリ箱】",
+          "channel_name": "ddd",
+          "published_at": null,
+          "duration_seconds": 552,
+          "source_start_seconds": 2607,
+          "attach_type": "track",
+          "track_index": 7,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "bBXE5g-j620",
+          "title": "マリ箱が新曲トレンドランキング2位にランクインした快挙を知って老若男女がエッ●な声で喘いでる事について今の心境とアドバイスを聞くこよりw【ホロライブ切り抜き/博衣こより/宝鐘マリン/JOYSOUND】",
+          "channel_name": "みんと",
+          "published_at": null,
+          "duration_seconds": 217,
+          "source_start_seconds": 2607,
+          "attach_type": "track",
+          "track_index": 7,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "nD1sv8emQO8",
+          "title": "【面白まとめ】突如爆笑と照れを誘い出すホロメンのアカペラまとめ15選【ホロライブ切り抜き/湊あくあ/大神ミオ/姫森ルーナ/宝鐘マリン/兎田ぺこら/さくらみこ/天音かなた/SMOK】",
+          "channel_name": "ホロライブ切り抜きまとめ💫",
+          "published_at": null,
+          "duration_seconds": 1114,
+          "source_start_seconds": 2607,
+          "attach_type": "track",
+          "track_index": 7,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "thI4OuuV6PM",
+          "title": "【博衣こより】マリ箱をアカペラで歌っていた事に気づいたこよの反応www【ホロライブ切り抜き】",
+          "channel_name": "Vを切り抜きたい",
+          "published_at": null,
+          "duration_seconds": 146,
+          "source_start_seconds": 2607,
+          "attach_type": "track",
+          "track_index": 7,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 8,
@@ -163,7 +242,47 @@
         "Hakui Koyori"
       ],
       "version_note": "使用Minus-One伴奏",
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "8Ljp60S05oA",
+          "title": "【Hololive】郊狼不小心用清唱唱《瑪琳箱》 差點引發BAN台危機【博衣こより】",
+          "channel_name": "米凱胡烤起來【ミケフ切り抜きch】",
+          "published_at": null,
+          "duration_seconds": 157,
+          "source_start_seconds": 3409,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "D2OWXqtAbYQ",
+          "title": "Koyori演唱「瑪琳箱」..不小心變成清唱...唱了好幾句才發現(つд⊂)!?  害羞的郊狼真可愛呢!!【hololive中文】 【Vtuber精華】 【博衣こより】【holoX】",
+          "channel_name": "角卷綿羊x赤井心豚牧場",
+          "published_at": null,
+          "duration_seconds": 86,
+          "source_start_seconds": 3409,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "_l2uk-1TUuk",
+          "title": "Koyori Expresses How Special Watame's \"My Song\" Is For Her 【ENG Sub Hololive】",
+          "channel_name": "holoyume - ホロ夢",
+          "published_at": null,
+          "duration_seconds": 73,
+          "source_start_seconds": 3409,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     }
   ],
   "talk_chapters": [
@@ -216,7 +335,73 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "Sh3fIcSb0Ss",
+      "title": "Ten Holomen sang I'm Your Treasure Box [hololive/ Eng sub]",
+      "channel_name": "Matu [hololive clips]",
+      "published_at": null,
+      "duration_seconds": 251,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "baUI2gDNpcE",
+      "title": "多忙だった9月よりさらに忙しい10月を迎える博衣こよりw【ホロライブ切り抜き/博衣こより】",
+      "channel_name": "ホロライブ切り抜き物語【hololive clip】",
+      "published_at": null,
+      "duration_seconds": 105,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "lUQgu2-lcI4",
+      "title": "노래 부르다가 '밴' 당할 뻔한 코요리?!",
+      "channel_name": "하땃쥐 Hatachi",
+      "published_at": null,
+      "duration_seconds": 162,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "vQzLVyn9RP8",
+      "title": "선장의 \"마리바코\"를 아카펠라로 부르는 용기",
+      "channel_name": "Chegoda",
+      "published_at": null,
+      "duration_seconds": 95,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "yLMqFlvgXNs",
+      "title": "【10/3】ホロライブの昨日の見所まとめてみました【白上フブキ・博衣こより・常闇トワ・赤井はあと・兎田ぺこら・ロボ子・ラプラス・鷹嶺ルイ・癒月ちょこ・アイリス・戌神ころね/ホロライブ切り抜き】",
+      "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
+      "published_at": null,
+      "duration_seconds": 1273,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b037",
   "source_generated_at": "2026-12-14T07:07:00Z"
 }

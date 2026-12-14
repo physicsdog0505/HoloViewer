@@ -19,7 +19,7 @@
   "track_count": 18,
   "playable_track_count": 18,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 6,
   "tracks": [
     {
       "track_index": 1,
@@ -307,7 +307,47 @@
         "不知火フレア"
       ],
       "version_note": "壓軸原創曲",
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "86HrGbMrka8",
+          "title": "【ホロライブ切り抜き】スプラ3をやりすぎて時空を歪めちゃったフレアちゃんw【不知火フレア】",
+          "channel_name": "初風",
+          "published_at": null,
+          "duration_seconds": 98,
+          "source_start_seconds": 5205,
+          "attach_type": "track",
+          "track_index": 18,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "EmqdbhyU2YQ",
+          "title": "【ホロライブ切り抜き】22年10月22日フレアちゃん歌枠セトリダイジェスト【不知火フレア】",
+          "channel_name": "ERAN",
+          "published_at": null,
+          "duration_seconds": 140,
+          "source_start_seconds": 5205,
+          "attach_type": "track",
+          "track_index": 18,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "hXY5ZZj4clc",
+          "title": "【hololive 精華】芙蕾雅幾乎每天都在私下玩斯普拉遁,其中一天甚至玩超過24小時?!【不知火芙蕾雅/不知火フレア 】",
+          "channel_name": "vtuber能量補充中",
+          "published_at": null,
+          "duration_seconds": 117,
+          "source_start_seconds": 5205,
+          "attach_type": "track",
+          "track_index": 18,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     }
   ],
   "talk_chapters": [
@@ -328,7 +368,47 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "2s1IIrISQ2k",
+      "title": "게임을 너무해서 측정시간에 버그가 일어남 ㅋㅋ [시라누이 후레아]",
+      "channel_name": "츠유 Tsuyu",
+      "published_at": null,
+      "duration_seconds": 85,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "VVIr1NwcD14",
+      "title": "대답이 이상한데요..? [시라누이 후레아]",
+      "channel_name": "엘새 エルセ",
+      "published_at": null,
+      "duration_seconds": 69,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "YHT03_ODWQ0",
+      "title": "대체 뭘 본 거죠...?",
+      "channel_name": "하땃쥐 Hatachi",
+      "published_at": null,
+      "duration_seconds": 79,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b036",
   "source_generated_at": "2026-12-14T06:05:00Z"
 }

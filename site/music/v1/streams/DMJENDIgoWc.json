@@ -19,7 +19,7 @@
   "track_count": 4,
   "playable_track_count": 4,
   "talk_chapter_count": 4,
-  "clip_count": 0,
+  "clip_count": 2,
   "tracks": [
     {
       "track_index": 1,
@@ -120,7 +120,34 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "RAck3CgTVP4",
+      "title": "Risu Sampai Ngajak Member Lain Buat Ngesimp Grup Boyband Ini【Risu, Ollie, Zeta】",
+      "channel_name": "Neya Clips. Ch•",
+      "published_at": null,
+      "duration_seconds": 99,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "hiryYHV_sD4",
+      "title": "Risu dan Gold Block Moment",
+      "channel_name": "BaliAga Ch.",
+      "published_at": null,
+      "duration_seconds": 284,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b023",
   "source_generated_at": "2026-12-14T10:21:00Z"
 }

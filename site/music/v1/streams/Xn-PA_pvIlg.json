@@ -19,7 +19,7 @@
   "track_count": 12,
   "playable_track_count": 12,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 6,
   "tracks": [
     {
       "track_index": 1,
@@ -83,7 +83,21 @@
         "Shiranui Flare"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "PPBhxNc6hOo",
+          "title": "【不知火芙蕾雅】空火連動!一起唱的地上之星【Vtuber中文字幕】",
+          "channel_name": "失去推的頻道",
+          "published_at": null,
+          "duration_seconds": 301,
+          "source_start_seconds": 1177,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 5,
@@ -195,7 +209,34 @@
         "Shiranui Flare"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "IOEqfQx-4lI",
+          "title": "HOLO QUIZ!Who sings this? 【ハナミズキ】",
+          "channel_name": "ふみ / Fumi",
+          "published_at": null,
+          "duration_seconds": 283,
+          "source_start_seconds": 3207,
+          "attach_type": "track",
+          "track_index": 11,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "uJ4kFXGlqOU",
+          "title": "ハナミズキ限定 hololive聽歌猜人【第五回】",
+          "channel_name": "ふみ / Fumi",
+          "published_at": null,
+          "duration_seconds": 283,
+          "source_start_seconds": 3207,
+          "attach_type": "track",
+          "track_index": 11,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 12,
@@ -232,7 +273,47 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "FILUfK-1Ybs",
+      "title": "【歌枠】格好いい地上の星から一人二役シャルルまでダイジェスト【不知火フレア】",
+      "channel_name": "ERAN",
+      "published_at": null,
+      "duration_seconds": 136,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ilTKvWTh9Tk",
+      "title": "Shiranui Flare - Love Destiny [Sub Español/Romaji] [Hololive] [Vtuber]",
+      "channel_name": "Proyecto Darkness subs",
+      "published_at": null,
+      "duration_seconds": 274,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "jY-JmoUb8Ys",
+      "title": "Other Hololive Idols go SHUBA SHUBA SHUBA SHUBA - featuring Choco, Rushia, Coco, Aqua & Flare (pt1?)",
+      "channel_name": "Rice Bowl Ch.",
+      "published_at": null,
+      "duration_seconds": 50,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b104",
   "source_generated_at": "2026-12-14T12:00:00Z"
 }

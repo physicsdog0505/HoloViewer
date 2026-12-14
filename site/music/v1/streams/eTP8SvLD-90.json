@@ -19,7 +19,7 @@
   "track_count": 11,
   "playable_track_count": 11,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 11,
   "tracks": [
     {
       "track_index": 1,
@@ -99,7 +99,34 @@
         "Mori Calliope"
       ],
       "version_note": "Sunshine / Lo-Fi Ver.",
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "jUPJOLPWFLQ",
+          "title": "My Whole Life is A LIE After Calli Reveal THIS... (Hololive)",
+          "channel_name": "Whatopia",
+          "published_at": null,
+          "duration_seconds": 65,
+          "source_start_seconds": 6926,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "kBlhKbxt87Q",
+          "title": "Chat Goes Wrong with Calli's 3rd Leg【HololiveEN】",
+          "channel_name": "smkTKJ",
+          "published_at": null,
+          "duration_seconds": 88,
+          "source_start_seconds": 6926,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 6,
@@ -216,7 +243,125 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "1PZX8NdhFDM",
+      "title": "After Almost 3 Years, Calli Realized She can get HOTTER Without This 【Mori Calliope / HololiveEN】",
+      "channel_name": "Sashimi Clips",
+      "published_at": null,
+      "duration_seconds": 37,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "APu4U_SkHBo",
+      "title": "She Reveal : The UnXplained Controversy That Only Mori Calliope's 2D Model has...",
+      "channel_name": "Clozt Hololive Clips Compilations",
+      "published_at": null,
+      "duration_seconds": 180,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "J624oQmpZz4",
+      "title": "HoloEN Moments That Could Fry Your Brain... - HoloCap #59",
+      "channel_name": "Alpha.K",
+      "published_at": null,
+      "duration_seconds": 2476,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "TKjZJSAbeuQ",
+      "title": "死神發現在攝影棚的模組有隱藏細節?要跟製作人好好談談了...【Mori Calliope】【Hololive 中文精華】",
+      "channel_name": "單推的DD烤肉Man",
+      "published_at": null,
+      "duration_seconds": 122,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "aiQgKYvPnOg",
+      "title": "Calli thinks that Kiara got Robbed and replaced by two flat boards",
+      "channel_name": "Clozt Hololive Clips Compilations",
+      "published_at": null,
+      "duration_seconds": 49,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "sYr_2ttBuC0",
+      "title": "雖然遲了兩年多,但總算我們還是有機會看到了!【Amelia Watson】【Mori Calliope】【Hololive 中文精華】",
+      "channel_name": "單推的DD烤肉Man",
+      "published_at": null,
+      "duration_seconds": 116,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "t2FBKJSJ-cU",
+      "title": "デビューから2年半公開されていなかった衣装の秘密を遂に公開するカリオペ【森カリオペ】【ホロライブEN切り抜き】",
+      "channel_name": "Translator Aki",
+      "published_at": null,
+      "duration_seconds": 84,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "vRLgv7Y4xq0",
+      "title": "Calli Questioning Bae's Play Dice Lyrics【HololiveEN】",
+      "channel_name": "smkTKJ",
+      "published_at": null,
+      "duration_seconds": 61,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "xwCv9xVY0wE",
+      "title": "Calli Accidentally Shows Her DETAILED Lower Body and Staff loses it",
+      "channel_name": "HoloSimper Ch.",
+      "published_at": null,
+      "duration_seconds": 73,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b019",
   "source_generated_at": "2026-12-14T09:35:00Z"
 }

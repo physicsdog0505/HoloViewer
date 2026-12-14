@@ -19,7 +19,7 @@
   "track_count": 12,
   "playable_track_count": 12,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 7,
   "tracks": [
     {
       "track_index": 1,
@@ -163,7 +163,21 @@
         "Tokoyami Towa"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "skSZxHx-B88",
+          "title": "【常闇トワ/常闇永遠】認真唱哈姆太郎之歌的TMT【Hololive精華/中日字幕】",
+          "channel_name": "猫やんけ",
+          "published_at": null,
+          "duration_seconds": 125,
+          "source_start_seconds": 2838,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 10,
@@ -232,7 +246,86 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "6V0ygkeCXdw",
+      "title": "【ホロメンとあの頃に戻れる】懐メロシリーズ・Part8〈10年・11年〉",
+      "channel_name": "ホロライブゲーマーズ【切り抜き】",
+      "published_at": null,
+      "duration_seconds": 9710,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "9Xh3zUXGxkM",
+      "title": "【常闇トワ/切り抜き/まとめ】トワ様と眷属の個人的に好きな場面ダイジェスト①【常闇トワ3周年記念】",
+      "channel_name": "常闇トワ切り抜きch【ホロライブclipメイン】",
+      "published_at": null,
+      "duration_seconds": 487,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "AzA_LPQ4RQ4",
+      "title": "[Hololive] Tokoyami Towa sing \"Palette\" ft. Kotaro",
+      "channel_name": "Square Ch.",
+      "published_at": null,
+      "duration_seconds": 220,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "JYv9b9Zmq9U",
+      "title": "【ホロライブ】あなたは笑わずにいられる?ホロメン爆笑スパチャ読み10選Part1【切り抜き】",
+      "channel_name": "ホロライブまとめ屋さん",
+      "published_at": null,
+      "duration_seconds": 745,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "urOToLfXDao",
+      "title": "「와타시니하토와다케페코」←トワ様「どっちなんだい!?」 #shorts",
+      "channel_name": "常闇トワ切り抜きch【ホロライブclipメイン】",
+      "published_at": null,
+      "duration_seconds": 10,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "wDKnSaenNRg",
+      "title": "토와사마 마지 텐시! TMT (홀로라이브, 토와)",
+      "channel_name": "로딩",
+      "published_at": null,
+      "duration_seconds": 56,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b080",
   "source_generated_at": "2026-12-14T10:15:00Z"
 }

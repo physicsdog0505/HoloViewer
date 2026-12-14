@@ -19,7 +19,7 @@
   "track_count": 10,
   "playable_track_count": 10,
   "talk_chapter_count": 5,
-  "clip_count": 0,
+  "clip_count": 3,
   "tracks": [
     {
       "track_index": 1,
@@ -147,7 +147,34 @@
         "Natsuiro Matsuri"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "bXBRkWyswBM",
+          "title": "【合わせてみた】酔いどれ知らず ~ホロライブ歌枠~",
+          "channel_name": "ホロライブ切り抜き【満月印】",
+          "published_at": null,
+          "duration_seconds": 134,
+          "source_start_seconds": 3008,
+          "attach_type": "track",
+          "track_index": 8,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "f5IJtbFKxkY",
+          "title": "【合わせてみた】酔いどれ知らず #ときのそら #夏色まつり #ラプラスダークネス #ホロライブ #shorts",
+          "channel_name": "ホロライブ切り抜き【満月印】",
+          "published_at": null,
+          "duration_seconds": 42,
+          "source_start_seconds": 3008,
+          "attach_type": "track",
+          "track_index": 8,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 9,
@@ -224,7 +251,21 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "lL4yr1eCM5o",
+      "title": "Matsuri's Reaction When She Gets Told She's Got Fat By Marine「HoloLive/EngSub」",
+      "channel_name": "Jihuu Translation.",
+      "published_at": null,
+      "duration_seconds": 75,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b023",
   "source_generated_at": "2026-12-14T10:10:00Z"
 }

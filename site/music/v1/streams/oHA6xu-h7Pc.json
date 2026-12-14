@@ -19,7 +19,7 @@
   "track_count": 12,
   "playable_track_count": 12,
   "talk_chapter_count": 4,
-  "clip_count": 0,
+  "clip_count": 4,
   "tracks": [
     {
       "track_index": 1,
@@ -163,7 +163,21 @@
         "Momosuzu Nene"
       ],
       "version_note": "短版清唱",
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "y5T_rVCFUg4",
+          "title": "【ホロライブ切り抜き】桃鈴ねねのアカペラで歌うBlessingが可愛い!",
+          "channel_name": "ホロライブ切り抜きch　くろな",
+          "published_at": null,
+          "duration_seconds": 110,
+          "source_start_seconds": 4360,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 10,
@@ -248,7 +262,47 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "j20B6QhwGiY",
+      "title": "【10月2週目】今週の桃鈴ねね面白シーンまとめ【桃鈴ねね 兎田ぺこら ホロライブ 切り抜き動画】ねねち最強伝説",
+      "channel_name": "ねっ子の切り抜きチャンネル(仮)",
+      "published_at": null,
+      "duration_seconds": 489,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "uUK034FSHEQ",
+      "title": "100万人の旦那さんを●●する計画【桃鈴ねね/momosuzunene/ホロライブ/切り抜き】",
+      "channel_name": "ホロライブ切り抜き【hololive cutout】",
+      "published_at": null,
+      "duration_seconds": 71,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "yZ3aHCtfpuA",
+      "title": "Nene has a terrifying plan to make a million husbands into bottled collection【Hololive Clip/EngSub】",
+      "channel_name": "VRoom / Hololive Clips",
+      "published_at": null,
+      "duration_seconds": 50,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b037",
   "source_generated_at": "2026-12-14T07:07:00Z"
 }

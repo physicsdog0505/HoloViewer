@@ -19,7 +19,7 @@
   "track_count": 11,
   "playable_track_count": 11,
   "talk_chapter_count": 3,
-  "clip_count": 0,
+  "clip_count": 51,
   "tracks": [
     {
       "track_index": 1,
@@ -35,7 +35,21 @@
         "Sakamata Chloe"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "Crc1SegxsS0",
+          "title": "【Romaji lyrics】ディスコミュ星人(Discommunication alien)・ナユタン星人(NayutalieN)【Sakamata Chloe/stream(2022/1/23)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 210,
+          "source_start_seconds": 815,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 2,
@@ -51,7 +65,21 @@
         "Sakamata Chloe"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "0em7qvOnCk0",
+          "title": "【歌詞付き】ヒッチコック(hichcock)・ヨルシカ(yorushika)【沙花叉クロヱ/歌枠(2022/1/23)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 226,
+          "source_start_seconds": 1274,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 3,
@@ -67,7 +95,34 @@
         "Sakamata Chloe"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "b1MhCkE9eN4",
+          "title": "【中日字幕】フォニイ (Phony)【沙花叉クロヱ/Sakamata Chloe/ホロライブ/Hololive】【Vtuber 中文翻譯】",
+          "channel_name": "Fir3k0",
+          "published_at": null,
+          "duration_seconds": 195,
+          "source_start_seconds": 1689,
+          "attach_type": "track",
+          "track_index": 3,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "xCNcVYUhDzE",
+          "title": "【歌詞付き】フォニイ(phony)・ツミキ(Tsumiki)【沙花叉クロヱ/歌枠(2022/1/23)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 195,
+          "source_start_seconds": 1689,
+          "attach_type": "track",
+          "track_index": 3,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 4,
@@ -83,7 +138,47 @@
         "Sakamata Chloe"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "9GuzaX2bx1o",
+          "title": "【歌詞付き】Unison・宝鐘マリン(hoshoumarine)【沙花叉クロヱ/歌枠(2022/1/23)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 245,
+          "source_start_seconds": 2133,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "lVagnr2jESc",
+          "title": "【입체음향】Unison【호쇼마린/ver.사카마타클로에】",
+          "channel_name": "슐츠타운",
+          "published_at": null,
+          "duration_seconds": 246,
+          "source_start_seconds": 2133,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "uXxGPkQ3lDA",
+          "title": "休止中もマリン船長が優しくしてくれて、ルイ姉と同じ安心感を覚える沙花叉クロヱ【宝鐘マリン/鷹嶺ルイ/ホロライブ/切り抜き】",
+          "channel_name": "Vtuber切り抜き / 茶マフ",
+          "published_at": null,
+          "duration_seconds": 76,
+          "source_start_seconds": 2133,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 5,
@@ -115,7 +210,21 @@
         "Sakamata Chloe"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "QbU8BV2n-4g",
+          "title": "【歌詞付き】一途(ichizu)・King Gnu【沙花叉クロヱ/歌枠(2022/1/23)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 187,
+          "source_start_seconds": 3055,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 7,
@@ -131,7 +240,21 @@
         "Sakamata Chloe"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "Tnem-OEDKYg",
+          "title": "【歌詞付き】シャルル(Charles)・バルーン(Balloon)【沙花叉クロヱ/歌枠(2022/1/23)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 236,
+          "source_start_seconds": 3555,
+          "attach_type": "track",
+          "track_index": 7,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 8,
@@ -147,7 +270,21 @@
         "Sakamata Chloe"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "rKHXEN0B2Ns",
+          "title": "【歌詞付き】僕が死のうと思ったのは(The reason why I thought I'd die)・中島美嘉(nakashima mika)【沙花叉クロヱ/歌枠(2022/1/23)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 374,
+          "source_start_seconds": 4020,
+          "attach_type": "track",
+          "track_index": 8,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 9,
@@ -163,7 +300,21 @@
         "Sakamata Chloe"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "A2YiH4ousDs",
+          "title": "【歌詞付き】don't cry anymore・miwa【沙花叉クロヱ/歌枠(2022/1/23)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 278,
+          "source_start_seconds": 4747,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 10,
@@ -195,7 +346,21 @@
         "Sakamata Chloe"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "T30_hGGvKMU",
+          "title": "【歌詞付き】ダダダダ天使(dadadadatenshi)・ナナヲアカリ(nanawoakari)【沙花叉クロヱ/歌枠(2022/1/23)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 220,
+          "source_start_seconds": 7297,
+          "attach_type": "track",
+          "track_index": 11,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     }
   ],
   "talk_chapters": [
@@ -224,7 +389,515 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "1lr04ZM0wFc",
+      "title": "【沙花叉クロヱ】久しぶりの歌配信の前に緊張を落ち着かせようと素数を数えようとするが、そもそも素数がなにかわからないクロヱちゃん【ホロライブ/切り抜き/Vtuber】",
+      "channel_name": "ホロライブ切り抜き・憩いのひととき",
+      "published_at": null,
+      "duration_seconds": 73,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "4GQLX6L4h7Q",
+      "title": "沙花叉のお風呂問題で同居が危うくなる二人【ホロライブ切り抜き/沙花叉クロヱ/鷹嶺ルイ】",
+      "channel_name": "ホロライブ切り抜きCH・ゆにーん",
+      "published_at": null,
+      "duration_seconds": 550,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "4LECyoMgzTE",
+      "title": "虎黥要跟Lui姐同居了!但洗澡頻率的問題是最大隱患...【沙花叉クロヱ/Sakamata Chloe】 【hololive/ホロライブ】【VTuber中文字幕】",
+      "channel_name": "偶像撿到槍【じぇんだうちゃん】翻訳切り抜き",
+      "published_at": null,
+      "duration_seconds": 263,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "4sqryOOUfTk",
+      "title": "𝐖𝐡𝐚𝐭 𝐭𝐲𝐩𝐞 𝐨𝐟 𝐩𝐞𝐫𝐬𝐨𝐧 𝐝𝐨𝐞𝐬 𝐂𝐞𝐫𝐞𝐬 𝐅𝐚𝐮𝐧𝐚 𝐥𝐢𝐤𝐞 𝐨𝐫 𝐥𝐨𝐯𝐞? 『  | Hololive』",
+      "channel_name": "Clozt Hololive Clips Compilations",
+      "published_at": null,
+      "duration_seconds": 69,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "6V0ygkeCXdw",
+      "title": "【ホロメンとあの頃に戻れる】懐メロシリーズ・Part8〈10年・11年〉",
+      "channel_name": "ホロライブゲーマーズ【切り抜き】",
+      "published_at": null,
+      "duration_seconds": 9710,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "7U-9tuc8ghw",
+      "title": "【1/23】ホロライブの昨日の見所まとめてみました【さくらみこ・白銀ノエル・博衣こより・兎田ぺこら・大空スバル・鷹嶺ルイ・大神ミオ・沙花叉クロヱ・桃鈴ねね・天音かなた・風真いろは/ホロライブ切り抜き】",
+      "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
+      "published_at": null,
+      "duration_seconds": 1140,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "81cZ-uYtTx8",
+      "title": "【ホロライブ切り抜き沙花叉クロヱ】趣味の会話デッキで知らない人に話すと反応は3つ【ホロライブ6期生】",
+      "channel_name": "見たことないホロライブ切り抜き【あすまる】",
+      "published_at": null,
+      "duration_seconds": 135,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "8xy0RtD1m_M",
+      "title": "Chloe got touched by Marine's kindness when she was on her hiatus [Hololive/Eng sub]",
+      "channel_name": "Sushi Clips",
+      "published_at": null,
+      "duration_seconds": 57,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "BiJKcJwptuw",
+      "title": "Lui hace llorar a Chloe y hace lindos ruidos de orca triste【Hololive Sub Español】",
+      "channel_name": "Yogurt Clips",
+      "published_at": null,
+      "duration_seconds": 55,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "BnpGDrHZNuY",
+      "title": "妹と一緒に暮らすことが難しくなりルイ姉と同居する事になった沙花叉【ホロライブ切り抜き/沙花叉クロヱ/鷹嶺ルイ】",
+      "channel_name": "ば一ちゃるこれくしょん",
+      "published_at": null,
+      "duration_seconds": 136,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "CFozGiVar_M",
+      "title": "【沙花叉クロヱ/ホロライブ】同居しま~す",
+      "channel_name": "Trimming N",
+      "published_at": null,
+      "duration_seconds": 104,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "CZmTAtk-OW4",
+      "title": "Chloe got touched by Marine kidness when she was on hiatus",
+      "channel_name": "Bayu Hololive Clip",
+      "published_at": null,
+      "duration_seconds": 63,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "FWUoB5MGgbI",
+      "title": "【ホロライブ切り抜き沙花叉クロヱ】同居前からルイ姉との喧嘩を想像する【ホロライブ6期生】",
+      "channel_name": "見たことないホロライブ切り抜き【あすまる】",
+      "published_at": null,
+      "duration_seconds": 121,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "F_o8-Qpkgzs",
+      "title": "โคลเอ้ จะย้ายบ้านมาอยู่ด้วยกันกับลุยจริงๆ ทำลุยกังวลเรื่องการอาบน้ำมาก [ Vtuber Hololive ซับไทย ]",
+      "channel_name": "แมวพิมพ์ [ Vtuber แปลไทย ]",
+      "published_at": null,
+      "duration_seconds": 201,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "JBN2nLNERc0",
+      "title": "休止中にマリン船長と連絡を取っていたことを告白する沙花叉クロヱ【ホロライブ切り抜き】",
+      "channel_name": "ホロライブ雑談まとめ",
+      "published_at": null,
+      "duration_seconds": 56,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "JZxF8q5SEqw",
+      "title": "Chloe, forced to make the ultimate decision, bath or Lui's dish.【Hololive Clip/Chloe Sakamata/holoX】",
+      "channel_name": "VRoom / Hololive Clips",
+      "published_at": null,
+      "duration_seconds": 144,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "KGU_xZrqvEQ",
+      "title": "沙花叉終於要跟琉依姊同居啦!而且似乎是因為琉依姊很想跟她住....?【hololive中文】 【Vtuber精華】【沙花叉クロヱ】【holoX】【沙花叉】",
+      "channel_name": "角卷綿羊x赤井心豚牧場",
+      "published_at": null,
+      "duration_seconds": 159,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "KNj6wt9MNgM",
+      "title": "Pengumuman Penting Dari Chloe!【Hololive JP Sub Indo】",
+      "channel_name": "Riansa",
+      "published_at": null,
+      "duration_seconds": 102,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "M_qh0zIfCo0",
+      "title": "방송 사고와 R18 일러스트와 범고래 (홀로라이브 / 사카마타 클로에)",
+      "channel_name": "로딩",
+      "published_at": null,
+      "duration_seconds": 241,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "PC24XdAu8DI",
+      "title": "【Sakamata Chloe】Karaoke Medley 106 Songs - December-January Collections",
+      "channel_name": "GUSTI SDY",
+      "published_at": null,
+      "duration_seconds": 25575,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "PxY-cSaW5TM",
+      "title": "【ホロライブ切り抜き沙花叉クロヱ】さかまたが緊張で安心のPON多発(タイムスタンプ付き)【ホロライブ6期生】",
+      "channel_name": "見たことないホロライブ切り抜き【あすまる】",
+      "published_at": null,
+      "duration_seconds": 397,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "RrQCk-XDKFQ",
+      "title": "同居が決まるも、風呂に入らない沙花叉には容赦しないルイ姉w【ホロライブ 6期生 切り抜き/沙花叉クロヱ/鷹嶺ルイ/holoX】",
+      "channel_name": "アイスティ",
+      "published_at": null,
+      "duration_seconds": 373,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "W4UdvMSUvZw",
+      "title": "Lui Makes Chloe Cry and Make Cute Sad Orca Noises 【ENG Sub/Hololive】",
+      "channel_name": "Vtube Tengoku",
+      "published_at": null,
+      "duration_seconds": 55,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Zv4OHVexTSE",
+      "title": "【ホロライブ/沙花叉クロヱ🎣】 一途 COVER BY 沙花叉クロヱ🎣",
+      "channel_name": "重大OuO",
+      "published_at": null,
+      "duration_seconds": 187,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "dDv08qnFPBU",
+      "title": "Chloe tried to count prime number for relaxation, but didn't know what prime number was [Hololive]",
+      "channel_name": "Sushi Clips",
+      "published_at": null,
+      "duration_seconds": 37,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "duYxGSWhwH4",
+      "title": "ホロライブのエースと言っても過言ではない●●がここまでホロメン全体から信頼をされ愛されてる理由【ホロライブ 切り抜き まとめ hololive holoX】",
+      "channel_name": "毎日ホロライブ",
+      "published_at": null,
+      "duration_seconds": 617,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ec58C8j8EAU",
+      "title": "사카마타, 타카네 루이와 동거 결정! [ 홀로라이브 / 사카마타 클로에 ]",
+      "channel_name": "라플라스最強伝説🛸💜",
+      "published_at": null,
+      "duration_seconds": 336,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "fzW3EpvmrP0",
+      "title": "Chloe Couldn't Stop Laughing After This Viewer Made This Offer 【Hololive JP / Eng sub】",
+      "channel_name": "Ameki Ch. 【Hololive & Vtubers Clips 】",
+      "published_at": null,
+      "duration_seconds": 39,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "iL6qcxLifq8",
+      "title": "区切り方を間違えたせいで最悪な曲名になってしまい爆笑が止まらなくなる沙花叉w【ホロライブ切り抜き/沙花叉クロヱ】",
+      "channel_name": "ホロライブ戦記【切り抜き】",
+      "published_at": null,
+      "duration_seconds": 120,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "jDW4264lgP0",
+      "title": "Chloe and Lui decided to live together [Hololive/Eng sub]",
+      "channel_name": "Sushi Clips",
+      "published_at": null,
+      "duration_seconds": 97,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "kh5CvtifQyQ",
+      "title": "【vtuber中翻精華】來自虎鯨的重大告知(?) 終於要跟Lui姐一起住了 【沙花叉庫洛艾】",
+      "channel_name": "野生的全熟肉G / 野生のこんがり肉G",
+      "published_at": null,
+      "duration_seconds": 92,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "lLKHw0PqaJE",
+      "title": "【歌詞付き】春を告げる(Announce spring)・yama【沙花叉クロヱ/歌枠(2022/1/23)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 200,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "oFrqYks8juU",
+      "title": "Lui shows no mercy to Chloe who wants to live together",
+      "channel_name": "naruhodo [Hololive Clips]",
+      "published_at": null,
+      "duration_seconds": 130,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "pIxwtK9T_h8",
+      "title": "【Takane Lui and Sakamata Chloe】No Stinky Orca Allowed【Hololive Animated EngSub】",
+      "channel_name": "Kiriku Translation",
+      "published_at": null,
+      "duration_seconds": 69,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "pbrysJh_gTY",
+      "title": "鷹嶺ルイと同居することになったが、やっぱりお風呂が問題となる沙花叉【沙花叉クロヱ切り抜き/ホロライブ6期生】",
+      "channel_name": "ホロライブ切り抜き部",
+      "published_at": null,
+      "duration_seconds": 759,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "qHvL1Ydg8l4",
+      "title": "船長後宮持續攻略中?虎鯨路線好感度直線上升【沙花叉クロヱ/Sakamata Chloe】 【hololive/ホロライブ】【VTuber中文字幕】",
+      "channel_name": "偶像撿到槍【じぇんだうちゃん】翻訳切り抜き",
+      "published_at": null,
+      "duration_seconds": 57,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "tMBU8rux4yg",
+      "title": "ギャンブルがしたすぎてカジノ合法化を望む沙花叉クロヱ【ホロライブ切り抜き/沙花叉クロヱ】",
+      "channel_name": "ホロライブ切り抜きCH・ゆにーん",
+      "published_at": null,
+      "duration_seconds": 144,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "w0mRkQwtAqs",
+      "title": "Хлои будет жить с Луи, но очень не хочет принимать ванну [Hololive RU SUB]",
+      "channel_name": "Subber Vitalya",
+      "published_at": null,
+      "duration_seconds": 304,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "zwZHwxvKtgk",
+      "title": "粉絲用SC的總金額試圖傳遞某種訊息給虎鯨....知道答案後的虎鯨生氣拍桌www【沙花叉クロヱ】【Hololive/ホロライブ】【vtuber中文字幕】",
+      "channel_name": "Hololive大好き台湾勢",
+      "published_at": null,
+      "duration_seconds": 117,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b057",
   "source_generated_at": "2026-12-14T10:15:00Z"
 }

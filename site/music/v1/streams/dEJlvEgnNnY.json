@@ -19,7 +19,7 @@
   "track_count": 11,
   "playable_track_count": 11,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 7,
   "tracks": [
     {
       "track_index": 1,
@@ -147,7 +147,34 @@
         "大神ミオ"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "WUsBNlW4p-0",
+          "title": "[Hololive/Karaoke] Mio sings | Sousei no Aquarion / 創聖のアクエリオン | AKINO | emotional 700k subs",
+          "channel_name": "Docchi Docchi",
+          "published_at": null,
+          "duration_seconds": 283,
+          "source_start_seconds": 3408,
+          "attach_type": "track",
+          "track_index": 8,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "rZ-uMfsYy9A",
+          "title": "Ookami mio llega a los 700k, llora de felicidad y canta Sousei no aquarion (sub. español)",
+          "channel_name": "Sirius Danen Vlade",
+          "published_at": null,
+          "duration_seconds": 410,
+          "source_start_seconds": 3408,
+          "attach_type": "track",
+          "track_index": 8,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 9,
@@ -216,7 +243,73 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "6VNBue8_wDc",
+      "title": "【Hololive】The Moments Ookami mio reach 700000 Subscriber【ENG SUB】",
+      "channel_name": "1 Minute Vtuber",
+      "published_at": null,
+      "duration_seconds": 80,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "PZHuYp7YL_o",
+      "title": "【大神ミオ #每月歌回精選】第一部歌回精選！！",
+      "channel_name": "大神ミオ烤肉的抹茶\\オオカミの子です!【長期休更中】",
+      "published_at": null,
+      "duration_seconds": 1468,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Q9Oa2d4d8tE",
+      "title": "【大神ミオ】達成70萬訂閱的心情以及對未來的希望&爸爸媽媽的祝福【中文翻譯/hololive精華/ホロライブ切り抜き】",
+      "channel_name": "um0 Holo翻譯剪輯．ホロライブ切り抜き",
+      "published_at": null,
+      "duration_seconds": 811,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "YtsEm-vlu90",
+      "title": "【祝70万】耐久最後の楽曲スパークの歌詞で感涙する大神ミオ「いつかこの瞬間が\"思い出\"になってもずっと覚えていたいから…」【切り抜き/ホロライブ】",
+      "channel_name": "ホロライブこれくしょん",
+      "published_at": null,
+      "duration_seconds": 216,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "tgX3V8UVdz8",
+      "title": "【大神ミオ #每月歌回精選】第一部歌回精選!!(重新上傳)",
+      "channel_name": "大神ミオ烤肉的抹茶\\オオカミの子です!【長期休更中】",
+      "published_at": null,
+      "duration_seconds": 1467,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b081",
   "source_generated_at": "2026-12-14T10:15:00Z"
 }

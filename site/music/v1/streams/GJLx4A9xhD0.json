@@ -19,7 +19,7 @@
   "track_count": 6,
   "playable_track_count": 6,
   "talk_chapter_count": 7,
-  "clip_count": 0,
+  "clip_count": 9,
   "tracks": [
     {
       "track_index": 1,
@@ -51,7 +51,21 @@
         "Kazama Iroha"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "m-UJHaIMvXw",
+          "title": "【#ホロ毎日新聞】\"みこち悶絶\" 他(23年4月21日)【ホロライブ/ホロライブ切り抜き/hololive/さくらみこ/#セカワーガチ声優オーディション 】",
+          "channel_name": "ホロライブ主義っ!🍀【ホロライブ切り抜き】",
+          "published_at": null,
+          "duration_seconds": 284,
+          "source_start_seconds": 1260,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 3,
@@ -176,7 +190,112 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "6972BJre1TA",
+      "title": "終於實現出道夢想的風真...主辦22位Holo成員們參與的大型企劃!!!【風真いろは/ホロライブ】【hololive】【vtuber中文字幕】",
+      "channel_name": "DD烤烤薑餅人【烤肉man】",
+      "published_at": null,
+      "duration_seconds": 185,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "DEXbGef-D1M",
+      "title": "デビュー当初から掲げていた目標をホロメン22人が参加する超大型企画として実現させたいろはちゃん【ホロライブ/風真いろは/ホロドロケイ/切り抜き】",
+      "channel_name": "ホロライブ戦記【切り抜き】",
+      "published_at": null,
+      "duration_seconds": 177,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "GKudMyYHwYs",
+      "title": "holoXのホロドロケイ企画に参加しなかった理由は?! 3期生でマリン船長だけが不参加な理由が船長らしい - ホロライブ切り抜き -",
+      "channel_name": "holopicks.",
+      "published_at": null,
+      "duration_seconds": 61,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "LniG--03PyI",
+      "title": "終於實現出道夢想的風真...主辦22位Holo成員們參與的大型企劃!!!【風真いろは/ホロライブ】【hololive】【vtuber中文字幕】",
+      "channel_name": "DD烤烤薑餅人【烤肉man】",
+      "published_at": null,
+      "duration_seconds": 185,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "fAfbw3Jqwp8",
+      "title": "ござる、大型企画やります【ホロライブ/ホロライブ切り抜き/hololive/風真いろは/ホロドロケイ】",
+      "channel_name": "ホロライブ主義っ!🍀【ホロライブ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 447,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "kKY3py3gQ7c",
+      "title": "遂に完成した自作のゲームシステムを使った大型コラボ企画を開催する風真いろは【ホロライブ切り抜き】",
+      "channel_name": "ホロライブ速報【切り抜きch】",
+      "published_at": null,
+      "duration_seconds": 279,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "u2ItUJx2edY",
+      "title": "Marine explained why she doesn't join holoX's Minecraft Event [ Hololiveclip/EnglishSub ]",
+      "channel_name": "holopicks. - hololive Animation -",
+      "published_at": null,
+      "duration_seconds": 61,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "wRb_uUpM7aI",
+      "title": "夢だった初の主催大型企画の開催を先輩への感謝と共に発表する風真殿【風真いろは/ホロライブ/6期生/切り抜き/holoX】",
+      "channel_name": "かざま隊 切り抜き侍 / ゆずみかん【ホロライブ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 359,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b022",
   "source_generated_at": "2026-12-14T10:12:00Z"
 }

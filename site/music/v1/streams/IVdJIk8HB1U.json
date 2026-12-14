@@ -19,7 +19,7 @@
   "track_count": 18,
   "playable_track_count": 18,
   "talk_chapter_count": 3,
-  "clip_count": 0,
+  "clip_count": 10,
   "tracks": [
     {
       "track_index": 1,
@@ -336,7 +336,138 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "8PQkKBt-0uU",
+      "title": "와타후레의 저스트 비 프렌드를 완전 편집으로!",
+      "channel_name": "엘새 エルセ",
+      "published_at": null,
+      "duration_seconds": 300,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "DxJiOgGsEXY",
+      "title": "더블 후레아의 더블 래리어트를 완전 편집으로!",
+      "channel_name": "엘새 エルセ",
+      "published_at": null,
+      "duration_seconds": 211,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "GBxUpdH8TMk",
+      "title": "チャーハン作るよ!【Hololive Animation |不知火フレア 】",
+      "channel_name": "Reiruka れいるか",
+      "published_at": null,
+      "duration_seconds": 32,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "H2nx3pKTPp4",
+      "title": "Flare 2023 🔥 February! (25 Fresh Clips Inside) [Shiranui Flare/不知火フレア]",
+      "channel_name": "NuiGuruMiniClips",
+      "published_at": null,
+      "duration_seconds": 615,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "U3b30EO0QeY",
+      "title": "【vtuber 精華】芙蕾雅克蕾雅的蕾雅聯動可能?想一起玩卻沒有人踏出第一步,都在等待對方主動邀請...【不知火芙蕾雅/不知火フレア 】【修女·克蕾雅/シスター・クレア 】",
+      "channel_name": "vtuber能量補充中",
+      "published_at": null,
+      "duration_seconds": 149,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "VXFhgrPjkao",
+      "title": "予想外のタイミングでシスタークレアさんからコメントが来てびっくり不知火フレア【ホロライブ/にじさんじ/切り抜き】",
+      "channel_name": "初風",
+      "published_at": null,
+      "duration_seconds": 88,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "fSEUJnqNvAw",
+      "title": "【ホロライブ切り抜き】歌いながら笑いのツボに入ってしまったフレアちゃん【不知火フレア】",
+      "channel_name": "ERAN",
+      "published_at": null,
+      "duration_seconds": 140,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "mjfZdYiICI0",
+      "title": "お互いの配信に現れるフレアとクレア、来月スプラでコラボの可能性が高まる【ホロライブ/にじさんじ切り抜き/不知火フレア/シスタークレア】",
+      "channel_name": "ば一ちゃるこれくしょん",
+      "published_at": null,
+      "duration_seconds": 143,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "oT1WwNB5aro",
+      "title": "【ホロメンとあの頃に戻れる】懐メロシリーズ・Part7〈08年・09年〉",
+      "channel_name": "ホロライブゲーマーズ【切り抜き】",
+      "published_at": null,
+      "duration_seconds": 10514,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "x992v6-u48w",
+      "title": "お互いの配信にコメントしあうシスター・クレアと不知火フレア【にじさんじ/ホロライブ/切り抜き/シスター・クレア/不知火フレア】",
+      "channel_name": "きりや(Vtuber切り抜き)",
+      "published_at": null,
+      "duration_seconds": 113,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b026",
   "source_generated_at": "2026-12-14T10:38:35Z"
 }

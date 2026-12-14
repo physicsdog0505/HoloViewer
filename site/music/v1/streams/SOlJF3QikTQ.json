@@ -19,7 +19,7 @@
   "track_count": 14,
   "playable_track_count": 14,
   "talk_chapter_count": 4,
-  "clip_count": 0,
+  "clip_count": 7,
   "tracks": [
     {
       "track_index": 1,
@@ -280,7 +280,99 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "6ecH2Yynb_4",
+      "title": "フブちゃんの好物はミオの唐揚げ!!相思相愛なフブミオてぇてぇ【まとめ】【切り抜き】",
+      "channel_name": "ホロステップ",
+      "published_at": null,
+      "duration_seconds": 543,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "S3rJqxVU8lE",
+      "title": "在跨年組曲登場的Mio炸雞塊登上YAHOO新聞,說明事情如何變成用27億器材建模的Mio香【大神ミオ】【Hololive中文精華】",
+      "channel_name": "ふみ / Fumi",
+      "published_at": null,
+      "duration_seconds": 338,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "YzSGI5LFARc",
+      "title": "[ 4 Jan 2023 ] Mio needs to know if her UHD Fried Chicken tastes good [ Eng Subs ]",
+      "channel_name": "Major Arcana #310 Big God Mion",
+      "published_at": null,
+      "duration_seconds": 283,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "_j-Ji3drE_k",
+      "title": "Хатотаурус - неожиданность для Мио, как тогда, так и сейчас【Hololive RU sub】",
+      "channel_name": "Kusa 【Hololive RU sub】",
+      "published_at": null,
+      "duration_seconds": 90,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "dfSV9cfpFQE",
+      "title": "Yahoo!ニュースにまでなった\"シャッフルメドレーに登場したミオの唐揚げ\"について、27億のスタジオでモデリングするまでの裏話を話す大神ミオw【ホロライブ切り抜き】",
+      "channel_name": "ホロライブ切り抜きSAI【Vtuber切り抜き】",
+      "published_at": null,
+      "duration_seconds": 450,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "jkUMtBp3-BM",
+      "title": "花了27億的錄影棚 我相信Yagoo一定會好好地運用吧... 甚麼 你說他們拿了來為一塊炸雞建模嗎!?【Hololive中文精華】【大神澪】",
+      "channel_name": "野生的全熟肉G / 野生のこんがり肉G",
+      "published_at": null,
+      "duration_seconds": 227,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "oPK_haM3sP4",
+      "title": "Хололайв нуждался в курочке от Мио, и она сделала всё, что было в её силах【Hololive RU sub】",
+      "channel_name": "Kusa 【Hololive RU sub】",
+      "published_at": null,
+      "duration_seconds": 183,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b003",
   "source_generated_at": "2026-12-14T05:08:00Z"
 }

@@ -19,7 +19,7 @@
   "track_count": 4,
   "playable_track_count": 4,
   "talk_chapter_count": 3,
-  "clip_count": 0,
+  "clip_count": 1,
   "tracks": [
     {
       "track_index": 1,
@@ -35,7 +35,21 @@
         "Momosuzu Nene"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "jxcDPpBZIGk",
+          "title": "ほぼ単語単位でリレー合唱 ロマンスの神様【ホロライブ切り抜き(大神ミオ/不知火フレア/宝鐘マリン/桐生ココ/桃鈴ねね/沙花叉クロエ)】",
+          "channel_name": "Another One",
+          "published_at": null,
+          "duration_seconds": 271,
+          "source_start_seconds": 198,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 2,

@@ -19,7 +19,7 @@
   "track_count": 5,
   "playable_track_count": 5,
   "talk_chapter_count": 3,
-  "clip_count": 0,
+  "clip_count": 6,
   "tracks": [
     {
       "track_index": 1,
@@ -51,7 +51,21 @@
         "Hiodoshi Ao"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "gZy5XW4wFYw",
+          "title": "【歌詞付き】神っぽいな(kamippoina)・ピノキオピー(pinokiop)【火威青/歌枠(2023/10/29)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 205,
+          "source_start_seconds": 500,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 3,
@@ -83,7 +97,21 @@
         "Hiodoshi Ao"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "SZCF4Rarrno",
+          "title": "【歌詞付き】恋愛裁判(Love Trial)・40mP【火威青/歌枠(2023/10/29)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 222,
+          "source_start_seconds": 1190,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 5,
@@ -99,7 +127,21 @@
         "Hiodoshi Ao"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "0znuoXCohy8",
+          "title": "【歌詞付き】ヴィラン(Villain)・てにをは(Teniwoha)【火威青/歌枠(2023/10/29)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 201,
+          "source_start_seconds": 1473,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     }
   ],
   "talk_chapters": [
@@ -128,7 +170,47 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "OQMxWJfJLEc",
+      "title": "【歌詞付き】シンデレラ(Cinderella)・DECO*27【火威青/歌枠(2023/10/29)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 160,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "qUeRyf2m2H0",
+      "title": "青君帥氣歌回!帥不過三秒就PON!|「公主們回來了?太好了!」|「今天真完美!(PON)」【火威青】【hololive中文】【Vtuber精華】【ReGLOSS】",
+      "channel_name": "夢女製造姫 Yohime ch.",
+      "published_at": null,
+      "duration_seconds": 345,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "tjfIxkSTtiI",
+      "title": "【歌詞付き】ヴァンパイア(Vampire)・DECO*27【火威青/歌枠(2023/10/29)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 178,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b010",
   "source_generated_at": "2026-12-14T08:00:00Z"
 }

@@ -19,7 +19,7 @@
   "track_count": 9,
   "playable_track_count": 9,
   "talk_chapter_count": 4,
-  "clip_count": 0,
+  "clip_count": 4,
   "tracks": [
     {
       "track_index": 1,
@@ -200,7 +200,60 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "-hHhx4u6alk",
+      "title": "[ 16 Dec 2021 ] Mio's Santa Outfit Is Just Too Cute And Beautiful!! [ Ookami Mio / Eng Subs ]",
+      "channel_name": "Major Arcana #310 Big God Mion",
+      "published_at": null,
+      "duration_seconds": 342,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "11nmIYWeYbo",
+      "title": "Мио Санта демонстрирует свой костюм ̶д̶л̶я̶ ̶г̶о̶р̶я̶ч̶и̶х̶ ̶и̶с̶т̶о̶ч̶н̶и̶к̶о̶в̶【Hololive RU sub】",
+      "channel_name": "Kusa 【Hololive RU sub】",
+      "published_at": null,
+      "duration_seconds": 338,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ETLrJp-kpng",
+      "title": "變得太大無法變小的狼媽(社死注意,請戴耳機)【大神澪/大神ミオ】【ホロライブ切り抜き】【HOLOLIVE中文】",
+      "channel_name": "Teru ch. 大島輝【翻訳切り抜き】",
+      "published_at": null,
+      "duration_seconds": 111,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "kcjtioOF0e4",
+      "title": "【ホロライブ切り抜き】クリスマス衣装を披露するミオちゃん【大神ミオ】",
+      "channel_name": "初風",
+      "published_at": null,
+      "duration_seconds": 228,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b062",
   "source_generated_at": "2026-12-14T08:18:00Z"
 }

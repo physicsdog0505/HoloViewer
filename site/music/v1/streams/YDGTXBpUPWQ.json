@@ -21,7 +21,7 @@
   "track_count": 2,
   "playable_track_count": 2,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 3,
   "tracks": [
     {
       "track_index": 1,
@@ -57,7 +57,21 @@
         "Usada Pekora"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "aQcj66Iy9p8",
+          "title": "初めてのカレーメシに感動し日清さんに萌え声で全力のウインクを送るさくらみこw【ホロライブ 切り抜き/さくらみこ/マイクラ】",
+          "channel_name": "ddd",
+          "published_at": null,
+          "duration_seconds": 64,
+          "source_start_seconds": 714,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     }
   ],
   "talk_chapters": [
@@ -78,7 +92,34 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "6pSeT3Ky6UI",
+      "title": "帰ってきたスパイスラブ!【大空スバル/湊あくあ/兎田ぺこら】#shorts",
+      "channel_name": "Ch. MEMO CLIP",
+      "published_at": null,
+      "duration_seconds": 11,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "nJYMnGx_9aY",
+      "title": "スパイスラブ担当カラー名乗り集【大空スバル/湊あくあ/兎田ぺこら】",
+      "channel_name": "Ch. MEMO CLIP",
+      "published_at": null,
+      "duration_seconds": 28,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b039",
   "source_generated_at": "2026-12-14T07:07:00Z"
 }

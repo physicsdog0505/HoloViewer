@@ -19,7 +19,7 @@
   "track_count": 13,
   "playable_track_count": 13,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 4,
   "tracks": [
     {
       "track_index": 1,
@@ -179,7 +179,21 @@
         "桃鈴ねね"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "BctwhYU2vJs",
+          "title": "Nene Talks About Aloe on Stream【Hololive】",
+          "channel_name": "Hololive Addict",
+          "published_at": null,
+          "duration_seconds": 181,
+          "source_start_seconds": 3707,
+          "attach_type": "track",
+          "track_index": 10,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 11,
@@ -248,7 +262,47 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "FwDBfeZ1T5I",
+      "title": "【ホロライブ切り抜き/桃鈴ねね】ホロライブ5期生は5人・・・ねぽらぼ誕生秘話と当時5期生をビビらせた先輩ホロメンを語るねねち",
+      "channel_name": "ホロライブ面白シーン切り抜きチャンネル【ホロクリップ】",
+      "published_at": null,
+      "duration_seconds": 560,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "iEssR4kr240",
+      "title": "Nene explains why they call themselves 'NePoLaBo.'",
+      "channel_name": "Hololive in English and Japanese",
+      "published_at": null,
+      "duration_seconds": 180,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "yP1LSwUIYg4",
+      "title": "不是不能講,只是怕講出來感到寂寞!【桃鈴ねね/hololive】【Vtuber遜炮中翻】",
+      "channel_name": "NENE社長の遜炮事務所Δ_所長",
+      "published_at": null,
+      "duration_seconds": 573,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "w3-b001",
   "source_generated_at": "2026-12-14T02:20:00Z"
 }

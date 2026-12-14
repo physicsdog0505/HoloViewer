@@ -19,7 +19,7 @@
   "track_count": 11,
   "playable_track_count": 11,
   "talk_chapter_count": 12,
-  "clip_count": 0,
+  "clip_count": 2,
   "tracks": [
     {
       "track_index": 1,
@@ -147,7 +147,21 @@
         "Takanashi Kiara"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "9Jq--6vxNrw",
+          "title": "Kiara Sings \"Iroppoi Jirettai\"【Takanashi Kiara / Hololive EN】",
+          "channel_name": "Pudding Ch.",
+          "published_at": null,
+          "duration_seconds": 262,
+          "source_start_seconds": 3899,
+          "attach_type": "track",
+          "track_index": 8,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 9,
@@ -296,7 +310,21 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "xe6QF2ThGP4",
+      "title": "Ayame's Request for Clippers【ENG Sub】【Nakiri Ayame/Hololive】",
+      "channel_name": "Holo Master",
+      "published_at": null,
+      "duration_seconds": 137,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b069",
   "source_generated_at": "2026-12-14T09:10:00Z"
 }

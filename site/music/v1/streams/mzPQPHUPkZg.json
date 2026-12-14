@@ -19,7 +19,7 @@
   "track_count": 24,
   "playable_track_count": 0,
   "talk_chapter_count": 0,
-  "clip_count": 0,
+  "clip_count": 6,
   "tracks": [
     {
       "track_index": 1,
@@ -227,7 +227,60 @@
         "尾丸ポルカ"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "CH8R6g9VlOU",
+          "title": "#Shorts【尾丸波爾卡】傳說中令人懷念的龍破斬~~~~!!🎪【Hololive/ホロライブ/尾丸ポルカ】 | 渣翻譯Vtuber",
+          "channel_name": "R.P.S. Channel",
+          "published_at": null,
+          "duration_seconds": 23,
+          "source_start_seconds": 12,
+          "attach_type": "track",
+          "track_index": 13,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "GDVbavzjQCA",
+          "title": "【ホロライブ切り抜き】すいせいの挨拶を完全詠唱『黒棺』と勘違いするポルカ【尾丸ポルカ/星街すいせい】",
+          "channel_name": "ホロライブ切り抜きヤマト",
+          "published_at": null,
+          "duration_seconds": 107,
+          "source_start_seconds": 12,
+          "attach_type": "track",
+          "track_index": 13,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "PRlXf7yTEdg",
+          "title": "【ホロライブ切り抜き\\尾丸ポルカ】最近のラミィいいよな・・・ラミィの好きなところを熱弁するポルカ",
+          "channel_name": "ホロライブ面白シーン切り抜きチャンネル【ホロクリップ】",
+          "published_at": null,
+          "duration_seconds": 144,
+          "source_start_seconds": 12,
+          "attach_type": "track",
+          "track_index": 13,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "yqYGUFqXbL8",
+          "title": "【ホロライブ 切り抜き\\尾丸ポルカ】ホロライブの楽曲の凄さを熱弁するポルカP",
+          "channel_name": "ホロライブ面白シーン切り抜きチャンネル【ホロクリップ】",
+          "published_at": null,
+          "duration_seconds": 164,
+          "source_start_seconds": 12,
+          "attach_type": "track",
+          "track_index": 13,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 14,
@@ -407,7 +460,34 @@
     }
   ],
   "talk_chapters": [],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "8ZPpyuEEMTQ",
+      "title": "【#尾丸ポルカ】最近的ねね跟和菈米的的番羽...曲...影片...【尾丸座中文翻譯】",
+      "channel_name": "雨宮澪【洗波の屋根裏】",
+      "published_at": null,
+      "duration_seconds": 195,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ENmhLuxD7us",
+      "title": "【11/5】ホロライブの昨日の見所まとめてみました【尾丸ポルカ・夜空メル・戌神ころね・大空スバル・角巻わため・兎田ぺこら・宝鐘マリン・紫咲シオン・不知火フレア・桃鈴ねね/ホロライブ切り抜き】",
+      "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
+      "published_at": null,
+      "duration_seconds": 703,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b066",
   "source_generated_at": "2026-12-14T08:36:27Z"
 }

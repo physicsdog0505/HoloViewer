@@ -19,7 +19,7 @@
   "track_count": 20,
   "playable_track_count": 20,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 9,
   "tracks": [
     {
       "track_index": 1,
@@ -83,7 +83,34 @@
         "Shirakami Fubuki"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "mWF5GRRy30o",
+          "title": "【白上フブキ】Say! Fanfare!/Say! ファンファーレ! 【歌枠/中文字幕】",
+          "channel_name": "Claudia Li [Holo翻譯站]",
+          "published_at": null,
+          "duration_seconds": 269,
+          "source_start_seconds": 812,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "zwcqmQdSnKs",
+          "title": "【白上フブキ】Say!ファンファーレ!(Say! Fanfare!)合唱【ホロライブ切り抜き】",
+          "channel_name": "Another One",
+          "published_at": null,
+          "duration_seconds": 256,
+          "source_start_seconds": 812,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 5,
@@ -360,7 +387,99 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "3fr_YHmsQck",
+      "title": "Shinpakusuu - Cover Fubuki feat.Kano (Unofficial with Lyrics)",
+      "channel_name": "GUSTI SDY",
+      "published_at": null,
+      "duration_seconds": 283,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Dvpaym_0JtU",
+      "title": "【マッシュアップ?】フブちゃんの歌うピクミン愛のうた天ノ弱.ver【白上フブキ/切り抜き/ホロライブ】#shorts",
+      "channel_name": "Ch. MEMO CLIP",
+      "published_at": null,
+      "duration_seconds": 11,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "PcHlEeU7znQ",
+      "title": "白上フブキが歌う心拍数#0822【ホロライブ】(hololive/歌枠/切り抜き)",
+      "channel_name": "ホロライブ切り抜き隊",
+      "published_at": null,
+      "duration_seconds": 300,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "TYYOSONn668",
+      "title": "【白上フブキ】心跳數#0822/心拍数#0822【歌枠/中文字幕】",
+      "channel_name": "Claudia Li [Holo翻譯站]",
+      "published_at": null,
+      "duration_seconds": 308,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "WkUyx9BdFWs",
+      "title": "【けいおん!!】フブキちゃんが歌う\"GO! GO! MANIAC\"が可愛すぎる!!【白上フブキ 歌ってみた アニソン】",
+      "channel_name": "ホロライブ切り抜きSAI【Vtuber切り抜き】",
+      "published_at": null,
+      "duration_seconds": 245,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "XM8UdMu5lfo",
+      "title": "【白上フブキ】天之弱/天ノ弱【歌枠/中文字幕】",
+      "channel_name": "Claudia Li [Holo翻譯站]",
+      "published_at": null,
+      "duration_seconds": 197,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "YKKJsX3lqAk",
+      "title": "🌈 【 ホロライブ 】と【 にじさんじ 】の 違い 7 切り抜き にじホロ ぺこら るしあ マリン ころね すいせい あくあ スバル 葛葉 剣持 ASMR 3D コラボ ライブ APEX マイクラ 歌",
+      "channel_name": "RobBot AI",
+      "published_at": null,
+      "duration_seconds": 675,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b103",
   "source_generated_at": "2026-12-14T12:00:20Z"
 }

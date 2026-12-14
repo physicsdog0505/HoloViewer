@@ -19,7 +19,7 @@
   "track_count": 11,
   "playable_track_count": 11,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 6,
   "tracks": [
     {
       "track_index": 1,
@@ -216,7 +216,86 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "0wfOLeQkBxA",
+      "title": "【天音彼方】♪如果沒辦法的話♩那倒不如現在將一切毀掉♫可以從嘴裡射出光炮的天使你可以嗎?【Vtuber中文字幕】",
+      "channel_name": "失去推的頻道",
+      "published_at": null,
+      "duration_seconds": 155,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "afi3Mai2GsM",
+      "title": "【天音かなた】天使が歌ってくれた『怪物』が耳に幸せを運んでくる!!【歌ってみた】",
+      "channel_name": "ビーバー【Vtuber切り抜き】",
+      "published_at": null,
+      "duration_seconds": 208,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "alSIPLAH1Lk",
+      "title": "【天音かなた】怪物/YOASOBI【歌枠切り抜き】歌回剪輯【天音彼方】中日羅字幕",
+      "channel_name": "天宮まや音楽盒",
+      "published_at": null,
+      "duration_seconds": 208,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "myokSksWAa0",
+      "title": "【天音メドレー】げつよる歌枠​(星期一晚上歌回合集)【作業用BGM】歌回剪輯【天音彼方】(2021/05/03)",
+      "channel_name": "天宮まや音楽盒",
+      "published_at": null,
+      "duration_seconds": 2603,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "z3vSM242Gcc",
+      "title": "【ENG Sub】Demon Lord Army Ultimate Showdown *ALL POVS* ft. Miko, Kanata, Polka - Minecraft【Hololive】",
+      "channel_name": "holoyume - ホロ夢",
+      "published_at": null,
+      "duration_seconds": 844,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "zirsxqHM8Os",
+      "title": "Kaibutsu - Kanata [YOASOBI/Hololive ENG Sub]",
+      "channel_name": "subartapov",
+      "published_at": null,
+      "duration_seconds": 209,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b082",
   "source_generated_at": "2026-12-14T10:30:00Z"
 }

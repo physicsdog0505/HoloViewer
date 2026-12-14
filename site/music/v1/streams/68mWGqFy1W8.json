@@ -20,7 +20,7 @@
   "track_count": 6,
   "playable_track_count": 6,
   "talk_chapter_count": 7,
-  "clip_count": 0,
+  "clip_count": 12,
   "tracks": [
     {
       "track_index": 1,
@@ -36,7 +36,21 @@
         "友人A"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "VbqZviVoNkU",
+          "title": "【歌詞付き】青春アーカイブ(SeishunArchive)・hololive IDOL PROJECT【友人A/春先のどか/歌枠(2023/12/20)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 182,
+          "source_start_seconds": 1115,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 2,
@@ -52,7 +66,21 @@
         "春先のどか"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "4-Pw8KPDflM",
+          "title": "公式案件配信でただのスタッフとは思えない歌唱力を披露する春先のどか【ホロライブ 切り抜き 春先のどか えーちゃん 公式配信 可愛くてごめん】",
+          "channel_name": "ホロライブ切り抜き戦士",
+          "published_at": null,
+          "duration_seconds": 259,
+          "source_start_seconds": 1455,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 3,
@@ -84,7 +112,21 @@
         "春先のどか"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "x39go71j5iw",
+          "title": "【歌詞付き】Tokyo Wabi-Sabi Lullaby・Gawr Gura【友人A/春先のどか/歌枠(2023/12/20)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 170,
+          "source_start_seconds": 2272,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 5,
@@ -118,7 +160,21 @@
         "春先のどか"
       ],
       "version_note": "兩人自改台詞版",
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "JM6KrB0Vzl4",
+          "title": "【歌詞付き】ブライダルドリーム(BridalDream)・兎田ぺこら・宝鐘マリン(UsadaPekora,HoushouMarine)【友人A/春先のどか/歌枠(2023/12/20)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 189,
+          "source_start_seconds": 3025,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     }
   ],
   "talk_chapters": [
@@ -179,7 +235,112 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "-0xNcspmdRY",
+      "title": "주간 홀로라이브 하이라이트 [23년 12월 3주차]",
+      "channel_name": "츠유 Tsuyu",
+      "published_at": null,
+      "duration_seconds": 975,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "0Lmk61F73wo",
+      "title": "이 몸 등장  [A쨩, 노도카]",
+      "channel_name": "츠유 Tsuyu",
+      "published_at": null,
+      "duration_seconds": 12,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "0pEGFZV1N7E",
+      "title": "又可愛 又會直播跟唱歌... 這樣的和香醬 真的還沒有要出道嗎?【Hololive中文精華】【A醬+春先和香】",
+      "channel_name": "野生的全熟肉G / 野生のこんがり肉G",
+      "published_at": null,
+      "duration_seconds": 234,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "PjkdRGXx7EM",
+      "title": "옆에서 노래 부르는데 중2병 포즈로 나타난 A쨩 ㅋㅋ [친구A, 하루사키 노도카]",
+      "channel_name": "츠유 Tsuyu",
+      "published_at": null,
+      "duration_seconds": 71,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "R67T1Z2VQRw",
+      "title": "Viewers get surprised by Nodoka being so idol【Hololive】",
+      "channel_name": "PuniPuniClips",
+      "published_at": null,
+      "duration_seconds": 78,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ULd4NuRXde0",
+      "title": "【歌詞付き】決戦スピリット(KessenSpirit)・HoneyWorks【友人A/春先のどか/歌枠(2023/12/20)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 270,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "t0AuLNIG4pk",
+      "title": "【歌詞付き】東京サマーセッション(Tokyo Summer Session)・HoneyWorks【友人A/春先のどか/歌枠(2023/12/20)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 225,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "wlvtokqtMAA",
+      "title": "【歌詞付き】可愛くてごめん(kawaikutegomen)・HoneyWorks【友人A/春先のどか/歌枠(2023/12/20)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 216,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b006",
   "source_generated_at": "2026-12-14T06:00:00Z"
 }

@@ -19,7 +19,7 @@
   "track_count": 23,
   "playable_track_count": 23,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 7,
   "tracks": [
     {
       "track_index": 1,
@@ -35,7 +35,34 @@
         "Shirogane Noel"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "8LpIOwZo7O0",
+          "title": "徐々に上手くなるノエル団長が歌うシャカビーチを昔と比較！【白銀ノエル/切り抜き】",
+          "channel_name": "ホロライブ日記",
+          "published_at": null,
+          "duration_seconds": 314,
+          "source_start_seconds": 483,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "ywKaZ9KjrTc",
+          "title": "白銀ノエルの9シャカビーチを重ねてみたら朗読会じゃなくなった?【白銀ノエル/ホロライブ切り抜き】",
+          "channel_name": "うさぎの切り抜き",
+          "published_at": null,
+          "duration_seconds": 240,
+          "source_start_seconds": 483,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 2,
@@ -83,7 +110,21 @@
         "Shirogane Noel"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "BlKu812fZO0",
+          "title": "【白銀諾艾爾】【團長版歌詞】紅蓮華【Hololive/ホロライブ】【vtuber中文字幕】",
+          "channel_name": "Hololive大好き台湾勢",
+          "published_at": null,
+          "duration_seconds": 285,
+          "source_start_seconds": 1991,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 5,
@@ -408,7 +449,60 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "6A8rwW5HxJ0",
+      "title": "【手描き】騎士として恥ずかしい思い出を語るノエル団長【ホロライブ 白銀ノエル 切り抜き漫画】",
+      "channel_name": "ヨワテル",
+      "published_at": null,
+      "duration_seconds": 128,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ItVcNeUMaKU",
+      "title": "[Hololive][Holostars] Weekly Idol Behaviour #12",
+      "channel_name": "Ponkotsu Subs",
+      "published_at": null,
+      "duration_seconds": 897,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Q92qo9GlD6k",
+      "title": "【白銀ノエル】ボイトレの先生がバックレた事を報告するノエル団長【ホロライブ切り抜き】",
+      "channel_name": "ホロライブLab【切り抜き】",
+      "published_at": null,
+      "duration_seconds": 90,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "i-DxsbVGj8k",
+      "title": "【9/7】ホロライブの昨日の見所まとめてみました【雪花ラミィ・白銀ノエル・天音かなた・ときのそら・獅白ぼたん・星街すいせい・角巻わため・桃鈴ねね・猫又おかゆ・アキロゼ】",
+      "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
+      "published_at": null,
+      "duration_seconds": 693,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b106",
   "source_generated_at": "2026-12-14T11:00:00Z"
 }

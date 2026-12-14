@@ -19,7 +19,7 @@
   "track_count": 12,
   "playable_track_count": 12,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 16,
   "tracks": [
     {
       "track_index": 1,
@@ -51,7 +51,47 @@
         "Minato Aqua"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "o7uBGY5Qkd4",
+          "title": "Recopilación de hololive cantando KING [23 voces] + karaoke | Hololive en español",
+          "channel_name": "holoducciones — hololive en español [RETIRADO]",
+          "published_at": null,
+          "duration_seconds": 3303,
+          "source_start_seconds": 645,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "qxI4ttiCBPg",
+          "title": "【湊あくあ】這個笑太甜了!KING!【vtuber歌枠/中文字幕】",
+          "channel_name": "島灰",
+          "published_at": null,
+          "duration_seconds": 136,
+          "source_start_seconds": 645,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "x885WUuha_Q",
+          "title": "KING - Kanaria 【Cover by 湊あくあ / 湊阿庫婭 / Minato Aqua】【Fan made】",
+          "channel_name": "Fir3k0",
+          "published_at": null,
+          "duration_seconds": 135,
+          "source_start_seconds": 645,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 3,
@@ -83,7 +123,34 @@
         "Minato Aqua"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "cQ0JkmOGFyc",
+          "title": "【湊あくあ】Orange/オレンジ【歌枠/中日字幕】",
+          "channel_name": "Claudia Li [Holo翻譯站]",
+          "published_at": null,
+          "duration_seconds": 277,
+          "source_start_seconds": 1022,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "hac44taL49w",
+          "title": "才夸八斗『オレンジ』【Hololive/湊あくあ/Sings/中日字幕】",
+          "channel_name": "Cinderella",
+          "published_at": null,
+          "duration_seconds": 276,
+          "source_start_seconds": 1022,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 5,
@@ -147,7 +214,21 @@
         "Minato Aqua"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "NGogGeD80wk",
+          "title": "【湊あくあ】adrenaline!!!【歌枠/中日字幕】",
+          "channel_name": "Claudia Li [Holo翻譯站]",
+          "published_at": null,
+          "duration_seconds": 282,
+          "source_start_seconds": 2361,
+          "attach_type": "track",
+          "track_index": 8,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 9,
@@ -163,7 +244,21 @@
         "Minato Aqua"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "VMoCz7_SWtI",
+          "title": "【湊あくあ】Freesia/フリージア【歌枠/中日字幕】",
+          "channel_name": "Claudia Li [Holo翻譯站]",
+          "published_at": null,
+          "duration_seconds": 335,
+          "source_start_seconds": 2694,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 10,
@@ -232,7 +327,125 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "16_TJCGAHyA",
+      "title": "Aqua Proves that Shion is the One in Love with Her [ENG]",
+      "channel_name": "CMT",
+      "published_at": null,
+      "duration_seconds": 210,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "B9EZYBkWnFk",
+      "title": "キッズにどうしても泊ってほしいと誘われたことを暴露するあくあちゃん【あくしお/湊あくあ/紫咲シオン】",
+      "channel_name": "あてぃしの!【切り抜きちゃんねる】",
+      "published_at": null,
+      "duration_seconds": 216,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "HKHXnasI1vE",
+      "title": "【ENG Sub】Aqua goes Full CEO Mode - AKUKIN Massive Collab in Minecraft PART 1 Aqua & Flare【Hololive】",
+      "channel_name": "holoyume - ホロ夢",
+      "published_at": null,
+      "duration_seconds": 1169,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "O6yoocDYZ00",
+      "title": "【12/20】ホロライブの昨日の見所まとめてみました【桐生ココ・大空スバル・白銀ノエル・兎田ぺこら・常闇トワ・さくらみこ・夏色まつり・天音かなた・百鬼あやめ・角巻わため・湊あくあ/ホロライブ切り抜き】",
+      "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
+      "published_at": null,
+      "duration_seconds": 809,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "halKhUWIhXM",
+      "title": "ぼっちで合唱を頑張る湊あくあw【ホロライブ/切り抜き】#shors",
+      "channel_name": "名無し",
+      "published_at": null,
+      "duration_seconds": 60,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "mRat9ov2Cs8",
+      "title": "湊あくあの 猫耳 1時間耐久【作業用/勉強用】",
+      "channel_name": "【Hololive TL】Holo for you",
+      "published_at": null,
+      "duration_seconds": 3618,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ucHd597YDXE",
+      "title": "【ライブ直前】各ホロメンの心境とエモい話【兎田ぺこら/湊あくあ/宝鐘マリン/白銀ノエル/夏色まつり/百鬼あやめ/戌神ころね/白上フブキ/天音かなた/角巻わため/桐生ココ/ホロライブ/切り抜き】",
+      "channel_name": "ホロライブ研究所 / ホロライブ切り抜き",
+      "published_at": null,
+      "duration_seconds": 907,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "x4D8hrNpTyc",
+      "title": "【ホロライブ切り抜き】あくしおてぇてぇ検証シオンちゃんの家にお泊まりに行くあくたんの主張【湊あくあ・紫咲シオン】",
+      "channel_name": "みにホロ!",
+      "published_at": null,
+      "duration_seconds": 190,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "yIoDjyTieq4",
+      "title": "ホロメンの雑モノマネまとめ【ホロライブ切り抜き/hololive】",
+      "channel_name": "Vつべの助かる切り抜き",
+      "published_at": null,
+      "duration_seconds": 710,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b095",
   "source_generated_at": "2026-12-14T12:20:00Z"
 }

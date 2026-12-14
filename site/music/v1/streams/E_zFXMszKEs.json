@@ -19,7 +19,7 @@
   "track_count": 5,
   "playable_track_count": 5,
   "talk_chapter_count": 3,
-  "clip_count": 0,
+  "clip_count": 5,
   "tracks": [
     {
       "track_index": 1,
@@ -128,7 +128,73 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "1IzS2B7d4F0",
+      "title": "Roboco gets surprised by her internet speed in her new house【Hololive】",
+      "channel_name": "PuniPuniClips",
+      "published_at": null,
+      "duration_seconds": 54,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ReqTPcK_yO4",
+      "title": "고성능 로봇의 인터넷 속도는 몇일까? 【홀로라이브/로보코】",
+      "channel_name": "레잔의 홀로클립",
+      "published_at": null,
+      "duration_seconds": 71,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "lMLgvz9NqhI",
+      "title": "新築で建てた家のネット回線速度が爆速となりウキウキなロボ子さんｗ【ロボ子さん/ロボ子レクション/ホロライブ切り抜き】",
+      "channel_name": "ホロライブはさみ",
+      "published_at": null,
+      "duration_seconds": 142,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "lOlDrzP4YXs",
+      "title": "Roboco wants to be Sexy【Hololive】",
+      "channel_name": "おたまくりっぷ",
+      "published_at": null,
+      "duration_seconds": 47,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "uEniHsilmhQ",
+      "title": "\"寂しいから\"みたいな女の子的な理由ではなく、もっと切実で現実的な理由だったwww【ホロライブ 切り抜き】",
+      "channel_name": "毎日ホロライブ",
+      "published_at": null,
+      "duration_seconds": 512,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b032",
   "source_generated_at": "2026-12-14T05:38:00Z"
 }

@@ -19,7 +19,7 @@
   "track_count": 21,
   "playable_track_count": 21,
   "talk_chapter_count": 3,
-  "clip_count": 0,
+  "clip_count": 1,
   "tracks": [
     {
       "track_index": 1,
@@ -384,7 +384,21 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "AptYeef7NPA",
+      "title": "Roboco hablando español/ロボコはスペイン語を話す",
+      "channel_name": "Markitoszzz7",
+      "published_at": null,
+      "duration_seconds": 58,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b111",
   "source_generated_at": "2026-12-14T11:42:00Z"
 }

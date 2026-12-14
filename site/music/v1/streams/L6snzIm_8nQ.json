@@ -19,7 +19,7 @@
   "track_count": 9,
   "playable_track_count": 9,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 3,
   "tracks": [
     {
       "track_index": 1,
@@ -147,7 +147,21 @@
         "AZKi"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "iySwt84zA2g",
+          "title": "【AZKi】深夜優雅的歌曲-\"月のワルツ\"(月亮的華爾滋) 雙字幕【Hololive/ホロライブ】| 歌曲翻譯剪輯",
+          "channel_name": "R.P.S. Channel",
+          "published_at": null,
+          "duration_seconds": 273,
+          "source_start_seconds": 2977,
+          "attach_type": "track",
+          "track_index": 8,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 9,
@@ -184,7 +198,34 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "GshFlEbjBNc",
+      "title": "しっとりするためにささやき声になり激レアなASMR(?)配信になるAZKiw【ホロライブ切り抜き/AZKi】",
+      "channel_name": "ホロライブ切り抜き物語【hololive clip】",
+      "published_at": null,
+      "duration_seconds": 101,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "RaYNSUuo1AU",
+      "title": "しっとり歌枠なので囁きボイスにした結果、リスナーのテンションをぶち上げてしまうあずきちw【ホロライブ/AZKi】",
+      "channel_name": "開拓者-ホロメガネ 【Hololive_clip】",
+      "published_at": null,
+      "duration_seconds": 150,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b045",
   "source_generated_at": "2026-12-14T09:06:00Z"
 }

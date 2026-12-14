@@ -19,7 +19,7 @@
   "track_count": 13,
   "playable_track_count": 13,
   "talk_chapter_count": 4,
-  "clip_count": 0,
+  "clip_count": 2,
   "tracks": [
     {
       "track_index": 1,
@@ -227,7 +227,21 @@
         "不知火フレア"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "rFQNct9PdFs",
+          "title": "21年7月2日暖かい歌枠・ダイジェスト【不知火フレア/ホロライブ切り抜き】",
+          "channel_name": "ERAN",
+          "published_at": null,
+          "duration_seconds": 140,
+          "source_start_seconds": 4405,
+          "attach_type": "track",
+          "track_index": 13,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     }
   ],
   "talk_chapters": [
@@ -264,7 +278,21 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "WE6LUSv6OwQ",
+      "title": "【ホロライブ/不知火フレア🔥 桃鈴ねね🍑】手紙 〜拝啓 十五の君へ〜 BY 不知火フレア🔥 桃鈴ねね🍑",
+      "channel_name": "重大OuO",
+      "published_at": null,
+      "duration_seconds": 307,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b077",
   "source_generated_at": "2026-12-14T09:50:00Z"
 }

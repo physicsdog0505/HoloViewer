@@ -19,7 +19,7 @@
   "track_count": 9,
   "playable_track_count": 9,
   "talk_chapter_count": 8,
-  "clip_count": 0,
+  "clip_count": 11,
   "tracks": [
     {
       "track_index": 1,
@@ -35,7 +35,73 @@
         "Shirogane Noel"
       ],
       "version_note": "開場待機畫面播放原創曲 MV",
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "79aXuHmkZKM",
+          "title": "スバルのスト6を見てスト6に興味を持ったと話す白銀ノエル【ホロライブ切り抜き】",
+          "channel_name": "ホロライブ切り抜き太郎",
+          "published_at": null,
+          "duration_seconds": 241,
+          "source_start_seconds": 0,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "SD0f6KHlLTE",
+          "title": "ホロライブ大運動会のチーム分けでReGLOSSと離れぼっちになったらでんと同期になる団長【ホロライブ切り抜き/白銀ノエル/儒烏風亭らでん】",
+          "channel_name": "Vtuber切り抜き / 茶マフ",
+          "published_at": null,
+          "duration_seconds": 666,
+          "source_start_seconds": 0,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "_Zfw0Q8R6SU",
+          "title": "前のマネージャーが有能すぎて遥か高みに行ってしまった話をする団長【白銀ノエル】",
+          "channel_name": "きりぬきまる",
+          "published_at": null,
+          "duration_seconds": 158,
+          "source_start_seconds": 0,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "fLYbP40PRVA",
+          "title": "團長的前任馬內醬由於太能幹,而離自己遠去了w 現任感覺也…【白銀諾艾爾】【hololive中文】",
+          "channel_name": "貓壞掉【VTuber剪輯翻譯】",
+          "published_at": null,
+          "duration_seconds": 140,
+          "source_start_seconds": 0,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "jrAi7wrhZjA",
+          "title": "同じチームに同期がいないらでんのためReGLOSSになることを決めた団長【白銀ノエル】",
+          "channel_name": "きりぬきまる",
+          "published_at": null,
+          "duration_seconds": 132,
+          "source_start_seconds": 0,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 2,
@@ -115,7 +181,21 @@
         "Shirogane Noel"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "Two1r0He64k",
+          "title": "Noel thinks she might have a fever and decides to check her body temperature.",
+          "channel_name": "Hololive in English and Japanese",
+          "published_at": null,
+          "duration_seconds": 90,
+          "source_start_seconds": 2221,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 7,
@@ -232,7 +312,73 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "52IT7VfKPD4",
+      "title": "Noel wants support from people of all ages and genders.",
+      "channel_name": "Hololive in English and Japanese",
+      "published_at": null,
+      "duration_seconds": 127,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Da364d-2BoM",
+      "title": "疑問形で「ウルトラソウル」を歌う激かわな白銀ノエル#Shorts【ホロライブ 切り抜き/B'z/ultra soul】",
+      "channel_name": "VTuber速報",
+      "published_at": null,
+      "duration_seconds": 16,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "EKq_qbZFeNg",
+      "title": "𝙉𝙤𝙚𝙡'𝙨 𝙋𝙧𝙚𝙫𝙞𝙤𝙪𝙨 𝙈𝙖𝙣𝙖𝙜𝙚𝙧 𝙄𝙨 𝙅𝙪𝙨𝙩 𝙏𝙤𝙤 𝘿𝙖𝙢𝙣 𝙂𝙤𝙤𝙙 𝙖𝙩 𝙃𝙚𝙧 𝙅𝙤𝙗...【Hololive】",
+      "channel_name": "Vtuber Addict",
+      "published_at": null,
+      "duration_seconds": 119,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "HMNLfRmsyqI",
+      "title": "단쵸의 리글로스 가입희망(운동회관련) [홀로라이브 / 시로가네 노엘]",
+      "channel_name": "솜사탕",
+      "published_at": null,
+      "duration_seconds": 184,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "MDDtRIJc77w",
+      "title": "団長が歌う『オトナブルー』【ホロライブ切り抜き/白銀ノエル】",
+      "channel_name": "白銀聖騎士団広報部【白銀ノエル切り抜き】",
+      "published_at": null,
+      "duration_seconds": 245,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b011",
   "source_generated_at": "2026-12-14T08:00:00Z"
 }

@@ -19,7 +19,7 @@
   "track_count": 24,
   "playable_track_count": 24,
   "talk_chapter_count": 5,
-  "clip_count": 0,
+  "clip_count": 1,
   "tracks": [
     {
       "track_index": 1,
@@ -448,7 +448,21 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "Fy_h9Z_v118",
+      "title": "【Vtuber中文】二月的LIVE,最後果然要唱HOLOGRAM CIRCUS!【尾丸ポルカ】",
+      "channel_name": "座長製薬所",
+      "published_at": null,
+      "duration_seconds": 282,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b088",
   "source_generated_at": "2026-12-14T10:50:00Z"
 }

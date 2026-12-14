@@ -19,7 +19,7 @@
   "track_count": 6,
   "playable_track_count": 6,
   "talk_chapter_count": 3,
-  "clip_count": 0,
+  "clip_count": 10,
   "tracks": [
     {
       "track_index": 1,
@@ -35,7 +35,21 @@
         "Rindo Chihaya"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "DZHK2n0PakM",
+          "title": "【歌詞付き】シャカビーチ〜Laka Laka La〜(Syaka Beach)・UVERworld【輪堂千速/歌枠(2024/11/12)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 202,
+          "source_start_seconds": 748,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 2,
@@ -144,7 +158,125 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "38g0zSksFJA",
+      "title": "これだけは配信において変えられないという信念について赤裸々に語る輪堂千速【ホロライブ/ホロライブ切り抜き",
+      "channel_name": "ホロライブの部屋【切り抜きch】",
+      "published_at": null,
+      "duration_seconds": 482,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "DF73dYr6UYE",
+      "title": "Chihaya thinks of herself as a \"gal who is kind to otaku\".[Animated Hololive/Eng sub]",
+      "channel_name": "Yan_noka[EN]",
+      "published_at": null,
+      "duration_seconds": 139,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "NGM7iCs1kmY",
+      "title": "Chihaya Requests Everyone After Massive Drop In Subscribers...",
+      "channel_name": "Hololive Clips",
+      "published_at": null,
+      "duration_seconds": 147,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "PEsfKoOhUrM",
+      "title": "FLOW GLOWからの滅茶苦茶大事なお知らせをする輪堂千速【ホロライブ切り抜き/FLOW GLOW/DEV_IS】",
+      "channel_name": "DEV_ISちょきちょき",
+      "published_at": null,
+      "duration_seconds": 168,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Qp_Z5tEaAOk",
+      "title": "【面白まとめ30選】勢いととんでも展開で腹筋崩壊させてくるホロメンまとめw【ホロライブ切り抜き/みこち/スバル/ぺこら/かなた/マリン/青くゆ/ポルカ/ういママ/千速/ころね/総集編】",
+      "channel_name": "ホロライブ切り抜きまとめ💫",
+      "published_at": null,
+      "duration_seconds": 3886,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "YFjMOCtwiko",
+      "title": "【面白まとめ38選】推したくなる理由が見えるホロメン配信哲学まとめ【ホロライブ切り抜き/スバル/みこち/ぺこら/マリン/ういママ/こより/かなた/トワ様/総集編】",
+      "channel_name": "ホロライブ切り抜きまとめ💫",
+      "published_at": null,
+      "duration_seconds": 5139,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "btAruSXtEaQ",
+      "title": "今問題になっているFLOWGLOWメンバーの『チャンネル登録者数減少バグ』について、注意喚起してくれるちはやちゃん【ホロライブ切り抜き/FLOW GLOW/輪堂千速】",
+      "channel_name": "ホロライブ切り抜きSAI【Vtuber切り抜き】",
+      "published_at": null,
+      "duration_seconds": 493,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "fvJIg9RAWTA",
+      "title": "【注意喚起】YT砍訂閱的速度之快 讓千速自己也嚇了一跳【輪堂千速】【ホロライブ切り抜き】【hololive中文】",
+      "channel_name": "流浪白焼き屋【ホロライブ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 180,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "qCO5SoRPKyU",
+      "title": "今まで我慢していた車の話をいっぱいする千速に大喜びする視聴者達【FLOWGLOW 輪堂千速 ホロライブ】",
+      "channel_name": "にゃむろん",
+      "published_at": null,
+      "duration_seconds": 611,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "w3-b007",
   "source_generated_at": "2026-12-14T03:41:00Z"
 }

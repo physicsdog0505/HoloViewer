@@ -19,7 +19,7 @@
   "track_count": 6,
   "playable_track_count": 6,
   "talk_chapter_count": 3,
-  "clip_count": 0,
+  "clip_count": 19,
   "tracks": [
     {
       "track_index": 1,
@@ -35,7 +35,21 @@
         "Natsuiro Matsuri"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "hMe6UR9b-JQ",
+          "title": "【夏色まつり】優里『ドライフラワー』【歌枠/中日字幕】【夏色祭】",
+          "channel_name": "Claudia Li [Holo翻譯站]",
+          "published_at": null,
+          "duration_seconds": 288,
+          "source_start_seconds": 292,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 2,
@@ -144,7 +158,242 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "7bHarr-FIUA",
+      "title": "【6/17】ホロライブの昨日の見所まとめてみました【桃鈴ねね・潤羽るしあ・桐生ココ・兎田ぺこら・猫又おかゆ・夏色まつり・さくらみこ・獅子白ぼたん・宝鐘マリン・不知火フレア/ホロライブ切り抜き】",
+      "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
+      "published_at": null,
+      "duration_seconds": 826,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "C2mTMjlkXgg",
+      "title": "🏮[烤肉影片]關於夏哥喜歡女孩子.......",
+      "channel_name": "桃源三橘義",
+      "published_at": null,
+      "duration_seconds": 109,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "EBd3If3Ag1A",
+      "title": "🏮[烤肉影片]祭:請只看著我的臉生存吧",
+      "channel_name": "桃源三橘義",
+      "published_at": null,
+      "duration_seconds": 152,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "MepYAwVc9Nk",
+      "title": "ホロライブメンバーの「はにゃ?」と「はにゃ」っぽいもの集めてみた【ホロライブ切り抜き】",
+      "channel_name": "ホロライブ切り抜き あ～るす",
+      "published_at": null,
+      "duration_seconds": 367,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "QrCWKCyDpdU",
+      "title": "Natsuiro Matsuri reveals: \"I do have an ex-girlfriend\" [Eng Sub/Hololive]",
+      "channel_name": "Dran Ch.",
+      "published_at": null,
+      "duration_seconds": 219,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "WerAQums-RA",
+      "title": "[Eng Sub] Matsuri on having an ex girlfriend and about liking girls.",
+      "channel_name": "Production じん",
+      "published_at": null,
+      "duration_seconds": 343,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ak7I0GhZw7Q",
+      "title": "【RUS SUB】Мацури спидран стрима any%  【Hololive JP / Matsuri Natsuiro】",
+      "channel_name": "Shrimp Subs",
+      "published_at": null,
+      "duration_seconds": 25,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "dClA6UW18D4",
+      "title": "まつり自爆有前女友!?【hololive/夏色まつり】",
+      "channel_name": "貼貼",
+      "published_at": null,
+      "duration_seconds": 77,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "d_bssZ4wask",
+      "title": "ホロライブメンバーの「はにゃ?」集めてみたPart1【ホロライブ切り抜き】 #Shorts",
+      "channel_name": "ホロライブ切り抜き あ～るす",
+      "published_at": null,
+      "duration_seconds": 19,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "h9RJ9L7KKvo",
+      "title": "【ホロライブ切り抜き】まつりちゃんの突然のカミングアウトにちょっとびっくりした件【夏色まつり】",
+      "channel_name": "みにホロ!",
+      "published_at": null,
+      "duration_seconds": 207,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "j1Vqx0eRM9M",
+      "title": "【ホロライブ】甘酸っぱい思い出!過去の恋愛エピソード6選【ゆっくり解説】",
+      "channel_name": "ホロライブまとめ屋さん",
+      "published_at": null,
+      "duration_seconds": 626,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "j2tubD9ByqQ",
+      "title": "【!?!?!?】サラっと過去1レベルの大カミングアウトをする、夏色まつり",
+      "channel_name": "ホロライブジュース",
+      "published_at": null,
+      "duration_seconds": 90,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "k8GLJ3bQrbc",
+      "title": "【Hololive】Holo成員們發生過的百合經驗談整理【さくらみこ/夜空メル/夏色まつり/宝鐘マリン/天音かなた】【櫻巫女/夜空梅露/夏色祭/宝鐘瑪琳/天音彼方】",
+      "channel_name": "米凱胡烤起來【ミケフ切り抜きch】",
+      "published_at": null,
+      "duration_seconds": 568,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "k9SrMgTJq88",
+      "title": "女の子のガチ恋勢に対して思う事【夏色まつり/ホロライブ切り抜き】",
+      "channel_name": "コアラの街【ホロライブ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 91,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "n1ULugOkixQ",
+      "title": "【夏色まつり】恋愛って相手が男でも女でも大変だよ?同性愛経験のあるまつりちゃんがパートナーの相性について話す【ホロライブ/切り抜き】",
+      "channel_name": "【まとめ切り抜き】「楽しい」のヒトカケラ",
+      "published_at": null,
+      "duration_seconds": 256,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "sY9OlkBzQ_4",
+      "title": "Мацури не скрывает, что встречалась с девушкой [Hololive RU SUB]",
+      "channel_name": "Chotto!",
+      "published_at": null,
+      "duration_seconds": 186,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "uDrUHrTYiQU",
+      "title": "元〇〇の存在や好みのタイプついて言及する夏色まつり【 ホロライブ 切り抜き 】",
+      "channel_name": "ホロライブ切り抜き戦士",
+      "published_at": null,
+      "duration_seconds": 139,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "yWLjrdUR0M0",
+      "title": "【マスター到達について】夏色まつりからまつりすへお願い。【ホロライブ切り抜き】",
+      "channel_name": "ホロライブ切り抜きCH・ゆにーん",
+      "published_at": null,
+      "duration_seconds": 124,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b078",
   "source_generated_at": "2026-12-14T09:55:00Z"
 }

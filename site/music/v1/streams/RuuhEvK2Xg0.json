@@ -19,7 +19,7 @@
   "track_count": 8,
   "playable_track_count": 8,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 3,
   "tracks": [
     {
       "track_index": 1,
@@ -168,7 +168,47 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "CvL1LVShC1k",
+      "title": "休止中に身バレしかけたりホロメンから来た長文チャットに真顔になるござるさん【風真いろは/火威青/ホロライブ切り抜き/holoX/ReGLOSS】",
+      "channel_name": "かざま隊 切り抜き侍 / ゆずみかん【ホロライブ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 518,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "TdhzaUMB9EA",
+      "title": "【面白まとめ47選】身バレ寸前!? 日常のあらゆる場所でバレかけたホロメンまとめ【ホロライブ切り抜き/👑スバル/ういママ/莉々華/らでん/かなた/すう/ころね/みこち/ココ会長/総集編】",
+      "channel_name": "ホロライブ切り抜きまとめ💫",
+      "published_at": null,
+      "duration_seconds": 4854,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ls4gUk2C7_E",
+      "title": "【手描き】お休み中に後輩から届いた長文を読んで真顔になるござる【ホロライブ切り抜き/風真いろは/火威青】",
+      "channel_name": "みぎ_Migi",
+      "published_at": null,
+      "duration_seconds": 127,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "w3-b010",
   "source_generated_at": "2026-12-14T04:10:00Z"
 }

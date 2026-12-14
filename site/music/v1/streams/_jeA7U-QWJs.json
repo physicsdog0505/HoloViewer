@@ -19,7 +19,7 @@
   "track_count": 40,
   "playable_track_count": 0,
   "talk_chapter_count": 1,
-  "clip_count": 0,
+  "clip_count": 4,
   "tracks": [
     {
       "track_index": 1,
@@ -672,7 +672,60 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "X0-EAu6Qz9I",
+      "title": "【AZki】40萬40首歌回剪輯-\"いのち\"(生命) 雙字幕【Hololive/ホロライブ】| 歌曲翻譯剪輯",
+      "channel_name": "R.P.S. Channel",
+      "published_at": null,
+      "duration_seconds": 282,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "kNDHZuJ-dUU",
+      "title": "【ENG SUB】AZKi thanks everyone for 400K",
+      "channel_name": "Hax Translations",
+      "published_at": null,
+      "duration_seconds": 245,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "qhDO7WMADYE",
+      "title": "【バカっ】あずきちが歌う「愛言葉Ⅲ」が可愛すぎる!【ホロライブ/AZKi】",
+      "channel_name": "開拓者-ホロメガネ 【Hololive_clip】",
+      "published_at": null,
+      "duration_seconds": 19,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "wM9VUJQPOS0",
+      "title": "【AZki】40萬40首歌回剪輯-\"ひかりのまち\"(充滿光芒的街道) 雙字幕【Hololive/ホロライブ】| 歌曲翻譯剪輯",
+      "channel_name": "R.P.S. Channel",
+      "published_at": null,
+      "duration_seconds": 233,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b081",
   "source_generated_at": "2026-12-14T10:15:00Z"
 }

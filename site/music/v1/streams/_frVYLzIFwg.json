@@ -19,7 +19,7 @@
   "track_count": 7,
   "playable_track_count": 7,
   "talk_chapter_count": 4,
-  "clip_count": 0,
+  "clip_count": 6,
   "tracks": [
     {
       "track_index": 1,
@@ -35,7 +35,34 @@
         "Akai Haato"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "fY53ou8iQ2A",
+          "title": "【Hololive】回到最初的原點  YAGOO的夢想實現了?年末的聖誕節12小時歌回接力!【歌枠/純切片】【ホロライブ】",
+          "channel_name": "Hololive台灣應援烤肉屋",
+          "published_at": null,
+          "duration_seconds": 6947,
+          "source_start_seconds": 495,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "pdzmWqdKDnU",
+          "title": "ホロライブクリスマス歌リレー配信まとめ【ホロライブ切り抜き】",
+          "channel_name": "ば一ちゃるこれくしょん",
+          "published_at": null,
+          "duration_seconds": 327,
+          "source_start_seconds": 495,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 2,
@@ -131,7 +158,21 @@
         "Akai Haato"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "Th7oaYDX_S0",
+          "title": "【赤井心】聖誕節也要哈洽馬洽馬~!【赤井はあと】【Akaihaato はあちゃま切り抜き】 【Vtuber精華】 【哈洽馬】",
+          "channel_name": "角卷綿羊x赤井心豚牧場",
+          "published_at": null,
+          "duration_seconds": 140,
+          "source_start_seconds": 1961,
+          "attach_type": "track",
+          "track_index": 7,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     }
   ],
   "talk_chapters": [
@@ -168,7 +209,47 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "j5NtH2oAxLw",
+      "title": "【Hololive】聖誕限定組合!請將螢光棒由白轉橙!~絕撞的snow halation!【歌枠/中日字幕】【ホロライブ】",
+      "channel_name": "Hololive台灣應援烤肉屋",
+      "published_at": null,
+      "duration_seconds": 267,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ksTY9xFlUBo",
+      "title": "When Miko and Haachama sing RED HEART, it becomes a marriage [hololive/ Eng sub]",
+      "channel_name": "Matu [hololive clips]",
+      "published_at": null,
+      "duration_seconds": 221,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "oEQygwclO0k",
+      "title": "When Miko and Haachama sing RED HEART, it becomes a marriage [hololive/ Eng sub]",
+      "channel_name": "Matu [hololive clips]",
+      "published_at": null,
+      "duration_seconds": 35,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b094",
   "source_generated_at": "2026-12-14T12:20:00Z"
 }

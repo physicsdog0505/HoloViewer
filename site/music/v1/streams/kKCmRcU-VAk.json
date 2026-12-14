@@ -19,7 +19,7 @@
   "track_count": 23,
   "playable_track_count": 23,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 10,
   "tracks": [
     {
       "track_index": 1,
@@ -51,7 +51,21 @@
         "Shiranui Flare"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "o4EAtx2wUcY",
+          "title": "【不知火フレア】空色時光/空色デイズ【歌枠/中日字幕】",
+          "channel_name": "Claudia Li [Holo翻譯站]",
+          "published_at": null,
+          "duration_seconds": 253,
+          "source_start_seconds": 675,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 3,
@@ -147,7 +161,21 @@
         "Shiranui Flare"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "h5z-WAsPLhI",
+          "title": "【不知火フレア】青空的眼淚/青空のナミダ【歌枠/中日字幕】",
+          "channel_name": "Claudia Li [Holo翻譯站]",
+          "published_at": null,
+          "duration_seconds": 269,
+          "source_start_seconds": 2659,
+          "attach_type": "track",
+          "track_index": 8,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 9,
@@ -163,7 +191,34 @@
         "Shiranui Flare"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "JpMnOTSPLyI",
+          "title": "【ホロライブ/不知火フレア🔥】君の知らない物語！　COVER BY 不知火フレア🔥",
+          "channel_name": "重大OuO",
+          "published_at": null,
+          "duration_seconds": 341,
+          "source_start_seconds": 2977,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "KbisFYyPDaE",
+          "title": "【ホロライブ/不知火フレア🔥】君の知らない物語! COVER BY 不知火フレア🔥",
+          "channel_name": "重大OuO",
+          "published_at": null,
+          "duration_seconds": 341,
+          "source_start_seconds": 2977,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 10,
@@ -323,7 +378,21 @@
         "Shiranui Flare"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "r_kVdCIvflE",
+          "title": "[不知火芙蕾亞]芙炭的可愛音調!!白飯是配菜~",
+          "channel_name": "KE Ch.",
+          "published_at": null,
+          "duration_seconds": 206,
+          "source_start_seconds": 5750,
+          "attach_type": "track",
+          "track_index": 19,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 20,
@@ -355,7 +424,21 @@
         "Shiranui Flare"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "8sQaqhPr3nk",
+          "title": "【不知火フレア】星象儀/ブラネタリウム【歌枠/中日字幕】",
+          "channel_name": "Claudia Li [Holo翻譯站]",
+          "published_at": null,
+          "duration_seconds": 305,
+          "source_start_seconds": 6259,
+          "attach_type": "track",
+          "track_index": 21,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 22,
@@ -387,7 +470,21 @@
         "Shiranui Flare"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "9nKd31SOihE",
+          "title": "【ホロライブ不知火フレア🔥】君がくれたもの COVER BY 不知火フレア🔥",
+          "channel_name": "重大OuO",
+          "published_at": null,
+          "duration_seconds": 312,
+          "source_start_seconds": 6884,
+          "attach_type": "track",
+          "track_index": 23,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     }
   ],
   "talk_chapters": [
@@ -408,7 +505,47 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "Ep5PsAJlkZ4",
+      "title": "【ホロメンとあの頃に戻れる】懐メロシリーズ・Part9〈12年・13年〉",
+      "channel_name": "ホロライブゲーマーズ【切り抜き】",
+      "published_at": null,
+      "duration_seconds": 9898,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Xk2AKyTMk9s",
+      "title": "【不知火フレア】Preserved Roses【vtuber歌枠/中日字幕】",
+      "channel_name": "島灰",
+      "published_at": null,
+      "duration_seconds": 205,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "t7-ck6OUQPg",
+      "title": "【歌枠】自動オススメによるノンストップセトリ・アンコールの始まり【不知火フレア】",
+      "channel_name": "ERAN",
+      "published_at": null,
+      "duration_seconds": 136,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b087",
   "source_generated_at": "2026-12-14T10:48:39Z"
 }

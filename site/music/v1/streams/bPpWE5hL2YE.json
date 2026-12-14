@@ -19,7 +19,7 @@
   "track_count": 10,
   "playable_track_count": 10,
   "talk_chapter_count": 3,
-  "clip_count": 0,
+  "clip_count": 15,
   "tracks": [
     {
       "track_index": 1,
@@ -67,7 +67,21 @@
         "湊あくあ"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "HwqwGzuj-ao",
+          "title": "Aqua sings Discommunication Alien (ディスコミュ星人) [Minato Aqua Clip]",
+          "channel_name": "Still Onion TL",
+          "published_at": null,
+          "duration_seconds": 231,
+          "source_start_seconds": 1122,
+          "attach_type": "track",
+          "track_index": 3,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 4,
@@ -83,7 +97,21 @@
         "湊あくあ"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "CdA298TICUY",
+          "title": "Aqua sings Renai Circulation (恋愛サーキュレーション)",
+          "channel_name": "Still Onion TL",
+          "published_at": null,
+          "duration_seconds": 259,
+          "source_start_seconds": 1334,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 5,
@@ -208,7 +236,177 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "0PmiGZ4XteY",
+      "title": "Однажды Аква так утомилась, что пришлось спать в офисе【Hololive RU sub】",
+      "channel_name": "Kusa 【Hololive RU sub】",
+      "published_at": null,
+      "duration_seconds": 168,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "EYLLWady4yE",
+      "title": "睡魔の限界で椅子で寝辛そうにしているとマネちゃんがスポンジ(?)を用意してくれてそこで寝た湊あくあw【切り抜き/ホロライブ】",
+      "channel_name": "ホロライブこれくしょん",
+      "published_at": null,
+      "duration_seconds": 162,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "SBazZBXCzws",
+      "title": "Aqua remembers sleeping in the Hololive studio's changing room",
+      "channel_name": "Sanest Tamanegi",
+      "published_at": null,
+      "duration_seconds": 191,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "TJUuTbhGDZA",
+      "title": "ナナヲアカリさんから誕生日プレゼントに寝具にかける「ピローミスト」を頂き、キモ過ぎるお礼のDMを送った湊あくあw【切り抜き/ホロライブ】",
+      "channel_name": "ホロライブこれくしょん",
+      "published_at": null,
+      "duration_seconds": 198,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "aOJWkeb5Yuw",
+      "title": "極限に忙しかった時期にホロライブの闇を垣間見た?湊あくあw【ホロライブ/切り抜き】",
+      "channel_name": "名無し",
+      "published_at": null,
+      "duration_seconds": 161,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "eo9LMMvDucQ",
+      "title": "아쿠땅... 이건 좀...  [미나토 아쿠아]",
+      "channel_name": "츠유 Tsuyu",
+      "published_at": null,
+      "duration_seconds": 204,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "gspz2BoUZeY",
+      "title": "コラボで会ったナナヲアカリさんと一緒の収録での裏話を語る湊あくあ【ホロライブ切り抜き】",
+      "channel_name": "ホロライブ切り抜き速報",
+      "published_at": null,
+      "duration_seconds": 191,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "mv7N0Qjlybo",
+      "title": "Aqua DM-ed Nanawo Akari like an Oji-san 【Hololive】",
+      "channel_name": "Sanest Tamanegi",
+      "published_at": null,
+      "duration_seconds": 184,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "p9np7EUOBjA",
+      "title": "너무 졸려서 사무소에서 잤었어",
+      "channel_name": "칭찬은 메이드를 춤추게 한다",
+      "published_at": null,
+      "duration_seconds": 149,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "sSSfhv7m7gw",
+      "title": "Aqua PON in the Movie Theater 【Hololive】",
+      "channel_name": "Sanest Tamanegi",
+      "published_at": null,
+      "duration_seconds": 123,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "uf4rEJ7hHsY",
+      "title": "1人で映画を観に行くも1番アウトなPONをしてしまう湊あくあw【ホロライブ/切り抜き】",
+      "channel_name": "VTuber速報",
+      "published_at": null,
+      "duration_seconds": 335,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "vp-dK1L550w",
+      "title": "收到七音阿卡莉送的生日禮物超開心,道謝私訊卻超噁的阿庫炭w【湊阿庫婭/hololive中文】",
+      "channel_name": "貓壞掉【VTuber剪輯翻譯】",
+      "published_at": null,
+      "duration_seconds": 168,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "w0AVIWzLRqA",
+      "title": "Аква очень хотела посмотреть новый фильм, но не смогла【Hololive RU sub】",
+      "channel_name": "Kusa 【Hololive RU sub】",
+      "published_at": null,
+      "duration_seconds": 92,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "w3-b022",
   "source_generated_at": "2026-12-14T07:22:00Z"
 }

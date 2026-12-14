@@ -20,7 +20,7 @@
   "track_count": 9,
   "playable_track_count": 9,
   "talk_chapter_count": 4,
-  "clip_count": 0,
+  "clip_count": 16,
   "tracks": [
     {
       "track_index": 1,
@@ -37,7 +37,21 @@
         "Shirakami Fubuki"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "JP1_XyKifew",
+          "title": "Fubuki and AZki sing \"Sugar Song to Bitter Step\" 【Holo Live】",
+          "channel_name": "猫ミーム放送局",
+          "published_at": null,
+          "duration_seconds": 258,
+          "source_start_seconds": 283,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 2,
@@ -156,7 +170,34 @@
         "Shirakami Fubuki"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "NK_UZF1_01Y",
+          "title": "吹雪通過一次歌回,換來了下次與AZKi玩雙人恐怖遊戲的約定!!【AZKi × 白上吹雪】【Hololive中文】",
+          "channel_name": "單推AZKiの開拓者",
+          "published_at": null,
+          "duration_seconds": 138,
+          "source_start_seconds": 3162,
+          "attach_type": "track",
+          "track_index": 8,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "aBxQtYIHy-Q",
+          "title": "AZKi瘋狂稱讚白上吹雪的生日LIVE和原創曲,讓好狐害羞臉紅得一直把玩外套的拉鏈www【hololive中文字幕精華】",
+          "channel_name": "えりっくEric",
+          "published_at": null,
+          "duration_seconds": 165,
+          "source_start_seconds": 3162,
+          "attach_type": "track",
+          "track_index": 8,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 9,
@@ -173,7 +214,21 @@
         "Shirakami Fubuki"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "StB4hOvnGbk",
+          "title": "【歌詞付き】LETTER☆彡・白上フブキ(ShirakamiFubuki)【AZKi/白上フブキ/歌枠(2024/1/18)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 231,
+          "source_start_seconds": 3581,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     }
   ],
   "talk_chapters": [
@@ -210,7 +265,164 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "7wuv10AVBuk",
+      "title": "褒めちぎるあずきちにガチ照れするフブキングが可愛すぎる!【ホロライブ/AZKi/白上フブキ】",
+      "channel_name": "開拓者-ホロメガネ 【Hololive_clip】",
+      "published_at": null,
+      "duration_seconds": 261,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "C9NVfCEobRo",
+      "title": "【歌詞付き】シュガーソングとビターステップ(Sugar song and Bitter step)・UNISON SQUARE GARDEN【AZKi/白上フブキ/歌枠(2024/1/18)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 257,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "GNvGoQaPfp8",
+      "title": "【歌詞付き】秒針を噛む(Byoushin wo Hamu)・ずっと真夜中でいいのに。(zuttomayonakadeiinoni)【AZKi/白上フブキ/歌枠(2024/1/18)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 254,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "IEqzQoIjnro",
+      "title": "【歌詞付き】GO!GO!MANIAC・放課後ティータイム(hokagoteatime)【AZKi/白上フブキ/歌枠(2024/1/18)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 245,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ND2L5PKAkHU",
+      "title": "【歌詞付き】星座になれたら(seizaninaretara)・結束バンド(kessokuband)【AZKi/白上フブキ/歌枠(2024/1/18)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 254,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "QIXq4LAQ01U",
+      "title": "ひょんな理由で狐の所有物にされるあずきちと、誉められすぎて照れ隠しから奇行に走る白上フブキさんの最高すぎる空間w【AZKi/白上フブキ/切り抜き/ホロライブ】",
+      "channel_name": "ホロのすこんな切り抜き部【ホロライブ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 428,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "V4dZtx5aoHw",
+      "title": "【 ホスト企画 】ホワイトブリニャンの策略によりイケボで「好き」を10連発させられるあずきちw【ホロライブ/AZKi/白上フブキ】",
+      "channel_name": "開拓者-ホロメガネ 【Hololive_clip】",
+      "published_at": null,
+      "duration_seconds": 248,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "YaSer2jwGc8",
+      "title": "Fubuki Wants To Take AZKi From Iroha (AZKi & Shirakami Fubuki / Hololive) [Eng Subs]",
+      "channel_name": "Yura",
+      "published_at": null,
+      "duration_seconds": 95,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "aVd07eqWbp4",
+      "title": "【歌詞付き】恋人を射ち堕とした日(KoibitowoUchiotoshitaHi)・Sound Horizon【AZKi/白上フブキ/歌枠(2024/1/18)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 236,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "uBaUpXjomt8",
+      "title": "【歌詞付き】BLUE CLAPPER・hololive IDOL PROJECT【AZKi/白上フブキ/歌枠(2024/1/18)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 248,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "vlf__3Xp5tY",
+      "title": "【歌詞付き】あすいろClearSky(AsuiroClearSky)・hololive IDOL PROJECT【AZKi/白上フブキ/歌枠(2024/1/18)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 278,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "yQfDpRXt-48",
+      "title": "【歌詞付き】黒の予言書(KuronoYogensho)・Sound Horizon【AZKi/白上フブキ/歌枠(2024/1/18)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 294,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b002",
   "source_generated_at": "2026-12-14T05:04:00Z"
 }

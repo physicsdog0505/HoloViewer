@@ -19,7 +19,7 @@
   "track_count": 10,
   "playable_track_count": 0,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 7,
   "tracks": [
     {
       "track_index": 1,
@@ -200,7 +200,99 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "B2-4M9gUaxQ",
+      "title": "Lui talks about singing and self-confidence",
+      "channel_name": "shizuku・雫",
+      "published_at": null,
+      "duration_seconds": 354,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "JqYRvtz6jxE",
+      "title": "【雑談】例のキーファを語るルイ姉&種泥棒の意味【鷹嶺ルイ /ホロライブ/切り抜き】",
+      "channel_name": "ホロライブ推し【切り抜き】",
+      "published_at": null,
+      "duration_seconds": 441,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Orvp4HjbBe0",
+      "title": "『大きな決断』はなんのことだったのかを話すルイ姉【ホロライブ切り抜き/鷹嶺ルイ/秘密結社holoX】",
+      "channel_name": "ばさみ",
+      "published_at": null,
+      "duration_seconds": 369,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "PG2-f4N_ShI",
+      "title": "對61姐來說是重大的決定 想改變即有的印像【鷹嶺ルイ/ホロライブ】",
+      "channel_name": "半熟未生  C.H. turecolor",
+      "published_at": null,
+      "duration_seconds": 283,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "tofppK8l220",
+      "title": "Lui Talks About Her Big Decision and Her Plans for Future Activities[Hololive/EngSub/JpSub]",
+      "channel_name": "Hect / Hololive Clips[ENG & JP Sub]",
+      "published_at": null,
+      "duration_seconds": 167,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "wM7BzNYbA3c",
+      "title": "【雑談】Vtuber歌唱王に出場決定!一歩踏み出しチャレンジするルイ姉【鷹嶺ルイ /ホロライブ/切り抜き】",
+      "channel_name": "ホロライブ推し【切り抜き】",
+      "published_at": null,
+      "duration_seconds": 334,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "zx98af_c2pw",
+      "title": "『大きな決断』はなんのことだったのかを話すルイ姉【ホロライブ切り抜き/鷹嶺ルイ/秘密結社holoX】",
+      "channel_name": "ばさみ",
+      "published_at": null,
+      "duration_seconds": 369,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "w3-b019",
   "source_generated_at": "2026-12-14T06:55:00Z"
 }

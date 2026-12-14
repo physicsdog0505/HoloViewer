@@ -19,7 +19,7 @@
   "track_count": 23,
   "playable_track_count": 23,
   "talk_chapter_count": 3,
-  "clip_count": 0,
+  "clip_count": 13,
   "tracks": [
     {
       "track_index": 1,
@@ -35,7 +35,34 @@
         "白上フブキ"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "Cy2BCtn9ZhE",
+          "title": "【HoloSing】Fubuki & Subaru - Platinum Disco",
+          "channel_name": "Holostars Clip & More",
+          "published_at": null,
+          "duration_seconds": 267,
+          "source_start_seconds": 588,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "JxvJ3S8_Djo",
+          "title": "【惡搞向xHololive】白金DISCO也沒有  (白上吹雪、井口裕香、IKZO)",
+          "channel_name": "黑喵神",
+          "published_at": null,
+          "duration_seconds": 268,
+          "source_start_seconds": 588,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 2,
@@ -67,7 +94,21 @@
         "白上フブキ"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "3pXq1LLfupU",
+          "title": "白上フブキが歌うプナイプナイたいそう【ホロライブ切り抜き】",
+          "channel_name": "てぇてぇch /ホロライブ切り抜き",
+          "published_at": null,
+          "duration_seconds": 158,
+          "source_start_seconds": 1262,
+          "attach_type": "track",
+          "track_index": 3,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 4,
@@ -227,7 +268,34 @@
         "白上フブキ"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "3k-YfEoUwhk",
+          "title": "【白上フブキ/不知火フレア/角巻わため】バカタレ共でメランコリック(Melancholic)【ホロライブ切り抜き】",
+          "channel_name": "Another One",
+          "published_at": null,
+          "duration_seconds": 220,
+          "source_start_seconds": 2964,
+          "attach_type": "track",
+          "track_index": 13,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "vVvb8unYKv8",
+          "title": "ホロライブ10人の『メランコリック』を雑に合わせてみた【ホロライブ 切り抜き】",
+          "channel_name": "はやこじ",
+          "published_at": null,
+          "duration_seconds": 218,
+          "source_start_seconds": 2964,
+          "attach_type": "track",
+          "track_index": 13,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 14,
@@ -243,7 +311,21 @@
         "白上フブキ"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "6_TS9DLJer4",
+          "title": "【白上フブキ/戌神ころね】もってけ!セーラーふく【ホロライブ 切り抜き】",
+          "channel_name": "Another One",
+          "published_at": null,
+          "duration_seconds": 262,
+          "source_start_seconds": 3298,
+          "attach_type": "track",
+          "track_index": 14,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 15,
@@ -275,7 +357,21 @@
         "白上フブキ"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "boQ7zOFAK9M",
+          "title": "StaRt/Mrs.GREEN APPLE:白上フブキ(フルver) 【shirakami fubuki】",
+          "channel_name": "ホロライブ切り抜きしぐれ煮",
+          "published_at": null,
+          "duration_seconds": 201,
+          "source_start_seconds": 4215,
+          "attach_type": "track",
+          "track_index": 16,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 17,
@@ -339,7 +435,21 @@
         "白上フブキ"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "SuxsrLp6zFM",
+          "title": "【白上フブキ】小さな恋の歌/MONGOL800【歌枠】",
+          "channel_name": "404 Not Found",
+          "published_at": null,
+          "duration_seconds": 228,
+          "source_start_seconds": 6179,
+          "attach_type": "track",
+          "track_index": 20,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 21,
@@ -371,7 +481,21 @@
         "白上フブキ"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "P1kDeZlsUxQ",
+          "title": "【白上フブキ/猫又おかゆ/角巻わため】噛まずにはいられないブリキノダンス【ホロライブ切り抜き】",
+          "channel_name": "Another One",
+          "published_at": null,
+          "duration_seconds": 198,
+          "source_start_seconds": 7206,
+          "attach_type": "track",
+          "track_index": 22,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 23,
@@ -416,7 +540,60 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "DVjK3RG0Z9I",
+      "title": "【Hololive】Fubuki's Punai Punai song which will stack in your mind and keep you awake",
+      "channel_name": "Sushi Clips",
+      "published_at": null,
+      "duration_seconds": 79,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "WMvuphtXuiU",
+      "title": "【さくらみこ/白上フブキ/戌神ころね/白銀ノエル/兎田ぺこら/角巻わため】白金ディスコも無ぇ再現してみた【ホロライブ切り抜き】",
+      "channel_name": "Another One",
+      "published_at": null,
+      "duration_seconds": 252,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "nFQhvhg9QSk",
+      "title": "Concierto Hololive (cover) [Sub-Español] [Hololive] [VTuber]",
+      "channel_name": "Otsalia",
+      "published_at": null,
+      "duration_seconds": 15462,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "wVP4082obYs",
+      "title": "【6/29】ホロライブの昨日の見所まとめてみました【白上フブキ・夏色まつり・さくらみこ・宝鐘マリン・赤井はあと・白銀ノエル・猫又おかゆ・アキロゼ・兎田ぺこら・ロボ子】",
+      "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
+      "published_at": null,
+      "duration_seconds": 550,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b109",
   "source_generated_at": "2026-12-14T11:10:00Z"
 }

@@ -19,7 +19,7 @@
   "track_count": 12,
   "playable_track_count": 12,
   "talk_chapter_count": 13,
-  "clip_count": 0,
+  "clip_count": 3,
   "tracks": [
     {
       "track_index": 1,
@@ -211,7 +211,21 @@
         "Tokino Sora"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "ysk9dYL_btA",
+          "title": "【假如...】假如沒能當上偶像,空媽的本命工作會是...?【Hololive中文】(時乃空/ときのそら)",
+          "channel_name": "羽月的行動烤肉攤",
+          "published_at": null,
+          "duration_seconds": 190,
+          "source_start_seconds": 5401,
+          "attach_type": "track",
+          "track_index": 12,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     }
   ],
   "talk_chapters": [
@@ -320,7 +334,34 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "-bhHSifOas8",
+      "title": "【時乃空】空媽可愛獻唱~物語系列第外季&第怪季主題曲「UNDEAD」(中日歌詞)!!🐻【Hololive/ホロライブ/ときのそら】 | 渣翻譯Vtuber | 歌曲翻譯剪輯",
+      "channel_name": "R.P.S. Channel",
+      "published_at": null,
+      "duration_seconds": 190,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "LIO-3VkifeI",
+      "title": "The real path of Aka-chan before becoming an idol",
+      "channel_name": "Imca Ch.櫻井 イムカ",
+      "published_at": null,
+      "duration_seconds": 84,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "w2-b022",
   "source_generated_at": "2026-12-14T02:28:00Z"
 }

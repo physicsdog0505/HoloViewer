@@ -19,7 +19,7 @@
   "track_count": 8,
   "playable_track_count": 8,
   "talk_chapter_count": 9,
-  "clip_count": 0,
+  "clip_count": 1,
   "tracks": [
     {
       "track_index": 1,
@@ -224,7 +224,21 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "Q9IvOs2LErA",
+      "title": "レッスン帰りにニコの胸をそっと触って帰ったちはおじ【輪堂千速 虎金妃笑虎 DEV_IS FLOW GLOW ホロライブ】",
+      "channel_name": "にゃむろん",
+      "published_at": null,
+      "duration_seconds": 483,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "w2-b027",
   "source_generated_at": "2026-12-14T03:54:00Z"
 }

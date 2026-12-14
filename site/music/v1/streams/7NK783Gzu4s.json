@@ -19,7 +19,7 @@
   "track_count": 10,
   "playable_track_count": 10,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 2,
   "tracks": [
     {
       "track_index": 1,
@@ -200,7 +200,34 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "HQXaD2qEDEY",
+      "title": "※Emo注意※坦承曾因「這件事」而嫉妒過其他Holomem..?今天不是哈洽馬..赤井心的深夜感性問答!自己是如何持續保持動力的?【PM Park Vtuber剪輯】【赤井はあと/HAACHAMA】",
+      "channel_name": "PM Park【Vtuber剪輯】",
+      "published_at": null,
+      "duration_seconds": 488,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "U5wG272Ilas",
+      "title": "リスナーからのコメントに真摯に対応する赤井はあと #shorts  #赤井はあと #ホロライブ",
+      "channel_name": "ホロライブの森【ホロライブ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 99,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "w3-b005",
   "source_generated_at": "2026-12-13T19:31:00Z"
 }

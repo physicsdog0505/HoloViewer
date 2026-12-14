@@ -19,7 +19,7 @@
   "track_count": 7,
   "playable_track_count": 7,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 5,
   "tracks": [
     {
       "track_index": 1,
@@ -115,7 +115,47 @@
         "Akai Haato"
       ],
       "version_note": "カレピ人格",
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "YKKJsX3lqAk",
+          "title": "🌈 【 ホロライブ 】と【 にじさんじ 】の 違い 7 切り抜き にじホロ ぺこら るしあ マリン ころね すいせい あくあ スバル 葛葉 剣持 ASMR 3D コラボ ライブ APEX マイクラ 歌",
+          "channel_name": "RobBot AI",
+          "published_at": null,
+          "duration_seconds": 675,
+          "source_start_seconds": 3055,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "cSowu85KDhQ",
+          "title": "【7/27】ホロライブの昨日の見所まとめてみました【潤羽るしあ・桃鈴ねね・大空スバル・兎田ぺこら・大神ミオ・獅白ぼたん・赤井はあと・さくらみこ・戌神ころね/ホロライブ切り抜き】",
+          "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
+          "published_at": null,
+          "duration_seconds": 792,
+          "source_start_seconds": 3055,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "wDMN-64j86g",
+          "title": "Oba Chama Make Her Hololive Debut - Haachama [Hololive/Eng Sub]",
+          "channel_name": "Hololive Cut",
+          "published_at": null,
+          "duration_seconds": 78,
+          "source_start_seconds": 3055,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 7,
@@ -152,7 +192,34 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "iC5NNtpfZLs",
+      "title": "Terararetaaetrapelelepleple - Haachama",
+      "channel_name": "Whatopia",
+      "published_at": null,
+      "duration_seconds": 11,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "sn9D62EnYyg",
+      "title": "청초함이란 무엇인가 [홀로라이브/아카이하아토/하쨔마]",
+      "channel_name": "번역하는 댕댕이",
+      "published_at": null,
+      "duration_seconds": 167,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b074",
   "source_generated_at": "2026-12-14T09:30:00Z"
 }

@@ -23,7 +23,7 @@
   "track_count": 5,
   "playable_track_count": 5,
   "talk_chapter_count": 3,
-  "clip_count": 0,
+  "clip_count": 10,
   "tracks": [
     {
       "track_index": 1,
@@ -152,7 +152,138 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "284uYMVtsLs",
+      "title": "3D配信で最高に面白いことをするホロメンまとめ【ホロライブ/切り抜き/VTuber】",
+      "channel_name": "ホロライブ切り抜き・憩いのひととき",
+      "published_at": null,
+      "duration_seconds": 945,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "2ELH-WvLv1o",
+      "title": "Kanade sits down 【Hololive】",
+      "channel_name": "Random Tako",
+      "published_at": null,
+      "duration_seconds": 34,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "HTxozDJvKsI",
+      "title": "相変わらず3Dになると『動きの癖が強すぎる莉々華』に困惑するReGLOSSメンバーw【ホロライブ切り抜き/一条莉々華/儒烏風亭らでん/音乃瀬奏/轟はじめ/火威青/#ReGLOSSアルバム発売】",
+      "channel_name": "ホロライブ切り抜きSAI【Vtuber切り抜き】",
+      "published_at": null,
+      "duration_seconds": 315,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "SAFjIoDBics",
+      "title": "初っ端からバテバテになる人が現れるReGLOSSアルバム発売記念配信【ホロライブ切り抜き/火威青/音乃瀬奏/一条莉々華/儒烏風亭らでん/轟はじめ/DEV_IS】",
+      "channel_name": "DEV_ISちょきちょき",
+      "published_at": null,
+      "duration_seconds": 225,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "XaxzZFAoybY",
+      "title": "開場再一次群魔亂舞!莉莉華表現的道歉之舞?跳完累到不得不坐下來了。。【一条莉莉華/莉々華】【火威青】【音乃瀬奏】【儒烏風亭螺鈿/らでん】【轟一/はじめ】【hololive 中文翻譯】",
+      "channel_name": "莉莉華社長的私人助理【一条莉々華 中文剪輯】",
+      "published_at": null,
+      "duration_seconds": 127,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "aygR9ePuMLA",
+      "title": "【一条莉々華】何かと股を広げがちな一条莉々華【ホロライブ/ReGLOSS】#Shorts",
+      "channel_name": "ホロライブの入り口",
+      "published_at": null,
+      "duration_seconds": 58,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "fbDG3NFDIUI",
+      "title": "족장무브 리리카",
+      "channel_name": "Blue Guppy Ch. 青グッピー",
+      "published_at": null,
+      "duration_seconds": 104,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "i68xi_vAmDM",
+      "title": "ReGLOSSと新人ユニットFLOW GLOWの『デビュー時の違い』について、前とは変わった点を考察する音乃瀬奏【ホロライブ切り抜き/響咲リオナ/虎金妃笑虎/水宮枢/輪堂千速/綺々羅々ヴィヴィ】",
+      "channel_name": "ホロライブ切り抜きSAI【Vtuber切り抜き】",
+      "published_at": null,
+      "duration_seconds": 762,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "m__YH38r3d4",
+      "title": "2年分のあおかなここ好きまとめ【ホロライブ切り抜き/音乃瀬奏/火威青】",
+      "channel_name": "リコーダー【音乃瀬奏切り抜きチャンネル】",
+      "published_at": null,
+      "duration_seconds": 1241,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "peJIuRfProQ",
+      "title": "アーティストモードでも、語彙力は変わらなかった轟はじめ  【ホロライブ切り抜き/火威青/音乃瀬奏/一条莉々華/儒烏風亭らでん/轟はじめ】",
+      "channel_name": "ばんきちゃ【ホロライブ 轟はじめ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 298,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "w3-b007",
   "source_generated_at": "2026-12-14T03:45:00Z"
 }

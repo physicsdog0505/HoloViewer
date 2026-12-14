@@ -19,7 +19,7 @@
   "track_count": 13,
   "playable_track_count": 13,
   "talk_chapter_count": 3,
-  "clip_count": 0,
+  "clip_count": 13,
   "tracks": [
     {
       "track_index": 1,
@@ -51,7 +51,21 @@
         "Koganei Niko"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "k73ydfEhCGE",
+          "title": "【歌詞付き】前前前世(zenzenzense)・RADWIMPS【虎金妃笑虎/歌枠(2024/12/10)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 282,
+          "source_start_seconds": 812,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 3,
@@ -67,7 +81,21 @@
         "Koganei Niko"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "CQIn8BFyd8w",
+          "title": "【歌詞付き】ひまわりの約束(HimawarinoYakusoku)・秦基博(HataMotohiro)【虎金妃笑虎/歌枠(2024/12/10)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 304,
+          "source_start_seconds": 1481,
+          "attach_type": "track",
+          "track_index": 3,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 4,
@@ -83,7 +111,21 @@
         "Koganei Niko"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "NNj7_eEZKNw",
+          "title": "【歌詞付き】雪の華(yukinohana)・中島美嘉(nakashima mika)【虎金妃笑虎/歌枠(2024/12/10)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 311,
+          "source_start_seconds": 2418,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 5,
@@ -99,7 +141,21 @@
         "Koganei Niko"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "QoNzGI0FB8s",
+          "title": "【歌詞付き】雨とカプチーノ(Ame to Cappuccino)・ヨルシカ(yorushika)【虎金妃笑虎/歌枠(2024/12/10)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 267,
+          "source_start_seconds": 3141,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 6,
@@ -115,7 +171,21 @@
         "Koganei Niko"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "_jdId2FMGcs",
+          "title": "【歌詞付き】銀の龍の背に乗って(GinnoRyunoSeniNotte)・中島みゆき(Nakajima Miyuki)【虎金妃笑虎/歌枠(2024/12/10)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 395,
+          "source_start_seconds": 3410,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 7,
@@ -131,7 +201,21 @@
         "Koganei Niko"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "ZevmqcQJbHo",
+          "title": "【歌詞付き】イエスタデイ(yesterday)・Official髭男dism(Official HIGE DANdism)【虎金妃笑虎/歌枠(2024/12/10)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 298,
+          "source_start_seconds": 4060,
+          "attach_type": "track",
+          "track_index": 7,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 8,
@@ -147,7 +231,21 @@
         "Koganei Niko"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "JipnOIKZsAE",
+          "title": "【歌詞付き】奏(Kanade)・スキマスイッチ(SukimaSwitch)【虎金妃笑虎/歌枠(2024/12/10)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 320,
+          "source_start_seconds": 4393,
+          "attach_type": "track",
+          "track_index": 8,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 9,
@@ -163,7 +261,21 @@
         "Koganei Niko"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "0d2_C5Hy4uY",
+          "title": "【歌詞付き】プロミスザスター(Promise the star)・BiSH【虎金妃笑虎/歌枠(2024/12/10)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 266,
+          "source_start_seconds": 4940,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 10,
@@ -179,7 +291,21 @@
         "Koganei Niko"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "VXkYSWp5DdU",
+          "title": "【歌詞付き】流星群(Ryuseigun)・鬼束ちひろ(OnitsukaChihiro)【虎金妃笑虎/歌枠(2024/12/10)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 307,
+          "source_start_seconds": 5510,
+          "attach_type": "track",
+          "track_index": 10,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 11,
@@ -195,7 +321,34 @@
         "Koganei Niko"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "9wU3Fwmp7QM",
+          "title": "【歌詞付き】ピースサイン(peace sign)・米津玄師(Yonezu Kenshi)【虎金妃笑虎/歌枠(2024/12/10)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 238,
+          "source_start_seconds": 5872,
+          "attach_type": "track",
+          "track_index": 11,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "fHTLvw_EXGI",
+          "title": "【歌詞付き】打上花火(uchiagehanabi)・DAOKO×米津玄師(Yonezu Kenshi)【虎金妃笑虎/歌枠(2024/12/10)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 285,
+          "source_start_seconds": 5872,
+          "attach_type": "track",
+          "track_index": 11,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 12,
@@ -227,7 +380,21 @@
         "Koganei Niko"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "nMOm0oH6g3g",
+          "title": "【Englishlyrics】エロティカ・セブン(EROTICA SEVEN)・サザンオールスターズ(SouthernAllStars)【KoganeiNiko/stream(2024/12/10)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 240,
+          "source_start_seconds": 6939,
+          "attach_type": "track",
+          "track_index": 13,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     }
   ],
   "talk_chapters": [
@@ -256,7 +423,21 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "6qHQHRlu0Bo",
+      "title": "【English lyrics】月光(Gekkou)・鬼束ちひろ(OnitsukaChihiro)【KoganeiNiko/stream(2024/12/10)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 299,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "w3-b004",
   "source_generated_at": "2026-12-13T19:25:00Z"
 }

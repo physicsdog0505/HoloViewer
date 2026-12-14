@@ -19,7 +19,7 @@
   "track_count": 12,
   "playable_track_count": 12,
   "talk_chapter_count": 4,
-  "clip_count": 0,
+  "clip_count": 10,
   "tracks": [
     {
       "track_index": 1,
@@ -248,7 +248,138 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "08p0AZM6rIo",
+      "title": "마츠리의 VCR 사건 사과 방송",
+      "channel_name": "벨다",
+      "published_at": null,
+      "duration_seconds": 198,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "9dkoEEqRfis",
+      "title": "【12/23】VCR GTA Incident - Natsuiro Matsuri's Apology【夏色まつり #hololive ENGSUB】",
+      "channel_name": "[HMSCF] ピタ君ch.",
+      "published_at": null,
+      "duration_seconds": 291,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "HfBK5wofoQE",
+      "title": "Matsuri Addressing VCR GTA Situation And Being SAVAGE To Anti | hololive/engsub",
+      "channel_name": "Yuhui Clips",
+      "published_at": null,
+      "duration_seconds": 319,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Ll28t7SU2qs",
+      "title": "馬自立對於VCR GTA拍AV事件謝罪以及說明holo營運要求的注意事項【夏色祭】【Hololive中文精華】",
+      "channel_name": "ふみ / Fumi",
+      "published_at": null,
+      "duration_seconds": 210,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "bPUcgyovovQ",
+      "title": "【VCR GTA】Matsuri-san went a bit too far and got scolded.",
+      "channel_name": "Clips Video Hololive JP",
+      "published_at": null,
+      "duration_seconds": 351,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "bplnV0aYqUg",
+      "title": "【VCRGTA】みっちーさんがBANされた件で謝罪、運営さんに怒られたと話すまつり【ホロライブ/夏色まつり/切り抜き】",
+      "channel_name": "ば一ちゃるこれくしょん",
+      "published_at": null,
+      "duration_seconds": 334,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "iMvGLLZGFxg",
+      "title": "關於這次VCRGTA的事件 【夏色祭】【Hololive中文精華】",
+      "channel_name": "尼特的烤肉定食2號",
+      "published_at": null,
+      "duration_seconds": 136,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "lav0brOdBbs",
+      "title": "Matsuri talks about the VCR GTA incident",
+      "channel_name": "Hololive Box [Clipping]",
+      "published_at": null,
+      "duration_seconds": 189,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "t_A-2OTwY_A",
+      "title": "【VCRGTA】運営さんに怒られたまつりの件に触れて優しくフォローするししろん【ホロライブ/獅白ぼたん/夏色まつり/切り抜き】",
+      "channel_name": "ば一ちゃるこれくしょん",
+      "published_at": null,
+      "duration_seconds": 214,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "vMAa5gJ-dSY",
+      "title": "VCR炎上の件であの時まつりが取るべき一番の行動を語る【夏色まつり/ホロライブ/切り抜き】",
+      "channel_name": "ぶいつゅーばーきりぬい",
+      "published_at": null,
+      "duration_seconds": 135,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b006",
   "source_generated_at": "2026-12-14T06:00:00Z"
 }

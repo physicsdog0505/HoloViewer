@@ -19,7 +19,7 @@
   "track_count": 23,
   "playable_track_count": 23,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 6,
   "tracks": [
     {
       "track_index": 1,
@@ -408,7 +408,86 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "DweBwhs9dCI",
+      "title": "KFP Iceberg Explained! KFP冰山解釋! [Hololive EN] [KFP]",
+      "channel_name": "轉生追夢中的Ben",
+      "published_at": null,
+      "duration_seconds": 5381,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "WUUYeQqZ7fY",
+      "title": "심야 콘서트 smol kiara dance [타카나시 키아라 가라오케]",
+      "channel_name": "번역하는 댕댕이",
+      "published_at": null,
+      "duration_seconds": 42,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "b97zSpvyjbg",
+      "title": "새파크",
+      "channel_name": "타카모리짱",
+      "published_at": null,
+      "duration_seconds": 210,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "j_MoTx4MSNQ",
+      "title": "Kiara Literally Asked For This | Hololive Clips",
+      "channel_name": "Kami Clips",
+      "published_at": null,
+      "duration_seconds": 232,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "vxo1tXO5r9s",
+      "title": "Kiara canta su canción original Sparks pero maullando [Hololive] [Sub. Español]",
+      "channel_name": "Augenblick Subs Español",
+      "published_at": null,
+      "duration_seconds": 215,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "xvgfTEG_uBc",
+      "title": "자기전 키아라가 전화로 노래를 불러준다면...",
+      "channel_name": "타카모리짱",
+      "published_at": null,
+      "duration_seconds": 279,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b076",
   "source_generated_at": "2026-12-14T09:50:00Z"
 }

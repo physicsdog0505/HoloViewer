@@ -19,7 +19,7 @@
   "track_count": 6,
   "playable_track_count": 6,
   "talk_chapter_count": 7,
-  "clip_count": 0,
+  "clip_count": 7,
   "tracks": [
     {
       "track_index": 1,
@@ -176,7 +176,99 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "45WIkJq3JBc",
+      "title": "恭喜AKI達成100萬訂閱!話說突然決定開耐久台的理由居然是跟抽卡有關(?)AKI：我不敢睡覺,要是睡一覺醒來喉嚨爆炸了怎麼辦?【アキロゼ/AkiRose/亞綺羅森】【HOLOLIVE中文】",
+      "channel_name": "【時坂】高性能ロボ子烤肉店【復健模式】",
+      "published_at": null,
+      "duration_seconds": 212,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "4o73DwLzLYY",
+      "title": "配信耐久前に登録者100万人突破するアキロゼ【ホロライブ】",
+      "channel_name": "ばななもーめんと",
+      "published_at": null,
+      "duration_seconds": 764,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "HZ-U1gzPYzg",
+      "title": "Emotional Aki Cried Before Her 1 Million Stream...",
+      "channel_name": "Hololive Clips",
+      "published_at": null,
+      "duration_seconds": 281,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "bW1Z5S8j74M",
+      "title": "小躍りでキャッキャ喜ぶアキロゼが100万人達成でこれからのホロライブへの希望と今までの苦悩そしてリスナーへの愛を話してくれるホロJP全員100万人達成の日【ホロライブ/アキロゼ100万人耐久 】",
+      "channel_name": "ホロ番長",
+      "published_at": null,
+      "duration_seconds": 782,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ijwJ39PGlsg",
+      "title": "【キミにまつわる運命事情/アキロゼ】楽曲の魅力を深掘り!! 歌声・ダンス・fes.の反響と本人が語る想い【常闇トワ/アキ・ローゼンタール/轟はじめ/一条莉々華/ホロライブ切り抜き】",
+      "channel_name": "【ホロライブ切り抜きch】🐧ペンギン",
+      "published_at": null,
+      "duration_seconds": 148,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "oxeCsWOy2mY",
+      "title": "AKI稍微講述了她想要100萬訂閱的真正理由。AKI：社外能做的事情很多,而社內...。【アキロゼ/AkiRose/亞綺羅森】【HOLOLIVE中文】",
+      "channel_name": "【時坂】高性能ロボ子烤肉店【復健模式】",
+      "published_at": null,
+      "duration_seconds": 104,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "tWOVQsty0ag",
+      "title": "【キミにまつわる運命事情/アキロゼ】楽曲の魅力を深掘り!! 歌声・ダンス・fes.の反響と本人が語る想い【常闇トワ/アキ・ローゼンタール/轟はじめ/一条莉々華/ホロライブ切り抜き】",
+      "channel_name": "【ホロライブ切り抜きch】🐧ペンギン",
+      "published_at": null,
+      "duration_seconds": 148,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "w2-b022",
   "source_generated_at": "2026-12-14T02:32:00Z"
 }

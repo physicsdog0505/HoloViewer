@@ -19,7 +19,7 @@
   "track_count": 19,
   "playable_track_count": 19,
   "talk_chapter_count": 4,
-  "clip_count": 0,
+  "clip_count": 8,
   "tracks": [
     {
       "track_index": 1,
@@ -51,7 +51,47 @@
         "Shirakami Fubuki"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "JTeY6q70Mkk",
+          "title": "【白上吹雪】用變聲器模仿holo成員...各位 我是hololive的清楚擔當夏色祭!",
+          "channel_name": "なぞなぞ仮面",
+          "published_at": null,
+          "duration_seconds": 344,
+          "source_start_seconds": 1215,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "VCdwsIE9oQU",
+          "title": "ボイチェンでホロメンのモノマネをしたらクオリティーがヤバすぎた白上フブキ【ホロライブ/切り抜き】",
+          "channel_name": "ホロライブ切り抜き隊",
+          "published_at": null,
+          "duration_seconds": 88,
+          "source_start_seconds": 1215,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "fpzIK0nRQXo",
+          "title": "【白上フブキ】變音器狐狸模仿Holo成員,璐娜(?)還意外地很像【Hololive中文翻譯】",
+          "channel_name": "白菜【はくさい】小烤肉攤",
+          "published_at": null,
+          "duration_seconds": 153,
+          "source_start_seconds": 1215,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 3,
@@ -99,7 +139,21 @@
         "Shirakami Fubuki"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "QDjj7laSDUM",
+          "title": "【Shirakami Fubuki】Fubuki Rap God sing The Disappearance of Hatsune Miku",
+          "channel_name": "Avla Ch",
+          "published_at": null,
+          "duration_seconds": 281,
+          "source_start_seconds": 2274,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 6,
@@ -227,7 +281,21 @@
         "Shirakami Fubuki"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "5M1pF4AEF2Q",
+          "title": "【Shirakami Fubuki】Fubuki sing Kaikai Kitan - Eve / Opening Jujutsu Kaisen",
+          "channel_name": "Avla Ch",
+          "published_at": null,
+          "duration_seconds": 235,
+          "source_start_seconds": 6740,
+          "attach_type": "track",
+          "track_index": 13,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 14,
@@ -360,7 +428,47 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "0E-FQ_ErNws",
+      "title": "【白上フブキ/角巻わため/Ninomae Ina'nis】3人でマトリョシカ(Matryoshka)【ホロライブ切り抜き】",
+      "channel_name": "Another One",
+      "published_at": null,
+      "duration_seconds": 200,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "1PpxQEYMY_4",
+      "title": "【白上吹雪】V家經典歌曲連發!滿電爆表的電音狐上陣※【作業用BGM】",
+      "channel_name": "なぞなぞ仮面",
+      "published_at": null,
+      "duration_seconds": 3091,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "VPiQrcAl_HY",
+      "title": "【ホロメンとあの頃に戻れる】懐メロシリーズ・Part1〈96年・97年〉",
+      "channel_name": "ホロライブゲーマーズ【切り抜き】",
+      "published_at": null,
+      "duration_seconds": 6170,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b085",
   "source_generated_at": "2026-12-14T10:35:00Z"
 }

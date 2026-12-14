@@ -19,7 +19,7 @@
   "track_count": 8,
   "playable_track_count": 8,
   "talk_chapter_count": 3,
-  "clip_count": 0,
+  "clip_count": 14,
   "tracks": [
     {
       "track_index": 1,
@@ -115,7 +115,21 @@
         "Ookami Mio"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "C_e88z5EvYs",
+          "title": "【ホロライブ切り抜き】感情こもり涙を流し歌う大神ミオの「Swallowtail Butterfly 〜あいのうた〜」",
+          "channel_name": "てぇてぇch /ホロライブ切り抜き",
+          "published_at": null,
+          "duration_seconds": 298,
+          "source_start_seconds": 2641,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 7,
@@ -176,7 +190,177 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "H37I1j1J0Qw",
+      "title": "大切な物を失ったミオしゃを心配して励ましてくれるホロメン【ホロライブ切り抜き】",
+      "channel_name": "ば一ちゃるこれくしょん",
+      "published_at": null,
+      "duration_seconds": 220,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "IKQ15j1Z2LE",
+      "title": "【ホロライブ切り抜き】大切な皿を割ってしまって落ち込むミオちゃんを励ますホロメンの話【大神ミオ】",
+      "channel_name": "初風",
+      "published_at": null,
+      "duration_seconds": 263,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "IsDotPl1-I4",
+      "title": "【Hololive中字/大神ミオ 】關於最近食言和心情低落的原因",
+      "channel_name": "アカネ焼肉屋 Hololive中字翻譯",
+      "published_at": null,
+      "duration_seconds": 438,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ItQTMHBTDAo",
+      "title": "【ホロライブ/大神ミオ🐺】チェリー BY 大神ミオ🐺",
+      "channel_name": "重大OuO",
+      "published_at": null,
+      "duration_seconds": 259,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "RMMkV0fYq_8",
+      "title": "【ホロライブ/大神ミオ🐺】CHE.R.RY BY 大神ミオ🐺",
+      "channel_name": "重大OuO",
+      "published_at": null,
+      "duration_seconds": 213,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Vw8Y_6zNqb4",
+      "title": "【最後あったけぇ...】意味深なツイートをし配信をお休みした理由を語る、大神ミオ",
+      "channel_name": "ホロライブジュース",
+      "published_at": null,
+      "duration_seconds": 268,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "XGmwJa_SZv0",
+      "title": "[ 19 Mar 2021 ] The reason why Mio took a day off [ Ookami Mio / Eng Subs ]",
+      "channel_name": "Major Arcana #310 Big God Mion",
+      "published_at": null,
+      "duration_seconds": 219,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "XYbLAtXsnYw",
+      "title": "配信をお休みする程ショックだった出来事をお話しするミオしゃ【大神ミオ ホロライブ 切り抜き】",
+      "channel_name": "ホロライブ切り抜き戦士",
+      "published_at": null,
+      "duration_seconds": 214,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "XdLU414fC0Q",
+      "title": "ミオちゃんが悲しんでるのを聞きつけるとすぐにシュバッてくるホロメン【大神ミオ】",
+      "channel_name": "ヨーヘーニュース",
+      "published_at": null,
+      "duration_seconds": 209,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "g7QN8CLIVUw",
+      "title": "[RU SUB] Мио настолько расстроила одна простая вещь, что она взяла перерыв на день",
+      "channel_name": "Subber Vitalya",
+      "published_at": null,
+      "duration_seconds": 301,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "jMYD-RWygQU",
+      "title": "【ホロライブ大神ミオ🐺】春よ,来い BY 大神ミオ🐺",
+      "channel_name": "重大OuO",
+      "published_at": null,
+      "duration_seconds": 288,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "mI8X-pIpAcQ",
+      "title": "【ホロライブ/大神ミオ🐺】桜流しBY 大神ミオ🐺",
+      "channel_name": "重大OuO",
+      "published_at": null,
+      "duration_seconds": 277,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "mZBYthBU5ck",
+      "title": "Ookami Mio - Explains Why She Wasn't Able To Stream 【ENG Sub/Hololive】",
+      "channel_name": "Vtube Tengoku",
+      "published_at": null,
+      "duration_seconds": 295,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b086",
   "source_generated_at": "2026-12-14T10:35:00Z"
 }

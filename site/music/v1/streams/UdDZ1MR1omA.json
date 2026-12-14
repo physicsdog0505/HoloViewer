@@ -19,7 +19,7 @@
   "track_count": 12,
   "playable_track_count": 12,
   "talk_chapter_count": 4,
-  "clip_count": 0,
+  "clip_count": 18,
   "tracks": [
     {
       "track_index": 1,
@@ -99,7 +99,21 @@
         "IRyS"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "j14JCIY9gdw",
+          "title": "millennium parade - U // Hoshimachi Suisei (星街すいせい) x IRyS [Mashup]",
+          "channel_name": "tsurumi Ch.",
+          "published_at": null,
+          "duration_seconds": 180,
+          "source_start_seconds": 2980,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 6,
@@ -115,7 +129,21 @@
         "IRyS"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "RtDjMjvcUHU",
+          "title": "Suisei/Towa/Kanata/Irys sings ikenai borderline [Eurobeat Remix]",
+          "channel_name": "Kyosan Holo Clips",
+          "published_at": null,
+          "duration_seconds": 303,
+          "source_start_seconds": 3600,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 7,
@@ -179,7 +207,21 @@
         "IRyS"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "5_QK-pdiEi4",
+          "title": "IRyS Sings - Beautiful World",
+          "channel_name": "IRySimp 【Vtuber Animations】",
+          "published_at": null,
+          "duration_seconds": 309,
+          "source_start_seconds": 6170,
+          "attach_type": "track",
+          "track_index": 10,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 11,
@@ -195,7 +237,21 @@
         "IRyS"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "fxbTh4a2m6E",
+          "title": "IRyS Sings - Sing My Pleasure",
+          "channel_name": "IRySimp 【Vtuber Animations】",
+          "published_at": null,
+          "duration_seconds": 288,
+          "source_start_seconds": 6781,
+          "attach_type": "track",
+          "track_index": 11,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 12,
@@ -248,7 +304,190 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "0I68Z4WEYLs",
+      "title": "LA TÍPICA FRASE DE IRyS CUANDO LE DICEN ENCORE|Hololive EN|[Sub. Español]",
+      "channel_name": "Heterochromia",
+      "published_at": null,
+      "duration_seconds": 203,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "3GwjlgFqL10",
+      "title": "IRyS【頻道主自肥慎入】有人很油呀~",
+      "channel_name": "Evan W.《IRyS Only》",
+      "published_at": null,
+      "duration_seconds": 18,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "3xlPI3lqTa0",
+      "title": "當IRyS發現有她的\"痛車\"存在時表示非常的開心!【Hololive中文】",
+      "channel_name": "山寨猫 Copy Cat",
+      "published_at": null,
+      "duration_seconds": 85,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "5gBPdhbWs8Y",
+      "title": "IRyS Got A New Waifu / Hololive EN",
+      "channel_name": "Holozilla",
+      "published_at": null,
+      "duration_seconds": 143,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "8off5VbHNKY",
+      "title": "【IRyS】Secret Ending #42",
+      "channel_name": "YunaLiv Ch.",
+      "published_at": null,
+      "duration_seconds": 48,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "9PyTiRTmltM",
+      "title": "IRyS Sings - U",
+      "channel_name": "IRySimp 【Vtuber Animations】",
+      "published_at": null,
+      "duration_seconds": 182,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "HHwh_q-qr2w",
+      "title": "自分の痛車にびっくりするIRyS",
+      "channel_name": "TOKI HoloEn Clips",
+      "published_at": null,
+      "duration_seconds": 47,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "JNJPi2N_WbY",
+      "title": "Запрет газировки Айрис проходит нормально. Или нет? [IRyS / RU SUB]",
+      "channel_name": "Setgor",
+      "published_at": null,
+      "duration_seconds": 103,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Jm3oZHwKOmY",
+      "title": "IRyS' Sweet Birthday Message to Ollie + Best Girl Yagoo Surprise / Hololive ID",
+      "channel_name": "Holozilla",
+      "published_at": null,
+      "duration_seconds": 469,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "RW55hUPsSuM",
+      "title": "【IRyS】Yasashii Suisei by IRyS",
+      "channel_name": "YunaLiv Ch.",
+      "published_at": null,
+      "duration_seconds": 228,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Y2-MCKfzTqM",
+      "title": "Calli, Bae And Irys Can' t Stop Laughing After Googling Underpants",
+      "channel_name": "Holozilla",
+      "published_at": null,
+      "duration_seconds": 148,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "bPjMdIoio8E",
+      "title": "𝑰𝑹𝒀𝑺 𝒀𝑶𝑼 𝑯𝑨𝑫 𝑶𝑵𝑬 𝑱𝑶𝑩!!!",
+      "channel_name": "Holozilla",
+      "published_at": null,
+      "duration_seconds": 50,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "cKXVCXLO7oU",
+      "title": "𝙱𝚈 𝚃𝙷𝙴 𝙿𝙾𝚆𝙴𝚁 𝙾𝙵 𝚂𝙾𝙳𝙰!",
+      "channel_name": "Myth CH",
+      "published_at": null,
+      "duration_seconds": 55,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "gBV3fOb30kA",
+      "title": "IRyS nos cuenta como termino viendo Madoka Magica |Hololive EN|[Sub. Español]",
+      "channel_name": "Heterochromia",
+      "published_at": null,
+      "duration_seconds": 90,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b068",
   "source_generated_at": "2026-12-14T09:12:00Z"
 }

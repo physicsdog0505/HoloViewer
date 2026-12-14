@@ -21,7 +21,7 @@
   "track_count": 10,
   "playable_track_count": 10,
   "talk_chapter_count": 3,
-  "clip_count": 0,
+  "clip_count": 7,
   "tracks": [
     {
       "track_index": 1,
@@ -210,7 +210,99 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "0pA497GE7PU",
+      "title": "彼方建設3D連動中虎鯨一找到機會就嗆彼方,AZKi連坐下都不會場面陷入一片混亂ww【沙花叉Chloe/天音彼方/AZKI】【ホロライブ切り抜き】【HOLOLIVE中文】",
+      "channel_name": "Teru ch. 大島輝【翻訳切り抜き】",
+      "published_at": null,
+      "duration_seconds": 220,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Da2wNntNXIQ",
+      "title": "ただ座るだけなのにわちゃわちゃするかなけんw【ホロライブ/AZKi/天音かなた/沙花叉クロヱ/あずきち】",
+      "channel_name": "開拓者-ホロメガネ 【Hololive_clip】",
+      "published_at": null,
+      "duration_seconds": 308,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Gi-pnuGrJU0",
+      "title": "慣れない3Dで混乱する2人に天才的なツッコミを連発する天音かなた【ホロライブ/ホロライブ切り抜き】",
+      "channel_name": "ホロライブの部屋【切り抜きch】",
+      "published_at": null,
+      "duration_seconds": 290,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "IdGk1S5gJOk",
+      "title": "マイクのサイズが気になるかなけん歌枠コラボwww【ホロライブ切り抜き/AZKi/天音かなた/沙花叉クロヱ】",
+      "channel_name": "ばさみ",
+      "published_at": null,
+      "duration_seconds": 357,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "VOmjtmmvoWQ",
+      "title": "Sakamata Chloe - Tottoko Hamutaro",
+      "channel_name": "Bakatare Subs",
+      "published_at": null,
+      "duration_seconds": 131,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "VvqjVJsk70E",
+      "title": "彼方建自費Live已經決定好日期了!大家安排好時間一起來看僅有一次的彼方建Live吧❤【天音彼方 x 沙花叉克蘿耶 x AZKi 】【Hololive中文精華】",
+      "channel_name": "單推AZKiの開拓者",
+      "published_at": null,
+      "duration_seconds": 334,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "qwj9GLsbDOE",
+      "title": "[KanaKen Kareoke] It Was Much Too Big To Be Called a Microphone...",
+      "channel_name": "Iduno",
+      "published_at": null,
+      "duration_seconds": 234,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "w3-b004",
   "source_generated_at": "2026-12-13T19:20:00Z"
 }

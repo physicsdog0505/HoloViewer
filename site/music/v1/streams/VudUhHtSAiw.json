@@ -19,7 +19,7 @@
   "track_count": 11,
   "playable_track_count": 11,
   "talk_chapter_count": 3,
-  "clip_count": 0,
+  "clip_count": 4,
   "tracks": [
     {
       "track_index": 1,
@@ -224,7 +224,60 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "IOho63lFQs4",
+      "title": "「終わってんね」に力を入れるホロメン達【ホロライブ/切り抜き】 #shorts",
+      "channel_name": "名無し",
+      "published_at": null,
+      "duration_seconds": 19,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "IS-GGnScE2k",
+      "title": "【ホロライブ切り抜き/博衣こより】\"ファンは推しに似る\"?〇〇〇は似たくない助手くんに激怒する博衣こより【ホロライブ6期生/holoX】",
+      "channel_name": "見たことないホロライブ切り抜き【あすまる】",
+      "published_at": null,
+      "duration_seconds": 185,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "WensxYzPSY4",
+      "title": "【ホロメンとあの頃に戻れる】懐メロシリーズ・Part3〈00年・01年〉",
+      "channel_name": "ホロライブゲーマーズ【切り抜き】",
+      "published_at": null,
+      "duration_seconds": 7891,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "bmlHhSfKH4E",
+      "title": "博衣こよりのセンスは絶対に遠慮したい助手くんVSどうしても一緒になって欲しい自称センスSSRコヨーテ【博衣こより/切り抜き/ホロライブ】",
+      "channel_name": "俺的ココ好き丸",
+      "published_at": null,
+      "duration_seconds": 314,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b033",
   "source_generated_at": "2026-12-14T05:38:00Z"
 }

@@ -19,7 +19,7 @@
   "track_count": 34,
   "playable_track_count": 34,
   "talk_chapter_count": 5,
-  "clip_count": 0,
+  "clip_count": 1,
   "tracks": [
     {
       "track_index": 1,
@@ -563,7 +563,21 @@
         "Omaru Polka"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "1_FtUEEE6Kw",
+          "title": "総勢25名でファンサ+ういビーム【ホロライブ】",
+          "channel_name": "ドラレコ速報",
+          "published_at": null,
+          "duration_seconds": 248,
+          "source_start_seconds": 9445,
+          "attach_type": "track",
+          "track_index": 34,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     }
   ],
   "talk_chapters": [

@@ -19,7 +19,7 @@
   "track_count": 6,
   "playable_track_count": 0,
   "talk_chapter_count": 1,
-  "clip_count": 0,
+  "clip_count": 12,
   "tracks": [
     {
       "track_index": 1,
@@ -35,7 +35,21 @@
         "Tokoyami Towa"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "z3mDE2jjaJc",
+          "title": "【歌詞付き】さよならエレジー(SayonaraElegy)・菅田将暉(SudaMasaki)【常闇トワ/歌枠(2024/5/14)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 246,
+          "source_start_seconds": 760,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 2,
@@ -67,7 +81,21 @@
         "Tokoyami Towa"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "LSGMZj2-1tc",
+          "title": "【歌詞付き】メフィスト(Mephisto)・女王蜂(Queen Bee)【常闇トワ/歌枠(2024/5/14)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 228,
+          "source_start_seconds": 1563,
+          "attach_type": "track",
+          "track_index": 3,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 4,
@@ -99,7 +127,21 @@
         "Tokoyami Towa"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "nA2essBN3Lw",
+          "title": "【歌詞付き】名前のない怪物(Namae No Nai Kaibutsu)・EGOIST【常闇トワ/歌枠(2024/5/14)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 366,
+          "source_start_seconds": 3290,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 6,
@@ -128,7 +170,125 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "3O8BiKkc-BE",
+      "title": "All The References In Towa's New Ending 【Hololive/EN Sub】",
+      "channel_name": "Towa Clips",
+      "published_at": null,
+      "duration_seconds": 140,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "MW7S9uAcfEM",
+      "title": "【切り抜き/常闇トワ】今まで大会で組んできたリーダーの方々と比較して、シュートさんが今までに居ないタイプだったことについて話すトワ様【CRカップ/ホロライブ/スト6/シュート】",
+      "channel_name": "常闇トワ切り抜きch【ホロライブclipメイン】",
+      "published_at": null,
+      "duration_seconds": 315,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "NwE2PiRUi9E",
+      "title": "스스로 한글을 깨우쳐버린 토와사마ㄷㄷㄷㄷㄷㄷㄷㄷㄷ [홀로라이브 | 토코야미 토와]",
+      "channel_name": "클립애호가 Clip Devotee",
+      "published_at": null,
+      "duration_seconds": 174,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "UNw9CxaF2h0",
+      "title": "エドの新コスチュームにガン泣きするトワ様とエド村の反応まとめ【ホロライブ/常闇トワ様/切り抜き】【Burning Core Toyama/立川さん】【CR/どぐら】【ぶいすぽ/橘ひなの】",
+      "channel_name": "こやっち",
+      "published_at": null,
+      "duration_seconds": 185,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "dXf529gfz0M",
+      "title": "CRカップスト6を振り返りつつAPEXは奇跡のストーリーだったと再確認するトワ様【常闇トワ/シュート/S〇lly/スト6/切り抜き/ひめかに】",
+      "channel_name": "tokotokoloveトワ様切り抜きch",
+      "published_at": null,
+      "duration_seconds": 485,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "hsKBm4VvJ9Y",
+      "title": "【歌詞付き】踊(odo)・Ado【常闇トワ/歌枠(2024/5/14)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 208,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "nsQJtT_K0FU",
+      "title": "悔しい結果となったCRカップを振り返りエドとの成長を誓うトワ様【ホロライブ/常闇トワ様/切り抜き】【Burning Core Toyama/立川さん】",
+      "channel_name": "こやっち",
+      "published_at": null,
+      "duration_seconds": 314,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "vqOEifPkjqE",
+      "title": "【歌詞付き】バレリーコ(Balleriko)・みきとP(mikitoP)【常闇トワ/歌枠(2024/5/14)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 246,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "yuvj_KUGnjw",
+      "title": "Big Towa-Sama",
+      "channel_name": "Mira",
+      "published_at": null,
+      "duration_seconds": 178,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "w3-b018",
   "source_generated_at": "2026-12-14T06:52:00Z"
 }

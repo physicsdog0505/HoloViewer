@@ -19,7 +19,7 @@
   "track_count": 13,
   "playable_track_count": 13,
   "talk_chapter_count": 3,
-  "clip_count": 0,
+  "clip_count": 6,
   "tracks": [
     {
       "track_index": 1,
@@ -99,7 +99,21 @@
         "Tsunomaki Watame"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "rNa9L6FAx3M",
+          "title": "【ホロライブ】『微笑みの爆弾』【切り抜き】(赤井はあと/宝鐘マリン/不知火フレア/天音かなた/角巻わため/博衣こより/アニメ幽☆遊☆白書OP曲)",
+          "channel_name": "ホロライブ切り抜き隊",
+          "published_at": null,
+          "duration_seconds": 231,
+          "source_start_seconds": 1915,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 6,
@@ -115,7 +129,21 @@
         "Tsunomaki Watame"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "cCkchQB3KDU",
+          "title": "【角巻わため/歌枠】ノエル先輩のシャカビーチが好きで、団長リスペクトverを歌うわためぇ【ホロライブ切り抜き】",
+          "channel_name": "わたあめの切り抜きチャンネル",
+          "published_at": null,
+          "duration_seconds": 358,
+          "source_start_seconds": 2311,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 7,
@@ -227,7 +255,21 @@
         "Tsunomaki Watame"
       ],
       "version_note": "安可曲",
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "HDUZgRMGGBs",
+          "title": "わためぇの「新宝島」ラストの顔芸を9画面並べてみた【角巻わため/ホロライブ切り抜き】",
+          "channel_name": "ホロライブ切り抜き/なめたけ",
+          "published_at": null,
+          "duration_seconds": 316,
+          "source_start_seconds": 5146,
+          "attach_type": "track",
+          "track_index": 13,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     }
   ],
   "talk_chapters": [
@@ -256,7 +298,47 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "8kn8ke5jv3k",
+      "title": "【11/16】ホロライブの昨日の見所まとめてみました【常闇トワ・兎田ぺこら・潤羽るしあ・角巻わため・夏色まつり・湊あくあ・赤井はあと・桐生ココ・紫咲シオン/ホロライブ切り抜き】",
+      "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
+      "published_at": null,
+      "duration_seconds": 619,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "rfOOb3kBtK4",
+      "title": "Coco's Bad Day, Towa Broken, Watame \"Jellyfish\", Rushia \"BOKENASU\", Shion and Invisible Onion",
+      "channel_name": "subartapov",
+      "published_at": null,
+      "duration_seconds": 298,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "tr6pgG_Ih80",
+      "title": "【歌枠切り抜き】JINGO JUNGLE - 獵食者のわため…? 【角卷綿芽】【中日字幕】",
+      "channel_name": "キズナナkizunana.羊大",
+      "published_at": null,
+      "duration_seconds": 287,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b099",
   "source_generated_at": "2026-12-14T11:15:00Z"
 }

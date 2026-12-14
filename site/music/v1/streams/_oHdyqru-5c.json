@@ -19,7 +19,7 @@
   "track_count": 12,
   "playable_track_count": 12,
   "talk_chapter_count": 4,
-  "clip_count": 0,
+  "clip_count": 4,
   "tracks": [
     {
       "track_index": 1,
@@ -248,7 +248,60 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "-U1lW4scenw",
+      "title": "狼媽即便聲音狀態好也沒辦法唱好歌的原因【大神澪】【Hololive中文精華】",
+      "channel_name": "ふみ / Fumi",
+      "published_at": null,
+      "duration_seconds": 64,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "DCbiQnw-6nU",
+      "title": "沒想到只是說了●●的話題就被剪成一堆精華 覺得超害羞的Mio【大神澪】【Hololive中文精華】",
+      "channel_name": "ふみ / Fumi",
+      "published_at": null,
+      "duration_seconds": 70,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "kb5KIdZ5NuM",
+      "title": "スタジオ収録時 借りてきた猫になるスバルを鼓舞するため圧かけていた大神ミオ【ホロライブ/大神ミオ】",
+      "channel_name": "Bankicha【Holo Clips】",
+      "published_at": null,
+      "duration_seconds": 107,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ruEJdw4RxaM",
+      "title": "[ 17 Feb 2023 ] Mio's Plans If She's Going To Use Mocopi [ Eng Subs ]",
+      "channel_name": "Major Arcana #310 Big God Mion",
+      "published_at": null,
+      "duration_seconds": 216,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b026",
   "source_generated_at": "2026-12-14T10:48:00Z"
 }

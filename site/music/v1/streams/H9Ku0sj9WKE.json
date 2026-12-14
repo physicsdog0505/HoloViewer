@@ -19,7 +19,7 @@
   "track_count": 9,
   "playable_track_count": 9,
   "talk_chapter_count": 3,
-  "clip_count": 0,
+  "clip_count": 3,
   "tracks": [
     {
       "track_index": 1,
@@ -83,7 +83,21 @@
         "Takanashi Kiara"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "yfbt53Lqmio",
+          "title": "Kiara Sings Baka Mitai",
+          "channel_name": "AceQrown",
+          "published_at": null,
+          "duration_seconds": 291,
+          "source_start_seconds": 1562,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 5,
@@ -99,7 +113,21 @@
         "Takanashi Kiara"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "Zz5QetSQHPI",
+          "title": "【歌】Kiara Kiara Kiara (きらきらキラー)【Takanashi Kiara】",
+          "channel_name": "Silvertail【銀貓】",
+          "published_at": null,
+          "duration_seconds": 263,
+          "source_start_seconds": 1930,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 6,
@@ -192,7 +220,21 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "17un8rC8B1w",
+      "title": "Kiara les Desea un Feliz Año Nuevo! | Hololive English | Sub Español",
+      "channel_name": "KFP y Basuras Varias [Sub Esp]",
+      "published_at": null,
+      "duration_seconds": 128,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b059",
   "source_generated_at": "2026-12-14T10:20:00Z"
 }

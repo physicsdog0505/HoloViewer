@@ -19,7 +19,7 @@
   "track_count": 11,
   "playable_track_count": 11,
   "talk_chapter_count": 3,
-  "clip_count": 0,
+  "clip_count": 7,
   "tracks": [
     {
       "track_index": 1,
@@ -147,7 +147,21 @@
         "Amane Kanata"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "UONU3i0MgUM",
+          "title": "【天音かなた】夜に駆ける/YOASOBI【歌枠切り抜き】(歌回剪輯)【天音彼方】中日字幕",
+          "channel_name": "天宮まや音楽盒",
+          "published_at": null,
+          "duration_seconds": 269,
+          "source_start_seconds": 2516,
+          "attach_type": "track",
+          "track_index": 8,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 9,
@@ -179,7 +193,34 @@
         "Amane Kanata"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "5wUeFuEho2M",
+          "title": "【大空スバル/天音かなた】天音かなた - Lemon (feat.  大空スバル)【ホロライブ/hololive】",
+          "channel_name": "大空Production",
+          "published_at": null,
+          "duration_seconds": 280,
+          "source_start_seconds": 3236,
+          "attach_type": "track",
+          "track_index": 10,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "nwm-YhPQyDo",
+          "title": "【Hololive/天音かなた】Lemon   天使的歌聲超適合這首的【歌枠/中日字幕】【ホロライブ】",
+          "channel_name": "Hololive台灣應援烤肉屋",
+          "published_at": null,
+          "duration_seconds": 267,
+          "source_start_seconds": 3236,
+          "attach_type": "track",
+          "track_index": 10,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 11,
@@ -224,7 +265,60 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "8igGrfm2pZ0",
+      "title": "【天音メドレー】げつよる歌枠​(星期一晚上歌回合集)【作業用BGM】歌回剪輯【天音彼方】(2020/11/02)",
+      "channel_name": "天宮まや音楽盒",
+      "published_at": null,
+      "duration_seconds": 2609,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "92LXn8A9mpE",
+      "title": "【天音かなた】感電/米津玄師【歌枠】",
+      "channel_name": "404 Not Found",
+      "published_at": null,
+      "duration_seconds": 264,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "AfPovuEbbU8",
+      "title": "【天音メドレー】天音かなた 歌枠メドレV.1【1hour作業用BGM】(歌回剪輯)【天音彼方】",
+      "channel_name": "天宮まや音楽盒",
+      "published_at": null,
+      "duration_seconds": 3840,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "yjvqewTyz2o",
+      "title": "The unclipped side of Amane Kanata's mother, Sayuri",
+      "channel_name": "yamete kudasubs",
+      "published_at": null,
+      "duration_seconds": 1017,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b100",
   "source_generated_at": "2026-12-14T11:15:00Z"
 }

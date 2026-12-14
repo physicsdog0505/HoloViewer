@@ -19,7 +19,7 @@
   "track_count": 9,
   "playable_track_count": 9,
   "talk_chapter_count": 4,
-  "clip_count": 0,
+  "clip_count": 7,
   "tracks": [
     {
       "track_index": 1,
@@ -35,7 +35,21 @@
         "白銀ノエル"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "QflPmDFLh2A",
+          "title": "【ホロライブ切り抜き】配信開始と同時にシャカビーチを歌い始めるノエル【白銀ノエル/シャカビーチ】",
+          "channel_name": "ASTRO / 切り抜き師",
+          "published_at": null,
+          "duration_seconds": 84,
+          "source_start_seconds": 228,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 2,
@@ -131,7 +145,21 @@
         "白銀ノエル"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "AyCaowzC_pE",
+          "title": "マリンにファンサの歌い方のクセが強くて爆笑されるが確実に1年前より歌が上手くなってる団長【ホロライブ 切り抜き 白銀ノエル 宝鐘マリン ノエマリ】",
+          "channel_name": "毎日ホロライブ",
+          "published_at": null,
+          "duration_seconds": 348,
+          "source_start_seconds": 2730,
+          "attach_type": "track",
+          "track_index": 7,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 8,
@@ -200,7 +228,73 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "DEKgHKhQgyc",
+      "title": "あやめ先輩が思わず「エッ!?」と思ったノエルの意外すぎた強烈にくる胸キュンな一言がコレww【ホロライブ 切り抜き 白銀ノエル 百鬼あやめ】",
+      "channel_name": "毎日ホロライブ",
+      "published_at": null,
+      "duration_seconds": 719,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "MQbmzf9AqA4",
+      "title": "音程が変化球すぎて聴いてる側が、\"原曲の面影が無くなる\"と失笑させるキセキの歌姫が2年ぶりに香水を歌ったらまさかの結果にwww【ホロライブ 切り抜き 白銀ノエル 歌枠】",
+      "channel_name": "毎日ホロライブ",
+      "published_at": null,
+      "duration_seconds": 324,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "uwvPmnJSICs",
+      "title": "【Hololive/English subtitles】",
+      "channel_name": "Hololover 切り抜き(Hololive Clips)",
+      "published_at": null,
+      "duration_seconds": 112,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "zKQY60Kfg28",
+      "title": "【ノエル3周年】なかなか始まらない歌い出しで爆笑しちゃうノエル団長【ホロライブ切り抜き】【白銀ノエル/団員さん/歌枠】",
+      "channel_name": "ホロぴっく【ホロライブ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 62,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "znro_lGgHtA",
+      "title": "【白銀ノエル】トワ様のライブって●●を感じるんよなぁ。常闇トワの生誕祭ライブについて語る団長【ホロライブ 切り抜き 湊あくあ】",
+      "channel_name": "毎日ホロライブ",
+      "published_at": null,
+      "duration_seconds": 86,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b041",
   "source_generated_at": "2026-12-14T08:07:00Z"
 }

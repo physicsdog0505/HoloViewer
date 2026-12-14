@@ -19,7 +19,7 @@
   "track_count": 15,
   "playable_track_count": 15,
   "talk_chapter_count": 4,
-  "clip_count": 0,
+  "clip_count": 7,
   "tracks": [
     {
       "track_index": 1,
@@ -83,7 +83,21 @@
         "IRyS"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "aZohOaHHY-U",
+          "title": "IRyS Sings OK! (Pokemon OP 3) TV Size",
+          "channel_name": "Rayzorexe",
+          "published_at": null,
+          "duration_seconds": 92,
+          "source_start_seconds": 1944,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 5,
@@ -296,7 +310,86 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "1vwDrLC4SJM",
+      "title": "IRyS' Manager Reaction After IRyS Leaked Her Outfit Before The Reveal 【IRyS / HololiveEN】",
+      "channel_name": "Sashimi Clips",
+      "published_at": null,
+      "duration_seconds": 43,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ElrxgRJq6jU",
+      "title": "Shiitake IRyS says #10 [IRyS | Hololive English]",
+      "channel_name": "IRyStoClips",
+      "published_at": null,
+      "duration_seconds": 998,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "RoxoB7tRHJo",
+      "title": "【IRyS】又又又Pon了|毫無預警猝不及防新衣裝披露 差點爆雷新衣樣式(其實已經能猜到了)|你們什麼都沒聽見|預測圖請附上#attireRyS【中文字幕】【hololive剪輯翻譯】",
+      "channel_name": "Evan W.《IRyS Only》",
+      "published_at": null,
+      "duration_seconds": 185,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "_4ngMe5P3zo",
+      "title": "우버이츠에 심취한 자에게 일어난 비극",
+      "channel_name": "Anthi7💎",
+      "published_at": null,
+      "duration_seconds": 114,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "mmlxI2U3cmw",
+      "title": "PonRys Accidentally Spoiled Her New Outfit [Hololive EN]",
+      "channel_name": "Taiyaki Clips",
+      "published_at": null,
+      "duration_seconds": 81,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "wUxQBHOHvuM",
+      "title": "うっかり新衣装をネタバレしてしまい、マネちゃんに笑われるアイリス【日英両字幕】",
+      "channel_name": "ホロガイドン 英語解説チャンネル",
+      "published_at": null,
+      "duration_seconds": 73,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b002",
   "source_generated_at": "2026-12-14T05:00:00Z"
 }

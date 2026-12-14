@@ -19,7 +19,7 @@
   "track_count": 9,
   "playable_track_count": 9,
   "talk_chapter_count": 10,
-  "clip_count": 0,
+  "clip_count": 4,
   "tracks": [
     {
       "track_index": 1,
@@ -35,7 +35,21 @@
         "Elizabeth Rose Bloodflame"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "E0nZH1Tq4cA",
+          "title": "【lyrics】CANDY CANDY・きゃりーぱみゅぱみゅ(Kyary Pamyu Pamyu)【ERBloodflame/stream(2025/4/25)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 226,
+          "source_start_seconds": 408,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 2,
@@ -83,7 +97,21 @@
         "Elizabeth Rose Bloodflame"
       ],
       "version_note": "English ver.",
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "xMthEaVda94",
+          "title": "🎵 Every Heart 中英歌詞【Elizabeth Rose Bloodflame】【hololive中文】",
+          "channel_name": "咖哩歐趴糖",
+          "published_at": null,
+          "duration_seconds": 275,
+          "source_start_seconds": 2251,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 5,
@@ -248,7 +276,34 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "6Y886SPvtf0",
+      "title": "在生日歌回唱到一半小小笑場的女王w【ERB生日回翻譯】 #elizabeth #hololive中文  #holoen #holojustice",
+      "channel_name": "Sour",
+      "published_at": null,
+      "duration_seconds": 363,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "tc5Pr7mLo-k",
+      "title": "一首歌將你拉回15年前!女王與Moona合唱犬夜叉ED【ERBx Moona】 #hololive中文  #holoen #holoid  #moonutau #elizabeth",
+      "channel_name": "Sour",
+      "published_at": null,
+      "duration_seconds": 255,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "w2-b023",
   "source_generated_at": "2026-12-14T03:33:00Z"
 }

@@ -19,7 +19,7 @@
   "track_count": 13,
   "playable_track_count": 13,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 8,
   "tracks": [
     {
       "track_index": 1,
@@ -99,7 +99,21 @@
         "白上フブキ"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "jzK9BHI7dvM",
+          "title": "FUWAMOCO!!!!! 葛飾ラプソディー/白上フブキ 【ホロライブ中文 】【白上フブキ 】",
+          "channel_name": "ヒトリアル",
+          "published_at": null,
+          "duration_seconds": 163,
+          "source_start_seconds": 2030,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 6,
@@ -115,7 +129,21 @@
         "白上フブキ"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "br0JyMBfI0U",
+          "title": "獻給每個溫柔的人 RADWIMPS - 有心論/白上フブキ 【ホロライブ中文 】【白上フブキ 】",
+          "channel_name": "ヒトリアル",
+          "published_at": null,
+          "duration_seconds": 122,
+          "source_start_seconds": 2260,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 7,
@@ -248,7 +276,86 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "8crM_BZaPZQ",
+      "title": "オフ街すいせいを語る白上フブキ",
+      "channel_name": "推しが尊い【ホロライブ大好き】",
+      "published_at": null,
+      "duration_seconds": 28,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "NaiFcE9zovI",
+      "title": "白上吹雪的腦中浮現出了關於演唱會和專輯的不存在的記憶?!好狐談對個人演唱會的目標【hololive中文字幕精華】",
+      "channel_name": "えりっくEric",
+      "published_at": null,
+      "duration_seconds": 243,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ZLXj74OpOh0",
+      "title": "「星街彗星」跟「彗醬」是兩種不同的存在 ! 想要多想一點企劃讓大家看到更多直播中呆呆的彗醬 ! 【白上フブキ/星街すいせい】",
+      "channel_name": "星火(セイカ) Clip",
+      "published_at": null,
+      "duration_seconds": 207,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "lRDX0k6_eTA",
+      "title": "星街寄了兩箱食物給莉莉華..她對後輩太好了吧!! 但在吹雪面前星街只是個幼女w【hololive中文】【Vtuber精華】【白上吹雪 / 一條莉莉華 / 博衣小夜璃】",
+      "channel_name": "角卷綿羊x赤井心豚牧場",
+      "published_at": null,
+      "duration_seconds": 297,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "oHP0D9B6_wc",
+      "title": "「フブキ」が\"露出の多い\"グッズを出さない理由がリスナー思いで感動させる【ホロライブ/ホロライブ切り抜き/白上フブキ/vtuber】",
+      "channel_name": "ホロライブの雑談日誌[ホロライブ切り抜き.ch]",
+      "published_at": null,
+      "duration_seconds": 139,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ogZSbcFmPZc",
+      "title": "Fubuki Discusses How Hoshimachi Suisei and Sui-chan are Different Entities【Hololive | Eng Sub】",
+      "channel_name": "Yunaユナ Ch",
+      "published_at": null,
+      "duration_seconds": 186,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "w3-b008",
   "source_generated_at": "2026-12-14T03:55:00Z"
 }

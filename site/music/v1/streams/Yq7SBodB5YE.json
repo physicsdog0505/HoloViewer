@@ -19,7 +19,7 @@
   "track_count": 54,
   "playable_track_count": 54,
   "talk_chapter_count": 3,
-  "clip_count": 0,
+  "clip_count": 20,
   "tracks": [
     {
       "track_index": 1,
@@ -451,7 +451,21 @@
         "La+ Darknesss"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "5zXh5qD791U",
+          "title": "第一首翻唱曲出『神っぽいな』的理由【CC字幕】【ラプラス・ダークネス】",
+          "channel_name": "Yen",
+          "published_at": null,
+          "duration_seconds": 124,
+          "source_start_seconds": 6311,
+          "attach_type": "track",
+          "track_index": 27,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 28,
@@ -787,7 +801,47 @@
         "La+ Darknesss"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "1_FtUEEE6Kw",
+          "title": "総勢25名でファンサ+ういビーム【ホロライブ】",
+          "channel_name": "ドラレコ速報",
+          "published_at": null,
+          "duration_seconds": 248,
+          "source_start_seconds": 11562,
+          "attach_type": "track",
+          "track_index": 48,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "KCzD08hRN-w",
+          "title": "【涙腺崩壊】ファンサを歌っていると感極まって泣いてしまうラプラスとそのリスナー【ホロライブ/切り抜き】",
+          "channel_name": "ラプ抜き | ラプラスダークネス切り抜き",
+          "published_at": null,
+          "duration_seconds": 368,
+          "source_start_seconds": 11562,
+          "attach_type": "track",
+          "track_index": 48,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "gRiKnFn8XeI",
+          "title": "ラプラスダークネス思いが込み上げ泣きながら歌う「ファンサ」が最高すぎて涙が止まらない 【ラプラスダークネス/ホロライブ/切り抜き】",
+          "channel_name": "毎日ラプラス！【ホロライブ６期生ラプラス・ダークネス切り抜き】",
+          "published_at": null,
+          "duration_seconds": 336,
+          "source_start_seconds": 11562,
+          "attach_type": "track",
+          "track_index": 48,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 49,
@@ -912,7 +966,216 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "-D65glQEb9s",
+      "title": "팬서비스 부르다가 갑자기 오열 [ 홀로라이브 / 라플라스 다크니스 ]",
+      "channel_name": "라플라스最強伝説🛸💜",
+      "published_at": null,
+      "duration_seconds": 253,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "155XsltUSvM",
+      "title": "拉普醬成功撐過耐久直播的功臣,原來是背後的魔鬼經紀人,要是掛掉了下場可是超慘的啊www【La+ Darknesss】【hololive/ホロライブ】【VTuber中文字幕】",
+      "channel_name": "偶像撿到槍【じぇんだうちゃん】翻訳切り抜き",
+      "published_at": null,
+      "duration_seconds": 97,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "4yWvhNj09xw",
+      "title": "ガチ寝起きのラプラスのかわいさ破壊力でミオしゃとリスナーの母性大爆発【朝ミオGW/ラプラスダークネス/ホロライブ/切り抜き】",
+      "channel_name": "毎日ラプラス！【ホロライブ６期生ラプラス・ダークネス切り抜き】",
+      "published_at": null,
+      "duration_seconds": 375,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "5wsaRdHQlyU",
+      "title": "【5/4】ホロライブの昨日の見所まとめてみました【大神ミオ・博衣こより・風真いろは・天音かなた・大空スバル・さくらみこ・獅白ぼたん・ラプラス・猫又おかゆ・雪花ラミィ・角巻わため/ホロライブ切り抜き】",
+      "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
+      "published_at": null,
+      "duration_seconds": 1243,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "7k3ENevic3U",
+      "title": "剛達成77萬訂閱的拉普醬遇上退訂一族,展現總帥的霸氣一招反制【La+ Darknesss】【hololive/ホロライブ】【VTuber中文字幕】",
+      "channel_name": "偶像撿到槍【じぇんだうちゃん】翻訳切り抜き",
+      "published_at": null,
+      "duration_seconds": 108,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "TvrGzEm1Ms8",
+      "title": "耐久配信が不安過ぎたラプ様【ホロライブ6期生/ラプラス・ダークネス/切り抜き】#SSholoX",
+      "channel_name": "ばさみ",
+      "published_at": null,
+      "duration_seconds": 123,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "VPiQrcAl_HY",
+      "title": "【ホロメンとあの頃に戻れる】懐メロシリーズ・Part1〈96年・97年〉",
+      "channel_name": "ホロライブゲーマーズ【切り抜き】",
+      "published_at": null,
+      "duration_seconds": 6170,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "cFT85PCdZMM",
+      "title": "Laplus is not very good at encouraging subs.[ENG SUB/hololive]",
+      "channel_name": "YMD.La+",
+      "published_at": null,
+      "duration_seconds": 116,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "gbFmnUq0H6o",
+      "title": "あの大物歌手から贈り物を貰ったラプ様【ホロライブ6期生/ラプラス・ダークネス/切り抜き】#SSholoX",
+      "channel_name": "ばさみ",
+      "published_at": null,
+      "duration_seconds": 159,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "kCcfgg-K8eM",
+      "title": "【歌枠/Hololive】地球最後的告白 - GUMI 【ラプラス・ダークネス / Cover 中文字幕+日文字幕】Vol.16",
+      "channel_name": "A!あ!啊!",
+      "published_at": null,
+      "duration_seconds": 273,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "mMLW9t_6egw",
+      "title": "不擇手段也要衝訂閱!【CC字幕】【ラプラス・ダークネス】",
+      "channel_name": "Yen",
+      "published_at": null,
+      "duration_seconds": 93,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "n_MPjsEn4AM",
+      "title": "ぷらすめいと100人に聞いた ラプ様名シーン集 【#ラプラス総帥1周年記念 /ホロライブ/ラプラスダークネス/切り抜き】",
+      "channel_name": "切り抜きたいやき",
+      "published_at": null,
+      "duration_seconds": 662,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "p-TqZ3Nx8wo",
+      "title": "【元ネタ】ラプ様の発言の元ネタまとめ!part2【ホロライブ/ラプラスダークネス/切り抜き】",
+      "channel_name": "切り抜きたいやき",
+      "published_at": null,
+      "duration_seconds": 284,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "uUVmNWcVCmg",
+      "title": "【ホロメンとあの頃に戻れる】懐メロシリーズ・Part10〈14年・15年〉",
+      "channel_name": "ホロライブゲーマーズ【切り抜き】",
+      "published_at": null,
+      "duration_seconds": 9019,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "wg6cHaJEFcY",
+      "title": "People Started Unsubscribing But Laplus Completely Ignores The Trolls",
+      "channel_name": "Hololive Clips",
+      "published_at": null,
+      "duration_seconds": 165,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "y_HMy2gXFQU",
+      "title": "如果吾輩在耐久實況掛了...請幫吾輩海葬!【CC字幕】【ラプラス・ダークネス】",
+      "channel_name": "Yen",
+      "published_at": null,
+      "duration_seconds": 94,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b049",
   "source_generated_at": "2026-12-14T09:40:00Z"
 }

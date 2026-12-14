@@ -19,7 +19,7 @@
   "track_count": 9,
   "playable_track_count": 9,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 13,
   "tracks": [
     {
       "track_index": 1,
@@ -83,7 +83,21 @@
         "Amane Kanata"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "erAP2uhXbA4",
+          "title": "Kanata cree tener un virus y se asusta -Hololive",
+          "channel_name": "Waifus Virtuales para Todos",
+          "published_at": null,
+          "duration_seconds": 212,
+          "source_start_seconds": 1647,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 5,
@@ -163,7 +177,21 @@
         "Amane Kanata"
       ],
       "version_note": "無伴奏清唱安可（部分）",
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "iRbmthlADKM",
+          "title": "彼方練會一首歌的時間及覺得詩音記歌很快是才能【天音彼方/天音かなた】",
+          "channel_name": "ブルーバードグゥイ",
+          "published_at": null,
+          "duration_seconds": 167,
+          "source_start_seconds": 3450,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     }
   ],
   "talk_chapters": [
@@ -184,7 +212,151 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "0Z_DZhQQSMs",
+      "title": "【天使】あと少しで学校に行けそうな不登校の中学生にかける言葉が天使すぎる天音かなた【ホロライブ切り抜き/天音かなた】",
+      "channel_name": "ホロライブ切り抜きまとめ💫",
+      "published_at": null,
+      "duration_seconds": 170,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "12_i1vHoC0w",
+      "title": "【天音かなた】命に嫌われているinochi ni kirawarete iru/Life hates me.【Kanata Amane/hololive】",
+      "channel_name": "みにホロ!",
+      "published_at": null,
+      "duration_seconds": 268,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "4oqr4me0HcQ",
+      "title": "【ホロライブ切り抜き】かなたんがとある不登校の学生に贈ったメッセージが心に響いた【天音かなた】",
+      "channel_name": "みにホロ!",
+      "published_at": null,
+      "duration_seconds": 150,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "4vd6dDDiPBE",
+      "title": "【天音かなた/さくらみこ/ホロライブ切り抜き】マイキーのあの有名なセリフをみこち発祥だと思っていたかなたん",
+      "channel_name": "ホロライブ切り抜きマスカット",
+      "published_at": null,
+      "duration_seconds": 126,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "7BcKwHOfdPw",
+      "title": "【10/10】ホロライブの昨日の見所まとめてみました【常闇トワ・さくらみこ・潤羽るしあ・姫森ルーナ・星街すいせい・角巻わため・天音かなた・ロボ子・尾丸ポルカ・湊あくあ・戌神ころね/ホロライブ切り抜き】",
+      "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
+      "published_at": null,
+      "duration_seconds": 904,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Kib0YChwsAk",
+      "title": "【天音彼方】天使唱歌小訣竅,練歌的速度與放感情,原來要從小培養?【Hololive中文字幕】",
+      "channel_name": "失去推的頻道",
+      "published_at": null,
+      "duration_seconds": 276,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "NWvWOp7xly0",
+      "title": "【ホロライブ切り抜き】すいちゃんとかなたんのギラギラを妄想したら、やっぱり素晴らしかった【星街すいせい/天音かなた/歌枠】",
+      "channel_name": "みにホロ!",
+      "published_at": null,
+      "duration_seconds": 293,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ODtyZggeMOg",
+      "title": "【ホロライブ切り抜き】シオンちゃんの凄さがわかるかなたんの話【天音かなた/紫咲シオン】",
+      "channel_name": "みにホロ!",
+      "published_at": null,
+      "duration_seconds": 156,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "_HyFOtHtbSM",
+      "title": "Kanata Thinks Her Computer Has a Virus【ENG Sub】【Amane Kanata/Hololive】",
+      "channel_name": "Holo Master",
+      "published_at": null,
+      "duration_seconds": 195,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "agtJuJtvZ8Q",
+      "title": "マイキー構文の元ネタが最近までさくらみこが元ネタだと思っていた天音かなた「みんな東リベって知ってる?」【切り抜き/ホロライブ】",
+      "channel_name": "ホロライブこれくしょん",
+      "published_at": null,
+      "duration_seconds": 223,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "eZurCfMeOYA",
+      "title": "【天音彼方】看過《EVA》後,天使的大發現!原來一點都不像!【Hololive中文字幕】",
+      "channel_name": "失去推的頻道",
+      "published_at": null,
+      "duration_seconds": 23,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b068",
   "source_generated_at": "2026-12-14T09:10:00Z"
 }

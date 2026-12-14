@@ -19,7 +19,7 @@
   "track_count": 8,
   "playable_track_count": 8,
   "talk_chapter_count": 4,
-  "clip_count": 0,
+  "clip_count": 8,
   "tracks": [
     {
       "track_index": 1,
@@ -184,7 +184,112 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "0t3gHUM0RXQ",
+      "title": "IRyS來到Bae的聊天室,下一首歌卻\"剛好\"是戀,這是巧合嗎?我不這麼認為 [Hakos Baelz][IRyS][vtuber/hololive/中文翻譯]",
+      "channel_name": "Ppacppc",
+      "published_at": null,
+      "duration_seconds": 97,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Af06VPbsutU",
+      "title": "[하코스 벨즈] 온천에서 허벅지 드럼을 요청하는 리스너들",
+      "channel_name": "돈땃쥐미(Shrew)",
+      "published_at": null,
+      "duration_seconds": 78,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "CKKYSY0Ocms",
+      "title": "[하코스 벨즈] 국산땃쥐가 노래 부르는거 볼 사람? (논스탑 연속재생)",
+      "channel_name": "돈땃쥐미(Shrew)",
+      "published_at": null,
+      "duration_seconds": 1479,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "D_JZRde-ZOM",
+      "title": "[하코스 벨즈] 210926 ~ 220416 언아카이브 가라오케",
+      "channel_name": "돈땃쥐미(Shrew)",
+      "published_at": null,
+      "duration_seconds": 18702,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "QhW2kk-UDS8",
+      "title": "[하코스 벨즈] 210926 ~ 220214 언아카이브 가라오케",
+      "channel_name": "돈땃쥐미(Shrew)",
+      "published_at": null,
+      "duration_seconds": 13721,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "l-gPjbTDVxE",
+      "title": "벨즈가 부르는 코이(恋) 아웃트로 1시간",
+      "channel_name": "돈땃쥐미(Shrew)",
+      "published_at": null,
+      "duration_seconds": 3616,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "nLWI1R1EmbY",
+      "title": "[하코스 벨즈] 국산땃쥐가 노래를 부르다가 2분동안 웃는 영상",
+      "channel_name": "돈땃쥐미(Shrew)",
+      "published_at": null,
+      "duration_seconds": 5176,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "oT1WwNB5aro",
+      "title": "【ホロメンとあの頃に戻れる】懐メロシリーズ・Part7〈08年・09年〉",
+      "channel_name": "ホロライブゲーマーズ【切り抜き】",
+      "published_at": null,
+      "duration_seconds": 10514,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b059",
   "source_generated_at": "2026-12-14T10:20:00Z"
 }

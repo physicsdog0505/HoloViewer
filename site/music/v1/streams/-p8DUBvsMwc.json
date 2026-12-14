@@ -19,7 +19,7 @@
   "track_count": 25,
   "playable_track_count": 25,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 10,
   "tracks": [
     {
       "track_index": 1,
@@ -355,7 +355,47 @@
         "Shirakami Fubuki"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "GQkLG2IzXV8",
+          "title": "【うますぎ】オートチューンが難しく最初は苦戦するが段々上手くなるフブちゃん!【白上フブキ】",
+          "channel_name": "Vびより！ 切り抜きch",
+          "published_at": null,
+          "duration_seconds": 57,
+          "source_start_seconds": 6943,
+          "attach_type": "track",
+          "track_index": 21,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "Oq7uKXyonR0",
+          "title": "【再投稿】オートチューンが難しく最初は苦戦するが段々上手くなるフブちゃん!【白上フブキ】",
+          "channel_name": "Vびより！ 切り抜きch",
+          "published_at": null,
+          "duration_seconds": 77,
+          "source_start_seconds": 6943,
+          "attach_type": "track",
+          "track_index": 21,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "cGW8TfGAbg8",
+          "title": "黒上フブキが歌う『嘘』がイケメン!!【白上フブキ】【歌ってみた】",
+          "channel_name": "ビーバー【Vtuber切り抜き】",
+          "published_at": null,
+          "duration_seconds": 207,
+          "source_start_seconds": 6943,
+          "attach_type": "track",
+          "track_index": 21,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 22,
@@ -387,7 +427,21 @@
         "Shirakami Fubuki"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "URWOp1lu3Qg",
+          "title": "ホロライブ 90年代ジャンプアニソンメドレー",
+          "channel_name": "ホロライブゲーマーズ【切り抜き】",
+          "published_at": null,
+          "duration_seconds": 4283,
+          "source_start_seconds": 7205,
+          "attach_type": "track",
+          "track_index": 23,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 24,
@@ -440,7 +494,86 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "2lkRP3zxzD8",
+      "title": "ボイチェンを使いこなすボーカロイドきーつね♪【ホロライブ 白上フブキ 切り抜き 】",
+      "channel_name": "ホロライブ切り抜き戦士",
+      "published_at": null,
+      "duration_seconds": 344,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "OrmOP6N5WaQ",
+      "title": "【hololive翻譯丨白上吹雪】歌回中再次玩變聲器 , 這麼可愛的機械吹雪你喜歡嗎【ホロライブ丨白上フブキ】",
+      "channel_name": "鯊鯊飼料之譯襲",
+      "published_at": null,
+      "duration_seconds": 13,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "VPiQrcAl_HY",
+      "title": "【ホロメンとあの頃に戻れる】懐メロシリーズ・Part1〈96年・97年〉",
+      "channel_name": "ホロライブゲーマーズ【切り抜き】",
+      "published_at": null,
+      "duration_seconds": 6170,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "goLQ1Q58cuU",
+      "title": "降臨する度にラインが緩くなっていく、毒と刺激に溢れた黒上フブキ様のこれまでまとめ【黒上フブキ/白上フブキ/切り抜き/ホロライブ】",
+      "channel_name": "ホロのすこんな切り抜き部【ホロライブ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 567,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "hIcz81tEPcw",
+      "title": "【白上フブキ/戌神ころね】LOVE & JOY【ホロライブ切り抜き】",
+      "channel_name": "Another One",
+      "published_at": null,
+      "duration_seconds": 258,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "uqCeekGvU6w",
+      "title": "【白上フブキ/戌神ころね/宝鐘マリン/不知火フレア】ロマンス歌い出し比較【ホロライブ切り抜き】",
+      "channel_name": "Another One",
+      "published_at": null,
+      "duration_seconds": 227,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b082",
   "source_generated_at": "2026-12-14T10:30:00Z"
 }

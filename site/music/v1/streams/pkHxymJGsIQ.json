@@ -19,7 +19,7 @@
   "track_count": 13,
   "playable_track_count": 13,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 7,
   "tracks": [
     {
       "track_index": 1,
@@ -35,7 +35,21 @@
         "Momosuzu Nene"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "wvOzqQWUCN0",
+          "title": "【HoloSing】Nene & Okayu - Homura (Cover)",
+          "channel_name": "Holostars Clip & More",
+          "published_at": null,
+          "duration_seconds": 283,
+          "source_start_seconds": 903,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 2,
@@ -115,7 +129,21 @@
         "Momosuzu Nene"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "gXEjAMikNpo",
+          "title": "【桃鈴ねね】這高音我震驚了 ねね的ロストワンの号哭【vtuber切リ抜き】",
+          "channel_name": "島灰",
+          "published_at": null,
+          "duration_seconds": 289,
+          "source_start_seconds": 2904,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 7,
@@ -195,7 +223,21 @@
         "Momosuzu Nene"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "erMkGajHVJs",
+          "title": "【桃鈴ねね】ねねちが歌う\"完全感覚Dreamer\"がカッコ良すぎる!!【ホロライブ/hololive】",
+          "channel_name": "ホロライブ切り抜きSAI【Vtuber切り抜き】",
+          "published_at": null,
+          "duration_seconds": 249,
+          "source_start_seconds": 4497,
+          "attach_type": "track",
+          "track_index": 11,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 12,
@@ -248,7 +290,60 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "-nN81GtFNv0",
+      "title": "ねねちの天才?ムーブまとめ【桃鈴ねね/ホロライブ切り抜き/hololive】",
+      "channel_name": "Vつべの助かる切り抜き",
+      "published_at": null,
+      "duration_seconds": 515,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "7GVtFhsQ-K8",
+      "title": "【桃鈴ねね】御姊音?蘿莉音?鹹到不行的璐娜?這個模仿我先給87分【Hololive中日字幕】",
+      "channel_name": "猫やんけ",
+      "published_at": null,
+      "duration_seconds": 378,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "OCIHwvneNTM",
+      "title": "【桃鈴ねね】重度ねね粉系列、ねね聲樂課節奏天國篇",
+      "channel_name": "ぺこXマリン入門ねね押し",
+      "published_at": null,
+      "duration_seconds": 543,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "qSQNDXC29C8",
+      "title": "リスナーのアドバイスで姫森ルーナのモノマネが上手くなったり下手になったりする桃鈴ねね【桃鈴ねね】【切り抜き】",
+      "channel_name": "あんぴしりん:好きなV切り抜き",
+      "published_at": null,
+      "duration_seconds": 245,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b096",
   "source_generated_at": "2026-12-14T10:50:00Z"
 }

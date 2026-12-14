@@ -19,7 +19,7 @@
   "track_count": 11,
   "playable_track_count": 11,
   "talk_chapter_count": 6,
-  "clip_count": 0,
+  "clip_count": 11,
   "tracks": [
     {
       "track_index": 1,
@@ -35,7 +35,47 @@
         "轟はじめ"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "E0w2_S6v3CI",
+          "title": "スバルとみこちのやり取りを観て流れ弾を食らう轟はじめ【ホロライブ 切り抜き/轟はじめ】",
+          "channel_name": "VTuber切り抜きch / ねぎとろちゃん",
+          "published_at": null,
+          "duration_seconds": 123,
+          "source_start_seconds": 290,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "TRz0imFYbQw",
+          "title": "はじめ語とみこちのにぇが同じだとスバルのドッキリを見て気付くばんちょー【轟はじめ/ホロライブ】",
+          "channel_name": "ホロDEV_ISの部屋",
+          "published_at": null,
+          "duration_seconds": 284,
+          "source_start_seconds": 290,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "uSjsORh_vmU",
+          "title": "リグロスの絆?デビュー半年歌枠開幕ポンポンな奏とはじめ【ホロライブ切り抜き/轟はじめ】",
+          "channel_name": "ばんきちゃ【ホロライブ 轟はじめ切り抜き】",
+          "published_at": null,
+          "duration_seconds": 352,
+          "source_start_seconds": 290,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 2,
@@ -67,7 +107,21 @@
         "轟はじめ"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "rnfgzYyjV4s",
+          "title": "【歌詞付き】まもりたい〜White Wishes〜(Mamoritai)・BoA【轟はじめ/歌枠(2024/3/9)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 210,
+          "source_start_seconds": 1056,
+          "attach_type": "track",
+          "track_index": 3,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 4,
@@ -83,7 +137,21 @@
         "轟はじめ"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "olP7bVvstOY",
+          "title": "【歌詞付き】progress・浜崎あゆみ(HamasakiAyumi)【轟はじめ/歌枠(2024/3/9)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 299,
+          "source_start_seconds": 1430,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 5,
@@ -147,7 +215,21 @@
         "轟はじめ"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "CgmMHW1o7xk",
+          "title": "暗く黒く - ずっと真夜中でいいのに。【轟はじめ】【歌回中文翻譯】",
+          "channel_name": "Fir3k0",
+          "published_at": null,
+          "duration_seconds": 250,
+          "source_start_seconds": 2972,
+          "attach_type": "track",
+          "track_index": 8,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 9,
@@ -248,7 +330,73 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "8FCP5BaN9ww",
+      "title": "番長は「むにょーん」なんて言ってません!  #轟はじめ  #ホロライブ #ホロライブ切り抜き #ReGLOSS #リグロス #新人vtuber",
+      "channel_name": "轟はじめ切り抜き【ろきじめ】",
+      "published_at": null,
+      "duration_seconds": 25,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "CgyHW9y8sgo",
+      "title": "【歌詞付き】SAKURA・いきものがかり(ikimonogakari)【轟はじめ/歌枠(2024/3/9)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 351,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "KeTSXvnr6_g",
+      "title": "말하는게 귀찮을 뿐인 하지메  [토도로키 하지메,오오조라 스바루, 시라카미 후부키, 사쿠라 미코]",
+      "channel_name": "츠유 Tsuyu",
+      "published_at": null,
+      "duration_seconds": 150,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "aa-ax29vXco",
+      "title": "半年記念のリスナーへのメッセージでめずらしくデレを見せる正直な番長 #轟はじめ  #ホロライブ #ホロライブ切り抜き #ReGLOSS #リグロス #新人vtuber",
+      "channel_name": "轟はじめ切り抜き【ろきじめ】",
+      "published_at": null,
+      "duration_seconds": 345,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "tKcHG4h___8",
+      "title": "#shorts 【轟一】番長的\"姆妞~\"什麼的才沒說過的啦~!!🐧⚡【Hololive/ホロライブ/ReGLOSS/轟はじめ】 | 渣翻譯Vtuber",
+      "channel_name": "R.P.S. Channel",
+      "published_at": null,
+      "duration_seconds": 25,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "w3-b021",
   "source_generated_at": "2026-12-14T07:22:00Z"
 }

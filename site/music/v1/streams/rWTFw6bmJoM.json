@@ -19,7 +19,7 @@
   "track_count": 13,
   "playable_track_count": 13,
   "talk_chapter_count": 3,
-  "clip_count": 0,
+  "clip_count": 6,
   "tracks": [
     {
       "track_index": 1,
@@ -99,7 +99,21 @@
         "Ookami Mio"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "c31QsiiUU_o",
+          "title": "【Hololive中文/深夜歌回】大阪LOVER  【中日歌詞】",
+          "channel_name": "大神ミオ烤肉的抹茶\\オオカミの子です!【長期休更中】",
+          "published_at": null,
+          "duration_seconds": 267,
+          "source_start_seconds": 2410,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 6,
@@ -256,7 +270,73 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "HiEVsrwRUqk",
+      "title": "【大神ミオ】みおしゃは悪くないよね~?桃鉄の例の件について納得してない大神ミオ【切り抜き/ホロライブ】",
+      "channel_name": "ホロライブこれくしょん",
+      "published_at": null,
+      "duration_seconds": 84,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "I2Nju7lwm4A",
+      "title": "【大神ミオ】ライブリハ中にスバルに謎に呼ばれた「ミオしゃ!トワがうるさいから1回叱ってくれ!」【切り抜き/ホロライブ】",
+      "channel_name": "ホロライブこれくしょん",
+      "published_at": null,
+      "duration_seconds": 102,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Nn2_59zvTss",
+      "title": "【大神ミオ】うちはA型に配慮した遊園地を作る「こんなもんかな~?…まぁいっか」A型発狂【切り抜き/ホロライブ】",
+      "channel_name": "ホロライブこれくしょん",
+      "published_at": null,
+      "duration_seconds": 212,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "PbyxW70HH-M",
+      "title": "【大神ミオ】ミオ單人的百花繚亂花吹雪(short ver.)【vtuber歌枠/中文字幕】",
+      "channel_name": "島灰",
+      "published_at": null,
+      "duration_seconds": 140,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "QA4Jg5m07OA",
+      "title": "【大神ミオ】野うさぎに謝罪「汗の香りが良い匂いだったもので」【切り抜き/ホロライブ】",
+      "channel_name": "ホロライブこれくしょん",
+      "published_at": null,
+      "duration_seconds": 94,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b093",
   "source_generated_at": "2026-12-14T12:20:00Z"
 }

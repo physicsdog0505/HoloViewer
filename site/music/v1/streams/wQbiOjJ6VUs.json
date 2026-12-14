@@ -19,7 +19,7 @@
   "track_count": 11,
   "playable_track_count": 11,
   "talk_chapter_count": 3,
-  "clip_count": 0,
+  "clip_count": 4,
   "tracks": [
     {
       "track_index": 1,
@@ -224,7 +224,60 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "Yhnwb9uikmI",
+      "title": "후부키가 부르는 -꿈을 이루어줘 도라에몽- [ 홀로라이브 / 시라카미 후부키 ]",
+      "channel_name": "여우무침",
+      "published_at": null,
+      "duration_seconds": 251,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "bTrbNVPaqIM",
+      "title": "「おなマン組」の呼称がどうしても気になり変更を求める思春期全開な桃鈴ねねw【切り抜き/ホロライブ】",
+      "channel_name": "ホロライブこれくしょん",
+      "published_at": null,
+      "duration_seconds": 126,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "f1ZB8btn47U",
+      "title": "꿈을 이루어줘 후부에몽 [ 홀로라이브 / 시라카미 후부키 ] #shorts",
+      "channel_name": "여우무침",
+      "published_at": null,
+      "duration_seconds": 42,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "fhxW-ptdg2E",
+      "title": "\"레츠고! 음양사\" [ 홀로라이브 / 시라카미 후부키 ]",
+      "channel_name": "여우무침",
+      "published_at": null,
+      "duration_seconds": 322,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b012",
   "source_generated_at": "2026-12-14T08:00:00Z"
 }

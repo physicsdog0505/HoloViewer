@@ -19,7 +19,7 @@
   "track_count": 10,
   "playable_track_count": 10,
   "talk_chapter_count": 3,
-  "clip_count": 0,
+  "clip_count": 1,
   "tracks": [
     {
       "track_index": 1,
@@ -179,7 +179,21 @@
         "Moona Hoshinova"
       ],
       "version_note": "70:51 起先進行音訊延遲測試，75:23 正式完整演唱",
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "o_N182Fr5yc",
+          "title": "【Moona Hoshinova】乙女解剖  特效中日字幕 (Hololive ID ムーナ・ホシノヴァ/Moona Hoshinova)",
+          "channel_name": "【兔月露璐的秘密音樂盒】",
+          "published_at": null,
+          "duration_seconds": 225,
+          "source_start_seconds": 4523,
+          "attach_type": "track",
+          "track_index": 10,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     }
   ],
   "talk_chapters": [

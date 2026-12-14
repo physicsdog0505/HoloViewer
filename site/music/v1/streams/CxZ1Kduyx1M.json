@@ -19,7 +19,7 @@
   "track_count": 7,
   "playable_track_count": 7,
   "talk_chapter_count": 7,
-  "clip_count": 0,
+  "clip_count": 12,
   "tracks": [
     {
       "track_index": 1,
@@ -99,7 +99,21 @@
         "Kazama Iroha"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "FRk5lvR3aBk",
+          "title": "【歌回剪輯】快歌也能輕鬆駕馭的武士!-Again【中文歌詞】【風真いろは/Kazama Iroha】【hololive/ホロライブ】【Vtuber精華】",
+          "channel_name": "【再D一個就好】DDKayoの雑魚翻訳ch.",
+          "published_at": null,
+          "duration_seconds": 252,
+          "source_start_seconds": 2291,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 6,
@@ -115,7 +129,21 @@
         "Kazama Iroha"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "WnL0V2kjjrw",
+          "title": "【ホロライブ切り抜き】ノリノリでめっちゃ可愛い「シル・ヴ・プレジデント」を歌ういろは殿【風真いろは/6期生holoX】",
+          "channel_name": "みにホロ!",
+          "published_at": null,
+          "duration_seconds": 247,
+          "source_start_seconds": 2775,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 7,
@@ -192,7 +220,138 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "-82hWF9TnCY",
+      "title": "GOZARU!!! /ござる集(2021ver)[hololive clip]【Kazama iroha/風真いろは/ホロライブ】",
+      "channel_name": "GOZAlish (HOLONIKI)",
+      "published_at": null,
+      "duration_seconds": 181,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "B4SpoIn8Ro4",
+      "title": "脳トロかざまソングまとめ【風真いろは 切り抜き/替え歌/鼻歌/ホロライブ6期生/holoX】",
+      "channel_name": "風真いろは 切り抜き隊【ホロライブ】",
+      "published_at": null,
+      "duration_seconds": 184,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "DC4nkdkQ8Gw",
+      "title": "【ホロライブ切り抜き】風真いろはちゃんが歌う『ハッピーシンセサイザ』がかわいい【風真いろは】",
+      "channel_name": "初風",
+      "published_at": null,
+      "duration_seconds": 89,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "PtZ-yCoxQSg",
+      "title": "聴くと元気になれる「ハッピーシンセサイザ」まとめ【ホロライブ切り抜き】",
+      "channel_name": "ホロライブ切り抜き隊",
+      "published_at": null,
+      "duration_seconds": 236,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "RoOZDeWIxV4",
+      "title": "리듬을 타는 카자마",
+      "channel_name": "Chegoda",
+      "published_at": null,
+      "duration_seconds": 9,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "TEJJuuxScP8",
+      "title": "【風真いろは】身為武士卻哼出了西方古典樂",
+      "channel_name": "Ernst",
+      "published_at": null,
+      "duration_seconds": 15,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "YVmrG4aqvWI",
+      "title": "【MMD】ハッピーシンセサイザ【ホロライブ/風真いろは】",
+      "channel_name": "ドラレコ速報",
+      "published_at": null,
+      "duration_seconds": 248,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "_9KsVS0C_fY",
+      "title": "突然メス化して初コラボの先輩をビビらせてしまうラプ様w/マリカコラボ爆笑まとめ【ホロライブ切り抜き/角巻わため/アーニャ・メルフィッサ】",
+      "channel_name": "ホロライブ字幕まとめ",
+      "published_at": null,
+      "duration_seconds": 407,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "o4wS5RxUPlc",
+      "title": "風真lroha『Happy Synthesizer』用電子音傳達到各位心裡 歌回剪輯【風真いろは/ホロライブ】",
+      "channel_name": "夜舞的Vtuber搞笑精華",
+      "published_at": null,
+      "duration_seconds": 233,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "sLzkVbRZTUg",
+      "title": "카자마 이로하 노래모음!!",
+      "channel_name": "Chegoda",
+      "published_at": null,
+      "duration_seconds": 2908,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b063",
   "source_generated_at": "2026-12-14T08:15:00Z"
 }

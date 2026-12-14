@@ -19,7 +19,7 @@
   "track_count": 7,
   "playable_track_count": 7,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 5,
   "tracks": [
     {
       "track_index": 1,
@@ -83,7 +83,47 @@
         "Pavolia Reine"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "DJGcydTQDXw",
+          "title": "Kiara Watches and Reacts to Reine's SPARKS Rendition",
+          "channel_name": "KFP y Basuras Varias [Sub Esp]",
+          "published_at": null,
+          "duration_seconds": 263,
+          "source_start_seconds": 1974,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "yzl32JxqF1A",
+          "title": "Kiara's reaction on Reine singing Sparks【HoloEN】",
+          "channel_name": "Boubon Clipper Ch.",
+          "published_at": null,
+          "duration_seconds": 226,
+          "source_start_seconds": 1974,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "zN15Ue2DgHo",
+          "title": "Pavolia Reine & Kobo Kanaeru singing 𝗦𝗣𝗔𝗥𝗞𝗦",
+          "channel_name": "Kowkarot",
+          "published_at": null,
+          "duration_seconds": 250,
+          "source_start_seconds": 1974,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 5,
@@ -152,7 +192,34 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "AGVrKeOIEjg",
+      "title": "그때가 그리운 레이네 [홀로라이브ID 클립]",
+      "channel_name": "MelonCoffee",
+      "published_at": null,
+      "duration_seconds": 116,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "m21pxx2fFl0",
+      "title": "A New Start - Mumei x Reine【 Hololive 】",
+      "channel_name": "Zephlyn · Hololive Clips",
+      "published_at": null,
+      "duration_seconds": 225,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b056",
   "source_generated_at": "2026-12-14T10:00:00Z"
 }

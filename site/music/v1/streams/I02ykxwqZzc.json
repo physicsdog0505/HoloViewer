@@ -19,7 +19,7 @@
   "track_count": 9,
   "playable_track_count": 9,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 15,
   "tracks": [
     {
       "track_index": 1,
@@ -35,7 +35,21 @@
         "Sakamata Chloe"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "41vnA_REFHI",
+          "title": "【Romaji lyrics】トンデモワンダーズ(Tondemo Wonders)・sasakureUK【Sakamata Chloe/stream(2022/4/24)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 193,
+          "source_start_seconds": 668,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 2,
@@ -51,7 +65,34 @@
         "Sakamata Chloe"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "48_QPIktzJ4",
+          "title": "【沙花叉庫洛艾】虎鯨演唱振奮人心的神曲-B'z\"ultra soul\"~🎣(雙字幕)【HoloX/ホロライブ】 | 沙花叉クロヱ | Hololive六期生 | 歌曲翻譯剪輯",
+          "channel_name": "R.P.S. Channel",
+          "published_at": null,
+          "duration_seconds": 217,
+          "source_start_seconds": 1008,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "DZjYnxWPqhU",
+          "title": "【歌詞付き】ultra soul・B'z【沙花叉クロヱ/歌枠(2022/4/24)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 220,
+          "source_start_seconds": 1008,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 3,
@@ -67,7 +108,21 @@
         "Sakamata Chloe"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "M2t6AjaoIeY",
+          "title": "【歌詞付き】香水(Kousui)・瑛人(Eito)【沙花叉クロヱ/歌枠(2022/4/24)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 249,
+          "source_start_seconds": 1392,
+          "attach_type": "track",
+          "track_index": 3,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 4,
@@ -83,7 +138,21 @@
         "Sakamata Chloe"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "WNTwPqBUEKA",
+          "title": "【歌詞付き】楓(Kaede)・スピッツ(Spitz)【沙花叉クロヱ/歌枠(2022/4/24)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 326,
+          "source_start_seconds": 1811,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 5,
@@ -115,7 +184,21 @@
         "Sakamata Chloe"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "wAfSb4dYwJQ",
+          "title": "【歌詞付き】ギブス(Gibbs)・椎名林檎(shiinaringo)【沙花叉クロヱ/歌枠(2022/4/24)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 324,
+          "source_start_seconds": 2859,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 7,
@@ -184,7 +267,125 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "AEdmHHPztmY",
+      "title": "声の音域がとにかく広すぎる沙花叉に驚愕するしかないリスナーww【ホロライブ 6期生 切り抜き/沙花叉クロヱ/holoX】",
+      "channel_name": "アイスティ",
+      "published_at": null,
+      "duration_seconds": 347,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "KOiK0jtgOww",
+      "title": "【歌詞付き】いけないボーダーライン(ikenaiborderline)・ワルキューレ(walkure)【沙花叉クロヱ/歌枠(2022/4/24)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 278,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "KbM336KqpjM",
+      "title": "【地獄?】holoXのマイメロ声真似まとめ【ホロライブ6期生/ラプラス・ダークネス/鷹嶺ルイ/博衣こより/沙花叉クロヱ/風真いろは/切り抜き】",
+      "channel_name": "ばさみ",
+      "published_at": null,
+      "duration_seconds": 182,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "SO6cTVspT9k",
+      "title": "【English lyrics】だから僕は音楽を辞めた(moonlight)・ヨルシカ(yorushika)【Sakamata Chloe/stream(2022/4/24)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 251,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Wwk2IlM5DN4",
+      "title": "【歌詞付き】ただ君に晴れ(tadakiminihare)・ヨルシカ(yorushika)【沙花叉クロヱ/歌枠(2022/4/24)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 206,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "aWPKlrZLoNo",
+      "title": "【4/24】ホロライブの昨日の見所まとめてみました【雪花ラミィ・大空スバル・赤井はあと・兎田ぺこら・宝鐘マリン・猫又おかゆ・さくらみこ・天音かなた・獅白ぼたん・博衣こより/ホロライブ切り抜き】",
+      "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
+      "published_at": null,
+      "duration_seconds": 1231,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "dU4qCp8sDB8",
+      "title": "沙花叉式モノマネ発声法では有名キャラクターたちに共通点があった沙花叉クロヱ【holox/ホロックス/6期生/ホロライブ/切り抜き】",
+      "channel_name": "【ホロライブ6期生切り抜き】ヌキックス-nukiX-【holoX専門】",
+      "published_at": null,
+      "duration_seconds": 166,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "kVQuOaRA7Ec",
+      "title": "こよちゃんについてさかまたが思っていること【ホロライブ6期生/沙花叉クロヱ/博衣こより/切り抜き】#SSholoX",
+      "channel_name": "ばさみ",
+      "published_at": null,
+      "duration_seconds": 165,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ycLeEfnmgzM",
+      "title": "【歌詞付き】春泥棒(harudorobou)・ヨルシカ(yorushika)【沙花叉クロヱ/歌枠(2022/4/24)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 288,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b050",
   "source_generated_at": "2026-12-14T09:40:00Z"
 }

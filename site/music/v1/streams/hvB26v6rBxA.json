@@ -20,7 +20,7 @@
   "track_count": 7,
   "playable_track_count": 7,
   "talk_chapter_count": 3,
-  "clip_count": 0,
+  "clip_count": 3,
   "tracks": [
     {
       "track_index": 1,
@@ -139,7 +139,21 @@
         "Tsunomaki Watame"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "alzZ60AlU44",
+          "title": "【5/19】ホロライブの昨日の見所まとめてみました【雪花ラミィ・癒月ちょこ・大空スバル・AZKi・風真いろは・博衣こより・猫又おかゆ・ロボ子・天音かなた・アキロゼ・常闇トワ/ホロライブ切り抜き】",
+          "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
+          "published_at": null,
+          "duration_seconds": 1203,
+          "source_start_seconds": 3267,
+          "attach_type": "track",
+          "track_index": 7,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     }
   ],
   "talk_chapters": [
@@ -168,7 +182,34 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "6guq4wx47II",
+      "title": "Watame的富士山嘴巴把AZKi逗得特別開心【AZKi×角巻わため/角卷綿芽】【Hololive中文】",
+      "channel_name": "白菜【はくさい】小烤肉攤",
+      "published_at": null,
+      "duration_seconds": 62,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "uMzbskueWrQ",
+      "title": "ココロオドル - nobodyknows+【角巻わため × AZKi/ホロライブ/Hololive】【Vtuber 中文翻譯】",
+      "channel_name": "Fir3k0",
+      "published_at": null,
+      "duration_seconds": 252,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b047",
   "source_generated_at": "2026-12-14T09:25:00Z"
 }

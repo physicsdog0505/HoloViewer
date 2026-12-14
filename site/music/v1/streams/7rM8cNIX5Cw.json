@@ -19,7 +19,7 @@
   "track_count": 5,
   "playable_track_count": 5,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 9,
   "tracks": [
     {
       "track_index": 1,
@@ -35,7 +35,21 @@
         "Himemori Luna"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "dNzy_qd1fM4",
+          "title": "【 無字幕歌回剪輯】公主可愛程度Climax的Climax Jump【姫森ルーナ】",
+          "channel_name": "阿尼ch.【烤肉Man&VTyper】",
+          "published_at": null,
+          "duration_seconds": 245,
+          "source_start_seconds": 560,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 2,
@@ -67,7 +81,34 @@
         "Himemori Luna"
       ],
       "version_note": "Restarted mid-song",
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "PWlOAp7uEVE",
+          "title": "姫森ルーナの「くれにゃい(紅-X japan)」3重奏",
+          "channel_name": "ドラレコ速報",
+          "published_at": null,
+          "duration_seconds": 355,
+          "source_start_seconds": 1884,
+          "attach_type": "track",
+          "track_index": 3,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "vW-iLmhYncM",
+          "title": "姫森ルーナ 紅 原唱 X japan Hololive",
+          "channel_name": "PT烤肉",
+          "published_at": null,
+          "duration_seconds": 381,
+          "source_start_seconds": 1884,
+          "attach_type": "track",
+          "track_index": 3,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 4,
@@ -120,7 +161,86 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "A5vDgMjJ7Jk",
+      "title": "ルーナ姫の歌とエレクトーンを合わせてみた【姫森ルーナ/ホロライブ切り抜き】",
+      "channel_name": "ホロライブ切り抜き あ～るす",
+      "published_at": null,
+      "duration_seconds": 151,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "CMQ1YPTiql4",
+      "title": "#Shorts【姬森璐娜】嗯吶戰歌~嗯吶嗯吶嗯吶!!(╬￣皿￣)【Hololive/ホロライブ/姫森ルーナ】 | 渣翻譯Vtuber",
+      "channel_name": "R.P.S. Channel",
+      "published_at": null,
+      "duration_seconds": 30,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "KjoSmtF7_Uo",
+      "title": "チャンネル登録者数100万人おめでとうございます!ルーナ姫の100万人見守り配信【姫森ルーナ/ホロライブ切り抜き】",
+      "channel_name": "ホロライブ切り抜き あ～るす",
+      "published_at": null,
+      "duration_seconds": 476,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Nmi8koy46PI",
+      "title": "BRRRRRRRRRRRRUNAUNAUNAUNAUNUANA",
+      "channel_name": "wow?",
+      "published_at": null,
+      "duration_seconds": 111,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "WQX3dWoZ9Gw",
+      "title": "曲のテンポに全くついて行けてない「ルーナ」のロキ(2重奏)【ホロライブ/姫森ルーナ】",
+      "channel_name": "ドラレコ速報",
+      "published_at": null,
+      "duration_seconds": 225,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "X9uWc70NrEE",
+      "title": "新居に引っ越して今までの10倍も動いているルーナ姫【姫森ルーナ切り抜き/ホロライブ】",
+      "channel_name": "【毎日ルーナ姫切り抜き】うまいささみ",
+      "published_at": null,
+      "duration_seconds": 104,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b078",
   "source_generated_at": "2026-12-14T09:45:00Z"
 }

@@ -19,7 +19,7 @@
   "track_count": 29,
   "playable_track_count": 29,
   "talk_chapter_count": 6,
-  "clip_count": 0,
+  "clip_count": 8,
   "tracks": [
     {
       "track_index": 1,
@@ -115,7 +115,47 @@
         "Momosuzu Nene"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "C5g4X4JPzeo",
+          "title": "ホロライブ 銀魂主題歌メドレー",
+          "channel_name": "ホロライブゲーマーズ【切り抜き】",
+          "published_at": null,
+          "duration_seconds": 3149,
+          "source_start_seconds": 2620,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "ZsLgJuk8xaA",
+          "title": "【ねねち大全】下ネタは好きじゃないと言いながら誰より楽しそうな桃鈴ねねの爆笑まとめ113連発ww【ホロライブ切り抜き/桃鈴ねね/総集編】",
+          "channel_name": "ホロライブ切り抜きまとめ💫",
+          "published_at": null,
+          "duration_seconds": 3774,
+          "source_start_seconds": 2620,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "n5WmeDjYUtQ",
+          "title": "【4月4週目】今週の桃鈴ねね面白シーンまとめ【桃鈴ねね 博衣こより さくらみこ 猫叉おかゆ 角巻わため ホロライブ 切り抜き動画】ねねち最強伝説",
+          "channel_name": "ねっ子の切り抜きチャンネル(仮)",
+          "published_at": null,
+          "duration_seconds": 511,
+          "source_start_seconds": 2620,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 7,
@@ -211,7 +251,21 @@
         "Momosuzu Nene"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "sVK4voew7Qg",
+          "title": "What does Nene decide when ordering the membership wallpaper?【Momosuzu Nene】",
+          "channel_name": "Hololive in English and Japanese",
+          "published_at": null,
+          "duration_seconds": 175,
+          "source_start_seconds": 4862,
+          "attach_type": "track",
+          "track_index": 12,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 13,
@@ -536,7 +590,60 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "5CjIQMWSl6s",
+      "title": "甚麼 我推的孩子? 聽名字 應該是一套很正常的偶像番呢!! 【Hololive中文精華】【桃鈴音音】",
+      "channel_name": "野生的全熟肉G / 野生のこんがり肉G",
+      "published_at": null,
+      "duration_seconds": 94,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "EGmMJ8XXP2Y",
+      "title": "'워칭' 스펠링 까먹은 네네치ㅋㅋㅋ",
+      "channel_name": "레잔의 홀로클립",
+      "published_at": null,
+      "duration_seconds": 99,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "T7FTSoR5fQ8",
+      "title": "關於會限圖的決定方式 下個月會是瑟瑟的死庫水?如果沒有的話...就是被經紀人攔截了w【hololive/桃鈴ねね】",
+      "channel_name": "lol HotDog",
+      "published_at": null,
+      "duration_seconds": 163,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "x6fkdlrgJZg",
+      "title": "고음주역테스트 부르다 숨넘어갈뻔한 네네치",
+      "channel_name": "레잔의 홀로클립",
+      "published_at": null,
+      "duration_seconds": 99,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b023",
   "source_generated_at": "2026-12-14T10:25:00Z"
 }

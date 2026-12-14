@@ -19,7 +19,7 @@
   "track_count": 12,
   "playable_track_count": 12,
   "talk_chapter_count": 1,
-  "clip_count": 0,
+  "clip_count": 15,
   "tracks": [
     {
       "track_index": 1,
@@ -147,7 +147,34 @@
         "天音かなた"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "-2gPefBHO4M",
+          "title": "【天音かなた】君の知らない物語/supercell 化物語ED【歌枠切り抜き】歌回剪輯【天音彼方】中日字幕(2021/1/18)",
+          "channel_name": "天宮まや音楽盒",
+          "published_at": null,
+          "duration_seconds": 343,
+          "source_start_seconds": 2662,
+          "attach_type": "track",
+          "track_index": 8,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "fgG0itV67H8",
+          "title": "[Vtuber歌回剪輯]君の知らない物語_天音かなた[中日字慕]",
+          "channel_name": "上吐下瀉翻譯組【救回來了】",
+          "published_at": null,
+          "duration_seconds": 354,
+          "source_start_seconds": 2662,
+          "attach_type": "track",
+          "track_index": 8,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 9,
@@ -163,7 +190,21 @@
         "天音かなた"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "rAi5ZJn2aAw",
+          "title": "【天音かなた】コネクト/ClariS(魔法少女小圓op)【歌枠切り抜き】歌回剪輯【天音彼方】中日字幕",
+          "channel_name": "天宮まや音楽盒",
+          "published_at": null,
+          "duration_seconds": 271,
+          "source_start_seconds": 3058,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 10,
@@ -195,7 +236,21 @@
         "天音かなた"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "JYx1hqc5wvg",
+          "title": "【天音かなた】God knows.../平野綾(涼宮ハルヒの憂鬱 挿入歌)【歌枠切り抜き】歌回剪輯【天音彼方】中日字幕(2021/1/21)",
+          "channel_name": "天宮まや音楽盒",
+          "published_at": null,
+          "duration_seconds": 278,
+          "source_start_seconds": 3737,
+          "attach_type": "track",
+          "track_index": 11,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 12,
@@ -211,7 +266,21 @@
         "天音かなた"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "Gq7QFG6lIQY",
+          "title": "【天音かなた】only my railgun/fripSide (とある科学の超電磁砲OP)【歌枠切り抜き】歌回剪輯【天音彼方】中日字幕",
+          "channel_name": "天宮まや音楽盒",
+          "published_at": null,
+          "duration_seconds": 246,
+          "source_start_seconds": 4058,
+          "attach_type": "track",
+          "track_index": 12,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     }
   ],
   "talk_chapters": [
@@ -224,7 +293,138 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "6Hn3Bye32vc",
+      "title": "【ENG Sub】Kanata is TOO CUTE for us MORTALS...【Hololive】",
+      "channel_name": "holoyume - ホロ夢",
+      "published_at": null,
+      "duration_seconds": 69,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "A0T1Rej5UWQ",
+      "title": "【vtuber中翻精華】說了不唸SC 反而被SC洗面的天使【天音彼方】",
+      "channel_name": "野生的全熟肉G / 野生のこんがり肉G",
+      "published_at": null,
+      "duration_seconds": 186,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Qjc3YL3WFxU",
+      "title": "【天音かなたBGM】3 hours version loop【作業用BGM】Amane Kanata loading BGM",
+      "channel_name": "天宮まや音楽盒",
+      "published_at": null,
+      "duration_seconds": 10827,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "RA-2qylB31U",
+      "title": "Marine Spilled Her Apple Juice, Kanata Happy Birthday Song, Korone Talking about Horror Stuff",
+      "channel_name": "subartapov",
+      "published_at": null,
+      "duration_seconds": 259,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "VRnqon2UHpc",
+      "title": "【1/18】ホロライブの昨日の見所まとめてみました【桃鈴ねね・獅白ぼたん・兎田ぺこら・潤羽るしあ・さくらみこ・宝鐘マリン・星街すいせい・夏色まつり・天音かなた・尾丸ポルカ/ホロライブ切り抜き】",
+      "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
+      "published_at": null,
+      "duration_seconds": 855,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "a1rAiyatknk",
+      "title": "【天音かなた】魂のルフラン/高橋洋子(新世紀福音戰士劇場版主題歌)【歌枠切り抜き】歌回剪輯【天音彼方】中日字幕",
+      "channel_name": "天宮まや音楽盒",
+      "published_at": null,
+      "duration_seconds": 324,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "po1MM6S267g",
+      "title": "【天音かなた】とっとこ~走るよハッピーバースデー隅っこ走るよハッピーバースデーだーい好きなのは~ひまわりのた、ハッピーバースデー【切り抜き/ホロライブ】",
+      "channel_name": "ホロライブこれくしょん",
+      "published_at": null,
+      "duration_seconds": 73,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ptSqLHc-NQw",
+      "title": "【天音メドレー】アニソン特集 Anime songs singing Vol.1【作業用BGM】歌回剪輯【天音彼方】",
+      "channel_name": "天宮まや音楽盒",
+      "published_at": null,
+      "duration_seconds": 3245,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "wXJntoC1czI",
+      "title": "締め切った後のスパチャ祭りで困惑する天音かなた【切り抜き】",
+      "channel_name": "ホロライブ日記",
+      "published_at": null,
+      "duration_seconds": 107,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "zhyCl3UrQ6M",
+      "title": "【面白まとめ】へい民に好き放題いじられ続けるかなたんが最高すぎるw【ホロライブ切り抜き/天音かなた/へい民/宝鐘マリン/白銀ノエル/総集編】",
+      "channel_name": "ホロライブ切り抜きまとめ💫",
+      "published_at": null,
+      "duration_seconds": 1208,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b091",
   "source_generated_at": "2026-12-14T11:46:00Z"
 }

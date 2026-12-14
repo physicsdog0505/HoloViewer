@@ -19,7 +19,7 @@
   "track_count": 17,
   "playable_track_count": 17,
   "talk_chapter_count": 4,
-  "clip_count": 0,
+  "clip_count": 1,
   "tracks": [
     {
       "track_index": 1,
@@ -243,7 +243,21 @@
         "Kureiji Ollie"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "-ayoMMOQSnw",
+          "title": "Ollie Merasa \"Turn On\" Setiap Kali Lihat Risu Di Real Life  [Kureiji Ollie, Ayunda Risu/Hololive ID]",
+          "channel_name": "Neya Clips. Ch•",
+          "published_at": null,
+          "duration_seconds": 128,
+          "source_start_seconds": 5217,
+          "attach_type": "track",
+          "track_index": 14,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 15,

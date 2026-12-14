@@ -22,7 +22,7 @@
   "track_count": 9,
   "playable_track_count": 0,
   "talk_chapter_count": 0,
-  "clip_count": 0,
+  "clip_count": 6,
   "tracks": [
     {
       "track_index": 1,
@@ -158,11 +158,91 @@
         "湊あくあ"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "vVvb8unYKv8",
+          "title": "ホロライブ10人の『メランコリック』を雑に合わせてみた【ホロライブ 切り抜き】",
+          "channel_name": "はやこじ",
+          "published_at": null,
+          "duration_seconds": 218,
+          "source_start_seconds": 2615,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     }
   ],
   "talk_chapters": [],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "37J9cjbfihY",
+      "title": "【身長148cm】←公式が勝手に言ってるだけで実際は135cm前後じゃね?【湊あくあ】",
+      "channel_name": "切り抜きすぎて",
+      "published_at": null,
+      "duration_seconds": 60,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "CqQ--8g94sY",
+      "title": "Aqua's so tiny that they look like towering her 【Hololive】",
+      "channel_name": "Onion Dealer [TL]",
+      "published_at": null,
+      "duration_seconds": 51,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Jy_iiZYPNBU",
+      "title": "【Part 2】 Hololive 3D Collabs in a Nutshell ~ ⭐️【Hololive/3D】",
+      "channel_name": "Yamu Ch。やむ",
+      "published_at": null,
+      "duration_seconds": 132,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "WlFTkhZJNyU",
+      "title": "【Part 3】 Hololive 3D Collabs in a Nutshell~ ⭐️ 【Hololive/3D】",
+      "channel_name": "Yamu Ch。やむ",
+      "published_at": null,
+      "duration_seconds": 152,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "otQM226eSjY",
+      "title": "Some Vtuber Clips #1",
+      "channel_name": "JK_Lucian",
+      "published_at": null,
+      "duration_seconds": 212,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b111",
   "source_generated_at": "2026-12-14T11:42:00Z"
 }

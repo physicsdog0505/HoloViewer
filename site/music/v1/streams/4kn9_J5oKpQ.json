@@ -19,7 +19,7 @@
   "track_count": 8,
   "playable_track_count": 8,
   "talk_chapter_count": 3,
-  "clip_count": 0,
+  "clip_count": 8,
   "tracks": [
     {
       "track_index": 1,
@@ -67,7 +67,73 @@
         "Tokoyami Towa"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "3r-Efb-HRFI",
+          "title": "那麼可愛的惡魔細說惡魔語有聽過嗎? 現在給你聽聽【常闇永遠】【Hololive 中文】【熟肉】",
+          "channel_name": "單推Ina的烤餅乾工房",
+          "published_at": null,
+          "duration_seconds": 49,
+          "source_start_seconds": 1827,
+          "attach_type": "track",
+          "track_index": 3,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "5pReZPqIEp0",
+          "title": "マリン船長のオリ曲を歌って恥ずかしくなるトワ様【切り抜き/常闇トワ】 #shorts",
+          "channel_name": "常闇トワ切り抜きch【ホロライブclipメイン】",
+          "published_at": null,
+          "duration_seconds": 13,
+          "source_start_seconds": 1827,
+          "attach_type": "track",
+          "track_index": 3,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "IXpRREkYvTE",
+          "title": "Weather Hacker (by Towa who just want to sing chorus/ by 只想唱副歌的Towa） 【常闇トワ】",
+          "channel_name": "カイ翻譯 / Kai Translation",
+          "published_at": null,
+          "duration_seconds": 116,
+          "source_start_seconds": 1827,
+          "attach_type": "track",
+          "track_index": 3,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "WHQx4FZF5l8",
+          "title": "【ホロライブ/常闇トワ👾】 嘘 COVER BY 常闇トワ👾",
+          "channel_name": "重大OuO",
+          "published_at": null,
+          "duration_seconds": 205,
+          "source_start_seconds": 1827,
+          "attach_type": "track",
+          "track_index": 3,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "ecVBdMl3KUI",
+          "title": "【Hololive中字】70萬訂閱的TOWA 天使般的擔心著大家的錢包 並發出鯊鯊的叫聲【ホロライブ / 常闇トワ/常闇永遠】",
+          "channel_name": "KenSanけんさん",
+          "published_at": null,
+          "duration_seconds": 100,
+          "source_start_seconds": 1827,
+          "attach_type": "track",
+          "track_index": 3,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 4,
@@ -176,7 +242,47 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "619t1im3dGc",
+      "title": "TMT tries to sing Weather Hackers but she is too pure [Hololive]",
+      "channel_name": "Oboretai Writing ch.",
+      "published_at": null,
+      "duration_seconds": 157,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Y5BKalt1EQM",
+      "title": "ホロライブメンバー全員参戦 6月29日 30日版【ホロライブ切り抜き】",
+      "channel_name": "ホロライブ切り抜き ホロキリ!",
+      "published_at": null,
+      "duration_seconds": 95,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "iQkZ7ebEAyI",
+      "title": "さよならメモリーズ/ Sayonara memories by Tokoyami Towa 【常闇トワ】",
+      "channel_name": "カイ翻譯 / Kai Translation",
+      "published_at": null,
+      "duration_seconds": 364,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b077",
   "source_generated_at": "2026-12-14T09:50:00Z"
 }

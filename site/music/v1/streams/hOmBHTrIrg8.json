@@ -19,7 +19,7 @@
   "track_count": 5,
   "playable_track_count": 0,
   "talk_chapter_count": 0,
-  "clip_count": 0,
+  "clip_count": 30,
   "tracks": [
     {
       "track_index": 1,
@@ -35,7 +35,21 @@
         "星街すいせい"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "3-Iayb6k3Ec",
+          "title": "【Romaji lyrics】消せない罪(kesenaitsumi)・北出菜奈(kitadenana)【HoshimachiSuisei/stream(2021/4/21)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 253,
+          "source_start_seconds": 485,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 2,
@@ -51,7 +65,21 @@
         "星街すいせい"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "G8h5QVy7Z0U",
+          "title": "【SCANDAL】星街すいせいの歌う瞬間センチメンタルがかっこいい!!【ホロライブ/星街すいせい】",
+          "channel_name": "Vびより！ 切り抜きch",
+          "published_at": null,
+          "duration_seconds": 222,
+          "source_start_seconds": 742,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 3,
@@ -67,7 +95,21 @@
         "星街すいせい"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "5S_5pwgYNJU",
+          "title": "【Romaji lyrics】レディメイド(readymade)・Ado【HoshimachiSuisei/stream(2021/4/21)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 240,
+          "source_start_seconds": 1119,
+          "attach_type": "track",
+          "track_index": 3,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 4,
@@ -83,7 +125,60 @@
         "星街すいせい"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "0vawNJ1ZYLI",
+          "title": "【ホロライブリレー合唱】\"怪物\"【湊あくあ/猫又おかゆ/潤羽るしあ/桃鈴ねね/星街すいせい/ホロライブ 切り抜き/YOASOBI/ホロライブ 歌ってみた】",
+          "channel_name": "ホロライブ切り抜きSAI【Vtuber切り抜き】",
+          "published_at": null,
+          "duration_seconds": 204,
+          "source_start_seconds": 1478,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "JDs7Yz3n3y0",
+          "title": "【Hololive/星街彗星】星姐獻唱!手持金斧的「怪物」- YOASOBI【歌枠/中日字幕】【ホロライブ】",
+          "channel_name": "Hololive台灣應援烤肉屋",
+          "published_at": null,
+          "duration_seconds": 205,
+          "source_start_seconds": 1478,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "Jr-MMnbY-eI",
+          "title": "【Fan made】 YOASOBI「怪物」/ 星街すいせい (Hoshimati Suisei)☄️(Cover from Singing Stream)",
+          "channel_name": "Fir3k0",
+          "published_at": null,
+          "duration_seconds": 207,
+          "source_start_seconds": 1478,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "Oyq59IvJODU",
+          "title": "【Fanmade MV Preview/ファンMV Preview】 YOASOBI「怪物」(Kaibutsu) / 星街すいせい☄️(Cover from Singing Stream)",
+          "channel_name": "Fir3k0",
+          "published_at": null,
+          "duration_seconds": 71,
+          "source_start_seconds": 1478,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 5,
@@ -99,11 +194,312 @@
         "星街すいせい"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "T6cMKeQcino",
+          "title": "【Romaji lyrics】月のワルツ(The moon walt)・諫山実生(isayamamio)【HoshimachiSuisei/stream(2021/4/21)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 275,
+          "source_start_seconds": 1885,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     }
   ],
   "talk_chapters": [],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "0ix9B45yBw4",
+      "title": "【歌詞付き】TAO・Do As Infinity【星街すいせい/歌枠(2021/4/21)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 265,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "2dPE0BT52HA",
+      "title": "가슴이 웅장해지는 듀엣 (칼리오페X스이세이-Red)",
+      "channel_name": "슈퍼네네치",
+      "published_at": null,
+      "duration_seconds": 213,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "4TsxI1LBFAo",
+      "title": "【歌詞付き】深い森(FukaiMori)・Do As Infinity【星街すいせい/歌枠(2021/4/21)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 231,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "4htPVlpM-80",
+      "title": "【Romaji lyrics】ヒッチコック(hichcock)・ヨルシカ(yorushika)【HoshimachiSuisei/stream(2021/4/21)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 223,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "4qFQKoPUDPM",
+      "title": "~未来のうさけんへ~ Sincerely / 兎田ぺこら (歌枠 Cover)",
+      "channel_name": "Fir3k0",
+      "published_at": null,
+      "duration_seconds": 271,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "6qYC4eatGew",
+      "title": "【Fanmade MV】Yorushika's Hitchcock / ヒッチコック - covered by Hoshimachi Suisei",
+      "channel_name": "a chewin gum",
+      "published_at": null,
+      "duration_seconds": 225,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "7CzzrOABMSU",
+      "title": "【星街すいせい】說練就練!馬上在直播中唱了Red的彗醬【vtuber歌枠/中英字幕】",
+      "channel_name": "島灰",
+      "published_at": null,
+      "duration_seconds": 213,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ER1VJfzynVw",
+      "title": "すいちゃんが歌ってくれた『Red』が2つの意味でやばい!!【星街すいせい】【歌ってみた】",
+      "channel_name": "ビーバー【Vtuber切り抜き】",
+      "published_at": null,
+      "duration_seconds": 219,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "JfmHFxjLNxA",
+      "title": "RAP GOD SUISEI RAPPING \"RED\" (HOLOLIVE)",
+      "channel_name": "Whatopia",
+      "published_at": null,
+      "duration_seconds": 26,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "OyY4ufUp2AA",
+      "title": "TOP 10 CANTANTES DE HOLOLIVE (Hololive español)",
+      "channel_name": "Holodosis",
+      "published_at": null,
+      "duration_seconds": 927,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "PlSZ6pzxKsc",
+      "title": "【星街すいせい】4/21歌回精華 今天不唱Red…沒啦真的沒要唱啦真的",
+      "channel_name": "Ernst",
+      "published_at": null,
+      "duration_seconds": 559,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Q0M5Yyf2Xww",
+      "title": "【生歌】すいちゃんが歌う『怪物』の歌唱力がバケモノ級だった【ホロライブ切り抜き/星街すいせい】",
+      "channel_name": "ホロライブ切り抜きまとめch・ねる",
+      "published_at": null,
+      "duration_seconds": 204,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "TD4ji6GKGiU",
+      "title": "【星街すいせい】ヒッチコック/ヨルシカ【歌枠切り抜き】歌回剪輯【星街彗星】中日字幕",
+      "channel_name": "天宮まや音楽盒",
+      "published_at": null,
+      "duration_seconds": 223,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "WFieUr-DEgc",
+      "title": "【歌詞付き】オリオンをなぞる(Orion wo Nazoru)・UNISON SQUARE GARDEN【星街すいせい/歌枠(2021/4/21)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 263,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "WWmGHqqUsyU",
+      "title": "【星街すいせい/Calliope Mori】 Red - Calliope ft.Suisei",
+      "channel_name": "Ernst",
+      "published_at": null,
+      "duration_seconds": 215,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "gXqtmeu_0kM",
+      "title": "munyom munyom daduda leledade dedin tonight  dada nonenonenanano bbbuurrrrrruuuhh nyahnyunnononana",
+      "channel_name": "Clozt Hololive Clips Compilations",
+      "published_at": null,
+      "duration_seconds": 72,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "hDc3OQnOBc0",
+      "title": "【星街すいせい/Calliope Mori】 Red - Calliope ft.Suisei",
+      "channel_name": "Ernst",
+      "published_at": null,
+      "duration_seconds": 215,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "me7xWwlAb5Q",
+      "title": "【怪物】『る』が付くたびに10倍速する怪物【星街すいせい/ホロライブ 切り抜き/歌ってみた】",
+      "channel_name": "ホロライブ切り抜きSAI【Vtuber切り抜き】",
+      "published_at": null,
+      "duration_seconds": 151,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "s8_S_7trD3Q",
+      "title": "【作業用BGM】星街すいせい2021歌枠精選☄️【星街すいせい/Hololive/ホロライブ】",
+      "channel_name": "美兎推し單人翻譯隊",
+      "published_at": null,
+      "duration_seconds": 5280,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "sWipDQnMdyk",
+      "title": "【星街彗星/星街すいせい】RED β ver. / Mori Calliope (Cover) 【字幕】",
+      "channel_name": "TAKU 【 星詠み & アステラー 】",
+      "published_at": null,
+      "duration_seconds": 213,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "sukxIxYfUbQ",
+      "title": "【星街すいせい】歌唱力が圧倒的『怪物』なすいちゃん【歌ってみた】",
+      "channel_name": "ビーバー【Vtuber切り抜き】",
+      "published_at": null,
+      "duration_seconds": 205,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "w3Hd_8l1WGc",
+      "title": "【歌枠切り抜き】Red/Calliope Mori【β ver】 【星街すいせい/星街彗星】【中英字幕】",
+      "channel_name": "キズナナkizunana.羊大",
+      "published_at": null,
+      "duration_seconds": 214,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b083",
   "source_generated_at": "2026-12-14T10:20:00Z"
 }

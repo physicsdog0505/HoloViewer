@@ -19,7 +19,7 @@
   "track_count": 6,
   "playable_track_count": 6,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 23,
   "tracks": [
     {
       "track_index": 1,
@@ -35,7 +35,21 @@
         "Hoshimachi Suisei"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "fjsg9oWKxsU",
+          "title": "【歌詞付き】メリッサ(melissa)・ポルノグラフィティ(pornograffitti)【星街すいせい/歌枠(2021/3/8)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 270,
+          "source_start_seconds": 115,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 2,
@@ -51,7 +65,21 @@
         "Hoshimachi Suisei"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "WO4BL5ECWFQ",
+          "title": "【歌詞付き】消せない罪(kesenaitsumi)・北出菜奈(kitadenana)【星街すいせい/歌枠(2021/3/8)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 254,
+          "source_start_seconds": 388,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 3,
@@ -67,7 +95,21 @@
         "Hoshimachi Suisei"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "awAdHYZJu14",
+          "title": "【歌詞付き】扉の向こうへ(TobiranoMukoue)・YeLLOW Generation【星街すいせい/歌枠(2021/3/8)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 288,
+          "source_start_seconds": 798,
+          "attach_type": "track",
+          "track_index": 3,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 4,
@@ -83,7 +125,34 @@
         "Hoshimachi Suisei"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "N2vdIy_KpYo",
+          "title": "【星街すいせい】Again【vtuber歌枠/中日字幕】",
+          "channel_name": "島灰",
+          "published_at": null,
+          "duration_seconds": 253,
+          "source_start_seconds": 1209,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "kt_o5BjKPAo",
+          "title": "【歌詞付き】again・YUI【星街すいせい/歌枠(2021/3/8)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 253,
+          "source_start_seconds": 1209,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 5,
@@ -99,7 +168,34 @@
         "Hoshimachi Suisei"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "SYOO0ZVACZM",
+          "title": "【歌詞付き】ゴールデンタイムラバー(Golden Time Rubber)・スキマスイッチ(SukimaSwitch)【星街すいせい/歌枠(2021/3/8)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 337,
+          "source_start_seconds": 1610,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "uLirP_PTKgU",
+          "title": "星街すいせいのハガレン多めのカラオケ歌枠より 「ゴルデンタイムラバー(スキマスイッチ)」 アニメ風字幕入り",
+          "channel_name": "ホロライブ切り抜き /みーちゃ",
+          "published_at": null,
+          "duration_seconds": 344,
+          "source_start_seconds": 1610,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 6,
@@ -115,7 +211,86 @@
         "Hoshimachi Suisei"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "7ylp3Us4I_w",
+          "title": "Hoshimachi Suisei sings Compared Child / くらべられっ子 - Tuyu (eng sub)",
+          "channel_name": "a chewin gum",
+          "published_at": null,
+          "duration_seconds": 216,
+          "source_start_seconds": 2114,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "FZL7YLIGgYY",
+          "title": "【Fanmade MV】 Compared Child/くらべられっ子 -  Hoshimachi Suisei (Re-upload)",
+          "channel_name": "a chewin gum",
+          "published_at": null,
+          "duration_seconds": 217,
+          "source_start_seconds": 2114,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "Jmd_rEIKN7U",
+          "title": "【星街すいせい】難曲『くらべられっ子』を歌ってくれたすいちゃん【歌ってみた】",
+          "channel_name": "ビーバー【Vtuber切り抜き】",
+          "published_at": null,
+          "duration_seconds": 212,
+          "source_start_seconds": 2114,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "JyTDl2uDkLc",
+          "title": "【MVを作ってみた】 くらべられっ子 /  星街すいせい",
+          "channel_name": "a chewin gum",
+          "published_at": null,
+          "duration_seconds": 217,
+          "source_start_seconds": 2114,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "YMv4ZlHhhIs",
+          "title": "【Fanmade MV】 Compared Child/くらべられっ子 -  Hoshimachi Suisei",
+          "channel_name": "a chewin gum",
+          "published_at": null,
+          "duration_seconds": 217,
+          "source_start_seconds": 2114,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "_MuVlNKnX90",
+          "title": "【歌詞付き】くらべられっ子(Kuraberarekko)・ツユ(TUYU)【星街すいせい/歌枠(2021/3/8)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 214,
+          "source_start_seconds": 2114,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     }
   ],
   "talk_chapters": [
@@ -136,7 +311,138 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "0ue_wpe0wI0",
+      "title": "【ENG Sub】Suisei REACTS to Flare's HOUSE and SHADY BASEMENT - Minecraft【Hololive】",
+      "channel_name": "holoyume - ホロ夢",
+      "published_at": null,
+      "duration_seconds": 554,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "KAThXaDpSOY",
+      "title": "【星街すいせい/さくらみこ】面對神經病的強買強賣,Miko決定使用騙術糊弄/minecraft",
+      "channel_name": "Ernst",
+      "published_at": null,
+      "duration_seconds": 393,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Rui84mYi8Pk",
+      "title": "【Hoshimachi Suisei】Sudden TEETEE with Nene【Hololive】【Eng Sub】",
+      "channel_name": "Ritsu",
+      "published_at": null,
+      "duration_seconds": 255,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "S5YyF-ROtOk",
+      "title": "【ホロメンとあの頃に戻れる】懐メロシリーズ・Part4〈02年・03年〉",
+      "channel_name": "ホロライブゲーマーズ【切り抜き】",
+      "published_at": null,
+      "duration_seconds": 7434,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "U4FmJZAoq2I",
+      "title": "【星街すいせい】突然就和nene貼起來了!? 3/8鋼鍊歌回精華!",
+      "channel_name": "Ernst",
+      "published_at": null,
+      "duration_seconds": 417,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "oT1WwNB5aro",
+      "title": "【ホロメンとあの頃に戻れる】懐メロシリーズ・Part7〈08年・09年〉",
+      "channel_name": "ホロライブゲーマーズ【切り抜き】",
+      "published_at": null,
+      "duration_seconds": 10514,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "pVxw9VEXu4A",
+      "title": "お互いの声を欲する星街すいせいと桃鈴ねね【星街すいせい、桃鈴ねね】【切り抜き】",
+      "channel_name": "あんぴしりん:好きなV切り抜き",
+      "published_at": null,
+      "duration_seconds": 193,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "rL_7HGZkNu4",
+      "title": "Hoshimachi Suisei canta Again - Fullmetal alchemist Brotherhood op 1 [Hololive Sub Español+Karaoke]",
+      "channel_name": "Zeth [Clips vtubers Sub-Esp]",
+      "published_at": null,
+      "duration_seconds": 251,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "s8_S_7trD3Q",
+      "title": "【作業用BGM】星街すいせい2021歌枠精選☄️【星街すいせい/Hololive/ホロライブ】",
+      "channel_name": "美兎推し單人翻譯隊",
+      "published_at": null,
+      "duration_seconds": 5280,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ynv0XSUBclQ",
+      "title": "【ENG Sub】Suisei x Flare : HOUSE REVIEW!! - Minecraft Collab Shiranui Kensetsu【Hololive】",
+      "channel_name": "holoyume - ホロ夢",
+      "published_at": null,
+      "duration_seconds": 723,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b087",
   "source_generated_at": "2026-12-14T10:48:39Z"
 }

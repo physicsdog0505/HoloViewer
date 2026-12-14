@@ -19,7 +19,7 @@
   "track_count": 23,
   "playable_track_count": 23,
   "talk_chapter_count": 3,
-  "clip_count": 0,
+  "clip_count": 25,
   "tracks": [
     {
       "track_index": 1,
@@ -51,7 +51,21 @@
         "白銀ノエル"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "DNB41iqQ_io",
+          "title": "Shirogane Noel canta Sorairo Days - Shoko Nakagawa [Sub-Español] [Hololive] [VTuber]",
+          "channel_name": "Otsalia",
+          "published_at": null,
+          "duration_seconds": 232,
+          "source_start_seconds": 1110,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 3,
@@ -147,7 +161,60 @@
         "白銀ノエル"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "2T7Ql4D1UnQ",
+          "title": "【Fan made】【白銀ノエル】KING -  Kanaria  團長不當騎士改當KING",
+          "channel_name": "油鼠的ペッタン焼き屋台",
+          "published_at": null,
+          "duration_seconds": 135,
+          "source_start_seconds": 3230,
+          "attach_type": "track",
+          "track_index": 8,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "Y876REYb0H4",
+          "title": "Shirogane Noel canta KING - Kanaria [Sub-Español] [Hololive] [VTuber]",
+          "channel_name": "Otsalia",
+          "published_at": null,
+          "duration_seconds": 143,
+          "source_start_seconds": 3230,
+          "attach_type": "track",
+          "track_index": 8,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "o7uBGY5Qkd4",
+          "title": "Recopilación de hololive cantando KING [23 voces] + karaoke | Hololive en español",
+          "channel_name": "holoducciones — hololive en español [RETIRADO]",
+          "published_at": null,
+          "duration_seconds": 3303,
+          "source_start_seconds": 3230,
+          "attach_type": "track",
+          "track_index": 8,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "pQs1j_LsOO4",
+          "title": "朗読KINGが可愛すぎる団長【白銀ノエル】【歌枠切り抜き】",
+          "channel_name": "ビーバー【Vtuber切り抜き】",
+          "published_at": null,
+          "duration_seconds": 156,
+          "source_start_seconds": 3230,
+          "attach_type": "track",
+          "track_index": 8,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 9,
@@ -179,7 +246,21 @@
         "白銀ノエル"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "qU2LZVZuRWI",
+          "title": "Shirogane Noel canta Uchiage Hanabi con voz de hombre - Daoko x Kenshi [Sub-Español-Hololive-VTuber]",
+          "channel_name": "Otsalia",
+          "published_at": null,
+          "duration_seconds": 262,
+          "source_start_seconds": 3870,
+          "attach_type": "track",
+          "track_index": 10,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 11,
@@ -323,7 +404,34 @@
         "白銀ノエル"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "LteXBVVJ3X0",
+          "title": "【歌枠】ノエフレで革命デュアリズム・デュエット合わせ【不知火フレア/白銀ノエル】",
+          "channel_name": "ERAN",
+          "published_at": null,
+          "duration_seconds": 99,
+          "source_start_seconds": 7360,
+          "attach_type": "track",
+          "track_index": 19,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "q7yJXLJdxBk",
+          "title": "團長想跟芙炭合唱?那有甚麼問題【革命デュアリズム-團火合唱】",
+          "channel_name": "Vtuber中譯精華存放倉庫",
+          "published_at": null,
+          "duration_seconds": 100,
+          "source_start_seconds": 7360,
+          "attach_type": "track",
+          "track_index": 19,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 20,
@@ -416,7 +524,229 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "1S_t08G0BPg",
+      "title": "差點承認唱歌=朗讀的團長[白銀諾艾爾][白銀ノエル ] [shirogane noel] 【Vtuber精華】",
+      "channel_name": "角卷綿羊x赤井心豚牧場",
+      "published_at": null,
+      "duration_seconds": 82,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "2oSZAJ6zd2Q",
+      "title": "【歌枠】Wフレアちゃん&ノエル団長によるシャカビーチ(2番サビ迄)【不知火フレア/白銀ノエル】",
+      "channel_name": "ERAN",
+      "published_at": null,
+      "duration_seconds": 123,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "8LpIOwZo7O0",
+      "title": "徐々に上手くなるノエル団長が歌うシャカビーチを昔と比較！【白銀ノエル/切り抜き】",
+      "channel_name": "ホロライブ日記",
+      "published_at": null,
+      "duration_seconds": 314,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "KkN0-G2qvMQ",
+      "title": "「取り消せよ…今の言葉…!」ノエちゃんvsリスナーの爆笑プロレスまとめw【白銀ノエル/ホロライブ切り抜き】",
+      "channel_name": "【旧】",
+      "published_at": null,
+      "duration_seconds": 608,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Rt7Ja11raq0",
+      "title": "[Shirogane Noel] Noel is still wearing her brother's tracksuit [Hololive Eng ,Jpn Sub]",
+      "channel_name": "Nexus [Vtuber Eng, Jpn Sub]",
+      "published_at": null,
+      "duration_seconds": 80,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "a7Z7mcqR5AM",
+      "title": "Shirogane Noel reached 700k while she is AFK...",
+      "channel_name": "TOKI Vtuber Clips",
+      "published_at": null,
+      "duration_seconds": 55,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "kRQT7YHHCuo",
+      "title": "Pekora and Her Future, Noel Auntie, Fubuki Baby Fox Noises, Marine Baby",
+      "channel_name": "subartapov",
+      "published_at": null,
+      "duration_seconds": 250,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "kr2hXVgIs8o",
+      "title": "哥哥的運動服【hololive/白銀ノエル】",
+      "channel_name": "貼貼",
+      "published_at": null,
+      "duration_seconds": 95,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "p_rxzLhLyYE",
+      "title": "Noel gets pissed off when someone called her an old lady【Hololive/Eng sub】",
+      "channel_name": "Sushi Clips",
+      "published_at": null,
+      "duration_seconds": 68,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "pzHk3xPxQ9o",
+      "title": "아줌마라는 말에 극대노한 노엘 【홀로라이브/시로가네 노엘】",
+      "channel_name": "센쵸",
+      "published_at": null,
+      "duration_seconds": 73,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "qqZBHvKmsyw",
+      "title": "【12月第1週】這週的HOLOLIVE爆笑片段【11/29~12/06】",
+      "channel_name": "秋元カイ",
+      "published_at": null,
+      "duration_seconds": 503,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "sG6DTFk3mEA",
+      "title": "【歌枠】カルテット・Wフレアちゃん&ノエル団長&わためのシャカビーチ【不知火フレア/白銀ノエル/角巻わため】",
+      "channel_name": "ERAN",
+      "published_at": null,
+      "duration_seconds": 123,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ssxcMcKjKb0",
+      "title": "【ホロメンとあの頃に戻れる】懐メロシリーズ・Part2〈98年・99年〉",
+      "channel_name": "ホロライブゲーマーズ【切り抜き】",
+      "published_at": null,
+      "duration_seconds": 6335,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "tamU2GKgYqg",
+      "title": "【Hololive】Noel Apologizes To Disappointed Fan For Being Too Good At Singing【Eng Sub】",
+      "channel_name": "OtakMori Clips",
+      "published_at": null,
+      "duration_seconds": 133,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "uLfPTqD_T2I",
+      "title": "【ホロライブ】難易度が高過ぎる団長のイントロ(?)クイズ【白銀ノエル】",
+      "channel_name": "TaGの推し事部屋",
+      "published_at": null,
+      "duration_seconds": 255,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "yiqQy1eYlSA",
+      "title": "【12/5】ホロライブの昨日の見所まとめてみました【白銀ノエル・獅白ぼたん・尾丸ポルカ・白上フブキ・兎田ぺこら・紫咲シオン・夏色まつり・宝鐘マリン・角巻わため/ホロライブ切り抜き】",
+      "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
+      "published_at": null,
+      "duration_seconds": 640,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "zE1_T-ZjzK8",
+      "title": "団長の歌で笑わなかった奴優勝【白銀ノエル】【メドレー】",
+      "channel_name": "ビーバー【Vtuber切り抜き】",
+      "published_at": null,
+      "duration_seconds": 1519,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b097",
   "source_generated_at": "2026-12-14T10:50:00Z"
 }

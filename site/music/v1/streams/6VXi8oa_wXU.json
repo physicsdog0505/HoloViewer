@@ -19,7 +19,7 @@
   "track_count": 7,
   "playable_track_count": 7,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 18,
   "tracks": [
     {
       "track_index": 1,
@@ -35,7 +35,34 @@
         "Hoshimachi Suisei"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "JzU1SMybmmY",
+          "title": "【歌枠切り抜き】ours-白銀ノエル 【星街すいせい/星街彗星】【中日字幕】",
+          "channel_name": "キズナナkizunana.羊大",
+          "published_at": null,
+          "duration_seconds": 277,
+          "source_start_seconds": 901,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "OQx-QLsngMI",
+          "title": "【歌詞付き】OURS・白銀ノエル(Shirogane Noel)【星街すいせい/歌枠(2022/12/1)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 277,
+          "source_start_seconds": 901,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 2,
@@ -51,7 +78,47 @@
         "Hoshimachi Suisei"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "Cy2sDk14eVA",
+          "title": "Suichan sings Baby Dance \"RAP Part\" in Miko Style【Hololive】",
+          "channel_name": "おたまくりっぷ",
+          "published_at": null,
+          "duration_seconds": 75,
+          "source_start_seconds": 1291,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "SJldJ0wuess",
+          "title": "【歌詞付き】ベイビーダンス(baby dance)・さくらみこ(sakura miko)【星街すいせい/歌枠(2022/12/1)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 182,
+          "source_start_seconds": 1291,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "Wou1aIlmMDE",
+          "title": "みこちに寄せていたが徐々に素に戻ってしまうすいちゃんの『ベイビーダンス』【星街すいせい/歌枠(2022/12/1)】#shorts",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 53,
+          "source_start_seconds": 1291,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 3,
@@ -67,7 +134,21 @@
         "Hoshimachi Suisei"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "coLI3tnuocU",
+          "title": "【歌詞付き】Intersection・AZKi【星街すいせい/歌枠(2022/12/1)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 210,
+          "source_start_seconds": 1531,
+          "attach_type": "track",
+          "track_index": 3,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 4,
@@ -83,7 +164,21 @@
         "Hoshimachi Suisei"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "t0CLv1GXcWQ",
+          "title": "【歌詞付き】シャルイース(shallys)・アキ・ローゼンタール(Aki Rosenthal)【星街すいせい/歌枠(2022/12/1)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 276,
+          "source_start_seconds": 1893,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 5,
@@ -99,7 +194,21 @@
         "Hoshimachi Suisei"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "9B4WWmKcB-Y",
+          "title": "【歌詞付き】リルビ(little bit)・ロボ子(Roboco)【星街すいせい/歌枠(2022/12/1)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 198,
+          "source_start_seconds": 2329,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 6,
@@ -115,7 +224,34 @@
         "Hoshimachi Suisei"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "NYuxrkR5Ouk",
+          "title": "【歌詞付き】Doggy god's street・戌神ころね(inugamikorone)【星街すいせい/歌枠(2022/12/1)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 185,
+          "source_start_seconds": 2607,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "av6VhRTVhgA",
+          "title": "Suisei canta: Doggy God's Street - Inugami Korone ft. FAKE TYPE  (sub. español)",
+          "channel_name": "Sirius Danen Vlade",
+          "published_at": null,
+          "duration_seconds": 196,
+          "source_start_seconds": 2607,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 7,
@@ -131,7 +267,21 @@
         "Hoshimachi Suisei"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "z4w98ghpqHs",
+          "title": "【歌詞付き】FACT・常闇トワ(Tokoyami Towa)【星街すいせい/歌枠(2022/12/1)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 192,
+          "source_start_seconds": 2883,
+          "attach_type": "track",
+          "track_index": 7,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     }
   ],
   "talk_chapters": [
@@ -152,7 +302,99 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "2CDzxb549Yo",
+      "title": "すいちゃんの正体が●だと気付いたふーたん!マリン船長の正体は満場一致でした【ホロライブ切り抜き/星街すいせい/不知火フレア/宝鐘マリン/イナニス/がうるぐら】",
+      "channel_name": "ホロぴっく【ホロライブ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 33,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "31_rwvRDAOc",
+      "title": "戌神ころね 歌の魅力 本人に伝えた結果 | Doggy god's street | Mad POPCORN World! | 星街すいせい / さくらみこ / ホロライブ切り抜き",
+      "channel_name": "【ホロライブ切り抜きch】🐧ペンギン",
+      "published_at": null,
+      "duration_seconds": 89,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "D387ySrpP4w",
+      "title": "Suisei's impression of Miko singing is almost perfect【Hoshimachi Suisei】",
+      "channel_name": "KOUTA コウタ",
+      "published_at": null,
+      "duration_seconds": 125,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "LKCAa2u6ork",
+      "title": "호시마치 스이세이의 \"무반주\" 킬링보이스를 라이브로!!",
+      "channel_name": "하땃쥐 Hatachi",
+      "published_at": null,
+      "duration_seconds": 657,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "WW_3mCBpE4s",
+      "title": "Suisei Takes Over Towa's Song (Hoshimachi Suisei/Hololive) [Eng Subs]",
+      "channel_name": "Yura",
+      "published_at": null,
+      "duration_seconds": 67,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "eo5JDW3M0zE",
+      "title": "歌うまに囲まれても引けを取らないノエル団長【ホロライブ】#shorts",
+      "channel_name": "名無し",
+      "published_at": null,
+      "duration_seconds": 52,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "xePbksADvaU",
+      "title": "找到短版的歌詞唱到一半才發現 ! 緊急邊唱邊找歌詞 ! 有聽到滑鼠的聲音嗎?【星街すいせい/星街彗星】",
+      "channel_name": "星火(セイカ) Clip",
+      "published_at": null,
+      "duration_seconds": 256,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b033",
   "source_generated_at": "2026-12-14T05:38:00Z"
 }

@@ -19,7 +19,7 @@
   "track_count": 41,
   "playable_track_count": 41,
   "talk_chapter_count": 5,
-  "clip_count": 0,
+  "clip_count": 6,
   "tracks": [
     {
       "track_index": 1,
@@ -99,7 +99,21 @@
         "Shiranui Flare"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "IXktJKKYbkg",
+          "title": "フレアちゃんのKINGソロハモリ(オク下ハモリ重ね)【不知火フレア】",
+          "channel_name": "ERAN",
+          "published_at": null,
+          "duration_seconds": 73,
+          "source_start_seconds": 2380,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 6,
@@ -211,7 +225,21 @@
         "Shiranui Flare"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "3v35mV8EjCU",
+          "title": "【不知火フレア】STORMの2番をとんでもない高音で歌い上げる不知火フレア【切り抜き/ホロライブ】",
+          "channel_name": "ホロライブこれくしょん",
+          "published_at": null,
+          "duration_seconds": 238,
+          "source_start_seconds": 4993,
+          "attach_type": "track",
+          "track_index": 12,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 13,
@@ -720,7 +748,60 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "NZACWogK-NQ",
+      "title": "【君は完璧で究極のゲッター】AZKiのアイドルとフレアのゲッターを合わせてみたw【推しの子/AZKi/不知火フレア/ホロライブ/切り抜き】",
+      "channel_name": "あいらV【Vtuber切り抜き】",
+      "published_at": null,
+      "duration_seconds": 9,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "gdq71vBiH14",
+      "title": "【Vtuber翻譯】我的推這麼可愛 我也想讓你看看【Hololive / 不知火フレア】",
+      "channel_name": "TaC剪輯實驗室",
+      "published_at": null,
+      "duration_seconds": 24,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "jF-8c83NXiU",
+      "title": "君は完璧で究極のゲッター #shorts #アイドル #推しの子 #ホロライブ #白銀ノエル #不知火フレア",
+      "channel_name": "とりぷる / Tripl3",
+      "published_at": null,
+      "duration_seconds": 16,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "tvEKM7YdjnE",
+      "title": "お披露目の際、話題のアニメに例えられるがまだ観ていない理由を話すフレア【ホロライブ切り抜き/不知火フレア】",
+      "channel_name": "ホロライブ研究所",
+      "published_at": null,
+      "duration_seconds": 134,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b095",
   "source_generated_at": "2026-12-14T12:20:00Z"
 }

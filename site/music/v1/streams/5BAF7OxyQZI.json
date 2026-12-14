@@ -19,7 +19,7 @@
   "track_count": 18,
   "playable_track_count": 18,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 4,
   "tracks": [
     {
       "track_index": 1,
@@ -163,7 +163,21 @@
         "La+ Darknesss"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "w0d6JdmI2EE",
+          "title": "妄想税 - DECO*27【ラプラス・ダークネス/拉普拉斯・達克妮絲/Laplus Darknesss】【歌回中文翻譯/中日字幕】",
+          "channel_name": "Fir3k0",
+          "published_at": null,
+          "duration_seconds": 222,
+          "source_start_seconds": 2262,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 10,
@@ -243,7 +257,21 @@
         "La+ Darknesss"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "LV1osj4iKDQ",
+          "title": "花に亡霊を歌ってる最中に泣きかけるラプラス・ダークネス【ホロライブ/切り抜き】",
+          "channel_name": "VTuber速報",
+          "published_at": null,
+          "duration_seconds": 76,
+          "source_start_seconds": 3430,
+          "attach_type": "track",
+          "track_index": 14,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 15,
@@ -307,7 +335,21 @@
         "La+ Darknesss"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "VOeDP6rvd7Q",
+          "title": "ボッカデラベリタ (Bocca della Verità) - 柊キライ【ラプラス・ダークネス/拉普拉斯・達克妮絲/Laplus Darknesss】【歌回中文翻譯/中日字幕】",
+          "channel_name": "Fir3k0",
+          "published_at": null,
+          "duration_seconds": 204,
+          "source_start_seconds": 4452,
+          "attach_type": "track",
+          "track_index": 18,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     }
   ],
   "talk_chapters": [
@@ -328,7 +370,21 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "2-sj08fH0Wo",
+      "title": "復帰後もあまりに雑な挨拶をするラプラスダークネス【ラプラスダークネス/ホロライブ/切り抜き】",
+      "channel_name": "毎日ラプラス！【ホロライブ６期生ラプラス・ダークネス切り抜き】",
+      "published_at": null,
+      "duration_seconds": 110,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b023",
   "source_generated_at": "2026-12-14T10:15:00Z"
 }

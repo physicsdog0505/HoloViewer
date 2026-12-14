@@ -19,7 +19,7 @@
   "track_count": 10,
   "playable_track_count": 3,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 4,
   "tracks": [
     {
       "track_index": 1,
@@ -200,7 +200,60 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "1yxJfU_vBVU",
+      "title": "悔しいと言う理由で原曲より高くキー設定されるときのそらw【ときのそら切り抜き】",
+      "channel_name": "ほろこれ[ホロライブ切り抜き]",
+      "published_at": null,
+      "duration_seconds": 82,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "4TV7uRs-VEA",
+      "title": "[Vtuber精華]剛落下帷幕不小心又打開帷幕的空媽【Hololive中文】(時乃空/ときのそら)",
+      "channel_name": "羽月的行動烤肉攤",
+      "published_at": null,
+      "duration_seconds": 47,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "KMO-hUP6Fbg",
+      "title": "[Vtuber精華]即使是在唱歌的時候也會看評論的空媽【Hololive中文】(時乃空/ときのそら)",
+      "channel_name": "羽月的行動烤肉攤",
+      "published_at": null,
+      "duration_seconds": 87,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "rDJ-0ZPO0Uc",
+      "title": "【ホロライブ切り抜き】11月もそらちゃんかわいい見どころまとめ【ときのそら/白銀ノエル】",
+      "channel_name": "クロミドリ",
+      "published_at": null,
+      "duration_seconds": 569,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b065",
   "source_generated_at": "2026-12-14T08:34:04Z"
 }

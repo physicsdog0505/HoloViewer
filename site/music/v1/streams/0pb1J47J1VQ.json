@@ -19,7 +19,7 @@
   "track_count": 10,
   "playable_track_count": 10,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 22,
   "tracks": [
     {
       "track_index": 1,
@@ -35,7 +35,21 @@
         "Hoshimachi Suisei"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "nHaC74c6ZiY",
+          "title": "【星街すいせい】奈落の花【歌枠/中日字幕】",
+          "channel_name": "Claudia Li [Holo翻譯站]",
+          "published_at": null,
+          "duration_seconds": 303,
+          "source_start_seconds": 182,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 2,
@@ -51,7 +65,73 @@
         "Hoshimachi Suisei"
       ],
       "version_note": "初次挑戰",
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "JphlMF2MQZA",
+          "title": "【星街すいせい】收益化被剝奪真的「うっせぇわ」【中文字幕】",
+          "channel_name": "つきみ新幹線",
+          "published_at": null,
+          "duration_seconds": 206,
+          "source_start_seconds": 601,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "QLZI2_FgjCU",
+          "title": "【プロの仕業】星街すいせいの\"うっせぇわ\"がカッコ良すぎて惚れてまう【ホロライブ切り抜き/hololive】",
+          "channel_name": "ホロライブ切り抜きSAI【Vtuber切り抜き】",
+          "published_at": null,
+          "duration_seconds": 202,
+          "source_start_seconds": 601,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "W82aR3TGSeU",
+          "title": "【Glitchy Edits】Hoshimachi Suisei sings Usseewa /うっせえわ - Ado (eng sub)",
+          "channel_name": "a chewin gum",
+          "published_at": null,
+          "duration_seconds": 204,
+          "source_start_seconds": 601,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "ZE1vQhP0ExM",
+          "title": "【星街すいせい】吵死了/うっせぇわ【歌枠/中日字幕】",
+          "channel_name": "Claudia Li [Holo翻譯站]",
+          "published_at": null,
+          "duration_seconds": 203,
+          "source_start_seconds": 601,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "ogd2-hY3VPk",
+          "title": "【ホロライブ / 星街すいせい】うっせぇわ",
+          "channel_name": "Trimming N",
+          "published_at": null,
+          "duration_seconds": 204,
+          "source_start_seconds": 601,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 3,
@@ -67,7 +147,47 @@
         "Hoshimachi Suisei"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "kFGRT3ytAMY",
+          "title": "彗星觀測『勘ぐれい』【Hololive無印/星街すいせい/Sings/中日羅字幕】",
+          "channel_name": "Cinderella",
+          "published_at": null,
+          "duration_seconds": 246,
+          "source_start_seconds": 910,
+          "attach_type": "track",
+          "track_index": 3,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "vG-QE9plo1Y",
+          "title": "【星街すいせい】ずっと真夜中でいいのに-勘ぐれい【vtuber歌枠/中日字幕】",
+          "channel_name": "島灰",
+          "published_at": null,
+          "duration_seconds": 247,
+          "source_start_seconds": 910,
+          "attach_type": "track",
+          "track_index": 3,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "wjHsvr9diDs",
+          "title": "【Englishlyrics】勘ぐれい(Kangurei)・ずっと真夜中でいいのに。(zuttomayonakadeiinoni)【HoshimachiSuisei/stream(2021/2/1)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 246,
+          "source_start_seconds": 910,
+          "attach_type": "track",
+          "track_index": 3,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 4,
@@ -83,7 +203,34 @@
         "Hoshimachi Suisei"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "M_U41wWhINk",
+          "title": "【星街すいせい】東京事変-永遠の不在証明【vtuber歌枠/中日字幕】",
+          "channel_name": "島灰",
+          "published_at": null,
+          "duration_seconds": 263,
+          "source_start_seconds": 1236,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "QU-4IbFbzNM",
+          "title": "【歌詞付き】永遠の不在証明(Eien no Fuzaishoumei)・東京事変(tokyojihen)【星街すいせい/歌枠(2021/2/1)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 260,
+          "source_start_seconds": 1236,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 5,
@@ -99,7 +246,21 @@
         "Hoshimachi Suisei"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "dCMvwcAwe08",
+          "title": "歌声が美しくて儚い星街すいせいの「シザーハンズ」【ホロライブ/切り抜き】",
+          "channel_name": "切り抜きチャンネル",
+          "published_at": null,
+          "duration_seconds": 281,
+          "source_start_seconds": 1519,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 6,
@@ -147,7 +308,34 @@
         "Hoshimachi Suisei"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "oVMrzs87bB4",
+          "title": "Hoshimachi Suisei - I Love You(cover)//Sub Español y Romaji",
+          "channel_name": "Beori Ch. ベオリ",
+          "published_at": null,
+          "duration_seconds": 309,
+          "source_start_seconds": 2357,
+          "attach_type": "track",
+          "track_index": 8,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "xpoRbWs9jUA",
+          "title": "【星街すいせい】Chris Hart-I LOVE YOU【vtuber歌枠/中日字幕】",
+          "channel_name": "島灰",
+          "published_at": null,
+          "duration_seconds": 311,
+          "source_start_seconds": 2357,
+          "attach_type": "track",
+          "track_index": 8,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 9,
@@ -163,7 +351,34 @@
         "Hoshimachi Suisei"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "Dxc0DSxQCKo",
+          "title": "【歌詞付き】サリシノハラ(Sarishinohara)・みきとP(mikitop)【星街すいせい/歌枠(2021/2/1)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 290,
+          "source_start_seconds": 2735,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "hACaqt_QgqI",
+          "title": "【星街すいせい】サリシノハラ(歌枠切り抜き)",
+          "channel_name": "白菜【はくさい】小烤肉攤",
+          "published_at": null,
+          "duration_seconds": 291,
+          "source_start_seconds": 2735,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 10,
@@ -179,7 +394,21 @@
         "Hoshimachi Suisei"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "-NPv2dh10LI",
+          "title": "【歌詞付き】白い雪のプリンセスは(The Snow White Princess is)・のぼる↑(Noboru)【星街すいせい/歌枠(2021/2/1)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 260,
+          "source_start_seconds": 3063,
+          "attach_type": "track",
+          "track_index": 10,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     }
   ],
   "talk_chapters": [
@@ -200,7 +429,73 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "5VUmHnJ_nTk",
+      "title": "【English lyrics】Make you happy・NiziU【HoshimachiSuisei/stream(2021/2/1)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 183,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "D_Rn22CQFB4",
+      "title": "【星街すいせい】2/1歌回精華 藍色神經病出沒!雛見澤症候群L5警告!",
+      "channel_name": "Ernst",
+      "published_at": null,
+      "duration_seconds": 447,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Js1GDvqGC_8",
+      "title": "ホロライブ 2010年代ジャンプ系列アニソンメドレー",
+      "channel_name": "ホロライブゲーマーズ【切り抜き】",
+      "published_at": null,
+      "duration_seconds": 5629,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "_xfbx3T_f0E",
+      "title": "【歌枠/Hololive/星街すいせい】白如雪的公主啊(白い雪のプリンセスは)-初音ミク【Cover 中文字幕】",
+      "channel_name": "A!あ!啊!",
+      "published_at": null,
+      "duration_seconds": 263,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "nRhZ5F-Yfho",
+      "title": "【星街すいせい】身為Vtuber被問到工作時該怎麼辦?這就是星街彗星的作法/Tetris99",
+      "channel_name": "Ernst",
+      "published_at": null,
+      "duration_seconds": 392,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b090",
   "source_generated_at": "2026-12-14T11:35:00Z"
 }

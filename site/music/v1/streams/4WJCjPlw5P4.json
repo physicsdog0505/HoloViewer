@@ -19,7 +19,7 @@
   "track_count": 11,
   "playable_track_count": 11,
   "talk_chapter_count": 11,
-  "clip_count": 0,
+  "clip_count": 14,
   "tracks": [
     {
       "track_index": 1,
@@ -195,7 +195,151 @@
         "IRyS"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "5oNJfBNyeBQ",
+          "title": "Irys Compilación de covers / Hololive Música #3",
+          "channel_name": "Chunni Vtubers Clips ES",
+          "published_at": null,
+          "duration_seconds": 2668,
+          "source_start_seconds": 7960,
+          "attach_type": "track",
+          "track_index": 11,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "6pEp3Qmcz2s",
+          "title": "【IRyS中字】能讓IRyS著迷不已的那個男人是誰?!像小迷妹一樣的IRyS太可愛了!",
+          "channel_name": "Domo【IRyS' Florist】",
+          "published_at": null,
+          "duration_seconds": 186,
+          "source_start_seconds": 7960,
+          "attach_type": "track",
+          "track_index": 11,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "IKTHJAiDU6k",
+          "title": "IRyS Totally Has A Healthy Diet【IRyS / Hololive EN】",
+          "channel_name": "Pudding Ch.",
+          "published_at": null,
+          "duration_seconds": 67,
+          "source_start_seconds": 7960,
+          "attach_type": "track",
+          "track_index": 11,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "Jd_kKm5wBsQ",
+          "title": "Chat went crazy after IRyS drank water",
+          "channel_name": "TheRealDreik2",
+          "published_at": null,
+          "duration_seconds": 54,
+          "source_start_seconds": 7960,
+          "attach_type": "track",
+          "track_index": 11,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "JsJGF5w7UOQ",
+          "title": "IRyS Introvert / Hololive EN",
+          "channel_name": "Holozilla",
+          "published_at": null,
+          "duration_seconds": 44,
+          "source_start_seconds": 7960,
+          "attach_type": "track",
+          "track_index": 11,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "OI5i4qR2_2Q",
+          "title": "IRyS Makes The Chat MOIST / Hololive EN",
+          "channel_name": "Holozilla",
+          "published_at": null,
+          "duration_seconds": 131,
+          "source_start_seconds": 7960,
+          "attach_type": "track",
+          "track_index": 11,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "Xo89TVqIXDs",
+          "title": "IRyS清楚sus!聊到吃馬肉竟做出地獄發言?所以我說那個馬娘要去哪裡才能吃到呢? [IRyS][hololive/中文翻譯]",
+          "channel_name": "Ppacppc",
+          "published_at": null,
+          "duration_seconds": 95,
+          "source_start_seconds": 7960,
+          "attach_type": "track",
+          "track_index": 11,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "Yo55zhUeTKE",
+          "title": "[IRyS Holo EN] It's just so much better RAW!",
+          "channel_name": "Old gentleman's VT clip",
+          "published_at": null,
+          "duration_seconds": 73,
+          "source_start_seconds": 7960,
+          "attach_type": "track",
+          "track_index": 11,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "b90KCsUFH5A",
+          "title": "\" I like it* raw \" - IRyS finally knows what bottom left means. Raw Tuna btw.",
+          "channel_name": "ShiroClips Ch.",
+          "published_at": null,
+          "duration_seconds": 79,
+          "source_start_seconds": 7960,
+          "attach_type": "track",
+          "track_index": 11,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "cqnx6FVqMN8",
+          "title": "IRyS now understands what Bottom Left means - [IRyS - hololiveEN]",
+          "channel_name": "Myth CH",
+          "published_at": null,
+          "duration_seconds": 76,
+          "source_start_seconds": 7960,
+          "attach_type": "track",
+          "track_index": 11,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "gvg8rLd8CRM",
+          "title": "IRyS When Ordering Food In A Restaurant / Hololive EN",
+          "channel_name": "Holozilla",
+          "published_at": null,
+          "duration_seconds": 73,
+          "source_start_seconds": 7960,
+          "attach_type": "track",
+          "track_index": 11,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     }
   ],
   "talk_chapters": [
@@ -288,7 +432,47 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "Uq1-uEsWj7g",
+      "title": "[Playlist] 아이리스의 감미로운 라이브, 21곡 모음 [J-pop 위주]",
+      "channel_name": "타카모리짱",
+      "published_at": null,
+      "duration_seconds": 5133,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "W1V_5oB2fmE",
+      "title": "IRySの歌う『廻廻奇譚』がヤバすぎる・・・【歌ってみた】【歌枠切り抜き】",
+      "channel_name": "ビーバー【Vtuber切り抜き】",
+      "published_at": null,
+      "duration_seconds": 219,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "fAIn0ItiMz0",
+      "title": "IRyS sings Kaikai Kitan by Eve",
+      "channel_name": "Myth CH",
+      "published_at": null,
+      "duration_seconds": 227,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b073",
   "source_generated_at": "2026-12-14T09:30:00Z"
 }

@@ -19,7 +19,7 @@
   "track_count": 10,
   "playable_track_count": 10,
   "talk_chapter_count": 5,
-  "clip_count": 0,
+  "clip_count": 4,
   "tracks": [
     {
       "track_index": 1,
@@ -99,7 +99,21 @@
         "Todoroki Hajime"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "XxCGp3FKseA",
+          "title": "【リグロス】脳漿炸裂ガールを完璧に歌い切る番長&平沢進の地球ネコをアカペラで歌うらでん【轟はじめ/儒烏風亭らでん/ホロライブ切り抜き】",
+          "channel_name": "ホロライブ切りトリch【VTuber切り抜き】",
+          "published_at": null,
+          "duration_seconds": 451,
+          "source_start_seconds": 1649,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 6,
@@ -224,7 +238,47 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "4p6UjshY9iI",
+      "title": "歌枠の合間のちょっとしたミスが可愛いはじめ番長【ホロライブ切り抜き/轟はじめ】",
+      "channel_name": "ばんきちゃ【ホロライブ 轟はじめ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 150,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "o8ov3rC0LPw",
+      "title": "【轟一】番長快嘴系列~演唱V家名曲\"脳漿炸裂ガール\"(雙字幕)🐧⚡【Hololive/ホロライブ/ReGLOSS/轟はじめ】 | 渣翻譯Vtuber | 歌曲翻譯剪輯",
+      "channel_name": "R.P.S. Channel",
+      "published_at": null,
+      "duration_seconds": 225,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "uAY9dnsQIZI",
+      "title": "자기 인삿말을 까먹어버린 프로 버튜버 하디몌!",
+      "channel_name": "뭄메이 물적분할",
+      "published_at": null,
+      "duration_seconds": 167,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b007",
   "source_generated_at": "2026-12-14T06:40:00Z"
 }

@@ -19,7 +19,7 @@
   "track_count": 9,
   "playable_track_count": 9,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 34,
   "tracks": [
     {
       "track_index": 1,
@@ -67,7 +67,21 @@
         "紫咲シオン"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "fYDBJiRYKBk",
+          "title": "【面白まとめ】タバコの話になると本音が出すぎるホロメンたちw【ぺこら/ころね/シオン/ラミィ/らでん/みこ/マリン/あくあ/ういママ/オリー/かなた/ルーナ姫/総集編】",
+          "channel_name": "ホロライブ切り抜きまとめ💫",
+          "published_at": null,
+          "duration_seconds": 3881,
+          "source_start_seconds": 3425,
+          "attach_type": "track",
+          "track_index": 3,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 4,
@@ -99,7 +113,47 @@
         "紫咲シオン"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "D08HpSyETes",
+          "title": "【紫咲シオン】シオンちゃんが歌う\"Ahoy!! 我ら宝鐘海賊団☆\"が可愛いすぎる【宝鐘マリン/ホロライブ切り抜き/hololive】",
+          "channel_name": "ホロライブ切り抜きSAI【Vtuber切り抜き】",
+          "published_at": null,
+          "duration_seconds": 304,
+          "source_start_seconds": 4715,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "YJfrcl8fUEc",
+          "title": "紫咲シオンが歌う「Ahoy!! 我ら宝鐘海賊団☆」",
+          "channel_name": "きりぬきまる",
+          "published_at": null,
+          "duration_seconds": 304,
+          "source_start_seconds": 4715,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "_eDfz2db2m0",
+          "title": "【Hololive/紫咲詩音】Ahoy!! 我ら紫咲海賊團☆(X【歌枠/中文字幕】【ホロライブ】",
+          "channel_name": "Hololive台灣應援烤肉屋",
+          "published_at": null,
+          "duration_seconds": 303,
+          "source_start_seconds": 4715,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 6,
@@ -163,7 +217,34 @@
         "紫咲シオン"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "XmV4aJPxZIU",
+          "title": "[Vtuber歌回剪輯]チューリングラブ_紫咲シオンX猫又おかゆ[中日字慕]",
+          "channel_name": "上吐下瀉翻譯組【救回來了】",
+          "published_at": null,
+          "duration_seconds": 226,
+          "source_start_seconds": 7862,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "twSHKouoASw",
+          "title": "【紫咲シオン】為了シオン獻上チューリングラブ的おかゆ 兩人的隔空合唱【vtuber歌枠/中日字幕】",
+          "channel_name": "島灰",
+          "published_at": null,
+          "duration_seconds": 230,
+          "source_start_seconds": 7862,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     }
   ],
   "talk_chapters": [
@@ -184,7 +265,372 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "0L8yuGCZQc4",
+      "title": "【紫咲シオン】「早く歌えって?うるせえ!!!」【ホロライブ 切り抜き】",
+      "channel_name": "はやこじ",
+      "published_at": null,
+      "duration_seconds": 33,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "6b8f2zCGnZM",
+      "title": "【悲報】紫咲シオンさん、高度なギャグを連発し、ダダスベリ。【ホロライブ/切り抜き】",
+      "channel_name": "【新】紫咲シオン 切り抜きちゃんねる",
+      "published_at": null,
+      "duration_seconds": 160,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "8FvChqtQUTA",
+      "title": "新曲の名前を考えるもパクリがとまらないキッズ【紫咲シオン/ホロライブ】",
+      "channel_name": "あてぃしの!【切り抜きちゃんねる】",
+      "published_at": null,
+      "duration_seconds": 175,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "A1bDLgMIyuQ",
+      "title": "【hololive中文】聽到小粥音源錄音而發花癡的小學生 【Hololive】【紫咲詩音/貓又小粥】",
+      "channel_name": "ブルーバードグゥイ",
+      "published_at": null,
+      "duration_seconds": 85,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "F3sFd_sCXlY",
+      "title": "小學生裁判官裁判觀眾的罪【紫咲シオン/紫咲詩音】【Hololive】【Vtuber中文】【自肥】",
+      "channel_name": "エリック上田【地脈の民】",
+      "published_at": null,
+      "duration_seconds": 188,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "HDYVA8jZiHs",
+      "title": "【ホロライブ切り抜き】おかゆからのメッセージに限界化するシオン【紫咲シオン/猫又おかゆ】",
+      "channel_name": "ホロライブ切り抜きヤマト",
+      "published_at": null,
+      "duration_seconds": 258,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "H_u5OW2AQRE",
+      "title": "Murasaki Shion - Reacts to Her Character in Hololive Alternative MV【ENG Sub/Hololive】",
+      "channel_name": "Vtube Tengoku",
+      "published_at": null,
+      "duration_seconds": 188,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "IajitHTS6q8",
+      "title": "開始30秒で爆笑させてくれる紫咲シオン【ホロライブ切り抜き】",
+      "channel_name": "はやこじ2nd",
+      "published_at": null,
+      "duration_seconds": 68,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "KRaZKGD3-Gc",
+      "title": "【vtuber中文】鹽貓貼貼 詩音決定要辦個結婚直播【紫咲シオン 】【猫又おかゆ 】",
+      "channel_name": "MinoとAlexの焼肉屋",
+      "published_at": null,
+      "duration_seconds": 197,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "N-8xhwyh3nA",
+      "title": "オリ曲のタイトルを考えるも何かのパクりになるシオン【紫咲シオン/ホロライブ/切り抜き】",
+      "channel_name": "ホロライブ研究所 / ホロライブ切り抜き",
+      "published_at": null,
+      "duration_seconds": 113,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "PHaNCBKyzOE",
+      "title": "同族嫌悪するキッズ【紫咲シオン/ホロライブ】",
+      "channel_name": "あてぃしの!【切り抜きちゃんねる】",
+      "published_at": null,
+      "duration_seconds": 95,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "QXqIirULh4E",
+      "title": "美容院に行こうとするリスナーにイジワルするキッズ【紫咲シオン/ホロライブ】",
+      "channel_name": "あてぃしの!【切り抜きちゃんねる】",
+      "published_at": null,
+      "duration_seconds": 65,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "RkF6pwBqGnw",
+      "title": "【ホロライブ切り抜き】『ホロライブ・オルタナティブ』を見たホロメンの感想まとめ【兎田ぺこら/さくらみこ/湊あくあ/不知火フレア/白銀ノエル/百鬼あやめ/紫咲シオン/雪花ラミィ/大空スバルなど】",
+      "channel_name": "ぺこ抜きチャンネル",
+      "published_at": null,
+      "duration_seconds": 749,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Rm1ktb-8evk",
+      "title": "最近の紫咲シオンの名･迷･珍シーンをまとめてみた【ホロライブ/切り抜き】",
+      "channel_name": "【新】紫咲シオン 切り抜きちゃんねる",
+      "published_at": null,
+      "duration_seconds": 306,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "VrbiOeilaVg",
+      "title": "Shion's Original Song, Do Not Steal",
+      "channel_name": "torisubs",
+      "published_at": null,
+      "duration_seconds": 143,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "f0dkF2MWYVQ",
+      "title": "【紫咲シオン】オリジナル曲のタイトルを考えるシオンちゃんかわいい【ホロライブ切り抜き】",
+      "channel_name": "ホロライブ切り抜き_VtuberVideos",
+      "published_at": null,
+      "duration_seconds": 129,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "i70wC-TQFIo",
+      "title": "【ホロライブ切り抜き】睡眠時間が短いリスナーをバケモン呼ばわりするシオン【紫咲シオン】",
+      "channel_name": "ホロライブ切り抜き/ホロ切り",
+      "published_at": null,
+      "duration_seconds": 97,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "lDF5UxA-_Ow",
+      "title": "【ENG Sub】Shion being extremely cute【Hololive】",
+      "channel_name": "holoyume - ホロ夢",
+      "published_at": null,
+      "duration_seconds": 14,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "lMYYY8rKzVE",
+      "title": "【塩がゆ結婚】いつまでも明日が来ないシオンとおかゆの結婚報告まとめ【猫又おかゆ/紫咲シオン/ホロライブ切り抜き】",
+      "channel_name": "たっくる【ズバッと切り抜き!猫又おかゆch 】",
+      "published_at": null,
+      "duration_seconds": 539,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "pCE-ArxaTcg",
+      "title": "ホロオルタを見て大絶賛する紫咲シオン【ホロライブ/切り抜き】",
+      "channel_name": "【新】紫咲シオン 切り抜きちゃんねる",
+      "published_at": null,
+      "duration_seconds": 182,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "pP0lU5sEJX8",
+      "title": "おかゆで自演デュエットしたあくあに対し無修正版でイチャつくシオン【紫咲シオン/猫又おかゆ/湊あくあ/ホロライブ切り抜き】",
+      "channel_name": "ホロライブ切り抜き/なめたけ",
+      "published_at": null,
+      "duration_seconds": 305,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "qhhU6s-ziXs",
+      "title": "【hololive/紫咲詩音】詩音對吸煙的一點看法【vtuber中文翻譯】",
+      "channel_name": "baru ばる",
+      "published_at": null,
+      "duration_seconds": 187,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "v9MUCLowudo",
+      "title": "自信満々にルフィのものまねをする紫咲シオンがめっちゃかわいい【ホロライブ切り抜き】",
+      "channel_name": "はやこじ2nd",
+      "published_at": null,
+      "duration_seconds": 59,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "vVXuAyEupQQ",
+      "title": "【2/20】ホロライブの昨日の見所まとめてみました【大空スバル・白銀ノエル・大神ミオ・天音かなた・白上フブキ・さくらみこ・兎田ぺこら・赤井はあと・獅白ぼたん・角巻わため/ホロライブ切り抜き】",
+      "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
+      "published_at": null,
+      "duration_seconds": 762,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "w2MiMn-f1NQ",
+      "title": "詩音對\"Hololive Alternative\"PV的反應【Hololive中文】",
+      "channel_name": "山寨猫 Copy Cat",
+      "published_at": null,
+      "duration_seconds": 181,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "wf5jmlapHr0",
+      "title": "【紫咲シオン】「うるせぇ!!!」 #Shorts",
+      "channel_name": "はやこじ",
+      "published_at": null,
+      "duration_seconds": 26,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "xs4c2zJQ5nU",
+      "title": "シオンちゃん渾身のダジャレまとめ【紫咲シオン/ホロライブ切り抜き】",
+      "channel_name": "Vを切り抜きマッスルゆびゆび",
+      "published_at": null,
+      "duration_seconds": 195,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "zjjQGZ2Ws34",
+      "title": "【vtuber中翻精華】詩音原創曲的名字(?)【紫咲詩音】",
+      "channel_name": "野生的全熟肉G / 野生のこんがり肉G",
+      "published_at": null,
+      "duration_seconds": 166,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b090",
   "source_generated_at": "2026-12-14T11:40:00Z"
 }

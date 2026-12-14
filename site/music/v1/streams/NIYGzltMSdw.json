@@ -19,7 +19,7 @@
   "track_count": 9,
   "playable_track_count": 9,
   "talk_chapter_count": 4,
-  "clip_count": 0,
+  "clip_count": 43,
   "tracks": [
     {
       "track_index": 1,
@@ -35,7 +35,34 @@
         "Otonose Kanade"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "4ZiK5sG_tsY",
+          "title": "ドライフラワー 【音乃瀬奏】#Artnose #音の勢 #hololive #regloss",
+          "channel_name": "Old gentleman's VT clip",
+          "published_at": null,
+          "duration_seconds": 56,
+          "source_start_seconds": 239,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "cGS1vt6_SLw",
+          "title": "【歌詞付き】ドライフラワー(Dried flower)・優里(yuuri)【音乃瀬奏/歌枠(2023/9/20)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 281,
+          "source_start_seconds": 239,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 2,
@@ -51,7 +78,21 @@
         "Otonose Kanade"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "Q36LDvA115I",
+          "title": "【歌詞付き】カタオモイ(kataomoi)・Aimer【音乃瀬奏/歌枠(2023/9/20)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 209,
+          "source_start_seconds": 777,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 3,
@@ -67,7 +108,21 @@
         "Otonose Kanade"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "oPRgvMOBKNQ",
+          "title": "【歌詞付き】別の人の彼女になったよ(Betsunohitonokanojoninattayo)・wacci【音乃瀬奏/歌枠(2023/9/20)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 303,
+          "source_start_seconds": 1185,
+          "attach_type": "track",
+          "track_index": 3,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 4,
@@ -83,7 +138,21 @@
         "Otonose Kanade"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "BqBCu8eLmcA",
+          "title": "【歌詞付き】真赤(makka)・My Hair is Bad【音乃瀬奏/歌枠(2023/9/20)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 211,
+          "source_start_seconds": 1717,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 5,
@@ -99,7 +168,21 @@
         "Otonose Kanade"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "hv769lBUjPQ",
+          "title": "【歌詞付き】瞬き(mabataki)・back number【音乃瀬奏/歌枠(2023/9/20)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 325,
+          "source_start_seconds": 2178,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 6,
@@ -115,7 +198,34 @@
         "Otonose Kanade"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "VP4yTi9sPQ4",
+          "title": "【Romaji lyrics】ニア(near)・夏代孝明(NatsushiroTakaaki)【OtonoseKanade/stream(2023/9/20)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 252,
+          "source_start_seconds": 2672,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "_f1tovKIDFU",
+          "title": "【音乃瀬奏】2023年11月までの4回「ニア / Near」まとめ",
+          "channel_name": "WiTo",
+          "published_at": null,
+          "duration_seconds": 948,
+          "source_start_seconds": 2672,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 7,
@@ -131,7 +241,21 @@
         "Otonose Kanade"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "OVR6udm953U",
+          "title": "【歌詞付き】アイネクライネ(Eine Kleine)・米津玄師(Yonezu Kenshi)【音乃瀬奏/歌枠(2023/9/20)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 300,
+          "source_start_seconds": 3415,
+          "attach_type": "track",
+          "track_index": 7,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 8,
@@ -200,7 +324,450 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "4NMbIchTArI",
+      "title": "【歌詞付き】daze・じん(jin)【音乃瀬奏/歌枠(2023/9/28)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 231,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "A8AAI1OK3kY",
+      "title": "【歌詞付き】瞬間ハートビート(Shunkan Heartbeat)・ReGLOSS【音乃瀬奏/歌枠(2023/9/28)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 210,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "C4uITlqrpa4",
+      "title": "오롤롤로로ㅗㄹ로롤【오토노세 카나데/홀로라이브】",
+      "channel_name": "팔루【홀로라이브 클립】",
+      "published_at": null,
+      "duration_seconds": 60,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "DXJPeggna88",
+      "title": "【歌詞付き】コネクト(connect)・ClariS【音乃瀬奏/歌枠(2023/9/28)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 268,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "EOqSiAQyC5k",
+      "title": "이사람은 그냥 숨길 생각이 없음;;;;; [홀로라이브 오토노세 카나데]",
+      "channel_name": "클립애호가 Clip Devotee",
+      "published_at": null,
+      "duration_seconds": 235,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "FjsmIeFslEY",
+      "title": "間違ってないよな!wwwwwww【音乃瀬奏】 #artnose #音の勢 #hololive #regloss",
+      "channel_name": "Old gentleman's VT clip",
+      "published_at": null,
+      "duration_seconds": 20,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "H4DhAiOWLoE",
+      "title": "【歌詞付き】光るなら(hikarunara)・Goose house【音乃瀬奏/歌枠(2023/9/28)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 250,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "IHPmX-DaO00",
+      "title": "【音乃瀬奏】やはりお前らをロボットだと思っている音乃瀬奏w #ホロライブ #ホロライブ切り抜き #音乃瀬奏 #ReGLOSS",
+      "channel_name": "リコーダー【音乃瀬奏切り抜きチャンネル】",
+      "published_at": null,
+      "duration_seconds": 108,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "L0nhDPXfBHA",
+      "title": "【ReGLOSS】She completely turns into a rubber chicken",
+      "channel_name": "ReGLOSS Daisuki Ch!",
+      "published_at": null,
+      "duration_seconds": 40,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "LwVFdTgbTik",
+      "title": "【歌詞付き】だから僕は音楽を辞めた(moonlight)・ヨルシカ(yorushika)【音乃瀬奏/歌枠(2023/9/20)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 248,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "NaV4iIEsg7Y",
+      "title": "카나데 흑역사 대방출",
+      "channel_name": "Anthi7💎",
+      "published_at": null,
+      "duration_seconds": 347,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "OjamsX_mU-o",
+      "title": "【歌詞付き】キラメキライダー☆(kirameki rider)・hololive IDOL PROJECT【音乃瀬奏/歌枠(2023/9/28)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 287,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "RR6jVUSlab0",
+      "title": "未だリスナーが人間である実感が湧かない音乃瀬奏【ホロライブ切り抜き】",
+      "channel_name": "Holocli Ch.-ほろくり-【ホロライブ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 305,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Rziq_qJSZRE",
+      "title": "奏醬原來也是失言王?!惹得觀眾生氣就慌到亂說話w【音乃瀬奏】【ReGLOSS】【hololiveDEV_IS】【Vtuber中文翻譯】",
+      "channel_name": "タク-ふーみ專門店",
+      "published_at": null,
+      "duration_seconds": 136,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "WyhdAZqP6Ng",
+      "title": "【音乃瀬奏🐔】歌詞をミスった結果歌詞に踊らされる音乃瀬奏w 【ヨルシカ/だから僕は音楽を辞めた】 #ホロライブ切り抜き #音乃瀬奏 #shorts",
+      "channel_name": "リコーダー【音乃瀬奏切り抜きチャンネル】",
+      "published_at": null,
+      "duration_seconds": 29,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "XP1y-YZSMkE",
+      "title": "【音乃瀬奏🐔】コメントがロボットだと思ってる音乃瀬奏w #ホロライブ切り抜き #音乃瀬奏",
+      "channel_name": "リコーダー【音乃瀬奏切り抜きチャンネル】",
+      "published_at": null,
+      "duration_seconds": 346,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "YZKaTB6cfCE",
+      "title": "【歌詞付き】雨とカプチーノ(Ame to Cappuccino)・ヨルシカ(yorushika)【音乃瀬奏/歌枠(2023/9/20)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 269,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "YaRpiwOpEF4",
+      "title": "Kanade Never Emotionally Recovered From This...",
+      "channel_name": "Hololive Clips",
+      "published_at": null,
+      "duration_seconds": 177,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ZC-sD0gzvU8",
+      "title": "【音乃瀬奏】やはりお前らをロボットだと思っている音乃瀬奏w #ホロライブ #ホロライブ切り抜き #音乃瀬奏 #ReGLOSS",
+      "channel_name": "リコーダー【音乃瀬奏切り抜きチャンネル】",
+      "published_at": null,
+      "duration_seconds": 96,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "c8_tHAdzlsE",
+      "title": "【歌詞付き】ギターと孤独と青い惑星(Guitar, Loneliness and Blue Planet)・結束バンド(kessokuband)【音乃瀬奏/歌枠(2023/9/28)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 230,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "cE4gKfZiCfI",
+      "title": "우리 나라가 어딘가요?",
+      "channel_name": "호소이누 Hosoinu",
+      "published_at": null,
+      "duration_seconds": 128,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "flItTEYtQKY",
+      "title": "【歌詞付き】プラチナ(platinum)・坂本真綾(Sakamoto Maaya)【音乃瀬奏/歌枠(2023/9/28)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 254,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "gjsSmChVvec",
+      "title": "범고래를 노리는 오토노세 카나데 [ 홀로라이브 ]",
+      "channel_name": "라플라스最強伝説🛸💜",
+      "published_at": null,
+      "duration_seconds": 130,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "gxG4cYQlgps",
+      "title": "【歌詞付き】ワールドイズマイン(World is Mine)・ryo(supercell)【音乃瀬奏/歌枠(2023/9/28)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 257,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "i7Umf33Gm0s",
+      "title": "【歌詞付き】天ノ弱(amanojyaku)・164【音乃瀬奏/歌枠(2023/9/28)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 188,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "p7nqVVuHHB4",
+      "title": "Momen kisah sedih Kanade dulu & fakta bukan orang Jepang? @OtonoseKanade",
+      "channel_name": "Yagami Kirizu Ch",
+      "published_at": null,
+      "duration_seconds": 346,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "s-Kr8e4kdJ4",
+      "title": "予想外のカミングアウトでみんなを驚かせるホロライブ新人Vtuber音乃瀬奏(おとのせかなで)【ホロライブ切り抜き】",
+      "channel_name": "はやこじ2nd",
+      "published_at": null,
+      "duration_seconds": 91,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "tPbjMjL83hY",
+      "title": "【歌詞付き】鱗(Uroko)・秦基博(HataMotohiro)【音乃瀬奏/歌枠(2023/9/28)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 325,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "tiAnAvcRWG4",
+      "title": "奏醬在講述自己的尷尬史時 從資訊中讓觀眾們推論出了國籍和年紀【音乃瀬奏】【hololive中文】",
+      "channel_name": "鯊魚的深海烤肉店",
+      "published_at": null,
+      "duration_seconds": 194,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "tzEFSwpRrBY",
+      "title": "그게 무슨 소리니 난츄콧타야... [홀로라이브 오토노세 카나데]",
+      "channel_name": "클립애호가 Clip Devotee",
+      "published_at": null,
+      "duration_seconds": 221,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "wFAUoJFCGdk",
+      "title": "Kande bingung penontoonya ternyata ga semua otaku【Otonose Kanade Clip】📎",
+      "channel_name": "VSI",
+      "published_at": null,
+      "duration_seconds": 146,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "wnhN8Mn7JFM",
+      "title": "Chat denies getting called \"Otaku\" by Kanade【Hololive/Eng sub】",
+      "channel_name": "Sushi Clips",
+      "published_at": null,
+      "duration_seconds": 72,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "yz-NKoaMB1s",
+      "title": "【2023年9月】音乃瀬奏がデビューした月の「リプレイ回数が最も多いシーン」まとめ【ホロライブ切り抜き/ReGLOSS/音乃瀬奏】 #ホロライブ切り抜き #音乃瀬奏",
+      "channel_name": "リコーダー【音乃瀬奏切り抜きチャンネル】",
+      "published_at": null,
+      "duration_seconds": 1014,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ziPghZCCIrA",
+      "title": "【音乃瀬奏🐔】面接で名曲を歌うも辛辣な言葉をかけられる音乃瀬奏w #ホロライブ切り抜き #音乃瀬奏",
+      "channel_name": "リコーダー【音乃瀬奏切り抜きチャンネル】",
+      "published_at": null,
+      "duration_seconds": 289,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b012",
   "source_generated_at": "2026-12-14T08:00:00Z"
 }

@@ -19,7 +19,7 @@
   "track_count": 14,
   "playable_track_count": 14,
   "talk_chapter_count": 3,
-  "clip_count": 0,
+  "clip_count": 3,
   "tracks": [
     {
       "track_index": 1,
@@ -179,7 +179,21 @@
         "Shirakami Fubuki"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "qAdV_P_vBxs",
+          "title": "Yagoo는 AKB48같은 아이돌회사를 꿈꿨다 - Heavy Rotation",
+          "channel_name": "GaHwaYang🍬(ガワヤン)",
+          "published_at": null,
+          "duration_seconds": 113,
+          "source_start_seconds": 3870,
+          "attach_type": "track",
+          "track_index": 10,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 11,
@@ -272,7 +286,34 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "U0ik45UsaLs",
+      "title": "Fubuki es una buena niña y censura sus malas palabras - Hololive",
+      "channel_name": "Waifus Virtuales para Todos",
+      "published_at": null,
+      "duration_seconds": 46,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "_aqgeX0MCpA",
+      "title": "Friend Fubuki sings Weather Hackers as she self-censors [Hololive]",
+      "channel_name": "Oboretai Writing ch.",
+      "published_at": null,
+      "duration_seconds": 79,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b077",
   "source_generated_at": "2026-12-14T09:50:00Z"
 }

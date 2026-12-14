@@ -19,7 +19,7 @@
   "track_count": 14,
   "playable_track_count": 14,
   "talk_chapter_count": 14,
-  "clip_count": 0,
+  "clip_count": 4,
   "tracks": [
     {
       "track_index": 1,
@@ -360,7 +360,60 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "118NnPDNK0k",
+      "title": "【HoloJP翻譯】當你被好友看到自己在情人節直播上的尷尬狗血劇www【不知火フレア / IRyS】",
+      "channel_name": "Yuuta Clip",
+      "published_at": null,
+      "duration_seconds": 134,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "PMLN3MtcxsU",
+      "title": "아이리스: 나는 BL을 좋아하지 않는다",
+      "channel_name": "Anthi7💎",
+      "published_at": null,
+      "duration_seconds": 228,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "iZxo0SpxKT4",
+      "title": "【ホロライブ切り抜き】急におじさん声の作り方について語り始めるIRySにツッコミを入れる不知火フレアw",
+      "channel_name": "初風",
+      "published_at": null,
+      "duration_seconds": 114,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "oZAqjSFAS-Y",
+      "title": "Shiitake IRyS says #11 [IRyS | Hololive English]",
+      "channel_name": "IRyStoClips",
+      "published_at": null,
+      "duration_seconds": 451,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b001",
   "source_generated_at": "2026-12-14T04:56:00Z"
 }

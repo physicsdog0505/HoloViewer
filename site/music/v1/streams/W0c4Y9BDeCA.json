@@ -19,7 +19,7 @@
   "track_count": 10,
   "playable_track_count": 10,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 7,
   "tracks": [
     {
       "track_index": 1,
@@ -35,7 +35,34 @@
         "Akai Haato"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "DeYlsWLg_zQ",
+          "title": "【左右聲道】心心和哈洽馬合唱的夜に駆ける!【赤井はあと】【赤井心】【中日字幕】",
+          "channel_name": "みらくる",
+          "published_at": null,
+          "duration_seconds": 266,
+          "source_start_seconds": 589,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "nifh1r2-TME",
+          "title": "【ホロライブ 】『夜に駆ける』歌ってみたメドレー【歌枠切り抜き】",
+          "channel_name": "ビーバー【Vtuber切り抜き】",
+          "published_at": null,
+          "duration_seconds": 3315,
+          "source_start_seconds": 589,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 2,
@@ -200,7 +227,73 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "0gno7PK3qBk",
+      "title": "【9/19】ホロライブの昨日の見所まとめてみました【常闇トワ・赤井はあと・獅白ぼたん・姫森ルーナ・白銀ノエル・潤羽るしあ・猫又おかゆ・雪花ラミィ・赤井はあと・姫森ルーナ】",
+      "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
+      "published_at": null,
+      "duration_seconds": 629,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "1xmOyzuJ0qs",
+      "title": "コラボのお誘いが嬉しくて泣いちゃうところからM-1優勝を目指す関係になったらしいはあちゃまとラミィちゃんまとめ【ホロライブ/赤井はあと/雪花ラミィ】",
+      "channel_name": "V切り抜き大王",
+      "published_at": null,
+      "duration_seconds": 896,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "U76WIyIcIa8",
+      "title": "【ENG SUB】Haachama talking about oversea fans【hololive】",
+      "channel_name": "BestScenes Vtuber",
+      "published_at": null,
+      "duration_seconds": 124,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "hHd6n-x7m9g",
+      "title": "Haato's emotional middle school memories",
+      "channel_name": "yamete kudasubs",
+      "published_at": null,
+      "duration_seconds": 442,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "mY3727OhBHU",
+      "title": "[Hololive][Holostars] Weekly Idol Behavior #13 Sept. 14 to Sept. 20 2020",
+      "channel_name": "Ponkotsu Subs",
+      "published_at": null,
+      "duration_seconds": 565,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b104",
   "source_generated_at": "2026-12-14T12:00:00Z"
 }

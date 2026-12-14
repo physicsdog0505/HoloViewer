@@ -19,7 +19,7 @@
   "track_count": 13,
   "playable_track_count": 13,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 6,
   "tracks": [
     {
       "track_index": 1,
@@ -248,7 +248,86 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "EkR3BUBKlLM",
+      "title": "【Hololive/Eng sub】Watame, do Poka-Poka Punches at viewers who don't say cute!【Tsunomaki Watame】",
+      "channel_name": "Sushi Clips",
+      "published_at": null,
+      "duration_seconds": 123,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "YjdaWTz3QWM",
+      "title": "【角巻わため】wink被觀眾吐嘈的角巻綿芽【vtuber中文翻譯】",
+      "channel_name": "無情烤肉中心",
+      "published_at": null,
+      "duration_seconds": 147,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "iQ4Poox6kgI",
+      "title": "[Hololive][Holostars] Weekly Highlights #5 Idols being Idols pt. 5",
+      "channel_name": "Ponkotsu Subs",
+      "published_at": null,
+      "duration_seconds": 353,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ogh3TpkjqZU",
+      "title": "【角巻わため】壮絶な過去を語り視聴者を泣かせてしまうわため【感動】",
+      "channel_name": "わための研究室",
+      "published_at": null,
+      "duration_seconds": 494,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "t15PH71-Duc",
+      "title": "【手描き】リスナーにぽかぽかパンチする角巻わため【ホロライブ 切り抜き】",
+      "channel_name": "ホロまっする",
+      "published_at": null,
+      "duration_seconds": 40,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "x8z10tTxCZM",
+      "title": "Watame do Poka Poka Punch to the viewer【Animated Hololive/Eng sub】【Tsunomaki Watame】",
+      "channel_name": "Hanabinuko",
+      "published_at": null,
+      "duration_seconds": 40,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b108",
   "source_generated_at": "2026-12-14T11:10:00Z"
 }

@@ -19,7 +19,7 @@
   "track_count": 16,
   "playable_track_count": 16,
   "talk_chapter_count": 8,
-  "clip_count": 0,
+  "clip_count": 23,
   "tracks": [
     {
       "track_index": 1,
@@ -99,7 +99,21 @@
         "Minato Aqua"
       ],
       "version_note": "1st verse only (一番だけ)",
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "i4ZcbwNh9zs",
+          "title": "Aqua sang Phony, is into Chima's cover nowadays and remember her SC to Chima 【Hololive/ENG Sub】",
+          "channel_name": "Hololive are Idols [TL]",
+          "published_at": null,
+          "duration_seconds": 264,
+          "source_start_seconds": 1775,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 6,
@@ -195,7 +209,21 @@
         "Minato Aqua"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "iI6g8qYENFU",
+          "title": "【中日字幕】少女レイ (Piano ver.)【湊あくあ/湊阿庫婭/Minato Aqua/ホロライブ/Hololive】【Vtuber 中文翻譯】",
+          "channel_name": "Fir3k0",
+          "published_at": null,
+          "duration_seconds": 309,
+          "source_start_seconds": 3782,
+          "attach_type": "track",
+          "track_index": 11,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 12,
@@ -344,7 +372,281 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "1ycEgla3vZc",
+      "title": "海外ニキに玉ねぎネコと呼ばれているあくあちゃん【湊あくあ/ホロライブ】",
+      "channel_name": "あてぃしの!【切り抜きちゃんねる】",
+      "published_at": null,
+      "duration_seconds": 249,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "23VKq3N5ZCk",
+      "title": "Aqua speed runs the SCs, when she realizes, it was time for HoloEN 2nd Gen debut 【Hololive/ENG Sub】",
+      "channel_name": "Hololive are Idols [TL]",
+      "published_at": null,
+      "duration_seconds": 127,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "28PH24ocNqQ",
+      "title": "發現要撞到En二期生初配信的洋蔥,用了最快的嘴速想要念完,最後還外帶一份親吻【湊阿庫婭】【Vtuber翻譯】",
+      "channel_name": "結城家的NEKO貓",
+      "published_at": null,
+      "duration_seconds": 112,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "4SGrn1dhPzo",
+      "title": "【ENG Sub】Aqua's PERFECT CUTE ENGLISH denying she's an ONION 【Hololive】",
+      "channel_name": "holoyume - ホロ夢",
+      "published_at": null,
+      "duration_seconds": 30,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "4Y9GPtGXE80",
+      "title": "最近海外ニキからの呼ばれ方が進化した湊あくあ【ホロライブ切り抜き/湊あくあ】",
+      "channel_name": "ホロライブ切り抜き物語【hololive clip】",
+      "published_at": null,
+      "duration_seconds": 81,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "5tFD8Y91Rhk",
+      "title": "逗貓日常~麥醬到洋蔥腳邊蹭蹭想要吃食物,遭到了主人的拒絕還被反吸了一口【湊阿庫婭】【Vtuber翻譯】",
+      "channel_name": "結城家的NEKO貓",
+      "published_at": null,
+      "duration_seconds": 111,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Bs6vOfjBQLM",
+      "title": "陽キャイベント(流しそうめん)をしても陰キャだと言われるあくあちゃん【湊あくあ/紫咲シオン/猫又おかゆ/あくしお/ホロライブ】",
+      "channel_name": "あてぃしの!【切り抜きちゃんねる】",
+      "published_at": null,
+      "duration_seconds": 82,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "CcRMoM3pHCM",
+      "title": "【湊あくあ】ホロメンのペットまとめ【ホロライブ/切り抜き】",
+      "channel_name": "ホロライブを切り抜くネコ / モネ",
+      "published_at": null,
+      "duration_seconds": 717,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "G-MXimcJYBk",
+      "title": "【紫咲シオン話あれこれ集】そうめんあくあ│東リベのススメ│2年越しの感謝│FF7にクソ○キ出現!?【湊あくあ/潤羽るしあ/不知火フレア/大空スバル/紫咲シオン/切り抜き】",
+      "channel_name": "【新】紫咲シオン 切り抜きちゃんねる",
+      "published_at": null,
+      "duration_seconds": 184,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "GEYCWbzl4RE",
+      "title": "久違的放上麥醬的照片,比較以前與現在的差別,結果說麥醬變胖子ww養肥她的是誰啊!!?【湊阿庫婭】【Vtuber翻譯】",
+      "channel_name": "結城家的NEKO貓",
+      "published_at": null,
+      "duration_seconds": 131,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "GoEqdTU_g8A",
+      "title": "Aqua found that overseas viewers call her \"Onyan\" [Hololive/Eng sub]",
+      "channel_name": "Sushi Clips",
+      "published_at": null,
+      "duration_seconds": 48,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "H9gebz7ABiE",
+      "title": "配信後もずっとチャット欄にいる湊あくあ",
+      "channel_name": "切り抜きすぎて",
+      "published_at": null,
+      "duration_seconds": 600,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "P2u58p4lwiM",
+      "title": "【8月第4週】今週のホロライブセンシティブまとめ【2021年8月22日(日)〜8月28日(土)】",
+      "channel_name": "Vつべの助かる切り抜き",
+      "published_at": null,
+      "duration_seconds": 717,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "RNu9amh9sB0",
+      "title": "A Nijisanji Vtuber was the only Vtuber whom Aqua ever sent superchat 【Nijisanji/Hololive】",
+      "channel_name": "Iroha Translation",
+      "published_at": null,
+      "duration_seconds": 48,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "RukKQM5BYac",
+      "title": "夏のエモさについて話すあくあちゃん【湊あくあ/ホロライブ】",
+      "channel_name": "あてぃしの!【切り抜きちゃんねる】",
+      "published_at": null,
+      "duration_seconds": 130,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Sz6yX7kGRms",
+      "title": "The difference between \"Onion\" and \"Onyan\"【Minato Aqua/Hololive/ENG Sub】",
+      "channel_name": "Hololive are Idols [TL]",
+      "published_at": null,
+      "duration_seconds": 87,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "atF39UROt-M",
+      "title": "Aqua's mother popularity just keep increasing 【Hololive/ENG Sub】",
+      "channel_name": "Hololive are Idols [TL]",
+      "published_at": null,
+      "duration_seconds": 57,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "bk6Vf2G_wGQ",
+      "title": "【hololive clip】Minato Aqua's too cute throwing kiss that solves all problems.【Eng sub】",
+      "channel_name": "hololive collection",
+      "published_at": null,
+      "duration_seconds": 107,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "bsn5PnsuXZA",
+      "title": "自信満々にクイズを出すあくあちゃん【湊あくあ/ホロライブ】",
+      "channel_name": "あてぃしの!【切り抜きちゃんねる】",
+      "published_at": null,
+      "duration_seconds": 82,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "iejVW1_pbD8",
+      "title": "仕事終わりに陽キャっぽい事をしても陰キャ扱いされるあくたん【ホロライブ切り抜き/湊あくあ】",
+      "channel_name": "ば一ちゃるこれくしょん",
+      "published_at": null,
+      "duration_seconds": 105,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "yAYz95nLuFY",
+      "title": "【湊あくあ】洋蔥發現海外大哥幫自己取了新的綽號 feat.5歲兒英文教室【Hololive精華/中文翻譯】【湊阿庫婭/Vtuber】",
+      "channel_name": "Nicholas",
+      "published_at": null,
+      "duration_seconds": 204,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b073",
   "source_generated_at": "2026-12-14T09:40:00Z"
 }

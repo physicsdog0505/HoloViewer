@@ -19,7 +19,7 @@
   "track_count": 5,
   "playable_track_count": 3,
   "talk_chapter_count": 5,
-  "clip_count": 0,
+  "clip_count": 2,
   "tracks": [
     {
       "track_index": 1,
@@ -144,7 +144,34 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "4B4qX71oD84",
+      "title": "AZKi先輩が本当にこの言葉言ったの?【ホロライブ切り抜き / 英語解説 / アーニャメルフィッサ】",
+      "channel_name": "がるぜん",
+      "published_at": null,
+      "duration_seconds": 262,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "scT8XSf5-pI",
+      "title": "【AZKi】AZKi 3D ~ ⚒ 【Hololive/3D】",
+      "channel_name": "Yamu Ch。やむ",
+      "published_at": null,
+      "duration_seconds": 427,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b112",
   "source_generated_at": "2026-12-14T11:42:00Z"
 }

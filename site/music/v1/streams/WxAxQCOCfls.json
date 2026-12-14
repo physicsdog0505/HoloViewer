@@ -19,7 +19,7 @@
   "track_count": 16,
   "playable_track_count": 16,
   "talk_chapter_count": 16,
-  "clip_count": 0,
+  "clip_count": 13,
   "tracks": [
     {
       "track_index": 1,
@@ -243,7 +243,47 @@
         "Minato Aqua"
       ],
       "version_note": "1コーラス",
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "GWeP5Ehiwpw",
+          "title": "Aqua's hiding her gaming addiction just like four years ago 【Hololive】",
+          "channel_name": "Sanest Tamanegi",
+          "published_at": null,
+          "duration_seconds": 184,
+          "source_start_seconds": 4563,
+          "attach_type": "track",
+          "track_index": 14,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "Wxz_fGHBa0Y",
+          "title": "Aqua tiene una dulce forma de prepararse antes de una canción dura. [Hololive Sub Español]",
+          "channel_name": "Genki Damas y mas. [Clips de Vtubers Diarios]",
+          "published_at": null,
+          "duration_seconds": 67,
+          "source_start_seconds": 4563,
+          "attach_type": "track",
+          "track_index": 14,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "riJmctwabPw",
+          "title": "【阿夸的煩惱】學會了一個人看電影的阿夸(^ρ^)/,但還是無法跨越一個人買爆米花的高牆...[Hololive 中文]",
+          "channel_name": "NaCl fish",
+          "published_at": null,
+          "duration_seconds": 433,
+          "source_start_seconds": 4563,
+          "attach_type": "track",
+          "track_index": 14,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 15,
@@ -408,7 +448,138 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "-md_hfPcl-8",
+      "title": "味を聞かれるとテンパって食べたい味を間違える陰キャの王w【ホロライブ/切り抜き】",
+      "channel_name": "名無し",
+      "published_at": null,
+      "duration_seconds": 304,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "1bUtjO_AOnE",
+      "title": "阿夸畢業紀念影片 最後的調色盤 #あくあ色ぱれっと 2020-2024【湊あくあ】【湊阿庫婭】【ホロライブ】【Hololive中文精華】",
+      "channel_name": "銀河翻譯Man[三個単推し]",
+      "published_at": null,
+      "duration_seconds": 281,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "4cqVndeazBY",
+      "title": "從沒試過一個人看電影? ...其實習慣了之後 一個人看也挺不錯的啊TAT【Hololive中文精華】【湊阿庫婭】",
+      "channel_name": "野生的全熟肉G / 野生のこんがり肉G",
+      "published_at": null,
+      "duration_seconds": 196,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "9PVjuumVcjA",
+      "title": "パルワールドの間に歌枠を挟んだことで、ARK廃人だった時と同じ事をしている事を知ってしまう湊あくあ【ホロライブ切り抜き】",
+      "channel_name": "ホロライブ切り抜き速報",
+      "published_at": null,
+      "duration_seconds": 251,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "INl61TAXBAU",
+      "title": "青のすみか - キタニタツヤ【湊あくあ】【歌回中文翻譯】",
+      "channel_name": "Fir3k0",
+      "published_at": null,
+      "duration_seconds": 197,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "UHKt-4EGxWc",
+      "title": "シオンちゃんのおかげでソロで映画館に行けるようになるも困ってる事がある湊あくあw【ホロライブ/切り抜き/紫咲シオン/あくしお】",
+      "channel_name": "VTuber速報",
+      "published_at": null,
+      "duration_seconds": 437,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "eYIuAHMZXXA",
+      "title": "Aqua try to sing Suisei's song Soiree [Minato Aqua Clip]",
+      "channel_name": "Still Onion TL",
+      "published_at": null,
+      "duration_seconds": 142,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "lPrlXxxQg38",
+      "title": "阿夸想去看鋼彈劇場版 被觀眾問到你沒有一起看的朋友 於是就說出了一個人去電影院的理由【湊あくあ/湊阿庫婭】【Hololive中文翻譯】",
+      "channel_name": "倫也君的烤肉生活【Hololive翻譯】",
+      "published_at": null,
+      "duration_seconds": 133,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "uCzTaTz0yh8",
+      "title": "くしゃみで全人類を救済しかけるあてぃし #shorts  #ホロライブ #湊あくあ #切り抜き  #切り抜きあくたん  #vtuber",
+      "channel_name": "あてぃしの!【切り抜きちゃんねる】",
+      "published_at": null,
+      "duration_seconds": 21,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ueEyhsiRjMY",
+      "title": "自分の胸を叩いて扇風機のアレをするあてぃし #shorts  #ホロライブ #湊あくあ #切り抜き  #切り抜きあくたん  #vtuber",
+      "channel_name": "あてぃしの!【切り抜きちゃんねる】",
+      "published_at": null,
+      "duration_seconds": 24,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b002",
   "source_generated_at": "2026-12-14T04:58:29Z"
 }

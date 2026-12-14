@@ -35,7 +35,7 @@
   "track_count": 14,
   "playable_track_count": 14,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 13,
   "tracks": [
     {
       "track_index": 1,
@@ -192,7 +192,21 @@
         "赤井はあと"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "KdJ8VbmjfL4",
+          "title": "強風オールバック😲 #shorts #kobo_kanaeru #storm",
+          "channel_name": "CuteCafe",
+          "published_at": null,
+          "duration_seconds": 6,
+          "source_start_seconds": 3380,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 10,
@@ -210,7 +224,34 @@
         "Mori Calliope"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "FSb3NW3M6dQ",
+          "title": "🎵 Mantra Hujan 中印尼歌詞【Kobo Kanaeru☔ x Mori Calliope💀 x Takanashi Kiara🐔】【hololive中文】",
+          "channel_name": "咖哩歐趴糖",
+          "published_at": null,
+          "duration_seconds": 88,
+          "source_start_seconds": 3634,
+          "attach_type": "track",
+          "track_index": 10,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "c-39AolvZNQ",
+          "title": "明明是兒子的生日,死神卻連一句話都不跟Kobo說…【Hololive中文 | Kobo Kanaeru | Mori Calliope | Takanashi Kiara】",
+          "channel_name": "東巴小熊與阿熊雙人烤肉組Little Kuma's Translations",
+          "published_at": null,
+          "duration_seconds": 83,
+          "source_start_seconds": 3634,
+          "attach_type": "track",
+          "track_index": 10,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 11,
@@ -299,7 +340,138 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "0Ct86KKkh7I",
+      "title": "Kobo Failed To Censor Haachama's Booba On Her Birthday Stream【Hololive】",
+      "channel_name": "Owlcean Ch.",
+      "published_at": null,
+      "duration_seconds": 125,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "33kqmYa1_ng",
+      "title": "Ketika Kobo lagi duet karaoke tapi harus sambil menyensor wkwk 🤣",
+      "channel_name": "imyu Ch",
+      "published_at": null,
+      "duration_seconds": 139,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "IzcKIJdpyfI",
+      "title": "Kobo cant stop screaming BAU BAU when singing with Fuwamoco !!!",
+      "channel_name": "Ninja Zombie ch",
+      "published_at": null,
+      "duration_seconds": 82,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "TImh8MojrV8",
+      "title": "𝗞𝗶𝗮𝗿𝗮 𝗿𝗲𝗮𝗰𝘁𝘀 𝘁𝗼 𝗞𝗼𝗯𝗼 𝗯𝗲𝗶𝗻𝗴 𝗺𝗮𝗱 𝗮𝘁 𝗖𝗮𝗹𝗹𝗶【HololiveEN】",
+      "channel_name": "smkTKJ",
+      "published_at": null,
+      "duration_seconds": 84,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "WYQXdg5z54M",
+      "title": "被經紀人提前警告卻還是遮不住哈洽馬胸部的Kobo【Hololive中文】",
+      "channel_name": "飛鼠工坊 Owlcean's Ratbirb【Hololive中文烤肉】",
+      "published_at": null,
+      "duration_seconds": 125,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "btlXBr4Cp4k",
+      "title": "藍藍兄妹的PPAP【hololive/HOLOSTARS中文翻譯丨Regis Altare丨Kobo Kanaeru】",
+      "channel_name": "SiBa",
+      "published_at": null,
+      "duration_seconds": 225,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "oj0ilOE-2xQ",
+      "title": "Kobo Kanaeru & Regis Altare - PPAP (Pen-Pineapple-Apple-Pen) [Kobo's Birthday 2023]",
+      "channel_name": "Rayzorexe",
+      "published_at": null,
+      "duration_seconds": 134,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "s0oLMhQDeTM",
+      "title": "PPAP - Kobo Kanaeru & Regis Altare (Ragus)",
+      "channel_name": "Chisei Ch.",
+      "published_at": null,
+      "duration_seconds": 164,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "tClAmyQR924",
+      "title": "Kerandoman Kobo Screaming + moshing nyanyi Unravel & nyuruh mel teriak jg [Kobo Kanaeru/Hololive ID]",
+      "channel_name": "Sekay Ch",
+      "published_at": null,
+      "duration_seconds": 131,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "znofNpfkZp0",
+      "title": "歌が始まる前に終わりそうになり、慌てふためくこぼかなえる【こぼ・かなえる/はあちゃま/ホロライブ切り抜き】",
+      "channel_name": "日々ホロライブ",
+      "published_at": null,
+      "duration_seconds": 247,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b006",
   "source_generated_at": "2026-12-14T06:00:00Z"
 }

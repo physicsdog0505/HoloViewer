@@ -19,7 +19,7 @@
   "track_count": 47,
   "playable_track_count": 47,
   "talk_chapter_count": 13,
-  "clip_count": 0,
+  "clip_count": 7,
   "tracks": [
     {
       "track_index": 1,
@@ -880,7 +880,99 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "7EBCDqi9CBM",
+      "title": "【歌詞付き】アイネクライネ(Eine Kleine)・米津玄師(Yonezu Kenshi)【虎金妃笑虎/縦型歌枠(2025/3/27)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 300,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "9ogJphlCNoI",
+      "title": "【歌詞付き】メランコリーキッチン(MelancholyKitchen)・米津玄師(YonezuKenshi)【虎金妃笑虎/縦型歌枠(2025/3/27)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 218,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "CG2I5NyUGCs",
+      "title": "【歌詞付き】魂のルフラン(TamashiinoRufuran)・高橋洋子(takahashiyoko)【虎金妃笑虎/縦型歌枠(2025/3/27)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 314,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Eg2akSJUCTg",
+      "title": "【歌詞付き】ドーナツホール(DONUT HOLE)・米津玄師(YonezuKenshi)【虎金妃笑虎/縦型歌枠(2025/3/27)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 205,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "H5OnnFNPnD0",
+      "title": "【歌詞付き】夜紛い(YoruMagai)・ヨルシカ(yorushika)【虎金妃笑虎/縦型歌枠(2025/3/27)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 211,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "NcTh24LERbE",
+      "title": "【歌詞付き】飛燕(Hien)・米津玄師(YonezuKenshi)【虎金妃笑虎/縦型歌枠(2025/3/27)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 240,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "YtCw4unvZf4",
+      "title": "【歌詞付き】エルマ(Elma)・ヨルシカ(yorushika)【虎金妃笑虎/縦型歌枠(2025/3/27)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 216,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "w2-b027",
   "source_generated_at": "2026-12-14T03:48:00Z"
 }

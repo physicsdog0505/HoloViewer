@@ -24,7 +24,7 @@
   "track_count": 6,
   "playable_track_count": 6,
   "talk_chapter_count": 0,
-  "clip_count": 0,
+  "clip_count": 7,
   "tracks": [
     {
       "track_index": 1,
@@ -81,7 +81,21 @@
         "沙花叉クロヱ"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "PIcsVxPOGTc",
+          "title": "ベテルギウス (Betelgeuse) - 優里【ホロウィッチ/宝鐘マリン/紫咲シオン/沙花叉クロヱ/holoWitch】【歌詞中文翻譯】",
+          "channel_name": "Fir3k0",
+          "published_at": null,
+          "duration_seconds": 232,
+          "source_start_seconds": 1104,
+          "attach_type": "track",
+          "track_index": 3,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 4,
@@ -102,7 +116,21 @@
         "沙花叉クロヱ"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "WKbAnTjje_E",
+          "title": "愛して愛して愛して (Love me, Love me, Love me) - Kikuo【ホロウィッチ/holoWitch】【歌詞中文翻譯】",
+          "channel_name": "Fir3k0",
+          "published_at": null,
+          "duration_seconds": 257,
+          "source_start_seconds": 1554,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 5,
@@ -148,7 +176,73 @@
     }
   ],
   "talk_chapters": [],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "C2zIAJ8S87A",
+      "title": "アドベンチャー (Adventure) - YOASOBI【ホロウィッチ/holoWitch】【歌詞中文翻譯】",
+      "channel_name": "Fir3k0",
+      "published_at": null,
+      "duration_seconds": 204,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Ue8tYFQSHr0",
+      "title": "【ホロGTA5日目まとめ】署長の何気ない一言でトラウマを思い出し脳を破壊される風真いろは【ホロライブ/切り抜き/さくらみこ/#gta /#holoGTA DAY5】",
+      "channel_name": "ちばちゃんねる【ホロライブ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 4382,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "_r4e0Ekoqss",
+      "title": "【面白まとめ83選】破天荒すぎる幼少期のホロメンまとめww[ホロライブ切り抜き/マリン船長/みこち/スバル/すいせい/かなた/ういママ/ミオ/すぅちゃん/フブキ/総集編】",
+      "channel_name": "ホロライブ切り抜きまとめ💫",
+      "published_at": null,
+      "duration_seconds": 5036,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "jgJCqQlfp50",
+      "title": "Thank you, Amane Kanata! 【Tribute MV】",
+      "channel_name": "Boubon Clipper Ch.",
+      "published_at": null,
+      "duration_seconds": 199,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "qvAdrH_-9xY",
+      "title": "最高のアニメーションでカッコ良すぎるホロメン達 #ホロウィッチ",
+      "channel_name": "推しが尊い【ホロライブ大好き】",
+      "published_at": null,
+      "duration_seconds": 60,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "w3-b010",
   "source_generated_at": "2026-12-14T04:07:00Z"
 }

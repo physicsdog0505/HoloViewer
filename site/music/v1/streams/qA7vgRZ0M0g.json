@@ -19,7 +19,7 @@
   "track_count": 13,
   "playable_track_count": 13,
   "talk_chapter_count": 3,
-  "clip_count": 0,
+  "clip_count": 13,
   "tracks": [
     {
       "track_index": 1,
@@ -227,7 +227,73 @@
         "Tsunomaki Watame"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "KVpM1_6xoRI",
+          "title": "わためいとに手を出したパチ●スだけは許せず、ブチギレる角巻わため【ホロライブ切り抜き】",
+          "channel_name": "ホロライブ切り抜き速報",
+          "published_at": null,
+          "duration_seconds": 97,
+          "source_start_seconds": 7291,
+          "attach_type": "track",
+          "track_index": 13,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "Kh4Y9b9zpho",
+          "title": "自分の配信を見返して、また感情が溢れちゃうわためぇ【角巻わため/ホロライブ切り抜き】",
+          "channel_name": "カットライブ / CutLive",
+          "published_at": null,
+          "duration_seconds": 78,
+          "source_start_seconds": 7291,
+          "attach_type": "track",
+          "track_index": 13,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "YOwOtkEmi74",
+          "title": "二次会に行こうとするわためいとを食べようとするわためぇ【角巻わため/ホロライブ切り抜き】",
+          "channel_name": "ほろホロ【ホロライブ切り抜き】",
+          "published_at": null,
+          "duration_seconds": 119,
+          "source_start_seconds": 7291,
+          "attach_type": "track",
+          "track_index": 13,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "kLpUnegXp8M",
+          "title": "【茶番】アンコール前に二次会に行こうとするわためいとを食べちゃうわためぇ【角巻わため/ホロライブ切り抜き】",
+          "channel_name": "カットライブ / CutLive",
+          "published_at": null,
+          "duration_seconds": 125,
+          "source_start_seconds": 7291,
+          "attach_type": "track",
+          "track_index": 13,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "n-Oz535EVhU",
+          "title": "【6/26】ホロライブの昨日の見所まとめてみました【夏色まつり・雪花ラミィ・常闇トワ・白上フブキ・戌神ころね・猫又おかゆ・桃鈴ねね・白銀ノエル・角巻わため/ホロライブ切り抜き】",
+          "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
+          "published_at": null,
+          "duration_seconds": 1018,
+          "source_start_seconds": 7291,
+          "attach_type": "track",
+          "track_index": 13,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     }
   ],
   "talk_chapters": [
@@ -256,7 +322,112 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "1-Tz2kNZPkc",
+      "title": "來到WNF第87回 綿芽終於學會了怎麼放ED..嗎?【hololive中文】【Vtuber精華】【角巻わため】【角卷綿芽】",
+      "channel_name": "角卷Hippo",
+      "published_at": null,
+      "duration_seconds": 112,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "6lgkL91djOI",
+      "title": "【RUS SUB】Ватамедзилла не съест тебя! Может быть...【Hololive JP】",
+      "channel_name": "Shrimp Subs",
+      "published_at": null,
+      "duration_seconds": 40,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "XqT_nvEwgAY",
+      "title": "被問到會不會原諒外遇...心胸廣闊的綿芽當...當然...欸?!【角巻わため】【角卷綿芽】【Vtuber中文翻譯】",
+      "channel_name": "タク-ふーみ專門店",
+      "published_at": null,
+      "duration_seconds": 96,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "bfIulhhXByY",
+      "title": "綿友一開場就要虐羊w明明一首歌都還沒唱www蠢萌羊還差點相信了(x【角巻わため】【角卷綿芽】【Vtuber中文翻譯】",
+      "channel_name": "タク-ふーみ專門店",
+      "published_at": null,
+      "duration_seconds": 82,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "f_aThEDuP94",
+      "title": "慣例的茶番再次不被捧場 憤怒的綿芽不但消滅了綿友還順手消滅了自己w【hololive中文】【Vtuber精華】【角巻わため】【角卷綿芽】",
+      "channel_name": "角卷Hippo",
+      "published_at": null,
+      "duration_seconds": 142,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "lEIZdvcWo7Y",
+      "title": "Watame noticed that her boobs looked very big during Noel's 3D Live concert [Hololive]",
+      "channel_name": "Sushi Clips",
+      "published_at": null,
+      "duration_seconds": 51,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "nQVj9zTHQ30",
+      "title": "超巨大羊吉拉出沒中~大家快逃啊!我留下墊後就好,要被吃掉了耶(〃∀〃)【角巻わため/Watame】【hololive/ホロライブ】【VTuber中文字幕】",
+      "channel_name": "偶像撿到槍【じぇんだうちゃん】翻訳切り抜き",
+      "published_at": null,
+      "duration_seconds": 82,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "w-pmJl_fhqk",
+      "title": "對著聊天室深情告白的時候PON了 出現了兩個綿芽的聲音!?【hololive中文】【Vtuber精華】【角巻わため】【角卷綿芽】",
+      "channel_name": "角卷Hippo",
+      "published_at": null,
+      "duration_seconds": 129,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b044",
   "source_generated_at": "2026-12-14T09:06:00Z"
 }

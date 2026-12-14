@@ -19,7 +19,7 @@
   "track_count": 13,
   "playable_track_count": 13,
   "talk_chapter_count": 10,
-  "clip_count": 0,
+  "clip_count": 10,
   "tracks": [
     {
       "track_index": 1,
@@ -51,7 +51,21 @@
         "Rindo Chihaya"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "2C45ChSP2rs",
+          "title": "【歌詞付き】嘘(uso)・シド(sid)【輪堂千速/歌枠(2025/5/31)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 205,
+          "source_start_seconds": 964,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 3,
@@ -115,7 +129,21 @@
         "Rindo Chihaya"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "hFeM0ksINd0",
+          "title": "【歌詞付き】IGNITE・藍井エイル(AoiEir)【輪堂千速/歌枠(2025/5/31)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 240,
+          "source_start_seconds": 2623,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 7,
@@ -131,7 +159,21 @@
         "Rindo Chihaya"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "zQvFqr-XsQw",
+          "title": "【歌詞付き】コネクト(connect)・ClariS【輪堂千速/歌枠(2025/5/31)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 267,
+          "source_start_seconds": 3185,
+          "attach_type": "track",
+          "track_index": 7,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 8,
@@ -147,7 +189,21 @@
         "Rindo Chihaya"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "SNQXb-NC_uI",
+          "title": "【歌詞付き】サムライハート(Some Like It Hot!!)・SPYAIR【輪堂千速/歌枠(2025/5/31)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 192,
+          "source_start_seconds": 3803,
+          "attach_type": "track",
+          "track_index": 8,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 9,
@@ -163,7 +219,21 @@
         "Rindo Chihaya"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "PUTv2pa8uzM",
+          "title": "【歌詞付き】怪物(Monster)・YOASOBI【輪堂千速/歌枠(2025/5/31)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 204,
+          "source_start_seconds": 4385,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 10,
@@ -195,7 +265,21 @@
         "Rindo Chihaya"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "EHyEcwRu79Y",
+          "title": "【歌詞付き】雫(Shizuku)・スキマスイッチ(SukimaSwitch)【輪堂千速/歌枠(2025/5/31)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 191,
+          "source_start_seconds": 5161,
+          "attach_type": "track",
+          "track_index": 11,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 12,
@@ -227,7 +311,21 @@
         "Rindo Chihaya"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "9e0esbdDRO0",
+          "title": "【歌詞付き】君の知らない物語(kiminoshiranaimonogatari)・supercell【輪堂千速/歌枠(2025/5/31)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 338,
+          "source_start_seconds": 6102,
+          "attach_type": "track",
+          "track_index": 13,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     }
   ],
   "talk_chapters": [
@@ -312,7 +410,47 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "D0JfJCjhcec",
+      "title": "【歌詞付き】名前のない怪物(Namae No Nai Kaibutsu)・EGOIST【輪堂千速/歌枠(2025/5/31)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 364,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Ramc8FkdnWA",
+      "title": "【歌詞付き】crossing field・LiSA【輪堂千速/歌枠(2025/5/31)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 250,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "xTVeE53TGrw",
+      "title": "【歌詞付き】Catch the Moment・LiSA【輪堂千速/歌枠(2025/5/31)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 282,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "w2-b020",
   "source_generated_at": "2026-12-14T02:20:00Z"
 }

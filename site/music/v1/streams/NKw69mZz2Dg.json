@@ -19,7 +19,7 @@
   "track_count": 9,
   "playable_track_count": 9,
   "talk_chapter_count": 6,
-  "clip_count": 0,
+  "clip_count": 10,
   "tracks": [
     {
       "track_index": 1,
@@ -163,7 +163,99 @@
         "白銀ノエル"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "-uvCwC0YTFE",
+          "title": "【Hololive JP】Kalau Noel Jadi Presiden, Negara Jadi Apa?【ID Sub】",
+          "channel_name": "Riansa",
+          "published_at": null,
+          "duration_seconds": 60,
+          "source_start_seconds": 3756,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "6CRReS3zkVM",
+          "title": "【白銀ノエル】當團長成為大總統,全國人民都要吃牛丼【Hololive中文】",
+          "channel_name": "白菜【はくさい】小烤肉攤",
+          "published_at": null,
+          "duration_seconds": 83,
+          "source_start_seconds": 3756,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "6aHnL0-PQWY",
+          "title": "What if danchou become a president? [Hololive ENG Sub - Shirogane Noel]",
+          "channel_name": "Virtualyzm",
+          "published_at": null,
+          "duration_seconds": 78,
+          "source_start_seconds": 3756,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "B92zD4vN1Z0",
+          "title": "【10/8】ホロライブの昨日の見所まとめてみました【アキロゼ・獅白ぼたん・常闇トワ・大神ミオ・ロボ子・天音かなた・兎田ぺこら・潤羽るしあ・白銀ノエル・大空スバル・湊あくあ/ホロライブ切り抜き】",
+          "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
+          "published_at": null,
+          "duration_seconds": 703,
+          "source_start_seconds": 3756,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "dpNRxmKN3YI",
+          "title": "[Hololive] Danchou loves Gyu-don so much! [Eng sub]",
+          "channel_name": "Kawaii VTuber [Hololive]",
+          "published_at": null,
+          "duration_seconds": 82,
+          "source_start_seconds": 3756,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "hqyCMhyQPzk",
+          "title": "【精華】辣個朗讀班的騎士唱了彗醬的天球 !【白銀ノエル  / 星街すいせい 】",
+          "channel_name": "星火(セイカ) Clip",
+          "published_at": null,
+          "duration_seconds": 21,
+          "source_start_seconds": 3756,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "xE85eInw4oI",
+          "title": "[Hololive] Noel said sensitive word not on purpose. [Eng sub]",
+          "channel_name": "Kawaii VTuber [Hololive]",
+          "published_at": null,
+          "duration_seconds": 51,
+          "source_start_seconds": 3756,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     }
   ],
   "talk_chapters": [
@@ -216,7 +308,47 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "0-qcmvjzaCc",
+      "title": "団長の歌ってくれた『ルミナス』が上手かった件【白銀ノエル】【歌枠切り抜き】",
+      "channel_name": "ビーバー【Vtuber切り抜き】",
+      "published_at": null,
+      "duration_seconds": 246,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ZB4TG5u8lOY",
+      "title": "단장의 대통령 공약[홀로 라이브/시로가네 노엘]",
+      "channel_name": "아큐라アキュラ",
+      "published_at": null,
+      "duration_seconds": 78,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "gn1HB9sN7Ts",
+      "title": "오네상구미의 실 부 프레지던트를 완전 편집으로!",
+      "channel_name": "엘새 エルセ",
+      "published_at": null,
+      "duration_seconds": 190,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b068",
   "source_generated_at": "2026-12-14T09:15:00Z"
 }

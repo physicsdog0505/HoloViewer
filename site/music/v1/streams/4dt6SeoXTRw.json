@@ -19,7 +19,7 @@
   "track_count": 26,
   "playable_track_count": 26,
   "talk_chapter_count": 3,
-  "clip_count": 0,
+  "clip_count": 4,
   "tracks": [
     {
       "track_index": 1,
@@ -435,7 +435,60 @@
         "Momosuzu Nene"
       ],
       "version_note": "片尾收播曲",
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "B8FRBUfprfU",
+          "title": "久しぶりに会った友人に言われた一言に落ち込むねねち【ホロライブ 桃鈴ねね 切り抜き】",
+          "channel_name": "セーブのつづき",
+          "published_at": null,
+          "duration_seconds": 118,
+          "source_start_seconds": 9799,
+          "attach_type": "track",
+          "track_index": 26,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "fPtFTKbIOXo",
+          "title": "最初は歌詞分けがちょっと違かったらしい 薔薇☆Dice 【 桃鈴ねね /  ホロライブ切り抜き 】",
+          "channel_name": "HOLO TSKR / Hololive Clips",
+          "published_at": null,
+          "duration_seconds": 40,
+          "source_start_seconds": 9799,
+          "attach_type": "track",
+          "track_index": 26,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "k0uW9ldINHw",
+          "title": "YouTubeをやる前のねねちしか知らない友達と話していたらいきなり衝撃的な一言を言われて驚愕してしまう【桃鈴ねね/ホロライブ/ホロライブ切り抜き】",
+          "channel_name": "ホロつべ(ホロライブ切り抜き)",
+          "published_at": null,
+          "duration_seconds": 99,
+          "source_start_seconds": 9799,
+          "attach_type": "track",
+          "track_index": 26,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "mNbdlkodA8w",
+          "title": "ぼっち・ざ・ろっく!をみたら過去を思い出してヘラちになる【 桃鈴ねね / ホロライブ切り抜き 】",
+          "channel_name": "HOLO TSKR / Hololive Clips",
+          "published_at": null,
+          "duration_seconds": 109,
+          "source_start_seconds": 9799,
+          "attach_type": "track",
+          "track_index": 26,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     }
   ],
   "talk_chapters": [

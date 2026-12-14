@@ -24,7 +24,7 @@
   "track_count": 11,
   "playable_track_count": 11,
   "talk_chapter_count": 4,
-  "clip_count": 0,
+  "clip_count": 20,
   "tracks": [
     {
       "track_index": 1,
@@ -40,7 +40,21 @@
         "角巻わため"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "dLnYaJfmI7w",
+          "title": "Unravel The Sheep",
+          "channel_name": "Mira",
+          "published_at": null,
+          "duration_seconds": 71,
+          "source_start_seconds": 310,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 2,
@@ -106,7 +120,47 @@
         "Nanashi Mumei"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "61-wgLoFEAI",
+          "title": "Thank you Mumei!",
+          "channel_name": "Boubon Clipper Ch.",
+          "published_at": null,
+          "duration_seconds": 259,
+          "source_start_seconds": 1512,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "HOg87PMFoZM",
+          "title": "mumei - 와타메 & 무메이 - 소장용. 4K 직캠 아님",
+          "channel_name": "뭄메이 물적분할",
+          "published_at": null,
+          "duration_seconds": 256,
+          "source_start_seconds": 1512,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "qYZF-YwsNu8",
+          "title": "Mumei's Highlights (as seen on HOLOTALK!)",
+          "channel_name": "LC_Clippen【Vtuber Clips】",
+          "published_at": null,
+          "duration_seconds": 379,
+          "source_start_seconds": 1512,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 6,
@@ -173,7 +227,21 @@
         "Moona Hoshinova"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "hznnme-OgbI",
+          "title": "[한글자막] 역대급 듀엣 High Tide [츠노마키 와타메 / 무나 호시노바]",
+          "channel_name": "도토리묵",
+          "published_at": null,
+          "duration_seconds": 213,
+          "source_start_seconds": 2566,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 10,
@@ -242,7 +310,203 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "-4spHTsfmVw",
+      "title": "주인장 또 뒤로 자빠지겠네",
+      "channel_name": "Blue Guppy Ch. 青グッピー",
+      "published_at": null,
+      "duration_seconds": 97,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "3DYoOoo_qEc",
+      "title": "ういママ、実はみこちのためにダンスをガチ特訓してた。【さくらみこ/ホロライブ切り抜き】",
+      "channel_name": "みこち切り抜き本舗【さくらみこ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 524,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "3JuagRbs9kQ",
+      "title": "Everlasting Soul - 角巻わため【Tsunomaki Watame /角卷綿芽】【歌詞中文翻譯】",
+      "channel_name": "Fir3k0",
+      "published_at": null,
+      "duration_seconds": 235,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "6GDs1Ey94cc",
+      "title": "名前のない怪物 - EGOIST【角巻わため/獅白ぼたん】【歌詞中文翻譯】",
+      "channel_name": "Fir3k0",
+      "published_at": null,
+      "duration_seconds": 353,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "6b0cOUUVcrE",
+      "title": "mumei - 七詩ムメイ【角巻わため/Nanashi Mumei】【歌詞中文翻譯】",
+      "channel_name": "Fir3k0",
+      "published_at": null,
+      "duration_seconds": 256,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "9Gyq3EDSv7A",
+      "title": "【歌詞付き】粛清!!ロリ神レクイエム☆(Syukusei!!LoligamiRequiem)・しぐれうい(shigureui)【角巻わため/しぐれうい/3DLive(2024/6/6)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 272,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "IhhwvnfsKlE",
+      "title": "都内のバーを貸し切り、角巻わための生誕祭ライブでドカ沸きするわためいとたち【#角巻わため生誕祭2024/ホロライブ切り抜き】",
+      "channel_name": "ホロライブ速報【切り抜きch】",
+      "published_at": null,
+      "duration_seconds": 860,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "JnHUR6nkkjE",
+      "title": "오늘만을 기다린 와타메 [ 홀로라이브 / 츠노마키 와타메 / 시구레 우이 ]",
+      "channel_name": "라플라스最強伝説🛸💜",
+      "published_at": null,
+      "duration_seconds": 84,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "OLz9stnWhPM",
+      "title": "【歌詞付き】こちら、幸福安心委員会です。・うたたP(UtatataP)【角巻わため/癒月ちょこ/姫森ルーナ/しぐれうい/3DLive(2024/6/6)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 275,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "PypPWf5bEtY",
+      "title": "ういママのファンが「空き缶」に昇格するもゴミと言うわため【角巻わため/ホロライブ切り抜き】",
+      "channel_name": "わための研究室",
+      "published_at": null,
+      "duration_seconds": 240,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ULOmeH7ry8Q",
+      "title": "找來羽衣媽媽就是為了這一刻阿!! 綿芽直接在本人面前大爆射!!【角卷綿芽/時雨羽衣】【hololive中文】【Vtuber精華】",
+      "channel_name": "角卷Hippo",
+      "published_at": null,
+      "duration_seconds": 91,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ekWtJH7EMMQ",
+      "title": "Watame reveals that she apologizes Ui-mama behind the scenes after shooting Ui Beam【Hololive】",
+      "channel_name": "Sushi Clips",
+      "published_at": null,
+      "duration_seconds": 130,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "qLmtTU60vsc",
+      "title": "雙視角|笨蛋組相繼搭上詭異電車、遇到異變時居然是同樣的反應..!?|Watame邊玩恐怖遊戲邊唱歌太可愛了吧♥|阿火反應很真實w【hololive精華】【Vtuber剪輯】【不知火フレア/角巻わため】",
+      "channel_name": "PM Park【Vtuber剪輯】",
+      "published_at": null,
+      "duration_seconds": 543,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "sQptL4qHZBI",
+      "title": "Howling - 大神ミオ【角巻わため/大神ミオ】【歌詞中文翻譯】",
+      "channel_name": "Fir3k0",
+      "published_at": null,
+      "duration_seconds": 232,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "tWQlgiLSPCQ",
+      "title": "High Tide - Moona Hoshinova【角巻わため/Moona Hoshinova】【歌詞中文翻譯】",
+      "channel_name": "Fir3k0",
+      "published_at": null,
+      "duration_seconds": 206,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "w3-b016",
   "source_generated_at": "2026-12-14T05:55:00Z"
 }

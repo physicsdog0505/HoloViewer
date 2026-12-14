@@ -19,7 +19,7 @@
   "track_count": 9,
   "playable_track_count": 9,
   "talk_chapter_count": 1,
-  "clip_count": 0,
+  "clip_count": 8,
   "tracks": [
     {
       "track_index": 1,
@@ -176,7 +176,112 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "BXNGu5nDqcQ",
+      "title": "카자마대가 스탬프를 사용하는 법",
+      "channel_name": "Chegoda",
+      "published_at": null,
+      "duration_seconds": 209,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "MGemOZ67j9Q",
+      "title": "Explanation of how to use Iroha's Hiragana/Katakana custom emoji【Hololive Clip/Iroha Kazama/holoX】",
+      "channel_name": "VRoom / Hololive Clips",
+      "published_at": null,
+      "duration_seconds": 49,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "WJezbh0FFKM",
+      "title": "メンバーシップスタンプを天才的な閃きで組み合わせるかざま隊現る!!【ホロライブ 切り抜き動画  風真いろは 】",
+      "channel_name": "ホロライブ切り抜き戦士",
+      "published_at": null,
+      "duration_seconds": 139,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "knshBgGc2xc",
+      "title": "何でも許したくなるような風真いろはの「ゆるしてねっ?」【切り抜き/ホロライブ】",
+      "channel_name": "ホロライブこれくしょん",
+      "published_at": null,
+      "duration_seconds": 25,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "p_daxXHnAaI",
+      "title": "카자마 멤버십 오픈 노래모음!",
+      "channel_name": "Chegoda",
+      "published_at": null,
+      "duration_seconds": 2141,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "sq9PxGpuH-o",
+      "title": "Trollean a Iroha con los emojis de su membresía.",
+      "channel_name": "F F Traducciones",
+      "published_at": null,
+      "duration_seconds": 101,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "wy8hYJX7W1U",
+      "title": "【vtuber中翻精華】用會員貼圖拼出了「忍忍」的風真隊【風真伊呂波】",
+      "channel_name": "野生的全熟肉G / 野生のこんがり肉G",
+      "published_at": null,
+      "duration_seconds": 136,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "xyhl-wIZ0cs",
+      "title": "早速メンバースタンプで遊び始める風真隊w【ホロライブ6期生切り抜き/風真いろは】",
+      "channel_name": "ホロライブ戦記【切り抜き】",
+      "published_at": null,
+      "duration_seconds": 258,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b060",
   "source_generated_at": "2026-12-14T10:30:00Z"
 }

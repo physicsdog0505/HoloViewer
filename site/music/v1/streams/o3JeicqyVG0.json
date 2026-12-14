@@ -25,7 +25,7 @@
   "track_count": 11,
   "playable_track_count": 11,
   "talk_chapter_count": 6,
-  "clip_count": 0,
+  "clip_count": 55,
   "tracks": [
     {
       "track_index": 1,
@@ -41,7 +41,21 @@
         "Inugami Korone"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "2Y4GhegVokg",
+          "title": "[Korone 4th anniversary]Hirefuse Gumindomo![Hololive/3DLive]",
+          "channel_name": "Hect / Hololive Clips[ENG & JP Sub]",
+          "published_at": null,
+          "duration_seconds": 188,
+          "source_start_seconds": 132,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 2,
@@ -142,7 +156,21 @@
         "Isao Taira"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "qNuR9qIpMFk",
+          "title": "[Korone 4th anniversary]Fukkatsu no Ideon(feat.TairaIsao)[Hololive/3DLive]",
+          "channel_name": "Hect / Hololive Clips[ENG & JP Sub]",
+          "published_at": null,
+          "duration_seconds": 95,
+          "source_start_seconds": 1852,
+          "attach_type": "track",
+          "track_index": 7,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 8,
@@ -159,7 +187,21 @@
         "Houshou Marine"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "c6tdrBZtIIs",
+          "title": "[Korone 4th anniversary]Sexy Sexy,(feat.Marine)[Hololive/3DLive]",
+          "channel_name": "Hect / Hololive Clips[ENG & JP Sub]",
+          "published_at": null,
+          "duration_seconds": 143,
+          "source_start_seconds": 2111,
+          "attach_type": "track",
+          "track_index": 8,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 9,
@@ -176,7 +218,34 @@
         "Ayunda Risu"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "NGgmOjM0SRI",
+          "title": "[Korone 4th anniversary]ALiCE&u(feat. Risu)[Hololive/3DLive]",
+          "channel_name": "Hect / Hololive Clips[ENG & JP Sub]",
+          "published_at": null,
+          "duration_seconds": 170,
+          "source_start_seconds": 2472,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "c_-yWIWLt1A",
+          "title": "如願與主推狗狗同台演唱的Risu,其實很羨慕被踩的ころねすきー…?【Hololive中文 | Ayunda Risu】",
+          "channel_name": "東巴小熊與阿熊雙人烤肉組Little Kuma's Translations",
+          "published_at": null,
+          "duration_seconds": 83,
+          "source_start_seconds": 2472,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 10,
@@ -193,7 +262,47 @@
         "Nekomata Okayu"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "3JD0yooJMS8",
+          "title": "[Korone 4th anniversary]Colorful(feat.Okayu)[Hololive/3DLive]",
+          "channel_name": "Hect / Hololive Clips[ENG & JP Sub]",
+          "published_at": null,
+          "duration_seconds": 206,
+          "source_start_seconds": 2920,
+          "attach_type": "track",
+          "track_index": 10,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "Pucw9eQrhlE",
+          "title": "劇場版カラフル【ホロライブ/切り抜き】",
+          "channel_name": "名無し",
+          "published_at": null,
+          "duration_seconds": 272,
+          "source_start_seconds": 2920,
+          "attach_type": "track",
+          "track_index": 10,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "dkAd_pttRCQ",
+          "title": "【おかころ】カラフル",
+          "channel_name": "ああがう_陳阿搞",
+          "published_at": null,
+          "duration_seconds": 295,
+          "source_start_seconds": 2920,
+          "attach_type": "track",
+          "track_index": 10,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 11,
@@ -209,7 +318,34 @@
         "Inugami Korone"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "PX93TWDsfJo",
+          "title": "彷彿夢回2021年,2023最熟悉的貓狗又草又甜,客串沁音出道四周年,這是小粥趁機偷抱的節奏嗎?總之我好了(*´∀`)~♥【戌神沁音/貓又小粥/おかころ/貓狗貼貼/沁粥貼貼/OkaKoro】",
+          "channel_name": "RainLove雨雨",
+          "published_at": null,
+          "duration_seconds": 227,
+          "source_start_seconds": 3516,
+          "attach_type": "track",
+          "track_index": 11,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "jAyw6U73BtI",
+          "title": "意料之外的嘉賓? 居然是狗狗主動要求邀請他的嗎?【Hololive中文精華】【戌神沁音】",
+          "channel_name": "野生的全熟肉G / 野生のこんがり肉G",
+          "published_at": null,
+          "duration_seconds": 165,
+          "source_start_seconds": 3516,
+          "attach_type": "track",
+          "track_index": 11,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     }
   ],
   "talk_chapters": [
@@ -262,7 +398,593 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "-VYAKgP_RPY",
+      "title": "Korone Couldn't Get Enough Of Debi's Cuteness 【Hololive / Eng Sub】#shorts",
+      "channel_name": "Ameki Ch. 【Hololive & Vtubers Clips 】",
+      "published_at": null,
+      "duration_seconds": 40,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "0EeuX-N8mfM",
+      "title": "てぇてぇ過ぎて痴話喧嘩やNTR事案が発生するおかころまとめ【猫又おかゆ/戌神ころね/ホロライブ切り抜き】",
+      "channel_name": "たっくる【ズバッと切り抜き!猫又おかゆch 】",
+      "published_at": null,
+      "duration_seconds": 525,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "2tM1Anf2I0c",
+      "title": "演唱會中的驚喜讓沁音直接愣在那邊還限界化w【Hololive 中文】【Vtuber中文】【戌神沁音】【戌神ころね】",
+      "channel_name": "哈酷納瑪塔塔",
+      "published_at": null,
+      "duration_seconds": 134,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "3a53ZKb2hgo",
+      "title": "Risu meets red birb Gumi【Hololive EN Sub】",
+      "channel_name": "Holy Coconut Clips",
+      "published_at": null,
+      "duration_seconds": 77,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "3m3gnvgY1hM",
+      "title": "Korone kick",
+      "channel_name": "ああがう_陳阿搞",
+      "published_at": null,
+      "duration_seconds": 10,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "4MbXCJ0FnfI",
+      "title": "ころねのライブに出演した感想とホロメンの3Dライブの特性を話す猫又おかゆ【ホロライブ/切り抜き】",
+      "channel_name": "VTuber速報",
+      "published_at": null,
+      "duration_seconds": 121,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "5UqvCtTICZE",
+      "title": "어떻게 얘를 안 사랑해요?",
+      "channel_name": "호소이누 Hosoinu",
+      "published_at": null,
+      "duration_seconds": 135,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "7ITTzFd1Uk8",
+      "title": "The Luckiest Korone's Fan! (Hololive)",
+      "channel_name": "Whatopia",
+      "published_at": null,
+      "duration_seconds": 58,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "8CDCvy0jBkI",
+      "title": "【戌神ころね/猫又おかゆ】おかころカラフルの完成度が高すぎる!【ホロライブ】#shorts",
+      "channel_name": "名無し",
+      "published_at": null,
+      "duration_seconds": 33,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "9Z77KT2-muI",
+      "title": "バーチャル世界にリアル人間が!!!たいらいさお【ホロライブ切り抜き/戌神ころね】#shorts",
+      "channel_name": "ホロロ",
+      "published_at": null,
+      "duration_seconds": 46,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "AsFtsXz3Dh4",
+      "title": "まさかのジバニャンからのお祝いメッセージにビックリし過ぎてリアクションが全く取れない戌神ころねw【切り抜き/ホロライブ】",
+      "channel_name": "ホロライブこれくしょん",
+      "published_at": null,
+      "duration_seconds": 132,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "BEbfpBFHKMM",
+      "title": "[Korone 4th anniversary]Matsuribayashi De Geragerapo[Hololive/3DLive]",
+      "channel_name": "Hect / Hololive Clips[ENG & JP Sub]",
+      "published_at": null,
+      "duration_seconds": 180,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "EMz_PulVnJk",
+      "title": "【#戌神ころね4周年】久違了三年終於連動的德比 與 狗狗在彩虹社的弟弟【HOLO中文翻譯/戌神ころね/戌神沁音】",
+      "channel_name": "ウルトラP的毛球烘焙屋",
+      "published_at": null,
+      "duration_seconds": 357,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "EnyCVCGdx6w",
+      "title": "初めて返す気になった「アレ」を受け取ってくれないリスナーに思わず本音が漏れてしまうころさん【 戌神ころね ホロライブ切り抜き】",
+      "channel_name": "ころね一択【戌神ころね切り抜きch】",
+      "published_at": null,
+      "duration_seconds": 188,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Hco8oBy-6RA",
+      "title": "We don't have enough Korone's dance in our life!!",
+      "channel_name": "Tama タマ - Hololive clipper",
+      "published_at": null,
+      "duration_seconds": 34,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "KI1pxJVg14c",
+      "title": "ふにゃふにゃなあくたんw【ホロライブ/切り抜き】",
+      "channel_name": "名無し",
+      "published_at": null,
+      "duration_seconds": 32,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "KeSmhlaCfV8",
+      "title": "Okayu and Korone rides a motorbike (Skit) together again on 3D live concert [Hololive Eng Sub]",
+      "channel_name": "PuniPuniClips",
+      "published_at": null,
+      "duration_seconds": 47,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "LS-dvN5brDg",
+      "title": "[Korone 4th anniversary]Tachiagariyo(feat.Debi)[Hololive/3DLive]",
+      "channel_name": "Hect / Hololive Clips[ENG & JP Sub]",
+      "published_at": null,
+      "duration_seconds": 207,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Ldv8OcPae4k",
+      "title": "【Hololive中文翻譯】不負眾望在出道4周年持續貼貼的OkaKoro 果然貓狗股是不滅的!!!超高糖分甜到爆表了",
+      "channel_name": "阿尼ch.【烤肉Man&VTyper】",
+      "published_at": null,
+      "duration_seconds": 316,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "M2V5My6cufU",
+      "title": "Todas las Veces que Jibanyan ha Aparecido en Directos de hololive (2024) | [hololive/Yo-kai Watch]",
+      "channel_name": "K-Capo2000, El Loro Más Gordo del Za Warudo 🦜🌍",
+      "published_at": null,
+      "duration_seconds": 1656,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "NSeiZtnV2hM",
+      "title": "홀로라이브 숏애니 2023 모음②",
+      "channel_name": "은시계 Silver Watch",
+      "published_at": null,
+      "duration_seconds": 641,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "OretLnl2ivU",
+      "title": "Okayu licking Korone as Tongue Dog",
+      "channel_name": "Bayu Hololive Clip",
+      "published_at": null,
+      "duration_seconds": 73,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "QPzIvER1BW4",
+      "title": "Risu is very happy to be able to sing with Korone【Hololive EN Sub】",
+      "channel_name": "Holy Coconut Clips",
+      "published_at": null,
+      "duration_seconds": 113,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "RDEwfyQrLlU",
+      "title": "[Korone 4th anniversary]HappyChildren[Hololive/3DLive]",
+      "channel_name": "Hect / Hololive Clips[ENG & JP Sub]",
+      "published_at": null,
+      "duration_seconds": 86,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "RHPKwofkZIM",
+      "title": "Korone's \"I'm Die, Thank You Forever\" From A Meme Quote To Being Part Of Her Original Song!",
+      "channel_name": "Just Egg-san",
+      "published_at": null,
+      "duration_seconds": 85,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "X5C97_7wkQA",
+      "title": "Korone is finally able to collab with Debi-chan in 3D live concert",
+      "channel_name": "Bayu Hololive Clip",
+      "published_at": null,
+      "duration_seconds": 64,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "XVRuiBIzgRs",
+      "title": "Korone's Cute Floppy Ears",
+      "channel_name": "Just Egg-san",
+      "published_at": null,
+      "duration_seconds": 44,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "YrCxA2fJPic",
+      "title": "Korone Gaslighted Koronesuki After Kicking Him 【Hololive / Eng Sub】",
+      "channel_name": "Ameki Ch. 【Hololive & Vtubers Clips 】",
+      "published_at": null,
+      "duration_seconds": 104,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "b8W4XT5dzD8",
+      "title": "久しぶりの共演でウキウキなころさんとマイペースでびちゃん【ホロライブ/にじさんじ/戌神ころね/でびでび・でびる/切り抜き】",
+      "channel_name": "おまめくん",
+      "published_at": null,
+      "duration_seconds": 102,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "bWOumAEDUYU",
+      "title": "観てる人皆を驚かせたころさん4周年記念ライブのゲストとのデュエットがアツ過ぎる【ホロライブ/戌神ころね/切り抜き】",
+      "channel_name": "ホロライブ戦記【切り抜き】",
+      "published_at": null,
+      "duration_seconds": 245,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "dN5UoGZuKBU",
+      "title": "Korone and Okayu rides a motorbike together again on 3D live concert",
+      "channel_name": "Bayu Hololive Clip",
+      "published_at": null,
+      "duration_seconds": 85,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "egzJIqUKquY",
+      "title": "Korone asked who kicked Koronesuki when it was actually Korone who did it",
+      "channel_name": "Bayu Hololive Clip",
+      "published_at": null,
+      "duration_seconds": 124,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "fe1MCc7mZs4",
+      "title": "Miko, Korone & Watame Should Make A Hololive JP Rap Group!",
+      "channel_name": "Just Egg-san",
+      "published_at": null,
+      "duration_seconds": 149,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ftg2mhffDHI",
+      "title": "Okayu licking Korone as a tongue dog[Hololive/OkaKoro/3DLive]",
+      "channel_name": "Hect / Hololive Clips[ENG & JP Sub]",
+      "published_at": null,
+      "duration_seconds": 188,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "i2cKmD9x1I4",
+      "title": "しあわせなきもちにしてくれる 戌神ころね#shorts",
+      "channel_name": "【ホロライブ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 57,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "iGck0I4b3L4",
+      "title": "\"i'm die thank you forever\" [홀로라이브/아윤다 리스/이누가미 코로네]",
+      "channel_name": "은시계 Silver Watch",
+      "published_at": null,
+      "duration_seconds": 32,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "lL1Ml-IwjWI",
+      "title": "[Korone 4th anniversary]Dance deBakoon!(feat.Pekora/Kanata)[Hololive/3DLive]",
+      "channel_name": "Hect / Hololive Clips[ENG & JP Sub]",
+      "published_at": null,
+      "duration_seconds": 115,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "mBsxo_GlOEs",
+      "title": "【4/13】ホロライブの昨日の見所まとめてみました【ラプラス・宝鐘マリン・天音かなた・戌神ころね・白上フブキ・常闇トワ・大空スバル・ときのそら・兎田ぺこら・獅白ぼたん・百鬼あやめ/ホロライブ切り抜き】",
+      "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
+      "published_at": null,
+      "duration_seconds": 1576,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "oycoi1_9EH0",
+      "title": "Korone gets healed by the way Debi-chan walks on the stage [Hololive Eng Sub]",
+      "channel_name": "PuniPuniClips",
+      "published_at": null,
+      "duration_seconds": 57,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "t5LntPnk6bw",
+      "title": "【#戌神ころね4周年】狗狗四週年LIVE回顧! 切YUBI秀竟都是營運的主意!?【HOLO中文翻譯/戌神ころね/戌神沁音】",
+      "channel_name": "ウルトラP的毛球烘焙屋",
+      "published_at": null,
+      "duration_seconds": 420,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "uSGxjQEQeh0",
+      "title": "Korone Singing English Songs Development [2020-23]",
+      "channel_name": "Just Egg-san",
+      "published_at": null,
+      "duration_seconds": 109,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "xOYjhCcePHQ",
+      "title": "Korone Sings & Learns Indonesian Development [ 2021-2023 ]",
+      "channel_name": "Just Egg-san",
+      "published_at": null,
+      "duration_seconds": 268,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ykO2doTt6OY",
+      "title": "[Korone 4th anniversary]Galactic whirlwind briger(feat.TairaIsao)[Hololive/3DLive]",
+      "channel_name": "Hect / Hololive Clips[ENG & JP Sub]",
+      "published_at": null,
+      "duration_seconds": 121,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "zfAdK0O31j0",
+      "title": "Korone collabs with Anime Song singer \"Taira Isao\" [Hololive Eng Sub]",
+      "channel_name": "PuniPuniClips",
+      "published_at": null,
+      "duration_seconds": 78,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "zhd_WS7Z9eg",
+      "title": "Korone, Pekora & Kanata's Amazing Dance Moves",
+      "channel_name": "Just Egg-san",
+      "published_at": null,
+      "duration_seconds": 98,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b023",
   "source_generated_at": "2026-12-14T10:15:00Z"
 }

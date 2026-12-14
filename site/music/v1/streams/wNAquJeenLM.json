@@ -19,7 +19,7 @@
   "track_count": 11,
   "playable_track_count": 11,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 15,
   "tracks": [
     {
       "track_index": 1,
@@ -35,7 +35,21 @@
         "Amane Kanata"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "q4iCVqBAgbw",
+          "title": "彼方說米津玄師的「KICK BACK」歌詞..跟20年前的早安少女組的歌曲有某種關聯性...【天音彼方】【Vtuber精華】 【hololive中文】",
+          "channel_name": "角卷綿羊x赤井心豚牧場",
+          "published_at": null,
+          "duration_seconds": 80,
+          "source_start_seconds": 371,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 2,
@@ -51,7 +65,21 @@
         "Amane Kanata"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "mpEQg0EHvmk",
+          "title": "イケボになりがちミックスナッツ【ホロライブ】#shors",
+          "channel_name": "名無し",
+          "published_at": null,
+          "duration_seconds": 37,
+          "source_start_seconds": 776,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 3,
@@ -99,7 +127,34 @@
         "Amane Kanata"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "sK_ITBMQtx8",
+          "title": "天音かなたが歌う「ギターと孤独と蒼い惑星/結束バンド」",
+          "channel_name": "ホロライブ切り抜き太郎",
+          "published_at": null,
+          "duration_seconds": 45,
+          "source_start_seconds": 1464,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "wmk4SXVzkTw",
+          "title": "ギターと孤独と蒼い惑星 - 結束バンド【天音かなた/天音彼方/Amane Kanata】【歌詞中文翻譯/中日字幕】",
+          "channel_name": "Fir3k0",
+          "published_at": null,
+          "duration_seconds": 230,
+          "source_start_seconds": 1464,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 6,
@@ -147,7 +202,34 @@
         "Amane Kanata"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "fEDGRxqokPA",
+          "title": "【手描き】 -リルビ-が可愛いロボ子さんとかなた 【ロボ子さん/天音かなた/ホロライブ/hololive/切り抜き】",
+          "channel_name": "Nana82",
+          "published_at": null,
+          "duration_seconds": 43,
+          "source_start_seconds": 2268,
+          "attach_type": "track",
+          "track_index": 8,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "yTRMIy2dFOM",
+          "title": "【手描き】 -リルビ-が可愛いロボ子さんとかなた 【ロボ子さん/天音かなた/ホロライブ/hololive/切り抜き】#shorts",
+          "channel_name": "Nana82",
+          "published_at": null,
+          "duration_seconds": 38,
+          "source_start_seconds": 2268,
+          "attach_type": "track",
+          "track_index": 8,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 9,
@@ -216,7 +298,125 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "4yTc6gxB00k",
+      "title": "Kanata ALMOST Exposed Her Age【Amane Kanata】【Hololive】#shorts #hololive",
+      "channel_name": "Gorira Ch.",
+      "published_at": null,
+      "duration_seconds": 16,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Ahtct0e_g2g",
+      "title": "小学生の時にひぐらしで感動して泣いたかなたそ、アラサー疑惑が浮上するw【ホロライブ切り抜き/天音かなた】",
+      "channel_name": "ば一ちゃるこれくしょん",
+      "published_at": null,
+      "duration_seconds": 108,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "EomqOQLb4ZU",
+      "title": "【1/31】ホロライブの昨日の見所まとめてみました【天音かなた・常闇トワ・桃鈴ねね・鷹嶺ルイ・ロボ子・戌神ころね・風真いろは・博衣こより・兎田ぺこら・百鬼あやめ・角巻わため/ホロライブ切り抜き】",
+      "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
+      "published_at": null,
+      "duration_seconds": 1317,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "IYx_pgJxj8s",
+      "title": "시청자의 연령 트랩 (홀로라이브 / 아마네 카나타)",
+      "channel_name": "로딩",
+      "published_at": null,
+      "duration_seconds": 155,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Ksb1z1OPhwY",
+      "title": "카나타한테 노래를 빼앗긴 로보코",
+      "channel_name": "레잔의 홀로클립",
+      "published_at": null,
+      "duration_seconds": 111,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "S5YyF-ROtOk",
+      "title": "【ホロメンとあの頃に戻れる】懐メロシリーズ・Part4〈02年・03年〉",
+      "channel_name": "ホロライブゲーマーズ【切り抜き】",
+      "published_at": null,
+      "duration_seconds": 7434,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "bAsJgg2gCAM",
+      "title": "年齢トラップに引っ掛かるかなたそ【天音かなた 切り抜き/ホロライブ 切り抜き】",
+      "channel_name": "【ホロライブ】毎日ホワリたい",
+      "published_at": null,
+      "duration_seconds": 30,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "xcTyWa_6rnQ",
+      "title": "年齢トラップに引っ掛かりアラフォー説が出るかなたんw【ホロライブ切り抜き/天音かなた】",
+      "channel_name": "ホロライブ切り抜きCH・ゆにーん",
+      "published_at": null,
+      "duration_seconds": 128,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ywH3OF9DnU8",
+      "title": "年齢トラップがきっかけでかなたんへの愛を試されるへい民【ホロライブ切り抜き/天音かなた】",
+      "channel_name": "★切り抜きかなたん★",
+      "published_at": null,
+      "duration_seconds": 143,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b028",
   "source_generated_at": "2026-12-14T11:00:00Z"
 }

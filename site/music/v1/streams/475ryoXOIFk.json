@@ -19,7 +19,7 @@
   "track_count": 10,
   "playable_track_count": 10,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 16,
   "tracks": [
     {
       "track_index": 1,
@@ -35,7 +35,21 @@
         "Nakiri Ayame"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "km1pUwzGdbY",
+          "title": "【百鬼あやめ】I am【歌枠/中文字幕】",
+          "channel_name": "Claudia Li [Holo翻譯站]",
+          "published_at": null,
+          "duration_seconds": 280,
+          "source_start_seconds": 851,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 2,
@@ -51,7 +65,21 @@
         "Nakiri Ayame"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "wL3X21zaNVQ",
+          "title": "【百鬼あやめ】Grip!【歌枠/中文字幕】",
+          "channel_name": "Claudia Li [Holo翻譯站]",
+          "published_at": null,
+          "duration_seconds": 293,
+          "source_start_seconds": 1444,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 3,
@@ -67,7 +95,47 @@
         "Nakiri Ayame"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "gmt7YHCIRr0",
+          "title": "[Vtuber歌回]夢幻聯動,久違的Snow Halation!(百鬼綾目)",
+          "channel_name": "羽月的行動烤肉攤",
+          "published_at": null,
+          "duration_seconds": 259,
+          "source_start_seconds": 2090,
+          "attach_type": "track",
+          "track_index": 3,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "r5ezLraFrto",
+          "title": "Nakiri Ayame (百鬼あやめ) - Snow Halation (V3) - [ENG/Lyrics SUB]",
+          "channel_name": "Kitira",
+          "published_at": null,
+          "duration_seconds": 232,
+          "source_start_seconds": 2090,
+          "attach_type": "track",
+          "track_index": 3,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "xsnh8dQPg48",
+          "title": "【百鬼あやめ】Snow Halation-μ's『中日字幕』",
+          "channel_name": "阿冷アレイ",
+          "published_at": null,
+          "duration_seconds": 252,
+          "source_start_seconds": 2090,
+          "attach_type": "track",
+          "track_index": 3,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 4,
@@ -83,7 +151,21 @@
         "Nakiri Ayame"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "78-KAXIxRzM",
+          "title": "【百鬼あやめ】Lemon【歌枠/中文字幕】",
+          "channel_name": "Claudia Li [Holo翻譯站]",
+          "published_at": null,
+          "duration_seconds": 255,
+          "source_start_seconds": 2580,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 5,
@@ -99,7 +181,21 @@
         "Nakiri Ayame"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "kmlQZwbpNyU",
+          "title": "【やりません】お嬢が歌う\"バラライカ\"がかわ余すぎる【百鬼あやめ/ホロライブ (hololive)】",
+          "channel_name": "ホロライブ切り抜きSAI【Vtuber切り抜き】",
+          "published_at": null,
+          "duration_seconds": 217,
+          "source_start_seconds": 2988,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 6,
@@ -131,7 +227,21 @@
         "Nakiri Ayame"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "8Cs4hiyVqws",
+          "title": "【百鬼あやめ】Christmas Song/クリスマスソング【歌枠/中文字幕】",
+          "channel_name": "Claudia Li [Holo翻譯站]",
+          "published_at": null,
+          "duration_seconds": 340,
+          "source_start_seconds": 4184,
+          "attach_type": "track",
+          "track_index": 7,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 8,
@@ -200,7 +310,112 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "1DxJoblac-s",
+      "title": "【百鬼あやめ】響起光之美少女的主題曲,在電腦前邊唱邊跳舞的早口阿宅",
+      "channel_name": "無切梨グミ【御奈加板威】",
+      "published_at": null,
+      "duration_seconds": 351,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "2UY0d1zO-3s",
+      "title": "ついに決定した船長とお嬢のコラボ+おまけ【宝鐘マリン/百鬼あやめ】",
+      "channel_name": "きりぬきまる",
+      "published_at": null,
+      "duration_seconds": 275,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "4AIR7iUeQCM",
+      "title": "Nakiri Ayame sings Togetsukyou ~Kimi Omou~",
+      "channel_name": "Hololive Clips",
+      "published_at": null,
+      "duration_seconds": 238,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "O_necOFTxTI",
+      "title": "【余不是宅】跟人類大人聊自己最喜歡作品的宅宅鬼神",
+      "channel_name": "無切梨グミ【御奈加板威】",
+      "published_at": null,
+      "duration_seconds": 125,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "_fkUx8Ptumk",
+      "title": "【ホロライブ/百鬼あやめ】リスナーに○○○○オタクであることを打ち明けるお嬢",
+      "channel_name": "百鬼あやめ切り抜きCh",
+      "published_at": null,
+      "duration_seconds": 121,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "_ksr0l5RtQM",
+      "title": "【おジャ魔女どれみ】が好きすぎて魔法を詠唱するすいちゃん※お嬢の歌付き【ホロライブ切り抜き/星街すいせい/百鬼あやめ】 #hololive #ホロライブ切り抜き",
+      "channel_name": "のんびりホロぴっく【ホロライブ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 27,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "quMSePOKXeY",
+      "title": "【ホロライブ/百鬼あやめ】お嬢と鬼滅メンバーのやりとりをまとめてみた。",
+      "channel_name": "百鬼あやめ切り抜きCh",
+      "published_at": null,
+      "duration_seconds": 158,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ziM1vu9PMQQ",
+      "title": "ノエルとデートしたことを報告するも、力尽きてへにゃへにゃになるあやめちゃん【百鬼あやめ/ホロライブ切り抜き】",
+      "channel_name": "あかりんきりぬき部",
+      "published_at": null,
+      "duration_seconds": 347,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b097",
   "source_generated_at": "2026-12-14T10:50:00Z"
 }

@@ -20,7 +20,7 @@
   "track_count": 14,
   "playable_track_count": 14,
   "talk_chapter_count": 3,
-  "clip_count": 0,
+  "clip_count": 6,
   "tracks": [
     {
       "track_index": 1,
@@ -245,7 +245,86 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "-6mG9O6SssA",
+      "title": "【フレパトオフ】酔っぱらい悪魔とエルフによる「めざせピカチュウマスター」【不知火フレア/周防パトラ】",
+      "channel_name": "ERAN",
+      "published_at": null,
+      "duration_seconds": 87,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "F_VfO2eOMVQ",
+      "title": "【周防パトラ】娃娃音酒醉又撞車的惡魔你喜歡嗎【不知火フレア】",
+      "channel_name": "秋元カイ",
+      "published_at": null,
+      "duration_seconds": 204,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Q5emFacX2C0",
+      "title": "【10/30】ホロライブの昨日の見所まとめてみました【白上フブキ・天音かなた・桃鈴ねね・赤井はあと・兎田ぺこら・大空スバル・大神ミオ・雪花ラミィ・宝鐘マリン・不知火フレア・尾丸ポルカ】",
+      "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
+      "published_at": null,
+      "duration_seconds": 711,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ZGIwJy1KbnQ",
+      "title": "【ホロライブ】カオス過ぎるフレパトのよっぱっぱお歌枠【ハニーストラップ】",
+      "channel_name": "TaGの推し事部屋",
+      "published_at": null,
+      "duration_seconds": 368,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "gWGGl4UbgV8",
+      "title": "衝撃の事件に見舞われたぺこらを心配?するパトラとフレア【兎田ぺこら/周防パトラ/不知火フレア】【ホロライブ切り抜き】",
+      "channel_name": "24時間ホロライブ応援宣言!【ファンメイドの非公式切り抜きチャンネル】",
+      "published_at": null,
+      "duration_seconds": 363,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "m2nHObJAQbY",
+      "title": "【周防パトラ】酒醉パトA夢毀童年系列【不知火フレア】",
+      "channel_name": "秋元カイ",
+      "published_at": null,
+      "duration_seconds": 176,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b101",
   "source_generated_at": "2026-12-14T11:10:00Z"
 }

@@ -19,7 +19,7 @@
   "track_count": 10,
   "playable_track_count": 10,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 12,
   "tracks": [
     {
       "track_index": 1,
@@ -179,7 +179,86 @@
         "獅白ぼたん"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "7d_6S83BkGw",
+          "title": "Ботан поет опенинг \"Сейлор Мун\" [HOLOLIVE RU SUB]",
+          "channel_name": "Mistrin",
+          "published_at": null,
+          "duration_seconds": 182,
+          "source_start_seconds": 3438,
+          "attach_type": "track",
+          "track_index": 10,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "HYS9TPdbEBY",
+          "title": "【獅白ぼたん】一唱歌就變大貓的可愛獅子-Blue Clapper【vtuber歌枠/中日字幕】",
+          "channel_name": "島灰",
+          "published_at": null,
+          "duration_seconds": 252,
+          "source_start_seconds": 3438,
+          "attach_type": "track",
+          "track_index": 10,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "NZGj4dAQSUw",
+          "title": "全ての言語を受け入れるししろんに海外ニキも大歓喜【ホロライブ 獅白ぼたん 切り抜き 】",
+          "channel_name": "ホロライブ切り抜き戦士",
+          "published_at": null,
+          "duration_seconds": 132,
+          "source_start_seconds": 3438,
+          "attach_type": "track",
+          "track_index": 10,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "UQ97VxVsLMY",
+          "title": "獅白ぼたん/獅白牡丹]歌回切片!! --Blue Clapper COVER.獅白ぼたん -- 01/28 60万人ありがとうの歌枠",
+          "channel_name": "うどん大盛りの烤肉屋",
+          "published_at": null,
+          "duration_seconds": 286,
+          "source_start_seconds": 3438,
+          "attach_type": "track",
+          "track_index": 10,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "ZqLnfzajvJA",
+          "title": "Как могли выглядеть SSRB [Hololive RUSUB]",
+          "channel_name": "SukoshiRU-SUB",
+          "published_at": null,
+          "duration_seconds": 185,
+          "source_start_seconds": 3438,
+          "attach_type": "track",
+          "track_index": 10,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "k5f7czAQgt8",
+          "title": "Ботан о русском языке в чате [Hololive RU SUB]",
+          "channel_name": "Chotto!",
+          "published_at": null,
+          "duration_seconds": 123,
+          "source_start_seconds": 3438,
+          "attach_type": "track",
+          "track_index": 10,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     }
   ],
   "talk_chapters": [
@@ -200,7 +279,86 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "-72miUqNdRM",
+      "title": "獅白ぼたん/獅白牡丹]歌回切片!! --ムーンライト伝説  COVER.獅白ぼたん -- 01/28 60万人ありがとうの歌枠",
+      "channel_name": "うどん大盛りの烤肉屋",
+      "published_at": null,
+      "duration_seconds": 179,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "3IaYy6ZA-KI",
+      "title": "【ENG SUB】Botan talks about comments in languages other than Japanese",
+      "channel_name": "VTuber for ALL",
+      "published_at": null,
+      "duration_seconds": 128,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "CEF3jB5zcgI",
+      "title": "【獅白ぼたん】Give a reason【歌枠/中日字幕】",
+      "channel_name": "Claudia Li [Holo翻譯站]",
+      "published_at": null,
+      "duration_seconds": 263,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "IfbkUqfHCJc",
+      "title": "獅白ぼたん/獅白牡丹]歌回切片!! --茎(STEM)  COVER.獅白ぼたん -- 01/28 60万人ありがとうの歌枠",
+      "channel_name": "うどん大盛りの烤肉屋",
+      "published_at": null,
+      "duration_seconds": 270,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "KkpGd1701Aw",
+      "title": "SSRB Image Character? 【Shishiro Botan】【HOLOLIVE】【ENG SUB】",
+      "channel_name": "V Clip n' Subs",
+      "published_at": null,
+      "duration_seconds": 333,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "QntDLWYTX5E",
+      "title": "獅白ぼたん/獅白牡丹]歌回切片!! -Secret Base COVER.獅白ぼたん -- 01/28 60万人ありがとうの歌枠",
+      "channel_name": "うどん大盛りの烤肉屋",
+      "published_at": null,
+      "duration_seconds": 301,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b091",
   "source_generated_at": "2026-12-14T12:00:00Z"
 }

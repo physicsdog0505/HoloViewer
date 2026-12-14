@@ -19,7 +19,7 @@
   "track_count": 12,
   "playable_track_count": 12,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 5,
   "tracks": [
     {
       "track_index": 1,
@@ -83,7 +83,21 @@
         "大神ミオ"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "cJc-wO26ZbU",
+          "title": "[Hololive/Karaoke] Mio sings | Senbonzakura | 千本桜 | 黒うさP feat. 初音ミク",
+          "channel_name": "Docchi Docchi",
+          "published_at": null,
+          "duration_seconds": 242,
+          "source_start_seconds": 1456,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 5,
@@ -195,7 +209,21 @@
         "大神ミオ"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "Gbqj75wFsz0",
+          "title": "[Hololive/Karaoke] Mio sings | Pokemon OP - Mezase Pokemon Master | めざせポケモンマスター | Matsumoto Rika",
+          "channel_name": "Docchi Docchi",
+          "published_at": null,
+          "duration_seconds": 241,
+          "source_start_seconds": 4205,
+          "attach_type": "track",
+          "track_index": 11,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 12,
@@ -232,7 +260,47 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "-lDifD-Yf9M",
+      "title": "【Hololive中文/深夜歌回】那晚,MIO想起來...",
+      "channel_name": "大神ミオ烤肉的抹茶\\オオカミの子です!【長期休更中】",
+      "published_at": null,
+      "duration_seconds": 154,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "CMNr_r1IdlY",
+      "title": "[ 11 Apr 2021 ] Muted Mio waiting for you in Karaoke Room [ Ookami Mio / Eng Subs ]",
+      "channel_name": "Major Arcana #310 Big God Mion",
+      "published_at": null,
+      "duration_seconds": 100,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "SnVf-WOoNoc",
+      "title": "【大神ミオ】カラオケでトイレに行くタイミングを探るミオ【ホロライブ切り抜き】",
+      "channel_name": "切り抜きちゃんねる",
+      "published_at": null,
+      "duration_seconds": 111,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b084",
   "source_generated_at": "2026-12-14T10:25:00Z"
 }

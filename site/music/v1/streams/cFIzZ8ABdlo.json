@@ -19,7 +19,7 @@
   "track_count": 23,
   "playable_track_count": 23,
   "talk_chapter_count": 1,
-  "clip_count": 0,
+  "clip_count": 2,
   "tracks": [
     {
       "track_index": 1,
@@ -179,7 +179,21 @@
         "La+ Darknesss"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "NvWaDg3XJ58",
+          "title": "ADO - 唱 총수의 재롱잔치 [ 홀로라이브 / 라플라스 다크니스 ]",
+          "channel_name": "라플라스最強伝説🛸💜",
+          "published_at": null,
+          "duration_seconds": 140,
+          "source_start_seconds": 2121,
+          "attach_type": "track",
+          "track_index": 10,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 11,
@@ -400,7 +414,21 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "fC2IX1JcRPk",
+      "title": "【AI考察ホロライブ】ホロライブのVtuber、ラプラス・ダークネスは、裏では本当に礼儀正しいのか?",
+      "channel_name": "ドラレコ速報",
+      "published_at": null,
+      "duration_seconds": 121,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "w3-b022",
   "source_generated_at": "2026-12-14T07:28:00Z"
 }

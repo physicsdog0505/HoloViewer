@@ -19,7 +19,7 @@
   "track_count": 15,
   "playable_track_count": 15,
   "talk_chapter_count": 4,
-  "clip_count": 0,
+  "clip_count": 8,
   "tracks": [
     {
       "track_index": 1,
@@ -35,7 +35,47 @@
         "Tsunomaki Watame"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "5WPSaJ30e5A",
+          "title": "うっせぇわ合唱【白銀ノエル/角巻わため】",
+          "channel_name": "b",
+          "published_at": null,
+          "duration_seconds": 220,
+          "source_start_seconds": 480,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "XlprjItlZ4s",
+          "title": "【MV真似】【比べてver】【歌枠切り抜き】うっせぇわ/Ado -【角卷わため/角卷綿芽】",
+          "channel_name": "キズナナkizunana.羊大",
+          "published_at": null,
+          "duration_seconds": 205,
+          "source_start_seconds": 480,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "z-heeMsDEjU",
+          "title": "【MV真似】【歌枠切り抜き】うっせぇわ/Ado -【角卷わため/角卷綿芽】",
+          "channel_name": "キズナナkizunana.羊大",
+          "published_at": null,
+          "duration_seconds": 205,
+          "source_start_seconds": 480,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 2,
@@ -296,7 +336,73 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "EhR2jQsMYDs",
+      "title": "【角巻わため】模仿巧可老師?R18?",
+      "channel_name": "【WD】Weilo",
+      "published_at": null,
+      "duration_seconds": 137,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "KXtsiZSxiw8",
+      "title": "【角卷綿芽】終於脫離地球的束縛了!我不當地球羊啦!【hololive中文】【角巻わため】【Tsunomaki watame】 【Vtuber精華】",
+      "channel_name": "角卷綿羊x赤井心豚牧場",
+      "published_at": null,
+      "duration_seconds": 210,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "U-fV2jB37p0",
+      "title": "【角卷綿芽】好想打噴嚏啊!【hololive中文】【角巻わため】【Tsunomaki watame】 【Vtuber精華】",
+      "channel_name": "角卷綿羊x赤井心豚牧場",
+      "published_at": null,
+      "duration_seconds": 76,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "U26e-zWB7Xg",
+      "title": "【ホロメンとあの頃に戻れる】懐メロシリーズ・Part5〈04年・05年〉",
+      "channel_name": "ホロライブゲーマーズ【切り抜き】",
+      "published_at": null,
+      "duration_seconds": 10030,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "b_I8FLwR6sw",
+      "title": "わためのどこが変わったのか見比べてみよう!【ホロライブ切り抜き/角巻わため】",
+      "channel_name": "【めろん】🍈わためにちょっとお時間下さい🐏【ホロライブ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 769,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b093",
   "source_generated_at": "2026-12-14T12:20:00Z"
 }

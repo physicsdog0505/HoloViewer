@@ -19,7 +19,7 @@
   "track_count": 6,
   "playable_track_count": 6,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 2,
   "tracks": [
     {
       "track_index": 1,
@@ -136,7 +136,34 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "EomqOQLb4ZU",
+      "title": "【1/31】ホロライブの昨日の見所まとめてみました【天音かなた・常闇トワ・桃鈴ねね・鷹嶺ルイ・ロボ子・戌神ころね・風真いろは・博衣こより・兎田ぺこら・百鬼あやめ・角巻わため/ホロライブ切り抜き】",
+      "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
+      "published_at": null,
+      "duration_seconds": 1317,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "v5RMFCIaTiY",
+      "title": "賣萌的貓咪Towa??!唱到不會的地方直接學貓叫的TOWA大人ww【常闇トワ】【hololive】【vtuber中文字幕】",
+      "channel_name": "DD烤烤薑餅人【烤肉man】",
+      "published_at": null,
+      "duration_seconds": 79,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b028",
   "source_generated_at": "2026-12-14T11:00:00Z"
 }

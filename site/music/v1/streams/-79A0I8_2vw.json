@@ -19,7 +19,7 @@
   "track_count": 25,
   "playable_track_count": 25,
   "talk_chapter_count": 3,
-  "clip_count": 0,
+  "clip_count": 2,
   "tracks": [
     {
       "track_index": 1,
@@ -35,7 +35,21 @@
         "Omaru Polka"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "3IIhbaG40GU",
+          "title": "【けいおん!!】まさに楽しんだもん勝ちの尾丸ポルカ2ndライブ!\"GO! GO! MANIAC\"【尾丸ポルカ × 放課後ティータイム】",
+          "channel_name": "ホロライブ切り抜きSAI【Vtuber切り抜き】",
+          "published_at": null,
+          "duration_seconds": 246,
+          "source_start_seconds": 418,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 2,
@@ -448,7 +462,21 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "FrxVKdps0Os",
+      "title": "[Hololive][Holostars] Weekly Idol Behavior #14 Sept 21 - Sept 27, 2020",
+      "channel_name": "Ponkotsu Subs",
+      "published_at": null,
+      "duration_seconds": 532,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b104",
   "source_generated_at": "2026-12-14T11:59:31Z"
 }

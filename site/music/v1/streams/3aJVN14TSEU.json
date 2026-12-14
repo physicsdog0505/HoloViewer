@@ -19,7 +19,7 @@
   "track_count": 1,
   "playable_track_count": 1,
   "talk_chapter_count": 1,
-  "clip_count": 0,
+  "clip_count": 4,
   "tracks": [
     {
       "track_index": 1,
@@ -48,7 +48,60 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "AN25p8_19RM",
+      "title": "Ollie teaches a sussy Indonesian word to GreatMoonAroma",
+      "channel_name": "Karl's Clips",
+      "published_at": null,
+      "duration_seconds": 170,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "SVssV20XP8w",
+      "title": "Ollie ขอเช็คเสียงหัวใจด้วยวิธีการใหม่【Vtuber Hololive ซับไทย】",
+      "channel_name": "Akane TH Sub",
+      "published_at": null,
+      "duration_seconds": 107,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "cCmOckCUSyk",
+      "title": "Absen Siapa Yang Iri Sama Ollie Disini?☝️😓 [Ayunda Risu | Hololive ID]",
+      "channel_name": "Neya Clips. Ch•",
+      "published_at": null,
+      "duration_seconds": 149,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "pYsbFoxwXUM",
+      "title": "Ollie Is SHOCKED To Learn What Italians Put On Their Pizzas",
+      "channel_name": "VeeTu",
+      "published_at": null,
+      "duration_seconds": 115,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b014",
   "source_generated_at": "2026-12-14T08:50:00Z"
 }

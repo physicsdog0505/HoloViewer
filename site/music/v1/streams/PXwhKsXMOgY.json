@@ -19,7 +19,7 @@
   "track_count": 22,
   "playable_track_count": 0,
   "talk_chapter_count": 3,
-  "clip_count": 0,
+  "clip_count": 5,
   "tracks": [
     {
       "track_index": 1,
@@ -147,7 +147,21 @@
         "Shiranui Flare"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "rNa9L6FAx3M",
+          "title": "【ホロライブ】『微笑みの爆弾』【切り抜き】(赤井はあと/宝鐘マリン/不知火フレア/天音かなた/角巻わため/博衣こより/アニメ幽☆遊☆白書OP曲)",
+          "channel_name": "ホロライブ切り抜き隊",
+          "published_at": null,
+          "duration_seconds": 231,
+          "source_start_seconds": 2356,
+          "attach_type": "track",
+          "track_index": 8,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 9,
@@ -400,7 +414,60 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "71EGo8i7tHM",
+      "title": "久違的喉嚨狀況超好的半精靈,情不自禁的唱出超美聲【不知火フレア/不知火芙蕾雅】",
+      "channel_name": "星火(セイカ) Clip",
+      "published_at": null,
+      "duration_seconds": 54,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "BT96BTd-3ac",
+      "title": "The Elven singing in German 【Shiranui Flare/Hololive】",
+      "channel_name": "Hololive are Idols [TL]",
+      "published_at": null,
+      "duration_seconds": 35,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Z_vJ5KXuaKg",
+      "title": "【ホロライブ切り抜き】22年1月12日・歌枠セトリダイジェスト【不知火フレア/歌枠】",
+      "channel_name": "ERAN",
+      "published_at": null,
+      "duration_seconds": 137,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "a_-76zRB5AA",
+      "title": "【ホロライブ切り抜き】VTuberFesJapan等で新しく不知火フレアさんを知った方向けに高音ボカロソング等チョイス【不知火フレア/歌枠】",
+      "channel_name": "ERAN",
+      "published_at": null,
+      "duration_seconds": 138,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b058",
   "source_generated_at": "2026-12-14T10:15:00Z"
 }

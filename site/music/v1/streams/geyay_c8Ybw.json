@@ -19,7 +19,7 @@
   "track_count": 6,
   "playable_track_count": 6,
   "talk_chapter_count": 4,
-  "clip_count": 0,
+  "clip_count": 11,
   "tracks": [
     {
       "track_index": 1,
@@ -115,7 +115,21 @@
         "Kiryu Coco"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "hJBwWmM3v_I",
+          "title": "沒玩過也能看懂|兔子：四海皆一家、我們不應該互相攻擊!|也是兔田：(掏傢伙)抱歉了兄弟、但我真的很需要那個酷玩意!|We are the world【PM Park Vtuber剪輯】【兎田ぺこら】",
+          "channel_name": "PM Park【Vtuber剪輯】",
+          "published_at": null,
+          "duration_seconds": 872,
+          "source_start_seconds": 3410,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     }
   ],
   "talk_chapters": [
@@ -152,7 +166,138 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "HIXurBn94GE",
+      "title": "(ENG SUB) Coco visits Mio's stream when Mio is crying about her graduation",
+      "channel_name": "Iroha Translation",
+      "published_at": null,
+      "duration_seconds": 286,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Mpt-_dHz9uI",
+      "title": "桐生ココの凸待ちに初がらみのおかゆ凸?",
+      "channel_name": "ウグイス切り抜き",
+      "published_at": null,
+      "duration_seconds": 413,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "W5RbgVa8mJw",
+      "title": "ココ会長の記念凸待ちで、るしあいんぐりっしゅに点数つけてもらった!【桐生ココ/潤羽るしあ】",
+      "channel_name": "ホロライブ切り抜き / 灯clip",
+      "published_at": null,
+      "duration_seconds": 184,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "YXf6fcUiDY0",
+      "title": "[Uruha Rushia] Why rushia is Flat [Kiryu Coco, Hololive Eng, jpn Sub]]",
+      "channel_name": "Nexus [Vtuber Eng, Jpn Sub]",
+      "published_at": null,
+      "duration_seconds": 148,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "_IUCRmTxewM",
+      "title": "【桐生ココ/潤羽るしあ】会長記念枠に凸るしあ【ホロライブ切り抜き】",
+      "channel_name": "ば一ちゃるこれくしょん",
+      "published_at": null,
+      "duration_seconds": 424,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "c8HDavPHpC8",
+      "title": "【ENG SUB】Coco lost her mind when she met Okayu Senpai for the first time (Kiryu Coco/Nekomata Okayu)",
+      "channel_name": "Iroha Translation",
+      "published_at": null,
+      "duration_seconds": 422,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "gIYtZurQdaQ",
+      "title": "圧をかけるだけかけて去っていく難聴系ホロライブ運営えーちゃんと取り残される所属アイドル桐生ココ",
+      "channel_name": "ばーちゃるチャンネル",
+      "published_at": null,
+      "duration_seconds": 206,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ryfE0rrLwtU",
+      "title": "ホロライブ毎日切り抜きランキング【2020年4月11日】",
+      "channel_name": "ほぼ日刊ホロライブ",
+      "published_at": null,
+      "duration_seconds": 694,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "v7iiFcN5eI0",
+      "title": "Kiryu Coco teaches Uruha Rushia an Actual Normal English Greeting",
+      "channel_name": "StickNut",
+      "published_at": null,
+      "duration_seconds": 153,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "y2WTbTRy9HU",
+      "title": "(ENG SUB) Coco meets Mio for the first time 【Hololive】",
+      "channel_name": "Iroha Translation",
+      "published_at": null,
+      "duration_seconds": 187,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b111",
   "source_generated_at": "2026-12-14T11:42:00Z"
 }

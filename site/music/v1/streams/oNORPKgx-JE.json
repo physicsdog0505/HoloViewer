@@ -19,7 +19,7 @@
   "track_count": 11,
   "playable_track_count": 11,
   "talk_chapter_count": 3,
-  "clip_count": 0,
+  "clip_count": 6,
   "tracks": [
     {
       "track_index": 1,
@@ -224,7 +224,86 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "-RwRnm8nbQw",
+      "title": "「恋」を歌われたり、パパママホロメンから励まされるかなたん【ホロライブ切り抜き/宝鐘マリン/不知火フレア/天音かなた】",
+      "channel_name": "ホロライブ切り抜きまとめ💫",
+      "published_at": null,
+      "duration_seconds": 24,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "9WveanqipCM",
+      "title": "【vtuber中翻精華】得知彼方患病 再次證明Hololive真是個溫暖的大家庭【寶鐘瑪琳+不知火芙蕾雅】",
+      "channel_name": "野生的全熟肉G / 野生のこんがり肉G",
+      "published_at": null,
+      "duration_seconds": 151,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "BrDnGr-HLr0",
+      "title": "【ホロライブ切り抜き】22年2月14日・バレンタイン歌枠セトリダイジェスト【不知火フレア/歌枠】",
+      "channel_name": "ERAN",
+      "published_at": null,
+      "duration_seconds": 136,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Zrjbf-iqoRs",
+      "title": "코이 듀엣 [시라누이 후레아 / 호쇼 마린]",
+      "channel_name": "엘새 エルセ",
+      "published_at": null,
+      "duration_seconds": 250,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "iMev7wJKsMc",
+      "title": "올해도 ASMR은 없어 [시라누이 후레아]",
+      "channel_name": "엘새 エルセ",
+      "published_at": null,
+      "duration_seconds": 74,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "mPvq_Uq3YJg",
+      "title": "時間不夠啦 !! 趕下播的可愛半精靈之會限宣傳詠唱 !!【不知火フレア/不知火芙蕾雅】",
+      "channel_name": "星火(セイカ) Clip",
+      "published_at": null,
+      "duration_seconds": 28,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b056",
   "source_generated_at": "2026-12-14T10:05:00Z"
 }

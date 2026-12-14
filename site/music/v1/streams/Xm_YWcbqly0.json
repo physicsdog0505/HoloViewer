@@ -19,7 +19,7 @@
   "track_count": 3,
   "playable_track_count": 3,
   "talk_chapter_count": 4,
-  "clip_count": 0,
+  "clip_count": 7,
   "tracks": [
     {
       "track_index": 1,
@@ -51,7 +51,34 @@
         "Nakiri Ayame"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "RvFa4RGPsCA",
+          "title": "【米津玄師】トラック(百鬼あやめ)に轢かれるさくらみこ【KICK BACK/ホロライブ切り抜き】",
+          "channel_name": "ホロライブboX 【ホロライブ切り抜き】",
+          "published_at": null,
+          "duration_seconds": 14,
+          "source_start_seconds": 493,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "oadHv3Mz7Ss",
+          "title": "KICK BACK - 米津玄師【百鬼あやめ/Nakiri Ayame】【中日字幕/中文翻譯】",
+          "channel_name": "Fir3k0",
+          "published_at": null,
+          "duration_seconds": 196,
+          "source_start_seconds": 493,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 3,
@@ -104,7 +131,73 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "DAgxBxD9H9Y",
+      "title": "Ayame doko...",
+      "channel_name": "tsurumi Ch.",
+      "published_at": null,
+      "duration_seconds": 35,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Ian86Ayvc6E",
+      "title": "PON Snow Ayame wishes you a Merry Christmas!",
+      "channel_name": "tsurumi Ch.",
+      "published_at": null,
+      "duration_seconds": 19,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "WvUuw-7GCXQ",
+      "title": "(※無音/16倍速)1分くらいで見る、お嬢のホロライブクリスマス歌枠リレー全編【百鬼あやめ/ホロライブ切り抜き?】",
+      "channel_name": "【 Vtuber Clips 】んまった",
+      "published_at": null,
+      "duration_seconds": 69,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "cJkCTdu7Mzc",
+      "title": "歌枠リレーでまさかの迷子になる百鬼あやめ【ホロライブ/切り抜き/百鬼あやめ】",
+      "channel_name": "ホロライブの教室 【ホロライブ切り抜き】Hololive's classroom",
+      "published_at": null,
+      "duration_seconds": 59,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "w0x1JISavqE",
+      "title": "【PON】全編、余は余だった余〜ホロクリスマス歌枠リレー〜【百鬼あやめ/ホロライブ】",
+      "channel_name": "ホロファミ",
+      "published_at": null,
+      "duration_seconds": 442,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b031",
   "source_generated_at": "2026-12-14T05:38:00Z"
 }

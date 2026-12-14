@@ -19,7 +19,7 @@
   "track_count": 6,
   "playable_track_count": 6,
   "talk_chapter_count": 6,
-  "clip_count": 0,
+  "clip_count": 12,
   "tracks": [
     {
       "track_index": 1,
@@ -83,7 +83,34 @@
         "Murasaki Shion"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "TqCjmOdkc-M",
+          "title": "【紫咲シオン】過個“溫暖\"的聖誕節吧!炎炎消防隊OP-インフェルノ【Vtuber歌枠/中文字幕】",
+          "channel_name": "島灰",
+          "published_at": null,
+          "duration_seconds": 213,
+          "source_start_seconds": 998,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "dumlfAmLQzk",
+          "title": "Murasaki Shion cantando Inferno (sub español)",
+          "channel_name": "Sirius Danen Vlade",
+          "published_at": null,
+          "duration_seconds": 229,
+          "source_start_seconds": 998,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 5,
@@ -115,7 +142,34 @@
         "Murasaki Shion"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "64XQ0PUCmIQ",
+          "title": "【合わせてみた】湊あくあ→猫又おかゆ←紫咲シオンが歌う\"チューリングラブ\"最後のリアクションが真逆で草【ホロライブ切り抜き/hololive】",
+          "channel_name": "ホロライブ切り抜きSAI【Vtuber切り抜き】",
+          "published_at": null,
+          "duration_seconds": 230,
+          "source_start_seconds": 1555,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "PzQiG9V_VdI",
+          "title": "あくあちゃんからおかゆを寝取ってチューリングラブを歌うキッズ【紫咲シオン/猫又おかゆ/湊あくあ】",
+          "channel_name": "あてぃしの!【切り抜きちゃんねる】",
+          "published_at": null,
+          "duration_seconds": 353,
+          "source_start_seconds": 1555,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     }
   ],
   "talk_chapters": [
@@ -168,7 +222,112 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "31OrgrugG9w",
+      "title": "まずは手始め クイックボール♪",
+      "channel_name": "とりぷる / Tripl3",
+      "published_at": null,
+      "duration_seconds": 4,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "6kBE68C-otc",
+      "title": "【狂気】おかゆの声を合成して自分と強制デュエットさせ完璧なオチもつけるあくあ【湊あくあ/猫又おかゆ/ホロライブ切り抜き】",
+      "channel_name": "ホロライブ切り抜き/なめたけ",
+      "published_at": null,
+      "duration_seconds": 309,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Cilh-OjC7oI",
+      "title": "【ポケモンSP】軽い気持ちでダンバルの捕獲に乗り出した結果、大火傷してしまう紫咲シオン【ホロライブ切り抜き】",
+      "channel_name": "ホロライブ字幕まとめ",
+      "published_at": null,
+      "duration_seconds": 461,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "M4Y6L15MtSY",
+      "title": "【ホロライブ切り抜き】猫又おかゆが湊あくあに送った音源は本当に録り下ろし音源なのか、検証してみた",
+      "channel_name": "初風",
+      "published_at": null,
+      "duration_seconds": 93,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Y-mXT1nf0w4",
+      "title": "Love Triangle War over duetting a song [Aqua Shion Okayu Hololive] [ENG SUB]",
+      "channel_name": "Akihabara Translations [Hololive & Vtubers]",
+      "published_at": null,
+      "duration_seconds": 284,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "fY53ou8iQ2A",
+      "title": "【Hololive】回到最初的原點  YAGOO的夢想實現了?年末的聖誕節12小時歌回接力!【歌枠/純切片】【ホロライブ】",
+      "channel_name": "Hololive台灣應援烤肉屋",
+      "published_at": null,
+      "duration_seconds": 6947,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "quxxCyZt0dY",
+      "title": "Shion Steals Okayu from Aqua on Christmas [Hololive/EN Subbed]",
+      "channel_name": "IonXepH",
+      "published_at": null,
+      "duration_seconds": 184,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "vBNF-CgGDlE",
+      "title": "おかころ 日常てぇてぇ (戌神ころね、猫又おかゆ、ほろ酔い Among US)",
+      "channel_name": "ああがう_陳阿搞",
+      "published_at": null,
+      "duration_seconds": 160,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b094",
   "source_generated_at": "2026-12-14T12:20:00Z"
 }

@@ -19,7 +19,7 @@
   "track_count": 12,
   "playable_track_count": 12,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 12,
   "tracks": [
     {
       "track_index": 1,
@@ -115,7 +115,21 @@
         "IRyS"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "18bhmn0o-bU",
+          "title": "細かすぎるリレー合唱 可愛くてごめん【ホロライブ切り抜き(白上フブキ/夏色まつり/湊あくあ/紫咲シオン/猫又おかゆ/IRyS)】",
+          "channel_name": "Another One",
+          "published_at": null,
+          "duration_seconds": 218,
+          "source_start_seconds": 2719,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 7,
@@ -179,7 +193,21 @@
         "IRyS"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "3nJcjzO46E0",
+          "title": "【IRyS】鳳梨~鳳梨~鳳梨~我是顆鳳梨~🍍 #Phony #フォニイ【廢片】【中文字幕】【hololive剪輯翻譯】",
+          "channel_name": "Evan W.《IRyS Only》",
+          "published_at": null,
+          "duration_seconds": 8,
+          "source_start_seconds": 4639,
+          "attach_type": "track",
+          "track_index": 10,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 11,
@@ -232,7 +260,138 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "87uRObklRUE",
+      "title": "IRyS想使壞欺負觀衆,卻反被觀衆欺負了w【IRyS】【hololiveEN】【中英字幕】",
+      "channel_name": "DD烤肉MAN",
+      "published_at": null,
+      "duration_seconds": 134,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "An0bNyHj2gU",
+      "title": "【IRyS中字】突然想到可以靠溫泉蛋發家致富的IRyS,觀眾：我要買!!!!!",
+      "channel_name": "Domo【IRyS' Florist】",
+      "published_at": null,
+      "duration_seconds": 172,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "LHsL7K4_xzg",
+      "title": "IRyS tiếp tục bị chat hỏi số bước đi trong ngày...【Hololive Vietsub】",
+      "channel_name": "YunaLiv Ch.",
+      "published_at": null,
+      "duration_seconds": 94,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "QpxQ8Q2-QNE",
+      "title": "【作業用BGM】ホロライブ 2022年流行曲メドレー20選【歌枠メドレー】",
+      "channel_name": "サッカーボイス　日本と世界の反応まとめ Soccer Voices",
+      "published_at": null,
+      "duration_seconds": 3957,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "eApdgnK0EBQ",
+      "title": "SHA NAI NAaAaAa",
+      "channel_name": "Nemo Lee イネモ💎🦪",
+      "published_at": null,
+      "duration_seconds": 25,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "fPP_mTaleO8",
+      "title": "IRyS以前對於溫泉蛋有很大的誤解,這個話題還順便給了她出周邊商品的想法",
+      "channel_name": "瑋哥wayne liu的渣翻頻道【hololive EN中字翻譯】",
+      "published_at": null,
+      "duration_seconds": 155,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "f_cMZ2qjx8A",
+      "title": "日本のある超有名バンドの名前をIRySが口にした瞬間ざわめきだす海外ニキたち",
+      "channel_name": "TOKI HoloEn Clips",
+      "published_at": null,
+      "duration_seconds": 61,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "fvv-D4RPLFw",
+      "title": "아이리스가 들어간 온천계란!?",
+      "channel_name": "Anthi7💎",
+      "published_at": null,
+      "duration_seconds": 127,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "jAbcjFPyFdU",
+      "title": "𝑰𝑹𝒚𝑺 𝑵𝒐𝒘 𝑲𝒏𝒐𝒘𝒔 𝑯𝒐𝒘 𝑻𝒐 𝑺𝒖𝒎𝒎𝒐𝒏 𝑭𝒊𝒍𝒊𝒑𝒊𝒏𝒐 𝑵𝒊𝒌𝒊𝒔",
+      "channel_name": "Holozilla",
+      "published_at": null,
+      "duration_seconds": 47,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "m-2R_Gykt88",
+      "title": "アイリス、温泉卵を利用した画期的なビジネスを思い付く【ホロライブEN切り抜き/IRyS/日本語翻訳】",
+      "channel_name": "ホロライブ切り抜き / くのいち翻訳",
+      "published_at": null,
+      "duration_seconds": 203,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b032",
   "source_generated_at": "2026-12-14T05:38:00Z"
 }

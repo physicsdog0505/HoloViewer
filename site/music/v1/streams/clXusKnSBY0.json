@@ -19,7 +19,7 @@
   "track_count": 43,
   "playable_track_count": 43,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 10,
   "tracks": [
     {
       "track_index": 1,
@@ -403,7 +403,21 @@
         "Hoshimachi Suisei"
       ],
       "version_note": "清唱",
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "D1nlj5-_kbI",
+          "title": "[EN] Suisei sing ~About me~ in English for oversea fans!",
+          "channel_name": "Tanegi Honeydew",
+          "published_at": null,
+          "duration_seconds": 303,
+          "source_start_seconds": 3697,
+          "attach_type": "track",
+          "track_index": 24,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 25,
@@ -728,7 +742,125 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "LKCAa2u6ork",
+      "title": "호시마치 스이세이의 \"무반주\" 킬링보이스를 라이브로!!",
+      "channel_name": "하땃쥐 Hatachi",
+      "published_at": null,
+      "duration_seconds": 657,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "MvtX5TG7Ls4",
+      "title": "すいちゃんトーキョーグールのアレ#shorts",
+      "channel_name": "ナメクジ勇者Games",
+      "published_at": null,
+      "duration_seconds": 21,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "SCS-Ls3uIDo",
+      "title": "월클 버튜버가 바라보는 클로에의 노래 [홀로라이브/호시마치 스이세이] [한글자막]",
+      "channel_name": "하땃쥐 Hatachi",
+      "published_at": null,
+      "duration_seconds": 271,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Vk20qiLG-yA",
+      "title": "Hololive Compilation #5 - Suisei Can Imitate Rushia?",
+      "channel_name": "Holoclip",
+      "published_at": null,
+      "duration_seconds": 372,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "WCS0fWv35G4",
+      "title": "KIARA IS COMING, QUICK DELETE THE DISCORD【Takanashi Kiara / Hololive EN】",
+      "channel_name": "Pudding Ch.",
+      "published_at": null,
+      "duration_seconds": 55,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "hlZsmkalKQY",
+      "title": "#Shorts【星街彗星】四歲的幼兒彗星正在接受觀眾點歌~☄️【Hololive/ホロライブ/星街すいせい】 | 渣翻譯Vtuber",
+      "channel_name": "R.P.S. Channel",
+      "published_at": null,
+      "duration_seconds": 53,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "l158J1aPlDg",
+      "title": "【新規向】ホロライブ0期生まとめ 10分でわかる【ときのそら/ロボ子さん/さくらみこ/星街すいせい/AZKi/ホロライブ切り抜き】",
+      "channel_name": "Vつべの助かる切り抜き",
+      "published_at": null,
+      "duration_seconds": 982,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "oNWAJ7Pqsaw",
+      "title": "[EXPECTATION VS REALITY] - SUISEI UNRAVEL(Hololive JP-Suisei)",
+      "channel_name": "Whatopia",
+      "published_at": null,
+      "duration_seconds": 35,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "pn--Se339S0",
+      "title": "【7/8】ホロライブの昨日の見所まとめてみました【ときのそら・百鬼あやめ・戌神ころね・桐生ココ・赤井はあと・宝鐘マリン・猫又おかゆ・常闇トワ・大神ミオ・星街すいせい】",
+      "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
+      "published_at": null,
+      "duration_seconds": 719,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b109",
   "source_generated_at": "2026-12-14T11:10:00Z"
 }

@@ -19,7 +19,7 @@
   "track_count": 30,
   "playable_track_count": 30,
   "talk_chapter_count": 5,
-  "clip_count": 0,
+  "clip_count": 26,
   "tracks": [
     {
       "track_index": 1,
@@ -339,7 +339,34 @@
         "Inugami Korone"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "IBz5EpBWOyk",
+          "title": "Korone - Sorairo Days",
+          "channel_name": "Gaki",
+          "published_at": null,
+          "duration_seconds": 251,
+          "source_start_seconds": 7532,
+          "attach_type": "track",
+          "track_index": 20,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "QPYTCfJApV4",
+          "title": "【Vtuber歌回剪輯】沁音的手指鑽頭天元突破了!――空色デイズ【戌神沁音】",
+          "channel_name": "KNC的Vtuber翻譯局",
+          "published_at": null,
+          "duration_seconds": 450,
+          "source_start_seconds": 7532,
+          "attach_type": "track",
+          "track_index": 20,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 21,
@@ -483,7 +510,34 @@
         "Inugami Korone"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "aubdqhmxKaM",
+          "title": "[Hololive/ENG SUB] We are the world covered by InugamiKorone [InugamiKorone]",
+          "channel_name": "Osakana's VTuber English Clip",
+          "published_at": null,
+          "duration_seconds": 323,
+          "source_start_seconds": 11706,
+          "attach_type": "track",
+          "track_index": 29,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "hJBwWmM3v_I",
+          "title": "沒玩過也能看懂|兔子：四海皆一家、我們不應該互相攻擊!|也是兔田：(掏傢伙)抱歉了兄弟、但我真的很需要那個酷玩意!|We are the world【PM Park Vtuber剪輯】【兎田ぺこら】",
+          "channel_name": "PM Park【Vtuber剪輯】",
+          "published_at": null,
+          "duration_seconds": 872,
+          "source_start_seconds": 11706,
+          "attach_type": "track",
+          "track_index": 29,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 30,
@@ -544,7 +598,294 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "2UowAtgg31k",
+      "title": "【ホロライブ】戌神ころね切り抜き総集編【2020年6月】",
+      "channel_name": "しじみくん",
+      "published_at": null,
+      "duration_seconds": 843,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "9eWCNvdfcEk",
+      "title": "くしゃみが止まらないホロライブ戌神ころね",
+      "channel_name": "切り抜きすぎて",
+      "published_at": null,
+      "duration_seconds": 660,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "BbXgNdPKf4I",
+      "title": "戌神ころねのセンシティブまとめ【ホロライブ切り抜き】",
+      "channel_name": "うさぎの切り抜き",
+      "published_at": null,
+      "duration_seconds": 295,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "CzAu4XHM-SU",
+      "title": "Korone sings Amagi Goe (Hololive English song translation)",
+      "channel_name": "Giant Subs",
+      "published_at": null,
+      "duration_seconds": 291,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "DGNzki3RQhg",
+      "title": "【Vtuber翻譯剪輯】不小心唱出來的沁音【戌神沁音】",
+      "channel_name": "KNC的Vtuber翻譯局",
+      "published_at": null,
+      "duration_seconds": 20,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "FtGU7lJHyvw",
+      "title": "ホロライブ 特撮ソングメドレー",
+      "channel_name": "ホロライブゲーマーズ【切り抜き】",
+      "published_at": null,
+      "duration_seconds": 5067,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "GMHzS-KmePI",
+      "title": "Korone cuando Mio la abandonó:",
+      "channel_name": "Holodosis",
+      "published_at": null,
+      "duration_seconds": 51,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "R2V-VLBsvr0",
+      "title": "Korone Sing Op*ai Song, Voldemort Subaru, Miko and Oji-tan Meet a Girl,",
+      "channel_name": "subartapov",
+      "published_at": null,
+      "duration_seconds": 253,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "S2FCSIPWbno",
+      "title": "🌈 【 ホロライブ 】と【 にじさんじ 】の 違い 8 切り抜き にじホロ 剣持刀也 ぺこら るしあ マリン 葛葉 ライブ 歌ってみた ころね すいせい くろのわ 叶 ASMR 3D コラボ まとめ",
+      "channel_name": "RobBot AI",
+      "published_at": null,
+      "duration_seconds": 1055,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "TrV0tHIoYlI",
+      "title": "Korone Forgot About Her Plans With Subaru Because She Had Too Much Fun Singing [Eng Sub/Hololive]",
+      "channel_name": "JShay Translations (ジェイ・シェイ)",
+      "published_at": null,
+      "duration_seconds": 137,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "U-McSdgDfMY",
+      "title": "ころねのセンシティブまとめ【戌神ころね/ホロライブ切り抜き】",
+      "channel_name": "Vつべの助かる切り抜き",
+      "published_at": null,
+      "duration_seconds": 499,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "YGZSSf7LqH0",
+      "title": "Out Of Context Hololive",
+      "channel_name": "Hololive Clips",
+      "published_at": null,
+      "duration_seconds": 91,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "bbrj3EQGo58",
+      "title": "ホロメンのクセになる 訛り・方言まとめ #2 【ホロライブ切り抜き】",
+      "channel_name": "Vつべの助かる切り抜き",
+      "published_at": null,
+      "duration_seconds": 634,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "fUvz7oPAiCo",
+      "title": "【6/9】ホロライブの昨日の見所をまとめてみました【桐生ココ・夏色まつり・大空スバル・百鬼あやめ・大神ミオ・不知火フレア・宝鐘マリン・姫森ルーナ・白銀ノエル・戌神ころね】",
+      "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
+      "published_at": null,
+      "duration_seconds": 718,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "jFICIYl_8ms",
+      "title": "【ENG SUB】korone inugami  practicing singing Pollyanna in English hololive",
+      "channel_name": "Holo FAV clip",
+      "published_at": null,
+      "duration_seconds": 109,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "mUQ5vmfJy_Y",
+      "title": "【戌神沁音】繞口令、咬到舌頭就結束",
+      "channel_name": "Vtuber箱推",
+      "published_at": null,
+      "duration_seconds": 568,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "nFQhvhg9QSk",
+      "title": "Concierto Hololive (cover) [Sub-Español] [Hololive] [VTuber]",
+      "channel_name": "Otsalia",
+      "published_at": null,
+      "duration_seconds": 15462,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "nbpvunp7UvI",
+      "title": "「チチをもげ」を歌ってしまい動揺するころねちゃんかわいい【戌神ころね/ホロライブ切り抜き】",
+      "channel_name": "あかりんきりぬき部",
+      "published_at": null,
+      "duration_seconds": 287,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "pJRnonEsUQ0",
+      "title": "Inugami Korone - X-Potato eating ASMR",
+      "channel_name": "Egor XD",
+      "published_at": null,
+      "duration_seconds": 235,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "rzX2oorcpOU",
+      "title": "【チチをもげ】ついつい口ずさんでしまうころね【戌神ころね】",
+      "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
+      "published_at": null,
+      "duration_seconds": 70,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "xUIYCDFgx8g",
+      "title": "Inugami Korone - U.S.A !",
+      "channel_name": "Egor XD",
+      "published_at": null,
+      "duration_seconds": 157,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "zsMbs_U8rYg",
+      "title": "【#1】エｯｯで笑えるホロメンのセンシティブまとめ総集編パート1【ホロライブ切り抜き/作業用】",
+      "channel_name": "Vつべの助かる切り抜き",
+      "published_at": null,
+      "duration_seconds": 3691,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b110",
   "source_generated_at": "2026-12-14T11:10:00Z"
 }

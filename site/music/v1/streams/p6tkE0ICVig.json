@@ -19,7 +19,7 @@
   "track_count": 3,
   "playable_track_count": 3,
   "talk_chapter_count": 5,
-  "clip_count": 0,
+  "clip_count": 1,
   "tracks": [
     {
       "track_index": 1,
@@ -35,7 +35,21 @@
         "Shishiro Botan"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "wHvjn6-M8ws",
+          "title": "【獅白牡丹】輪舞-revolution|少女革命ウテナop (中日歌詞)【hololive歌回】",
+          "channel_name": "Fumichi CH.符咪焼肉屋",
+          "published_at": null,
+          "duration_seconds": 274,
+          "source_start_seconds": 157,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 2,

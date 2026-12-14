@@ -19,7 +19,7 @@
   "track_count": 11,
   "playable_track_count": 11,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 2,
   "tracks": [
     {
       "track_index": 1,
@@ -216,7 +216,34 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "MIr7013ifo8",
+      "title": "[ 15 Mar 2022 ] Mio's Birthday Present For Koyori: Getting Over It Lecture Ticket [ Eng Subs ]",
+      "channel_name": "Major Arcana #310 Big God Mion",
+      "published_at": null,
+      "duration_seconds": 214,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "_FFZOihORjY",
+      "title": "【ホロライブ切り抜き】大神ミオが博衣こよりへ話しかけられずにいた納得の\"ある理由\"",
+      "channel_name": "てぇてぇch /ホロライブ切り抜き",
+      "published_at": null,
+      "duration_seconds": 203,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b053",
   "source_generated_at": "2026-12-14T09:50:00Z"
 }

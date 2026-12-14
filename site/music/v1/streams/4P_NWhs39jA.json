@@ -19,7 +19,7 @@
   "track_count": 10,
   "playable_track_count": 10,
   "talk_chapter_count": 3,
-  "clip_count": 0,
+  "clip_count": 3,
   "tracks": [
     {
       "track_index": 1,
@@ -208,7 +208,47 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "Thnbyl3sEb8",
+      "title": "【歌枠】酔いどれ知らず/儒烏風亭らでん  (Kanaria feat.GUMI)",
+      "channel_name": "青ヤギ BlueNovel 【小説紹介】",
+      "published_at": null,
+      "duration_seconds": 140,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "_zxvWYdBr_s",
+      "title": "【歌枠】SHAKE/儒烏風亭らでん (SMAP)",
+      "channel_name": "青ヤギ BlueNovel 【小説紹介】",
+      "published_at": null,
+      "duration_seconds": 257,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "tzyyg3qlQSI",
+      "title": "【歌枠】アイデンティティ/儒烏風亭らでん  (Kanaria feat.初音ミク,GUMI)",
+      "channel_name": "青ヤギ BlueNovel 【小説紹介】",
+      "published_at": null,
+      "duration_seconds": 156,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b011",
   "source_generated_at": "2026-12-14T08:00:00Z"
 }

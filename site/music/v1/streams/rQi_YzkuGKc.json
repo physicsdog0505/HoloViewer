@@ -19,7 +19,7 @@
   "track_count": 7,
   "playable_track_count": 7,
   "talk_chapter_count": 4,
-  "clip_count": 0,
+  "clip_count": 9,
   "tracks": [
     {
       "track_index": 1,
@@ -115,7 +115,21 @@
         "Nekomata Okayu"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "1jsataiWSfc",
+          "title": "【猫又おかゆ】メトロノーム(歌枠切り抜き)",
+          "channel_name": "白菜【はくさい】小烤肉攤",
+          "published_at": null,
+          "duration_seconds": 242,
+          "source_start_seconds": 2367,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 7,
@@ -131,7 +145,47 @@
         "Nekomata Okayu"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "M9w8Ur3QFqY",
+          "title": "タクシーで鬼滅の刃のネタバレをくらったお話し【猫又おかゆ/戌神ころね/ホロライブ/切り抜き】",
+          "channel_name": "ホロライブ切り抜き隊",
+          "published_at": null,
+          "duration_seconds": 150,
+          "source_start_seconds": 3181,
+          "attach_type": "track",
+          "track_index": 7,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "gyfeHmtGYc0",
+          "title": "猫又おかゆと一緒に帰宅中、意外なところから鬼滅の刃全ネタバレをくらう戌神ころね 【ホロライブ 猫又おかゆ 戌神ころね】",
+          "channel_name": "ホロライブ切り抜き速報",
+          "published_at": null,
+          "duration_seconds": 260,
+          "source_start_seconds": 3181,
+          "attach_type": "track",
+          "track_index": 7,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "wvOzqQWUCN0",
+          "title": "【HoloSing】Nene & Okayu - Homura (Cover)",
+          "channel_name": "Holostars Clip & More",
+          "published_at": null,
+          "duration_seconds": 283,
+          "source_start_seconds": 3181,
+          "attach_type": "track",
+          "track_index": 7,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     }
   ],
   "talk_chapters": [
@@ -168,7 +222,73 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "AcZzmRSYraw",
+      "title": "搭個計程車也被暴雷【hololive/猫又おかゆ】",
+      "channel_name": "貼貼",
+      "published_at": null,
+      "duration_seconds": 148,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "LBzLElmJyZ0",
+      "title": "小粥和沁音 居然被計程車司機劇透了(小粥ver){hololive/ホロライブ} {中文烤肉} [猫又おかゆ]",
+      "channel_name": "Korone推hololive烤肉",
+      "published_at": null,
+      "duration_seconds": 290,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "M3Y6jJXNvh8",
+      "title": "ホロライブ毎日切り抜きランキング【2020年12月23日】/Daily Hololive Ranking",
+      "channel_name": "ほぼ日刊ホロライブ",
+      "published_at": null,
+      "duration_seconds": 571,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "_xt2RYHNSIQ",
+      "title": "Okakoro funny story while in the taxi 【Hololive/Eng Sub】",
+      "channel_name": "Hololive Posting",
+      "published_at": null,
+      "duration_seconds": 300,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "inyQ42cbEAQ",
+      "title": "Korone has Kimetsu no Yaiba spoiled by a taxi driver",
+      "channel_name": "Jin Teramachi",
+      "published_at": null,
+      "duration_seconds": 281,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b095",
   "source_generated_at": "2026-12-14T12:20:00Z"
 }

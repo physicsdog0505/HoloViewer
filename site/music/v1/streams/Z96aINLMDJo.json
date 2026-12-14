@@ -25,7 +25,7 @@
   "track_count": 11,
   "playable_track_count": 11,
   "talk_chapter_count": 5,
-  "clip_count": 0,
+  "clip_count": 6,
   "tracks": [
     {
       "track_index": 1,
@@ -256,7 +256,86 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "JDQvLybdMzQ",
+      "title": "Choco Flavored Hips Don't Lie",
+      "channel_name": "Just Egg-san",
+      "published_at": null,
+      "duration_seconds": 278,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "S5ytNBrsnJM",
+      "title": "【歌詞付き】のーばでぃーくりすます!(Nobody Christmas)・癒月ちょこ(YuzukiChoco)【癒月ちょこ/FUWAMOCO/3DLive(2025/2/14)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 217,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "WFfCjLqRBMo",
+      "title": "Akirose brings all the sexy representatives from Hololive, VSPO and Nijisanji on stage w/ Bonus Hips",
+      "channel_name": "Murasaki Ringo Vtuber Events & Collabs",
+      "published_at": null,
+      "duration_seconds": 492,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "dJRlNwFnEmk",
+      "title": "當粉絲說他喜歡巧可先的屁屁…那Mococoe呢?!【FUWAMOCO】【hololive-EN】【中英字幕】",
+      "channel_name": "DD烤肉MAN",
+      "published_at": null,
+      "duration_seconds": 125,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "p61wpBKUmBA",
+      "title": "【Vspo精華】Beni登上Choco邀請的大舞台 被她的色氣跟豪華的工作室嚇傻w【八雲べに】【癒月ちょこ/癒月巧可】【Vtuber中文】",
+      "channel_name": "千夜Chiya",
+      "published_at": null,
+      "duration_seconds": 168,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "tNZXzQRbYJc",
+      "title": "Beni-sama Went to Hololive Studio [Vspo ENG Sub - Yakumo Beni]",
+      "channel_name": "Virtualyzm",
+      "published_at": null,
+      "duration_seconds": 283,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "w2-b028",
   "source_generated_at": "2026-12-14T04:01:00Z"
 }

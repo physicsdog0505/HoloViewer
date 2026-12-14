@@ -19,7 +19,7 @@
   "track_count": 18,
   "playable_track_count": 18,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 18,
   "tracks": [
     {
       "track_index": 1,
@@ -275,7 +275,125 @@
         "Sakamata Chloe"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "7_ijdQDrTHE",
+          "title": "Sakamata Chloe shows off her tsundere side.",
+          "channel_name": "Hololive in English and Japanese",
+          "published_at": null,
+          "duration_seconds": 176,
+          "source_start_seconds": 7030,
+          "attach_type": "track",
+          "track_index": 16,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "7pNUAm5EJyc",
+          "title": "【あざとい】縦型配信でもいつも通りかわいいさかまた【沙花叉クロヱ/切り抜き/ホロライブ/hololive/holoX】",
+          "channel_name": "切り抜きするか【雨海ルカ切り抜き】",
+          "published_at": null,
+          "duration_seconds": 101,
+          "source_start_seconds": 7030,
+          "attach_type": "track",
+          "track_index": 16,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "PzssyQ-x7do",
+          "title": "唱 - Ado【沙花叉クロヱ/Sakamata Chloe】【歌回中文翻譯】",
+          "channel_name": "Fir3k0",
+          "published_at": null,
+          "duration_seconds": 198,
+          "source_start_seconds": 7030,
+          "attach_type": "track",
+          "track_index": 16,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "S_C2W60khLs",
+          "title": "【クロ虐】飲み方をツッコまれたので飼育員に戦いを挑んだ結果…【ホロライブ/切り抜き/沙花叉クロヱ】",
+          "channel_name": "ホロらいびんぐ【ホロライブ切り抜き】",
+          "published_at": null,
+          "duration_seconds": 138,
+          "source_start_seconds": 7030,
+          "attach_type": "track",
+          "track_index": 16,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "Z1-oBdfXHZs",
+          "title": "【あざとい】縦型配信でもいつも通りかわいいさかまた【沙花叉クロヱ/切り抜き/ホロライブ/hololive/holoX】",
+          "channel_name": "切り抜きするか【雨海ルカ切り抜き】",
+          "published_at": null,
+          "duration_seconds": 60,
+          "source_start_seconds": 7030,
+          "attach_type": "track",
+          "track_index": 16,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "gqfZRvhGBcE",
+          "title": "[社死警告] 怎麼有種後半越聽越硬的感覺(我說拳頭【沙花叉クロヱ】【hololive精華】",
+          "channel_name": "沙花叉の可愛飼育員",
+          "published_at": null,
+          "duration_seconds": 74,
+          "source_start_seconds": 7030,
+          "attach_type": "track",
+          "track_index": 16,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "oF6Wzrc0DDM",
+          "title": "#shorts 【沙花叉庫洛艾】傲嬌的虎鯨~不說你不懂嗎?🎣【HoloX/ホロライブ/沙花叉クロヱ】 | 渣翻譯Vtuber",
+          "channel_name": "R.P.S. Channel",
+          "published_at": null,
+          "duration_seconds": 19,
+          "source_start_seconds": 7030,
+          "attach_type": "track",
+          "track_index": 16,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "p-ncbHiv2dY",
+          "title": "找錯對手的虎鯨,只好道歉認輸w 【沙花叉クロヱ】【hololive精華】",
+          "channel_name": "沙花叉の可愛飼育員",
+          "published_at": null,
+          "duration_seconds": 113,
+          "source_start_seconds": 7030,
+          "attach_type": "track",
+          "track_index": 16,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "qKeq5li259w",
+          "title": "女兒你想要什麼? 鯨：免稅三百萬交出來!【沙花叉クロヱ】【hololive精華】",
+          "channel_name": "沙花叉の可愛飼育員",
+          "published_at": null,
+          "duration_seconds": 68,
+          "source_start_seconds": 7030,
+          "attach_type": "track",
+          "track_index": 16,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 17,
@@ -328,7 +446,125 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "FqT_XXuYbTY",
+      "title": "ホロメンの口ずさむ猫ミームかわいいまとめ【2024.02.11/ホロライブ切り抜き】",
+      "channel_name": "ホロライブ切り抜き/なめたけ",
+      "published_at": null,
+      "duration_seconds": 198,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "FrG2ZI1Y8q0",
+      "title": "虎鯨在風真開台時跑來求助~解決問題後還不忘嘲諷風真w 【hololive中文】 【Vtuber精華】 【holoX】【風真いろは / 沙花叉克蘿耶】",
+      "channel_name": "角卷綿羊x赤井心豚牧場",
+      "published_at": null,
+      "duration_seconds": 151,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "JQa0LHCz71E",
+      "title": "人マニア - 原口沙輔【沙花叉クロヱ/Sakamata Chloe】【歌回中文翻譯】",
+      "channel_name": "Fir3k0",
+      "published_at": null,
+      "duration_seconds": 126,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "K-WkAViWXWA",
+      "title": "晩餐歌 - tuki.【沙花叉クロヱ/Sakamata Chloe】【歌回中文翻譯】",
+      "channel_name": "Fir3k0",
+      "published_at": null,
+      "duration_seconds": 217,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "RNLej9oCLPg",
+      "title": "怪物 - YOASOBI【沙花叉クロヱ/Sakamata Chloe】【歌回中文翻譯】",
+      "channel_name": "Fir3k0",
+      "published_at": null,
+      "duration_seconds": 207,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "TE6LEbro1SY",
+      "title": "【Hololive MMD】人マニア - 原口沙輔【#沙花叉クロヱ/Sakamata Chloe】",
+      "channel_name": "Fir3k0",
+      "published_at": null,
+      "duration_seconds": 128,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "aU9g-n-_GhQ",
+      "title": "Chloe Is Way Too Addicted To The Cat Memes",
+      "channel_name": "Mira",
+      "published_at": null,
+      "duration_seconds": 163,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "lpQsNLzVmN4",
+      "title": "Hololive JP, ID, EN Cat Memes Compilation",
+      "channel_name": "Hect / Hololive Clips[ENG & JP Sub]",
+      "published_at": null,
+      "duration_seconds": 391,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "wgqnAKMZynE",
+      "title": "シャルル - バルーン【沙花叉クロヱ/Sakamata Chloe】【歌回中文翻譯】",
+      "channel_name": "Fir3k0",
+      "published_at": null,
+      "duration_seconds": 230,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b004",
   "source_generated_at": "2026-12-14T06:00:00Z"
 }

@@ -19,7 +19,7 @@
   "track_count": 22,
   "playable_track_count": 22,
   "talk_chapter_count": 3,
-  "clip_count": 0,
+  "clip_count": 6,
   "tracks": [
     {
       "track_index": 1,
@@ -307,7 +307,21 @@
         "桃鈴ねね"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "WE6LUSv6OwQ",
+          "title": "【ホロライブ/不知火フレア🔥 桃鈴ねね🍑】手紙 〜拝啓 十五の君へ〜 BY 不知火フレア🔥 桃鈴ねね🍑",
+          "channel_name": "重大OuO",
+          "published_at": null,
+          "duration_seconds": 307,
+          "source_start_seconds": 5617,
+          "attach_type": "track",
+          "track_index": 18,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 19,
@@ -355,7 +369,21 @@
         "桃鈴ねね"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "e46VqDlTkbo",
+          "title": "天使にふれたよ! / 桃鈴ねね (cover)",
+          "channel_name": "ねっ子の切り抜きチャンネル(仮)",
+          "published_at": null,
+          "duration_seconds": 279,
+          "source_start_seconds": 7126,
+          "attach_type": "track",
+          "track_index": 21,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 22,
@@ -400,7 +428,60 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "2m6Tim1UQiE",
+      "title": "不知道對甚麼食物過敏就只好一道一道的嘗試【桃鈴音音】【Hololive 中文】【熟肉】",
+      "channel_name": "單推Ina的烤餅乾工房",
+      "published_at": null,
+      "duration_seconds": 215,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "MqRjRwp_GZY",
+      "title": "Nene-chi Begins A Dangerous Experiment To Find Out The Cause Of Stomachache[HololiveJP/ Nene]",
+      "channel_name": "Meowth /Hololive clips",
+      "published_at": null,
+      "duration_seconds": 180,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "k7pC3mFxjMY",
+      "title": "【hololive】 KERO!KERO!ねね! 【歌枠/中字】【桃鈴音音】 【桃鈴ねね】",
+      "channel_name": "雪花居酒屋",
+      "published_at": null,
+      "duration_seconds": 204,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "xOsHlb_aQh0",
+      "title": "【アレルギー】桃鈴ねね命がけの実験「最近ずっとお腹痛くてさ」【切り抜き/ホロライブ】",
+      "channel_name": "ホロライブこれくしょん",
+      "published_at": null,
+      "duration_seconds": 173,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b077",
   "source_generated_at": "2026-12-14T09:50:00Z"
 }

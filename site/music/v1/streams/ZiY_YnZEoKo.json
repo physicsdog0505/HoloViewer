@@ -19,7 +19,7 @@
   "track_count": 19,
   "playable_track_count": 19,
   "talk_chapter_count": 6,
-  "clip_count": 0,
+  "clip_count": 4,
   "tracks": [
     {
       "track_index": 1,
@@ -376,7 +376,60 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "Rc9fFnb3edo",
+      "title": "強風オールバック ver. 水宮枢",
+      "channel_name": "chewin [Okayu & Suu Zatsudan ch.]",
+      "published_at": null,
+      "duration_seconds": 134,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Se_gSBjMOGo",
+      "title": "Su Mizumiya's feet can't touch the ground when she's sitting, blames her chair for being too big",
+      "channel_name": "Clipper for Flat Vtubers",
+      "published_at": null,
+      "duration_seconds": 64,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "tcXZpi2augQ",
+      "title": "強風オールバック ver. Mizumiya Su #vtuberclips #強風オールバック #anime",
+      "channel_name": "chewin [Okayu & Suu Zatsudan ch.]",
+      "published_at": null,
+      "duration_seconds": 29,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "wEKb80VALoM",
+      "title": "強風オールバック ver. Mizumiya Su",
+      "channel_name": "chewin [Okayu & Suu Zatsudan ch.]",
+      "published_at": null,
+      "duration_seconds": 0,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "w2-b021",
   "source_generated_at": "2026-12-14T02:26:00Z"
 }

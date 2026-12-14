@@ -19,7 +19,7 @@
   "track_count": 8,
   "playable_track_count": 8,
   "talk_chapter_count": 9,
-  "clip_count": 0,
+  "clip_count": 4,
   "tracks": [
     {
       "track_index": 1,
@@ -99,7 +99,21 @@
         "Todoroki Hajime"
       ],
       "version_note": "此前曾於 32:10 試唱一小段後重新開始完整演唱",
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "zvk-O_LjDv8",
+          "title": "【轟一】番長說唱系列\"もってけ!セーラーふく\"(幸運☆星)雙字幕🐧⚡【Hololive/ホロライブ/ReGLOSS/轟はじめ】 | 渣翻譯Vtuber | 歌曲翻譯剪輯",
+          "channel_name": "R.P.S. Channel",
+          "published_at": null,
+          "duration_seconds": 266,
+          "source_start_seconds": 2072,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 6,
@@ -224,7 +238,47 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "B-D72y_CTRU",
+      "title": "お部屋の窓にガラスが着いているが不安になってしまう番長【ホロライブ切り抜き/轟はじめ】",
+      "channel_name": "ばんきちゃ【ホロライブ 轟はじめ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 182,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "hJ7GqBjBX9o",
+      "title": "番長嘗試跟歌詞對話真的超級可愛#hololive #vtuber中文 #regloss #轟はじめ",
+      "channel_name": "lol HotDog",
+      "published_at": null,
+      "duration_seconds": 50,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "iIjmntcN2-I",
+      "title": "【hololiveDEV_IS】ReGLOSS歌枠メドレー誰が好き?【ホロライブ/切り抜き】#shors",
+      "channel_name": "名無し",
+      "published_at": null,
+      "duration_seconds": 61,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b011",
   "source_generated_at": "2026-12-14T08:00:00Z"
 }

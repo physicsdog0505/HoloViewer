@@ -19,7 +19,7 @@
   "track_count": 27,
   "playable_track_count": 4,
   "talk_chapter_count": 1,
-  "clip_count": 0,
+  "clip_count": 14,
   "tracks": [
     {
       "track_index": 1,
@@ -355,7 +355,21 @@
         "Kobo Kanaeru"
       ],
       "version_note": "不插電伴奏段落",
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "hE2C7ybQUDw",
+          "title": "🎵Kobo Nyanyi Gimme Gimme ft. Risu - #RisuNNN [ Hololive Animation ]",
+          "channel_name": "bawang gepeng",
+          "published_at": null,
+          "duration_seconds": 31,
+          "source_start_seconds": 11283,
+          "attach_type": "track",
+          "track_index": 21,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 22,
@@ -464,7 +478,177 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "-gDnAQBV6t8",
+      "title": "Kobo Hamilin 19.000 Orang",
+      "channel_name": "GUSTI SDY",
+      "published_at": null,
+      "duration_seconds": 71,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "0BnHjSNKp20",
+      "title": "見た目とのギャップが凄い、日本の楽曲を歌うホロIDの歌姫メドレー【ホロライブ切り抜き/アユンダ・リス/ムーナ・ホシノヴァ/こぼ・かなえる】",
+      "channel_name": "つなげるVTube【切り抜きch】",
+      "published_at": null,
+      "duration_seconds": 372,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "0Xt9K_cBAr8",
+      "title": "Kobo show off her Piano Skill with Nostalgic Song",
+      "channel_name": "Arisu Ch。",
+      "published_at": null,
+      "duration_seconds": 110,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "J_ha919NmUk",
+      "title": "Kobo 唱V家神曲『雖然歌是無形的』情感豐富的Kobo唱著感傷歌詞忍不住啜泣。",
+      "channel_name": "秋元カイ",
+      "published_at": null,
+      "duration_seconds": 327,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "OyY4ufUp2AA",
+      "title": "TOP 10 CANTANTES DE HOLOLIVE (Hololive español)",
+      "channel_name": "Holodosis",
+      "published_at": null,
+      "duration_seconds": 927,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "UUAZUFPg63k",
+      "title": "Kobo suara shota dan viewer 'hamil'  [ Kobo Kanaeru ]",
+      "channel_name": "Lemper ID [Hololive & Vtuber Clip]",
+      "published_at": null,
+      "duration_seconds": 47,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "X7uj1R--BoI",
+      "title": "こぼちゃん、ギターの弾き語り中に感極まって泣いてしまう【歌に形はないけれど(Cover)/こぼ・かなえる/ホロライブID切り抜き/日本語翻訳】",
+      "channel_name": "ホロライブ翻訳切り抜き忍者",
+      "published_at": null,
+      "duration_seconds": 373,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "YAQRQUkybNg",
+      "title": "こぼのあまりの可愛さに身悶えするイナニス(おまけ：こぼによるイナニスの替え歌)【ホロライブ 切り抜き/一伊那尓栖/こぼ・かなえる】",
+      "channel_name": "ホロライブスタジオ",
+      "published_at": null,
+      "duration_seconds": 260,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ZXz8YUqOpVI",
+      "title": "[Holo ID][Kobo] 唱歌玩雙關, 偷cue Ina學姊... #shorts",
+      "channel_name": "Old gentleman's VT clip",
+      "published_at": null,
+      "duration_seconds": 19,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "djx61RvzJgc",
+      "title": "Kobo Kanaeru sings Anohana ending but she got lost in an abandoned mall",
+      "channel_name": "Xander Clips",
+      "published_at": null,
+      "duration_seconds": 337,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "pOBhVCSkyk4",
+      "title": "노래 방송중에 갑자기 울먹이기 시작한 코보... 울지마 ㅠ",
+      "channel_name": "호소이누 Hosoinu",
+      "published_at": null,
+      "duration_seconds": 109,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "r02x2aMoKKU",
+      "title": "Kobo got emotional when singing this Song... [Uta ni Katachi wa nai Keredo / Romaji and EN lyric]",
+      "channel_name": "Ninja Shark clips",
+      "published_at": null,
+      "duration_seconds": 173,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "yx2qZiaIT14",
+      "title": "코보 노래실력 체감하기",
+      "channel_name": "오리고기 ORIGOGI",
+      "published_at": null,
+      "duration_seconds": 35,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b046",
   "source_generated_at": "2026-12-14T09:30:00Z"
 }

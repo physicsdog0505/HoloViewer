@@ -19,7 +19,7 @@
   "track_count": 6,
   "playable_track_count": 0,
   "talk_chapter_count": 3,
-  "clip_count": 0,
+  "clip_count": 6,
   "tracks": [
     {
       "track_index": 1,
@@ -83,7 +83,47 @@
         "Robocosan"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "2vZD8PJu_MY",
+          "title": "Roboco Finally Has 1M Subs Now【Hololive】",
+          "channel_name": "Hololive Flat",
+          "published_at": null,
+          "duration_seconds": 62,
+          "source_start_seconds": 2553,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "ETLsoq7lyPI",
+          "title": "終於100萬訂閱!蘿蔔子事前高性能的演算出100萬訂閱的達成時間,然而計畫趕不上變化,這種PON真是令人高興。蘿蔔子：先不要訂閱啊!讓我唱歌啊!【蘿蔔子/ロボ子/ROBOCO】【HOLOLIVE中文】",
+          "channel_name": "【時坂】高性能ロボ子烤肉店【復健模式】",
+          "published_at": null,
+          "duration_seconds": 179,
+          "source_start_seconds": 2553,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "QNaRkMw_ueE",
+          "title": "因為提早達到百萬訂閱,很多東西都還沒準備好就開台了。電池君：那個1很引人注意,有什麼用意嗎?蘿蔔子：那是我忘記消掉了。【蘿蔔子/ロボ子/ROBOCO】【HOLOLIVE中文】",
+          "channel_name": "【時坂】高性能ロボ子烤肉店【復健模式】",
+          "published_at": null,
+          "duration_seconds": 123,
+          "source_start_seconds": 2553,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 5,
@@ -144,7 +184,47 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "UpdgCooVQUs",
+      "title": "【祝】登録者数100万人を成し遂げたロボ子さん",
+      "channel_name": "High-Spec Robotto-san",
+      "published_at": null,
+      "duration_seconds": 155,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "qEn-9gsQ9lo",
+      "title": "高性能な予想を超えた早さで増える登録者に、緊急耐久朝枠で100万人を迎えるロボ子さん【ホロライブ切り抜き】",
+      "channel_name": "ホロライブ切り抜き速報",
+      "published_at": null,
+      "duration_seconds": 263,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "zII63HBTUH4",
+      "title": "YOYOYO",
+      "channel_name": "Mira",
+      "published_at": null,
+      "duration_seconds": 71,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "w3-b019",
   "source_generated_at": "2026-12-14T06:58:00Z"
 }

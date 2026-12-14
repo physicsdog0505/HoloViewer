@@ -19,7 +19,7 @@
   "track_count": 4,
   "playable_track_count": 4,
   "talk_chapter_count": 1,
-  "clip_count": 0,
+  "clip_count": 2,
   "tracks": [
     {
       "track_index": 1,
@@ -83,7 +83,21 @@
         "天音かなた"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "XRj3msgJaDw",
+          "title": "【ホロライブ切り抜き】かなたんの『うまぴょい伝説』が最高に気持ちいい【天音かなた】ウマ娘",
+          "channel_name": "みにホロ!",
+          "published_at": null,
+          "duration_seconds": 295,
+          "source_start_seconds": 1592,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     }
   ],
   "talk_chapters": [
@@ -96,7 +110,21 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "qQUaUZWLbzo",
+      "title": "【天音メドレー】生日倒數歌回【作業用BGM】歌回剪輯【天音彼方】",
+      "channel_name": "天宮まや音楽盒",
+      "published_at": null,
+      "duration_seconds": 1097,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b083",
   "source_generated_at": "2026-12-14T10:20:00Z"
 }

@@ -57,7 +57,7 @@
   "track_count": 46,
   "playable_track_count": 46,
   "talk_chapter_count": 3,
-  "clip_count": 0,
+  "clip_count": 21,
   "tracks": [
     {
       "track_index": 1,
@@ -91,7 +91,21 @@
         "Omaru Polka"
       ],
       "version_note": "Pre-recorded",
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "5ixKFkfZk2c",
+          "title": "Ollie and Uyu sing Luka Luka Night Fever【Kureiji Ollie + Utsugi Uyu / Hololive ID + UPROAR!!】",
+          "channel_name": "celine [セリーヌ]",
+          "published_at": null,
+          "duration_seconds": 255,
+          "source_start_seconds": 900,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 3,
@@ -173,7 +187,21 @@
       "original_artist": "千石撫子(花澤香菜)",
       "singers": [],
       "version_note": "Pre-recorded",
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "delzosT-a48",
+          "title": "Ollie x Kaela - Renai Circulation [Romaji Lyric]",
+          "channel_name": "Ninja Shark clips",
+          "published_at": null,
+          "duration_seconds": 257,
+          "source_start_seconds": 2410,
+          "attach_type": "track",
+          "track_index": 7,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 8,
@@ -283,7 +311,21 @@
         "Ouro Kronii"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "MluDr5Sx7yc",
+          "title": "【2022生日特輯#3】エンヴィーベイビー / Envy Baby 合唱(Kronii / Ollie / HoloID / HoloEN)",
+          "channel_name": "大頭羅尼 Kronii’s BIG brain",
+          "published_at": null,
+          "duration_seconds": 238,
+          "source_start_seconds": 4716,
+          "attach_type": "track",
+          "track_index": 14,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 15,
@@ -314,7 +356,21 @@
       "original_artist": "すりぃ",
       "singers": [],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "fM8tCh_su-8",
+          "title": "Rio Minase and the Three EN holos in His 3rd Debut Anniversary Sing-In",
+          "channel_name": "The Overlord Bear's Den",
+          "published_at": null,
+          "duration_seconds": 295,
+          "source_start_seconds": 5041,
+          "attach_type": "track",
+          "track_index": 16,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 17,
@@ -815,7 +871,21 @@
         "Zen Gunawan"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "l5UG9YrsfXo",
+          "title": "UNRAVEL - Cover by Ollie ft Zen (Chaos) Gunawan【Hololive/Maha5/Kureiji Ollie/Zen Gunawan】",
+          "channel_name": "Noir 77",
+          "published_at": null,
+          "duration_seconds": 318,
+          "source_start_seconds": 16580,
+          "attach_type": "track",
+          "track_index": 46,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     }
   ],
   "talk_chapters": [
@@ -844,7 +914,216 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "1O2PJQAGp2E",
+      "title": "テンパス・オリーが歌うSnow Halation【ホロスタEN切り抜き/ノワおじ/アクセル/マグニ/アルテア/ヴェスパー/クレイジー・オリー/歌ってみた/ホロスターズEN/カバー曲】",
+      "channel_name": "ホロペペローニ(Holo Pepeloni)ホロライブEN・ホロスタEN翻訳切り抜き",
+      "published_at": null,
+      "duration_seconds": 252,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "46K9k9nMLfg",
+      "title": "Dimas sipaling cinta kak Ollie【Anya & Ollie】📎",
+      "channel_name": "VSI",
+      "published_at": null,
+      "duration_seconds": 118,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "5-EA5vYl_Z4",
+      "title": "【Anya Melfissa/Kureiji Ollie】anya在ollie生日歌枠的準備",
+      "channel_name": "DD-Spades5 [ Vtuber 烤肉頻道 ]",
+      "published_at": null,
+      "duration_seconds": 122,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "CLxMR6mIWiw",
+      "title": "Ollie & Tempus Sing Snow Halation [EN/Romaji/JP Subs]",
+      "channel_name": "Kaito Ch.",
+      "published_at": null,
+      "duration_seconds": 254,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "NT40zV8C8Ag",
+      "title": "Ollie's 2 Birthday Announcements",
+      "channel_name": "Karl's Clips",
+      "published_at": null,
+      "duration_seconds": 238,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Q5Fvd0SVOvE",
+      "title": "Kobo mampir ke acara ulang tahun kureiji ollie",
+      "channel_name": "JEFRI PRATAMA S,E",
+      "published_at": null,
+      "duration_seconds": 99,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "QO0uXQWbnpw",
+      "title": "Kronii being a Tsundere in Ollie's Birthday【Ollie Kronii】",
+      "channel_name": "Celpon Ceha.",
+      "published_at": null,
+      "duration_seconds": 78,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "RFOoL2VAL-U",
+      "title": "オリーの誕生日配信に現れて一緒に「WAH!!」をするイナニス【ホロライブID切り抜き/クレイジー・オリー/ニノマエ・イナニス/日本語翻訳】",
+      "channel_name": "ホロライブ翻訳切り抜き忍者",
+      "published_at": null,
+      "duration_seconds": 120,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Z8t_Y_xCiPU",
+      "title": "Ina's sudden appearances!!",
+      "channel_name": "Vaan Ch.",
+      "published_at": null,
+      "duration_seconds": 36,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "bHYQLHVoMY0",
+      "title": "Ina at Ollie Birthday Party!!!!! WAH!!!!",
+      "channel_name": "Noises V",
+      "published_at": null,
+      "duration_seconds": 107,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "dI_7EnJm8e8",
+      "title": "【Ollie/Astel】來自大哥的生日祝福【Astellie】【CC Eng sub】",
+      "channel_name": "神父烤廢片",
+      "published_at": null,
+      "duration_seconds": 95,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "fFoTeojyLFU",
+      "title": "홀로라이브 주간 뉴스 - 2022년 10월 2주차",
+      "channel_name": "wearerestnow",
+      "published_at": null,
+      "duration_seconds": 449,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "iFitmjCimiY",
+      "title": "【10/13】こよりについて語るルイ/ドラフト会議【ホロライブ切り抜き/さくらみこ/鷹嶺ルイ/クレイジーオリー/天音かなた/博衣こより】",
+      "channel_name": "こより情報局【ホロライブ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 360,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "jHQgzZwTTfg",
+      "title": "Kiara Praises Ollie During and AFTER Her Birthday",
+      "channel_name": "KFP y Basuras Varias [Sub Esp]",
+      "published_at": null,
+      "duration_seconds": 129,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "l7t5EsNl6L4",
+      "title": "Ollie and Kronii Sings Envy Baby by Kanaria",
+      "channel_name": "P1XLE",
+      "published_at": null,
+      "duration_seconds": 133,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "yzZLtS9B6xE",
+      "title": "이나다... 이나가 돌아왔다고!!!",
+      "channel_name": "호소이누 Hosoinu",
+      "published_at": null,
+      "duration_seconds": 89,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b037",
   "source_generated_at": "2026-12-14T07:07:00Z"
 }

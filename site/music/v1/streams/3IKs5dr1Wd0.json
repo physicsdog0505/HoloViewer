@@ -19,7 +19,7 @@
   "track_count": 4,
   "playable_track_count": 4,
   "talk_chapter_count": 5,
-  "clip_count": 0,
+  "clip_count": 4,
   "tracks": [
     {
       "track_index": 1,
@@ -128,7 +128,60 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "AzRVVL-9Fvc",
+      "title": "【ホロライブ切り抜き】ホロメンによる個性豊かなバレンタイン配信2021【23名】",
+      "channel_name": "ホロライブ切り抜きヤマト",
+      "published_at": null,
+      "duration_seconds": 611,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "cbHEUkDNDS0",
+      "title": "【Vtuber Sub Indo】Valentine Day Kiss",
+      "channel_name": "VSI",
+      "published_at": null,
+      "duration_seconds": 152,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "kgDA33ztV_g",
+      "title": "【2/14】ホロライブの昨日の見所まとめてみました【大空スバル・白銀ノエル・夏色まつり・宝鐘マリン・潤羽るしあ・癒月ちょこ・天音かなた・さくらみこ・赤井はあと/ホロライブ切り抜き】",
+      "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
+      "published_at": null,
+      "duration_seconds": 701,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "vVwj5MRId6A",
+      "title": "Choco-sensei Hungry, Suisei nano desu, Matsuri Tongue Twister",
+      "channel_name": "subartapov",
+      "published_at": null,
+      "duration_seconds": 178,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b089",
   "source_generated_at": "2026-12-14T10:55:00Z"
 }

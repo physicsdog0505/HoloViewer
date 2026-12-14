@@ -19,7 +19,7 @@
   "track_count": 26,
   "playable_track_count": 26,
   "talk_chapter_count": 3,
-  "clip_count": 0,
+  "clip_count": 3,
   "tracks": [
     {
       "track_index": 1,
@@ -403,7 +403,21 @@
         "Hakos Baelz"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "p2H3MUYvLPs",
+          "title": "Bae Gets Emotional After Hitting 1 Million Subscribers [Hakos Baelz | holoPromise]",
+          "channel_name": "Rayzorexe [2]",
+          "published_at": null,
+          "duration_seconds": 322,
+          "source_start_seconds": 11940,
+          "attach_type": "track",
+          "track_index": 24,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 25,
@@ -464,7 +478,34 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "EGIVndmiUb0",
+      "title": "【Hakos Baelz】在達成一百萬的那瞬間還是忍不住流下感動淚水的Bae...這真的不是做夢嗎😭?【HololiveEN中文翻譯】",
+      "channel_name": "Kayama-混沌老鼠的烤起司攤 Bae’s Cheese Vendor",
+      "published_at": null,
+      "duration_seconds": 434,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ROnd88DIrZQ",
+      "title": "Bae cries after hitting 1 MILIONS SUBSCRIBERS...",
+      "channel_name": "TheRealDreik2",
+      "published_at": null,
+      "duration_seconds": 126,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "w3-b004",
   "source_generated_at": "2026-12-13T19:25:00Z"
 }

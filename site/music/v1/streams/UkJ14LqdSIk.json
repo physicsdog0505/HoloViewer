@@ -19,7 +19,7 @@
   "track_count": 8,
   "playable_track_count": 8,
   "talk_chapter_count": 6,
-  "clip_count": 0,
+  "clip_count": 9,
   "tracks": [
     {
       "track_index": 1,
@@ -200,7 +200,125 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "5ycbXrtO03w",
+      "title": "そっ閉じ民を救うために切り抜きを活用しようとする博衣こよりw【ホロライブ切り抜き/博衣こより】",
+      "channel_name": "ホロライブ切り抜き物語【hololive clip】",
+      "published_at": null,
+      "duration_seconds": 155,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "DTkOFD0S9Kk",
+      "title": "ホロライブサマーでめっちゃ目立ってるこよちゃん【ホロライブ6期生/博衣こより/切り抜き】",
+      "channel_name": "ばさみ",
+      "published_at": null,
+      "duration_seconds": 166,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "PbExdseklNA",
+      "title": "こよちゃんからの切実なお願い【ホロライブ6期生/博衣こより/切り抜き】",
+      "channel_name": "ばさみ",
+      "published_at": null,
+      "duration_seconds": 126,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "b2j0YoUeP8E",
+      "title": "Koyori想唱稍微平靜又有夏天感的歌...是指鼻に亡靈嗎?｢(ﾟﾍﾟ)【博衣こより】【vtuber中文字幕】",
+      "channel_name": "DD烤烤薑餅人【烤肉man】",
+      "published_at": null,
+      "duration_seconds": 43,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "gCtaUY7rAB8",
+      "title": "Koyo還只是粉絲時就是“還回夏天派\"的一員了 Yagoo的夏天終於要來了嗎XD【博衣こより/博衣小夜璃】【hololive/ホロライブ】【Vtuber精華】",
+      "channel_name": "【再D一個就好】DDKayoの雑魚翻訳ch.",
+      "published_at": null,
+      "duration_seconds": 147,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "gcya1U5sgME",
+      "title": "「そっ閉じ」した人にもアーカイブを観て欲しい博衣こより、魂の叫び【博衣こより/ホロライブ切り抜き】",
+      "channel_name": "博衣こより全力切り抜き【博衣こより切り抜き】",
+      "published_at": null,
+      "duration_seconds": 77,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "nGgHEg4YTFc",
+      "title": "【Hololive】郊狼希望『看到滿滿留檔就默默關掉』的觀眾可以聽一下她的請求【博衣こより】",
+      "channel_name": "米凱胡烤起來【ミケフ切り抜きch】",
+      "published_at": null,
+      "duration_seconds": 83,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "oAQuIfwuKPM",
+      "title": "영상이 너무 많아 슬픈 코요테 [ 하쿠이 코요리 ]",
+      "channel_name": "라플라스最強伝説🛸💜",
+      "published_at": null,
+      "duration_seconds": 113,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "z1zzv0aOUes",
+      "title": "對於為記錄檔感到頭痛的觀眾Koyori有話想說【博衣こより/博衣Koyori】【ホロライブ切り抜き】【hololive中文精華】",
+      "channel_name": "Teru ch. 大島輝【翻訳切り抜き】",
+      "published_at": null,
+      "duration_seconds": 114,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b042",
   "source_generated_at": "2026-12-14T08:07:00Z"
 }

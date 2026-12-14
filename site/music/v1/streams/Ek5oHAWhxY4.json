@@ -19,7 +19,7 @@
   "track_count": 6,
   "playable_track_count": 6,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 14,
   "tracks": [
     {
       "track_index": 1,
@@ -115,7 +115,86 @@
         "Natsuiro Matsuri"
       ],
       "version_note": "ソロver.",
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "8uPtDeI8jqU",
+          "title": "【手描き】配信者でもありオタクでもある夏色まつり【手描きホロライブ】",
+          "channel_name": "愛楽優人 [Airaku-Yuuto]",
+          "published_at": null,
+          "duration_seconds": 91,
+          "source_start_seconds": 3331,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "d_uFfaASgs0",
+          "title": "夏色まつり歌枠メドレーVol.1【ホロライブ切り抜き】",
+          "channel_name": "コアラの街【ホロライブ切り抜き】",
+          "published_at": null,
+          "duration_seconds": 3353,
+          "source_start_seconds": 3331,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "g04fwxH2hMY",
+          "title": "3分で分かれ夏色まつり『くしゃみ編』【ホロライブ切り抜き】",
+          "channel_name": "ホロライブ切り抜きCH・ゆにーん",
+          "published_at": null,
+          "duration_seconds": 146,
+          "source_start_seconds": 3331,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "nN0Km_SLy1c",
+          "title": "【6/15】ホロライブの昨日の見所まとめてみました【ときのそら・紫咲シオン・猫又おかゆ・姫森ルーナ・さくらみこ・桐生ココ・夏色まつり・猫又おかゆ・天音かなた・ロボ子・角巻わため】",
+          "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
+          "published_at": null,
+          "duration_seconds": 913,
+          "source_start_seconds": 3331,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "vDGZLM3A1LI",
+          "title": "【手描きホロライブ】ホロライブ入門編「1期生」(夜空メル/赤井はあと/アキロゼ/夏色まつり/白上フブキ)【ホロライブ切り抜き/切り抜き漫画】",
+          "channel_name": "愛楽優人 [Airaku-Yuuto]",
+          "published_at": null,
+          "duration_seconds": 590,
+          "source_start_seconds": 3331,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "w3Fc-8jD0Q8",
+          "title": "【手描き】ホロライブ入門編「1期生(赤井はあと/夜空メル/アキロゼ/夏色まつり/白上フブキ)」【手描きホロライブ】",
+          "channel_name": "愛楽優人 [Airaku-Yuuto]",
+          "published_at": null,
+          "duration_seconds": 590,
+          "source_start_seconds": 3331,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     }
   ],
   "talk_chapters": [
@@ -136,7 +215,112 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "311Ho0A_ZJA",
+      "title": "【ENG SUB】Matsuri gets engaged",
+      "channel_name": "Hax Translations",
+      "published_at": null,
+      "duration_seconds": 124,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "FSFH4RHiGfg",
+      "title": "El afortunado hombre que se \"casó\" con Natsuiro Matsuri - Vtubers en Español",
+      "channel_name": "Waifus Virtuales para Todos",
+      "published_at": null,
+      "duration_seconds": 68,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "G6jIaqeOEPo",
+      "title": "Natsuiro Matsuri – Let Them Eat Wedding Cake",
+      "channel_name": "lyger VTuber translations",
+      "published_at": null,
+      "duration_seconds": 219,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "IF7u5NlJ0Tc",
+      "title": "Okayu and Shion Can't Speak English, Matsuri Become a Wife, Edogawa Kanatan",
+      "channel_name": "subartapov",
+      "published_at": null,
+      "duration_seconds": 243,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "MQCWuHduvE4",
+      "title": "[夏色まつり切り抜き]可愛すぎる!ガチ恋勢が続出した、夏色まつりの世界は恋に落ちている。",
+      "channel_name": "Izna [夏色まつり切り抜きまとめCh]",
+      "published_at": null,
+      "duration_seconds": 148,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "VS-NQvsM3MQ",
+      "title": "【Vtuber精華】祭成為大家的新娘了",
+      "channel_name": "只想單推フブキ的龜龜",
+      "published_at": null,
+      "duration_seconds": 157,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "X5dLFRPPECw",
+      "title": "Matsuri Sing 'Natsuiro Egao de 1,2 Jump' BUT with The Calls",
+      "channel_name": "subartapov",
+      "published_at": null,
+      "duration_seconds": 311,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "aNr1hSuksRg",
+      "title": "【音量注意】歌回唱夏色えがおで1 2 jump而限界化的夏色祭",
+      "channel_name": "Vtuber貼貼布",
+      "published_at": null,
+      "duration_seconds": 289,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b110",
   "source_generated_at": "2026-12-14T11:10:00Z"
 }

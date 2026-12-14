@@ -19,7 +19,7 @@
   "track_count": 16,
   "playable_track_count": 16,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 4,
   "tracks": [
     {
       "track_index": 1,
@@ -35,7 +35,34 @@
         "Shirakami Fubuki"
       ],
       "version_note": "a cappella 1st verse",
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "bsMiHEg_0-E",
+          "title": "【MMD】Letter Song【白上フブキ】【歌詞中文翻譯】",
+          "channel_name": "Fir3k0",
+          "published_at": null,
+          "duration_seconds": 339,
+          "source_start_seconds": 398,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "yJ9N88sVMO8",
+          "title": "【Fan made】Letter Song (cover by 白上フブキ)【自作PV】",
+          "channel_name": "なぞなぞ仮面",
+          "published_at": null,
+          "duration_seconds": 108,
+          "source_start_seconds": 398,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 2,
@@ -243,7 +270,21 @@
         "Shirakami Fubuki"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "b7eLow8nJZ8",
+          "title": "【赤井はあと/夏色まつり/白上フブキ】1期生の3人でシル・ヴ・プレジデント【ホロライブ切り抜き】",
+          "channel_name": "Another One",
+          "published_at": null,
+          "duration_seconds": 194,
+          "source_start_seconds": 5645,
+          "attach_type": "track",
+          "track_index": 14,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 15,
@@ -296,7 +337,21 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "oqeNQ_aX1TQ",
+      "title": "【Fan made】グッバイ宣言 (cover by 白上フブキ)【自作PV】",
+      "channel_name": "なぞなぞ仮面",
+      "published_at": null,
+      "duration_seconds": 170,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b077",
   "source_generated_at": "2026-12-14T09:50:00Z"
 }

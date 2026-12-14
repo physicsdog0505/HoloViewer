@@ -19,7 +19,7 @@
   "track_count": 8,
   "playable_track_count": 8,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 5,
   "tracks": [
     {
       "track_index": 1,
@@ -51,7 +51,34 @@
         "Hakui Koyori"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "IOEqfQx-4lI",
+          "title": "HOLO QUIZ!Who sings this? 【ハナミズキ】",
+          "channel_name": "ふみ / Fumi",
+          "published_at": null,
+          "duration_seconds": 283,
+          "source_start_seconds": 854,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "uJ4kFXGlqOU",
+          "title": "ハナミズキ限定 hololive聽歌猜人【第五回】",
+          "channel_name": "ふみ / Fumi",
+          "published_at": null,
+          "duration_seconds": 283,
+          "source_start_seconds": 854,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 3,
@@ -168,7 +195,47 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "OPzpnLIaqnQ",
+      "title": "【博衣こより】成功在配信中物理破壞助手君耳機的こより【vtuber中文翻譯】",
+      "channel_name": "どどり【セブンハーブ】",
+      "published_at": null,
+      "duration_seconds": 183,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "UUzKPUauKWE",
+      "title": "조수 군의 이어폰을 고장내버린 코요리",
+      "channel_name": "카테고리8 Ch.08",
+      "published_at": null,
+      "duration_seconds": 102,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "VpQAbJ407fg",
+      "title": "Koyori is Coyote!【Hololive Animation | 博衣こより】",
+      "channel_name": "Reiruka れいるか",
+      "published_at": null,
+      "duration_seconds": 7,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b049",
   "source_generated_at": "2026-12-14T09:40:00Z"
 }

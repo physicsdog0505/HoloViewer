@@ -26,7 +26,7 @@
   "track_count": 8,
   "playable_track_count": 8,
   "talk_chapter_count": 8,
-  "clip_count": 0,
+  "clip_count": 16,
   "tracks": [
     {
       "track_index": 1,
@@ -145,7 +145,21 @@
         "KAKUMEI"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "LmvNUH3NSEc",
+          "title": "웃음이 끊이지 않는 생일 라이브 무대ㅋㅋ [ 홀로라이브 / 라플라스 다크니스 / オドループ / 오도루프 / 야마다와 친구들 ]",
+          "channel_name": "라플라스最強伝説🛸💜",
+          "published_at": null,
+          "duration_seconds": 247,
+          "source_start_seconds": 2772,
+          "attach_type": "track",
+          "track_index": 7,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 8,
@@ -161,7 +175,21 @@
         "La+ Darknesss"
       ],
       "version_note": "新曲",
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "7lL8dcYEF_k",
+          "title": "Laplus Darkness ft. biz×ZERA - drop candy//Sub Español y Romaji",
+          "channel_name": "Beori Ch. ベオリ",
+          "published_at": null,
+          "duration_seconds": 146,
+          "source_start_seconds": 3302,
+          "attach_type": "track",
+          "track_index": 8,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     }
   ],
   "talk_chapters": [
@@ -230,7 +258,190 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "03DvBjT-Phs",
+      "title": "ラプ様の生誕祭ライブに登場するまさかの外部ゲストたち【ホロライブ切り抜き/ラプラスダークネス】",
+      "channel_name": "ホロライ部【ホロライブ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 491,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "8nqHFVYDKVI",
+      "title": "【5月25日】ホロライブ草コメントランキング TOP10 Hololive funny moments ※ネタバレあり",
+      "channel_name": "ホロライブの草コメ",
+      "published_at": null,
+      "duration_seconds": 611,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "G_iaHhSLI1s",
+      "title": "總帥Laplus生日主題: 拉普大人與有趣的夥伴們! 大家都來啦~~【ラプラス・ダークネス】【橘ひなの】【赤見かるび】【羽継烏有】【天鬼ぷるる】【しろまんた】【スタンミ】【蛇足】【Vtuber中文】",
+      "channel_name": "千夜Chiya",
+      "published_at": null,
+      "duration_seconds": 380,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "IMdedzvo0Ho",
+      "title": "Lemon - 米津玄師【ラプラス・ダークネス/蛇足】【歌詞中文翻譯】",
+      "channel_name": "Fir3k0",
+      "published_at": null,
+      "duration_seconds": 259,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Jr7geuZXe8I",
+      "title": "생일 라이브에 15년 경력의 우타이테와 가수가!? [ 홀로라이브 / 라플라스 다크니스 ]",
+      "channel_name": "라플라스最強伝説🛸💜",
+      "published_at": null,
+      "duration_seconds": 325,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Nt1rAjwLg0s",
+      "title": "🛸 Legend of Darknesss (ENGLISH) | [hololive/Laplus Darknesss] #ラプ様3周年だよ 💜",
+      "channel_name": "K-Capo2000, El Loro Más Gordo del Za Warudo 🦜🌍",
+      "published_at": null,
+      "duration_seconds": 336,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "QyVueGE30JI",
+      "title": "Laplus lots of her friends from VCR and Valorant came to Celebrate her Birthday 【Laplus Darknesss 】",
+      "channel_name": "SleeplessClipper",
+      "published_at": null,
+      "duration_seconds": 365,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "XGPfSt_EsRM",
+      "title": "爆散に怯えるほど攻めた生誕祭ライブを成功に導いたゲストたちとの面白裏話をするラプ様w【ホロライブ/ラプラス・ダークネス/切り抜き】",
+      "channel_name": "ホロライブ戦記【切り抜き】",
+      "published_at": null,
+      "duration_seconds": 483,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "_6IdX8gYNuk",
+      "title": "holoX Celebra 3 Años y Reaccionan a su Nueva Canción | Referencias [hololive/Sub. Español]",
+      "channel_name": "K-Capo2000, El Loro Más Gordo del Za Warudo 🦜🌍",
+      "published_at": null,
+      "duration_seconds": 768,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "hDBWKz7cqNY",
+      "title": "스스로 불러온 운명에 짓눌려 [ 홀로라이브 / 라플라스 다크니스 / 친치로 ]",
+      "channel_name": "라플라스最強伝説🛸💜",
+      "published_at": null,
+      "duration_seconds": 258,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "jsTyjcRohV8",
+      "title": "🛸 Legend of Darknesss (ESPAÑOL) | [hololive/Laplus Darknesss] #ラプ様3周年だよ 💜",
+      "channel_name": "K-Capo2000, El Loro Más Gordo del Za Warudo 🦜🌍",
+      "published_at": null,
+      "duration_seconds": 336,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "k68QWhFzzqY",
+      "title": "Laplus Funny Behind The Scenes Story of Her Birthday LIVE [Laplus Darkness/Hololive]",
+      "channel_name": "Nazhura ch.",
+      "published_at": null,
+      "duration_seconds": 398,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "l6p1icIiwoU",
+      "title": "Laplus Asking The Real Question to Daoko but....",
+      "channel_name": "Noises V",
+      "published_at": null,
+      "duration_seconds": 110,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "q6uj-MlzZgA",
+      "title": "今までにない外部ゲストの連続で最終的におじさん3人が生誕グッズを使ったチンチロで阿鼻叫喚する異色の生誕祭ライブまとめ【ホロライブ 切り抜き ラプラスダークネス 生誕祭】",
+      "channel_name": "ホロライブ切り抜き戦士",
+      "published_at": null,
+      "duration_seconds": 761,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "w3-b017",
   "source_generated_at": "2026-12-14T06:36:00Z"
 }

@@ -29,7 +29,7 @@
   "track_count": 10,
   "playable_track_count": 10,
   "talk_chapter_count": 5,
-  "clip_count": 0,
+  "clip_count": 17,
   "tracks": [
     {
       "track_index": 1,
@@ -199,7 +199,47 @@
         "MOTSU"
       ],
       "version_note": "feat. MOTSU",
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "5R3Fp1chd8s",
+          "title": "Just Ina and IRyS having fun being goofy during 3D Live【HoloEN】",
+          "channel_name": "Boubon Clipper Ch.",
+          "published_at": null,
+          "duration_seconds": 90,
+          "source_start_seconds": 3504,
+          "attach_type": "track",
+          "track_index": 10,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "blUNm84Ft4U",
+          "title": "IRyS finally gets revenge on Ina after 2 months 【Hololive EN】",
+          "channel_name": "Random Tako",
+          "published_at": null,
+          "duration_seconds": 43,
+          "source_start_seconds": 3504,
+          "attach_type": "track",
+          "track_index": 10,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "cLmtASY70lE",
+          "title": "【IRyS】【Ina】3D演唱會小彩蛋,2個月後IRyS的復仇【hololive 烤肉精華】",
+          "channel_name": "HoloPromise 文和烤肉譯站",
+          "published_at": null,
+          "duration_seconds": 74,
+          "source_start_seconds": 3504,
+          "attach_type": "track",
+          "track_index": 10,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     }
   ],
   "talk_chapters": [
@@ -244,7 +284,190 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "0tndxQLiPrs",
+      "title": "아니글쎄아이리스생일에비부가나왔다고",
+      "channel_name": "약돌 Yakdol",
+      "published_at": null,
+      "duration_seconds": 163,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "34vVC1Y42GE",
+      "title": "irys perfume cover one room disco #hololiveclip #himemoriluna #takanashikiara",
+      "channel_name": "jack the clipper",
+      "published_at": null,
+      "duration_seconds": 31,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "D4CMBP2t_Tk",
+      "title": "【lyrics】ROCKIN' HARDCORE・FASTWAY【IRyS/stream(2025/3/16)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 244,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "JBN4lqcz-HQ",
+      "title": "아니글쎄코보생일에비부가나왔... 어라?",
+      "channel_name": "약돌 Yakdol",
+      "published_at": null,
+      "duration_seconds": 34,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Jlv_De-t14E",
+      "title": "Irys cover oddloop feat Ina #hololiveclip  #ninomaeinanis #frederic",
+      "channel_name": "jack the clipper",
+      "published_at": null,
+      "duration_seconds": 59,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "XRd_szWEaxY",
+      "title": "【lyrics】LEVEL5-judgelight-・fripSide【IRyS/不知火フレア/3DLive(2025/3/16)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 279,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Y-1wIPD3-3Q",
+      "title": "2 TYPES OF DANCER IN HOLOLIVE",
+      "channel_name": "Just Egg-san",
+      "published_at": null,
+      "duration_seconds": 96,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "YGsbq_9kHtc",
+      "title": "늘 있는 WWE",
+      "channel_name": "약돌 Yakdol",
+      "published_at": null,
+      "duration_seconds": 247,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ZhwYJpDxi2k",
+      "title": "【lyrics】VALENTI・BoA【IRyS/stream(2025/3/16)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 276,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "iLEhfu8rPXo",
+      "title": "너무 신난 문어 눈나",
+      "channel_name": "Blue Guppy Ch. 青グッピー",
+      "published_at": null,
+      "duration_seconds": 102,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "p4yG9C7VlNg",
+      "title": "This Is The Perfect Role For Korone",
+      "channel_name": "Just Egg-san",
+      "published_at": null,
+      "duration_seconds": 160,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "qS0QNs3KWnQ",
+      "title": "【lyrics】オドループ(oddloop)・フレデリック(FREDERIC)【IRyS/Ninomae Ina'nis/stream(2025/3/16)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 266,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "taZv3SevURw",
+      "title": "【lyrics】微笑みの爆弾(Hohoemi no Bakudan)・馬渡松子(MawatariMatsuko)【IRyS/stream(2025/3/16)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 265,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "zFN37XxHrd0",
+      "title": "IRyS & Shiranui Flare - LEVEL5 -judgelight- 【IRyS's BIRTHDAY LIVE 2025】",
+      "channel_name": "Rayzorexe",
+      "published_at": null,
+      "duration_seconds": 277,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "w2-b026",
   "source_generated_at": "2026-12-14T03:43:41Z"
 }

@@ -19,7 +19,7 @@
   "track_count": 16,
   "playable_track_count": 16,
   "talk_chapter_count": 3,
-  "clip_count": 0,
+  "clip_count": 15,
   "tracks": [
     {
       "track_index": 1,
@@ -83,7 +83,34 @@
         "Nekomata Okayu"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "O0A5nKfNP5c",
+          "title": "【ホロライブ切り抜き】『ころねの最凶天災☆わんだふぉー♡わーるど』を歌うおかゆんかわいい",
+          "channel_name": "初風",
+          "published_at": null,
+          "duration_seconds": 225,
+          "source_start_seconds": 1289,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "oht7tdgUaqs",
+          "title": "Inugami Korone- Korone's Saikyou Tensai Wonderful World [English Lyrics]",
+          "channel_name": "JShay Translations (ジェイ・シェイ)",
+          "published_at": null,
+          "duration_seconds": 230,
+          "source_start_seconds": 1289,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 5,
@@ -227,7 +254,60 @@
         "Nekomata Okayu"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "MNy60WyJiIE",
+          "title": "【猫又おかゆ 】「ころねの最凶天災☆わんだふぉー❤わーるど」【ホロライブ歌枠切り抜き/歌詞中文CC字幕】",
+          "channel_name": "ウルトラP的毛球烘焙屋",
+          "published_at": null,
+          "duration_seconds": 236,
+          "source_start_seconds": 4952,
+          "attach_type": "track",
+          "track_index": 13,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "ZlWYM20n8aQ",
+          "title": "Okayu's amaaaaiziiiiing 1M subs moment!【Hololive/Nekomata Okayu/Eng sub】",
+          "channel_name": "HololiveEnglishSub Tokyo",
+          "published_at": null,
+          "duration_seconds": 209,
+          "source_start_seconds": 4952,
+          "attach_type": "track",
+          "track_index": 13,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "d16wd9U-UAg",
+          "title": "【猫又おかゆ】ころねの最凶天災【hololive】",
+          "channel_name": "MBO",
+          "published_at": null,
+          "duration_seconds": 222,
+          "source_start_seconds": 4952,
+          "attach_type": "track",
+          "track_index": 13,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "sajBDuJfo5o",
+          "title": "【猫又おかゆ】炎【歌枠/中日字幕】",
+          "channel_name": "Claudia Li [Holo翻譯站]",
+          "published_at": null,
+          "duration_seconds": 275,
+          "source_start_seconds": 4952,
+          "attach_type": "track",
+          "track_index": 13,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 14,
@@ -304,7 +384,125 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "3_lU2Fe6RfI",
+      "title": "Nekomata Okayu - Kousui / Eito",
+      "channel_name": "SkyFreedom",
+      "published_at": null,
+      "duration_seconds": 267,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "AdDfnw128sI",
+      "title": "【Parody Fanmade MV】Nekomata Okayu sings Kanaria's KING",
+      "channel_name": "a chewin gum",
+      "published_at": null,
+      "duration_seconds": 135,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "NFIxl0gMmbU",
+      "title": "【ホロライブ/切り抜き】今週のホロライブ注目シーン&見どころまとめ【2021年4月12日(月)～4月18日(日)】",
+      "channel_name": "Vtuber切り抜き / 茶マフ",
+      "published_at": null,
+      "duration_seconds": 902,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Oqb74KJxDI0",
+      "title": "【4/17】ホロライブの昨日の見所まとめてみました【ときのそら・大空スバル・白上フブキ・兎田ぺこら・角巻わため・猫又おかゆ・白銀ノエル・宝鐘マリン・戌神ころね・紫咲シオン/ホロライブ切り抜き】",
+      "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
+      "published_at": null,
+      "duration_seconds": 797,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "WgzGfVjOQEw",
+      "title": "【Fanmade MV】Nekomata Okayu sings Sugar song to bitter step/シュガーソングとビターステップ",
+      "channel_name": "a chewin gum",
+      "published_at": null,
+      "duration_seconds": 108,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "eY2unSD1otM",
+      "title": "【さくらみこ/戌神ころね/猫又おかゆ】3人でころねの最凶天災☆わんだふぉー❤わーるど(TENSAI WANDERFUL WORLD of KORONE)【ホロライブ切り抜き】",
+      "channel_name": "Another One",
+      "published_at": null,
+      "duration_seconds": 223,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "oHb8WM25co4",
+      "title": "Okayu alcanzó 1 MILLÓN DE SUSCRIPTORES y mensaje de Fubuki【Hololive Sub Español】",
+      "channel_name": "Yogurt Clips",
+      "published_at": null,
+      "duration_seconds": 152,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "v0mrIJ0KItc",
+      "title": "【Hololive】Okayu Reached 1Million Subscribers ft. Fubuki's Message【Eng Sub】",
+      "channel_name": "OtakMori Clips",
+      "published_at": null,
+      "duration_seconds": 147,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "y-Ycslv2MAk",
+      "title": "【おかころ】「ころねの最凶天災☆わんだふぉー❤わーるど」歌枠あわせてみた【戌神ころね /猫又おかゆ】",
+      "channel_name": "ウルトラP的毛球烘焙屋",
+      "published_at": null,
+      "duration_seconds": 233,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b084",
   "source_generated_at": "2026-12-14T10:20:00Z"
 }

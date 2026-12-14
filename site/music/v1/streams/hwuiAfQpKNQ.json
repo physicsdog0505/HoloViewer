@@ -19,7 +19,7 @@
   "track_count": 12,
   "playable_track_count": 12,
   "talk_chapter_count": 3,
-  "clip_count": 0,
+  "clip_count": 25,
   "tracks": [
     {
       "track_index": 1,
@@ -115,7 +115,34 @@
         "Sakura Miko"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "Haj2e-MKVGI",
+          "title": "【さくらみこ】百萬訂閲突破,開心得忍不住哭了的Miko,向35P的感謝和送花,感謝這三年走來的陪伴",
+          "channel_name": "白色可頌烤肉MAN",
+          "published_at": null,
+          "duration_seconds": 519,
+          "source_start_seconds": 3462,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "PHTq9zere-M",
+          "title": "【100万人登録記念!!】みこちと35Pに届いたおかあたんからの手紙を読むさくらみこ【sakura miko clip】",
+          "channel_name": "さくらみこ切り抜き隊",
+          "published_at": null,
+          "duration_seconds": 209,
+          "source_start_seconds": 3462,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 7,
@@ -211,7 +238,47 @@
         "Sakura Miko"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "9Qd-bUFmkYg",
+          "title": "Мико получила письмо от мамы [Hololive RU SUB]",
+          "channel_name": "UwU.Translations [RU]",
+          "published_at": null,
+          "duration_seconds": 257,
+          "source_start_seconds": 5824,
+          "attach_type": "track",
+          "track_index": 12,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "amS8uRGhokg",
+          "title": "Miko: Llega al 1 MILLÓN de suscriptores y recibe cartas de su madre【Hololive Sub Español】",
+          "channel_name": "Yogurt Clips",
+          "published_at": null,
+          "duration_seconds": 285,
+          "source_start_seconds": 5824,
+          "attach_type": "track",
+          "track_index": 12,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "mv-NVYWAy6c",
+          "title": "【Hololive】Miko's Mother Wrote Letters for Miko & 35p【1 Million Subscribers】【Eng Sub】",
+          "channel_name": "OtakMori Clips",
+          "published_at": null,
+          "duration_seconds": 262,
+          "source_start_seconds": 5824,
+          "attach_type": "track",
+          "track_index": 12,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     }
   ],
   "talk_chapters": [
@@ -240,7 +307,268 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "-s1WyR15I78",
+      "title": "【ホロライブ】涙無しには語れない。ホロメンの感動シーン7選【ゆっくり解説】",
+      "channel_name": "V界隈情報局 (ホロ推し)",
+      "published_at": null,
+      "duration_seconds": 1104,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "46g1xM7H7yA",
+      "title": "一百萬達成之後 櫻巫女給35P的大家的一封信 【hololive精華 さくらみこ】",
+      "channel_name": "一夜Kazuya",
+      "published_at": null,
+      "duration_seconds": 154,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "56sLhS9pUns",
+      "title": "【感動MAD】さくらみこが好きな全ての人へ 心に残る台詞・名場面集【ホロライブ/切り抜き/奏】",
+      "channel_name": "VTuber速報",
+      "published_at": null,
+      "duration_seconds": 293,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "EsES4GvvRVU",
+      "title": "【Hololive】MIKO百萬訂閱感言也提到了YAGOO!?【櫻巫女/さくらみこ】",
+      "channel_name": "米凱胡烤起來【ミケフ切り抜きch】",
+      "published_at": null,
+      "duration_seconds": 224,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "I06KHy1KYN8",
+      "title": "【さくらみこ】チャンネル登録者100万人超えでお母さんから手紙をもらうみこちと35P【ホロライブ切り抜き】",
+      "channel_name": "ホロライブ切り抜き_VtuberVideos",
+      "published_at": null,
+      "duration_seconds": 526,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "KA-xd-fqTH8",
+      "title": "【復帰から3年】みこち の復帰ライブ振り返りと今までの軌跡【ホロライブ/さくらみこ】",
+      "channel_name": "Dark Pobre",
+      "published_at": null,
+      "duration_seconds": 988,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "KTySTx903V4",
+      "title": "【ホロライブ】当時みんなが涙した、ホロライブで伝説となった感動名シーン7選part2",
+      "channel_name": "V界隈情報局 (ホロ推し)",
+      "published_at": null,
+      "duration_seconds": 1099,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "LK8_vj6mjHQ",
+      "title": "【ホロライブ】ホロメン涙腺崩壊!登録者100万人を達成した感動の瞬間4選【切り抜き】",
+      "channel_name": "ホロライブまとめ屋さん",
+      "published_at": null,
+      "duration_seconds": 1207,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "N3puIYlCu9o",
+      "title": "Mikochi's 1M subs moment!【Hololive/Sakura Miko/Eng sub】",
+      "channel_name": "HololiveEnglishSub Tokyo",
+      "published_at": null,
+      "duration_seconds": 160,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "NVYzfZt2Zks",
+      "title": "【ホロライブ切り抜き】さくらみこ登録者数100万人への軌跡~2年8ヵ月の歩み~【サクラカゼ】",
+      "channel_name": "ホロライブ切り抜きヤマト",
+      "published_at": null,
+      "duration_seconds": 231,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "S5sxVpDc9Qo",
+      "title": "【歌詞付き】あすいろClearSky-さくらみこ【hololive/櫻巫女】【ホロライブ/さくらみこ】",
+      "channel_name": "喵哈囉 精櫻烤肉にゃっはろーエリート翻訳",
+      "published_at": null,
+      "duration_seconds": 275,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "SEGtP_3Hg7g",
+      "title": "【Miko Talks】Miko's Early Days, Miko's Smell, Yandere Miko...【EN】",
+      "channel_name": "Mechanico (Fan Productions)",
+      "published_at": null,
+      "duration_seconds": 1401,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "XI0a8qZVPPk",
+      "title": "Miko訂閱突破100萬人 媽媽寫給Miko和35P的信 Miko寫給35P的信【hololive/櫻巫女】【ホロライブ/さくらみこ】【HOLOLIVE中文】【 目指せ! #みこち100万人​ 】",
+      "channel_name": "喵哈囉 精櫻烤肉にゃっはろーエリート翻訳",
+      "published_at": null,
+      "duration_seconds": 305,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "abp_nlQq978",
+      "title": "【4年間まとめ】泣き虫からPONも笑顔もいっぱいのアイドルになったさくらみこ【さくらみこ/ホロライブ/切り抜き/hololive】",
+      "channel_name": "切り抜きホロホロ〈hololive clips〉",
+      "published_at": null,
+      "duration_seconds": 683,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "c9eLvcM0jcY",
+      "title": "【ホロライブ】涙腺崩壊。泣かずにはいられない感動名シーン7選【ゆっくり解説】",
+      "channel_name": "V界隈情報局 (ホロ推し)",
+      "published_at": null,
+      "duration_seconds": 1244,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "cEI35TSSWIc",
+      "title": "【#みこち100万人】Miko百萬訂閱：感謝的三封信【hololive|中文翻譯|#櫻巫女|#さくらみこ|#SakuraMiko】",
+      "channel_name": "MakiQ【切り抜き屋】",
+      "published_at": null,
+      "duration_seconds": 265,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "gMdMoSqqA5c",
+      "title": "【#咲き誇るみこち】みこち の6年間の軌跡【ホロライブ/さくらみこ】",
+      "channel_name": "Dark Pobre",
+      "published_at": null,
+      "duration_seconds": 3274,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "kuCwIMzPehk",
+      "title": "Sakura Miko - Okaeri [Non Non Biyori Repeat ED Song]",
+      "channel_name": "subartapov",
+      "published_at": null,
+      "duration_seconds": 325,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "nBHU5XwEGRI",
+      "title": "【感謝の手紙】母からみこへ。みこからみんなへ。母からもみんなへ。【さくらみこ/ホロライブ 切り抜き】",
+      "channel_name": "ホロライブ切り抜きSAI【Vtuber切り抜き】",
+      "published_at": null,
+      "duration_seconds": 300,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "wwkSnOrtqX8",
+      "title": "【4年間まとめ】泣き虫からPONも笑顔もいっぱいのアイドルになったさくらみこ【さくらみこ/ホロライブ/切り抜き/hololive】 #shorts",
+      "channel_name": "切り抜きホロホロ〈hololive clips〉",
+      "published_at": null,
+      "duration_seconds": 60,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b082",
   "source_generated_at": "2026-12-14T10:30:00Z"
 }

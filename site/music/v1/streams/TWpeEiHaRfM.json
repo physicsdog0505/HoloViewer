@@ -19,7 +19,7 @@
   "track_count": 10,
   "playable_track_count": 10,
   "talk_chapter_count": 6,
-  "clip_count": 0,
+  "clip_count": 2,
   "tracks": [
     {
       "track_index": 1,
@@ -232,7 +232,34 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "GdtEESF_w_8",
+      "title": "순수악 그 자체였던 어린 시절 네네치 [ 홀로라이브 / 모모스즈 네네 ]",
+      "channel_name": "여우무침",
+      "published_at": null,
+      "duration_seconds": 147,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "YoiwzrHtP-s",
+      "title": "幼き日のねねちが祖母の遺品整理中に祖母のウィッグを使ってパパちを『逆ザビエル』にした話【ホロライブ/桃鈴ねね】",
+      "channel_name": "V切り抜き大王",
+      "published_at": null,
+      "duration_seconds": 277,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "w3-b021",
   "source_generated_at": "2026-12-14T07:23:30Z"
 }

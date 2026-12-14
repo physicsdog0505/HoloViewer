@@ -19,7 +19,7 @@
   "track_count": 7,
   "playable_track_count": 7,
   "talk_chapter_count": 4,
-  "clip_count": 0,
+  "clip_count": 7,
   "tracks": [
     {
       "track_index": 1,
@@ -168,7 +168,99 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "803VI1dfh2c",
+      "title": "【08/21】LOVE YOU MATSURI!!【夏色まつり/hololive ENGSUB】",
+      "channel_name": "[HMSCF] ピタ君ch.",
+      "published_at": null,
+      "duration_seconds": 86,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "8mfbtfZiB_g",
+      "title": "Matsuri's drive to continue forward【Hololive | Eng Sub 】",
+      "channel_name": "Yunaユナ Ch",
+      "published_at": null,
+      "duration_seconds": 80,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "HhbgPCSmw3E",
+      "title": "Matsuri curhat tentang kondisinya saat ini... [Hololive] [ Natsuiro Matsuri ]",
+      "channel_name": "Zuhri id.Tukang clip",
+      "published_at": null,
+      "duration_seconds": 80,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Mldb-QjHHx0",
+      "title": "Vtuber Sneezes to Heal Your Soul | Vtuber Sneezes",
+      "channel_name": "Ajasapa",
+      "published_at": null,
+      "duration_seconds": 541,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "_Bh_-Dp6NOI",
+      "title": "[夏色まつり切り抜き]嬉しすぎて発作がでちゃう夏色まつりが可愛い!そしてリスナーの一言とは?![ホロライブ切り抜き]",
+      "channel_name": "Izna [夏色まつり切り抜きまとめCh]",
+      "published_at": null,
+      "duration_seconds": 110,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "jaNOL0G4Nss",
+      "title": "カッパに追いかけられたまつりちゃん【ホロライブ/夏色まつり切り抜き】",
+      "channel_name": "V Lover【Vtuber切り抜きチャンネル】",
+      "published_at": null,
+      "duration_seconds": 280,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "wKcFgZtNZBg",
+      "title": "【08/21】Matsuri's Scariest Nightmare! BIG PANIK!【夏色まつり/hololive ENGSUB】",
+      "channel_name": "[HMSCF] ピタ君ch.",
+      "published_at": null,
+      "duration_seconds": 238,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b073",
   "source_generated_at": "2026-12-14T09:40:00Z"
 }

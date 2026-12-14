@@ -20,7 +20,7 @@
   "track_count": 3,
   "playable_track_count": 3,
   "talk_chapter_count": 4,
-  "clip_count": 0,
+  "clip_count": 2,
   "tracks": [
     {
       "track_index": 1,
@@ -36,7 +36,34 @@
         "Sakura Miko"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "Bs8PlQSuf2w",
+          "title": "【ホロライブ切り抜き 沙花叉クロヱ】さすミオ!こうして受け継がれてゆくホロイズム【鷹嶺ルイ/大神ミオ/さくらみこ】",
+          "channel_name": "ホロライブ面白シーン切り抜きチャンネル【ホロクリップ】",
+          "published_at": null,
+          "duration_seconds": 156,
+          "source_start_seconds": 95,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "SQ9RVqSYC1I",
+          "title": "【ホロライブ切り抜き】リスナーに謎マウントを取るみこちw【さくらみこ/大神ミオ】",
+          "channel_name": "初風",
+          "published_at": null,
+          "duration_seconds": 87,
+          "source_start_seconds": 95,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 2,

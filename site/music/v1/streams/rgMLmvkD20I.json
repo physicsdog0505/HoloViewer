@@ -19,7 +19,7 @@
   "track_count": 19,
   "playable_track_count": 19,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 4,
   "tracks": [
     {
       "track_index": 1,
@@ -344,7 +344,60 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "Bxd2iUJC6V0",
+      "title": "Flare 2023 🔥 January! (30 Clips) [Shiranui Flare/不知火フレア]",
+      "channel_name": "NuiGuruMiniClips",
+      "published_at": null,
+      "duration_seconds": 799,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Ee-QZDUdD0E",
+      "title": "【1/6】こよりへの警戒心高め兎【風真いろは/大空スバル/兎田ぺこら/博衣こより/ホロライブ切り抜き】",
+      "channel_name": "こより情報局【ホロライブ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 83,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "OngBlm2Gjm4",
+      "title": "【ホロライブ切り抜き】23年1月6日フレアちゃん新年初歌枠セトリダイジェスト【不知火フレア】",
+      "channel_name": "ERAN",
+      "published_at": null,
+      "duration_seconds": 140,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "U700Rmmkdus",
+      "title": "【1/6】ホロライブの昨日の見所まとめてみました【博衣こより・風真いろは・桃鈴ねね・大空スバル・白銀ノエル・白上フブキ・姫森ルーナ・夏色まつり・不知火フレア・猫又おかゆ/ホロライブ切り抜き】",
+      "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
+      "published_at": null,
+      "duration_seconds": 1155,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b029",
   "source_generated_at": "2026-12-14T11:24:57Z"
 }

@@ -19,7 +19,7 @@
   "track_count": 15,
   "playable_track_count": 15,
   "talk_chapter_count": 4,
-  "clip_count": 0,
+  "clip_count": 2,
   "tracks": [
     {
       "track_index": 1,
@@ -296,7 +296,34 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "3mlsTErpc-A",
+      "title": "Polka Best Girl",
+      "channel_name": "Mira",
+      "published_at": null,
+      "duration_seconds": 12,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ohEQyCFmlck",
+      "title": "【メタ注意】ポルカの世界が幻想で現実は違うことを教えるすいちゃん、みこち、まちゅり、こんこよ【ホロライブ切り抜き/ポルカ/さくらみこ/星街すいせい/夏色まつり/博衣こより/micomet/みこめっと】",
+      "channel_name": "ホロぴっく【ホロライブ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 68,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b028",
   "source_generated_at": "2026-12-14T11:18:00Z"
 }

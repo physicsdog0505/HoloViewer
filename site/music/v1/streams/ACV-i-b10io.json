@@ -19,7 +19,7 @@
   "track_count": 8,
   "playable_track_count": 8,
   "talk_chapter_count": 6,
-  "clip_count": 0,
+  "clip_count": 24,
   "tracks": [
     {
       "track_index": 1,
@@ -35,7 +35,21 @@
         "Ninomae Ina'nis"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "JM7cp-Nz7eU",
+          "title": "古神想唱『 ただ君に晴れ』【HololiveEN/Ninomae Ina'nis/Sings/中日羅字幕】",
+          "channel_name": "Cinderella",
+          "published_at": null,
+          "duration_seconds": 208,
+          "source_start_seconds": 391,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 2,
@@ -51,7 +65,47 @@
         "Ninomae Ina'nis"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "ElmmS4eudiQ",
+          "title": "Ina sings God Knows (February 26th, 2021)",
+          "channel_name": "Alpha.K",
+          "published_at": null,
+          "duration_seconds": 293,
+          "source_start_seconds": 756,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "Ukgywx2UvQY",
+          "title": "古神想唱『God knows…』【HololiveEN/Ninomae Ina'nis/Sings/中日羅字幕】",
+          "channel_name": "Cinderella",
+          "published_at": null,
+          "duration_seconds": 280,
+          "source_start_seconds": 756,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "mGjpLfg_jA4",
+          "title": "God Knows...を歌うイナニス / 涼宮ハルヒの憂鬱【Ninomae Ina'nis/翻訳/切り抜き】",
+          "channel_name": "うりまる",
+          "published_at": null,
+          "duration_seconds": 295,
+          "source_start_seconds": 756,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 3,
@@ -67,7 +121,60 @@
         "Ninomae Ina'nis"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "C9K5e6RDFVQ",
+          "title": "メランコリックを歌うイナニス / Junky feat.鏡音リン【Ninomae Ina'nis/翻訳/切り抜き】",
+          "channel_name": "うりまる",
+          "published_at": null,
+          "duration_seconds": 242,
+          "source_start_seconds": 1151,
+          "attach_type": "track",
+          "track_index": 3,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "EcUOVnUAhak",
+          "title": "イナニスの『メランコリック』が可愛すぎる!!【にのまえいなにす/Ninomae Ina'nis】【歌ってみた】",
+          "channel_name": "ビーバー【Vtuber切り抜き】",
+          "published_at": null,
+          "duration_seconds": 222,
+          "source_start_seconds": 1151,
+          "attach_type": "track",
+          "track_index": 3,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "MiD1xNu85-Q",
+          "title": "古神想唱『メランコリック』【HololiveEN/Ninomae Ina'nis/Sings/中日羅字幕】",
+          "channel_name": "Cinderella",
+          "published_at": null,
+          "duration_seconds": 223,
+          "source_start_seconds": 1151,
+          "attach_type": "track",
+          "track_index": 3,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "gUCu7nciPCs",
+          "title": "古神想唱『メランコリック』【HololiveEN/Ninomae Ina'nis/Sings/中日羅字幕】",
+          "channel_name": "Cinderella",
+          "published_at": null,
+          "duration_seconds": 222,
+          "source_start_seconds": 1151,
+          "attach_type": "track",
+          "track_index": 3,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 4,
@@ -99,7 +206,21 @@
         "Ninomae Ina'nis"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "igEwxJ3jv80",
+          "title": "古神想唱『ひまわりの約束』【HololiveEN/Ninomae Ina'nis/Sings/中日羅字幕】",
+          "channel_name": "Cinderella",
+          "published_at": null,
+          "duration_seconds": 312,
+          "source_start_seconds": 2068,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 6,
@@ -115,7 +236,47 @@
         "Ninomae Ina'nis"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "0E-FQ_ErNws",
+          "title": "【白上フブキ/角巻わため/Ninomae Ina'nis】3人でマトリョシカ(Matryoshka)【ホロライブ切り抜き】",
+          "channel_name": "Another One",
+          "published_at": null,
+          "duration_seconds": 200,
+          "source_start_seconds": 2522,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "BYFSPClDUvs",
+          "title": "Ina sings Matryoshka (February 26th, 2021)",
+          "channel_name": "Alpha.K",
+          "published_at": null,
+          "duration_seconds": 222,
+          "source_start_seconds": 2522,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "lq_7lMPWxI8",
+          "title": "古神想唱『マトリョシカ』【HololiveEN/Ninomae Ina'nis/Sings/中日羅字幕】",
+          "channel_name": "Cinderella",
+          "published_at": null,
+          "duration_seconds": 200,
+          "source_start_seconds": 2522,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 7,
@@ -200,7 +361,164 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "6XT9FS5mBNs",
+      "title": "【vtuber中文】古神獻唱 ! I Beg you 二連發【Ninomae Ina'nis】【Hololive ENG】",
+      "channel_name": "Addの烤肉屋【蛾媽&鯊后&Hako單推人】",
+      "published_at": null,
+      "duration_seconds": 562,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "BPBjb14SJV8",
+      "title": "Ina 〈I beg you〉",
+      "channel_name": "ああがう_陳阿搞",
+      "published_at": null,
+      "duration_seconds": 292,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "IHGQL7YS02I",
+      "title": "Ina 生日快樂 2021 【cc】(重發修訂版)",
+      "channel_name": "Bangcock邦卡【バンカー】",
+      "published_at": null,
+      "duration_seconds": 311,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "IjkuiiQ-R3U",
+      "title": "三幻神『I beg you』【HololiveEN/Ninomae Ina'nis/Sings/中日字幕】",
+      "channel_name": "Cinderella",
+      "published_at": null,
+      "duration_seconds": 273,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "MHs1DFOfnm8",
+      "title": "BRAIN POWER feat. HololiveEN",
+      "channel_name": "Cinderella",
+      "published_at": null,
+      "duration_seconds": 30,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "PXkjO6_4NFE",
+      "title": "古神想唱『 おちゃめ機能』【HololiveEN/Ninomae Ina'nis/Sings/中日羅字幕】",
+      "channel_name": "Cinderella",
+      "published_at": null,
+      "duration_seconds": 100,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "dnyFgMRm8uw",
+      "title": "INA古神的呢喃",
+      "channel_name": "ああがう_陳阿搞",
+      "published_at": null,
+      "duration_seconds": 10,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "fljyh6SjFO8",
+      "title": "伊那踩偶像步跟空洞騎士撒嬌 / Ina Being Cute With Idol Step [HololiveEN Clip 翻譯 剪輯]",
+      "channel_name": "HololiveEn 翻譯 剪輯 / HololiveEN Translations & Clips",
+      "published_at": null,
+      "duration_seconds": 75,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "i340dxuJdPs",
+      "title": "【HololiveEN 歌回 | Ninomae Ina'nis】「おちゃめ機能」Ochame Kinou【中英日羅字幕】",
+      "channel_name": "Cappucino奇諾",
+      "published_at": null,
+      "duration_seconds": 104,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "koasFTEi2BU",
+      "title": "Happy Ina Birthday 2021 [cc]",
+      "channel_name": "Bangcock邦卡【バンカー】",
+      "published_at": null,
+      "duration_seconds": 317,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "pYF2oSdPNtE",
+      "title": "I beg you/KARAOKE by イナ",
+      "channel_name": "ぐら抜き日本語訳チャンネル",
+      "published_at": null,
+      "duration_seconds": 317,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "tOd_H-trTr4",
+      "title": "Ina歌回時的各種可愛偷笑時刻 同場加映: Ina親身傳授她練高音的方法!【Ninomae Ina'nis】【Hololive 中文】",
+      "channel_name": "Kahng",
+      "published_at": null,
+      "duration_seconds": 259,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b088",
   "source_generated_at": "2026-12-14T10:50:00Z"
 }

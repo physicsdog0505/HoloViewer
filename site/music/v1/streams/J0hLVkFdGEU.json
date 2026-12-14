@@ -19,7 +19,7 @@
   "track_count": 28,
   "playable_track_count": 28,
   "talk_chapter_count": 6,
-  "clip_count": 0,
+  "clip_count": 3,
   "tracks": [
     {
       "track_index": 1,
@@ -259,7 +259,21 @@
         "La+ Darknesss"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "JpsZZp6dkFM",
+          "title": "Man I Love La+ [ 失礼しますが、RIP♡ / 라플라스 다크니스 / 홀로라이브 ]",
+          "channel_name": "라플라스最強伝説🛸💜",
+          "published_at": null,
+          "duration_seconds": 196,
+          "source_start_seconds": 4530,
+          "attach_type": "track",
+          "track_index": 15,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 16,
@@ -520,7 +534,34 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "hNC-vu-tDrg",
+      "title": "스바루에게 비밀을 폭로당한 총수 [ 라플라스 다크니스 / 오오조라 스바루 / 홀로라이브 ]",
+      "channel_name": "라플라스最強伝説🛸💜",
+      "published_at": null,
+      "duration_seconds": 154,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "mcBbSQf0tWU",
+      "title": "【にじホロ】ラプラス・ダークネスと早乙女ベリーのブルーバードの違い【ホロライブ/にじさんじ/切り抜き】",
+      "channel_name": "あいらV【Vtuber切り抜き】",
+      "published_at": null,
+      "duration_seconds": 15,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "w2-b024",
   "source_generated_at": "2026-12-14T03:38:00Z"
 }

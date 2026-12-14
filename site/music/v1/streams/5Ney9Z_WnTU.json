@@ -28,7 +28,7 @@
   "track_count": 12,
   "playable_track_count": 12,
   "talk_chapter_count": 5,
-  "clip_count": 0,
+  "clip_count": 20,
   "tracks": [
     {
       "track_index": 1,
@@ -60,7 +60,21 @@
         "Momosuzu Nene"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "3hRy3tZg9WU",
+          "title": "ホロメンの歌う「花の塔」まとめ【ホロライブ/切り抜き】",
+          "channel_name": "【楽曲アレンジ】水餅ベア",
+          "published_at": null,
+          "duration_seconds": 3643,
+          "source_start_seconds": 803,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 3,
@@ -183,7 +197,21 @@
         "Shishiro Botan"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "ebFDvjMM7Tk",
+          "title": "NePoLaBo siendo NePoLaBo en su 4to Aniversario 🎉【Sub Español】",
+          "channel_name": "Kitosdx",
+          "published_at": null,
+          "duration_seconds": 333,
+          "source_start_seconds": 2808,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 10,
@@ -279,7 +307,242 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "2ePv_eD_yJw",
+      "title": "ぶりっこの流れに虚無るラミィちゃん【雪花ラミィ/切り抜き】#shorts",
+      "channel_name": "松ぼっくりタケシ",
+      "published_at": null,
+      "duration_seconds": 23,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "CJYR7E_pgtY",
+      "title": "Nene Shreds The Guitar",
+      "channel_name": "Mira",
+      "published_at": null,
+      "duration_seconds": 124,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "EM41DlN7Ukc",
+      "title": "ねねち3周年視聴、アニソン祭りでアニオタ話が止まらなくなるプロ格ゲーマー・小路KOG【小路KOG 切り抜き】",
+      "channel_name": "ばななもーめんと",
+      "published_at": null,
+      "duration_seconds": 510,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Ep5PsAJlkZ4",
+      "title": "【ホロメンとあの頃に戻れる】懐メロシリーズ・Part9〈12年・13年〉",
+      "channel_name": "ホロライブゲーマーズ【切り抜き】",
+      "published_at": null,
+      "duration_seconds": 9898,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "FWnzt0fUFR0",
+      "title": "五期生全體使用「音音的招呼語」來自我介紹...我彷彿感受到了獅白的無奈www【桃鈴ねね x 尾丸ポルカ x 雪花ラミィx 獅白ぼたん】【Hololive/ホロライブ】【vtuber中文字幕】",
+      "channel_name": "Hololive大好き台湾勢",
+      "published_at": null,
+      "duration_seconds": 105,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Fio9IR-6imk",
+      "title": "【草】「ねねちありがとう!」自作自演が極まりつつあるぺこちゃんwww【兎田ぺこら/桃鈴ねね/ホロライブ】",
+      "channel_name": "ホロファミ",
+      "published_at": null,
+      "duration_seconds": 570,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "JcFHjWPMIWs",
+      "title": "Nene's Intro keeps getting CUTER",
+      "channel_name": "Mira",
+      "published_at": null,
+      "duration_seconds": 156,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "TYJt7CUjZU4",
+      "title": "ねねちが感染していく5期生たちw【ホロライブ/切り抜き】",
+      "channel_name": "名無し",
+      "published_at": null,
+      "duration_seconds": 241,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "VC1_bU7mnh0",
+      "title": "holoXの好きな漫画・アニメでぷいきゅあを早口でおすすめしてしまうニチアサ大好き侍【ラプラス・ダークネス/鷹嶺ルイ/博衣こより/沙花叉クロヱ 風真いろは/ホロライブ切り抜き/holoX】",
+      "channel_name": "かざま隊 切り抜き侍 / ゆずみかん【ホロライブ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 851,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "YqH3vsPXS8o",
+      "title": "【#hololivefesEXPO24】フォトスポットで35Pにとってほしいポーズが面白すぎる件w【ホロライブ切り抜き/さくらみこ/白上フブキ/尾丸ポルカ/IRyS】",
+      "channel_name": "切り抜き阿鼻叫喚",
+      "published_at": null,
+      "duration_seconds": 112,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "aBxp04ckmZQ",
+      "title": "Lamies trinity realization, and three months before that. [Eng Sub/Lamy/Hololive]",
+      "channel_name": "Asakoyo report",
+      "published_at": null,
+      "duration_seconds": 679,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "dIFFKwCSOD0",
+      "title": "3Dライブで、最初やり直しにした経緯と、その時のスタジオの様子を語る桃鈴ねね【ホロライブ切り抜き】",
+      "channel_name": "ホロライブ切り抜き速報",
+      "published_at": null,
+      "duration_seconds": 149,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "deX3gyAnLrc",
+      "title": "어우 정신없어",
+      "channel_name": "Blue Guppy Ch. 青グッピー",
+      "published_at": null,
+      "duration_seconds": 91,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "hDDXbHE0YA8",
+      "title": "8位以下即終了配信でねねちを呼び出す茶番を繰り広げ強行突破する兎田ぺこら【ホロライブ 切り抜き 兎田ぺこら 桃鈴ねね マリオカート】",
+      "channel_name": "ホロライブ切り抜き戦士",
+      "published_at": null,
+      "duration_seconds": 463,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "hMWgtbcIiWU",
+      "title": "【Top15】ホロライブ全配信の爆笑シーンランキング【11月11日】",
+      "channel_name": "ホロライブの草コメ",
+      "published_at": null,
+      "duration_seconds": 906,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "puoNwGiZ2Yo",
+      "title": "Nene對於篩選嘉賓的期望(妄想)!【桃鈴ねね/hololive】【Vtuber遜炮中翻】",
+      "channel_name": "NENE社長の遜炮事務所Δ_所長",
+      "published_at": null,
+      "duration_seconds": 545,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "rKLdxuHWZ20",
+      "title": "【雪花ラミィ誕生日記念2024】ラミィちゃんがここ1年で歌った曲まとめ【概要欄に各リンクあります】",
+      "channel_name": "松ぼっくりタケシ",
+      "published_at": null,
+      "duration_seconds": 889,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ukQLU98apBU",
+      "title": "關於團長歐派大到跳舞時胸部會很痛那件事...啊怎麼彼方炭又受傷了www【白銀ノエル】【Hololive/ホロライブ】【vtuber中文字幕】",
+      "channel_name": "Hololive大好き台湾勢",
+      "published_at": null,
+      "duration_seconds": 185,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b009",
   "source_generated_at": "2026-12-14T06:40:00Z"
 }

@@ -19,7 +19,7 @@
   "track_count": 10,
   "playable_track_count": 10,
   "talk_chapter_count": 7,
-  "clip_count": 0,
+  "clip_count": 18,
   "tracks": [
     {
       "track_index": 1,
@@ -35,7 +35,60 @@
         "Shirogane Noel"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "-DTzOu_79nA",
+          "title": "既完美又無敵的朗讀偶像【白銀ノエル / 白銀諾艾爾】",
+          "channel_name": "亥華です",
+          "published_at": null,
+          "duration_seconds": 60,
+          "source_start_seconds": 0,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "37A5cJEcaBc",
+          "title": "【ENG SUB】Noel's impersonation of Coco Kaichou【hololiveJP / Shirogane Noel】",
+          "channel_name": "Hyper Kawaii Clips ♡",
+          "published_at": null,
+          "duration_seconds": 40,
+          "source_start_seconds": 0,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "t1vq2kEaTHk",
+          "title": "【伝説】白銀ノエルの唯一無二すぎる爆笑朗読会まとめpart1【作業用BGM/ホロライブ/切り抜き】",
+          "channel_name": "あいらV【Vtuber切り抜き】",
+          "published_at": null,
+          "duration_seconds": 2827,
+          "source_start_seconds": 0,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "vQpvRWIovTs",
+          "title": "【5/23】ホロライブの昨日の見所まとめてみました【白上フブキ・アキロゼ・星街すいせい・鷹嶺ルイ・白銀ノエル・大空スバル・角巻わため・ロボ子・兎田ぺこら・不知火フレア/ホロライブ切り抜き】",
+          "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
+          "published_at": null,
+          "duration_seconds": 1484,
+          "source_start_seconds": 0,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 2,
@@ -240,7 +293,190 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "AXVBorokgng",
+      "title": "【白銀諾艾爾】妳就是完美究極的朗讀偶像啊!!\"アイドル/YOASOBI\"我推的孩子主題曲(雙字幕)⚔【Hololive/ホロライブ/白銀ノエル】 | 歌曲翻譯剪輯",
+      "channel_name": "R.P.S. Channel",
+      "published_at": null,
+      "duration_seconds": 227,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Ae4LsAUmY3Q",
+      "title": "【ホロライブ切り抜き】「ポップスター」を歌うだけで面白い団長【白銀ノエル】",
+      "channel_name": "白銀聖騎士団広報部【白銀ノエル切り抜き】",
+      "published_at": null,
+      "duration_seconds": 275,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "I5sccLQnLQc",
+      "title": "최애의 아이(X)단장 - 아이돌 [시로가네 노엘,단장][홀로라이브][Hololive]",
+      "channel_name": "지크 Zicc🐢",
+      "published_at": null,
+      "duration_seconds": 231,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "IGPSgyXysro",
+      "title": "【朗読会】推しの子のOP「アイドル」を歌った結果、ラップパートでダメになる団長w【ホロライブ切り抜き/白銀ノエル】",
+      "channel_name": "ホロライブ切り抜きCH・ゆにーん",
+      "published_at": null,
+      "duration_seconds": 260,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "KlU680KbZwI",
+      "title": "【白銀ノエル/白銀諾艾爾】團長為大家帶來極具個人特色的アイドル!!!【hololive中文​​​​】",
+      "channel_name": "沒有耳膜的烤肉men",
+      "published_at": null,
+      "duration_seconds": 220,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Sg2ZR7gZPnA",
+      "title": "【大空スバル新衣装まとめ】スバルの新衣装を楽しみにしていたノエル団長、可愛さを堪能していたわための反応まとめ【ホロライブ/切り抜き/ノエスバ/わたスバ/新衣装予想】",
+      "channel_name": "3Dアニメch 【ホロまとめ】",
+      "published_at": null,
+      "duration_seconds": 497,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ZiDbbf3aMxg",
+      "title": "Noel covers trending song \"Idol\" with her cute singing【hololiveJP / Shirogane Noel】",
+      "channel_name": "Hyper Kawaii Clips ♡",
+      "published_at": null,
+      "duration_seconds": 234,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "coxcEgUgG9Y",
+      "title": "無敵のアイドルなノエル団長 #ホロライブ #ホロライブ切り抜き #白銀ノエル",
+      "channel_name": "推しが尊い【ホロライブ大好き】",
+      "published_at": null,
+      "duration_seconds": 16,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "eYMrvIeIvoM",
+      "title": "天才的な棒読みで推しの子の「アイドル」を歌った結果、ある意味究極のアイドルになったノエルw【白銀ノエル/ホロライブ/切り抜き】",
+      "channel_name": "あいらV【Vtuber切り抜き】",
+      "published_at": null,
+      "duration_seconds": 240,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "iq2wPm1JItA",
+      "title": "君は完璧で究極のゲッター 白銀ノエルver.【ホロライブ切り抜き/アイドル/推しの子】",
+      "channel_name": "ddd",
+      "published_at": null,
+      "duration_seconds": 30,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "jF-8c83NXiU",
+      "title": "君は完璧で究極のゲッター #shorts #アイドル #推しの子 #ホロライブ #白銀ノエル #不知火フレア",
+      "channel_name": "とりぷる / Tripl3",
+      "published_at": null,
+      "duration_seconds": 16,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "lbB2Th3JoRU",
+      "title": "白銀ノエルが歌う「アイドル/YOASOBI」",
+      "channel_name": "ホロライブ切り抜き太郎",
+      "published_at": null,
+      "duration_seconds": 223,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "tP8pVcqQCYw",
+      "title": "【姊姊組】アイドル / YOASOBI【不知火芙蕾雅/白銀諾艾爾/寶鐘瑪琳】",
+      "channel_name": "星火(セイカ) Clip",
+      "published_at": null,
+      "duration_seconds": 230,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "vuevI3SUzj0",
+      "title": "【姊姊組】アイドル / YOASOBI【不知火芙蕾雅/白銀諾艾爾/寶鐘瑪琳】",
+      "channel_name": "星火(セイカ) Clip",
+      "published_at": null,
+      "duration_seconds": 216,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b021",
   "source_generated_at": "2026-12-14T09:53:00Z"
 }

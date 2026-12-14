@@ -19,7 +19,7 @@
   "track_count": 8,
   "playable_track_count": 8,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 19,
   "tracks": [
     {
       "track_index": 1,
@@ -35,7 +35,21 @@
         "AZKi"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "9zOyH1wlNfc",
+          "title": "【Romaji lyrics】HERE COMES HOPE・IRyS【AZKi/stream(2022/12/18)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 180,
+          "source_start_seconds": 289,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 2,
@@ -51,7 +65,21 @@
         "AZKi"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "O1TswSUYN7E",
+          "title": "【歌詞付き】Everlasting Soul・角巻わため(TsunomakiWatame)【AZKi/歌枠(2022/12/18)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 230,
+          "source_start_seconds": 634,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 3,
@@ -67,7 +95,21 @@
         "AZKi"
       ],
       "version_note": "使用含白銀ノエル合聲的伴奏音源",
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "wmkWtqVFEfM",
+          "title": "【歌詞付き】ours・白銀ノエル(ShiroganeNoel)【AZKi/歌枠(2022/12/18)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 277,
+          "source_start_seconds": 1079,
+          "attach_type": "track",
+          "track_index": 3,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 4,
@@ -99,7 +141,21 @@
         "AZKi"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "hyl2WxJxe_o",
+          "title": "【歌詞付き】Stellar Stellar・星街すいせい(HoshimachiSuisei)【AZKi/歌枠(2022/12/18)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 298,
+          "source_start_seconds": 2206,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 6,
@@ -115,7 +171,21 @@
         "AZKi"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "PNZ0W3bIig4",
+          "title": "【歌詞付き】ベイビーダンス(BabyDance)・さくらみこ(SakuraMiko)【AZKi/歌枠(2022/12/18)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 185,
+          "source_start_seconds": 2749,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 7,
@@ -168,7 +238,190 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "-Eki9OcBkr0",
+      "title": "奇跡的なタイミングでベイビーダンスを歌い始めるAZKi【あずき/AZKi/ホロライブ/切り抜き】",
+      "channel_name": "ホロライブ切り抜き【hololive cutout】",
+      "published_at": null,
+      "duration_seconds": 129,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "36d8qqmbaZ8",
+      "title": "さくらみこ/AZKi|遂にピンクホゲータを授かる みこちママ【ホロライブ/ポケモン/切り抜き/ホロライブ切り抜き】",
+      "channel_name": "ホロライブ きりぬきやさん",
+      "published_at": null,
+      "duration_seconds": 675,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "4_sTbQt2aK4",
+      "title": "【Romaji lyrics】BLUE CLAPPER・hololive IDOL PROJECT【AZKi/stream(2022/12/18)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 249,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "8vUGj4OeATc",
+      "title": "【ポケモンSV】ついに色違いホゲータを産み感情があえんびえんになるみこち【2022.12.18/さくらみこ/ホロライブ切り抜き】",
+      "channel_name": "ホロライブ切り抜き/なめたけ",
+      "published_at": null,
+      "duration_seconds": 346,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "EVR5GJCntlM",
+      "title": "【12/18】ホロライブの昨日の見所まとめてみました【沙花叉クロヱ・常闇トワ・白銀ノエル・星街すいせい・夏色まつり・兎田ぺこら・さくらみこ・AZKi・博衣こより・角巻わため/ホロライブ切り抜き】",
+      "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
+      "published_at": null,
+      "duration_seconds": 1233,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "LgvQPIz7ZyI",
+      "title": "ホロメンによる Stellar Stellar【星街すいせい/さくらみこ/アユンダ・リス/AZKi/天音かなた/博衣こより/こぼ・かなえる/クレイジー・オリー/白銀ノエル/沙花叉クロヱ/えーちゃん】",
+      "channel_name": "ホロタロの切り抜き置場",
+      "published_at": null,
+      "duration_seconds": 2843,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "QBIJDmKk4Qk",
+      "title": "ついに色違いをゲットして感情がバグるみこち【さくらみこ】【ホロライブ切り抜き】",
+      "channel_name": "V-EGAO",
+      "published_at": null,
+      "duration_seconds": 374,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Q_aO-tlDx70",
+      "title": "【Romaji lyrics】Shiny Smily Story・hololive IDOL PROJECT【AZKi/stream(2022/12/18)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 262,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "S3EmM1vXt10",
+      "title": "當Miko得到色違呆火鱷的同時,AZKi正要唱她的原創曲w【AZKi×さくらみこ/櫻巫女】【Hololive中文】",
+      "channel_name": "白菜【はくさい】小烤肉攤",
+      "published_at": null,
+      "duration_seconds": 125,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "UMCKYD4xPQ8",
+      "title": "【星街すいせい／AZKi】歌枠でもLiveクオリティなStellar Stellarコラボ【ホロライブ】",
+      "channel_name": "名無し",
+      "published_at": null,
+      "duration_seconds": 125,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "VfislgsNbUs",
+      "title": "The Stellar Stellar of Hololive 【Compilation】",
+      "channel_name": "Onion Dealer [TL]",
+      "published_at": null,
+      "duration_seconds": 258,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "eo5JDW3M0zE",
+      "title": "歌うまに囲まれても引けを取らないノエル団長【ホロライブ】#shorts",
+      "channel_name": "名無し",
+      "published_at": null,
+      "duration_seconds": 52,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "s-2mJ6WyOEA",
+      "title": "【歌詞付き】Lioness'Pride・獅白ぼたん(ShishiroBotan)【AZKi/歌枠(2022/12/18)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 285,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "xpP3cWioKOg",
+      "title": "ホロメンによる Stellar Stellar【星街すいせい/常闇トワ/湊あくあ/さくらみこ/アユンダ・リス/AZKi/天音かなた/博衣こより/こぼ・かなえる/クレイジー・オリー/白銀ノエル】",
+      "channel_name": "ホロタロの切り抜き置場",
+      "published_at": null,
+      "duration_seconds": 2846,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b032",
   "source_generated_at": "2026-12-14T05:38:00Z"
 }

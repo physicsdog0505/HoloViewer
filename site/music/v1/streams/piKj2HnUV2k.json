@@ -19,7 +19,7 @@
   "track_count": 22,
   "playable_track_count": 22,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 2,
   "tracks": [
     {
       "track_index": 1,
@@ -163,7 +163,21 @@
         "ラプラス・ダークネス"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "q3RDD8ZPiOY",
+          "title": "因「太巨大了吧」迷因聯想到曾在 niconico 空耳爆紅的超爆長網球王子舞台劇名曲w あいつこそがテニスの王子様【拉普拉斯 ラプラス・ダークネス】",
+          "channel_name": "Hamburger 拉普總帥愛吃漢堡排 ch.",
+          "published_at": null,
+          "duration_seconds": 554,
+          "source_start_seconds": 2090,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 10,
@@ -392,7 +406,21 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "uObYjwiSLBM",
+      "title": "【Hololive Eng】 Laplus: Only Surgery Can Restore Her Voice #ラプラス",
+      "channel_name": "Yashiro Ch.",
+      "published_at": null,
+      "duration_seconds": 29,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "w3-b008",
   "source_generated_at": "2026-12-14T03:55:00Z"
 }

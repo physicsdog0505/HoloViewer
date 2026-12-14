@@ -44,7 +44,7 @@
   "track_count": 7,
   "playable_track_count": 7,
   "talk_chapter_count": 9,
-  "clip_count": 0,
+  "clip_count": 12,
   "tracks": [
     {
       "track_index": 1,
@@ -165,7 +165,21 @@
         "Aki Rosenthal"
       ],
       "version_note": "新曲初披露",
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "GUvydF9w3DY",
+          "title": "Neopolice Gathering at Akirose's Birthday【Aki Rosenthal/Hololive】",
+          "channel_name": "Nazhura ch.",
+          "published_at": null,
+          "duration_seconds": 597,
+          "source_start_seconds": 3855,
+          "attach_type": "track",
+          "track_index": 7,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     }
   ],
   "talk_chapters": [
@@ -242,7 +256,151 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "9J739C0q2PU",
+      "title": "Suisei's watchalong of Akirose's 2025 Birthday Live Holostars segment【Hololive+Holostars EngSub】",
+      "channel_name": "Oboretai Writing ch.",
+      "published_at": null,
+      "duration_seconds": 180,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "BQ0Fzkek9e4",
+      "title": "2025~2026Hololive x Holostars 3D live合集【ホロスターズ/ホロライブ】",
+      "channel_name": "Kay Irol ケイ",
+      "published_at": null,
+      "duration_seconds": 714,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "IG3EKaL28vc",
+      "title": "issey / MoeChakkaFire cover by Aki Rosenthal, Aragami Oga, Arurandeisu (HOLOSTARS 3D eng sub clip)",
+      "channel_name": "xもちづき",
+      "published_at": null,
+      "duration_seconds": 158,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "IG9tFl10VkI",
+      "title": "Neo Police 10人全員到齊 成為Akirose生日Live嘉賓!【アキロゼ】【亞綺·羅森塔爾】【Vtuber中文】",
+      "channel_name": "千夜Chiya",
+      "published_at": null,
+      "duration_seconds": 537,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "WFfCjLqRBMo",
+      "title": "Akirose brings all the sexy representatives from Hololive, VSPO and Nijisanji on stage w/ Bonus Hips",
+      "channel_name": "Murasaki Ringo Vtuber Events & Collabs",
+      "published_at": null,
+      "duration_seconds": 492,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "XsI54Vla364",
+      "title": "ホロライブとホロスターズの3DLive共演集【#ホロスターズ切り抜き】",
+      "channel_name": "ホロ☆の日常【切り抜き】",
+      "published_at": null,
+      "duration_seconds": 729,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "bPNRHuvky_s",
+      "title": "Arusan and Oga being feisty Akirose's Birthday Live【Hololive+Holostars EngSub】",
+      "channel_name": "Oboretai Writing ch.",
+      "published_at": null,
+      "duration_seconds": 188,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "h5NlxS3st1A",
+      "title": "【ホロライブ切り抜き/星街すいせい】渋ハルって来てくれるんだ・・・アキロゼ生誕祭ライブでアキちゃんの近年の活動を賞賛するすいちゃん",
+      "channel_name": "ホロライブ面白シーン切り抜きチャンネル【ホロクリップ】",
+      "published_at": null,
+      "duration_seconds": 539,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "uS8Cm3kWVOA",
+      "title": "Neopolice gang's wholesome gathering at Akirose's Birthday Live【Hololive+Holostars EngSub】",
+      "channel_name": "Oboretai Writing ch.",
+      "published_at": null,
+      "duration_seconds": 217,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "vzwNnu62Hy8",
+      "title": "Choco-sensei Showing Them The Real Sexy [Vspo ENG Sub - Yakumo Beni]",
+      "channel_name": "Virtualyzm",
+      "published_at": null,
+      "duration_seconds": 186,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "xtO6VqiBF2s",
+      "title": "AKI第七年生日 - Your True Colors 小劇場&給大家的一封信翻譯【アキロゼ/AkiRose/亞綺羅森】【HOLOLIVE中文】",
+      "channel_name": "【時坂】高性能ロボ子烤肉店【復健模式】",
+      "published_at": null,
+      "duration_seconds": 136,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "w2-b028",
   "source_generated_at": "2026-12-14T03:58:00Z"
 }

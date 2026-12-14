@@ -22,7 +22,7 @@
   "track_count": 15,
   "playable_track_count": 0,
   "talk_chapter_count": 0,
-  "clip_count": 0,
+  "clip_count": 3,
   "tracks": [
     {
       "track_index": 1,
@@ -253,7 +253,47 @@
     }
   ],
   "talk_chapters": [],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "46TuPws4GA4",
+      "title": "【軌跡まとめ】さくらみこ物語 #2",
+      "channel_name": "Dark Pobre",
+      "published_at": null,
+      "duration_seconds": 26710,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "QL2mKjb0Shk",
+      "title": "Short, but sweet Aki and Fubuki teetee moments (Hololive)",
+      "channel_name": "Vikanya",
+      "published_at": null,
+      "duration_seconds": 37,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "aqtztyg906g",
+      "title": "豪快に座っちゃったのをかわいくごまかすフブちゃん【ホロライブ/白上フブキ/ #shorts 】",
+      "channel_name": "おまめくん",
+      "published_at": null,
+      "duration_seconds": 17,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b111",
   "source_generated_at": "2026-12-14T11:42:00Z"
 }

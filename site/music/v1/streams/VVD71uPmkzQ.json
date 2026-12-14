@@ -19,7 +19,7 @@
   "track_count": 10,
   "playable_track_count": 10,
   "talk_chapter_count": 5,
-  "clip_count": 0,
+  "clip_count": 2,
   "tracks": [
     {
       "track_index": 1,
@@ -67,7 +67,34 @@
         "Hakos Baelz"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "Oc-B8ghXXoY",
+          "title": "【Hakos Baelz】勞贖深情演唱七詩無名原創曲\"mumei\"🎲【HoloCouncil/hololive-EN/ハコス・ベールズ】 | 渣翻譯Vtuber | 歌曲翻譯剪輯",
+          "channel_name": "R.P.S. Channel",
+          "published_at": null,
+          "duration_seconds": 261,
+          "source_start_seconds": 1167,
+          "attach_type": "track",
+          "track_index": 3,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "cpnjkmAzFJM",
+          "title": "[ENG SUB/Hololive] Mumei reacts to Bae singing \"mumei\"",
+          "channel_name": "The Arrow 🎥 草 Clipper",
+          "published_at": null,
+          "duration_seconds": 286,
+          "source_start_seconds": 1167,
+          "attach_type": "track",
+          "track_index": 3,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 4,

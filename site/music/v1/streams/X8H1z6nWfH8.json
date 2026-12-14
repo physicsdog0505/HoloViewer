@@ -19,7 +19,7 @@
   "track_count": 16,
   "playable_track_count": 16,
   "talk_chapter_count": 6,
-  "clip_count": 0,
+  "clip_count": 14,
   "tracks": [
     {
       "track_index": 1,
@@ -163,7 +163,47 @@
         "Omaru Polka"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "ESlsRIR7snA",
+          "title": "【宝鐘マリン/尾丸ポルカ】I'm Your Treasure Box 1千万回再生を踏まえたマリン船長の尊敬点【ホロライブ切り抜き/アイトレ/マリ箱】",
+          "channel_name": "【ホロライブ切り抜きch】🐧ペンギン",
+          "published_at": null,
+          "duration_seconds": 156,
+          "source_start_seconds": 3214,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "Gj_H1oXEA3s",
+          "title": "瑪琳箱爆紅到連超市也在播讓波爾卡驚嘆不已,對於船長的宣傳本事也是由衷佩服 【尾丸ポルカ】【宝鐘マリン】【尾丸波爾卡】【寶鐘瑪琳】【hololive中文】【Vtuber精華】",
+          "channel_name": "社畜加班中",
+          "published_at": null,
+          "duration_seconds": 148,
+          "source_start_seconds": 3214,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "y0dz7PVKmYQ",
+          "title": "【V最前線の一人】カリスマVTuber、宝鐘マリンの凄いところ・面白いところまとめ【ホロライブ切り抜き/#宝鐘マリン】",
+          "channel_name": "笑えるホロライブ",
+          "published_at": null,
+          "duration_seconds": 1719,
+          "source_start_seconds": 3214,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 10,
@@ -243,7 +283,34 @@
         "Omaru Polka"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "DbP3jUo_sCw",
+          "title": "化物語の神原駿河とスバルが重なるポルカが、スバルに化物語を見てほしい話【ホロライブ 切り抜き/尾丸ポルカ/大空スバル】",
+          "channel_name": "the モータースポーツ",
+          "published_at": null,
+          "duration_seconds": 178,
+          "source_start_seconds": 4900,
+          "attach_type": "track",
+          "track_index": 14,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "GdCRqHOxD9o",
+          "title": "スバルに化物語を見てほしいポルカ【ホロライブ 切り抜き/尾丸ポルカ/大空スバル】",
+          "channel_name": "the モータースポーツ",
+          "published_at": null,
+          "duration_seconds": 54,
+          "source_start_seconds": 4900,
+          "attach_type": "track",
+          "track_index": 14,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 15,
@@ -328,7 +395,125 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "AceXUohUzrE",
+      "title": "尾丸ポルカ「イケボ」で激しいキッス【尾丸ポルカ/omarupolka/ホロライブ/切り抜き】#shorts",
+      "channel_name": "ホロライブ切り抜き【hololive cutout】",
+      "published_at": null,
+      "duration_seconds": 37,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "BT6EEoMSE1Q",
+      "title": "Rust大逃殺企劃的反省,沒有參加的公主也十分關心座長【尾丸波爾卡/尾丸ポルカ】【ホロライブ切り抜き】【HOLOLIVE中文】",
+      "channel_name": "Teru ch. 大島輝【翻訳切り抜き】",
+      "published_at": null,
+      "duration_seconds": 123,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "gICvth6sf20",
+      "title": "ホロメンが語るマリン船長のすごさまとめ【ホロライブ切り抜き】",
+      "channel_name": "ホロライ部【ホロライブ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 722,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "i9xMl0SFavs",
+      "title": "RUSTのバトロワ企画を通してまた１つ学び成長したおまるん！【尾丸ポルカ/ポルカット/ホロ鯖RUST/ホロライブ切り抜き】",
+      "channel_name": "ホロライブはさみ",
+      "published_at": null,
+      "duration_seconds": 181,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "q5UbSAiQTcU",
+      "title": "RUSTの企画を振り返り、大切なことを学んだ尾丸ポルカ【ホロライブ切り抜き/尾丸ポルカ】",
+      "channel_name": "ホロライブ切り抜き物語【hololive clip】",
+      "published_at": null,
+      "duration_seconds": 200,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "qA_uzdaX8y0",
+      "title": "ポルカRUST企画のその後とルーナがすごい気にかけてくれる話【尾丸ポルカ/姫森ルーナ/ホロライブ 切り抜き】",
+      "channel_name": "ホロりんご",
+      "published_at": null,
+      "duration_seconds": 215,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "qBayGpEk75c",
+      "title": "スプラ3のカンチョー回を振り返り、カンチョーで頭がいっぱいになった事を話すわため【ホロライブ 切り抜き/角巻わため】",
+      "channel_name": "the モータースポーツ",
+      "published_at": null,
+      "duration_seconds": 143,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "qVj5te52Ogs",
+      "title": "尾丸ポルカ、眠れない時に●●をする【尾丸ポルカ/omarupolka/ホロライブ/切り抜き】",
+      "channel_name": "ホロライブ切り抜き【hololive cutout】",
+      "published_at": null,
+      "duration_seconds": 97,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "wO0HdjRE7Vg",
+      "title": "【ねぽらぼ】おもしろ可愛いシーン週間まとめ(2022/09/18~09/24)【ホロライブ/切り抜き/桃鈴ねね/尾丸ポルカ/雪花ラミィ/獅白ぼたん】",
+      "channel_name": "テタホ【5期生専門】",
+      "published_at": null,
+      "duration_seconds": 571,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b038",
   "source_generated_at": "2026-12-14T07:07:00Z"
 }

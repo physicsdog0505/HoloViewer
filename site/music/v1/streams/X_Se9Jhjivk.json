@@ -19,7 +19,7 @@
   "track_count": 13,
   "playable_track_count": 13,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 3,
   "tracks": [
     {
       "track_index": 1,
@@ -248,7 +248,47 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "DFIyZFEPWnU",
+      "title": "【ホロライブ/白銀ノエル】お酒が入ることで、さらにかわいくなる団長 #shorts",
+      "channel_name": "ホロライブ Museum of art【切り抜きch】",
+      "published_at": null,
+      "duration_seconds": 31,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Pj5KSDP8ZK8",
+      "title": "白銀ノエルが歌う『ソワレ』",
+      "channel_name": "きりぬきまる",
+      "published_at": null,
+      "duration_seconds": 54,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "jwGasBC8LLE",
+      "title": "後悔したことがあるか聞かれ100点越えの回答をするノエル【白銀ノエル/ホロライブ/切り抜き】",
+      "channel_name": "ぶいつゅーばーきりぬい",
+      "published_at": null,
+      "duration_seconds": 51,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b012",
   "source_generated_at": "2026-12-14T08:00:00Z"
 }

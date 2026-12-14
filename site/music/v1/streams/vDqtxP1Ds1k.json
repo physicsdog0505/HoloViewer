@@ -19,7 +19,7 @@
   "track_count": 24,
   "playable_track_count": 24,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 4,
   "tracks": [
     {
       "track_index": 1,
@@ -424,7 +424,60 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "BJKTq_PD_BE",
+      "title": "【ホロライブ切り抜き/尾丸ポルカ】えーちゃんに届いていると信じて・・・ポルカが退職するえーちゃんに送る感謝のメッセージ",
+      "channel_name": "ホロライブ面白シーン切り抜きチャンネル【ホロクリップ】",
+      "published_at": null,
+      "duration_seconds": 158,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "R7jmEkC9_nU",
+      "title": "願我們能在這片青空之下 再會...波爾卡給A醬最後的訊息 盡管不符合自己的風格 還是真情流露【尾丸ポルカ】【hololive中文/精華】",
+      "channel_name": "Dar烤肉!",
+      "published_at": null,
+      "duration_seconds": 125,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "XIzumBJA6Qk",
+      "title": "ホロライブを支え続けたスタッフ・えーちゃんの退職について配信で話すホロメン10人まとめ【ホロライブ切り抜き/友人A/ときのそら】",
+      "channel_name": "ホロホロぶいちゅーぶch【切り抜き】",
+      "published_at": null,
+      "duration_seconds": 904,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "faL8mTMp25A",
+      "title": "Polka's Farewell Song To A-chan (Omaru Polka / Hololive) [Eng Subs]",
+      "channel_name": "Yura",
+      "published_at": null,
+      "duration_seconds": 177,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "w3-b015",
   "source_generated_at": "2026-12-14T05:45:00Z"
 }

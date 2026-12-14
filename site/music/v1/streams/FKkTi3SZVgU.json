@@ -19,7 +19,7 @@
   "track_count": 23,
   "playable_track_count": 0,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 1,
   "tracks": [
     {
       "track_index": 1,
@@ -275,7 +275,21 @@
         "Akai Haato"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "DUq9VpAZAqk",
+          "title": "アイドルとしてギリギリな話をしコメ欄を困惑させるはあちゃまw【ホロライブ/切り抜き/赤井はあと】",
+          "channel_name": "VTuber速報",
+          "published_at": null,
+          "duration_seconds": 263,
+          "source_start_seconds": 9692,
+          "attach_type": "track",
+          "track_index": 16,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 17,

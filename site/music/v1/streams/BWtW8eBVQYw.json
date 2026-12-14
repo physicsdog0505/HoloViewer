@@ -19,7 +19,7 @@
   "track_count": 10,
   "playable_track_count": 0,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 2,
   "tracks": [
     {
       "track_index": 1,
@@ -200,7 +200,34 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "VYXko7ubhbQ",
+      "title": "ホロメン達が歌う「Bling-Bang-Bang-Born」【ホロライブ切り抜き/歌枠/ときのそら/AZKi/ロボ子さん/白上フブキ/夏色まつり/白銀ノエル/角巻わため/天音かなた/轟はじめ】",
+      "channel_name": "ホロライブ切り抜き隊",
+      "published_at": null,
+      "duration_seconds": 170,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "W9pJlLy2mvo",
+      "title": "【躍躍欲試】前陣子看到別人唱Bling-Bang-Bang-Born覺得很有趣所以也想自己試試唱的空媽,結果唱完後喘得不行w【Hololive中文】(時乃空/ときのそら)",
+      "channel_name": "羽月的行動烤肉攤",
+      "published_at": null,
+      "duration_seconds": 174,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "w3-b019",
   "source_generated_at": "2026-12-14T07:00:00Z"
 }

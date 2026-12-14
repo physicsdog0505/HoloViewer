@@ -19,7 +19,7 @@
   "track_count": 15,
   "playable_track_count": 15,
   "talk_chapter_count": 13,
-  "clip_count": 0,
+  "clip_count": 7,
   "tracks": [
     {
       "track_index": 1,
@@ -115,7 +115,34 @@
         "Momosuzu Nene"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "J-NMQHNOcgc",
+          "title": "Nene來替大家發聲!?希望未來不要再有其他人受到職業傷害!【桃鈴ねね / hololive 】【Vtuber遜炮中翻】",
+          "channel_name": "NENE社長の遜炮事務所Δ_所長",
+          "published_at": null,
+          "duration_seconds": 354,
+          "source_start_seconds": 2384,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "hn57hRsjj4o",
+          "title": "[ENG SUB] すいちゃんの応援をもらってカバーした話をするねねち The story behind the BIBIDIBA cover. 【桃鈴ねね/星街すいせい/ホロライブ/切り抜き】",
+          "channel_name": "ホロライブをひとつまみ【holo clips】",
+          "published_at": null,
+          "duration_seconds": 139,
+          "source_start_seconds": 2384,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 7,
@@ -368,7 +395,73 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "-9URlkCE1Zw",
+      "title": "【#雪花ラミィ】脳内メーカー事故・元気に返事するラミィさん【切り抜き】",
+      "channel_name": "じゅけ【月干 月蔵】",
+      "published_at": null,
+      "duration_seconds": 182,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "AmAi77aNP5U",
+      "title": "【ホロライブ切り抜き/桃鈴ねね】突発性難聴になった原因とホロスタッフへの注意喚起、喉の不調でお休みするスバルについて語るねねち",
+      "channel_name": "ホロライブ面白シーン切り抜きチャンネル【ホロクリップ】",
+      "published_at": null,
+      "duration_seconds": 604,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Ws6FAUVlANQ",
+      "title": "運営のミスが原因で耳の調子が悪くなり運営について今思っていることを話すねねち【ホロライブ/桃鈴ねね】",
+      "channel_name": "ホロ活【桃鈴ねね切り抜き】",
+      "published_at": null,
+      "duration_seconds": 312,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "_5vCtvCT02M",
+      "title": "Nene introduces Dark Nene.",
+      "channel_name": "Hololive in English and Japanese",
+      "published_at": null,
+      "duration_seconds": 265,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "j2SFXJx9jg4",
+      "title": "ダークねねちに声を当てるも解釈不一致言われてしまうねねちw【桃鈴ねね ホロライブ】",
+      "channel_name": "ホロまっする",
+      "published_at": null,
+      "duration_seconds": 565,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "w2-b030",
   "source_generated_at": "2026-12-14T04:47:00Z"
 }

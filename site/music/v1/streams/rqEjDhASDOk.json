@@ -19,7 +19,7 @@
   "track_count": 4,
   "playable_track_count": 4,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 13,
   "tracks": [
     {
       "track_index": 1,
@@ -51,7 +51,21 @@
         "Kureiji Ollie"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "eSyxarhv4mo",
+          "title": "完全ダイジェスト!ホロライブインドネシア1周年記念カラオケ歌枠リレー配信まとめ【ホロライブID切り抜き/オリー/レイネ/イオフィ/ムーナ/アーニャ/リス/日本語翻訳】",
+          "channel_name": "ホロライブ翻訳切り抜き忍者",
+          "published_at": null,
+          "duration_seconds": 963,
+          "source_start_seconds": 700,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 3,
@@ -83,7 +97,47 @@
         "Kureiji Ollie"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "EPD7t5yFJxE",
+          "title": "【HoloSing】Astel & Ollie - id:entity voices (mixed ver)",
+          "channel_name": "Holostars Clip & More",
+          "published_at": null,
+          "duration_seconds": 259,
+          "source_start_seconds": 1310,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "b8qZbnSmLZs",
+          "title": "【Kureiji Ollie】 Ollie sing 今宵はHalloween Night【#365hariholoID】",
+          "channel_name": "Avla Ch",
+          "published_at": null,
+          "duration_seconds": 214,
+          "source_start_seconds": 1310,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "lPtfekitbQU",
+          "title": "【Kureiji Ollie】 Ollie sing ID:Entity Voices 【#365hariholoID】",
+          "channel_name": "Avla Ch",
+          "published_at": null,
+          "duration_seconds": 250,
+          "source_start_seconds": 1310,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     }
   ],
   "talk_chapters": [
@@ -104,7 +158,125 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "3JlZBmJOPzI",
+      "title": "[Hololive/Karaoke] Ollie - 今宵はHalloween Night! (HoloID Birthday)",
+      "channel_name": "Docchi Docchi",
+      "published_at": null,
+      "duration_seconds": 216,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "HiWMBH5dl2k",
+      "title": "[Hololive/Karaoke] Ollie - Suspect (HoloID Birthday)",
+      "channel_name": "Docchi Docchi",
+      "published_at": null,
+      "duration_seconds": 261,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "OHh0lt06Osk",
+      "title": "【Kureiji Ollie】Ollie sing Heroine Audition - Aki Rosenthal 【#365hariholoID】",
+      "channel_name": "Avla Ch",
+      "published_at": null,
+      "duration_seconds": 198,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ct2ZiONI7Z8",
+      "title": "[Hololive/Karaoke] Ollie - id:entity voices (HoloID Birthday)",
+      "channel_name": "Docchi Docchi",
+      "published_at": null,
+      "duration_seconds": 247,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "iSoGlzIZ4Nc",
+      "title": "【#365hariholoID​】id:entity voices - hololive ID [Original Song - Karaoke Version] : 6 Member HoloID",
+      "channel_name": "Zephlyn · Hololive Clips",
+      "published_at": null,
+      "duration_seconds": 245,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "kexwYxYu4ZU",
+      "title": "[Hololive/Karaoke] Ollie - Heroine Audition / ヒロインオーディション (HoloID Birthday)",
+      "channel_name": "Docchi Docchi",
+      "published_at": null,
+      "duration_seconds": 192,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "lnbI7IhOLxM",
+      "title": "Ollie demand her concert to YAGOO and M-Chan !!!! [happy 1st anniversary Hololive ID]",
+      "channel_name": "Ninja Shark clips",
+      "published_at": null,
+      "duration_seconds": 68,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "tJzWKBzHt-w",
+      "title": "#365hariholoid - Wishes And Behind The Scene Stories【HololiveID English Sub】",
+      "channel_name": "Kiriku Translation",
+      "published_at": null,
+      "duration_seconds": 910,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ttt1ZKsyh5k",
+      "title": "【Kureiji Ollie】 Ollie sing Suspect Suspect - Roboco san, Aki Rosenthal, Nakiri Ayame【#365hariholoID】",
+      "channel_name": "Avla Ch",
+      "published_at": null,
+      "duration_seconds": 260,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b085",
   "source_generated_at": "2026-12-14T10:31:16Z"
 }

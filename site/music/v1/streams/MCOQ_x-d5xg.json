@@ -19,7 +19,7 @@
   "track_count": 10,
   "playable_track_count": 10,
   "talk_chapter_count": 5,
-  "clip_count": 0,
+  "clip_count": 1,
   "tracks": [
     {
       "track_index": 1,
@@ -224,7 +224,21 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "a5Q172HvfrI",
+      "title": "スレッタマーキュリーが決闘を挑んできた!みこちはホルダーになれるか?※ボイス、ミオしゃの「祝福」付き【ホロライブ切り抜き/さくらみこ/ソウルキャリバー/水星の魔女/ガンダム/ジークアクス/スパロボ】",
+      "channel_name": "のんびりホロぴっく【ホロライブ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 256,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b029",
   "source_generated_at": "2026-12-14T11:28:00Z"
 }

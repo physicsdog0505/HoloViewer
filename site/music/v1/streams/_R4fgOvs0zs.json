@@ -19,7 +19,7 @@
   "track_count": 6,
   "playable_track_count": 0,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 3,
   "tracks": [
     {
       "track_index": 1,
@@ -136,7 +136,47 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "BuvPcULp7hM",
+      "title": "Moona akhirnya RESMI berlabel \"Holo-n\" menyusul Kobo & Calli yang dari non JP [Hololive ID Clips]",
+      "channel_name": "Sekay Ch",
+      "published_at": null,
+      "duration_seconds": 191,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "DSed1DuBL6Y",
+      "title": "Moona join Holo-n label by Universal Music Japan like Kobo but Calli join universal independent",
+      "channel_name": "Bayu Hololive Clip",
+      "published_at": null,
+      "duration_seconds": 157,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "zXlRDYwGvgM",
+      "title": "Cerita Dibalik Lagu Baru 'DEJAVU' Moona Hoshinova",
+      "channel_name": "DS Clip",
+      "published_at": null,
+      "duration_seconds": 285,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "w3-b019",
   "source_generated_at": "2026-12-14T06:58:00Z"
 }

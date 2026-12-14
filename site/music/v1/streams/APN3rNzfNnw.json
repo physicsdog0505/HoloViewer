@@ -20,7 +20,7 @@
   "track_count": 5,
   "playable_track_count": 5,
   "talk_chapter_count": 3,
-  "clip_count": 0,
+  "clip_count": 23,
   "tracks": [
     {
       "track_index": 1,
@@ -68,7 +68,34 @@
         "Natsuiro Matsuri"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "1_FtUEEE6Kw",
+          "title": "総勢25名でファンサ+ういビーム【ホロライブ】",
+          "channel_name": "ドラレコ速報",
+          "published_at": null,
+          "duration_seconds": 248,
+          "source_start_seconds": 958,
+          "attach_type": "track",
+          "track_index": 3,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "of2UZcio4EI",
+          "title": "Matsuri Sings / ファンサ Fansa / HoloLive Songs",
+          "channel_name": "HoloLive Sings",
+          "published_at": null,
+          "duration_seconds": 254,
+          "source_start_seconds": 958,
+          "attach_type": "track",
+          "track_index": 3,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 4,
@@ -85,7 +112,21 @@
         "Hoshimachi Suisei"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "rAAQScLHuoI",
+          "title": "Kimi no Shiranai Monogatari / Suisei Matsuri - KaraokeSubs / SubEspañol",
+          "channel_name": "ProyectoSimp [Subs]",
+          "published_at": null,
+          "duration_seconds": 343,
+          "source_start_seconds": 1520,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 5,
@@ -101,7 +142,151 @@
         "Natsuiro Matsuri"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "0eMyWq-CyGE",
+          "title": "與你注視的夏之花 3DLIVE ver. 中日歌詞【夏色祭/夏色まつり】【hololive中文】",
+          "channel_name": "猴樓燒肉",
+          "published_at": null,
+          "duration_seconds": 206,
+          "source_start_seconds": 2163,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "1rRszukLFOg",
+          "title": "Natsuiro Matsuri – 3D Concert (FULLY TRANSLATED)",
+          "channel_name": "lyger VTuber translations",
+          "published_at": null,
+          "duration_seconds": 75,
+          "source_start_seconds": 2163,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "5LUsiFMenZg",
+          "title": "【Natsuiro Matsuri】Matsuri 3D ~ 🏮【Hololive/3D】",
+          "channel_name": "Yamu Ch。やむ",
+          "published_at": null,
+          "duration_seconds": 179,
+          "source_start_seconds": 2163,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "E9v1B_yN0OU",
+          "title": "[ENG SUB] Hoshimachi Suisei x Natsuiro Matsuri - Suisei appearance in Matsuri's LIVE",
+          "channel_name": "Pfaff's Vtuber Translation",
+          "published_at": null,
+          "duration_seconds": 816,
+          "source_start_seconds": 2163,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "IOZPrlk9a_8",
+          "title": "與你注視的夏之花 3DLIVE ver. 中日歌詞【夏色祭/夏色まつり】【hololive中文】",
+          "channel_name": "猴樓燒肉",
+          "published_at": null,
+          "duration_seconds": 206,
+          "source_start_seconds": 2163,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "R6kkP2jdLzE",
+          "title": "【Hololive/Eng sub】Natsuiro Matsuri 2nd Anniversary talk with special guest Suisei 3D【Suisei/Matsuri】",
+          "channel_name": "Sushi Clips",
+          "published_at": null,
+          "duration_seconds": 482,
+          "source_start_seconds": 2163,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "eRA5K0-criA",
+          "title": "危ういコメントを拾ってしまう夏色まつり【ホロライブ切り抜き/ツイキャス】",
+          "channel_name": "ホロライブ切り抜きCH・ゆにーん",
+          "published_at": null,
+          "duration_seconds": 96,
+          "source_start_seconds": 2163,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "ilXJwr9WOu4",
+          "title": "Natsuiro Matsuri/Hoshimati Suisei - Shake Hip! Shake Hip!",
+          "channel_name": "TOKI Vtuber Clips",
+          "published_at": null,
+          "duration_seconds": 118,
+          "source_start_seconds": 2163,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "k9E1FolnZd0",
+          "title": "夏色まつり歌枠メドレーVol.2【ホロライブ切り抜き】",
+          "channel_name": "コアラの街【ホロライブ切り抜き】",
+          "published_at": null,
+          "duration_seconds": 2629,
+          "source_start_seconds": 2163,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "tWQn_dRjLwY",
+          "title": "【3D 夏色まつり】かわいいアイドルの二人!お尻ふりふりする!!【星街すいせい ホロライブ 切り抜き】",
+          "channel_name": "切り抜けホロにじ",
+          "published_at": null,
+          "duration_seconds": 143,
+          "source_start_seconds": 2163,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "w4_BRzeAfdA",
+          "title": "🏮[歌回翻譯]夏色まつり-おねだり Shall We〜?(好可愛好可愛好可愛好可愛)",
+          "channel_name": "桃源三橘義",
+          "published_at": null,
+          "duration_seconds": 252,
+          "source_start_seconds": 2163,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     }
   ],
   "talk_chapters": [
@@ -130,7 +315,125 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "19XwpPSNSYI",
+      "title": "ホロライブ毎日切り抜きランキング【2020年6月20日】",
+      "channel_name": "ほぼ日刊ホロライブ",
+      "published_at": null,
+      "duration_seconds": 719,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "8YlOgEjaysk",
+      "title": "La historia de Hoshimachi Suisei [Sub español] [Hololive] [Vtuber]",
+      "channel_name": "Proyecto Darkness subs",
+      "published_at": null,
+      "duration_seconds": 1661,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "LZ87zuPkqMs",
+      "title": "The Story of Hoshimachi Suisei",
+      "channel_name": "Aburage115",
+      "published_at": null,
+      "duration_seconds": 1626,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ZGOL8jzocKs",
+      "title": "Matsuri's Chest from Side, Subaru x Mio Tee Tee?, Marine Drunk and Horny",
+      "channel_name": "subartapov",
+      "published_at": null,
+      "duration_seconds": 250,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "cmACsxG7TuA",
+      "title": "【EN】【夏色まつり / Natsuiro Matsuri】ファンサ (Fansa) / honeyworks ft. mona 【Song Clip】",
+      "channel_name": "Yuuus",
+      "published_at": null,
+      "duration_seconds": 273,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "qNIsgVlHyb4",
+      "title": "Matsuri gets hit on by a Random guy on street?【HoshimachiSuiseiXNatsuiroMatsuri】【Hololive】【Eng Sub】",
+      "channel_name": "Ritsu",
+      "published_at": null,
+      "duration_seconds": 101,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "qSU5CH-hn5Q",
+      "title": "【Vtuber歌枠】夏色祭2周年3Dlive全曲目",
+      "channel_name": "只想單推フブキ的龜龜",
+      "published_at": null,
+      "duration_seconds": 1403,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ua_NfHFqUNk",
+      "title": "ホロプロ並べてみた 3Dライブ編 Part2【ホロライブ/ホロスターズ切り抜き】",
+      "channel_name": "Sammy-ホロプロ切り抜き",
+      "published_at": null,
+      "duration_seconds": 463,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "vMAVO9RihpQ",
+      "title": "君の知らない物語 with 夏色まつり&星街すいせい (二人のパート歌詞入り) 【ホロライブ切り抜き/星街すいせい/夏色まつり】",
+      "channel_name": "ホロライブ切り抜き /みーちゃ",
+      "published_at": null,
+      "duration_seconds": 357,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b110",
   "source_generated_at": "2026-12-14T11:10:00Z"
 }

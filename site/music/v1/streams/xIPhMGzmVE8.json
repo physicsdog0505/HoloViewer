@@ -19,7 +19,7 @@
   "track_count": 12,
   "playable_track_count": 12,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 6,
   "tracks": [
     {
       "track_index": 1,
@@ -163,7 +163,21 @@
         "Akai Haato"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "qAdV_P_vBxs",
+          "title": "Yagoo는 AKB48같은 아이돌회사를 꿈꿨다 - Heavy Rotation",
+          "channel_name": "GaHwaYang🍬(ガワヤン)",
+          "published_at": null,
+          "duration_seconds": 113,
+          "source_start_seconds": 2250,
+          "attach_type": "track",
+          "track_index": 9,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 10,
@@ -195,7 +209,21 @@
         "Akai Haato"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "NU0d7FQDfbM",
+          "title": "35發現哈洽馬是不是太喜歡她了!? 怎麼突然就把她拉到前排觀眾席了呢!?【hololive中文】 【Vtuber精華】【哈洽馬】【hololive中文】【はあちゃま切り抜き】【赤井心】【赤井はあと】",
+          "channel_name": "角卷綿羊x赤井心豚牧場",
+          "published_at": null,
+          "duration_seconds": 77,
+          "source_start_seconds": 2988,
+          "attach_type": "track",
+          "track_index": 11,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 12,
@@ -232,7 +260,60 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "LRs_1T5_8p0",
+      "title": "HOLOLIVE 哈洽馬サクラカゼ 傲嬌全開 35はーと 指日可待[赤井はあと][哈洽馬][さくらみこ][櫻巫女][HOLOLIVE 中文]",
+      "channel_name": "PT烤肉",
+      "published_at": null,
+      "duration_seconds": 111,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "OVg3ESkatV4",
+      "title": "Miko learned that she was on Haachama's singing stream [Hololive/Eng sub]",
+      "channel_name": "Sushi Clips",
+      "published_at": null,
+      "duration_seconds": 90,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "P1V3bU5oX0A",
+      "title": "1 Hour of Haachama's CHA CHA CHAMA / はあちゃまのチャチャチャ【1時間耐久】",
+      "channel_name": "Charlotte Does Translations! 【Haachama Clips】",
+      "published_at": null,
+      "duration_seconds": 3674,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "yO8vqEts0Ao",
+      "title": "配信をしながらはあちゃまの歌枠を最前列で聞いていたみこちとデレるはあちゃまw【ホロライブ切り抜き/さくらみこ/赤井はあと】",
+      "channel_name": "ば一ちゃるこれくしょん",
+      "published_at": null,
+      "duration_seconds": 81,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b051",
   "source_generated_at": "2026-12-14T09:36:00Z"
 }

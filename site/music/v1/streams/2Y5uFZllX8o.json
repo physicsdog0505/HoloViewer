@@ -19,7 +19,7 @@
   "track_count": 11,
   "playable_track_count": 11,
   "talk_chapter_count": 12,
-  "clip_count": 0,
+  "clip_count": 17,
   "tracks": [
     {
       "track_index": 1,
@@ -99,7 +99,21 @@
         "IRyS"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "M3_QKx9XH-M",
+          "title": "IRyS sings Peace Sign by Kenshi Yonezu",
+          "channel_name": "Myth CH",
+          "published_at": null,
+          "duration_seconds": 239,
+          "source_start_seconds": 2663,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 6,
@@ -115,7 +129,21 @@
         "IRyS"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "_34C1QNf90k",
+          "title": "IRyS sings Colors by FLOW",
+          "channel_name": "Myth CH",
+          "published_at": null,
+          "duration_seconds": 225,
+          "source_start_seconds": 3282,
+          "attach_type": "track",
+          "track_index": 6,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 7,
@@ -179,7 +207,34 @@
         "IRyS"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "UpFF9V1iIxU",
+          "title": "『Hololive EN組 - IRyS 歌回 』KING - Kanaria【中日字幕】",
+          "channel_name": "繆君『HololiveEN翻譯與精華』",
+          "published_at": null,
+          "duration_seconds": 134,
+          "source_start_seconds": 5555,
+          "attach_type": "track",
+          "track_index": 10,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "bF6yV7i27rY",
+          "title": "IRyS sings KING by Kanaria",
+          "channel_name": "Myth CH",
+          "published_at": null,
+          "duration_seconds": 139,
+          "source_start_seconds": 5555,
+          "attach_type": "track",
+          "track_index": 10,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 11,
@@ -296,7 +351,177 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "0I68Z4WEYLs",
+      "title": "LA TÍPICA FRASE DE IRyS CUANDO LE DICEN ENCORE|Hololive EN|[Sub. Español]",
+      "channel_name": "Heterochromia",
+      "published_at": null,
+      "duration_seconds": 203,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "5h5nrLiMYnc",
+      "title": "IRyS gets a Kronii moment",
+      "channel_name": "Holozilla",
+      "published_at": null,
+      "duration_seconds": 61,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "885PNG1trEc",
+      "title": "FREE OUR SODA NEPHILIM!!",
+      "channel_name": "Myth CH",
+      "published_at": null,
+      "duration_seconds": 89,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Rza3eTjNCf0",
+      "title": "IRyS No Hoe For You. Both POV / Hololive EN",
+      "channel_name": "Holozilla",
+      "published_at": null,
+      "duration_seconds": 69,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Ty6-nvnl1H0",
+      "title": "\"Я Айрис. Мне 8 лет\"【HololiveEN  | Hololive RU SUB】",
+      "channel_name": "tba543f87",
+      "published_at": null,
+      "duration_seconds": 27,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "WviJy9a4AP8",
+      "title": "IRyS的角是可以拆掉的嗎? 切除之後還能再生? 折角大師興奮中! [IRyS][vtuber/hololive/中文翻譯]",
+      "channel_name": "Ppacppc",
+      "published_at": null,
+      "duration_seconds": 150,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "bsWxLi937Rk",
+      "title": "八歲的IRyS跟大家打招呼!【IRyS/HololiveEN】【hololive中文】",
+      "channel_name": "猴樓燒肉",
+      "published_at": null,
+      "duration_seconds": 104,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "e3PTbhs0g5s",
+      "title": "IRyS' Melons Are Superior Than Berries / Hololive EN",
+      "channel_name": "Holozilla",
+      "published_at": null,
+      "duration_seconds": 120,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "j5-OpM35srY",
+      "title": "IRyS變身蘿莉?! 我今年八歲哦~ 【HololiveEN 中文精華】",
+      "channel_name": "單推的DD烤肉Man",
+      "published_at": null,
+      "duration_seconds": 57,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "jr7aLEJ6_iQ",
+      "title": "IRyS - Giragiragiragira~",
+      "channel_name": "IRySimp 【Vtuber Animations】",
+      "published_at": null,
+      "duration_seconds": 13,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "wAbAY9DEE1Y",
+      "title": "Bae Shows The Big Melons At TakoMori Onsen To IRyS, Mumei, Fauna & Ame. Both POV / Hololive EN",
+      "channel_name": "Holozilla",
+      "published_at": null,
+      "duration_seconds": 113,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "yniQKzb6c8Y",
+      "title": "IRyS does \"Nico nico nii\"",
+      "channel_name": "Holozilla",
+      "published_at": null,
+      "duration_seconds": 27,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "zn-8E16hYwE",
+      "title": "Loli IRyS Is 8 Year Old~",
+      "channel_name": "Whatopia",
+      "published_at": null,
+      "duration_seconds": 12,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b069",
   "source_generated_at": "2026-12-14T09:11:00Z"
 }

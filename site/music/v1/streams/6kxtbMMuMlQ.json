@@ -19,7 +19,7 @@
   "track_count": 10,
   "playable_track_count": 10,
   "talk_chapter_count": 5,
-  "clip_count": 0,
+  "clip_count": 3,
   "tracks": [
     {
       "track_index": 1,
@@ -224,7 +224,47 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "R8LeHpl5gLQ",
+      "title": "The Long-awaited Ayunda LONG HAIRSTYLE !!!! UUWOOGH !!!!",
+      "channel_name": "Ninja Zombie ch",
+      "published_at": null,
+      "duration_seconds": 162,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "TR88kZL7IKI",
+      "title": "Ayunda Long Hair?!?! Mana Tahan😋 [Ayunda Risu | Hololive ID]",
+      "channel_name": "Neya Clips. Ch•",
+      "published_at": null,
+      "duration_seconds": 304,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "TSK93C0gTk8",
+      "title": "Mana Tahan Sama Tampilan Ayunda Risu Yang Baru 😋",
+      "channel_name": "At Da Moment【 RORIN 】",
+      "published_at": null,
+      "duration_seconds": 156,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b010",
   "source_generated_at": "2026-12-14T08:00:00Z"
 }

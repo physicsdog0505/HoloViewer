@@ -19,7 +19,7 @@
   "track_count": 9,
   "playable_track_count": 8,
   "talk_chapter_count": 1,
-  "clip_count": 0,
+  "clip_count": 17,
   "tracks": [
     {
       "track_index": 1,
@@ -83,7 +83,60 @@
         "Natsuiro Matsuri"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "EZuXqGjj3Kk",
+          "title": "【夏色まつり】這已經不只夏哥而是夏叔了吧 太帥了!KING【vtuber歌枠/中文字幕】",
+          "channel_name": "島灰",
+          "published_at": null,
+          "duration_seconds": 136,
+          "source_start_seconds": 2335,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "MOWSTioLYsU",
+          "title": "【夏色祭x白上吹雪】KING合唱(剪輯)【vtuber歌枠/中文字幕】",
+          "channel_name": "島灰",
+          "published_at": null,
+          "duration_seconds": 134,
+          "source_start_seconds": 2335,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "ntTOntf7Zyg",
+          "title": "Miko Elite Panik Cooking, Nene Wants to Show Off, Rushiemon, Nobimatsuri",
+          "channel_name": "subartapov",
+          "published_at": null,
+          "duration_seconds": 253,
+          "source_start_seconds": 2335,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "o7uBGY5Qkd4",
+          "title": "Recopilación de hololive cantando KING [23 voces] + karaoke | Hololive en español",
+          "channel_name": "holoducciones — hololive en español [RETIRADO]",
+          "published_at": null,
+          "duration_seconds": 3303,
+          "source_start_seconds": 2335,
+          "attach_type": "track",
+          "track_index": 4,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 5,
@@ -176,7 +229,177 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "4e-qGYhtsB4",
+      "title": "最低なエヴァの知識を披露する夏色まつり【ホロライブ切り抜き】",
+      "channel_name": "ホロライブはいいぞ",
+      "published_at": null,
+      "duration_seconds": 106,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "8TMzZzuE0oU",
+      "title": "【Hololive中文】祭又結婚了?!啊-又離婚了...",
+      "channel_name": "山寨猫 Copy Cat",
+      "published_at": null,
+      "duration_seconds": 102,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "BzMDDTVjrhU",
+      "title": "Matsuri Wants to Collab Sing with Ollie and a New Collab Song Coming Soon【EN Sub】",
+      "channel_name": "GUSTI SDY",
+      "published_at": null,
+      "duration_seconds": 96,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "G-tMT4pMn50",
+      "title": "【夏色祭】祭的呆毛使用指南【Vtuber精華中翻】",
+      "channel_name": "祭絲com_夏色祭中譯",
+      "published_at": null,
+      "duration_seconds": 147,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "QmwlHYMAs5c",
+      "title": "【ENG SUB】What happens when you pull Matsuri's ahoge out?",
+      "channel_name": "VTuber for ALL",
+      "published_at": null,
+      "duration_seconds": 119,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ahkTsNeUiyw",
+      "title": "【意外と知らない?】ホロライブ“衝撃の事実10選\"【ホロライブ切り抜きまとめ】",
+      "channel_name": "Vつべの助かる切り抜き",
+      "published_at": null,
+      "duration_seconds": 547,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "i1Judc5ot20",
+      "title": "【新事実】夏色まつりの本体は実はアホ毛だった【夏色まつり/ホロライブ切り抜き】",
+      "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
+      "published_at": null,
+      "duration_seconds": 142,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "jO5LlhTKm2I",
+      "title": "Мацури и секрет её ахоге [Hololive RU SUB]",
+      "channel_name": "Chotto!",
+      "published_at": null,
+      "duration_seconds": 124,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "rR2HFYEZJKc",
+      "title": "【Hololive】Matsuri: Ahoge's Secret【Eng Sub】",
+      "channel_name": "OtakMori Clips",
+      "published_at": null,
+      "duration_seconds": 84,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "saLZVVnoXdk",
+      "title": "【VTuber】馬自立：那根呆毛不能碰哦~【夏色祭/Hololive】",
+      "channel_name": "YUENQAQ",
+      "published_at": null,
+      "duration_seconds": 99,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "tH1fMbnsU4A",
+      "title": "🏮[烤肉影片]不愧是聲優祭",
+      "channel_name": "桃源三橘義",
+      "published_at": null,
+      "duration_seconds": 130,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ta62RFnjIbY",
+      "title": "【12/11】ホロライブの昨日の見所まとめてみました【猫又おかゆ・桃鈴ねね・夏色まつり・さくらみこ・白上フブキ・潤羽るしあ・大空スバル・兎田ぺこら・湊あくあ・尾丸ポルカ・不知火フレア・紫咲シオン】",
+      "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
+      "published_at": null,
+      "duration_seconds": 843,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "zdGNIQiwfM0",
+      "title": "【ホロライブ切り抜き】夏色まつり名言集Vol.7【10分でわかる夏色まつり】",
+      "channel_name": "コアラの街【ホロライブ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 616,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b097",
   "source_generated_at": "2026-12-14T10:50:00Z"
 }

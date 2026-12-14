@@ -19,7 +19,7 @@
   "track_count": 7,
   "playable_track_count": 7,
   "talk_chapter_count": 4,
-  "clip_count": 0,
+  "clip_count": 7,
   "tracks": [
     {
       "track_index": 1,
@@ -168,7 +168,99 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "0XEt6jhP_24",
+      "title": "뭐야 섹시한 로보코 돌려줘요",
+      "channel_name": "레잔의 홀로클립",
+      "published_at": null,
+      "duration_seconds": 77,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "2iAoHvNHUf4",
+      "title": "【3/3】ホロライブの昨日の見所まとめてみました【常闇トワ・白上フブキ・風真いろは・さくらみこ・アキロゼ・夜空メル・兎田ぺこら・博衣こより・戌神ころね・不知火フレア・ロボ子/ホロライブ切り抜き】",
+      "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
+      "published_at": null,
+      "duration_seconds": 1426,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "F76c3pEelFI",
+      "title": "Ui mama visits Roboco's stream while imitating Watame, but she immediately gets found out【Hololive】",
+      "channel_name": "さかまた見守る飼育員さん",
+      "published_at": null,
+      "duration_seconds": 55,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "NQwQRBQ0a8E",
+      "title": "Roboco's Thought About Her Original Song, “Song of a Corporate Slave\" [Roboco]",
+      "channel_name": "Steven H",
+      "published_at": null,
+      "duration_seconds": 144,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "dCHrL3Os-kA",
+      "title": "Roboco reveals her new hairstyle that makes her look like Ojousama【Hololive】",
+      "channel_name": "さかまた見守る飼育員さん",
+      "published_at": null,
+      "duration_seconds": 59,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "gQ4fhxobcOM",
+      "title": "蘿蔔子的初配信是4號還是9號?今年紀念日又是在幾號?【蘿蔔子/ロボ子/ROBOCO】【HOLOLIVE中文】",
+      "channel_name": "【時坂】高性能ロボ子烤肉店【復健模式】",
+      "published_at": null,
+      "duration_seconds": 138,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "xfjf9YNWM9A",
+      "title": "整理頭髮很麻煩? 蘿蔔子教你簡單快速的方法...會好看嗎?【ロボ子/蘿蔔子/ROBOCO】【HOLOLIVE中文】",
+      "channel_name": "【時坂】高性能ロボ子烤肉店【復健模式】",
+      "published_at": null,
+      "duration_seconds": 358,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b025",
   "source_generated_at": "2026-12-14T10:45:00Z"
 }

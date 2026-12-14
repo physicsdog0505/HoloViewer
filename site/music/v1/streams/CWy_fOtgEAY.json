@@ -19,7 +19,7 @@
   "track_count": 10,
   "playable_track_count": 10,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 3,
   "tracks": [
     {
       "track_index": 1,
@@ -35,7 +35,34 @@
         "Natsuiro Matsuri"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "SCugzeklBH4",
+          "title": "【夏色まつり】ほめのび (Homenobi) / 白銀ノエル cover by Natsuiro Matsuri",
+          "channel_name": "Simpoki02",
+          "published_at": null,
+          "duration_seconds": 215,
+          "source_start_seconds": 312,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "sWfydPv4Yos",
+          "title": "【3/7】ホロライブの昨日の見所まとめてみました【大神ミオ・鷹嶺ルイ・ときのそら・夏色まつり・ラプラス・雪花ラミィ・さくらみこ・獅白ぼたん・博衣こより・不知火フレア・兎田ぺこら/ホロライブ切り抜き】",
+          "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
+          "published_at": null,
+          "duration_seconds": 1294,
+          "source_start_seconds": 312,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 2,
@@ -51,7 +78,21 @@
         "Natsuiro Matsuri"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "2YBalEOLOtM",
+          "title": "【夏色まつり】誇り高きアイドル (Proud Idol) / HoneyWorks cover by Natsuiro Matsuri",
+          "channel_name": "Simpoki02",
+          "published_at": null,
+          "duration_seconds": 252,
+          "source_start_seconds": 649,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 3,

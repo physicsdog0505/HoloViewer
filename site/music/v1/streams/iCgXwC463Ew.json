@@ -19,7 +19,7 @@
   "track_count": 10,
   "playable_track_count": 10,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 14,
   "tracks": [
     {
       "track_index": 1,
@@ -131,7 +131,34 @@
         "Hoshimachi Suisei"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "Soqw4unbD0k",
+          "title": "【天才】目でも耳でも楽しめる\"天ノ弱×テトリス\"【星街すいせい/ホロライブ 切り抜き/歌ってみた】",
+          "channel_name": "ホロライブ切り抜きSAI【Vtuber切り抜き】",
+          "published_at": null,
+          "duration_seconds": 188,
+          "source_start_seconds": 2108,
+          "attach_type": "track",
+          "track_index": 7,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "gFZ2aHl0URE",
+          "title": "【テトリス99】テトリスをしながら天ノ弱を歌う星街すいせい!【ホロライブ/星街すいせい】",
+          "channel_name": "Vびより！ 切り抜きch",
+          "published_at": null,
+          "duration_seconds": 188,
+          "source_start_seconds": 2108,
+          "attach_type": "track",
+          "track_index": 7,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 8,
@@ -179,7 +206,86 @@
         "Hoshimachi Suisei"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "DKCbxA3LRw4",
+          "title": "【星街彗星/星街すいせい】星街挑戰邊玩方塊邊唱歌 (附中日歌詞) 【Hololive中文翻譯】",
+          "channel_name": "TAKU 【 星詠み & アステラー 】",
+          "published_at": null,
+          "duration_seconds": 236,
+          "source_start_seconds": 3116,
+          "attach_type": "track",
+          "track_index": 10,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "EBXputZ8NWA",
+          "title": "Suisei's tetris stream is really chaos【Hololive/Eng sub】",
+          "channel_name": "Sushi Clips",
+          "published_at": null,
+          "duration_seconds": 64,
+          "source_start_seconds": 3116,
+          "attach_type": "track",
+          "track_index": 10,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "YVi0v-nITX4",
+          "title": "【Hololive精華/星街すいせい】邊唱歌邊打塊大挑戰!?途中慘遭廣告訊息gank,因而哭笑不得的慧醬",
+          "channel_name": "Hoshihan星ハン",
+          "published_at": null,
+          "duration_seconds": 87,
+          "source_start_seconds": 3116,
+          "attach_type": "track",
+          "track_index": 10,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "YqLGYXzgKnc",
+          "title": "【hololive中文】【星街彗星】星街邊玩邊唱玩到快中風了 星街:這裡是地獄嗎?【中文翻譯】",
+          "channel_name": "Yi-Ting Ch 我好愛星空OuOb",
+          "published_at": null,
+          "duration_seconds": 122,
+          "source_start_seconds": 3116,
+          "attach_type": "track",
+          "track_index": 10,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "_S5ICJtbvOU",
+          "title": "When Suisei Tries To Sing While Playing Tetris【Hololive | Hoshimachi Suisei】",
+          "channel_name": "Osekkaiおせっかい",
+          "published_at": null,
+          "duration_seconds": 276,
+          "source_start_seconds": 3116,
+          "attach_type": "track",
+          "track_index": 10,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "h1NjTa49ykU",
+          "title": "My Top 5 Favorite Virtual YouTubers! [Hololive/Nijisanji/Independent]",
+          "channel_name": "Leveret Translations",
+          "published_at": null,
+          "duration_seconds": 1232,
+          "source_start_seconds": 3116,
+          "attach_type": "track",
+          "track_index": 10,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     }
   ],
   "talk_chapters": [
@@ -200,7 +306,86 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "-OX07JG77tk",
+      "title": "【Hoshimachi Suisei】Nueva dificultad de tetris \"SUISEI\" 💫 【Holosubs Español】",
+      "channel_name": "Joseku ES",
+      "published_at": null,
+      "duration_seconds": 248,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "4QBW9aMe84o",
+      "title": "【星街すいせい】邊打塊邊唱歌的星街,最混亂的時候是唱完歌的時候?/tetris99",
+      "channel_name": "Ernst",
+      "published_at": null,
+      "duration_seconds": 252,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "5sVoKRTNaLU",
+      "title": "【每周的星街すいせい】5/10號刊",
+      "channel_name": "DNH組",
+      "published_at": null,
+      "duration_seconds": 305,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "7ht8TkuRgLA",
+      "title": "Suisei takes Tetris 99 to the next level [Hololive]",
+      "channel_name": "Murasaki Ringo Vtuber Events & Collabs",
+      "published_at": null,
+      "duration_seconds": 220,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Vry2G4HmtFk",
+      "title": "【5/6】ホロライブの昨日の見所まとめてみました【常闇トワ・さくらみこ・星街すいせい・兎田ぺこら・天音かなた・戌神ころね・獅白ぼたん・猫又おかゆ・白銀ノエル・雪花ラミィ/ホロライブ切り抜き】",
+      "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
+      "published_at": null,
+      "duration_seconds": 682,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "aUeldJzv99M",
+      "title": "The Only Beginners Guide You Need To Be a Hoshiyomi【Hoshimachi Suisei】",
+      "channel_name": "Yasuda CH.【Hoshimachi clipman】",
+      "published_at": null,
+      "duration_seconds": 487,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b082",
   "source_generated_at": "2026-12-14T10:30:00Z"
 }

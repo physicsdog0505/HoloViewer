@@ -19,7 +19,7 @@
   "track_count": 7,
   "playable_track_count": 7,
   "talk_chapter_count": 1,
-  "clip_count": 0,
+  "clip_count": 28,
   "tracks": [
     {
       "track_index": 1,
@@ -51,7 +51,34 @@
         "Natsuiro Matsuri"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "TybQqrmvyP8",
+          "title": "【夏色まつり】不變的事物/変わらないもの【歌枠/中文字幕】",
+          "channel_name": "Claudia Li [Holo翻譯站]",
+          "published_at": null,
+          "duration_seconds": 281,
+          "source_start_seconds": 795,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "lvW6CM6cWt4",
+          "title": "【夏色まつり】這才是我認識的清楚偶像!《変わらないもの / 奥華子》【中日雙字幕】",
+          "channel_name": "猫やんけ",
+          "published_at": null,
+          "duration_seconds": 282,
+          "source_start_seconds": 795,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 3,
@@ -67,7 +94,21 @@
         "Natsuiro Matsuri"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "fIGWzndfhGk",
+          "title": "【夏色まつり】如果被溫柔包圍/やさしさに包まれたなら【歌枠/中文字幕】",
+          "channel_name": "Claudia Li [Holo翻譯站]",
+          "published_at": null,
+          "duration_seconds": 200,
+          "source_start_seconds": 1655,
+          "attach_type": "track",
+          "track_index": 3,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 4,
@@ -131,7 +172,21 @@
         "Natsuiro Matsuri"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "0lE-UbWEX4g",
+          "title": "[ENG SUB] Natsuiro Matsuri - Eine Kleine",
+          "channel_name": "礫川美玖の夫 かっこかりYDWDWDHDaegor 鋤田「すきだ」剣",
+          "published_at": null,
+          "duration_seconds": 302,
+          "source_start_seconds": 4494,
+          "attach_type": "track",
+          "track_index": 7,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     }
   ],
   "talk_chapters": [
@@ -144,7 +199,320 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "2DtUweyRMJ4",
+      "title": "Natsuiro Matsuri – Voicing Concerns",
+      "channel_name": "lyger VTuber translations",
+      "published_at": null,
+      "duration_seconds": 319,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "3IDbfo_ee1U",
+      "title": "【Hololive中文】夏色祭對比15cm的手還大的\"伙棒\"的反應是...?",
+      "channel_name": "山寨猫 Copy Cat",
+      "published_at": null,
+      "duration_seconds": 133,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "3l23vZGghZI",
+      "title": "知的好奇心に負ける夏色まつり【ホロライブ切り抜き】",
+      "channel_name": "ホロライブはいいぞ",
+      "published_at": null,
+      "duration_seconds": 247,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "61AWhMzbvFo",
+      "title": "Matsuri Shocked by Someone Claiming to Have More Than the 13.5 cm Japanese Average!",
+      "channel_name": "Hololive in English and Japanese",
+      "published_at": null,
+      "duration_seconds": 117,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "AN_g2jfqZvA",
+      "title": "【15cm】リスナーのアレの大きさに驚愕するまつりちゃん【夏色まつり】",
+      "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
+      "published_at": null,
+      "duration_seconds": 144,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ARjThTz_y7w",
+      "title": "Matsuri Both Eyes Wink",
+      "channel_name": "Vtuber Clips",
+      "published_at": null,
+      "duration_seconds": 13,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Dhg-FRjbm3I",
+      "title": "【ホロライブ切り抜き】夏色まつり名言集Vol.5【10分でわかる夏色まつり】",
+      "channel_name": "コアラの街【ホロライブ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 635,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Eic3HME_vsg",
+      "title": "馬自立比觀眾更下流嗎?她開始講起關於男性的那裡的事【Hololive 中文】【夏色祭】",
+      "channel_name": "克巴の翻譯 - 烤肉屋",
+      "published_at": null,
+      "duration_seconds": 111,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "FrxVKdps0Os",
+      "title": "[Hololive][Holostars] Weekly Idol Behavior #14 Sept 21 - Sept 27, 2020",
+      "channel_name": "Ponkotsu Subs",
+      "published_at": null,
+      "duration_seconds": 532,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "GjmTmIcPHZE",
+      "title": "동네 사람들!!! 이 사람 15cm 넘는대요!!",
+      "channel_name": "벨다",
+      "published_at": null,
+      "duration_seconds": 172,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Kw7w--2TRMI",
+      "title": "Natsuiro Matsuri is Shocked at a Viewer's D*** Size [ENG]",
+      "channel_name": "CMT",
+      "published_at": null,
+      "duration_seconds": 159,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Na5FBcOwmh0",
+      "title": "㊗️10万再生!!リスナーのナニが15センチあると聞いた夏色まつり【ホロライブ/ホロライブ切り抜き】# #vtuber #ホロライブ切り抜き #hololive",
+      "channel_name": "ホロライブの部屋【切り抜きch】",
+      "published_at": null,
+      "duration_seconds": 44,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "PKa7HhmZLvo",
+      "title": "夏色まつりのセンシティブまとめ【ホロライブ切り抜き/hololive】",
+      "channel_name": "Vつべの助かる切り抜き",
+      "published_at": null,
+      "duration_seconds": 672,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "TosKUMNnQAM",
+      "title": "Natsuiro Matsuri is surprised by the size of something【Hololive/ENG SUB】",
+      "channel_name": "HoloLive EngSub Cuts",
+      "published_at": null,
+      "duration_seconds": 86,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "UUJa9shieWs",
+      "title": "Natsuiro Matsuri Warns you Against Netorare [ENG]",
+      "channel_name": "CMT",
+      "published_at": null,
+      "duration_seconds": 130,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "WlwLxbaGzXQ",
+      "title": "夏色まつり歌枠メドレーVol.6【ホロライブ切り抜き】",
+      "channel_name": "コアラの街【ホロライブ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 3447,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "e7-TLwdpB9s",
+      "title": "Natsuiro Matsuri – Spectator Sports",
+      "channel_name": "lyger VTuber translations",
+      "published_at": null,
+      "duration_seconds": 289,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "j9dfaZkv7pg",
+      "title": "【意外?】超箱入り娘だった、夏色まつり",
+      "channel_name": "ホロライブジュース",
+      "published_at": null,
+      "duration_seconds": 436,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "jmEklRuC87c",
+      "title": "豆知識を披露する夏色まつり【ホロライブ切り抜き】",
+      "channel_name": "ホロライブはいいぞ",
+      "published_at": null,
+      "duration_seconds": 110,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "mJ-EgiFf938",
+      "title": "【9/24】ホロライブの昨日の見所まとめてみました【白上フブキ・姫森ルーナ・潤羽るしあ・宝鐘マリン・癒月ちょこ・獅白ぼたん・兎田ぺこら・雪花ラミィ・桃鈴ねね・夏色まつり・戌神ころね・百鬼あやめ】",
+      "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
+      "published_at": null,
+      "duration_seconds": 773,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "mvHwjtlBqok",
+      "title": "마츠리의 NTR 설명회",
+      "channel_name": "벨다",
+      "published_at": null,
+      "duration_seconds": 83,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "scJvyYmOxK4",
+      "title": "🏮[烤肉影片]等等你真的是16歲嗎,怎麼懂那麼多",
+      "channel_name": "桃源三橘義",
+      "published_at": null,
+      "duration_seconds": 143,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "xBXYW_nLwHI",
+      "title": "마츠리에 대해서 알아보자 [ 홀로라이브 / 나츠이로 마츠리 ]",
+      "channel_name": "네네의 당근",
+      "published_at": null,
+      "duration_seconds": 604,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "zdMIH0tx9dk",
+      "title": "【Daily Hololive Highlight】Loli Phoenix Polka & Choco, Haachama: Karma, Matsuri: Big D!!!【Eng Sub】",
+      "channel_name": "OtakMori Clips",
+      "published_at": null,
+      "duration_seconds": 271,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b104",
   "source_generated_at": "2026-12-14T11:59:31Z"
 }

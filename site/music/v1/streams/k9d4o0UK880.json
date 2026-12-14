@@ -19,7 +19,7 @@
   "track_count": 10,
   "playable_track_count": 10,
   "talk_chapter_count": 4,
-  "clip_count": 0,
+  "clip_count": 2,
   "tracks": [
     {
       "track_index": 1,
@@ -216,7 +216,34 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "EVR5GJCntlM",
+      "title": "【12/18】ホロライブの昨日の見所まとめてみました【沙花叉クロヱ・常闇トワ・白銀ノエル・星街すいせい・夏色まつり・兎田ぺこら・さくらみこ・AZKi・博衣こより・角巻わため/ホロライブ切り抜き】",
+      "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
+      "published_at": null,
+      "duration_seconds": 1233,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "gbeoawO8WF0",
+      "title": "2021年末に好評だった\"冬でも夏色ライブ\"について、今年は開催できなかった理由「●月に企画書だしたんだけど」【ホロライブ 切り抜き/夏色まつり】",
+      "channel_name": "the モータースポーツ",
+      "published_at": null,
+      "duration_seconds": 109,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b032",
   "source_generated_at": "2026-12-14T05:38:00Z"
 }

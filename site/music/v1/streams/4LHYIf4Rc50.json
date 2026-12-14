@@ -19,7 +19,7 @@
   "track_count": 9,
   "playable_track_count": 0,
   "talk_chapter_count": 0,
-  "clip_count": 0,
+  "clip_count": 4,
   "tracks": [
     {
       "track_index": 1,
@@ -147,7 +147,21 @@
         "ときのそら"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "RtO4vaHwBbw",
+          "title": "【時乃空】 Cover歌回剪輯(ヴァンパイア/vampire)~ 下方有附時間軸網址~",
+          "channel_name": "空友ふうさん",
+          "published_at": null,
+          "duration_seconds": 67,
+          "source_start_seconds": 3329,
+          "attach_type": "track",
+          "track_index": 8,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 9,
@@ -167,7 +181,47 @@
     }
   ],
   "talk_chapters": [],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "Ep5PsAJlkZ4",
+      "title": "【ホロメンとあの頃に戻れる】懐メロシリーズ・Part9〈12年・13年〉",
+      "channel_name": "ホロライブゲーマーズ【切り抜き】",
+      "published_at": null,
+      "duration_seconds": 9898,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "STicL2kQjGg",
+      "title": "[Vtuber精華]被觀眾提醒歌單數字不對勁的空媽【Hololive中文】(時乃空)",
+      "channel_name": "羽月的行動烤肉攤",
+      "published_at": null,
+      "duration_seconds": 67,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "mvihJ7bpXmg",
+      "title": "Some Sora \"NUN NUN\" Noises That Make You Get DIABETE",
+      "channel_name": "Nikodem Ch.",
+      "published_at": null,
+      "duration_seconds": 30,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b074",
   "source_generated_at": "2026-12-14T09:35:00Z"
 }

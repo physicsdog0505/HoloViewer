@@ -19,7 +19,7 @@
   "track_count": 13,
   "playable_track_count": 13,
   "talk_chapter_count": 3,
-  "clip_count": 0,
+  "clip_count": 3,
   "tracks": [
     {
       "track_index": 1,
@@ -131,7 +131,21 @@
         "轟はじめ"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "B0pjZkZNySY",
+          "title": "おめでとうのコメントで距離感がわかる?距離感ソムリエはじめ番長【ホロライブ切り抜き/轟はじめ】",
+          "channel_name": "ばんきちゃ【ホロライブ 轟はじめ切り抜き】",
+          "published_at": null,
+          "duration_seconds": 701,
+          "source_start_seconds": 1988,
+          "attach_type": "track",
+          "track_index": 7,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 8,
@@ -256,7 +270,34 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "7nSfrt51LNQ",
+      "title": "誕生日配信で【来なくなったリスナー】について語る番長 #轟はじめ  #ホロライブ #ホロライブ切り抜き #ReGLOSS #リグロス #新人vtuber",
+      "channel_name": "轟はじめ切り抜き【ろきじめ】",
+      "published_at": null,
+      "duration_seconds": 499,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "R6qoHqfzImA",
+      "title": "Chat Can't Stop Trolling Hajime With FUNNY Super Chats...",
+      "channel_name": "Hololive Clips",
+      "published_at": null,
+      "duration_seconds": 245,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "w3-b020",
   "source_generated_at": "2026-12-14T07:30:00Z"
 }

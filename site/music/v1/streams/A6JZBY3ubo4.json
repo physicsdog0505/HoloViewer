@@ -19,7 +19,7 @@
   "track_count": 22,
   "playable_track_count": 22,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 22,
   "tracks": [
     {
       "track_index": 1,
@@ -275,7 +275,21 @@
         "宝鐘マリン"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "AIrZgpiQky4",
+          "title": "㊗DB40周年!【悟空、ピッコロ、フリーザ】がやって来た!みこちはZ戦士になれるか?ボイス、必殺技付き【ホロライブ切り抜き/さくらみこ/ソウルキャリバー6/ドラゴンボール/宝鐘マリン/白銀ノエル】",
+          "channel_name": "のんびりホロぴっく【ホロライブ切り抜き】",
+          "published_at": null,
+          "duration_seconds": 730,
+          "source_start_seconds": 5073,
+          "attach_type": "track",
+          "track_index": 16,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 17,
@@ -291,7 +305,34 @@
         "宝鐘マリン"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "03i8cDmn4FI",
+          "title": "【ハモリ】歌が好きすぎるかなたん!過去に船長が歌った「君をのせて」への完璧なハモリを披露する!【ホロライブ切り抜き/天音かなた/宝鐘マリン】",
+          "channel_name": "ホロライブ切り抜きまとめ💫",
+          "published_at": null,
+          "duration_seconds": 254,
+          "source_start_seconds": 5423,
+          "attach_type": "track",
+          "track_index": 17,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "8g60aOyJ8BY",
+          "title": "「君をのせて」アーカイブ船長にハモリを入れるかなた、ルーナエレクトーンをのせて【ホロライブ切り抜き/天音かなた/姫森ルーナ/宝鐘マリン】",
+          "channel_name": "ホロライブ切り抜きまとめ💫",
+          "published_at": null,
+          "duration_seconds": 216,
+          "source_start_seconds": 5423,
+          "attach_type": "track",
+          "track_index": 17,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 18,
@@ -355,7 +396,21 @@
         "宝鐘マリン"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "S9hoZVX1fss",
+          "title": "【水樹奈々】宝鐘マリンが歌う\"ETERNAL BLAZE\"がカッコいい!!【ホロライブ切り抜き/hololive】",
+          "channel_name": "ホロライブ切り抜きSAI【Vtuber切り抜き】",
+          "published_at": null,
+          "duration_seconds": 316,
+          "source_start_seconds": 6710,
+          "attach_type": "track",
+          "track_index": 21,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 22,
@@ -392,7 +447,242 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "7_-y5jl1xrE",
+      "title": "【ホロライブ/宝鐘マリン】frog voice カエル ボイス",
+      "channel_name": "ぶなか",
+      "published_at": null,
+      "duration_seconds": 12,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "9GYD6DX5x9c",
+      "title": "マリン船長へのおもしろ無茶振りコメントまとめpart.1【宝鐘マリン/ホロライブ切り抜き】",
+      "channel_name": "毎日マリン!![宝鐘マリン切り抜き]",
+      "published_at": null,
+      "duration_seconds": 262,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "9g_s5ayc5-A",
+      "title": "無所不能的船長,模仿青蛙也輕輕鬆鬆【ホロライブ/宝鐘マリン】",
+      "channel_name": "ぶなか",
+      "published_at": null,
+      "duration_seconds": 119,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Bvd0cQBnxGs",
+      "title": "【宝鐘マリン】リスナーを沸かせたマリン船長のカエルASMR【ホロライブ切り抜き】",
+      "channel_name": "毎日マリン!![宝鐘マリン切り抜き]",
+      "published_at": null,
+      "duration_seconds": 101,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "E8XXeVLSJYg",
+      "title": "【Hololive】Marine is imitate Frog but,like a ASMR ver MMD【Eng sub】",
+      "channel_name": "vtuber translations tv",
+      "published_at": null,
+      "duration_seconds": 26,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "HoilNXjvGDQ",
+      "title": "극혐 괴문서 빨간 슈퍼챗를 신나게 읽어 주는 마린 선장",
+      "channel_name": "홀로라이브 키리누키",
+      "published_at": null,
+      "duration_seconds": 48,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "OTCOPAUQcWM",
+      "title": "リスナーの無茶振りを断れないマリン船長まとめ【宝鐘マリン/ホロライブ切り抜き】",
+      "channel_name": "毎日マリン!![宝鐘マリン切り抜き]",
+      "published_at": null,
+      "duration_seconds": 487,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "RE_epdN81xM",
+      "title": "【Hololive】Marine is imitate Frog but,like a ASMR【Eng sub】",
+      "channel_name": "vtuber translations tv",
+      "published_at": null,
+      "duration_seconds": 104,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "T1DdOFa3bUA",
+      "title": "【vtuber中文】被要求學青蛙叫 船長展現了神奇的舌技【宝鐘マリン】",
+      "channel_name": "MinoとAlexの焼肉屋",
+      "published_at": null,
+      "duration_seconds": 104,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "W7QJIzl21a4",
+      "title": "【宝鐘マリン】這多啦A夢... 船長17歲2.5周目?【Hololive精華/中日字幕】",
+      "channel_name": "猫やんけ",
+      "published_at": null,
+      "duration_seconds": 71,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "XT4IiGCJIW8",
+      "title": "【Vtuber Sub Indo】Marine Tapi Suara Kodok",
+      "channel_name": "VSI",
+      "published_at": null,
+      "duration_seconds": 36,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ZSg5_vsZQao",
+      "title": "船長のベロを巻いて吸った音が完全にリアルなカエルだったww【宝鐘マリン/切り抜き】",
+      "channel_name": "ホロライブ日記",
+      "published_at": null,
+      "duration_seconds": 105,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "gHxmbvQ3TZk",
+      "title": "【謎理論】舌使いが上手すぎて、カエルの鳴き声がリアルすぎる宝鐘マリン【ホロライブ 宝鐘マリン】",
+      "channel_name": "ホロライブ切り抜き速報",
+      "published_at": null,
+      "duration_seconds": 89,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "lLis-iWDJaI",
+      "title": "【宝鐘マリン】ノリノリでオタク怪文書を読むマリン船長【ホロライブ切り抜き】",
+      "channel_name": "毎日マリン!![宝鐘マリン切り抜き]",
+      "published_at": null,
+      "duration_seconds": 48,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "nTe0horDpQw",
+      "title": "【2/10】ホロライブの昨日の見所まとめてみました【桃鈴ねね・桐生ココ・天音かなた・大空スバル・大神ミオ・宝鐘マリン・夏色まつり・獅白ぼたん/ホロライブ切り抜き】",
+      "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
+      "published_at": null,
+      "duration_seconds": 697,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "wFfaQH2TB4s",
+      "title": "【ホロライブ切り抜き】ドラえもんの歌で世代バレするマリン船長【宝鐘マリン】",
+      "channel_name": "ホロライブ切り抜き【Marine Times】",
+      "published_at": null,
+      "duration_seconds": 40,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "xEibriseYiY",
+      "title": "Matsuri Princess Play, Nene Apex Horror Game, Marine Frog, Botan Invisible Tsunomaki Janken",
+      "channel_name": "subartapov",
+      "published_at": null,
+      "duration_seconds": 268,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "y_VsnZbYWGc",
+      "title": "【宝鐘マリン】無言赤スパに優しさを見せつつ怪文書ネタに巻き込まれて楽しそうな船長【ホロライブ切り抜き】",
+      "channel_name": "ホロぽい動画",
+      "published_at": null,
+      "duration_seconds": 125,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b092",
   "source_generated_at": "2026-12-14T12:00:00Z"
 }

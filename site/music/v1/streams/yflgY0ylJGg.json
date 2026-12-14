@@ -19,7 +19,7 @@
   "track_count": 15,
   "playable_track_count": 15,
   "talk_chapter_count": 4,
-  "clip_count": 0,
+  "clip_count": 17,
   "tracks": [
     {
       "track_index": 1,
@@ -147,7 +147,21 @@
         "Mori Calliope"
       ],
       "version_note": "開頭多次對拍後正式演唱",
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "uA4hRUNWLKM",
+          "title": "TakaMori - DO U",
+          "channel_name": "Kowkarot",
+          "published_at": null,
+          "duration_seconds": 202,
+          "source_start_seconds": 3540,
+          "attach_type": "track",
+          "track_index": 8,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 9,
@@ -296,7 +310,216 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "2jgUJGvQzY8",
+      "title": "𝘾𝙖𝙡𝙡𝙞'𝙨 𝙍𝙚𝙖𝙘𝙩𝙞𝙤𝙣 𝙏𝙤 𝙂𝙪𝙧𝙖 𝙀𝙖𝙩𝙞𝙣𝙜 𝙄𝙣𝙖'𝙨 𝙏𝙖𝙠𝙤𝙙𝙖𝙘𝙝𝙞!",
+      "channel_name": "Satsumaimo Ch.",
+      "published_at": null,
+      "duration_seconds": 83,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "4cywtuCQeXU",
+      "title": "ポケモンガチ勢のカリオペ、ネモの上から目線に腹を立ててしまうwww【ホロライブ/切り抜き/森カリオペ】",
+      "channel_name": "めぐ / 翻訳切り抜き",
+      "published_at": null,
+      "duration_seconds": 126,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "6_n3uFt3Opg",
+      "title": "Calli sau khi hát bài của Senchou...【Hololive Vietsub】",
+      "channel_name": "YunaLiv Ch.",
+      "published_at": null,
+      "duration_seconds": 87,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "94jyGVRJMjo",
+      "title": "𝘾𝙖𝙡𝙡𝙞'𝙨 𝙃𝙞𝙥𝙨 𝘿𝙤𝙣'𝙩 𝙇𝙞𝙚!",
+      "channel_name": "Satsumaimo Ch.",
+      "published_at": null,
+      "duration_seconds": 78,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "9fiywQX7JZE",
+      "title": "Calli doing HIP DANCE with new Full Body Tracking model",
+      "channel_name": "Nikodem Ch.",
+      "published_at": null,
+      "duration_seconds": 57,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "PZbUh9ih9C0",
+      "title": "𝐂𝐚𝐥𝐥𝐢𝐨𝐩𝐞 𝐬𝐭𝐢𝐥𝐥 𝐡𝐞𝐫𝐞... 【𝘽𝙚𝙩𝙩𝙚𝙧 𝙚𝙙𝙪𝙘𝙖𝙩𝙞𝙤𝙣 𝙬𝙞𝙩𝙝 𝙩𝙚𝙖𝙘𝙝𝙚𝙧 𝘾𝙖𝙡𝙡𝙞】",
+      "channel_name": "Clozt Hololive Clips Compilations",
+      "published_at": null,
+      "duration_seconds": 37,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "VeDb-aQAhiI",
+      "title": "\"Get Educated On My Body\"",
+      "channel_name": "Rei Clips HololiveEn",
+      "published_at": null,
+      "duration_seconds": 49,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ZbaTVGKDEy8",
+      "title": "𝐒𝐡𝐚𝐤𝐞 𝐭𝐡𝐨𝐬𝐞 𝟑𝐃 𝐇𝐢𝐩𝐬 𝐂𝐚𝐥𝐥𝐢",
+      "channel_name": "TheRealDreik2",
+      "published_at": null,
+      "duration_seconds": 83,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "cKam7NMaGec",
+      "title": "*𝐂𝐚𝐥𝐥𝐢 𝐀𝐟𝐭𝐞𝐫 𝐆𝐞𝐭𝐭𝐢𝐧𝐠 𝐚 𝐅𝐮𝐥𝐥 𝐁𝐨𝐝𝐲 𝐓𝐫𝐚𝐜𝐤𝐢𝐧𝐠*",
+      "channel_name": "HoloSimper Ch.",
+      "published_at": null,
+      "duration_seconds": 48,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "fF7quNg-bGU",
+      "title": "Calli居家全身3D!是什麽蒙蔽了我的雙眼!!【Mori Calliope】【hololiveEN】【中英字幕】",
+      "channel_name": "DD烤肉MAN",
+      "published_at": null,
+      "duration_seconds": 77,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "ftRZLerKnas",
+      "title": "칼리! \"이거\" 할 수 있어?",
+      "channel_name": "하땃쥐 Hatachi",
+      "published_at": null,
+      "duration_seconds": 80,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "nGYOv7dvxBk",
+      "title": "Dad một lần nữa khiến deadbeat đứng ngồi không yên!【Hololive Vietsub】",
+      "channel_name": "YunaLiv Ch.",
+      "published_at": null,
+      "duration_seconds": 57,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "pIYo3CFsHKg",
+      "title": "Calli Does the Floss",
+      "channel_name": "Another Hololive Clip Channel",
+      "published_at": null,
+      "duration_seconds": 70,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "pR51aox55Bk",
+      "title": "𝗖𝗮𝗹𝗹𝗶 : \" 𝗜 𝗖𝗮𝗻 𝗥𝗔𝗣 𝗚𝗼𝗱𝘇𝗶𝗹𝗹𝗮 𝗕𝘂𝘁 𝗡𝗼𝘁 𝗧𝗵𝗶𝘀 𝗦𝗼𝗻𝗴.. \"",
+      "channel_name": "Hota Ch •",
+      "published_at": null,
+      "duration_seconds": 62,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "vh7xXKxX84I",
+      "title": "當Calli能在家裡全身3D化時向大家做了一個超偶像的國際手勢...【Hololive中文】【森美聲】",
+      "channel_name": "山寨猫 Copy Cat",
+      "published_at": null,
+      "duration_seconds": 83,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "yyF3LmoRdIU",
+      "title": "𝐂𝐚𝐥𝐥𝐢𝐨𝐩𝐞 𝐡𝐚𝐬 𝐧𝐨𝐰 𝐭𝐡𝐞 𝐩𝐨𝐰𝐞𝐫 𝐨𝐟 𝐞𝐯𝐞𝐫𝐲𝐭𝐡𝐢𝐧𝐠 𝐛𝐮𝐭...",
+      "channel_name": "Clozt Hololive Clips Compilations",
+      "published_at": null,
+      "duration_seconds": 32,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b034",
   "source_generated_at": "2026-12-14T06:05:00Z"
 }

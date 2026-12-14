@@ -25,7 +25,7 @@
   "track_count": 9,
   "playable_track_count": 9,
   "talk_chapter_count": 5,
-  "clip_count": 0,
+  "clip_count": 11,
   "tracks": [
     {
       "track_index": 1,
@@ -143,7 +143,34 @@
         "Takanashi Kiara"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "iRQA_Xi9wN4",
+          "title": "Kiara's Dance of Ui-Mama's LOLI GOD REQUIEM Is On Point [Comparison]",
+          "channel_name": "KevKrieger32",
+          "published_at": null,
+          "duration_seconds": 90,
+          "source_start_seconds": 2065,
+          "attach_type": "track",
+          "track_index": 7,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "w1gyrgORTfM",
+          "title": "Kiara's Loli God Requiem dance was too perfect #Shorts",
+          "channel_name": "hololive clipland EN",
+          "published_at": null,
+          "duration_seconds": 58,
+          "source_start_seconds": 2065,
+          "attach_type": "track",
+          "track_index": 7,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 8,
@@ -220,7 +247,125 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "6ByfHhFu2QM",
+      "title": "키아라가 부르는 로리카미 레퀴엠 【홀로라이브/키아라】#홀로라이브 #hololiveenglish #키아라 #takanashikiara #kfp",
+      "channel_name": "뭄메이 물적분할",
+      "published_at": null,
+      "duration_seconds": 29,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "AIP8FPbBMmk",
+      "title": "Cute Kiara Moments With Other HoloMems",
+      "channel_name": "Another Hololive Clip Channel",
+      "published_at": null,
+      "duration_seconds": 68,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "CBtPTJn3TD8",
+      "title": "FELIZ JUEVES WAWA",
+      "channel_name": "ChegiCH",
+      "published_at": null,
+      "duration_seconds": 50,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "EVSMN1xB6eE",
+      "title": "📕 聊Fire N Ice【Takanashi Kiara🐔 x Mori Calliope💀】【hololive中文】",
+      "channel_name": "咖哩歐趴糖",
+      "published_at": null,
+      "duration_seconds": 195,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "RoB9uB-8vCw",
+      "title": "【HoloEN剪輯/Takanashi Kiara】店長生日快樂!Daddy同台3D!",
+      "channel_name": "IF_いっふ【切り抜き】",
+      "published_at": null,
+      "duration_seconds": 175,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "V7P6u5_NFrk",
+      "title": "𝗞𝗶𝗮𝗿𝗮 𝟯𝗗 𝗯𝗹𝗼𝗼𝗽𝗲𝗿𝘀 𝘀𝗵𝗼𝘄𝘀 𝗠𝗮𝘁𝘀𝘂𝗿𝗶 𝗞𝗶𝘀𝘀𝗶𝗻𝗴 𝗛𝗲𝗿 |Hololive|",
+      "channel_name": "Gomi Simpington Ch.",
+      "published_at": null,
+      "duration_seconds": 73,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "W4niqs15Gr0",
+      "title": "🎵 Fire N Ice 中文歌詞【TAKAMORI】【Takanashi Kiara🐔 x Mori Calliope💀】【hololive中文】",
+      "channel_name": "咖哩歐趴糖",
+      "published_at": null,
+      "duration_seconds": 188,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "qAdV_P_vBxs",
+      "title": "Yagoo는 AKB48같은 아이돌회사를 꿈꿨다 - Heavy Rotation",
+      "channel_name": "GaHwaYang🍬(ガワヤン)",
+      "published_at": null,
+      "duration_seconds": 113,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "v-NgOBE6r5A",
+      "title": "店長公開生日LIVE蘿莉神鎮魂曲的錄音音檔!慘叫聲也太好笑w【Takanashi Kiara】【hololive-EN】【中英字幕】",
+      "channel_name": "DD烤肉MAN",
+      "published_at": null,
+      "duration_seconds": 173,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b006",
   "source_generated_at": "2026-12-14T06:00:00Z"
 }

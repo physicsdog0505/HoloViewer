@@ -19,7 +19,7 @@
   "track_count": 13,
   "playable_track_count": 13,
   "talk_chapter_count": 11,
-  "clip_count": 0,
+  "clip_count": 9,
   "tracks": [
     {
       "track_index": 1,
@@ -195,7 +195,47 @@
         "Hakos Baelz"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "Acs2QRSgbsI",
+          "title": "【Hakos Baelz】Bae的情人節之吻!有這個誰還需要女朋友?【vtuber中文翻譯】",
+          "channel_name": "無情烤肉中心",
+          "published_at": null,
+          "duration_seconds": 101,
+          "source_start_seconds": 6816,
+          "attach_type": "track",
+          "track_index": 11,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "hz7A6oSTthA",
+          "title": "【Hakos Baelz】只有今天限定!傲嬌鼠的情人節KISS大放送!【HololiveEN中文翻譯】",
+          "channel_name": "Kayama-混沌老鼠的烤起司攤 Bae’s Cheese Vendor",
+          "published_at": null,
+          "duration_seconds": 141,
+          "source_start_seconds": 6816,
+          "attach_type": "track",
+          "track_index": 11,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "zIqH2ER9woc",
+          "title": "勞贖這次火力全開啦!甜度爆表的情人節!【Hakos Baelz】【hololive-EN】【中英字幕】",
+          "channel_name": "DD烤肉MAN",
+          "published_at": null,
+          "duration_seconds": 124,
+          "source_start_seconds": 6816,
+          "attach_type": "track",
+          "track_index": 11,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 12,
@@ -320,7 +360,86 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "1c34BB6znug",
+      "title": "땃쥐가 귀여워서 미안해...",
+      "channel_name": "호소이누 Hosoinu",
+      "published_at": null,
+      "duration_seconds": 208,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "7FYqA7-Je6A",
+      "title": "[하코스 벨즈] 발렌타인 노래방 (데이트?) NONSTOP Edition",
+      "channel_name": "돈땃쥐미(Shrew)",
+      "published_at": null,
+      "duration_seconds": 3554,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Cp8-6eTNyqE",
+      "title": "𝐘'𝐀𝐋𝐋 Get Valentine 𝐊𝐈𝐒𝐒 From 𝐁𝐀𝐄𝐋𝐙【Hololive Clip / Eng Sub】",
+      "channel_name": "HoloChips Ch.",
+      "published_at": null,
+      "duration_seconds": 65,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "K1_HCoHNEm8",
+      "title": "[ENG SUB/Hololive] 𝙄𝙍𝙮𝙎 𝙬𝙚 𝙣𝙚𝙚𝙙 𝙩𝙤 𝙨𝙡𝙚𝙚𝙥",
+      "channel_name": "The Arrow 🎥 草 Clipper",
+      "published_at": null,
+      "duration_seconds": 44,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Zy_7dwBJY2k",
+      "title": "𝐁𝐚𝐞 𝐢𝐬 𝐞𝐱𝐭𝐫𝐚 𝐒𝐩𝐢𝐜𝐲 𝐰𝐢𝐭𝐡 𝐡𝐞𝐫 𝐑𝐨𝐥𝐞𝐩𝐥𝐚𝐲   |Hololive EN|",
+      "channel_name": "Gomi Simpington Ch.",
+      "published_at": null,
+      "duration_seconds": 48,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "c0ybrVr7xjY",
+      "title": "[Бейраль, день 14] Бей сделала нам подарок на День Святого Валентина! [RUS SUB]",
+      "channel_name": "Emotional Nito",
+      "published_at": null,
+      "duration_seconds": 85,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b027",
   "source_generated_at": "2026-12-14T10:55:00Z"
 }

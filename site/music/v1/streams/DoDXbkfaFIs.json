@@ -19,7 +19,7 @@
   "track_count": 5,
   "playable_track_count": 5,
   "talk_chapter_count": 6,
-  "clip_count": 0,
+  "clip_count": 2,
   "tracks": [
     {
       "track_index": 1,
@@ -152,7 +152,34 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "ZNwJxRoqBMk",
+      "title": "수상할정도로 카나데한테만 진심인 아오쿤ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ [홀로라이브 | 히오도시 아오]",
+      "channel_name": "클립애호가 Clip Devotee",
+      "published_at": null,
+      "duration_seconds": 143,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "nLSoDmEcqkE",
+      "title": "青たんのリグロスメンバーの好きなところを聞けぇぇぇ(轟はじめ編)【ホロライブ切り抜き/火威青】",
+      "channel_name": "ばんきちゃ【ホロライブ 轟はじめ切り抜き】",
+      "published_at": null,
+      "duration_seconds": 176,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b007",
   "source_generated_at": "2026-12-14T06:40:00Z"
 }

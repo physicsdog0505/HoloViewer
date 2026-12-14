@@ -19,7 +19,7 @@
   "track_count": 14,
   "playable_track_count": 14,
   "talk_chapter_count": 7,
-  "clip_count": 0,
+  "clip_count": 4,
   "tracks": [
     {
       "track_index": 1,
@@ -304,7 +304,60 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "148xcftd1wk",
+      "title": "전긍정에 익숙하지 않은 응나땅이 너무 귀여워",
+      "channel_name": "GaHwaYang🍬(ガワヤン)",
+      "published_at": null,
+      "duration_seconds": 157,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "2HaHPE8FbaI",
+      "title": "Luna's Embarrassing Moment [Hololive Animation / Eng Sub]",
+      "channel_name": "KumaiYuki EN",
+      "published_at": null,
+      "duration_seconds": 115,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "os-c-jNJlWk",
+      "title": "ルーナ姫の歌枠でメロメロなルーナイトすぎるエリザベスと褒められて照れちゃうルーナ姫【姫森ルーナ/エリザベス・ローズ・ブラッドフレイム/ホロライブ切り抜き】",
+      "channel_name": "ホロライブ切り抜き あ～るす",
+      "published_at": null,
+      "duration_seconds": 408,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "zkMuEwFCdDY",
+      "title": "Hololive Animation Clip Compilation #1 [KumaiYuki / English Subs]",
+      "channel_name": "KumaiYuki EN",
+      "published_at": null,
+      "duration_seconds": 4569,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "w2-b030",
   "source_generated_at": "2026-12-14T04:48:00Z"
 }

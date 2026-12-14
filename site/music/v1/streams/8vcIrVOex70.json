@@ -23,7 +23,7 @@
   "track_count": 3,
   "playable_track_count": 3,
   "talk_chapter_count": 2,
-  "clip_count": 0,
+  "clip_count": 1,
   "tracks": [
     {
       "track_index": 1,
@@ -104,7 +104,21 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "61j9WkZnWXw",
+      "title": "카나데가 알려주는 리글로스 멤버들 【리글로스】",
+      "channel_name": "츠유 Tsuyu",
+      "published_at": null,
+      "duration_seconds": 120,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "w3-b011",
   "source_generated_at": "2026-12-14T04:24:00Z"
 }

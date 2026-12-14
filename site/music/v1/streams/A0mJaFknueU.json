@@ -19,7 +19,7 @@
   "track_count": 10,
   "playable_track_count": 10,
   "talk_chapter_count": 1,
-  "clip_count": 0,
+  "clip_count": 6,
   "tracks": [
     {
       "track_index": 1,
@@ -179,7 +179,34 @@
         "AZKi"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "N7GP0-ol-0E",
+          "title": "Hikaru Nara Covers / Recopilación - Hololive Nijisanji Riot Music Holostars SubEspañol",
+          "channel_name": "ProyectoSimp [Subs]",
+          "published_at": null,
+          "duration_seconds": 2695,
+          "source_start_seconds": 4083,
+          "attach_type": "track",
+          "track_index": 10,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "NY5V3ViG1ps",
+          "title": "Hikaru nara cover - Recopilacion de Hololive y Nijisanji",
+          "channel_name": "ProyectoSimp [Subs]",
+          "published_at": null,
+          "duration_seconds": 1246,
+          "source_start_seconds": 4083,
+          "attach_type": "track",
+          "track_index": 10,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     }
   ],
   "talk_chapters": [
@@ -192,7 +219,60 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "OsPLGY48-Xk",
+      "title": "I plan to English only stream for overseas fans - Azki【 Hololive ▷ Eng sub】",
+      "channel_name": "Holo FAV clip",
+      "published_at": null,
+      "duration_seconds": 92,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "oVXJ5UYWyCo",
+      "title": "【AZKi】AZKi再度挑戰繞口令(中文翻譯)",
+      "channel_name": "白菜【はくさい】小烤肉攤",
+      "published_at": null,
+      "duration_seconds": 10,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "tmwjW5naOwY",
+      "title": "AZKi Planea hacer un Directo en Inglés para sus Subs Extranjeros!【SUB. ESPAÑOL】",
+      "channel_name": "Origami Fansubs",
+      "published_at": null,
+      "duration_seconds": 92,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "v_-gV6RrRPU",
+      "title": "【ENG SUB】AZKi gives an update on Minecraft and future streams",
+      "channel_name": "Hax Translations",
+      "published_at": null,
+      "duration_seconds": 193,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b091",
   "source_generated_at": "2026-12-14T11:46:00Z"
 }

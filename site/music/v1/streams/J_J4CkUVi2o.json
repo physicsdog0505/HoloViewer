@@ -19,7 +19,7 @@
   "track_count": 25,
   "playable_track_count": 25,
   "talk_chapter_count": 7,
-  "clip_count": 0,
+  "clip_count": 10,
   "tracks": [
     {
       "track_index": 1,
@@ -35,7 +35,21 @@
         "Rindo Chihaya"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "qfu3fA5YTdE",
+          "title": "【lyrics】more than words・羊文学(Hitsujibungaku)【輪堂千速/歌枠(2025/6/6)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 288,
+          "source_start_seconds": 298,
+          "attach_type": "track",
+          "track_index": 1,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 2,
@@ -211,7 +225,21 @@
         "Rindo Chihaya"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "N6vSRONGG9c",
+          "title": "【歌詞付き】言って。(itte)・ヨルシカ(yorushika)【輪堂千速/歌枠(2025/6/6)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 239,
+          "source_start_seconds": 2603,
+          "attach_type": "track",
+          "track_index": 12,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 13,
@@ -387,7 +415,21 @@
         "Rindo Chihaya"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "71G4VXkiaOM",
+          "title": "【歌詞付き】ニア(near)・夏代孝明(NatsushiroTakaaki)【輪堂千速/歌枠(2025/6/6)】",
+          "channel_name": "hololive Singing Stream Clipping",
+          "published_at": null,
+          "duration_seconds": 251,
+          "source_start_seconds": 6411,
+          "attach_type": "track",
+          "track_index": 23,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 24,
@@ -480,7 +522,99 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "78Cc3hRcbXc",
+      "title": "【歌詞付き】廻廻奇譚(Kaikaikitan)・Eve【輪堂千速/歌枠(2025/6/6)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 219,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "E-JaN1jdm8I",
+      "title": "【lyrics】Tummy・RADWIMPS【輪堂千速/歌枠(2025/6/6)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 287,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "FWJjhGAt1mM",
+      "title": "【歌詞付き】ふたりごと(Futarigoto)・RADWIMPS【輪堂千速/歌枠(2025/6/6)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 299,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "UNVm_MkvsWM",
+      "title": "【歌詞付き】五月の蝿(Gogatsu no Hae)・RADWIMPS【輪堂千速/歌枠(2025/6/6)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 308,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "b5CxxmVQjSM",
+      "title": "【歌詞付き】ソラニン(Solanin)・ASIAN KUNG-FU GENERATION【輪堂千速/歌枠(2025/6/6)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 270,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "cOt5fgcCPIY",
+      "title": "【歌詞付き】転がる岩、君に朝が降る(Korogaru iwa,Kimi ni asa ga furu)・ASIAN KUNG-FU GENERATION【輪堂千速/歌枠(2025/6/6)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 273,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "iPnV6hxpkkc",
+      "title": "【lyrics】05410-(ん)・RADWIMPS【輪堂千速/歌枠(2025/6/6)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 199,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "w2-b020",
   "source_generated_at": "2026-12-14T02:14:48Z"
 }

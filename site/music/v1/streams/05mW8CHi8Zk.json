@@ -19,7 +19,7 @@
   "track_count": 10,
   "playable_track_count": 10,
   "talk_chapter_count": 3,
-  "clip_count": 0,
+  "clip_count": 5,
   "tracks": [
     {
       "track_index": 1,
@@ -208,7 +208,73 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "9bePplzICBA",
+      "title": "【福利】音量注意 馬自立的ガチ恋距離和Kiss【夏色祭/夏色まつり】│Vtuber精華│中文字幕",
+      "channel_name": "御宅やきゅう / 御宅棒球",
+      "published_at": null,
+      "duration_seconds": 13,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "U4z3BAgUEUQ",
+      "title": "【夏色祭】突然啃你一口(中文翻译)",
+      "channel_name": "mana ita",
+      "published_at": null,
+      "duration_seconds": 29,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "uhH44EDcdRo",
+      "title": "Compilation of Natsuiro Matsuri's unhinged moments【Eng Sub SKB Based Cultured Fetish Yuri hololive】",
+      "channel_name": "Yuri Shizu",
+      "published_at": null,
+      "duration_seconds": 1553,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "wIyhm8LZHN4",
+      "title": "【Eng Sub】Natsuiro Matsuri's horny ASMR【SKB / hololive】",
+      "channel_name": "Yuri Shizu",
+      "published_at": null,
+      "duration_seconds": 27,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "xXsNMTRyAjQ",
+      "title": "【ホロメンとあの頃に戻れる】懐メロシリーズ・Part6〈06年・07年〉",
+      "channel_name": "ホロライブゲーマーズ【切り抜き】",
+      "published_at": null,
+      "duration_seconds": 10515,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b044",
   "source_generated_at": "2026-12-14T09:06:00Z"
 }

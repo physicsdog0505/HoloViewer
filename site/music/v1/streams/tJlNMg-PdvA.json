@@ -19,7 +19,7 @@
   "track_count": 11,
   "playable_track_count": 11,
   "talk_chapter_count": 5,
-  "clip_count": 0,
+  "clip_count": 5,
   "tracks": [
     {
       "track_index": 1,
@@ -99,7 +99,21 @@
         "Tsunomaki Watame"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "EQXEh3UBqGg",
+          "title": "活動小丑/からくりピエロ​​【角巻わため】【角卷綿芽】 【歌枠剪輯】【中日字幕】",
+          "channel_name": "タク-ふーみ專門店",
+          "published_at": null,
+          "duration_seconds": 266,
+          "source_start_seconds": 1990,
+          "attach_type": "track",
+          "track_index": 5,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 6,
@@ -131,7 +145,21 @@
         "Tsunomaki Watame"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "tP3kpv_hDlU",
+          "title": "[角卷綿芽/星街彗星/白銀諾艾爾]朗讀騎士和兩位歌姬會給我們帶來怎樣的rap呢!?かつて天才だった俺たちへ(推薦配合耳機觀看)",
+          "channel_name": "KE Ch.",
+          "published_at": null,
+          "duration_seconds": 219,
+          "source_start_seconds": 2715,
+          "attach_type": "track",
+          "track_index": 7,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 8,
@@ -195,7 +223,21 @@
         "Tsunomaki Watame"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "HDUZgRMGGBs",
+          "title": "わためぇの「新宝島」ラストの顔芸を9画面並べてみた【角巻わため/ホロライブ切り抜き】",
+          "channel_name": "ホロライブ切り抜き/なめたけ",
+          "published_at": null,
+          "duration_seconds": 316,
+          "source_start_seconds": 5311,
+          "attach_type": "track",
+          "track_index": 11,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     }
   ],
   "talk_chapters": [
@@ -240,7 +282,34 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "FBNKT4mR5Vk",
+      "title": "【ENG Sub】Watame is just TOO CUTE for us Dirty Humans【Hololive】",
+      "channel_name": "holoyume - ホロ夢",
+      "published_at": null,
+      "duration_seconds": 101,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "VFAbaUVcQug",
+      "title": "[Hololive][Sub. Español] ¡Watame te canta sea o no tu cumpleaños!",
+      "channel_name": "Augenblick Subs Español",
+      "published_at": null,
+      "duration_seconds": 131,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b088",
   "source_generated_at": "2026-12-14T10:50:00Z"
 }

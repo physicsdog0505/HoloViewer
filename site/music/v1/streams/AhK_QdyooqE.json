@@ -19,7 +19,7 @@
   "track_count": 12,
   "playable_track_count": 12,
   "talk_chapter_count": 13,
-  "clip_count": 0,
+  "clip_count": 11,
   "tracks": [
     {
       "track_index": 1,
@@ -147,7 +147,34 @@
         "Ichijou Ririka"
       ],
       "version_note": "清唱一小段",
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "nIUuVsbQnqM",
+          "title": "【エイプリルフール】ホロライブ配信エイプリルフールこれ好きまとめ【天音かなた/音乃瀬奏/白銀ノエル/水宮枢/輪堂千速/一条莉々華/角巻わため/大空スバル/さくらみこ/猫又おかゆ/ホロライブ/切り抜き】",
+          "channel_name": "ホロライブノート",
+          "published_at": null,
+          "duration_seconds": 966,
+          "source_start_seconds": 2507,
+          "attach_type": "track",
+          "track_index": 8,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "wNtWupx7VvA",
+          "title": "一片帶你看完2025年hololive愚人節企劃精華-(共20人)【兎田ぺこら/天音かなた/大空スバル/さくらみこ/音乃瀬奏/白銀ノエル/角巻わため/水宮枢/輪堂千速/一条莉々華/猫又おかゆ】",
+          "channel_name": "KenSanけんさん",
+          "published_at": null,
+          "duration_seconds": 1130,
+          "source_start_seconds": 2507,
+          "attach_type": "track",
+          "track_index": 8,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 9,
@@ -320,7 +347,125 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "0fjOm0NK_a4",
+      "title": "【歌詞付き】翼をください(Tsubasa wo Kudasai)【一条莉々華/歌枠(2025/4/1)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 174,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "1aZ5y5ZC1ZU",
+      "title": "【歌詞付き】ふわふわ時間(fuwafuwatime)・放課後ティータイム(hokagoteatime)【一条莉々華/歌枠(2025/4/1)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 234,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "6v0hMp6mB_I",
+      "title": "【歌詞付き】魂のルフラン(TamashiinoRufuran)・高橋洋子(takahashiyoko)【一条莉々華/歌枠(2025/4/1)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 316,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "DgUUnCdRw0M",
+      "title": "【歌詞付き】LOVEマシーン(Love machine)・モーニング娘。(MorningMusume)【一条莉々華/歌枠(2025/4/1)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 305,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "QuOsq_WJfT8",
+      "title": "【歌詞付き】DANZEN!ふたりはプリキュア(Futari wa PrettyCure)・五條真由美(Gojo Mayumi)【一条莉々華/歌枠(2025/4/1)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 209,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "RCTBPhXTBXw",
+      "title": "【歌詞付き】勇気100%(Yuuki100%)・光GENJI(Hikarugenji)【一条莉々華/歌枠(2025/4/1)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 250,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "REli4lavX7s",
+      "title": "【歌詞付き】ハッピー☆マテリアル(happy☆material)・桃井はるこ(momoiharuko)【一条莉々華/歌枠(2025/4/1)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 222,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "f09EDgXVYAw",
+      "title": "【歌詞付き】トライアングラー(triangler)・坂本真綾(Sakamoto Maaya)【一条莉々華/歌枠(2025/4/1)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 277,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "l6j_X6-ea9w",
+      "title": "【歌詞付き】ハム太郎とっとこうた(hamutaroutottokouta)・ハムちゃんず【一条莉々華/歌枠(2025/4/1)】",
+      "channel_name": "hololive Singing Stream Clipping",
+      "published_at": null,
+      "duration_seconds": 90,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "w2-b025",
   "source_generated_at": "2026-12-14T03:40:00Z"
 }

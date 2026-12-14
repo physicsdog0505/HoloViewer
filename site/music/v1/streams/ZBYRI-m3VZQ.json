@@ -19,7 +19,7 @@
   "track_count": 8,
   "playable_track_count": 8,
   "talk_chapter_count": 5,
-  "clip_count": 0,
+  "clip_count": 8,
   "tracks": [
     {
       "track_index": 1,
@@ -51,7 +51,60 @@
         "夏色まつり"
       ],
       "version_note": "原創曲／粉絲印象曲",
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "GbK3klHrCjg",
+          "title": "馬自立換上泳裝...很有自信的說她肯定比彼方還大w【hololive中文】 【Vtuber精華】【夏色まつり】 【馬自立】【夏色祭】",
+          "channel_name": "角卷綿羊x赤井心豚牧場",
+          "published_at": null,
+          "duration_seconds": 75,
+          "source_start_seconds": 560,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "bth_2kqATVk",
+          "title": "なくはなかった夏色まつりのホロライブサマー【ホロライブ切り抜き】",
+          "channel_name": "ホロライブ速報【切り抜きch】",
+          "published_at": null,
+          "duration_seconds": 133,
+          "source_start_seconds": 560,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "kPHFPB3-Upk",
+          "title": "【8/16】ホロライブの昨日の見所まとめてみました【ロボ子・桃鈴ねね・夏色まつり・白上フブキ・天音かなた・常闇トワ・大空スバル・戌神ころね/ホロライブ切り抜き】",
+          "channel_name": "(※新チャンネルに移行しました)ホロライブすこ",
+          "published_at": null,
+          "duration_seconds": 1373,
+          "source_start_seconds": 560,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "okSz_8ALHhE",
+          "title": "かなたんとどっちが胸があるか聞かれて、自信満々に自分と答える夏色まつりw【ホロライブ切り抜き/夏色まつり/天音かなた】",
+          "channel_name": "ホロライブ切り抜きCH・ゆにーん",
+          "published_at": null,
+          "duration_seconds": 204,
+          "source_start_seconds": 560,
+          "attach_type": "track",
+          "track_index": 2,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 3,
@@ -192,7 +245,60 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "8Gg5VbUmOrg",
+      "title": "【夏色祭】泳装歌回剪辑",
+      "channel_name": "mana ita",
+      "published_at": null,
+      "duration_seconds": 508,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "8nWqiGvc_wc",
+      "title": "마츠리랑 카나타랑 누가 더 커?",
+      "channel_name": "하땃쥐 Hatachi",
+      "published_at": null,
+      "duration_seconds": 99,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "EAsRjsVNDYU",
+      "title": "Matsuri reveals her adorable belly button with no hesitation [Hololive/Eng sub]",
+      "channel_name": "Sushi Clips",
+      "published_at": null,
+      "duration_seconds": 32,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "LbsuOU4DvNU",
+      "title": "Matsuri confidently mentions that she got bigger boobs than Kanata [Hololive/Eng sub]",
+      "channel_name": "Sushi Clips",
+      "published_at": null,
+      "duration_seconds": 44,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b041",
   "source_generated_at": "2026-12-14T08:07:00Z"
 }

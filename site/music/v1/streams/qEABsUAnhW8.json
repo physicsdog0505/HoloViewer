@@ -19,7 +19,7 @@
   "track_count": 28,
   "playable_track_count": 28,
   "talk_chapter_count": 3,
-  "clip_count": 0,
+  "clip_count": 11,
   "tracks": [
     {
       "track_index": 1,
@@ -147,7 +147,34 @@
         "Shirogane Noel"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "Im3UOp0Vd7Y",
+          "title": "もう朗読とは言わせない!白銀ノエルが歌う「ココロオドル」",
+          "channel_name": "きりぬきまる",
+          "published_at": null,
+          "duration_seconds": 319,
+          "source_start_seconds": 3000,
+          "attach_type": "track",
+          "track_index": 8,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        },
+        {
+          "clip_video_id": "phsZpibMg_g",
+          "title": "【白銀ノエル】ココロオドル【ホロライブ】【hololive】【手描き】",
+          "channel_name": "ばかくん三世",
+          "published_at": null,
+          "duration_seconds": 60,
+          "source_start_seconds": 3000,
+          "attach_type": "track",
+          "track_index": 8,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 9,
@@ -243,7 +270,21 @@
         "Shirogane Noel"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "nbkwn6trOSQ",
+          "title": "【 白銀諾艾爾】團長朗讀之力再現!!!因為歌詞太兇遭觀眾指責!!!!【うっせぇわ 】",
+          "channel_name": "沒有耳膜的烤肉men",
+          "published_at": null,
+          "duration_seconds": 212,
+          "source_start_seconds": 5625,
+          "attach_type": "track",
+          "track_index": 14,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 15,
@@ -275,7 +316,21 @@
         "Shirogane Noel"
       ],
       "version_note": null,
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "DOyt2yveLUs",
+          "title": "甲賀忍法貼(バジリスクタイム)を朗読する白銀ノエル【ホロライブ切り抜き】",
+          "channel_name": "Cutting Samurai【VTuber切り抜き】",
+          "published_at": null,
+          "duration_seconds": 248,
+          "source_start_seconds": 6412,
+          "attach_type": "track",
+          "track_index": 16,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 17,
@@ -496,7 +551,99 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "7Tgbt2BP3AY",
+      "title": "뮤트된지 모르고 떠들어서 슬픈 단쵸♥ [시로가네 노엘] [홀로라이브] [Hololive]",
+      "channel_name": "지크 Zicc🐢",
+      "published_at": null,
+      "duration_seconds": 121,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "8JcGXMWdMRQ",
+      "title": "【ENG Sub】Noel GOES INSANE in her FIRST TIME Playing GTA V - Best Moments【Hololive】",
+      "channel_name": "holoyume - ホロ夢",
+      "published_at": null,
+      "duration_seconds": 413,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "J8X5_OCpQRs",
+      "title": "【白銀ノエル】90萬人直播上放錯歌又忘記開麥的白銀諾艾爾團長www",
+      "channel_name": "阿崙的熟肉製所",
+      "published_at": null,
+      "duration_seconds": 174,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "So4g5m0riZY",
+      "title": "【ホロライブ】ココロオドル【nobodyknows+】",
+      "channel_name": "ホロライブ切り抜き隊",
+      "published_at": null,
+      "duration_seconds": 143,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Sqhmw83253c",
+      "title": "Noel forgot to turn her mic 'ON' and has been speaking all by herself【Hololive/Eng sub】",
+      "channel_name": "Sushi Clips",
+      "published_at": null,
+      "duration_seconds": 92,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "VPhS-EGpHfs",
+      "title": "방송실수 핑계도 귀여운 단장♥ [시로가네 노엘] [홀로라이브] [Hololive]",
+      "channel_name": "지크 Zicc🐢",
+      "published_at": null,
+      "duration_seconds": 62,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "wlBcnAoFB38",
+      "title": "「打上花火」でノエルデラックスとの職人芸デュエットを披露する白銀ノエル【朗読/ホロライブ切り抜き】",
+      "channel_name": "Cutting Samurai【VTuber切り抜き】",
+      "published_at": null,
+      "duration_seconds": 285,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b089",
   "source_generated_at": "2026-12-14T10:50:00Z"
 }

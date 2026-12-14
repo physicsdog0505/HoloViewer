@@ -19,7 +19,7 @@
   "track_count": 21,
   "playable_track_count": 21,
   "talk_chapter_count": 5,
-  "clip_count": 0,
+  "clip_count": 5,
   "tracks": [
     {
       "track_index": 1,
@@ -211,7 +211,21 @@
         "Amane Kanata"
       ],
       "version_note": "アカペラ",
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "5Y0D_khhyi8",
+          "title": "【天音かなた】サウダージ/悲歡歲月Saudade【歌枠切り抜き】歌回剪輯【天音彼方】中日字幕",
+          "channel_name": "天宮まや音楽盒",
+          "published_at": null,
+          "duration_seconds": 96,
+          "source_start_seconds": 2232,
+          "attach_type": "track",
+          "track_index": 12,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 13,
@@ -259,7 +273,21 @@
         "Amane Kanata"
       ],
       "version_note": "アカペラ / ショート",
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "XNRa9JgF46I",
+          "title": "【天音かなた】ブリキノダンス【歌枠切り抜き】歌回剪輯【天音彼方】中日字幕",
+          "channel_name": "天宮まや音楽盒",
+          "published_at": null,
+          "duration_seconds": 89,
+          "source_start_seconds": 2955,
+          "attach_type": "track",
+          "track_index": 15,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 16,
@@ -275,7 +303,21 @@
         "Amane Kanata"
       ],
       "version_note": "アカペラ",
-      "clips": []
+      "clips": [
+        {
+          "clip_video_id": "N6FkoHnRmz0",
+          "title": "【天音かなた】再教育/Neru【歌枠切り抜き】歌回剪輯【天音彼方】中日字幕",
+          "channel_name": "天宮まや音楽盒",
+          "published_at": null,
+          "duration_seconds": 69,
+          "source_start_seconds": 3074,
+          "attach_type": "track",
+          "track_index": 16,
+          "talk_index": null,
+          "match_method": "title_alias_match",
+          "needs_gemini_match": false
+        }
+      ]
     },
     {
       "track_index": 17,
@@ -400,7 +442,34 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "JCB7sso3RHA",
+      "title": "【天音メドレー】げつよる歌枠練習回​(星期一晚上歌回合集)【作業用BGM】歌回剪輯【天音彼方】(2020/06/12)",
+      "channel_name": "天宮まや音楽盒",
+      "published_at": null,
+      "duration_seconds": 2771,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "S5YyF-ROtOk",
+      "title": "【ホロメンとあの頃に戻れる】懐メロシリーズ・Part4〈02年・03年〉",
+      "channel_name": "ホロライブゲーマーズ【切り抜き】",
+      "published_at": null,
+      "duration_seconds": 7434,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "r-b110",
   "source_generated_at": "2026-12-14T11:10:00Z"
 }
