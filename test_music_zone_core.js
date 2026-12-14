@@ -236,4 +236,33 @@ const memberIndex = core.buildMemberSearchIndex(members);
   assert.strictEqual(core.buildTrackUrl("-cmaugUD9Rw", null), "/m/-cmaugUD9Rw");
 }
 
+// 7. Test global track padding (-1s start, +2s tail, +0.8s fade-out) and medley clamping
+{
+  const sampleTracks = [
+    { track_index: 1, start_seconds: 0, end_seconds: 100 },
+    { track_index: 2, start_seconds: 100, end_seconds: 200 }, // back-to-back medley with #1
+    { track_index: 3, start_seconds: 260, end_seconds: 400 }, // normal gap before and after
+    { track_index: 4, start_seconds: 401.5, end_seconds: null }, // short 1.5s gap after #3, open end
+  ];
+  const w1 = core.computeTrackWindow(sampleTracks, 1, 1000);
+  assert.strictEqual(w1.effectiveStart, 0);
+  assert.strictEqual(w1.fadeStart, 100);
+  assert.strictEqual(w1.hardEnd, 100);
+
+  const w2 = core.computeTrackWindow(sampleTracks, 2, 1000);
+  assert.strictEqual(w2.effectiveStart, 100); // clamped >= prev.end_seconds
+  assert.strictEqual(w2.fadeStart, 202); // +2s tail
+  assert.ok(Math.abs(w2.hardEnd - 202.8) < 1e-6); // +0.8s fadeout
+
+  const w3 = core.computeTrackWindow(sampleTracks, 3, 1000);
+  assert.strictEqual(w3.effectiveStart, 259); // -1s start pad
+  assert.strictEqual(w3.hardEnd, 401.5); // clamped at next track start
+  assert.ok(Math.abs(w3.fadeStart - 400.7) < 1e-6); // 0.7s tail + 0.8s fadeout up to 401.5
+
+  const w4 = core.computeTrackWindow(sampleTracks, 4, 1000);
+  assert.strictEqual(w4.effectiveStart, 400.5);
+  assert.strictEqual(w4.fadeStart, null);
+  assert.strictEqual(w4.hardEnd, null);
+}
+
 console.log("ALL music-zone core tests passed!");

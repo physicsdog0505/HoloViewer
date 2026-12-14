@@ -15,8 +15,10 @@
   const STORAGE_KEY_MODE = "holodocchi_music_v1_play_mode";
   const RECENT_LIMIT = 15;
   const PREVIEW_COUNT = 5;
-  const AUTO_SKIP_POLL_MS = 350;
-  const AUTO_SKIP_END_EPSILON = 0.4;
+  const AUTO_SKIP_POLL_MS = 120;
+  const TRACK_START_PAD_SEC = 1.0; // Start 1s earlier (clamped >= 0 and >= prev track end)
+  const TRACK_END_PAD_SEC = 2.0; // Extend 2s past Gemini end_seconds for natural tail
+  const TRACK_FADEOUT_SEC = 0.8; // Smooth 0.8s fade-out after the 2s tail before switching
   const MAX_CONSECUTIVE_ERRORS = 5;
 
   const VALID_PLAY_MODES = new Set([
@@ -608,7 +610,48 @@
     };
   }
 
+  function computeTrackWindow(tracks, trackIndex, durationSeconds) {
+    const list = Array.isArray(tracks) ? tracks : [];
+    const idx = list.findIndex((t) => t && t.track_index === trackIndex);
+    if (idx < 0) return { effectiveStart: 0, fadeStart: null, hardEnd: null };
+    const track = list[idx];
+    const prevTrack = idx > 0 ? list[idx - 1] : null;
+    const nextTrack = idx + 1 < list.length ? list[idx + 1] : null;
+
+    const rawStart = Math.max(0, Number(track.start_seconds || 0));
+    const minStart =
+      prevTrack && prevTrack.end_seconds !== null && prevTrack.end_seconds !== undefined
+        ? Math.max(0, Number(prevTrack.end_seconds))
+        : 0;
+    const effectiveStart = Math.max(0, Math.min(rawStart, Math.max(minStart, rawStart - TRACK_START_PAD_SEC)));
+
+    if (track.end_seconds === null || track.end_seconds === undefined) {
+      return { effectiveStart, fadeStart: null, hardEnd: null };
+    }
+
+    const rawEnd = Number(track.end_seconds);
+    let maxEnd = Infinity;
+    if (nextTrack && Number.isFinite(Number(nextTrack.start_seconds))) {
+      maxEnd = Math.min(maxEnd, Number(nextTrack.start_seconds));
+    }
+    if (Number.isFinite(Number(durationSeconds)) && Number(durationSeconds) > 0) {
+      maxEnd = Math.min(maxEnd, Number(durationSeconds));
+    }
+
+    const desiredFadeStart = rawEnd + TRACK_END_PAD_SEC;
+    const desiredHardEnd = desiredFadeStart + TRACK_FADEOUT_SEC;
+    const hardEnd = Math.max(rawEnd, Math.min(desiredHardEnd, maxEnd));
+    const fadeStart =
+      hardEnd <= rawEnd + 0.05 ? hardEnd : Math.max(rawEnd, hardEnd - TRACK_FADEOUT_SEC);
+
+    return { effectiveStart, fadeStart, hardEnd };
+  }
+
   const CORE_API = {
+    TRACK_START_PAD_SEC,
+    TRACK_END_PAD_SEC,
+    TRACK_FADEOUT_SEC,
+    computeTrackWindow,
     normalizeText,
     tokenizeQuery,
     formatTime,
@@ -675,6 +718,10 @@
     isPlaying: false,
     pollTimer: null,
     autoSkipLockUntil: 0,
+    fadeBaseVolume: null,
+    isFadingOut: false,
+    prefetchedNext: null,
+    prefetchedForKey: null,
     consecutiveErrors: 0,
     failedVideoIds: new Set(),
     recentVideoIds: [],
@@ -746,10 +793,32 @@
   function savePlayMode(mode) {
     if (!VALID_PLAY_MODES.has(mode)) return;
     state.playMode = mode;
+    invalidatePrefetch();
     updateMiniModeUI();
     try {
       localStorage.setItem(STORAGE_KEY_MODE, mode);
     } catch {}
+  }
+
+  function invalidatePrefetch() {
+    state.prefetchedNext = null;
+    state.prefetchedForKey = null;
+  }
+
+  function restoreFadeVolume() {
+    if (!state.isFadingOut) return;
+    const base = state.fadeBaseVolume;
+    state.isFadingOut = false;
+    state.fadeBaseVolume = null;
+    if (
+      state.ytPlayer &&
+      typeof state.ytPlayer.setVolume === "function" &&
+      Number.isFinite(base)
+    ) {
+      try {
+        state.ytPlayer.setVolume(Math.max(0, Math.min(100, Math.round(base))));
+      } catch {}
+    }
   }
 
   function recordRecentPlay(stream, track) {
@@ -1492,6 +1561,7 @@
     const chosenStart = targetTrack ? targetTrack.start_seconds : startSeconds || 0;
     const chosenIdx = targetTrack ? targetTrack.track_index : null;
     state.currentTrackIndex = chosenIdx;
+    invalidatePrefetch();
 
     const targetUrl = buildTrackUrl(videoId, chosenStart);
     if (state.activeView === "player") {
@@ -1506,7 +1576,10 @@
     updateNowPlayingUI(detail, targetTrack);
     if (targetTrack) recordRecentPlay(detail, targetTrack);
 
-    await playVideoAt(videoId, chosenStart);
+    const win = targetTrack
+      ? computeTrackWindow(tracks, targetTrack.track_index, detail.duration_seconds)
+      : { effectiveStart: chosenStart };
+    await playVideoAt(videoId, win.effectiveStart);
   }
 
   function getCurrentTrack() {
@@ -1518,7 +1591,8 @@
   }
 
   async function playVideoAt(videoId, startSeconds) {
-    const startSec = Math.max(0, Math.floor(startSeconds || 0));
+    const startSec = Math.max(0, Number(startSeconds || 0));
+    restoreFadeVolume();
     stopPlaybackPolling();
     state.isPlaying = false;
     state.autoSkipLockUntil = Date.now() + 2000;
@@ -1600,14 +1674,17 @@
       startPlaybackPolling();
     } else if (ev.data === YTState.PAUSED) {
       state.isPlaying = false;
+      restoreFadeVolume();
       setPlayPauseIcon(false);
     } else if (ev.data === YTState.CUED) {
       // Browser may have blocked autoplay after cross-stream transition
       state.isPlaying = false;
+      restoreFadeVolume();
       setPlayPauseIcon(false);
       $("mzAutoplayGate").hidden = false;
     } else if (ev.data === YTState.ENDED) {
       state.isPlaying = false;
+      restoreFadeVolume();
       setPlayPauseIcon(false);
       // Ignore stale ENDED events while transitioning to a newly requested video/track
       if (state.pendingTarget && !state.pendingTarget.armed) return;
@@ -1666,15 +1743,20 @@
     if (!Number.isFinite(now)) return;
 
     const track = getCurrentTrack();
-    if (track) {
+    const tracks = state.currentStream.tracks || [];
+    const win = track
+      ? computeTrackWindow(tracks, track.track_index, state.currentStream.duration_seconds)
+      : null;
+
+    if (track && win) {
       const endLabel = track.end_seconds !== null ? formatTime(track.end_seconds) : "--:--";
       $("mzNpTime").textContent = `${formatTime(now)} / ${endLabel}`;
 
       // Arm auto-skip only after playback has genuinely entered the requested track window
       if (state.pendingTarget && !state.pendingTarget.armed) {
         const inWindow =
-          now >= Math.max(0, track.start_seconds - 2) &&
-          (track.end_seconds === null || now < track.end_seconds - AUTO_SKIP_END_EPSILON);
+          now >= Math.max(0, win.effectiveStart - 2) &&
+          (win.hardEnd === null || now < win.hardEnd);
         if (inWindow && state.isPlaying) {
           state.pendingTarget.armed = true;
         } else {
@@ -1686,23 +1768,53 @@
     if (Date.now() < state.autoSkipLockUntil) return;
     if (!state.isPlaying) return;
 
-    // Pure-music auto-skip: only switch automatically when track has confirmed end_seconds
-    if (track && track.auto_skip_eligible && track.end_seconds !== null) {
-      if (now >= track.end_seconds - AUTO_SKIP_END_EPSILON) {
+    // Warm up upcoming track queue + prefetch next stream JSON in background
+    ensurePrefetchedNext();
+
+    // Pure-music auto-skip with +2s natural tail and 0.8s smooth fade-out
+    if (track && win && track.auto_skip_eligible && win.hardEnd !== null) {
+      if (now >= win.hardEnd) {
+        restoreFadeVolume();
         advanceToNext("track_end_autoskip");
         return;
       }
+      if (win.fadeStart !== null && win.hardEnd > win.fadeStart && now >= win.fadeStart) {
+        if (!state.isFadingOut) {
+          let baseVol = 100;
+          if (typeof state.ytPlayer.getVolume === "function") {
+            try {
+              const v = state.ytPlayer.getVolume();
+              if (Number.isFinite(v)) baseVol = v;
+            } catch {}
+          }
+          if (baseVol > 0) {
+            state.fadeBaseVolume = baseVol;
+            state.isFadingOut = true;
+          }
+        }
+        if (state.isFadingOut && typeof state.ytPlayer.setVolume === "function") {
+          const ratio = Math.max(0, Math.min(1, (win.hardEnd - now) / (win.hardEnd - win.fadeStart)));
+          try {
+            state.ytPlayer.setVolume(Math.round(state.fadeBaseVolume * ratio));
+          } catch {}
+        }
+      } else if (state.isFadingOut) {
+        // User scrubbed backward out of the fade-out tail
+        restoreFadeVolume();
+      }
+    } else if (state.isFadingOut) {
+      restoreFadeVolume();
     }
 
     // If user manually scrubbed inside the same video to another track, sync active highlight
-    const tracks = state.currentStream.tracks || [];
-    const matching = tracks.find(
-      (t) =>
-        now >= t.start_seconds &&
-        (t.end_seconds !== null ? now < t.end_seconds - AUTO_SKIP_END_EPSILON : false)
-    );
+    const matching = tracks.find((t) => {
+      const tw = computeTrackWindow(tracks, t.track_index, state.currentStream.duration_seconds);
+      return now >= tw.effectiveStart && (tw.hardEnd !== null ? now < tw.hardEnd : false);
+    });
     if (matching && matching.track_index !== state.currentTrackIndex) {
       state.currentTrackIndex = matching.track_index;
+      invalidatePrefetch();
+      restoreFadeVolume();
       if (state.activeView === "player") {
         history.replaceState(
           { view: "player", videoId: state.currentStream.video_id, startSeconds: matching.start_seconds },
@@ -1718,6 +1830,8 @@
   async function selectTrackInCurrentStream(track) {
     if (!state.currentStream || !track) return;
     state.currentTrackIndex = track.track_index;
+    invalidatePrefetch();
+    restoreFadeVolume();
     if (state.activeView === "player") {
       history.replaceState(
         { view: "player", videoId: state.currentStream.video_id, startSeconds: track.start_seconds },
@@ -1727,7 +1841,51 @@
     }
     updateNowPlayingUI(state.currentStream, track);
     recordRecentPlay(state.currentStream, track);
-    await playVideoAt(state.currentStream.video_id, track.start_seconds);
+    const win = computeTrackWindow(
+      state.currentStream.tracks || [],
+      track.track_index,
+      state.currentStream.duration_seconds
+    );
+    await playVideoAt(state.currentStream.video_id, win.effectiveStart);
+  }
+
+  function computeNextTarget() {
+    if (state.playMode === "random_track" && state.filteredRandomPool && state.filteredRandomPool.length > 0) {
+      return pickFromCandidatePool(state.filteredRandomPool, state.recentTrackKeys, state.failedVideoIds);
+    }
+    return pickNextTarget({
+      streams: state.streams,
+      currentStream: state.currentStream,
+      currentTrackIndex: state.currentTrackIndex,
+      playMode: state.playMode,
+      recentVideoIds: state.recentVideoIds,
+      recentTrackKeys: state.recentTrackKeys,
+      failedVideoIds: state.failedVideoIds,
+    });
+  }
+
+  function currentPrefetchKey() {
+    if (!state.currentStream) return null;
+    const poolLen = state.filteredRandomPool ? state.filteredRandomPool.length : 0;
+    return `${state.currentStream.video_id}:${state.currentTrackIndex}:${state.playMode}:${poolLen}`;
+  }
+
+  function ensurePrefetchedNext() {
+    const key = currentPrefetchKey();
+    if (!key) return;
+    if (
+      state.prefetchedForKey === key &&
+      state.prefetchedNext &&
+      (!state.prefetchedNext.videoId || !state.failedVideoIds.has(state.prefetchedNext.videoId))
+    ) {
+      return;
+    }
+    const next = computeNextTarget();
+    state.prefetchedForKey = key;
+    state.prefetchedNext = next;
+    if (next && next.action === "play" && !next.sameStream && next.videoId) {
+      loadStreamDetail(next.videoId).catch(() => {});
+    }
   }
 
   function pickFromCandidatePool(pool, recentTrackKeys, failedVideoIds) {
@@ -1757,19 +1915,20 @@
   }
 
   async function advanceToNext(reason) {
+    restoreFadeVolume();
     state.autoSkipLockUntil = Date.now() + 1800;
-    const next =
-      state.playMode === "random_track" && state.filteredRandomPool && state.filteredRandomPool.length > 0
-        ? pickFromCandidatePool(state.filteredRandomPool, state.recentTrackKeys, state.failedVideoIds)
-        : pickNextTarget({
-            streams: state.streams,
-            currentStream: state.currentStream,
-            currentTrackIndex: state.currentTrackIndex,
-            playMode: state.playMode,
-            recentVideoIds: state.recentVideoIds,
-            recentTrackKeys: state.recentTrackKeys,
-            failedVideoIds: state.failedVideoIds,
-          });
+    const key = currentPrefetchKey();
+    let next = null;
+    if (
+      state.prefetchedForKey === key &&
+      state.prefetchedNext &&
+      (!state.prefetchedNext.videoId || !state.failedVideoIds.has(state.prefetchedNext.videoId))
+    ) {
+      next = state.prefetchedNext;
+    } else {
+      next = computeNextTarget();
+    }
+    invalidatePrefetch();
 
     if (next.action === "stop") {
       if (state.ytPlayer && typeof state.ytPlayer.pauseVideo === "function") {

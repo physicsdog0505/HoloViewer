@@ -16,18 +16,44 @@
     return hrs > 0 ? `${hrs}:${mm}:${ss}` : `${mm}:${ss}`;
   }
 
+  const TRACK_START_PAD_SEC = 1.0;
+  const TRACK_END_PAD_SEC = 2.0;
+  const TRACK_FADEOUT_SEC = 0.8;
+
+  function computeTrackWindow(tracks, idx) {
+    if (!Array.isArray(tracks) || idx < 0 || idx >= tracks.length) {
+      return { effectiveStart: 0, fadeStart: null, hardEnd: null };
+    }
+    const tr = tracks[idx];
+    const prev = idx > 0 ? tracks[idx - 1] : null;
+    const next = idx + 1 < tracks.length ? tracks[idx + 1] : null;
+    const rawStart = Math.max(0, Number(tr.start_seconds || 0));
+    const minStart =
+      prev && prev.end_seconds !== null && prev.end_seconds !== undefined
+        ? Math.max(0, Number(prev.end_seconds))
+        : 0;
+    const effectiveStart = Math.max(0, Math.min(rawStart, Math.max(minStart, rawStart - TRACK_START_PAD_SEC)));
+    if (tr.end_seconds === null || tr.end_seconds === undefined) {
+      return { effectiveStart, fadeStart: null, hardEnd: null };
+    }
+    const rawEnd = Number(tr.end_seconds);
+    const maxEnd = next && Number.isFinite(Number(next.start_seconds)) ? Number(next.start_seconds) : Infinity;
+    const desiredHardEnd = rawEnd + TRACK_END_PAD_SEC + TRACK_FADEOUT_SEC;
+    const hardEnd = Math.max(rawEnd, Math.min(desiredHardEnd, maxEnd));
+    const fadeStart = hardEnd <= rawEnd + 0.05 ? hardEnd : Math.max(rawEnd, hardEnd - TRACK_FADEOUT_SEC);
+    return { effectiveStart, fadeStart, hardEnd };
+  }
+
   function findActiveTrackIndex(tracks, currentTime) {
     const t = Number(currentTime);
     if (!Number.isFinite(t) || !Array.isArray(tracks) || tracks.length === 0) return -1;
     for (let i = 0; i < tracks.length; i++) {
-      const tr = tracks[i];
-      const start = Number(tr.start_seconds || 0);
-      const end = tr.end_seconds !== null && tr.end_seconds !== undefined ? Number(tr.end_seconds) : null;
-      if (end !== null) {
-        if (t >= start && t < end) return i;
+      const win = computeTrackWindow(tracks, i);
+      if (win.hardEnd !== null) {
+        if (t >= win.effectiveStart && t < win.hardEnd) return i;
       } else {
-        const nextStart = i + 1 < tracks.length ? Number(tracks[i + 1].start_seconds) : Infinity;
-        if (t >= start && t < nextStart) return i;
+        const nextStart = i + 1 < tracks.length ? computeTrackWindow(tracks, i + 1).effectiveStart : Infinity;
+        if (t >= win.effectiveStart && t < nextStart) return i;
       }
     }
     return -1;
@@ -39,9 +65,9 @@
     if (!Number.isFinite(t)) return null;
     if (activeIdx >= 0 && activeIdx < tracks.length) {
       const tr = tracks[activeIdx];
-      const end = tr.end_seconds !== null && tr.end_seconds !== undefined ? Number(tr.end_seconds) : null;
-      const eligible = Boolean(tr.auto_skip_eligible && end !== null);
-      if (eligible && t >= end - 0.4) {
+      const win = computeTrackWindow(tracks, activeIdx);
+      const eligible = Boolean(tr.auto_skip_eligible && win.hardEnd !== null);
+      if (eligible && t >= win.hardEnd) {
         return activeIdx + 1 < tracks.length ? tracks[activeIdx + 1] : null;
       }
     }
@@ -68,8 +94,24 @@
     let lastActivePos = -1;
     let skipLockUntil = 0;
     let pollTimer = null;
+    let fadeBaseVolume = null;
+    let isFadingOut = false;
+
+    function restoreFadeVolume(player) {
+      if (!isFadingOut) return;
+      const base = fadeBaseVolume;
+      isFadingOut = false;
+      fadeBaseVolume = null;
+      const p = player || (typeof getPlayer === "function" ? getPlayer() : null);
+      if (p && typeof p.setVolume === "function" && Number.isFinite(base)) {
+        try {
+          p.setVolume(Math.max(0, Math.min(100, Math.round(base))));
+        } catch {}
+      }
+    }
 
     function reset() {
+      restoreFadeVolume();
       currentVideoId = null;
       currentDetail = null;
       lastActivePos = -1;
@@ -92,9 +134,13 @@
     function seekToTrack(track) {
       const player = typeof getPlayer === "function" ? getPlayer() : null;
       if (!player || !track) return;
+      restoreFadeVolume(player);
       skipLockUntil = Date.now() + 1600;
+      const tracks = (currentDetail && currentDetail.tracks) || [];
+      const idx = tracks.findIndex((t) => t === track || t.track_index === track.track_index);
+      const win = idx >= 0 ? computeTrackWindow(tracks, idx) : { effectiveStart: Math.max(0, Number(track.start_seconds || 0)) };
       try {
-        player.seekTo(Math.max(0, Math.floor(track.start_seconds || 0)), true);
+        player.seekTo(win.effectiveStart, true);
         if (typeof player.playVideo === "function") player.playVideo();
       } catch {}
     }
@@ -179,12 +225,40 @@
         const tracks = currentDetail.tracks || [];
         const pos = findActiveTrackIndex(tracks, now);
 
-        if (skipTalkEnabled && Date.now() >= skipLockUntil && pos >= 0) {
-          const next = nextSkipTalkTarget(tracks, now, pos);
+        if (skipTalkEnabled && Date.now() >= skipLockUntil && lastActivePos >= 0) {
+          const curTr = tracks[lastActivePos];
+          const win = curTr ? computeTrackWindow(tracks, lastActivePos) : null;
+          const next = nextSkipTalkTarget(tracks, now, lastActivePos);
           if (next) {
+            restoreFadeVolume(player);
             seekToTrack(next);
             return;
           }
+          if (curTr && curTr.auto_skip_eligible && win && win.fadeStart !== null && win.hardEnd !== null && win.hardEnd > win.fadeStart && now >= win.fadeStart && now < win.hardEnd) {
+            if (!isFadingOut) {
+              let baseVol = 100;
+              if (typeof player.getVolume === "function") {
+                try {
+                  const v = player.getVolume();
+                  if (Number.isFinite(v)) baseVol = v;
+                } catch {}
+              }
+              if (baseVol > 0) {
+                fadeBaseVolume = baseVol;
+                isFadingOut = true;
+              }
+            }
+            if (isFadingOut && typeof player.setVolume === "function") {
+              const ratio = Math.max(0, Math.min(1, (win.hardEnd - now) / (win.hardEnd - win.fadeStart)));
+              try {
+                player.setVolume(Math.round(fadeBaseVolume * ratio));
+              } catch {}
+            }
+          } else if (isFadingOut) {
+            restoreFadeVolume(player);
+          }
+        } else if (isFadingOut) {
+          restoreFadeVolume(player);
         }
 
         if (pos !== lastActivePos) {
@@ -195,7 +269,7 @@
             });
           }
         }
-      }, 450);
+      }, 150);
     }
 
     async function probe(videoId, isSingleVod) {
@@ -238,6 +312,10 @@
   }
 
   const API = {
+    TRACK_START_PAD_SEC,
+    TRACK_END_PAD_SEC,
+    TRACK_FADEOUT_SEC,
+    computeTrackWindow,
     formatTime,
     findActiveTrackIndex,
     nextSkipTalkTarget,

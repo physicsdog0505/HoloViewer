@@ -14,9 +14,10 @@ assert.strictEqual(vodMusic.findActiveTrackIndex(tracks, 260), -1); // talk gap
 assert.strictEqual(vodMusic.findActiveTrackIndex(tracks, 300), 1);
 assert.strictEqual(vodMusic.findActiveTrackIndex(tracks, 650), 2);
 
-// Optional skip-talk target (never crosses to another stream, never skips unknown end)
+// Optional skip-talk target (extends +2s tail + 0.8s fadeout = +2.8s, never crosses streams)
 assert.strictEqual(vodMusic.nextSkipTalkTarget(tracks, 100, 0), null);
-const next1 = vodMusic.nextSkipTalkTarget(tracks, 250.8, 0);
+assert.strictEqual(vodMusic.nextSkipTalkTarget(tracks, 252.5, 0), null); // still in +2s tail / fadeout
+const next1 = vodMusic.nextSkipTalkTarget(tracks, 253.8, 0);
 assert.ok(next1 && next1.track_index === 2);
 // Last track with unknown end -> returns null (stays in VOD, no cross-stream jump)
 assert.strictEqual(vodMusic.nextSkipTalkTarget(tracks, 900, 2), null);
