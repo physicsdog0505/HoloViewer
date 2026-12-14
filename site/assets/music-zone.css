@@ -87,24 +87,26 @@ code {
 .mz-btn-secondary:hover { background: #eddbe6; }
 .mz-btn-ico { width: 15px; height: 15px; flex-shrink: 0; }
 .mz-btn-docchi-stream {
-  background: linear-gradient(135deg, #a65788, #4f92af);
-  color: #fff; border-color: transparent;
-  box-shadow: 0 2px 10px rgba(130, 95, 148, 0.24);
+  border: 0;
+  background: linear-gradient(135deg, #b05a90 0%, #7b6aa8 52%, #4f92af 100%);
+  color: #fff;
+  box-shadow: 0 2px 10px rgba(123, 106, 168, 0.25);
 }
 .mz-btn-docchi-stream:hover {
-  background: linear-gradient(135deg, #954a78, #43819c);
+  background: linear-gradient(135deg, #9f4d80 0%, #6d5c9a 52%, #43819c 100%);
   transform: translateY(-1px);
-  box-shadow: 0 4px 14px rgba(130, 95, 148, 0.3);
+  box-shadow: 0 4px 14px rgba(123, 106, 168, 0.32);
 }
 .mz-btn-docchi-all {
-  background: linear-gradient(135deg, #4f92af, #a65788);
-  color: #fff; border-color: transparent;
-  box-shadow: 0 2px 10px rgba(105, 118, 158, 0.24);
+  border: 0;
+  background: linear-gradient(135deg, #4f92af 0%, #7b6aa8 52%, #b05a90 100%);
+  color: #fff;
+  box-shadow: 0 2px 10px rgba(123, 106, 168, 0.25);
 }
 .mz-btn-docchi-all:hover {
-  background: linear-gradient(135deg, #43819c, #954a78);
+  background: linear-gradient(135deg, #43819c 0%, #6d5c9a 52%, #9f4d80 100%);
   transform: translateY(-1px);
-  box-shadow: 0 4px 14px rgba(105, 118, 158, 0.3);
+  box-shadow: 0 4px 14px rgba(123, 106, 168, 0.32);
 }
 .mz-btn-ghost { background: transparent; border-color: transparent; color: var(--muted); }
 .mz-btn-ghost:hover { background: var(--surface-2); color: var(--text); }
