@@ -15,6 +15,7 @@ const KANA_READING_RE = /^[\u3040-\u309F\u30A0-\u30FFー・～〜／？！。、
 const HAS_KATAKANA_RE = /[\u30A1-\u30F6]/;
 const VALID_ORIGIN_KINDS = new Set(["loan", "shifted", "wasei", "native"]);
 const YEAR_DATE_RE = /20\d{2}[\/年]\d{1,2}/;
+const MONTH_DAY_RE = /\d{1,2}月\d{1,2}日/;
 const FORBIDDEN_GENERIC_STRINGS = ["目標演唱會", "1st Live"];
 
 function loadLocalForbiddenStrings() {
@@ -55,6 +56,10 @@ function checkForbiddenStrings(fileLabel, rawText) {
   if (YEAR_DATE_RE.test(withoutUpdatedAt)) {
     const m = withoutUpdatedAt.match(YEAR_DATE_RE);
     errors.push(`${fileLabel}: contains specific year/date pattern "${m[0]}"`);
+  }
+  if (MONTH_DAY_RE.test(withoutUpdatedAt)) {
+    const m = withoutUpdatedAt.match(MONTH_DAY_RE);
+    errors.push(`${fileLabel}: contains specific month/day pattern "${m[0]}"`);
   }
   for (const pat of FORBIDDEN_GENERIC_STRINGS.concat(LOCAL_FORBIDDEN_STRINGS)) {
     if (withoutUpdatedAt.includes(pat)) {

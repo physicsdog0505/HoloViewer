@@ -46,31 +46,31 @@
           "pos": "打招呼",
           "meaning": "安安百鬼（百鬼あやめ問候）",
           "tip": "百鬼大小姐開台進聊天室的專屬問候語。",
-          "source": "wiki:hololive-unofficial-aisatsu"
+          "source": "official:transcript-verified"
         },
         {
-          "word": "こんぺこ",
-          "reading": "こんぺこ",
+          "word": "うちだよ",
+          "reading": "うちだよ",
           "pos": "打招呼",
-          "meaning": "安安佩可（兎田ぺこら問候）",
-          "tip": "兎田ぺこら開台必刷，下播常用「おつぺこ」。",
-          "source": "wiki:hololive-unofficial-aisatsu"
+          "meaning": "是我喔（大神ミオ開場自我介紹）",
+          "tip": "大神ミオ開場常說的招呼與自我介紹（「うち」＝親近口語的「我」）。",
+          "source": "official:transcript-verified"
         },
         {
-          "word": "おはすば",
-          "reading": "おはすば",
-          "pos": "節目名",
-          "meaning": "大空スバル的早安雜談節目（おはすば）",
-          "tip": "這是昴的早安雜談節目名，不是她的開台招呼。昴本人的開台招呼是「あじまる！」，早安雜談開場說「おはようございます」。",
-          "source": "wiki:hololive-unofficial-aisatsu"
-        },
-        {
-          "word": "はろーぼー",
-          "reading": "はろーぼー",
+          "word": "こんにちは",
+          "reading": "こんにちは",
           "pos": "打招呼",
-          "meaning": "哈囉蘿蔔（ロボ子さん問候）",
-          "tip": "ロボ子さん開台打招呼用語，下播常用「おつろぼ」。",
-          "source": "wiki:hololive-unofficial-aisatsu"
+          "meaning": "你好、午安",
+          "tip": "白天開台最通用的問候（注意最後的「は」讀作 wa）。",
+          "source": "official:common-jp"
+        },
+        {
+          "word": "おやすみ",
+          "reading": "おやすみ",
+          "pos": "打招呼",
+          "meaning": "晚安（睡前道別）",
+          "tip": "深夜台結束準備睡覺時常用，禮貌說法為「おやすみなさい」。",
+          "source": "official:common-jp"
         },
         {
           "word": "ありがとう",
@@ -895,12 +895,12 @@
       "type": "打招呼",
       "question": "百鬼あやめ（大小姐）開台時，聊天室大家常刷的專屬問候是哪一個？",
       "options": [
-        "こんぺこ",
+        "こんにちは",
         "こんなきり",
-        "はろーぼー"
+        "うちだよ"
       ],
       "answer_index": 1,
-      "explanation": "百鬼あやめ的開台招呼是「こんなきり」，兎田ぺこら是「こんぺこ」，ロボ子さん是「はろーぼー」。大空スバル的早安雜談節目叫「おはスバ」，她的開台招呼是「あじまる」。"
+      "explanation": "百鬼あやめ的開台招呼是「こんなきり」；「うちだよ」是大神ミオ的開場自我介紹；「こんにちは」是一般日文的你好／午安。"
     },
     {
       "id": "u1-q2",
