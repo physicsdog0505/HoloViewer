@@ -11,7 +11,11 @@ const MAX_STREAMS=16;
 const FOCUS_VISIBLE_SLOTS=4;
 const HOME_FILTER_KEY='holoviewer-live-filter';
 const HOME_FILTERS=new Set(['hololive','holostars','mekpark','all']);
-const streams=[...new Set(params.getAll('stream').filter(id=>/^[A-Za-z0-9_-]{11}$/.test(id)))].slice(0,MAX_STREAMS).map(id=>({videoId:id,label:id,channelId:''}));
+const rawStreamParams=[
+ ...params.getAll('stream'),
+ ...params.getAll('streams').flatMap(v=>String(v||'').split(','))
+];
+const streams=[...new Set(rawStreamParams.map(s=>String(s||'').trim()).filter(id=>/^[A-Za-z0-9_-]{11}$/.test(id)))].slice(0,MAX_STREAMS).map(id=>({videoId:id,label:id,channelId:''}));
 let layout=['equal','primary'].includes(params.get('layout'))?params.get('layout'):'equal';
 let workspaceLayout=['sidebar','focus'].includes(params.get('workspace'))?params.get('workspace'):'sidebar';
 let primaryIndex=Math.max(0,Math.min(Math.max(0,streams.length-1),Number(params.get('primary'))||0));
@@ -23,8 +27,49 @@ const collabKind=['live','vod'].includes(params.get('collab_kind'))?params.get('
 const collabDay=/^\d{4}-\d{2}-\d{2}$/.test(String(params.get('collab_day')||''))?String(params.get('collab_day')):'';
 const collabSyncVerified=collabKind==='vod'&&params.get('collab_sync')==='verified';
 const collabManaged=Boolean(collabEventId&&collabKind);
+function parseTimeParam(raw){
+ const text=String(raw||'').trim();
+ if(!text)return null;
+ if(/^\d+(?:\.\d+)?s?$/i.test(text)){
+  const val=Number(text.replace(/s$/i,''));
+  return Number.isFinite(val)&&val>=0?Math.floor(val):null;
+ }
+ const hms=/^(?:(\d+)h)?(?:(\d+)m)?(?:(\d+)s)?$/i.exec(text);
+ if(hms&&(hms[1]||hms[2]||hms[3])){
+  const total=(Number(hms[1]||0)*3600)+(Number(hms[2]||0)*60)+Number(hms[3]||0);
+  return Number.isFinite(total)&&total>=0?total:null;
+ }
+ const colon=/^(\d+):([0-5]?\d)(?::([0-5]?\d))?$/.exec(text);
+ if(colon){
+  const total=colon[3]!==undefined
+   ?(Number(colon[1])*3600)+(Number(colon[2])*60)+Number(colon[3])
+   :(Number(colon[1])*60)+Number(colon[2]);
+  return Number.isFinite(total)&&total>=0?total:null;
+ }
+ return null;
+}
+const initialSeekSeconds=parseTimeParam(params.get('t')||params.get('start'));
+function encodeCompactWindow(win){
+ if(!win)return '';
+ const startMs=Date.parse(String(win.start||'')),endMs=Date.parse(String(win.end||''));
+ if(!/^[A-Za-z0-9_-]{11}$/.test(String(win.videoId||''))||!Number.isFinite(startMs)||!Number.isFinite(endMs)||endMs<=startMs)return '';
+ const startSec=Math.floor(startMs/1000);
+ const durSec=Math.max(1,Math.round((endMs-startMs)/1000));
+ return `${win.videoId}.${startSec.toString(36)}.${durSec.toString(36)}`;
+}
 function parseArchiveWindows(){
  const map=new Map();
+ for(const raw of params.getAll('w').flatMap(v=>String(v||'').split(','))){
+  const parts=String(raw||'').trim().split('.');
+  if(parts.length!==3)continue;
+  const [videoId,startB36,durB36]=parts;
+  if(!/^[A-Za-z0-9_-]{11}$/.test(videoId)||!/^[0-9a-z]+$/i.test(startB36)||!/^[0-9a-z]+$/i.test(durB36))continue;
+  const startSec=parseInt(startB36,36),durSec=parseInt(durB36,36);
+  if(!Number.isFinite(startSec)||!Number.isFinite(durSec)||startSec<=0||durSec<=0)continue;
+  const start=new Date(startSec*1000).toISOString().replace(/\.\d{3}Z$/,'Z');
+  const end=new Date((startSec+durSec)*1000).toISOString().replace(/\.\d{3}Z$/,'Z');
+  map.set(videoId,{videoId,start,end,anchorSource:PTT_ARCHIVE_ANCHOR,scheduledStart:''});
+ }
  for(const raw of params.getAll('ptt_window')){
   const parts=String(raw).split('|');
   if(parts.length!==4&&parts.length!==5)continue;
@@ -47,6 +92,7 @@ const liveList=document.getElementById('viewerLiveList');
 const controls=document.getElementById('viewerControls');
 const persistentPlaybackControls=document.getElementById('persistentPlaybackControls');
 const settingsButton=document.getElementById('viewerSettings');
+const shareTimeButton=document.getElementById('viewerShareTime');
 const callModeButton=document.getElementById('viewerCallMode');
 const fullscreenButton=document.getElementById('viewerFullscreen');
 const viewerLocalSubtitleFileA=document.getElementById('viewerLocalSubtitleFileA');
@@ -311,25 +357,82 @@ function applyModeClass(){
   hideSettings();
  }
 }
-function updateUrl(){
+function buildViewerQuery({includeTimestamp=false,timestampSeconds=null}={}){
  const q=new URLSearchParams();
- streams.forEach(stream=>q.append('stream',stream.videoId));
- q.set('layout',layout);
- q.set('workspace',currentLayoutPreset()==='focus'?'focus':'sidebar');
+ if(streams.length>1)q.set('streams',streams.map(stream=>stream.videoId).join(','));
+ else if(streams.length===1)q.set('stream',streams[0].videoId);
+ const preset=currentLayoutPreset()==='focus'?'focus':'sidebar';
  const resolvedPttMode=pttContext.mode==='live'?'live':(pttContext.mode==='vod'?'video':requestedPttMode);
- q.set('ptt',resolvedPttMode);
- archiveWindows.forEach(window=>q.append('ptt_window',[window.videoId,window.start,window.end,window.anchorSource,window.scheduledStart||''].join('|')));
- q.set('primary',String(primaryIndex));
- q.set('audio',String(primaryIndex));
- q.set('mode',watchMode);
+ const preserveArchiveWindows=collabManaged||streams.length>1;
+ if(layout!=='equal')q.set('layout',layout);
+ if(preset!=='sidebar')q.set('workspace',preset);
+ if(resolvedPttMode&&resolvedPttMode!=='live')q.set('ptt',resolvedPttMode);
+ if(preserveArchiveWindows&&archiveWindows.size){
+  const compact=[...archiveWindows.values()].map(encodeCompactWindow).filter(Boolean);
+  if(compact.length)q.set('w',compact.join(','));
+ }
+ if(primaryIndex>0)q.set('primary',String(primaryIndex));
+ if(audioMaster!==primaryIndex)q.set('audio',String(audioMaster));
+ if(watchMode==='multi'&&streams.length<=1)q.set('mode','multi');
  if(collabManaged){
   q.set('collab_event',collabEventId);
   q.set('collab_kind',collabKind);
   if(collabDay)q.set('collab_day',collabDay);
   if(collabSyncVerified)q.set('collab_sync','verified');
  }
- history.replaceState(null,'','/viewer/?'+q.toString());
+ if(includeTimestamp&&Number.isFinite(timestampSeconds)&&timestampSeconds>0){
+  q.set('t',String(Math.floor(timestampSeconds)));
+ }
+ return q;
+}
+function currentShareSeconds(){
+ if(viewingTimelineActive()&&Number.isFinite(viewingAdapter.masterTimeMs)){
+  return Math.max(0,Math.floor(viewingAdapter.masterTimeMs/1000));
+ }
+ const player=players[primaryIndex];
+ if(player&&typeof player.getCurrentTime==='function'){
+  try{
+   const sec=Number(player.getCurrentTime());
+   if(Number.isFinite(sec)&&sec>=0)return Math.floor(sec);
+  }catch{}
+ }
+ return Number.isFinite(initialSeekSeconds)?initialSeekSeconds:0;
+}
+function formatShareTimestamp(totalSeconds){
+ const sec=Math.max(0,Math.floor(Number(totalSeconds)||0));
+ const h=Math.floor(sec/3600),m=Math.floor((sec%3600)/60),s=sec%60;
+ return h>0?`${h}:${String(m).padStart(2,'0')}:${String(s).padStart(2,'0')}`:`${m}:${String(s).padStart(2,'0')}`;
+}
+function updateUrl(){
+ const keepInitialT=Number.isFinite(initialSeekSeconds)&&initialSeekSeconds>0;
+ const q=buildViewerQuery({includeTimestamp:keepInitialT,timestampSeconds:initialSeekSeconds});
+ history.replaceState(null,'','/viewer/?'+q.toString().replace(/%2C/gi,','));
  refreshYoutubeChat();
+}
+if(shareTimeButton){
+ let shareResetTimer=null;
+ shareTimeButton.addEventListener('click',async()=>{
+  const sec=currentShareSeconds();
+  const q=buildViewerQuery({includeTimestamp:sec>0,timestampSeconds:sec});
+  const shareUrl=`${location.origin}/viewer/?${q.toString().replace(/%2C/gi,',')}`;
+  let copied=false;
+  try{
+   if(navigator.clipboard?.writeText){
+    await navigator.clipboard.writeText(shareUrl);
+    copied=true;
+   }
+  }catch{}
+  if(!copied){
+   try{
+    const ta=document.createElement('textarea');
+    ta.value=shareUrl;ta.setAttribute('readonly','');ta.style.position='fixed';ta.style.opacity='0';
+    document.body.appendChild(ta);ta.select();copied=document.execCommand('copy');ta.remove();
+   }catch{}
+  }
+  clearTimeout(shareResetTimer);
+  shareTimeButton.textContent=copied?(sec>0?`已複製 ${formatShareTimestamp(sec)}`:'已複製連結'):'複製失敗';
+  shareResetTimer=setTimeout(()=>{shareTimeButton.textContent='分享時間點'},2200);
+ });
 }
 
 function callEditableTarget(target){
@@ -898,7 +1001,10 @@ function mountPlayers(){
    const resolved=viewingAdapter.resolution(stream.povId);
    const seek=resolved?.status==='READY'?resolved.source_time_ms/1000:null;
    mountPlayerAt(index,false,seek);
-  }else mountPlayerAt(index,confirmedLiveIds.has(stream.videoId));
+  }else{
+   const seek=index===primaryIndex&&Number.isFinite(initialSeekSeconds)?initialSeekSeconds:null;
+   mountPlayerAt(index,confirmedLiveIds.has(stream.videoId),seek);
+  }
  });
 }
 function destroyPlayers(){
@@ -1341,7 +1447,7 @@ function initViewingTimeline(event){
   viewingSession=session;
   viewingAdapter=viewingAdapterFactory.create(session,{
    timeline:viewingTimelineCore,
-   initialMasterTimeMs:restored?.masterTimeMs||0,
+   initialMasterTimeMs:Number.isFinite(initialSeekSeconds)?Math.round(initialSeekSeconds*1000):(restored?.masterTimeMs||0),
    primaryPovId:primary
   });
   viewingClockPovId=String(session.povs[0]?.pov_id||'');
