@@ -705,11 +705,9 @@
   function setPlayPauseIcon(isPlaying) {
     const btn = $("mzPlayPauseBtn");
     if (!btn) return;
-    const playSvg = btn.querySelector(".mz-ico-play");
-    const pauseSvg = btn.querySelector(".mz-ico-pause");
-    if (playSvg) playSvg.hidden = Boolean(isPlaying);
-    if (pauseSvg) pauseSvg.hidden = !isPlaying;
+    btn.classList.toggle("is-playing", Boolean(isPlaying));
     btn.setAttribute("aria-label", isPlaying ? "暫停" : "播放");
+    btn.title = isPlaying ? "暫停" : "播放";
   }
 
   function updateMiniModeUI() {
@@ -1652,6 +1650,15 @@
       const vdata = state.ytPlayer.getVideoData();
       if (vdata && vdata.video_id && vdata.video_id !== state.currentStream.video_id) {
         return;
+      }
+    }
+
+    // Sync play/pause icon if YouTube player state drifted
+    if (typeof state.ytPlayer.getPlayerState === "function" && window.YT && window.YT.PlayerState) {
+      const ytPlaying = state.ytPlayer.getPlayerState() === window.YT.PlayerState.PLAYING;
+      if (ytPlaying !== state.isPlaying) {
+        state.isPlaying = ytPlaying;
+        setPlayPauseIcon(ytPlaying);
       }
     }
 

@@ -448,6 +448,9 @@ code {
 }
 .mz-icon-btn-primary:hover { background: #363639; }
 .mz-icon-btn-primary .mz-ctl-ico { width: 19px; height: 19px; }
+#mzPlayPauseBtn .mz-ico-pause { display: none; }
+#mzPlayPauseBtn.is-playing .mz-ico-play { display: none; }
+#mzPlayPauseBtn.is-playing .mz-ico-pause { display: block; }
 
 .mz-mode-select-wrap select {
   border: 1px solid var(--line); border-radius: 10px; padding: 6px 10px;
