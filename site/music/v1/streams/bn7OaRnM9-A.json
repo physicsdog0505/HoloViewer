@@ -13,12 +13,16 @@
   "verification_status": "verified_setlist",
   "setlist_source": "gemini_reconstructed",
   "participants": [
-    "Nakiri Ayame",
-    "Shirakami Fubuki",
-    "Ookami Mio",
-    "Tokoyami Towa",
-    "Hoshimachi Suisei",
-    "Amane Kanata"
+    "百鬼あやめ",
+    "大神ミオ",
+    "白上フブキ",
+    "常闇トワ",
+    "星街すいせい",
+    "宝鐘マリン",
+    "白銀ノエル",
+    "戌神ころね",
+    "猫又おかゆ",
+    "天音かなた"
   ],
   "stream_summary_zh_tw": "本場為百鬼綾目（Nakiri Ayame）4 週年誕生祭 3D 紀念演唱會，邀請白上吹雪、大神澪、常闇永遠、星街彗星與天音彼方擔任來賓合唱〈あすいろClearSky〉、〈STARDUST SONG〉、〈夢見る空へ〉、〈clever〉及〈優しさの理由〉等曲目，並於安可壓軸公開原創單曲〈夢花火〉。",
   "track_count": 10,
@@ -121,9 +125,9 @@
       "title_canonical": "夢見る空へ",
       "original_artist": "hololive IDOL PROJECT",
       "singers": [
-        "Nakiri Ayame",
-        "Tokoyami Towa",
-        "Hoshimachi Suisei"
+        "百鬼あやめ",
+        "宝鐘マリン",
+        "白銀ノエル"
       ],
       "version_note": null,
       "clips": []
@@ -138,8 +142,12 @@
       "title_raw": "adrenaline!!",
       "title_canonical": "adrenaline!!",
       "original_artist": "TrySail",
-      "singers": [],
-      "version_note": "三人合唱版",
+      "singers": [
+        "百鬼あやめ",
+        "戌神ころね",
+        "猫又おかゆ"
+      ],
+      "version_note": null,
       "clips": []
     },
     {
@@ -170,8 +178,7 @@
       "title_canonical": "優しさの理由",
       "original_artist": "ChouCho",
       "singers": [
-        "Nakiri Ayame",
-        "Amane Kanata"
+        "百鬼あやめ"
       ],
       "version_note": null,
       "clips": []

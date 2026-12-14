@@ -1,7 +1,7 @@
 {
   "schema_version": "holodocchi.music.glossary.v1",
-  "generated_at": "2026-12-14T13:41:53Z",
-  "song_count": 7504,
+  "generated_at": "2026-12-14T18:23:04Z",
+  "song_count": 7517,
   "songs": {
     "song_0016f34e66": {
       "song_id": "song_0016f34e66",
@@ -936,6 +936,20 @@
       "performance_count": 4,
       "first_seen_at": "2026-12-13T19:13:52Z",
       "updated_at": "2026-12-14T12:06:29Z"
+    },
+    "song_01a96d3682": {
+      "song_id": "song_01a96d3682",
+      "canonical_key": "片羽||天音かなた",
+      "title_canonical": "片羽",
+      "original_artist": "天音かなた",
+      "aliases": [
+        "片羽",
+        "演出曲目 5(待確認)",
+        "天音かなた"
+      ],
+      "performance_count": 1,
+      "first_seen_at": "2026-12-14T18:23:04Z",
+      "updated_at": "2026-12-14T18:23:04Z"
     },
     "song_01b0613fb9": {
       "song_id": "song_01b0613fb9",
@@ -10187,7 +10201,7 @@
         "Future Star",
         "miComet"
       ],
-      "performance_count": 1,
+      "performance_count": 0,
       "first_seen_at": "2026-12-14T12:06:29Z",
       "updated_at": "2026-12-14T12:06:29Z"
     },
@@ -18338,7 +18352,7 @@
       "aliases": [
         "開場曲目(待確認)"
       ],
-      "performance_count": 1,
+      "performance_count": 0,
       "first_seen_at": "2026-12-14T01:48:35Z",
       "updated_at": "2026-12-14T01:48:35Z"
     },
@@ -18720,6 +18734,20 @@
       "performance_count": 1,
       "first_seen_at": "2026-12-14T13:24:51Z",
       "updated_at": "2026-12-14T13:24:51Z"
+    },
+    "song_250ae92b12": {
+      "song_id": "song_250ae92b12",
+      "canonical_key": "missyou||mflolovesmelody&山本領平",
+      "title_canonical": "miss you",
+      "original_artist": "m-flo loves melody. & 山本領平",
+      "aliases": [
+        "miss you",
+        "不明 (未確認)",
+        "m-flo loves melody. & 山本領平"
+      ],
+      "performance_count": 1,
+      "first_seen_at": "2026-12-14T18:23:04Z",
+      "updated_at": "2026-12-14T18:23:04Z"
     },
     "song_2531e696a0": {
       "song_id": "song_2531e696a0",
@@ -23886,7 +23914,7 @@
         "僕らはみんな意味不明",
         "ピノキオピー"
       ],
-      "performance_count": 1,
+      "performance_count": 0,
       "first_seen_at": "2026-12-13T19:13:52Z",
       "updated_at": "2026-12-13T19:13:52Z"
     },
@@ -24046,11 +24074,12 @@
         "Fukai Mori / 深い森",
         "Do As Infinity - Fukai Mori",
         "犬夜叉 ED2",
-        "OST Inuyasha ~ Fukai Mori ♪"
+        "OST Inuyasha ~ Fukai Mori ♪",
+        "Sky"
       ],
-      "performance_count": 41,
+      "performance_count": 42,
       "first_seen_at": "2026-12-13T18:28:13Z",
-      "updated_at": "2026-12-14T12:06:29Z"
+      "updated_at": "2026-12-14T18:23:04Z"
     },
     "song_2fbc276bf3": {
       "song_id": "song_2fbc276bf3",
@@ -24679,7 +24708,7 @@
       "aliases": [
         "演出曲目 8(待確認)"
       ],
-      "performance_count": 1,
+      "performance_count": 0,
       "first_seen_at": "2026-12-14T01:48:35Z",
       "updated_at": "2026-12-14T01:48:35Z"
     },
@@ -34866,11 +34895,12 @@
         "第一次的吻",
         "はじめてのチュウ(Hajimete no Chuu) / あんしんパパ(Anshin Papa)",
         "初次親吻",
-        "奇天烈大百科片尾曲"
+        "奇天烈大百科片尾曲",
+        "Loving You"
       ],
-      "performance_count": 31,
+      "performance_count": 32,
       "first_seen_at": "2026-12-13T18:28:13Z",
-      "updated_at": "2026-12-14T13:24:51Z"
+      "updated_at": "2026-12-14T18:23:04Z"
     },
     "song_4587c9ea55": {
       "song_id": "song_4587c9ea55",
@@ -35276,11 +35306,13 @@
         "まつり",
         "MATSURI",
         "藤井風",
-        "Fujii Kaze"
+        "Fujii Kaze",
+        "不明 (未確認)",
+        "藤井 風"
       ],
-      "performance_count": 1,
+      "performance_count": 2,
       "first_seen_at": "2026-12-13T18:28:13Z",
-      "updated_at": "2026-12-13T18:28:13Z"
+      "updated_at": "2026-12-14T18:23:04Z"
     },
     "song_4647cf69cb": {
       "song_id": "song_4647cf69cb",
@@ -35526,7 +35558,7 @@
       "aliases": [
         "演出曲目 4(待確認)"
       ],
-      "performance_count": 1,
+      "performance_count": 0,
       "first_seen_at": "2026-12-14T01:48:35Z",
       "updated_at": "2026-12-14T01:48:35Z"
     },
@@ -35747,11 +35779,12 @@
         "玉置成実 - Believe",
         "機動戰士鋼彈 SEED",
         "ビリーブ",
-        "鋼彈SEED"
+        "鋼彈SEED",
+        "Anime song (title unverified)"
       ],
-      "performance_count": 7,
+      "performance_count": 8,
       "first_seen_at": "2026-12-13T18:28:13Z",
-      "updated_at": "2026-12-14T12:06:29Z"
+      "updated_at": "2026-12-14T18:23:04Z"
     },
     "song_4743f79db4": {
       "song_id": "song_4743f79db4",
@@ -41740,7 +41773,7 @@
       "aliases": [
         "角巻わため 演唱曲(待確認)"
       ],
-      "performance_count": 1,
+      "performance_count": 0,
       "first_seen_at": "2026-12-14T01:48:35Z",
       "updated_at": "2026-12-14T01:48:35Z"
     },
@@ -42346,6 +42379,20 @@
       "performance_count": 6,
       "first_seen_at": "2026-12-14T01:48:35Z",
       "updated_at": "2026-12-14T12:06:29Z"
+    },
+    "song_52c04310a7": {
+      "song_id": "song_52c04310a7",
+      "canonical_key": "ぼくらはみんな意味不明||ピノキオピー",
+      "title_canonical": "ぼくらはみんな意味不明",
+      "original_artist": "ピノキオピー",
+      "aliases": [
+        "ぼくらはみんな意味不明",
+        "僕らはみんな意味不明",
+        "ピノキオピー"
+      ],
+      "performance_count": 1,
+      "first_seen_at": "2026-12-14T18:23:04Z",
+      "updated_at": "2026-12-14T18:23:04Z"
     },
     "song_52c5629a53": {
       "song_id": "song_52c5629a53",
@@ -48487,11 +48534,14 @@
         "SILENT SIREN - チェリボム",
         "櫻桃炸彈",
         "ちぇりぼむ",
-        "チェリーボム"
+        "チェリーボム",
+        "チェリチェリボム",
+        "Cherry Cherry Bomb",
+        "ちぇりちぇりぼむ"
       ],
-      "performance_count": 7,
+      "performance_count": 8,
       "first_seen_at": "2026-12-13T19:13:52Z",
-      "updated_at": "2026-12-14T12:06:29Z"
+      "updated_at": "2026-12-14T18:23:04Z"
     },
     "song_5f667ea418": {
       "song_id": "song_5f667ea418",
@@ -59299,6 +59349,20 @@
       "first_seen_at": "2026-12-14T05:33:30Z",
       "updated_at": "2026-12-14T05:33:30Z"
     },
+    "song_73ccd35d1a": {
+      "song_id": "song_73ccd35d1a",
+      "canonical_key": "ミーモダンシング||兎田ぺこら",
+      "title_canonical": "ミーモ・ダンシング",
+      "original_artist": "兎田ぺこら",
+      "aliases": [
+        "ミーモ・ダンシング",
+        "壓軸原創/主題曲(待確認)",
+        "兎田ぺこら"
+      ],
+      "performance_count": 1,
+      "first_seen_at": "2026-12-14T18:23:04Z",
+      "updated_at": "2026-12-14T18:23:04Z"
+    },
     "song_73d03ad281": {
       "song_id": "song_73d03ad281",
       "canonical_key": "getalong||林原めぐみ奥井雅美",
@@ -64343,7 +64407,7 @@
         "Shojo anime song (title unverified)",
         "Unknown"
       ],
-      "performance_count": 1,
+      "performance_count": 0,
       "first_seen_at": "2026-12-13T18:28:13Z",
       "updated_at": "2026-12-13T18:28:13Z"
     },
@@ -64575,6 +64639,20 @@
       "performance_count": 1,
       "first_seen_at": "2026-12-14T12:06:29Z",
       "updated_at": "2026-12-14T12:06:29Z"
+    },
+    "song_7e8a1ddad4": {
+      "song_id": "song_7e8a1ddad4",
+      "canonical_key": "catchyoucatchme||日向めぐみ",
+      "title_canonical": "Catch You Catch Me",
+      "original_artist": "日向めぐみ",
+      "aliases": [
+        "Catch You Catch Me",
+        "キャッチ・ミー(30:24–33:25 不明曲)",
+        "日向めぐみ"
+      ],
+      "performance_count": 1,
+      "first_seen_at": "2026-12-14T18:23:04Z",
+      "updated_at": "2026-12-14T18:23:04Z"
     },
     "song_7e9301220e": {
       "song_id": "song_7e9301220e",
@@ -66944,6 +67022,20 @@
       "first_seen_at": "2026-12-14T01:48:35Z",
       "updated_at": "2026-12-14T01:48:35Z"
     },
+    "song_82a0f90588": {
+      "song_id": "song_82a0f90588",
+      "canonical_key": "オレンジとらドラより||小桃音まい",
+      "title_canonical": "オレンジ ~とらドラ!より~",
+      "original_artist": "小桃音まい",
+      "aliases": [
+        "オレンジ ~とらドラ!より~",
+        "Shojo anime song (title unverified)",
+        "小桃音まい"
+      ],
+      "performance_count": 1,
+      "first_seen_at": "2026-12-14T18:23:04Z",
+      "updated_at": "2026-12-14T18:23:04Z"
+    },
     "song_82a73a330e": {
       "song_id": "song_82a73a330e",
       "canonical_key": "画面の中の君が好き||azki",
@@ -68041,11 +68133,12 @@
         "水樹奈奈",
         "Nana Mizuki",
         "戰姬絕唱SYMPHOGEAR",
-        "戦姫絶唱シンフォギア"
+        "戦姫絶唱シンフォギア",
+        "演出曲目 5(待確認)"
       ],
-      "performance_count": 4,
+      "performance_count": 5,
       "first_seen_at": "2026-12-14T01:48:35Z",
-      "updated_at": "2026-12-14T01:48:35Z"
+      "updated_at": "2026-12-14T18:23:04Z"
     },
     "song_84e29af042": {
       "song_id": "song_84e29af042",
@@ -69659,7 +69752,7 @@
       "aliases": [
         "Sky"
       ],
-      "performance_count": 1,
+      "performance_count": 0,
       "first_seen_at": "2026-12-13T19:13:52Z",
       "updated_at": "2026-12-13T19:13:52Z"
     },
@@ -77600,6 +77693,20 @@
       "performance_count": 3,
       "first_seen_at": "2026-12-14T12:06:29Z",
       "updated_at": "2026-12-14T12:06:29Z"
+    },
+    "song_9914cc4aca": {
+      "song_id": "song_9914cc4aca",
+      "canonical_key": "闘いの詩||theneutral",
+      "title_canonical": "闘いの詩",
+      "original_artist": "THE NEUTRAL",
+      "aliases": [
+        "闘いの詩",
+        "演出曲目 4(待確認)",
+        "THE NEUTRAL"
+      ],
+      "performance_count": 1,
+      "first_seen_at": "2026-12-14T18:23:04Z",
+      "updated_at": "2026-12-14T18:23:04Z"
     },
     "song_9917615f48": {
       "song_id": "song_9917615f48",
@@ -93265,6 +93372,20 @@
       "first_seen_at": "2026-12-14T12:06:29Z",
       "updated_at": "2026-12-14T12:06:29Z"
     },
+    "song_b6c21540fc": {
+      "song_id": "song_b6c21540fc",
+      "canonical_key": "distance〜specialfullversion〜||青山操",
+      "title_canonical": "Distance 〜Special Full Version〜",
+      "original_artist": "青山 操",
+      "aliases": [
+        "Distance 〜Special Full Version〜",
+        "開場曲目(待確認)",
+        "青山 操"
+      ],
+      "performance_count": 1,
+      "first_seen_at": "2026-12-14T18:23:04Z",
+      "updated_at": "2026-12-14T18:23:04Z"
+    },
     "song_b6c55a719a": {
       "song_id": "song_b6c55a719a",
       "canonical_key": "黄昏ロマンス||ポルノグラフィティ",
@@ -94949,7 +95070,7 @@
         "不明曲目(30:24–33:25)",
         "キャッチ・ミー(30:24–33:25 不明曲)"
       ],
-      "performance_count": 1,
+      "performance_count": 0,
       "first_seen_at": "2026-12-14T12:06:29Z",
       "updated_at": "2026-12-14T12:06:29Z"
     },
@@ -95232,7 +95353,7 @@
       "aliases": [
         "演出曲目 5(待確認)"
       ],
-      "performance_count": 2,
+      "performance_count": 0,
       "first_seen_at": "2026-12-14T01:48:35Z",
       "updated_at": "2026-12-14T01:48:35Z"
     },
@@ -97529,6 +97650,20 @@
       "performance_count": 1,
       "first_seen_at": "2026-12-14T01:48:35Z",
       "updated_at": "2026-12-14T01:48:35Z"
+    },
+    "song_be48625798": {
+      "song_id": "song_be48625798",
+      "canonical_key": "femmefatale||ヒプノシスマイクdrb中王区言の葉党",
+      "title_canonical": "Femme Fatale",
+      "original_artist": "ヒプノシスマイク -D.R.B- (中王区 言の葉党)",
+      "aliases": [
+        "Femme Fatale",
+        "不明 (未確認)",
+        "ヒプノシスマイク -D.R.B- (中王区 言の葉党)"
+      ],
+      "performance_count": 1,
+      "first_seen_at": "2026-12-14T18:23:04Z",
+      "updated_at": "2026-12-14T18:23:04Z"
     },
     "song_be4958d1cf": {
       "song_id": "song_be4958d1cf",
@@ -106777,7 +106912,7 @@
       "aliases": [
         "Loving You"
       ],
-      "performance_count": 1,
+      "performance_count": 0,
       "first_seen_at": "2026-12-13T19:13:52Z",
       "updated_at": "2026-12-13T19:13:52Z"
     },
@@ -114218,7 +114353,7 @@
         "壓軸原創/主題曲(待確認)",
         "兎田ぺこら"
       ],
-      "performance_count": 1,
+      "performance_count": 0,
       "first_seen_at": "2026-12-14T01:48:35Z",
       "updated_at": "2026-12-14T01:48:35Z"
     },
@@ -114937,7 +115072,7 @@
         "Anime song (title unverified)",
         "Unknown"
       ],
-      "performance_count": 1,
+      "performance_count": 0,
       "first_seen_at": "2026-12-13T18:28:13Z",
       "updated_at": "2026-12-13T18:28:13Z"
     },
@@ -116174,6 +116309,22 @@
       "first_seen_at": "2026-12-14T05:33:30Z",
       "updated_at": "2026-12-14T05:33:30Z"
     },
+    "song_e22922d580": {
+      "song_id": "song_e22922d580",
+      "canonical_key": "約束の絆||妖夢討伐隊栗山未来cv種田梨沙名瀬美月cv茅原実里新堂愛cv山岡ゆり",
+      "title_canonical": "約束の絆",
+      "original_artist": "妖夢討伐隊[栗山未来(CV.種田梨沙)、名瀬美月(CV.茅原実里)、新堂愛(CV.山岡ゆり)]",
+      "aliases": [
+        "約束の絆",
+        "フューチャースター",
+        "妖夢討伐隊[栗山未来(CV.種田梨沙)、名瀬美月(CV.茅原実里)、新堂愛(CV.山岡ゆり)]",
+        "Future Star",
+        "miComet"
+      ],
+      "performance_count": 1,
+      "first_seen_at": "2026-12-14T18:23:04Z",
+      "updated_at": "2026-12-14T18:23:04Z"
+    },
     "song_e230ebf82a": {
       "song_id": "song_e230ebf82a",
       "canonical_key": "キュートなカノジョ||syudou",
@@ -116780,7 +116931,7 @@
       "aliases": [
         "不明 (未確認)"
       ],
-      "performance_count": 17,
+      "performance_count": 13,
       "first_seen_at": "2026-12-14T05:33:30Z",
       "updated_at": "2026-12-14T05:33:30Z"
     },
@@ -116891,6 +117042,20 @@
       "performance_count": 1,
       "first_seen_at": "2026-12-14T12:06:29Z",
       "updated_at": "2026-12-14T12:06:29Z"
+    },
+    "song_e3991a8ac5": {
+      "song_id": "song_e3991a8ac5",
+      "canonical_key": "overdosetowa||なとり",
+      "title_canonical": "Overdose (Towa)",
+      "original_artist": "なとり",
+      "aliases": [
+        "Overdose (Towa)",
+        "角巻わため 演唱曲(待確認)",
+        "なとり"
+      ],
+      "performance_count": 1,
+      "first_seen_at": "2026-12-14T18:23:04Z",
+      "updated_at": "2026-12-14T18:23:04Z"
     },
     "song_e39a6306e6": {
       "song_id": "song_e39a6306e6",
@@ -118344,6 +118509,20 @@
       "performance_count": 1,
       "first_seen_at": "2026-12-14T12:06:29Z",
       "updated_at": "2026-12-14T12:06:29Z"
+    },
+    "song_e6cf457dc0": {
+      "song_id": "song_e6cf457dc0",
+      "canonical_key": "gilagila||awich",
+      "title_canonical": "GILA GILA",
+      "original_artist": "Awich",
+      "aliases": [
+        "GILA GILA",
+        "不明 (未確認)",
+        "Awich"
+      ],
+      "performance_count": 1,
+      "first_seen_at": "2026-12-14T18:23:04Z",
+      "updated_at": "2026-12-14T18:23:04Z"
     },
     "song_e6d13da20b": {
       "song_id": "song_e6d13da20b",
@@ -127222,6 +127401,20 @@
       "first_seen_at": "2026-12-13T14:50:16Z",
       "updated_at": "2026-12-14T12:06:29Z"
     },
+    "song_f8d5bd0f2d": {
+      "song_id": "song_f8d5bd0f2d",
+      "canonical_key": "yourealreadydead||myfirststory",
+      "title_canonical": "You're already dead",
+      "original_artist": "MY FIRST STORY",
+      "aliases": [
+        "You're already dead",
+        "演出曲目 8(待確認)",
+        "MY FIRST STORY"
+      ],
+      "performance_count": 1,
+      "first_seen_at": "2026-12-14T18:23:04Z",
+      "updated_at": "2026-12-14T18:23:04Z"
+    },
     "song_f8d69f96bc": {
       "song_id": "song_f8d69f96bc",
       "canonical_key": "明日も||shishamo",
@@ -128096,7 +128289,7 @@
         "Cherry Cherry Bomb",
         "ちぇりちぇりぼむ"
       ],
-      "performance_count": 1,
+      "performance_count": 0,
       "first_seen_at": "2026-12-14T12:06:29Z",
       "updated_at": "2026-12-14T12:06:29Z"
     },

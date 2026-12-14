@@ -14,8 +14,9 @@
   "setlist_source": "gemini_reconstructed",
   "participants": [
     "Mori Calliope",
-    "FUWAMOCO",
+    "Nerissa Ravencroft",
     "Hakos Baelz",
+    "角巻わため",
     "Lotus Juice"
   ],
   "stream_summary_zh_tw": "Mori Calliope 的 3D 演唱會「J-RAP in JIGOKU!」兼新 3D 模型公開直播，邀請了 FUWAMOCO、Hakos Baelz 與 Lotus Juice 擔任來賓，演唱了〈よふかしのうた〉、〈It's Going Down Now〉與〈Super Shooter〉等 8 首曲目。",
@@ -42,19 +43,19 @@
     },
     {
       "track_index": 2,
-      "song_id": "song_e361af800d",
+      "song_id": "song_46408023f8",
       "start_seconds": 620,
       "end_seconds": 1060,
       "end_confidence": "estimated",
       "auto_skip_eligible": true,
       "title_raw": "不明 (未確認)",
-      "title_canonical": "不明 (未確認)",
-      "original_artist": null,
+      "title_canonical": "まつり",
+      "original_artist": "藤井 風",
       "singers": [
         "Mori Calliope",
-        "FUWAMOCO"
+        "Nerissa Ravencroft"
       ],
-      "version_note": "與 FUWAMOCO 合唱曲，字幕片段含「No more」，曲名待確認",
+      "version_note": null,
       "clips": []
     },
     {
@@ -75,31 +76,32 @@
     },
     {
       "track_index": 4,
-      "song_id": "song_e361af800d",
+      "song_id": "song_be48625798",
       "start_seconds": 1696,
       "end_seconds": 2095,
       "end_confidence": "estimated",
       "auto_skip_eligible": true,
       "title_raw": "不明 (未確認)",
-      "title_canonical": "不明 (未確認)",
-      "original_artist": null,
+      "title_canonical": "Femme Fatale",
+      "original_artist": "ヒプノシスマイク -D.R.B- (中王区 言の葉党)",
       "singers": [
         "Mori Calliope",
-        "Hakos Baelz"
+        "Hakos Baelz",
+        "角巻わため"
       ],
-      "version_note": "與 Hakos Baelz 合唱曲，曲名待確認",
+      "version_note": null,
       "clips": []
     },
     {
       "track_index": 5,
-      "song_id": "song_e361af800d",
+      "song_id": "song_e6cf457dc0",
       "start_seconds": 2356,
       "end_seconds": 2610,
       "end_confidence": "estimated",
       "auto_skip_eligible": true,
       "title_raw": "不明 (未確認)",
-      "title_canonical": "不明 (未確認)",
-      "original_artist": null,
+      "title_canonical": "GILA GILA",
+      "original_artist": "Awich",
       "singers": [
         "Mori Calliope"
       ],
@@ -108,14 +110,14 @@
     },
     {
       "track_index": 6,
-      "song_id": "song_e361af800d",
+      "song_id": "song_250ae92b12",
       "start_seconds": 2745,
       "end_seconds": 3075,
       "end_confidence": "estimated",
       "auto_skip_eligible": true,
       "title_raw": "不明 (未確認)",
-      "title_canonical": "不明 (未確認)",
-      "original_artist": null,
+      "title_canonical": "miss you",
+      "original_artist": "m-flo loves melody. & 山本領平",
       "singers": [
         "Mori Calliope"
       ],

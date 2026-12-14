@@ -13,18 +13,17 @@
   "verification_status": "partial_setlist",
   "setlist_source": "gemini_reconstructed",
   "participants": [
-    "Shishiro Botan",
-    "Tokino Sora",
+    "獅白ぼたん",
     "Vestia Zeta",
     "Pavolia Reine",
     "Nerissa Ravencroft",
-    "Tsunomaki Watame",
-    "Isaki Riona",
-    "Usada Pekora",
-    "Himemori Luna",
-    "Momosuzu Nene",
-    "Omaru Polka",
-    "Yukihana Lamy"
+    "角巻わため",
+    "響咲リオナ",
+    "兎田ぺこら",
+    "姫森ルーナ",
+    "桃鈴ねね",
+    "尾丸ポルカ",
+    "雪花ラミィ"
   ],
   "stream_summary_zh_tw": "獅白ぼたん 2026 年生日紀念 3D 演唱會《Stray&Stay》。她以動漫歌曲與賽博龐克電音視覺為主軸，邀請多位 hololive 成員擔任來賓合唱《逆光のフリューゲル》、《Crystal fall》、《crossing field》等曲目，在 MC 中與五期生夥伴公布生日周邊、首張專輯《BOTAN.EXE》及 2027 年特別企劃等重大消息，並首度演唱新曲《Stray&Stay》與 NePoLaBo 合唱《X-BRAVERS》。",
   "track_count": 10,
@@ -75,7 +74,11 @@
       "title_raw": "UNDEAD",
       "title_canonical": "UNDEAD",
       "original_artist": "YOASOBI",
-      "singers": [],
+      "singers": [
+        "獅白ぼたん",
+        "Vestia Zeta",
+        "Pavolia Reine"
+      ],
       "version_note": null,
       "clips": []
     },
@@ -106,7 +109,10 @@
       "title_raw": "君の知らない物語",
       "title_canonical": "君の知らない物語",
       "original_artist": "supercell",
-      "singers": [],
+      "singers": [
+        "獅白ぼたん",
+        "角巻わため"
+      ],
       "version_note": null,
       "clips": []
     },

@@ -13,11 +13,11 @@
   "verification_status": "verified_setlist",
   "setlist_source": "gemini_reconstructed",
   "participants": [
-    "Hakui Koyori",
-    "AZKi",
-    "Tokoyami Towa",
+    "博衣こより",
     "Kobo Kanaeru",
-    "Koganei Niko"
+    "虎金妃笑虎",
+    "AZKi",
+    "常闇トワ"
   ],
   "stream_summary_zh_tw": "博衣こより主辦的秋季全生3D不插電演唱會，邀請AZKi、常闇トワ、Kobo Kanaeru與虎金妃笑虎共同演出，由鋼琴師うぃんぐ現場伴奏。演出包含開場曲、四組雙人合唱、五首成員原創曲洗牌組曲及全員合唱，中段並正式發表首場個人演唱會與第二張專輯等重大告知。",
   "track_count": 11,
@@ -122,8 +122,7 @@
       "title_canonical": "いのち(2024 ver.)",
       "original_artist": "AZKi",
       "singers": [
-        "AZKi",
-        "Koganei Niko"
+        "博衣こより"
       ],
       "version_note": "原創曲洗牌組曲第1首",
       "clips": []
@@ -139,8 +138,7 @@
       "title_canonical": "星炎",
       "original_artist": "虎金妃笑虎",
       "singers": [
-        "Koganei Niko",
-        "Tokoyami Towa"
+        "博衣こより"
       ],
       "version_note": "原創曲洗牌組曲第2首",
       "clips": []
@@ -155,8 +153,10 @@
       "title_raw": "サンビタリア",
       "title_canonical": "サンビタリア",
       "original_artist": "常闇トワ",
-      "singers": [],
-      "version_note": "原創曲洗牌組曲第3首，無法從字幕確認確切合唱搭檔",
+      "singers": [
+        "博衣こより"
+      ],
+      "version_note": null,
       "clips": []
     },
     {
@@ -186,8 +186,10 @@
       "title_raw": "ピンクになっちゃえ",
       "title_canonical": "ピンクになっちゃえ",
       "original_artist": "博衣こより",
-      "singers": [],
-      "version_note": "原創曲洗牌組曲第5首，當日公開新曲，無法確認實際合唱人數",
+      "singers": [
+        "博衣こより"
+      ],
+      "version_note": null,
       "clips": [
         {
           "clip_video_id": "JE3RENwsx3A",

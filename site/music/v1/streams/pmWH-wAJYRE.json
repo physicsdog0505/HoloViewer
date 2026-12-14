@@ -13,15 +13,15 @@
   "verification_status": "verified_setlist",
   "setlist_source": "gemini_reconstructed",
   "participants": [
-    "Tokoyami Towa",
-    "Natsuiro Matsuri",
-    "Takane Lui",
+    "常闇トワ",
     "IRyS",
-    "Otonose Kanade",
-    "Mori Calliope",
-    "Rindo Chihaya",
+    "輪堂千速",
     "AZKi",
-    "Nekota Tsuna"
+    "音乃瀬奏",
+    "夏色まつり",
+    "Nekota Tsuna",
+    "鷹嶺ルイ",
+    "Mori Calliope"
   ],
   "stream_summary_zh_tw": "常闇永遠活動六週年紀念 3D LIVE「ROCK Festa !!!」，以搖滾音樂節為主題呈現十一首演出，前半段由常闇永遠獨唱揭開序幕，中段邀請夏色祭、鷹嶺露依、IRyS、音乃瀨奏、Mori Calliope、輪堂千速、AZKi 與貓汰月奈等嘉賓接力合唱，壓軸獻唱動畫《勇者パーティーを追い出された器用貧乏》主題曲〈シルベ〉並公開單曲與週年紀念周邊消息。",
   "track_count": 11,
@@ -71,7 +71,10 @@
       "title_raw": "絆ノ奇跡 / MAN WITH A MISSION × milet",
       "title_canonical": "絆ノ奇跡",
       "original_artist": "MAN WITH A MISSION × milet",
-      "singers": [],
+      "singers": [
+        "常闇トワ",
+        "IRyS"
+      ],
       "version_note": null,
       "clips": []
     },
@@ -85,7 +88,10 @@
       "title_raw": "ブルーアンバー / back number",
       "title_canonical": "ブルーアンバー",
       "original_artist": "back number",
-      "singers": [],
+      "singers": [
+        "常闇トワ",
+        "輪堂千速"
+      ],
       "version_note": null,
       "clips": []
     },
@@ -99,7 +105,10 @@
       "title_raw": "蝶々結び / Aimer",
       "title_canonical": "蝶々結び",
       "original_artist": "Aimer",
-      "singers": [],
+      "singers": [
+        "常闇トワ",
+        "AZKi"
+      ],
       "version_note": null,
       "clips": []
     },
@@ -113,7 +122,10 @@
       "title_raw": "花になって / 緑黄色社会",
       "title_canonical": "花になって",
       "original_artist": "緑黄色社会",
-      "singers": [],
+      "singers": [
+        "常闇トワ",
+        "音乃瀬奏"
+      ],
       "version_note": null,
       "clips": []
     },
@@ -127,7 +139,10 @@
       "title_raw": "ドライフラワー / 優里",
       "title_canonical": "ドライフラワー",
       "original_artist": "優里",
-      "singers": [],
+      "singers": [
+        "常闇トワ",
+        "夏色まつり"
+      ],
       "version_note": null,
       "clips": []
     },
@@ -158,7 +173,10 @@
       "title_raw": "第ゼロ感 / 10-FEET",
       "title_canonical": "第ゼロ感",
       "original_artist": "10-FEET",
-      "singers": [],
+      "singers": [
+        "常闇トワ",
+        "鷹嶺ルイ"
+      ],
       "version_note": null,
       "clips": []
     },
@@ -172,7 +190,10 @@
       "title_raw": "夢幻 / MY FIRST STORY × HYDE",
       "title_canonical": "夢幻",
       "original_artist": "MY FIRST STORY × HYDE",
-      "singers": [],
+      "singers": [
+        "常闇トワ",
+        "Mori Calliope"
+      ],
       "version_note": null,
       "clips": []
     },

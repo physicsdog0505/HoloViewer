@@ -13,11 +13,12 @@
   "verification_status": "verified_setlist",
   "setlist_source": "gemini_reconstructed",
   "participants": [
-    "Natsuiro Matsuri",
-    "Houshou Marine",
-    "Isaki Riona",
-    "Momosuzu Nene",
-    "Tokoyami Towa",
+    "夏色まつり",
+    "宝鐘マリン",
+    "響咲リオナ",
+    "桃鈴ねね",
+    "常闇トワ",
+    "Hakos Baelz",
     "Mori Calliope"
   ],
   "stream_summary_zh_tw": "本場為夏色まつり舉辦的「古神曲」主題 3D 誕生日紀念演唱會，邀請宝鐘マリン、響咲リオナ、桃鈴ねね、常闇トワ與 Mori Calliope 等來賓輪番合唱多首經典 Niconico、東方與動畫名曲，並首度公開個人新原創曲與生日紀念周邊、新 Logo 等多項告知。",
@@ -67,8 +68,7 @@
       "title_canonical": "めうめうぺったんたん！！",
       "original_artist": "日向美ビタースイーツ♪",
       "singers": [
-        "Natsuiro Matsuri",
-        "Houshou Marine"
+        "夏色まつり"
       ],
       "version_note": "事前収録",
       "clips": []
@@ -135,7 +135,10 @@
       "title_raw": "男女",
       "title_canonical": "男女",
       "original_artist": "太郎",
-      "singers": [],
+      "singers": [
+        "夏色まつり",
+        "Hakos Baelz"
+      ],
       "version_note": null,
       "clips": []
     },

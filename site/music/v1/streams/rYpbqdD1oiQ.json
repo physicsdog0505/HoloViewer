@@ -13,18 +13,18 @@
   "verification_status": "verified_setlist",
   "setlist_source": "gemini_reconstructed",
   "participants": [
-    "Nekomata Okayu",
-    "Nakiri Ayame",
-    "Rindo Chihaya",
-    "Himemori Luna",
-    "Tsunomaki Watame",
+    "猫又おかゆ",
+    "百鬼あやめ",
+    "輪堂千速",
+    "角巻わため",
+    "姫森ルーナ",
     "Ninomae Ina'nis",
-    "Todoroki Hajime",
-    "La+ Darknesss",
-    "Oozora Subaru",
-    "Shirakami Fubuki",
-    "Ookami Mio",
-    "Inugami Korone"
+    "轟はじめ",
+    "ラプラス・ダークネス",
+    "大空スバル",
+    "白上フブキ",
+    "大神ミオ",
+    "戌神ころね"
   ],
   "stream_summary_zh_tw": "本場為貓又小粥 2026 生日紀念 3D Live，共演出 12 首曲目，邀請百鬼綾目、角卷綿芽、姬森璐娜、轟一、大空昴及 hololive GAMERS 等多位嘉賓合唱，最後以新原創曲〈ノンデリシャス〉壓軸。",
   "track_count": 12,
@@ -91,7 +91,10 @@
       "title_raw": "祝福のメシアとアイの塔",
       "title_canonical": "祝福のメシアとアイの塔",
       "original_artist": "ひとしずく×やま△",
-      "singers": [],
+      "singers": [
+        "猫又おかゆ",
+        "輪堂千速"
+      ],
       "version_note": null,
       "clips": []
     },
@@ -123,7 +126,10 @@
       "title_raw": "ダーリン",
       "title_canonical": "ダーリン",
       "original_artist": "MARETU",
-      "singers": [],
+      "singers": [
+        "猫又おかゆ",
+        "Ninomae Ina'nis"
+      ],
       "version_note": null,
       "clips": []
     },
@@ -146,15 +152,18 @@
     },
     {
       "track_index": 8,
-      "song_id": "song_2f8e07f2e0",
+      "song_id": "song_52c04310a7",
       "start_seconds": 1765,
       "end_seconds": 1970,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
       "title_raw": "僕らはみんな意味不明",
-      "title_canonical": "僕らはみんな意味不明",
+      "title_canonical": "ぼくらはみんな意味不明",
       "original_artist": "ピノキオピー",
-      "singers": [],
+      "singers": [
+        "猫又おかゆ",
+        "ラプラス・ダークネス"
+      ],
       "version_note": null,
       "clips": []
     },

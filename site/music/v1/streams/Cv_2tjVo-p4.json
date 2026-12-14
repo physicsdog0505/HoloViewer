@@ -13,8 +13,14 @@
   "verification_status": "partial_setlist",
   "setlist_source": "gemini_reconstructed",
   "participants": [
-    "Sakura Miko",
-    "Hoshimachi Suisei"
+    "さくらみこ",
+    "大神ミオ",
+    "大空スバル",
+    "白銀ノエル",
+    "不知火フレア",
+    "尾丸ポルカ",
+    "宝鐘マリン",
+    "星街すいせい"
   ],
   "stream_summary_zh_tw": "櫻巫女 2022 年生日 3D 紀念演唱會「BIRTHDAY PARTY 4th Virtual3DLive !!」，包含個人單曲與來賓共演橋段（星街彗星等），中後段發表生日紀念週邊並換上新髮型與新服裝演出〈ファンサ〉與〈サクラカゼ〉。",
   "track_count": 12,
@@ -64,7 +70,11 @@
       "title_raw": "神のまにまに",
       "title_canonical": "神のまにまに",
       "original_artist": "れるりり",
-      "singers": [],
+      "singers": [
+        "さくらみこ",
+        "大神ミオ",
+        "大空スバル"
+      ],
       "version_note": "來賓共演橋段（無法僅憑音訊確認全數來賓名單）",
       "clips": []
     },
@@ -78,7 +88,10 @@
       "title_raw": "寝・逃・げでリセット！",
       "title_canonical": "寝・逃・げでリセット！",
       "original_artist": "柊つかさ (CV: 福原香織)",
-      "singers": [],
+      "singers": [
+        "さくらみこ",
+        "白銀ノエル"
+      ],
       "version_note": "來賓共演橋段（無法僅憑音訊確認演唱者）",
       "clips": []
     },
@@ -92,7 +105,10 @@
       "title_raw": "フォニイ",
       "title_canonical": "フォニイ",
       "original_artist": "ツミキ",
-      "singers": [],
+      "singers": [
+        "さくらみこ",
+        "不知火フレア"
+      ],
       "version_note": "來賓橋段（無法僅憑音訊確認演唱者）",
       "clips": []
     },
@@ -106,34 +122,41 @@
       "title_raw": "みこちがやってきたぞっ",
       "title_canonical": "みこちがやってきたぞっ",
       "original_artist": "GYARI (ココアシガレットP) / さくらみこ",
-      "singers": [],
+      "singers": [
+        "さくらみこ",
+        "不知火フレア",
+        "尾丸ポルカ"
+      ],
       "version_note": "改編自〈アカリがやってきたぞっ〉",
       "clips": []
     },
     {
       "track_index": 7,
-      "song_id": "song_b9b5c7e93a",
+      "song_id": "song_7e8a1ddad4",
       "start_seconds": 1824,
       "end_seconds": 2005,
       "end_confidence": "estimated",
       "auto_skip_eligible": true,
       "title_raw": "キャッチ・ミー（30:24–33:25 不明曲）",
-      "title_canonical": "不明曲目（30:24–33:25）",
-      "original_artist": null,
-      "singers": [],
-      "version_note": "來賓共演橋段（曲名與演唱者未完全確認）",
+      "title_canonical": "Catch You Catch Me",
+      "original_artist": "日向めぐみ",
+      "singers": [
+        "さくらみこ",
+        "宝鐘マリン"
+      ],
+      "version_note": null,
       "clips": []
     },
     {
       "track_index": 8,
-      "song_id": "song_1377b249f8",
+      "song_id": "song_e22922d580",
       "start_seconds": 2041,
       "end_seconds": 2305,
       "end_confidence": "verified",
       "auto_skip_eligible": true,
       "title_raw": "フューチャースター",
-      "title_canonical": "フューチャースター",
-      "original_artist": null,
+      "title_canonical": "約束の絆",
+      "original_artist": "妖夢討伐隊[栗山未来(CV.種田梨沙)、名瀬美月(CV.茅原実里)、新堂愛(CV.山岡ゆり)]",
       "singers": [
         "Sakura Miko",
         "Hoshimachi Suisei"

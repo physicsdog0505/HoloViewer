@@ -12,7 +12,16 @@
   "type_bucket": "3d_live",
   "verification_status": "verified_setlist",
   "setlist_source": "gemini_reconstructed",
-  "participants": [],
+  "participants": [
+    "白銀ノエル",
+    "角巻わため",
+    "百鬼あやめ",
+    "大空スバル",
+    "雪花ラミィ",
+    "不知火フレア",
+    "兎田ぺこら",
+    "宝鐘マリン"
+  ],
   "stream_summary_zh_tw": "白銀諾艾爾於 2025 年 11 月 24 日舉辦的生日 3D Live「睡夢 - suimu -」，以睡眠與夢境為主題，結合多套造型變換與新月、小船等奇幻舞台演出。全場共演唱 11 首歌曲，邀請角卷綿芽、百鬼綾目、雪花菈米、大空昴、不知火芙蕾雅、兔田佩克拉與寶鐘瑪琳等夥伴同台合唱，並於壓軸帶來大分縣知事祝賀影片及觀光大使主題新曲首演。",
   "track_count": 11,
   "playable_track_count": 11,
@@ -200,10 +209,7 @@
       "title_canonical": "VAVAVA！バーチャル大分",
       "original_artist": "白銀ノエル",
       "singers": [
-        "Shirogane Noel",
-        "Houshou Marine",
-        "Shiranui Flare",
-        "Usada Pekora"
+        "白銀ノエル"
       ],
       "version_note": null,
       "clips": []

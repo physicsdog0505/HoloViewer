@@ -14,9 +14,10 @@
   "setlist_source": "gemini_reconstructed",
   "participants": [
     "IRyS",
-    "Nerissa Ravencroft",
+    "IRyS)",
+    "Hakos Baelz",
     "Koseki Bijou",
-    "Hakos Baelz"
+    "Nerissa Ravencroft"
   ],
   "stream_summary_zh_tw": "IRyS 為慶祝五週年舉辦的 3D 卡拉 OK 連動歌回，邀請 Nerissa Ravencroft、Koseki Bijou 與 Hakos Baelz 共同登場歡唱多首經典動畫、遊戲與 J-POP 曲目（包含〈INVOKE〉、〈Sincerely〉、〈One Last Kiss〉、〈ロキ〉、〈恋〉、〈可愛くてごめん〉等），中段發表五週年紀念周邊商品，並於安可獨唱〈again〉（其餘成員挑戰不開口合唱）；歌單中有兩首日語曲目因僅有英文自動字幕而無法完全確認確切歌名。",
   "track_count": 16,
@@ -35,10 +36,7 @@
       "title_canonical": "INVOKE -インヴォーク-",
       "original_artist": "T.M.Revolution",
       "singers": [
-        "IRyS",
-        "Koseki Bijou",
-        "Hakos Baelz",
-        "Nerissa Ravencroft"
+        "IRyS"
       ],
       "version_note": null,
       "clips": []
@@ -54,10 +52,7 @@
       "title_canonical": "Pursuing My True Self",
       "original_artist": "平田志穂子",
       "singers": [
-        "Koseki Bijou",
-        "IRyS",
-        "Hakos Baelz",
-        "Nerissa Ravencroft"
+        "IRyS"
       ],
       "version_note": null,
       "clips": []
@@ -73,29 +68,23 @@
       "title_canonical": "DADDY ! DADDY ! DO ! feat. 鈴木愛理",
       "original_artist": "鈴木雅之",
       "singers": [
-        "IRyS",
-        "Hakos Baelz",
-        "Koseki Bijou",
-        "Nerissa Ravencroft"
+        "IRyS"
       ],
       "version_note": null,
       "clips": []
     },
     {
       "track_index": 4,
-      "song_id": "song_7e35482143",
+      "song_id": "song_82a0f90588",
       "start_seconds": 1450,
       "end_seconds": 1710,
       "end_confidence": "estimated",
       "auto_skip_eligible": true,
       "title_raw": "Shojo anime song (title unverified)",
-      "title_canonical": "Unknown Shojo Anime Song",
-      "original_artist": "Unknown",
+      "title_canonical": "オレンジ ~とらドラ!より~",
+      "original_artist": "小桃音まい",
       "singers": [
-        "Nerissa Ravencroft",
-        "IRyS",
-        "Hakos Baelz",
-        "Koseki Bijou"
+        "IRyS"
       ],
       "version_note": "字幕僅提供英文轉錄，無法確認確切日語曲名",
       "clips": []
@@ -111,10 +100,7 @@
       "title_canonical": "Sincerely",
       "original_artist": "TRUE",
       "singers": [
-        "Koseki Bijou",
-        "IRyS",
-        "Nerissa Ravencroft",
-        "Hakos Baelz"
+        "IRyS"
       ],
       "version_note": null,
       "clips": []
@@ -131,9 +117,7 @@
       "original_artist": "TWO-MIX",
       "singers": [
         "IRyS",
-        "Hakos Baelz",
-        "Koseki Bijou",
-        "Nerissa Ravencroft"
+        "IRyS)"
       ],
       "version_note": null,
       "clips": []
@@ -150,9 +134,7 @@
       "original_artist": "宇多田ヒカル",
       "singers": [
         "IRyS",
-        "Nerissa Ravencroft",
-        "Hakos Baelz",
-        "Koseki Bijou"
+        "IRyS)"
       ],
       "version_note": null,
       "clips": []
@@ -187,10 +169,8 @@
       "title_canonical": "ロキ",
       "original_artist": "みきとP feat. 鏡音リン",
       "singers": [
-        "Hakos Baelz",
         "IRyS",
-        "Koseki Bijou",
-        "Nerissa Ravencroft"
+        "Hakos Baelz"
       ],
       "version_note": null,
       "clips": []
@@ -239,10 +219,8 @@
       "title_canonical": "恋",
       "original_artist": "星野源",
       "singers": [
-        "Hakos Baelz",
         "IRyS",
-        "Koseki Bijou",
-        "Nerissa Ravencroft"
+        "Hakos Baelz"
       ],
       "version_note": null,
       "clips": []
@@ -258,10 +236,7 @@
       "title_canonical": "輪舞-revolution",
       "original_artist": "奥井雅美",
       "singers": [
-        "IRyS",
-        "Koseki Bijou",
-        "Hakos Baelz",
-        "Nerissa Ravencroft"
+        "IRyS"
       ],
       "version_note": null,
       "clips": []
@@ -287,19 +262,17 @@
     },
     {
       "track_index": 14,
-      "song_id": "song_e0164fbd4e",
+      "song_id": "song_474084fb1a",
       "start_seconds": 5924,
       "end_seconds": 6140,
       "end_confidence": "estimated",
       "auto_skip_eligible": true,
       "title_raw": "Anime song (title unverified)",
-      "title_canonical": "Unknown Anime Song",
-      "original_artist": "Unknown",
+      "title_canonical": "Believe",
+      "original_artist": "玉置成実",
       "singers": [
         "IRyS",
-        "Hakos Baelz",
-        "Koseki Bijou",
-        "Nerissa Ravencroft"
+        "Hakos Baelz"
       ],
       "version_note": "字幕僅提供英文轉錄，無法確認確切日語曲名",
       "clips": []
@@ -334,9 +307,10 @@
       "title_canonical": "again",
       "original_artist": "YUI",
       "singers": [
-        "IRyS"
+        "IRyS",
+        "Hakos Baelz"
       ],
-      "version_note": "安可獨唱（來賓挑戰忍住不開口合唱）",
+      "version_note": null,
       "clips": []
     }
   ],

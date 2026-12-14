@@ -1,7 +1,7 @@
 {
   "schema_version": "holodocchi.music.static.v1",
-  "generated_at": "2026-12-14T13:41:53Z",
-  "song_count": 7504,
+  "generated_at": "2026-12-14T18:23:04Z",
+  "song_count": 7503,
   "songs": [
     {
       "song_id": "song_5a2c63ecbb",
@@ -9429,6 +9429,51 @@
       ]
     },
     {
+      "song_id": "song_2fbbf3336f",
+      "title_canonical": "深い森",
+      "original_artist": "Do As Infinity",
+      "aliases": [
+        "深い森",
+        "Do As Infinity - 深い森",
+        "Do As Infinity",
+        "Fukai Mori",
+        "深邃森林",
+        "犬夜叉",
+        "04. 深い森",
+        "大無限樂團",
+        "深い森 / Do As Infinity",
+        "ふかいもり",
+        "Deep Forest",
+        "Inuyasha",
+        "幽深的森林",
+        "Fukai Mori / 深い森",
+        "Do As Infinity - Fukai Mori",
+        "犬夜叉 ED2",
+        "OST Inuyasha ~ Fukai Mori ♪",
+        "Sky"
+      ],
+      "performance_count": 42,
+      "channels": [
+        "AZKi",
+        "Airani Iofifteen",
+        "Amane Kanata",
+        "Ayunda Risu",
+        "Elizabeth Rose Bloodflame",
+        "Hakos Baelz",
+        "IRyS",
+        "Koganei Niko",
+        "Moona Hoshinova",
+        "Mori Calliope",
+        "Murasaki Shion",
+        "Ookami Mio",
+        "Rindo Chihaya",
+        "Shiranui Flare",
+        "Todoroki Hajime",
+        "Tsunomaki Watame",
+        "Yuzuki Choco"
+      ]
+    },
+    {
       "song_id": "song_63799ee32e",
       "title_canonical": "花の塔",
       "original_artist": "さユり",
@@ -9701,50 +9746,6 @@
         "Sakura Miko",
         "Tsunomaki Watame",
         "Usada Pekora"
-      ]
-    },
-    {
-      "song_id": "song_2fbbf3336f",
-      "title_canonical": "深い森",
-      "original_artist": "Do As Infinity",
-      "aliases": [
-        "深い森",
-        "Do As Infinity - 深い森",
-        "Do As Infinity",
-        "Fukai Mori",
-        "深邃森林",
-        "犬夜叉",
-        "04. 深い森",
-        "大無限樂團",
-        "深い森 / Do As Infinity",
-        "ふかいもり",
-        "Deep Forest",
-        "Inuyasha",
-        "幽深的森林",
-        "Fukai Mori / 深い森",
-        "Do As Infinity - Fukai Mori",
-        "犬夜叉 ED2",
-        "OST Inuyasha ~ Fukai Mori ♪"
-      ],
-      "performance_count": 41,
-      "channels": [
-        "AZKi",
-        "Airani Iofifteen",
-        "Amane Kanata",
-        "Ayunda Risu",
-        "Elizabeth Rose Bloodflame",
-        "Hakos Baelz",
-        "IRyS",
-        "Koganei Niko",
-        "Moona Hoshinova",
-        "Mori Calliope",
-        "Murasaki Shion",
-        "Ookami Mio",
-        "Rindo Chihaya",
-        "Shiranui Flare",
-        "Todoroki Hajime",
-        "Tsunomaki Watame",
-        "Yuzuki Choco"
       ]
     },
     {
@@ -12439,6 +12440,56 @@
       ]
     },
     {
+      "song_id": "song_457d5ebd00",
+      "title_canonical": "はじめてのチュウ",
+      "original_artist": "あんしんパパ",
+      "aliases": [
+        "はじめてのチュウ",
+        "あんしんパパ - はじめてのチュウ",
+        "あんしんパパ",
+        "Hajimete no Chuu",
+        "My First Kiss",
+        "奇天烈大百科",
+        "はじめてのチュウ / あんしんパパ",
+        "第一次的親吻",
+        "初めて之吻",
+        "キテレツ大百科",
+        "初吻",
+        "キテレツ大百科 ED",
+        "はじめてのちゅう",
+        "初次的親吻",
+        "1. Hajimete No Chu",
+        "12. Hajimete no Chuu (Anshin Papa)",
+        "初めてのチュウ",
+        "Anshin Papa",
+        "第一次的吻",
+        "はじめてのチュウ(Hajimete no Chuu) / あんしんパパ(Anshin Papa)",
+        "初次親吻",
+        "奇天烈大百科片尾曲",
+        "Loving You"
+      ],
+      "performance_count": 32,
+      "channels": [
+        "Akai Haato",
+        "Aki Rosenthal",
+        "Ayunda Risu",
+        "Fuwawa Abyssgard / Mococo Abyssgard",
+        "Hakos Baelz",
+        "Hakui Koyori",
+        "Himemori Luna",
+        "Houshou Marine",
+        "IRyS",
+        "Inugami Korone",
+        "Kureiji Ollie",
+        "Minato Aqua",
+        "Mori Calliope",
+        "Nanashi Mumei",
+        "Natsuiro Matsuri",
+        "Usada Pekora",
+        "Watson Amelia"
+      ]
+    },
+    {
       "song_id": "song_a400f0d541",
       "title_canonical": "Everything",
       "original_artist": "MISIA",
@@ -12644,54 +12695,6 @@
         "Sakura Miko",
         "Tsunomaki Watame",
         "Usada Pekora"
-      ]
-    },
-    {
-      "song_id": "song_457d5ebd00",
-      "title_canonical": "はじめてのチュウ",
-      "original_artist": "あんしんパパ",
-      "aliases": [
-        "はじめてのチュウ",
-        "あんしんパパ - はじめてのチュウ",
-        "あんしんパパ",
-        "Hajimete no Chuu",
-        "My First Kiss",
-        "奇天烈大百科",
-        "はじめてのチュウ / あんしんパパ",
-        "第一次的親吻",
-        "初めて之吻",
-        "キテレツ大百科",
-        "初吻",
-        "キテレツ大百科 ED",
-        "はじめてのちゅう",
-        "初次的親吻",
-        "1. Hajimete No Chu",
-        "12. Hajimete no Chuu (Anshin Papa)",
-        "初めてのチュウ",
-        "Anshin Papa",
-        "第一次的吻",
-        "はじめてのチュウ(Hajimete no Chuu) / あんしんパパ(Anshin Papa)",
-        "初次親吻",
-        "奇天烈大百科片尾曲"
-      ],
-      "performance_count": 31,
-      "channels": [
-        "Akai Haato",
-        "Aki Rosenthal",
-        "Ayunda Risu",
-        "Fuwawa Abyssgard / Mococo Abyssgard",
-        "Hakos Baelz",
-        "Hakui Koyori",
-        "Himemori Luna",
-        "Houshou Marine",
-        "IRyS",
-        "Inugami Korone",
-        "Kureiji Ollie",
-        "Minato Aqua",
-        "Nanashi Mumei",
-        "Natsuiro Matsuri",
-        "Usada Pekora",
-        "Watson Amelia"
       ]
     },
     {
@@ -21594,23 +21597,6 @@
       ]
     },
     {
-      "song_id": "song_e361af800d",
-      "title_canonical": "不明 (未確認)",
-      "original_artist": null,
-      "aliases": [
-        "不明 (未確認)"
-      ],
-      "performance_count": 17,
-      "channels": [
-        "Akai Haato",
-        "La+ Darknesss",
-        "Mori Calliope",
-        "Robocosan",
-        "Shirakami Fubuki",
-        "Takanashi Kiara"
-      ]
-    },
-    {
       "song_id": "song_ea82fe7be6",
       "title_canonical": "愛して愛して愛して",
       "original_artist": "きくお",
@@ -26557,6 +26543,23 @@
         "Hoshimachi Suisei",
         "IRyS",
         "hololive ホロライブ - VTuber Group"
+      ]
+    },
+    {
+      "song_id": "song_e361af800d",
+      "title_canonical": "不明 (未確認)",
+      "original_artist": null,
+      "aliases": [
+        "不明 (未確認)"
+      ],
+      "performance_count": 13,
+      "channels": [
+        "Akai Haato",
+        "La+ Darknesss",
+        "Mori Calliope",
+        "Robocosan",
+        "Shirakami Fubuki",
+        "Takanashi Kiara"
       ]
     },
     {
@@ -35174,6 +35177,32 @@
       ]
     },
     {
+      "song_id": "song_474084fb1a",
+      "title_canonical": "Believe",
+      "original_artist": "玉置成実",
+      "aliases": [
+        "Believe",
+        "玉置成実",
+        "ビリーヴ",
+        "Nami Tamaki",
+        "機動戦士ガンダムSEED",
+        "機動戰士鋼彈SEED",
+        "玉置成実 - Believe",
+        "機動戰士鋼彈 SEED",
+        "ビリーブ",
+        "鋼彈SEED",
+        "Anime song (title unverified)"
+      ],
+      "performance_count": 8,
+      "channels": [
+        "AZKi",
+        "IRyS",
+        "Isaki Riona",
+        "Tsunomaki Watame",
+        "Usada Pekora"
+      ]
+    },
+    {
       "song_id": "song_4b9debc950",
       "title_canonical": "未来カンパネラ",
       "original_artist": "AZKi",
@@ -35449,6 +35478,31 @@
         "Momosuzu Nene",
         "Otonose Kanade",
         "Shirogane Noel"
+      ]
+    },
+    {
+      "song_id": "song_5f5e3595c0",
+      "title_canonical": "チェリボム",
+      "original_artist": "SILENT SIREN",
+      "aliases": [
+        "チェリボム",
+        "チェリボム / SILENT SIREN",
+        "SILENT SIREN",
+        "Cherry Bomb",
+        "SILENT SIREN - チェリボム",
+        "櫻桃炸彈",
+        "ちぇりぼむ",
+        "チェリーボム",
+        "チェリチェリボム",
+        "Cherry Cherry Bomb",
+        "ちぇりちぇりぼむ"
+      ],
+      "performance_count": 8,
+      "channels": [
+        "Isaki Riona",
+        "Natsuiro Matsuri",
+        "Shirakami Fubuki",
+        "Yuzuki Choco"
       ]
     },
     {
@@ -38329,30 +38383,6 @@
       ]
     },
     {
-      "song_id": "song_474084fb1a",
-      "title_canonical": "Believe",
-      "original_artist": "玉置成実",
-      "aliases": [
-        "Believe",
-        "玉置成実",
-        "ビリーヴ",
-        "Nami Tamaki",
-        "機動戦士ガンダムSEED",
-        "機動戰士鋼彈SEED",
-        "玉置成実 - Believe",
-        "機動戰士鋼彈 SEED",
-        "ビリーブ",
-        "鋼彈SEED"
-      ],
-      "performance_count": 7,
-      "channels": [
-        "AZKi",
-        "Isaki Riona",
-        "Tsunomaki Watame",
-        "Usada Pekora"
-      ]
-    },
-    {
       "song_id": "song_474af72894",
       "title_canonical": "My will",
       "original_artist": "dream",
@@ -38621,27 +38651,6 @@
       "channels": [
         "La+ Darknesss",
         "Tokino Sora"
-      ]
-    },
-    {
-      "song_id": "song_5f5e3595c0",
-      "title_canonical": "チェリボム",
-      "original_artist": "SILENT SIREN",
-      "aliases": [
-        "チェリボム",
-        "チェリボム / SILENT SIREN",
-        "SILENT SIREN",
-        "Cherry Bomb",
-        "SILENT SIREN - チェリボム",
-        "櫻桃炸彈",
-        "ちぇりぼむ",
-        "チェリーボム"
-      ],
-      "performance_count": 7,
-      "channels": [
-        "Isaki Riona",
-        "Natsuiro Matsuri",
-        "Shirakami Fubuki"
       ]
     },
     {
@@ -48090,6 +48099,28 @@
       ]
     },
     {
+      "song_id": "song_84db1003f6",
+      "title_canonical": "Synchrogazer",
+      "original_artist": "水樹奈々",
+      "aliases": [
+        "Synchrogazer",
+        "Synchrogazer - 水樹奈々 (2012)",
+        "水樹奈々",
+        "シンクロゲイザー",
+        "水樹奈奈",
+        "Nana Mizuki",
+        "戰姬絕唱SYMPHOGEAR",
+        "戦姫絶唱シンフォギア",
+        "演出曲目 5(待確認)"
+      ],
+      "performance_count": 5,
+      "channels": [
+        "Ninomae Ina’nis",
+        "Shiranui Flare",
+        "Usada Pekora"
+      ]
+    },
+    {
       "song_id": "song_85697c196c",
       "title_canonical": "LETTER☆彡",
       "original_artist": "白上フブキ",
@@ -54163,27 +54194,6 @@
       "performance_count": 4,
       "channels": [
         "Tokino Sora"
-      ]
-    },
-    {
-      "song_id": "song_84db1003f6",
-      "title_canonical": "Synchrogazer",
-      "original_artist": "水樹奈々",
-      "aliases": [
-        "Synchrogazer",
-        "Synchrogazer - 水樹奈々 (2012)",
-        "水樹奈々",
-        "シンクロゲイザー",
-        "水樹奈奈",
-        "Nana Mizuki",
-        "戰姬絕唱SYMPHOGEAR",
-        "戦姫絶唱シンフォギア"
-      ],
-      "performance_count": 4,
-      "channels": [
-        "Ninomae Ina’nis",
-        "Shiranui Flare",
-        "Usada Pekora"
       ]
     },
     {
@@ -71707,6 +71717,24 @@
       ]
     },
     {
+      "song_id": "song_46408023f8",
+      "title_canonical": "まつり",
+      "original_artist": "藤井風",
+      "aliases": [
+        "まつり",
+        "MATSURI",
+        "藤井風",
+        "Fujii Kaze",
+        "不明 (未確認)",
+        "藤井 風"
+      ],
+      "performance_count": 2,
+      "channels": [
+        "Kureiji Ollie",
+        "Mori Calliope"
+      ]
+    },
+    {
       "song_id": "song_4691764640",
       "title_canonical": "Let It Go",
       "original_artist": "Idina Menzel",
@@ -79437,19 +79465,6 @@
       ]
     },
     {
-      "song_id": "song_ba5e98a901",
-      "title_canonical": "演出曲目 5（待確認）",
-      "original_artist": null,
-      "aliases": [
-        "演出曲目 5(待確認)"
-      ],
-      "performance_count": 2,
-      "channels": [
-        "Usada Pekora",
-        "hololive ホロライブ - VTuber Group"
-      ]
-    },
-    {
       "song_id": "song_bb24422d32",
       "title_canonical": "帝国少女",
       "original_artist": "R Sound Design feat. 初音ミク",
@@ -84691,6 +84706,20 @@
       ]
     },
     {
+      "song_id": "song_01a96d3682",
+      "title_canonical": "片羽",
+      "original_artist": "天音かなた",
+      "aliases": [
+        "片羽",
+        "演出曲目 5(待確認)",
+        "天音かなた"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "hololive ホロライブ - VTuber Group"
+      ]
+    },
+    {
       "song_id": "song_01b0613fb9",
       "title_canonical": "魔法",
       "original_artist": "Myuk",
@@ -88810,20 +88839,6 @@
       ]
     },
     {
-      "song_id": "song_1377b249f8",
-      "title_canonical": "フューチャースター",
-      "original_artist": null,
-      "aliases": [
-        "フューチャースター",
-        "Future Star",
-        "miComet"
-      ],
-      "performance_count": 1,
-      "channels": [
-        "Sakura Miko"
-      ]
-    },
-    {
       "song_id": "song_137d88f296",
       "title_canonical": "ホール・ニュー・ワールド",
       "original_artist": "石井一孝 & 麻生かほ里",
@@ -92600,18 +92615,6 @@
       ]
     },
     {
-      "song_id": "song_2457b7bd5e",
-      "title_canonical": "開場曲目（待確認）",
-      "original_artist": null,
-      "aliases": [
-        "開場曲目(待確認)"
-      ],
-      "performance_count": 1,
-      "channels": [
-        "Usada Pekora"
-      ]
-    },
-    {
       "song_id": "song_245af64d23",
       "title_canonical": "I",
       "original_artist": "BUMP OF CHICKEN",
@@ -92798,6 +92801,20 @@
       "performance_count": 1,
       "channels": [
         "Tokino Sora"
+      ]
+    },
+    {
+      "song_id": "song_250ae92b12",
+      "title_canonical": "miss you",
+      "original_artist": "m-flo loves melody. & 山本領平",
+      "aliases": [
+        "miss you",
+        "不明 (未確認)",
+        "m-flo loves melody. & 山本領平"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "Mori Calliope"
       ]
     },
     {
@@ -95126,19 +95143,6 @@
       ]
     },
     {
-      "song_id": "song_2f8e07f2e0",
-      "title_canonical": "僕らはみんな意味不明",
-      "original_artist": "ピノキオピー",
-      "aliases": [
-        "僕らはみんな意味不明",
-        "ピノキオピー"
-      ],
-      "performance_count": 1,
-      "channels": [
-        "Nekomata Okayu"
-      ]
-    },
-    {
       "song_id": "song_2f96024797",
       "title_canonical": "Wonder Tale",
       "original_artist": "田村ゆかり",
@@ -95545,18 +95549,6 @@
       "performance_count": 1,
       "channels": [
         "Inugami Korone"
-      ]
-    },
-    {
-      "song_id": "song_30bb402f30",
-      "title_canonical": "演出曲目 8（待確認）",
-      "original_artist": null,
-      "aliases": [
-        "演出曲目 8(待確認)"
-      ],
-      "performance_count": 1,
-      "channels": [
-        "Usada Pekora"
       ]
     },
     {
@@ -100455,21 +100447,6 @@
       ]
     },
     {
-      "song_id": "song_46408023f8",
-      "title_canonical": "まつり",
-      "original_artist": "藤井風",
-      "aliases": [
-        "まつり",
-        "MATSURI",
-        "藤井風",
-        "Fujii Kaze"
-      ],
-      "performance_count": 1,
-      "channels": [
-        "Kureiji Ollie"
-      ]
-    },
-    {
       "song_id": "song_4647cf69cb",
       "title_canonical": "ぽっぴん’しゃっふる",
       "original_artist": "Poppin'Party",
@@ -100571,18 +100548,6 @@
       "performance_count": 1,
       "channels": [
         "La+ Darknesss"
-      ]
-    },
-    {
-      "song_id": "song_46f32da98c",
-      "title_canonical": "演出曲目 4（待確認）",
-      "original_artist": null,
-      "aliases": [
-        "演出曲目 4(待確認)"
-      ],
-      "performance_count": 1,
-      "channels": [
-        "Usada Pekora"
       ]
     },
     {
@@ -103438,18 +103403,6 @@
       ]
     },
     {
-      "song_id": "song_51eb49ae43",
-      "title_canonical": "角巻わため 演唱曲（待確認）",
-      "original_artist": null,
-      "aliases": [
-        "角巻わため 演唱曲(待確認)"
-      ],
-      "performance_count": 1,
-      "channels": [
-        "hololive ホロライブ - VTuber Group"
-      ]
-    },
-    {
       "song_id": "song_51f4ae3e46",
       "title_canonical": "Tómur",
       "original_artist": "におP",
@@ -103776,6 +103729,20 @@
       "performance_count": 1,
       "channels": [
         "Hoshimachi Suisei"
+      ]
+    },
+    {
+      "song_id": "song_52c04310a7",
+      "title_canonical": "ぼくらはみんな意味不明",
+      "original_artist": "ピノキオピー",
+      "aliases": [
+        "ぼくらはみんな意味不明",
+        "僕らはみんな意味不明",
+        "ピノキオピー"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "Nekomata Okayu"
       ]
     },
     {
@@ -111804,6 +111771,20 @@
       ]
     },
     {
+      "song_id": "song_73ccd35d1a",
+      "title_canonical": "ミーモ・ダンシング",
+      "original_artist": "兎田ぺこら",
+      "aliases": [
+        "ミーモ・ダンシング",
+        "壓軸原創/主題曲(待確認)",
+        "兎田ぺこら"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "Usada Pekora"
+      ]
+    },
+    {
       "song_id": "song_73f1fc25e3",
       "title_canonical": "Merry×Merry Xmas★",
       "original_artist": "E-girls",
@@ -114104,20 +114085,6 @@
       ]
     },
     {
-      "song_id": "song_7e35482143",
-      "title_canonical": "Unknown Shojo Anime Song",
-      "original_artist": "Unknown",
-      "aliases": [
-        "Unknown Shojo Anime Song",
-        "Shojo anime song (title unverified)",
-        "Unknown"
-      ],
-      "performance_count": 1,
-      "channels": [
-        "IRyS"
-      ]
-    },
-    {
       "song_id": "song_7e4cc4ab59",
       "title_canonical": "RIVER",
       "original_artist": "AKB48",
@@ -114205,6 +114172,20 @@
       "performance_count": 1,
       "channels": [
         "Amane Kanata"
+      ]
+    },
+    {
+      "song_id": "song_7e8a1ddad4",
+      "title_canonical": "Catch You Catch Me",
+      "original_artist": "日向めぐみ",
+      "aliases": [
+        "Catch You Catch Me",
+        "キャッチ・ミー(30:24–33:25 不明曲)",
+        "日向めぐみ"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "Sakura Miko"
       ]
     },
     {
@@ -115333,6 +115314,20 @@
       "performance_count": 1,
       "channels": [
         "Isaki Riona"
+      ]
+    },
+    {
+      "song_id": "song_82a0f90588",
+      "title_canonical": "オレンジ ~とらドラ!より~",
+      "original_artist": "小桃音まい",
+      "aliases": [
+        "オレンジ ~とらドラ!より~",
+        "Shojo anime song (title unverified)",
+        "小桃音まい"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "IRyS"
       ]
     },
     {
@@ -116690,18 +116685,6 @@
       "performance_count": 1,
       "channels": [
         "Shiranui Flare"
-      ]
-    },
-    {
-      "song_id": "song_88404f67ac",
-      "title_canonical": "Sky",
-      "original_artist": null,
-      "aliases": [
-        "Sky"
-      ],
-      "performance_count": 1,
-      "channels": [
-        "Mori Calliope"
       ]
     },
     {
@@ -120258,6 +120241,20 @@
       "performance_count": 1,
       "channels": [
         "Takanashi Kiara"
+      ]
+    },
+    {
+      "song_id": "song_9914cc4aca",
+      "title_canonical": "闘いの詩",
+      "original_artist": "THE NEUTRAL",
+      "aliases": [
+        "闘いの詩",
+        "演出曲目 4(待確認)",
+        "THE NEUTRAL"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "Usada Pekora"
       ]
     },
     {
@@ -126971,6 +126968,20 @@
       ]
     },
     {
+      "song_id": "song_b6c21540fc",
+      "title_canonical": "Distance 〜Special Full Version〜",
+      "original_artist": "青山 操",
+      "aliases": [
+        "Distance 〜Special Full Version〜",
+        "開場曲目(待確認)",
+        "青山 操"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "Usada Pekora"
+      ]
+    },
+    {
       "song_id": "song_b6d4f17a99",
       "title_canonical": "夢ファンファーレ",
       "original_artist": "LIP×LIP",
@@ -127692,19 +127703,6 @@
       "performance_count": 1,
       "channels": [
         "Shirakami Fubuki"
-      ]
-    },
-    {
-      "song_id": "song_b9b5c7e93a",
-      "title_canonical": "不明曲目（30:24–33:25）",
-      "original_artist": null,
-      "aliases": [
-        "不明曲目(30:24–33:25)",
-        "キャッチ・ミー(30:24–33:25 不明曲)"
-      ],
-      "performance_count": 1,
-      "channels": [
-        "Sakura Miko"
       ]
     },
     {
@@ -128571,6 +128569,20 @@
       "performance_count": 1,
       "channels": [
         "Hakos Baelz"
+      ]
+    },
+    {
+      "song_id": "song_be48625798",
+      "title_canonical": "Femme Fatale",
+      "original_artist": "ヒプノシスマイク -D.R.B- (中王区 言の葉党)",
+      "aliases": [
+        "Femme Fatale",
+        "不明 (未確認)",
+        "ヒプノシスマイク -D.R.B- (中王区 言の葉党)"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "Mori Calliope"
       ]
     },
     {
@@ -132458,18 +132470,6 @@
       ]
     },
     {
-      "song_id": "song_d0593c85e6",
-      "title_canonical": "Loving You",
-      "original_artist": null,
-      "aliases": [
-        "Loving You"
-      ],
-      "performance_count": 1,
-      "channels": [
-        "Mori Calliope"
-      ]
-    },
-    {
       "song_id": "song_d05df8ce1d",
       "title_canonical": "サンドリヨン",
       "original_artist": "シグナルP（SignalP）",
@@ -136007,19 +136007,6 @@
       ]
     },
     {
-      "song_id": "song_dec49f239c",
-      "title_canonical": "壓軸原創/主題曲（待確認）",
-      "original_artist": "兎田ぺこら",
-      "aliases": [
-        "壓軸原創/主題曲(待確認)",
-        "兎田ぺこら"
-      ],
-      "performance_count": 1,
-      "channels": [
-        "Usada Pekora"
-      ]
-    },
-    {
       "song_id": "song_dec4fa3e8f",
       "title_canonical": "ハートビーツ",
       "original_artist": null,
@@ -136386,20 +136373,6 @@
       "performance_count": 1,
       "channels": [
         "hololive FLOW GLOW"
-      ]
-    },
-    {
-      "song_id": "song_e0164fbd4e",
-      "title_canonical": "Unknown Anime Song",
-      "original_artist": "Unknown",
-      "aliases": [
-        "Unknown Anime Song",
-        "Anime song (title unverified)",
-        "Unknown"
-      ],
-      "performance_count": 1,
-      "channels": [
-        "IRyS"
       ]
     },
     {
@@ -137008,6 +136981,22 @@
       ]
     },
     {
+      "song_id": "song_e22922d580",
+      "title_canonical": "約束の絆",
+      "original_artist": "妖夢討伐隊[栗山未来(CV.種田梨沙)、名瀬美月(CV.茅原実里)、新堂愛(CV.山岡ゆり)]",
+      "aliases": [
+        "約束の絆",
+        "フューチャースター",
+        "妖夢討伐隊[栗山未来(CV.種田梨沙)、名瀬美月(CV.茅原実里)、新堂愛(CV.山岡ゆり)]",
+        "Future Star",
+        "miComet"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "Sakura Miko"
+      ]
+    },
+    {
       "song_id": "song_e23d266d17",
       "title_canonical": "夏祭り",
       "original_artist": "Whiteberry / JITTERIN'JINN",
@@ -137370,6 +137359,20 @@
       "performance_count": 1,
       "channels": [
         "Isaki Riona"
+      ]
+    },
+    {
+      "song_id": "song_e3991a8ac5",
+      "title_canonical": "Overdose (Towa)",
+      "original_artist": "なとり",
+      "aliases": [
+        "Overdose (Towa)",
+        "角巻わため 演唱曲(待確認)",
+        "なとり"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "hololive ホロライブ - VTuber Group"
       ]
     },
     {
@@ -138018,6 +138021,20 @@
       "performance_count": 1,
       "channels": [
         "Houshou Marine"
+      ]
+    },
+    {
+      "song_id": "song_e6cf457dc0",
+      "title_canonical": "GILA GILA",
+      "original_artist": "Awich",
+      "aliases": [
+        "GILA GILA",
+        "不明 (未確認)",
+        "Awich"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "Mori Calliope"
       ]
     },
     {
@@ -142083,6 +142100,20 @@
       ]
     },
     {
+      "song_id": "song_f8d5bd0f2d",
+      "title_canonical": "You're already dead",
+      "original_artist": "MY FIRST STORY",
+      "aliases": [
+        "You're already dead",
+        "演出曲目 8(待確認)",
+        "MY FIRST STORY"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "Usada Pekora"
+      ]
+    },
+    {
       "song_id": "song_f8d7c3a741",
       "title_canonical": "平行線",
       "original_artist": "Eve × suis from ヨルシカ",
@@ -142491,21 +142522,6 @@
       "performance_count": 1,
       "channels": [
         "Tsunomaki Watame"
-      ]
-    },
-    {
-      "song_id": "song_fa7c0823ec",
-      "title_canonical": "チェリチェリボム",
-      "original_artist": "Unknown",
-      "aliases": [
-        "チェリチェリボム",
-        "Unknown",
-        "Cherry Cherry Bomb",
-        "ちぇりちぇりぼむ"
-      ],
-      "performance_count": 1,
-      "channels": [
-        "Yuzuki Choco"
       ]
     },
     {

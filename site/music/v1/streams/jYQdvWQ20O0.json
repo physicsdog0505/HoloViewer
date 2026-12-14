@@ -13,11 +13,11 @@
   "verification_status": "verified_setlist",
   "setlist_source": "gemini_reconstructed",
   "participants": [
-    "Sakura Miko",
-    "Nakiri Ayame",
-    "Momosuzu Nene",
-    "Ookami Mio",
-    "Shirakami Fubuki"
+    "さくらみこ",
+    "桃鈴ねね",
+    "百鬼あやめ",
+    "白上フブキ",
+    "大神ミオ"
   ],
   "stream_summary_zh_tw": "櫻巫女舉辦 3D 新衣裝披露紀念 LIVE，邀請百鬼綾目、桃鈴音音、大神澪與白上吹雪擔任嘉賓。開場以原創曲〈花月ノ夢〉揭開序幕並展示新衣裝與配件細節，隨後與嘉賓輪番演唱〈花ハ踊レヤいろはにほ〉、〈百花繚乱花吹雪〉、〈拍手喝采歌合〉、〈回レ!雪月花〉、〈吉原ラメント〉與〈千本桜〉等和風曲目，最後介紹紀念周邊並以〈アシタノハナタチ〉溫馨收尾。",
   "track_count": 8,
@@ -51,8 +51,12 @@
       "title_raw": "花ハ踊レヤいろはにほ",
       "title_canonical": "花ハ踊レヤいろはにほ",
       "original_artist": "チーム“ハナヤマタ”",
-      "singers": [],
-      "version_note": "3D LIVE 嘉賓合唱曲（含櫻巫女與當場登場嘉賓）",
+      "singers": [
+        "さくらみこ",
+        "桃鈴ねね",
+        "百鬼あやめ"
+      ],
+      "version_note": null,
       "clips": []
     },
     {
@@ -65,8 +69,12 @@
       "title_raw": "百花繚乱花吹雪",
       "title_canonical": "百花繚乱花吹雪",
       "original_artist": "hololive IDOL PROJECT",
-      "singers": [],
-      "version_note": "3D LIVE 合唱曲",
+      "singers": [
+        "さくらみこ",
+        "白上フブキ",
+        "大神ミオ"
+      ],
+      "version_note": null,
       "clips": []
     },
     {
@@ -79,8 +87,10 @@
       "title_raw": "拍手喝采歌合",
       "title_canonical": "拍手喝采歌合",
       "original_artist": "supercell",
-      "singers": [],
-      "version_note": "3D LIVE 合唱曲",
+      "singers": [
+        "さくらみこ"
+      ],
+      "version_note": null,
       "clips": []
     },
     {
@@ -93,8 +103,10 @@
       "title_raw": "回レ!雪月花",
       "title_canonical": "回レ!雪月花",
       "original_artist": "歌組雪月花",
-      "singers": [],
-      "version_note": "3D LIVE 合唱曲",
+      "singers": [
+        "さくらみこ"
+      ],
+      "version_note": null,
       "clips": []
     },
     {
@@ -107,8 +119,10 @@
       "title_raw": "吉原ラメント",
       "title_canonical": "吉原ラメント",
       "original_artist": "亜沙 feat. 重音テト",
-      "singers": [],
-      "version_note": "3D LIVE 合唱曲",
+      "singers": [
+        "さくらみこ"
+      ],
+      "version_note": null,
       "clips": []
     },
     {

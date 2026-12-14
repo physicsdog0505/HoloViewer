@@ -13,16 +13,16 @@
   "verification_status": "verified_setlist",
   "setlist_source": "gemini_reconstructed",
   "participants": [
-    "Murasaki Shion",
-    "Shirakami Fubuki",
-    "Minato Aqua",
-    "Nekomata Okayu",
-    "Inugami Korone",
-    "Houshou Marine",
-    "Usada Pekora",
-    "Tokoyami Towa",
+    "紫咲シオン",
+    "猫又おかゆ",
+    "常闇トワ",
+    "Mori Calliope",
+    "宝鐘マリン",
+    "白上フブキ",
+    "戌神ころね",
+    "兎田ぺこら",
     "Gawr Gura",
-    "Mori Calliope"
+    "湊あくあ"
   ],
   "stream_summary_zh_tw": "本場為紫咲シオン慶祝出道五週年的 3D 紀念演唱會。開場先以〈アイワナムチュー〉、〈怪獣の花唄〉與〈ミカヅキ〉三曲連發展現全新魔法陣舞台，隨後邀請多位 hololive 成員輪番合唱〈劣等上等〉、〈ロキ〉、〈さくらんぼ〉、〈花ハ踊レヤいろはにほ〉、〈ハッピーウェディング前ソング〉、〈花の塔〉等曲目，後半段公開親筆簽名五週年紀念周邊，最後壓軸首唱由 HoneyWorks 製作的新原創曲〈シンデレラ・マジック〉。",
   "track_count": 12,
@@ -106,7 +106,10 @@
       "title_raw": "ロキ",
       "title_canonical": "ロキ",
       "original_artist": "みきとP feat. 鏡音リン",
-      "singers": [],
+      "singers": [
+        "紫咲シオン",
+        "Mori Calliope"
+      ],
       "version_note": null,
       "clips": []
     },
@@ -120,7 +123,10 @@
       "title_raw": "さくらんぼ",
       "title_canonical": "さくらんぼ",
       "original_artist": "大塚愛",
-      "singers": [],
+      "singers": [
+        "紫咲シオン",
+        "宝鐘マリン"
+      ],
       "version_note": null,
       "clips": []
     },

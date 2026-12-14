@@ -13,7 +13,20 @@
   "verification_status": "partial_setlist",
   "setlist_source": "gemini_reconstructed",
   "participants": [
-    "兎田ぺこら"
+    "兎田ぺこら",
+    "百鬼あやめ",
+    "FUWAMOCO",
+    "尾丸ポルカ",
+    "大神ミオ",
+    "戌神ころね",
+    "AZKi",
+    "Mori Calliope",
+    "Hakos Baelz",
+    "桃鈴ねね",
+    "雪花ラミィ",
+    "宝鐘マリン",
+    "白銀ノエル",
+    "不知火フレア"
   ],
   "stream_summary_zh_tw": "兎田ぺこら 2025 年生誕 3D LIVE「FEVER!!!!!!!ぺこ！」，以柏青哥與老虎機熱門動畫曲為主題，邀請多位 hololive 成員擔任嘉賓共演，包含《Redo》、《ルミナス》、《よっしゃあ漢唄》、《甲賀忍法帖》、《Catch the Moment》、《集結の園へ》等歌曲。",
   "track_count": 11,
@@ -23,14 +36,14 @@
   "tracks": [
     {
       "track_index": 1,
-      "song_id": "song_2457b7bd5e",
+      "song_id": "song_b6c21540fc",
       "start_seconds": 140,
       "end_seconds": 380,
       "end_confidence": "estimated",
       "auto_skip_eligible": true,
       "title_raw": "開場曲目（待確認）",
-      "title_canonical": "開場曲目（待確認）",
-      "original_artist": null,
+      "title_canonical": "Distance 〜Special Full Version〜",
+      "original_artist": "青山 操",
       "singers": [
         "兎田ぺこら"
       ],
@@ -48,7 +61,8 @@
       "title_canonical": "Redo",
       "original_artist": "鈴木このみ",
       "singers": [
-        "兎田ぺこら"
+        "兎田ぺこら",
+        "百鬼あやめ"
       ],
       "version_note": null,
       "clips": [
@@ -78,39 +92,42 @@
       "title_canonical": "ルミナス",
       "original_artist": "ClariS",
       "singers": [
-        "兎田ぺこら"
+        "兎田ぺこら",
+        "FUWAMOCO"
       ],
       "version_note": null,
       "clips": []
     },
     {
       "track_index": 4,
-      "song_id": "song_46f32da98c",
+      "song_id": "song_9914cc4aca",
       "start_seconds": 1174,
       "end_seconds": 1375,
       "end_confidence": "estimated",
       "auto_skip_eligible": true,
       "title_raw": "演出曲目 4（待確認）",
-      "title_canonical": "演出曲目 4（待確認）",
-      "original_artist": null,
+      "title_canonical": "闘いの詩",
+      "original_artist": "THE NEUTRAL",
       "singers": [
-        "兎田ぺこら"
+        "兎田ぺこら",
+        "尾丸ポルカ"
       ],
       "version_note": "含歌詞「戦いの時 弱気な心のままに」",
       "clips": []
     },
     {
       "track_index": 5,
-      "song_id": "song_ba5e98a901",
+      "song_id": "song_84db1003f6",
       "start_seconds": 1483,
       "end_seconds": 1710,
       "end_confidence": "estimated",
       "auto_skip_eligible": true,
       "title_raw": "演出曲目 5（待確認）",
-      "title_canonical": "演出曲目 5（待確認）",
-      "original_artist": null,
+      "title_canonical": "Synchrogazer",
+      "original_artist": "水樹奈々",
       "singers": [
-        "兎田ぺこら"
+        "兎田ぺこら",
+        "大神ミオ"
       ],
       "version_note": "含歌詞「僕の声は聞こえていますか please tell me 君に歌うよ永遠の始まりを」",
       "clips": []
@@ -126,7 +143,8 @@
       "title_canonical": "よっしゃあ漢唄",
       "original_artist": "角田信朗",
       "singers": [
-        "兎田ぺこら"
+        "兎田ぺこら",
+        "戌神ころね"
       ],
       "version_note": null,
       "clips": []
@@ -142,23 +160,26 @@
       "title_canonical": "甲賀忍法帖",
       "original_artist": "陰陽座",
       "singers": [
-        "兎田ぺこら"
+        "兎田ぺこら",
+        "AZKi"
       ],
       "version_note": null,
       "clips": []
     },
     {
       "track_index": 8,
-      "song_id": "song_30bb402f30",
+      "song_id": "song_f8d5bd0f2d",
       "start_seconds": 2418,
       "end_seconds": 2605,
       "end_confidence": "estimated",
       "auto_skip_eligible": true,
       "title_raw": "演出曲目 8（待確認）",
-      "title_canonical": "演出曲目 8（待確認）",
-      "original_artist": null,
+      "title_canonical": "You're already dead",
+      "original_artist": "MY FIRST STORY",
       "singers": [
-        "兎田ぺこら"
+        "兎田ぺこら",
+        "Mori Calliope",
+        "Hakos Baelz"
       ],
       "version_note": "含英文段落 Dead or Alive",
       "clips": []
@@ -174,7 +195,9 @@
       "title_canonical": "Catch the Moment",
       "original_artist": "LiSA",
       "singers": [
-        "兎田ぺこら"
+        "兎田ぺこら",
+        "桃鈴ねね",
+        "雪花ラミィ"
       ],
       "version_note": null,
       "clips": []
@@ -190,20 +213,23 @@
       "title_canonical": "集結の園へ",
       "original_artist": "林原めぐみ",
       "singers": [
-        "兎田ぺこら"
+        "兎田ぺこら",
+        "宝鐘マリン",
+        "白銀ノエル",
+        "不知火フレア"
       ],
       "version_note": null,
       "clips": []
     },
     {
       "track_index": 11,
-      "song_id": "song_dec49f239c",
+      "song_id": "song_73ccd35d1a",
       "start_seconds": 3504,
       "end_seconds": 3800,
       "end_confidence": "estimated",
       "auto_skip_eligible": true,
       "title_raw": "壓軸原創/主題曲（待確認）",
-      "title_canonical": "壓軸原創/主題曲（待確認）",
+      "title_canonical": "ミーモ・ダンシング",
       "original_artist": "兎田ぺこら",
       "singers": [
         "兎田ぺこら"

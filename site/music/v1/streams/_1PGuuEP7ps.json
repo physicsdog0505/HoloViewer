@@ -13,12 +13,13 @@
   "verification_status": "verified_setlist",
   "setlist_source": "gemini_reconstructed",
   "participants": [
-    "Yuzuki Choco",
-    "Shirogane Noel",
-    "Yukihana Lamy",
-    "Aki Rosenthal",
-    "Robocosan",
-    "Kazama Iroha"
+    "癒月ちょこ",
+    "雪花ラミィ",
+    "白銀ノエル",
+    "アキ・ローゼンタール",
+    "ロボ子さん",
+    "風真いろは",
+    "不知火フレア"
   ],
   "stream_summary_zh_tw": "本場為癒月巧可 2026 生日紀念 3D Live，融合新 3D 造型披露與多位 hololive 成員共演，包含與白銀諾艾爾、雪花菈米首次披露三人合唱新曲〈初恋大戦争〉在內共 9 首曲目，最後以〈キミの秒針〉溫馨落幕。",
   "track_count": 9,
@@ -52,7 +53,10 @@
       "title_raw": "サマーチョコ",
       "title_canonical": "サマーチョコ",
       "original_artist": "≠ME",
-      "singers": [],
+      "singers": [
+        "癒月ちょこ",
+        "雪花ラミィ"
+      ],
       "version_note": null,
       "clips": []
     },
@@ -66,7 +70,10 @@
       "title_raw": "恋するフォーチュンクッキー",
       "title_canonical": "恋するフォーチュンクッキー",
       "original_artist": "AKB48",
-      "singers": [],
+      "singers": [
+        "癒月ちょこ",
+        "白銀ノエル"
+      ],
       "version_note": null,
       "clips": []
     },
@@ -112,7 +119,10 @@
       "title_raw": "大人なフリして。",
       "title_canonical": "大人なフリして。",
       "original_artist": "すいそうぐらし",
-      "singers": [],
+      "singers": [
+        "癒月ちょこ",
+        "アキ・ローゼンタール"
+      ],
       "version_note": null,
       "clips": []
     },
@@ -126,7 +136,10 @@
       "title_raw": "chocolate box",
       "title_canonical": "chocolate box",
       "original_artist": "dezzy",
-      "singers": [],
+      "singers": [
+        "癒月ちょこ",
+        "ロボ子さん"
+      ],
       "version_note": null,
       "clips": []
     },
@@ -140,7 +153,10 @@
       "title_raw": "告白日和、です！",
       "title_canonical": "告白日和、です！",
       "original_artist": "南ことり & 小泉花陽",
-      "singers": [],
+      "singers": [
+        "癒月ちょこ",
+        "風真いろは"
+      ],
       "version_note": null,
       "clips": []
     },
@@ -155,10 +171,8 @@
       "title_canonical": "世界は恋に落ちている",
       "original_artist": "CHiCO with HoneyWorks",
       "singers": [
-        "Yuzuki Choco",
-        "Aki Rosenthal",
-        "Robocosan",
-        "Kazama Iroha"
+        "癒月ちょこ",
+        "不知火フレア"
       ],
       "version_note": null,
       "clips": []

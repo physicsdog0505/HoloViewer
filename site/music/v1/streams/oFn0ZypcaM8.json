@@ -13,15 +13,15 @@
   "verification_status": "verified_setlist",
   "setlist_source": "gemini_reconstructed",
   "participants": [
-    "Natsuiro Matsuri",
-    "Sakura Miko",
-    "Hoshimachi Suisei",
-    "Aki Rosenthal",
-    "Shiranui Flare",
-    "Shirogane Noel",
-    "Tsunomaki Watame",
-    "Momosuzu Nene",
-    "Omaru Polka"
+    "夏色まつり",
+    "星街すいせい",
+    "不知火フレア",
+    "桃鈴ねね",
+    "白銀ノエル",
+    "さくらみこ",
+    "角巻わため",
+    "アキ・ローゼンタール",
+    "尾丸ポルカ"
   ],
   "stream_summary_zh_tw": "夏色祭於 2022 年 7 月 22 日舉辦的「#夏色ReSTART」生日 3D LIVE 演唱會。前半段由夏色祭獨唱開場，中段邀請櫻巫女、星街彗星、亞綺・羅森塔爾、不知火芙蕾雅、白銀諾艾爾、角卷綿芽、桃鈴音音與尾丸波爾卡等多位來賓同台合唱與互動，並於後半段驚喜公開百萬訂閱紀念新 3D 服裝，最後以原創曲〈ネバギバ夏色ストーリー！〉及生日紀念周邊告知圓滿落幕。",
   "track_count": 11,
@@ -71,7 +71,12 @@
       "title_raw": "にっこり^^調査隊のテーマ",
       "title_canonical": "にっこり^^調査隊のテーマ",
       "original_artist": "ワンダーランズ×ショウタイム / じーざすP",
-      "singers": [],
+      "singers": [
+        "夏色まつり",
+        "星街すいせい",
+        "不知火フレア",
+        "桃鈴ねね"
+      ],
       "version_note": "來賓合作環節（語音逐字稿未逐一標註該曲個別演唱者）",
       "clips": []
     },
@@ -85,7 +90,10 @@
       "title_raw": "あいうえおにぎり",
       "title_canonical": "あいうえおにぎり",
       "original_artist": "おかあさんといっしょ",
-      "singers": [],
+      "singers": [
+        "夏色まつり",
+        "白銀ノエル"
+      ],
       "version_note": "來賓合作環節（語音逐字稿未逐一標註該曲個別演唱者）",
       "clips": []
     },
@@ -99,7 +107,11 @@
       "title_raw": "神のまにまに",
       "title_canonical": "神のまにまに",
       "original_artist": "れるりり",
-      "singers": [],
+      "singers": [
+        "夏色まつり",
+        "さくらみこ",
+        "角巻わため"
+      ],
       "version_note": "來賓合作環節（語音逐字稿未逐一標註該曲個別演唱者）",
       "clips": []
     },
@@ -113,7 +125,11 @@
       "title_raw": "気分上々↑↑",
       "title_canonical": "気分上々↑↑",
       "original_artist": "mihimaru GT",
-      "singers": [],
+      "singers": [
+        "夏色まつり",
+        "アキ・ローゼンタール",
+        "尾丸ポルカ"
+      ],
       "version_note": "來賓合作環節（語音逐字稿未逐一標註該曲個別演唱者）",
       "clips": []
     },
@@ -127,7 +143,10 @@
       "title_raw": "MUGIC",
       "title_canonical": "MUGIC",
       "original_artist": "れるりり",
-      "singers": [],
+      "singers": [
+        "夏色まつり",
+        "アキ・ローゼンタール"
+      ],
       "version_note": "來賓合作環節（語音逐字稿未逐一標註該曲個別演唱者）",
       "clips": []
     },

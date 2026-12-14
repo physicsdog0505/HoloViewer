@@ -13,9 +13,10 @@
   "verification_status": "verified_setlist",
   "setlist_source": "gemini_reconstructed",
   "participants": [
-    "Momosuzu Nene",
-    "Hoshimachi Suisei",
-    "Tokoyami Towa"
+    "桃鈴ねね",
+    "星街すいせい",
+    "常闇トワ",
+    "me"
   ],
   "stream_summary_zh_tw": "桃鈴音音、星街彗星與常闇永遠三人共同舉辦聖誕 3D Live 特別節目。開場三人合唱《Snow halation》，接著展開「洗牌獨唱」企劃互相翻唱彼此的原創曲（永遠唱《Lunch with me》、彗星唱《Palette》、音音唱《GHOST》），隨後以猜拳分組進行雙人合唱，最後換上聖誕服飾合唱《クリスマスソング》與《Shiny Smily Story》圓滿落幕。",
   "track_count": 9,
@@ -52,7 +53,8 @@
       "title_canonical": "Lunch with me",
       "original_artist": "桃鈴ねね",
       "singers": [
-        "Tokoyami Towa"
+        "桃鈴ねね",
+        "me"
       ],
       "version_note": "原創曲洗牌獨唱（常闇永遠演唱桃鈴音音原創曲）",
       "clips": []
@@ -68,7 +70,7 @@
       "title_canonical": "Palette",
       "original_artist": "常闇トワ",
       "singers": [
-        "Hoshimachi Suisei"
+        "桃鈴ねね"
       ],
       "version_note": "原創曲洗牌獨唱（星街彗星演唱常闇永遠原創曲）",
       "clips": []
@@ -99,8 +101,11 @@
       "title_raw": "ロキ",
       "title_canonical": "ロキ",
       "original_artist": "みきとP",
-      "singers": [],
-      "version_note": "雙人合唱（猜拳決定組合）",
+      "singers": [
+        "桃鈴ねね",
+        "常闇トワ"
+      ],
+      "version_note": null,
       "clips": []
     },
     {
@@ -127,8 +132,11 @@
       "title_raw": "Guilty!? Farewell party",
       "title_canonical": "Guilty!? Farewell party",
       "original_artist": "Guilty Kiss",
-      "singers": [],
-      "version_note": "雙人合唱（猜拳決定組合）",
+      "singers": [
+        "桃鈴ねね",
+        "星街すいせい"
+      ],
+      "version_note": null,
       "clips": []
     },
     {

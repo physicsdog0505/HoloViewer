@@ -13,16 +13,17 @@
   "verification_status": "verified_setlist",
   "setlist_source": "gemini_reconstructed",
   "participants": [
-    "Usada Pekora",
-    "Shiranui Flare",
-    "Shirogane Noel",
-    "Houshou Marine",
-    "Himemori Luna",
-    "Inugami Korone",
-    "Omaru Polka",
-    "Laplus Darknesss",
-    "Tokoyami Towa",
-    "Shishiro Botan",
+    "兎田ぺこら",
+    "宝鐘マリン",
+    "不知火フレア",
+    "白銀ノエル",
+    "姫森ルーナ",
+    "戌神ころね",
+    "尾丸ポルカ",
+    "La",
+    "ラプラス・ダークネス",
+    "常闇トワ",
+    "獅白ぼたん",
     "AZKi"
   ],
   "stream_summary_zh_tw": "兔田佩克拉於 2022 年 7 月 17 日舉辦的 3 週年紀念 3D LIVE「Chu! Summer Party♪」。以夏日派對為主題，兔田佩克拉先以〈初恋サイダー〉與〈言い訳Maybe〉獨唱熱力開場，隨後邀請不知火芙蕾雅、白銀諾艾爾、寶鐘瑪琳、姬森璐娜、戌神沁音、尾丸波爾卡、拉普拉斯・達克尼斯、常闇永遠、獅白牡丹與 AZKi 等豪華來賓輪番合唱多首夏日與偶像組曲，最後發表 3 週年紀念周邊並首度獻唱ナユタン星人打造的全新原創曲〈ララララビット！！〉。",
@@ -73,8 +74,11 @@
       "title_raw": "夏祭り",
       "title_canonical": "夏祭り",
       "original_artist": "Whiteberry",
-      "singers": [],
-      "version_note": "夏日組曲連動合唱（語音逐字稿未逐一標註該曲個別演唱者）",
+      "singers": [
+        "兎田ぺこら",
+        "宝鐘マリン"
+      ],
+      "version_note": null,
       "clips": []
     },
     {
@@ -87,8 +91,11 @@
       "title_raw": "BLUE BIRD",
       "title_canonical": "BLUE BIRD",
       "original_artist": "浜崎あゆみ",
-      "singers": [],
-      "version_note": "夏日組曲連動合唱（語音逐字稿未逐一標註該曲個別演唱者）",
+      "singers": [
+        "兎田ぺこら",
+        "不知火フレア"
+      ],
+      "version_note": null,
       "clips": []
     },
     {
@@ -101,8 +108,11 @@
       "title_raw": "夏空グラフィティ",
       "title_canonical": "夏空グラフィティ",
       "original_artist": "いきものがかり",
-      "singers": [],
-      "version_note": "夏日組曲連動合唱（語音逐字稿未逐一標註該曲個別演唱者）",
+      "singers": [
+        "兎田ぺこら",
+        "白銀ノエル"
+      ],
+      "version_note": null,
       "clips": []
     },
     {
@@ -115,8 +125,13 @@
       "title_raw": "め組のひと",
       "title_canonical": "め組のひと",
       "original_artist": "ラッツ&スター",
-      "singers": [],
-      "version_note": "夏日組曲連動合唱（語音逐字稿未逐一標註該曲個別演唱者）",
+      "singers": [
+        "兎田ぺこら",
+        "宝鐘マリン",
+        "不知火フレア",
+        "白銀ノエル"
+      ],
+      "version_note": null,
       "clips": []
     },
     {
@@ -129,7 +144,10 @@
       "title_raw": "ラブリー☆えんじぇる!!",
       "title_canonical": "ラブリー☆えんじぇる!!",
       "original_artist": "ave;new feat. あべにゅうぷろじぇくと",
-      "singers": [],
+      "singers": [
+        "兎田ぺこら",
+        "姫森ルーナ"
+      ],
       "version_note": "來賓合作演唱（語音逐字稿未逐一標註該曲個別演唱者）",
       "clips": []
     },
@@ -143,7 +161,9 @@
       "title_raw": "ハイタッチ☆メモリー",
       "title_canonical": "ハイタッチ☆メモリー",
       "original_artist": "小倉唯",
-      "singers": [],
+      "singers": [
+        "兎田ぺこら"
+      ],
       "version_note": "來賓合作演唱（語音逐字稿未逐一標註該曲個別演唱者）",
       "clips": []
     },
@@ -157,7 +177,11 @@
       "title_raw": "ココ☆ナツ",
       "title_canonical": "ココ☆ナツ",
       "original_artist": "ももいろクローバーZ",
-      "singers": [],
+      "singers": [
+        "兎田ぺこら",
+        "戌神ころね",
+        "尾丸ポルカ"
+      ],
       "version_note": "來賓合作演唱（語音逐字稿未逐一標註該曲個別演唱者）",
       "clips": []
     },
@@ -171,7 +195,11 @@
       "title_raw": "メンタルチェンソー",
       "title_canonical": "メンタルチェンソー",
       "original_artist": "かいりきベア",
-      "singers": [],
+      "singers": [
+        "兎田ぺこら",
+        "La",
+        "ラプラス・ダークネス"
+      ],
       "version_note": "來賓合作演唱（語音逐字稿未逐一標註該曲個別演唱者）",
       "clips": []
     },
@@ -185,7 +213,11 @@
       "title_raw": "インフルエンサー",
       "title_canonical": "インフルエンサー",
       "original_artist": "乃木坂46",
-      "singers": [],
+      "singers": [
+        "兎田ぺこら",
+        "常闇トワ",
+        "獅白ぼたん"
+      ],
       "version_note": "來賓合作演唱（語音逐字稿未逐一標註該曲個別演唱者）",
       "clips": []
     },
@@ -199,7 +231,10 @@
       "title_raw": "帰り道は遠回りしたくなる",
       "title_canonical": "帰り道は遠回りしたくなる",
       "original_artist": "乃木坂46",
-      "singers": [],
+      "singers": [
+        "兎田ぺこら",
+        "AZKi"
+      ],
       "version_note": "來賓合作演唱（語音逐字稿未逐一標註該曲個別演唱者）",
       "clips": []
     },
@@ -213,8 +248,11 @@
       "title_raw": "夏色",
       "title_canonical": "夏色",
       "original_artist": "ゆず",
-      "singers": [],
-      "version_note": "夏日組曲連動合唱（語音逐字稿未逐一標註該曲個別演唱者）",
+      "singers": [
+        "兎田ぺこら",
+        "不知火フレア"
+      ],
+      "version_note": null,
       "clips": []
     },
     {
@@ -227,8 +265,11 @@
       "title_raw": "A Perfect Sky",
       "title_canonical": "A Perfect Sky",
       "original_artist": "BONNIE PINK",
-      "singers": [],
-      "version_note": "夏日組曲連動合唱（語音逐字稿未逐一標註該曲個別演唱者）",
+      "singers": [
+        "兎田ぺこら",
+        "白銀ノエル"
+      ],
+      "version_note": null,
       "clips": []
     },
     {
@@ -241,8 +282,11 @@
       "title_raw": "HOT LIMIT",
       "title_canonical": "HOT LIMIT",
       "original_artist": "T.M.Revolution",
-      "singers": [],
-      "version_note": "夏日組曲連動合唱（語音逐字稿未逐一標註該曲個別演唱者）",
+      "singers": [
+        "兎田ぺこら",
+        "宝鐘マリン"
+      ],
+      "version_note": null,
       "clips": []
     },
     {
@@ -255,7 +299,12 @@
       "title_raw": "secret base 〜君がくれたもの〜",
       "title_canonical": "secret base 〜君がくれたもの〜",
       "original_artist": "ZONE",
-      "singers": [],
+      "singers": [
+        "兎田ぺこら",
+        "宝鐘マリン",
+        "不知火フレア",
+        "白銀ノエル"
+      ],
       "version_note": "來賓合作演唱（語音逐字稿未逐一標註該曲個別演唱者）",
       "clips": []
     },
