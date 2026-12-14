@@ -100,15 +100,15 @@ def build_site_html(thumb_paths: list[Path], stream_count: int) -> str:
   .tile img {{ width: 100%; height: 100%; object-fit: cover; display: block; }}
   .scrim {{
     position: absolute; inset: 0;
-    background: linear-gradient(180deg, rgba(12,11,14,0) 45%, rgba(12,11,14,0.38) 72%, rgba(12,11,14,0.82) 100%);
+    background: linear-gradient(180deg, rgba(12,11,14,0) 56%, rgba(12,11,14,0.22) 78%, rgba(12,11,14,0.54) 100%);
   }}
   .overlay {{
-    position: absolute; left: 48px; right: 48px; bottom: 38px;
+    position: absolute; left: 44px; right: 44px; bottom: 32px;
     display: flex; align-items: flex-end; justify-content: space-between;
-    color: #fff; text-shadow: 0 2px 14px rgba(0, 0, 0, 0.58);
+    color: rgba(255, 255, 255, 0.72); text-shadow: 0 1px 10px rgba(0, 0, 0, 0.42);
   }}
-  .title {{ font-size: 46px; font-weight: 800; letter-spacing: -0.02em; line-height: 1.1; }}
-  .sub {{ margin-top: 6px; font-size: 20px; font-weight: 500; color: rgba(255,255,255,0.86); }}
+  .title {{ font-size: 38px; font-weight: 700; letter-spacing: -0.015em; line-height: 1.12; }}
+  .sub {{ margin-top: 4px; font-size: 18px; font-weight: 500; color: rgba(255,255,255,0.60); }}
   .watermark {{ font-size: 18px; font-weight: 600; color: rgba(255,255,255,0.68); letter-spacing: 0.01em; }}
 </style></head><body>
   <div class="grid">{tiles}</div>
@@ -155,14 +155,14 @@ def build_member_html(member_name: str, thumb_paths: list[Path], stream_count: i
   .tile img {{ width: 100%; height: 100%; object-fit: cover; display: block; }}
   .scrim {{
     position: absolute; inset: 0;
-    background: linear-gradient(180deg, rgba(12,11,14,0) 52%, rgba(12,11,14,0.34) 76%, rgba(12,11,14,0.82) 100%);
+    background: linear-gradient(180deg, rgba(12,11,14,0) 60%, rgba(12,11,14,0.20) 80%, rgba(12,11,14,0.52) 100%);
   }}
   .overlay {{
-    position: absolute; left: 48px; right: 48px; bottom: 36px;
+    position: absolute; left: 44px; right: 44px; bottom: 30px;
     display: flex; align-items: flex-end; justify-content: space-between;
-    color: #fff; text-shadow: 0 2px 14px rgba(0, 0, 0, 0.58);
+    color: rgba(255, 255, 255, 0.72); text-shadow: 0 1px 10px rgba(0, 0, 0, 0.42);
   }}
-  .name {{ font-size: 48px; font-weight: 800; letter-spacing: -0.02em; line-height: 1.1; }}
+  .name {{ font-size: 40px; font-weight: 700; letter-spacing: -0.015em; line-height: 1.12; }}
   .meta {{ margin-top: 6px; font-size: 21px; font-weight: 500; color: rgba(255,255,255,0.86); }}
   .watermark {{ font-size: 18px; font-weight: 600; color: rgba(255,255,255,0.62); letter-spacing: 0.01em; }}
 </style></head><body>
