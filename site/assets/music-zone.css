@@ -85,6 +85,25 @@ code {
 .mz-btn-primary:hover { background: #3b3936; }
 .mz-btn-secondary { background: var(--brand-soft); color: var(--brand); border-color: #e4c9da; }
 .mz-btn-secondary:hover { background: #eddbe6; }
+.mz-btn-ico { width: 15px; height: 15px; flex-shrink: 0; }
+.mz-btn-docchi-stream {
+  background: linear-gradient(135deg, #a65788, #8f4774);
+  color: #fff; border-color: #8f4774;
+  box-shadow: 0 2px 8px rgba(166, 87, 136, 0.22);
+}
+.mz-btn-docchi-stream:hover {
+  background: linear-gradient(135deg, #964c7a, #7f3d67);
+  border-color: #7f3d67; transform: translateY(-1px);
+}
+.mz-btn-docchi-all {
+  background: linear-gradient(135deg, #4f92af, #3d7d99);
+  color: #fff; border-color: #3d7d99;
+  box-shadow: 0 2px 8px rgba(61, 125, 153, 0.22);
+}
+.mz-btn-docchi-all:hover {
+  background: linear-gradient(135deg, #43829e, #336d87);
+  border-color: #336d87; transform: translateY(-1px);
+}
 .mz-btn-ghost { background: transparent; border-color: transparent; color: var(--muted); }
 .mz-btn-ghost:hover { background: var(--surface-2); color: var(--text); }
 .mz-btn-sm { min-height: 30px; padding: 0 10px; font-size: 12px; border-radius: 9px; }
