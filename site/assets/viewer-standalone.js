@@ -363,7 +363,7 @@ function buildViewerQuery({includeTimestamp=false,timestampSeconds=null}={}){
  else if(streams.length===1)q.set('stream',streams[0].videoId);
  const preset=currentLayoutPreset()==='focus'?'focus':'sidebar';
  const resolvedPttMode=pttContext.mode==='live'?'live':(pttContext.mode==='vod'?'video':requestedPttMode);
- const preserveArchiveWindows=collabManaged||streams.length>1;
+ const preserveArchiveWindows=collabManaged||streams.length>1||resolvedPttMode==='video';
  if(layout!=='equal')q.set('layout',layout);
  if(preset!=='sidebar')q.set('workspace',preset);
  if(resolvedPttMode&&resolvedPttMode!=='live')q.set('ptt',resolvedPttMode);

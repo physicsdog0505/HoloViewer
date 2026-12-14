@@ -446,7 +446,7 @@ function standaloneViewerUrl(ids,{vodWindows=null,pttMode=''}={}){
  if(clean.length>1)q.set('streams',clean.join(','));
  else q.set('stream',clean[0]);
  if(pttMode==='live'||pttMode==='video')q.set('ptt',pttMode);
- if(vodWindows&&clean.length>1){
+ if(vodWindows){
   const compact=clean.map(id=>encodeCompactArchiveWindow(vodWindows.get(id))).filter(Boolean);
   if(compact.length)q.set('w',compact.join(','));
  }
@@ -3248,7 +3248,7 @@ document.getElementById('start').onclick=async()=>{
   const selectedHistory=items.length>0&&items.every(id=>historyVodWindows.has(id));
   const pttMode=selectedHistory?'video':document.getElementById('pttMode').value;
   if(pttMode&&pttMode!=='live')q.set('ptt',pttMode);
-  if(selectedHistory&&items.length>1){
+  if(selectedHistory){
    const compact=items.map(id=>encodeCompactArchiveWindow(historyVodWindows.get(id))).filter(Boolean);
    if(compact.length)q.set('w',compact.join(','));
   }

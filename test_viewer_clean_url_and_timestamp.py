@@ -92,7 +92,7 @@ class ViewerCleanUrlAndTimestampTest(unittest.TestCase):
     def test_single_video_omits_defaults_and_compact_collab_url(self) -> None:
         js = VIEWER_JS.read_text(encoding="utf-8")
         app = APP_JS.read_text(encoding="utf-8")
-        self.assertIn("const preserveArchiveWindows=collabManaged||streams.length>1;", js)
+        self.assertIn("const preserveArchiveWindows=collabManaged||streams.length>1||resolvedPttMode==='video';", js)
         self.assertIn("if(layout!=='equal')q.set('layout',layout);", js)
         self.assertIn("if(preset!=='sidebar')q.set('workspace',preset);", js)
         self.assertIn("if(resolvedPttMode&&resolvedPttMode!=='live')q.set('ptt',resolvedPttMode);", js)
