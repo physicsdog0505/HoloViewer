@@ -527,7 +527,7 @@
     // Browse state
     query: "",
     viewTab: "streams", // "streams" | "songs"
-    typeFilter: "all", // "all" | "karaoke" | "3d_live"
+    selectedTypes: new Set(), // empty or both selected => all; single => filtered
     memberFilter: "",
     memberFilterLabel: "",
     memberDrawerOpen: false,
@@ -861,14 +861,22 @@
     }
   }
 
+  function effectiveTypeFilter() {
+    if (state.selectedTypes.size === 1) {
+      return Array.from(state.selectedTypes)[0];
+    }
+    return "all";
+  }
+
   function renderBrowseResults() {
+    const activeType = effectiveTypeFilter();
     const { matchedStreams, matchedSongs } = searchStreamsAndTracks(
       state.streams,
       state.songMap,
       state.memberIndex,
       {
         query: state.query,
-        typeFilter: state.typeFilter,
+        typeFilter: activeType,
         memberFilter: state.memberFilter,
         sortBy: state.sortBy,
       }
@@ -880,13 +888,13 @@
     const summaryEl = $("mzSearchSummary");
     const parts = [];
     if (state.query.trim()) parts.push(`關鍵字「${state.query.trim()}」`);
-    if (state.typeFilter !== "all") parts.push(state.typeFilter === "3d_live" ? "3D Live" : "歌回");
+    if (activeType !== "all") parts.push(activeType === "3d_live" ? "3D Live" : "歌回");
     if (state.memberFilter) parts.push(`成員「${state.memberFilterLabel || state.memberFilter}」`);
     summaryEl.textContent = parts.length
       ? `${parts.join(" · ")}：找到 ${matchedStreams.length} 場、${matchedSongs.length} 首歌曲`
       : `共收錄 ${matchedStreams.length} 場可公開嵌入音樂直播，${matchedSongs.length} 首不重複歌曲`;
 
-    const hasActiveFilter = Boolean(state.query.trim() || state.typeFilter !== "all" || state.memberFilter);
+    const hasActiveFilter = Boolean(state.query.trim() || activeType !== "all" || state.memberFilter);
     const filteredCandidates = [];
     for (const song of matchedSongs) {
       for (const { stream, track } of song.performances) {
@@ -1829,9 +1837,13 @@
 
     document.querySelectorAll("[data-type-filter]").forEach((btn) => {
       btn.onclick = () => {
-        state.typeFilter = btn.dataset.typeFilter;
+        const key = btn.dataset.typeFilter;
+        if (state.selectedTypes.has(key)) state.selectedTypes.delete(key);
+        else state.selectedTypes.add(key);
         document.querySelectorAll("[data-type-filter]").forEach((b) => {
-          b.classList.toggle("active", b.dataset.typeFilter === state.typeFilter);
+          const active = state.selectedTypes.has(b.dataset.typeFilter);
+          b.classList.toggle("active", active);
+          b.setAttribute("aria-pressed", String(active));
         });
         renderBrowseResults();
       };
@@ -1844,7 +1856,7 @@
 
     $("mzResetFilters").onclick = () => {
       state.query = "";
-      state.typeFilter = "all";
+      state.selectedTypes.clear();
       state.memberFilter = "";
       state.memberFilterLabel = "";
       state.memberDrawerOpen = false;
@@ -1855,7 +1867,8 @@
       if (mq) mq.value = "";
       clearBtn.hidden = true;
       document.querySelectorAll("[data-type-filter]").forEach((b) => {
-        b.classList.toggle("active", b.dataset.typeFilter === "all");
+        b.classList.remove("active");
+        b.setAttribute("aria-pressed", "false");
       });
       renderMemberChips();
       renderBrowseResults();
