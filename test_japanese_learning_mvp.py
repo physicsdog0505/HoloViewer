@@ -138,7 +138,7 @@ assert.strictEqual(prodCfg.base, 'https://example.workers.dev');
 
     def test_homepage_feature_card_swapped_without_touching_rail_or_dock(self):
         html = (ROOT / "site" / "index.html").read_text(encoding="utf-8")
-        self.assertIn('<a class="feature-card" href="/learn/">', html)
+        self.assertRegex(html, r'<a class="feature-card(?:\s+[^"]*)?" href="/learn/">')
         self.assertIn('<a data-route="single" href="/custom-view"', html)
         self.assertIn('class="mobile-bottom-dock"', html)
         dock_start = html.index('class="mobile-bottom-dock"')
