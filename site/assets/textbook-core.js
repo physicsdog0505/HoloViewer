@@ -20,7 +20,8 @@
     return {
       base: String(base).replace(/\/+$/, ""),
       indexPath: cfg.indexPath || "/data/textbook/index.json",
-      unitPathTemplate: cfg.unitPathTemplate || "/data/textbook/units/{id}.json"
+      unitPathTemplate: cfg.unitPathTemplate || "/data/textbook/units/{id}.json",
+      refPathTemplate: cfg.refPathTemplate || "/data/textbook/reference/{ref}.json"
     };
   }
 
@@ -32,10 +33,26 @@
     return assetCfg.base + assetCfg.unitPathTemplate.replace("{id}", encodeURIComponent(String(unitId || "")));
   }
 
+  function buildRefUrl(assetCfg, refId) {
+    return assetCfg.base + assetCfg.refPathTemplate.replace("{ref}", encodeURIComponent(String(refId || "")));
+  }
+
   function getUnitIdFromSearch(search) {
     const params = new URLSearchParams(search || "");
     const id = params.get("unit");
     return id ? id.trim() : "";
+  }
+
+  function getRefIdFromSearch(search) {
+    const params = new URLSearchParams(search || "");
+    const ref = params.get("ref");
+    return ref ? ref.trim() : "";
+  }
+
+  const LANG_LABELS = { en: "英", fr: "法", de: "德", es: "西", pt: "葡" };
+
+  function formatOriginLang(lang) {
+    return LANG_LABELS[lang] || lang || "";
   }
 
   function normalizeQuery(q) {
@@ -94,7 +111,10 @@
     resolveTextbookAssetConfig: resolveTextbookAssetConfig,
     buildIndexUrl: buildIndexUrl,
     buildUnitUrl: buildUnitUrl,
+    buildRefUrl: buildRefUrl,
     getUnitIdFromSearch: getUnitIdFromSearch,
+    getRefIdFromSearch: getRefIdFromSearch,
+    formatOriginLang: formatOriginLang,
     filterUnits: filterUnits,
     scoreQuiz: scoreQuiz
   };

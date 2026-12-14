@@ -1,0 +1,93 @@
+{
+  "version": 1,
+  "id": "ref-ime",
+  "title": "日文輸入法指南（台灣美式鍵盤）",
+  "status": "draft",
+  "intro": "台灣鍵盤是美式（ANSI）排列，沒有日文鍵盤的 ひらがな 鍵。以下整理 Windows、macOS、iPhone 的羅馬字輸入切換與常見打字規則。註：標記「未驗證」的項目尚未在三平台實機逐一驗證。",
+  "workflow_tip": "打字流程（三平台共通）：打羅馬字 → 出現平假名（下方有底線） → 按空白鍵（Space）轉成漢字或片假名候選 → 方向鍵選候選 → 按 Enter 確定。直接按 Enter 會把還沒轉換的平假名確定下來，是新手最常見失誤。",
+  "platforms": [
+    {
+      "platform": "Windows 10／11",
+      "setup": "設定 → 時間與語言 → 語言與地區 → 新增語言 → 日本語（Japanese），使用 Microsoft IME",
+      "toggle": "Win＋Space 切換語言；在日文輸入法內點工作列「A／あ」或按 Alt＋`（美式鍵盤）切半形英數與日文",
+      "note": "容易和中文輸入法的 Shift 切換打架，打字前先確認右下角顯示的是「あ」。",
+      "verified": false
+    },
+    {
+      "platform": "macOS",
+      "setup": "系統設定 → 鍵盤 → 輸入方式 → 編輯 → 新增「日文－羅馬字（Japanese – Romaji）」",
+      "toggle": "Control＋Space 切下一個輸入方式，或 Globe（fn）鍵／Caps Lock（依設定）",
+      "note": "選單列輸入圖示顯示「あ」才是日文模式。",
+      "verified": false
+    },
+    {
+      "platform": "iPhone／iPad",
+      "setup": "設定 → 一般 → 鍵盤 → 鍵盤 → 新增鍵盤 → 日文 → 選「羅馬字（Romaji）」，不要選「假名（かな）」",
+      "toggle": "長按地球鍵或點地球鍵切換",
+      "note": "羅馬字鍵盤＝QWERTY 排列；假名鍵盤是九宮格滑動鍵盤，初學不建議。",
+      "verified": false
+    },
+    {
+      "platform": "Android（Gboard）",
+      "setup": "設定 → 系統 → 語言與輸入 → 螢幕鍵盤 → Gboard → 語言 → 新增日文 → 選「QWERTY」",
+      "toggle": "地球鍵切換",
+      "note": "待實機確認。",
+      "verified": false
+    }
+  ],
+  "core_rules": [
+    { "target": "片假名長音「ー」", "how": "按 -（減號鍵，數字 0 右邊；須在日文模式）", "example": "コーヒー＝ko-hi-、ゲーム＝ge-mu、ライブ＝raibu", "verified": false },
+    { "target": "平假名長音", "how": "照字母打：おう＝ou、おお＝oo、いい＝ii、ああ＝aa", "example": "とうきょう＝toukyou、おおきい＝ookii、ありがとう＝arigatou", "verified": false },
+    { "target": "平假名的「ー」（網路口語）", "how": "也是按 -", "example": "はろー＝haro-", "verified": false },
+    { "target": "促音 っ／ッ", "how": "重複下一個子音", "example": "きって＝kitte、ざっし＝zasshi、グッズ＝guzzu、まっちゃ＝maccha / matcha", "verified": false },
+    { "target": "單獨打 っ／ッ", "how": "ltu、xtu（部分輸入法也可 ltsu／xtsu）", "example": "っ＝ltu / xtu", "verified": false },
+    { "target": "小假名", "how": "l 或 x ＋假名：la/xa＝ぁ、lya/xya＝ゃ、lyu/xyu＝ゅ、lyo/xyo＝ょ、lwa/xwa＝ゎ", "example": "ぁ＝la / xa", "verified": false },
+    { "target": "ん", "how": "一律用 nn 最保險；後面接子音時單打 n 也可", "example": "かんじ＝kanji、はんたい＝hantai、ほん＝honn（句尾用 nn）", "verified": false },
+    { "target": "ん＋母音／や行／な行", "how": "用 n'（n＋單引號）或 nn 再接下一音，最安全", "example": "きんえん＝kin'en（kinen＝きねん）、こんにちは＝kon'nichiha", "verified": false },
+    { "target": "を", "how": "wo（打 o 只會出 お）", "example": "を＝wo", "verified": false },
+    { "target": "ぢ／づ", "how": "di／du（極少用；一般 じ、ず 用 ji、zu）", "example": "つづく＝tuduku", "verified": false },
+    { "target": "ふ・じ・し・ち・つ", "how": "ふ＝fu/hu；じ＝ji/zi；し＝shi/si；ち＝chi/ti；つ＝tsu/tu", "example": "兩種拼法大多數輸入法皆接受", "verified": false },
+    { "target": "拗音", "how": "直接打，不需先打小假名：しゃ＝sha/sya、ちゃ＝cha/tya、じゃ＝ja/zya、きゃ＝kya", "example": "ちょっと＝chotto", "verified": false }
+  ],
+  "katakana_combos": [
+    { "kana": "ティ", "key": "thi", "example": "パーティー＝pa-thi-", "verified": false },
+    { "kana": "ディ", "key": "dhi", "example": "ディスコード＝dhisuko-do", "verified": false },
+    { "kana": "デュ", "key": "dhu", "example": "デュエット＝dhuetto", "verified": false },
+    { "kana": "トゥ／ドゥ", "key": "twu／dwu", "example": "トゥ＝twu", "verified": false },
+    { "kana": "ファ／フィ／フェ／フォ", "key": "fa／fi／fe／fo", "example": "ファン＝fan", "verified": false },
+    { "kana": "ウィ／ウェ／ウォ", "key": "wi／we／who（備用 u＋xo）", "example": "ウィ＝wi", "verified": false },
+    { "kana": "ヴ／ヴァ", "key": "vu／va", "example": "ヴ＝vu", "verified": false },
+    { "kana": "シェ／ジェ／チェ", "key": "she／je／che", "example": "チェック＝chekku", "verified": false },
+    { "kana": "ツァ／イェ", "key": "tsa／ye", "example": "ツァ＝tsa", "verified": false }
+  ],
+  "conversion_keys": [
+    { "key": "Space", "effect": "轉換成漢字／下一個候選", "verified": false },
+    { "key": "F6", "effect": "轉成平假名", "verified": false },
+    { "key": "F7", "effect": "轉成全形片假名（MacBook 預設需按 fn＋F7；iPhone 從候選列選）", "verified": false },
+    { "key": "F8", "effect": "轉成半形片假名（不建議用）", "verified": false },
+    { "key": "F9", "effect": "轉成全形英數", "verified": false },
+    { "key": "F10", "effect": "轉成半形英數", "verified": false },
+    { "key": "Esc", "effect": "取消目前輸入", "verified": false },
+    { "key": "Enter", "effect": "確定輸入", "verified": false }
+  ],
+  "punctuation": [
+    { "key": ",", "output": "、", "verified": false },
+    { "key": ".", "output": "。", "verified": false },
+    { "key": "[ / ]", "output": "「 / 」", "verified": false },
+    { "key": "/", "output": "・", "verified": false },
+    { "key": "~", "output": "～", "verified": false },
+    { "key": "-", "output": "ー", "verified": false }
+  ],
+  "pitfalls": [
+    { "mistake": "注音／拼音習慣：打 xi 想出「し」", "why": "日文輸入法裡 x 開頭是「小假名」（xi＝ぃ）；q、zh 開頭也不會出想要的字。", "fix": "「し」要打 shi 或 si。", "severity": "high" },
+    { "mistake": "以為 zi 是「ず」", "why": "在日文輸入法裡 zi＝じ、zu＝ず。", "fix": "ず 固定打 zu。", "severity": "medium" },
+    { "mistake": "東京打成 tokyo", "why": "日文讀音是 とうきょう（有兩個長音）。", "fix": "照假名打 toukyou。", "severity": "medium" },
+    { "mistake": "おお、おう 搞混", "why": "おおきい＝ookii；おとうさん＝otousan。", "fix": "對照平假名長音規則。", "severity": "medium" },
+    { "mistake": "忘了雙打子音（促音）", "why": "kite＝きて（來）、kitte＝きって（郵票），意思不同。", "fix": "有小「っ」時重複下一個子音。", "severity": "high" },
+    { "mistake": "片假名長音打成雙母音", "why": "koohii 會打出「こおひい」，不是 コーヒー。", "fix": "片假名長音一律按 -（ko-hi-）。", "severity": "high" },
+    { "mistake": "打完直接按 Enter", "why": "會把未轉換的平假名直接確定，不會變漢字。", "fix": "先按 Space 轉換，選完再按 Enter。", "severity": "medium" },
+    { "mistake": "還在中文輸入法", "why": "打出的是英文字母或注音符號。", "fix": "確認右下角／選單列顯示「あ」。", "severity": "medium" },
+    { "mistake": "選到中文字形", "why": "日文漢字形如「楽」「声」「気」和繁體中文「樂」「聲」「氣」不同。", "fix": "從日文輸入法候選列選日文字形。", "severity": "medium" },
+    { "mistake": "把 を 打成 o", "why": "打 o 只會得到「お」。", "fix": "助詞 を 一律打 wo。", "severity": "medium" }
+  ]
+}

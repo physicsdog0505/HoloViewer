@@ -268,14 +268,27 @@
           "reading": "てんしょん",
           "pos": "名詞",
           "meaning": "情緒、興致",
-          "tip": "「テンション高い」＝情緒很嗨。"
+          "tip": "「テンション高い」＝情緒很嗨。",
+          "origin": {
+            "kind": "shifted",
+            "lang": "en",
+            "word": "tension",
+            "note": "英文是「緊張、張力」；日語＝情緒高低、興致。「テンション高い」＝情緒很嗨"
+          }
         },
         {
           "word": "マイクラ",
           "reading": "まいくら",
           "pos": "專有名詞",
           "meaning": "Minecraft（麥塊）",
-          "tip": "Hololive 連動經典神作簡稱。"
+          "tip": "Hololive 連動經典神作簡稱。",
+          "origin": {
+            "kind": "loan",
+            "lang": "en",
+            "word": "Minecraft",
+            "short_of": "マインクラフト",
+            "note": "遊戲名縮略"
+          }
         }
       ]
     }
@@ -474,6 +487,18 @@
       ],
       "answer_index": 0,
       "explanation": "「始まった（開播了）＋待ってたよ（一直在等你喔）」是開播瞬間的經典招呼！"
+    },
+    {
+      "id": "u5-q9",
+      "type": "外來語原文",
+      "question": "「テンション」最接近下列哪個意思？",
+      "options": [
+        "緊張、焦慮",
+        "情緒、興致",
+        "比賽"
+      ],
+      "answer_index": 1,
+      "explanation": "原文 tension，但日語意思偏移：「テンション高い」＝情緒很嗨，不是很緊張。"
     }
   ],
   "related_clips": [

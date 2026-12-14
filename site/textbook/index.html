@@ -41,6 +41,11 @@
       <p class="tb-eyebrow">HOLODOCCHI JAPANESE TEXTBOOK</p>
       <h1 id="tbHeroTitle">Hololive 零基礎日文教材</h1>
       <p id="tbHeroCopy" class="tb-hero-copy">專為想透過 Hololive 學日文的初學者設計。每一課先從核心單字打底，再用學過的單字練習基礎句型、雙版本對話與聊天室實戰留言。</p>
+      <div class="tb-ref-bar" aria-label="永久速查參考頁">
+        <a class="tb-ref-link" href="?ref=kana" target="_blank" rel="noopener">假名速查（五十音）</a>
+        <a class="tb-ref-link" href="?ref=ime" target="_blank" rel="noopener">日文輸入法指南</a>
+        <a class="tb-ref-link" href="?ref=loanwords" target="_blank" rel="noopener">高頻外來語速查</a>
+      </div>
       <div class="tb-progress-strip" id="tbProgressStrip" hidden></div>
     </header>
 
@@ -62,6 +67,7 @@
         <span id="tbUnitBadge" class="tb-badge"></span>
         <strong id="tbUnitTopTitle" class="tb-unit-top-title"></strong>
       </div>
+      <a class="tb-topbar-ref-btn" href="?ref=kana" target="_blank" rel="noopener">假名速查 ↗</a>
     </header>
 
     <nav class="tb-section-nav" id="tbSectionNav" aria-label="單元章節快速跳轉">
@@ -73,6 +79,17 @@
     </nav>
 
     <article id="tbUnitBody" class="tb-unit-body" aria-live="polite"></article>
+  </main>
+
+  <main class="client-main tb-shell tb-unit-shell" id="tbRefView" hidden>
+    <header class="tb-unit-topbar">
+      <button type="button" id="tbRefBackBtn" class="tb-back-btn">← 單元目錄</button>
+      <div class="tb-unit-topbar-meta">
+        <span class="tb-badge">速查</span>
+        <strong id="tbRefTopTitle" class="tb-unit-top-title">參考頁</strong>
+      </div>
+    </header>
+    <article id="tbRefBody" class="tb-unit-body" aria-live="polite"></article>
   </main>
 
   <script src="/assets/config.js"></script>

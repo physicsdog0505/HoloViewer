@@ -22,7 +22,8 @@ window.HOLOVIEWER_CONFIG = Object.freeze({
     base: "https://holoviewer-learn-static-assets.singlebagel.workers.dev",
     localPreviewBase: "/learn-static",
     indexPath: "/data/textbook/index.json",
-    unitPathTemplate: "/data/textbook/units/{id}.json"
+    unitPathTemplate: "/data/textbook/units/{id}.json",
+    refPathTemplate: "/data/textbook/reference/{ref}.json"
   }),
   discussion: Object.freeze({
     enabled: true,

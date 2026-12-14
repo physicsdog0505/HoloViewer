@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-15T00:10:00+08:00",
+  "updated_at": "2026-12-15T00:35:00+08:00",
   "title": "Hololive 零基礎日文教材",
   "subtitle": "從零基礎學起 × Hololive 直播與演唱會 MC 實戰",
   "description": "專為想透過 Hololive 學日文的初學者設計。每一課先從核心單字打底，再用學過的單字練習基礎句型、雙版本對話、聊天室金句與演唱會 MC 小抄，看台聽得懂、去現場也能抓出 MC 流程。",
@@ -23,7 +23,12 @@
       "pattern_count": 1,
       "quiz_count": 5,
       "estimated_minutes": 30,
-      "featured_members": ["ロボ子さん", "百鬼あやめ", "白上フブキ", "大神ミオ"]
+      "featured_members": [
+        "ロボ子さん",
+        "百鬼あやめ",
+        "白上フブキ",
+        "大神ミオ"
+      ]
     },
     {
       "id": "unit-1",
@@ -43,7 +48,12 @@
       "pattern_count": 4,
       "quiz_count": 8,
       "estimated_minutes": 25,
-      "featured_members": ["百鬼あやめ", "兎田ぺこら", "大空スバル", "ロボ子さん"]
+      "featured_members": [
+        "百鬼あやめ",
+        "兎田ぺこら",
+        "大空スバル",
+        "ロボ子さん"
+      ]
     },
     {
       "id": "unit-2",
@@ -63,7 +73,12 @@
       "pattern_count": 4,
       "quiz_count": 8,
       "estimated_minutes": 25,
-      "featured_members": ["ロボ子さん", "兎田ぺこら", "百鬼あやめ", "白上フブキ"]
+      "featured_members": [
+        "ロボ子さん",
+        "兎田ぺこら",
+        "百鬼あやめ",
+        "白上フブキ"
+      ]
     },
     {
       "id": "unit-3",
@@ -83,7 +98,12 @@
       "pattern_count": 4,
       "quiz_count": 9,
       "estimated_minutes": 25,
-      "featured_members": ["星街すいせい", "ロボ子さん", "兎田ぺこら", "宝鐘マリン"]
+      "featured_members": [
+        "星街すいせい",
+        "ロボ子さん",
+        "兎田ぺこら",
+        "宝鐘マリン"
+      ]
     },
     {
       "id": "unit-4",
@@ -103,7 +123,12 @@
       "pattern_count": 4,
       "quiz_count": 8,
       "estimated_minutes": 25,
-      "featured_members": ["大空スバル", "さくらみこ", "百鬼あやめ", "白上フブキ"]
+      "featured_members": [
+        "大空スバル",
+        "さくらみこ",
+        "百鬼あやめ",
+        "白上フブキ"
+      ]
     },
     {
       "id": "unit-5",
@@ -121,9 +146,14 @@
       "can_do": "在聊天室幫成員加油或請對方休息，聽懂演唱會 MC 應援與現場狀況的て形／た形句型",
       "vocab_count": 21,
       "pattern_count": 4,
-      "quiz_count": 8,
+      "quiz_count": 9,
       "estimated_minutes": 25,
-      "featured_members": ["百鬼あやめ", "兎田ぺこら", "常闇トワ", "大空スバル"]
+      "featured_members": [
+        "百鬼あやめ",
+        "兎田ぺこら",
+        "常闇トワ",
+        "大空スバル"
+      ]
     },
     {
       "id": "unit-6",
@@ -143,14 +173,19 @@
       "pattern_count": 4,
       "quiz_count": 8,
       "estimated_minutes": 25,
-      "featured_members": ["ロボ子さん", "星街すいせい", "大空スバル", "兎田ぺこら"]
+      "featured_members": [
+        "ロボ子さん",
+        "星街すいせい",
+        "大空スバル",
+        "兎田ぺこら"
+      ]
     },
     {
       "id": "unit-7",
       "unit_number": 7,
       "status": "draft",
       "badge": "Unit 7",
-      "title": "演唱會 MC 實戰（聚焦 AyaFubuMi）",
+      "title": "演唱會 MC 實戰",
       "subtitle": "不教新文法・8 大演唱會 MC 場景・聽力關鍵詞與跟讀實戰",
       "level": "實戰應用",
       "grammar_focus": [
@@ -163,7 +198,11 @@
       "pattern_count": 1,
       "quiz_count": 5,
       "estimated_minutes": 60,
-      "featured_members": ["百鬼あやめ", "白上フブキ", "大神ミオ"]
+      "featured_members": [
+        "百鬼あやめ",
+        "白上フブキ",
+        "大神ミオ"
+      ]
     }
   ]
 }

@@ -468,6 +468,145 @@
   color: var(--muted);
 }
 
+/* Origin badges (wasei / shifted / native / loan) */
+.tb-origin-box {
+  margin-top: 6px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.tb-origin-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+}
+
+.tb-origin-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 8px;
+  border-radius: 999px;
+  font-size: 11.5px;
+  font-weight: 800;
+}
+
+.tb-origin-badge.loan {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  color: var(--muted);
+}
+
+.tb-origin-badge.wasei {
+  background: rgba(249, 115, 22, 0.16);
+  border: 1px solid #f97316;
+  color: #c2410c;
+}
+
+.tb-origin-badge.shifted {
+  background: rgba(234, 179, 8, 0.18);
+  border: 1px solid #eab308;
+  color: #a16207;
+}
+
+.tb-origin-badge.native {
+  background: rgba(100, 116, 139, 0.14);
+  border: 1px solid #94a3b8;
+  color: #475569;
+}
+
+.tb-origin-note {
+  font-size: 12px;
+  line-height: 1.5;
+  color: var(--muted);
+}
+
+/* Reference bar & pages (?ref=kana, ?ref=ime, ?ref=loanwords) */
+.tb-ref-bar {
+  margin-top: 12px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.tb-ref-link,
+.tb-topbar-ref-btn {
+  display: inline-flex;
+  align-items: center;
+  min-height: 34px;
+  padding: 5px 12px;
+  border-radius: 10px;
+  border: 1px solid var(--line);
+  background: var(--surface);
+  color: var(--text);
+  font-size: 12.5px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.tb-topbar-ref-btn {
+  margin-left: auto;
+  flex-shrink: 0;
+}
+
+.tb-ref-link:hover,
+.tb-topbar-ref-btn:hover {
+  border-color: var(--brand-main);
+}
+
+.tb-kana-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(76px, 1fr));
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.tb-kana-cell {
+  padding: 10px 6px;
+  border-radius: 12px;
+  background: var(--surface-2);
+  border: 1px solid var(--line);
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3px;
+}
+
+.tb-kana-glyph {
+  font-size: 22px;
+  font-weight: 800;
+  line-height: 1.2;
+}
+
+.tb-kana-romaji {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--brand-main);
+}
+
+.tb-kana-alt {
+  font-size: 11px;
+  color: var(--muted);
+}
+
+.tb-unverified-tag {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 7px;
+  border-radius: 6px;
+  background: rgba(234, 179, 8, 0.16);
+  color: #a16207;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.tb-pitfall-high {
+  border-left: 4px solid #ef4444;
+}
+
 .tb-tts-btn,
 .tb-copy-btn {
   display: inline-flex;

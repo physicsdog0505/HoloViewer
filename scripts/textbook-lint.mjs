@@ -12,6 +12,47 @@ const indexPath = path.join(baseDir, "index.json");
 const unitsDir = path.join(baseDir, "units");
 
 const KANA_READING_RE = /^[\u3040-\u309F\u30A0-\u30FFー・～〜／？！。、…（）\s]+$/;
+const FULL_KATAKANA_RE = /^[\u30A0-\u30FFー・]+$/;
+const VALID_ORIGIN_KINDS = new Set(["loan", "shifted", "wasei", "native"]);
+const FORBIDDEN_SPECIFIC_PATTERNS = [
+  "目標演唱會",
+  "1st Live",
+  "百花繚乱",
+  "AyaFubuMi",
+  "有明アリーナ",
+  "2027/2/13",
+  "2月13日",
+  "聚焦"
+];
+
+function validateOrigin(ctx, origin) {
+  if (!origin || typeof origin !== "object") {
+    errors.push(`${ctx}: missing origin object`);
+    return;
+  }
+  if (!VALID_ORIGIN_KINDS.has(origin.kind)) {
+    errors.push(`${ctx}: invalid origin.kind=${origin.kind}`);
+  }
+  if (origin.kind !== "native" && !origin.lang) {
+    errors.push(`${ctx}: origin.lang is required when kind=${origin.kind}`);
+  }
+  const needsNote =
+    origin.kind === "shifted" ||
+    origin.kind === "wasei" ||
+    origin.kind === "native" ||
+    (origin.kind === "loan" && origin.lang && origin.lang !== "en");
+  if (needsNote && !origin.note) {
+    errors.push(`${ctx}: origin.note is required for kind=${origin.kind} lang=${origin.lang || "-"}`);
+  }
+}
+
+function checkForbiddenStrings(fileLabel, rawText) {
+  for (const pat of FORBIDDEN_SPECIFIC_PATTERNS) {
+    if (rawText.includes(pat)) {
+      errors.push(`${fileLabel}: contains forbidden specific event/date text "${pat}"`);
+    }
+  }
+}
 
 const FUNCTION_WORDS = new Set([
   "は", "が", "の", "を", "に", "で", "から", "まで", "も", "と", "よ", "ね", "か",
@@ -25,7 +66,9 @@ const FUNCTION_WORDS = new Set([
 ]);
 
 const errors = [];
-const indexData = JSON.parse(fs.readFileSync(indexPath, "utf8"));
+const indexRaw = fs.readFileSync(indexPath, "utf8");
+checkForbiddenStrings("index.json", indexRaw);
+const indexData = JSON.parse(indexRaw);
 const unitsMeta = indexData.units || [];
 const globalQuizIds = new Set();
 const cumulativeVocab = new Set();
@@ -92,7 +135,9 @@ for (const meta of unitsMeta) {
     errors.push(`Missing unit file: ${unitPath}`);
     continue;
   }
-  const unit = JSON.parse(fs.readFileSync(unitPath, "utf8"));
+  const unitRaw = fs.readFileSync(unitPath, "utf8");
+  checkForbiddenStrings(`${uid}.json`, unitRaw);
+  const unit = JSON.parse(unitRaw);
 
   // Count checks
   let vocabCount = 0;
@@ -104,6 +149,12 @@ for (const meta of unitsMeta) {
       }
       if (item.pos === "打招呼" && !item.source) {
         errors.push(`${uid}: greeting vocab "${item.word}" missing required 'source' field`);
+      }
+      const isProperNoun = item.pos === "專有名詞";
+      if (!isProperNoun && FULL_KATAKANA_RE.test(String(item.word || ""))) {
+        validateOrigin(`${uid}: vocab "${item.word}"`, item.origin);
+      } else if (item.origin) {
+        validateOrigin(`${uid}: vocab "${item.word}"`, item.origin);
       }
     }
   }
@@ -161,6 +212,49 @@ for (const meta of unitsMeta) {
   if (uid === "unit-1" || uid === "unit-2") {
     const out = checkChunksOutOfScope(unit, cumulativeVocab);
     console.log(`[whitelist] ${uid}: ${out.length === 0 ? "0 out-of-scope chunks" : "out-of-scope -> " + out.join(", ")}`);
+  }
+}
+
+// Validate reference files (kana.json, ime.json, loanwords.json)
+const refDir = path.join(baseDir, "reference");
+if (fs.existsSync(refDir)) {
+  const kanaPath = path.join(refDir, "kana.json");
+  if (fs.existsSync(kanaPath)) {
+    const raw = fs.readFileSync(kanaPath, "utf8");
+    checkForbiddenStrings("reference/kana.json", raw);
+    const kana = JSON.parse(raw);
+    const expectedCounts = { seion: 46, dakuon: 20, handakuon: 5, youon: 33 };
+    for (const [secId, expected] of Object.entries(expectedCounts)) {
+      const sec = (kana.sections || []).find((s) => s.id === secId);
+      const actual = sec ? (sec.groups || []).reduce((acc, g) => acc + (g.cells || []).length, 0) : 0;
+      if (actual !== expected) {
+        errors.push(`reference/kana.json: section ${secId} count=${actual} != expected ${expected}`);
+      }
+    }
+  }
+
+  const imePath = path.join(refDir, "ime.json");
+  if (fs.existsSync(imePath)) {
+    const raw = fs.readFileSync(imePath, "utf8");
+    checkForbiddenStrings("reference/ime.json", raw);
+    const ime = JSON.parse(raw);
+    for (const key of ["platforms", "core_rules", "katakana_combos", "conversion_keys", "punctuation"]) {
+      for (const [idx, row] of (ime[key] || []).entries()) {
+        if (typeof row.verified !== "boolean") {
+          errors.push(`reference/ime.json: ${key}[${idx}] missing boolean 'verified' field`);
+        }
+      }
+    }
+  }
+
+  const lwPath = path.join(refDir, "loanwords.json");
+  if (fs.existsSync(lwPath)) {
+    const raw = fs.readFileSync(lwPath, "utf8");
+    checkForbiddenStrings("reference/loanwords.json", raw);
+    const lw = JSON.parse(raw);
+    for (const item of lw.items || []) {
+      validateOrigin(`reference/loanwords.json: "${item.word}"`, item.origin);
+    }
   }
 }
 
