@@ -434,6 +434,7 @@ code {
 .mz-np-subline { margin: 0; font-size: 13px; color: var(--muted); user-select: text; }
 
 .mz-np-header { display: block; }
+.mz-mini-drag-bar { display: none; }
 .mz-mini-corner-actions { display: none; }
 .mz-mini-mode-caption { display: none; }
 
@@ -502,7 +503,7 @@ body.has-mini-player .mz-main { padding-bottom: 120px; }
 .mz-player-view.is-mini.is-dragging { user-select: none; }
 .mz-player-view.is-mini.is-dragging iframe { pointer-events: none; }
 .mz-player-view.is-mini .mz-player-grid {
-  display: flex; flex-direction: column;
+  display: flex; flex-direction: column; align-items: stretch; gap: 0;
   border-radius: 18px;
   background: rgba(255, 255, 255, 0.94);
   backdrop-filter: blur(24px) saturate(180%);
@@ -512,10 +513,29 @@ body.has-mini-player .mz-main { padding-bottom: 120px; }
   overflow: hidden;
 }
 .mz-player-view.is-mini .mz-player-primary {
-  display: block;
+  display: block; width: 100%;
 }
 .mz-player-view.is-mini .mz-sticky-player-box {
-  display: block; border-radius: 0; border: 0; box-shadow: none; background: transparent;
+  display: block; width: 100%; border-radius: 0; border: 0; box-shadow: none; background: transparent;
+}
+.mz-player-view.is-mini .mz-mini-drag-bar {
+  display: flex; align-items: center; justify-content: center;
+  height: 18px; background: rgba(255, 255, 255, 0.96);
+  cursor: grab; touch-action: none; user-select: none;
+}
+.mz-player-view.is-mini .mz-mini-drag-bar span {
+  width: 36px; height: 4px; border-radius: 999px; background: rgba(0, 0, 0, 0.18);
+  transition: background .14s ease;
+}
+.mz-player-view.is-mini .mz-mini-drag-bar:hover span { background: rgba(0, 0, 0, 0.34); }
+.mz-player-view.is-mini.is-dragging .mz-mini-drag-bar,
+.mz-player-view.is-mini.is-dragging .mz-now-playing { cursor: grabbing; }
+.mz-player-view.is-mini .mz-now-playing {
+  cursor: grab; touch-action: none; user-select: none;
+}
+.mz-player-view.is-mini .mz-np-title,
+.mz-player-view.is-mini .mz-np-subline {
+  user-select: none;
 }
 .mz-player-view.is-mini.has-mini-setlist .mz-setlist-aside {
   display: flex !important;
@@ -818,6 +838,7 @@ body.has-mini-player .mz-main { padding-bottom: 120px; }
     left: 10px; right: 10px; bottom: calc(10px + env(safe-area-inset-bottom));
     width: auto; max-width: none;
   }
+  .mz-player-view.is-mini .mz-mini-drag-bar { display: none; }
   .mz-player-view.is-mini .mz-sticky-player-box {
     display: flex; align-items: center; gap: 10px;
     padding: 7px 10px; border-radius: 16px;

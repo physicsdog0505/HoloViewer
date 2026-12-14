@@ -2383,58 +2383,58 @@
       };
     }
 
-    // Mini-player free drag-to-move (desktop) + click-to-expand when not dragged
-    const npHeader = document.querySelector(".mz-np-header");
+    // Mini-player free drag-to-move (desktop: drag from top grip bar or anywhere on now-playing card)
+    const dragHandles = [document.querySelector(".mz-mini-drag-bar"), document.querySelector(".mz-now-playing")].filter(Boolean);
     const npMeta = document.querySelector(".mz-np-meta");
     let miniDragged = false;
-    if (npHeader) {
-      npHeader.addEventListener("pointerdown", (e) => {
-        if (!state.miniPlayerActive || window.innerWidth <= 900) return;
-        if (e.button !== 0 || e.target.closest("button")) return;
-        const pv = $("mzPlayerView");
-        if (!pv) return;
-        miniDragged = false;
-        const rect = pv.getBoundingClientRect();
-        const startX = e.clientX;
-        const startY = e.clientY;
-        const origLeft = rect.left;
-        const origTop = rect.top;
+    const onMiniPointerDown = (e) => {
+      if (!state.miniPlayerActive || window.innerWidth <= 900) return;
+      if (e.button !== 0 || e.target.closest("button, select, a, input")) return;
+      const pv = $("mzPlayerView");
+      if (!pv) return;
+      e.preventDefault();
+      miniDragged = false;
+      const rect = pv.getBoundingClientRect();
+      const startX = e.clientX;
+      const startY = e.clientY;
+      const origLeft = rect.left;
+      const origTop = rect.top;
 
-        const onMove = (ev) => {
-          const dx = ev.clientX - startX;
-          const dy = ev.clientY - startY;
-          if (!miniDragged && Math.hypot(dx, dy) > 4) {
-            miniDragged = true;
-            pv.classList.add("is-dragging");
-            pv.style.right = "auto";
-            pv.style.bottom = "auto";
-          }
-          if (!miniDragged) return;
-          const maxLeft = Math.max(8, window.innerWidth - pv.offsetWidth - 8);
-          const maxTop = Math.max(8, window.innerHeight - pv.offsetHeight - 8);
-          const nextLeft = Math.max(8, Math.min(maxLeft, origLeft + dx));
-          const nextTop = Math.max(8, Math.min(maxTop, origTop + dy));
-          pv.style.left = `${nextLeft}px`;
-          pv.style.top = `${nextTop}px`;
-        };
+      const onMove = (ev) => {
+        const dx = ev.clientX - startX;
+        const dy = ev.clientY - startY;
+        if (!miniDragged && Math.hypot(dx, dy) > 4) {
+          miniDragged = true;
+          pv.classList.add("is-dragging");
+          pv.style.right = "auto";
+          pv.style.bottom = "auto";
+        }
+        if (!miniDragged) return;
+        const maxLeft = Math.max(8, window.innerWidth - pv.offsetWidth - 8);
+        const maxTop = Math.max(8, window.innerHeight - pv.offsetHeight - 8);
+        const nextLeft = Math.max(8, Math.min(maxLeft, origLeft + dx));
+        const nextTop = Math.max(8, Math.min(maxTop, origTop + dy));
+        pv.style.left = `${nextLeft}px`;
+        pv.style.top = `${nextTop}px`;
+      };
 
-        const onUp = () => {
-          window.removeEventListener("pointermove", onMove);
-          window.removeEventListener("pointerup", onUp);
-          window.removeEventListener("pointercancel", onUp);
-          pv.classList.remove("is-dragging");
-          if (miniDragged) {
-            setTimeout(() => {
-              miniDragged = false;
-            }, 60);
-          }
-        };
+      const onUp = () => {
+        window.removeEventListener("pointermove", onMove);
+        window.removeEventListener("pointerup", onUp);
+        window.removeEventListener("pointercancel", onUp);
+        pv.classList.remove("is-dragging");
+        if (miniDragged) {
+          setTimeout(() => {
+            miniDragged = false;
+          }, 80);
+        }
+      };
 
-        window.addEventListener("pointermove", onMove);
-        window.addEventListener("pointerup", onUp);
-        window.addEventListener("pointercancel", onUp);
-      });
-    }
+      window.addEventListener("pointermove", onMove);
+      window.addEventListener("pointerup", onUp);
+      window.addEventListener("pointercancel", onUp);
+    };
+    dragHandles.forEach((h) => h.addEventListener("pointerdown", onMiniPointerDown));
     if (npMeta) {
       npMeta.addEventListener("click", () => {
         if (state.miniPlayerActive && !miniDragged) expandMiniPlayer();
