@@ -1576,7 +1576,7 @@ const vodMusicSetlist=window.HoloViewerVodMusicSetlist?.createController?.({
  }
 });
 function refreshVodMusicSetlist(){
- const isSingleVod=Boolean(pttVodMode()&&streams.length===1&&streams[0]?.videoId);
+ const isSingleVod=Boolean(pttContext.mode!=='live'&&(pttVodMode()||archiveVodEntry)&&streams.length===1&&streams[0]?.videoId);
  vodMusicSetlist?.probe?.(isSingleVod?streams[0].videoId:null,isSingleVod);
 }
 function setDiscussionSource(next){
@@ -2663,7 +2663,8 @@ function tryMountPlayers(){
  if(collabManaged)await initCollabManager();
  viewerReadyForPlayers=true;
  tryMountPlayers();
- resolvePrimaryPtt();
+ await resolvePrimaryPtt();
+ refreshVodMusicSetlist();
 })();
 const pttPollTimer=setInterval(()=>{if(!document.hidden)loadPtt()},PTT_POLL_MS);
 
