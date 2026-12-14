@@ -88,7 +88,18 @@ console.log('CORE_OK');
         self.assertIn("japaneseTextbook:", cfg)
 
         index_data = json.loads((ROOT / "learn-static" / "data" / "textbook" / "index.json").read_text(encoding="utf-8"))
-        self.assertEqual(len(index_data["units"]), 6)
+        self.assertEqual(len(index_data["units"]), 8)
+        self.assertEqual([u["id"] for u in index_data["units"]], [f"unit-{i}" for i in range(8)])
+
+    def test_textbook_lint_mjs_passes(self):
+        res = subprocess.run(
+            ["node", "scripts/textbook-lint.mjs", "learn-static/data/textbook"],
+            cwd=ROOT,
+            capture_output=True,
+            text=True,
+        )
+        self.assertEqual(res.returncode, 0, res.stderr + res.stdout)
+        self.assertIn("OK: linted 8 units", res.stdout)
 
 
 if __name__ == "__main__":

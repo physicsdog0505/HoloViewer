@@ -228,6 +228,9 @@
       const leftMeta = el("div", "tb-chip-list");
       leftMeta.appendChild(el("span", "tb-badge", unit.badge));
       leftMeta.appendChild(el("span", "tb-level-tag", unit.level));
+      if (unit.status === "draft") {
+        leftMeta.appendChild(el("span", "tb-level-tag", "骨架草稿"));
+      }
       top.appendChild(leftMeta);
 
       const saved = state.progress[unit.id];
@@ -394,9 +397,8 @@
     sec.appendChild(header);
 
     const dlg = unit.dialogues || {};
-    if (dlg.situation) {
-      sec.appendChild(el("p", "tb-overview-text", "情境：" + dlg.situation));
-    }
+    const situationEl = el("p", "tb-overview-text", "");
+    sec.appendChild(situationEl);
 
     const tabs = el("div", "tb-dialogue-tabs");
     const streamBtn = el("button", "tb-dialogue-tab" + (state.dialogueMode === "stream" ? " active" : ""), "Hololive 直播口語版");
@@ -415,6 +417,8 @@
       streamBtn.classList.toggle("active", state.dialogueMode === "stream");
       politeBtn.classList.toggle("active", state.dialogueMode === "polite");
       const active = state.dialogueMode === "polite" ? dlg.polite : dlg.stream;
+      const sit = (active && active.situation) || dlg.situation || "";
+      situationEl.textContent = sit ? "情境：" + sit : "";
       if (!active || !Array.isArray(active.lines)) {
         return;
       }
@@ -499,7 +503,8 @@
 
     function drawQuiz() {
       clearNode(list);
-      const questions = unit.quiz || [];
+      const reviewItems = (unit.review && Array.isArray(unit.review.items)) ? unit.review.items : [];
+      const questions = reviewItems.concat(unit.quiz || []);
       questions.forEach(function (q, idx) {
         const card = el("div", "tb-quiz-card");
         card.appendChild(el("span", "tb-level-tag", "第 " + (idx + 1) + " 題 · " + (q.type || "測驗")));
@@ -556,6 +561,67 @@
     }
 
     drawQuiz();
+    return sec;
+  }
+
+  function renderMcCornerSection(unit) {
+    if (!Array.isArray(unit.mc_corner) || unit.mc_corner.length === 0) {
+      return null;
+    }
+    const sec = el("section", "tb-block");
+    const header = el("div", "tb-block-header");
+    header.appendChild(el("p", "tb-block-kicker", "LIVE MC CORNER"));
+    header.appendChild(el("h2", "", "🎤 演唱會 MC 小抄（先求聽得出來）"));
+    sec.appendChild(header);
+
+    const list = el("div", "tb-chat-list");
+    unit.mc_corner.forEach(function (mc) {
+      const item = el("div", "tb-chat-item");
+      const top = el("div", "tb-chat-top");
+      top.appendChild(el("span", "tb-style-badge", mc.scene + (mc.member ? " · " + mc.member : "")));
+      top.appendChild(createTtsButton(mc.ja, "🔊 朗讀"));
+      item.appendChild(top);
+      item.appendChild(el("p", "tb-ja-line", mc.ja));
+      if (mc.reading) {
+        item.appendChild(el("p", "tb-reading-line", mc.reading));
+      }
+      item.appendChild(el("p", "tb-zh-line", mc.zh));
+      list.appendChild(item);
+    });
+    sec.appendChild(list);
+    return sec;
+  }
+
+  function renderScenesSection(unit) {
+    if (!Array.isArray(unit.scenes) || unit.scenes.length === 0) {
+      return null;
+    }
+    const sec = el("section", "tb-block");
+    const header = el("div", "tb-block-header");
+    header.appendChild(el("p", "tb-block-kicker", "LIVE MC SCENES"));
+    header.appendChild(el("h2", "", "🎤 演唱會 MC 8 大場景實戰"));
+    sec.appendChild(header);
+
+    unit.scenes.forEach(function (sc) {
+      const grp = el("div", "tb-vocab-group");
+      grp.appendChild(el("h3", "", sc.title));
+      const list = el("div", "tb-chat-list");
+      (sc.phrases || []).forEach(function (ph) {
+        const item = el("div", "tb-chat-item");
+        const top = el("div", "tb-chat-top");
+        top.appendChild(el("span", "tb-style-badge", "對應 U" + ph.needs_unit + (ph.member ? " · " + ph.member : "")));
+        top.appendChild(createTtsButton(ph.ja, "🔊 朗讀"));
+        item.appendChild(top);
+        item.appendChild(el("p", "tb-ja-line", ph.ja));
+        if (ph.reading) {
+          item.appendChild(el("p", "tb-reading-line", ph.reading));
+        }
+        item.appendChild(el("p", "tb-zh-line", ph.zh));
+        list.appendChild(item);
+      });
+      grp.appendChild(list);
+      sec.appendChild(grp);
+    });
     return sec;
   }
 
@@ -633,6 +699,14 @@
     els.unitBody.appendChild(renderPatternsSection(unit));
     els.unitBody.appendChild(renderDialogueSection(unit));
     els.unitBody.appendChild(renderLiveChatSection(unit));
+    const scenesSec = renderScenesSection(unit);
+    if (scenesSec) {
+      els.unitBody.appendChild(scenesSec);
+    }
+    const mcSec = renderMcCornerSection(unit);
+    if (mcSec) {
+      els.unitBody.appendChild(mcSec);
+    }
     els.unitBody.appendChild(renderQuizSection(unit));
     const clipsSec = renderRelatedClipsSection(unit);
     if (clipsSec) {
