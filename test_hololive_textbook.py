@@ -101,6 +101,26 @@ console.log('CORE_OK');
         self.assertEqual(res.returncode, 0, res.stderr + res.stdout)
         self.assertIn("OK: linted 8 units", res.stdout)
 
+    def test_reference_json_files_and_kana_counts(self):
+        ref_dir = ROOT / "learn-static" / "data" / "textbook" / "reference"
+        kana = json.loads((ref_dir / "kana.json").read_text(encoding="utf-8"))
+        ime = json.loads((ref_dir / "ime.json").read_text(encoding="utf-8"))
+        loanwords = json.loads((ref_dir / "loanwords.json").read_text(encoding="utf-8"))
+
+        self.assertEqual(kana["id"], "ref-kana")
+        self.assertEqual(ime["id"], "ref-ime")
+        self.assertEqual(loanwords["id"], "ref-loanwords")
+
+        expected_counts = {"seion": 46, "dakuon": 20, "handakuon": 5, "youon": 33}
+        for sec_id, expected in expected_counts.items():
+            sec = next((s for s in kana["sections"] if s["id"] == sec_id), None)
+            self.assertIsNotNone(sec, f"Missing kana section {sec_id}")
+            actual = sum(len(g["cells"]) for g in sec["groups"])
+            self.assertEqual(actual, expected, f"kana section {sec_id} count mismatch")
+
+        html = (ROOT / "site" / "textbook" / "index.html").read_text(encoding="utf-8")
+        self.assertIn('href="?ref=kana"', html)
+
 
 if __name__ == "__main__":
     unittest.main()
