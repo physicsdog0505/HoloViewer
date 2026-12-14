@@ -1,0 +1,254 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "1OSCNdXa2Zs",
+  "channel_id": "UCW5uhrG1eCBYditmhL0Ykjw",
+  "channel_name": "Elizabeth Rose Bloodflame",
+  "group": "EN",
+  "member_status": "active",
+  "title": "【BIRTHDAY KARAOKE】SEVEN! #04 (EIGHT EDITION) + SPECIAL ANNOUNCEMENT ~! 💄#ERBday2025",
+  "published_at": "2025-04-25T11:52:18Z",
+  "duration_seconds": 6380,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "Elizabeth Rose Bloodflame"
+  ],
+  "stream_summary_zh_tw": "本場為 Elizabeth Rose Bloodflame 的 2025 年生日紀念歌回，全長約 106 分鐘，共演唱 9 首曲目（含〈Above Below〉驚喜加碼與〈DADDY ! DADDY ! DO !〉安可），涵蓋 J-Pop、City Pop、《犬夜叉》動漫歌曲與 hololive 團體曲。中段整點正式發表 2025 生日紀念周邊，最後在感謝祝福中引導觀眾前往下一場 VRChat 生日連動直播。",
+  "track_count": 9,
+  "playable_track_count": 9,
+  "talk_chapter_count": 10,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_ef403ad2a0",
+      "start_seconds": 408,
+      "end_seconds": 633,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Candy Candy",
+      "title_canonical": "CANDY CANDY",
+      "original_artist": "きゃりーぱみゅぱみゅ",
+      "singers": [
+        "Elizabeth Rose Bloodflame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_fe9382a87d",
+      "start_seconds": 1133,
+      "end_seconds": 1448,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "真夜中のドア〜Stay With Me",
+      "title_canonical": "真夜中のドア〜Stay With Me",
+      "original_artist": "松原みき",
+      "singers": [
+        "Elizabeth Rose Bloodflame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_2fbbf3336f",
+      "start_seconds": 1817,
+      "end_seconds": 2056,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "深い森",
+      "title_canonical": "深い森",
+      "original_artist": "Do As Infinity",
+      "singers": [
+        "Elizabeth Rose Bloodflame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_66e89bbc15",
+      "start_seconds": 2251,
+      "end_seconds": 2522,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "EveryHeart",
+      "title_canonical": "Every Heart -ミンナノキモチ-",
+      "original_artist": "BoA",
+      "singers": [
+        "Elizabeth Rose Bloodflame"
+      ],
+      "version_note": "English ver.",
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_880217d6c3",
+      "start_seconds": 2671,
+      "end_seconds": 2902,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "YONA YONA DANCE",
+      "title_canonical": "YONA YONA DANCE",
+      "original_artist": "和田アキ子",
+      "singers": [
+        "Elizabeth Rose Bloodflame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_dee78f8ff9",
+      "start_seconds": 4050,
+      "end_seconds": 4305,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "DADDY ! DADDY ! DO ! feat. 鈴木愛理",
+      "title_canonical": "DADDY ! DADDY ! DO ! feat. 鈴木愛理",
+      "original_artist": "鈴木雅之",
+      "singers": [
+        "Elizabeth Rose Bloodflame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_0a2aebca33",
+      "start_seconds": 4476,
+      "end_seconds": 4708,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Odyssey",
+      "title_canonical": "Odyssey",
+      "original_artist": "hololive English",
+      "singers": [
+        "Elizabeth Rose Bloodflame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_8659e10298",
+      "start_seconds": 5180,
+      "end_seconds": 5371,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Above Below",
+      "title_canonical": "ABOVE BELOW",
+      "original_artist": "hololive English -Justice-",
+      "singers": [
+        "Elizabeth Rose Bloodflame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_dee78f8ff9",
+      "start_seconds": 5729,
+      "end_seconds": 5995,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "(Encore) DADDY ! DADDY ! DO ! feat. 鈴木愛理",
+      "title_canonical": "DADDY ! DADDY ! DO ! feat. 鈴木愛理",
+      "original_artist": "鈴木雅之",
+      "singers": [
+        "Elizabeth Rose Bloodflame"
+      ],
+      "version_note": "Encore",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 408,
+      "title_zh_tw": "待機與生日歌回開場",
+      "summary_zh_tw": "直播待機畫面結束後正式開場，慶祝自己的第一個生日並準備演唱第一首歌曲〈Candy Candy〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 633,
+      "end_seconds": 1133,
+      "title_zh_tw": "生日感言、感謝祝福與「SEVEN!」企劃說明",
+      "summary_zh_tw": "正式向觀眾問候，感謝 Nerissa、前輩與粉絲在生日標籤下的賀圖與祝福。解釋「SEVEN!」歌回通常選唱 7 首不同歌曲並安可 1 首，預告整點將有重要消息公布，接著介紹最喜愛的 City Pop 曲風並起身準備下一首。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1448,
+      "end_seconds": 1817,
+      "title_zh_tw": "壽星祝福唱名與《犬夜叉》選曲閒聊",
+      "summary_zh_tw": "聊到想學〈Fly-Day Chinatown〉等日語歌曲，並為同樣在 4 月 25 日前後生日的觀眾與寵物清唱〈生日快樂歌〉；隨後透露因為太喜歡《犬夜叉》而選了兩首片尾曲，準備演唱〈深い森〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 2056,
+      "end_seconds": 2251,
+      "title_zh_tw": "動漫懷舊話題與〈EveryHeart〉預告",
+      "summary_zh_tw": "提醒大家補充水分，聊起最近常看《犬夜叉》與《BLEACH 死神》片段並提到喜歡〈Rolling star〉，隨後預告將演唱充滿懷舊感的英文版〈EveryHeart〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 2522,
+      "end_seconds": 2671,
+      "title_zh_tw": "點算剩餘曲數與〈YONA YONA DANCE〉介紹",
+      "summary_zh_tw": "搭配背景音樂輕鬆聊天，確認在公布重大消息前還有一首歌曲，並稱讚和田アキ子渾厚嗓音，邀請觀眾一起隨著〈YONA YONA DANCE〉起舞。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 2902,
+      "end_seconds": 4050,
+      "title_zh_tw": "2025 生日紀念周邊正式發表",
+      "summary_zh_tw": "坐下休息並倒數迎接整點，隨後正式公開 2025 生日紀念周邊全套內容，包含壓克力立牌、盒式別針徽章、火焰 T 恤、Rosarian 盾牌鑰匙圈、英日雙語音聲與親筆簽名明信片等細節，並於開賣時與觀眾一同慶祝。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 4305,
+      "end_seconds": 4476,
+      "title_zh_tw": "周邊開賣感謝與〈Odyssey〉介紹",
+      "summary_zh_tw": "感謝觀眾支持新會員與生日周邊，接著介紹下一首是由 Mori Calliope 創作、hololive English 合唱的代表曲〈Odyssey〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 4708,
+      "end_seconds": 5180,
+      "title_zh_tw": "安可投票與 Cecilia 救援〈Above Below〉",
+      "summary_zh_tw": "與來場祝賀的 Cecilia 互動，發起聊天室安可曲投票；因更換新電腦尚未備妥〈Above Below〉伴奏，經 Cecilia 即時傳送音檔協助後，決定先加碼演唱該曲再揭曉投票結果。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 5371,
+      "end_seconds": 5729,
+      "title_zh_tw": "安可結果揭曉與下一場 VRChat 生日連動預告",
+      "summary_zh_tw": "笑稱原本的 7 首歌歌回已經變成 8 首了，公布安可投票由〈DADDY ! DADDY ! DO !〉勝出；同時預告稍後將轉往第二場生日 VRChat 連動直播，屆時將公開小型新衣裝與其他驚喜。",
+      "clips": []
+    },
+    {
+      "chapter_index": 10,
+      "start_seconds": 5995,
+      "end_seconds": 6380,
+      "title_zh_tw": "結尾感謝、周邊設計心得與導流道別",
+      "summary_zh_tw": "再次感謝觀眾的祝賀、SC、會員與周邊支持，分享親自參與盾牌與 T 恤小塗鴉設計的喜悅，叮嚀大家記得吃飯、喝水與好好休息後，準備導流前往下一場生日連動直播。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w2-b023",
+  "source_generated_at": "2026-12-14T03:33:00Z"
+}

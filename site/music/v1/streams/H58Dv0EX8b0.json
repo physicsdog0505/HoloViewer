@@ -1,0 +1,222 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "H58Dv0EX8b0",
+  "channel_id": "UCQ0UDLQCjY0rmuxCDE38FGg",
+  "channel_name": "Natsuiro Matsuri",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】すーぱーアイドルSong！【ホロライブ/夏色まつり】",
+  "published_at": "2025-04-18T10:19:01Z",
+  "duration_seconds": 4266,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "Natsuiro Matsuri"
+  ],
+  "stream_summary_zh_tw": "本場為夏色祭（Natsuiro Matsuri）以「超級偶像歌曲」為主題的直式歌回，全場共演唱 9 首曲目，包含 FRUITS ZIPPER、=LOVE、iLiFE! 等偶像團體作品，以及 YOASOBI、Vocaloid 與西澤さんP 經典曲目。直播中穿插新眼妝分享、右手腕近況、一期生時期的偶像定位趣聞，以及個人「使用說明書」般的溝通性格等輕鬆雜談，尾聲以〈Booo!〉畫下句點。",
+  "track_count": 9,
+  "playable_track_count": 9,
+  "talk_chapter_count": 6,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_72182a737b",
+      "start_seconds": 228,
+      "end_seconds": 533,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "わたしの一番かわいいところ",
+      "title_canonical": "わたしの一番かわいいところ",
+      "original_artist": "FRUITS ZIPPER",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_970893a218",
+      "start_seconds": 588,
+      "end_seconds": 832,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "絶対アイドル辞めないで",
+      "title_canonical": "絶対アイドル辞めないで",
+      "original_artist": "=LOVE",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_7c9363dc09",
+      "start_seconds": 974,
+      "end_seconds": 1215,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ハピチョコ",
+      "title_canonical": "ハピチョコ",
+      "original_artist": "FRUITS ZIPPER",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_4d9bfdc267",
+      "start_seconds": 1379,
+      "end_seconds": 1626,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "アイドルライフスターターパック",
+      "title_canonical": "アイドルライフスターターパック",
+      "original_artist": "iLiFE!",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_bdc1cb6def",
+      "start_seconds": 1823,
+      "end_seconds": 2065,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "UNDEAD",
+      "title_canonical": "UNDEAD",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_4d3c54a251",
+      "start_seconds": 2431,
+      "end_seconds": 2586,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "テトリス",
+      "title_canonical": "テトリス",
+      "original_artist": "柊マグネタイト",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_da2e31f527",
+      "start_seconds": 3079,
+      "end_seconds": 3293,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "にっこり調査隊^^のテーマ",
+      "title_canonical": "にっこり^^調査隊のテーマ",
+      "original_artist": "ワンダーランズ×ショウタイム",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_f92141f49f",
+      "start_seconds": 3643,
+      "end_seconds": 3906,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "夜もすがら君想ふ",
+      "title_canonical": "夜もすがら君想ふ",
+      "original_artist": "TOKOTOKO（西沢さんP）",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_50006f6a9f",
+      "start_seconds": 3990,
+      "end_seconds": 4174,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Booo!",
+      "title_canonical": "Booo!",
+      "original_artist": "TOKOTOKO（西沢さんP）",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 225,
+      "title_zh_tw": "開場問候、新妝容分享與手腕近況",
+      "summary_zh_tw": "向觀眾打招呼並炫耀新畫的眼妝，聊到 YouTube 搜尋紀錄出現賽馬與競艇直播的趣事，也提及右手腕疼痛貼紮與護具的近況，接著準備進入偶像歌曲歌回。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1220,
+      "end_seconds": 1375,
+      "title_zh_tw": "Hololive 一期生與偶像定位雜談",
+      "summary_zh_tw": "聊起最近常聽偶像團體歌曲，並分享 Hololive 一期生剛出道時其實並非以偶像路線起步，而是從三期生之後才逐步轉向偶像方向的幕後趣聞。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 2065,
+      "end_seconds": 2428,
+      "title_zh_tw": "聊天室招呼梗、短暫清唱與喉嚨調整",
+      "summary_zh_tw": "唱完高難度快嘴曲後好奇聊天室流行的新招呼功能，接著邊試唱一小段〈ワールズエンド・ダンスホール〉與其他舞曲、邊調整喉嚨狀態後決定挑戰〈テトリス〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 2590,
+      "end_seconds": 3075,
+      "title_zh_tw": "樂團曲回憶與「使用說明書」戀愛觀",
+      "summary_zh_tw": "聊到過去受朋友影響常聽 RADWIMPS 與 SEKAI NO OWARI，從〈トリセツ〉延伸分享自己生氣時會像客服中心一樣條理分明地講出處理方式的性格，最後討論〈にっこり^^調査隊のテーマ〉的表情符號。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 3295,
+      "end_seconds": 3640,
+      "title_zh_tw": "天氣炎熱、世代感嘆與中場離席",
+      "summary_zh_tw": "邊跳邊唱完消耗大量體力後喊熱，驚覺東京隔天即將逼近 30 度而開起冷氣；途中聊到初音未來版本翻唱帶來的世代感嘆，並短暫去洗手間後回來繼續選曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 4175,
+      "end_seconds": 4266,
+      "title_zh_tw": "結尾致謝與後續錄音工作預告",
+      "summary_zh_tw": "感謝觀眾收聽、訂閱與 SuperChat，表示這場歌回正好當作發聲與開嗓練習，接下來還有許多錄音與月底前要完成的翻唱工作，也預告明天會去看右手腕的醫生，隨後道別結束直播。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w2-b024",
+  "source_generated_at": "2026-12-14T03:35:00Z"
+}

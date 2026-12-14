@@ -1,0 +1,150 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "MWZEwUl9Kfk",
+  "channel_id": "UCQ0UDLQCjY0rmuxCDE38FGg",
+  "channel_name": "Natsuiro Matsuri",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】久々にいろんな曲うたうよ～！！【ホロライブ/夏色まつり】",
+  "published_at": "2024-08-30T10:12:28Z",
+  "duration_seconds": 3912,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "夏色まつり"
+  ],
+  "stream_summary_zh_tw": "夏色祭久違演唱多元曲風的歌回直播，共演唱 7 首涵蓋 Vocaloid、偶像與動畫的歌曲。",
+  "track_count": 7,
+  "playable_track_count": 7,
+  "talk_chapter_count": 1,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_b06c9f7e22",
+      "start_seconds": 346,
+      "end_seconds": 600,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "少女レイ",
+      "title_canonical": "少女レイ",
+      "original_artist": "みきとP",
+      "singers": [
+        "夏色まつり"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_48b1b35fb8",
+      "start_seconds": 811,
+      "end_seconds": 990,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "超絶かわいい",
+      "title_canonical": "超絶かわいい",
+      "original_artist": "mona (HoneyWorks)",
+      "singers": [
+        "夏色まつり"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_8e056662ae",
+      "start_seconds": 1245,
+      "end_seconds": 1524,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "アクア色パレット",
+      "title_canonical": "アクア色パレット",
+      "original_artist": "湊あくあ",
+      "singers": [
+        "夏色まつり"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_8624e9b17b",
+      "start_seconds": 1780,
+      "end_seconds": 2040,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "天使にふれたよ!",
+      "title_canonical": "天使にふれたよ!",
+      "original_artist": "放課後ティータイム",
+      "singers": [
+        "夏色まつり"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_e10ff894cb",
+      "start_seconds": 2230,
+      "end_seconds": 2430,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "可愛くてごめん",
+      "title_canonical": "可愛くてごめん",
+      "original_artist": "HoneyWorks",
+      "singers": [
+        "夏色まつり"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_3d9edaf0cc",
+      "start_seconds": 2700,
+      "end_seconds": 2935,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "プロポーズ",
+      "title_canonical": "プロポーズ",
+      "original_artist": "内緒のピアス",
+      "singers": [
+        "夏色まつり"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_6fec76bca4",
+      "start_seconds": 3220,
+      "end_seconds": 3433,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ダダダダ天使",
+      "title_canonical": "ダダダダ天使",
+      "original_artist": "ナナヲアカリ",
+      "singers": [
+        "夏色まつり"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 346,
+      "title_zh_tw": "開場問候與近況閒聊",
+      "summary_zh_tw": "與觀眾打招呼並開啟久違的歌回直播。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w3-b011",
+  "source_generated_at": "2026-12-14T04:22:00Z"
+}

@@ -1,0 +1,134 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "h-o7nRkVwyY",
+  "channel_id": "UCjk2nKmHzgH5Xy-C5qYRd5A",
+  "channel_name": "Mizumiya Su",
+  "group": "DEV_IS",
+  "member_status": "active",
+  "title": "【 #ホロクリスマス歌枠リレー 】クリスマス🎄楽しく歌うよ〜🎶【FLOW GLOW 水宮枢】#hololiveDEV_IS",
+  "published_at": "2024-12-25T06:02:34Z",
+  "duration_seconds": 1201,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Mizumiya Su"
+  ],
+  "stream_summary_zh_tw": "水宮枢參與 hololive 聖誕歌回接力企劃的直播，挑選了多首充滿冬日氣息與元氣感的歌曲，共演唱 4 首曲目並交棒給蘿蔔子。",
+  "track_count": 4,
+  "playable_track_count": 4,
+  "talk_chapter_count": 5,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_1ff77e2730",
+      "start_seconds": 73,
+      "end_seconds": 274,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "好き! 雪! 本気マジック",
+      "title_canonical": "好き! 雪! 本気マジック",
+      "original_artist": "Mitchie M feat. 初音ミク",
+      "singers": [
+        "Mizumiya Su"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_bc5ab40e97",
+      "start_seconds": 333,
+      "end_seconds": 566,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "白金ディスコ",
+      "title_canonical": "白金ディスコ",
+      "original_artist": "阿良々木月火 (CV. 井口裕香)",
+      "singers": [
+        "Mizumiya Su"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_2b9858b2a9",
+      "start_seconds": 614,
+      "end_seconds": 852,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Mela!",
+      "title_canonical": "Mela!",
+      "original_artist": "緑黄色社会",
+      "singers": [
+        "Mizumiya Su"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_40ac90bc0f",
+      "start_seconds": 920,
+      "end_seconds": 1115,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "夜撫でるメノウ",
+      "title_canonical": "夜撫でるメノウ",
+      "original_artist": "Ayase",
+      "singers": [
+        "Mizumiya Su"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 73,
+      "title_zh_tw": "開場問候與冬日歌單預告",
+      "summary_zh_tw": "以 FLOW GLOW 成員水宮枢的身分向觀眾打招呼，表示準備了多首充滿冬天氛圍的歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 274,
+      "end_seconds": 333,
+      "title_zh_tw": "調整伴奏音量",
+      "summary_zh_tw": "與聊天室確認背景伴奏音量大小後準備進入第二首歌。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 566,
+      "end_seconds": 614,
+      "title_zh_tw": "化身聖誕英雄的選曲理念",
+      "summary_zh_tw": "表示想成為帶給大家活力的聖誕老人與英雄，因此挑選了節奏明快的曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 852,
+      "end_seconds": 920,
+      "title_zh_tw": "介紹臨時練習的壓軸曲",
+      "summary_zh_tw": "提到最後一首是剛才緊急拼命記下來的愛曲，稍微吃螺絲後重新開唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 1115,
+      "end_seconds": 1201,
+      "title_zh_tw": "感謝觀眾與交棒蘿蔔子",
+      "summary_zh_tw": "感謝大家一起共度聖誕夜，並預告下一棒為蘿蔔子前輩。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w3-b002",
+  "source_generated_at": "2026-12-14T02:35:00Z"
+}

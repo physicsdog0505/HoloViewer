@@ -1,0 +1,398 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "PFs1MDalfBA",
+  "channel_id": "UCqm3BQLlJfvkTsX_hvm0UmA",
+  "channel_name": "Tsunomaki Watame",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】第１２３回！わためぇ Night Fever!! Singing Stream🎤【角巻わため/ホロライブ４期生】",
+  "published_at": "2025-04-06T16:04:58Z",
+  "duration_seconds": 8658,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "Tsunomaki Watame"
+  ],
+  "stream_summary_zh_tw": "本場為角卷綿芽第 123 回「わためぇ Night Fever!!」歌回，全長約 144 分鐘，共演唱 15 首歌曲（含 12 首本篇與 3 首安可）。前半以《犬夜叉》、《新世紀福音戰士》、《K-ON!》、《航海王》與《銀魂》等熱血懷舊動畫歌為主軸，中後段帶來色情塗鴉連發與《寶可夢》經典主題曲，安可更首度在歌回實唱與大空昴合唱的原創曲〈ラムダック〉，最後以〈ルカルカ☆ナイトフィーバー〉熱舞收尾，並確認長久以來的音畫延遲問題終於順利改善。",
+  "track_count": 15,
+  "playable_track_count": 15,
+  "talk_chapter_count": 16,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_ec0b805945",
+      "start_seconds": 556,
+      "end_seconds": 808,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ANGELUS-アンジェラス-",
+      "title_canonical": "ANGELUS -アンジェラス-",
+      "original_artist": "島谷ひとみ",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_cfafc2ad9d",
+      "start_seconds": 944,
+      "end_seconds": 1262,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "魂のルフラン [Soul's Refrain]",
+      "title_canonical": "魂のルフラン",
+      "original_artist": "高橋洋子",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_70a48e9bc6",
+      "start_seconds": 1397,
+      "end_seconds": 1572,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "鬼ノ宴 [Demons Banquet]",
+      "title_canonical": "鬼ノ宴",
+      "original_artist": "友成空",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_2c4da3a778",
+      "start_seconds": 1741,
+      "end_seconds": 2010,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Don’t say “lazy”",
+      "title_canonical": "Don't say \"lazy\"",
+      "original_artist": "桜高軽音部",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_fc6a537d26",
+      "start_seconds": 2263,
+      "end_seconds": 2524,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ココロのちず [Kokoro No Chizu]",
+      "title_canonical": "ココロのちず",
+      "original_artist": "BOYSTYLE",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_b36eea6275",
+      "start_seconds": 2699,
+      "end_seconds": 2952,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "さくら (独唱) [Sakura]",
+      "title_canonical": "さくら (独唱)",
+      "original_artist": "森山直太朗",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_796b330dd6",
+      "start_seconds": 3088,
+      "end_seconds": 3302,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "CHE.R.RY",
+      "title_canonical": "CHE.R.RY",
+      "original_artist": "YUI",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_b3b866fb1b",
+      "start_seconds": 3600,
+      "end_seconds": 3850,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "狂乱 Hey Kids!! [Kyouran Hey Kids!!]",
+      "title_canonical": "狂乱 Hey Kids!!",
+      "original_artist": "THE ORAL CIGARETTES",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_8f6fe91bac",
+      "start_seconds": 4011,
+      "end_seconds": 4193,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "曇天 [Donten]",
+      "title_canonical": "曇天",
+      "original_artist": "DOES",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_6ec818af9b",
+      "start_seconds": 4677,
+      "end_seconds": 4917,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "オレ、天使 [Ore, Tenshi]",
+      "title_canonical": "オレ、天使",
+      "original_artist": "ポルノグラフィティ",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_fcc6a0726c",
+      "start_seconds": 5076,
+      "end_seconds": 5304,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ネオメロドラマティック",
+      "title_canonical": "ネオメロドラマティック",
+      "original_artist": "ポルノグラフィティ",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_03b286c580",
+      "start_seconds": 5775,
+      "end_seconds": 6021,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "めざせポケモンマスター [Mezase Pokémon Master]",
+      "title_canonical": "めざせポケモンマスター",
+      "original_artist": "松本梨香",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_75dc30baa4",
+      "start_seconds": 6791,
+      "end_seconds": 7071,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ハロ／ハワユ [Hello/How Are You]",
+      "title_canonical": "ハロ／ハワユ",
+      "original_artist": "ナノウ(ほえほえP) feat. 初音ミク",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": "Encore",
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_11d4ad101a",
+      "start_seconds": 7332,
+      "end_seconds": 7497,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ラムダック [Lambduck]",
+      "title_canonical": "ラムダック",
+      "original_artist": "角巻わため×大空スバル",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": "Encore",
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_426b970d77",
+      "start_seconds": 7710,
+      "end_seconds": 7948,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ルカルカ☆ナイトフィーバー [Luka Luka Night Fever]",
+      "title_canonical": "ルカルカ☆ナイトフィーバー",
+      "original_artist": "samfree feat. 巡音ルカ",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": "Encore",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 556,
+      "title_zh_tw": "開場、音訊與延遲設定確認",
+      "summary_zh_tw": "OP 結束後向觀眾問候，說明因更新驅動程式導致回音設定跑掉而花時間調整，並聊到與貓又小粥的突襲連動趣事，同時請觀眾協助確認畫面是否轉圈與音畫同步狀況，最後預告演唱在《魔物獵人》實況中常提到的《犬夜叉》主題曲〈ANGELUS〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 808,
+      "end_seconds": 944,
+      "title_zh_tw": "第一首熱唱後感想與〈魂のルフラン〉介紹",
+      "summary_zh_tw": "笑說時隔一年再度演唱依舊從第一首就活力滿滿，接著挑選經典名曲〈魂のルフラン〉準備開唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1262,
+      "end_seconds": 1397,
+      "title_zh_tw": "〈魂のルフラン〉唱後感言與〈鬼ノ宴〉預告",
+      "summary_zh_tw": "坦言第二首就選這麼高亢激烈的歌相當吃力，提到昨天玩《魔物獵人》玩了 9 小時導致聲音有點沙啞；因為這天剛好是星期日，決定演唱歌詞中帶有星期幾的〈鬼ノ宴〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1572,
+      "end_seconds": 1741,
+      "title_zh_tw": "吐槽合音存在感與挑戰《K-ON!》高難度曲",
+      "summary_zh_tw": "笑稱〈鬼ノ宴〉的背景合音存在感太強，接著決定久違地挑戰節奏飛快、音域又高的《K-ON! 輕音部》經典歌曲〈Don’t say “lazy”〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 2010,
+      "end_seconds": 2263,
+      "title_zh_tw": "熱唱流汗與《航海王》主題曲談",
+      "summary_zh_tw": "唱完後直呼好熱，得知上次唱這首已經是第 11 回歌回、感慨當時還沒開始上發聲課；隨後聊起最近剛翻唱過的〈ココロのちず〉與《航海王》電子書新刊、最喜歡的角色柯拉松與羅，準備帶來獨唱版。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 2524,
+      "end_seconds": 2699,
+      "title_zh_tw": "《航海王》動畫近況與春季應景選曲",
+      "summary_zh_tw": "笑說副歌高音差點卡住，聊到《航海王》動畫放送時段調整、作畫品質提升以及佛朗基聲優交接話題；接著應春季氛圍選唱森山直太朗的〈さくら (独唱)〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 2952,
+      "end_seconds": 3088,
+      "title_zh_tw": "差點唱到落淚與轉換氣氛選唱〈CHE.R.RY〉",
+      "summary_zh_tw": "坦言〈さくら〉的歌詞太催淚讓自己差點哭出來，決定改唱輕快可愛的 YUI〈CHE.R.RY〉轉換心情。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 3302,
+      "end_seconds": 3600,
+      "title_zh_tw": "音畫同步狀況確認與挑戰〈狂乱 Hey Kids!!〉",
+      "summary_zh_tw": "驚喜發現開播一小時以來都沒出現音畫延遲問題，祈禱設定問題真的解決；接著決定挑戰約一年沒唱的高難度動畫曲〈狂乱 Hey Kids!!〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 3850,
+      "end_seconds": 4011,
+      "title_zh_tw": "低音表現心得與〈曇天〉介紹",
+      "summary_zh_tw": "覺得低音部分比以前穩了不少但仍有幾句很險，回味《流浪神差》轉眼已是十年前的作品，接著選唱曾在 3D 直播唱過的《銀魂》主題曲〈曇天〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 10,
+      "start_seconds": 4193,
+      "end_seconds": 4677,
+      "title_zh_tw": "中場休息與色情塗鴉〈オレ、天使〉點歌",
+      "summary_zh_tw": "笑稱〈曇天〉唱得有點不穩、事後要重聽原曲複習，隨後短暫離席去洗手間；回來後翻看色情塗鴉歌單，決定演唱先前《魔物獵人》實況曾聊到的早期個性派曲目〈オレ、天使〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 11,
+      "start_seconds": 4917,
+      "end_seconds": 5076,
+      "title_zh_tw": "色情塗鴉早期曲風分享與〈ネオメロドラマティック〉",
+      "summary_zh_tw": "聊到色情塗鴉早期還有很多風格尖銳的歌曲，擦擦汗後繼續挑戰觀眾點播率很高的〈ネオメロドラマティック〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 12,
+      "start_seconds": 5304,
+      "end_seconds": 5775,
+      "title_zh_tw": "忘詞自嘲、延遲輪唱遊戲與《寶可夢》選曲",
+      "summary_zh_tw": "自嘲剛才開頭就唱錯歌詞，接著因為忘記把自己的監聽靜音而用延遲玩起「輪唱」；進入本篇最後一首，聊到最近《寶可夢》熱潮與松本梨香在 THE FIRST TAKE 的震撼唱功，邀請大家當大木博士一起合唱〈めざせポケモンマスター〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 13,
+      "start_seconds": 6021,
+      "end_seconds": 6791,
+      "title_zh_tw": "安可退場小劇場與安可選曲討論",
+      "summary_zh_tw": "大讚全場觀眾都是最棒的大木博士，照慣例演出「請不要回真新鎮、不要吃烏龍麵或交換寶可夢麵包貼紙」的安可退場小劇場；回來後與觀眾討論安可曲目，決定先為新學期與新生活獻上〈ハロ／ハワユ〉，再接續演唱〈ラムダック〉與懷舊熱舞曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 14,
+      "start_seconds": 7071,
+      "end_seconds": 7332,
+      "title_zh_tw": "〈ハロ／ハワユ〉情感抒發與〈ラムダック〉首次歌回實唱",
+      "summary_zh_tw": "唱完〈ハロ／ハワユ〉後調整情緒，測試與大空昴合唱的新原創曲〈ラムダック〉伴奏音量，笑說伴奏裡「想像中的昴醬」聲音變小了是為了讓大家聽見主唱，隨後迎來歌回初披露。",
+      "clips": []
+    },
+    {
+      "chapter_index": 15,
+      "start_seconds": 7497,
+      "end_seconds": 7710,
+      "title_zh_tw": "〈ラムダック〉首唱感想與壓軸熱舞暖身",
+      "summary_zh_tw": "笑稱中間不小心唱錯一小段但氣氛超歡樂，呼籲大家多聽〈ラムダック〉音源與 MV；預告壓軸安可曲〈ルカルカ☆ナイトフィーバー〉，提醒觀眾先拉筋伸展、用自己喜歡的方式一起隨音樂起舞。",
+      "clips": []
+    },
+    {
+      "chapter_index": 16,
+      "start_seconds": 7948,
+      "end_seconds": 8657,
+      "title_zh_tw": "截圖紀念、3rd Live 抱負與近況預告道別",
+      "summary_zh_tw": "唱跳完畢後直呼燃盡了，開啟截圖紀念時間並感謝贈禮會員；確認整場完全沒有音畫延遲讓她鬆了一口氣，重申「Night Fever」歌回是為了朝 3rd Live 與武道館邁進的重要練習舞台；最後預告隔天將休台與成員出遊並於晚間上傳新 Shorts，以及 8 日的會員限定直播，道晚安後在招牌片尾彩蛋中結束本次直播。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w2-b024",
+  "source_generated_at": "2026-12-14T03:39:00Z"
+}

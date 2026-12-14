@@ -1,8 +1,17 @@
 {
   "schema_version": "holodocchi.music.static.v1",
-  "generated_at": "2026-12-14T01:49:20Z",
-  "member_count": 167,
+  "generated_at": "2026-12-14T05:33:30Z",
+  "member_count": 213,
   "members": [
+    {
+      "channel_id": null,
+      "canonical_name": "96neko",
+      "display_name": "96neko",
+      "group": null,
+      "aliases": [
+        "96neko"
+      ]
+    },
     {
       "channel_id": "UC0TXe_LYZ4scaW2XMyi5_kw",
       "canonical_name": "AZKi",
@@ -23,6 +32,15 @@
         "Iofifteen",
         "Iofi",
         "Iofi15"
+      ]
+    },
+    {
+      "channel_id": null,
+      "canonical_name": "Akagami no Tomo",
+      "display_name": "Akagami no Tomo",
+      "group": null,
+      "aliases": [
+        "Akagami no Tomo"
       ]
     },
     {
@@ -60,6 +78,33 @@
       "aliases": [
         "Anya Melfissa",
         "Anya"
+      ]
+    },
+    {
+      "channel_id": null,
+      "canonical_name": "Aragami Oga",
+      "display_name": "Aragami Oga",
+      "group": null,
+      "aliases": [
+        "Aragami Oga"
+      ]
+    },
+    {
+      "channel_id": null,
+      "canonical_name": "Arsy Widianto",
+      "display_name": "Arsy Widianto",
+      "group": null,
+      "aliases": [
+        "Arsy Widianto"
+      ]
+    },
+    {
+      "channel_id": null,
+      "canonical_name": "Arurandeisu",
+      "display_name": "Arurandeisu",
+      "group": null,
+      "aliases": [
+        "Arurandeisu"
       ]
     },
     {
@@ -111,6 +156,15 @@
       ]
     },
     {
+      "channel_id": "UCO_aKKYxn4tvrqPjcTzZ6EQ",
+      "canonical_name": "Ceres Fauna",
+      "display_name": "Ceres Fauna",
+      "group": "EN",
+      "aliases": [
+        "Ceres Fauna"
+      ]
+    },
+    {
       "channel_id": null,
       "canonical_name": "Chibi Niko-tan",
       "display_name": "Chibi Niko-tan",
@@ -130,11 +184,38 @@
     },
     {
       "channel_id": null,
+      "canonical_name": "DB.Starman",
+      "display_name": "DB.Starman",
+      "group": null,
+      "aliases": [
+        "DB.Starman"
+      ]
+    },
+    {
+      "channel_id": null,
       "canonical_name": "Dayum Dahlia",
       "display_name": "Dayum Dahlia",
       "group": null,
       "aliases": [
         "Dayum Dahlia"
+      ]
+    },
+    {
+      "channel_id": null,
+      "canonical_name": "Debidebi Debiru",
+      "display_name": "Debidebi Debiru",
+      "group": null,
+      "aliases": [
+        "Debidebi Debiru"
+      ]
+    },
+    {
+      "channel_id": null,
+      "canonical_name": "Donpisha",
+      "display_name": "Donpisha",
+      "group": null,
+      "aliases": [
+        "Donpisha"
       ]
     },
     {
@@ -159,6 +240,15 @@
       ]
     },
     {
+      "channel_id": null,
+      "canonical_name": "Ex Albio",
+      "display_name": "Ex Albio",
+      "group": null,
+      "aliases": [
+        "Ex Albio"
+      ]
+    },
+    {
       "channel_id": "UCt9H_RpQzhxzlyBxFqrdHqA",
       "canonical_name": "FUWAMOCO",
       "display_name": "Fuwawa Abyssgard",
@@ -176,11 +266,29 @@
     },
     {
       "channel_id": null,
+      "canonical_name": "Flare Shiranui",
+      "display_name": "Flare Shiranui",
+      "group": null,
+      "aliases": [
+        "Flare Shiranui"
+      ]
+    },
+    {
+      "channel_id": null,
       "canonical_name": "GX Aura",
       "display_name": "GX Aura",
       "group": null,
       "aliases": [
         "GX Aura"
+      ]
+    },
+    {
+      "channel_id": "UCoSrY_IQQVpmIRZ9Xf-y93g",
+      "canonical_name": "Gawr Gura",
+      "display_name": "Gawr Gura",
+      "group": "EN",
+      "aliases": [
+        "Gawr Gura"
       ]
     },
     {
@@ -192,6 +300,33 @@
         "Gigi Murin",
         "Gigi",
         "GG"
+      ]
+    },
+    {
+      "channel_id": null,
+      "canonical_name": "Guchitsubo",
+      "display_name": "Guchitsubo",
+      "group": null,
+      "aliases": [
+        "Guchitsubo"
+      ]
+    },
+    {
+      "channel_id": null,
+      "canonical_name": "HARUCHA",
+      "display_name": "HARUCHA",
+      "group": null,
+      "aliases": [
+        "HARUCHA"
+      ]
+    },
+    {
+      "channel_id": null,
+      "canonical_name": "Haitani",
+      "display_name": "Haitani",
+      "group": null,
+      "aliases": [
+        "Haitani"
       ]
     },
     {
@@ -218,11 +353,29 @@
     },
     {
       "channel_id": null,
+      "canonical_name": "Haru to Hikoki",
+      "display_name": "Haru to Hikoki",
+      "group": null,
+      "aliases": [
+        "Haru to Hikoki"
+      ]
+    },
+    {
+      "channel_id": null,
       "canonical_name": "Harusaki Nodoka",
       "display_name": "Harusaki Nodoka",
       "group": null,
       "aliases": [
         "Harusaki Nodoka"
+      ]
+    },
+    {
+      "channel_id": null,
+      "canonical_name": "Hashimoto Teppei",
+      "display_name": "Hashimoto Teppei",
+      "group": null,
+      "aliases": [
+        "Hashimoto Teppei"
       ]
     },
     {
@@ -236,11 +389,38 @@
     },
     {
       "channel_id": null,
+      "canonical_name": "Higuchi",
+      "display_name": "Higuchi",
+      "group": null,
+      "aliases": [
+        "Higuchi"
+      ]
+    },
+    {
+      "channel_id": null,
       "canonical_name": "Himesaki Rinami",
       "display_name": "Himesaki Rinami",
       "group": null,
       "aliases": [
         "Himesaki Rinami"
+      ]
+    },
+    {
+      "channel_id": null,
+      "canonical_name": "Hinokuma Ran",
+      "display_name": "Hinokuma Ran",
+      "group": null,
+      "aliases": [
+        "Hinokuma Ran"
+      ]
+    },
+    {
+      "channel_id": null,
+      "canonical_name": "Honma Himawari",
+      "display_name": "Honma Himawari",
+      "group": null,
+      "aliases": [
+        "Honma Himawari"
       ]
     },
     {
@@ -345,6 +525,15 @@
     },
     {
       "channel_id": null,
+      "canonical_name": "Kankan",
+      "display_name": "Kankan",
+      "group": null,
+      "aliases": [
+        "Kankan"
+      ]
+    },
+    {
+      "channel_id": null,
       "canonical_name": "Kanna Tamachi",
       "display_name": "Kanna Tamachi",
       "group": null,
@@ -359,6 +548,24 @@
       "group": null,
       "aliases": [
         "Kari Sharl"
+      ]
+    },
+    {
+      "channel_id": null,
+      "canonical_name": "Kenki",
+      "display_name": "Kenki",
+      "group": null,
+      "aliases": [
+        "Kenki"
+      ]
+    },
+    {
+      "channel_id": null,
+      "canonical_name": "Kisaragi Ren",
+      "display_name": "Kisaragi Ren",
+      "group": null,
+      "aliases": [
+        "Kisaragi Ren"
       ]
     },
     {
@@ -387,6 +594,15 @@
       "aliases": [
         "Kobo Kanaeru",
         "Kobo"
+      ]
+    },
+    {
+      "channel_id": null,
+      "canonical_name": "Konkon Aria",
+      "display_name": "Konkon Aria",
+      "group": null,
+      "aliases": [
+        "Konkon Aria"
       ]
     },
     {
@@ -427,11 +643,38 @@
     },
     {
       "channel_id": null,
+      "canonical_name": "Limone Sensei",
+      "display_name": "Limone Sensei",
+      "group": null,
+      "aliases": [
+        "Limone Sensei"
+      ]
+    },
+    {
+      "channel_id": null,
       "canonical_name": "Lotus Juice",
       "display_name": "Lotus Juice",
       "group": null,
       "aliases": [
         "Lotus Juice"
+      ]
+    },
+    {
+      "channel_id": null,
+      "canonical_name": "MOTHER3",
+      "display_name": "MOTHER3",
+      "group": null,
+      "aliases": [
+        "MOTHER3"
+      ]
+    },
+    {
+      "channel_id": null,
+      "canonical_name": "MOTSU",
+      "display_name": "MOTSU",
+      "group": null,
+      "aliases": [
+        "MOTSU"
       ]
     },
     {
@@ -463,11 +706,29 @@
     },
     {
       "channel_id": null,
+      "canonical_name": "Meloco Kyoran",
+      "display_name": "Meloco Kyoran",
+      "group": null,
+      "aliases": [
+        "Meloco Kyoran"
+      ]
+    },
+    {
+      "channel_id": null,
       "canonical_name": "Michi Mochievee",
       "display_name": "Michi Mochievee",
       "group": null,
       "aliases": [
         "Michi Mochievee"
+      ]
+    },
+    {
+      "channel_id": null,
+      "canonical_name": "Milky Queen",
+      "display_name": "Milky Queen",
+      "group": null,
+      "aliases": [
+        "Milky Queen"
       ]
     },
     {
@@ -513,11 +774,38 @@
     },
     {
       "channel_id": null,
+      "canonical_name": "Mukai",
+      "display_name": "Mukai",
+      "group": null,
+      "aliases": [
+        "Mukai"
+      ]
+    },
+    {
+      "channel_id": null,
+      "canonical_name": "Nacchi",
+      "display_name": "Nacchi",
+      "group": null,
+      "aliases": [
+        "Nacchi"
+      ]
+    },
+    {
+      "channel_id": null,
       "canonical_name": "Nana Asteria",
       "display_name": "Nana Asteria",
       "group": null,
       "aliases": [
         "Nana Asteria"
+      ]
+    },
+    {
+      "channel_id": "UC3n5uGu18FoCy23ggWWp8tA",
+      "canonical_name": "Nanashi Mumei",
+      "display_name": "Nanashi Mumei",
+      "group": "EN",
+      "aliases": [
+        "Nanashi Mumei"
       ]
     },
     {
@@ -624,6 +912,24 @@
     },
     {
       "channel_id": null,
+      "canonical_name": "Pmarusama",
+      "display_name": "Pmarusama",
+      "group": null,
+      "aliases": [
+        "Pmarusama"
+      ]
+    },
+    {
+      "channel_id": null,
+      "canonical_name": "P丸様。",
+      "display_name": "P丸様。",
+      "group": null,
+      "aliases": [
+        "P丸様。"
+      ]
+    },
+    {
+      "channel_id": null,
       "canonical_name": "Rae Laveire",
       "display_name": "Rae Laveire",
       "group": null,
@@ -652,6 +958,15 @@
     },
     {
       "channel_id": null,
+      "canonical_name": "Reol",
+      "display_name": "Reol",
+      "group": null,
+      "aliases": [
+        "Reol"
+      ]
+    },
+    {
+      "channel_id": null,
       "canonical_name": "Rikka",
       "display_name": "Rikka",
       "group": null,
@@ -670,11 +985,29 @@
     },
     {
       "channel_id": null,
+      "canonical_name": "Ryushen",
+      "display_name": "Ryushen",
+      "group": null,
+      "aliases": [
+        "Ryushen"
+      ]
+    },
+    {
+      "channel_id": null,
       "canonical_name": "Saya",
       "display_name": "Saya",
       "group": null,
       "aliases": [
         "Saya"
+      ]
+    },
+    {
+      "channel_id": null,
+      "canonical_name": "Shibuya Hal",
+      "display_name": "Shibuya Hal",
+      "group": null,
+      "aliases": [
+        "Shibuya Hal"
       ]
     },
     {
@@ -700,6 +1033,15 @@
     },
     {
       "channel_id": null,
+      "canonical_name": "Shirayuki Reid",
+      "display_name": "Shirayuki Reid",
+      "group": null,
+      "aliases": [
+        "Shirayuki Reid"
+      ]
+    },
+    {
+      "channel_id": null,
       "canonical_name": "Suara",
       "display_name": "Suara",
       "group": null,
@@ -717,6 +1059,42 @@
       ]
     },
     {
+      "channel_id": null,
+      "canonical_name": "Suzuki Noriaki",
+      "display_name": "Suzuki Noriaki",
+      "group": null,
+      "aliases": [
+        "Suzuki Noriaki"
+      ]
+    },
+    {
+      "channel_id": null,
+      "canonical_name": "Syusetu Kohaku",
+      "display_name": "Syusetu Kohaku",
+      "group": null,
+      "aliases": [
+        "Syusetu Kohaku"
+      ]
+    },
+    {
+      "channel_id": null,
+      "canonical_name": "TOOBOE",
+      "display_name": "TOOBOE",
+      "group": null,
+      "aliases": [
+        "TOOBOE"
+      ]
+    },
+    {
+      "channel_id": null,
+      "canonical_name": "Takagi",
+      "display_name": "Takagi",
+      "group": null,
+      "aliases": [
+        "Takagi"
+      ]
+    },
+    {
       "channel_id": "UCHsx4Hqa-1ORjQTh9TYDhww",
       "canonical_name": "Takanashi Kiara",
       "display_name": "Takanashi Kiara",
@@ -731,11 +1109,38 @@
     },
     {
       "channel_id": null,
+      "canonical_name": "Tamamochi Kazuyo",
+      "display_name": "Tamamochi Kazuyo",
+      "group": null,
+      "aliases": [
+        "Tamamochi Kazuyo"
+      ]
+    },
+    {
+      "channel_id": null,
       "canonical_name": "U-san",
       "display_name": "U-san",
       "group": null,
       "aliases": [
         "U-san"
+      ]
+    },
+    {
+      "channel_id": null,
+      "canonical_name": "URS-No.1005",
+      "display_name": "URS-No.1005",
+      "group": null,
+      "aliases": [
+        "URS-No.1005"
+      ]
+    },
+    {
+      "channel_id": null,
+      "canonical_name": "Utai Meika",
+      "display_name": "Utai Meika",
+      "group": null,
+      "aliases": [
+        "Utai Meika"
       ]
     },
     {
@@ -794,6 +1199,24 @@
     },
     {
       "channel_id": null,
+      "canonical_name": "Yakumo Beni",
+      "display_name": "Yakumo Beni",
+      "group": null,
+      "aliases": [
+        "Yakumo Beni"
+      ]
+    },
+    {
+      "channel_id": null,
+      "canonical_name": "Yukoku Roberu",
+      "display_name": "Yukoku Roberu",
+      "group": null,
+      "aliases": [
+        "Yukoku Roberu"
+      ]
+    },
+    {
+      "channel_id": null,
       "canonical_name": "Zonchu",
       "display_name": "Zonchu",
       "group": null,
@@ -808,6 +1231,15 @@
       "group": null,
       "aliases": [
         "Zuzu"
+      ]
+    },
+    {
+      "channel_id": null,
+      "canonical_name": "dtto.",
+      "display_name": "dtto.",
+      "group": null,
+      "aliases": [
+        "dtto."
       ]
     },
     {
@@ -847,6 +1279,15 @@
       ]
     },
     {
+      "channel_id": null,
+      "canonical_name": "hololive production",
+      "display_name": "hololive production",
+      "group": null,
+      "aliases": [
+        "hololive production"
+      ]
+    },
+    {
       "channel_id": "UCJFZiqLMntJufDCHc6bQixg",
       "canonical_name": "hololive ホロライブ - VTuber Group",
       "display_name": "hololive ホロライブ - VTuber Group",
@@ -857,11 +1298,29 @@
     },
     {
       "channel_id": null,
+      "canonical_name": "k4sen",
+      "display_name": "k4sen",
+      "group": null,
+      "aliases": [
+        "k4sen"
+      ]
+    },
+    {
+      "channel_id": null,
       "canonical_name": "miwa",
       "display_name": "miwa",
       "group": null,
       "aliases": [
         "miwa"
+      ]
+    },
+    {
+      "channel_id": null,
+      "canonical_name": "natori",
+      "display_name": "natori",
+      "group": null,
+      "aliases": [
+        "natori"
       ]
     },
     {
@@ -884,137 +1343,20 @@
     },
     {
       "channel_id": null,
-      "canonical_name": "{'name': 'AZKi', 'role': 'host'}",
-      "display_name": "{'name': 'AZKi', 'role': 'host'}",
+      "canonical_name": "tototmix",
+      "display_name": "tototmix",
       "group": null,
       "aliases": [
-        "{'name': 'AZKi', 'role': 'host'}"
+        "tototmix"
       ]
     },
     {
       "channel_id": null,
-      "canonical_name": "{'name': 'Fuwawa Abyssgard', 'role': 'host'}",
-      "display_name": "{'name': 'Fuwawa Abyssgard', 'role': 'host'}",
+      "canonical_name": "こぼ・かなえる",
+      "display_name": "こぼ・かなえる",
       "group": null,
       "aliases": [
-        "{'name': 'Fuwawa Abyssgard', 'role': 'host'}"
-      ]
-    },
-    {
-      "channel_id": null,
-      "canonical_name": "{'name': 'Hakos Baelz', 'role': 'guest'}",
-      "display_name": "{'name': 'Hakos Baelz', 'role': 'guest'}",
-      "group": null,
-      "aliases": [
-        "{'name': 'Hakos Baelz', 'role': 'guest'}"
-      ]
-    },
-    {
-      "channel_id": null,
-      "canonical_name": "{'name': 'Hakos Baelz', 'role': 'host'}",
-      "display_name": "{'name': 'Hakos Baelz', 'role': 'host'}",
-      "group": null,
-      "aliases": [
-        "{'name': 'Hakos Baelz', 'role': 'host'}"
-      ]
-    },
-    {
-      "channel_id": null,
-      "canonical_name": "{'name': 'IRyS', 'role': 'host'}",
-      "display_name": "{'name': 'IRyS', 'role': 'host'}",
-      "group": null,
-      "aliases": [
-        "{'name': 'IRyS', 'role': 'host'}"
-      ]
-    },
-    {
-      "channel_id": null,
-      "canonical_name": "{'name': 'Koseki Bijou', 'role': 'guest'}",
-      "display_name": "{'name': 'Koseki Bijou', 'role': 'guest'}",
-      "group": null,
-      "aliases": [
-        "{'name': 'Koseki Bijou', 'role': 'guest'}"
-      ]
-    },
-    {
-      "channel_id": null,
-      "canonical_name": "{'name': 'Momosuzu Nene', 'role': 'guest'}",
-      "display_name": "{'name': 'Momosuzu Nene', 'role': 'guest'}",
-      "group": null,
-      "aliases": [
-        "{'name': 'Momosuzu Nene', 'role': 'guest'}"
-      ]
-    },
-    {
-      "channel_id": null,
-      "canonical_name": "{'name': 'Nerissa Ravencroft', 'role': 'guest'}",
-      "display_name": "{'name': 'Nerissa Ravencroft', 'role': 'guest'}",
-      "group": null,
-      "aliases": [
-        "{'name': 'Nerissa Ravencroft', 'role': 'guest'}"
-      ]
-    },
-    {
-      "channel_id": null,
-      "canonical_name": "{'name': 'Omaru Polka', 'role': 'guest'}",
-      "display_name": "{'name': 'Omaru Polka', 'role': 'guest'}",
-      "group": null,
-      "aliases": [
-        "{'name': 'Omaru Polka', 'role': 'guest'}"
-      ]
-    },
-    {
-      "channel_id": null,
-      "canonical_name": "{'name': 'Oozora Subaru', 'role': 'guest'}",
-      "display_name": "{'name': 'Oozora Subaru', 'role': 'guest'}",
-      "group": null,
-      "aliases": [
-        "{'name': 'Oozora Subaru', 'role': 'guest'}"
-      ]
-    },
-    {
-      "channel_id": null,
-      "canonical_name": "{'name': 'Shirogane Noel', 'role': 'guest'}",
-      "display_name": "{'name': 'Shirogane Noel', 'role': 'guest'}",
-      "group": null,
-      "aliases": [
-        "{'name': 'Shirogane Noel', 'role': 'guest'}"
-      ]
-    },
-    {
-      "channel_id": null,
-      "canonical_name": "{'name': 'Shishiro Botan', 'role': 'guest'}",
-      "display_name": "{'name': 'Shishiro Botan', 'role': 'guest'}",
-      "group": null,
-      "aliases": [
-        "{'name': 'Shishiro Botan', 'role': 'guest'}"
-      ]
-    },
-    {
-      "channel_id": null,
-      "canonical_name": "{'name': 'Takane Lui', 'role': 'guest'}",
-      "display_name": "{'name': 'Takane Lui', 'role': 'guest'}",
-      "group": null,
-      "aliases": [
-        "{'name': 'Takane Lui', 'role': 'guest'}"
-      ]
-    },
-    {
-      "channel_id": null,
-      "canonical_name": "{'name': 'Vestia Zeta', 'role': 'host'}",
-      "display_name": "{'name': 'Vestia Zeta', 'role': 'host'}",
-      "group": null,
-      "aliases": [
-        "{'name': 'Vestia Zeta', 'role': 'host'}"
-      ]
-    },
-    {
-      "channel_id": null,
-      "canonical_name": "{'name': 'Yukihana Lamy', 'role': 'host'}",
-      "display_name": "{'name': 'Yukihana Lamy', 'role': 'host'}",
-      "group": null,
-      "aliases": [
-        "{'name': 'Yukihana Lamy', 'role': 'host'}"
+        "こぼ・かなえる"
       ]
     },
     {
@@ -1102,11 +1444,38 @@
     },
     {
       "channel_id": null,
+      "canonical_name": "ゴー☆ジャス",
+      "display_name": "ゴー☆ジャス",
+      "group": null,
+      "aliases": [
+        "ゴー☆ジャス"
+      ]
+    },
+    {
+      "channel_id": null,
+      "canonical_name": "ジョー・力一",
+      "display_name": "ジョー・力一",
+      "group": null,
+      "aliases": [
+        "ジョー・力一"
+      ]
+    },
+    {
+      "channel_id": null,
       "canonical_name": "ネリッサ・レイヴンクロフト",
       "display_name": "ネリッサ・レイヴンクロフト",
       "group": null,
       "aliases": [
         "ネリッサ・レイヴンクロフト"
+      ]
+    },
+    {
+      "channel_id": null,
+      "canonical_name": "ヒメヒナ",
+      "display_name": "ヒメヒナ",
+      "group": null,
+      "aliases": [
+        "ヒメヒナ"
       ]
     },
     {
@@ -1320,7 +1689,7 @@
     {
       "channel_id": "UCa9Y57gfeY0Zro_noHRVrnw",
       "canonical_name": "姫森ルーナ",
-      "display_name": "Himemori Luna",
+      "display_name": "姫森ルーナ",
       "group": "JP",
       "aliases": [
         "姫森ルーナ",
@@ -1452,6 +1821,15 @@
       ]
     },
     {
+      "channel_id": null,
+      "canonical_name": "松本梨香",
+      "display_name": "松本梨香",
+      "group": null,
+      "aliases": [
+        "松本梨香"
+      ]
+    },
+    {
       "channel_id": "UCAWSyEs_Io8MtpY3m-zqILA",
       "canonical_name": "桃鈴ねね",
       "display_name": "Momosuzu Nene",
@@ -1478,6 +1856,15 @@
         "會長",
         "ココ",
         "Coco"
+      ]
+    },
+    {
+      "channel_id": null,
+      "canonical_name": "橘ひなの",
+      "display_name": "橘ひなの",
+      "group": null,
+      "aliases": [
+        "橘ひなの"
       ]
     },
     {
@@ -1530,6 +1917,15 @@
         "あくあ",
         "あくたん",
         "Aqua"
+      ]
+    },
+    {
+      "channel_id": null,
+      "canonical_name": "湊あくあ",
+      "display_name": "湊あくあ",
+      "group": null,
+      "aliases": [
+        "湊あくあ"
       ]
     },
     {
@@ -1704,6 +2100,15 @@
       ]
     },
     {
+      "channel_id": null,
+      "canonical_name": "紫咲シオン",
+      "display_name": "紫咲シオン",
+      "group": null,
+      "aliases": [
+        "紫咲シオン"
+      ]
+    },
+    {
       "channel_id": "UCGzTVXqMQHa4AgJVJIVvtDQ",
       "canonical_name": "綺々羅々ヴィヴィ",
       "display_name": "Kikirara Vivi",
@@ -1715,6 +2120,15 @@
         "ヴィヴィ",
         "綺々羅々",
         "绮绮罗罗"
+      ]
+    },
+    {
+      "channel_id": null,
+      "canonical_name": "花咲みやび",
+      "display_name": "花咲みやび",
+      "group": null,
+      "aliases": [
+        "花咲みやび"
       ]
     },
     {
@@ -1846,7 +2260,7 @@
     {
       "channel_id": "UC_vMYWcDjmfdpH6r4TTn1MQ",
       "canonical_name": "風真いろは",
-      "display_name": "Kazama Iroha",
+      "display_name": "風真いろは",
       "group": "JP",
       "aliases": [
         "風真いろは",

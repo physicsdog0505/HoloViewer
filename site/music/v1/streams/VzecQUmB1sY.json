@@ -1,0 +1,61 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "VzecQUmB1sY",
+  "channel_id": "UCp-5t9SrOQwXMU7iIjQfARg",
+  "channel_name": "Ookami Mio",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【３DLive】晴れ時々にわかミオ【 #大神ミオ生誕ライブ2024 】",
+  "published_at": "2024-08-20T12:00:26Z",
+  "duration_seconds": 3328,
+  "category": "3d_live",
+  "type_bucket": "3d_live",
+  "verification_status": "partial_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "大神ミオ"
+  ],
+  "stream_summary_zh_tw": "大神澪 2024 年生日紀念 3D Live 演唱會「晴れ時々にわかミオ」，邀請多位來賓同台演出並獻唱多首精彩曲目。",
+  "track_count": 2,
+  "playable_track_count": 2,
+  "talk_chapter_count": 0,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_b484d62b7f",
+      "start_seconds": 1650,
+      "end_seconds": 1860,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "美少女無罪♡パイレーツ",
+      "title_canonical": "美少女無罪♡パイレーツ",
+      "original_artist": "宝鐘マリン",
+      "singers": [
+        "大神ミオ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_9d9656e6f0",
+      "start_seconds": 2473,
+      "end_seconds": 2720,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "点描の唄",
+      "title_canonical": "点描の唄",
+      "original_artist": "Mrs. GREEN APPLE feat. 井上苑子",
+      "singers": [
+        "大神ミオ"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [],
+  "clips": [],
+  "source_batch_id": "w3-b012",
+  "source_generated_at": "2026-12-14T04:26:00Z"
+}

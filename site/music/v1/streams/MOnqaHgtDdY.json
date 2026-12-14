@@ -1,0 +1,166 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "MOnqaHgtDdY",
+  "channel_id": "UCK9V2B22uJYu3N7eR_BT9QA",
+  "channel_name": "Omaru Polka",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【#ホロクリスマス歌枠リレー】メリークリスマスだぞ🎄❣️この20分はポルカタイムだぜ【尾丸ポルカ/ホロライブ】",
+  "published_at": "2024-12-25T05:22:30Z",
+  "duration_seconds": 1234,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Omaru Polka"
+  ],
+  "stream_summary_zh_tw": "尾丸波爾卡參與 hololive 聖誕歌回接力企劃的直播，儘管喉嚨尚未完全康復仍全力熱唱 6 首跨越動畫、偶像與經典男團的曲目，最後以《ハム太郎とっとこうた》炒熱氣氛並交棒給赤井心。",
+  "track_count": 6,
+  "playable_track_count": 6,
+  "talk_chapter_count": 5,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_9ed4c2ec11",
+      "start_seconds": 65,
+      "end_seconds": 140,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "廻廻奇譚",
+      "title_canonical": "廻廻奇譚",
+      "original_artist": "Eve",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": "1番のみ",
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_a85e274b92",
+      "start_seconds": 158,
+      "end_seconds": 340,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ベノム",
+      "title_canonical": "ベノム",
+      "original_artist": "かいりきベア feat. flower",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_d0265c952a",
+      "start_seconds": 360,
+      "end_seconds": 615,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ミライボウル",
+      "title_canonical": "ミライボウル",
+      "original_artist": "ももいろクローバー",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_220601344d",
+      "start_seconds": 625,
+      "end_seconds": 875,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Mr.Moonlight 〜愛のビッグバンド〜",
+      "title_canonical": "Mr.Moonlight 〜愛のビッグバンド〜",
+      "original_artist": "モーニング娘。",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_1b87899eb5",
+      "start_seconds": 894,
+      "end_seconds": 1140,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "愛のかたまり",
+      "title_canonical": "愛のかたまり",
+      "original_artist": "KinKi Kids",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_a55f43588d",
+      "start_seconds": 1170,
+      "end_seconds": 1215,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ハム太郎とっとこうた",
+      "title_canonical": "ハム太郎とっとこうた",
+      "original_artist": "ハムちゃんず",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 65,
+      "title_zh_tw": "開場問候與祝賀《咒術迴戰》完結",
+      "summary_zh_tw": "向觀眾問候並祝賀《咒術迴戰》漫畫完結，隨即演唱一段《廻廻奇譚》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 340,
+      "end_seconds": 360,
+      "title_zh_tw": "喉嚨狀況說明與熱唱",
+      "summary_zh_tw": "提到喉嚨還在故障中雖然有點不甘心，但仍會盡情把歌單唱下去。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 875,
+      "end_seconds": 894,
+      "title_zh_tw": "介紹最愛的 KinKi Kids 名曲",
+      "summary_zh_tw": "感謝觀眾一路收聽，接著獻唱自己最喜歡的冬日情歌《愛のかたまり》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1140,
+      "end_seconds": 1170,
+      "title_zh_tw": "剩餘時間壓軸加碼",
+      "summary_zh_tw": "發現還剩不到一分鐘，笑說這時候只要唱《ハム太郎とっとこうた》就能完美撐完。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 1215,
+      "end_seconds": 1234,
+      "title_zh_tw": "交棒赤井心與道別",
+      "summary_zh_tw": "感謝觀眾陪伴，並將接力棒交給下一棒赤井心。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w3-b002",
+  "source_generated_at": "2026-12-14T02:40:00Z"
+}

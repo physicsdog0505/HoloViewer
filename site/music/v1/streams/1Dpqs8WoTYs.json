@@ -1,0 +1,441 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "1Dpqs8WoTYs",
+  "channel_id": "UCHsx4Hqa-1ORjQTh9TYDhww",
+  "channel_name": "Takanashi Kiara",
+  "group": "EN",
+  "member_status": "active",
+  "title": "【CONCERT WATCHPARTY】cheering Calli on!!! GRIMOIRE IKZ!!! #CalliMoire 【OffCollab】",
+  "published_at": "2025-02-27T05:20:00Z",
+  "duration_seconds": 8750,
+  "category": "music_live",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "Takanashi Kiara",
+    "Raora Panthera",
+    "Cecilia Immergreen",
+    "Koseki Bijou"
+  ],
+  "stream_summary_zh_tw": "本場為小鳥遊琪亞拉邀請 Raora Panthera、Cecilia Immergreen 與 Koseki Bijou 進行線下聚會，共同觀看森美聲第二次個人演唱會「Grimoire」的同時視聽直播。全程涵蓋 22 首演唱會曲目應援與四段 MC 互動反應，氣氛熱烈感人，並在散場後分享觀後感與 hololive Fes 預告。",
+  "track_count": 22,
+  "playable_track_count": 22,
+  "talk_chapter_count": 7,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_bc41bc8849",
+      "start_seconds": 1558,
+      "end_seconds": 1745,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Song 1: MERA MERA",
+      "title_canonical": "MERA MERA",
+      "original_artist": "Mori Calliope",
+      "singers": [
+        "Mori Calliope"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_381d7cf19a",
+      "start_seconds": 1748,
+      "end_seconds": 1930,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Song 2: Future Island",
+      "title_canonical": "Future Island",
+      "original_artist": "Mori Calliope",
+      "singers": [
+        "Mori Calliope"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_1f2cff0934",
+      "start_seconds": 1940,
+      "end_seconds": 2168,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Song 3: Yona Yona Journey",
+      "title_canonical": "Yona Yona Journey",
+      "original_artist": "Mori Calliope",
+      "singers": [
+        "Mori Calliope"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_d805434cb7",
+      "start_seconds": 2666,
+      "end_seconds": 2836,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Song 4: Nezumi Scheme",
+      "title_canonical": "Nezumi Scheme",
+      "original_artist": "Mori Calliope",
+      "singers": [
+        "Mori Calliope"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_2fcc540938",
+      "start_seconds": 2838,
+      "end_seconds": 3025,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Song 5: FLASHBANG",
+      "title_canonical": "FLASHBANG",
+      "original_artist": "Mori Calliope",
+      "singers": [
+        "Mori Calliope"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_66eb5ee832",
+      "start_seconds": 3030,
+      "end_seconds": 3320,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Song 6: MAKE ‘EM AFRAID",
+      "title_canonical": "MAKE 'EM AFRAID",
+      "original_artist": "Mori Calliope",
+      "singers": [
+        "Mori Calliope"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_c181d83770",
+      "start_seconds": 3327,
+      "end_seconds": 3547,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Song 7: Cult Following!",
+      "title_canonical": "Cult Following!",
+      "original_artist": "Mori Calliope",
+      "singers": [
+        "Mori Calliope"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_6ee65bf591",
+      "start_seconds": 3554,
+      "end_seconds": 3723,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Song 8:  Sneaking Revenge!",
+      "title_canonical": "Sneaking Revenge!",
+      "original_artist": "Mori Calliope",
+      "singers": [
+        "Mori Calliope"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_0748f44691",
+      "start_seconds": 3726,
+      "end_seconds": 3935,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Song 9: SIx Feet Under",
+      "title_canonical": "Six Feet Under",
+      "original_artist": "Mori Calliope",
+      "singers": [
+        "Mori Calliope"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_bff1945627",
+      "start_seconds": 3938,
+      "end_seconds": 4158,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Song 10: DONMAI",
+      "title_canonical": "DONMAI",
+      "original_artist": "Mori Calliope",
+      "singers": [
+        "Mori Calliope"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_e9a5fa562e",
+      "start_seconds": 4437,
+      "end_seconds": 4632,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Song 11:  Wanted Wasted",
+      "title_canonical": "Wanted, Wasted",
+      "original_artist": "Mori Calliope",
+      "singers": [
+        "Mori Calliope"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_897b95a230",
+      "start_seconds": 4634,
+      "end_seconds": 4855,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Song 12: Overkill",
+      "title_canonical": "Overkill",
+      "original_artist": "Mori Calliope",
+      "singers": [
+        "Mori Calliope"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_3ce0dde440",
+      "start_seconds": 4860,
+      "end_seconds": 5098,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Song 13: Last days",
+      "title_canonical": "Last Days",
+      "original_artist": "Mori Calliope",
+      "singers": [
+        "Mori Calliope"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_8bb8619c7f",
+      "start_seconds": 5100,
+      "end_seconds": 5328,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Song 14: Skeletons",
+      "title_canonical": "Skeletons",
+      "original_artist": "Mori Calliope",
+      "singers": [
+        "Mori Calliope"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_281d52ad5b",
+      "start_seconds": 5330,
+      "end_seconds": 5545,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Song 15: Through the blue",
+      "title_canonical": "Through the Blue",
+      "original_artist": "Mori Calliope",
+      "singers": [
+        "Mori Calliope"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_4fe7fb6915",
+      "start_seconds": 5863,
+      "end_seconds": 6054,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Song 16: Taste Of Death",
+      "title_canonical": "Taste of Death",
+      "original_artist": "Mori Calliope",
+      "singers": [
+        "Mori Calliope"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 17,
+      "song_id": "song_b4562285f6",
+      "start_seconds": 6056,
+      "end_seconds": 6270,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Song 17: TIDE",
+      "title_canonical": "TIDE",
+      "original_artist": "Mori Calliope",
+      "singers": [
+        "Mori Calliope"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 18,
+      "song_id": "song_8453e5dad6",
+      "start_seconds": 6273,
+      "end_seconds": 6475,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Song 18: Go-Getters",
+      "title_canonical": "Go-Getters",
+      "original_artist": "Mori Calliope",
+      "singers": [
+        "Mori Calliope"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 19,
+      "song_id": "song_b26d496d70",
+      "start_seconds": 6731,
+      "end_seconds": 7035,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Song 19:  Scuffed Up Age",
+      "title_canonical": "Scuffed Up Age",
+      "original_artist": "Mori Calliope",
+      "singers": [
+        "Mori Calliope"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 20,
+      "song_id": "song_78e89c08bc",
+      "start_seconds": 7038,
+      "end_seconds": 7270,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Song 20: GLass Slipper",
+      "title_canonical": "Glass Slipper",
+      "original_artist": "Mori Calliope",
+      "singers": [
+        "Mori Calliope"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 21,
+      "song_id": "song_39b67284c7",
+      "start_seconds": 7566,
+      "end_seconds": 7774,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Song 21: Black SHeep",
+      "title_canonical": "Black Sheep",
+      "original_artist": "Mori Calliope",
+      "singers": [
+        "Mori Calliope"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 22,
+      "song_id": "song_5b3f9c4ace",
+      "start_seconds": 7776,
+      "end_seconds": 8090,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Song 22: Left For Dead Lullaby",
+      "title_canonical": "Left For Dead Lullaby",
+      "original_artist": "Mori Calliope",
+      "singers": [
+        "Mori Calliope"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 168,
+      "end_seconds": 1557,
+      "title_zh_tw": "開場準備與吃點心閒聊",
+      "summary_zh_tw": "小鳥遊琪亞拉、Raora 與 Cecilia 在線下聚會測試麥克風音量並分食點心，等待開演與 Koseki Bijou 會合，隨後同步進入演唱會開場畫面。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 2169,
+      "end_seconds": 2665,
+      "title_zh_tw": "演唱會 MC 1 與免費試看結束",
+      "summary_zh_tw": "同步觀看第一段 MC 並稱讚舞台氣氛與表現，免費試看結束後提醒觀眾購票支持，Koseki Bijou 亦順利抵達加入觀看。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 4159,
+      "end_seconds": 4436,
+      "title_zh_tw": "演唱會 MC 2 與新造型反應",
+      "summary_zh_tw": "讚嘆森美聲的新 3D 造型與雙馬尾設計，並在台上點名同時視聽成員時熱情歡呼。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 5546,
+      "end_seconds": 5862,
+      "title_zh_tw": "演唱會 MC 3 與感性談話",
+      "summary_zh_tw": "跟著台上一起喝水補充水分，專心聆聽森美聲的感性談話並期待安可環節。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 6476,
+      "end_seconds": 6730,
+      "title_zh_tw": "安可等待與現場應援",
+      "summary_zh_tw": "本篇結束後與現場觀眾一同喊安可，猜測安可曲目與周邊服裝。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 7271,
+      "end_seconds": 7565,
+      "title_zh_tw": "演唱會 MC 4 與壓軸期待",
+      "summary_zh_tw": "聽完第二首安可曲後繼續敲碗加碼演出，興奮迎接最後兩首壓軸曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 8091,
+      "end_seconds": 8749,
+      "title_zh_tw": "散場感言與後續活動宣傳",
+      "summary_zh_tw": "盛讚整場演唱會的唱跳表現與舞台成長，並宣傳即將到來的 hololive Fes、新曲「MIRAGE」與後續線下連動。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w2-b028",
+  "source_generated_at": "2026-12-14T03:58:00Z"
+}

@@ -1,0 +1,382 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "ZiY_YnZEoKo",
+  "channel_id": "UCjk2nKmHzgH5Xy-C5qYRd5A",
+  "channel_name": "Mizumiya Su",
+  "group": "DEV_IS",
+  "member_status": "active",
+  "title": "【歌枠 KARAOKE】縦型で久々の歌枠🧊【水宮枢／FLOW GLOW】\n#hololiveDEV_IS",
+  "published_at": "2025-05-25T11:11:27Z",
+  "duration_seconds": 8877,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Mizumiya Su"
+  ],
+  "stream_summary_zh_tw": "本場為水宮枢久違的直式歌回，共演唱 19 首曲目。選曲涵蓋 Vocaloid、動畫歌曲與熱門 J-POP，包含首次在直播中挑戰高難度快嘴的〈トンデモワンダーズ〉，以及僅演唱第一段副歌的〈お願いマッスル〉。演唱間隙穿插直式畫面排版趣事、自我介紹與 3D 目標宣傳，最後於〈星間飛行〉後進入約二十分鐘的 Superchat 感謝與雜談時間。",
+  "track_count": 19,
+  "playable_track_count": 19,
+  "talk_chapter_count": 6,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_4510d546ce",
+      "start_seconds": 397,
+      "end_seconds": 578,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "トウキョウ・シャンディ・ランデヴ",
+      "title_canonical": "トウキョウ・シャンディ・ランデヴ",
+      "original_artist": "MAISONdes",
+      "singers": [
+        "Mizumiya Su"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_04df1c3141",
+      "start_seconds": 840,
+      "end_seconds": 1005,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ちゅ、多様性。",
+      "title_canonical": "ちゅ、多様性。",
+      "original_artist": "ano",
+      "singers": [
+        "Mizumiya Su"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_e10ff894cb",
+      "start_seconds": 1347,
+      "end_seconds": 1555,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "可愛くてごめん",
+      "title_canonical": "可愛くてごめん",
+      "original_artist": "HoneyWorks",
+      "singers": [
+        "Mizumiya Su"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_b06c9f7e22",
+      "start_seconds": 1912,
+      "end_seconds": 2190,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "少女レイ",
+      "title_canonical": "少女レイ",
+      "original_artist": "みきとP",
+      "singers": [
+        "Mizumiya Su"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_aeabb36ab6",
+      "start_seconds": 2329,
+      "end_seconds": 2585,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "秒針を噛む",
+      "title_canonical": "秒針を噛む",
+      "original_artist": "ずっと真夜中でいいのに。",
+      "singers": [
+        "Mizumiya Su"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_b5671cabd9",
+      "start_seconds": 2753,
+      "end_seconds": 2945,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "トンデモワンダーズ",
+      "title_canonical": "トンデモワンダーズ",
+      "original_artist": "sasakure.UK",
+      "singers": [
+        "Mizumiya Su"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_a9631e2a57",
+      "start_seconds": 3137,
+      "end_seconds": 3325,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "丸ノ内サディスティック",
+      "title_canonical": "丸ノ内サディスティック",
+      "original_artist": "椎名林檎",
+      "singers": [
+        "Mizumiya Su"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_c37adc40c8",
+      "start_seconds": 3465,
+      "end_seconds": 3626,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ラブカ？",
+      "title_canonical": "ラブカ？",
+      "original_artist": "柊キライ",
+      "singers": [
+        "Mizumiya Su"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_6afab1dd8d",
+      "start_seconds": 3821,
+      "end_seconds": 4015,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "春を告げる",
+      "title_canonical": "春を告げる",
+      "original_artist": "yama",
+      "singers": [
+        "Mizumiya Su"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_fbc6af5cbb",
+      "start_seconds": 4136,
+      "end_seconds": 4380,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "花に亡霊",
+      "title_canonical": "花に亡霊",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Mizumiya Su"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_27c44d1399",
+      "start_seconds": 4541,
+      "end_seconds": 4720,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "モニタリング",
+      "title_canonical": "モニタリング",
+      "original_artist": "DECO*27",
+      "singers": [
+        "Mizumiya Su"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_6fec76bca4",
+      "start_seconds": 4936,
+      "end_seconds": 5155,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ダダダダ天使",
+      "title_canonical": "ダダダダ天使",
+      "original_artist": "ナナヲアカリ",
+      "singers": [
+        "Mizumiya Su"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_041b016685",
+      "start_seconds": 5430,
+      "end_seconds": 5536,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "キャットラビング",
+      "title_canonical": "キャットラビング",
+      "original_artist": "香椎モイミ",
+      "singers": [
+        "Mizumiya Su"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_bd92482deb",
+      "start_seconds": 5742,
+      "end_seconds": 5874,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "酔いどれ知らず",
+      "title_canonical": "酔いどれ知らず",
+      "original_artist": "Kanaria",
+      "singers": [
+        "Mizumiya Su"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_71fb1ece5d",
+      "start_seconds": 5975,
+      "end_seconds": 6210,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ロウワー",
+      "title_canonical": "ロウワー",
+      "original_artist": "ぬゆり",
+      "singers": [
+        "Mizumiya Su"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_de031500d0",
+      "start_seconds": 6363,
+      "end_seconds": 6562,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "シル・ヴ・プレジデント",
+      "title_canonical": "シル・ヴ・プレジデント",
+      "original_artist": "P丸様。",
+      "singers": [
+        "Mizumiya Su"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 17,
+      "song_id": "song_70a48e9bc6",
+      "start_seconds": 6817,
+      "end_seconds": 6984,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "鬼ノ宴",
+      "title_canonical": "鬼ノ宴",
+      "original_artist": "友成空",
+      "singers": [
+        "Mizumiya Su"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 18,
+      "song_id": "song_411a6deb26",
+      "start_seconds": 7057,
+      "end_seconds": 7155,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "お願いマッスル",
+      "title_canonical": "お願いマッスル",
+      "original_artist": "紗倉ひびき(CV:ファイルーズあい)＆街雄鳴造(CV:石川界人)",
+      "singers": [
+        "Mizumiya Su"
+      ],
+      "version_note": "1番のみ (short ver.)",
+      "clips": []
+    },
+    {
+      "track_index": 19,
+      "song_id": "song_8ba2729f1e",
+      "start_seconds": 7384,
+      "end_seconds": 7601,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "星間飛行",
+      "title_canonical": "星間飛行",
+      "original_artist": "ランカ・リー＝中島愛",
+      "singers": [
+        "Mizumiya Su"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 396,
+      "title_zh_tw": "開場問候、直式直播設定與近況閒聊",
+      "summary_zh_tw": "向觀眾打招呼、調整久違的直式歌回畫面與留言顯示，並提到三麗鷗大賞投票與開嗓暖身。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 579,
+      "end_seconds": 839,
+      "title_zh_tw": "歌單顯示調整與下一首選曲討論",
+      "summary_zh_tw": "測試畫面上的「正在演唱」字卡排版，並與觀眾互動挑選下一首可愛又帶點沉穩氛圍的曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1020,
+      "end_seconds": 1346,
+      "title_zh_tw": "訂閱目標說明與咖哩料理趣事",
+      "summary_zh_tw": "澄清本場並非 39 萬或 41 萬耐久台，並分享曾不小心把整顆馬鈴薯放進咖哩鍋裡煮的料理趣事。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1556,
+      "end_seconds": 1911,
+      "title_zh_tw": "自我介紹與 3D 目標宣傳",
+      "summary_zh_tw": "向初見觀眾自我介紹，分享自己活潑開朗、身高高與喜歡跳舞的特點，並宣傳邁向 3D 化的目標與片尾動畫。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 2191,
+      "end_seconds": 2328,
+      "title_zh_tw": "椅子高度調整與選曲時間",
+      "summary_zh_tw": "聊到椅子太高導致腳碰不到地面而改為坐淺一點，隨後確認觀眾點歌並準備下一首曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 7602,
+      "end_seconds": 8877,
+      "title_zh_tw": "Superchat 感謝、近況雜談與收尾告別",
+      "summary_zh_tw": "逐一唸出並感謝觀眾的 Superchat，聊到下週日歌回預告、晚餐規劃、活動經費投入、Rap 創作過程與喜歡的甜甜圈口味，最後預告晚間助眠直播並向大家道別。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w2-b021",
+  "source_generated_at": "2026-12-14T02:26:00Z"
+}

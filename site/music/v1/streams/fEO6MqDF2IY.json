@@ -1,0 +1,198 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "fEO6MqDF2IY",
+  "channel_id": "UCENwRMx5Yh42zWpzURebzTw",
+  "channel_name": "La+ Darknesss",
+  "group": "JP",
+  "member_status": "active",
+  "title": "🛸【歌枠】✧︎SINGING! ✧︎ １２３万人登録者語呂良い記念【ラプラス・ダークネス/ホロライブ】💜",
+  "published_at": "2024-08-29T15:56:39Z",
+  "duration_seconds": 5374,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "partial_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "ラプラス・ダークネス"
+  ],
+  "stream_summary_zh_tw": "拉普拉斯・達克尼斯慶祝 123 萬訂閱記念歌回直播，已確認並收錄 10 首歌曲，另有 3 段未能確切辨識歌名之曲目依規範略過並標記為部分驗證。",
+  "track_count": 10,
+  "playable_track_count": 10,
+  "talk_chapter_count": 1,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_374a5525d2",
+      "start_seconds": 932,
+      "end_seconds": 1190,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "うまぴょい伝説",
+      "title_canonical": "うまぴょい伝説",
+      "original_artist": "ウマ娘 プリティーダービー",
+      "singers": [
+        "ラプラス・ダークネス"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_a9631e2a57",
+      "start_seconds": 2193,
+      "end_seconds": 2360,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "丸ノ内サディスティック",
+      "title_canonical": "丸ノ内サディスティック",
+      "original_artist": "椎名林檎",
+      "singers": [
+        "ラプラス・ダークネス"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_2f137ab807",
+      "start_seconds": 2443,
+      "end_seconds": 2515,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ルージュの伝言",
+      "title_canonical": "ルージュの伝言",
+      "original_artist": "荒井由実",
+      "singers": [
+        "ラプラス・ダークネス"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_95328c6986",
+      "start_seconds": 2530,
+      "end_seconds": 2700,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "やさしさに包まれたなら",
+      "title_canonical": "やさしさに包まれたなら",
+      "original_artist": "荒井由実",
+      "singers": [
+        "ラプラス・ダークネス"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_98f1806a29",
+      "start_seconds": 3101,
+      "end_seconds": 3250,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ビビデバ",
+      "title_canonical": "ビビデバ",
+      "original_artist": "星街すいせい",
+      "singers": [
+        "ラプラス・ダークネス"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_5c521ec78d",
+      "start_seconds": 3548,
+      "end_seconds": 3743,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "悪魔の踊り方",
+      "title_canonical": "悪魔の踊り方",
+      "original_artist": "キタニタツヤ",
+      "singers": [
+        "ラプラス・ダークネス"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_238fdd3356",
+      "start_seconds": 3840,
+      "end_seconds": 4016,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "化け猫",
+      "title_canonical": "化け猫",
+      "original_artist": "キタニタツヤ",
+      "singers": [
+        "ラプラス・ダークネス"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_941658bbf3",
+      "start_seconds": 4389,
+      "end_seconds": 4569,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ロミオとシンデレラ",
+      "title_canonical": "ロミオとシンデレラ",
+      "original_artist": "doriko",
+      "singers": [
+        "ラプラス・ダークネス"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_f8df3a45a1",
+      "start_seconds": 4661,
+      "end_seconds": 4924,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Shiny Smily Story",
+      "title_canonical": "Shiny Smily Story",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "ラプラス・ダークネス"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_3a1aa90be9",
+      "start_seconds": 5161,
+      "end_seconds": 5373,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Brave Shine",
+      "title_canonical": "Brave Shine",
+      "original_artist": "Aimer",
+      "singers": [
+        "ラプラス・ダークネス"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 573,
+      "title_zh_tw": "開場問候與 123 萬訂閱記念",
+      "summary_zh_tw": "慶祝頻道達成 123 萬訂閱並與觀眾閒聊。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w3-b011",
+  "source_generated_at": "2026-12-14T04:22:00Z"
+}

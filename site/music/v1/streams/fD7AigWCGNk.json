@@ -1,0 +1,358 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "fD7AigWCGNk",
+  "channel_id": "UCGzTVXqMQHa4AgJVJIVvtDQ",
+  "channel_name": "Kikirara Vivi",
+  "group": "DEV_IS",
+  "member_status": "active",
+  "title": "【歌枠/KARAOKE】縦型歌枠【 #綺々羅々ヴィヴィ #hololiveDEV_IS #FLOWGLOW】",
+  "published_at": "2025-06-29T10:33:45Z",
+  "duration_seconds": 13583,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Kikirara Vivi"
+  ],
+  "stream_summary_zh_tw": "本場為綺々羅々ヴィヴィ於大阪老家進行的直式歌回，朝訂閱數 40 萬人邁進，共演唱 18 首曲目。曲風涵蓋偶像歌曲、日劇與動畫經典主題曲及 J-POP 熱門作品（首曲〈モニタリング〉因僅熟悉副歌而演唱短版），中段穿插大阪生活、日劇話題、未來展望與粉絲年齡層等輕鬆雜談，尾聲則於安可曲〈ちゅ、多様性。〉後進行長達約一小時的 Superchat 感謝與互動。",
+  "track_count": 18,
+  "playable_track_count": 18,
+  "talk_chapter_count": 5,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_27c44d1399",
+      "start_seconds": 870,
+      "end_seconds": 950,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "モニタリング",
+      "title_canonical": "モニタリング",
+      "original_artist": "DECO*27",
+      "singers": [
+        "Kikirara Vivi"
+      ],
+      "version_note": "short_ver",
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_c53c74a0c6",
+      "start_seconds": 1046,
+      "end_seconds": 1329,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "LOVEマシーン",
+      "title_canonical": "LOVEマシーン",
+      "original_artist": "モーニング娘。",
+      "singers": [
+        "Kikirara Vivi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_acd0c961df",
+      "start_seconds": 1431,
+      "end_seconds": 1661,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "桃色片想い",
+      "title_canonical": "桃色片想い",
+      "original_artist": "松浦亜弥",
+      "singers": [
+        "Kikirara Vivi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_2bfd009a8d",
+      "start_seconds": 1804,
+      "end_seconds": 2041,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "フレンズ",
+      "title_canonical": "フレンズ",
+      "original_artist": "REBECCA",
+      "singers": [
+        "Kikirara Vivi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_065e4a0b09",
+      "start_seconds": 2210,
+      "end_seconds": 2468,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ないものねだり",
+      "title_canonical": "ないものねだり",
+      "original_artist": "KANA-BOON",
+      "singers": [
+        "Kikirara Vivi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_7b23b2cb51",
+      "start_seconds": 2591,
+      "end_seconds": 2831,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "トリセツ",
+      "title_canonical": "トリセツ",
+      "original_artist": "西野カナ",
+      "singers": [
+        "Kikirara Vivi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_4173f9e87a",
+      "start_seconds": 2950,
+      "end_seconds": 3171,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "小さな恋のうた",
+      "title_canonical": "小さな恋のうた",
+      "original_artist": "MONGOL800",
+      "singers": [
+        "Kikirara Vivi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_bf8a36a912",
+      "start_seconds": 3525,
+      "end_seconds": 3740,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "天体観測",
+      "title_canonical": "天体観測",
+      "original_artist": "BUMP OF CHICKEN",
+      "singers": [
+        "Kikirara Vivi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_a7e07ffb45",
+      "start_seconds": 3884,
+      "end_seconds": 4091,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "愛を伝えたいだとか",
+      "title_canonical": "愛を伝えたいだとか",
+      "original_artist": "あいみょん",
+      "singers": [
+        "Kikirara Vivi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_8a69b7827e",
+      "start_seconds": 4243,
+      "end_seconds": 4439,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "おもかげ",
+      "title_canonical": "おもかげ (produced by Vaundy)",
+      "original_artist": "milet × Aimer × 幾田りら",
+      "singers": [
+        "Kikirara Vivi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_2367c6bf2b",
+      "start_seconds": 4510,
+      "end_seconds": 4690,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "サムライハート",
+      "title_canonical": "サムライハート (Some Like It Hot!!)",
+      "original_artist": "SPYAIR",
+      "singers": [
+        "Kikirara Vivi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_be9132c6fa",
+      "start_seconds": 4791,
+      "end_seconds": 5031,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "残酷な天使のテーゼ",
+      "title_canonical": "残酷な天使のテーゼ",
+      "original_artist": "高橋洋子",
+      "singers": [
+        "Kikirara Vivi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_9d14188033",
+      "start_seconds": 5300,
+      "end_seconds": 5520,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "怪獣の花唄",
+      "title_canonical": "怪獣の花唄",
+      "original_artist": "Vaundy",
+      "singers": [
+        "Kikirara Vivi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_970893a218",
+      "start_seconds": 5763,
+      "end_seconds": 5990,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "絶対アイドル辞めないで",
+      "title_canonical": "絶対アイドル辞めないで",
+      "original_artist": "=LOVE",
+      "singers": [
+        "Kikirara Vivi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_72182a737b",
+      "start_seconds": 6922,
+      "end_seconds": 7141,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "わたしの一番かわいいところ",
+      "title_canonical": "わたしの一番かわいいところ",
+      "original_artist": "FRUITS ZIPPER",
+      "singers": [
+        "Kikirara Vivi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_1b1dbce839",
+      "start_seconds": 7530,
+      "end_seconds": 7742,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "浮気したらあかんで",
+      "title_canonical": "浮気したらあかんで",
+      "original_artist": "コレサワ",
+      "singers": [
+        "Kikirara Vivi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 17,
+      "song_id": "song_f8df3a45a1",
+      "start_seconds": 8011,
+      "end_seconds": 8261,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Shiny Smily Story",
+      "title_canonical": "Shiny Smily Story",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "Kikirara Vivi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 18,
+      "song_id": "song_04df1c3141",
+      "start_seconds": 9073,
+      "end_seconds": 9260,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ちゅ、多様性。",
+      "title_canonical": "ちゅ、多様性。",
+      "original_artist": "ano",
+      "singers": [
+        "Kikirara Vivi"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 865,
+      "title_zh_tw": "開場問候與大阪老家近況雜談",
+      "summary_zh_tw": "向觀眾打招呼並提到自己在大阪老家開台、吃西瓜，也聊到縮圖比例失誤與滑鼠表情符號貼文的趣事。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 3182,
+      "end_seconds": 3520,
+      "title_zh_tw": "經典日劇與出道前練唱回憶",
+      "summary_zh_tw": "聊起《戀愛世代》、《長假》與《零秒出手》等經典日劇，並分享出道前練習歌唱的往事。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 6005,
+      "end_seconds": 6915,
+      "title_zh_tw": "中場雜談、未來目標與粉絲互動",
+      "summary_zh_tw": "談論〈絶対アイドル辞めないで〉的歌詞感想、想長久待在 hololive 的心願、高齡觀眾比例，以及邁向 40 萬訂閱的期待。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 8280,
+      "end_seconds": 9060,
+      "title_zh_tw": "中場休息與安可曲挑選",
+      "summary_zh_tw": "演唱〈Shiny Smily Story〉後短暫離席休息，回來後與觀眾討論並決定安可曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 9282,
+      "end_seconds": 13582,
+      "title_zh_tw": "Superchat 感謝與收尾告別",
+      "summary_zh_tw": "讀完最後的感想後逐一唸出並感謝觀眾的 Superchat，途中也回顧了先前遊玩《FNAF2》直播的話題，最後向大家道別結束直播。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w2-b021",
+  "source_generated_at": "2026-12-14T02:25:00Z"
+}

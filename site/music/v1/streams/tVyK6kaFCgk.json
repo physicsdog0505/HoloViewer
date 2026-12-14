@@ -1,0 +1,174 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "tVyK6kaFCgk",
+  "channel_id": "UCp6993wxpyDPHUpavwDFqgg",
+  "channel_name": "Tokino Sora",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】のんびり歌いましょう。【ホロライブ/ときのそら】",
+  "published_at": "2024-11-15T11:05:43Z",
+  "duration_seconds": 3687,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "ときのそら"
+  ],
+  "stream_summary_zh_tw": "ときのそら的悠閒歌回直播，演唱〈夢見る少女じゃいられない〉、Airani Iofifteen 原創曲〈Here I Am〉、〈Beyond〉、〈もののけ姫〉、〈Jupiter〉、〈春泥棒〉、〈会いたくて 今〉與〈メリクリ〉共 8 首曲目。",
+  "track_count": 8,
+  "playable_track_count": 8,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_1cb5a53f25",
+      "start_seconds": 242,
+      "end_seconds": 478,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "夢見る少女じゃいられない",
+      "title_canonical": "夢見る少女じゃいられない",
+      "original_artist": "相川七瀬",
+      "singers": [
+        "ときのそら"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_c3373e22ef",
+      "start_seconds": 575,
+      "end_seconds": 748,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Here I Am",
+      "title_canonical": "Here I Am",
+      "original_artist": "Airani Iofifteen",
+      "singers": [
+        "ときのそら"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_0e6a13e9b6",
+      "start_seconds": 861,
+      "end_seconds": 1095,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Beyond",
+      "title_canonical": "Beyond",
+      "original_artist": "ときのそら",
+      "singers": [
+        "ときのそら"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_7b4f319c89",
+      "start_seconds": 1280,
+      "end_seconds": 1377,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "もののけ姫",
+      "title_canonical": "もののけ姫",
+      "original_artist": "米良美一",
+      "singers": [
+        "ときのそら"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_c34816750a",
+      "start_seconds": 1640,
+      "end_seconds": 1943,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Jupiter",
+      "title_canonical": "Jupiter",
+      "original_artist": "平原綾香",
+      "singers": [
+        "ときのそら"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_fd78391795",
+      "start_seconds": 2179,
+      "end_seconds": 2450,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "春泥棒",
+      "title_canonical": "春泥棒",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "ときのそら"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_fc3b4af3cc",
+      "start_seconds": 2555,
+      "end_seconds": 2841,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "会いたくて 今",
+      "title_canonical": "会いたくて 今",
+      "original_artist": "MISIA",
+      "singers": [
+        "ときのそら"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_898bb5f6e7",
+      "start_seconds": 3002,
+      "end_seconds": 3295,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "メリクリ",
+      "title_canonical": "メリクリ",
+      "original_artist": "BoA",
+      "singers": [
+        "ときのそら"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 242,
+      "title_zh_tw": "開場問候",
+      "summary_zh_tw": "開場與觀眾打招呼並開啟久違的歌回。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 3295,
+      "end_seconds": 3687,
+      "title_zh_tw": "藍光告知與收尾",
+      "summary_zh_tw": "宣傳演唱會藍光與接下來的體力王企劃後結束直播。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w3-b006",
+  "source_generated_at": "2026-12-13T19:48:00Z"
+}

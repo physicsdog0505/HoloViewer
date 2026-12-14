@@ -1,0 +1,115 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "Hi1SG9aCdpE",
+  "channel_id": "UCCzUftO8KOVkV4wQG1vkUvg",
+  "channel_name": "Houshou Marine",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【#マリフレオフ】ひさしぶりの歌枠コラボ♪【ホロライブ/宝鐘マリン】",
+  "published_at": "2024-08-17T11:08:33Z",
+  "duration_seconds": 3705,
+  "category": "collab_karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "宝鐘マリン",
+    "不知火フレア"
+  ],
+  "stream_summary_zh_tw": "寶鐘瑪琳與不知火芙蕾雅久違舉辦的線下雙人歌回連動，兩人一邊輕鬆聊天一邊合唱了 5 首人氣歌曲。",
+  "track_count": 5,
+  "playable_track_count": 5,
+  "talk_chapter_count": 0,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_a60f25e5e5",
+      "start_seconds": 780,
+      "end_seconds": 943,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Bling-Bang-Bang-Born",
+      "title_canonical": "Bling-Bang-Bang-Born",
+      "original_artist": "Creepy Nuts",
+      "singers": [
+        "宝鐘マリン",
+        "不知火フレア"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_4f577b5395",
+      "start_seconds": 1220,
+      "end_seconds": 1460,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "打上花火",
+      "title_canonical": "打上花火",
+      "original_artist": "DAOKO × 米津玄師",
+      "singers": [
+        "宝鐘マリン",
+        "不知火フレア"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_b484d62b7f",
+      "start_seconds": 2426,
+      "end_seconds": 2636,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "美少女無罪♡パイレーツ",
+      "title_canonical": "美少女無罪♡パイレーツ",
+      "original_artist": "宝鐘マリン",
+      "singers": [
+        "宝鐘マリン",
+        "不知火フレア"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_a0412ab671",
+      "start_seconds": 2910,
+      "end_seconds": 3175,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "#あくあ色ぱれっと",
+      "title_canonical": "#あくあ色ぱれっと",
+      "original_artist": "湊あくあ",
+      "singers": [
+        "宝鐘マリン",
+        "不知火フレア"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_1a8b0c051b",
+      "start_seconds": 3350,
+      "end_seconds": 3550,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ハレ晴レユカイ",
+      "title_canonical": "ハレ晴レユカイ",
+      "original_artist": "平野綾・茅原実里・後藤邑子",
+      "singers": [
+        "宝鐘マリン",
+        "不知火フレア"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [],
+  "clips": [],
+  "source_batch_id": "w3-b012",
+  "source_generated_at": "2026-12-14T04:26:00Z"
+}

@@ -1,0 +1,98 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "u6Olok1ltCA",
+  "channel_id": "UC1DCedRgGHBdm81E1llLhOQ",
+  "channel_name": "Usada Pekora",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【オフコラボ歌枠】一週間企画5日目！ぺっこよKARAOKEフェス inこよりハウス【ホロライブ/兎田ぺこら/博衣こより」",
+  "published_at": "2024-10-10T13:12:06Z",
+  "duration_seconds": 3946,
+  "category": "collab_karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "兎田ぺこら",
+    "博衣こより"
+  ],
+  "stream_summary_zh_tw": "兎田ぺこら造訪博衣こより家中進行線下連動歌回，兩人邊聊天邊合唱彼此的原創曲與人氣動畫歌曲，共演唱 4 首曲目。",
+  "track_count": 4,
+  "playable_track_count": 4,
+  "talk_chapter_count": 0,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_084185edc5",
+      "start_seconds": 610,
+      "end_seconds": 892,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "あくあ色ぱれっと",
+      "title_canonical": "あくあ色ぱれっと",
+      "original_artist": "湊あくあ",
+      "singers": [
+        "兎田ぺこら",
+        "博衣こより"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_0a65581d56",
+      "start_seconds": 1125,
+      "end_seconds": 1330,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "乙女よ求めよQ.E.D.",
+      "title_canonical": "乙女よ求めよQ.E.D.",
+      "original_artist": "博衣こより",
+      "singers": [
+        "兎田ぺこら",
+        "博衣こより"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_5e51aaea54",
+      "start_seconds": 1943,
+      "end_seconds": 2170,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "最強女神†ウーサペコラ",
+      "title_canonical": "最強女神†ウーサペコラ",
+      "original_artist": "兎田ぺこら",
+      "singers": [
+        "兎田ぺこら",
+        "博衣こより"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_f2e8a6ccca",
+      "start_seconds": 3450,
+      "end_seconds": 3650,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "チューリングラブ",
+      "title_canonical": "チューリングラブ feat. Sou",
+      "original_artist": "ナナヲアカリ",
+      "singers": [
+        "兎田ぺこら",
+        "博衣こより"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [],
+  "clips": [],
+  "source_batch_id": "w3-b009",
+  "source_generated_at": "2026-12-14T03:56:00Z"
+}

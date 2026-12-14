@@ -1,0 +1,270 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "bkgwshRVC6Q",
+  "channel_id": "UCDqI2jOz0weumE8s7paEk6g",
+  "channel_name": "Robocosan",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【ひる縦✨】８月一発目のカラオケ！！！sing　time　🎤【ホロライブ/ロボ子さん】",
+  "published_at": "2024-08-01T04:35:14Z",
+  "duration_seconds": 5375,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "partial_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "ロボ子さん"
+  ],
+  "stream_summary_zh_tw": "蘿蔔子於 8 月舉辦的午間直式歌回，已確認演唱 14 首動畫與熱門歌曲，另有 1 首插曲因字幕未明確確認曲名而未收錄。",
+  "track_count": 14,
+  "playable_track_count": 14,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_fe6510e93b",
+      "start_seconds": 273,
+      "end_seconds": 490,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "夏祭り",
+      "title_canonical": "夏祭り",
+      "original_artist": "Whiteberry",
+      "singers": [
+        "ロボ子さん"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_17a1c527cb",
+      "start_seconds": 758,
+      "end_seconds": 976,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "君じゃなきゃダメみたい",
+      "title_canonical": "君じゃなきゃダメみたい",
+      "original_artist": "オーイシマサヨシ",
+      "singers": [
+        "ロボ子さん"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_dcff0541db",
+      "start_seconds": 1084,
+      "end_seconds": 1280,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "オレンジ",
+      "title_canonical": "オレンジ",
+      "original_artist": "SPYAIR",
+      "singers": [
+        "ロボ子さん"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_a9aa6d8a72",
+      "start_seconds": 1335,
+      "end_seconds": 1510,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "イマジネーション",
+      "title_canonical": "イマジネーション",
+      "original_artist": "SPYAIR",
+      "singers": [
+        "ロボ子さん"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_a60f25e5e5",
+      "start_seconds": 1675,
+      "end_seconds": 1843,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Bling-Bang-Bang-Born",
+      "title_canonical": "Bling-Bang-Bang-Born",
+      "original_artist": "Creepy Nuts",
+      "singers": [
+        "ロボ子さん"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_3987574b30",
+      "start_seconds": 1954,
+      "end_seconds": 2202,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "心絵",
+      "title_canonical": "心絵",
+      "original_artist": "ロードオブメジャー",
+      "singers": [
+        "ロボ子さん"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_1a8b0c051b",
+      "start_seconds": 2320,
+      "end_seconds": 2522,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ハレ晴レユカイ",
+      "title_canonical": "ハレ晴レユカイ",
+      "original_artist": "平野綾・茅原実里・後藤邑子",
+      "singers": [
+        "ロボ子さん"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_df6422225b",
+      "start_seconds": 2615,
+      "end_seconds": 2850,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "unravel",
+      "title_canonical": "unravel",
+      "original_artist": "TK from 凛として時雨",
+      "singers": [
+        "ロボ子さん"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_2f0221c1c0",
+      "start_seconds": 2952,
+      "end_seconds": 2985,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "しかのこのこのここしたんたん",
+      "title_canonical": "しかのこのこのここしたんたん",
+      "original_artist": "シカ部",
+      "singers": [
+        "ロボ子さん"
+      ],
+      "version_note": "短版",
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_4f577b5395",
+      "start_seconds": 3032,
+      "end_seconds": 3295,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "打上花火",
+      "title_canonical": "打上花火",
+      "original_artist": "DAOKO × 米津玄師",
+      "singers": [
+        "ロボ子さん"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_813b980bdc",
+      "start_seconds": 4213,
+      "end_seconds": 4460,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "相思相愛",
+      "title_canonical": "相思相愛",
+      "original_artist": "aiko",
+      "singers": [
+        "ロボ子さん"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_409dc868a5",
+      "start_seconds": 4620,
+      "end_seconds": 4700,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "トウキョウ・シャンディ・ランデヴ",
+      "title_canonical": "トウキョウ・シャンディ・ランデヴ",
+      "original_artist": "MAISONdes feat. 花譜, ツミキ",
+      "singers": [
+        "ロボ子さん"
+      ],
+      "version_note": "1番",
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_5e6ded7587",
+      "start_seconds": 4912,
+      "end_seconds": 4990,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ドクター＝ファンクビート",
+      "title_canonical": "ドクター＝ファンクビート",
+      "original_artist": "nyanyannya feat. KAITO",
+      "singers": [
+        "ロボ子さん"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_9d14188033",
+      "start_seconds": 5024,
+      "end_seconds": 5230,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "怪獣の花唄",
+      "title_canonical": "怪獣の花唄",
+      "original_artist": "Vaundy",
+      "singers": [
+        "ロボ子さん"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 273,
+      "title_zh_tw": "",
+      "summary_zh_tw": "",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 5230,
+      "end_seconds": 5375,
+      "title_zh_tw": "",
+      "summary_zh_tw": "",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w3-b013",
+  "source_generated_at": "2026-12-14T04:35:00Z"
+}

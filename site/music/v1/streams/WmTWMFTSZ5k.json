@@ -1,0 +1,230 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "WmTWMFTSZ5k",
+  "channel_id": "UCp6993wxpyDPHUpavwDFqgg",
+  "channel_name": "Tokino Sora",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】オリ曲～スタスタの曲を全部歌ってみよう～【ホロライブ/ときのそら】",
+  "published_at": "2025-05-31T09:21:04Z",
+  "duration_seconds": 4195,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "Tokino Sora"
+  ],
+  "stream_summary_zh_tw": "本場為時乃空推出的「專輯全曲歌回」企劃，完整獻唱迷你專輯《STAR STAR☆T》的 6 首收錄曲，並加碼演唱近期單曲〈おかえりなさい〉與〈ラッキーセブンスホイッスル〉共 8 首原創歌曲。雜談中分享更換新麥克風的心得、特典摺疊傘賣到缺貨的趣聞、黏土人與生日紀念周邊宣傳，中段遇上聊天室大量洗版時也冷靜以暫時開啟會員限定模式並配合觀眾貼圖洗版化解，展現穩健的現場應變力。",
+  "track_count": 8,
+  "playable_track_count": 8,
+  "talk_chapter_count": 9,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_b14ac91be3",
+      "start_seconds": 290,
+      "end_seconds": 508,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Rolling, Loading!!",
+      "title_canonical": "Rolling, Loading!!",
+      "original_artist": "ときのそら",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_b6ef176af9",
+      "start_seconds": 725,
+      "end_seconds": 918,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "スタースタースタート",
+      "title_canonical": "スタースタースタート",
+      "original_artist": "ときのそら",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_80ddc89d0d",
+      "start_seconds": 1092,
+      "end_seconds": 1292,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "傘賛歌",
+      "title_canonical": "傘賛歌",
+      "original_artist": "ときのそら",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_001fa18344",
+      "start_seconds": 1923,
+      "end_seconds": 2140,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ナイトキューブパラドクス",
+      "title_canonical": "ナイトキューブパラドクス",
+      "original_artist": "ときのそら",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_8689d47125",
+      "start_seconds": 2467,
+      "end_seconds": 2686,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ブルーディスコ",
+      "title_canonical": "ブルーディスコ",
+      "original_artist": "ときのそら",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_a9a70f1704",
+      "start_seconds": 2897,
+      "end_seconds": 3106,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "はじまりは一直線",
+      "title_canonical": "はじまりは一直線",
+      "original_artist": "ときのそら",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_70b1033651",
+      "start_seconds": 3285,
+      "end_seconds": 3515,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "おかえりなさい",
+      "title_canonical": "おかえりなさい",
+      "original_artist": "ときのそら",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_549d2ab4da",
+      "start_seconds": 3742,
+      "end_seconds": 4000,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ラッキーセブンスホイッスル",
+      "title_canonical": "ラッキーセブンスホイッスル",
+      "original_artist": "ときのそら",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 289,
+      "title_zh_tw": "開場問候與專輯歌回企劃說明",
+      "summary_zh_tw": "開場影片播畢後向觀眾打招呼，說明最近較少唱自己的歌，因此決定舉辦以最新迷你專輯《STAR STAR☆T》為主題的歌回，從第一首〈Rolling, Loading!!〉開始演唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 509,
+      "end_seconds": 724,
+      "title_zh_tw": "更換新麥克風心得與原創曲目介紹",
+      "summary_zh_tw": "分享為了收納舊麥克風而改用新麥克風的心得與收音調整，並提到自己已有約 64 首原創曲，希望能透過分專輯歌回讓近期入坑的新觀眾更容易認識這些作品。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 919,
+      "end_seconds": 1091,
+      "title_zh_tw": "樂透閒聊與梅雨季導入話題",
+      "summary_zh_tw": "笑談自己把「一直線」看錯成「一兆円」並聊起想中樂透的話題（提到媽媽常買樂透），隨後聊到東京近來陰雨綿綿的天氣，順勢帶出下一首〈傘賛歌〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1293,
+      "end_seconds": 1922,
+      "title_zh_tw": "特典摺疊傘秘辛與應對聊天室洗版",
+      "summary_zh_tw": "分享〈傘賛歌〉的製作趣聞及專輯初回特典摺疊傘在各通路與演唱會物販秒殺完售的現象；中段調整麥克風音訊時遇上大量帳號惡意洗版，隨即冷靜開啟 5 分鐘會員限定模式應對。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 2141,
+      "end_seconds": 2466,
+      "title_zh_tw": "解除會員限定模式與防洗版討論",
+      "summary_zh_tw": "在 5 分鐘後解除會員限定模式確認洗版帳號已散去，並得知同時段其他成員也遭遇相同狀況，與觀眾討論起聊天室管理模式後繼續獻唱〈ブルーディスコ〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 2687,
+      "end_seconds": 2896,
+      "title_zh_tw": "回報應對方式與歌曲風格感想",
+      "summary_zh_tw": "表示〈ブルーディスコ〉是這張迷你專輯中最具成熟氛圍的一首，並向團隊回報以會員限定模式應對洗版的結果，接著準備演唱專輯最後一曲〈はじまりは一直線〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 3107,
+      "end_seconds": 3284,
+      "title_zh_tw": "尋找〈おかえりなさい〉伴奏音源",
+      "summary_zh_tw": "準備加碼演唱單曲時一時找不到〈おかえりなさい〉的伴奏檔，翻找後發現原來放在先前生日直播用的資料夾中，順利尋回並預告接下來要唱的兩首單曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 3516,
+      "end_seconds": 3741,
+      "title_zh_tw": "黏土人與生日紀念周邊宣傳",
+      "summary_zh_tw": "說明因單曲數量較少而將其併入專輯歌回加碼演唱，並宣傳自己的黏土人發售消息與 2025 生日紀念周邊（至 6 月 16 日 18:00 截止），笑稱許多粉絲都會加購項鍊與手帕。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 4001,
+      "end_seconds": 4194,
+      "title_zh_tw": "結尾致謝與貼圖救援感謝",
+      "summary_zh_tw": "表示希望未來能每月舉辦一次原創專輯主題歌回，預告晚上 19:00 將在角卷綿芽的頻道影片中登場，並特別感謝觀眾稍早用貼圖幫忙洗掉惡意留言，最後播放片尾動畫道別。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w2-b020",
+  "source_generated_at": "2026-12-14T02:20:00Z"
+}

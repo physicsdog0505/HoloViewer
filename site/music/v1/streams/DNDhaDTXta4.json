@@ -1,0 +1,203 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "DNDhaDTXta4",
+  "channel_id": "UChgTyjG-pdNvxxhdsXfHQ5Q",
+  "channel_name": "Pavolia Reine",
+  "group": "ID",
+  "member_status": "active",
+  "title": "《BIRDS NIGHT OUT》 Pavolia Reine 3D Birthday Live 2024 #ReineMeptember2024",
+  "published_at": "2024-09-09T14:11:40Z",
+  "duration_seconds": 5112,
+  "category": "music_live",
+  "type_bucket": "karaoke",
+  "verification_status": "partial_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Pavolia Reine",
+    "Amane Kanata",
+    "Takanashi Kiara",
+    "Takane Lui",
+    "Kobo Kanaeru",
+    "Mori Calliope",
+    "Anya Melfissa",
+    "Kureiji Ollie"
+  ],
+  "stream_summary_zh_tw": "Pavolia Reine 的 2024 年 3D 生日演唱會《BIRDS NIGHT OUT》，邀請天音彼方、小鳥遊琪亞拉、鷹嶺露依、Kobo Kanaeru、Mori Calliope、Anya Melfissa 與 Kureiji Ollie 等多位成員同台演出，並包含 DJ 組曲橋段。",
+  "track_count": 10,
+  "playable_track_count": 10,
+  "talk_chapter_count": 0,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_b67a09ef97",
+      "start_seconds": 1198,
+      "end_seconds": 1336,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "唱",
+      "title_canonical": "唱",
+      "original_artist": "Ado",
+      "singers": [
+        "Pavolia Reine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_a60f25e5e5",
+      "start_seconds": 1398,
+      "end_seconds": 1492,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Bling-Bang-Bang-Born",
+      "title_canonical": "Bling-Bang-Bang-Born",
+      "original_artist": "Creepy Nuts",
+      "singers": [
+        "Pavolia Reine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_a1ea14ad7b",
+      "start_seconds": 1547,
+      "end_seconds": 1753,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Illusion Night",
+      "title_canonical": "Illusion Night",
+      "original_artist": "Pavolia Reine",
+      "singers": [
+        "Pavolia Reine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_dee78f8ff9",
+      "start_seconds": 1974,
+      "end_seconds": 2122,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "DADDY! DADDY! DO! feat. 鈴木愛理",
+      "title_canonical": "DADDY! DADDY! DO! feat. 鈴木愛理",
+      "original_artist": "鈴木雅之",
+      "singers": [
+        "Pavolia Reine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_bf01bac71a",
+      "start_seconds": 2156,
+      "end_seconds": 2347,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "PAπ SENSATION",
+      "title_canonical": "PAπ SENSATION",
+      "original_artist": "宝鐘マリン",
+      "singers": [
+        "Pavolia Reine",
+        "Amane Kanata",
+        "Takanashi Kiara",
+        "Takane Lui"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_561cfeab3f",
+      "start_seconds": 2576,
+      "end_seconds": 2765,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "アイドル",
+      "title_canonical": "アイドル",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Pavolia Reine",
+        "Kobo Kanaeru"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_22edf5ea14",
+      "start_seconds": 2785,
+      "end_seconds": 3020,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "NIGHT DANCER",
+      "title_canonical": "NIGHT DANCER",
+      "original_artist": "imase",
+      "singers": [
+        "Pavolia Reine",
+        "Mori Calliope"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_004746b587",
+      "start_seconds": 3825,
+      "end_seconds": 4014,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Sip Some Tea (REDSHiFT Remix)",
+      "title_canonical": "Sip Some Tea (REDSHiFT Remix)",
+      "original_artist": "Pavolia Reine",
+      "singers": [
+        "Pavolia Reine"
+      ],
+      "version_note": "REDSHiFT Remix",
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_5282b40b20",
+      "start_seconds": 4134,
+      "end_seconds": 4326,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "上海ハニー",
+      "title_canonical": "上海ハニー",
+      "original_artist": "ORANGE RANGE",
+      "singers": [
+        "Pavolia Reine",
+        "Anya Melfissa",
+        "Kureiji Ollie"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_95da6125db",
+      "start_seconds": 4760,
+      "end_seconds": 4973,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ヤミヤムヤミ",
+      "title_canonical": "ヤミヤムヤミ",
+      "original_artist": "Pavolia Reine",
+      "singers": [
+        "Pavolia Reine"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [],
+  "clips": [],
+  "source_batch_id": "w3-b010",
+  "source_generated_at": "2026-12-14T04:07:00Z"
+}

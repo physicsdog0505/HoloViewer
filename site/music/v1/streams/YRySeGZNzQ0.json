@@ -1,0 +1,262 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "YRySeGZNzQ0",
+  "channel_id": "UCL_qhgtOy0dy1Agp8vkySQg",
+  "channel_name": "Mori Calliope",
+  "group": "EN",
+  "member_status": "active",
+  "title": "【3D BIRTHDAY LIVE】ARCANA - Mori Calliope's Birthday Concert! With Many Guests!",
+  "published_at": "2025-04-05T04:06:31Z",
+  "duration_seconds": 3876,
+  "category": "music_live",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Mori Calliope",
+    "Houshou Marine",
+    "Tokoyami Towa",
+    "Inugami Korone",
+    "Ookami Mio",
+    "Takane Lui",
+    "Takanashi Kiara",
+    "Moona Hoshinova",
+    "Shiori Novella",
+    "Koseki Bijou",
+    "IRyS",
+    "Hakos Baelz",
+    "TOOBOE"
+  ],
+  "stream_summary_zh_tw": "本場為 Mori Calliope 2025 年生日 3D 演唱會《ARCANA》，全長約 65 分鐘，以塔羅牌「大阿爾克那」為主題，將 11 首個人原創曲搭配契合牌義的來賓同台演出。合作陣容橫跨 hololive JP、EN、ID 共 11 位成員（寶鐘瑪琳、常闇永遠、戌神沁音、大神澪、鷹嶺露依、小鳥遊琪亞拉、Moona Hoshinova、Shiori Novella、Koseki Bijou、IRyS、Hakos Baelz），壓軸更邀請音樂人 TOOBOE 驚喜現身合唱新曲〈Sepia feat. TOOBOE〉。中段穿插與 IRyS、Hakos Baelz 的趣味訪談及生日紀念周邊介紹。",
+  "track_count": 11,
+  "playable_track_count": 11,
+  "talk_chapter_count": 4,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_b072a81cb3",
+      "start_seconds": 254,
+      "end_seconds": 495,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Mori Calliope - Empress",
+      "title_canonical": "Empress",
+      "original_artist": "Mori Calliope",
+      "singers": [
+        "Mori Calliope",
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_95aaf9741c",
+      "start_seconds": 756,
+      "end_seconds": 975,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Mori Calliope - タイド",
+      "title_canonical": "タイド",
+      "original_artist": "Mori Calliope",
+      "singers": [
+        "Mori Calliope",
+        "Tokoyami Towa"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_d805434cb7",
+      "start_seconds": 1006,
+      "end_seconds": 1185,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Mori Calliope - NEZUMI Scheme",
+      "title_canonical": "NEZUMI Scheme",
+      "original_artist": "Mori Calliope",
+      "singers": [
+        "Mori Calliope",
+        "Inugami Korone"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_cf771968bf",
+      "start_seconds": 1210,
+      "end_seconds": 1520,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Mori Calliope - UnAlive",
+      "title_canonical": "UnAlive",
+      "original_artist": "Mori Calliope",
+      "singers": [
+        "Mori Calliope",
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_bff1945627",
+      "start_seconds": 1546,
+      "end_seconds": 1755,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Mori Calliope - DONMAI",
+      "title_canonical": "DONMAI",
+      "original_artist": "Mori Calliope",
+      "singers": [
+        "Mori Calliope",
+        "Takane Lui"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_4fe7fb6915",
+      "start_seconds": 1776,
+      "end_seconds": 1955,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Mori Calliope - Taste of Death",
+      "title_canonical": "Taste of Death",
+      "original_artist": "Mori Calliope",
+      "singers": [
+        "Mori Calliope",
+        "Takanashi Kiara"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_66eb5ee832",
+      "start_seconds": 1976,
+      "end_seconds": 2195,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Mori Calliope - Make 'Em Afraid",
+      "title_canonical": "Make 'Em Afraid",
+      "original_artist": "Mori Calliope",
+      "singers": [
+        "Mori Calliope",
+        "Moona Hoshinova"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_488f620baa",
+      "start_seconds": 2214,
+      "end_seconds": 2430,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Mori Calliope - You're Not Special",
+      "title_canonical": "You're Not Special",
+      "original_artist": "Mori Calliope",
+      "singers": [
+        "Mori Calliope",
+        "Shiori Novella",
+        "Koseki Bijou"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_39b67284c7",
+      "start_seconds": 2450,
+      "end_seconds": 2645,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Mori Calliope - Black Sheep",
+      "title_canonical": "Black Sheep",
+      "original_artist": "Mori Calliope",
+      "singers": [
+        "Mori Calliope",
+        "IRyS",
+        "Hakos Baelz"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_e575d7567b",
+      "start_seconds": 3146,
+      "end_seconds": 3380,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Mori Calliope - Ouroboros",
+      "title_canonical": "Ouroboros",
+      "original_artist": "Mori Calliope",
+      "singers": [
+        "Mori Calliope"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_9840cb893d",
+      "start_seconds": 3666,
+      "end_seconds": 3850,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Mori Calliope feat. TOOBOE - Sepia feat. TOOBOE",
+      "title_canonical": "Sepia feat. TOOBOE",
+      "original_artist": "Mori Calliope feat. TOOBOE",
+      "singers": [
+        "Mori Calliope",
+        "TOOBOE"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 254,
+      "title_zh_tw": "待機畫面與塔羅牌開場動畫",
+      "summary_zh_tw": "以水晶球與大阿爾克那塔羅牌為意象的開場倒數與動畫演出，為整場生日 3D 演唱會揭開序幕。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 495,
+      "end_seconds": 756,
+      "title_zh_tw": "開場問候與《ARCANA》主題介紹",
+      "summary_zh_tw": "Mori Calliope 向觀眾打招呼，介紹位於水晶球內的夢幻舞台與塔羅牌企劃概念——精選自己的原創曲並邀請符合牌義的夥伴同台，同時預告尾聲會有重大消息。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 2645,
+      "end_seconds": 3146,
+      "title_zh_tw": "「命運之輪」訪談與生日紀念周邊介紹",
+      "summary_zh_tw": "與代表「命運之輪」的 IRyS 及 Hakos Baelz 暢聊合唱感想與玩笑互動；送走兩人後逐一介紹 2025 生日紀念周邊（海報、吊飾、毛衣、水壺、情境語音與特典卡片）。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 3380,
+      "end_seconds": 3666,
+      "title_zh_tw": "謝幕感言與壓軸來賓 TOOBOE 登場",
+      "summary_zh_tw": "回顧整場演出的舞台與塔羅牌巧思並感謝粉絲支持，隨後預告頻道即將首播特別影片，並請出壓軸神秘來賓 TOOBOE 登台對談，兩人一同準備壓軸合唱。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w2-b024",
+  "source_generated_at": "2026-12-14T03:45:00Z"
+}

@@ -1,0 +1,270 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "tztEPaaw1jM",
+  "channel_id": "UCAWSyEs_Io8MtpY3m-zqILA",
+  "channel_name": "Momosuzu Nene",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【 歌枠 】ゲリゴリラの昼【 桃鈴ねね / hololive 】#桃鈴ねね生配信",
+  "published_at": "2024-11-29T07:04:53Z",
+  "duration_seconds": 8142,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "partial_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "桃鈴ねね"
+  ],
+  "stream_summary_zh_tw": "桃鈴ねね的歌回直播，演唱寶可夢系列主題曲、〈晩餐歌〉、〈モエチャッカファイア〉、〈ビビデバ〉與〈チュルリラ・チュルリラ・ダッダッダ！〉等 14 首已確認曲目。",
+  "track_count": 14,
+  "playable_track_count": 14,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_a3d8b7f267",
+      "start_seconds": 1651,
+      "end_seconds": 1826,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "青春コンプレックス",
+      "title_canonical": "青春コンプレックス",
+      "original_artist": "結束バンド",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_f0306868ed",
+      "start_seconds": 2341,
+      "end_seconds": 2590,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ポケモン言えるかな？",
+      "title_canonical": "ポケモン言えるかな？",
+      "original_artist": "イマクニ？",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_c9e3bcfd69",
+      "start_seconds": 2625,
+      "end_seconds": 2790,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "タイプ：ワイルド",
+      "title_canonical": "タイプ：ワイルド",
+      "original_artist": "松本梨香",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_8147b990c6",
+      "start_seconds": 2822,
+      "end_seconds": 3009,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "晩餐歌",
+      "title_canonical": "晩餐歌",
+      "original_artist": "tuki.",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_a16a479c41",
+      "start_seconds": 3973,
+      "end_seconds": 4111,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "モエチャッカファイア",
+      "title_canonical": "モエチャッカファイア",
+      "original_artist": "弌誠",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_9f596b0193",
+      "start_seconds": 4290,
+      "end_seconds": 4445,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "混沌ブギ",
+      "title_canonical": "混沌ブギ",
+      "original_artist": "jon-YAKITORY",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_03b286c580",
+      "start_seconds": 4464,
+      "end_seconds": 4700,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "めざせポケモンマスター",
+      "title_canonical": "めざせポケモンマスター",
+      "original_artist": "松本梨香",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_98f1806a29",
+      "start_seconds": 4786,
+      "end_seconds": 4951,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ビビデバ",
+      "title_canonical": "ビビデバ",
+      "original_artist": "星街すいせい",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_c874113f7a",
+      "start_seconds": 5032,
+      "end_seconds": 5296,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "もってけ！セーラーふく",
+      "title_canonical": "もってけ！セーラーふく",
+      "original_artist": "泉こなた・柊かがみ・柊つかさ・高良みゆき",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_5e82908a35",
+      "start_seconds": 5351,
+      "end_seconds": 5580,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "群青讃歌",
+      "title_canonical": "群青讃歌",
+      "original_artist": "Eve",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_bef89f8baf",
+      "start_seconds": 5767,
+      "end_seconds": 5932,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Pretender",
+      "title_canonical": "Pretender",
+      "original_artist": "Official髭男dism",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_1773939927",
+      "start_seconds": 6192,
+      "end_seconds": 6377,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ダーリンダンス",
+      "title_canonical": "ダーリンダンス",
+      "original_artist": "かいりきベア feat. 初音ミク",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_637e72c3eb",
+      "start_seconds": 6408,
+      "end_seconds": 6531,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "KING",
+      "title_canonical": "KING",
+      "original_artist": "Kanaria",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_4bd628d000",
+      "start_seconds": 6589,
+      "end_seconds": 6770,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "チュルリラ・チュルリラ・ダッダッダ！",
+      "title_canonical": "チュルリラ・チュルリラ・ダッダッダ！",
+      "original_artist": "くらげP feat. 結月ゆかり",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 1051,
+      "title_zh_tw": "開場雜談",
+      "summary_zh_tw": "開場與觀眾聊天並準備歌回曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 6770,
+      "end_seconds": 8142,
+      "title_zh_tw": "歌後雜談與收尾",
+      "summary_zh_tw": "演唱結束後進行長時間雜談與感謝觀眾後下播。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w3-b005",
+  "source_generated_at": "2026-12-13T19:40:00Z"
+}

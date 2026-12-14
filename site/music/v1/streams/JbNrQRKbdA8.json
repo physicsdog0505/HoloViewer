@@ -1,0 +1,289 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "JbNrQRKbdA8",
+  "channel_id": "UC9LSiN9hXI55svYEBrrK-tw",
+  "channel_name": "Isaki Riona",
+  "group": "DEV_IS",
+  "member_status": "active",
+  "title": "【リオニコ歌枠】初！！リオニコ歌枠！沢山歌う💛💕【ホロライブ DEV_IS 響咲リオナ 虎金妃笑虎】",
+  "published_at": "2025-05-10T10:23:37Z",
+  "duration_seconds": 5318,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "Isaki Riona",
+    "Koganei Niko"
+  ],
+  "stream_summary_zh_tw": "本場為響咲リオナ（Isaki Riona）與虎金妃笑虎（Koganei Niko）首度舉辦的雙人線下「リオニコ」合唱歌回，全場含安可共演唱 10 首曲目，包含兩人曾翻唱過的《Gimme×Gimme》、FLOW GLOW 翻唱曲《Shout Baby》，以及《からくりピエロ》、《蝶々結び》、《God knows...》、《チューリングラブ》等熱門作品。兩人共用一組分支麥克風輪流靠近演唱宛如雙人漫才，期間穿插《366日》笑場插曲、同床睡覺趣事、打屁股懲罰約定與熱鬧的《航海王》成員比喻，氣氛歡樂十足。",
+  "track_count": 10,
+  "playable_track_count": 10,
+  "talk_chapter_count": 11,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_2ee003a8ae",
+      "start_seconds": 522,
+      "end_seconds": 772,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "からくりピエロ／40mP",
+      "title_canonical": "からくりピエロ",
+      "original_artist": "40mP",
+      "singers": [
+        "Isaki Riona",
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_292cb7fc45",
+      "start_seconds": 854,
+      "end_seconds": 1140,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Shout Baby／緑黄色社会",
+      "title_canonical": "Shout Baby",
+      "original_artist": "緑黄色社会",
+      "singers": [
+        "Isaki Riona",
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_805c20362f",
+      "start_seconds": 1267,
+      "end_seconds": 1468,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "トレモロ／RADWIMPS",
+      "title_canonical": "トレモロ",
+      "original_artist": "RADWIMPS",
+      "singers": [
+        "Isaki Riona",
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_50c24bf7bb",
+      "start_seconds": 1589,
+      "end_seconds": 1893,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "蝶々結び／Aimer",
+      "title_canonical": "蝶々結び",
+      "original_artist": "Aimer",
+      "singers": [
+        "Isaki Riona",
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_83f1b51d0f",
+      "start_seconds": 1985,
+      "end_seconds": 2308,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "366日／HY",
+      "title_canonical": "366日",
+      "original_artist": "HY",
+      "singers": [
+        "Isaki Riona",
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_a0bdcb3e9a",
+      "start_seconds": 2758,
+      "end_seconds": 3038,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "God knows...／涼宮ハルヒ／平野綾",
+      "title_canonical": "God knows...",
+      "original_artist": "涼宮ハルヒ (平野綾)",
+      "singers": [
+        "Isaki Riona",
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_1c2d50d5c5",
+      "start_seconds": 3263,
+      "end_seconds": 3483,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Gimme×Gimme／八王子P×Giga",
+      "title_canonical": "Gimme×Gimme",
+      "original_artist": "八王子P×Giga",
+      "singers": [
+        "Isaki Riona",
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_023140a564",
+      "start_seconds": 3821,
+      "end_seconds": 4042,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "チューリングラブ feat. Sou／ナナヲアカリ",
+      "title_canonical": "チューリングラブ feat. Sou",
+      "original_artist": "ナナヲアカリ feat. Sou",
+      "singers": [
+        "Isaki Riona",
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_ab5df6e50f",
+      "start_seconds": 4308,
+      "end_seconds": 4550,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "気まぐれロマンティック／いきものがかり",
+      "title_canonical": "気まぐれロマンティック",
+      "original_artist": "いきものがかり",
+      "singers": [
+        "Isaki Riona",
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_68269379c2",
+      "start_seconds": 4655,
+      "end_seconds": 4972,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "アイネクライネ／米津玄師",
+      "title_canonical": "アイネクライネ",
+      "original_artist": "米津玄師",
+      "singers": [
+        "Isaki Riona",
+        "Koganei Niko"
+      ],
+      "version_note": "アンコール",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 522,
+      "title_zh_tw": "開場曲、雙人介紹與線下配置閒聊",
+      "summary_zh_tw": "播放片頭動畫後正式開場，兩人互相打鬧介紹並調整麥克風與歌單顯示位置，聊到早上的語音直播以及首度線下合唱的緊張與興奮感。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 772,
+      "end_seconds": 854,
+      "title_zh_tw": "首曲感想互動與下一首預告",
+      "summary_zh_tw": "調整攝影機與歌詞視窗位置後向觀眾討讚，笑稱集滿五個讚就能成為超級巨星，接著預告演唱團體曾五人翻唱過的《Shout Baby》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1140,
+      "end_seconds": 1267,
+      "title_zh_tw": "共用麥克風的漫才式合唱體驗",
+      "summary_zh_tw": "分享首次線下並肩合唱的新奇體驗，因為共用一組分支麥克風得輪流靠近與退開，兩人笑說這節奏簡直像在表演雙人漫才。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1468,
+      "end_seconds": 1589,
+      "title_zh_tw": "五人和聲夢想與互鬧憋笑",
+      "summary_zh_tw": "聊到未來想挑戰團體五人各自負責不同聲部的阿卡貝拉和聲，卻笑說有虎金妃笑虎在旁邊搞笑根本憋不住，隨即進入下一首合唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 1893,
+      "end_seconds": 1985,
+      "title_zh_tw": "整理畫面視窗與半週年感言",
+      "summary_zh_tw": "清理畫面中多餘的歌詞框，並聊到 FLOW GLOW 出道至今也剛滿半年，隨後準備演唱深情曲目《366日》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 2308,
+      "end_seconds": 2758,
+      "title_zh_tw": "破音笑場事故、暫離墊檔與同床睡覺趣事",
+      "summary_zh_tw": "唱到一半因破音雙雙笑場連忙向觀眾道歉，響咲リオナ暫時去拿水時由虎金妃笑虎單口分享兩人早上竟在同張床上醒來的趣事，並聊到貓咪與雙層床的玩笑。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 3038,
+      "end_seconds": 3263,
+      "title_zh_tw": "隊長風範與《航海王》成員比喻",
+      "summary_zh_tw": "聊到粉絲留言稱讚響咲リオナ很有隊長架式，兩人順勢把團體成員比喻成《航海王》草帽海賊團角色，最後帶入兩人一起出過翻唱的《Gimme×Gimme》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 3483,
+      "end_seconds": 3821,
+      "title_zh_tw": "搶麥插曲與「打屁股懲罰」約定",
+      "summary_zh_tw": "因分詞記錯差點搶麥並搞笑把靜音空檔說成「親親」，隨後聊到上次連動留下的球棒道具，約定下次要找水宮枢一起執行「打屁股」懲罰。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 4042,
+      "end_seconds": 4308,
+      "title_zh_tw": "雙人默契與暴走煞車手定位",
+      "summary_zh_tw": "稱讚彼此聲線很合且想法常同步，討論誰才是團內負責踩煞車的人，接著介紹兩人平時都很常唱的可愛曲目《気まぐれロマンティック》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 10,
+      "start_seconds": 4550,
+      "end_seconds": 4655,
+      "title_zh_tw": "待機畫面與安可歡呼",
+      "summary_zh_tw": "唱完正曲後暫時躲起來等待觀眾的安可呼聲，感動回應大家的熱情並決定用心唱完最後一首安可曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 11,
+      "start_seconds": 4972,
+      "end_seconds": 5318,
+      "title_zh_tw": "分詞小誤會、雙麥雪恥約定與謝幕",
+      "summary_zh_tw": "解開最後副歌分詞交錯的小誤會，笑談虎金妃笑虎讓出麥克風時像忍者一樣瞬間閃退，約定下次用雙麥克風再戰，並號召大家接著去看鷹嶺ルイ的新衣裝披露後道別。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w2-b022",
+  "source_generated_at": "2026-12-14T02:30:00Z"
+}

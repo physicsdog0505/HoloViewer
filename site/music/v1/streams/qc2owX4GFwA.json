@@ -1,0 +1,168 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "qc2owX4GFwA",
+  "channel_id": "UC10wVt6hoQiwySRhz7RdOUA",
+  "channel_name": "hololive ReGLOSS",
+  "group": "Official",
+  "member_status": "official_group",
+  "title": "【 #ReGLOSS3Dライブ 】Sakura Mirage / 新曲サクラミラージュ披露！【 ミニライブ 】",
+  "published_at": "2025-03-30T11:47:22Z",
+  "duration_seconds": 2556,
+  "category": "3d_live",
+  "type_bucket": "3d_live",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "Otonose Kanade",
+    "Ichijou Ririka",
+    "Juufuutei Raden",
+    "Todoroki Hajime"
+  ],
+  "stream_summary_zh_tw": "本場為 hololive ReGLOSS 的迷你 3D 演唱會「Sakura Mirage」，由音乃瀬奏、一条莉々華、儒烏風亭らでん與轟はじめ四位成員登台演出（火威青因活動休止缺席）。開場成員搭乘直升機降落於 COVER 大樓頂樓舞台，依序演唱〈瞬間ハートビート〉、〈泡沫メイビー〉與〈シンメトリー〉，並在雨景與夕陽特效中首度公開第五張單曲〈サクラミラージュ〉；雖首次演出因現場同步狀況重來一次，成員們以即興遊戲化解插曲後圓滿完成 Take 2 演出。",
+  "track_count": 5,
+  "playable_track_count": 5,
+  "talk_chapter_count": 5,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_c34d85feb4",
+      "start_seconds": 478,
+      "end_seconds": 690,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "瞬間ハートビート／ReGLOSS",
+      "title_canonical": "瞬間ハートビート",
+      "original_artist": "ReGLOSS",
+      "singers": [
+        "Otonose Kanade",
+        "Ichijou Ririka",
+        "Juufuutei Raden",
+        "Todoroki Hajime"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_270e14610e",
+      "start_seconds": 1074,
+      "end_seconds": 1260,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "泡沫メイビー／ReGLOSS",
+      "title_canonical": "泡沫メイビー",
+      "original_artist": "ReGLOSS",
+      "singers": [
+        "Otonose Kanade",
+        "Ichijou Ririka",
+        "Juufuutei Raden",
+        "Todoroki Hajime"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_52ab38a98e",
+      "start_seconds": 1262,
+      "end_seconds": 1480,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "シンメトリー／ReGLOSS",
+      "title_canonical": "シンメトリー",
+      "original_artist": "ReGLOSS",
+      "singers": [
+        "Otonose Kanade",
+        "Ichijou Ririka",
+        "Juufuutei Raden",
+        "Todoroki Hajime"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_14b6a392e5",
+      "start_seconds": 1744,
+      "end_seconds": 1860,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "サクラミラージュ／ReGLOSS",
+      "title_canonical": "サクラミラージュ",
+      "original_artist": "ReGLOSS",
+      "singers": [
+        "Otonose Kanade",
+        "Ichijou Ririka",
+        "Juufuutei Raden",
+        "Todoroki Hajime"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_14b6a392e5",
+      "start_seconds": 2182,
+      "end_seconds": 2418,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "サクラミラージュ／ReGLOSS（Take 2）",
+      "title_canonical": "サクラミラージュ",
+      "original_artist": "ReGLOSS",
+      "singers": [
+        "Otonose Kanade",
+        "Ichijou Ririka",
+        "Juufuutei Raden",
+        "Todoroki Hajime"
+      ],
+      "version_note": "Take 2",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 475,
+      "title_zh_tw": "待機畫面與直升機登場開場",
+      "summary_zh_tw": "直播待機畫面結束後，四位成員搭乘直升機降落在 COVER 總部大樓頂樓舞台，準備以〈瞬間ハートビート〉揭開迷你 3D 演唱會序幕。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 695,
+      "end_seconds": 1070,
+      "title_zh_tw": "成員自我介紹、火威青休養說明與舞台機關介紹",
+      "summary_zh_tw": "音乃瀬奏、一条莉々華、儒烏風亭らでん與轟はじめ依序自我介紹，說明因火威青目前暫停活動，本次將連同她的份一起努力。接著聊到新耳返、畫質提升與火花特效，並預告接下來連唱兩首歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1480,
+      "end_seconds": 1740,
+      "title_zh_tw": "雨景特效與新曲〈サクラミラージュ〉動作預告",
+      "summary_zh_tw": "唱完〈泡沫メイビー〉與〈シンメトリー〉後，成員們驚嘆舞台的雨景積水特效與傍晚光影變化，並各自擺出想像中的姿勢來代表即將首度披露的新曲〈サクラミラージュ〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1860,
+      "end_seconds": 2180,
+      "title_zh_tw": "直播突發重來插曲與「說到櫻花」接龍",
+      "summary_zh_tw": "新曲首度演出途中因現場同步狀況喊停並決定重來一次，等待準備期間成員們玩起「說到櫻花就想到什麼」的接龍遊戲緩和氣氛，並分享各自最緊張的段落與踩到腳的小插曲，隨後正式展開第二次演出。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 2418,
+      "end_seconds": 2555,
+      "title_zh_tw": "演出致謝與〈サクラミラージュ〉首播預告",
+      "summary_zh_tw": "成功完整演出新曲後向觀眾致謝並合照留念，預告隨後 20:45 將首播〈サクラミラージュ〉的 Performance Video，最後道別結束本次迷你 3D 演唱會。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w2-b025",
+  "source_generated_at": "2026-12-14T03:40:00Z"
+}

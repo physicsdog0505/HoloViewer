@@ -1,0 +1,150 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "9ScaXX6ZTVc",
+  "channel_id": "UCtyWhCj3AqKh2dXctLkDtng",
+  "channel_name": "Ichijou Ririka",
+  "group": "DEV_IS",
+  "member_status": "active",
+  "title": "【1周年記念】ホロライブ楽曲歌枠✨2周年目も一緒に楽しく過ごせますように！【一条莉々華/hololive DEV_IS　ReGLOSS】",
+  "published_at": "2024-09-09T11:05:25Z",
+  "duration_seconds": 3225,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "一条莉々華"
+  ],
+  "stream_summary_zh_tw": "一条莉莉華一週年紀念 hololive 歌曲歌回，演唱包含〈ビビデバ〉、〈FACT〉、〈メイジ・オブ・ヴァイオレット〉、〈瞬間ハートビート〉與〈Shiny Smily Story〉等 6 首歌曲，並於結尾預告個人原創曲首播。",
+  "track_count": 6,
+  "playable_track_count": 6,
+  "talk_chapter_count": 3,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_98f1806a29",
+      "start_seconds": 223,
+      "end_seconds": 410,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ビビデバ",
+      "title_canonical": "ビビデバ",
+      "original_artist": "星街すいせい",
+      "singers": [
+        "一条莉々華"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_6f79bef2e4",
+      "start_seconds": 513,
+      "end_seconds": 705,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "FACT",
+      "title_canonical": "FACT",
+      "original_artist": "常闇トワ",
+      "singers": [
+        "一条莉々華"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_30fcce08ce",
+      "start_seconds": 1040,
+      "end_seconds": 1297,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "I'm Your Treasure Box *あなたは マリンせんちょうを たからばこからみつけた。",
+      "title_canonical": "I'm Your Treasure Box *あなたは マリンせんちょうを たからばこからみつけた。",
+      "original_artist": "宝鐘マリン",
+      "singers": [
+        "一条莉々華"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_d2afba61d5",
+      "start_seconds": 1605,
+      "end_seconds": 1770,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "メイジ・オブ・ヴァイオレット",
+      "title_canonical": "メイジ・オブ・ヴァイオレット",
+      "original_artist": "紫咲シオン",
+      "singers": [
+        "一条莉々華"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_c34d85feb4",
+      "start_seconds": 1985,
+      "end_seconds": 2181,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "瞬間ハートビート",
+      "title_canonical": "瞬間ハートビート",
+      "original_artist": "ReGLOSS",
+      "singers": [
+        "一条莉々華"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_f8df3a45a1",
+      "start_seconds": 2592,
+      "end_seconds": 2850,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Shiny Smily Story",
+      "title_canonical": "Shiny Smily Story",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "一条莉々華"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 223,
+      "title_zh_tw": "一週年紀念開場問候",
+      "summary_zh_tw": "一条莉莉華開場慶祝出道一週年，並說明本次將演唱 hololive 前輩與團體歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 2181,
+      "end_seconds": 2592,
+      "title_zh_tw": "一週年感言與心情分享",
+      "summary_zh_tw": "以〈瞬間ハートビート〉為背景音樂，真摯分享出道一年來的心路歷程與對粉絲的感謝。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 2850,
+      "end_seconds": 3225,
+      "title_zh_tw": "告知與首張原創曲預告",
+      "summary_zh_tw": "分享近期工作行程與 ReGLOSS 連動預告，最後引導觀眾前往首支原創曲首播。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w3-b010",
+  "source_generated_at": "2026-12-14T04:08:00Z"
+}

@@ -1,0 +1,278 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "4JNyad4TTuY",
+  "channel_id": "UCP0BspO_AMEe3aQqqpo89Dg",
+  "channel_name": "Moona Hoshinova",
+  "group": "ID",
+  "member_status": "active",
+  "title": "【Eclipse Breaker】Moona Birthday Live #EclipseBreaker3DLive",
+  "published_at": "2025-02-15T13:03:35Z",
+  "duration_seconds": 3473,
+  "category": "music_live",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "Moona Hoshinova",
+    "Nerissa Ravencroft",
+    "Otonose Kanade",
+    "Tsunomaki Watame",
+    "Takanashi Kiara",
+    "Ayunda Risu",
+    "Airani Iofifteen",
+    "Kureiji Ollie",
+    "Pavolia Reine"
+  ],
+  "stream_summary_zh_tw": "本場為 Moona Hoshinova 的 2025 生日 3D LIVE《Eclipse Breaker》，邀請來自 ID、EN 與 JP 的 8 位 hololive 成員擔任來賓。全場共演出 12 首曲目，涵蓋多首個人原創曲串燒、與 Nerissa 合唱的新曲〈100%〉，以及多首風格各異的團體合作曲，並於尾聲正式宣布發行 hololive ID 首張個人完整專輯《Pandora》。",
+  "track_count": 12,
+  "playable_track_count": 12,
+  "talk_chapter_count": 5,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_b67a09ef97",
+      "start_seconds": 275,
+      "end_seconds": 462,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Ado - Show (唱)",
+      "title_canonical": "唱",
+      "original_artist": "Ado",
+      "singers": [
+        "Moona Hoshinova"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_89bcf760e4",
+      "start_seconds": 470,
+      "end_seconds": 649,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Moona Hoshinova - Who’s T0xic? It’s You!",
+      "title_canonical": "Who’s Toxic? It’s You!",
+      "original_artist": "Moona Hoshinova",
+      "singers": [
+        "Moona Hoshinova"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_af9255188c",
+      "start_seconds": 839,
+      "end_seconds": 1000,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Moona Hoshinova - DEJAVU",
+      "title_canonical": "DEJAVU",
+      "original_artist": "Moona Hoshinova",
+      "singers": [
+        "Moona Hoshinova"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_de96f7a1fb",
+      "start_seconds": 1014,
+      "end_seconds": 1175,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Moona Hoshinova - High Tide",
+      "title_canonical": "High Tide",
+      "original_artist": "Moona Hoshinova",
+      "singers": [
+        "Moona Hoshinova"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_1559652a29",
+      "start_seconds": 1175,
+      "end_seconds": 1301,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Moona Hoshinova - Perisai Jitu",
+      "title_canonical": "Perisai Jitu",
+      "original_artist": "Moona Hoshinova",
+      "singers": [
+        "Moona Hoshinova"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_60f957a94d",
+      "start_seconds": 1301,
+      "end_seconds": 1380,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Moona Hoshinova - Taut Hati",
+      "title_canonical": "Taut Hati",
+      "original_artist": "Moona Hoshinova",
+      "singers": [
+        "Moona Hoshinova"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_1569d772d4",
+      "start_seconds": 1402,
+      "end_seconds": 1640,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Moona Hoshinova Ft. Nerissa Ravencroft - 100%",
+      "title_canonical": "100%",
+      "original_artist": "Moona Hoshinova feat. Nerissa Ravencroft",
+      "singers": [
+        "Moona Hoshinova",
+        "Nerissa Ravencroft"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_d7bc964bb9",
+      "start_seconds": 1769,
+      "end_seconds": 2028,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "A · ZU · NA - Maze Town",
+      "title_canonical": "Maze Town",
+      "original_artist": "A・ZU・NA",
+      "singers": [
+        "Moona Hoshinova",
+        "Otonose Kanade",
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_cd69b9feb3",
+      "start_seconds": 2037,
+      "end_seconds": 2229,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Phantom Siita - Devilish Girl (魔性少女)",
+      "title_canonical": "魔性少女",
+      "original_artist": "ファントムシータ",
+      "singers": [
+        "Moona Hoshinova",
+        "Takanashi Kiara"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_a71e890061",
+      "start_seconds": 2242,
+      "end_seconds": 2484,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "THE IDOLM@STER CINDERELLA GIRLS LITTLE STARS! - Etude Ha Ikkyoku Dake (エチュードは1曲だけ)",
+      "title_canonical": "エチュードは1曲だけ",
+      "original_artist": "THE IDOLM@STER CINDERELLA GIRLS LITTLE STARS!",
+      "singers": [
+        "Moona Hoshinova",
+        "Ayunda Risu",
+        "Airani Iofifteen",
+        "Kureiji Ollie",
+        "Pavolia Reine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_6ded2ee5b5",
+      "start_seconds": 2830,
+      "end_seconds": 3035,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Moona Hoshinova - Multiverse",
+      "title_canonical": "Multiverse",
+      "original_artist": "Moona Hoshinova",
+      "singers": [
+        "Moona Hoshinova"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_187fa611e7",
+      "start_seconds": 3039,
+      "end_seconds": 3244,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Moona Hoshinova - Nightmare",
+      "title_canonical": "Nightmare",
+      "original_artist": "Moona Hoshinova",
+      "singers": [
+        "Moona Hoshinova"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 274,
+      "title_zh_tw": "開場動畫與來賓登場介紹",
+      "summary_zh_tw": "播放《Eclipse Breaker》生日 3D LIVE 開場動畫，並依序介紹本場演出的所有來賓成員登場。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 665,
+      "end_seconds": 838,
+      "title_zh_tw": "開場問候、舞台介紹與夏日換裝",
+      "summary_zh_tw": "唱完前兩首後向觀眾打招呼並介紹舞台設計，接著換上夏日泳裝造型，預告將演唱〈DEJAVU〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1652,
+      "end_seconds": 1768,
+      "title_zh_tw": "與 Nerissa 對談〈100%〉創作故事",
+      "summary_zh_tw": "與 Nerissa Ravencroft 同台慶祝首次合作實現，分享新曲〈100%〉描繪的危險戀愛故事與錄音趣事，並預告下一位合唱來賓。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 2502,
+      "end_seconds": 2829,
+      "title_zh_tw": "2025 生日紀念周邊介紹",
+      "summary_zh_tw": "詳細展示 2025 生日紀念周邊商品，包含滑鼠墊、玩偶鑰匙圈、斜背包、隨行杯、情境語音包以及全套購買特典。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 3263,
+      "end_seconds": 3472,
+      "title_zh_tw": "首張個人專輯《Pandora》發行告知與結尾謝幕",
+      "summary_zh_tw": "宣布發行 hololive Indonesia 首張個人完整專輯《Pandora》，介紹收錄曲目與初回限定與通常盤內容，最後感謝粉絲支持並致上結尾感言。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w2-b028",
+  "source_generated_at": "2026-12-14T03:58:00Z"
+}

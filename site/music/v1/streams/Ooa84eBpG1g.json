@@ -1,0 +1,334 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "Ooa84eBpG1g",
+  "channel_id": "UCuI_opAVX6qbxZY-a-AxFuQ",
+  "channel_name": "Koganei Niko",
+  "group": "DEV_IS",
+  "member_status": "active",
+  "title": "【ゲリラ歌枠】新しく覚えた曲もうたってくぞーー！！【虎金妃笑虎】",
+  "published_at": "2025-05-23T13:42:09Z",
+  "duration_seconds": 4105,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "Koganei Niko"
+  ],
+  "stream_summary_zh_tw": "本場為虎金妃笑虎在傍晚結束收錄後、趕在晚間十點前輩生日紀念直播前舉辦的一小時突襲歌回，主打演唱近期剛學會與在會員限定直播練習過的新歌，共計 13 首曲目。歌單涵蓋 Yorushika、優里、森高千里、DECO*27、Orangestar 與 BUMP OF CHICKEN 等作品，演唱〈レオ〉時更因想起家中高齡愛貓而真情落淚；最後在新歌庫存唱完並以拿手愛曲〈いのちの名前〉收尾後，準時道別前往收看前輩直播。",
+  "track_count": 13,
+  "playable_track_count": 13,
+  "talk_chapter_count": 12,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_bf7154fe89",
+      "start_seconds": 329,
+      "end_seconds": 576,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "私がオバさんになっても / 森高千里",
+      "title_canonical": "私がオバさんになっても",
+      "original_artist": "森高千里",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_d36f3592a0",
+      "start_seconds": 603,
+      "end_seconds": 841,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ノーチラス / ヨルシカ",
+      "title_canonical": "ノーチラス",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_fd78391795",
+      "start_seconds": 917,
+      "end_seconds": 1202,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "春泥棒 / ヨルシカ",
+      "title_canonical": "春泥棒",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_77b35ebdf7",
+      "start_seconds": 1249,
+      "end_seconds": 1462,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "夜紛い / ヨルシカ",
+      "title_canonical": "夜紛い",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_639cc9a06e",
+      "start_seconds": 1484,
+      "end_seconds": 1716,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "カーテンコール / 優里",
+      "title_canonical": "カーテンコール",
+      "original_artist": "優里",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_58c54991fa",
+      "start_seconds": 1793,
+      "end_seconds": 2025,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "レオ / 優里",
+      "title_canonical": "レオ",
+      "original_artist": "優里",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_d6570d819d",
+      "start_seconds": 2167,
+      "end_seconds": 2410,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ツキアカリのミチシルベ / ステレオポニー",
+      "title_canonical": "ツキアカリのミチシルベ",
+      "original_artist": "ステレオポニー",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_90860abc1f",
+      "start_seconds": 2470,
+      "end_seconds": 2682,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ピーターパン / 優里",
+      "title_canonical": "ピーターパン",
+      "original_artist": "優里",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_611b8e0241",
+      "start_seconds": 2737,
+      "end_seconds": 2954,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ゴーストルール / DECO*27",
+      "title_canonical": "ゴーストルール",
+      "original_artist": "DECO*27",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_2bdf194a60",
+      "start_seconds": 3029,
+      "end_seconds": 3204,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "回る空うさぎ / Orangestar",
+      "title_canonical": "回る空うさぎ",
+      "original_artist": "Orangestar",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_aa8fe322a0",
+      "start_seconds": 3239,
+      "end_seconds": 3559,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "テルーの唄 / 手嶌葵",
+      "title_canonical": "テルーの唄",
+      "original_artist": "手嶌葵",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_dbc56562a0",
+      "start_seconds": 3560,
+      "end_seconds": 3838,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Aurora / BUMP OF CHICKEN",
+      "title_canonical": "Aurora",
+      "original_artist": "BUMP OF CHICKEN",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_a0a2d2078c",
+      "start_seconds": 3859,
+      "end_seconds": 4072,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "いのちの名前 / 木村弓",
+      "title_canonical": "いのちの名前",
+      "original_artist": "木村弓",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 328,
+      "title_zh_tw": "開場趣味歌曲與感冒康復問候",
+      "summary_zh_tw": "以多段活潑即興的〈ニコたん〉開場曲炒熱氣氛並向觀眾問候，說明因感冒休養拉長而久違開台。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 577,
+      "end_seconds": 602,
+      "title_zh_tw": "首曲感言與新學歌曲預告",
+      "summary_zh_tw": "與觀眾輕鬆互動後，預告下一首將演唱近期剛努力練習學會的新曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 842,
+      "end_seconds": 916,
+      "title_zh_tw": "晚間收錄返家與突襲歌回緣由",
+      "summary_zh_tw": "分享傍晚剛結束收錄趕回家，因為想在 22 點準時收看前輩蘿蔔子的生日直播，決定開一小時突襲歌回並混搭會員台練習的新歌。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1203,
+      "end_seconds": 1248,
+      "title_zh_tw": "Yorushika 連唱感想",
+      "summary_zh_tw": "表示一唱起 Yorushika 的歌就會忍不住想繼續點唱下去。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 1463,
+      "end_seconds": 1483,
+      "title_zh_tw": "切換帥氣曲風與挑戰預告",
+      "summary_zh_tw": "介紹接下來的帥氣曲風，提到這首在上次會員限定直播因時間不夠未能完全記熟，本場決定直接挑戰看看。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 1717,
+      "end_seconds": 1792,
+      "title_zh_tw": "唱錯段落道歉與〈レオ〉合唱邀請",
+      "summary_zh_tw": "為剛才忘詞段落搞笑自嘲道歉，隨後邀請觀眾在聊天室打出小狗叫聲一起進入〈レオ〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 2026,
+      "end_seconds": 2166,
+      "title_zh_tw": "唱〈レオ〉感動落淚與愛貓話題",
+      "summary_zh_tw": "演唱時被歌詞深深觸動而落淚，分享家中有從小學時期飼養至今的高齡貓咪，平復情緒後準備下一首練習曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 2411,
+      "end_seconds": 2469,
+      "title_zh_tw": "會員台練歌回顧與認識優里的契機",
+      "summary_zh_tw": "回顧前幾天在會員台花了兩個半小時只練會三首歌的過程，並分享當初正是因為〈ピーターパン〉帥氣的舞蹈 MV 而認識優里。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 2683,
+      "end_seconds": 2736,
+      "title_zh_tw": "青春期回憶與挑戰〈ゴーストルール〉",
+      "summary_zh_tw": "笑談青春期曾頂著金髮長瀏海邊聽〈ピーターパン〉邊走在街上的往事，接著提到因隊長響咲リオナ唱過〈ゴーストルール〉而決定降 Key 挑戰。",
+      "clips": []
+    },
+    {
+      "chapter_index": 10,
+      "start_seconds": 2955,
+      "end_seconds": 3028,
+      "title_zh_tw": "降 Key 演唱心得與音域分享",
+      "summary_zh_tw": "坦言自己平時雖常用偏柔的假音聲線，但其實高音唱不太上去，因此皆調降為適合自己的音高來唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 11,
+      "start_seconds": 3205,
+      "end_seconds": 3238,
+      "title_zh_tw": "新歌庫存告罄宣言",
+      "summary_zh_tw": "開完自己是住在月亮上的老虎的玩笑後，宣布今天準備的新歌庫存已經全數唱完並替自己鼓掌。",
+      "clips": []
+    },
+    {
+      "chapter_index": 12,
+      "start_seconds": 4073,
+      "end_seconds": 4105,
+      "title_zh_tw": "收尾道別並前往收看前輩生日台",
+      "summary_zh_tw": "感謝觀眾收聽整場歌回，表示要趕緊去收看蘿蔔子前輩的生日直播並以招牌結尾語道別。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w2-b021",
+  "source_generated_at": "2026-12-14T02:26:00Z"
+}

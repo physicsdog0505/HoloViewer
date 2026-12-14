@@ -1,0 +1,566 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "ZunoqvjsyKQ",
+  "channel_id": "UCQ0UDLQCjY0rmuxCDE38FGg",
+  "channel_name": "Natsuiro Matsuri",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【#夏色まつり150万人耐久】150万人まで歌うぞおおおおおおおおおおお！！！Day2【ホロライブ/夏色まつり】",
+  "published_at": "2025-01-29T11:25:28Z",
+  "duration_seconds": 14449,
+  "category": "endurance_karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "夏色まつり"
+  ],
+  "stream_summary_zh_tw": "夏色祭為達成 YouTube 頻道 150 萬訂閱所舉辦的 Day 2 歌回耐久直播。延續前一日進度，從距離目標約 3,500 人開唱，以兩天合計唱滿 100 首為目標一路演唱 32 首曲目。期間穿插換裝互動、生活與貓咪話題，並於壓軸演唱〈Shiny Smily Story〉時順利突破 150 萬訂閱大關，最後以〈ファンサ〉作為感謝紀念曲溫馨收尾。",
+  "track_count": 32,
+  "playable_track_count": 32,
+  "talk_chapter_count": 3,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_172a7c9f7a",
+      "start_seconds": 391,
+      "end_seconds": 635,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "No.1",
+      "title_canonical": "No.1",
+      "original_artist": "mona (CV：夏川椎菜) / HoneyWorks",
+      "singers": [
+        "夏色まつり"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_aaa2cb58a6",
+      "start_seconds": 765,
+      "end_seconds": 995,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "空色デイズ",
+      "title_canonical": "空色デイズ",
+      "original_artist": "中川翔子",
+      "singers": [
+        "夏色まつり"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_39fd530a17",
+      "start_seconds": 1115,
+      "end_seconds": 1260,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "けーたいみしてよ",
+      "title_canonical": "けーたいみしてよ",
+      "original_artist": "MAISONdes feat. はしメロ, maeshima soshi",
+      "singers": [
+        "夏色まつり"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_de031500d0",
+      "start_seconds": 1618,
+      "end_seconds": 1788,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "シル・ヴ・プレジデント",
+      "title_canonical": "シル・ヴ・プレジデント",
+      "original_artist": "P丸様。",
+      "singers": [
+        "夏色まつり"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_cc3b15f1a3",
+      "start_seconds": 2085,
+      "end_seconds": 2270,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "メンヘラじゃないもん!",
+      "title_canonical": "メンヘラじゃないもん!",
+      "original_artist": "勇魚 feat. 初音ミク・音街ウナ",
+      "singers": [
+        "夏色まつり"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_8629306931",
+      "start_seconds": 2467,
+      "end_seconds": 2692,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "デリヘル呼んだら君が来た",
+      "title_canonical": "デリヘル呼んだら君が来た",
+      "original_artist": "ナナホシ管弦楽団",
+      "singers": [
+        "夏色まつり"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_bcd481d6c0",
+      "start_seconds": 2921,
+      "end_seconds": 3190,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Stellar Stellar",
+      "title_canonical": "Stellar Stellar",
+      "original_artist": "星街すいせい",
+      "singers": [
+        "夏色まつり"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_bc5ab40e97",
+      "start_seconds": 3513,
+      "end_seconds": 3750,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "プラチナディスコ",
+      "title_canonical": "白金ディスコ",
+      "original_artist": "阿良々木月火 (CV：井口裕香)",
+      "singers": [
+        "夏色まつり"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_f18cdd750f",
+      "start_seconds": 4080,
+      "end_seconds": 4233,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "RPG",
+      "title_canonical": "RPG",
+      "original_artist": "SEKAI NO OWARI",
+      "singers": [
+        "夏色まつり"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_0581f1fba5",
+      "start_seconds": 4456,
+      "end_seconds": 4725,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ピエロ",
+      "title_canonical": "ピエロ",
+      "original_artist": "KEI",
+      "singers": [
+        "夏色まつり"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_d516571f30",
+      "start_seconds": 4840,
+      "end_seconds": 5040,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "キサラギアテンション",
+      "title_canonical": "キサラギアテンション",
+      "original_artist": "じん",
+      "singers": [
+        "夏色まつり"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_8793696e75",
+      "start_seconds": 5161,
+      "end_seconds": 5465,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "世界は恋に落ちている",
+      "title_canonical": "世界は恋に落ちている",
+      "original_artist": "CHiCO with HoneyWorks",
+      "singers": [
+        "夏色まつり"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_1f041d138e",
+      "start_seconds": 5693,
+      "end_seconds": 5930,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "だから僕は音楽を辞めた",
+      "title_canonical": "だから僕は音楽を辞めた",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "夏色まつり"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_459706bf5c",
+      "start_seconds": 6196,
+      "end_seconds": 6342,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "食虫植物",
+      "title_canonical": "食虫植物",
+      "original_artist": "理芽",
+      "singers": [
+        "夏色まつり"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_516da7f90d",
+      "start_seconds": 6550,
+      "end_seconds": 6750,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "可愛くてごめん",
+      "title_canonical": "可愛くてごめん",
+      "original_artist": "HoneyWorks feat. かぴ",
+      "singers": [
+        "夏色まつり"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_11252e6bde",
+      "start_seconds": 7247,
+      "end_seconds": 7410,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "すきっちゅーの!",
+      "title_canonical": "すきっちゅーの!",
+      "original_artist": "HoneyWorks feat. ちゅーたん (CV：早見沙織)",
+      "singers": [
+        "夏色まつり"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 17,
+      "song_id": "song_dbb8c49f38",
+      "start_seconds": 7560,
+      "end_seconds": 7810,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "かわいいだけじゃだめですか?",
+      "title_canonical": "かわいいだけじゃだめですか?",
+      "original_artist": "CUTIE STREET",
+      "singers": [
+        "夏色まつり"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 18,
+      "song_id": "song_27ab710ee7",
+      "start_seconds": 8090,
+      "end_seconds": 8262,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "独りんぼエンヴィー",
+      "title_canonical": "独りんぼエンヴィー",
+      "original_artist": "koyori(電ポルP)",
+      "singers": [
+        "夏色まつり"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 19,
+      "song_id": "song_9f68d52f1d",
+      "start_seconds": 8570,
+      "end_seconds": 8903,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "たばこ",
+      "title_canonical": "たばこ",
+      "original_artist": "コレサワ",
+      "singers": [
+        "夏色まつり"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 20,
+      "song_id": "song_8a5e43cc63",
+      "start_seconds": 9565,
+      "end_seconds": 9772,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "カタオモイ",
+      "title_canonical": "カタオモイ",
+      "original_artist": "Aimer",
+      "singers": [
+        "夏色まつり"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 21,
+      "song_id": "song_25c6c49a8c",
+      "start_seconds": 9845,
+      "end_seconds": 10110,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ドライフラワー",
+      "title_canonical": "ドライフラワー",
+      "original_artist": "優里",
+      "singers": [
+        "夏色まつり"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 22,
+      "song_id": "song_1414bdfc09",
+      "start_seconds": 10365,
+      "end_seconds": 10595,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Plasmagic Seasons!",
+      "title_canonical": "Plasmagic Seasons!",
+      "original_artist": "ホロライブ1期生",
+      "singers": [
+        "夏色まつり"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 23,
+      "song_id": "song_b5671cabd9",
+      "start_seconds": 10778,
+      "end_seconds": 10965,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "トンデモワンダーズ",
+      "title_canonical": "トンデモワンダーズ",
+      "original_artist": "sasakure.UK",
+      "singers": [
+        "夏色まつり"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 24,
+      "song_id": "song_bac5100873",
+      "start_seconds": 11140,
+      "end_seconds": 11332,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ミックスナッツ",
+      "title_canonical": "ミックスナッツ",
+      "original_artist": "Official髭男dism",
+      "singers": [
+        "夏色まつり"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 25,
+      "song_id": "song_9401b31fe8",
+      "start_seconds": 11565,
+      "end_seconds": 11761,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "東京レトロ",
+      "title_canonical": "東京レトロ",
+      "original_artist": "すこっぷ",
+      "singers": [
+        "夏色まつり"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 26,
+      "song_id": "song_c689159005",
+      "start_seconds": 11905,
+      "end_seconds": 12115,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ロキ",
+      "title_canonical": "ロキ",
+      "original_artist": "みきとP",
+      "singers": [
+        "夏色まつり"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 27,
+      "song_id": "song_5e0da97141",
+      "start_seconds": 12192,
+      "end_seconds": 12395,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "神っぽいな",
+      "title_canonical": "神っぽいな",
+      "original_artist": "ピノキオピー",
+      "singers": [
+        "夏色まつり"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 28,
+      "song_id": "song_50006f6a9f",
+      "start_seconds": 12713,
+      "end_seconds": 12875,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Booo!",
+      "title_canonical": "Booo!",
+      "original_artist": "TOKOTOKO(西沢さんP)",
+      "singers": [
+        "夏色まつり"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 29,
+      "song_id": "song_b0062b0143",
+      "start_seconds": 13010,
+      "end_seconds": 13192,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "小悪魔だってかまわない!",
+      "title_canonical": "小悪魔だってかまわない!",
+      "original_artist": "めいちゃん",
+      "singers": [
+        "夏色まつり"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 30,
+      "song_id": "song_1fa9fdfb78",
+      "start_seconds": 13398,
+      "end_seconds": 13621,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "愛言葉Ⅲ",
+      "title_canonical": "愛言葉Ⅲ",
+      "original_artist": "DECO*27",
+      "singers": [
+        "夏色まつり"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 31,
+      "song_id": "song_f8df3a45a1",
+      "start_seconds": 13718,
+      "end_seconds": 13962,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Shiny Smily Story",
+      "title_canonical": "Shiny Smily Story",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "夏色まつり"
+      ],
+      "version_note": "達成150萬訂閱",
+      "clips": []
+    },
+    {
+      "track_index": 32,
+      "song_id": "song_27592c5ab4",
+      "start_seconds": 14060,
+      "end_seconds": 14310,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ファンサ",
+      "title_canonical": "ファンサ",
+      "original_artist": "mona (CV：夏川椎菜) / HoneyWorks",
+      "singers": [
+        "夏色まつり"
+      ],
+      "version_note": "壓軸感謝曲",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 370,
+      "title_zh_tw": "開場說明與 Day 2 耐久目標",
+      "summary_zh_tw": "報告距離 150 萬訂閱還差約 3,500 人，預計兩天合計唱滿 100 首並於 23:30 前完成挑戰。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 8903,
+      "end_seconds": 9565,
+      "title_zh_tw": "耐力心得與造型切換互動",
+      "summary_zh_tw": "聊聊過去曾連續唱 100 首與 24 小時 3D 直播的經驗，並由觀眾投票切換為地雷系服裝。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 13962,
+      "end_seconds": 14060,
+      "title_zh_tw": "150 萬訂閱達成感言",
+      "summary_zh_tw": "正式突破 150 萬訂閱後感謝粉絲陪伴與支持，並介紹最後一首紀念曲的意義。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w2-b034",
+  "source_generated_at": "2026-12-14T02:15:00Z"
+}

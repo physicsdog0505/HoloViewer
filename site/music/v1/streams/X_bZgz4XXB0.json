@@ -1,0 +1,238 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "X_bZgz4XXB0",
+  "channel_id": "UCp6993wxpyDPHUpavwDFqgg",
+  "channel_name": "Tokino Sora",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】小さい声なら歌っていいよね？練習しよう！！【ホロライブ/ときのそら】",
+  "published_at": "2025-03-13T14:16:55Z",
+  "duration_seconds": 7209,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "Tokino Sora"
+  ],
+  "stream_summary_zh_tw": "本場為ときのそら於深夜進行的小聲練唱歌回，前半段以清唱和聲演示及多首春季、畢業與經典抒情歌曲為主，並演唱多首個人與團體曲目；結束十首演唱後，後半段展開約半小時的收尾雜談，分享六週年藍光宣傳、生日前後工作近況與遊戲實況規劃。",
+  "track_count": 10,
+  "playable_track_count": 10,
+  "talk_chapter_count": 6,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_2aa363a8ca",
+      "start_seconds": 603,
+      "end_seconds": 940,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "光の旋律",
+      "title_canonical": "光の旋律",
+      "original_artist": "Kalafina",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": "アカペラ",
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_348309f5b6",
+      "start_seconds": 1152,
+      "end_seconds": 1345,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Beyond the way",
+      "title_canonical": "Beyond the way",
+      "original_artist": "Giga",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_274c0321af",
+      "start_seconds": 1614,
+      "end_seconds": 1940,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "さくらびと",
+      "title_canonical": "さくらびと",
+      "original_artist": "Every Little Thing",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_f0a3535960",
+      "start_seconds": 2106,
+      "end_seconds": 2351,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "青いベンチ",
+      "title_canonical": "青いベンチ",
+      "original_artist": "サスケ",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_1aa47a8f60",
+      "start_seconds": 2485,
+      "end_seconds": 2748,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Our Bright Parade",
+      "title_canonical": "Our Bright Parade",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_ad21241158",
+      "start_seconds": 2924,
+      "end_seconds": 3213,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "サヨナラブロッサム",
+      "title_canonical": "サヨナラブロッサム",
+      "original_artist": "ときのそら",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_9fc89ea990",
+      "start_seconds": 3681,
+      "end_seconds": 3925,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "About me",
+      "title_canonical": "About me",
+      "original_artist": "蝶々P",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_49970a6362",
+      "start_seconds": 4164,
+      "end_seconds": 4415,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "春よ、来い",
+      "title_canonical": "春よ、来い",
+      "original_artist": "松任谷由実",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_e8f52cfe33",
+      "start_seconds": 4676,
+      "end_seconds": 4997,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Time goes by",
+      "title_canonical": "Time goes by",
+      "original_artist": "Every Little Thing",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_549d2ab4da",
+      "start_seconds": 5158,
+      "end_seconds": 5425,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ラッキーセブンスホイッスル",
+      "title_canonical": "ラッキーセブンスホイッスル",
+      "original_artist": "ときのそら",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 603,
+      "title_zh_tw": "開場問候與藍光預購宣傳",
+      "summary_zh_tw": "說明深夜小聲練唱的緣由，分享六週年紀念藍光預購排名與壓克力立牌補貨資訊，並聊起周邊收納心得。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1346,
+      "end_seconds": 1614,
+      "title_zh_tw": "麥克風收音調整與選曲閒聊",
+      "summary_zh_tw": "調整麥克風距離以配合小聲演唱，並配合畢業季氛圍挑選下一首櫻花主題歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 2749,
+      "end_seconds": 2924,
+      "title_zh_tw": "音訊延遲修正與畢業歌票選分享",
+      "summary_zh_tw": "說明因錄製翻唱調整緩衝區導致輕微延遲並現場修正，同時分享原創曲在廣播畢業歌票選奪冠的消息。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 3214,
+      "end_seconds": 3681,
+      "title_zh_tw": "歌聲特質討論與曲目授權確認",
+      "summary_zh_tw": "聊到自身歌聲容易與合唱融為一體的特色，並仔細確認英文歌詞曲目「About me」的直播演唱授權。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 4416,
+      "end_seconds": 4676,
+      "title_zh_tw": "挑選家具近況與確認母親愛曲",
+      "summary_zh_tw": "分享近期與友人逛家具店挑中舒適辦公椅的經歷，並在演唱前再次確認母親喜愛的歌曲授權。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 5426,
+      "end_seconds": 7208,
+      "title_zh_tw": "收尾自由雜談與近期行程規劃",
+      "summary_zh_tw": "結束練唱後恢復正常音量進行半小時雜談，談及生日前後的忙碌行程、想實況的寶可夢作品，以及對粉絲用語的感想。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w2-b026",
+  "source_generated_at": "2026-12-14T03:52:00Z"
+}

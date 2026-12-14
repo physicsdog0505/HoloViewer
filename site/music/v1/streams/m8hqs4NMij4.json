@@ -1,0 +1,327 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "m8hqs4NMij4",
+  "channel_id": "UCENwRMx5Yh42zWpzURebzTw",
+  "channel_name": "La+ Darknesss",
+  "group": "JP",
+  "member_status": "active",
+  "title": "いつか吾輩もあの頃のインターネットって言われる日が来るのかな #ラプラス・バースデイ2025",
+  "published_at": "2025-05-25T13:01:48Z",
+  "duration_seconds": 3545,
+  "category": "music_live",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "description",
+  "participants": [
+    "La+ Darknesss",
+    "Amaki Pururu",
+    "Haitani",
+    "Kenki",
+    "Takagi",
+    "Suzuki Noriaki",
+    "k4sen",
+    "Hashimoto Teppei",
+    "Haru to Hikoki",
+    "dtto.",
+    "URS-No.1005",
+    "Guchitsubo",
+    "96neko",
+    "Yakumo Beni",
+    "Nekota Tsuna",
+    "Akami Karubi",
+    "Yukoku Roberu",
+    "Aragami Oga",
+    "Utsugi Uyu"
+  ],
+  "stream_summary_zh_tw": "本場為 La+ Darknesss 的 2025 年生誕紀念 3D 演唱會，以「網路迷因與那個年代的網際網路」為主題，串聯多組實況主與藝人來賓的爆笑短劇過場。歌單收錄多首 DECO*27、kemu、UNISON SQUARE GARDEN 等經典曲目，中段與天鬼ぷるる短暫合唱〈BE MY BABY〉，〈シュガーソングとビターステップ〉更集結豪華來賓陣容共同參與，壓軸則首次於生日舞台披露由 DECO*27 創作的全新原創曲〈バグラブ〉，並於尾聲介紹 2025 年生誕紀念周邊。",
+  "track_count": 12,
+  "playable_track_count": 12,
+  "talk_chapter_count": 11,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_e67adbf92a",
+      "start_seconds": 260,
+      "end_seconds": 476,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "1曲目:夜行性ハイズ",
+      "title_canonical": "夜行性ハイズ",
+      "original_artist": "DECO*27",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_5c53b62b38",
+      "start_seconds": 522,
+      "end_seconds": 690,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "2曲目:パラサイト",
+      "title_canonical": "パラサイト",
+      "original_artist": "DECO*27",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_aeffa094cf",
+      "start_seconds": 722,
+      "end_seconds": 928,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "3曲目:アンドロイドガール",
+      "title_canonical": "アンドロイドガール",
+      "original_artist": "DECO*27",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_a7f7ee4a2d",
+      "start_seconds": 959,
+      "end_seconds": 1220,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "4曲目:拝啓ドッペルゲンガー",
+      "title_canonical": "拝啓ドッペルゲンガー",
+      "original_artist": "kemu",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_77d934c5fa",
+      "start_seconds": 1250,
+      "end_seconds": 1445,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "5曲目:紗痲",
+      "title_canonical": "紗痲",
+      "original_artist": "煮ル果実",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_b7f5d268d8",
+      "start_seconds": 1522,
+      "end_seconds": 1705,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "6曲目:天ノ弱",
+      "title_canonical": "天ノ弱",
+      "original_artist": "164",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_7fd9c2aefb",
+      "start_seconds": 1716,
+      "end_seconds": 1765,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "BE MY BABY with 天鬼ぷるる",
+      "title_canonical": "BE MY BABY",
+      "original_artist": "COMPLEX",
+      "singers": [
+        "La+ Darknesss",
+        "Amaki Pururu"
+      ],
+      "version_note": "with 天鬼ぷるる",
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_7045bcda02",
+      "start_seconds": 1782,
+      "end_seconds": 1980,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "7曲目:気まぐれメルシィ",
+      "title_canonical": "気まぐれメルシィ",
+      "original_artist": "八王子P",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_1bd09ea1d6",
+      "start_seconds": 2054,
+      "end_seconds": 2215,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "8曲目:喰ライ",
+      "title_canonical": "喰ライ",
+      "original_artist": "ラプラス・ダークネス",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_737e930feb",
+      "start_seconds": 2256,
+      "end_seconds": 2495,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "9曲目:-ERROR",
+      "title_canonical": "-ERROR",
+      "original_artist": "niki",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_a969969e10",
+      "start_seconds": 2585,
+      "end_seconds": 2835,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "10曲目:シュガーソングとビターステップ",
+      "title_canonical": "シュガーソングとビターステップ",
+      "original_artist": "UNISON SQUARE GARDEN",
+      "singers": [],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_8f7607c936",
+      "start_seconds": 2907,
+      "end_seconds": 3079,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "11曲目:バグラブ",
+      "title_canonical": "バグラブ",
+      "original_artist": "ラプラス・ダークネス",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 259,
+      "title_zh_tw": "開場影片與ハイタニ短劇登場",
+      "summary_zh_tw": "演唱會開場動畫後，由特別來賓ハイタニ帶來趣味短劇過場，正式揭開 2025 年生誕紀念演唱會序幕。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 477,
+      "end_seconds": 521,
+      "title_zh_tw": "高木短劇登場",
+      "summary_zh_tw": "高木以搞笑短劇形式登場，吐槽生誕祭話題後銜接第二首曲目〈パラサイト〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 691,
+      "end_seconds": 721,
+      "title_zh_tw": "鈴木ノリアキ、k4sen 與けんき短劇",
+      "summary_zh_tw": "三位實況主來賓接連演出趣味短劇，鋪陳〈アンドロイドガール〉的開場。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 929,
+      "end_seconds": 958,
+      "title_zh_tw": "不良風格短劇過場",
+      "summary_zh_tw": "以不良少年風格的短劇串場，接續演唱〈拝啓ドッペルゲンガー〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 1221,
+      "end_seconds": 1249,
+      "title_zh_tw": "絕叫短劇過場",
+      "summary_zh_tw": "以極具張力的尖叫短劇轉場，帶出下一首〈紗痲〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 1446,
+      "end_seconds": 1521,
+      "title_zh_tw": "電車短劇與攝影棚寒冷吐槽",
+      "summary_zh_tw": "在電車場景短劇中吐槽攝影棚冷氣太冷，並喊話要觀眾看到最後，隨即進入〈天ノ弱〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 1981,
+      "end_seconds": 2053,
+      "title_zh_tw": "御利益短劇與頻道訂閱宣傳",
+      "summary_zh_tw": "演出自帶「加持」效果的搞笑短劇，呼籲觀眾按下頻道訂閱與高評價後進入原創曲〈喰ライ〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 2216,
+      "end_seconds": 2255,
+      "title_zh_tw": "來賓熱舞過場",
+      "summary_zh_tw": "由けんき、高木與鈴木ノリアキ帶來熱舞時間，為〈-ERROR〉暖場。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 2496,
+      "end_seconds": 2584,
+      "title_zh_tw": "記者會短劇與大型來賓合唱預告",
+      "summary_zh_tw": "以記者會形式說明本場沒有 hololive 成員來賓的原因，並透露下一首因想找來賓而越邀越多人，促成盛大的群星合作。",
+      "clips": []
+    },
+    {
+      "chapter_index": 10,
+      "start_seconds": 2836,
+      "end_seconds": 2906,
+      "title_zh_tw": "自己防衛歐吉桑短劇與新曲預告",
+      "summary_zh_tw": "橋本鉄平登場演出短劇，預告由 DECO*27 創作的全新原創曲〈バグラブ〉即將首度公開。",
+      "clips": []
+    },
+    {
+      "chapter_index": 11,
+      "start_seconds": 3080,
+      "end_seconds": 3545,
+      "title_zh_tw": "首次 MC、生誕周邊介紹與春とヒコーキ廣告",
+      "summary_zh_tw": "進入全場首段 MC，分享新曲〈バグラブ〉的製作與編舞心得並預告 MV 公開時間；隨後播放春とヒコーキ參與演出的周邊廣告，詳細介紹 2025 生誕紀念周邊並向觀眾道別。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w2-b021",
+  "source_generated_at": "2026-12-14T02:23:30Z"
+}

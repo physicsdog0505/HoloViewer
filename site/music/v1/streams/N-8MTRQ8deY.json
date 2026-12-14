@@ -1,0 +1,438 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "N-8MTRQ8deY",
+  "channel_id": "UCKMWFR6lAstLa7Vbf5dH7ig",
+  "channel_name": "Rindo Chihaya",
+  "group": "DEV_IS",
+  "member_status": "active",
+  "title": "【歌枠/KARAOKE】ゆるっと歌っていく～～！【 #輪堂千速 / #hololivedev_is  #FLOWGLOW 】",
+  "published_at": "2025-01-04T08:52:29Z",
+  "duration_seconds": 13218,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "輪堂千速"
+  ],
+  "stream_summary_zh_tw": "輪堂千速的新年悠閒歌回直播，從米津玄師、ヨルシカ、Ado、Vaundy、back number 到 HY 與 ONE OK ROCK 等共獻唱 24 首歌曲，並穿插耳機、耳洞與近況雜談。",
+  "track_count": 24,
+  "playable_track_count": 24,
+  "talk_chapter_count": 3,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_952b300597",
+      "start_seconds": 575,
+      "end_seconds": 781,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "さよーならまたいつか!",
+      "title_canonical": "さよーならまたいつか!",
+      "original_artist": "米津玄師",
+      "singers": [
+        "輪堂千速"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_a9fdde0519",
+      "start_seconds": 1047,
+      "end_seconds": 1316,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "春ひさぎ",
+      "title_canonical": "春ひさぎ",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "輪堂千速"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_8c30bbd0e2",
+      "start_seconds": 1527,
+      "end_seconds": 1677,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ずうっといっしょ！",
+      "title_canonical": "ずうっといっしょ！",
+      "original_artist": "キタニタツヤ",
+      "singers": [
+        "輪堂千速"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_df37147af3",
+      "start_seconds": 1916,
+      "end_seconds": 2134,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ワールドイズマイン",
+      "title_canonical": "ワールドイズマイン",
+      "original_artist": "ryo (supercell) feat. 初音ミク",
+      "singers": [
+        "輪堂千速"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_e42544ef41",
+      "start_seconds": 2240,
+      "end_seconds": 2527,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ロメオ",
+      "title_canonical": "ロメオ",
+      "original_artist": "LIP×LIP (HoneyWorks)",
+      "singers": [
+        "輪堂千速"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_20916d149e",
+      "start_seconds": 2743,
+      "end_seconds": 2995,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "月光花",
+      "title_canonical": "月光花",
+      "original_artist": "Janne Da Arc",
+      "singers": [
+        "輪堂千速"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_fd78391795",
+      "start_seconds": 3235,
+      "end_seconds": 3502,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "春泥棒",
+      "title_canonical": "春泥棒",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "輪堂千速"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_23780c5971",
+      "start_seconds": 3650,
+      "end_seconds": 3957,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "炉心融解",
+      "title_canonical": "炉心融解",
+      "original_artist": "iroha(sasaki) feat. 鏡音リン",
+      "singers": [
+        "輪堂千速"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_40ac90bc0f",
+      "start_seconds": 4170,
+      "end_seconds": 4404,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "夜撫でるメノウ",
+      "title_canonical": "夜撫でるメノウ",
+      "original_artist": "Ayase",
+      "singers": [
+        "輪堂千速"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_778b7787e9",
+      "start_seconds": 4971,
+      "end_seconds": 5181,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "夜のピエロ",
+      "title_canonical": "夜のピエロ",
+      "original_artist": "Ado",
+      "singers": [
+        "輪堂千速"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_387f12ac07",
+      "start_seconds": 5482,
+      "end_seconds": 5750,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "心という名の不可解",
+      "title_canonical": "心という名の不可解",
+      "original_artist": "Ado",
+      "singers": [
+        "輪堂千速"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_6afab1dd8d",
+      "start_seconds": 5902,
+      "end_seconds": 6082,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "春を告げる",
+      "title_canonical": "春を告げる",
+      "original_artist": "yama",
+      "singers": [
+        "輪堂千速"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_d6c7c91507",
+      "start_seconds": 6272,
+      "end_seconds": 6589,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "HANABI",
+      "title_canonical": "HANABI",
+      "original_artist": "Mr.Children",
+      "singers": [
+        "輪堂千速"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_122a0dc0be",
+      "start_seconds": 6643,
+      "end_seconds": 6828,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "花になって",
+      "title_canonical": "花になって",
+      "original_artist": "緑黄色社会",
+      "singers": [
+        "輪堂千速"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_9116fe68a1",
+      "start_seconds": 7448,
+      "end_seconds": 7820,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "幸せ",
+      "title_canonical": "幸せ",
+      "original_artist": "back number",
+      "singers": [
+        "輪堂千速"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_f6226b3443",
+      "start_seconds": 7910,
+      "end_seconds": 8143,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "恋",
+      "title_canonical": "恋",
+      "original_artist": "back number",
+      "singers": [
+        "輪堂千速"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 17,
+      "song_id": "song_1fe7d7c334",
+      "start_seconds": 8298,
+      "end_seconds": 8606,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ハッピーエンド",
+      "title_canonical": "ハッピーエンド",
+      "original_artist": "back number",
+      "singers": [
+        "輪堂千速"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 18,
+      "song_id": "song_c17b849665",
+      "start_seconds": 8701,
+      "end_seconds": 8932,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "恋風邪にのせて",
+      "title_canonical": "恋風邪にのせて",
+      "original_artist": "Vaundy",
+      "singers": [
+        "輪堂千速"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 19,
+      "song_id": "song_2d079f9797",
+      "start_seconds": 9114,
+      "end_seconds": 9296,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "napori",
+      "title_canonical": "napori",
+      "original_artist": "Vaundy",
+      "singers": [
+        "輪堂千速"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 20,
+      "song_id": "song_7d42de9260",
+      "start_seconds": 9662,
+      "end_seconds": 9928,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Song for...",
+      "title_canonical": "Song for...",
+      "original_artist": "HY",
+      "singers": [
+        "輪堂千速"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 21,
+      "song_id": "song_b55df0b561",
+      "start_seconds": 10041,
+      "end_seconds": 10320,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "AM11:00",
+      "title_canonical": "AM11:00",
+      "original_artist": "HY",
+      "singers": [
+        "輪堂千速"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 22,
+      "song_id": "song_83f1b51d0f",
+      "start_seconds": 10473,
+      "end_seconds": 10757,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "366日",
+      "title_canonical": "366日",
+      "original_artist": "HY",
+      "singers": [
+        "輪堂千速"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 23,
+      "song_id": "song_25ec048265",
+      "start_seconds": 11386,
+      "end_seconds": 11639,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "The Beginning",
+      "title_canonical": "The Beginning",
+      "original_artist": "ONE OK ROCK",
+      "singers": [
+        "輪堂千速"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 24,
+      "song_id": "song_d6f0ad73df",
+      "start_seconds": 12614,
+      "end_seconds": 12861,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "全力少年",
+      "title_canonical": "全力少年",
+      "original_artist": "スキマスイッチ",
+      "singers": [
+        "輪堂千速"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 10757,
+      "end_seconds": 11386,
+      "title_zh_tw": "中場休息與訂閱感謝",
+      "summary_zh_tw": "短暫離席休息後回來感謝觀眾支持，談到訂閱數即將突破 20 萬並挑選新年氛圍曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 11639,
+      "end_seconds": 12614,
+      "title_zh_tw": "開放式耳機與耳洞經歷雜談",
+      "summary_zh_tw": "分享目前使用的 Sennheiser 開放式耳機，並聊起過去一次打滿 11 個耳洞與金屬過敏的往事。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 12861,
+      "end_seconds": 13214,
+      "title_zh_tw": "收尾問候",
+      "summary_zh_tw": "表示唱歌能讓精神與心情都恢復元氣，並預告稍後的晚間直播後結束本場歌回。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w2-b038",
+  "source_generated_at": "2026-12-14T02:22:00Z"
+}

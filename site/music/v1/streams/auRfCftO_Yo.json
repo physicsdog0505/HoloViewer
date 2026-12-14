@@ -1,0 +1,318 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "auRfCftO_Yo",
+  "channel_id": "UCKMWFR6lAstLa7Vbf5dH7ig",
+  "channel_name": "Rindo Chihaya",
+  "group": "DEV_IS",
+  "member_status": "active",
+  "title": "【 歌枠/KARAOKE 】5月もおつかれさまの歌【#輪堂千速 / #hololivedev_is  #FLOWGLOW 】",
+  "published_at": "2025-05-30T12:34:30Z",
+  "duration_seconds": 6822,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "Rindo Chihaya"
+  ],
+  "stream_summary_zh_tw": "本場為 Rindo Chihaya 於五月底舉辦的犒賞慰勞歌回，全程以《BLEACH 死神》、《鋼之鍊金術師》、《刀劍神域》、《魔法少女小圓》、《銀魂》、《PSYCHO-PASS》與《化物語》等經典動畫歌曲為主軸，共演唱 13 首高難度與高音域曲目。直播中段除了分享童年追番與看車載電視的回憶外，也實際嘗試站立演唱並與觀眾討論發聲練習與即時看留言的鏡頭配置，最後因接續會員限定直播而準時收尾。",
+  "track_count": 13,
+  "playable_track_count": 13,
+  "talk_chapter_count": 10,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_37504c756c",
+      "start_seconds": 213,
+      "end_seconds": 409,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Rolling star ／ YUI",
+      "title_canonical": "Rolling star",
+      "original_artist": "YUI",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_2439e95f32",
+      "start_seconds": 964,
+      "end_seconds": 1180,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "嘘 ／ シド",
+      "title_canonical": "嘘",
+      "original_artist": "シド",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_d1886bcc4c",
+      "start_seconds": 1368,
+      "end_seconds": 1628,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "メリッサ ／ ポルノグラフィティ",
+      "title_canonical": "メリッサ",
+      "original_artist": "ポルノグラフィティ",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_c6ec72b55a",
+      "start_seconds": 1754,
+      "end_seconds": 2025,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Catch the Moment ／ LiSA",
+      "title_canonical": "Catch the Moment",
+      "original_artist": "LiSA",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_b9506b5c48",
+      "start_seconds": 2068,
+      "end_seconds": 2409,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "crossing field ／ LiSA",
+      "title_canonical": "crossing field",
+      "original_artist": "LiSA",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_c8180ea667",
+      "start_seconds": 2623,
+      "end_seconds": 2872,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "IGNITE ／ 藍井エイル",
+      "title_canonical": "IGNITE",
+      "original_artist": "藍井エイル",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_a3bffa7d2a",
+      "start_seconds": 3185,
+      "end_seconds": 3456,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "コネクト ／ ClariS",
+      "title_canonical": "コネクト",
+      "original_artist": "ClariS",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_2367c6bf2b",
+      "start_seconds": 3803,
+      "end_seconds": 4002,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "サムライハート(Some Like It Hot!!) ／ SPYAIR",
+      "title_canonical": "サムライハート (Some Like It Hot!!)",
+      "original_artist": "SPYAIR",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_7947ed93e2",
+      "start_seconds": 4385,
+      "end_seconds": 4594,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "怪物 ／ YOASOBI",
+      "title_canonical": "怪物",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_122a0dc0be",
+      "start_seconds": 4713,
+      "end_seconds": 4914,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "花になって ／ 緑黄色社会",
+      "title_canonical": "花になって",
+      "original_artist": "緑黄色社会",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_dc2d937585",
+      "start_seconds": 5161,
+      "end_seconds": 5415,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "雫 ／ スキマスイッチ",
+      "title_canonical": "雫",
+      "original_artist": "スキマスイッチ",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_a04f560797",
+      "start_seconds": 5512,
+      "end_seconds": 5865,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "名前のない怪物 ／ EGOIST",
+      "title_canonical": "名前のない怪物",
+      "original_artist": "EGOIST",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_48050c149b",
+      "start_seconds": 6102,
+      "end_seconds": 6447,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "君の知らない物語 ／ supercell",
+      "title_canonical": "君の知らない物語",
+      "original_artist": "supercell",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 212,
+      "title_zh_tw": "開場問候與卡拉 OK 音源調整",
+      "summary_zh_tw": "向觀眾打招呼並說明因慣用卡拉 OK 系統暫時無法使用而更換音源，同時分享剛上完發聲課去電器行採買後趕回開台的近況。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 410,
+      "end_seconds": 960,
+      "title_zh_tw": "《BLEACH 死神》角色記憶與長髮男角喜好",
+      "summary_zh_tw": "聊起自己小時候把市丸銀與斑目一角記成同一個人的趣事，並分享偏好二次元長髮男性角色與《HUNTER×HUNTER》西索等話題。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1181,
+      "end_seconds": 1365,
+      "title_zh_tw": "《鋼之鍊金術師》觀看回憶",
+      "summary_zh_tw": "與觀眾討論《鋼之鍊金術師》舊版與新版動畫的差異，回憶童年透過電視重播斷續觀看的印象。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1629,
+      "end_seconds": 1750,
+      "title_zh_tw": "童年模仿鍊金術趣事與新曲挑戰",
+      "summary_zh_tw": "笑談小時候曾雙手拍牆壁想使出鍊金術、戴手套彈指想點火的回憶，接著預告將挑戰回家路上剛聽過的新歌。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 2410,
+      "end_seconds": 2620,
+      "title_zh_tw": "人聲音量確認與《SAO》歌曲話題",
+      "summary_zh_tw": "向聊天室確認音量與破音狀況，提到本場像是突然變成《刀劍神域》歌曲連發，雖然還沒完整追完動畫但很喜歡這幾首主題曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 2873,
+      "end_seconds": 3180,
+      "title_zh_tw": "麥克風迴音調整與《SAO》開頭印象",
+      "summary_zh_tw": "調整人聲迴音效果避免高音吃掉迴音，並聊到對潛行裝置的模糊印象，預告接下來改換其他動畫作品歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 3457,
+      "end_seconds": 3800,
+      "title_zh_tw": "高音混聲技巧檢討與選曲討論",
+      "summary_zh_tw": "檢討演唱〈コネクト〉時混聲與假音轉換的難處，分享在高音區維持喉嚨狀態的策略並挑選下一首動漫歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 4003,
+      "end_seconds": 4380,
+      "title_zh_tw": "童年跑車作伴與懷舊動畫記憶",
+      "summary_zh_tw": "聊到小時候常跟著父親開車出門工作而較少在傍晚看電視動畫，當時印象最深的是租借 DVD 或在車上看過的《D.Gray-man》與《真珠美人魚》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 4915,
+      "end_seconds": 5160,
+      "title_zh_tw": "站唱與坐唱的螢幕視野調整",
+      "summary_zh_tw": "嘗試站起來唱歌後說明平時偏好坐著唱是為了方便即時看聊天室留言，隨後重新調整螢幕與攝影機角度。",
+      "clips": []
+    },
+    {
+      "chapter_index": 10,
+      "start_seconds": 6448,
+      "end_seconds": 6822,
+      "title_zh_tw": "站姿發聲心得與會員台預告道別",
+      "summary_zh_tw": "分享平時常在開車時唱歌與發聲課學到的腹部核心支撐觀念，總結五月慰勞歌回的感想並預告緊接著的會員限定直播後道別。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w2-b020",
+  "source_generated_at": "2026-12-14T02:20:00Z"
+}

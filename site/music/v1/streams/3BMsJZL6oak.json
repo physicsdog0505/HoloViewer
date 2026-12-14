@@ -1,0 +1,221 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "3BMsJZL6oak",
+  "channel_id": "UCQ0UDLQCjY0rmuxCDE38FGg",
+  "channel_name": "Natsuiro Matsuri",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【作業用BGM】歌枠好きなだけ歌うから好きなときにききな～♡【ホロライブ/夏色まつり】",
+  "published_at": "2024-10-11T14:57:41Z",
+  "duration_seconds": 5827,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "夏色まつり"
+  ],
+  "stream_summary_zh_tw": "夏色祭（夏色まつり）的夜晚歌回直播，共演唱 12 首 VOCALOID 經典名曲與〈Stellar Stellar〉等熱門歌曲。",
+  "track_count": 12,
+  "playable_track_count": 12,
+  "talk_chapter_count": 0,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_46645a5161",
+      "start_seconds": 215,
+      "end_seconds": 410,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "恋愛裁判",
+      "title_canonical": "恋愛裁判",
+      "original_artist": "40mP",
+      "singers": [
+        "夏色まつり"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_7c72d765e9",
+      "start_seconds": 471,
+      "end_seconds": 694,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "シャルル",
+      "title_canonical": "シャルル",
+      "original_artist": "バルーン",
+      "singers": [
+        "夏色まつり"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_2ee003a8ae",
+      "start_seconds": 814,
+      "end_seconds": 1030,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "からくりピエロ",
+      "title_canonical": "からくりピエロ",
+      "original_artist": "40mP",
+      "singers": [
+        "夏色まつり"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_09e1faec1b",
+      "start_seconds": 1107,
+      "end_seconds": 1317,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "丸の内サディスティック",
+      "title_canonical": "丸の内サディスティック",
+      "original_artist": "椎名林檎",
+      "singers": [
+        "夏色まつり"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_272652dffa",
+      "start_seconds": 1451,
+      "end_seconds": 1675,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Happy Halloween",
+      "title_canonical": "Happy Halloween",
+      "original_artist": "Junky",
+      "singers": [
+        "夏色まつり"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_68edf49e21",
+      "start_seconds": 2222,
+      "end_seconds": 2452,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "今までのあらすじ",
+      "title_canonical": "今までのあらすじ",
+      "original_artist": null,
+      "singers": [
+        "夏色まつり"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_f0249e67bb",
+      "start_seconds": 2696,
+      "end_seconds": 2892,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ドーナツホール",
+      "title_canonical": "ドーナツホール",
+      "original_artist": "ハチ",
+      "singers": [
+        "夏色まつり"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_8629306931",
+      "start_seconds": 3254,
+      "end_seconds": 3503,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "デリヘル呼んだら君が来た",
+      "title_canonical": "デリヘル呼んだら君が来た",
+      "original_artist": "ナナホシ管弦楽団",
+      "singers": [
+        "夏色まつり"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_80a90122fd",
+      "start_seconds": 3932,
+      "end_seconds": 4125,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "メンヘラじゃないもん!",
+      "title_canonical": "メンヘラじゃないもん!",
+      "original_artist": "勇魚",
+      "singers": [
+        "夏色まつり"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_bcd481d6c0",
+      "start_seconds": 4295,
+      "end_seconds": 4583,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Stellar Stellar",
+      "title_canonical": "Stellar Stellar",
+      "original_artist": "星街すいせい",
+      "singers": [
+        "夏色まつり"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_041b016685",
+      "start_seconds": 4681,
+      "end_seconds": 4800,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "キャットラビング",
+      "title_canonical": "キャットラビング",
+      "original_artist": "香椎モイミ",
+      "singers": [
+        "夏色まつり"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_3d9edaf0cc",
+      "start_seconds": 5015,
+      "end_seconds": 5243,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "プロポーズ",
+      "title_canonical": "プロポーズ",
+      "original_artist": "内緒のピアス",
+      "singers": [
+        "夏色まつり"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [],
+  "clips": [],
+  "source_batch_id": "w3-b009",
+  "source_generated_at": "2026-12-14T04:01:00Z"
+}

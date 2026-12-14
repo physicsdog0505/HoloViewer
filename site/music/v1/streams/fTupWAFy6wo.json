@@ -1,0 +1,194 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "fTupWAFy6wo",
+  "channel_id": "UCdyqAaZDKHXg4Ahi7VENThQ",
+  "channel_name": "Shirogane Noel",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【#白銀ノエル生誕祭2024】Shirogane Noel Xmas 3D LIVE 【白銀ノエル/ホロライブ】",
+  "published_at": "2024-11-24T13:15:29Z",
+  "duration_seconds": 4321,
+  "category": "3d_live",
+  "type_bucket": "3d_live",
+  "verification_status": "partial_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "白銀ノエル",
+    "一条莉々華",
+    "音乃瀬奏"
+  ],
+  "stream_summary_zh_tw": "白銀ノエル的 2024 年聖誕 3D 演唱會，邀請一条莉々華與音乃瀬奏等人同台，演唱聖誕與冬季應景歌曲及原創曲〈ours〉等 9 首已確認曲目。",
+  "track_count": 9,
+  "playable_track_count": 9,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_e7573b05c9",
+      "start_seconds": 241,
+      "end_seconds": 381,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "あわてんぼうのサンタクロース",
+      "title_canonical": "あわてんぼうのサンタクロース",
+      "original_artist": "童謡",
+      "singers": [
+        "白銀ノエル"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_1ff77e2730",
+      "start_seconds": 625,
+      "end_seconds": 811,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "好き！雪！本気マジック",
+      "title_canonical": "好き！雪！本気マジック",
+      "original_artist": "Mitchie M feat. 初音ミク",
+      "singers": [
+        "白銀ノエル"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_e73b1d107f",
+      "start_seconds": 832,
+      "end_seconds": 1140,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "初めての恋が終わる時",
+      "title_canonical": "初めての恋が終わる時",
+      "original_artist": "supercell",
+      "singers": [
+        "白銀ノエル",
+        "一条莉々華",
+        "音乃瀬奏"
+      ],
+      "version_note": "三人合唱",
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_49cac6b054",
+      "start_seconds": 1771,
+      "end_seconds": 1976,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "すてきなホリデイ",
+      "title_canonical": "すてきなホリデイ",
+      "original_artist": "竹内まりや",
+      "singers": [
+        "白銀ノエル"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_30892f643a",
+      "start_seconds": 2025,
+      "end_seconds": 2276,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "IN MY DREAM",
+      "title_canonical": "IN MY DREAM",
+      "original_artist": "真行寺恵里",
+      "singers": [
+        "白銀ノエル"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_89655055d1",
+      "start_seconds": 2311,
+      "end_seconds": 2570,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "創聖のアクエリオン",
+      "title_canonical": "創聖のアクエリオン",
+      "original_artist": "AKINO",
+      "singers": [
+        "白銀ノエル"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_402e10a740",
+      "start_seconds": 2606,
+      "end_seconds": 2875,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "チキンライス",
+      "title_canonical": "チキンライス",
+      "original_artist": "浜田雅功と槇原敬之",
+      "singers": [
+        "白銀ノエル"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_d1bce572dc",
+      "start_seconds": 3094,
+      "end_seconds": 3325,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Snow halation",
+      "title_canonical": "Snow halation",
+      "original_artist": "μ's",
+      "singers": [
+        "白銀ノエル"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_92c726e285",
+      "start_seconds": 4014,
+      "end_seconds": 4280,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ours",
+      "title_canonical": "ours",
+      "original_artist": "白銀ノエル",
+      "singers": [
+        "白銀ノエル"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 1140,
+      "end_seconds": 1495,
+      "title_zh_tw": "來賓互動橋段",
+      "summary_zh_tw": "與一条莉々華、音乃瀬奏同台互動聊天。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 3325,
+      "end_seconds": 4014,
+      "title_zh_tw": "聖誕紀念告知",
+      "summary_zh_tw": "介紹紀念週邊與活動公告。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w3-b005",
+  "source_generated_at": "2026-12-13T19:40:00Z"
+}

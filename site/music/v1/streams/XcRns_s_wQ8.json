@@ -1,0 +1,266 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "XcRns_s_wQ8",
+  "channel_id": "UCvInZx9h3jC2JzsIzoOebWg",
+  "channel_name": "Shiranui Flare",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【3DLIVE】３D新衣装も！ #不知火フレア生誕祭2025 ゲストと一緒に盛り上がろう🎉【不知火フレア/ホロライブ】",
+  "published_at": "2025-04-02T13:09:59Z",
+  "duration_seconds": 3883,
+  "category": "3d_live",
+  "type_bucket": "3d_live",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "Shiranui Flare",
+    "Shirakami Fubuki",
+    "Tsunomaki Watame",
+    "Omaru Polka",
+    "AZKi",
+    "Ninomae Ina'nis",
+    "IRyS",
+    "Usada Pekora",
+    "Houshou Marine",
+    "Shirogane Noel"
+  ],
+  "stream_summary_zh_tw": "本場為不知火芙蕾雅（Shiranui Flare）2025 年生誕祭 3D Live，以戶外主題樂園城堡為舞台，邀請白上吹雪、角卷綿芽、尾丸波爾卡、AZKi、IRyS、一伊那爾栖以及三期生夥伴輪番登場共演。全場共演出 11 首歌曲，包含〈マーブル冴える〉、〈Funfair〉、與 IRyS 的合唱曲〈青く在れ〉，並於演唱〈POP IN 2〉時驚喜換上百萬訂閱紀念 3D 新衣裝「Luminous」，壓軸首唱由堀江晶太創作的新原創曲〈薄明光線〉。",
+  "track_count": 11,
+  "playable_track_count": 11,
+  "talk_chapter_count": 5,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_24c3e7b021",
+      "start_seconds": 117,
+      "end_seconds": 366,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "マーブル冴える - 不知火フレア (2024)",
+      "title_canonical": "マーブル冴える",
+      "original_artist": "不知火フレア",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_3b9d55af73",
+      "start_seconds": 536,
+      "end_seconds": 775,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "いけない fool logic - UNISON SQUARE GARDEN (2024)",
+      "title_canonical": "いけない fool logic",
+      "original_artist": "UNISON SQUARE GARDEN",
+      "singers": [
+        "Shiranui Flare",
+        "Shirakami Fubuki",
+        "Tsunomaki Watame",
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_a199880695",
+      "start_seconds": 795,
+      "end_seconds": 1010,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ALIVE - ClariS (2024)",
+      "title_canonical": "ALIVE",
+      "original_artist": "ClariS",
+      "singers": [
+        "Shiranui Flare",
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_f6b014a11b",
+      "start_seconds": 1018,
+      "end_seconds": 1285,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Season - 瀧川ありさ (2015)",
+      "title_canonical": "Season",
+      "original_artist": "瀧川ありさ",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_1dcefb31e6",
+      "start_seconds": 1295,
+      "end_seconds": 1488,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ブライダルドリーム - 兎田ぺこら、宝鐘マリン (2023)",
+      "title_canonical": "ブライダルドリーム",
+      "original_artist": "兎田ぺこら、宝鐘マリン",
+      "singers": [
+        "Shiranui Flare",
+        "Ninomae Ina'nis"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_f61e63015c",
+      "start_seconds": 1491,
+      "end_seconds": 1698,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "だいしきゅーだいしゅき - femme fatale (2022)",
+      "title_canonical": "だいしきゅーだいしゅき",
+      "original_artist": "femme fatale",
+      "singers": [
+        "Shiranui Flare",
+        "Ninomae Ina'nis",
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_e242e9fa76",
+      "start_seconds": 1707,
+      "end_seconds": 1938,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "青く在れ - 不知火フレア、IRyS (2025)",
+      "title_canonical": "青く在れ",
+      "original_artist": "不知火フレア、IRyS",
+      "singers": [
+        "Shiranui Flare",
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_bdc1cb6def",
+      "start_seconds": 2156,
+      "end_seconds": 2342,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "UNDEAD - YOASOBI (2024)",
+      "title_canonical": "UNDEAD",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_a13180c6cc",
+      "start_seconds": 2346,
+      "end_seconds": 2618,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "POP IN 2 - B小町 ルビー、有馬かな、MEMちょ (2024)",
+      "title_canonical": "POP IN 2",
+      "original_artist": "B小町 (ルビー、有馬かな、MEMちょ)",
+      "singers": [
+        "Shiranui Flare",
+        "Usada Pekora",
+        "Houshou Marine",
+        "Shirogane Noel"
+      ],
+      "version_note": "3D new outfit reveal during performance",
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_4b1a9521c8",
+      "start_seconds": 3062,
+      "end_seconds": 3260,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Funfair - 不知火フレア (2025)",
+      "title_canonical": "Funfair",
+      "original_artist": "不知火フレア",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_b287b6dbde",
+      "start_seconds": 3612,
+      "end_seconds": 3855,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "薄明光線 - 不知火フレア (2025)",
+      "title_canonical": "薄明光線",
+      "original_artist": "不知火フレア",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": "new original song premiere",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 115,
+      "title_zh_tw": "開場倒數與生誕祭序幕",
+      "summary_zh_tw": "2025 年不知火芙蕾雅生誕祭 3D Live 開場前倒數與舞台序幕。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 368,
+      "end_seconds": 534,
+      "title_zh_tw": "MC 1：開場問候、妝容變化與戶外舞台介紹",
+      "summary_zh_tw": "分享〈マーブル冴える〉首次以 3D 形式演出的感想，介紹這次微調的妝容與宛如主題樂園的全新戶外舞台，並預告後半段將公開百萬訂閱紀念新衣裝。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1940,
+      "end_seconds": 2154,
+      "title_zh_tw": "MC 2：與 IRyS 暢談合作曲與未來約定",
+      "summary_zh_tw": "與來賓 IRyS 聊起原創合唱曲〈青く在れ〉的製作契機與玩笑話，並約定今後也要繼續一起遊玩生存與狩獵遊戲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 2620,
+      "end_seconds": 3060,
+      "title_zh_tw": "MC 3：三期生祝賀與 3D 新衣裝展示",
+      "summary_zh_tw": "與兔田佩克拉、白銀諾艾爾、寶鐘瑪琳一同慶生互動，並詳細展示全新 3D「Luminous」聖歌隊風衣裝的蕾絲靴子、可拆式披肩、星空配色切換與帽子穿脫設計。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 3262,
+      "end_seconds": 3610,
+      "title_zh_tw": "MC 4：生誕紀念週邊與新曲〈薄明光線〉發表",
+      "summary_zh_tw": "介紹 2025 生誕祭多款紀念週邊商品，並驚喜宣布由堀江晶太創作的新原創曲〈薄明光線〉將於直播結束後公開 MV。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w2-b025",
+  "source_generated_at": "2026-12-14T03:38:00Z"
+}

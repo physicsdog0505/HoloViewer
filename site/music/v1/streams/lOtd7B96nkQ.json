@@ -1,0 +1,326 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "lOtd7B96nkQ",
+  "channel_id": "UCdyqAaZDKHXg4Ahi7VENThQ",
+  "channel_name": "Shirogane Noel",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】超絶久々の深夜縦型歌枠🎶ぐるぐる回避できるかな…？！🌀【白銀ノエル/ホロライブ】",
+  "published_at": "2025-06-04T15:41:21Z",
+  "duration_seconds": 9093,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "Shirogane Noel"
+  ],
+  "stream_summary_zh_tw": "白銀諾艾爾於 2025 年 6 月 4 日舉辦的深夜縱向歌回，也是她搬家後與該年度首次挑戰的縱向歌唱直播。全場共演唱 12 首曲目，涵蓋夏日節奏熱曲、經典動畫主題曲、近期話題 VOCALOID 歌曲與個人原創曲〈ours〉，展現有別於平時的選曲風格；下半場則進行近一小時的 Superchat 讀信雜談，分享縱向直播完全不卡頓的順暢體驗與隔日瑪利歐賽車連動預告。",
+  "track_count": 12,
+  "playable_track_count": 12,
+  "talk_chapter_count": 13,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_d541b66577",
+      "start_seconds": 469,
+      "end_seconds": 671,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "シャカビーチ 〜Laka Laka La〜/UVERworld",
+      "title_canonical": "シャカビーチ 〜Laka Laka La〜",
+      "original_artist": "UVERworld",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_dd9e6b6e21",
+      "start_seconds": 807,
+      "end_seconds": 1008,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "オトノケ/Creepy Nuts",
+      "title_canonical": "オトノケ",
+      "original_artist": "Creepy Nuts",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_566fa35376",
+      "start_seconds": 1222,
+      "end_seconds": 1473,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "楽園ベイベー/RIP SLYME",
+      "title_canonical": "楽園ベイベー",
+      "original_artist": "RIP SLYME",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_cf051d84f5",
+      "start_seconds": 1758,
+      "end_seconds": 2018,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "*～アスタリスク～/ORANGE RANGE",
+      "title_canonical": "*～アスタリスク～",
+      "original_artist": "ORANGE RANGE",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_47af86a283",
+      "start_seconds": 2305,
+      "end_seconds": 2460,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "テトリス/柊マグネタイト feat.重音テト",
+      "title_canonical": "テトリス",
+      "original_artist": "柊マグネタイト feat. 重音テト",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_92c726e285",
+      "start_seconds": 2743,
+      "end_seconds": 3035,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ours/白銀ノエル",
+      "title_canonical": "ours",
+      "original_artist": "白銀ノエル",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_def19e3860",
+      "start_seconds": 3268,
+      "end_seconds": 3360,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "アバンチュール♡ホリック(1番のみ)/hololive IDOL PROJECT",
+      "title_canonical": "アバンチュール♡ホリック",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": "1番のみ",
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_ad5e7b4ceb",
+      "start_seconds": 3570,
+      "end_seconds": 3765,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "カサブタ/千綿偉功",
+      "title_canonical": "カサブタ",
+      "original_artist": "千綿偉功",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_9bddc63cd4",
+      "start_seconds": 3909,
+      "end_seconds": 4175,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Grip!/Every Little Thing",
+      "title_canonical": "Grip!",
+      "original_artist": "Every Little Thing",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_2b4238cbc8",
+      "start_seconds": 4312,
+      "end_seconds": 4505,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "み む かゥ わ ナ イ ス ト ラ イ/ぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬ",
+      "title_canonical": "み む かゥ わ ナ イ ス ト ラ イ",
+      "original_artist": "ぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬ",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_a969969e10",
+      "start_seconds": 4916,
+      "end_seconds": 5170,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "シュガーソングとビターステップ/UNISON SQUARE GARDEN",
+      "title_canonical": "シュガーソングとビターステップ",
+      "original_artist": "UNISON SQUARE GARDEN",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_fb836e8f99",
+      "start_seconds": 5303,
+      "end_seconds": 5580,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "I・N・G/RIP SLYME",
+      "title_canonical": "I・N・G",
+      "original_artist": "RIP SLYME",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 468,
+      "title_zh_tw": "開場問候與久違縱向歌回近況閒聊",
+      "summary_zh_tw": "開場播放原創曲暖場後向觀眾打招呼，分享搬到新家後首次舉辦縱向歌回的心情，調整回音效果與確認留言延遲，並決定以〈シャカビーチ〉作為開場曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 672,
+      "end_seconds": 806,
+      "title_zh_tw": "選曲閒聊與尋找 Creepy Nuts 伴奏",
+      "summary_zh_tw": "唱完開場曲後笑稱自己每次都從夏日曲目唱起，接著在歌單中搜尋 Creepy Nuts 的曲目並準備演唱〈オトノケ〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1009,
+      "end_seconds": 1221,
+      "title_zh_tw": "網路狀況分享與墨鏡造型調整",
+      "summary_zh_tw": "分享唱完〈オトノケ〉後的喘氣感想，談及過去住處曾遇到的直播轉圈斷線問題，並討論 RIP SLYME 曲目與調整角色的墨鏡配件。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1474,
+      "end_seconds": 1757,
+      "title_zh_tw": "流暢開播感想與《BLEACH 死神》話題",
+      "summary_zh_tw": "開心表示這次縱向直播完全沒有轉圈卡頓，並因近期 hololive 成員間流行起《BLEACH 死神》遊戲而聊起作品角色與經典主題曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 2019,
+      "end_seconds": 2304,
+      "title_zh_tw": "懷舊動畫話題與挑戰近期熱門曲",
+      "summary_zh_tw": "繼續與觀眾聊《BLEACH 死神》喜愛的角色，隨後笑稱頻道有許多年輕觀眾，決定挑戰近期熱門的〈テトリス〉一雪前恥。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 2461,
+      "end_seconds": 2742,
+      "title_zh_tw": "現代歌曲時長討論與挑選個人原創曲",
+      "summary_zh_tw": "感嘆現在的流行曲越來越短，接著翻找自己的原創曲伴奏，決定久違地獻唱由古川本舗創作的〈ours〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 3036,
+      "end_seconds": 3267,
+      "title_zh_tw": "原創曲錄音心得與落選瑪利歐賽車連動預告",
+      "summary_zh_tw": "分享演唱〈ours〉時沒有節拍器容易迷失拍點的難處，表示未來想好好練唱再挑戰，並預告隔天將參加櫻巫女主辦的 Switch 2 落選者瑪利歐賽車連動。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 3361,
+      "end_seconds": 3569,
+      "title_zh_tw": "夏日活動回憶與《魔法少年賈修》選曲",
+      "summary_zh_tw": "對忘記〈アバンチュール♡ホリック〉後半段歌詞感到不好意思，回顧往年夏日賓果特別節目後，切換成《魔法少年賈修》經典主題曲〈カサブタ〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 3766,
+      "end_seconds": 3908,
+      "title_zh_tw": "感謝初見觀眾與挑選《犬夜叉》主題曲",
+      "summary_zh_tw": "感謝特地訂閱頻道來留言的初見觀眾，並順著懷舊動畫歌主題挑選《犬夜叉》片頭曲〈Grip!〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 10,
+      "start_seconds": 4176,
+      "end_seconds": 4311,
+      "title_zh_tw": "老歌篇幅感嘆與角色頭身比例玩笑",
+      "summary_zh_tw": "笑談早期歌曲動輒五分鐘起跳，並與觀眾互動開玩笑測量角色的六頭身比例，接著準備演唱時下話題曲〈み む かゥ わ ナ イ ス ト ラ イ〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 11,
+      "start_seconds": 4506,
+      "end_seconds": 4915,
+      "title_zh_tw": "《地。-關於地球的運動-》推薦與歌單曲數確認",
+      "summary_zh_tw": "聊到〈み む かゥ わ ナ イ ス ト ラ イ〉的超高觀看數，並提及有 hololive 成員推薦自己看《地。-關於地球的運動-》與魚韻的新曲〈怪獣〉，確認已唱十一首後選出〈シュガーソングとビターステップ〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 12,
+      "start_seconds": 5171,
+      "end_seconds": 5302,
+      "title_zh_tw": "三期生練唱趣事與最終曲預告",
+      "summary_zh_tw": "回憶過去與三期生合唱時總把「極まれり」唱錯的往事，喝水潤喉後表示聲音有些疲憊，決定以初見挑戰的〈I・N・G〉作為本場最後一首歌。",
+      "clips": []
+    },
+    {
+      "chapter_index": 13,
+      "start_seconds": 5581,
+      "end_seconds": 9092,
+      "title_zh_tw": "歌單結尾感言與 Superchat 讀信雜談",
+      "summary_zh_tw": "結束十二首演唱後與觀眾分享「パペットスンスン」的可愛之處，隨後進入長達近一小時的 Superchat 讀信環節，暢談縱向直播流暢體驗、Switch 2 抽選落榜趣事、個人單獨演唱會夢想與喉嚨休養近況，最後預告隔日瑪利歐賽車連動並道晚安。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w2-b020",
+  "source_generated_at": "2026-12-14T02:20:00Z"
+}

@@ -1,0 +1,301 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "ZCT49zxqfJA",
+  "channel_id": "UC1opHUrw8rvnsadT-iGp7Cg",
+  "channel_name": "Minato Aqua",
+  "group": "JP",
+  "member_status": "graduated",
+  "title": "【歌枠】うたいたいきょくいっぱいうたう！！【湊あくあ/ホロライブ】",
+  "published_at": "2024-08-17T13:56:07Z",
+  "duration_seconds": 6433,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "partial_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "湊あくあ"
+  ],
+  "stream_summary_zh_tw": "湊阿庫婭盡情演唱想唱歌曲的歌回，帶來大量經典動漫歌曲、Vocaloid 曲目與個人代表作及 hololive 團體曲。",
+  "track_count": 17,
+  "playable_track_count": 17,
+  "talk_chapter_count": 0,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_acd0c961df",
+      "start_seconds": 681,
+      "end_seconds": 915,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "桃色片想い",
+      "title_canonical": "桃色片想い",
+      "original_artist": "松浦亜弥",
+      "singers": [
+        "湊あくあ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_b44eed1474",
+      "start_seconds": 976,
+      "end_seconds": 1207,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "アイマイモコ",
+      "title_canonical": "アイマイモコ",
+      "original_artist": "水瀬いのり",
+      "singers": [
+        "湊あくあ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_49ed91b705",
+      "start_seconds": 1247,
+      "end_seconds": 1502,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ユビキタス dB",
+      "title_canonical": "ユビキタス dB",
+      "original_artist": "ユナ(CV:神田沙也加)",
+      "singers": [
+        "湊あくあ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_b03d95f58f",
+      "start_seconds": 1557,
+      "end_seconds": 1823,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ANIMA",
+      "title_canonical": "ANIMA",
+      "original_artist": "ReoNa",
+      "singers": [
+        "湊あくあ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_b42b5cd9de",
+      "start_seconds": 1870,
+      "end_seconds": 2110,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "群青",
+      "title_canonical": "群青",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "湊あくあ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_b06c9f7e22",
+      "start_seconds": 2161,
+      "end_seconds": 2370,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "少女レイ",
+      "title_canonical": "少女レイ",
+      "original_artist": "みきとP",
+      "singers": [
+        "湊あくあ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_d1aa3957d0",
+      "start_seconds": 2468,
+      "end_seconds": 2725,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "シルシ",
+      "title_canonical": "シルシ",
+      "original_artist": "LiSA",
+      "singers": [
+        "湊あくあ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_acdcf15790",
+      "start_seconds": 2852,
+      "end_seconds": 3205,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "スパークル",
+      "title_canonical": "スパークル",
+      "original_artist": "RADWIMPS",
+      "singers": [
+        "湊あくあ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_fa2f74e440",
+      "start_seconds": 3276,
+      "end_seconds": 3540,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ひまわりの約束",
+      "title_canonical": "ひまわりの約束",
+      "original_artist": "秦基博",
+      "singers": [
+        "湊あくあ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_155181613d",
+      "start_seconds": 3603,
+      "end_seconds": 3864,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "変わらないもの",
+      "title_canonical": "変わらないもの",
+      "original_artist": "奥華子",
+      "singers": [
+        "湊あくあ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_5d718581c0",
+      "start_seconds": 4254,
+      "end_seconds": 4490,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ファンサ",
+      "title_canonical": "ファンサ",
+      "original_artist": "mona (HoneyWorks)",
+      "singers": [
+        "湊あくあ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_bdabb7c3b6",
+      "start_seconds": 4522,
+      "end_seconds": 4690,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "きらきら",
+      "title_canonical": "きらきら",
+      "original_artist": "湊あくあ",
+      "singers": [
+        "湊あくあ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_de376e58bf",
+      "start_seconds": 4747,
+      "end_seconds": 5050,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ユニバース",
+      "title_canonical": "ユニバース",
+      "original_artist": "湊あくあ",
+      "singers": [
+        "湊あくあ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_f8df3a45a1",
+      "start_seconds": 5331,
+      "end_seconds": 5587,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Shiny Smily Story",
+      "title_canonical": "Shiny Smily Story",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "湊あくあ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_55e5456aba",
+      "start_seconds": 5660,
+      "end_seconds": 6022,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "キラメキライダー☆",
+      "title_canonical": "キラメキライダー☆",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "湊あくあ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_adf6792a9e",
+      "start_seconds": 6060,
+      "end_seconds": 6285,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "夢見る空へ",
+      "title_canonical": "夢見る空へ",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "湊あくあ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 17,
+      "song_id": "song_a0412ab671",
+      "start_seconds": 6291,
+      "end_seconds": 6431,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "#あくあ色ぱれっと",
+      "title_canonical": "#あくあ色ぱれっと",
+      "original_artist": "湊あくあ",
+      "singers": [
+        "湊あくあ"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [],
+  "clips": [],
+  "source_batch_id": "w3-b012",
+  "source_generated_at": "2026-12-14T04:26:00Z"
+}

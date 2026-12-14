@@ -1,0 +1,190 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "iLbRY5jwGoE",
+  "channel_id": "UCWQtYtq9EOB4-I5P-3fh8lA",
+  "channel_name": "Otonose Kanade",
+  "group": "DEV_IS",
+  "member_status": "active",
+  "title": "【 重大告知 】歌います！【音乃瀬奏】#hololiveDEV_IS #ReGLOSS",
+  "published_at": "2025-04-13T11:05:31Z",
+  "duration_seconds": 3591,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Otonose Kanade"
+  ],
+  "stream_summary_zh_tw": "本場為音乃瀬奏（Otonose Kanade）的重大告知歌回，全長約 60 分鐘，共演唱 7 首歌曲，包含〈Capture the Moment〉、兩首ヨルシカ作品及多首經典 VOCALOID 與抒情曲目。直播後半段正式揭曉 4 月 20 日 20 點將舉辦首次個人主役 3D 生日演唱會《THE FIRST NOTE》，並與觀眾同步收看 19 點 55 分首播的官方音 MAD 開場影片，同時公開全新 TikTok 帳號。",
+  "track_count": 7,
+  "playable_track_count": 7,
+  "talk_chapter_count": 6,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_0c5058ce23",
+      "start_seconds": 338,
+      "end_seconds": 610,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "hololive IDOL PROJECT - Capture the Moment",
+      "title_canonical": "Capture the Moment",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_05abda5986",
+      "start_seconds": 710,
+      "end_seconds": 938,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ぬゆり - フラジール",
+      "title_canonical": "フラジール",
+      "original_artist": "ぬゆり",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_11e3683b69",
+      "start_seconds": 990,
+      "end_seconds": 1215,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ヨルシカ - 忘れてください",
+      "title_canonical": "忘れてください",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_61b2be0734",
+      "start_seconds": 1280,
+      "end_seconds": 1535,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ヨルシカ - 晴る",
+      "title_canonical": "晴る",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_62b9d99249",
+      "start_seconds": 1640,
+      "end_seconds": 1918,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ナノウ - ハロ／ハワユ",
+      "title_canonical": "ハロ／ハワユ",
+      "original_artist": "ナノウ",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_97deeddd67",
+      "start_seconds": 1960,
+      "end_seconds": 2175,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "メル - 翡翠のまち",
+      "title_canonical": "翡翠のまち",
+      "original_artist": "メル",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_8a5e43cc63",
+      "start_seconds": 2310,
+      "end_seconds": 2512,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Aimer - カタオモイ",
+      "title_canonical": "カタオモイ",
+      "original_artist": "Aimer",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 338,
+      "title_zh_tw": "開場問候與「重大告知」標準閒聊",
+      "summary_zh_tw": "確認聲音狀態並向觀眾打招呼後，笑談自己分不清楚一般告知與重大告知的差別，還特地向白銀諾艾爾與大空昴請教，最後決定只要自己覺得重大就算重大告知，並預告稍後 45 分將揭曉內容。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1535,
+      "end_seconds": 1640,
+      "title_zh_tw": "告知前的小緊張與確認流程",
+      "summary_zh_tw": "連唱兩首ヨルシカ曲目後檢查時間，緊張確認經紀人是否有傳來提醒訊息，並與觀眾互動鋪陳即將到來的告知。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 2175,
+      "end_seconds": 2310,
+      "title_zh_tw": "與儒烏風亭螺鈿對話及首次自主發聲緊張感",
+      "summary_zh_tw": "提到剛剛收到儒烏風亭螺鈿確認還沒發布告知的訊息，感嘆平時多半是轉發官方消息，這次自己親自宣布反而特別緊張。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 2512,
+      "end_seconds": 2690,
+      "title_zh_tw": "倒數前的聊天室鬥嘴互動",
+      "summary_zh_tw": "在告知倒數最後三分鐘與聊天室互開玩笑、互相吐槽，帶動氣氛準備迎接正式發表。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 2690,
+      "end_seconds": 3165,
+      "title_zh_tw": "正式發表 3D 生日演唱會《THE FIRST NOTE》",
+      "summary_zh_tw": "慢慢拉出視覺圖揭曉將於 4 月 20 日 20 點舉辦首次個人主役 3D 生日演唱會《THE FIRST NOTE》，分享打造原創舞台與專屬麥克風、每日勤練歌舞的努力，並預告當晚 21 點將公開相關 Shorts 且演唱會當天還有其他重大消息。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 3165,
+      "end_seconds": 3590,
+      "title_zh_tw": "新片同步首播（公式音 MAD）與 TikTok 帳號公開",
+      "summary_zh_tw": "決定與觀眾一起同時收看 19 點 55 分首播的影片，揭曉內容竟是官方製作的元氣音 MAD 兼新片頭動畫，最後順勢宣布開設個人 TikTok 帳號並準備迎接週一。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w2-b024",
+  "source_generated_at": "2026-12-14T03:38:00Z"
+}

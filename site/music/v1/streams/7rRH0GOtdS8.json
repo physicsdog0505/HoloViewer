@@ -1,0 +1,126 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "7rRH0GOtdS8",
+  "channel_id": "UCCzUftO8KOVkV4wQG1vkUvg",
+  "channel_name": "Houshou Marine",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】あたしったら三十路のくせして海賊コスプレ婚期もちょっとアレ【ホロライブ/宝鐘マリン】",
+  "published_at": "2024-08-29T14:08:47Z",
+  "duration_seconds": 10445,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "宝鐘マリン"
+  ],
+  "stream_summary_zh_tw": "寶鐘瑪琳邊唱邊聊與讀 Super Chat 的直播，演唱 5 首歌曲（含〈あいわな〉三十歲替歌版與片尾〈美少女無罪♡パイレーツ〉），中後段主要為長篇雜談與 SC 感謝。",
+  "track_count": 5,
+  "playable_track_count": 5,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_c9d2bc49d4",
+      "start_seconds": 1260,
+      "end_seconds": 1460,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "童話迷宮",
+      "title_canonical": "童話迷宮",
+      "original_artist": "田村ゆかり",
+      "singers": [
+        "宝鐘マリン"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_bf8a36a912",
+      "start_seconds": 1622,
+      "end_seconds": 1835,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "天体観測",
+      "title_canonical": "天体観測",
+      "original_artist": "BUMP OF CHICKEN",
+      "singers": [
+        "宝鐘マリン"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_b06c9f7e22",
+      "start_seconds": 2100,
+      "end_seconds": 2320,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "少女レイ",
+      "title_canonical": "少女レイ",
+      "original_artist": "みきとP",
+      "singers": [
+        "宝鐘マリン"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_1eb43ca562",
+      "start_seconds": 2417,
+      "end_seconds": 2620,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "あいわな",
+      "title_canonical": "あいわな",
+      "original_artist": "湊あくあ",
+      "singers": [
+        "宝鐘マリン"
+      ],
+      "version_note": "三十路替歌ver.",
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_b484d62b7f",
+      "start_seconds": 10361,
+      "end_seconds": 10443,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "美少女無罪♡パイレーツ",
+      "title_canonical": "美少女無罪♡パイレーツ",
+      "original_artist": "宝鐘マリン",
+      "singers": [
+        "宝鐘マリン"
+      ],
+      "version_note": "ED",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 1260,
+      "title_zh_tw": "開場問候與近況閒聊",
+      "summary_zh_tw": "聊過敏狀況、與湊あくあ的互動及聯名商品話題。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 2620,
+      "end_seconds": 10361,
+      "title_zh_tw": "雜談與 Super Chat 感謝讀信",
+      "summary_zh_tw": "分享插畫製作幕後與生活趣事，並長時間閱讀觀眾 Super Chat。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w3-b011",
+  "source_generated_at": "2026-12-14T04:24:00Z"
+}

@@ -1,0 +1,174 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "25-hbClcExY",
+  "channel_id": "UCCzUftO8KOVkV4wQG1vkUvg",
+  "channel_name": "Houshou Marine",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【3D配信】カラオケで叩き出した点数分だけ告知するぞっ！【#ホロ3期生3D採点カラオケ】",
+  "published_at": "2024-10-25T13:06:56Z",
+  "duration_seconds": 3849,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "宝鐘マリン",
+    "兎田ぺこら",
+    "不知火フレア",
+    "白銀ノエル"
+  ],
+  "stream_summary_zh_tw": "寶鐘瑪琳與 hololive 三期生（兔田佩克拉、不知火芙蕾雅、白銀諾艾爾）共同舉辦的 3D 評分卡拉 OK 直播，依挑戰獲得的總分來解鎖告知時間，期間輪流獨唱與合唱了〈シュガーソングとビターステップ〉、〈ルパン・ザ・ファイヤー〉、〈ココロオドル〉等 7 首歌曲，並於尾聲合唱〈Ahoy!! 我ら宝鐘海賊団☆〉。",
+  "track_count": 7,
+  "playable_track_count": 7,
+  "talk_chapter_count": 3,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_a969969e10",
+      "start_seconds": 150,
+      "end_seconds": 378,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "シュガーソングとビターステップ",
+      "title_canonical": "シュガーソングとビターステップ",
+      "original_artist": "UNISON SQUARE GARDEN",
+      "singers": [
+        "宝鐘マリン"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_891ea076b4",
+      "start_seconds": 793,
+      "end_seconds": 1035,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ルパン・ザ・ファイヤー",
+      "title_canonical": "ルパン・ザ・ファイヤー",
+      "original_artist": "SEAMO",
+      "singers": [
+        "白銀ノエル"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_f3d612fe05",
+      "start_seconds": 1185,
+      "end_seconds": 1410,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "君の思い描いた夢 集メル HEAVEN",
+      "title_canonical": "君の思い描いた夢 集メル HEAVEN",
+      "original_artist": "GARNET CROW",
+      "singers": [
+        "不知火フレア"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_227c96b430",
+      "start_seconds": 1743,
+      "end_seconds": 1951,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ロマンティックあげるよ",
+      "title_canonical": "ロマンティックあげるよ",
+      "original_artist": "橋本潮",
+      "singers": [
+        "兎田ぺこら"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_702100aa02",
+      "start_seconds": 2100,
+      "end_seconds": 2325,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ココロオドル",
+      "title_canonical": "ココロオドル",
+      "original_artist": "nobodyknows+",
+      "singers": [
+        "白銀ノエル",
+        "不知火フレア"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_43894f0a92",
+      "start_seconds": 2480,
+      "end_seconds": 2718,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ポケットにファンタジー",
+      "title_canonical": "ポケットにファンタジー",
+      "original_artist": "さち&じゅり",
+      "singers": [
+        "兎田ぺこら",
+        "宝鐘マリン"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_e290d796dd",
+      "start_seconds": 3460,
+      "end_seconds": 3750,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Ahoy!! 我ら宝鐘海賊団☆",
+      "title_canonical": "Ahoy!! 我ら宝鐘海賊団☆",
+      "original_artist": "宝鐘マリン",
+      "singers": [
+        "宝鐘マリン",
+        "兎田ぺこら",
+        "不知火フレア",
+        "白銀ノエル"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 150,
+      "title_zh_tw": "開場與評分規則說明",
+      "summary_zh_tw": "三期生集合登場，說明透過卡拉 OK 評分累積點數換取告知時間的企劃。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1530,
+      "end_seconds": 1743,
+      "title_zh_tw": "瑪琳新衣裝公開",
+      "summary_zh_tw": "達成 200 分門檻後，瑪琳換上翻新後的 3D 服裝並展示細節。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 2718,
+      "end_seconds": 3460,
+      "title_zh_tw": "重大告知與活動宣傳",
+      "summary_zh_tw": "使用累積的點數公開各項三期生相關合作與周邊情報。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w3-b008",
+  "source_generated_at": "2026-12-14T03:50:00Z"
+}

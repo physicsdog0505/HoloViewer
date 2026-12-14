@@ -1,0 +1,302 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "rceEPXHIBLM",
+  "channel_id": "UCP0BspO_AMEe3aQqqpo89Dg",
+  "channel_name": "Moona Hoshinova",
+  "group": "ID",
+  "member_status": "active",
+  "title": "【MoonUtau】Karaoke time!! 【Moona Hoshinova】",
+  "published_at": "2025-05-04T17:55:00Z",
+  "duration_seconds": 6285,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "Moona Hoshinova"
+  ],
+  "stream_summary_zh_tw": "本場為 Moona Hoshinova 的「MoonUtau」留檔歌回直播，全程共演唱 15 首曲目，以個人原創曲（〈Taut Hati〉、〈Perisai Jitu〉、〈Dejavu〉、〈Charade〉、〈Multiverse〉、〈Distortion〉、〈Lasting Freedom〉）及 hololive 成員作品（如〈Alice&U〉、〈Backseat〉、〈Palette〉、〈Kyawaii〉、〈Shallys〉、〈id:entity voices〉）為主，並穿插〈ふわふわ時間〉與〈ドラえもんのうた〉等動畫歌曲。",
+  "track_count": 15,
+  "playable_track_count": 15,
+  "talk_chapter_count": 4,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_60f957a94d",
+      "start_seconds": 291,
+      "end_seconds": 522,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Taut Hati - Moona Hoshinova",
+      "title_canonical": "Taut Hati",
+      "original_artist": "Moona Hoshinova",
+      "singers": [
+        "Moona Hoshinova"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_1559652a29",
+      "start_seconds": 528,
+      "end_seconds": 720,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Perisai Jitu - Moona Hoshinova",
+      "title_canonical": "Perisai Jitu",
+      "original_artist": "Moona Hoshinova",
+      "singers": [
+        "Moona Hoshinova"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_4587c9ea55",
+      "start_seconds": 853,
+      "end_seconds": 1133,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Alice&U - Ayunda Risu",
+      "title_canonical": "ALiCE&u",
+      "original_artist": "Ayunda Risu",
+      "singers": [
+        "Moona Hoshinova"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_a47d1b70c6",
+      "start_seconds": 1213,
+      "end_seconds": 1473,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Backseat - Kaela Kovalskia",
+      "title_canonical": "Backseat",
+      "original_artist": "Kaela Kovalskia",
+      "singers": [
+        "Moona Hoshinova"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_af9255188c",
+      "start_seconds": 1704,
+      "end_seconds": 1874,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Dejavu - Moona Hoshinova",
+      "title_canonical": "Dejavu",
+      "original_artist": "Moona Hoshinova",
+      "singers": [
+        "Moona Hoshinova"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_0f813ae7f0",
+      "start_seconds": 2148,
+      "end_seconds": 2385,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Palette - Tokoyami Towa",
+      "title_canonical": "Palette",
+      "original_artist": "常闇トワ",
+      "singers": [
+        "Moona Hoshinova"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_c37c0875d3",
+      "start_seconds": 2416,
+      "end_seconds": 2671,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Charade - Moona Hoshinova",
+      "title_canonical": "Charade",
+      "original_artist": "Moona Hoshinova",
+      "singers": [
+        "Moona Hoshinova"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_6ded2ee5b5",
+      "start_seconds": 2692,
+      "end_seconds": 2891,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Multiverse - Moona Hoshinova",
+      "title_canonical": "Multiverse",
+      "original_artist": "Moona Hoshinova",
+      "singers": [
+        "Moona Hoshinova"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_9d23b3714f",
+      "start_seconds": 3259,
+      "end_seconds": 3565,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Kyawaii - Airani Iofifteen",
+      "title_canonical": "KYAWAII",
+      "original_artist": "Airani Iofifteen",
+      "singers": [
+        "Moona Hoshinova"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_63b8e87c66",
+      "start_seconds": 3599,
+      "end_seconds": 3874,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Shallys - Aki Rosenthal",
+      "title_canonical": "SHALLYIS",
+      "original_artist": "アキ・ローゼンタール",
+      "singers": [
+        "Moona Hoshinova"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_61b141b110",
+      "start_seconds": 4070,
+      "end_seconds": 4314,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Fuwa Fuwa Time - Houkago Tea Time",
+      "title_canonical": "ふわふわ時間",
+      "original_artist": "放課後ティータイム",
+      "singers": [
+        "Moona Hoshinova"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_79d87196ec",
+      "start_seconds": 4717,
+      "end_seconds": 4897,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Doraemon no Uta - Moonaemon",
+      "title_canonical": "ドラえもんのうた",
+      "original_artist": "大杉久美子",
+      "singers": [
+        "Moona Hoshinova"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_f8d541bb75",
+      "start_seconds": 4947,
+      "end_seconds": 5186,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ID:Entity - Hololive Indonesia",
+      "title_canonical": "id:entity voices",
+      "original_artist": "hololive Indonesia",
+      "singers": [
+        "Moona Hoshinova"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_81efc5c624",
+      "start_seconds": 5258,
+      "end_seconds": 5452,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Distortion - Moona Hoshinova",
+      "title_canonical": "Distortion",
+      "original_artist": "Moona Hoshinova",
+      "singers": [
+        "Moona Hoshinova"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_3e7138cd5f",
+      "start_seconds": 5478,
+      "end_seconds": 5757,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Lasting Freedom - Moona Hoshinova",
+      "title_canonical": "Lasting Freedom",
+      "original_artist": "Moona Hoshinova",
+      "singers": [
+        "Moona Hoshinova"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 290,
+      "title_zh_tw": "開場問候與混音器、回音調整",
+      "summary_zh_tw": "向觀眾問候並測試房間回音與混音器設定，稍微調整麥克風與音樂平衡後準備以自己的原創曲開場。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 2891,
+      "end_seconds": 3258,
+      "title_zh_tw": "TTS 語音異常插曲與換電腦近況",
+      "summary_zh_tw": "唱完〈Multiverse〉後聊起 Super Chat 的 TTS 語音突然變高音的奇妙狀況，猜測是 OBS 與剛換新電腦的設定問題並重新整理測試。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 4314,
+      "end_seconds": 4716,
+      "title_zh_tw": "中場喝水休息與感謝 Super Chat",
+      "summary_zh_tw": "唱完〈Fuwa Fuwa Time〉後因喉嚨有點不適而短暫離席喝水休息，回來後感謝觀眾的斗內並準備繼續演唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 5757,
+      "end_seconds": 6285,
+      "title_zh_tw": "感謝斗內、週一開台預告與道別",
+      "summary_zh_tw": "唱完〈Lasting Freedom〉結束共 15 首的歌單後，逐一唸讀並感謝 Super Chat 贊助者，分享隔天（週一）晚上約 8 點想開遊戲台的計畫並與大家道別。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w2-b022",
+  "source_generated_at": "2026-12-14T02:31:00Z"
+}

@@ -1,0 +1,262 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "Z96aINLMDJo",
+  "channel_id": "UC1suqwovbL1kzsoaZgFZLKg",
+  "channel_name": "Yuzuki Choco",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【#癒月ちょこ生誕祭2025】ゲスト多数！ちょこのお誕生日LIVE🎂【ホロライブ/癒月ちょこ】",
+  "published_at": "2025-02-14T12:02:24Z",
+  "duration_seconds": 3477,
+  "category": "music_live",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Yuzuki Choco",
+    "Todoroki Hajime",
+    "Shiranui Flare",
+    "Aki Rosenthal",
+    "Honma Himawari",
+    "Yakumo Beni",
+    "Fuwawa Abyssgard",
+    "Mococo Abyssgard"
+  ],
+  "stream_summary_zh_tw": "本場為癒月巧可 2025 年生誕紀念 3D LIVE，以「被巧克力魔法籠罩的城堡」為舞台主軸，講述透過歌聲與舞蹈的熱情融化黑巧克力外殼、讓城堡重現甜美粉白風貌的故事。全場共演出 11 首曲目，涵蓋多首個人原創代表作與翻唱曲，並邀請不知火芙蕾雅、八雲べに、FUWAMOCO、轟はじめ、本間向日葵及亞奇·羅森塔爾等來賓輪番合唱，尾聲帶來生誕祭紀念周邊介紹與溫馨彩蛋。",
+  "track_count": 11,
+  "playable_track_count": 11,
+  "talk_chapter_count": 5,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_479a119d3a",
+      "start_seconds": 241,
+      "end_seconds": 440,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Got Cheat",
+      "title_canonical": "Got Cheat",
+      "original_artist": "癒月ちょこ",
+      "singers": [
+        "Yuzuki Choco"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_b26fa13a4c",
+      "start_seconds": 614,
+      "end_seconds": 800,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ビターチョコデコレーション",
+      "title_canonical": "ビターチョコデコレーション",
+      "original_artist": "syudou",
+      "singers": [
+        "Yuzuki Choco",
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_1494fa396d",
+      "start_seconds": 804,
+      "end_seconds": 1060,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Secret Class",
+      "title_canonical": "Secret Class",
+      "original_artist": "癒月ちょこ",
+      "singers": [
+        "Yuzuki Choco",
+        "Yakumo Beni"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_3698856015",
+      "start_seconds": 1094,
+      "end_seconds": 1230,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "NoDistance",
+      "title_canonical": "NoDistance",
+      "original_artist": "癒月ちょこ",
+      "singers": [
+        "Yuzuki Choco"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_56ea6ac873",
+      "start_seconds": 1254,
+      "end_seconds": 1395,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Sickbay Mistake",
+      "title_canonical": "Sickbay Mistake",
+      "original_artist": "癒月ちょこ",
+      "singers": [
+        "Yuzuki Choco"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_77840714b2",
+      "start_seconds": 1432,
+      "end_seconds": 1640,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "のーばでぃーくりすます！",
+      "title_canonical": "のーばでぃーくりすます！",
+      "original_artist": "癒月ちょこ",
+      "singers": [
+        "Yuzuki Choco",
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_9af696d4aa",
+      "start_seconds": 1650,
+      "end_seconds": 1850,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Watch Me",
+      "title_canonical": "Watch Me",
+      "original_artist": "天乃リリサ(CV:前田佳織里)・橘美花莉(CV:鬼頭明里)",
+      "singers": [
+        "Yuzuki Choco",
+        "Todoroki Hajime"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_17606bcb9c",
+      "start_seconds": 1872,
+      "end_seconds": 2115,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ChocoLove",
+      "title_canonical": "ChocoLove",
+      "original_artist": "癒月ちょこ",
+      "singers": [
+        "Yuzuki Choco",
+        "Honma Himawari"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_1fc011fe50",
+      "start_seconds": 2126,
+      "end_seconds": 2330,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ユーフォリア",
+      "title_canonical": "ユーフォリア",
+      "original_artist": "癒月ちょこ",
+      "singers": [
+        "Yuzuki Choco"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_18d0b59f1d",
+      "start_seconds": 2533,
+      "end_seconds": 2740,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "踊れオーケストラ",
+      "title_canonical": "踊れオーケストラ",
+      "original_artist": "YASUHIRO(康寛)",
+      "singers": [
+        "Yuzuki Choco",
+        "Aki Rosenthal",
+        "Honma Himawari",
+        "Yakumo Beni"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_bfdab1d9d8",
+      "start_seconds": 3211,
+      "end_seconds": 3415,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ちょこせんせーしょん",
+      "title_canonical": "ちょこせんせーしょん",
+      "original_artist": "癒月ちょこ",
+      "singers": [
+        "Yuzuki Choco"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 135,
+      "end_seconds": 240,
+      "title_zh_tw": "開場故事朗讀：被巧克力魔法籠罩的城堡",
+      "summary_zh_tw": "癒月巧可為轟はじめ朗讀繪本故事，講述一座因巧克力魔法而變得暗黑酷帥的城堡，將透過惡魔與夥伴們的熱情演出融化外殼、重現可愛本色，而轟はじめ則在故事結束時香甜入睡。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 445,
+      "end_seconds": 610,
+      "title_zh_tw": "開場問候與生誕祭舞台介紹",
+      "summary_zh_tw": "慶祝 2025 年生誕祭 LIVE 正式展開，介紹活動專屬話題標籤與塗滿黑巧克力的城堡舞台設計，並預告接下來將有眾多來賓登場同樂。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 2335,
+      "end_seconds": 2530,
+      "title_zh_tw": "城堡舞台變身與壓軸來賓預告",
+      "summary_zh_tw": "隨著大家熱唱熱舞讓舞台上的黑巧克力融化，城堡華麗變身為甜美可愛的白巧克力風格，隨後邀請觀眾期待最後一組來賓合唱舞台。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 2751,
+      "end_seconds": 3205,
+      "title_zh_tw": "來賓齊聚慶生與生誕祭紀念周邊介紹",
+      "summary_zh_tw": "與合體登場的夥伴們一同慶生並介紹 2025 生日紀念周邊商品，包含雙面造型桌墊、法被、亮片惡魔角髮箍、ASMR 語音及 hololive 官方卡牌遊戲特典等內容。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 3436,
+      "end_seconds": 3476,
+      "title_zh_tw": "謝幕彩蛋：與轟はじめ相約吃壽司",
+      "summary_zh_tw": "演出結束後轟はじめ從小睡中醒來，兩人笑談剛才彷彿做了一場夢，並開心相約一起去吃不轉盤壽司為直播畫下句點。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w2-b028",
+  "source_generated_at": "2026-12-14T04:01:00Z"
+}

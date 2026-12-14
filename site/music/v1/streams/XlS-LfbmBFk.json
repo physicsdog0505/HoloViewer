@@ -1,0 +1,438 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "XlS-LfbmBFk",
+  "channel_id": "UCgmPnx-EEeOrZSg5Tiw7ZRQ",
+  "channel_name": "Hakos Baelz",
+  "group": "EN",
+  "member_status": "active",
+  "title": "≪カラオケ・KARAOKE≫ recovering these lungs",
+  "published_at": "2025-03-22T06:11:59Z",
+  "duration_seconds": 10231,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "Hakos Baelz"
+  ],
+  "stream_summary_zh_tw": "本場為 Hakos Baelz 使用 JOYSOUND 伴奏的病後復出歌回，旨在補唱先前因版權問題未能留檔的曲目。全場共演唱 22 首經典動畫與日語歌曲，曲風橫跨《刀劍神域》、《魔奇少年》、《犬夜叉》、《涼宮春日的憂鬱》及《一拳超人》等作品，並在曲間穿插分享生病休養、抱石運動、EN 聚餐趣事與錄音室巧遇 Armis 成員等輕鬆雜談。",
+  "track_count": 22,
+  "playable_track_count": 22,
+  "talk_chapter_count": 7,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_89fa2012a0",
+      "start_seconds": 613,
+      "end_seconds": 885,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Haruna Luna - Sora wa Takaku Kaze wa Utau",
+      "title_canonical": "空は高く風は歌う",
+      "original_artist": "春奈るな",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_5bc94f691b",
+      "start_seconds": 1486,
+      "end_seconds": 1612,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Supercell - Watashi E",
+      "title_canonical": "私へ",
+      "original_artist": "supercell",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_2ac9a9794d",
+      "start_seconds": 1780,
+      "end_seconds": 2045,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "HoneyWorks - Ima Suki Ni Naru",
+      "title_canonical": "今好きになる。",
+      "original_artist": "HoneyWorks",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_ae22a490b3",
+      "start_seconds": 2120,
+      "end_seconds": 2421,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Horie Yui, Kitamura Eri, Kugimiya Rie - Orange!!",
+      "title_canonical": "オレンジ",
+      "original_artist": "釘宮理恵・堀江由衣・喜多村英梨",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_e9b40a51b3",
+      "start_seconds": 2910,
+      "end_seconds": 3120,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "livetune + Sugawara Takuro - Sen no Tsubasa",
+      "title_canonical": "千の翼",
+      "original_artist": "livetune adding Takuro Sugawara",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_84985e9ce6",
+      "start_seconds": 3225,
+      "end_seconds": 3500,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Haruna Luna - Overfly",
+      "title_canonical": "Overfly",
+      "original_artist": "春奈るな",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_227564df75",
+      "start_seconds": 3769,
+      "end_seconds": 4125,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Supercell - The Bravery",
+      "title_canonical": "The Bravery",
+      "original_artist": "supercell",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_90042c30f8",
+      "start_seconds": 4222,
+      "end_seconds": 4540,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Belle - Lend Me Your Voice",
+      "title_canonical": "歌よ",
+      "original_artist": "millennium parade × Belle",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_1f041d138e",
+      "start_seconds": 4585,
+      "end_seconds": 4890,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Yorushika - That's Why I Gave Up on Music",
+      "title_canonical": "だから僕は音楽を辞めた",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_6e8e12ca12",
+      "start_seconds": 4970,
+      "end_seconds": 5242,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Minami - Crying for Rain",
+      "title_canonical": "カワキヲアメク",
+      "original_artist": "美波",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_ec0b805945",
+      "start_seconds": 5280,
+      "end_seconds": 5550,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Hitomi - Angelus",
+      "title_canonical": "ANGELUS -アンジェラス-",
+      "original_artist": "島谷ひとみ",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_2fbbf3336f",
+      "start_seconds": 5557,
+      "end_seconds": 5803,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Do As Infinity - Fukai Mori",
+      "title_canonical": "深い森",
+      "original_artist": "Do As Infinity",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_4dc526b546",
+      "start_seconds": 5892,
+      "end_seconds": 6142,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "LiSA - Gurenge",
+      "title_canonical": "紅蓮華",
+      "original_artist": "LiSA",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_31c2fe63ef",
+      "start_seconds": 6187,
+      "end_seconds": 6451,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "milet - bliss",
+      "title_canonical": "bliss",
+      "original_artist": "milet",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_dde40de9f3",
+      "start_seconds": 6531,
+      "end_seconds": 6775,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Scandal - Shunkan Sentimental",
+      "title_canonical": "瞬間センチメンタル",
+      "original_artist": "SCANDAL",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_c9a04e32da",
+      "start_seconds": 6893,
+      "end_seconds": 7140,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "DALI - Moonlight Densetsu",
+      "title_canonical": "ムーンライト伝説",
+      "original_artist": "DALI",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 17,
+      "song_id": "song_dd9d4ebaae",
+      "start_seconds": 7273,
+      "end_seconds": 7540,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "FLOW - Sign",
+      "title_canonical": "Sign",
+      "original_artist": "FLOW",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 18,
+      "song_id": "song_29902556f1",
+      "start_seconds": 7615,
+      "end_seconds": 7901,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Hirano Aya - God Knows",
+      "title_canonical": "God knows...",
+      "original_artist": "平野綾",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 19,
+      "song_id": "song_78294cc16c",
+      "start_seconds": 8027,
+      "end_seconds": 8338,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "AliA - Kakurenbo",
+      "title_canonical": "かくれんぼ",
+      "original_artist": "AliA",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 20,
+      "song_id": "song_8a5e43cc63",
+      "start_seconds": 8526,
+      "end_seconds": 8758,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Aimer - Kataomoi",
+      "title_canonical": "カタオモイ",
+      "original_artist": "Aimer",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 21,
+      "song_id": "song_1db35917ca",
+      "start_seconds": 8778,
+      "end_seconds": 8979,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Younha - Houki Boshi",
+      "title_canonical": "ほうき星",
+      "original_artist": "ユンナ",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 22,
+      "song_id": "song_0055fb7e2a",
+      "start_seconds": 9550,
+      "end_seconds": 9785,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "JAM Project - The Hero",
+      "title_canonical": "THE HERO !! ～怒れる拳に火をつけろ～",
+      "original_artist": "JAM Project",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 610,
+      "title_zh_tw": "待機片頭與開場問候",
+      "summary_zh_tw": "播放開場動畫後登場向觀眾打招呼，解釋因挑選衣服稍晚開台，並說明本場是為了補唱先前因版權限制未能留檔的 JOYSOUND 歌單。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 885,
+      "end_seconds": 1485,
+      "title_zh_tw": "大病初癒近況、抱石與 EN 聚餐趣事",
+      "summary_zh_tw": "分享生病休養一週後喉嚨逐漸恢復與低落情緒，提到重返抱石館運動、自己煮了一大鍋蔬菜番茄雞肉湯，以及與 Gigi、Cecilia 聚餐拍照破睡過頭紀錄的趣事。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1612,
+      "end_seconds": 1778,
+      "title_zh_tw": "Supercell 歌曲與花たん現場演出回憶",
+      "summary_zh_tw": "聊到對 Supercell 歌曲旋律的誤認趣事，以及過去首次看花たん現場演出帶來的震撼。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 2421,
+      "end_seconds": 2908,
+      "title_zh_tw": "錄音室巧遇 Armis 成員與喝水叮嚀",
+      "summary_zh_tw": "分享戴著帽子口罩在錄音室與 Armis 成員打招呼時被誤認為經紀人的趣事，並關心因少喝水引發腎結石的 Jurard，提醒大家務必多喝水。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 3575,
+      "end_seconds": 3768,
+      "title_zh_tw": "回憶《魔奇少年》與最愛角色",
+      "summary_zh_tw": "談論過去在客廳追完《魔奇少年》第二季的回憶，並分享最喜歡的角色是辛巴達身邊的馬斯魯爾。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 8980,
+      "end_seconds": 9548,
+      "title_zh_tw": "中場休息與懷舊動畫歌單閒聊",
+      "summary_zh_tw": "連續演唱多首後稍作休息喝水，與觀眾聊起《加速世界》、《櫻蘭高校男公關部》、《S·A特優生》、《歌之☆王子殿下♪》與《TSUBASA翼》等未能點唱的懷舊動畫歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 9785,
+      "end_seconds": 10231,
+      "title_zh_tw": "結尾雜談、連動預告與周邊宣傳",
+      "summary_zh_tw": "感謝觀眾收看與 Super Chat，預告隔天將與 Mumei 連動遊玩《Split Fiction》，並宣傳生日周邊、新原創曲與語音包後向大家道別。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w2-b026",
+  "source_generated_at": "2026-12-14T03:43:36Z"
+}

@@ -1,0 +1,230 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "Qw3m2ysjEkA",
+  "channel_id": "UCWQtYtq9EOB4-I5P-3fh8lA",
+  "channel_name": "Otonose Kanade",
+  "group": "DEV_IS",
+  "member_status": "active",
+  "title": "【 歌枠 】ノープラン歌枠だｧ＾＿＾【音乃瀬奏】#hololiveDEV_IS #ReGLOSS",
+  "published_at": "2025-04-17T15:15:59Z",
+  "duration_seconds": 4156,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "Otonose Kanade"
+  ],
+  "stream_summary_zh_tw": "本場為音乃瀨奏（Otonose Kanade）的隨興無計畫歌回，因想唱特定歌曲而臨時開台。全場共演唱 10 首曲目，涵蓋〈ひまわりの約束〉、〈相思相愛〉、〈ただ君に晴れ〉木吉他版、〈コネクト〉、〈secret base～君がくれたもの～〉、〈Pretender〉、〈Luna say maybe〉與〈Color Rise Harmony〉等抒情、動畫及偶像歌曲，最後應觀眾安可點歌加唱〈命に嫌われている。〉，期間穿插 ReGLOSS 成員趣事與 4 月 20 日生誕 Live 宣傳。",
+  "track_count": 10,
+  "playable_track_count": 10,
+  "talk_chapter_count": 5,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_fa2f74e440",
+      "start_seconds": 219,
+      "end_seconds": 521,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ひまわりの約束 / 秦基博",
+      "title_canonical": "ひまわりの約束",
+      "original_artist": "秦基博",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_813b980bdc",
+      "start_seconds": 684,
+      "end_seconds": 951,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "相思相愛 / aiko",
+      "title_canonical": "相思相愛",
+      "original_artist": "aiko",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_ba0359d16e",
+      "start_seconds": 1109,
+      "end_seconds": 1367,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ただ君に晴れ(アコースティックver.) / ヨルシカ",
+      "title_canonical": "ただ君に晴れ",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": "acoustic ver.",
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_4340a5769c",
+      "start_seconds": 1479,
+      "end_seconds": 1692,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "サクラキミワタシ / tuki.",
+      "title_canonical": "サクラキミワタシ",
+      "original_artist": "tuki.",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_a3bffa7d2a",
+      "start_seconds": 1788,
+      "end_seconds": 2105,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "コネクト / ClariS",
+      "title_canonical": "コネクト",
+      "original_artist": "ClariS",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": "take 2 at 00:30:11",
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_c4696d2e53",
+      "start_seconds": 2151,
+      "end_seconds": 2471,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "secret base～君がくれたもの～ / ZONE",
+      "title_canonical": "secret base 〜君がくれたもの〜",
+      "original_artist": "ZONE",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_bef89f8baf",
+      "start_seconds": 2567,
+      "end_seconds": 2973,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Pretender / Official髭男dism",
+      "title_canonical": "Pretender",
+      "original_artist": "Official髭男dism",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": "take 2 at 00:44:03",
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_5c5d592061",
+      "start_seconds": 3106,
+      "end_seconds": 3372,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Luna say maybe / 月村手毬(小鹿なお)",
+      "title_canonical": "Luna say maybe",
+      "original_artist": "月村手毬 (CV.小鹿なお)",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_ae4190597d",
+      "start_seconds": 3467,
+      "end_seconds": 3705,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Color Rise Harmony / hololive IDOL PROJECT",
+      "title_canonical": "Color Rise Harmony",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_ecd4b2c830",
+      "start_seconds": 3818,
+      "end_seconds": 4093,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "命に嫌われている。 / カンザキイオリ",
+      "title_canonical": "命に嫌われている。",
+      "original_artist": "カンザキイオリ",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 218,
+      "title_zh_tw": "開場問候與臨時開台緣由",
+      "summary_zh_tw": "以招牌問候開場，分享最近因為接觸許多美好的音樂作品而經常開歌回，說明今天是無計畫臨時開台，並起身拿水準備演唱第一首新學的曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 522,
+      "end_seconds": 683,
+      "title_zh_tw": "ReGLOSS 成員舞蹈課趣事分享",
+      "summary_zh_tw": "看到一条莉々華在聊天室留言後，聊起當天舞蹈課時轟はじめ特地化了精緻妝容，以及一条莉々華穿著修身可愛服裝的幕後花絮。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 952,
+      "end_seconds": 1108,
+      "title_zh_tw": "晴朗天氣與櫻花新綠感言",
+      "summary_zh_tw": "讚嘆當天的好天氣與櫻花凋謝後長出新綠嫩葉的景色十分動人，並順勢決定下一首演唱木吉他伴奏的〈ただ君に晴れ〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 2974,
+      "end_seconds": 3105,
+      "title_zh_tw": "4 月 20 日生誕 Live 宣傳",
+      "summary_zh_tw": "宣傳即將在 4 月 20 日晚間舉辦的個人生誕 Live，表示目前喉嚨狀態良好，並預告下一首將挑戰上次的雪恥曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 4094,
+      "end_seconds": 4155,
+      "title_zh_tw": "安可感想與生誕 Live 結尾預告",
+      "summary_zh_tw": "笑稱最後應觀眾點歌演唱的安可曲音高太高差點唱不上去，再次邀請觀眾收看生誕 Live 並訂閱頻道後道別下播。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w2-b024",
+  "source_generated_at": "2026-12-14T03:34:00Z"
+}

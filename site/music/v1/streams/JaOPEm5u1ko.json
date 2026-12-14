@@ -1,0 +1,158 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "JaOPEm5u1ko",
+  "channel_id": "UC10wVt6hoQiwySRhz7RdOUA",
+  "channel_name": "hololive ReGLOSS",
+  "group": "Official",
+  "member_status": "official_group",
+  "title": "【3Dミニライブあり】アルバム大解剖SP【#ReGLOSSアルバム発売】",
+  "published_at": "2024-11-06T11:06:12Z",
+  "duration_seconds": 3757,
+  "category": "music_live",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Hiodoshi Ao",
+    "Otonose Kanade",
+    "Ichijou Ririka",
+    "Juufuutei Raden",
+    "Todoroki Hajime"
+  ],
+  "stream_summary_zh_tw": "hololive ReGLOSS 首張專輯《ReGLOSS》發售紀念特別節目，成員深入解析收錄曲與作曲家 OHTORA 訪談，並於尾聲帶來 3D 迷你演唱會的 5 首副歌組曲。",
+  "track_count": 5,
+  "playable_track_count": 5,
+  "talk_chapter_count": 3,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_417cb20ba1",
+      "start_seconds": 3152,
+      "end_seconds": 3200,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "瞬間ハートビート",
+      "title_canonical": "瞬間ハートビート",
+      "original_artist": "hololive ReGLOSS",
+      "singers": [
+        "Hiodoshi Ao",
+        "Otonose Kanade",
+        "Ichijou Ririka",
+        "Juufuutei Raden",
+        "Todoroki Hajime"
+      ],
+      "version_note": "3Dミニライブ サビメドレー",
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_e8d9900e22",
+      "start_seconds": 3202,
+      "end_seconds": 3260,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "シンメトリー",
+      "title_canonical": "シンメトリー",
+      "original_artist": "hololive ReGLOSS",
+      "singers": [
+        "Hiodoshi Ao",
+        "Otonose Kanade",
+        "Ichijou Ririka",
+        "Juufuutei Raden",
+        "Todoroki Hajime"
+      ],
+      "version_note": "3Dミニライブ サビメドレー",
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_d60ff391b4",
+      "start_seconds": 3265,
+      "end_seconds": 3320,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "泡沫メイビー",
+      "title_canonical": "泡沫メイビー",
+      "original_artist": "hololive ReGLOSS",
+      "singers": [
+        "Hiodoshi Ao",
+        "Otonose Kanade",
+        "Ichijou Ririka",
+        "Juufuutei Raden",
+        "Todoroki Hajime"
+      ],
+      "version_note": "3Dミニライブ サビメドレー",
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_196d6f08b2",
+      "start_seconds": 3322,
+      "end_seconds": 3380,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "フィーリングラデーション",
+      "title_canonical": "フィーリングラデーション",
+      "original_artist": "hololive ReGLOSS",
+      "singers": [
+        "Hiodoshi Ao",
+        "Otonose Kanade",
+        "Ichijou Ririka",
+        "Juufuutei Raden",
+        "Todoroki Hajime"
+      ],
+      "version_note": "3Dミニライブ サビメドレー",
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_7f91ab4c7e",
+      "start_seconds": 3385,
+      "end_seconds": 3471,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "baddies",
+      "title_canonical": "baddies",
+      "original_artist": "hololive ReGLOSS",
+      "singers": [
+        "Hiodoshi Ao",
+        "Otonose Kanade",
+        "Ichijou Ririka",
+        "Juufuutei Raden",
+        "Todoroki Hajime"
+      ],
+      "version_note": "3Dミニライブ サビメドレー",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 114,
+      "end_seconds": 2820,
+      "title_zh_tw": "首張專輯收錄曲大解剖",
+      "summary_zh_tw": "由儒烏風亭螺鈿擔任主持，逐一介紹〈瞬間ハートビート〉至〈Laki Mode〉等收錄曲與成員心儀段落。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 2820,
+      "end_seconds": 3152,
+      "title_zh_tw": "作曲家 OHTORA 訪談 Q&A",
+      "summary_zh_tw": "公開作曲家 OHTORA 對成員疑問與創作理念的訪談回答。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 3471,
+      "end_seconds": 3757,
+      "title_zh_tw": "周邊販售告知與謝幕",
+      "summary_zh_tw": "宣傳專輯周邊與首播資訊後向觀眾道別。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w3-b007",
+  "source_generated_at": "2026-12-14T03:45:00Z"
+}

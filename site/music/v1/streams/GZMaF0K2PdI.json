@@ -1,0 +1,238 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "GZMaF0K2PdI",
+  "channel_id": "UCK9V2B22uJYu3N7eR_BT9QA",
+  "channel_name": "Omaru Polka",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠/KARAOKE】SINGSINGSINGUUUUUUUUUUUUUU【尾丸ポルカ/ホロライブ】",
+  "published_at": "2024-08-07T15:22:46Z",
+  "duration_seconds": 7721,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "partial_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "尾丸ポルカ"
+  ],
+  "stream_summary_zh_tw": "尾丸波爾卡的歌回直播，已確認演唱 11 首動畫與偶像歌曲，另有數段演唱片段因字幕未明確提及曲名而未收錄。",
+  "track_count": 12,
+  "playable_track_count": 12,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_77179301cf",
+      "start_seconds": 365,
+      "end_seconds": 620,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ETERNAL BLAZE",
+      "title_canonical": "ETERNAL BLAZE",
+      "original_artist": "水樹奈々",
+      "singers": [
+        "尾丸ポルカ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_d5eacace1c",
+      "start_seconds": 751,
+      "end_seconds": 1015,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "深愛",
+      "title_canonical": "深愛",
+      "original_artist": "水樹奈々",
+      "singers": [
+        "尾丸ポルカ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_33af92921a",
+      "start_seconds": 2035,
+      "end_seconds": 2232,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "You & Me",
+      "title_canonical": "You & Me",
+      "original_artist": "田村ゆかり",
+      "singers": [
+        "尾丸ポルカ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_676161f0ce",
+      "start_seconds": 2310,
+      "end_seconds": 2520,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "fancy baby doll",
+      "title_canonical": "fancy baby doll",
+      "original_artist": "田村ゆかり",
+      "singers": [
+        "尾丸ポルカ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_6d22bf5245",
+      "start_seconds": 2913,
+      "end_seconds": 3140,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ゆりゆららららゆるゆり大事件",
+      "title_canonical": "ゆりゆららららゆるゆり大事件",
+      "original_artist": "七森中☆ごらく部",
+      "singers": [
+        "尾丸ポルカ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_b2358e881b",
+      "start_seconds": 3500,
+      "end_seconds": 3695,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "プレパレード",
+      "title_canonical": "プレパレード",
+      "original_artist": "逢坂大河・櫛枝実乃梨・川嶋亜美",
+      "singers": [
+        "尾丸ポルカ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_2027142349",
+      "start_seconds": 3884,
+      "end_seconds": 4065,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ポケモンはらはらリレー",
+      "title_canonical": "ポケモンはらはらリレー",
+      "original_artist": "愛河里花子",
+      "singers": [
+        "尾丸ポルカ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_0f7e8527b1",
+      "start_seconds": 4677,
+      "end_seconds": 4820,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "檄！帝国華撃団",
+      "title_canonical": "檄！帝国華撃団",
+      "original_artist": "真宮寺さくら&帝国歌劇団",
+      "singers": [
+        "尾丸ポルカ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_d765b07700",
+      "start_seconds": 4872,
+      "end_seconds": 5065,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "御旗のもとに",
+      "title_canonical": "御旗のもとに",
+      "original_artist": "巴里華撃団",
+      "singers": [
+        "尾丸ポルカ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_675098841f",
+      "start_seconds": 5329,
+      "end_seconds": 5518,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "いぬねこ。青春真っ盛り",
+      "title_canonical": "いぬねこ。青春真っ盛り",
+      "original_artist": "わーすた",
+      "singers": [
+        "尾丸ポルカ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_7e0ec34ddc",
+      "start_seconds": 5851,
+      "end_seconds": 6055,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "うるとらみらくるくるふぁいなるアルティメットチョコびーむ",
+      "title_canonical": "うるとらみらくるくるふぁいなるアルティメットチョコびーむ",
+      "original_artist": "わーすた",
+      "singers": [
+        "尾丸ポルカ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_2e46155815",
+      "start_seconds": 7073,
+      "end_seconds": 7295,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "経験値上昇中☆",
+      "title_canonical": "経験値上昇中☆",
+      "original_artist": "南春香・南夏奈・南千秋",
+      "singers": [
+        "尾丸ポルカ"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 365,
+      "title_zh_tw": "",
+      "summary_zh_tw": "",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 7295,
+      "end_seconds": 7721,
+      "title_zh_tw": "",
+      "summary_zh_tw": "",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w3-b013",
+  "source_generated_at": "2026-12-14T04:35:00Z"
+}

@@ -1,0 +1,326 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "TVEeeGVZwQ8",
+  "channel_id": "UCKMWFR6lAstLa7Vbf5dH7ig",
+  "channel_name": "Rindo Chihaya",
+  "group": "DEV_IS",
+  "member_status": "active",
+  "title": "【歌枠/karaoke】一週間お疲れさま！！！の歌【#輪堂千速 / #hololivedev_is  #FLOWGLOW 】",
+  "published_at": "2025-04-25T11:33:10Z",
+  "duration_seconds": 4475,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "Rindo Chihaya"
+  ],
+  "stream_summary_zh_tw": "本場為輪堂千速（Rindo Chihaya）週末前的「一週辛苦了」主題歌回，開場雖遇到連線轉圈與找伴奏的小插曲，但隨後接連熱唱〈Bunny Girl〉、〈青のすみか〉、〈D-tecnoLife〉、〈コールボーイ〉與〈弱虫モンブラン〉等搖滾及 VOCALOID 曲目，中段穿插禁酒養喉與咖啡話題，並應觀眾要求加碼清唱多首可愛偶像曲片段，最後以〈春泥棒〉與〈ソラニン〉溫暖收尾。",
+  "track_count": 16,
+  "playable_track_count": 16,
+  "talk_chapter_count": 5,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_3b219c3135",
+      "start_seconds": 714,
+      "end_seconds": 928,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Bunny Girl - AKASAKI",
+      "title_canonical": "Bunny Girl",
+      "original_artist": "AKASAKI",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_8c30bbd0e2",
+      "start_seconds": 1018,
+      "end_seconds": 1200,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ずうっといっしょ！(ALWAYS BE WITH YOU XD) - キタニタツヤ (Tatsuya Kitani)",
+      "title_canonical": "ずうっといっしょ！",
+      "original_artist": "キタニタツヤ",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_be8a0957eb",
+      "start_seconds": 1253,
+      "end_seconds": 1448,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "青のすみか (Where Our Blue is) - キタニタツヤ (Tatsuya Kitani)",
+      "title_canonical": "青のすみか",
+      "original_artist": "キタニタツヤ",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_2546965bb7",
+      "start_seconds": 1589,
+      "end_seconds": 1823,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "D-tecnoLife - UVERworld",
+      "title_canonical": "D-tecnoLife",
+      "original_artist": "UVERworld",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_74e9b5cd42",
+      "start_seconds": 2246,
+      "end_seconds": 2452,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "コールボーイ (Call Boy) - syudou",
+      "title_canonical": "コールボーイ",
+      "original_artist": "syudou",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_a6e8ffa362",
+      "start_seconds": 2524,
+      "end_seconds": 2775,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "弱虫モンブラン (Yowamushi Montblanc) - DECO*27",
+      "title_canonical": "弱虫モンブラン",
+      "original_artist": "DECO*27",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_0d547a2a67",
+      "start_seconds": 2945,
+      "end_seconds": 3133,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "モザイクロール (Mozaik Role) - DECO*27",
+      "title_canonical": "モザイクロール",
+      "original_artist": "DECO*27",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_ead3c1adae",
+      "start_seconds": 3288,
+      "end_seconds": 3328,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "おねがいダーリン (ONEgai Darlin') - ナナホシ管弦楽団 (Nanahoshi Orchestra)",
+      "title_canonical": "おねがいダーリン",
+      "original_artist": "ナナホシ管弦楽団",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": "acappella (short)",
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_72182a737b",
+      "start_seconds": 3331,
+      "end_seconds": 3343,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "私の一番かわいいところ (Watashi no Ichiban Kawaiitokoro) - FRUITS ZIPPER",
+      "title_canonical": "わたしの一番かわいいところ",
+      "original_artist": "FRUITS ZIPPER",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": "acappella (short)",
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_abcd0b86e2",
+      "start_seconds": 3356,
+      "end_seconds": 3361,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ハッピーシンセサイザ (Happy Synthesizer) - EasyPop",
+      "title_canonical": "ハッピーシンセサイザ",
+      "original_artist": "EasyPop",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": "acappella (short)",
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_e9274edeeb",
+      "start_seconds": 3363,
+      "end_seconds": 3368,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "BAIBAI FIGHT! - CANDY TUNE",
+      "title_canonical": "倍倍FIGHT!",
+      "original_artist": "CANDY TUNE",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": "acappella (short)",
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_11b47541b2",
+      "start_seconds": 3374,
+      "end_seconds": 3383,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ねねちのギラギラファンミーティング (Nenechi's Giragira Fan Meeting) - 桃鈴ねね (Momosuzu Nene)",
+      "title_canonical": "ねねちのギラギラファンミーティング",
+      "original_artist": "桃鈴ねね",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": "acappella (short)",
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_fd9f635288",
+      "start_seconds": 3400,
+      "end_seconds": 3602,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ダーリンダンス (Darling Dance) - かいりきベア (Kairiki Bear)",
+      "title_canonical": "ダーリンダンス",
+      "original_artist": "かいりきベア",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_4edd357afd",
+      "start_seconds": 3678,
+      "end_seconds": 3695,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "[A]ddiction - EVO+",
+      "title_canonical": "[A]ddiction",
+      "original_artist": "Giga & Reol & EVO+",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": "acappella (short)",
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_fd78391795",
+      "start_seconds": 3706,
+      "end_seconds": 3994,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "春泥棒 (Spring Thief) - ヨルシカ (Yorushika)",
+      "title_canonical": "春泥棒",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_4b327a2b6f",
+      "start_seconds": 4019,
+      "end_seconds": 4296,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ソラニン (Soranin) - ASIAN KUNG-FU GENERATION",
+      "title_canonical": "ソラニン",
+      "original_artist": "ASIAN KUNG-FU GENERATION",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 710,
+      "title_zh_tw": "開場問候、連線卡頓排解與找歌插曲",
+      "summary_zh_tw": "開場因畫面轉圈與音訊斷續而稍作調整，提及本場預計演唱三首新練習曲目，但開唱前一度找不到第一首的伴奏而手忙腳亂。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1840,
+      "end_seconds": 2240,
+      "title_zh_tw": "禁酒養喉與學習喝咖啡話題",
+      "summary_zh_tw": "分享為了養護喉嚨而禁酒與減少攝取咖啡因，笑談想買路易波士茶卻買成伯爵茶的趣事，並聊到想學會喝黑咖啡的願望。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 2780,
+      "end_seconds": 2940,
+      "title_zh_tw": "〈弱虫モンブラン〉迷因與前輩互動",
+      "summary_zh_tw": "提到最近經由前輩介紹才看到〈弱虫モンブラン〉的迷因影片，並向觀眾表達 Super Chat 與加入會員的感謝。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 3135,
+      "end_seconds": 3400,
+      "title_zh_tw": "加時延長與可愛曲清唱串燒",
+      "summary_zh_tw": "因開場連線問題決定稍微延長直播時間，應觀眾要求挑選可愛風格曲目時即興清唱了多首偶像與 VOCALOID 歌曲片段。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 4298,
+      "end_seconds": 4470,
+      "title_zh_tw": "近期樂團喜好與收尾行程預告",
+      "summary_zh_tw": "分享最近沉迷於 ASIAN KUNG-FU GENERATION 與魚韻的音樂，預告稍後若狀況許可將參加《RUST》競技場活動，最後向觀眾道別。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w2-b023",
+  "source_generated_at": "2026-12-14T03:32:00Z"
+}

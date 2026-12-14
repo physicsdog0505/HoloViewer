@@ -1,0 +1,302 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "0s8mZ2BXNYk",
+  "channel_id": "UCYz_5n-uDuChHtLo7My1HnQ",
+  "channel_name": "Kureiji Ollie",
+  "group": "ID",
+  "member_status": "active",
+  "title": "【ARCHIVED KARAOKE】 A TREAT FOR THE ZOMRADES ON THE OTHER SIDE OF THE WORLD 【Kureiji Ollie】",
+  "published_at": "2025-03-18T22:01:15Z",
+  "duration_seconds": 5399,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "Kureiji Ollie"
+  ],
+  "stream_summary_zh_tw": "本場為面向不同時區觀眾的突襲留檔歌回，Kureiji Ollie 重溫 2021 年首次歌回的經典曲目，涵蓋多首人氣動畫主題曲、VOCALOID 經典與日語抒情搖滾，並在曲間分享生活近況、齋戒月提醒與粉絲互動。",
+  "track_count": 11,
+  "playable_track_count": 11,
+  "talk_chapter_count": 12,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_f507448098",
+      "start_seconds": 440,
+      "end_seconds": 689,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Connect - ClariS",
+      "title_canonical": "Connect",
+      "original_artist": "ClariS",
+      "singers": [
+        "Kureiji Ollie"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_caaa1dac7a",
+      "start_seconds": 847,
+      "end_seconds": 1094,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Senbonzakura (Hatsune Miku) - Kurousa-P",
+      "title_canonical": "千本桜",
+      "original_artist": "黒うさP",
+      "singers": [
+        "Kureiji Ollie"
+      ],
+      "version_note": "Hatsune Miku",
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_c7acc698e4",
+      "start_seconds": 1405,
+      "end_seconds": 1654,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "SHINING POWER - Berryz Kobo",
+      "title_canonical": "シャイニング パワー",
+      "original_artist": "Berryz工房",
+      "singers": [
+        "Kureiji Ollie"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_e13eed8899",
+      "start_seconds": 2119,
+      "end_seconds": 2374,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Pure Pure Heart - Ho-kago Tea Time / K-ON!",
+      "title_canonical": "ぴゅあぴゅあはーと",
+      "original_artist": "放課後ティータイム",
+      "singers": [
+        "Kureiji Ollie"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_13373ff881",
+      "start_seconds": 2436,
+      "end_seconds": 2714,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "U&I - Ho-kago Tea Time / K-ON!",
+      "title_canonical": "U&I",
+      "original_artist": "放課後ティータイム",
+      "singers": [
+        "Kureiji Ollie"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_b9464786db",
+      "start_seconds": 2870,
+      "end_seconds": 3134,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Renai Circulation - Kana Hanazawa",
+      "title_canonical": "恋愛サーキュレーション",
+      "original_artist": "花澤香菜",
+      "singers": [
+        "Kureiji Ollie"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_637e72c3eb",
+      "start_seconds": 3490,
+      "end_seconds": 3629,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "KING (GUMI) - Kanaria",
+      "title_canonical": "KING",
+      "original_artist": "Kanaria",
+      "singers": [
+        "Kureiji Ollie"
+      ],
+      "version_note": "GUMI",
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_8a5e43cc63",
+      "start_seconds": 3815,
+      "end_seconds": 4026,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Kataomoi - Aimer",
+      "title_canonical": "カタオモイ",
+      "original_artist": "Aimer",
+      "singers": [
+        "Kureiji Ollie"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_a4876d4897",
+      "start_seconds": 4174,
+      "end_seconds": 4430,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Kousui - Eito",
+      "title_canonical": "香水",
+      "original_artist": "瑛人",
+      "singers": [
+        "Kureiji Ollie"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_fa2f74e440",
+      "start_seconds": 4479,
+      "end_seconds": 4804,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Himawari no Yakusoku - Motohiro Hata",
+      "title_canonical": "ひまわりの約束",
+      "original_artist": "秦基博",
+      "singers": [
+        "Kureiji Ollie"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_b24a12352b",
+      "start_seconds": 4999,
+      "end_seconds": 5242,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Ikenai Taiyou - Orange Range",
+      "title_canonical": "イケナイ太陽",
+      "original_artist": "ORANGE RANGE",
+      "singers": [
+        "Kureiji Ollie"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 440,
+      "title_zh_tw": "開場問候與歌回企劃說明",
+      "summary_zh_tw": "向歐美與世界各地的觀眾問好，說明這場突襲卡拉 OK 決定重溫 2021 年首次歌回的舊歌單，並慶祝觀眾面試錄取的好消息。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 689,
+      "end_seconds": 847,
+      "title_zh_tw": "凌晨三點歌回閒聊與找歌",
+      "summary_zh_tw": "笑談凌晨三點開台唱歌的作息，感謝觀眾的斗內支持，並搜尋下一首曲目的伴奏。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1094,
+      "end_seconds": 1405,
+      "title_zh_tw": "感謝斗內、電腦升級近況與選曲介紹",
+      "summary_zh_tw": "聊到〈千本櫻〉的作曲與樂團編曲，感謝觀眾送上第一筆 Super Chat 與會員贈禮並分享升級電腦設備的近況，隨後回憶先前登台演唱的幕後緊張心情，並預告下一首來自《閃電十一人》的片尾曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1654,
+      "end_seconds": 2119,
+      "title_zh_tw": "日本卡拉 OK 派對趣事與《閃電十一人》話題",
+      "summary_zh_tw": "分享在日本參加卡拉 OK 派對時不喝酒卻拿著鈴鼓炒熱氣氛的趣事，與觀眾大聊《閃電十一人》的誇張劇情與遊戲版本，同時尋找《K-ON!》歌曲伴奏。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 2374,
+      "end_seconds": 2436,
+      "title_zh_tw": "曲間感嘆與下首《K-ON!》選曲預告",
+      "summary_zh_tw": "直呼〈Pure Pure Heart〉難度很高，接著預告下一首同樣出自《K-ON!》的曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 2714,
+      "end_seconds": 2870,
+      "title_zh_tw": "歌聲成長感言與《物語》系列選曲",
+      "summary_zh_tw": "感謝觀眾對演唱的稱讚，對比四年前剛出道時的唱腔差異，並尋找下一首可愛風格的經典動畫歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 3134,
+      "end_seconds": 3490,
+      "title_zh_tw": "齋戒月封齋飯提醒與觀眾慶生",
+      "summary_zh_tw": "提醒印尼觀眾把握時間吃封齋飯，感謝觀眾的大額斗內並為壽星獻唱生日快樂歌，接著預告將帶來一首風格較酷的曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 3629,
+      "end_seconds": 3815,
+      "title_zh_tw": "懷舊〈KING〉熱潮與抒情曲前閒聊",
+      "summary_zh_tw": "感嘆〈KING〉爆紅至今已過了四年，並自嘲已經兩天沒洗澡，隨後請大家放鬆心情準備聆聽安靜的抒情歌。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 4026,
+      "end_seconds": 4174,
+      "title_zh_tw": "歌單調整與晨禱前提醒",
+      "summary_zh_tw": "說明原定歌單中的下一首缺乏伴奏與授權，決定改唱其他曲目，並提醒大家在晨禱前先別睡著。",
+      "clips": []
+    },
+    {
+      "chapter_index": 10,
+      "start_seconds": 4430,
+      "end_seconds": 4479,
+      "title_zh_tw": "〈香水〉結尾插曲與下首選曲",
+      "summary_zh_tw": "笑稱〈香水〉最後一句突然降調有點可惜，接著尋找並準備演唱下一首吉他伴奏歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 11,
+      "start_seconds": 4804,
+      "end_seconds": 4999,
+      "title_zh_tw": "飲水休息與齋戒月玩笑閒聊",
+      "summary_zh_tw": "趁著距離封齋截止還有空檔喝水休息，講起齋戒月期間惡魔被關起來的幽默笑話，並尋找最後一首帶動氣氛的歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 12,
+      "start_seconds": 5242,
+      "end_seconds": 5398,
+      "title_zh_tw": "晨禱時間提醒與結束道別",
+      "summary_zh_tw": "因印尼即將迎來晨禱時間且當天還有家庭開齋聚餐，說明無法繼續延長直播，感謝大家陪伴這場突襲卡拉 OK 並道別下播。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w2-b026",
+  "source_generated_at": "2026-12-14T03:43:42Z"
+}

@@ -1,0 +1,221 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "jWjgOcal4oI",
+  "channel_id": "UCQ0UDLQCjY0rmuxCDE38FGg",
+  "channel_name": "Natsuiro Matsuri",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【ガチ老人会】昭和歌謡曲歌枠♪/Singing KARAOKE【ホロライブ/夏色まつり】",
+  "published_at": "2024-10-03T10:10:15Z",
+  "duration_seconds": 3876,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "夏色まつり"
+  ],
+  "stream_summary_zh_tw": "夏色祭（夏色まつり）的昭和歌謠曲主題歌回直播，全程共演唱 12 首經典昭和年代偶像歌曲與懷舊動畫主題曲。",
+  "track_count": 12,
+  "playable_track_count": 12,
+  "talk_chapter_count": 0,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_dd807e7c1f",
+      "start_seconds": 242,
+      "end_seconds": 460,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "天国のキッス",
+      "title_canonical": "天国のキッス",
+      "original_artist": "松田聖子",
+      "singers": [
+        "夏色まつり"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_d3db32ccf5",
+      "start_seconds": 575,
+      "end_seconds": 750,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "UFO",
+      "title_canonical": "UFO",
+      "original_artist": "ピンク・レディー",
+      "singers": [
+        "夏色まつり"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_fa8ef4fd30",
+      "start_seconds": 832,
+      "end_seconds": 1045,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "木綿のハンカチーフ",
+      "title_canonical": "木綿のハンカチーフ",
+      "original_artist": "太田裕美",
+      "singers": [
+        "夏色まつり"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_f5b8f75f1f",
+      "start_seconds": 1152,
+      "end_seconds": 1321,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "魔女っ子メグちゃん",
+      "title_canonical": "魔女っ子メグちゃん",
+      "original_artist": "前川陽子",
+      "singers": [
+        "夏色まつり"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_08a4ea1c8d",
+      "start_seconds": 1430,
+      "end_seconds": 1540,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ひみつのアッコちゃん",
+      "title_canonical": "ひみつのアッコちゃん",
+      "original_artist": "岡田恭子",
+      "singers": [
+        "夏色まつり"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_3c84160cb6",
+      "start_seconds": 1654,
+      "end_seconds": 1781,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "魔法使いサリー",
+      "title_canonical": "魔法使いサリー",
+      "original_artist": "スリー・グレイセス",
+      "singers": [
+        "夏色まつり"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_f836d38d58",
+      "start_seconds": 1841,
+      "end_seconds": 2046,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "まちぶせ",
+      "title_canonical": "まちぶせ",
+      "original_artist": "石川ひとみ",
+      "singers": [
+        "夏色まつり"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_79f3fd5a26",
+      "start_seconds": 2140,
+      "end_seconds": 2300,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "緑のひだまり",
+      "title_canonical": "緑のひだまり",
+      "original_artist": "マイク眞木",
+      "singers": [
+        "夏色まつり"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_6bc6312467",
+      "start_seconds": 2386,
+      "end_seconds": 2470,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "狼少年ケン",
+      "title_canonical": "狼少年ケン",
+      "original_artist": "西六郷少年少女合唱団",
+      "singers": [
+        "夏色まつり"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_b567a2f03a",
+      "start_seconds": 2602,
+      "end_seconds": 2772,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "個人授業",
+      "title_canonical": "個人授業",
+      "original_artist": "フィンガー5",
+      "singers": [
+        "夏色まつり"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_df2a69f210",
+      "start_seconds": 2875,
+      "end_seconds": 3025,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "恋のダイヤル6700",
+      "title_canonical": "恋のダイヤル6700",
+      "original_artist": "フィンガー5",
+      "singers": [
+        "夏色まつり"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_ddf3c58520",
+      "start_seconds": 3140,
+      "end_seconds": 3295,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "夏のお嬢さん",
+      "title_canonical": "夏のお嬢さん",
+      "original_artist": "榊原郁恵",
+      "singers": [
+        "夏色まつり"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [],
+  "clips": [],
+  "source_batch_id": "w3-b009",
+  "source_generated_at": "2026-12-14T04:00:00Z"
+}

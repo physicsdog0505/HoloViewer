@@ -1,0 +1,237 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "SykrjViwEiY",
+  "channel_id": "UCqm3BQLlJfvkTsX_hvm0UmA",
+  "channel_name": "Tsunomaki Watame",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】160万人目指して歌います！！！！ Singing Stream🎤【角巻わため/ホロライブ４期生】",
+  "published_at": "2024-11-15T18:53:26Z",
+  "duration_seconds": 19892,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "角巻わため"
+  ],
+  "stream_summary_zh_tw": "角巻わため以突破 160 萬訂閱為目標舉辦歌回，開場演唱原創曲後接連帶來多首 Vocaloid、動畫歌曲與個人原創曲，共計 13 首演出。",
+  "track_count": 13,
+  "playable_track_count": 13,
+  "talk_chapter_count": 0,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_0967a4b163",
+      "start_seconds": 0,
+      "end_seconds": 185,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "What an amazing swing",
+      "title_canonical": "What an amazing swing",
+      "original_artist": "角巻わため",
+      "singers": [
+        "角巻わため"
+      ],
+      "version_note": "開場曲",
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_c689159005",
+      "start_seconds": 570,
+      "end_seconds": 780,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ロキ",
+      "title_canonical": "ロキ",
+      "original_artist": "みきとP",
+      "singers": [
+        "角巻わため"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_2ee003a8ae",
+      "start_seconds": 981,
+      "end_seconds": 1197,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "からくりピエロ",
+      "title_canonical": "からくりピエロ",
+      "original_artist": "40mP",
+      "singers": [
+        "角巻わため"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_5d718581c0",
+      "start_seconds": 1447,
+      "end_seconds": 1685,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ファンサ",
+      "title_canonical": "ファンサ",
+      "original_artist": "mona (HoneyWorks)",
+      "singers": [
+        "角巻わため"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_ca7bdbbcdd",
+      "start_seconds": 1970,
+      "end_seconds": 2220,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "天城越え",
+      "title_canonical": "天城越え",
+      "original_artist": "石川さゆり",
+      "singers": [
+        "角巻わため"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_7f8211f16d",
+      "start_seconds": 2492,
+      "end_seconds": 2760,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "鯨",
+      "title_canonical": "鯨",
+      "original_artist": "Buzy",
+      "singers": [
+        "角巻わため"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_fc6a537d26",
+      "start_seconds": 3132,
+      "end_seconds": 3375,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ココロのちず",
+      "title_canonical": "ココロのちず",
+      "original_artist": "BOYSTYLE",
+      "singers": [
+        "角巻わため"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_d1886bcc4c",
+      "start_seconds": 3640,
+      "end_seconds": 3895,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "メリッサ",
+      "title_canonical": "メリッサ",
+      "original_artist": "ポルノグラフィティ",
+      "singers": [
+        "角巻わため"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_8dd01de00b",
+      "start_seconds": 4261,
+      "end_seconds": 4495,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Fins",
+      "title_canonical": "Fins",
+      "original_artist": "角巻わため",
+      "singers": [
+        "角巻わため"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_0967a4b163",
+      "start_seconds": 4921,
+      "end_seconds": 5100,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "What an amazing swing",
+      "title_canonical": "What an amazing swing",
+      "original_artist": "角巻わため",
+      "singers": [
+        "角巻わため"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_98f1806a29",
+      "start_seconds": 5995,
+      "end_seconds": 6155,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ビビデバ",
+      "title_canonical": "ビビデバ",
+      "original_artist": "星街すいせい",
+      "singers": [
+        "角巻わため"
+      ],
+      "version_note": "安可曲",
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_da2af5381b",
+      "start_seconds": 6350,
+      "end_seconds": 6558,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "夢見る羊",
+      "title_canonical": "夢見る羊",
+      "original_artist": "角巻わため",
+      "singers": [
+        "角巻わため"
+      ],
+      "version_note": "安可曲",
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_35c931c845",
+      "start_seconds": 6861,
+      "end_seconds": 7145,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "新宝島",
+      "title_canonical": "新宝島",
+      "original_artist": "サカナクション",
+      "singers": [
+        "角巻わため"
+      ],
+      "version_note": "安可曲",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [],
+  "clips": [],
+  "source_batch_id": "w3-b009",
+  "source_generated_at": "2026-12-14T03:54:00Z"
+}

@@ -1,0 +1,190 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "2vEUfTlbzZ8",
+  "channel_id": "UC_sFNM0z0MWm9A6WlKPuMMg",
+  "channel_name": "Nerissa Ravencroft",
+  "group": "EN",
+  "member_status": "active",
+  "title": "【3D CONCERT】#RequiemforLove3D - A JukeBox Musical",
+  "published_at": "2025-05-24T23:30:05Z",
+  "duration_seconds": 3383,
+  "category": "3d_live",
+  "type_bucket": "3d_live",
+  "verification_status": "verified_setlist",
+  "setlist_source": "description",
+  "participants": [
+    "Nerissa Ravencroft",
+    "Shiori Novella",
+    "Takanashi Kiara",
+    "IRyS",
+    "Mori Calliope"
+  ],
+  "stream_summary_zh_tw": "本場為 Nerissa Ravencroft 的首場個人 3D 音樂劇形式演唱會《Requiem for Love》，以「被封印千年的聲音惡魔」為主軸編織原創劇情，並邀請 Shiori Novella、Takanashi Kiara、IRyS 與 Mori Calliope 四位成員客串演出與合唱。全場共演唱 6 首 Vocaloid 與動畫歌曲改編／翻唱曲目，結合 3D 動畫過場與編舞呈現完整的音樂劇故事，安可後的 FreeTalk 環節中更首次展開真正的雙翼，並介紹 85 萬訂閱紀念周邊商品。",
+  "track_count": 6,
+  "playable_track_count": 6,
+  "talk_chapter_count": 7,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_ea82fe7be6",
+      "start_seconds": 184,
+      "end_seconds": 438,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "4. 'Aishite Aishite Aishite'",
+      "title_canonical": "愛して愛して愛して",
+      "original_artist": "きくお",
+      "singers": [
+        "Nerissa Ravencroft"
+      ],
+      "version_note": "English ver.",
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_78f2dbed44",
+      "start_seconds": 780,
+      "end_seconds": 906,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "6. 'Be My Guest'",
+      "title_canonical": "Be My Guest",
+      "original_artist": "Azari",
+      "singers": [
+        "Nerissa Ravencroft",
+        "Shiori Novella"
+      ],
+      "version_note": "English ver.",
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_05a0320bea",
+      "start_seconds": 1150,
+      "end_seconds": 1284,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "9. 'CH4NGE'",
+      "title_canonical": "CH4NGE",
+      "original_artist": "Giga",
+      "singers": [
+        "Nerissa Ravencroft",
+        "Takanashi Kiara"
+      ],
+      "version_note": "English ver.",
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_d6e56cd092",
+      "start_seconds": 1605,
+      "end_seconds": 1861,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "12. 'Missing Promise'",
+      "title_canonical": "Missing Promise",
+      "original_artist": "鈴木このみ",
+      "singers": [
+        "Nerissa Ravencroft",
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_ee9fc4a3e4",
+      "start_seconds": 2231,
+      "end_seconds": 2434,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "16. 'Bocca della Verità'",
+      "title_canonical": "ボッカデラベリタ",
+      "original_artist": "柊キライ",
+      "singers": [
+        "Nerissa Ravencroft",
+        "Mori Calliope"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_0951f38e83",
+      "start_seconds": 2481,
+      "end_seconds": 2805,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "19. 'Meltdown'",
+      "title_canonical": "炉心融解",
+      "original_artist": "iroha(sasaki)",
+      "singers": [
+        "Nerissa Ravencroft"
+      ],
+      "version_note": "English ver.",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 183,
+      "title_zh_tw": "序幕、發現與惡魔甦醒",
+      "summary_zh_tw": "音樂劇開場，扮演魔女的 Shiori Novella 進入神殿並念出古書咒語，意外解開了被神明封印的聲音惡魔（Nerissa）的封印。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 439,
+      "end_seconds": 779,
+      "title_zh_tw": "魔女與惡魔的對峙",
+      "summary_zh_tw": "Nerissa 質問為何喚醒她的 Shiori 卻不知道她的名字；Shiori 坦言是受天使指引前來尋找記憶之書，Nerissa 遂要求她留下服侍自己並獻上愛意。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 907,
+      "end_seconds": 1149,
+      "title_zh_tw": "初綻之花與英雄 Kiara 登場",
+      "summary_zh_tw": "不死鳥 Takanashi Kiara 現身質詢 Nerissa 並為魔女好友討公道，指責她對愛與崇拜的執念終將毀滅自己，兩人隨即爆發衝突。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1285,
+      "end_seconds": 1604,
+      "title_zh_tw": "花朵綻放與摯友 IRyS 重逢",
+      "summary_zh_tw": "舊友 IRyS 趕來試圖帶走 Nerissa 以躲避死神的追殺，並道出千年過去、她的信徒早已消逝的真相；心碎的 Nerissa 誤以為遭到背叛而拒絕逃離。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 1862,
+      "end_seconds": 2230,
+      "title_zh_tw": "血紅玫瑰、冥界告急與死神 Calliope 降臨",
+      "summary_zh_tw": "Kiara 的靈魂來到冥界向死神 Mori Calliope 請求阻止惡魔；Calliope 隨後現身與 Nerissa 對質，痛斥她因渴望愛與權力而親手招致毀滅。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 2435,
+      "end_seconds": 2480,
+      "title_zh_tw": "末路與頓悟",
+      "summary_zh_tw": "Calliope 帶著憐憫而非憤怒揮下鐮刀了結 Nerissa 的性命，讓她在最後一刻迎來釋懷與頓悟，進入壓軸曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 2806,
+      "end_seconds": 3382,
+      "title_zh_tw": "繁花盛開、FreeTalk 與 85 萬訂閱周邊介紹",
+      "summary_zh_tw": "舞台綻放滿場花朵後進入 FreeTalk，Nerissa 導覽哥德式大教堂舞台、首次展開隱藏的惡魔雙翼試飛，感謝四位來賓與製作團隊，並詳細介紹 85 萬訂閱紀念周邊與語音包。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w2-b021",
+  "source_generated_at": "2026-12-14T02:26:00Z"
+}

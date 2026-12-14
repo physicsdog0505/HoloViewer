@@ -1,0 +1,374 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "ig6aDWk6KU8",
+  "channel_id": "UCp-5t9SrOQwXMU7iIjQfARg",
+  "channel_name": "Ookami Mio",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】突然やりたくなった！懐メロうたうよ～！【 ホロライブ / 大神ミオ 】",
+  "published_at": "2025-03-29T11:07:32Z",
+  "duration_seconds": 7106,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Ookami Mio"
+  ],
+  "stream_summary_zh_tw": "大神澪於 2025 年 3 月 29 日因午後喝了紅茶提神而臨時起意舉辦懷舊金曲歌回，表示當天採取「兩回行動」，歌回結束後晚間還會接續《Minecraft》釣魚大賽場勘直播。整場共演唱 14 首 1990 至 2000 年代的經典日語名曲，從〈残酷な天使のテーゼ〉、〈ロビンソン〉一路唱到〈終わりなき旅〉與〈三国駅〉，氣氛溫馨懷舊。",
+  "track_count": 14,
+  "playable_track_count": 14,
+  "talk_chapter_count": 15,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_be9132c6fa",
+      "start_seconds": 305,
+      "end_seconds": 563,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "残酷な天使のテーゼ",
+      "title_canonical": "残酷な天使のテーゼ",
+      "original_artist": "高橋洋子",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_5ffca808cb",
+      "start_seconds": 840,
+      "end_seconds": 1088,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ロビンソン",
+      "title_canonical": "ロビンソン",
+      "original_artist": "スピッツ",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": "確認音高並重開後完整演唱",
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_96714bb3ec",
+      "start_seconds": 1240,
+      "end_seconds": 1540,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "明日への扉",
+      "title_canonical": "明日への扉",
+      "original_artist": "I WiSH",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_524c0a1cbd",
+      "start_seconds": 1715,
+      "end_seconds": 1993,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "月のしずく",
+      "title_canonical": "月のしずく",
+      "original_artist": "RUI",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_711688ee7e",
+      "start_seconds": 2130,
+      "end_seconds": 2431,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "プラネタリウム",
+      "title_canonical": "プラネタリウム",
+      "original_artist": "大塚愛",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_a9631e2a57",
+      "start_seconds": 2576,
+      "end_seconds": 2788,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "丸ノ内サディスティック",
+      "title_canonical": "丸ノ内サディスティック",
+      "original_artist": "椎名林檎",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_4ba2f05e34",
+      "start_seconds": 2990,
+      "end_seconds": 3296,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "SAKURAドロップス",
+      "title_canonical": "SAKURAドロップス",
+      "original_artist": "宇多田ヒカル",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_113021e3c1",
+      "start_seconds": 3485,
+      "end_seconds": 3784,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "陽のあたる場所",
+      "title_canonical": "陽のあたる場所",
+      "original_artist": "MISIA",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_1a6360e59b",
+      "start_seconds": 4045,
+      "end_seconds": 4277,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "クラシック",
+      "title_canonical": "クラシック",
+      "original_artist": "JUDY AND MARY",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_e9f3439bf6",
+      "start_seconds": 4485,
+      "end_seconds": 4768,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "fragile",
+      "title_canonical": "fragile",
+      "original_artist": "Every Little Thing",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_903308eec3",
+      "start_seconds": 4885,
+      "end_seconds": 5118,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "冒険者たち",
+      "title_canonical": "冒険者たち",
+      "original_artist": "Do As Infinity",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_f8f4ef4d9c",
+      "start_seconds": 5666,
+      "end_seconds": 6054,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "終わりなき旅",
+      "title_canonical": "終わりなき旅",
+      "original_artist": "Mr.Children",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_e5306ab08e",
+      "start_seconds": 6302,
+      "end_seconds": 6643,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "あなたのキスを数えましょう 〜You were mine〜",
+      "title_canonical": "あなたのキスを数えましょう 〜You were mine〜",
+      "original_artist": "小柳ゆき",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_5596f4a444",
+      "start_seconds": 6745,
+      "end_seconds": 7040,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "三国駅",
+      "title_canonical": "三国駅",
+      "original_artist": "aiko",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 105,
+      "end_seconds": 304,
+      "title_zh_tw": "開場問候與突發懷舊歌回緣由",
+      "summary_zh_tw": "大神澪向大家問候，笑說這天睡到中午才起床，原本在簽名時因喝了紅茶咖啡因發作而突然想開懷舊歌回，也預告晚上十點還有《Minecraft》釣魚大會場勘直播，隨後選定以〈残酷な天使のテーゼ〉作為第一首。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 564,
+      "end_seconds": 839,
+      "title_zh_tw": "慢熱開嗓體質與〈ロビンソン〉試音",
+      "summary_zh_tw": "唱完第一首後表示身體剛開機還需要暖嗓，聊起自己錄音時總是後半段才進入最佳狀態的慢熱體質，接著挑選 SPITZ 的〈ロビンソン〉並反覆測試升 Key 與進歌時機。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1089,
+      "end_seconds": 1239,
+      "title_zh_tw": "剛起床開嗓趣事與下首選曲",
+      "summary_zh_tw": "分享睡醒後除了跟家裡的貓咪說話外幾乎沒出過聲，突然大聲唱歌讓身體嚇了一跳，並稱讚 SPITZ 是春之名曲製造機，接著準備演唱 I WiSH 的〈明日への扉〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1541,
+      "end_seconds": 1714,
+      "title_zh_tw": "懷舊名曲感想與電影主題曲選歌",
+      "summary_zh_tw": "聊到懷舊歌回就是能讓人回味「原來還有這首歌」的樂趣，感謝觀眾的 Super Chat 與贈禮後，決定改走療癒系路線，選唱電影《黃泉路》主題曲〈月のしずく〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 1994,
+      "end_seconds": 2129,
+      "title_zh_tw": "喉嚨狀態與 GAMERS 活動門票提醒",
+      "summary_zh_tw": "提到剛剛一度有點沙啞但順利撐過，喝茶潤喉後宣布下一首是大塚愛的〈プラネタリウム〉，同時順道提醒 hololive GAMERS 活動門票第一波抽選結果出爐，沒抽中的人別忘了還有第二波先行抽選。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 2432,
+      "end_seconds": 2575,
+      "title_zh_tw": "轉換曲風與〈丸ノ内サディスティック〉介紹",
+      "summary_zh_tw": "覺得連續唱了幾首抒情歌後想換點帥氣的曲風，於是決定久違地演唱椎名林檎的〈丸ノ内サディスティック〉，並聊到這首歌不知不覺已成為 KTV 必點經典。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 2789,
+      "end_seconds": 2989,
+      "title_zh_tw": "椎名林檎與宇多田光出道時期話題",
+      "summary_zh_tw": "稱讚椎名林檎作品的伴奏編曲極具魅力，順勢聊到她與宇多田光、aiko 出道時期相近、那個年代人才輩出，隨即決定在櫻花季演唱宇多田光的〈SAKURAドロップス〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 3297,
+      "end_seconds": 3484,
+      "title_zh_tw": "音域跨度感想與 MISIA 初期名曲選歌",
+      "summary_zh_tw": "笑稱〈SAKURAドロップス〉的高低音域跨度讓人驚訝，接著想挑戰比較少在直播上唱過的 MISIA 早期代表作，挑選了帶有當年和聲練習回憶的〈陽のあたる場所〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 3785,
+      "end_seconds": 4044,
+      "title_zh_tw": "KTV 愛唱曲與童年滑雪聽歌回憶",
+      "summary_zh_tw": "感謝大家陪伴並聊起自己進 hololive 後漸漸能駕馭宇多田光的歌曲，回應聊天室詢問男歌手曲目後，分享小時候全家去滑雪時常在車上聽 JUDY AND MARY 的 CD，因此決定演唱〈クラシック〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 10,
+      "start_seconds": 4278,
+      "end_seconds": 4484,
+      "title_zh_tw": "挑選 Every Little Thing 經典曲目",
+      "summary_zh_tw": "唱完後笑說差點喘不過氣，隨即決定接續演唱 Every Little Thing 的代表作，在多首熱門金曲中挑選了〈fragile〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 11,
+      "start_seconds": 4769,
+      "end_seconds": 4884,
+      "title_zh_tw": "嗓音漸入佳境與 Do As Infinity 選曲",
+      "summary_zh_tw": "感覺嗓音已經徹底打開、進入狀態，趁著這股氣勢想再唱一首同年代的樂團名曲，選定久違挑戰的 Do As Infinity〈冒険者たち〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 12,
+      "start_seconds": 5119,
+      "end_seconds": 5665,
+      "title_zh_tw": "11 曲達成、短暫離席與 Mr.Children 調音",
+      "summary_zh_tw": "數一數發現已經唱了 11 首，直呼這首歌非常鍛鍊腹肌；因喝了太多水先暫離去洗手間，回來後應觀眾建議挑選男歌手歌曲，選唱 Mr.Children 的〈終わりなき旅〉並調整伴奏升 Key。",
+      "clips": []
+    },
+    {
+      "chapter_index": 13,
+      "start_seconds": 6055,
+      "end_seconds": 6301,
+      "title_zh_tw": "尾奏感想、晚間行程與挑戰高難度英文段落",
+      "summary_zh_tw": "稱讚〈終わりなき旅〉超長的尾奏非常適合演唱會收尾互動，也預告晚上十點還要開《Minecraft》可能會累到隔天早上；接著挑戰英文歌詞難度頗高的小柳由紀〈あなたのキスを数えましょう 〜You were mine〜〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 14,
+      "start_seconds": 6644,
+      "end_seconds": 6744,
+      "title_zh_tw": "靈魂唱腔感想與最後一首安可選曲",
+      "summary_zh_tw": "笑說英文段落果然還是有點含糊帶過，不過整體唱出了相當有靈魂的感覺，最後決定不特別營造氣氛、純粹選自己想唱的 aiko〈三国駅〉作為壓軸曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 15,
+      "start_seconds": 7041,
+      "end_seconds": 7106,
+      "title_zh_tw": "結尾道別與當晚行程預告",
+      "summary_zh_tw": "感謝大家收聽這場懷舊歌回，提醒晚間八點有同期夥伴的生日紀念直播，自己則會在晚間十點帶來《Minecraft》直播，與觀眾道別結束放送。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w2-b025",
+  "source_generated_at": ""
+}

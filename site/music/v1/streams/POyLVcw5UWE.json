@@ -1,0 +1,166 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "POyLVcw5UWE",
+  "channel_id": "UCENwRMx5Yh42zWpzURebzTw",
+  "channel_name": "La+ Darknesss",
+  "group": "JP",
+  "member_status": "active",
+  "title": "🛸【歌枠】ラプこよでオフコラボ 💜初めて家に人を呼びます🧪#汚部屋歌枠 ✧︎SINGING! ✧︎ 【ラプラス・ダークネス/ホロライブ】💜",
+  "published_at": "2024-11-08T12:17:29Z",
+  "duration_seconds": 4306,
+  "category": "collab_karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Laplus Darknesss",
+    "Hakui Koyori"
+  ],
+  "stream_summary_zh_tw": "拉普拉斯·暗黑與博衣小夜璃的線下聯動歌回，兩人在拉普拉斯家中合唱了 7 首由拉普拉斯挑選的曲目。",
+  "track_count": 7,
+  "playable_track_count": 7,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_7683859650",
+      "start_seconds": 910,
+      "end_seconds": 1144,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "いけないボーダーライン",
+      "title_canonical": "いけないボーダーライン",
+      "original_artist": "ワルキューレ",
+      "singers": [
+        "Laplus Darknesss",
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_7c72d765e9",
+      "start_seconds": 1310,
+      "end_seconds": 1545,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "シャルル",
+      "title_canonical": "シャルル",
+      "original_artist": "バルーン",
+      "singers": [
+        "Laplus Darknesss",
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_561cfeab3f",
+      "start_seconds": 1731,
+      "end_seconds": 1930,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "アイドル",
+      "title_canonical": "アイドル",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Laplus Darknesss",
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_1e20ec7d36",
+      "start_seconds": 2210,
+      "end_seconds": 2352,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "アイデンティティ",
+      "title_canonical": "アイデンティティ",
+      "original_artist": "Kanaria",
+      "singers": [
+        "Laplus Darknesss",
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_61c2a8e314",
+      "start_seconds": 2880,
+      "end_seconds": 3060,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "チューリングラブ",
+      "title_canonical": "チューリングラブ",
+      "original_artist": "ナナヲアカリ feat. Sou",
+      "singers": [
+        "Laplus Darknesss",
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_f59eeb64e8",
+      "start_seconds": 3272,
+      "end_seconds": 3405,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "バグ",
+      "title_canonical": "バグ",
+      "original_artist": "かいりきベア feat. 初音ミク",
+      "singers": [
+        "Laplus Darknesss",
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_374a5525d2",
+      "start_seconds": 3912,
+      "end_seconds": 4155,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "うまぴょい伝説",
+      "title_canonical": "うまぴょい伝説",
+      "original_artist": "ウマ娘 プリティーダービー",
+      "singers": [
+        "Laplus Darknesss",
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 910,
+      "title_zh_tw": "開場房間參觀與雜談",
+      "summary_zh_tw": "博衣小夜璃首次造訪拉普拉斯·暗黑的住處，兩人閒聊房間整理與歌單安排。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 4155,
+      "end_seconds": 4306,
+      "title_zh_tw": "聯動感想與收尾",
+      "summary_zh_tw": "演唱完〈うまぴょい伝説〉後相約出門用餐並向觀眾道別。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w3-b007",
+  "source_generated_at": "2026-12-14T03:45:00Z"
+}

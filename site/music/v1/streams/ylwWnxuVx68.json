@@ -1,0 +1,262 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "ylwWnxuVx68",
+  "channel_id": "UCqm3BQLlJfvkTsX_hvm0UmA",
+  "channel_name": "Tsunomaki Watame",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】第１１７回！Halloween わためぇ Night Fever!! Singing Stream🎤【角巻わため/ホロライブ４期生】",
+  "published_at": "2024-10-31T20:29:48Z",
+  "duration_seconds": 22077,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "角巻わため"
+  ],
+  "stream_summary_zh_tw": "角卷綿芽第 117 回萬聖節主題歌回直播，從開場〈What an amazing swing〉到安可〈SKILL〉共演唱 13 首充滿萬聖節與熱血氛圍的歌曲，後半段為超級留言感謝讀信時間。",
+  "track_count": 13,
+  "playable_track_count": 13,
+  "talk_chapter_count": 3,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_0967a4b163",
+      "start_seconds": 21,
+      "end_seconds": 208,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "What an amazing swing",
+      "title_canonical": "What an amazing swing",
+      "original_artist": "角巻わため",
+      "singers": [
+        "角巻わため"
+      ],
+      "version_note": "OP",
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_c40e9ada84",
+      "start_seconds": 714,
+      "end_seconds": 961,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Mrs. Pumpkinの滑稽な夢",
+      "title_canonical": "Mrs. Pumpkinの滑稽な夢",
+      "original_artist": "ハチ",
+      "singers": [
+        "角巻わため"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_e2d00789b8",
+      "start_seconds": 1415,
+      "end_seconds": 1633,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Crazy Party Night ～ぱんぷきんの逆襲～",
+      "title_canonical": "Crazy Party Night ～ぱんぷきんの逆襲～",
+      "original_artist": "きゃりーぱみゅぱみゅ",
+      "singers": [
+        "角巻わため"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_3d5280a8fe",
+      "start_seconds": 1925,
+      "end_seconds": 2112,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "スイートマジック",
+      "title_canonical": "スイートマジック",
+      "original_artist": "Junky",
+      "singers": [
+        "角巻わため"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_d9fa752763",
+      "start_seconds": 2512,
+      "end_seconds": 2710,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "SHANTI",
+      "title_canonical": "SHANTI",
+      "original_artist": "wotaku",
+      "singers": [
+        "角巻わため"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_91eaf64c05",
+      "start_seconds": 2891,
+      "end_seconds": 3073,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "パンダヒーロー",
+      "title_canonical": "パンダヒーロー",
+      "original_artist": "ハチ",
+      "singers": [
+        "角巻わため"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_a60f25e5e5",
+      "start_seconds": 3280,
+      "end_seconds": 3452,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Bling-Bang-Bang-Born",
+      "title_canonical": "Bling-Bang-Bang-Born",
+      "original_artist": "Creepy Nuts",
+      "singers": [
+        "角巻わため"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_78f1a18a54",
+      "start_seconds": 3830,
+      "end_seconds": 4023,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "だってアタシのヒーロー。",
+      "title_canonical": "だってアタシのヒーロー。",
+      "original_artist": "LiSA",
+      "singers": [
+        "角巻わため"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_ddc6c3b655",
+      "start_seconds": 4355,
+      "end_seconds": 4610,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Zombies are standing out",
+      "title_canonical": "Zombies are standing out",
+      "original_artist": "ポルノグラフィティ",
+      "singers": [
+        "角巻わため"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_77179301cf",
+      "start_seconds": 5226,
+      "end_seconds": 5532,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ETERNAL BLAZE",
+      "title_canonical": "ETERNAL BLAZE",
+      "original_artist": "水樹奈々",
+      "singers": [
+        "角巻わため"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_637e72c3eb",
+      "start_seconds": 6646,
+      "end_seconds": 6795,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "KING",
+      "title_canonical": "KING",
+      "original_artist": "Kanaria",
+      "singers": [
+        "角巻わため"
+      ],
+      "version_note": "アンコール",
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_15a6c4d656",
+      "start_seconds": 7041,
+      "end_seconds": 7280,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ししわたクッキング feat. 獅白ぼたん",
+      "title_canonical": "ししわたクッキング feat. 獅白ぼたん",
+      "original_artist": "角巻わため",
+      "singers": [
+        "角巻わため"
+      ],
+      "version_note": "アンコール",
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_6d28e4bbae",
+      "start_seconds": 7420,
+      "end_seconds": 7747,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "SKILL",
+      "title_canonical": "SKILL",
+      "original_artist": "JAM Project",
+      "singers": [
+        "角巻わため"
+      ],
+      "version_note": "アンコール",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 208,
+      "end_seconds": 714,
+      "title_zh_tw": "萬聖節歌回開場雜談",
+      "summary_zh_tw": "角卷綿芽在開場曲後向觀眾打招呼，介紹本次萬聖節主題歌回。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 5532,
+      "end_seconds": 6646,
+      "title_zh_tw": "本篇結束與安可前雜談",
+      "summary_zh_tw": "唱完〈ETERNAL BLAZE〉後與觀眾聊萬聖節氣氛並回應安可呼聲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 8217,
+      "end_seconds": 22077,
+      "title_zh_tw": "超級留言感謝與雜談",
+      "summary_zh_tw": "安可結束後進入長時間的超級留言感謝與觀眾互動環節。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w3-b010",
+  "source_generated_at": "2026-12-14T04:03:00Z"
+}

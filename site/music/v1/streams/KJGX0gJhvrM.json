@@ -1,0 +1,278 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "KJGX0gJhvrM",
+  "channel_id": "UCvzGlP9oQwU--Y0r9id_jnA",
+  "channel_name": "Oozora Subaru",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【#大空スバル6周年LIVE】大空スバル 6th 記念LIVE 星灯【ホロライブ/大空スバル】",
+  "published_at": "2025-03-02T13:12:25Z",
+  "duration_seconds": 3611,
+  "category": "music_live",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "Oozora Subaru",
+    "Aki Rosenthal",
+    "Inugami Korone",
+    "Tokoyami Towa",
+    "Shishiro Botan",
+    "Nekomata Okayu",
+    "Tsunomaki Watame",
+    "Ookami Mio",
+    "Sakura Miko"
+  ],
+  "stream_summary_zh_tw": "本場為大空昴活動六週年紀念 3D LIVE《星灯》，邀請 8 位 hololive 成員擔任來賓，全場共演出 12 首曲目。上半場帶來熱血合唱與原創曲改編演出，中段換裝後連續獻唱四首偶像風格獨唱曲，壓軸公開首張個人專輯《Pleiades》與六週年周邊資訊，並首度披露〈星灯〉與〈星駆ける空へ〉兩首新原創曲。",
+  "track_count": 12,
+  "playable_track_count": 12,
+  "talk_chapter_count": 5,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_18388f429a",
+      "start_seconds": 251,
+      "end_seconds": 420,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Omoi - 君が飛び降りるのならば",
+      "title_canonical": "君が飛び降りるのならば",
+      "original_artist": "Omoi",
+      "singers": [
+        "Oozora Subaru"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_bdc1cb6def",
+      "start_seconds": 422,
+      "end_seconds": 612,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "YOASOBI - UNDEAD",
+      "title_canonical": "UNDEAD",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Oozora Subaru"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_77850f5abf",
+      "start_seconds": 679,
+      "end_seconds": 915,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "篠原涼子 - 恋しさと せつなさと 心強さと",
+      "title_canonical": "恋しさと せつなさと 心強さと",
+      "original_artist": "篠原涼子 with t.komuro",
+      "singers": [
+        "Oozora Subaru",
+        "Aki Rosenthal",
+        "Inugami Korone",
+        "Tokoyami Towa",
+        "Shishiro Botan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_e536dca59b",
+      "start_seconds": 937,
+      "end_seconds": 1078,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "大空スバル - ホットダック！",
+      "title_canonical": "ホットダック！",
+      "original_artist": "大空スバル",
+      "singers": [
+        "Oozora Subaru",
+        "Nekomata Okayu",
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_19e017c076",
+      "start_seconds": 1080,
+      "end_seconds": 1518,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "湘南乃風 - 睡蓮花",
+      "title_canonical": "睡蓮花",
+      "original_artist": "湘南乃風",
+      "singers": [
+        "Oozora Subaru",
+        "Ookami Mio",
+        "Sakura Miko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_7338fe6e8d",
+      "start_seconds": 1699,
+      "end_seconds": 1950,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "坂本真綾 - CLEAR",
+      "title_canonical": "CLEAR",
+      "original_artist": "坂本真綾",
+      "singers": [
+        "Oozora Subaru"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_b985ff59d0",
+      "start_seconds": 1954,
+      "end_seconds": 2225,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "B小町 - POP IN 2",
+      "title_canonical": "POP IN 2",
+      "original_artist": "B小町",
+      "singers": [
+        "Oozora Subaru"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_bc395ab721",
+      "start_seconds": 2228,
+      "end_seconds": 2397,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "DECO*27 - ラビットホール",
+      "title_canonical": "ラビットホール",
+      "original_artist": "DECO*27",
+      "singers": [
+        "Oozora Subaru"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_dde40de9f3",
+      "start_seconds": 2399,
+      "end_seconds": 2633,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "SCANDAL - 瞬間センチメンタル",
+      "title_canonical": "瞬間センチメンタル",
+      "original_artist": "SCANDAL",
+      "singers": [
+        "Oozora Subaru"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_be8a0957eb",
+      "start_seconds": 2867,
+      "end_seconds": 3065,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "キタニタツヤ - 青のすみか",
+      "title_canonical": "青のすみか",
+      "original_artist": "キタニタツヤ",
+      "singers": [
+        "Oozora Subaru"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_72ed4a9212",
+      "start_seconds": 3067,
+      "end_seconds": 3305,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "大空スバル - 星灯",
+      "title_canonical": "星灯",
+      "original_artist": "大空スバル",
+      "singers": [
+        "Oozora Subaru"
+      ],
+      "version_note": "新オリジナル曲",
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_b661d96fc1",
+      "start_seconds": 3312,
+      "end_seconds": 3535,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "大空スバル - 星駆ける空へ",
+      "title_canonical": "星駆ける空へ",
+      "original_artist": "大空スバル",
+      "singers": [
+        "Oozora Subaru"
+      ],
+      "version_note": "新オリジナル曲",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 250,
+      "title_zh_tw": "開場倒數與六週年紀念片頭",
+      "summary_zh_tw": "播放六週年紀念 LIVE《星灯》開場倒數與特別製作的片頭動畫，揭開演出序幕。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 612,
+      "end_seconds": 678,
+      "title_zh_tw": "開場問候與應援標籤介紹",
+      "summary_zh_tw": "唱完前兩首後向觀眾熱情打招呼，介紹本次直播的社群應援標籤，並預告下一首將演唱喜愛的遊戲《快打旋風》相關曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1518,
+      "end_seconds": 1698,
+      "title_zh_tw": "來賓合唱回顧、舞台介紹與泳裝截圖時間",
+      "summary_zh_tw": "回顧與 8 位來賓合唱的曲目與背後趣事，介紹舞台超大螢幕與晴空背景設計，接著開放泳裝造型截圖時間並換裝準備進入獨唱段落。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 2633,
+      "end_seconds": 2866,
+      "title_zh_tw": "獨唱段落回顧、六週年周邊與首張專輯告知",
+      "summary_zh_tw": "回顧四首連續獨唱曲目，詳細介紹活動六週年紀念周邊與全套特典，並宣布發行首張個人專輯《Pleiades》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 3536,
+      "end_seconds": 3610,
+      "title_zh_tw": "片尾工作人員表與謝幕",
+      "summary_zh_tw": "演唱完兩首新原創曲後播放特別製作的片尾動畫與工作人員名單，圓滿結束六週年紀念 LIVE。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w2-b027",
+  "source_generated_at": "2026-12-14T03:52:00Z"
+}

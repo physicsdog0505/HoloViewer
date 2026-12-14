@@ -1,0 +1,206 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "rKJ6ZP168P4",
+  "channel_id": "UC0TXe_LYZ4scaW2XMyi5_kw",
+  "channel_name": "AZKi",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】J-POP・アニソン・キャラソン！好きな曲を歌う！Singing Stream【ホロライブ / AZKi】",
+  "published_at": "2024-12-14T15:23:53Z",
+  "duration_seconds": 7770,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "AZKi"
+  ],
+  "stream_summary_zh_tw": "AZKi 的冬季／雪景主題歌回，精選多首帶有冬日與雪景意象的動畫歌曲與經典抒情曲（包含〈雪、無音、窓辺にて。〉、〈雪の華〉等），演唱完 10 首後進行約 50 分鐘的 Super Chat 讀回。",
+  "track_count": 10,
+  "playable_track_count": 10,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_c6e144823b",
+      "start_seconds": 471,
+      "end_seconds": 680,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ヒカリ",
+      "title_canonical": "ヒカリ",
+      "original_artist": "堀江由衣",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_6dbeb0d032",
+      "start_seconds": 830,
+      "end_seconds": 1203,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "少年よ我に帰れ",
+      "title_canonical": "少年よ我に帰れ",
+      "original_artist": "やくしまるえつこメトロオーケストラ",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_93ecac8b42",
+      "start_seconds": 1367,
+      "end_seconds": 1632,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ふゆびより",
+      "title_canonical": "ふゆびより",
+      "original_artist": "佐々木恵梨",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_2f5d406455",
+      "start_seconds": 1741,
+      "end_seconds": 1990,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "雪、無音、窓辺にて。",
+      "title_canonical": "雪、無音、窓辺にて。",
+      "original_artist": "長門有希(茅原実里)",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_bc0c1da359",
+      "start_seconds": 2163,
+      "end_seconds": 2380,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Luna say maybe",
+      "title_canonical": "Luna say maybe",
+      "original_artist": "初星学園 / 月村手毬",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_ec0387cf00",
+      "start_seconds": 2557,
+      "end_seconds": 2780,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "悪魔の子",
+      "title_canonical": "悪魔の子",
+      "original_artist": "ヒグチアイ",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_6784056f30",
+      "start_seconds": 2945,
+      "end_seconds": 3248,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "君の神話〜アクエリオン第二章",
+      "title_canonical": "君の神話〜アクエリオン第二章",
+      "original_artist": "AKINO with bless4",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_5044db7a20",
+      "start_seconds": 3427,
+      "end_seconds": 3730,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Ghost of a smile",
+      "title_canonical": "Ghost of a smile",
+      "original_artist": "EGOIST",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_cb0aa2400b",
+      "start_seconds": 3940,
+      "end_seconds": 4181,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "たった1つの想い",
+      "title_canonical": "たった1つの想い",
+      "original_artist": "KOKIA",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_02253d9119",
+      "start_seconds": 4285,
+      "end_seconds": 4583,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "雪の華",
+      "title_canonical": "雪の華",
+      "original_artist": "中島美嘉",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": null,
+      "title_zh_tw": "開場問候與冬日歌單介紹",
+      "summary_zh_tw": "與開拓者們打招呼，說明本次冬季主題選曲方向。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 0,
+      "end_seconds": null,
+      "title_zh_tw": "Super Chat 感謝讀回與收尾",
+      "summary_zh_tw": "演唱完 10 首歌曲後，進行約 50 分鐘的 Super Chat 感謝讀回與雜談。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w3-b003",
+  "source_generated_at": "2026-12-14T02:35:00Z"
+}

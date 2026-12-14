@@ -1,0 +1,323 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "Hd7jLinwSwg",
+  "channel_id": "UCt9H_RpQzhxzlyBxFqrdHqA",
+  "channel_name": "Fuwawa Abyssgard / Mococo Abyssgard",
+  "group": "EN",
+  "member_status": "active",
+  "title": "【ADVENT KARAOKE OFF-COLLAB】just jammin' to our 1st anniversary 🐾 #holoAdvent【ANNOUNCEMENT】",
+  "published_at": "2024-07-26T02:56:03Z",
+  "duration_seconds": 6852,
+  "category": "collab_karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "partial_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "FUWAMOCO",
+    "Shiori Novella",
+    "Koseki Bijou",
+    "Nerissa Ravencroft"
+  ],
+  "stream_summary_zh_tw": "hololive English -Advent- 全員首次線下連動慶祝一週年歌回，已確認收錄 14 首動畫、Vocaloid 與原創曲，另有 1 首曲目未確認。",
+  "track_count": 14,
+  "playable_track_count": 14,
+  "talk_chapter_count": 3,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_be9132c6fa",
+      "start_seconds": 580,
+      "end_seconds": 836,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "残酷な天使のテーゼ",
+      "title_canonical": "残酷な天使のテーゼ",
+      "original_artist": "高橋洋子",
+      "singers": [
+        "FUWAMOCO",
+        "Shiori Novella",
+        "Koseki Bijou",
+        "Nerissa Ravencroft"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_a60f25e5e5",
+      "start_seconds": 1008,
+      "end_seconds": 1162,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Bling-Bang-Bang-Born",
+      "title_canonical": "Bling-Bang-Bang-Born",
+      "original_artist": "Creepy Nuts",
+      "singers": [
+        "FUWAMOCO",
+        "Shiori Novella",
+        "Koseki Bijou",
+        "Nerissa Ravencroft"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_df6422225b",
+      "start_seconds": 1333,
+      "end_seconds": 1539,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "unravel",
+      "title_canonical": "unravel",
+      "original_artist": "TK from 凛として時雨",
+      "singers": [
+        "FUWAMOCO",
+        "Shiori Novella",
+        "Koseki Bijou",
+        "Nerissa Ravencroft"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_f59aff16ae",
+      "start_seconds": 1737,
+      "end_seconds": 1946,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "PONPONPON",
+      "title_canonical": "PONPONPON",
+      "original_artist": "きゃりーぱみゅぱみゅ",
+      "singers": [
+        "FUWAMOCO",
+        "Shiori Novella",
+        "Koseki Bijou",
+        "Nerissa Ravencroft"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_678b1d4702",
+      "start_seconds": 2126,
+      "end_seconds": 2394,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "RIDE ON TIME",
+      "title_canonical": "RIDE ON TIME",
+      "original_artist": "山下達郎",
+      "singers": [
+        "FUWAMOCO",
+        "Shiori Novella",
+        "Koseki Bijou",
+        "Nerissa Ravencroft"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_0b407a6c74",
+      "start_seconds": 2550,
+      "end_seconds": 2806,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ワールドイズマイン",
+      "title_canonical": "ワールドイズマイン",
+      "original_artist": "supercell feat. 初音ミク",
+      "singers": [
+        "FUWAMOCO",
+        "Shiori Novella",
+        "Koseki Bijou",
+        "Nerissa Ravencroft"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_a3bffa7d2a",
+      "start_seconds": 2989,
+      "end_seconds": 3241,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "コネクト",
+      "title_canonical": "コネクト",
+      "original_artist": "ClariS",
+      "singers": [
+        "FUWAMOCO",
+        "Shiori Novella",
+        "Koseki Bijou",
+        "Nerissa Ravencroft"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_23780c5971",
+      "start_seconds": 3325,
+      "end_seconds": 3592,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "炉心融解",
+      "title_canonical": "炉心融解",
+      "original_artist": "iroha(sasaki) feat. 鏡音リン",
+      "singers": [
+        "FUWAMOCO",
+        "Shiori Novella",
+        "Koseki Bijou",
+        "Nerissa Ravencroft"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_7ad6384a43",
+      "start_seconds": 3774,
+      "end_seconds": 3966,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "バラライカ",
+      "title_canonical": "バラライカ",
+      "original_artist": "月島きらり starring 久住小春",
+      "singers": [
+        "FUWAMOCO",
+        "Shiori Novella",
+        "Koseki Bijou",
+        "Nerissa Ravencroft"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_ba4d6d9abd",
+      "start_seconds": 4104,
+      "end_seconds": 4370,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "素敵だね",
+      "title_canonical": "素敵だね",
+      "original_artist": "RIKKI",
+      "singers": [
+        "FUWAMOCO",
+        "Shiori Novella",
+        "Koseki Bijou",
+        "Nerissa Ravencroft"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_fc78061842",
+      "start_seconds": 4553,
+      "end_seconds": 4820,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "恋愛サーキュレーション",
+      "title_canonical": "恋愛サーキュレーション",
+      "original_artist": "千石撫子",
+      "singers": [
+        "FUWAMOCO",
+        "Shiori Novella",
+        "Koseki Bijou",
+        "Nerissa Ravencroft"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_bcd481d6c0",
+      "start_seconds": 4943,
+      "end_seconds": 5210,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Stellar Stellar",
+      "title_canonical": "Stellar Stellar",
+      "original_artist": "星街すいせい",
+      "singers": [
+        "FUWAMOCO",
+        "Shiori Novella",
+        "Koseki Bijou",
+        "Nerissa Ravencroft"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_3ab5b8ed19",
+      "start_seconds": 5750,
+      "end_seconds": 6063,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Sticking Out Your Gyatt for Nerizzler",
+      "title_canonical": "Biboo Tax",
+      "original_artist": "Koseki Bijou",
+      "singers": [
+        "FUWAMOCO",
+        "Shiori Novella",
+        "Koseki Bijou",
+        "Nerissa Ravencroft"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_37e2eacd09",
+      "start_seconds": 6350,
+      "end_seconds": 6572,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Rebellion",
+      "title_canonical": "Rebellion",
+      "original_artist": "hololive English -Advent-",
+      "singers": [
+        "FUWAMOCO",
+        "Shiori Novella",
+        "Koseki Bijou",
+        "Nerissa Ravencroft"
+      ],
+      "version_note": "安可曲",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 580,
+      "title_zh_tw": "",
+      "summary_zh_tw": "",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 6160,
+      "end_seconds": 6350,
+      "title_zh_tw": "",
+      "summary_zh_tw": "",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 6572,
+      "end_seconds": 6852,
+      "title_zh_tw": "",
+      "summary_zh_tw": "",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w3-b013",
+  "source_generated_at": "2026-12-14T04:40:00Z"
+}

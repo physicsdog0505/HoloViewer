@@ -1,0 +1,294 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "Jv4Qwft6RMg",
+  "channel_id": "UCp-5t9SrOQwXMU7iIjQfARg",
+  "channel_name": "Ookami Mio",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【懐メロ歌枠】懐かしい歌をうたう時間【ホロライブ/大神ミオ】",
+  "published_at": "2024-12-22T15:03:39Z",
+  "duration_seconds": 6891,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Ookami Mio"
+  ],
+  "stream_summary_zh_tw": "大神澪帶來的懷舊金曲歌回，從〈TOMORROW〉、〈ゲレンデがとけるほど恋したい〉、〈出逢った頃のように〉一路唱到〈CAN YOU CELEBRATE?〉、〈PRIDE〉、〈月光〉、〈長い間〉、〈HOWEVER〉與〈I'm proud〉等 1990 至 2000 年代經典日語流行與動畫名曲，最後以〈M〉溫柔收尾，共計 14 首曲目。",
+  "track_count": 14,
+  "playable_track_count": 14,
+  "talk_chapter_count": 5,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_a9ecb610d5",
+      "start_seconds": 371,
+      "end_seconds": 628,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "TOMORROW",
+      "title_canonical": "TOMORROW",
+      "original_artist": "岡本真夜",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_db77a791f5",
+      "start_seconds": 862,
+      "end_seconds": 1137,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ゲレンデがとけるほど恋したい",
+      "title_canonical": "ゲレンデがとけるほど恋したい",
+      "original_artist": "広瀬香美",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_b59137bc48",
+      "start_seconds": 1325,
+      "end_seconds": 1584,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "出逢った頃のように",
+      "title_canonical": "出逢った頃のように",
+      "original_artist": "Every Little Thing",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_77179301cf",
+      "start_seconds": 1744,
+      "end_seconds": 2032,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ETERNAL BLAZE",
+      "title_canonical": "ETERNAL BLAZE",
+      "original_artist": "水樹奈々",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_f4738cae21",
+      "start_seconds": 2276,
+      "end_seconds": 2570,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "CAN YOU CELEBRATE?",
+      "title_canonical": "CAN YOU CELEBRATE?",
+      "original_artist": "安室奈美恵",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_89055a38ba",
+      "start_seconds": 2793,
+      "end_seconds": 3115,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "PRIDE",
+      "title_canonical": "PRIDE",
+      "original_artist": "今井美樹",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_6f50273864",
+      "start_seconds": 3219,
+      "end_seconds": 3524,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "粉雪",
+      "title_canonical": "粉雪",
+      "original_artist": "レミオロメン",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_73a1b8439f",
+      "start_seconds": 3742,
+      "end_seconds": 3960,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "そばかす",
+      "title_canonical": "そばかす",
+      "original_artist": "JUDY AND MARY",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_b4bd49aa02",
+      "start_seconds": 4100,
+      "end_seconds": 4374,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "月光",
+      "title_canonical": "月光",
+      "original_artist": "鬼束ちひろ",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_69839cf2f0",
+      "start_seconds": 4580,
+      "end_seconds": 4823,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "長い間",
+      "title_canonical": "長い間",
+      "original_artist": "Kiroro",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_ac8d44b9fd",
+      "start_seconds": 4991,
+      "end_seconds": 5319,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "HOWEVER",
+      "title_canonical": "HOWEVER",
+      "original_artist": "GLAY",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_a9042baf52",
+      "start_seconds": 5552,
+      "end_seconds": 5812,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "I'm proud",
+      "title_canonical": "I'm proud",
+      "original_artist": "華原朋美",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_2fbbf3336f",
+      "start_seconds": 5980,
+      "end_seconds": 6190,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "深い森",
+      "title_canonical": "深い森",
+      "original_artist": "Do As Infinity",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_d32b2a79f0",
+      "start_seconds": 6393,
+      "end_seconds": 6648,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "M",
+      "title_canonical": "M",
+      "original_artist": "PRINCESS PRINCESS",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": null,
+      "title_zh_tw": "開場問候與懷舊歌回介紹",
+      "summary_zh_tw": "大神澪展示充滿聖誕燈飾感的髮型與服裝，說明今天將帶來一系列懷舊經典歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 0,
+      "end_seconds": null,
+      "title_zh_tw": "開嗓趣談與曲間互動",
+      "summary_zh_tw": "笑談開播前邊看 M-1 邊喝薑汁蜂蜜水潤喉的趣事，接著帶來冬季名曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 0,
+      "end_seconds": null,
+      "title_zh_tw": "中段金曲分享與音高調整",
+      "summary_zh_tw": "聊聊 2000 年前後 J-POP 全盛時期的經典魅力，並介紹布袋寅泰創作的〈PRIDE〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 0,
+      "end_seconds": null,
+      "title_zh_tw": "冷氣插曲與後半段歌單",
+      "summary_zh_tw": "因唱歌太熱起身找遙控器開冷氣，與觀眾輕鬆閒聊後繼續抒情曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 0,
+      "end_seconds": null,
+      "title_zh_tw": "謝幕與聖誕接力預告",
+      "summary_zh_tw": "回憶兒時與奶奶去卡拉 OK 練唱〈M〉的往事，並預告 12 月 25 日聖誕歌枠接力與火鍋派對行程。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w3-b003",
+  "source_generated_at": "2026-12-14T02:50:00Z"
+}

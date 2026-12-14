@@ -1,0 +1,230 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "fkYoBDdEZqU",
+  "channel_id": "UCKMWFR6lAstLa7Vbf5dH7ig",
+  "channel_name": "Rindo Chihaya",
+  "group": "DEV_IS",
+  "member_status": "active",
+  "title": "【歌枠/KARAOKE】久しぶりに歌うだよ～～！【 #輪堂千速 / #hololivedev_is  #FLOWGLOW 】",
+  "published_at": "2025-02-28T11:55:41Z",
+  "duration_seconds": 4725,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "Rindo Chihaya"
+  ],
+  "stream_summary_zh_tw": "本場為輪堂千速久違的個人練習兼歌回直播，使用 JOYSOUND 伴奏系統演唱共 8 首歌曲，曲目包含 Vocaloid 熱門曲、動畫經典主題曲與抒情作品。開場雖因系統靜音設定延誤約十多分鐘，後續仍順利完成演唱，並於尾聲展開約 15 分鐘的輕鬆雜談，分享騎車摔車與團員互動趣事。",
+  "track_count": 8,
+  "playable_track_count": 8,
+  "talk_chapter_count": 9,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_f05b9098d7",
+      "start_seconds": 770,
+      "end_seconds": 960,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "心予報",
+      "title_canonical": "心予報",
+      "original_artist": "Eve",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_6c213073fa",
+      "start_seconds": 1073,
+      "end_seconds": 1233,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "マーシャル・マキシマイザー",
+      "title_canonical": "マーシャル・マキシマイザー",
+      "original_artist": "柊マグネタイト",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_e61f4b548b",
+      "start_seconds": 1345,
+      "end_seconds": 1600,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "海色",
+      "title_canonical": "海色",
+      "original_artist": "AKINO from bless4",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_b8d1bac5b9",
+      "start_seconds": 1831,
+      "end_seconds": 2085,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Butter-Fly",
+      "title_canonical": "Butter-Fly",
+      "original_artist": "和田光司",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_ad5e7b4ceb",
+      "start_seconds": 2268,
+      "end_seconds": 2465,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "カサブタ",
+      "title_canonical": "カサブタ",
+      "original_artist": "千綿偉功",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_67f8c7e0b6",
+      "start_seconds": 2519,
+      "end_seconds": 2838,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "鱗",
+      "title_canonical": "鱗",
+      "original_artist": "秦基博",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_823fea2c63",
+      "start_seconds": 3051,
+      "end_seconds": 3321,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Pray",
+      "title_canonical": "Pray",
+      "original_artist": "Tommy heavenly6",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_de0e04a12e",
+      "start_seconds": 3609,
+      "end_seconds": 3814,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ねむるまち",
+      "title_canonical": "ねむるまち",
+      "original_artist": "くじら",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 770,
+      "title_zh_tw": "開場連線測試與靜音烏龍",
+      "summary_zh_tw": "開場先遇到網路轉圈與伴奏無聲問題，排查十多分鐘後發現是電腦靜音設定所致，隨後正式進入歌回。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 960,
+      "end_seconds": 1073,
+      "title_zh_tw": "關閉評分系統與縮圖曲目預告",
+      "summary_zh_tw": "看到第一首拿到 83 分後笑著關閉評分功能，並預告演唱很符合本日縮圖氛圍的〈マーシャル・マキシマイザー〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1233,
+      "end_seconds": 1345,
+      "title_zh_tw": "久違開唱感想與點歌選曲",
+      "summary_zh_tw": "表示自己約兩週沒練唱、嗓子還在暖機，感謝觀眾支持後進入點歌率很高的〈海色〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1600,
+      "end_seconds": 1831,
+      "title_zh_tw": "更換監聽耳機與選唱〈Butter-Fly〉",
+      "summary_zh_tw": "因開放式耳機讓自己聽到的音量過大而換成錄音用封閉式耳機，調整完畢後演唱〈Butter-Fly〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 2085,
+      "end_seconds": 2268,
+      "title_zh_tw": "畫面歌詞顯示與選曲筆記閒聊",
+      "summary_zh_tw": "確認畫面顯示歌詞的設定並翻找想唱的歌曲清單，最後決定挑戰〈カサブタ〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 2465,
+      "end_seconds": 2519,
+      "title_zh_tw": "〈カサブタ〉唱後感想與銜接",
+      "summary_zh_tw": "自嘲唱出了充滿「原創感」的版本，接著挑選秦基博的〈鱗〉繼續演唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 2838,
+      "end_seconds": 3051,
+      "title_zh_tw": "吉他練習近況與《銀魂》選曲",
+      "summary_zh_tw": "分享正在練習吉他的近況以及想唱鋼彈曲目的心情，隨後選唱《銀魂》經典片頭曲〈Pray〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 3321,
+      "end_seconds": 3609,
+      "title_zh_tw": "談川瀨智子雙重名義與壓軸曲",
+      "summary_zh_tw": "熱情介紹 Tommy february6 與 Tommy heavenly6 的風格差異，並選唱 Suisei 曾點播的〈ねむるまち〉作為壓軸。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 3814,
+      "end_seconds": 4705,
+      "title_zh_tw": "歌回後長篇雜談與晚間預告",
+      "summary_zh_tw": "唱完後與觀眾輕鬆聊天近十五分鐘，分享按摩痠痛、昨晚騎腳踏車跌倒經過、與虎金妃笑虎的日常互動，並提醒二月會員桌布下載與預告晚間 Minecraft 直播。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w2-b027",
+  "source_generated_at": "2026-12-14T03:54:00Z"
+}

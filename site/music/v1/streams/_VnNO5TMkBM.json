@@ -1,0 +1,211 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "_VnNO5TMkBM",
+  "channel_id": "UC0TXe_LYZ4scaW2XMyi5_kw",
+  "channel_name": "AZKi",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】#あくあずふわもこ 歌枠コラボ！SINGING STREAM【ホロライブ / AZKi / 湊あくあ / FUWAMOCO】",
+  "published_at": "2024-08-13T13:24:16Z",
+  "duration_seconds": 4691,
+  "category": "collab_karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "AZKi",
+    "湊あくあ",
+    "FUWAMOCO"
+  ],
+  "stream_summary_zh_tw": "AZKi、湊阿庫婭與 FUWAMOCO 四人連動歌回，前半帶來懷舊網路老人會名曲，後半獻唱感動人心的卒業送別曲與 hololive 歌曲。",
+  "track_count": 10,
+  "playable_track_count": 10,
+  "talk_chapter_count": 0,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_4791275b9f",
+      "start_seconds": 440,
+      "end_seconds": 760,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "レッツゴー！陰陽師",
+      "title_canonical": "レッツゴー！陰陽師",
+      "original_artist": "矢部野彦麿&琴姫 With 坊主ダンサーズ",
+      "singers": [
+        "AZKi",
+        "湊あくあ",
+        "FUWAMOCO"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_3988f2361b",
+      "start_seconds": 840,
+      "end_seconds": 1114,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "God knows...",
+      "title_canonical": "God knows...",
+      "original_artist": "涼宮ハルヒ (CV: 平野綾)",
+      "singers": [
+        "AZKi",
+        "湊あくあ",
+        "FUWAMOCO"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_1a8b0c051b",
+      "start_seconds": 1183,
+      "end_seconds": 1391,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ハレ晴レユカイ",
+      "title_canonical": "ハレ晴レユカイ",
+      "original_artist": "平野綾・茅原実里・後藤邑子",
+      "singers": [
+        "AZKi",
+        "湊あくあ",
+        "FUWAMOCO"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_7ad6384a43",
+      "start_seconds": 1495,
+      "end_seconds": 1702,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "バラライカ",
+      "title_canonical": "バラライカ",
+      "original_artist": "月島きらり starring 久住小春",
+      "singers": [
+        "AZKi",
+        "湊あくあ",
+        "FUWAMOCO"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_5a3efa7267",
+      "start_seconds": 1840,
+      "end_seconds": 2100,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "恋愛サーキュレーション",
+      "title_canonical": "恋愛サーキュレーション",
+      "original_artist": "千石撫子 (CV: 花澤香菜)",
+      "singers": [
+        "AZKi",
+        "湊あくあ",
+        "FUWAMOCO"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_61943005f8",
+      "start_seconds": 2264,
+      "end_seconds": 2569,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "secret base ～君がくれたもの～",
+      "title_canonical": "secret base ～君がくれたもの～",
+      "original_artist": "ZONE",
+      "singers": [
+        "AZKi",
+        "湊あくあ",
+        "FUWAMOCO"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_913e7fd013",
+      "start_seconds": 2680,
+      "end_seconds": 2914,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "フェイク・フェイク・フェイク",
+      "title_canonical": "フェイク・フェイク・フェイク",
+      "original_artist": "AZKi",
+      "singers": [
+        "AZKi",
+        "湊あくあ",
+        "FUWAMOCO"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_55e5456aba",
+      "start_seconds": 3000,
+      "end_seconds": 3290,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "キラメキライダー☆",
+      "title_canonical": "キラメキライダー☆",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "AZKi",
+        "湊あくあ",
+        "FUWAMOCO"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_323b29adff",
+      "start_seconds": 3684,
+      "end_seconds": 3924,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "海想列車",
+      "title_canonical": "海想列車",
+      "original_artist": "湊あくあ",
+      "singers": [
+        "AZKi",
+        "湊あくあ",
+        "FUWAMOCO"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_4791275b9f",
+      "start_seconds": 4260,
+      "end_seconds": 4580,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "レッツゴー！陰陽師",
+      "title_canonical": "レッツゴー！陰陽師",
+      "original_artist": "矢部野彦麿&琴姫 With 坊主ダンサーズ",
+      "singers": [
+        "AZKi",
+        "湊あくあ",
+        "FUWAMOCO"
+      ],
+      "version_note": "encore",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [],
+  "clips": [],
+  "source_batch_id": "w3-b012",
+  "source_generated_at": "2026-12-14T04:29:00Z"
+}

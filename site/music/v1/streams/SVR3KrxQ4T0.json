@@ -1,0 +1,246 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "SVR3KrxQ4T0",
+  "channel_id": "UCKMWFR6lAstLa7Vbf5dH7ig",
+  "channel_name": "Rindo Chihaya",
+  "group": "DEV_IS",
+  "member_status": "active",
+  "title": "【歌枠/KARAOKE】告知アリ～～～！！一週間お疲れ様だよ～！【 #輪堂千速 / #hololivedev_is  #FLOWGLOW 】",
+  "published_at": "2025-03-21T10:05:58Z",
+  "duration_seconds": 3283,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "Rindo Chihaya"
+  ],
+  "stream_summary_zh_tw": "本場為輪堂千速於週五傍晚舉辦的快節奏歌回，共演唱九首以 Vocaloid 與日系搖滾為主的曲目。直播中段正式公布睽違三個月的新翻唱曲《ロキ》首播消息並開設待機室，同時感謝觀眾使用新實裝的會員螢光棒表情符號，最後預告將直播導流至首播室與大家一同觀看。",
+  "track_count": 9,
+  "playable_track_count": 9,
+  "talk_chapter_count": 9,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_fbb69f85a0",
+      "start_seconds": 88,
+      "end_seconds": 287,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ブリキノダンス (Buriki no Dance)",
+      "title_canonical": "ブリキノダンス",
+      "original_artist": "日向電工",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_5ee906380a",
+      "start_seconds": 579,
+      "end_seconds": 767,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "メーベル (Mabel)",
+      "title_canonical": "メーベル",
+      "original_artist": "バルーン",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_594d2bd39d",
+      "start_seconds": 776,
+      "end_seconds": 992,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "雨とペトラ (Ame to Petra)",
+      "title_canonical": "雨とペトラ",
+      "original_artist": "バルーン",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_bdb775785d",
+      "start_seconds": 1135,
+      "end_seconds": 1325,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Phony",
+      "title_canonical": "フォニイ",
+      "original_artist": "ツミキ",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_106453ebf8",
+      "start_seconds": 1444,
+      "end_seconds": 1652,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ロストワンの号哭 (Lost One no Goukoku)",
+      "title_canonical": "ロストワンの号哭",
+      "original_artist": "Neru",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_122314cfee",
+      "start_seconds": 1718,
+      "end_seconds": 1943,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "絶え間なく藍色 (Taemanaku Aiiro)",
+      "title_canonical": "絶え間なく藍色",
+      "original_artist": "獅子志司",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_8a9b3a1de0",
+      "start_seconds": 2280,
+      "end_seconds": 2545,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "栞 (Shiori) - CreepHyp",
+      "title_canonical": "栞",
+      "original_artist": "クリープハイプ",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_7c72d765e9",
+      "start_seconds": 2726,
+      "end_seconds": 2960,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ツャルル (Flower) - 須田景凪 バルーン",
+      "title_canonical": "シャルル",
+      "original_artist": "バルーン",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_3120af7c72",
+      "start_seconds": 3017,
+      "end_seconds": 3200,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "アスノヨゾラ哨戒班 (Asu no Yozora Shoukaihan)",
+      "title_canonical": "アスノヨゾラ哨戒班",
+      "original_artist": "Orangestar",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 88,
+      "title_zh_tw": "開場預告與準備",
+      "summary_zh_tw": "開場向觀眾預告本場歌回有消息要公布，因時間較短便迅速進入第一首歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 287,
+      "end_seconds": 579,
+      "title_zh_tw": "自我介紹、新會員螢光棒介紹與預告告知",
+      "summary_zh_tw": "自我介紹後感謝觀眾使用全新實裝的會員螢光棒表情符號（改編自粉絲創作），提醒非會員可使用板手表情符號，並預告約三十分鐘後將公布消息且本場預計在七點前結束。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 992,
+      "end_seconds": 1135,
+      "title_zh_tw": "加速演唱節奏與新房間收音調整",
+      "summary_zh_tw": "表示今天為了趕進度以比平常更快的節奏連唱，並向觀眾確認麥克風是否有爆音，提到搬到新房間後比以前更能放開聲音演唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1325,
+      "end_seconds": 1444,
+      "title_zh_tw": "挑選下一首 Vocaloid 曲目",
+      "summary_zh_tw": "感嘆《Phony》難度頗高且令人懷念，接著邊翻找曲庫邊思考下一首 Vocaloid 歌曲，最後決定演唱昨天才剛哼過的曲子。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 1652,
+      "end_seconds": 1718,
+      "title_zh_tw": "挑戰原調高音感想與週五氣氛",
+      "summary_zh_tw": "唱完後直呼《ロストワンの号哭》副歌原調高得驚人，調整氣息後決定趁著週五夜晚繼續保持高昂節奏。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 1943,
+      "end_seconds": 2280,
+      "title_zh_tw": "重大告知：翻唱曲《ロキ》首播預告",
+      "summary_zh_tw": "正式公布睽違三個月的新翻唱曲《ロキ》將於 18:55（日本時間）首播，分享帶有成員彩蛋的插圖並開設待機室，預告結束後將直接導流帶大家一起觀看首播，隨後切換話題準備演唱畢業季風格曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 2545,
+      "end_seconds": 2726,
+      "title_zh_tw": "畢業季回憶與最後兩首倒數安排",
+      "summary_zh_tw": "聊到畢業典禮總是容易感動落淚的回憶，表示更催淚的畢業歌留到下週再唱；接著計算距離首播倒數的時間，決定趁最後空檔再加唱兩首，並選了帶有離別氛圍的 Vocaloid 歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 2960,
+      "end_seconds": 3017,
+      "title_zh_tw": "最終曲選曲",
+      "summary_zh_tw": "分享對《シャルル》的喜愛後，為壓軸最後一首挑選同樣帥氣風格的曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 3200,
+      "end_seconds": 3282,
+      "title_zh_tw": "結尾致謝與首播導流道別",
+      "summary_zh_tw": "感謝觀眾的斗內、會員加入與螢光棒應援，並提醒大家稍後直播將直接導流至《ロキ》首播待機室，邀請觀眾留在頻道一同觀看後向大家道別。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w2-b026",
+  "source_generated_at": "2026-12-14T03:43:37Z"
+}

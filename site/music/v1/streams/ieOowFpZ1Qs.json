@@ -1,0 +1,326 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "ieOowFpZ1Qs",
+  "channel_id": "UCp-5t9SrOQwXMU7iIjQfARg",
+  "channel_name": "Ookami Mio",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】いろいろ歌いたい～～～！【 ホロライブ / 大神ミオ 】",
+  "published_at": "2025-03-22T09:46:02Z",
+  "duration_seconds": 5331,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "Ookami Mio"
+  ],
+  "stream_summary_zh_tw": "大神澪睽違數週舉辦的自由選曲歌回，橫跨懷舊金曲、動畫歌曲、抒情與搖滾共演唱 12 首作品，包含〈愛をこめて花束を〉、〈チェリー〉、〈うっせぇわ〉與《超時空要塞F》雙曲等。中場除了回憶昔日收聽井口裕香廣播節目的趣事，也說明當晚 18:30 首播翻唱新作〈ずっと一緒〉的延期小插曲，最後在首播倒數前以〈プラチナ〉溫馨收尾。",
+  "track_count": 12,
+  "playable_track_count": 12,
+  "talk_chapter_count": 13,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_fd445bbcae",
+      "start_seconds": 289,
+      "end_seconds": 586,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Ai wo Komete Hanataba wo / 愛をこめて花束を",
+      "title_canonical": "愛をこめて花束を",
+      "original_artist": "Superfly",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_34151fd1a2",
+      "start_seconds": 795,
+      "end_seconds": 1058,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Cherry / チェリー",
+      "title_canonical": "チェリー",
+      "original_artist": "スピッツ",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_1f041d138e",
+      "start_seconds": 1208,
+      "end_seconds": 1485,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Dakara Boku wa Ongaku wo Yameta / だから僕は音楽を辞めた",
+      "title_canonical": "だから僕は音楽を辞めた",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_bc5ab40e97",
+      "start_seconds": 1625,
+      "end_seconds": 1888,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Platinum Disco / 白金ディスコ",
+      "title_canonical": "白金ディスコ",
+      "original_artist": "阿良々木月火 (CV: 井口裕香)",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_dbc60da5b7",
+      "start_seconds": 2150,
+      "end_seconds": 2428,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "大坂LOVER / DREAMS COME TRUE",
+      "title_canonical": "大阪LOVER",
+      "original_artist": "DREAMS COME TRUE",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_b4ca1417a3",
+      "start_seconds": 2558,
+      "end_seconds": 2770,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Usseewa / うっせぇわ",
+      "title_canonical": "うっせぇわ",
+      "original_artist": "Ado",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_68269379c2",
+      "start_seconds": 2912,
+      "end_seconds": 3226,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Eine Kleine / アイネクライネ",
+      "title_canonical": "アイネクライネ",
+      "original_artist": "米津玄師",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_ad1241f66d",
+      "start_seconds": 3459,
+      "end_seconds": 3720,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Sayonara Elegy / さよならエレジー",
+      "title_canonical": "さよならエレジー",
+      "original_artist": "菅田将暉",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_bffb8e58f7",
+      "start_seconds": 3940,
+      "end_seconds": 4175,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Seikan Hikou / 星間飛行",
+      "title_canonical": "星間飛行",
+      "original_artist": "ランカ・リー (中島愛)",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_5dc1d6a038",
+      "start_seconds": 4271,
+      "end_seconds": 4613,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Diamond Crevasse / ダイアモンド クレバス",
+      "title_canonical": "ダイアモンド クレバス",
+      "original_artist": "シェリル・ノーム starring May'n",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_f8b5aa6e41",
+      "start_seconds": 4699,
+      "end_seconds": 5005,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Marigold / マリーゴールド",
+      "title_canonical": "マリーゴールド",
+      "original_artist": "あいみょん",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_709f2cdbd4",
+      "start_seconds": 5075,
+      "end_seconds": 5312,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Platinum / プラチナ",
+      "title_canonical": "プラチナ",
+      "original_artist": "坂本真綾",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 288,
+      "title_zh_tw": "待機畫面與開場閒聊",
+      "summary_zh_tw": "待機片頭結束後與觀眾問候，聊到久違開歌回、事前募集歌單的感想，並預告今晚 18:30 將首播翻唱新作。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 587,
+      "end_seconds": 794,
+      "title_zh_tw": "開嗓近況與花粉症話題",
+      "summary_zh_tw": "唱完第一首歌後喝水調整狀態，聊到開播前有先練習半首暖嗓、連唱多首後的喉嚨疲勞感，以及今天鼻塞但應該不是花粉症的趣談。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1059,
+      "end_seconds": 1207,
+      "title_zh_tw": "談論 Spitz 樂曲魅力",
+      "summary_zh_tw": "分享對 Spitz 歌曲的喜愛，認為他們的旋律充滿春季爽朗氣息，即使過了許多年依然經典不褪色。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1486,
+      "end_seconds": 1624,
+      "title_zh_tw": "可愛的 Miofa 們與選曲轉換",
+      "summary_zh_tw": "回應觀眾刷起「不要放棄音樂」的留言，笑說在自己心中 Miofa 們就像可愛的小角色一樣，隨後決定換唱可愛風格的歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 1889,
+      "end_seconds": 2149,
+      "title_zh_tw": "回憶井口裕香的廣播節目",
+      "summary_zh_tw": "從〈白金ディスコ〉聊到過去非常喜歡收聽聲優井口裕香的廣播節目，對她生日收到整盤紅豆餡的趣事印象深刻，也談起對廣播節目的憧憬。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 2429,
+      "end_seconds": 2557,
+      "title_zh_tw": "補水休息與新社會人話題",
+      "summary_zh_tw": "笑稱唱〈大阪LOVER〉意外消耗體力，用咖啡壺當水壺補水後，趁喉嚨狀態還不錯，為即將迎接新生活與踏入職場的觀眾獻唱〈うっせぇわ〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 2771,
+      "end_seconds": 2911,
+      "title_zh_tw": "紓壓嘶吼與抒情歌轉換",
+      "summary_zh_tw": "笑說偶爾唱這種用力發聲、帥氣風格的歌曲很能紓壓，接著決定切換氣氛來唱一首抒情歌。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 3227,
+      "end_seconds": 3458,
+      "title_zh_tw": "分享翻唱新作〈ずっと一緒〉的延期小插曲",
+      "summary_zh_tw": "說明今晚 18:30 將公開キタニタツヤ〈ずっと一緒〉的翻唱影片，原訂情人節與白色情人節發布，因籌備 Fes 與喉嚨休養而延至今日，並提醒這首歌與甜美歌名不同、聽起來很有「震撼力」。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 3721,
+      "end_seconds": 3939,
+      "title_zh_tw": "盤點剩餘曲數與 3D 初披露回憶",
+      "summary_zh_tw": "計算時間與剩餘曲目後決定再加碼選曲，最後挑中自己最初 3D 發表會 Live 曾唱過的〈星間飛行〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 10,
+      "start_seconds": 4176,
+      "end_seconds": 4270,
+      "title_zh_tw": "接續演唱超時空要塞 F 曲目",
+      "summary_zh_tw": "唱完〈星間飛行〉後意猶未盡，補完水便決定緊接著再唱一首雪露・諾姆的〈ダイアモンド クレバス〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 11,
+      "start_seconds": 4614,
+      "end_seconds": 4698,
+      "title_zh_tw": "久違挑戰高難度曲與倒數 10 分鐘",
+      "summary_zh_tw": "謙虛表示很久沒唱這首高難度歌曲、腦袋一路高速運轉確認旋律，接著提醒距離翻唱首播只剩約 10 分鐘，趕緊進入最後兩首。",
+      "clips": []
+    },
+    {
+      "chapter_index": 12,
+      "start_seconds": 5006,
+      "end_seconds": 5074,
+      "title_zh_tw": "最後 5 分鐘選曲思考",
+      "summary_zh_tw": "距離首播還剩 5 分鐘，一邊苦惱能在 5 分鐘內唱完的壓軸曲目，最後決定以〈プラチナ〉為歌回畫下句點。",
+      "clips": []
+    },
+    {
+      "chapter_index": 13,
+      "start_seconds": 5313,
+      "end_seconds": 5330,
+      "title_zh_tw": "結尾道別與首播導流",
+      "summary_zh_tw": "感謝大家前來收聽，提醒觀眾稍後將直接跳轉至翻唱新作的首播頁面，並以「おつみお」道別結束直播。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w2-b026",
+  "source_generated_at": "2026-12-14T03:43:35Z"
+}

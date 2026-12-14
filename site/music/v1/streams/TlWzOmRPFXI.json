@@ -1,0 +1,254 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "TlWzOmRPFXI",
+  "channel_id": "UCQ0UDLQCjY0rmuxCDE38FGg",
+  "channel_name": "Natsuiro Matsuri",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】少し歌わせて【ホロライブ/夏色まつり】",
+  "published_at": "2025-04-26T11:55:25Z",
+  "duration_seconds": 3051,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "Natsuiro Matsuri"
+  ],
+  "stream_summary_zh_tw": "本場為夏色祭在紫咲詩音畢業 3D 直播開演前舉辦的歌回，全長約 51 分鐘，共演唱 9 首充滿離別與祝福情感的動畫、Vocaloid 及 hololive 代表曲。整場氣氛真摯感性，她在曲間多次流露不捨與祝願，最後號召觀眾帶著笑容一同前往迎接最終 3D 直播。",
+  "track_count": 9,
+  "playable_track_count": 9,
+  "talk_chapter_count": 10,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_155181613d",
+      "start_seconds": 210,
+      "end_seconds": 493,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "変わらないもの",
+      "title_canonical": "変わらないもの",
+      "original_artist": "奥華子",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_a63fc8764b",
+      "start_seconds": 532,
+      "end_seconds": 727,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "いかないで",
+      "title_canonical": "いかないで",
+      "original_artist": "想太",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_13373ff881",
+      "start_seconds": 762,
+      "end_seconds": 1037,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "U&I",
+      "title_canonical": "U&I",
+      "original_artist": "放課後ティータイム",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_8624e9b17b",
+      "start_seconds": 1062,
+      "end_seconds": 1335,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "天使にふれたよ",
+      "title_canonical": "天使にふれたよ!",
+      "original_artist": "放課後ティータイム",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_c4696d2e53",
+      "start_seconds": 1373,
+      "end_seconds": 1689,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "secret base 〜君がくれたもの〜",
+      "title_canonical": "secret base 〜君がくれたもの〜",
+      "original_artist": "ZONE",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_8a5e43cc63",
+      "start_seconds": 1717,
+      "end_seconds": 1927,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "カタオモイ",
+      "title_canonical": "カタオモイ",
+      "original_artist": "Aimer",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_7927618f89",
+      "start_seconds": 1993,
+      "end_seconds": 2288,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "愛してるばんざーい！",
+      "title_canonical": "愛してるばんざーい！",
+      "original_artist": "μ's",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_4536c46a54",
+      "start_seconds": 2359,
+      "end_seconds": 2668,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "僕たちはひとつの光",
+      "title_canonical": "僕たちはひとつの光",
+      "original_artist": "μ's",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_f8df3a45a1",
+      "start_seconds": 2715,
+      "end_seconds": 2973,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Shiny Smily Story",
+      "title_canonical": "Shiny Smily Story",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 210,
+      "title_zh_tw": "開場問候與開台緣由",
+      "summary_zh_tw": "向觀眾打招呼並提到已約好看煙火與旅行，說明在紫咲詩音畢業 3D 紀念直播開始前先開歌回做心理準備；因無法直接設定導流（Raid），已將連結貼在留言區，並表示結束後不會開同時視聽、希望大家各自專心觀看。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 493,
+      "end_seconds": 532,
+      "title_zh_tw": "曲間感觸與倒數心情",
+      "summary_zh_tw": "唱完第一首歌後深受觸動，坦言此刻心情難以言語，並感嘆距離接下來的重要時刻已剩不到一小時。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 727,
+      "end_seconds": 762,
+      "title_zh_tw": "情緒沉澱與選曲心情",
+      "summary_zh_tw": "唱完〈いかないで〉後調整情緒，表示今天想把所有自己喜歡的歌都好好唱過一遍。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1037,
+      "end_seconds": 1062,
+      "title_zh_tw": "歌詞觸動與短暫平復",
+      "summary_zh_tw": "表示〈U&I〉的歌詞實在太讓人想哭，稍微平復情緒與淚水後準備下一首歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 1335,
+      "end_seconds": 1373,
+      "title_zh_tw": "歌後喘息與自我打氣",
+      "summary_zh_tw": "唱完〈天使にふれたよ！〉後深呼吸平復心情，告訴自己沒問題並繼續演唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 1689,
+      "end_seconds": 1717,
+      "title_zh_tw": "選曲前的小小心願",
+      "summary_zh_tw": "笑稱可能會被說情感太沉重，但仍詢問觀眾能否讓自己唱一首現在最想唱的歌。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 1927,
+      "end_seconds": 1993,
+      "title_zh_tw": "對夥伴幸福的祝願",
+      "summary_zh_tw": "坦言緊張到有點肚子痛，雖然一時說不出太多話，但真心祝願對方只要能帶著笑容幸福過日子就夠了。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 2288,
+      "end_seconds": 2359,
+      "title_zh_tw": "倒數二十分鐘與送別心情",
+      "summary_zh_tw": "感嘆距離開演只剩二十分鐘、時間過得太快讓人跟不上，並打起精神表示希望能用笑容好好送別。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 2668,
+      "end_seconds": 2715,
+      "title_zh_tw": "最終曲預告與集合等待",
+      "summary_zh_tw": "表示雖然時間還早一點，但唱完最後一首歌後就要帶大家一起去等候接下來的直播。",
+      "clips": []
+    },
+    {
+      "chapter_index": 10,
+      "start_seconds": 2973,
+      "end_seconds": 3050,
+      "title_zh_tw": "結尾感言與前往畢業直播",
+      "summary_zh_tw": "唱完最後一首後呼籲大家一起用笑容送別紫咲詩音，強調即使各自走向不同道路、緣分也不會斷，彼此依然是夥伴；最後提醒觀眾使用置頂留言的連結移動，準備迎接十分鐘後開始的最終 3D 直播。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w2-b023",
+  "source_generated_at": "2026-12-14T03:28:06Z"
+}

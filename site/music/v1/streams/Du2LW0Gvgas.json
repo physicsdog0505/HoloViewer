@@ -1,0 +1,294 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "Du2LW0Gvgas",
+  "channel_id": "UCKMWFR6lAstLa7Vbf5dH7ig",
+  "channel_name": "Rindo Chihaya",
+  "group": "DEV_IS",
+  "member_status": "active",
+  "title": "【歌枠/KARAOKE】リクエストもらってた曲を中心に歌う！！【 #輪堂千速 / #hololivedev_is  #FLOWGLOW 】",
+  "published_at": "2024-12-05T13:11:51Z",
+  "duration_seconds": 8238,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "輪堂千速"
+  ],
+  "stream_summary_zh_tw": "輪堂千速以粉絲點歌為中心舉辦的 2 小時歌回，涵蓋 Vocaloid 經典《妄想感傷代償連盟》、《乙女解剖》，以及《カブトムシ》、《INNOCENT SORROW》、《丸ノ内サディスティック》、ヨルシカ與 RADWIMPS 連發等共 15 首曲目，並於席間慶祝頻道突破 17 萬訂閱。",
+  "track_count": 15,
+  "playable_track_count": 15,
+  "talk_chapter_count": 3,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_de012e3af7",
+      "start_seconds": 400,
+      "end_seconds": 658,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "妄想感傷代償連盟",
+      "title_canonical": "妄想感傷代償連盟",
+      "original_artist": "DECO*27",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_6c01255c9d",
+      "start_seconds": 733,
+      "end_seconds": 951,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "乙女解剖",
+      "title_canonical": "乙女解剖",
+      "original_artist": "DECO*27",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_8ca26acd60",
+      "start_seconds": 1400,
+      "end_seconds": 1677,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "カブトムシ",
+      "title_canonical": "カブトムシ",
+      "original_artist": "aiko",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_12de14b160",
+      "start_seconds": 1971,
+      "end_seconds": 2195,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ツバサ",
+      "title_canonical": "ツバサ",
+      "original_artist": "アンダーグラフ",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_d80a2ba47e",
+      "start_seconds": 2412,
+      "end_seconds": 2636,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "INNOCENT SORROW",
+      "title_canonical": "INNOCENT SORROW",
+      "original_artist": "abingdon boys school",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_9a936a5f68",
+      "start_seconds": 3010,
+      "end_seconds": 3265,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "有心論",
+      "title_canonical": "有心論",
+      "original_artist": "RADWIMPS",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_92f9f2d202",
+      "start_seconds": 3295,
+      "end_seconds": 3557,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ふたりごと",
+      "title_canonical": "ふたりごと",
+      "original_artist": "RADWIMPS",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_27132a1442",
+      "start_seconds": 3852,
+      "end_seconds": 4088,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "CHANCE!",
+      "title_canonical": "CHANCE!",
+      "original_artist": "UVERworld",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_a9631e2a57",
+      "start_seconds": 4434,
+      "end_seconds": 4615,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "丸ノ内サディスティック",
+      "title_canonical": "丸ノ内サディスティック",
+      "original_artist": "椎名林檎",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_d33cd4a556",
+      "start_seconds": 5150,
+      "end_seconds": 5378,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ヒッチコック",
+      "title_canonical": "ヒッチコック",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_68bea94a91",
+      "start_seconds": 5662,
+      "end_seconds": 5893,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "思想犯",
+      "title_canonical": "思想犯",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_805c20362f",
+      "start_seconds": 6045,
+      "end_seconds": 6232,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "トレモロ",
+      "title_canonical": "トレモロ",
+      "original_artist": "RADWIMPS",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_acdcf15790",
+      "start_seconds": 6531,
+      "end_seconds": 6884,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "スパークル",
+      "title_canonical": "スパークル",
+      "original_artist": "RADWIMPS",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_fa117a487d",
+      "start_seconds": 6980,
+      "end_seconds": 7315,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "なんでもないや",
+      "title_canonical": "なんでもないや",
+      "original_artist": "RADWIMPS",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_cf140147b4",
+      "start_seconds": 7495,
+      "end_seconds": 7750,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "前前前世",
+      "title_canonical": "前前前世",
+      "original_artist": "RADWIMPS",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": null,
+      "title_zh_tw": "開場與雙人翻唱接力感想",
+      "summary_zh_tw": "輪堂千速興奮分享 FLOW GLOW 雙人翻唱接力企劃與廣播錄音趣事。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 0,
+      "end_seconds": null,
+      "title_zh_tw": "突破 17 萬訂閱感謝",
+      "summary_zh_tw": "向觀眾報告頻道突破 17 萬訂閱並表達感謝。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 0,
+      "end_seconds": null,
+      "title_zh_tw": "近期活動告知與謝幕",
+      "summary_zh_tw": "預告雙人翻唱接力、長號演奏短片與廣播更新資訊，並播報感謝名單結束直播。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w3-b004",
+  "source_generated_at": "2026-12-13T19:25:00Z"
+}

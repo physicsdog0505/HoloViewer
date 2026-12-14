@@ -1,0 +1,414 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "sP8ZyDnvpAY",
+  "channel_id": "UCGzTVXqMQHa4AgJVJIVvtDQ",
+  "channel_name": "Kikirara Vivi",
+  "group": "DEV_IS",
+  "member_status": "active",
+  "title": "【歌枠/KARAOKE】縦型歌枠【 #綺々羅々ヴィヴィ #hololiveDEV_IS #FLOWGLOW】",
+  "published_at": "2025-07-03T12:18:18Z",
+  "duration_seconds": 14357,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "Kikirara Vivi"
+  ],
+  "stream_summary_zh_tw": "本場為 Kikirara Vivi 的突襲直式歌回直播，前半段接連演唱 20 首涵蓋偶像、Vocaloid、懷舊昭和金曲、吉卜力動畫與病嬌／戀愛主題的日語歌曲，並於直播中達成 39.5 萬訂閱；後半段則進行長達約兩小時的 Superchat 感謝與雜談，分享前日聯動花絮、拆裝電腦除錯趣事及關西腔語氣調整的心境，最後因得知 Minecraft 伺服器已實裝 Happy Ghast 而火速收尾準備開台遊玩。",
+  "track_count": 20,
+  "playable_track_count": 20,
+  "talk_chapter_count": 8,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_6a45f209e8",
+      "start_seconds": 750,
+      "end_seconds": 1005,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "サインはB / B小町(ルビー,有馬かな,MEMちょ)",
+      "title_canonical": "サインはB",
+      "original_artist": "B小町",
+      "singers": [
+        "Kikirara Vivi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_46ed5a8beb",
+      "start_seconds": 1295,
+      "end_seconds": 1533,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "さくらんぼ / 大塚愛",
+      "title_canonical": "さくらんぼ",
+      "original_artist": "大塚愛",
+      "singers": [
+        "Kikirara Vivi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_49e076ac12",
+      "start_seconds": 1779,
+      "end_seconds": 2021,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "千本桜 / 黒うさP Feat. 初音ミク",
+      "title_canonical": "千本桜",
+      "original_artist": "黒うさP feat. 初音ミク",
+      "singers": [
+        "Kikirara Vivi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_1dc85b7fb5",
+      "start_seconds": 2083,
+      "end_seconds": 2295,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ノーダウト / Official髭男dism",
+      "title_canonical": "ノーダウト",
+      "original_artist": "Official髭男dism",
+      "singers": [
+        "Kikirara Vivi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_48a25eb4b0",
+      "start_seconds": 2510,
+      "end_seconds": 2715,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "少女A / 中森明菜",
+      "title_canonical": "少女A",
+      "original_artist": "中森明菜",
+      "singers": [
+        "Kikirara Vivi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_dde9ed51f5",
+      "start_seconds": 2823,
+      "end_seconds": 3015,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "キューティーハニー / 前川陽子",
+      "title_canonical": "キューティーハニー",
+      "original_artist": "前川陽子",
+      "singers": [
+        "Kikirara Vivi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_6a477baf65",
+      "start_seconds": 3090,
+      "end_seconds": 3343,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "サイレントマジョリティー / 欅坂46",
+      "title_canonical": "サイレントマジョリティー",
+      "original_artist": "欅坂46",
+      "singers": [
+        "Kikirara Vivi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_42b7e0a3a6",
+      "start_seconds": 3380,
+      "end_seconds": 3675,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "恋 / 星野源",
+      "title_canonical": "恋",
+      "original_artist": "星野源",
+      "singers": [
+        "Kikirara Vivi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_e10ff894cb",
+      "start_seconds": 3736,
+      "end_seconds": 3974,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "可愛くてごめん / HoneyWorks",
+      "title_canonical": "可愛くてごめん",
+      "original_artist": "HoneyWorks",
+      "singers": [
+        "Kikirara Vivi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_b24a12352b",
+      "start_seconds": 4005,
+      "end_seconds": 4261,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "イケナイ太陽 / ORANGE RANGE",
+      "title_canonical": "イケナイ太陽",
+      "original_artist": "ORANGE RANGE",
+      "singers": [
+        "Kikirara Vivi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_3d94e9ad7a",
+      "start_seconds": 4392,
+      "end_seconds": 4685,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "貴方解剖純愛歌 ～まる〇ね～ / あいみょん",
+      "title_canonical": "貴方解剖純愛歌 〜死ね〜",
+      "original_artist": "あいみょん",
+      "singers": [
+        "Kikirara Vivi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_a0a2d2078c",
+      "start_seconds": 4880,
+      "end_seconds": 5116,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "いのちの名前 / 木村弓",
+      "title_canonical": "いのちの名前",
+      "original_artist": "木村弓",
+      "singers": [
+        "Kikirara Vivi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_a3dd6f93de",
+      "start_seconds": 5210,
+      "end_seconds": 5325,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ウィーアー / きただにひろし",
+      "title_canonical": "ウィーアー!",
+      "original_artist": "きただにひろし",
+      "singers": [
+        "Kikirara Vivi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_35c931c845",
+      "start_seconds": 5465,
+      "end_seconds": 5763,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "新宝島 / サカナクション",
+      "title_canonical": "新宝島",
+      "original_artist": "サカナクション",
+      "singers": [
+        "Kikirara Vivi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_8c30bbd0e2",
+      "start_seconds": 5880,
+      "end_seconds": 5985,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ずうっといっしょ！ / キタニタツヤ",
+      "title_canonical": "ずうっといっしょ！",
+      "original_artist": "キタニタツヤ",
+      "singers": [
+        "Kikirara Vivi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_ae30dac9cf",
+      "start_seconds": 6076,
+      "end_seconds": 6335,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "again / YUI",
+      "title_canonical": "again",
+      "original_artist": "YUI",
+      "singers": [
+        "Kikirara Vivi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 17,
+      "song_id": "song_155181613d",
+      "start_seconds": 6451,
+      "end_seconds": 6755,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "変わらないもの / 奥華子",
+      "title_canonical": "変わらないもの",
+      "original_artist": "奥華子",
+      "singers": [
+        "Kikirara Vivi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 18,
+      "song_id": "song_83f1b51d0f",
+      "start_seconds": 6920,
+      "end_seconds": 7275,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "366日 / HY",
+      "title_canonical": "366日",
+      "original_artist": "HY",
+      "singers": [
+        "Kikirara Vivi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 19,
+      "song_id": "song_1b1dbce839",
+      "start_seconds": 7410,
+      "end_seconds": 7615,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "浮気したらあかんで / コレサワ",
+      "title_canonical": "浮気したらあかんで",
+      "original_artist": "コレサワ",
+      "singers": [
+        "Kikirara Vivi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 20,
+      "song_id": "song_de031500d0",
+      "start_seconds": 7726,
+      "end_seconds": 7935,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "シル・ヴ・プレジデント / P丸様。",
+      "title_canonical": "シル・ヴ・プレジデント",
+      "original_artist": "P丸様。",
+      "singers": [
+        "Kikirara Vivi"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 745,
+      "title_zh_tw": "開場問候與設備連線調整",
+      "summary_zh_tw": "向觀眾打招呼、調整麥克風與畫面設定，確認直播連線狀況並預告本場為突襲歌回。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1006,
+      "end_seconds": 1290,
+      "title_zh_tw": "謝訂閱與嗓音沙啞閒聊",
+      "summary_zh_tw": "感謝觀眾訂閱與分享，回應聊天室對聲音略顯沙啞的討論，並預告下一首可愛曲風。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1534,
+      "end_seconds": 1775,
+      "title_zh_tw": "喝水休息與櫻桃話題",
+      "summary_zh_tw": "唱歌空檔喝水休息，與觀眾聊起聖代上的櫻桃及挑戰用舌頭把櫻桃梗打結的話題。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 2296,
+      "end_seconds": 2505,
+      "title_zh_tw": "Mister Donut 外送買不到限定款趣談",
+      "summary_zh_tw": "分享前一天訂購 Mister Donut 外送卻買不到熱門限定款甜甜圈、只好改點波堤與歐菲香的經過。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 5764,
+      "end_seconds": 5875,
+      "title_zh_tw": "目標 39.5 萬訂閱與短版選曲預告",
+      "summary_zh_tw": "感謝觀眾支持並設定當日衝刺 39.5 萬訂閱的目標，預告接下來挑戰可能只唱第一段的曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 7936,
+      "end_seconds": 8340,
+      "title_zh_tw": "安可謝幕、3D 化目標與短暫離席",
+      "summary_zh_tw": "安可曲結束後感謝達成 39.5 萬訂閱，暢談邁向 40 萬與 3D 化的心願，隨後計時一分鐘暫離去洗手間。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 8341,
+      "end_seconds": 14105,
+      "title_zh_tw": "Superchat 感謝與近況長談",
+      "summary_zh_tw": "依序朗讀前日聯動與本場歌回的 Superchat，分享與音乃瀬奏合作、自行拆裝電腦排除異常的驚險經過、沒打耳洞的原因，以及對關西腔語氣聽感與活動方向的想法。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 14106,
+      "end_seconds": 14356,
+      "title_zh_tw": "得知 Minecraft 更新實裝並緊急收尾",
+      "summary_zh_tw": "感謝頻道會員加入並討論晚間安排，從聊天室得知伺服器已實裝 Happy Ghast 後驚喜決定立刻開新台遊玩而收尾。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w2-b020",
+  "source_generated_at": "2026-12-14T02:16:00Z"
+}

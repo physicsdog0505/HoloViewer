@@ -1,0 +1,302 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "CNOaXT71Qp4",
+  "channel_id": "UC1opHUrw8rvnsadT-iGp7Cg",
+  "channel_name": "Minato Aqua",
+  "group": "JP",
+  "member_status": "graduated",
+  "title": "【歌枠】アニソン老人会？懐かしい曲多め！で全力で歌う！！！！！【湊あくあ/ホロライブ】",
+  "published_at": "2024-08-01T16:33:13Z",
+  "duration_seconds": 8534,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "湊あくあ"
+  ],
+  "stream_summary_zh_tw": "湊阿庫婭的懷舊動畫歌曲歌回，共演唱 16 首經典動畫主題曲與插曲，歌單結束後進行 Super Chat 感謝讀條。",
+  "track_count": 16,
+  "playable_track_count": 16,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_fa4e538c20",
+      "start_seconds": 640,
+      "end_seconds": 907,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "First Kiss",
+      "title_canonical": "First Kiss",
+      "original_artist": "ICHIKO",
+      "singers": [
+        "湊あくあ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_676161f0ce",
+      "start_seconds": 960,
+      "end_seconds": 1197,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "fancy baby doll",
+      "title_canonical": "fancy baby doll",
+      "original_artist": "田村ゆかり",
+      "singers": [
+        "湊あくあ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_b2358e881b",
+      "start_seconds": 1242,
+      "end_seconds": 1445,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "プレパレード",
+      "title_canonical": "プレパレード",
+      "original_artist": "逢坂大河・櫛枝実乃梨・川嶋亜美",
+      "singers": [
+        "湊あくあ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_046a9b8bdf",
+      "start_seconds": 1490,
+      "end_seconds": 1735,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "オレンジ",
+      "title_canonical": "オレンジ",
+      "original_artist": "逢坂大河・櫛枝実乃梨・川嶋亜美",
+      "singers": [
+        "湊あくあ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_941c4544a8",
+      "start_seconds": 1840,
+      "end_seconds": 2034,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "本日、満開ワタシ色!",
+      "title_canonical": "本日、満開ワタシ色!",
+      "original_artist": "桂ヒナギク with 白皇学院生徒会三人娘",
+      "singers": [
+        "湊あくあ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_61943005f8",
+      "start_seconds": 2151,
+      "end_seconds": 2413,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "secret base ～君がくれたもの～",
+      "title_canonical": "secret base ～君がくれたもの～",
+      "original_artist": "ZONE",
+      "singers": [
+        "湊あくあ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_7b99a682eb",
+      "start_seconds": 2516,
+      "end_seconds": 2785,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "SHOOT!",
+      "title_canonical": "SHOOT!",
+      "original_artist": "RO-KYU-BU!",
+      "singers": [
+        "湊あくあ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_88d23a72b3",
+      "start_seconds": 2870,
+      "end_seconds": 3105,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ハナノイロ",
+      "title_canonical": "ハナノイロ",
+      "original_artist": "nano.RIPE",
+      "singers": [
+        "湊あくあ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_293f877244",
+      "start_seconds": 3188,
+      "end_seconds": 3440,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Departures ～あなたにおくるアイの歌～",
+      "title_canonical": "Departures ～あなたにおくるアイの歌～",
+      "original_artist": "EGOIST",
+      "singers": [
+        "湊あくあ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_8707621b8d",
+      "start_seconds": 3495,
+      "end_seconds": 3680,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Os-宇宙人",
+      "title_canonical": "Os-宇宙人",
+      "original_artist": "エリオをかまってちゃん",
+      "singers": [
+        "湊あくあ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_018206f55e",
+      "start_seconds": 3736,
+      "end_seconds": 3979,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "優しさの理由",
+      "title_canonical": "優しさの理由",
+      "original_artist": "ChouCho",
+      "singers": [
+        "湊あくあ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_d169be9722",
+      "start_seconds": 4023,
+      "end_seconds": 4314,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "境界の彼方",
+      "title_canonical": "境界の彼方",
+      "original_artist": "茅原実里",
+      "singers": [
+        "湊あくあ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_16c736e0b6",
+      "start_seconds": 4419,
+      "end_seconds": 4660,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "lull ～そして僕らは～",
+      "title_canonical": "lull ～そして僕らは～",
+      "original_artist": "Ray",
+      "singers": [
+        "湊あくあ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_b76583ab57",
+      "start_seconds": 4774,
+      "end_seconds": 5012,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ノーポイッ!",
+      "title_canonical": "ノーポイッ!",
+      "original_artist": "Petit Rabbit's",
+      "singers": [
+        "湊あくあ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_46127a0dd6",
+      "start_seconds": 5070,
+      "end_seconds": 5310,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Redo",
+      "title_canonical": "Redo",
+      "original_artist": "鈴木このみ",
+      "singers": [
+        "湊あくあ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_ccf3214319",
+      "start_seconds": 5474,
+      "end_seconds": 5713,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Stay Alive",
+      "title_canonical": "Stay Alive",
+      "original_artist": "エミリア",
+      "singers": [
+        "湊あくあ"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 640,
+      "title_zh_tw": "",
+      "summary_zh_tw": "",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 5713,
+      "end_seconds": 8534,
+      "title_zh_tw": "",
+      "summary_zh_tw": "",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w3-b013",
+  "source_generated_at": "2026-12-14T04:40:00Z"
+}

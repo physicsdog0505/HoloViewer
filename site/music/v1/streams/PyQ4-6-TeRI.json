@@ -1,0 +1,225 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "PyQ4-6-TeRI",
+  "channel_id": "UCMGfV7TVTmHhEErVJg1oHBQ",
+  "channel_name": "Hiodoshi Ao",
+  "group": "DEV_IS",
+  "member_status": "graduated",
+  "title": "【初3DLIVE】キミの王子様☆青くんのお誕生日ライブ！ゲスト盛沢山！【#⁠火威青生誕祭2025】",
+  "published_at": "2025-02-27T12:04:24Z",
+  "duration_seconds": 3740,
+  "category": "music_live",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "Hiodoshi Ao",
+    "Houshou Marine",
+    "Ookami Mio",
+    "Shirakami Fubuki",
+    "Nekomata Okayu",
+    "Otonose Kanade",
+    "Ichijou Ririka",
+    "Juufuutei Raden",
+    "Todoroki Hajime",
+    "Meloco Kyoran",
+    "Konkon Aria",
+    "URS-No.1005"
+  ],
+  "stream_summary_zh_tw": "火威青首次 3D 生日紀念 Live，以「你的王子殿下☆青君的生日 Live！」為主題，集結跨社團與 hololive、ReGLOSS 多位豪華嘉賓同台演出。全場共演唱 8 首曲目，包含個人開場的〈はいよろこんで〉與〈合法的トビ方ノススメ〉、與寶鐘瑪琳、大神澪、白上吹雪、貓又小粥的雙人合唱、ReGLOSS 全員大鬧舞台後的〈女々しくて〉，以及首度公開的個人原創曲〈Club Blue Fire〉；穿插其間的惡搞相框攝影會與口吐玫瑰魔術橋段更是笑料不斷，最後在生日周邊介紹與 MV 首播預告中圓滿落幕。",
+  "track_count": 8,
+  "playable_track_count": 8,
+  "talk_chapter_count": 6,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_d9bf79d588",
+      "start_seconds": 211,
+      "end_seconds": 373,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "はいよろこんで / こっちのけんと",
+      "title_canonical": "はいよろこんで",
+      "original_artist": "こっちのけんと",
+      "singers": [
+        "Hiodoshi Ao"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_a8586e89ef",
+      "start_seconds": 374,
+      "end_seconds": 612,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "合法的トビ方ノススメ / Creepy Nuts",
+      "title_canonical": "合法的トビ方ノススメ",
+      "original_artist": "Creepy Nuts",
+      "singers": [
+        "Hiodoshi Ao"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_0de80e6331",
+      "start_seconds": 1327,
+      "end_seconds": 1617,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "スキキライ / HoneyWorks feat. 鏡音リン,鏡音レン",
+      "title_canonical": "スキキライ",
+      "original_artist": "HoneyWorks feat. 鏡音リン・鏡音レン",
+      "singers": [
+        "Hiodoshi Ao",
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_de6c49a00a",
+      "start_seconds": 1992,
+      "end_seconds": 2232,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "革命デュアリズム / 水樹奈々×T.M.Revolution",
+      "title_canonical": "革命デュアリズム",
+      "original_artist": "水樹奈々×T.M.Revolution",
+      "singers": [
+        "Hiodoshi Ao",
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_437340e4f4",
+      "start_seconds": 2245,
+      "end_seconds": 2491,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "夢をかなえてドラえもん / mao,ひまわりキッズ",
+      "title_canonical": "夢をかなえてドラえもん",
+      "original_artist": "mao, ひまわりキッズ",
+      "singers": [
+        "Hiodoshi Ao",
+        "Shirakami Fubuki"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_98f1806a29",
+      "start_seconds": 2506,
+      "end_seconds": 2672,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ビビデバ / 星街すいせい",
+      "title_canonical": "ビビデバ",
+      "original_artist": "星街すいせい",
+      "singers": [
+        "Hiodoshi Ao",
+        "Nekomata Okayu"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_c607610847",
+      "start_seconds": 2972,
+      "end_seconds": 3218,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "女々しくて / ゴールデンボンバー",
+      "title_canonical": "女々しくて",
+      "original_artist": "ゴールデンボンバー",
+      "singers": [
+        "Hiodoshi Ao",
+        "Otonose Kanade",
+        "Ichijou Ririka",
+        "Juufuutei Raden",
+        "Todoroki Hajime"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_996cc6c155",
+      "start_seconds": 3257,
+      "end_seconds": 3484,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Club Blue Fire / 火威青",
+      "title_canonical": "Club Blue Fire",
+      "original_artist": "火威青",
+      "singers": [
+        "Hiodoshi Ao"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 210,
+      "title_zh_tw": "開場影片與生日 Live 序幕",
+      "summary_zh_tw": "播放開場動畫迎接 2025 年初 3D 生日 Live 開幕，火威青以帥氣的酒吧舞台風格登場準備獻唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 613,
+      "end_seconds": 1326,
+      "title_zh_tw": "MC①：跨箱嘉賓攝影會與惡搞相框",
+      "summary_zh_tw": "唱完兩首開場曲後進行自我介紹並公布專屬標籤，隨即迎來とおこ、昏昏アリア、狂蘭メロコ三位嘉賓登場。眾人不僅用各自繪製的相框拍出帥氣或搞笑的合照，還送上「閃亮便便」等惡作劇道具，最後與人形立牌一同合影並互約未來 3D 化後一起唱跳；接著寶鐘瑪琳登場上演爭執短劇並追逐打鬧。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1618,
+      "end_seconds": 1991,
+      "title_zh_tw": "MC②＆③：瑪琳短劇退場與大神澪魔術接客",
+      "summary_zh_tw": "與寶鐘瑪琳互道生日祝福並暴走模仿後送別前輩，隨後迎來大神澪光臨店內。兩人聊起總是一起行動的風真伊呂波並吐槽腳邊的蟲蟲道具，火威青也澄清這裡是一般酒吧而非牛郎店，還表演了「口中吐玫瑰」的魔術，最後決定兩人一同帥氣合唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 2673,
+      "end_seconds": 2971,
+      "title_zh_tw": "MC④：ReGLOSS 全員登場大鬧舞台",
+      "summary_zh_tw": "與白上吹雪、貓又小粥接連合唱並合影後，ReGLOSS 成員音乃瀨奏、一條莉莉華、儒烏風亭螺鈿與轟一壓軸登場。眾人以各自風格自我介紹後便開始在舞台上瘋狂暴走，甚至把 Club Blue Fire 的布景砸得面目全非，讓火威青直呼受不了並一起投入下一首合唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 3219,
+      "end_seconds": 3256,
+      "title_zh_tw": "舞台修復與原創曲登場預告",
+      "summary_zh_tw": "與 ReGLOSS 成員合唱並合影後，被砸壞的舞台奇蹟般恢復原狀，火威青隨即宣布將帶來自己的首支個人原創曲〈Club Blue Fire〉作為壓軸。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 3485,
+      "end_seconds": 3740,
+      "title_zh_tw": "MC⑤：生日紀念周邊介紹與 MV 首播預告",
+      "summary_zh_tw": "演唱完原創曲後預告動畫 MV 即將公開，並依序介紹 2025 生日紀念畫板、隨機壓克力吊飾、玩偶、香檳杯與 ASMR 語音等周邊與滿額特典，最後向觀眾深情道謝並提醒準時收看 MV 首播。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w2-b027",
+  "source_generated_at": "2026-12-14T03:51:58Z"
+}

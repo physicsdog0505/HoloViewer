@@ -1,0 +1,350 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "SIonwOpTyn8",
+  "channel_id": "UCp-5t9SrOQwXMU7iIjQfARg",
+  "channel_name": "Ookami Mio",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】アニソンとホロ曲メインで歌います！【 ホロライブ / 大神ミオ 】",
+  "published_at": "2025-02-22T10:46:18Z",
+  "duration_seconds": 5964,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "Ookami Mio"
+  ],
+  "stream_summary_zh_tw": "本場為大神澪以動畫歌曲與 hololive 曲為主軸的個人歌回直播，全場共演唱 13 首曲目。歌單涵蓋〈only my railgun〉〈God knows...〉〈深い森〉等經典動畫名曲，以及 hololive 全體曲與首次在直播現場演唱的個人原創曲〈溶けない結晶〉，中段並穿插「犬切丸」與愛貓的爆笑雜談。",
+  "track_count": 13,
+  "playable_track_count": 13,
+  "talk_chapter_count": 14,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_01fa37e5d4",
+      "start_seconds": 440,
+      "end_seconds": 695,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "only my railgun",
+      "title_canonical": "only my railgun",
+      "original_artist": "fripSide",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_b733cf24f0",
+      "start_seconds": 857,
+      "end_seconds": 1152,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Aozora no Rhapsody / 青空のラプソディ",
+      "title_canonical": "青空のラプソディ",
+      "original_artist": "fhána",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_29b04f13b4",
+      "start_seconds": 1335,
+      "end_seconds": 1510,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "KONKON Beats",
+      "title_canonical": "KONKON Beats",
+      "original_artist": "白上フブキ",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_61b2be0734",
+      "start_seconds": 1661,
+      "end_seconds": 1945,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Haru / 晴る",
+      "title_canonical": "晴る",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_709f2cdbd4",
+      "start_seconds": 2084,
+      "end_seconds": 2339,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Platinum / プラチナ",
+      "title_canonical": "プラチナ",
+      "original_artist": "坂本真綾",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_409dc868a5",
+      "start_seconds": 2502,
+      "end_seconds": 2705,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Tokyo Shandy Rendez-vous / トウキョウ・シャンディ・ランデヴ",
+      "title_canonical": "トウキョウ・シャンディ・ランデヴ",
+      "original_artist": "MAISONdes feat. 花譜, ツミキ",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_0c5058ce23",
+      "start_seconds": 2837,
+      "end_seconds": 3116,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Capture the Moment",
+      "title_canonical": "Capture the Moment",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_2fbbf3336f",
+      "start_seconds": 3321,
+      "end_seconds": 3568,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Fukai Mori / 深い森",
+      "title_canonical": "深い森",
+      "original_artist": "Do As Infinity",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_709fa34329",
+      "start_seconds": 3980,
+      "end_seconds": 4129,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Tokenai Kesshou / 溶けない結晶",
+      "title_canonical": "溶けない結晶",
+      "original_artist": "大神ミオ",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_c6ec72b55a",
+      "start_seconds": 4294,
+      "end_seconds": 4578,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Catch the Moment",
+      "title_canonical": "Catch the Moment",
+      "original_artist": "LiSA",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_c43c81e2d5",
+      "start_seconds": 4802,
+      "end_seconds": 5089,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Sakura Nagashi / 桜流し",
+      "title_canonical": "桜流し",
+      "original_artist": "宇多田ヒカル",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_a0bdcb3e9a",
+      "start_seconds": 5215,
+      "end_seconds": 5494,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "God knows...",
+      "title_canonical": "God knows...",
+      "original_artist": "涼宮ハルヒ(平野綾)",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_f8df3a45a1",
+      "start_seconds": 5665,
+      "end_seconds": 5902,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Shiny Smily Story",
+      "title_canonical": "Shiny Smily Story",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 440,
+      "title_zh_tw": "待機片頭與開場問候",
+      "summary_zh_tw": "播放待機動畫後登場向觀眾打招呼，說明本次歌回以動畫歌曲與 hololive 曲為主，並提到《科學超電磁砲》第四期製作消息後開唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 695,
+      "end_seconds": 857,
+      "title_zh_tw": "開場曲心得與〈青空のラプソディ〉練習趣事",
+      "summary_zh_tw": "笑稱第一首就全力飆唱相當消耗熱量，並分享為了重溫〈青空のラプソディ〉而聽原曲時，才發現自己過去記錯部分段落的趣事。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1152,
+      "end_seconds": 1335,
+      "title_zh_tw": "談 hololive 原創曲難度與選曲",
+      "summary_zh_tw": "感嘆近年 hololive 成員的原創歌曲數量龐大且演唱難度高，隨後決定現場挑戰白上吹雪的〈KONKON Beats〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1510,
+      "end_seconds": 1661,
+      "title_zh_tw": "〈KONKON Beats〉唱後感想與《芙莉蓮》選曲",
+      "summary_zh_tw": "表示這首快歌相當不好唱、之後想找機會雪恥，並提到曾試練〈勇者〉但太難而改唱同樣出自《葬送的芙莉蓮》的〈晴る〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 1945,
+      "end_seconds": 2084,
+      "title_zh_tw": "嗓音狀態分享與補水準備",
+      "summary_zh_tw": "察覺今天聲音帶點微啞的沙啞感，並得意表示準備了 1.5 公升的水壺配大水杯，今天絕對夠喝。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 2339,
+      "end_seconds": 2502,
+      "title_zh_tw": "拉斯維加斯大容量隨行杯趣談",
+      "summary_zh_tw": "聊到手邊的大水杯是先前與櫻巫女、大空昴同遊拉斯維加斯時買的，接著挑戰過去曾和貓又小粥合唱的〈トウキョウ・シャンディ・ランデヴ〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 2705,
+      "end_seconds": 2837,
+      "title_zh_tw": "hololive fes 暖身與全體曲挑戰",
+      "summary_zh_tw": "提到 hololive fes 即將到來，決定單人挑戰演唱去年公開的全體曲〈Capture the Moment〉幫觀眾複習。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 3116,
+      "end_seconds": 3321,
+      "title_zh_tw": "貓又小粥生日預告與抒情選曲",
+      "summary_zh_tw": "宣傳當天適逢貓又小粥生日且將有重大發表，接著轉換氣氛選唱《犬夜叉》經典片尾曲〈深い森〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 3568,
+      "end_seconds": 3980,
+      "title_zh_tw": "笑場秘辛（犬切丸＆愛貓）與原創曲首唱",
+      "summary_zh_tw": "解釋剛才唱到一半笑場是因為看到殺生丸留言，想起大空昴在 Hakos Baelz 家誤稱「犬切丸」的往事，也分享平時忍哭會聯想愛貓「タワちゃん」的趣事，接著首次在直播現場演唱個人原創曲〈溶けない結晶〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 10,
+      "start_seconds": 4129,
+      "end_seconds": 4294,
+      "title_zh_tw": "相似歌名接力閒聊",
+      "summary_zh_tw": "笑稱剛唱完〈Capture the Moment〉，接著要來唱名字極為相似的 LiSA〈Catch the Moment〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 11,
+      "start_seconds": 4578,
+      "end_seconds": 4802,
+      "title_zh_tw": "中場補水與《福音戰士》劇場版回憶",
+      "summary_zh_tw": "全力飆唱後喝水休息，表示今天難得選了較多熱血高音曲目，接著演唱曾到戲院觀賞的《福音戰士》主題曲〈桜流し〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 12,
+      "start_seconds": 5089,
+      "end_seconds": 5215,
+      "title_zh_tw": "咳嗽致歉與〈God knows...〉全力衝刺",
+      "summary_zh_tw": "唱到一半不小心咳嗽並察覺喉嚨逐漸接近極限，仍決定振作精神全力唱完〈God knows...〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 13,
+      "start_seconds": 5494,
+      "end_seconds": 5665,
+      "title_zh_tw": "站姿飆唱心得與壓軸全體曲預告",
+      "summary_zh_tw": "分享剛才稍微站起來飆高音的心得，最後決定以經典全體曲〈Shiny Smily Story〉作為本場結尾。",
+      "clips": []
+    },
+    {
+      "chapter_index": 14,
+      "start_seconds": 5902,
+      "end_seconds": 5964,
+      "title_zh_tw": "謝幕道別",
+      "summary_zh_tw": "感謝觀眾陪伴度過熱血充實的歌回，以招牌道別語結束本日直播。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w2-b028",
+  "source_generated_at": "2026-12-14T03:56:00Z"
+}

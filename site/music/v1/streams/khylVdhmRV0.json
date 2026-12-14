@@ -1,0 +1,262 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "khylVdhmRV0",
+  "channel_id": "UCuI_opAVX6qbxZY-a-AxFuQ",
+  "channel_name": "Koganei Niko",
+  "group": "DEV_IS",
+  "member_status": "active",
+  "title": "【告知歌枠】新しく覚えた曲　アリマス【虎金妃笑虎】",
+  "published_at": "2025-04-30T11:09:07Z",
+  "duration_seconds": 4391,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Koganei Niko"
+  ],
+  "stream_summary_zh_tw": "本場為虎金妃笑虎（Koganei Niko）的告知歌回，全長約 73 分鐘，共演唱 12 首歌曲，涵蓋多首初次挑戰的新學曲目、高難度 VOCALOID 曲與經典動畫及抒情名曲。直播尾聲正式公開將於 19 點 45 分首播 miwa〈ヒカリヘ〉的 15 週年紀念翻唱 MV，並分享該曲對自己的重要意義與影像製作亮點。",
+  "track_count": 12,
+  "playable_track_count": 12,
+  "talk_chapter_count": 5,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_2c295218e0",
+      "start_seconds": 195,
+      "end_seconds": 489,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Ado - 会いたくて",
+      "title_canonical": "会いたくて",
+      "original_artist": "Ado",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_709f2cdbd4",
+      "start_seconds": 645,
+      "end_seconds": 888,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "坂本真綾 - プラチナ",
+      "title_canonical": "プラチナ",
+      "original_artist": "坂本真綾",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_2fbbf3336f",
+      "start_seconds": 910,
+      "end_seconds": 1150,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Do As Infinity - 深い森",
+      "title_canonical": "深い森",
+      "original_artist": "Do As Infinity",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_322b7ceada",
+      "start_seconds": 1180,
+      "end_seconds": 1548,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "中島みゆき - 銀の龍の背に乗って",
+      "title_canonical": "銀の龍の背に乗って",
+      "original_artist": "中島みゆき",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_ec0387cf00",
+      "start_seconds": 1571,
+      "end_seconds": 1796,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ヒグチアイ - 悪魔の子",
+      "title_canonical": "悪魔の子",
+      "original_artist": "ヒグチアイ",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_387f12ac07",
+      "start_seconds": 1825,
+      "end_seconds": 2096,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Ado - 心という名の不可解",
+      "title_canonical": "心という名の不可解",
+      "original_artist": "Ado",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_bf7154fe89",
+      "start_seconds": 2130,
+      "end_seconds": 2363,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "森高千里 - 私がオバさんになっても",
+      "title_canonical": "私がオバさんになっても",
+      "original_artist": "森高千里",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_22dec4ef65",
+      "start_seconds": 2451,
+      "end_seconds": 2751,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "傘村トータ - あなたの夜が明けるまで",
+      "title_canonical": "あなたの夜が明けるまで",
+      "original_artist": "傘村トータ",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_58635db992",
+      "start_seconds": 2786,
+      "end_seconds": 3130,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "yukkedoluce - 林檎売りの泡沫少女",
+      "title_canonical": "林檎売りの泡沫少女",
+      "original_artist": "yukkedoluce",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_b86fcc93c1",
+      "start_seconds": 3168,
+      "end_seconds": 3400,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "40mP - シリョクケンサ",
+      "title_canonical": "シリョクケンサ",
+      "original_artist": "40mP",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_c069b354c2",
+      "start_seconds": 3474,
+      "end_seconds": 3675,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Lia - 鳥の詩",
+      "title_canonical": "鳥の詩",
+      "original_artist": "Lia",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_6b0433c4b8",
+      "start_seconds": 3723,
+      "end_seconds": 4050,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Aimer - 歌鳥風月",
+      "title_canonical": "歌鳥風月",
+      "original_artist": "Aimer",
+      "singers": [
+        "Koganei Niko"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 195,
+      "title_zh_tw": "開場招呼與暖場互動",
+      "summary_zh_tw": "虎金妃笑虎在開場時與觀眾輕鬆互動、擺拍留念，並以招牌口號帶動氣氛後進入首曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 489,
+      "end_seconds": 645,
+      "title_zh_tw": "自我介紹與告知時間預告",
+      "summary_zh_tw": "介紹自己是 hololive DEV_IS FLOW GLOW 的搞笑擔當虎金妃笑虎，說明稍後 19 點 35 分將有重要告知，並預告今天要挑戰多首新學曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 2363,
+      "end_seconds": 2451,
+      "title_zh_tw": "觀眾點歌感想與互動鬥嘴",
+      "summary_zh_tw": "演唱完觀眾熱烈點播的歌曲後感到相當開心，並與聊天室的觀眾互相打趣鬥嘴。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 3400,
+      "end_seconds": 3474,
+      "title_zh_tw": "失誤自嘲與尾聲預告",
+      "summary_zh_tw": "因歌詞唱錯而懊惱自嘲「只剩變成普通老虎一途」，隨後表示因接下來有告知，下一首預計將是本場最後一曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 4050,
+      "end_seconds": 4390,
+      "title_zh_tw": "翻唱新作告知與幕後分享",
+      "summary_zh_tw": "正式公開 19 點 45 分將首播 miwa 經典曲〈ヒカリヘ〉的個人翻唱 MV，分享受邀參與 15 週年紀念企劃的喜悅、這首歌是自己初次獲得母親稱讚的起點，以及插畫與影像製作的亮點，最後引導觀眾前往首播。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w2-b023",
+  "source_generated_at": "2026-12-14T03:28:03Z"
+}
