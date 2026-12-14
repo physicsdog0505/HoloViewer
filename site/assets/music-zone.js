@@ -1585,6 +1585,11 @@
         slBtn.classList.remove("is-active");
         slBtn.setAttribute("aria-expanded", "false");
       }
+      const slAside = $("mzSetlistBlock");
+      if (slAside) {
+        slAside.style.height = "";
+        slAside.style.maxHeight = "";
+      }
     }
     document.body.classList.toggle("has-mini-player", keepMini);
     $("mzBackToBrowse").hidden = view !== "player";
@@ -2435,6 +2440,39 @@
       window.addEventListener("pointercancel", onUp);
     };
     dragHandles.forEach((h) => h.addEventListener("pointerdown", onMiniPointerDown));
+
+    // Mini-player setlist bottom-edge height resize (desktop)
+    const resizeHandle = $("mzMiniResizeHandle");
+    if (resizeHandle) {
+      resizeHandle.addEventListener("pointerdown", (e) => {
+        if (!state.miniPlayerActive || window.innerWidth <= 900 || e.button !== 0) return;
+        const pv = $("mzPlayerView");
+        const aside = $("mzSetlistBlock");
+        if (!pv || !aside) return;
+        e.preventDefault();
+        e.stopPropagation();
+        pv.classList.add("is-dragging");
+        const startY = e.clientY;
+        const startH = aside.getBoundingClientRect().height;
+        const minH = 120;
+        const maxH = Math.max(200, Math.floor(window.innerHeight * 0.65));
+
+        const onMove = (ev) => {
+          const nextH = Math.max(minH, Math.min(maxH, Math.round(startH + (ev.clientY - startY))));
+          aside.style.height = `${nextH}px`;
+          aside.style.maxHeight = `${nextH}px`;
+        };
+        const onUp = () => {
+          window.removeEventListener("pointermove", onMove);
+          window.removeEventListener("pointerup", onUp);
+          window.removeEventListener("pointercancel", onUp);
+          pv.classList.remove("is-dragging");
+        };
+        window.addEventListener("pointermove", onMove);
+        window.addEventListener("pointerup", onUp);
+        window.addEventListener("pointercancel", onUp);
+      });
+    }
     if (npMeta) {
       npMeta.addEventListener("click", () => {
         if (state.miniPlayerActive && !miniDragged) expandMiniPlayer();

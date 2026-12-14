@@ -537,10 +537,23 @@ body.has-mini-player .mz-main { padding-bottom: 120px; }
 .mz-player-view.is-mini .mz-np-subline {
   user-select: none;
 }
+.mz-mini-resize-handle { display: none; }
 .mz-player-view.is-mini.has-mini-setlist .mz-setlist-aside {
   display: flex !important;
-  position: static; max-height: 230px; border: 0; border-top: 1px solid rgba(0, 0, 0, 0.07);
-  border-radius: 0; box-shadow: none; background: rgba(250, 249, 247, 0.72);
+  position: static; max-height: 240px; border: 0; border-top: 1px solid rgba(0, 0, 0, 0.07);
+  border-radius: 0; box-shadow: none; background: rgba(250, 249, 247, 0.78);
+}
+.mz-player-view.is-mini.has-mini-setlist .mz-mini-resize-handle {
+  display: flex; align-items: center; justify-content: center; flex-shrink: 0;
+  height: 14px; cursor: ns-resize; touch-action: none; user-select: none;
+  border-top: 1px solid rgba(0, 0, 0, 0.05);
+}
+.mz-player-view.is-mini.has-mini-setlist .mz-mini-resize-handle span {
+  width: 32px; height: 3.5px; border-radius: 999px; background: rgba(0, 0, 0, 0.16);
+  transition: background .14s ease;
+}
+.mz-player-view.is-mini.has-mini-setlist .mz-mini-resize-handle:hover span {
+  background: rgba(0, 0, 0, 0.34);
 }
 .mz-player-view.is-mini.has-mini-setlist .mz-setlist-head {
   padding: 8px 12px; border-bottom: 1px solid rgba(0, 0, 0, 0.06);
@@ -869,4 +882,5 @@ body.has-mini-player .mz-main { padding-bottom: 120px; }
   }
   .mz-player-view.is-mini.has-mini-setlist .mz-setlist-aside { max-height: 210px; overflow: hidden; }
   .mz-player-view.is-mini.has-mini-setlist .mz-setlist-scroll { overflow-y: auto; }
+  .mz-player-view.is-mini.has-mini-setlist .mz-mini-resize-handle { display: none; }
 }
