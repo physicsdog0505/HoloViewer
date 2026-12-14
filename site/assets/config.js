@@ -18,6 +18,12 @@ window.HOLOVIEWER_CONFIG = Object.freeze({
     indexPath: "/data/learn/index.json",
     lessonPathTemplate: "/data/learn/lessons/{id}.json"
   }),
+  japaneseTextbook: Object.freeze({
+    base: "https://holoviewer-learn-static-assets.singlebagel.workers.dev",
+    localPreviewBase: "/learn-static",
+    indexPath: "/data/textbook/index.json",
+    unitPathTemplate: "/data/textbook/units/{id}.json"
+  }),
   discussion: Object.freeze({
     enabled: true,
     apiBase: "https://holoviewer-discussion-api.singlebagel.workers.dev",
