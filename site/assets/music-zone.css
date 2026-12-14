@@ -585,7 +585,7 @@ code {
 
   /* Mobile player: flatten wrappers so ONLY the 16:9 video frame sticks at top:0 across full page scroll */
   .mz-player-grid {
-    display: flex; flex-direction: column; gap: 12px;
+    display: flex; flex-direction: column; align-items: stretch; gap: 12px;
   }
   .mz-player-primary,
   .mz-sticky-player-box {
