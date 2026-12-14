@@ -17,8 +17,8 @@
   const PREVIEW_COUNT = 5;
   const AUTO_SKIP_POLL_MS = 120;
   const TRACK_START_PAD_SEC = 1.0; // Start 1s earlier (clamped >= 0 and >= prev track end)
-  const TRACK_END_PAD_SEC = 2.0; // Extend 2s past Gemini end_seconds for natural tail
-  const TRACK_FADEOUT_SEC = 0.8; // Smooth 0.8s fade-out after the 2s tail before switching
+  const TRACK_END_PAD_SEC = 1.0; // Extend 1s full-volume past Gemini end_seconds
+  const TRACK_FADEOUT_SEC = 1.8; // Smooth 1.8s fade-out after the 1s tail (total +2.8s)
   const MAX_CONSECUTIVE_ERRORS = 5;
 
   const VALID_PLAY_MODES = new Set([

@@ -251,13 +251,13 @@ const memberIndex = core.buildMemberSearchIndex(members);
 
   const w2 = core.computeTrackWindow(sampleTracks, 2, 1000);
   assert.strictEqual(w2.effectiveStart, 100); // clamped >= prev.end_seconds
-  assert.strictEqual(w2.fadeStart, 202); // +2s tail
-  assert.ok(Math.abs(w2.hardEnd - 202.8) < 1e-6); // +0.8s fadeout
+  assert.strictEqual(w2.fadeStart, 201); // +1s full-volume tail
+  assert.ok(Math.abs(w2.hardEnd - 202.8) < 1e-6); // +1.8s fadeout (total +2.8s)
 
   const w3 = core.computeTrackWindow(sampleTracks, 3, 1000);
   assert.strictEqual(w3.effectiveStart, 259); // -1s start pad
   assert.strictEqual(w3.hardEnd, 401.5); // clamped at next track start
-  assert.ok(Math.abs(w3.fadeStart - 400.7) < 1e-6); // 0.7s tail + 0.8s fadeout up to 401.5
+  assert.strictEqual(w3.fadeStart, 400); // entire 1.5s gap fades smoothly up to 401.5
 
   const w4 = core.computeTrackWindow(sampleTracks, 4, 1000);
   assert.strictEqual(w4.effectiveStart, 400.5);

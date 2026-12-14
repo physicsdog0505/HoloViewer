@@ -17,8 +17,8 @@
   }
 
   const TRACK_START_PAD_SEC = 1.0;
-  const TRACK_END_PAD_SEC = 2.0;
-  const TRACK_FADEOUT_SEC = 0.8;
+  const TRACK_END_PAD_SEC = 1.0;
+  const TRACK_FADEOUT_SEC = 1.8;
 
   function computeTrackWindow(tracks, idx) {
     if (!Array.isArray(tracks) || idx < 0 || idx >= tracks.length) {
