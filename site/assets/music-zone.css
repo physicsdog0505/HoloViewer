@@ -441,6 +441,54 @@ code {
   background: var(--surface-2); font-size: 12.5px; font-weight: 700; cursor: pointer;
 }
 .mz-share-group { display: flex; gap: 6px; flex-wrap: wrap; }
+.mz-mini-actions { display: none; align-items: center; gap: 4px; }
+
+/* Floating Mini-Player Mode (YouTube-style browse while listening) */
+body.has-mini-player .mz-main { padding-bottom: 120px; }
+.mz-player-view.is-mini {
+  position: fixed; right: 20px; bottom: 20px; z-index: 65;
+  width: 340px; max-width: calc(100vw - 24px);
+}
+.mz-player-view.is-mini .mz-player-grid {
+  display: block;
+}
+.mz-player-view.is-mini .mz-player-primary {
+  display: block;
+}
+.mz-player-view.is-mini .mz-sticky-player-box {
+  display: block; border-radius: 16px;
+  box-shadow: 0 14px 36px rgba(36, 35, 33, 0.24);
+  border: 1px solid #d9d1c7;
+}
+.mz-player-view.is-mini .mz-details-block,
+.mz-player-view.is-mini .mz-clips-block,
+.mz-player-view.is-mini .mz-setlist-aside,
+.mz-player-view.is-mini .mz-mobile-tabs,
+.mz-player-view.is-mini .mz-np-kicker,
+.mz-player-view.is-mini .mz-mode-select-wrap,
+.mz-player-view.is-mini .mz-share-group {
+  display: none !important;
+}
+.mz-player-view.is-mini .mz-now-playing {
+  padding: 10px 12px; gap: 8px;
+}
+.mz-player-view.is-mini .mz-np-meta {
+  cursor: pointer; min-width: 0;
+}
+.mz-player-view.is-mini .mz-np-title {
+  margin: 0; font-size: 13.5px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+}
+.mz-player-view.is-mini .mz-np-subline {
+  font-size: 11.5px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+}
+.mz-player-view.is-mini .mz-np-controls {
+  padding-top: 6px; gap: 6px; flex-wrap: nowrap;
+}
+.mz-player-view.is-mini .mz-icon-btn {
+  width: 32px; height: 32px; font-size: 13px; border-radius: 9px;
+}
+.mz-player-view.is-mini .mz-icon-btn-primary { width: 36px; }
+.mz-player-view.is-mini .mz-mini-actions { display: inline-flex; margin-left: auto; }
 
 /* Setlist Right Panel */
 .mz-setlist-aside {
@@ -648,4 +696,28 @@ code {
   .mz-player-view[data-mobile-panel="details"] .mz-clips-block { display: none; }
   .mz-player-view[data-mobile-panel="clips"] .mz-setlist-aside,
   .mz-player-view[data-mobile-panel="clips"] .mz-details-block { display: none; }
+
+  /* Mobile Mini-Player: compact horizontal bottom dock bar */
+  .mz-player-view.is-mini {
+    left: 10px; right: 10px; bottom: calc(10px + env(safe-area-inset-bottom));
+    width: auto; max-width: none;
+  }
+  .mz-player-view.is-mini .mz-sticky-player-box {
+    display: flex; align-items: center; gap: 10px;
+    padding: 7px 9px; border-radius: 14px;
+    background: rgba(255, 253, 250, 0.97);
+    backdrop-filter: blur(14px);
+  }
+  .mz-player-view.is-mini .mz-video-frame {
+    position: static; width: 108px; margin: 0; flex-shrink: 0;
+    border-radius: 9px; overflow: hidden; box-shadow: none;
+  }
+  .mz-player-view.is-mini .mz-now-playing {
+    flex: 1 1 auto; min-width: 0; border: 0; box-shadow: none;
+    background: transparent; padding: 0; gap: 5px;
+  }
+  .mz-player-view.is-mini .mz-np-controls {
+    border-top: 0; padding-top: 0; justify-content: flex-start;
+  }
+  .mz-player-view.is-mini #mzPrevBtn { display: none; }
 }

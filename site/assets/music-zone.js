@@ -658,6 +658,7 @@
 
     // Player state
     activeView: "browse", // "browse" | "player"
+    miniPlayerActive: false,
     currentStream: null, // full stream detail
     currentTrackIndex: null,
     playMode: "site_newest",
@@ -1347,24 +1348,54 @@
     }
   }
 
-  function showView(view) {
+  function showView(view, opts) {
+    const options = opts || {};
     state.activeView = view;
+    const playerView = $("mzPlayerView");
+    const keepMini = Boolean(view === "browse" && options.minimize && state.currentStream && state.ytPlayer);
+    state.miniPlayerActive = keepMini;
+
     $("mzBrowseView").hidden = view !== "browse";
-    $("mzPlayerView").hidden = view !== "player";
+    playerView.hidden = view !== "player" && !keepMini;
+    playerView.classList.toggle("is-mini", keepMini);
+    document.body.classList.toggle("has-mini-player", keepMini);
     $("mzBackToBrowse").hidden = view !== "player";
+
     if (view === "browse") {
-      // Destroy YT.Player before hiding with display:none so Chrome/Safari never
-      // leaves a detached iframe with a dead postMessage channel on next return.
-      destroyYouTubePlayer();
+      if (!keepMini) {
+        // Destroy YT.Player before hiding with display:none so Chrome/Safari never
+        // leaves a detached iframe with a dead postMessage channel on next return.
+        destroyYouTubePlayer();
+        state.currentStream = null;
+        state.currentTrackIndex = null;
+      }
       document.title = "HoloDocchi Music";
     }
   }
 
-  function openBrowseRoute(push) {
-    showView("browse");
+  function openBrowseRoute(push, opts) {
+    showView("browse", opts);
     if (push) {
       history.pushState({ view: "browse" }, "", "/m");
     }
+  }
+
+  function expandMiniPlayer() {
+    if (!state.currentStream) return;
+    const track = getCurrentTrack();
+    const startSec = track ? track.start_seconds : 0;
+    showView("player");
+    history.pushState(
+      { view: "player", videoId: state.currentStream.video_id, startSeconds: startSec },
+      "",
+      buildTrackUrl(state.currentStream.video_id, startSec)
+    );
+    if (track) updateNowPlayingUI(state.currentStream, track);
+  }
+
+  function closeMiniPlayer() {
+    state.miniPlayerActive = false;
+    showView("browse", { minimize: false });
   }
 
   async function openPlayerRoute(videoId, startSeconds, pushHistory, opts) {
@@ -1378,7 +1409,9 @@
       if (modeSelect) modeSelect.value = "site_newest";
     }
 
-    showView("player");
+    if (!options.keepMini) {
+      showView("player");
+    }
     $("mzAutoplayGate").hidden = true;
     state.setlistUserScrolled = false;
     $("mzFollowCurrentBtn").hidden = true;
@@ -1418,10 +1451,12 @@
     state.currentTrackIndex = chosenIdx;
 
     const targetUrl = buildTrackUrl(videoId, chosenStart);
-    if (pushHistory) {
-      history.pushState({ view: "player", videoId, startSeconds: chosenStart }, "", targetUrl);
-    } else {
-      history.replaceState({ view: "player", videoId, startSeconds: chosenStart }, "", targetUrl);
+    if (state.activeView === "player") {
+      if (pushHistory) {
+        history.pushState({ view: "player", videoId, startSeconds: chosenStart }, "", targetUrl);
+      } else {
+        history.replaceState({ view: "player", videoId, startSeconds: chosenStart }, "", targetUrl);
+      }
     }
 
     renderStreamDetail(detail);
@@ -1564,7 +1599,7 @@
   }
 
   function pollPlaybackProgress() {
-    if (state.activeView !== "player" || !state.ytPlayer || !state.currentStream) return;
+    if ((state.activeView !== "player" && !state.miniPlayerActive) || !state.ytPlayer || !state.currentStream) return;
     if (typeof state.ytPlayer.getCurrentTime !== "function") return;
 
     // Guard against stale player readings while YouTube is still switching videos
@@ -1616,11 +1651,13 @@
     );
     if (matching && matching.track_index !== state.currentTrackIndex) {
       state.currentTrackIndex = matching.track_index;
-      history.replaceState(
-        { view: "player", videoId: state.currentStream.video_id, startSeconds: matching.start_seconds },
-        "",
-        buildTrackUrl(state.currentStream.video_id, matching.start_seconds)
-      );
+      if (state.activeView === "player") {
+        history.replaceState(
+          { view: "player", videoId: state.currentStream.video_id, startSeconds: matching.start_seconds },
+          "",
+          buildTrackUrl(state.currentStream.video_id, matching.start_seconds)
+        );
+      }
       updateNowPlayingUI(state.currentStream, matching);
       recordRecentPlay(state.currentStream, matching);
     }
@@ -1629,11 +1666,13 @@
   async function selectTrackInCurrentStream(track) {
     if (!state.currentStream || !track) return;
     state.currentTrackIndex = track.track_index;
-    history.replaceState(
-      { view: "player", videoId: state.currentStream.video_id, startSeconds: track.start_seconds },
-      "",
-      buildTrackUrl(state.currentStream.video_id, track.start_seconds)
-    );
+    if (state.activeView === "player") {
+      history.replaceState(
+        { view: "player", videoId: state.currentStream.video_id, startSeconds: track.start_seconds },
+        "",
+        buildTrackUrl(state.currentStream.video_id, track.start_seconds)
+      );
+    }
     updateNowPlayingUI(state.currentStream, track);
     recordRecentPlay(state.currentStream, track);
     await playVideoAt(state.currentStream.video_id, track.start_seconds);
@@ -1709,7 +1748,7 @@
     }
 
     // Cross-stream transition (replaceState so history doesn't pile up on auto-advance)
-    await openPlayerRoute(next.videoId, next.startSeconds, false);
+    await openPlayerRoute(next.videoId, next.startSeconds, false, { keepMini: state.miniPlayerActive });
   }
 
   async function goToPreviousTrack() {
@@ -1968,9 +2007,17 @@
   function wireEvents() {
     $("mzBrandLink").onclick = (e) => {
       e.preventDefault();
-      openBrowseRoute(true);
+      openBrowseRoute(true, { minimize: state.activeView === "player" });
     };
-    $("mzBackToBrowse").onclick = () => openBrowseRoute(true);
+    $("mzBackToBrowse").onclick = () => openBrowseRoute(true, { minimize: true });
+    $("mzMiniExpandBtn").onclick = expandMiniPlayer;
+    $("mzMiniCloseBtn").onclick = closeMiniPlayer;
+    const npMeta = document.querySelector(".mz-np-meta");
+    if (npMeta) {
+      npMeta.addEventListener("click", () => {
+        if (state.miniPlayerActive) expandMiniPlayer();
+      });
+    }
 
     const searchInput = $("mzSearchInput");
     const clearBtn = $("mzSearchClear");
@@ -2202,7 +2249,7 @@
     if (route.mode === "player" && route.videoId) {
       await openPlayerRoute(route.videoId, route.startSeconds, false);
     } else {
-      showView("browse");
+      showView("browse", { minimize: Boolean(state.currentStream && state.ytPlayer) });
     }
   }
 
