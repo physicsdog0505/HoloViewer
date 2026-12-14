@@ -1,0 +1,237 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "fHiiR0tStnM",
+  "channel_id": "UCQ0UDLQCjY0rmuxCDE38FGg",
+  "channel_name": "Natsuiro Matsuri",
+  "group": "JP",
+  "member_status": "active",
+  "title": "あさうた",
+  "published_at": "2026-12-12T00:42:33Z",
+  "duration_seconds": 5238,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "夏色まつり"
+  ],
+  "stream_summary_zh_tw": "夏色まつり的早晨歌回「あさうた」，共演唱 13 首曲目，包含 Hololive 歌曲、ボカロ經典與 J-POP。",
+  "track_count": 13,
+  "playable_track_count": 13,
+  "talk_chapter_count": 0,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_87cab87ab7",
+      "start_seconds": 131,
+      "end_seconds": 429,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "夢色ワンダー",
+      "title_canonical": "夢色ワンダー",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "夏色まつり"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_38f768e0b4",
+      "start_seconds": 491,
+      "end_seconds": 731,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "お姉さま♡ラヴコール",
+      "title_canonical": "お姉さま♡ラヴコール",
+      "original_artist": "ラプラス・ダークネス",
+      "singers": [
+        "夏色まつり"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_438d234339",
+      "start_seconds": 771,
+      "end_seconds": 990,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ブリにゃんモードはピピピのピ♡",
+      "title_canonical": "ブリにゃんモードはピピピのピ♡",
+      "original_artist": "白上フブキ",
+      "singers": [
+        "夏色まつり"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_4d9bfdc267",
+      "start_seconds": 1102,
+      "end_seconds": 1336,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "アイドルライフスターターパック",
+      "title_canonical": "アイドルライフスターターパック",
+      "original_artist": "iLiFE!",
+      "singers": [
+        "夏色まつり"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_1fa9fdfb78",
+      "start_seconds": 1419,
+      "end_seconds": 1647,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "愛言葉Ⅲ",
+      "title_canonical": "愛言葉Ⅲ",
+      "original_artist": "DECO*27",
+      "singers": [
+        "夏色まつり"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_7ca830d88f",
+      "start_seconds": 1772,
+      "end_seconds": 1971,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "津軽海峡・冬景色",
+      "title_canonical": "津軽海峡・冬景色",
+      "original_artist": "石川さゆり",
+      "singers": [
+        "夏色まつり"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_7c72d765e9",
+      "start_seconds": 2048,
+      "end_seconds": 2282,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "シャルル",
+      "title_canonical": "シャルル",
+      "original_artist": "バルーン",
+      "singers": [
+        "夏色まつり"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_207a714c65",
+      "start_seconds": 2351,
+      "end_seconds": 2616,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "NEXT COLOR PLANET",
+      "title_canonical": "NEXT COLOR PLANET",
+      "original_artist": "星街すいせい",
+      "singers": [
+        "夏色まつり"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_bdc1cb6def",
+      "start_seconds": 2749,
+      "end_seconds": 2940,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "UNDEAD",
+      "title_canonical": "UNDEAD",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "夏色まつり"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_f2fe40fca3",
+      "start_seconds": 3168,
+      "end_seconds": 3442,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "しわ",
+      "title_canonical": "しわ",
+      "original_artist": "buzzG",
+      "singers": [
+        "夏色まつり"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_b6f6dbf16e",
+      "start_seconds": 3599,
+      "end_seconds": 3786,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "じょいふる",
+      "title_canonical": "じょいふる",
+      "original_artist": "いきものがかり",
+      "singers": [
+        "夏色まつり"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_9c203292a0",
+      "start_seconds": 3919,
+      "end_seconds": 4159,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "SMILY",
+      "title_canonical": "SMILY",
+      "original_artist": "大塚愛",
+      "singers": [
+        "夏色まつり"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_7650540da3",
+      "start_seconds": 4625,
+      "end_seconds": 4827,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "恋のミクル伝説",
+      "title_canonical": "恋のミクル伝説",
+      "original_artist": "朝比奈みくる(CV:後藤邑子)",
+      "singers": [
+        "夏色まつり"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [],
+  "clips": [],
+  "source_batch_id": "fHiiR0tStnM",
+  "source_generated_at": "2026-12-15T03:12:00Z"
+}

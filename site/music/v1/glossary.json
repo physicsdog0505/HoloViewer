@@ -1,7 +1,7 @@
 {
   "schema_version": "holodocchi.music.glossary.v1",
-  "generated_at": "2026-12-14T19:10:21Z",
-  "song_count": 7521,
+  "generated_at": "2026-12-14T19:13:23Z",
+  "song_count": 7523,
   "songs": {
     "song_0016f34e66": {
       "song_id": "song_0016f34e66",
@@ -16103,7 +16103,7 @@
         "love words III",
         "あいうことば3"
       ],
-      "performance_count": 46,
+      "performance_count": 47,
       "first_seen_at": "2026-12-14T01:48:35Z",
       "updated_at": "2026-12-14T13:24:51Z"
     },
@@ -16477,7 +16477,7 @@
         "星街彗星 3rd original",
         "Next Color Planet by Hoshimachi Suisei"
       ],
-      "performance_count": 29,
+      "performance_count": 30,
       "first_seen_at": "2026-12-13T14:50:16Z",
       "updated_at": "2026-12-14T12:06:29Z"
     },
@@ -28600,6 +28600,20 @@
       "first_seen_at": "2026-12-13T18:28:13Z",
       "updated_at": "2026-12-14T12:06:29Z"
     },
+    "song_38f768e0b4": {
+      "song_id": "song_38f768e0b4",
+      "canonical_key": "お姉さま♡ラヴコール||ラプラスダークネス",
+      "title_canonical": "お姉さま♡ラヴコール",
+      "original_artist": "ラプラス・ダークネス",
+      "aliases": [
+        "お姉さま♡ラヴコール",
+        "ラプラス・ダークネス",
+        "Onee-sama♡Love Call"
+      ],
+      "performance_count": 1,
+      "first_seen_at": "2026-12-14T19:13:23Z",
+      "updated_at": "2026-12-14T19:13:23Z"
+    },
     "song_38fc7f725a": {
       "song_id": "song_38fc7f725a",
       "canonical_key": "sparks||takanashikiara",
@@ -34124,7 +34138,7 @@
         "Shirakami Fubuki",
         "白上吹雪"
       ],
-      "performance_count": 4,
+      "performance_count": 5,
       "first_seen_at": "2026-12-14T05:33:30Z",
       "updated_at": "2026-12-14T05:33:30Z"
     },
@@ -39675,7 +39689,7 @@
         "アイドルライフスターターパック/iLiFE!",
         "偶像生活入門包"
       ],
-      "performance_count": 13,
+      "performance_count": 14,
       "first_seen_at": "2026-12-13T18:28:13Z",
       "updated_at": "2026-12-14T05:33:30Z"
     },
@@ -60631,11 +60645,13 @@
         "涼宮春日的憂鬱",
         "朝比奈みくる (CV: 後藤邑子)",
         "朝比奈みくる",
-        "後藤邑子"
+        "後藤邑子",
+        "朝比奈みくる(CV:後藤邑子)",
+        "The Legend of Love Mikuru"
       ],
-      "performance_count": 3,
+      "performance_count": 4,
       "first_seen_at": "2026-12-14T01:48:35Z",
-      "updated_at": "2026-12-14T12:06:29Z"
+      "updated_at": "2026-12-14T19:13:23Z"
     },
     "song_765c968131": {
       "song_id": "song_765c968131",
@@ -63577,7 +63593,7 @@
         "Vocaloid",
         "シャルル / バルーン (1番のみ)"
       ],
-      "performance_count": 83,
+      "performance_count": 84,
       "first_seen_at": "2026-12-13T14:34:54Z",
       "updated_at": "2026-12-14T12:06:29Z"
     },
@@ -63668,11 +63684,12 @@
         "つがるかいきょう・ふゆげしき",
         "Ishikawa Sayuri",
         "Tsuguru Kaikyo Fuyugeshiki",
-        "津軽海峡・冬景色 - 石川さゆり"
+        "津軽海峡・冬景色 - 石川さゆり",
+        "Tsugarukaikyou Fuyugeshiki"
       ],
-      "performance_count": 59,
+      "performance_count": 60,
       "first_seen_at": "2026-12-13T18:28:13Z",
-      "updated_at": "2026-12-14T12:06:29Z"
+      "updated_at": "2026-12-14T19:13:23Z"
     },
     "song_7cb520f4a8": {
       "song_id": "song_7cb520f4a8",
@@ -69475,7 +69492,7 @@
         "hololive IDOL PROJECT",
         "Yumeiro Wonder"
       ],
-      "performance_count": 1,
+      "performance_count": 2,
       "first_seen_at": "2026-12-13T18:28:13Z",
       "updated_at": "2026-12-13T18:28:13Z"
     },
@@ -79195,6 +79212,19 @@
       "performance_count": 2,
       "first_seen_at": "2026-12-13T19:13:52Z",
       "updated_at": "2026-12-13T19:13:52Z"
+    },
+    "song_9c203292a0": {
+      "song_id": "song_9c203292a0",
+      "canonical_key": "smily||大塚愛",
+      "title_canonical": "SMILY",
+      "original_artist": "大塚愛",
+      "aliases": [
+        "SMILY",
+        "大塚愛"
+      ],
+      "performance_count": 1,
+      "first_seen_at": "2026-12-14T19:13:23Z",
+      "updated_at": "2026-12-14T19:13:23Z"
     },
     "song_9c28814fdd": {
       "song_id": "song_9c28814fdd",
@@ -93544,7 +93574,7 @@
         "ジョイフル",
         "じょいふる / いきものがかり"
       ],
-      "performance_count": 19,
+      "performance_count": 20,
       "first_seen_at": "2026-12-14T01:48:35Z",
       "updated_at": "2026-12-14T12:06:29Z"
     },
@@ -97296,7 +97326,7 @@
         "UNDEAD - YOASOBI (2024)",
         "Ayase"
       ],
-      "performance_count": 35,
+      "performance_count": 36,
       "first_seen_at": "2026-12-13T14:34:54Z",
       "updated_at": "2026-12-14T05:33:30Z"
     },
@@ -124619,7 +124649,7 @@
         "buzzG",
         "Shiwa"
       ],
-      "performance_count": 3,
+      "performance_count": 4,
       "first_seen_at": "2026-12-14T12:06:29Z",
       "updated_at": "2026-12-14T12:06:29Z"
     },

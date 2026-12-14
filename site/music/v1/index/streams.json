@@ -1,9 +1,227 @@
 {
   "schema_version": "holodocchi.music.static.v1",
-  "generated_at": "2026-12-14T19:10:21Z",
-  "stream_count": 3513,
-  "track_count": 40330,
+  "generated_at": "2026-12-14T19:13:23Z",
+  "stream_count": 3514,
+  "track_count": 40343,
   "streams": [
+    {
+      "video_id": "fHiiR0tStnM",
+      "channel_id": "UCQ0UDLQCjY0rmuxCDE38FGg",
+      "channel_name": "Natsuiro Matsuri",
+      "group": "JP",
+      "member_status": "active",
+      "title": "あさうた",
+      "published_at": "2026-12-12T00:42:33Z",
+      "duration_seconds": 5238,
+      "category": "karaoke",
+      "type_bucket": "karaoke",
+      "verification_status": "verified_setlist",
+      "setlist_source": "comment",
+      "participants": [
+        "夏色まつり"
+      ],
+      "track_count": 13,
+      "playable_track_count": 13,
+      "talk_chapter_count": 0,
+      "clip_count": 0,
+      "tracks": [
+        {
+          "i": 1,
+          "sid": "song_87cab87ab7",
+          "s": 131,
+          "e": 429,
+          "ec": "estimated",
+          "t": "夢色ワンダー",
+          "r": null,
+          "a": "hololive IDOL PROJECT",
+          "sg": [
+            "夏色まつり"
+          ],
+          "vn": null,
+          "cc": 0
+        },
+        {
+          "i": 2,
+          "sid": "song_38f768e0b4",
+          "s": 491,
+          "e": 731,
+          "ec": "estimated",
+          "t": "お姉さま♡ラヴコール",
+          "r": null,
+          "a": "ラプラス・ダークネス",
+          "sg": [
+            "夏色まつり"
+          ],
+          "vn": null,
+          "cc": 0
+        },
+        {
+          "i": 3,
+          "sid": "song_438d234339",
+          "s": 771,
+          "e": 990,
+          "ec": "estimated",
+          "t": "ブリにゃんモードはピピピのピ♡",
+          "r": null,
+          "a": "白上フブキ",
+          "sg": [
+            "夏色まつり"
+          ],
+          "vn": null,
+          "cc": 0
+        },
+        {
+          "i": 4,
+          "sid": "song_4d9bfdc267",
+          "s": 1102,
+          "e": 1336,
+          "ec": "estimated",
+          "t": "アイドルライフスターターパック",
+          "r": null,
+          "a": "iLiFE!",
+          "sg": [
+            "夏色まつり"
+          ],
+          "vn": null,
+          "cc": 0
+        },
+        {
+          "i": 5,
+          "sid": "song_1fa9fdfb78",
+          "s": 1419,
+          "e": 1647,
+          "ec": "estimated",
+          "t": "愛言葉Ⅲ",
+          "r": null,
+          "a": "DECO*27",
+          "sg": [
+            "夏色まつり"
+          ],
+          "vn": null,
+          "cc": 0
+        },
+        {
+          "i": 6,
+          "sid": "song_7ca830d88f",
+          "s": 1772,
+          "e": 1971,
+          "ec": "estimated",
+          "t": "津軽海峡・冬景色",
+          "r": null,
+          "a": "石川さゆり",
+          "sg": [
+            "夏色まつり"
+          ],
+          "vn": null,
+          "cc": 0
+        },
+        {
+          "i": 7,
+          "sid": "song_7c72d765e9",
+          "s": 2048,
+          "e": 2282,
+          "ec": "estimated",
+          "t": "シャルル",
+          "r": null,
+          "a": "バルーン",
+          "sg": [
+            "夏色まつり"
+          ],
+          "vn": null,
+          "cc": 0
+        },
+        {
+          "i": 8,
+          "sid": "song_207a714c65",
+          "s": 2351,
+          "e": 2616,
+          "ec": "estimated",
+          "t": "NEXT COLOR PLANET",
+          "r": null,
+          "a": "星街すいせい",
+          "sg": [
+            "夏色まつり"
+          ],
+          "vn": null,
+          "cc": 0
+        },
+        {
+          "i": 9,
+          "sid": "song_bdc1cb6def",
+          "s": 2749,
+          "e": 2940,
+          "ec": "estimated",
+          "t": "UNDEAD",
+          "r": null,
+          "a": "YOASOBI",
+          "sg": [
+            "夏色まつり"
+          ],
+          "vn": null,
+          "cc": 0
+        },
+        {
+          "i": 10,
+          "sid": "song_f2fe40fca3",
+          "s": 3168,
+          "e": 3442,
+          "ec": "estimated",
+          "t": "しわ",
+          "r": null,
+          "a": "buzzG",
+          "sg": [
+            "夏色まつり"
+          ],
+          "vn": null,
+          "cc": 0
+        },
+        {
+          "i": 11,
+          "sid": "song_b6f6dbf16e",
+          "s": 3599,
+          "e": 3786,
+          "ec": "estimated",
+          "t": "じょいふる",
+          "r": null,
+          "a": "いきものがかり",
+          "sg": [
+            "夏色まつり"
+          ],
+          "vn": null,
+          "cc": 0
+        },
+        {
+          "i": 12,
+          "sid": "song_9c203292a0",
+          "s": 3919,
+          "e": 4159,
+          "ec": "estimated",
+          "t": "SMILY",
+          "r": null,
+          "a": "大塚愛",
+          "sg": [
+            "夏色まつり"
+          ],
+          "vn": null,
+          "cc": 0
+        },
+        {
+          "i": 13,
+          "sid": "song_7650540da3",
+          "s": 4625,
+          "e": 4827,
+          "ec": "estimated",
+          "t": "恋のミクル伝説",
+          "r": null,
+          "a": "朝比奈みくる(CV:後藤邑子)",
+          "sg": [
+            "夏色まつり"
+          ],
+          "vn": null,
+          "cc": 0
+        }
+      ]
+    },
     {
       "video_id": "N7DvkRuVJ3o",
       "channel_id": "UCDqI2jOz0weumE8s7paEk6g",
