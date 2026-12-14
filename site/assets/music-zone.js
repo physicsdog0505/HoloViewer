@@ -702,22 +702,47 @@
     }
   }
 
+  function setPlayPauseIcon(isPlaying) {
+    const btn = $("mzPlayPauseBtn");
+    if (!btn) return;
+    const playSvg = btn.querySelector(".mz-ico-play");
+    const pauseSvg = btn.querySelector(".mz-ico-pause");
+    if (playSvg) playSvg.hidden = Boolean(isPlaying);
+    if (pauseSvg) pauseSvg.hidden = !isPlaying;
+    btn.setAttribute("aria-label", isPlaying ? "暫停" : "播放");
+  }
+
   function updateMiniModeUI() {
-    const pill = $("mzMiniModeBtn");
-    if (!pill) return;
+    const shuffleBtn = $("mzMiniShuffleBtn");
+    const repeatBtn = $("mzMiniRepeatBtn");
+    const caption = $("mzMiniModeCaption");
     const isFilteredRandom =
       state.playMode === "random_track" && state.filteredRandomPool && state.filteredRandomPool.length > 0;
-    const map = {
-      site_newest: { label: "↻ 全站最新", cls: "is-seq" },
-      channel_newest: { label: "↻ 同頻道", cls: "is-seq" },
-      stop_after_stream: { label: "⏹ 播完停止", cls: "" },
-      random_stream: { label: "🔀 隨機整場", cls: "is-shuffle" },
-      random_track: { label: isFilteredRandom ? "🔀 搜尋隨機" : "🔀 跨場隨機", cls: "is-shuffle" },
+    const isShuffle = state.playMode === "random_track" || state.playMode === "random_stream";
+    const isSeq = state.playMode === "site_newest" || state.playMode === "channel_newest";
+
+    const labels = {
+      site_newest: "全站最新連播",
+      channel_newest: "同頻道連播",
+      stop_after_stream: "播完停止",
+      random_stream: "隨機整場",
+      random_track: isFilteredRandom ? "搜尋結果隨機" : "跨場隨機",
     };
-    const info = map[state.playMode] || map.site_newest;
-    pill.textContent = info.label;
-    pill.classList.remove("is-seq", "is-shuffle");
-    if (info.cls) pill.classList.add(info.cls);
+    const label = labels[state.playMode] || labels.site_newest;
+
+    if (shuffleBtn) {
+      shuffleBtn.classList.toggle("is-active", isShuffle);
+      shuffleBtn.setAttribute("aria-pressed", String(isShuffle));
+      shuffleBtn.title = isShuffle ? `隨機連播中（${label}），點擊切換` : "開啟隨機連播";
+    }
+    if (repeatBtn) {
+      repeatBtn.classList.toggle("is-active", isSeq);
+      repeatBtn.setAttribute("aria-pressed", String(isSeq));
+      repeatBtn.title = isSeq ? `順序連播中（${label}），點擊切換` : "切換順序連播";
+    }
+    if (caption) {
+      caption.textContent = label;
+    }
   }
 
   function savePlayMode(mode) {
@@ -1573,19 +1598,19 @@
       state.isPlaying = true;
       state.consecutiveErrors = 0;
       $("mzAutoplayGate").hidden = true;
-      $("mzPlayPauseBtn").textContent = "⏸";
+      setPlayPauseIcon(true);
       startPlaybackPolling();
     } else if (ev.data === YTState.PAUSED) {
       state.isPlaying = false;
-      $("mzPlayPauseBtn").textContent = "▶";
+      setPlayPauseIcon(false);
     } else if (ev.data === YTState.CUED) {
       // Browser may have blocked autoplay after cross-stream transition
       state.isPlaying = false;
-      $("mzPlayPauseBtn").textContent = "▶";
+      setPlayPauseIcon(false);
       $("mzAutoplayGate").hidden = false;
     } else if (ev.data === YTState.ENDED) {
       state.isPlaying = false;
-      $("mzPlayPauseBtn").textContent = "▶";
+      setPlayPauseIcon(false);
       // Ignore stale ENDED events while transitioning to a newly requested video/track
       if (state.pendingTarget && !state.pendingTarget.armed) return;
       advanceToNext("video_ended");
@@ -2206,16 +2231,34 @@
       showToast(`連播模式已切換：${e.target.options[e.target.selectedIndex].text.replace("連播：", "")}`);
     });
 
-    const miniModeBtn = $("mzMiniModeBtn");
-    if (miniModeBtn) {
-      const cycleOrder = ["site_newest", "channel_newest", "random_stream", "random_track", "stop_after_stream"];
-      miniModeBtn.onclick = () => {
-        const idx = cycleOrder.indexOf(state.playMode);
-        const nextMode = cycleOrder[(idx + 1) % cycleOrder.length];
+    const miniShuffleBtn = $("mzMiniShuffleBtn");
+    if (miniShuffleBtn) {
+      miniShuffleBtn.onclick = () => {
+        const nextMode =
+          state.playMode === "random_track"
+            ? "random_stream"
+            : state.playMode === "random_stream"
+            ? "site_newest"
+            : "random_track";
         if (nextMode !== "random_track") state.filteredRandomPool = null;
         savePlayMode(nextMode);
         modeSelect.value = nextMode;
-        showToast(`連播模式：${miniModeBtn.textContent}`);
+        const caption = $("mzMiniModeCaption");
+        showToast(`連播模式：${caption ? caption.textContent : nextMode}`);
+      };
+    }
+
+    const miniRepeatBtn = $("mzMiniRepeatBtn");
+    if (miniRepeatBtn) {
+      miniRepeatBtn.onclick = () => {
+        const seqCycle = ["site_newest", "channel_newest", "stop_after_stream"];
+        const idx = seqCycle.indexOf(state.playMode);
+        const nextMode = idx === -1 ? "site_newest" : seqCycle[(idx + 1) % seqCycle.length];
+        state.filteredRandomPool = null;
+        savePlayMode(nextMode);
+        modeSelect.value = nextMode;
+        const caption = $("mzMiniModeCaption");
+        showToast(`連播模式：${caption ? caption.textContent : nextMode}`);
       };
     }
 
