@@ -9,6 +9,8 @@
  */
 
 const MUSIC_ROUTE_RE = /^\/m\/([A-Za-z0-9_-]{11})(?:\/(\d+))?\/?$/;
+const VIEWER_VIDEO_ID_RE = /^[A-Za-z0-9_-]{11}$/;
+const VOD_SUBTITLE_BASE = "https://holoviewer-vod-subtitles-static-assets.singlebagel.workers.dev";
 
 function cleanOneLine(text, maxLen) {
   const s = String(text || "").replace(/\s+/g, " ").trim();
@@ -350,6 +352,92 @@ function rewriteHtml(htmlRes, meta) {
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
+
+    // 0. Dynamic Open Graph for /viewer/?stream=... (and /viewer/?streams=...)
+    if (request.method === "GET" && (url.pathname === "/viewer" || url.pathname === "/viewer/")) {
+      const rawFirst =
+        url.searchParams.get("stream") ||
+        (url.searchParams.get("streams") || "").split(",")[0] ||
+        "";
+      const videoId = String(rawFirst || "").trim();
+      if (!VIEWER_VIDEO_ID_RE.test(videoId)) {
+        return env.ASSETS.fetch(request);
+      }
+      const indexReq = new Request(new URL("/viewer/index.html", url.origin), {
+        method: "GET",
+        headers: request.headers,
+      });
+      const htmlRes = await env.ASSETS.fetch(indexReq);
+      if (!htmlRes.ok) return htmlRes;
+
+      try {
+        const [oembedRes, subHeadRes, maxresHeadRes] = await Promise.allSettled([
+          fetch(`https://www.youtube.com/oembed?url=${encodeURIComponent(`https://www.youtube.com/watch?v=${videoId}`)}&format=json`, {
+            headers: { accept: "application/json" },
+            signal: AbortSignal.timeout(2500),
+          }),
+          fetch(`${VOD_SUBTITLE_BASE}/data/subtitles/videos/${videoId}.json`, {
+            method: "HEAD",
+            signal: AbortSignal.timeout(2000),
+          }),
+          fetch(`https://i.ytimg.com/vi/${videoId}/maxresdefault.jpg`, {
+            method: "HEAD",
+            signal: AbortSignal.timeout(2000),
+          }),
+        ]);
+        if (oembedRes.status !== "fulfilled" || !oembedRes.value.ok) {
+          return htmlRes;
+        }
+        const info = await oembedRes.value.json();
+        const rawTitle = cleanOneLine(info?.title || "", 90);
+        const author = cleanOneLine(info?.author_name || "Hololive", 40);
+        if (!rawTitle) return htmlRes;
+        const hasSub = subHeadRes.status === "fulfilled" && subHeadRes.value.status === 200;
+        const hasMaxres = maxresHeadRes.status === "fulfilled" && maxresHeadRes.value.ok;
+        const ogImage = hasMaxres
+          ? `https://i.ytimg.com/vi/${videoId}/maxresdefault.jpg`
+          : `https://i.ytimg.com/vi/${videoId}/hqdefault.jpg`;
+        const isMulti = Boolean(url.searchParams.get("streams")) && url.searchParams.get("streams").includes(",");
+        const subTag = hasSub ? "【中文字幕】" : "";
+        const multiTag = isMulti ? "（多視角）" : "";
+        const meta = {
+          title: `${subTag}${rawTitle} — ${author}${multiTag}｜HoloDocchi`,
+          ogTitle: `${subTag}${rawTitle} — ${author}${multiTag}`,
+          description: cleanOneLine(
+            hasSub
+              ? `${author} 直播存檔 · 含繁體中文 AI 翻譯字幕（可能有誤）與 PTT 推文時間軸同步｜HoloDocchi`
+              : `${author} · 同步 PTT 推文時間軸｜HoloDocchi`,
+            160
+          ),
+          ogImage,
+          ogImageWidth: hasMaxres ? "1280" : "480",
+          ogImageHeight: hasMaxres ? "720" : "360",
+          ogImageAlt: `${author} — ${rawTitle}`,
+          ogUrl: `${url.origin}/viewer/${url.search}`,
+        };
+        return rewriteHtml(htmlRes, meta);
+      } catch {
+        return htmlRes;
+      }
+    }
+
+    // 0.5 Return clean 404 JSON for missing /music/v1/* files (instead of SPA 200 index.html)
+    if (url.pathname.startsWith("/music/v1/")) {
+      const assetRes = await env.ASSETS.fetch(request);
+      const ct = String(assetRes.headers.get("content-type") || "").toLowerCase();
+      if (assetRes.ok && ct.includes("text/html")) {
+        return new Response(JSON.stringify({ error: "not_found" }), {
+          status: 404,
+          headers: {
+            "content-type": "application/json; charset=utf-8",
+            "cache-control": "public, max-age=60",
+            "x-content-type-options": "nosniff",
+          },
+        });
+      }
+      return assetRes;
+    }
+
     const match = url.pathname.match(MUSIC_ROUTE_RE);
 
     // 1. Browse page with member / search query params (/m?member=... or /m/?q=...)

@@ -123,10 +123,11 @@
             <output id="viewerLocalSubtitleFontValue" for="viewerLocalSubtitleFontSize">28px</output>
           </label>
           <output id="viewerLocalSubtitleStatus" class="viewer-local-subtitle-status" aria-live="polite"></output>
-          <small>只套用目前主視角；字幕檔只在目前頁面使用，不上傳、不保存。</small>
+          <small>只套用目前主視角；內建字幕為 AI 翻譯，可能有誤。<a id="viewerSubtitleReportLink" href="/discuss/?from=/viewer/&topic=subtitle" target="_blank" rel="noopener noreferrer">回報翻譯錯誤</a></small>
         </div>
       </details>
       <button id="viewerCallMode" type="button" aria-pressed="false" title="關閉打 Call 模式" hidden>Call ✓</button>
+      <button id="viewerShareTime" type="button" title="複製目前時間點短連結">分享時間點</button>
       <button id="viewerSettings" type="button" aria-expanded="false">觀看設定</button>
       <button id="viewerFullscreen" type="button">沉浸模式</button>
     </div>
@@ -139,6 +140,10 @@
         <section id="mobileSubtitlePanel" class="mobile-subtitle-panel" hidden aria-label="影片翻譯">
           <div id="mobileSubtitleBody" class="mobile-subtitle-body">
             <div id="mobileSubtitleText" class="mobile-subtitle-text" aria-live="polite"></div>
+          </div>
+          <div id="mobileSubtitleAiBar" class="mobile-subtitle-ai-bar" hidden>
+            <span>AI 翻譯，可能有誤</span>
+            <a id="mobileSubtitleReportLink" href="/discuss/?from=/viewer/&topic=subtitle" target="_blank" rel="noopener noreferrer">回報翻譯錯誤</a>
           </div>
         </section>
         <div class="ptt-heading">

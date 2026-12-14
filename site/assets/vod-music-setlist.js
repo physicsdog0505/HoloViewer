@@ -103,6 +103,17 @@
     let pollTimer = null;
     let fadeBaseVolume = null;
     let isFadingOut = false;
+    const probedMissing = new Set();
+    let manifestHashesPromise = null;
+
+    function loadManifestHashes() {
+      if (manifestHashesPromise) return manifestHashesPromise;
+      manifestHashesPromise = fetch(`${musicBaseUrl()}/manifest.json`, { cache: "default" })
+        .then((res) => (res.ok ? res.json() : null))
+        .then((data) => (data && data.stream_hashes && typeof data.stream_hashes === "object" ? data.stream_hashes : null))
+        .catch(() => null);
+      return manifestHashesPromise;
+    }
 
     function restoreFadeVolume(player) {
       if (!isFadingOut) return;
@@ -287,17 +298,33 @@
         return false;
       }
       if (videoId === currentVideoId && currentDetail) return true;
+      if (probedMissing.has(videoId)) {
+        reset();
+        return false;
+      }
       reset();
       currentVideoId = videoId;
 
       try {
+        const hashes = await loadManifestHashes();
+        if (videoId !== currentVideoId) return false;
+        if (hashes && !Object.prototype.hasOwnProperty.call(hashes, videoId)) {
+          probedMissing.add(videoId);
+          return false;
+        }
         const res = await fetch(`${musicBaseUrl()}/streams/${encodeURIComponent(videoId)}.json`, {
-          cache: "no-store",
+          cache: "default",
         });
-        if (!res.ok) return false;
+        if (!res.ok) {
+          if (res.status === 404) probedMissing.add(videoId);
+          return false;
+        }
         const detail = await res.json();
         if (videoId !== currentVideoId) return false;
-        if (!detail || !Array.isArray(detail.tracks) || detail.tracks.length === 0) return false;
+        if (!detail || !Array.isArray(detail.tracks) || detail.tracks.length === 0) {
+          probedMissing.add(videoId);
+          return false;
+        }
 
         currentDetail = detail;
         if (tabEl) {
