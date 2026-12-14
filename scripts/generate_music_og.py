@@ -115,10 +115,9 @@ def build_site_html(thumb_paths: list[Path], stream_count: int) -> str:
   <div class="scrim"></div>
   <div class="overlay">
     <div>
-      <div class="title">HoloDocchi Music</div>
-      <div class="sub">ホロライブ 歌枠・3Dライブ セトリまとめ（{stream_count:,} 配信収録）</div>
+      <div class="title">♪ HoloDocchi Music</div>
+      <div class="sub">ホロライブ 歌枠・3Dライブ セトリ</div>
     </div>
-    <div class="watermark">holodocchi.com/m</div>
   </div>
 </body></html>"""
 
@@ -172,9 +171,7 @@ def build_member_html(member_name: str, thumb_paths: list[Path], stream_count: i
   <div class="overlay">
     <div>
       <div class="name">{safe_name}</div>
-      <div class="meta">歌枠セトリ · {stream_count} 配信 · {track_count} 曲</div>
     </div>
-    <div class="watermark">♪ HoloDocchi Music</div>
   </div>
 </body></html>"""
 
