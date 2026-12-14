@@ -274,7 +274,7 @@ const memberIndex = core.buildMemberSearchIndex(members);
     memberMode: "and",
     typeFilter: "karaoke",
     viewTab: "songs",
-    sortBy: "tracks",
+    sortBy: "most_tracks",
   });
   assert.ok(url.startsWith("/m/?"));
   const parsed = core.parseBrowseParams(url.slice(url.indexOf("?")));
@@ -283,7 +283,13 @@ const memberIndex = core.buildMemberSearchIndex(members);
   assert.strictEqual(parsed.memberMode, "and");
   assert.strictEqual(parsed.typeFilter, "karaoke");
   assert.strictEqual(parsed.viewTab, "songs");
-  assert.strictEqual(parsed.sortBy, "tracks");
+  assert.strictEqual(parsed.sortBy, "most_tracks");
+  // Legacy ?sort=tracks compatibility
+  assert.strictEqual(core.parseBrowseParams("?sort=tracks").sortBy, "most_tracks");
+  assert.strictEqual(core.parseBrowseParams("?sort=unknown").sortBy, "latest");
+  // Member alias resolution for ?member= restore
+  assert.strictEqual(core.resolveMemberDisplayName(memberIndex, "大小姐", null), "百鬼あやめ");
+  assert.strictEqual(core.resolveMemberDisplayName(memberIndex, "Nakiri Ayame", null), "百鬼あやめ");
 }
 
 console.log("ALL music-zone core tests passed!");

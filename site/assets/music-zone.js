@@ -657,7 +657,7 @@
     if (members.length > 1 && o.memberMode === "and") params.set("mode", "and");
     if (o.typeFilter === "karaoke" || o.typeFilter === "3d_live") params.set("type", o.typeFilter);
     if (o.viewTab === "songs") params.set("tab", "songs");
-    if (o.sortBy === "oldest" || o.sortBy === "tracks") params.set("sort", o.sortBy);
+    if (o.sortBy === "most_tracks" || o.sortBy === "tracks") params.set("sort", "most_tracks");
     const qs = params.toString();
     return qs ? `/m/?${qs}` : "/m";
   }
@@ -674,7 +674,7 @@
     const typeFilter = rawType === "karaoke" || rawType === "3d_live" ? rawType : "all";
     const viewTab = params.get("tab") === "songs" ? "songs" : "streams";
     const rawSort = params.get("sort");
-    const sortBy = rawSort === "oldest" || rawSort === "tracks" ? rawSort : "latest";
+    const sortBy = rawSort === "most_tracks" || rawSort === "tracks" ? "most_tracks" : "latest";
     return { query, members: rawMembers, memberMode, typeFilter, viewTab, sortBy };
   }
 
@@ -692,6 +692,7 @@
     parseMusicRoute,
     buildTrackUrl,
     buildMemberSearchIndex,
+    resolveMemberDisplayName,
     buildSongMap,
     sortMembersByGeneration,
     searchStreamsAndTracks,
@@ -996,9 +997,7 @@
     state.selectedTypes = new Set(parsed.typeFilter !== "all" ? [parsed.typeFilter] : []);
     state.selectedMembers = [];
     for (const raw of parsed.members) {
-      const norm = normalizeText(raw);
-      const entry = state.memberIndex.byName.get(norm);
-      const label = entry ? entry.canonical_name : raw;
+      const label = resolveMemberDisplayName(state.memberIndex, raw, null) || raw;
       const key = normalizeText(label);
       if (key && !state.selectedMembers.some((m) => m.key === key)) {
         state.selectedMembers.push({ key, label });

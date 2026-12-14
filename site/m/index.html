@@ -4,8 +4,10 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
   <title>HoloDocchi Music</title>
+  <link rel="canonical" href="https://holodocchi.com/m/">
   <meta name="description" content="ホロライブの歌枠・3Dライブセトリを検索。曲をクリックしてすぐ再生、雑談スキップで曲だけ連続再生。">
   <meta property="og:type" content="website">
+  <meta property="og:locale" content="ja_JP">
   <meta property="og:site_name" content="HoloDocchi Music">
   <meta property="og:title" content="HoloDocchi Music">
   <meta property="og:description" content="ホロライブの歌枠・3Dライブセトリを検索。曲をクリックしてすぐ再生、雑談スキップで曲だけ連続再生。">
@@ -13,6 +15,7 @@
   <meta property="og:image" content="https://holodocchi.com/assets/og-music.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="HoloDocchi Music — ホロライブ歌枠・3Dライブセトリ">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="HoloDocchi Music">
   <meta name="twitter:description" content="ホロライブの歌枠・3Dライブセトリを検索。曲をクリックしてすぐ再生、雑談スキップで曲だけ連続再生。">
@@ -116,7 +119,7 @@
             </svg>
             <span id="mzRandomFilteredText">隨機聽這批結果</span>
           </button>
-          <button id="mzShareFilterBtn" class="mz-btn mz-btn-sm mz-share-x-btn" type="button" title="分享這份歌單清單到 X（手機開啟系統分享）" aria-label="分享清單到 X" hidden>
+          <button id="mzShareFilterBtn" class="mz-btn mz-btn-sm mz-share-x-btn" type="button" title="分享這份歌單清單到 X（手機開啟系統分享）" aria-label="分享清單到 X" data-i18n-title="shareListTitle" data-i18n-aria="shareListAria" hidden>
             <svg class="mz-x-ico" viewBox="0 0 20 20" aria-hidden="true">
               <path d="M11.6 8.8 17.5 2h-1.4l-5.1 5.9L6.9 2H2.2l6.2 9-6.2 7.2h1.4l5.4-6.3 4.3 6.3H18l-6.4-9.4zm-1.9 2.2-.6-.9L4.1 3h2.1l4 5.7.6.9 5.2 7.4h-2.1l-4.2-6z" fill="currentColor"/>
             </svg>
@@ -244,13 +247,13 @@
                 <div class="mz-share-group">
                   <button id="mzCopyTrackLink" class="mz-btn mz-btn-sm" type="button" data-i18n="shareTrack">分享單曲</button>
                   <button id="mzCopyStreamLink" class="mz-btn mz-btn-sm" type="button" data-i18n="shareStream">分享整場</button>
-                  <button id="mzShareXBtn" class="mz-btn mz-btn-sm mz-share-x-btn" type="button" title="分享目前歌曲到 X（手機開啟系統分享）" aria-label="分享到 X">
+                  <button id="mzShareXBtn" class="mz-btn mz-btn-sm mz-share-x-btn" type="button" title="分享目前歌曲到 X（手機開啟系統分享）" aria-label="分享到 X" data-i18n-title="shareXTitle" data-i18n-aria="shareXAria">
                     <svg class="mz-x-ico" viewBox="0 0 20 20" aria-hidden="true">
                       <path d="M11.6 8.8 17.5 2h-1.4l-5.1 5.9L6.9 2H2.2l6.2 9-6.2 7.2h1.4l5.4-6.3 4.3 6.3H18l-6.4-9.4zm-1.9 2.2-.6-.9L4.1 3h2.1l4 5.7.6.9 5.2 7.4h-2.1l-4.2-6z" fill="currentColor"/>
                     </svg>
                     <span data-i18n="shareX">分享</span>
                   </button>
-                  <button id="mzMinimizeBtn" class="mz-btn mz-btn-sm mz-minimize-btn" type="button" title="縮小為迷你播放器（邊聽邊找歌）" aria-label="縮小為迷你播放器">
+                  <button id="mzMinimizeBtn" class="mz-btn mz-btn-sm mz-minimize-btn" type="button" title="縮小為迷你播放器（邊聽邊找歌）" aria-label="縮小為迷你播放器" data-i18n-title="minimizeTitle" data-i18n-aria="minimizeAria">
                     <svg class="mz-pip-ico" viewBox="0 0 20 20" aria-hidden="true">
                       <rect x="2" y="3.5" width="16" height="13" rx="2.4" fill="none" stroke="currentColor" stroke-width="1.9"/>
                       <rect x="9.5" y="9.2" width="6.6" height="5.2" rx="1.1" fill="currentColor"/>

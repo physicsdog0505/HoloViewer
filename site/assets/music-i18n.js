@@ -89,7 +89,13 @@
       shareTrack: "分享單曲",
       shareStream: "分享整場",
       shareX: "分享",
+      shareXTitle: "分享目前歌曲到 X（手機開啟系統分享）",
+      shareXAria: "分享到 X",
+      shareListTitle: "分享這份歌單清單到 X（手機開啟系統分享）",
+      shareListAria: "分享清單到 X",
       minimize: "縮小",
+      minimizeTitle: "縮小為迷你播放器（邊聽邊找歌）",
+      minimizeAria: "縮小為迷你播放器",
       tabSetlist: "歌單",
       tabDetails: "摘要與雜談",
       tabClips: "剪片",
@@ -191,7 +197,13 @@
       shareTrack: "曲を共有",
       shareStream: "配信共有",
       shareX: "シェア",
+      shareXTitle: "この曲を X でシェア（スマホは共有メニュー）",
+      shareXAria: "X でシェア",
+      shareListTitle: "このリストを X でシェア（スマホは共有メニュー）",
+      shareListAria: "リストを X でシェア",
       minimize: "ミニ",
+      minimizeTitle: "ミニプレーヤーに縮小",
+      minimizeAria: "ミニプレーヤーに縮小",
       tabSetlist: "セトリ",
       tabDetails: "概要・雑談",
       tabClips: "切り抜き",
@@ -293,7 +305,13 @@
       shareTrack: "Share Song",
       shareStream: "Share Stream",
       shareX: "Share",
+      shareXTitle: "Share this song to X (uses system share on mobile)",
+      shareXAria: "Share to X",
+      shareListTitle: "Share this playlist to X (uses system share on mobile)",
+      shareListAria: "Share playlist to X",
       minimize: "Mini",
+      minimizeTitle: "Minimize to floating mini-player",
+      minimizeAria: "Minimize to mini-player",
       tabSetlist: "Setlist",
       tabDetails: "Summary & Talk",
       tabClips: "Clips",
@@ -360,6 +378,10 @@
     document.querySelectorAll("[data-i18n-title]").forEach((el) => {
       const key = el.getAttribute("data-i18n-title");
       if (key) el.setAttribute("title", t(key));
+    });
+    document.querySelectorAll("[data-i18n-aria]").forEach((el) => {
+      const key = el.getAttribute("data-i18n-aria");
+      if (key) el.setAttribute("aria-label", t(key));
     });
   }
 
