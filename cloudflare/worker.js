@@ -55,13 +55,13 @@ function buildMetaForStream(detail, videoId, startSec, canonicalUrl) {
         ? cleanOneLine(targetTrack.singers.join("、"), 40)
         : member;
     const artistPart = targetTrack.original_artist
-      ? `原唱：${cleanOneLine(targetTrack.original_artist, 40)} · `
+      ? `原曲：${cleanOneLine(targetTrack.original_artist, 40)} · `
       : "";
     return {
       title: `♪ ${songTitle} — ${singers}｜HoloDocchi Music`,
       ogTitle: `♪ ${songTitle} — ${singers}｜HoloDocchi Music`,
       description: cleanOneLine(
-        `${artistPart}${streamTitle}（共 ${trackCount} 首，點開即播並自動跳過雜談）`,
+        `${artistPart}${streamTitle}（全 ${trackCount} 曲・雑談スキップ再生）`,
         160
       ),
       ogImage,
@@ -75,8 +75,8 @@ function buildMetaForStream(detail, videoId, startSec, canonicalUrl) {
     .filter(Boolean)
     .join(" / ");
   const desc = previewSongs
-    ? `共 ${trackCount} 首：${previewSongs}${tracks.length > 5 ? "…" : ""}｜自動跳過雜談純聽歌`
-    : `共 ${trackCount} 首歌曲，點開即播並自動跳過雜談｜HoloDocchi Music`;
+    ? `全 ${trackCount} 曲：${previewSongs}${tracks.length > 5 ? "…" : ""}｜雑談スキップで曲だけ連続再生`
+    : `全 ${trackCount} 曲・雑談スキップで曲だけ連続再生｜HoloDocchi Music`;
 
   return {
     title: `${member} — ${streamTitle}｜HoloDocchi Music`,
@@ -166,22 +166,25 @@ function buildMetaForBrowseFilter(url, streams, members) {
 
   const totalTracks = matched.reduce((acc, s) => acc + (s.track_count || (s.tracks || []).length), 0);
   const topStream = matched[0] || null;
-  const ogImage = topStream
+  let ogImage = topStream
     ? `https://i.ytimg.com/vi/${topStream.video_id}/maxresdefault.jpg`
     : `${url.origin}/assets/og-music.png`;
+  if (resolvedMembers.length === 1 && resolvedMembers[0].channelId && !q && matched.length > 0) {
+    ogImage = `${url.origin}/music/v1/og/members/${encodeURIComponent(resolvedMembers[0].channelId)}.jpg`;
+  }
 
   const memberLabels = resolvedMembers.map((m) => m.label).join(memberMode === "and" ? " × " : "・");
-  const typeLabel = typeFilter === "3d_live" ? "3D Live" : typeFilter === "karaoke" ? "歌回" : "歌回歌單";
+  const typeLabel = typeFilter === "3d_live" ? "3Dライブ" : typeFilter === "karaoke" ? "歌枠" : "歌枠セトリ";
 
   let heading = "";
   if (memberLabels && q) {
-    heading = `♪ ${memberLabels}「${q}」${typeLabel}（共 ${matched.length} 場）`;
+    heading = `♪ ${memberLabels}「${q}」${typeLabel}（${matched.length} 配信）`;
   } else if (memberLabels) {
-    heading = `♪ ${memberLabels} ${typeLabel}（共 ${matched.length} 場・${totalTracks} 首）`;
+    heading = `♪ ${memberLabels} ${typeLabel}まとめ（${matched.length} 配信・${totalTracks} 曲）`;
   } else if (q) {
-    heading = `♪ 「${q}」Hololive 歌回搜尋（共 ${matched.length} 場）`;
+    heading = `♪ 「${q}」ホロライブ歌枠検索（${matched.length} 配信）`;
   } else {
-    heading = `♪ Hololive ${typeLabel}總整理（共 ${matched.length} 場・${totalTracks} 首）`;
+    heading = `♪ ホロライブ ${typeLabel}まとめ（${matched.length} 配信・${totalTracks} 曲）`;
   }
 
   const seenSongs = new Set();
@@ -198,8 +201,8 @@ function buildMetaForBrowseFilter(url, streams, members) {
   }
 
   const desc = sampleSongs.length
-    ? `收錄曲目：${sampleSongs.join(" / ")}…｜點開即播並自動跳過雜談`
-    : "搜尋 Hololive 歌回與 3D Live 歌單，點一首就從那裡播，自動跳過雜談純聽歌。";
+    ? `収録曲：${sampleSongs.join(" / ")}…｜雑談スキップで曲だけ連続再生`
+    : "ホロライブの歌枠・3Dライブセトリを検索。曲をクリックしてすぐ再生、雑談スキップ対応。";
 
   return {
     title: `${heading}｜HoloDocchi Music`,

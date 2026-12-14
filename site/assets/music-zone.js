@@ -710,6 +710,8 @@
   /* ---------------- Browser Application ---------------- */
 
   const $ = (id) => document.getElementById(id);
+  const I18N = root.HoloDocchiMusicI18n || { t: (k) => k, applyDomI18n: () => {}, lang: "zh" };
+  const T = (key, vars) => I18N.t(key, vars);
 
   const state = {
     manifest: null,
@@ -786,8 +788,8 @@
     const btn = $("mzPlayPauseBtn");
     if (!btn) return;
     btn.classList.toggle("is-playing", Boolean(isPlaying));
-    btn.setAttribute("aria-label", isPlaying ? "暫停" : "播放");
-    btn.title = isPlaying ? "暫停" : "播放";
+    btn.setAttribute("aria-label", isPlaying ? T("pauseLabel") : T("playLabel"));
+    btn.title = isPlaying ? T("pauseLabel") : T("playLabel");
   }
 
   function updateMiniModeUI() {
@@ -800,23 +802,23 @@
     const isSeq = state.playMode === "site_newest" || state.playMode === "channel_newest";
 
     const labels = {
-      site_newest: "全站最新連播",
-      channel_newest: "同頻道連播",
-      stop_after_stream: "播完停止",
-      random_stream: "隨機整場",
-      random_track: isFilteredRandom ? "搜尋結果隨機" : "跨場隨機",
+      site_newest: T("miniModeSiteNewest"),
+      channel_newest: T("miniModeChannelNewest"),
+      stop_after_stream: T("miniModeStopAfter"),
+      random_stream: T("miniModeRandomStream"),
+      random_track: isFilteredRandom ? T("miniModeFilteredRandom") : T("miniModeRandomTrack"),
     };
     const label = labels[state.playMode] || labels.site_newest;
 
     if (shuffleBtn) {
       shuffleBtn.classList.toggle("is-active", isShuffle);
       shuffleBtn.setAttribute("aria-pressed", String(isShuffle));
-      shuffleBtn.title = isShuffle ? `隨機連播中（${label}），點擊切換` : "開啟隨機連播";
+      shuffleBtn.title = label;
     }
     if (repeatBtn) {
       repeatBtn.classList.toggle("is-active", isSeq);
       repeatBtn.setAttribute("aria-pressed", String(isSeq));
-      repeatBtn.title = isSeq ? `順序連播中（${label}），點擊切換` : "切換順序連播";
+      repeatBtn.title = label;
     }
     if (caption) {
       caption.textContent = label;
@@ -891,7 +893,7 @@
       localStorage.removeItem(STORAGE_KEY_RECENT);
     } catch {}
     renderRecentHistory();
-    showToast("已清除本機近期聆聽紀錄");
+    showToast(T("recentClearedToast"));
   }
 
   function hasSelectedText() {
@@ -1064,16 +1066,16 @@
 
     const count = state.selectedMembers.length;
     if (count === 0) {
-      label.textContent = "成員：全部";
+      label.textContent = T("memberAll");
       trigger.classList.remove("has-selection");
       if (clearBtn) clearBtn.hidden = true;
     } else if (count === 1) {
-      label.textContent = `成員：${state.selectedMembers[0].label}`;
+      label.textContent = T("memberOne", { name: state.selectedMembers[0].label });
       trigger.classList.add("has-selection");
       if (clearBtn) clearBtn.hidden = false;
     } else {
-      const modeText = state.memberMode === "and" ? "共同" : "任一";
-      label.textContent = `成員：${count} 人（${modeText}）`;
+      const modeText = state.memberMode === "and" ? T("memberModeAnd") : T("memberModeOr");
+      label.textContent = T("memberMany", { count, mode: modeText });
       trigger.classList.add("has-selection");
       if (clearBtn) clearBtn.hidden = false;
     }
@@ -1153,7 +1155,7 @@
       const empty = document.createElement("span");
       empty.style.fontSize = "12px";
       empty.style.color = "var(--muted)";
-      empty.textContent = "沒有符合的成員";
+      empty.textContent = T("memberNoMatch");
       host.appendChild(empty);
       return;
     }
@@ -1245,18 +1247,18 @@
 
     const summaryEl = $("mzSearchSummary");
     const parts = [];
-    if (state.query.trim()) parts.push(`關鍵字「${state.query.trim()}」`);
-    if (activeType !== "all") parts.push(activeType === "3d_live" ? "3D Live" : "歌回");
+    if (state.query.trim()) parts.push(T("summaryKeyword", { q: state.query.trim() }));
+    if (activeType !== "all") parts.push(activeType === "3d_live" ? T("type3dLive") : T("typeKaraoke"));
     if (state.selectedMembers.length === 1) {
-      parts.push(`成員「${state.selectedMembers[0].label}」`);
+      parts.push(T("summaryMemberOne", { name: state.selectedMembers[0].label }));
     } else if (state.selectedMembers.length > 1) {
       const sep = state.memberMode === "and" ? " ＋ " : " / ";
-      const modeLbl = state.memberMode === "and" ? "共同出場" : "任一成員";
-      parts.push(`${modeLbl}「${state.selectedMembers.map((m) => m.label).join(sep)}」`);
+      const modeLbl = state.memberMode === "and" ? T("memberModeAndBtn") : T("memberModeOrBtn");
+      parts.push(T("summaryMemberMany", { mode: modeLbl, names: state.selectedMembers.map((m) => m.label).join(sep) }));
     }
     summaryEl.textContent = parts.length
-      ? `${parts.join(" · ")}：找到 ${matchedStreams.length} 場、${matchedSongs.length} 首歌曲`
-      : `共收錄 ${matchedStreams.length} 場可公開嵌入音樂直播，${matchedSongs.length} 首不重複歌曲`;
+      ? T("summaryFiltered", { parts: parts.join(" · "), streams: matchedStreams.length, songs: matchedSongs.length })
+      : T("summaryAll", { streams: matchedStreams.length, songs: matchedSongs.length });
 
     const hasActiveFilter = Boolean(state.query.trim() || activeType !== "all" || state.selectedMembers.length > 0);
     const filteredCandidates = [];
@@ -1279,7 +1281,7 @@
     if (randBtn) {
       if (hasActiveFilter && filteredCandidates.length > 0) {
         randBtn.hidden = false;
-        randBtn.textContent = `🔀 隨機聽這批結果（${filteredCandidates.length} 首）`;
+        randBtn.textContent = T("randomFiltered", { count: filteredCandidates.length });
       } else {
         randBtn.hidden = true;
       }
@@ -1340,7 +1342,7 @@
 
       const playBadge = document.createElement("span");
       playBadge.className = "mz-thumb-play";
-      playBadge.textContent = "▶ 純聽歌開播";
+      playBadge.textContent = T("playSongs");
       thumbBtn.appendChild(playBadge);
 
       const metaBar = document.createElement("div");
@@ -1366,7 +1368,7 @@
 
       const typeBadge = document.createElement("span");
       typeBadge.className = "mz-badge" + (stream.type_bucket === "3d_live" ? " mz-badge-3d" : "");
-      typeBadge.textContent = stream.type_bucket === "3d_live" ? "3D Live" : "歌回";
+      typeBadge.textContent = stream.type_bucket === "3d_live" ? T("type3dLive") : T("typeKaraoke");
       metaBar.appendChild(typeBadge);
 
       const dateSpan = document.createElement("span");
@@ -1374,7 +1376,7 @@
       metaBar.appendChild(dateSpan);
 
       const cntSpan = document.createElement("span");
-      cntSpan.textContent = `${stream.track_count} 首`;
+      cntSpan.textContent = T("trackCount", { count: stream.track_count });
       metaBar.appendChild(cntSpan);
 
       thumbCol.append(thumbBtn, metaBar);
@@ -1440,8 +1442,8 @@
         expBtn.type = "button";
         expBtn.className = "mz-expand-btn";
         expBtn.textContent = isExpanded
-          ? "收合歌單"
-          : `展開完整歌單（共 ${stream.tracks.length} 首）`;
+          ? T("collapseTracks")
+          : T("expandAllTracks", { count: stream.tracks.length });
         expBtn.onclick = () => {
           if (state.expandedStreams.has(stream.video_id)) {
             state.expandedStreams.delete(stream.video_id);
@@ -1482,7 +1484,7 @@
 
       const countBadge = document.createElement("span");
       countBadge.className = "mz-badge mz-badge-soft";
-      countBadge.textContent = `${song.performances.length} 個演唱版本`;
+      countBadge.textContent = T("versionCount", { count: song.performances.length });
       head.append(left, countBadge);
       card.appendChild(head);
 
@@ -2052,13 +2054,13 @@
         } catch {}
       }
       const msgMap = {
-        stream_completed: "本場歌單已播完（播完停止模式）",
-        channel_end: "已播完此頻道最後一場歌回",
-        site_end: "已播完目前收錄的最後一場歌回",
-        single_candidate_exhausted: "目前只有一首／一場候選，已停止連播",
-        no_candidates: "沒有可連播的下一首候選",
+        stream_completed: T("stopStreamCompleted"),
+        channel_end: T("stopChannelEnd"),
+        site_end: T("stopSiteEnd"),
+        single_candidate_exhausted: T("stopSingleExhausted"),
+        no_candidates: T("stopNoCandidates"),
       };
-      showToast(msgMap[next.reason] || "連播已結束");
+      showToast(msgMap[next.reason] || T("stopStreamCompleted"));
       return;
     }
 
@@ -2067,7 +2069,7 @@
       if (t) {
         await selectTrackInCurrentStream(t);
         if (reason === "track_end_autoskip") {
-          showToast(`自動跳過雜談 → ${t.title_canonical}`);
+          showToast(T("autoSkippedTo", { title: t.title_canonical }));
         }
       }
       return;
@@ -2091,15 +2093,18 @@
   /* ---- Player UI Rendering ---- */
 
   function renderStreamDetail(detail) {
-    $("mzDetailTypeBadge").textContent = detail.type_bucket === "3d_live" ? "3D Live" : "歌回";
+    $("mzDetailTypeBadge").textContent = detail.type_bucket === "3d_live" ? T("type3dLive") : T("typeKaraoke");
     $("mzDetailTypeBadge").className =
       "mz-badge" + (detail.type_bucket === "3d_live" ? " mz-badge-3d" : "");
     $("mzDetailDate").textContent = formatDate(detail.published_at);
     $("mzDetailChannel").textContent = resolveMemberDisplayName(state.memberIndex, detail.channel_name, detail.channel_id);
     $("mzDetailTitle").textContent = detail.title;
-    $("mzDetailSummary").textContent = detail.stream_summary_zh_tw || "（本場尚無摘要）";
+    $("mzDetailSummary").textContent = detail.stream_summary_zh_tw || T("noSummary");
 
-    $("mzSetlistMeta").textContent = `共 ${detail.track_count} 首（${detail.playable_track_count} 首支援自動跳雜談）`;
+    $("mzSetlistMeta").textContent = T("setlistMeta", {
+      total: detail.track_count,
+      playable: detail.playable_track_count,
+    });
 
     renderSetlistItems(detail);
     renderTalkChapters(detail);
@@ -2140,7 +2145,7 @@
       if (!t.auto_skip_eligible) {
         const warn = document.createElement("span");
         warn.className = "mz-setlist-warn";
-        warn.textContent = "曲尾未確認（不自動跳轉）";
+        warn.textContent = T("noAutoSkipWarn");
         mid.appendChild(warn);
       }
 
@@ -2164,7 +2169,7 @@
     if (!filtered.length) {
       const p = document.createElement("p");
       p.className = "mz-card-hint";
-      p.textContent = state.talkClipOnly ? "沒有含剪片的雜談章節。" : "本場無雜談章節紀錄。";
+      p.textContent = T("talksEmpty");
       list.appendChild(p);
       return;
     }
@@ -2293,9 +2298,13 @@
     $("mzNpSongTitle").textContent = track.title_canonical;
 
     const subParts = [];
-    if (track.original_artist) subParts.push(`原唱：${track.original_artist}`);
+    if (track.original_artist) subParts.push(T("originalArtist", { artist: track.original_artist }));
     if (track.singers && track.singers.length > 0) {
-      subParts.push(`演唱：${track.singers.map((sg) => resolveMemberDisplayName(state.memberIndex, sg, null)).join("、")}`);
+      subParts.push(
+        T("sungBy", {
+          singers: track.singers.map((sg) => resolveMemberDisplayName(state.memberIndex, sg, null)).join("、"),
+        })
+      );
     } else {
       subParts.push(detailHostDisplay);
     }
@@ -2304,10 +2313,10 @@
 
     const badge = $("mzNpAutoSkipBadge");
     if (track.auto_skip_eligible) {
-      badge.textContent = "純聽歌跳雜談中";
+      badge.textContent = T("autoSkipActive");
       badge.className = "mz-badge mz-badge-soft";
     } else {
-      badge.textContent = "曲尾未確認（手動切換）";
+      badge.textContent = T("autoSkipManual");
       badge.className = "mz-badge mz-badge-warn";
     }
 
@@ -2477,13 +2486,13 @@
         const memberLabels = state.selectedMembers.map((m) => m.label).join(state.memberMode === "and" ? " × " : "・");
         const q = state.query.trim();
         const activeType = effectiveTypeFilter();
-        const typeLbl = activeType === "3d_live" ? "3D Live" : activeType === "karaoke" ? "歌回" : "歌回歌單";
+        const typeLbl = activeType === "3d_live" ? "3Dライブ" : activeType === "karaoke" ? "歌枠" : "歌枠セトリ";
         let head = "";
         if (memberLabels && q) head = `${memberLabels}「${q}」${typeLbl}`;
-        else if (memberLabels) head = `${memberLabels} ${typeLbl}`;
-        else if (q) head = `「${q}」Hololive 歌回整理`;
-        else head = `Hololive ${typeLbl}整理`;
-        const text = `♪ ${head}（共 ${streamCount} 場・${songCount} 首） #ホロライブ #歌枠`;
+        else if (memberLabels) head = `${memberLabels} ${typeLbl}まとめ`;
+        else if (q) head = `「${q}」ホロライブ歌枠まとめ`;
+        else head = `ホロライブ ${typeLbl}まとめ`;
+        const text = `♪ ${head}（${streamCount}配信・${songCount}曲） #ホロライブ #歌枠`;
         const isCoarsePointer =
           typeof window.matchMedia === "function" && window.matchMedia("(pointer: coarse)").matches;
         if (isCoarsePointer && typeof navigator.share === "function") {
@@ -2510,7 +2519,7 @@
       $("mzPlayModeSelect").value = "random_track";
       const pick = pickFromCandidatePool(state.filteredRandomPool, state.recentTrackKeys, state.failedVideoIds);
       if (pick.action === "play") {
-        showToast(`開始隨機播放這批搜尋結果（共 ${pool.length} 首）`);
+        showToast(T("startFilteredRandom", { count: pool.length }));
         openPlayerRoute(pick.videoId, pick.startSeconds, true);
       }
     };
@@ -2540,7 +2549,7 @@
     modeSelect.addEventListener("change", (e) => {
       if (e.target.value !== "random_track") state.filteredRandomPool = null;
       savePlayMode(e.target.value);
-      showToast(`連播模式已切換：${e.target.options[e.target.selectedIndex].text.replace("連播：", "")}`);
+      showToast(T("modeSwitched", { mode: e.target.options[e.target.selectedIndex].text }));
     });
 
     const miniShuffleBtn = $("mzMiniShuffleBtn");
@@ -2556,7 +2565,7 @@
         savePlayMode(nextMode);
         modeSelect.value = nextMode;
         const caption = $("mzMiniModeCaption");
-        showToast(`連播模式：${caption ? caption.textContent : nextMode}`);
+        showToast(T("modeSwitched", { mode: caption ? caption.textContent : nextMode }));
       };
     }
 
@@ -2570,7 +2579,7 @@
         savePlayMode(nextMode);
         modeSelect.value = nextMode;
         const caption = $("mzMiniModeCaption");
-        showToast(`連播模式：${caption ? caption.textContent : nextMode}`);
+        showToast(T("modeSwitched", { mode: caption ? caption.textContent : nextMode }));
       };
     }
 
@@ -2582,12 +2591,12 @@
         state.currentStream.video_id,
         track ? track.start_seconds : 0
       )}`;
-      copyText(url, "已複製單曲分享連結");
+      copyText(url, T("copiedTrackLink"));
     };
     $("mzCopyStreamLink").onclick = () => {
       if (!state.currentStream) return;
       const url = `${location.origin}${buildTrackUrl(state.currentStream.video_id, null)}`;
-      copyText(url, "已複製整場分享連結");
+      copyText(url, T("copiedStreamLink"));
     };
     const shareXBtn = $("mzShareXBtn");
     if (shareXBtn) {
@@ -2677,6 +2686,7 @@
   }
 
   async function boot() {
+    I18N.applyDomI18n();
     loadLocalPrefs();
     wireEvents();
     try {
@@ -2684,7 +2694,7 @@
       await handleCurrentRoute();
     } catch (err) {
       const statsEl = $("mzDatasetStats");
-      if (statsEl) statsEl.textContent = "載入歌單索引失敗";
+      if (statsEl) statsEl.textContent = T("loadError");
       $("mzSearchSummary").textContent = `無法載入 /music/v1/ 索引資料：${err.message}`;
     }
   }

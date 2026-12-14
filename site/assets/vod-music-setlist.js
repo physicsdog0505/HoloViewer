@@ -6,6 +6,13 @@
 (function (root) {
   "use strict";
 
+  function i18nT(key, vars, fallback) {
+    if (root && root.HoloDocchiMusicI18n && typeof root.HoloDocchiMusicI18n.t === "function") {
+      return root.HoloDocchiMusicI18n.t(key, vars);
+    }
+    return fallback;
+  }
+
   function formatTime(totalSeconds) {
     const s = Math.max(0, Math.floor(Number(totalSeconds) || 0));
     const hrs = Math.floor(s / 3600);
@@ -156,7 +163,7 @@
       const prevBtn = document.createElement("button");
       prevBtn.type = "button";
       prevBtn.className = "vod-music-btn";
-      prevBtn.textContent = "⏮ 上一首";
+      prevBtn.textContent = i18nT("vodPrev", null, "⏮ 上一首");
       prevBtn.onclick = () => {
         const idx = lastActivePos > 0 ? lastActivePos - 1 : 0;
         if (tracks[idx]) seekToTrack(tracks[idx]);
@@ -165,7 +172,7 @@
       const nextBtn = document.createElement("button");
       nextBtn.type = "button";
       nextBtn.className = "vod-music-btn";
-      nextBtn.textContent = "下一首 ⏭";
+      nextBtn.textContent = i18nT("vodNext", null, "下一首 ⏭");
       nextBtn.onclick = () => {
         const idx = lastActivePos >= 0 && lastActivePos + 1 < tracks.length ? lastActivePos + 1 : 0;
         if (tracks[idx]) seekToTrack(tracks[idx]);
@@ -179,7 +186,7 @@
       skipChk.onchange = () => {
         skipTalkEnabled = skipChk.checked;
       };
-      skipLabel.append(skipChk, document.createTextNode(" Skip 雜談"));
+      skipLabel.append(skipChk, document.createTextNode(i18nT("vodSkipTalk", null, " Skip 雜談")));
 
       controls.append(prevBtn, nextBtn, skipLabel);
       paneEl.appendChild(controls);
@@ -292,7 +299,7 @@
 
         currentDetail = detail;
         if (tabEl) {
-          tabEl.textContent = `歌單 (${detail.tracks.length})`;
+          tabEl.textContent = i18nT("vodSetlistTab", { count: detail.tracks.length }, `歌單 (${detail.tracks.length})`);
           tabEl.hidden = false;
         }
         renderPane();
