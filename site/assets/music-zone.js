@@ -1278,10 +1278,11 @@
     state.lastSearchCandidates = filteredCandidates;
 
     const randBtn = $("mzRandomFilteredBtn");
+    const randText = $("mzRandomFilteredText");
     if (randBtn) {
       if (hasActiveFilter && filteredCandidates.length > 0) {
         randBtn.hidden = false;
-        randBtn.textContent = T("randomFiltered", { count: filteredCandidates.length });
+        if (randText) randText.textContent = T("randomFiltered", { count: filteredCandidates.length });
       } else {
         randBtn.hidden = true;
       }
@@ -1342,7 +1343,8 @@
 
       const playBadge = document.createElement("span");
       playBadge.className = "mz-thumb-play";
-      playBadge.textContent = T("playSongs");
+      playBadge.innerHTML = `<svg class="mz-inline-play-ico" viewBox="0 0 20 20" aria-hidden="true"><path d="M5.5 3.8a1.2 1.2 0 0 1 1.84-1.02l9.2 6.2a1.2 1.2 0 0 1 0 2.04l-9.2 6.2A1.2 1.2 0 0 1 5.5 16.2V3.8z" fill="currentColor"/></svg><span></span>`;
+      playBadge.querySelector("span").textContent = T("playSongs");
       thumbBtn.appendChild(playBadge);
 
       const metaBar = document.createElement("div");
@@ -1508,7 +1510,8 @@
 
         const ts = document.createElement("span");
         ts.className = "mz-track-ts";
-        ts.textContent = `▶ ${formatTime(track.s)}`;
+        ts.innerHTML = `<svg class="mz-inline-play-ico" viewBox="0 0 20 20" aria-hidden="true"><path d="M5.5 3.8a1.2 1.2 0 0 1 1.84-1.02l9.2 6.2a1.2 1.2 0 0 1 0 2.04l-9.2 6.2A1.2 1.2 0 0 1 5.5 16.2V3.8z" fill="currentColor"/></svg><span></span>`;
+        ts.querySelector("span").textContent = formatTime(track.s);
 
         btn.append(who, streamInfo, ts);
         perfList.appendChild(btn);
@@ -1571,6 +1574,18 @@
     $("mzBrowseView").hidden = view !== "browse";
     playerView.hidden = view !== "player" && !keepMini;
     playerView.classList.toggle("is-mini", keepMini);
+    if (!keepMini) {
+      playerView.classList.remove("has-mini-setlist", "is-dragging");
+      playerView.style.left = "";
+      playerView.style.top = "";
+      playerView.style.right = "";
+      playerView.style.bottom = "";
+      const slBtn = $("mzMiniSetlistBtn");
+      if (slBtn) {
+        slBtn.classList.remove("is-active");
+        slBtn.setAttribute("aria-expanded", "false");
+      }
+    }
     document.body.classList.toggle("has-mini-player", keepMini);
     $("mzBackToBrowse").hidden = view !== "player";
 
@@ -2348,10 +2363,81 @@
     $("mzMinimizeBtn").onclick = () => openBrowseRoute(true, { minimize: true });
     $("mzMiniExpandBtn").onclick = expandMiniPlayer;
     $("mzMiniCloseBtn").onclick = closeMiniPlayer;
+    const miniSetlistBtn = $("mzMiniSetlistBtn");
+    if (miniSetlistBtn) {
+      miniSetlistBtn.onclick = () => {
+        const pv = $("mzPlayerView");
+        if (!pv || !state.miniPlayerActive) return;
+        const open = pv.classList.toggle("has-mini-setlist");
+        miniSetlistBtn.classList.toggle("is-active", open);
+        miniSetlistBtn.setAttribute("aria-expanded", String(open));
+        if (open) {
+          if (pv.style.top) {
+            const rect = pv.getBoundingClientRect();
+            const maxTop = Math.max(8, window.innerHeight - rect.height - 8);
+            if (rect.top > maxTop) pv.style.top = `${maxTop}px`;
+          }
+          const activeEl = $("mzSetlistScroll") && $("mzSetlistScroll").querySelector(".mz-setlist-item.is-active");
+          if (activeEl) activeEl.scrollIntoView({ block: "center" });
+        }
+      };
+    }
+
+    // Mini-player free drag-to-move (desktop) + click-to-expand when not dragged
+    const npHeader = document.querySelector(".mz-np-header");
     const npMeta = document.querySelector(".mz-np-meta");
+    let miniDragged = false;
+    if (npHeader) {
+      npHeader.addEventListener("pointerdown", (e) => {
+        if (!state.miniPlayerActive || window.innerWidth <= 900) return;
+        if (e.button !== 0 || e.target.closest("button")) return;
+        const pv = $("mzPlayerView");
+        if (!pv) return;
+        miniDragged = false;
+        const rect = pv.getBoundingClientRect();
+        const startX = e.clientX;
+        const startY = e.clientY;
+        const origLeft = rect.left;
+        const origTop = rect.top;
+
+        const onMove = (ev) => {
+          const dx = ev.clientX - startX;
+          const dy = ev.clientY - startY;
+          if (!miniDragged && Math.hypot(dx, dy) > 4) {
+            miniDragged = true;
+            pv.classList.add("is-dragging");
+            pv.style.right = "auto";
+            pv.style.bottom = "auto";
+          }
+          if (!miniDragged) return;
+          const maxLeft = Math.max(8, window.innerWidth - pv.offsetWidth - 8);
+          const maxTop = Math.max(8, window.innerHeight - pv.offsetHeight - 8);
+          const nextLeft = Math.max(8, Math.min(maxLeft, origLeft + dx));
+          const nextTop = Math.max(8, Math.min(maxTop, origTop + dy));
+          pv.style.left = `${nextLeft}px`;
+          pv.style.top = `${nextTop}px`;
+        };
+
+        const onUp = () => {
+          window.removeEventListener("pointermove", onMove);
+          window.removeEventListener("pointerup", onUp);
+          window.removeEventListener("pointercancel", onUp);
+          pv.classList.remove("is-dragging");
+          if (miniDragged) {
+            setTimeout(() => {
+              miniDragged = false;
+            }, 60);
+          }
+        };
+
+        window.addEventListener("pointermove", onMove);
+        window.addEventListener("pointerup", onUp);
+        window.addEventListener("pointercancel", onUp);
+      });
+    }
     if (npMeta) {
       npMeta.addEventListener("click", () => {
-        if (state.miniPlayerActive) expandMiniPlayer();
+        if (state.miniPlayerActive && !miniDragged) expandMiniPlayer();
       });
     }
 

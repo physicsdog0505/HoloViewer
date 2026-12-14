@@ -163,7 +163,8 @@
       const prevBtn = document.createElement("button");
       prevBtn.type = "button";
       prevBtn.className = "vod-music-btn";
-      prevBtn.textContent = i18nT("vodPrev", null, "⏮ 上一首");
+      prevBtn.innerHTML = `<svg width="13" height="13" viewBox="0 0 20 20" style="vertical-align:-2px;margin-right:4px" aria-hidden="true"><rect x="3.2" y="4.8" width="2" height="10.4" rx="1" fill="currentColor"/><path d="M15.8 5.4a1 1 0 0 0-1.52-.85l-7.5 4.6a1 1 0 0 0 0 1.7l7.5 4.6a1 1 0 0 0 1.52-.85V5.4z" fill="currentColor"/></svg><span></span>`;
+      prevBtn.querySelector("span").textContent = i18nT("vodPrev", null, "上一首");
       prevBtn.onclick = () => {
         const idx = lastActivePos > 0 ? lastActivePos - 1 : 0;
         if (tracks[idx]) seekToTrack(tracks[idx]);
@@ -172,7 +173,8 @@
       const nextBtn = document.createElement("button");
       nextBtn.type = "button";
       nextBtn.className = "vod-music-btn";
-      nextBtn.textContent = i18nT("vodNext", null, "下一首 ⏭");
+      nextBtn.innerHTML = `<span></span><svg width="13" height="13" viewBox="0 0 20 20" style="vertical-align:-2px;margin-left:4px" aria-hidden="true"><path d="M4.2 5.4a1 1 0 0 1 1.52-.85l7.5 4.6a1 1 0 0 1 0 1.7l-7.5 4.6a1 1 0 0 1-1.52-.85V5.4z" fill="currentColor"/><rect x="14.8" y="4.8" width="2" height="10.4" rx="1" fill="currentColor"/></svg>`;
+      nextBtn.querySelector("span").textContent = i18nT("vodNext", null, "下一首");
       nextBtn.onclick = () => {
         const idx = lastActivePos >= 0 && lastActivePos + 1 < tracks.length ? lastActivePos + 1 : 0;
         if (tracks[idx]) seekToTrack(tracks[idx]);
