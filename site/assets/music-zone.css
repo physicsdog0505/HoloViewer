@@ -798,6 +798,30 @@ body.has-mini-player .mz-main { padding-bottom: 120px; }
   .mz-mode-select-wrap select {
     font-size: 16px;
   }
+  /* Balanced full-width mobile search & filter card */
+  .mz-search-bar { padding: 12px; gap: 9px; }
+  .mz-search-top-row { gap: 8px; }
+  .mz-hero-quick {
+    width: 100%; display: grid; grid-template-columns: 1fr 1fr; gap: 8px;
+  }
+  .mz-hero-quick .mz-btn { width: 100%; justify-content: center; }
+  .mz-controls-row {
+    display: grid; grid-template-columns: 1fr; gap: 8px;
+  }
+  .mz-controls-row > .mz-segmented {
+    width: 100%; display: grid; grid-template-columns: 1fr 1fr;
+  }
+  .mz-controls-row > .mz-segmented .mz-seg-btn { justify-content: center; }
+  .mz-filter-group {
+    width: 100%; display: grid; grid-template-columns: 1fr 1fr; gap: 8px;
+  }
+  .mz-filter-group .mz-chip { width: 100%; justify-content: center; }
+  .mz-controls-right {
+    width: 100%; display: flex; align-items: center; gap: 8px;
+  }
+  .mz-member-trigger { flex: 1 1 auto; justify-content: space-between; }
+  .mz-sort-label { flex-shrink: 0; }
+  .mz-sort-label select { height: 34px; padding: 0 8px; }
   .mz-stream-card { grid-template-columns: 1fr; gap: 10px; }
   .mz-track-row { grid-template-columns: 48px minmax(0, 1fr); gap: 3px 8px; }
   .mz-track-singers { grid-column: 2; max-width: none; text-align: left; }

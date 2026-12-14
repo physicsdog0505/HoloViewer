@@ -1,6 +1,6 @@
 {
   "schema_version": "holodocchi.music.static.v1",
-  "generated_at": "2026-12-14T13:24:51Z",
+  "generated_at": "2026-12-14T13:41:53Z",
   "stream_count": 3513,
   "track_count": 40330,
   "streams": [
@@ -2204,7 +2204,7 @@
       "published_at": "2026-12-04T15:11:35Z",
       "duration_seconds": 10921,
       "category": "music_live",
-      "type_bucket": "karaoke",
+      "type_bucket": "3d_live",
       "verification_status": "verified_setlist",
       "setlist_source": "description",
       "participants": [
@@ -12106,7 +12106,7 @@
       "published_at": "2026-10-19T02:08:53Z",
       "duration_seconds": 3741,
       "category": "music_live",
-      "type_bucket": "karaoke",
+      "type_bucket": "3d_live",
       "verification_status": "verified_setlist",
       "setlist_source": "gemini_reconstructed",
       "participants": [
@@ -18396,7 +18396,7 @@
       "published_at": "2026-09-13T03:18:06Z",
       "duration_seconds": 7653,
       "category": "music_live",
-      "type_bucket": "karaoke",
+      "type_bucket": "3d_live",
       "verification_status": "partial_setlist",
       "setlist_source": "gemini_reconstructed",
       "participants": [
@@ -18613,7 +18613,7 @@
       "published_at": "2026-09-12T12:11:06Z",
       "duration_seconds": 4051,
       "category": "music_live",
-      "type_bucket": "karaoke",
+      "type_bucket": "3d_live",
       "verification_status": "verified_setlist",
       "setlist_source": "gemini_reconstructed",
       "participants": [
@@ -20885,7 +20885,7 @@
       "published_at": "2026-08-30T11:18:10Z",
       "duration_seconds": 4365,
       "category": "music_live",
-      "type_bucket": "karaoke",
+      "type_bucket": "3d_live",
       "verification_status": "verified_setlist",
       "setlist_source": "gemini_reconstructed",
       "participants": [
@@ -22198,7 +22198,7 @@
       "published_at": "2026-08-25T03:08:02Z",
       "duration_seconds": 3611,
       "category": "music_live",
-      "type_bucket": "karaoke",
+      "type_bucket": "3d_live",
       "verification_status": "verified_setlist",
       "setlist_source": "gemini_reconstructed",
       "participants": [
@@ -22537,7 +22537,7 @@
       "published_at": "2026-08-22T11:30:07Z",
       "duration_seconds": 1030,
       "category": "music_live",
-      "type_bucket": "karaoke",
+      "type_bucket": "3d_live",
       "verification_status": "verified_setlist",
       "setlist_source": "comment",
       "participants": [
@@ -28170,7 +28170,7 @@
       "published_at": "2026-07-17T13:07:52Z",
       "duration_seconds": 3836,
       "category": "music_live",
-      "type_bucket": "karaoke",
+      "type_bucket": "3d_live",
       "verification_status": "verified_setlist",
       "setlist_source": "gemini_reconstructed",
       "participants": [
@@ -45326,7 +45326,7 @@
       "published_at": "2026-05-02T12:38:37Z",
       "duration_seconds": 7345,
       "category": "music_live",
-      "type_bucket": "karaoke",
+      "type_bucket": "3d_live",
       "verification_status": "verified_setlist",
       "setlist_source": "gemini_reconstructed",
       "participants": [
@@ -46835,7 +46835,7 @@
       "published_at": "2026-04-25T13:03:23Z",
       "duration_seconds": 3485,
       "category": "music_live",
-      "type_bucket": "karaoke",
+      "type_bucket": "3d_live",
       "verification_status": "verified_setlist",
       "setlist_source": "gemini_reconstructed",
       "participants": [
@@ -50344,7 +50344,7 @@
       "published_at": "2026-03-29T13:07:05Z",
       "duration_seconds": 3541,
       "category": "music_live",
-      "type_bucket": "karaoke",
+      "type_bucket": "3d_live",
       "verification_status": "verified_setlist",
       "setlist_source": "gemini_reconstructed",
       "participants": [
@@ -53829,7 +53829,7 @@
       "published_at": "2026-03-14T03:18:03Z",
       "duration_seconds": 4282,
       "category": "music_live",
-      "type_bucket": "karaoke",
+      "type_bucket": "3d_live",
       "verification_status": "verified_setlist",
       "setlist_source": "comment",
       "participants": [
@@ -54230,7 +54230,7 @@
       "published_at": "2026-03-12T13:06:39Z",
       "duration_seconds": 3536,
       "category": "music_live",
-      "type_bucket": "karaoke",
+      "type_bucket": "3d_live",
       "verification_status": "verified_setlist",
       "setlist_source": "comment",
       "participants": [
@@ -56581,7 +56581,7 @@
       "published_at": "2026-02-28T13:18:37Z",
       "duration_seconds": 4549,
       "category": "music_live",
-      "type_bucket": "karaoke",
+      "type_bucket": "3d_live",
       "verification_status": "verified_setlist",
       "setlist_source": "gemini_reconstructed",
       "participants": [
@@ -67419,7 +67419,7 @@
       "published_at": "2026-01-21T12:07:48Z",
       "duration_seconds": 3858,
       "category": "music_live",
-      "type_bucket": "karaoke",
+      "type_bucket": "3d_live",
       "verification_status": "verified_setlist",
       "setlist_source": "gemini_reconstructed",
       "participants": [
@@ -75531,7 +75531,7 @@
       "published_at": "2025-12-27T13:14:04Z",
       "duration_seconds": 4311,
       "category": "music_live",
-      "type_bucket": "karaoke",
+      "type_bucket": "3d_live",
       "verification_status": "verified_setlist",
       "setlist_source": "gemini_reconstructed",
       "participants": [
@@ -84626,7 +84626,7 @@
       "published_at": "2025-11-26T15:54:45Z",
       "duration_seconds": 8974,
       "category": "music_live",
-      "type_bucket": "karaoke",
+      "type_bucket": "3d_live",
       "verification_status": "partial_setlist",
       "setlist_source": "gemini_reconstructed",
       "participants": [
@@ -84909,7 +84909,7 @@
       "published_at": "2025-11-24T17:42:48Z",
       "duration_seconds": 13593,
       "category": "music_live",
-      "type_bucket": "karaoke",
+      "type_bucket": "3d_live",
       "verification_status": "verified_setlist",
       "setlist_source": "gemini_reconstructed",
       "participants": [
@@ -86168,7 +86168,7 @@
       "published_at": "2025-11-22T02:38:04Z",
       "duration_seconds": 5391,
       "category": "music_live",
-      "type_bucket": "karaoke",
+      "type_bucket": "3d_live",
       "verification_status": "verified_setlist",
       "setlist_source": "gemini_reconstructed",
       "participants": [
@@ -97850,7 +97850,7 @@
       "published_at": "2025-10-13T13:00:46Z",
       "duration_seconds": 3351,
       "category": "music_live",
-      "type_bucket": "karaoke",
+      "type_bucket": "3d_live",
       "verification_status": "verified_setlist",
       "setlist_source": "comment",
       "participants": [
@@ -108590,7 +108590,7 @@
       "published_at": "2025-09-09T14:12:49Z",
       "duration_seconds": 3546,
       "category": "music_live",
-      "type_bucket": "karaoke",
+      "type_bucket": "3d_live",
       "verification_status": "verified_setlist",
       "setlist_source": "gemini_reconstructed",
       "participants": [
@@ -111184,7 +111184,7 @@
       "published_at": "2025-09-03T12:10:48Z",
       "duration_seconds": 3731,
       "category": "music_live",
-      "type_bucket": "karaoke",
+      "type_bucket": "3d_live",
       "verification_status": "verified_setlist",
       "setlist_source": "gemini_reconstructed",
       "participants": [
@@ -111852,7 +111852,7 @@
       "published_at": "2025-08-31T13:20:17Z",
       "duration_seconds": 4255,
       "category": "music_live",
-      "type_bucket": "karaoke",
+      "type_bucket": "3d_live",
       "verification_status": "verified_setlist",
       "setlist_source": "gemini_reconstructed",
       "participants": [
@@ -156172,7 +156172,7 @@
       "published_at": "2025-05-25T13:01:48Z",
       "duration_seconds": 3545,
       "category": "music_live",
-      "type_bucket": "karaoke",
+      "type_bucket": "3d_live",
       "verification_status": "verified_setlist",
       "setlist_source": "description",
       "participants": [
@@ -160004,7 +160004,7 @@
       "published_at": "2025-05-12T11:07:35Z",
       "duration_seconds": 3656,
       "category": "music_live",
-      "type_bucket": "karaoke",
+      "type_bucket": "3d_live",
       "verification_status": "verified_setlist",
       "setlist_source": "gemini_reconstructed",
       "participants": [
@@ -163824,7 +163824,7 @@
       "published_at": "2025-04-26T13:30:12Z",
       "duration_seconds": 5696,
       "category": "music_live",
-      "type_bucket": "karaoke",
+      "type_bucket": "3d_live",
       "verification_status": "verified_setlist",
       "setlist_source": "gemini_reconstructed",
       "participants": [
@@ -171469,7 +171469,7 @@
       "published_at": "2025-04-05T04:06:31Z",
       "duration_seconds": 3876,
       "category": "music_live",
-      "type_bucket": "karaoke",
+      "type_bucket": "3d_live",
       "verification_status": "verified_setlist",
       "setlist_source": "gemini_reconstructed",
       "participants": [
@@ -173162,7 +173162,7 @@
       "published_at": "2025-03-29T12:25:50Z",
       "duration_seconds": 4580,
       "category": "music_live",
-      "type_bucket": "karaoke",
+      "type_bucket": "3d_live",
       "verification_status": "verified_setlist",
       "setlist_source": "gemini_reconstructed",
       "participants": [
@@ -180590,7 +180590,7 @@
       "published_at": "2025-03-12T13:07:25Z",
       "duration_seconds": 3503,
       "category": "music_live",
-      "type_bucket": "karaoke",
+      "type_bucket": "3d_live",
       "verification_status": "verified_setlist",
       "setlist_source": "comment",
       "participants": [
@@ -183597,7 +183597,7 @@
       "published_at": "2025-03-02T13:12:25Z",
       "duration_seconds": 3611,
       "category": "music_live",
-      "type_bucket": "karaoke",
+      "type_bucket": "3d_live",
       "verification_status": "verified_setlist",
       "setlist_source": "comment",
       "participants": [
@@ -184753,7 +184753,7 @@
       "published_at": "2025-02-27T12:04:24Z",
       "duration_seconds": 3740,
       "category": "music_live",
-      "type_bucket": "karaoke",
+      "type_bucket": "3d_live",
       "verification_status": "verified_setlist",
       "setlist_source": "comment",
       "participants": [
@@ -189102,7 +189102,7 @@
       "published_at": "2025-02-15T13:03:35Z",
       "duration_seconds": 3473,
       "category": "music_live",
-      "type_bucket": "karaoke",
+      "type_bucket": "3d_live",
       "verification_status": "verified_setlist",
       "setlist_source": "comment",
       "participants": [
@@ -189449,7 +189449,7 @@
       "published_at": "2025-02-14T12:02:24Z",
       "duration_seconds": 3477,
       "category": "music_live",
-      "type_bucket": "karaoke",
+      "type_bucket": "3d_live",
       "verification_status": "verified_setlist",
       "setlist_source": "gemini_reconstructed",
       "participants": [
@@ -191479,7 +191479,7 @@
       "published_at": "2025-02-04T12:22:34Z",
       "duration_seconds": 4504,
       "category": "music_live",
-      "type_bucket": "karaoke",
+      "type_bucket": "3d_live",
       "verification_status": "verified_setlist",
       "setlist_source": "gemini_reconstructed",
       "participants": [
@@ -192047,7 +192047,7 @@
       "published_at": "2025-01-30T12:12:47Z",
       "duration_seconds": 3776,
       "category": "music_live",
-      "type_bucket": "karaoke",
+      "type_bucket": "3d_live",
       "verification_status": "verified_setlist",
       "setlist_source": "description",
       "participants": [
@@ -194934,7 +194934,7 @@
       "published_at": "2025-01-26T13:28:14Z",
       "duration_seconds": 5328,
       "category": "music_live",
-      "type_bucket": "karaoke",
+      "type_bucket": "3d_live",
       "verification_status": "verified_setlist",
       "setlist_source": "comment",
       "participants": [
@@ -226941,7 +226941,7 @@
       "published_at": "2024-11-06T11:06:12Z",
       "duration_seconds": 3757,
       "category": "music_live",
-      "type_bucket": "karaoke",
+      "type_bucket": "3d_live",
       "verification_status": "verified_setlist",
       "setlist_source": "gemini_reconstructed",
       "participants": [
@@ -231904,7 +231904,7 @@
       "published_at": "2024-10-13T14:02:51Z",
       "duration_seconds": 3713,
       "category": "music_live",
-      "type_bucket": "karaoke",
+      "type_bucket": "3d_live",
       "verification_status": "verified_setlist",
       "setlist_source": "gemini_reconstructed",
       "participants": [
@@ -238217,7 +238217,7 @@
       "published_at": "2024-09-09T14:11:40Z",
       "duration_seconds": 5112,
       "category": "music_live",
-      "type_bucket": "karaoke",
+      "type_bucket": "3d_live",
       "verification_status": "partial_setlist",
       "setlist_source": "gemini_reconstructed",
       "participants": [
@@ -240837,7 +240837,7 @@
       "published_at": "2024-08-28T12:56:09Z",
       "duration_seconds": 4780,
       "category": "music_live",
-      "type_bucket": "karaoke",
+      "type_bucket": "3d_live",
       "verification_status": "partial_setlist",
       "setlist_source": "gemini_reconstructed",
       "participants": [
@@ -255831,7 +255831,7 @@
       "published_at": "2024-06-21T01:49:12Z",
       "duration_seconds": 2669,
       "category": "music_live",
-      "type_bucket": "karaoke",
+      "type_bucket": "3d_live",
       "verification_status": "verified_setlist",
       "setlist_source": "gemini_reconstructed",
       "participants": [
@@ -264940,7 +264940,7 @@
       "published_at": "2024-05-18T13:03:23Z",
       "duration_seconds": 3975,
       "category": "music_live",
-      "type_bucket": "karaoke",
+      "type_bucket": "3d_live",
       "verification_status": "partial_setlist",
       "setlist_source": "gemini_reconstructed",
       "participants": [
@@ -273500,7 +273500,7 @@
       "published_at": "2024-04-04T03:02:35Z",
       "duration_seconds": 3538,
       "category": "music_live",
-      "type_bucket": "karaoke",
+      "type_bucket": "3d_live",
       "verification_status": "verified_setlist",
       "setlist_source": "gemini_reconstructed",
       "participants": [
@@ -277906,7 +277906,7 @@
       "published_at": "2024-03-14T02:46:01Z",
       "duration_seconds": 2725,
       "category": "music_live",
-      "type_bucket": "karaoke",
+      "type_bucket": "3d_live",
       "verification_status": "verified_setlist",
       "setlist_source": "gemini_reconstructed",
       "participants": [
@@ -281451,7 +281451,7 @@
       "published_at": "2024-02-25T13:02:28Z",
       "duration_seconds": 3450,
       "category": "music_live",
-      "type_bucket": "karaoke",
+      "type_bucket": "3d_live",
       "verification_status": "verified_setlist",
       "setlist_source": "gemini_reconstructed",
       "participants": [
@@ -282432,7 +282432,7 @@
       "published_at": "2024-02-22T12:04:06Z",
       "duration_seconds": 3900,
       "category": "music_live",
-      "type_bucket": "karaoke",
+      "type_bucket": "3d_live",
       "verification_status": "verified_setlist",
       "setlist_source": "description",
       "participants": [
@@ -290340,7 +290340,7 @@
       "published_at": "2024-01-15T14:08:01Z",
       "duration_seconds": 3819,
       "category": "music_live",
-      "type_bucket": "karaoke",
+      "type_bucket": "3d_live",
       "verification_status": "verified_setlist",
       "setlist_source": "comment",
       "participants": [
@@ -302301,7 +302301,7 @@
       "published_at": "2023-12-07T12:57:48Z",
       "duration_seconds": 3196,
       "category": "music_live",
-      "type_bucket": "karaoke",
+      "type_bucket": "3d_live",
       "verification_status": "verified_setlist",
       "setlist_source": "gemini_reconstructed",
       "participants": [
@@ -309269,7 +309269,7 @@
       "published_at": "2023-11-15T12:04:08Z",
       "duration_seconds": 3679,
       "category": "music_live",
-      "type_bucket": "karaoke",
+      "type_bucket": "3d_live",
       "verification_status": "verified_setlist",
       "setlist_source": "gemini_reconstructed",
       "participants": [
@@ -310020,7 +310020,7 @@
       "published_at": "2023-11-12T13:04:48Z",
       "duration_seconds": 3747,
       "category": "music_live",
-      "type_bucket": "karaoke",
+      "type_bucket": "3d_live",
       "verification_status": "verified_setlist",
       "setlist_source": "gemini_reconstructed",
       "participants": [
@@ -319992,7 +319992,7 @@
       "published_at": "2023-09-29T12:07:10Z",
       "duration_seconds": 3745,
       "category": "music_live",
-      "type_bucket": "karaoke",
+      "type_bucket": "3d_live",
       "verification_status": "verified_setlist",
       "setlist_source": "gemini_reconstructed",
       "participants": [
@@ -324361,7 +324361,7 @@
       "published_at": "2023-09-22T13:12:27Z",
       "duration_seconds": 4079,
       "category": "music_live",
-      "type_bucket": "karaoke",
+      "type_bucket": "3d_live",
       "verification_status": "verified_setlist",
       "setlist_source": "gemini_reconstructed",
       "participants": [
@@ -326417,7 +326417,7 @@
       "published_at": "2023-09-13T04:08:54Z",
       "duration_seconds": 7204,
       "category": "music_live",
-      "type_bucket": "karaoke",
+      "type_bucket": "3d_live",
       "verification_status": "verified_setlist",
       "setlist_source": "gemini_reconstructed",
       "participants": [
@@ -328323,7 +328323,7 @@
       "published_at": "2023-09-07T13:05:36Z",
       "duration_seconds": 3679,
       "category": "music_live",
-      "type_bucket": "karaoke",
+      "type_bucket": "3d_live",
       "verification_status": "verified_setlist",
       "setlist_source": "gemini_reconstructed",
       "participants": [
@@ -332123,7 +332123,7 @@
       "published_at": "2023-08-15T12:06:19Z",
       "duration_seconds": 3757,
       "category": "music_live",
-      "type_bucket": "karaoke",
+      "type_bucket": "3d_live",
       "verification_status": "verified_setlist",
       "setlist_source": "description",
       "participants": [
@@ -336290,7 +336290,7 @@
       "published_at": "2023-07-30T13:03:20Z",
       "duration_seconds": 3578,
       "category": "music_live",
-      "type_bucket": "karaoke",
+      "type_bucket": "3d_live",
       "verification_status": "verified_setlist",
       "setlist_source": "gemini_reconstructed",
       "participants": [
@@ -342219,7 +342219,7 @@
       "published_at": "2023-07-15T12:31:57Z",
       "duration_seconds": 1760,
       "category": "music_live",
-      "type_bucket": "karaoke",
+      "type_bucket": "3d_live",
       "verification_status": "verified_setlist",
       "setlist_source": "gemini_reconstructed",
       "participants": [
@@ -355059,7 +355059,7 @@
       "published_at": "2023-05-18T13:14:20Z",
       "duration_seconds": 3950,
       "category": "music_live",
-      "type_bucket": "karaoke",
+      "type_bucket": "3d_live",
       "verification_status": "verified_setlist",
       "setlist_source": "gemini_reconstructed",
       "participants": [
@@ -362620,7 +362620,7 @@
       "published_at": "2023-04-13T13:13:32Z",
       "duration_seconds": 3765,
       "category": "music_live",
-      "type_bucket": "karaoke",
+      "type_bucket": "3d_live",
       "verification_status": "verified_setlist",
       "setlist_source": "gemini_reconstructed",
       "participants": [
@@ -369000,7 +369000,7 @@
       "published_at": "2023-03-18T16:23:07Z",
       "duration_seconds": 7287,
       "category": "music_live",
-      "type_bucket": "karaoke",
+      "type_bucket": "3d_live",
       "verification_status": "verified_setlist",
       "setlist_source": "comment",
       "participants": [
@@ -378606,7 +378606,7 @@
       "published_at": "2023-02-11T15:28:26Z",
       "duration_seconds": 3609,
       "category": "music_live",
-      "type_bucket": "karaoke",
+      "type_bucket": "3d_live",
       "verification_status": "verified_setlist",
       "setlist_source": "comment",
       "participants": [
@@ -386389,7 +386389,7 @@
       "published_at": "2023-01-07T02:49:35Z",
       "duration_seconds": 5612,
       "category": "music_live",
-      "type_bucket": "karaoke",
+      "type_bucket": "3d_live",
       "verification_status": "verified_setlist",
       "setlist_source": "gemini_reconstructed",
       "participants": [
@@ -390060,7 +390060,7 @@
       "published_at": "2022-12-27T23:16:23Z",
       "duration_seconds": 13197,
       "category": "music_live",
-      "type_bucket": "karaoke",
+      "type_bucket": "3d_live",
       "verification_status": "verified_setlist",
       "setlist_source": "gemini_reconstructed",
       "participants": [
@@ -397417,7 +397417,7 @@
       "published_at": "2022-12-07T12:08:34Z",
       "duration_seconds": 3821,
       "category": "music_live",
-      "type_bucket": "karaoke",
+      "type_bucket": "3d_live",
       "verification_status": "verified_setlist",
       "setlist_source": "gemini_reconstructed",
       "participants": [
@@ -400937,7 +400937,7 @@
       "published_at": "2022-11-29T13:01:45Z",
       "duration_seconds": 3512,
       "category": "music_live",
-      "type_bucket": "karaoke",
+      "type_bucket": "3d_live",
       "verification_status": "verified_setlist",
       "setlist_source": "gemini_reconstructed",
       "participants": [
@@ -401930,7 +401930,7 @@
       "published_at": "2022-11-26T12:00:07Z",
       "duration_seconds": 1715,
       "category": "music_live",
-      "type_bucket": "karaoke",
+      "type_bucket": "3d_live",
       "verification_status": "verified_setlist",
       "setlist_source": "gemini_reconstructed",
       "participants": [
@@ -403223,7 +403223,7 @@
       "published_at": "2022-11-20T13:19:19Z",
       "duration_seconds": 3872,
       "category": "music_live",
-      "type_bucket": "karaoke",
+      "type_bucket": "3d_live",
       "verification_status": "verified_setlist",
       "setlist_source": "gemini_reconstructed",
       "participants": [
@@ -404124,7 +404124,7 @@
       "published_at": "2022-11-15T12:05:25Z",
       "duration_seconds": 3606,
       "category": "music_live",
-      "type_bucket": "karaoke",
+      "type_bucket": "3d_live",
       "verification_status": "verified_setlist",
       "setlist_source": "gemini_reconstructed",
       "participants": [
@@ -407419,7 +407419,7 @@
       "published_at": "2022-11-03T13:05:57Z",
       "duration_seconds": 3560,
       "category": "music_live",
-      "type_bucket": "karaoke",
+      "type_bucket": "3d_live",
       "verification_status": "verified_setlist",
       "setlist_source": "gemini_reconstructed",
       "participants": [
@@ -421614,7 +421614,7 @@
       "published_at": "2022-09-09T14:14:37Z",
       "duration_seconds": 3599,
       "category": "music_live",
-      "type_bucket": "karaoke",
+      "type_bucket": "3d_live",
       "verification_status": "verified_setlist",
       "setlist_source": "gemini_reconstructed",
       "participants": [
@@ -421780,7 +421780,7 @@
       "published_at": "2022-09-09T07:03:11Z",
       "duration_seconds": 981,
       "category": "music_live",
-      "type_bucket": "karaoke",
+      "type_bucket": "3d_live",
       "verification_status": "verified_setlist",
       "setlist_source": "gemini_reconstructed",
       "participants": [
@@ -423876,7 +423876,7 @@
       "published_at": "2022-09-04T12:04:29Z",
       "duration_seconds": 3579,
       "category": "music_live",
-      "type_bucket": "karaoke",
+      "type_bucket": "3d_live",
       "verification_status": "verified_setlist",
       "setlist_source": "gemini_reconstructed",
       "participants": [
@@ -429680,7 +429680,7 @@
       "published_at": "2022-08-08T12:49:44Z",
       "duration_seconds": 4380,
       "category": "music_live",
-      "type_bucket": "karaoke",
+      "type_bucket": "3d_live",
       "verification_status": "verified_setlist",
       "setlist_source": "gemini_reconstructed",
       "participants": [
@@ -430118,7 +430118,7 @@
       "published_at": "2022-08-07T13:10:45Z",
       "duration_seconds": 3853,
       "category": "music_live",
-      "type_bucket": "karaoke",
+      "type_bucket": "3d_live",
       "verification_status": "verified_setlist",
       "setlist_source": "gemini_reconstructed",
       "participants": [
@@ -433872,7 +433872,7 @@
       "published_at": "2022-07-24T14:00:13Z",
       "duration_seconds": 4262,
       "category": "music_live",
-      "type_bucket": "karaoke",
+      "type_bucket": "3d_live",
       "verification_status": "verified_setlist",
       "setlist_source": "gemini_reconstructed",
       "participants": [
@@ -438937,7 +438937,7 @@
       "published_at": "2022-07-06T18:28:18Z",
       "duration_seconds": 4683,
       "category": "music_live",
-      "type_bucket": "karaoke",
+      "type_bucket": "3d_live",
       "verification_status": "verified_setlist",
       "setlist_source": "gemini_reconstructed",
       "participants": [
@@ -442110,7 +442110,7 @@
       "published_at": "2022-06-19T13:07:13Z",
       "duration_seconds": 3832,
       "category": "music_live",
-      "type_bucket": "karaoke",
+      "type_bucket": "3d_live",
       "verification_status": "verified_setlist",
       "setlist_source": "gemini_reconstructed",
       "participants": [
@@ -447726,7 +447726,7 @@
       "published_at": "2022-06-01T13:09:00Z",
       "duration_seconds": 3865,
       "category": "music_live",
-      "type_bucket": "karaoke",
+      "type_bucket": "3d_live",
       "verification_status": "verified_setlist",
       "setlist_source": "gemini_reconstructed",
       "participants": [
@@ -455755,7 +455755,7 @@
       "published_at": "2022-05-07T15:45:19Z",
       "duration_seconds": 2959,
       "category": "music_live",
-      "type_bucket": "karaoke",
+      "type_bucket": "3d_live",
       "verification_status": "verified_setlist",
       "setlist_source": "gemini_reconstructed",
       "participants": [
@@ -455898,7 +455898,7 @@
       "published_at": "2022-05-07T14:31:07Z",
       "duration_seconds": 1889,
       "category": "music_live",
-      "type_bucket": "karaoke",
+      "type_bucket": "3d_live",
       "verification_status": "verified_setlist",
       "setlist_source": "gemini_reconstructed",
       "participants": [
@@ -456184,7 +456184,7 @@
       "published_at": "2022-05-06T17:20:20Z",
       "duration_seconds": 1850,
       "category": "music_live",
-      "type_bucket": "karaoke",
+      "type_bucket": "3d_live",
       "verification_status": "verified_setlist",
       "setlist_source": "gemini_reconstructed",
       "participants": [
@@ -459371,7 +459371,7 @@
       "published_at": "2022-04-27T13:05:52Z",
       "duration_seconds": 3662,
       "category": "music_live",
-      "type_bucket": "karaoke",
+      "type_bucket": "3d_live",
       "verification_status": "verified_setlist",
       "setlist_source": "gemini_reconstructed",
       "participants": [
@@ -469287,7 +469287,7 @@
       "published_at": "2022-03-28T04:56:12Z",
       "duration_seconds": 6396,
       "category": "music_live",
-      "type_bucket": "karaoke",
+      "type_bucket": "3d_live",
       "verification_status": "verified_setlist",
       "setlist_source": "gemini_reconstructed",
       "participants": [
@@ -481195,7 +481195,7 @@
       "published_at": "2022-02-24T12:05:47Z",
       "duration_seconds": 3627,
       "category": "music_live",
-      "type_bucket": "karaoke",
+      "type_bucket": "3d_live",
       "verification_status": "verified_setlist",
       "setlist_source": "gemini_reconstructed",
       "participants": [
@@ -481699,7 +481699,7 @@
       "published_at": "2022-02-22T13:05:22Z",
       "duration_seconds": 3388,
       "category": "music_live",
-      "type_bucket": "karaoke",
+      "type_bucket": "3d_live",
       "verification_status": "verified_setlist",
       "setlist_source": "gemini_reconstructed",
       "participants": [
@@ -485252,7 +485252,7 @@
       "published_at": "2022-02-14T12:15:23Z",
       "duration_seconds": 3534,
       "category": "music_live",
-      "type_bucket": "karaoke",
+      "type_bucket": "3d_live",
       "verification_status": "partial_setlist",
       "setlist_source": "gemini_reconstructed",
       "participants": [
@@ -494540,7 +494540,7 @@
       "published_at": "2022-01-12T13:11:36Z",
       "duration_seconds": 3712,
       "category": "music_live",
-      "type_bucket": "karaoke",
+      "type_bucket": "3d_live",
       "verification_status": "verified_setlist",
       "setlist_source": "comment",
       "participants": [
@@ -496271,7 +496271,7 @@
       "published_at": "2022-01-07T00:55:41Z",
       "duration_seconds": 5734,
       "category": "music_live",
-      "type_bucket": "karaoke",
+      "type_bucket": "3d_live",
       "verification_status": "verified_setlist",
       "setlist_source": "gemini_reconstructed",
       "participants": [
@@ -499741,7 +499741,7 @@
       "published_at": "2021-12-29T13:07:12Z",
       "duration_seconds": 3702,
       "category": "music_live",
-      "type_bucket": "karaoke",
+      "type_bucket": "3d_live",
       "verification_status": "verified_setlist",
       "setlist_source": "gemini_reconstructed",
       "participants": [
@@ -506406,7 +506406,7 @@
       "published_at": "2021-12-13T12:08:28Z",
       "duration_seconds": 3699,
       "category": "music_live",
-      "type_bucket": "karaoke",
+      "type_bucket": "3d_live",
       "verification_status": "verified_setlist",
       "setlist_source": "gemini_reconstructed",
       "participants": [
@@ -507583,7 +507583,7 @@
       "published_at": "2021-12-10T04:05:06Z",
       "duration_seconds": 3619,
       "category": "music_live",
-      "type_bucket": "karaoke",
+      "type_bucket": "3d_live",
       "verification_status": "verified_setlist",
       "setlist_source": "gemini_reconstructed",
       "participants": [
@@ -508615,7 +508615,7 @@
       "published_at": "2021-12-08T13:05:01Z",
       "duration_seconds": 3683,
       "category": "music_live",
-      "type_bucket": "karaoke",
+      "type_bucket": "3d_live",
       "verification_status": "verified_setlist",
       "setlist_source": "gemini_reconstructed",
       "participants": [
@@ -510571,7 +510571,7 @@
       "published_at": "2021-12-04T18:00:10Z",
       "duration_seconds": 2738,
       "category": "music_live",
-      "type_bucket": "karaoke",
+      "type_bucket": "3d_live",
       "verification_status": "verified_setlist",
       "setlist_source": "gemini_reconstructed",
       "participants": [
@@ -511000,7 +511000,7 @@
       "published_at": "2021-12-03T17:30:13Z",
       "duration_seconds": 1885,
       "category": "music_live",
-      "type_bucket": "karaoke",
+      "type_bucket": "3d_live",
       "verification_status": "verified_setlist",
       "setlist_source": "gemini_reconstructed",
       "participants": [
@@ -515502,7 +515502,7 @@
       "published_at": "2021-11-15T12:13:14Z",
       "duration_seconds": 3205,
       "category": "music_live",
-      "type_bucket": "karaoke",
+      "type_bucket": "3d_live",
       "verification_status": "partial_setlist",
       "setlist_source": "gemini_reconstructed",
       "participants": [
@@ -515645,7 +515645,7 @@
       "published_at": "2021-11-14T11:25:27Z",
       "duration_seconds": 4647,
       "category": "music_live",
-      "type_bucket": "karaoke",
+      "type_bucket": "3d_live",
       "verification_status": "verified_setlist",
       "setlist_source": "gemini_reconstructed",
       "participants": [
@@ -525361,7 +525361,7 @@
       "published_at": "2021-10-10T13:06:37Z",
       "duration_seconds": 3464,
       "category": "music_live",
-      "type_bucket": "karaoke",
+      "type_bucket": "3d_live",
       "verification_status": "verified_setlist",
       "setlist_source": "gemini_reconstructed",
       "participants": [
@@ -525796,7 +525796,7 @@
       "published_at": "2021-10-07T13:10:00Z",
       "duration_seconds": 3526,
       "category": "music_live",
-      "type_bucket": "karaoke",
+      "type_bucket": "3d_live",
       "verification_status": "partial_setlist",
       "setlist_source": "gemini_reconstructed",
       "participants": [
@@ -527380,7 +527380,7 @@
       "published_at": "2021-10-02T12:09:06Z",
       "duration_seconds": 3810,
       "category": "music_live",
-      "type_bucket": "karaoke",
+      "type_bucket": "3d_live",
       "verification_status": "verified_setlist",
       "setlist_source": "gemini_reconstructed",
       "participants": [
@@ -534654,7 +534654,7 @@
       "published_at": "2021-09-07T13:08:34Z",
       "duration_seconds": 3519,
       "category": "music_live",
-      "type_bucket": "karaoke",
+      "type_bucket": "3d_live",
       "verification_status": "verified_setlist",
       "setlist_source": "gemini_reconstructed",
       "participants": [
@@ -544624,7 +544624,7 @@
       "published_at": "2021-08-09T13:19:19Z",
       "duration_seconds": 3452,
       "category": "music_live",
-      "type_bucket": "karaoke",
+      "type_bucket": "3d_live",
       "verification_status": "verified_setlist",
       "setlist_source": "gemini_reconstructed",
       "participants": [
@@ -553984,7 +553984,7 @@
       "published_at": "2021-07-16T18:30:14Z",
       "duration_seconds": 1801,
       "category": "music_live",
-      "type_bucket": "karaoke",
+      "type_bucket": "3d_live",
       "verification_status": "verified_setlist",
       "setlist_source": "gemini_reconstructed",
       "participants": [
@@ -554285,7 +554285,7 @@
       "published_at": "2021-07-16T16:00:14Z",
       "duration_seconds": 2673,
       "category": "music_live",
-      "type_bucket": "karaoke",
+      "type_bucket": "3d_live",
       "verification_status": "verified_setlist",
       "setlist_source": "gemini_reconstructed",
       "participants": [
@@ -559680,7 +559680,7 @@
       "published_at": "2021-07-01T13:11:09Z",
       "duration_seconds": 7078,
       "category": "music_live",
-      "type_bucket": "karaoke",
+      "type_bucket": "3d_live",
       "verification_status": "verified_setlist",
       "setlist_source": "gemini_reconstructed",
       "participants": [
@@ -590290,7 +590290,7 @@
       "published_at": "2021-04-02T13:05:06Z",
       "duration_seconds": 3553,
       "category": "music_live",
-      "type_bucket": "karaoke",
+      "type_bucket": "3d_live",
       "verification_status": "verified_setlist",
       "setlist_source": "gemini_reconstructed",
       "participants": [
@@ -603592,7 +603592,7 @@
       "published_at": "2021-02-23T11:18:45Z",
       "duration_seconds": 4501,
       "category": "music_live",
-      "type_bucket": "karaoke",
+      "type_bucket": "3d_live",
       "verification_status": "verified_setlist",
       "setlist_source": "gemini_reconstructed",
       "participants": [
@@ -604291,7 +604291,7 @@
       "published_at": "2021-02-21T06:31:45Z",
       "duration_seconds": 4862,
       "category": "music_live",
-      "type_bucket": "karaoke",
+      "type_bucket": "3d_live",
       "verification_status": "verified_setlist",
       "setlist_source": "gemini_reconstructed",
       "participants": [
@@ -604649,7 +604649,7 @@
       "published_at": "2021-02-20T06:55:26Z",
       "duration_seconds": 3488,
       "category": "music_live",
-      "type_bucket": "karaoke",
+      "type_bucket": "3d_live",
       "verification_status": "verified_setlist",
       "setlist_source": "gemini_reconstructed",
       "participants": [
@@ -622021,7 +622021,7 @@
       "published_at": "2021-01-03T16:07:21Z",
       "duration_seconds": 6789,
       "category": "music_live",
-      "type_bucket": "karaoke",
+      "type_bucket": "3d_live",
       "verification_status": "verified_setlist",
       "setlist_source": "gemini_reconstructed",
       "participants": [
@@ -623564,7 +623564,7 @@
       "published_at": "2020-12-29T12:07:24Z",
       "duration_seconds": 3624,
       "category": "music_live",
-      "type_bucket": "karaoke",
+      "type_bucket": "3d_live",
       "verification_status": "verified_setlist",
       "setlist_source": "gemini_reconstructed",
       "participants": [
@@ -627835,7 +627835,7 @@
       "published_at": "2020-12-20T10:20:51Z",
       "duration_seconds": 4337,
       "category": "music_live",
-      "type_bucket": "karaoke",
+      "type_bucket": "3d_live",
       "verification_status": "verified_setlist",
       "setlist_source": "description",
       "participants": [
@@ -642706,7 +642706,7 @@
       "published_at": "2020-11-15T11:25:24Z",
       "duration_seconds": 4921,
       "category": "music_live",
-      "type_bucket": "karaoke",
+      "type_bucket": "3d_live",
       "verification_status": "verified_setlist",
       "setlist_source": "gemini_reconstructed",
       "participants": [
@@ -651565,7 +651565,7 @@
       "published_at": "2020-10-24T10:16:29Z",
       "duration_seconds": 4346,
       "category": "music_live",
-      "type_bucket": "karaoke",
+      "type_bucket": "3d_live",
       "verification_status": "verified_setlist",
       "setlist_source": "gemini_reconstructed",
       "participants": [
@@ -652039,7 +652039,7 @@
       "published_at": "2020-10-23T07:14:30Z",
       "duration_seconds": 3740,
       "category": "music_live",
-      "type_bucket": "karaoke",
+      "type_bucket": "3d_live",
       "verification_status": "verified_setlist",
       "setlist_source": "gemini_reconstructed",
       "participants": [
@@ -652634,7 +652634,7 @@
       "published_at": "2020-10-21T13:21:21Z",
       "duration_seconds": 4461,
       "category": "music_live",
-      "type_bucket": "karaoke",
+      "type_bucket": "3d_live",
       "verification_status": "verified_setlist",
       "setlist_source": "gemini_reconstructed",
       "participants": [
@@ -654378,7 +654378,7 @@
       "published_at": "2020-10-17T03:51:23Z",
       "duration_seconds": 4436,
       "category": "music_live",
-      "type_bucket": "karaoke",
+      "type_bucket": "3d_live",
       "verification_status": "verified_setlist",
       "setlist_source": "gemini_reconstructed",
       "participants": [
@@ -672337,7 +672337,7 @@
       "published_at": "2020-08-22T15:22:34Z",
       "duration_seconds": 4347,
       "category": "music_live",
-      "type_bucket": "karaoke",
+      "type_bucket": "3d_live",
       "verification_status": "verified_setlist",
       "setlist_source": "gemini_reconstructed",
       "participants": [
@@ -681074,7 +681074,7 @@
       "published_at": "2020-07-04T11:16:45Z",
       "duration_seconds": 4525,
       "category": "music_live",
-      "type_bucket": "karaoke",
+      "type_bucket": "3d_live",
       "verification_status": "verified_setlist",
       "setlist_source": "comment",
       "participants": [
@@ -690664,7 +690664,7 @@
       "published_at": "2019-11-15T12:17:13Z",
       "duration_seconds": 7810,
       "category": "music_live",
-      "type_bucket": "karaoke",
+      "type_bucket": "3d_live",
       "verification_status": "verified_setlist",
       "setlist_source": "gemini_reconstructed",
       "participants": [
@@ -690957,7 +690957,7 @@
       "published_at": "2019-09-29T12:29:08Z",
       "duration_seconds": 6749,
       "category": "music_live",
-      "type_bucket": "karaoke",
+      "type_bucket": "3d_live",
       "verification_status": "verified_setlist",
       "setlist_source": "gemini_reconstructed",
       "participants": [
@@ -692018,7 +692018,7 @@
       "published_at": "2019-06-30T13:01:22Z",
       "duration_seconds": 5111,
       "category": "music_live",
-      "type_bucket": "karaoke",
+      "type_bucket": "3d_live",
       "verification_status": "verified_setlist",
       "setlist_source": "gemini_reconstructed",
       "participants": [
@@ -692131,7 +692131,7 @@
       "published_at": "2019-05-26T13:46:06Z",
       "duration_seconds": 3987,
       "category": "music_live",
-      "type_bucket": "karaoke",
+      "type_bucket": "3d_live",
       "verification_status": "verified_setlist",
       "setlist_source": "gemini_reconstructed",
       "participants": [
@@ -692244,7 +692244,7 @@
       "published_at": "2019-04-21T13:41:46Z",
       "duration_seconds": 3874,
       "category": "music_live",
-      "type_bucket": "karaoke",
+      "type_bucket": "3d_live",
       "verification_status": "verified_setlist",
       "setlist_source": "gemini_reconstructed",
       "participants": [
@@ -692357,7 +692357,7 @@
       "published_at": "2019-03-24T13:29:37Z",
       "duration_seconds": 3727,
       "category": "music_live",
-      "type_bucket": "karaoke",
+      "type_bucket": "3d_live",
       "verification_status": "verified_setlist",
       "setlist_source": "comment",
       "participants": [
@@ -692455,7 +692455,7 @@
       "published_at": "2019-02-24T12:59:20Z",
       "duration_seconds": 3500,
       "category": "music_live",
-      "type_bucket": "karaoke",
+      "type_bucket": "3d_live",
       "verification_status": "verified_setlist",
       "setlist_source": "comment",
       "participants": [
@@ -692553,7 +692553,7 @@
       "published_at": "2019-01-27T13:25:42Z",
       "duration_seconds": 3235,
       "category": "music_live",
-      "type_bucket": "karaoke",
+      "type_bucket": "3d_live",
       "verification_status": "verified_setlist",
       "setlist_source": "comment",
       "participants": [
