@@ -565,23 +565,42 @@ code {
 
 /* Mobile Portrait Responsive */
 @media (max-width: 900px) {
-  .mz-topbar-inner { padding: 8px 12px; gap: 8px; }
-  .mz-brand { white-space: nowrap; font-size: 15px; gap: 8px; }
+  .mz-hide-mobile { display: none; }
+  .mz-topbar { position: static; }
+  .mz-topbar-inner {
+    padding: 8px 12px; gap: 6px; flex-wrap: nowrap;
+  }
+  .mz-brand { white-space: nowrap; font-size: 14.5px; gap: 7px; flex-shrink: 0; }
   .mz-brand-badge { width: 28px; height: 28px; font-size: 15px; flex-shrink: 0; }
+  .mz-topbar-actions { flex-wrap: nowrap; gap: 4px; flex-shrink: 0; }
+  .mz-topbar-actions .mz-btn {
+    min-height: 30px; padding: 0 8px; font-size: 12px; white-space: nowrap;
+  }
   .mz-stats-pill { display: none; }
   .mz-main { padding: 12px 12px 48px; }
   .mz-stream-card { grid-template-columns: 1fr; gap: 10px; }
   .mz-track-row { grid-template-columns: 48px minmax(0, 1fr); gap: 3px 8px; }
   .mz-track-singers { grid-column: 2; max-width: none; text-align: left; }
   .mz-clip-list { grid-template-columns: 1fr; }
-  .mz-player-grid { grid-template-columns: 1fr; gap: 12px; }
 
-  /* Sticky compact player on mobile portrait */
-  .mz-sticky-player-box {
-    position: sticky; top: 53px; z-index: 30;
-    border-radius: 14px;
+  /* Mobile player: flatten wrappers so ONLY the 16:9 video frame sticks at top:0 across full page scroll */
+  .mz-player-grid {
+    display: flex; flex-direction: column; gap: 12px;
   }
-  .mz-now-playing { padding: 10px 12px; gap: 8px; }
+  .mz-player-primary,
+  .mz-sticky-player-box {
+    display: contents;
+  }
+  .mz-video-frame {
+    position: sticky; top: 0; z-index: 20;
+    width: calc(100% + 24px); margin: -12px -12px 0;
+    border-radius: 0;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.16);
+  }
+  .mz-now-playing {
+    background: var(--surface); border: 1px solid var(--line); border-radius: 14px;
+    box-shadow: var(--shadow); padding: 12px; gap: 8px;
+  }
   .mz-np-title { font-size: 16px; }
   .mz-np-controls { padding-top: 6px; }
   .mz-share-group { width: 100%; }
@@ -597,8 +616,9 @@ code {
   .mz-mobile-tab.active { background: var(--surface); color: var(--text); box-shadow: 0 1px 4px rgba(0,0,0,0.08); }
 
   .mz-setlist-aside {
-    position: static; max-height: 55vh;
+    position: static; max-height: none; overflow: visible;
   }
+  .mz-setlist-scroll { overflow-y: visible; }
   .mz-player-view[data-mobile-panel="setlist"] .mz-details-block,
   .mz-player-view[data-mobile-panel="setlist"] .mz-clips-block { display: none; }
   .mz-player-view[data-mobile-panel="details"] .mz-setlist-aside,
