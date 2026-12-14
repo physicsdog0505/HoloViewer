@@ -253,14 +253,20 @@
       if (memberFilters.length > 0) {
         const perFilterHits = memberFilters.map((mf) => {
           const hostHit = hostBlob.includes(mf);
-          const streamHit = streamBlob.includes(mf);
           const trackIds = new Set();
           for (const t of stream.tracks || []) {
-            if ((t.sg || []).some((sg) => getMemberBlob(memberIndex, sg, null).includes(mf))) {
+            const singers = t.sg || [];
+            if (singers.length > 0) {
+              if (singers.some((sg) => getMemberBlob(memberIndex, sg, null).includes(mf))) {
+                trackIds.add(t.i);
+              }
+            } else if (hostHit) {
+              // Fallback only when a track has no explicit singers array
               trackIds.add(t.i);
             }
           }
-          return { mf, hostHit, matched: streamHit || trackIds.size > 0, trackIds };
+          // Strict vocal match: only match streams where the member actually sang at least one track
+          return { mf, hostHit, matched: trackIds.size > 0, trackIds };
         });
 
         const passesMembers =
@@ -348,7 +354,8 @@
         if (collabDuetTrackIds.size > 0 && !collabDuetTrackIds.has(t.i)) {
           continue;
         }
-        if (isGuestMemberMatch && memberMatchedTrackIds.size > 0 && !memberMatchedTrackIds.has(t.i)) {
+        // Strict member vocal filter: never include tracks not actually sung by the selected member(s)
+        if (memberFilters.length > 0 && !memberMatchedTrackIds.has(t.i)) {
           continue;
         }
         if (tokens.length > 0 && !trackMatchIds.has(t.i)) {
