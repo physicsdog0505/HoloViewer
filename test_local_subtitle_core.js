@@ -89,6 +89,18 @@ const hold10=[
 assert.equal(local.cueAt(hold10,10.999,{lengthAwareHold:true}).id,'0');
 assert.equal(local.cueAt(hold10,11,{lengthAwareHold:true}),null);
 
+const hold14=[
+ {id:'0',start:0,end:1,translation:'A'.repeat(85)}
+];
+assert.equal(local.cueAt(hold14,14.999,{lengthAwareHold:true}).id,'0');
+assert.equal(local.cueAt(hold14,15,{lengthAwareHold:true}),null);
+
+const hold20=[
+ {id:'0',start:0,end:1,translation:'A'.repeat(140)}
+];
+assert.equal(local.cueAt(hold20,20.999,{lengthAwareHold:true}).id,'0');
+assert.equal(local.cueAt(hold20,21,{lengthAwareHold:true}),null);
+
 const nextWins=[
  {id:'0',start:0,end:1,translation:'123456789012345678901234567890123456789012345678901'},
  {id:'1',start:3,end:4,translation:'next'}

@@ -132,7 +132,7 @@
   if(length<=30)return 6;
   if(length<=40)return 7;
   if(length<=50)return 8;
-  return 10;
+  return Math.min(20,10+Math.floor((length-51)/15)*2);
  }
  function cueAt(cues,current,{lengthAwareHold=false}={}){
   if(!Number.isFinite(current)||!Array.isArray(cues)||!cues.length)return null;
