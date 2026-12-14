@@ -2010,6 +2010,7 @@
       openBrowseRoute(true, { minimize: state.activeView === "player" });
     };
     $("mzBackToBrowse").onclick = () => openBrowseRoute(true, { minimize: true });
+    $("mzMinimizeBtn").onclick = () => openBrowseRoute(true, { minimize: true });
     $("mzMiniExpandBtn").onclick = expandMiniPlayer;
     $("mzMiniCloseBtn").onclick = closeMiniPlayer;
     const npMeta = document.querySelector(".mz-np-meta");
