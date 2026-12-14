@@ -1,0 +1,222 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "IOU5D84EaOE",
+  "channel_id": "UC7fk0CB07ly8oSl0aqKkqFg",
+  "channel_name": "Nakiri Ayame",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】お歌のりはびり？？？？？？？【百鬼あやめ/ホロライブ】",
+  "published_at": "2024-05-18T17:26:46Z",
+  "duration_seconds": 12022,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "百鬼あやめ"
+  ],
+  "stream_summary_zh_tw": "百鬼綾目的歌回與雜談直播，前半段演唱了多首熱門動畫、VOCALOID 與流行曲目，後半段進行長時間雜談後以安可曲作結。",
+  "track_count": 11,
+  "playable_track_count": 0,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_a60f25e5e5",
+      "start_seconds": 922,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "Bling-Bang-Bang-Born",
+      "title_canonical": "Bling-Bang-Bang-Born",
+      "original_artist": "Creepy Nuts",
+      "singers": [
+        "百鬼あやめ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_064d877cf6",
+      "start_seconds": 1335,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "とても素敵な六月でした",
+      "title_canonical": "とても素敵な六月でした",
+      "original_artist": "Eight feat. 初音ミク",
+      "singers": [
+        "百鬼あやめ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_e1f7cb9c50",
+      "start_seconds": 1743,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "ラビットホール",
+      "title_canonical": "ラビットホール",
+      "original_artist": "DECO*27 feat. 初音ミク",
+      "singers": [
+        "百鬼あやめ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_98f1806a29",
+      "start_seconds": 2072,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "ビビデバ",
+      "title_canonical": "ビビデバ",
+      "original_artist": "星街すいせい",
+      "singers": [
+        "百鬼あやめ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_b323610d01",
+      "start_seconds": 2402,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "staple stable",
+      "title_canonical": "staple stable",
+      "original_artist": "戦場ヶ原ひたぎ (CV: 斎藤千和)",
+      "singers": [
+        "百鬼あやめ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_61b2be0734",
+      "start_seconds": 3023,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "晴る",
+      "title_canonical": "晴る",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "百鬼あやめ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_12006cec48",
+      "start_seconds": 3558,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "勇者",
+      "title_canonical": "勇者",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "百鬼あやめ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_6a45f209e8",
+      "start_seconds": 4010,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "サインはB",
+      "title_canonical": "サインはB",
+      "original_artist": "B小町",
+      "singers": [
+        "百鬼あやめ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_ac3d4ac5d5",
+      "start_seconds": 4491,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "ロミオとシンデレラ",
+      "title_canonical": "ロミオとシンデレラ",
+      "original_artist": "doriko feat. 初音ミク",
+      "singers": [
+        "百鬼あやめ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_04345dd2a7",
+      "start_seconds": 4910,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "奏（かなで）",
+      "title_canonical": "奏（かなで）",
+      "original_artist": "スキマスイッチ",
+      "singers": [
+        "百鬼あやめ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_7dd0f0cdff",
+      "start_seconds": 11786,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "星が瞬くこんな夜に",
+      "title_canonical": "星が瞬くこんな夜に",
+      "original_artist": "supercell",
+      "singers": [
+        "百鬼あやめ"
+      ],
+      "version_note": "安可",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 922,
+      "title_zh_tw": "開場問候與近況聊天",
+      "summary_zh_tw": "與觀眾打招呼並聊聊近期生活。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 5200,
+      "end_seconds": 11786,
+      "title_zh_tw": "後半段長篇雜談",
+      "summary_zh_tw": "歌回主段落結束後與觀眾進行長時間的聊天互動。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w3-b022",
+  "source_generated_at": "2026-12-14T07:30:00Z"
+}

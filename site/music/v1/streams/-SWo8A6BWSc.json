@@ -1,0 +1,270 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "-SWo8A6BWSc",
+  "channel_id": "UCAWSyEs_Io8MtpY3m-zqILA",
+  "channel_name": "Momosuzu Nene",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【ガチ歌練】ねねはお歌を練習するある【桃鈴ねね/ホロライブ】",
+  "published_at": "2020-09-08T05:00:37Z",
+  "duration_seconds": 6671,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Momosuzu Nene"
+  ],
+  "stream_summary_zh_tw": "桃鈴音音的認真練唱直播，逐一練習十四段動畫與流行曲目並反覆調整音準與節奏，最後感謝觀眾陪伴並進行 Super Chat 讀名。",
+  "track_count": 14,
+  "playable_track_count": 14,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_5a2c63ecbb",
+      "start_seconds": 297,
+      "end_seconds": 497,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "夜に駆ける",
+      "title_canonical": "夜に駆ける",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_64d6b5450b",
+      "start_seconds": 698,
+      "end_seconds": 840,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "プライド革命",
+      "title_canonical": "プライド革命",
+      "original_artist": "CHiCO with HoneyWorks",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_411a6deb26",
+      "start_seconds": 923,
+      "end_seconds": 1020,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "お願いマッスル",
+      "title_canonical": "お願いマッスル",
+      "original_artist": "紗倉ひびき(CV:ファイルーズあい) & 街雄鳴造(CV:石川界人)",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_c874113f7a",
+      "start_seconds": 1104,
+      "end_seconds": 1310,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "もってけ!セーラーふく",
+      "title_canonical": "もってけ!セーラーふく",
+      "original_artist": "泉こなた・柊かがみ・柊つかさ・高良みゆき",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_42b7e0a3a6",
+      "start_seconds": 1479,
+      "end_seconds": 1551,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "恋",
+      "title_canonical": "恋",
+      "original_artist": "星野源",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_325773ec3e",
+      "start_seconds": 1798,
+      "end_seconds": 1885,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "完全感覚Dreamer",
+      "title_canonical": "完全感覚Dreamer",
+      "original_artist": "ONE OK ROCK",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_046a9b8bdf",
+      "start_seconds": 2003,
+      "end_seconds": 2090,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "オレンジ",
+      "title_canonical": "オレンジ",
+      "original_artist": "逢坂大河・櫛枝実乃梨・川嶋亜美",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": "清唱短版",
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_6a83d3f26c",
+      "start_seconds": 2261,
+      "end_seconds": 2367,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "かくしん的☆めたまるふぉ～ぜっ!",
+      "title_canonical": "かくしん的☆めたまるふぉ～ぜっ!",
+      "original_artist": "土間うまる (CV.田中あいみ)",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_a969969e10",
+      "start_seconds": 2567,
+      "end_seconds": 2705,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "シュガーソングとビターステップ",
+      "title_canonical": "シュガーソングとビターステップ",
+      "original_artist": "UNISON SQUARE GARDEN",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_fa117a487d",
+      "start_seconds": 2812,
+      "end_seconds": 3109,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "なんでもないや",
+      "title_canonical": "なんでもないや",
+      "original_artist": "RADWIMPS",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_c874113f7a",
+      "start_seconds": 3429,
+      "end_seconds": 3524,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "もってけ!セーラーふく",
+      "title_canonical": "もってけ!セーラーふく",
+      "original_artist": "泉こなた・柊かがみ・柊つかさ・高良みゆき",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": "再次練習",
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_1a8b0c051b",
+      "start_seconds": 3696,
+      "end_seconds": 3779,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ハレ晴レユカイ",
+      "title_canonical": "ハレ晴レユカイ",
+      "original_artist": "平野綾・茅原実里・後藤邑子",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_3988f2361b",
+      "start_seconds": 3869,
+      "end_seconds": 3945,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "God knows...",
+      "title_canonical": "God knows...",
+      "original_artist": "涼宮ハルヒ (CV.平野綾)",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_958d7993ce",
+      "start_seconds": 4212,
+      "end_seconds": 4548,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ヒーロー",
+      "title_canonical": "ヒーロー",
+      "original_artist": "supercell",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 297,
+      "title_zh_tw": "開場問候與練唱說明",
+      "summary_zh_tw": "向觀眾打招呼，說明本場為認真練唱直播，逐首挑戰想練習的曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 4581,
+      "end_seconds": 6671,
+      "title_zh_tw": "練習結尾與 Super Chat 讀名",
+      "summary_zh_tw": "結束練唱環節後感謝觀眾指導與應援，並唸讀 Super Chat 名單。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b105",
+  "source_generated_at": "2026-12-14T11:00:00Z"
+}

@@ -1,0 +1,198 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "l1uB8w7e0SA",
+  "channel_id": "UCK9V2B22uJYu3N7eR_BT9QA",
+  "channel_name": "Omaru Polka",
+  "group": "JP",
+  "member_status": "active",
+  "title": "POLKA≡November≡LIVE≡2020 #ぽるうた【尾丸ポルカ/ホロライブ】",
+  "published_at": "2020-11-28T13:07:52Z",
+  "duration_seconds": 6963,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "partial_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Omaru Polka"
+  ],
+  "stream_summary_zh_tw": "尾丸波爾卡的11月個人小型歌回演唱會，以連續不停歇的組曲形式演繹多首Vocaloid、J-POP與動畫搖滾曲目，安可更帶來UNISON SQUARE GARDEN經典雙連發。",
+  "track_count": 9,
+  "playable_track_count": 9,
+  "talk_chapter_count": 3,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_61b141b110",
+      "start_seconds": 254,
+      "end_seconds": 473,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ふわふわ時間",
+      "title_canonical": "ふわふわ時間",
+      "original_artist": "放課後ティータイム",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_10eea0b042",
+      "start_seconds": 485,
+      "end_seconds": 690,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "不明曲",
+      "title_canonical": "不明曲",
+      "original_artist": null,
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_df405f72aa",
+      "start_seconds": 736,
+      "end_seconds": 1100,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "モザイクロール等組曲",
+      "title_canonical": "モザイクロール等組曲",
+      "original_artist": "DECO*27 等",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": "Medley",
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_1070bb69bd",
+      "start_seconds": 1389,
+      "end_seconds": 2693,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "冬歌・Vocaloid組曲（愛のかたまり / ローリンガール / オレンジノート等）",
+      "title_canonical": "冬歌・Vocaloid組曲",
+      "original_artist": "KinKi Kids / wowaka 等",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": "Medley",
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_560b6c9a8d",
+      "start_seconds": 2901,
+      "end_seconds": 4698,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ノンストップ組曲（うれしい！たのしい！大好き！ / 気まぐれロマンティック / 結んで開いて羅刹と骸 / 天ノ弱 / Just Be Friends 等）",
+      "title_canonical": "ノンストップ組曲",
+      "original_artist": "DREAMS COME TRUE / いきものがかり / ハチ / 164 / Dixie Flatline 等",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": "Medley",
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_2367c6bf2b",
+      "start_seconds": 4794,
+      "end_seconds": 5288,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "サムライハート (Some Like It Hot!!)",
+      "title_canonical": "サムライハート (Some Like It Hot!!)",
+      "original_artist": "SPYAIR",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_58fedcab2e",
+      "start_seconds": 5345,
+      "end_seconds": 5833,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "不明曲（後半第1首）",
+      "title_canonical": "不明曲（後半第1首）",
+      "original_artist": null,
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_0a16e16c9d",
+      "start_seconds": 5852,
+      "end_seconds": 6095,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "不明曲（本編最終曲）",
+      "title_canonical": "不明曲（本編最終曲）",
+      "original_artist": null,
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_72540f9f31",
+      "start_seconds": 6200,
+      "end_seconds": 6708,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "オリオンをなぞる / シュガーソングとビターステップ",
+      "title_canonical": "オリオンをなぞる / シュガーソングとビターステップ",
+      "original_artist": "UNISON SQUARE GARDEN",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": "Encore medley",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 250,
+      "title_zh_tw": "開場倒數與開唱問候",
+      "summary_zh_tw": "為11月個人歌回暖身並向觀眾打招呼。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 4698,
+      "end_seconds": 4790,
+      "title_zh_tw": "中場MC與組曲曲目回顧",
+      "summary_zh_tw": "完成長達近半小時的不間斷組曲後稍微喘息並逐一報出剛才演唱的曲名。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 6710,
+      "end_seconds": 6962,
+      "title_zh_tw": "安可謝幕與收播問候",
+      "summary_zh_tw": "感謝觀眾參與11月歌回並道別結束直播。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b098",
+  "source_generated_at": "2026-12-14T10:50:00Z"
+}

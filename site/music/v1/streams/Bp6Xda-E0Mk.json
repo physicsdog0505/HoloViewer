@@ -1,0 +1,494 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "Bp6Xda-E0Mk",
+  "channel_id": "UCCzUftO8KOVkV4wQG1vkUvg",
+  "channel_name": "Houshou Marine",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌ってみた】予測可能な選曲がループ歌枠/singing anime songs KARAOKE【ホロライブ/宝鐘マリン】",
+  "published_at": "2021-07-11T15:49:03Z",
+  "duration_seconds": 10140,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "宝鐘マリン"
+  ],
+  "stream_summary_zh_tw": "寶鐘瑪琳的經典動畫歌卡拉OK歌回，從開場的《獵戶座》與《殘酷天使的行動綱領》一路唱到《Code Geass》、《Macross F》、《櫻花大戰》及原創曲《Ahoy!! 我ら宝鐘海賊団☆》，最後在讀 Superchat 的同時也穿插清唱了幾首懷舊動畫歌。",
+  "track_count": 28,
+  "playable_track_count": 28,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_9400c5666c",
+      "start_seconds": 304,
+      "end_seconds": 560,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "オリオンをなぞる",
+      "title_canonical": "オリオンをなぞる",
+      "original_artist": "UNISON SQUARE GARDEN",
+      "singers": [
+        "宝鐘マリン"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_be9132c6fa",
+      "start_seconds": 605,
+      "end_seconds": 857,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "残酷な天使のテーゼ",
+      "title_canonical": "残酷な天使のテーゼ",
+      "original_artist": "高橋洋子",
+      "singers": [
+        "宝鐘マリン"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_a3dd6f93de",
+      "start_seconds": 909,
+      "end_seconds": 1140,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ウィーアー!",
+      "title_canonical": "ウィーアー!",
+      "original_artist": "きただにひろし",
+      "singers": [
+        "宝鐘マリン"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_b4ca1417a3",
+      "start_seconds": 1204,
+      "end_seconds": 1410,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "うっせぇわ",
+      "title_canonical": "うっせぇわ",
+      "original_artist": "Ado",
+      "singers": [
+        "宝鐘マリン"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_b8d1bac5b9",
+      "start_seconds": 1460,
+      "end_seconds": 1695,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Butter-Fly",
+      "title_canonical": "Butter-Fly",
+      "original_artist": "和田光司",
+      "singers": [
+        "宝鐘マリン"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_708b4e168d",
+      "start_seconds": 1746,
+      "end_seconds": 1957,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "インフェルノ",
+      "title_canonical": "インフェルノ",
+      "original_artist": "Mrs. GREEN APPLE",
+      "singers": [
+        "宝鐘マリン"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_9ed4c2ec11",
+      "start_seconds": 2042,
+      "end_seconds": 2260,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "廻廻奇譚",
+      "title_canonical": "廻廻奇譚",
+      "original_artist": "Eve",
+      "singers": [
+        "宝鐘マリン"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_f42aea4ace",
+      "start_seconds": 2334,
+      "end_seconds": 2544,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "COLORS",
+      "title_canonical": "COLORS",
+      "original_artist": "FLOW",
+      "singers": [
+        "宝鐘マリン"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_28de26e148",
+      "start_seconds": 2629,
+      "end_seconds": 2860,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "おジャ魔女カーニバル!!",
+      "title_canonical": "おジャ魔女カーニバル!!",
+      "original_artist": "MAHO堂",
+      "singers": [
+        "宝鐘マリン"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_e5c25680c7",
+      "start_seconds": 2945,
+      "end_seconds": 3211,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "BLOODY STREAM",
+      "title_canonical": "BLOODY STREAM",
+      "original_artist": "Coda",
+      "singers": [
+        "宝鐘マリン"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_a969969e10",
+      "start_seconds": 3299,
+      "end_seconds": 3540,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "シュガーソングとビターステップ",
+      "title_canonical": "シュガーソングとビターステップ",
+      "original_artist": "UNISON SQUARE GARDEN",
+      "singers": [
+        "宝鐘マリン"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_c20b76eae8",
+      "start_seconds": 3608,
+      "end_seconds": 3862,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "風になる",
+      "title_canonical": "風になる",
+      "original_artist": "つじあやの",
+      "singers": [
+        "宝鐘マリン"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_f6923c6f1a",
+      "start_seconds": 3919,
+      "end_seconds": 4147,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Over Soul",
+      "title_canonical": "Over Soul",
+      "original_artist": "林原めぐみ",
+      "singers": [
+        "宝鐘マリン"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_cc4fbdab92",
+      "start_seconds": 4182,
+      "end_seconds": 4381,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "カルマ",
+      "title_canonical": "カルマ",
+      "original_artist": "BUMP OF CHICKEN",
+      "singers": [
+        "宝鐘マリン"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_1e3f4529cc",
+      "start_seconds": 4605,
+      "end_seconds": 4863,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ゆずれない願い",
+      "title_canonical": "ゆずれない願い",
+      "original_artist": "田村直美",
+      "singers": [
+        "宝鐘マリン"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_8e51d2b58a",
+      "start_seconds": 4963,
+      "end_seconds": 5192,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "瞳の翼",
+      "title_canonical": "瞳の翼",
+      "original_artist": "access",
+      "singers": [
+        "宝鐘マリン"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 17,
+      "song_id": "song_f312687ba5",
+      "start_seconds": 5214,
+      "end_seconds": 5435,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "WORLD END",
+      "title_canonical": "WORLD END",
+      "original_artist": "FLOW",
+      "singers": [
+        "宝鐘マリン"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 18,
+      "song_id": "song_56b937b1b8",
+      "start_seconds": 5514,
+      "end_seconds": 5565,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ダイヤモンド クレバス",
+      "title_canonical": "ダイヤモンド クレバス",
+      "original_artist": "シェリル・ノーム starring May'n",
+      "singers": [
+        "宝鐘マリン"
+      ],
+      "version_note": "アカペラ・ショート",
+      "clips": []
+    },
+    {
+      "track_index": 19,
+      "song_id": "song_e6cc5c04ae",
+      "start_seconds": 5627,
+      "end_seconds": 5645,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "アラベスク",
+      "title_canonical": "アラベスク",
+      "original_artist": "ロロ (水島大宙)",
+      "singers": [
+        "宝鐘マリン"
+      ],
+      "version_note": "アカペラ・一部",
+      "clips": []
+    },
+    {
+      "track_index": 20,
+      "song_id": "song_5f81f907f3",
+      "start_seconds": 5694,
+      "end_seconds": 5737,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "果てしない未来",
+      "title_canonical": "果てしない未来",
+      "original_artist": "皇神楽耶 (かないみか)",
+      "singers": [
+        "宝鐘マリン"
+      ],
+      "version_note": "アカペラ・一部",
+      "clips": []
+    },
+    {
+      "track_index": 21,
+      "song_id": "song_4bdd38ed74",
+      "start_seconds": 5769,
+      "end_seconds": 6057,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "恋愛サーキュレーション",
+      "title_canonical": "恋愛サーキュレーション",
+      "original_artist": "千石撫子 (花澤香菜)",
+      "singers": [
+        "宝鐘マリン"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 22,
+      "song_id": "song_d9aa6609ff",
+      "start_seconds": 6093,
+      "end_seconds": 6112,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "リカバーデコレーション",
+      "title_canonical": "リカバーデコレーション",
+      "original_artist": "小野寺小咲 (花澤香菜)",
+      "singers": [
+        "宝鐘マリン"
+      ],
+      "version_note": "アカペラ・一部",
+      "clips": []
+    },
+    {
+      "track_index": 23,
+      "song_id": "song_d765b07700",
+      "start_seconds": 6125,
+      "end_seconds": 6452,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "御旗のもとに",
+      "title_canonical": "御旗のもとに",
+      "original_artist": "巴里華撃団",
+      "singers": [
+        "宝鐘マリン"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 24,
+      "song_id": "song_e290d796dd",
+      "start_seconds": 6558,
+      "end_seconds": 6919,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Ahoy!! 我ら宝鐘海賊団☆",
+      "title_canonical": "Ahoy!! 我ら宝鐘海賊団☆",
+      "original_artist": "宝鐘マリン",
+      "singers": [
+        "宝鐘マリン"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 25,
+      "song_id": "song_2f137ab807",
+      "start_seconds": 7001,
+      "end_seconds": 7161,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ルージュの伝言",
+      "title_canonical": "ルージュの伝言",
+      "original_artist": "荒井由実",
+      "singers": [
+        "宝鐘マリン"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 26,
+      "song_id": "song_09e1faec1b",
+      "start_seconds": 7210,
+      "end_seconds": 7500,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "丸の内サディスティック",
+      "title_canonical": "丸の内サディスティック",
+      "original_artist": "椎名林檎",
+      "singers": [
+        "宝鐘マリン"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 27,
+      "song_id": "song_438571a677",
+      "start_seconds": 8481,
+      "end_seconds": 8635,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "夢のつづき",
+      "title_canonical": "夢のつづき",
+      "original_artist": "帝国華撃団",
+      "singers": [
+        "宝鐘マリン"
+      ],
+      "version_note": "アカペラ・ショート",
+      "clips": []
+    },
+    {
+      "track_index": 28,
+      "song_id": "song_736446eedb",
+      "start_seconds": 8990,
+      "end_seconds": 9036,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "撲殺天使ドクロちゃん",
+      "title_canonical": "撲殺天使ドクロちゃん",
+      "original_artist": "ドクロちゃん (千葉紗子)",
+      "singers": [
+        "宝鐘マリン"
+      ],
+      "version_note": "アカペラ・ショート",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 304,
+      "title_zh_tw": "開場雜談與熱身循環",
+      "summary_zh_tw": "以趣味性的循環開場白揭開歌回序幕，並與觀眾閒聊今日的動畫歌主題。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 7500,
+      "end_seconds": 10139,
+      "title_zh_tw": "感謝與讀 Superchat 雜談",
+      "summary_zh_tw": "演唱完主要曲目後進行感謝與 Superchat 閱讀，期間穿插《櫻花大戰》與《撲殺天使》的清唱段落。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b076",
+  "source_generated_at": "2026-12-14T09:45:00Z"
+}

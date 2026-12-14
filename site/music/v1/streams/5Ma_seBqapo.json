@@ -1,0 +1,494 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "5Ma_seBqapo",
+  "channel_id": "UCAoy6rzhSf4ydcYjJw3WoVg",
+  "channel_name": "Airani Iofifteen",
+  "group": "ID",
+  "member_status": "active",
+  "title": "Casual 3D Karaoke With MOCOPI【 iofi / hololive 】",
+  "published_at": "2023-11-25T16:01:07Z",
+  "duration_seconds": 10168,
+  "category": "3d_live",
+  "type_bucket": "3d_live",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Airani Iofifteen"
+  ],
+  "stream_summary_zh_tw": "Airani Iofifteen 使用 mocopi 動作捕捉進行的近三小時隨興 3D 歌回，全程載歌載舞熱唱 27 首日文動畫、J-POP 抒情曲與偶像金曲，涵蓋《哈姆太郎》、《哆啦A夢》、《名偵探柯南》、《家庭教師HITMAN REBORN!》、ONE OK ROCK、AKB48 與 AKB0048 等豐富曲目，最後以安可曲再次歡唱《ハム太郎とっとこうた》。",
+  "track_count": 27,
+  "playable_track_count": 27,
+  "talk_chapter_count": 4,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_a55f43588d",
+      "start_seconds": 648,
+      "end_seconds": 718,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ハム太郎とっとこうた",
+      "title_canonical": "ハム太郎とっとこうた",
+      "original_artist": "ハムちゃんず",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_18661816c9",
+      "start_seconds": 832,
+      "end_seconds": 993,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ドラえもんのうた",
+      "title_canonical": "ドラえもんのうた",
+      "original_artist": "大杉久美子 / 山野さと子",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_c9a04e32da",
+      "start_seconds": 1055,
+      "end_seconds": 1209,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ムーンライト伝説",
+      "title_canonical": "ムーンライト伝説",
+      "original_artist": "DALI",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_5d6d00b981",
+      "start_seconds": 1293,
+      "end_seconds": 1515,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "88",
+      "title_canonical": "88",
+      "original_artist": "LM.C",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_5da75f62b9",
+      "start_seconds": 1780,
+      "end_seconds": 1827,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "INNOCENCE",
+      "title_canonical": "INNOCENCE",
+      "original_artist": "20th Century",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": "short ver.",
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_9ba3300095",
+      "start_seconds": 1993,
+      "end_seconds": 2165,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "恋はスリル、ショック、サスペンス",
+      "title_canonical": "恋はスリル、ショック、サスペンス",
+      "original_artist": "愛内里菜",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_aa2313e0c9",
+      "start_seconds": 2372,
+      "end_seconds": 2550,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "FALCO -ファルコ-",
+      "title_canonical": "FALCO -ファルコ-",
+      "original_artist": "島谷ひとみ",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_73a1b8439f",
+      "start_seconds": 2875,
+      "end_seconds": 3075,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "そばかす",
+      "title_canonical": "そばかす",
+      "original_artist": "JUDY AND MARY",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_9d0cb8b328",
+      "start_seconds": 3278,
+      "end_seconds": 3456,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "おどるポンポコリン",
+      "title_canonical": "おどるポンポコリン",
+      "original_artist": "B.B.クィーンズ",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_008d177b07",
+      "start_seconds": 3582,
+      "end_seconds": 3802,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "DANZEN! ふたりはプリキュア",
+      "title_canonical": "DANZEN! ふたりはプリキュア",
+      "original_artist": "五條真由美",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_c3298bb74a",
+      "start_seconds": 3902,
+      "end_seconds": 4046,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "アイドル活動!",
+      "title_canonical": "アイドル活動!",
+      "original_artist": "わか・ふうり・すなお from STAR☆ANIS",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_8eda1ea79a",
+      "start_seconds": 4295,
+      "end_seconds": 4530,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ハルモニア",
+      "title_canonical": "ハルモニア",
+      "original_artist": "RYTHEM",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_1e7821a915",
+      "start_seconds": 4595,
+      "end_seconds": 4828,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "未来へ",
+      "title_canonical": "未来へ",
+      "original_artist": "Kiroro",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_9f68d52f1d",
+      "start_seconds": 4948,
+      "end_seconds": 5240,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "たばこ",
+      "title_canonical": "たばこ",
+      "original_artist": "コレサワ",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_1fe7d7c334",
+      "start_seconds": 5330,
+      "end_seconds": 5580,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ハッピーエンド",
+      "title_canonical": "ハッピーエンド",
+      "original_artist": "back number",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_fa2f74e440",
+      "start_seconds": 5687,
+      "end_seconds": 5950,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ひまわりの約束",
+      "title_canonical": "ひまわりの約束",
+      "original_artist": "秦基博",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 17,
+      "song_id": "song_66e89bbc15",
+      "start_seconds": 6105,
+      "end_seconds": 6355,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Every Heart -ミンナノキモチ-",
+      "title_canonical": "Every Heart -ミンナノキモチ-",
+      "original_artist": "BoA",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 18,
+      "song_id": "song_46c590aba7",
+      "start_seconds": 6480,
+      "end_seconds": 6795,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Wherever you are",
+      "title_canonical": "Wherever you are",
+      "original_artist": "ONE OK ROCK",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 19,
+      "song_id": "song_37affa8609",
+      "start_seconds": 6891,
+      "end_seconds": 7048,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Your Tears are Mine",
+      "title_canonical": "Your Tears are Mine",
+      "original_artist": "ONE OK ROCK",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 20,
+      "song_id": "song_e5af958d8d",
+      "start_seconds": 7074,
+      "end_seconds": 7350,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "LAST STARDUST",
+      "title_canonical": "LAST STARDUST",
+      "original_artist": "Aimer",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 21,
+      "song_id": "song_9812c842ec",
+      "start_seconds": 7663,
+      "end_seconds": 7890,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "大声ダイヤモンド",
+      "title_canonical": "大声ダイヤモンド",
+      "original_artist": "AKB48",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 22,
+      "song_id": "song_4350d76e1d",
+      "start_seconds": 8135,
+      "end_seconds": 8398,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "365日の紙飛行機",
+      "title_canonical": "365日の紙飛行機",
+      "original_artist": "AKB48",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 23,
+      "song_id": "song_0641136fb7",
+      "start_seconds": 8602,
+      "end_seconds": 8815,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "希望について",
+      "title_canonical": "希望について",
+      "original_artist": "NO NAME",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 24,
+      "song_id": "song_e95642be1a",
+      "start_seconds": 8908,
+      "end_seconds": 9130,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "夢は何度も生まれ変わる",
+      "title_canonical": "夢は何度も生まれ変わる",
+      "original_artist": "NO NAME",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 25,
+      "song_id": "song_5913493640",
+      "start_seconds": 9352,
+      "end_seconds": 9588,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "会いたかった",
+      "title_canonical": "会いたかった",
+      "original_artist": "AKB48",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 26,
+      "song_id": "song_877d710797",
+      "start_seconds": 9675,
+      "end_seconds": 9938,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ヘビーローテーション",
+      "title_canonical": "ヘビーローテーション",
+      "original_artist": "AKB48",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 27,
+      "song_id": "song_a55f43588d",
+      "start_seconds": 10005,
+      "end_seconds": 10075,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ハム太郎とっとこうた",
+      "title_canonical": "ハム太郎とっとこうた",
+      "original_artist": "ハムちゃんず",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": "安可曲 (Encore)",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 647,
+      "title_zh_tw": "開場問候與 mocopi 3D 設備測試",
+      "summary_zh_tw": "Airani Iofifteen 展示 mocopi 動作捕捉的 3D 身體追蹤效果，並與觀眾打招呼準備開唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 4047,
+      "end_seconds": 4294,
+      "title_zh_tw": "中場休息與體力調整",
+      "summary_zh_tw": "唱跳多首動畫與偶像歌曲後喝水休息，聊起舞蹈動作與後續歌單安排。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 7351,
+      "end_seconds": 7662,
+      "title_zh_tw": "進入 AKB48 偶像金曲段落前閒聊",
+      "summary_zh_tw": "分享對 AKB48 與 AKB0048 的喜愛，預告接下來將連續獻唱偶像名曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 10076,
+      "end_seconds": 10168,
+      "title_zh_tw": "謝幕與觀眾道別",
+      "summary_zh_tw": "唱完安可曲後感謝大家陪伴將近三小時的 3D 歌回並向觀眾道別。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b008",
+  "source_generated_at": "2026-12-14T06:45:00Z"
+}

@@ -1,0 +1,318 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "8D49U_uA4EY",
+  "channel_id": "UCvInZx9h3jC2JzsIzoOebWg",
+  "channel_name": "Shiranui Flare",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】はっ！今日歌枠なのか！🎤 singing stream【不知火フレア/ホロライブ】",
+  "published_at": "2022-12-06T14:38:28Z",
+  "duration_seconds": 5308,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "不知火フレア"
+  ],
+  "stream_summary_zh_tw": "不知火芙蕾雅的懷舊與近期未唱曲目回顧歌回，從 2 至 3 年前的舊檔歌單中挑選久違曲目與想挑戰的歌曲，共演唱 16 首涵蓋經典動畫歌、V 家名曲與 J-POP 的作品。",
+  "track_count": 16,
+  "playable_track_count": 16,
+  "talk_chapter_count": 4,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_dd99a1863e",
+      "start_seconds": 512,
+      "end_seconds": 682,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "タッチ",
+      "title_canonical": "タッチ",
+      "original_artist": "岩崎良美",
+      "singers": [
+        "不知火フレア"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_408b30b1eb",
+      "start_seconds": 720,
+      "end_seconds": 931,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "悲しみよこんにちは",
+      "title_canonical": "悲しみよこんにちは",
+      "original_artist": "斉藤由貴",
+      "singers": [
+        "不知火フレア"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_d1886bcc4c",
+      "start_seconds": 1070,
+      "end_seconds": 1255,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "メリッサ",
+      "title_canonical": "メリッサ",
+      "original_artist": "ポルノグラフィティ",
+      "singers": [
+        "不知火フレア"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_283012b50d",
+      "start_seconds": 1350,
+      "end_seconds": 1555,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "サウダージ",
+      "title_canonical": "サウダージ",
+      "original_artist": "ポルノグラフィティ",
+      "singers": [
+        "不知火フレア"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_5c5d050f7e",
+      "start_seconds": 1621,
+      "end_seconds": 1798,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "はなまるぴっぴはよいこだけ",
+      "title_canonical": "はなまるぴっぴはよいこだけ",
+      "original_artist": "A応P",
+      "singers": [
+        "不知火フレア"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_80cfb6b917",
+      "start_seconds": 1814,
+      "end_seconds": 2040,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "太陽曰く燃えよカオス",
+      "title_canonical": "太陽曰く燃えよカオス",
+      "original_artist": "後ろから這いより隊G",
+      "singers": [
+        "不知火フレア"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_2d7d13d3c5",
+      "start_seconds": 2090,
+      "end_seconds": 2325,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "青空のナミダ",
+      "title_canonical": "青空のナミダ",
+      "original_artist": "高橋瞳",
+      "singers": [
+        "不知火フレア"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_1ff691e142",
+      "start_seconds": 2361,
+      "end_seconds": 2561,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "グロウアップ",
+      "title_canonical": "グロウアップ",
+      "original_artist": "Hysteric Blue",
+      "singers": [
+        "不知火フレア"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_9bddc63cd4",
+      "start_seconds": 2760,
+      "end_seconds": 2963,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "GRIP!",
+      "title_canonical": "GRIP!",
+      "original_artist": "Every Little Thing",
+      "singers": [
+        "不知火フレア"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_eeedef304a",
+      "start_seconds": 3075,
+      "end_seconds": 3264,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ヒバナ",
+      "title_canonical": "ヒバナ",
+      "original_artist": "DECO*27",
+      "singers": [
+        "不知火フレア"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_cf140147b4",
+      "start_seconds": 3326,
+      "end_seconds": 3582,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "前前前世",
+      "title_canonical": "前前前世",
+      "original_artist": "RADWIMPS",
+      "singers": [
+        "不知火フレア"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_acdcf15790",
+      "start_seconds": 3625,
+      "end_seconds": 3998,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "スパークル",
+      "title_canonical": "スパークル",
+      "original_artist": "RADWIMPS",
+      "singers": [
+        "不知火フレア"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_78f1a18a54",
+      "start_seconds": 4058,
+      "end_seconds": 4260,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "だってアタシのヒーロー。",
+      "title_canonical": "だってアタシのヒーロー。",
+      "original_artist": "LiSA",
+      "singers": [
+        "不知火フレア"
+      ],
+      "version_note": "歌回首次演唱",
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_106453ebf8",
+      "start_seconds": 4339,
+      "end_seconds": 4500,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ロストワンの号哭",
+      "title_canonical": "ロストワンの号哭",
+      "original_artist": "Neru",
+      "singers": [
+        "不知火フレア"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_7624d8e204",
+      "start_seconds": 4581,
+      "end_seconds": 4813,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "晴れてハレルヤ",
+      "title_canonical": "晴れてハレルヤ",
+      "original_artist": "奥井亜紀",
+      "singers": [
+        "不知火フレア"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_155181613d",
+      "start_seconds": 4852,
+      "end_seconds": 5101,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "変わらないもの",
+      "title_canonical": "変わらないもの",
+      "original_artist": "奥華子",
+      "singers": [
+        "不知火フレア"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 511,
+      "title_zh_tw": "開場片頭與選曲說明",
+      "summary_zh_tw": "播放開場影片後與觀眾打招呼，說明本次歌回特別挑選 2 至 3 年前久未演唱的歌曲與尚未在歌回唱過的曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 932,
+      "end_seconds": 1069,
+      "title_zh_tw": "錄音介面設定小插曲",
+      "summary_zh_tw": "聊到日前簽名時誤觸錄音介面按鈕導致設定微調的小插曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 2562,
+      "end_seconds": 2759,
+      "title_zh_tw": "動畫《學校怪談》與《犬夜叉》話題",
+      "summary_zh_tw": "分享對《學校怪談》的喜愛與印象深刻集數，接著帶出《犬夜叉》主題曲話題。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 5102,
+      "end_seconds": 5307,
+      "title_zh_tw": "結尾感想與後續行程預告",
+      "summary_zh_tw": "感謝觀眾收聽，並預告隔天與 IRyS 的初次《斯普拉遁》聯動及之後的寶可夢與補讀 Super Chat 行程。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b033",
+  "source_generated_at": "2026-12-14T05:38:00Z"
+}

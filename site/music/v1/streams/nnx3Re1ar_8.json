@@ -1,0 +1,222 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "nnx3Re1ar_8",
+  "channel_id": "UCa9Y57gfeY0Zro_noHRVrnw",
+  "channel_name": "Himemori Luna",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【 ロリ歌枠 】清楚な見た目でロリボイス B'z 歌うのら～🎤🎶✨ ～Karaoke【姫森ルーナ/ホロライブ】",
+  "published_at": "2023-07-15T11:09:39Z",
+  "duration_seconds": 5572,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Himemori Luna"
+  ],
+  "stream_summary_zh_tw": "本場為姬森璐娜睽違三個月舉辦的 B'z 專場歌回，身穿 Blue Journey 服裝並以「厭世／慵懶（アンニュイ）」表情反差演繹《ALONE》、《愛のままにわがままに 僕は君だけを傷つけない》、《裸足の女神》、《BLOWIN'》、《LOVE PHANTOM》等十一首 B'z 經典名曲，最後感謝觀眾並笑談結束後要與家人去吃牛舌。",
+  "track_count": 11,
+  "playable_track_count": 11,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_36dadc52bb",
+      "start_seconds": 470,
+      "end_seconds": 723,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "LADY NAVIGATION",
+      "title_canonical": "LADY NAVIGATION",
+      "original_artist": "B'z",
+      "singers": [
+        "Himemori Luna"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_1f89e9239a",
+      "start_seconds": 895,
+      "end_seconds": 1205,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ALONE",
+      "title_canonical": "ALONE",
+      "original_artist": "B'z",
+      "singers": [
+        "Himemori Luna"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_f2230373d3",
+      "start_seconds": 1380,
+      "end_seconds": 1555,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "愛のままにわがままに 僕は君だけを傷つけない",
+      "title_canonical": "愛のままにわがままに 僕は君だけを傷つけない",
+      "original_artist": "B'z",
+      "singers": [
+        "Himemori Luna"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_929d7cd594",
+      "start_seconds": 1710,
+      "end_seconds": 1909,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "裸足の女神",
+      "title_canonical": "裸足の女神",
+      "original_artist": "B'z",
+      "singers": [
+        "Himemori Luna"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_4e2605bb85",
+      "start_seconds": 2085,
+      "end_seconds": 2320,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "太陽のKomachi Angel",
+      "title_canonical": "太陽のKomachi Angel",
+      "original_artist": "B'z",
+      "singers": [
+        "Himemori Luna"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_11f1515e57",
+      "start_seconds": 2495,
+      "end_seconds": 2710,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "BE THERE",
+      "title_canonical": "BE THERE",
+      "original_artist": "B'z",
+      "singers": [
+        "Himemori Luna"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_84ba978384",
+      "start_seconds": 2915,
+      "end_seconds": 3105,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "LOVE ME, I LOVE YOU",
+      "title_canonical": "LOVE ME, I LOVE YOU",
+      "original_artist": "B'z",
+      "singers": [
+        "Himemori Luna"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_3bf6ae04cb",
+      "start_seconds": 3270,
+      "end_seconds": 3540,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Easy Come, Easy Go!",
+      "title_canonical": "Easy Come, Easy Go!",
+      "original_artist": "B'z",
+      "singers": [
+        "Himemori Luna"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_58dbc4ee21",
+      "start_seconds": 3625,
+      "end_seconds": 3847,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "もう一度キスしたかった",
+      "title_canonical": "もう一度キスしたかった",
+      "original_artist": "B'z",
+      "singers": [
+        "Himemori Luna"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_2c4cb81895",
+      "start_seconds": 4090,
+      "end_seconds": 4295,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "BLOWIN'",
+      "title_canonical": "BLOWIN'",
+      "original_artist": "B'z",
+      "singers": [
+        "Himemori Luna"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_2906c69e8b",
+      "start_seconds": 4450,
+      "end_seconds": 4650,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "LOVE PHANTOM",
+      "title_canonical": "LOVE PHANTOM",
+      "original_artist": "B'z",
+      "singers": [
+        "Himemori Luna"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 171,
+      "end_seconds": 469,
+      "title_zh_tw": "開場問候與三個月紀念 B'z 歌回說明",
+      "summary_zh_tw": "展示 Blue Journey 服裝與「慵懶厭世」表情，與觀眾一起決定曲目順序。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 4650,
+      "end_seconds": 5572,
+      "title_zh_tw": "B'z 話題閒聊與超級留言感謝",
+      "summary_zh_tw": "分享對 B'z 歌詞與演唱會的感想，念讀觀眾超級留言後笑談結束後要與家人去吃牛舌並道別。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b018",
+  "source_generated_at": "2026-12-14T09:30:00Z"
+}

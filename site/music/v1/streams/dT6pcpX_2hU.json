@@ -1,0 +1,238 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "dT6pcpX_2hU",
+  "channel_id": "UC1opHUrw8rvnsadT-iGp7Cg",
+  "channel_name": "Minato Aqua",
+  "group": "JP",
+  "member_status": "graduated",
+  "title": "【歌枠】元気に歌うよおおおおお！！！【湊あくあ/ホロライブ】",
+  "published_at": "2021-06-07T13:36:33Z",
+  "duration_seconds": 4991,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Minato Aqua"
+  ],
+  "stream_summary_zh_tw": "本場為湊阿庫婭充滿活力的回歸歌回，共演唱十一首動畫歌曲、流行曲與原創曲，期間也向觀眾說明慢性鼻炎與上咽頭炎的就醫狀況，並分享休息前大神澪塔羅占卜的建議。",
+  "track_count": 11,
+  "playable_track_count": 11,
+  "talk_chapter_count": 4,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_e8890b3991",
+      "start_seconds": 198,
+      "end_seconds": 430,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "LEVEL5-judgelight-",
+      "title_canonical": "LEVEL5-judgelight-",
+      "original_artist": "fripSide",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_a0bdcb3e9a",
+      "start_seconds": 964,
+      "end_seconds": 1242,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "God knows...",
+      "title_canonical": "God knows...",
+      "original_artist": "涼宮ハルヒ (平野綾)",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_61b141b110",
+      "start_seconds": 1330,
+      "end_seconds": 1570,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ふわふわ時間",
+      "title_canonical": "ふわふわ時間",
+      "original_artist": "放課後ティータイム",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_e2034b0c5b",
+      "start_seconds": 1678,
+      "end_seconds": 1924,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ハイタッチ☆メモリー",
+      "title_canonical": "ハイタッチ☆メモリー",
+      "original_artist": "小倉唯",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_b03d95f58f",
+      "start_seconds": 2235,
+      "end_seconds": 2501,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ANIMA",
+      "title_canonical": "ANIMA",
+      "original_artist": "ReoNa",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_7947ed93e2",
+      "start_seconds": 2526,
+      "end_seconds": 2744,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "怪物",
+      "title_canonical": "怪物",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_b42b5cd9de",
+      "start_seconds": 2773,
+      "end_seconds": 3035,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "群青",
+      "title_canonical": "群青",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_374a5525d2",
+      "start_seconds": 3231,
+      "end_seconds": 3494,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "うまぴょい伝説",
+      "title_canonical": "うまぴょい伝説",
+      "original_artist": "ウマ娘 プリティーダービー",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_0432370895",
+      "start_seconds": 3684,
+      "end_seconds": 3943,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ファンサ",
+      "title_canonical": "ファンサ",
+      "original_artist": "mona (CV：夏川椎菜)",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_bef89f8baf",
+      "start_seconds": 4100,
+      "end_seconds": 4485,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Pretender",
+      "title_canonical": "Pretender",
+      "original_artist": "Official髭男dism",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_a0412ab671",
+      "start_seconds": 4651,
+      "end_seconds": 4929,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "#あくあ色ぱれっと",
+      "title_canonical": "#あくあ色ぱれっと",
+      "original_artist": "湊あくあ",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 430,
+      "end_seconds": 964,
+      "title_zh_tw": "回歸問候與身體狀況說明",
+      "summary_zh_tw": "向觀眾打招呼，並說明先前因慢性鼻炎與上咽頭炎就醫治療的經過。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1924,
+      "end_seconds": 2218,
+      "title_zh_tw": "大神澪的塔羅占卜回憶",
+      "summary_zh_tw": "分享休養前接受大神澪塔羅占卜時得到的建議與感想。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 4485,
+      "end_seconds": 4651,
+      "title_zh_tw": "終場前閒聊與最後一曲預告",
+      "summary_zh_tw": "感嘆時光飛逝並準備演唱最後一首壓軸原創曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 4929,
+      "end_seconds": 4990,
+      "title_zh_tw": "結尾致謝",
+      "summary_zh_tw": "感謝觀眾收聽今日的回歸歌回並道別。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b079",
+  "source_generated_at": "2026-12-14T10:15:00Z"
+}

@@ -1,0 +1,134 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "2QDOvezmkNU",
+  "channel_id": "UC_vMYWcDjmfdpH6r4TTn1MQ",
+  "channel_name": "Kazama Iroha",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【#ホロクリスマス歌枠リレー】メリークリスマス🎄久々に配信で歌えてうれしいでござる～～！！【風真いろは/ホロライブ】",
+  "published_at": "2022-12-25T11:42:52Z",
+  "duration_seconds": 1245,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Kazama Iroha"
+  ],
+  "stream_summary_zh_tw": "本場為風真伊呂波參與「Hololive 聖誕歌回接力」的 20 分鐘場次，接在星街彗星之後登場讓她直呼超緊張，全場共演唱四首風格迥異的歌曲，最後由《PONPONPON》炒熱氣氛並交棒給紫咲詩音。",
+  "track_count": 4,
+  "playable_track_count": 4,
+  "talk_chapter_count": 5,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_46645a5161",
+      "start_seconds": 113,
+      "end_seconds": 306,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "恋愛裁判",
+      "title_canonical": "恋愛裁判",
+      "original_artist": "40mP",
+      "singers": [
+        "Kazama Iroha"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_0029f1c9e8",
+      "start_seconds": 361,
+      "end_seconds": 556,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "KICK BACK",
+      "title_canonical": "KICK BACK",
+      "original_artist": "米津玄師",
+      "singers": [
+        "Kazama Iroha"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_f18e6c19b6",
+      "start_seconds": 643,
+      "end_seconds": 870,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "CITRUS",
+      "title_canonical": "CITRUS",
+      "original_artist": "Da-iCE",
+      "singers": [
+        "Kazama Iroha"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_f59aff16ae",
+      "start_seconds": 982,
+      "end_seconds": 1198,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "PONPONPON",
+      "title_canonical": "PONPONPON",
+      "original_artist": "きゃりーぱみゅぱみゅ",
+      "singers": [
+        "Kazama Iroha"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 112,
+      "title_zh_tw": "開場待機與接棒問候",
+      "summary_zh_tw": "風真伊呂波以「ござる」向觀眾祝賀聖誕快樂並準備開唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 307,
+      "end_seconds": 360,
+      "title_zh_tw": "自我介紹與緊張心情",
+      "summary_zh_tw": "提到接在推（星街彗星）之後登場非常緊張，接著準備下一首快歌。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 557,
+      "end_seconds": 642,
+      "title_zh_tw": "喝水休息與抒情曲預告",
+      "summary_zh_tw": "感謝會員贈禮與 Super Chat，邊喝水邊調整氣息準備演唱抒情曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 871,
+      "end_seconds": 981,
+      "title_zh_tw": "道具準備與雜談",
+      "summary_zh_tw": "提到晚間 23 點將有 ASMR 直播，慰勞聖誕節仍在工作的觀眾後拿出最後一首的道具。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 1199,
+      "end_seconds": 1244,
+      "title_zh_tw": "結尾道別與交棒",
+      "summary_zh_tw": "感謝觀眾收聽，並引導大家前往下一棒紫咲詩音的歌回。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b032",
+  "source_generated_at": "2026-12-14T05:38:00Z"
+}

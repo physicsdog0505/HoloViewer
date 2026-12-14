@@ -1,0 +1,350 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "ET1p-niRc4k",
+  "channel_id": "UCp-5t9SrOQwXMU7iIjQfARg",
+  "channel_name": "Ookami Mio",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【ウクレレ】久しぶりの弾き語り！ゆっくりしてってね～【 ホロライブ / 大神ミオ 】",
+  "published_at": "2022-02-20T10:37:53Z",
+  "duration_seconds": 5302,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Ookami Mio"
+  ],
+  "stream_summary_zh_tw": "大神澪久違的烏克麗麗自彈自唱直播，以溫暖柔和的琴聲伴奏演唱 Spitz、松任谷由實、愛繆、ZARD、中島美嘉、LiSA、YOASOBI 與米津玄師等 19 首 J-POP 經典與流行歌曲。",
+  "track_count": 19,
+  "playable_track_count": 19,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_34151fd1a2",
+      "start_seconds": 354,
+      "end_seconds": 525,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "チェリー",
+      "title_canonical": "チェリー",
+      "original_artist": "スピッツ",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": "烏克麗麗彈唱",
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_95328c6986",
+      "start_seconds": 676,
+      "end_seconds": 772,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "やさしさに包まれたなら",
+      "title_canonical": "やさしさに包まれたなら",
+      "original_artist": "荒井由実",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": "烏克麗麗彈唱",
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_f8b5aa6e41",
+      "start_seconds": 925,
+      "end_seconds": 1080,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "マリーゴールド",
+      "title_canonical": "マリーゴールド",
+      "original_artist": "あいみょん",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": "烏克麗麗彈唱",
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_57a45edc16",
+      "start_seconds": 1155,
+      "end_seconds": 1315,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "空も飛べるはず",
+      "title_canonical": "空も飛べるはず",
+      "original_artist": "スピッツ",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": "烏克麗麗彈唱",
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_a716d2f5ca",
+      "start_seconds": 1375,
+      "end_seconds": 1498,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "負けないで",
+      "title_canonical": "負けないで",
+      "original_artist": "ZARD",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": "烏克麗麗彈唱",
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_b4bd49aa02",
+      "start_seconds": 1551,
+      "end_seconds": 1840,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "月光",
+      "title_canonical": "月光",
+      "original_artist": "鬼束ちひろ",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": "烏克麗麗彈唱（中段遺忘歌詞而中斷）",
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_7843396677",
+      "start_seconds": 1886,
+      "end_seconds": 2005,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "まちがいさがし",
+      "title_canonical": "まちがいさがし",
+      "original_artist": "菅田将暉",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": "烏克麗麗彈唱",
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_02253d9119",
+      "start_seconds": 2090,
+      "end_seconds": 2288,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "雪の華",
+      "title_canonical": "雪の華",
+      "original_artist": "中島美嘉",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": "烏克麗麗彈唱",
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_7c72d765e9",
+      "start_seconds": 2430,
+      "end_seconds": 2565,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "シャルル",
+      "title_canonical": "シャルル",
+      "original_artist": "バルーン",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": "烏克麗麗彈唱",
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_6f50273864",
+      "start_seconds": 2639,
+      "end_seconds": 2820,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "粉雪",
+      "title_canonical": "粉雪",
+      "original_artist": "レミオロメン",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": "烏克麗麗彈唱",
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_ab32d8a0fb",
+      "start_seconds": 2905,
+      "end_seconds": 3124,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "3月9日",
+      "title_canonical": "3月9日",
+      "original_artist": "レミオロメン",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": "烏克麗麗彈唱",
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_04345dd2a7",
+      "start_seconds": 3255,
+      "end_seconds": 3435,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "奏(かなで)",
+      "title_canonical": "奏(かなで)",
+      "original_artist": "スキマスイッチ",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": "烏克麗麗彈唱",
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_f978a508a1",
+      "start_seconds": 3690,
+      "end_seconds": 3965,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "炎",
+      "title_canonical": "炎",
+      "original_artist": "LiSA",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": "烏克麗麗彈唱",
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_5a2c63ecbb",
+      "start_seconds": 3990,
+      "end_seconds": 4122,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "夜に駆ける",
+      "title_canonical": "夜に駆ける",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": "烏克麗麗彈唱",
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_ba0359d16e",
+      "start_seconds": 4190,
+      "end_seconds": 4372,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ただ君に晴れ",
+      "title_canonical": "ただ君に晴れ",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": "烏克麗麗彈唱",
+      "clips": []
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_276c6f640f",
+      "start_seconds": 4425,
+      "end_seconds": 4622,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "三日月",
+      "title_canonical": "三日月",
+      "original_artist": "絢香",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": "烏克麗麗彈唱",
+      "clips": []
+    },
+    {
+      "track_index": 17,
+      "song_id": "song_f1e955ed2b",
+      "start_seconds": 4665,
+      "end_seconds": 4880,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "夜空ノムコウ",
+      "title_canonical": "夜空ノムコウ",
+      "original_artist": "SMAP",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": "烏克麗麗彈唱",
+      "clips": []
+    },
+    {
+      "track_index": 18,
+      "song_id": "song_fa2f74e440",
+      "start_seconds": 4910,
+      "end_seconds": 5035,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ひまわりの約束",
+      "title_canonical": "ひまわりの約束",
+      "original_artist": "秦基博",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": "烏克麗麗彈唱",
+      "clips": []
+    },
+    {
+      "track_index": 19,
+      "song_id": "song_68269379c2",
+      "start_seconds": 5085,
+      "end_seconds": 5232,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "アイネクライネ",
+      "title_canonical": "アイネクライネ",
+      "original_artist": "米津玄師",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": "烏克麗麗彈唱",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 350,
+      "title_zh_tw": "開場問候與調音",
+      "summary_zh_tw": "向觀眾打招呼、調整烏克麗麗音準並說明久違的彈唱直播。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 5235,
+      "end_seconds": 5302,
+      "title_zh_tw": "收播道別",
+      "summary_zh_tw": "感謝觀眾陪伴聽歌並道別結束直播。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b055",
+  "source_generated_at": "2026-12-14T10:05:00Z"
+}

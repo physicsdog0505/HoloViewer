@@ -1,0 +1,318 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "xGV0H_DTWVk",
+  "channel_id": "UCqm3BQLlJfvkTsX_hvm0UmA",
+  "channel_name": "Tsunomaki Watame",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】第１０２回！わためぇ Night Fever!!【角巻わため/ホロライブ４期生】",
+  "published_at": "2023-03-05T17:27:03Z",
+  "duration_seconds": 14638,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Tsunomaki Watame"
+  ],
+  "stream_summary_zh_tw": "角卷綿芽第 102 回「わためぇ Night Fever!!」歌回兼長篇雜談直播。前半段約兩小時演唱 15 首包含〈KICK BACK〉、〈ミックスナッツ〉、〈U〉、〈のびしろ〉、〈炉心融解〉、〈ノーザンクロス〉、〈星間飛行〉與安可壓軸原創曲〈曇天羊〉等曲目（唱到〈曇天羊〉二段歌詞時一度感動落淚）；後半段則進行近兩小時的 Super Chat 唸讀與 Minecraft、三週年企劃等深度雜談。",
+  "track_count": 15,
+  "playable_track_count": 15,
+  "talk_chapter_count": 6,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_0029f1c9e8",
+      "start_seconds": 675,
+      "end_seconds": 854,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "KICK BACK",
+      "title_canonical": "KICK BACK",
+      "original_artist": "米津玄師",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_bac5100873",
+      "start_seconds": 1065,
+      "end_seconds": 1268,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ミックスナッツ",
+      "title_canonical": "ミックスナッツ",
+      "original_artist": "Official髭男dism",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_53587d945e",
+      "start_seconds": 1475,
+      "end_seconds": 1632,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "U",
+      "title_canonical": "U",
+      "original_artist": "millennium parade × Belle",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_b1870df76b",
+      "start_seconds": 1800,
+      "end_seconds": 2035,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "のびしろ",
+      "title_canonical": "のびしろ",
+      "original_artist": "Creepy Nuts",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_409dc868a5",
+      "start_seconds": 2265,
+      "end_seconds": 2440,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "トウキョウ・シャンディ・ランデヴ",
+      "title_canonical": "トウキョウ・シャンディ・ランデヴ",
+      "original_artist": "MAISONdes feat. 花譜, ツミキ",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_af883400fc",
+      "start_seconds": 2600,
+      "end_seconds": 2830,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "可愛くてごめん",
+      "title_canonical": "可愛くてごめん",
+      "original_artist": "HoneyWorks feat. ちゅーたん（CV：早見沙織）",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_c17e5b33d3",
+      "start_seconds": 3165,
+      "end_seconds": 3375,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ラック",
+      "title_canonical": "ラック",
+      "original_artist": "ポルノグラフィティ",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_520894f842",
+      "start_seconds": 3590,
+      "end_seconds": 3780,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "フォニイ",
+      "title_canonical": "フォニイ",
+      "original_artist": "ツミキ feat. 可不",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_23780c5971",
+      "start_seconds": 4010,
+      "end_seconds": 4320,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "炉心融解",
+      "title_canonical": "炉心融解",
+      "original_artist": "iroha(sasaki) feat. 鏡音リン",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_0a7e8aee66",
+      "start_seconds": 4465,
+      "end_seconds": 4753,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ノーザンクロス",
+      "title_canonical": "ノーザンクロス",
+      "original_artist": "シェリル・ノーム starring May'n",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_8ba2729f1e",
+      "start_seconds": 4915,
+      "end_seconds": 5139,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "星間飛行",
+      "title_canonical": "星間飛行",
+      "original_artist": "ランカ・リー＝中島愛",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_77179301cf",
+      "start_seconds": 5605,
+      "end_seconds": 5910,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ETERNAL BLAZE",
+      "title_canonical": "ETERNAL BLAZE",
+      "original_artist": "水樹奈々",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_cfafc2ad9d",
+      "start_seconds": 6675,
+      "end_seconds": 6993,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "魂のルフラン",
+      "title_canonical": "魂のルフラン",
+      "original_artist": "高橋洋子",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": "アンコール1曲目",
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_702100aa02",
+      "start_seconds": 7210,
+      "end_seconds": 7464,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ココロオドル",
+      "title_canonical": "ココロオドル",
+      "original_artist": "nobodyknows+",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": "アンコール2曲目",
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_8b4452cffd",
+      "start_seconds": 7830,
+      "end_seconds": 8064,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "曇天羊",
+      "title_canonical": "曇天羊",
+      "original_artist": "角巻わため feat. Mori Calliope",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": "アンコール3曲目（ソロ歌唱）",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 259,
+      "end_seconds": 675,
+      "title_zh_tw": "開場問候與第 102 回節目序幕",
+      "summary_zh_tw": "相隔半個月再度舉辦 Night Fever 歌回，笑談稍早看櫻巫女短髮造型的感想，並準備以〈KICK BACK〉開場。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 2035,
+      "end_seconds": 2265,
+      "title_zh_tw": "病毒式熱門曲與練習進度閒聊",
+      "summary_zh_tw": "聊到近期爆紅的曲目與發聲練習中的新歌，隨後挑戰〈トウキョウ・シャンディ・ランデヴ〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 5139,
+      "end_seconds": 5605,
+      "title_zh_tw": "本篇壓軸投票與短暫離席",
+      "summary_zh_tw": "發起觀眾投票決定安可前最後一首曲目，短暫離席去洗手間後宣布演唱〈ETERNAL BLAZE〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 5910,
+      "end_seconds": 6675,
+      "title_zh_tw": "水樹奈奈專輯回憶與安可小劇場",
+      "summary_zh_tw": "分享過去購買聲優專輯的回憶，進行例行「先退場再以羊羊人質與墨鏡登場」的安可橋段並決定三首安可曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 8064,
+      "end_seconds": 8638,
+      "title_zh_tw": "〈曇天羊〉感性落淚與片尾感謝",
+      "summary_zh_tw": "因二段歌詞觸動心弦而落淚，笑稱全是花粉惹的禍，拍照留念並預告新翻唱曲後播放片尾。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 8638,
+      "end_seconds": 14637,
+      "title_zh_tw": "Super Chat 感謝與長篇雜談",
+      "summary_zh_tw": "回到實況調整耳機線雜音問題，並進行長達近兩小時的 Super Chat 唸讀、會員三週年企劃討論與 Minecraft 近況雜談。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b025",
+  "source_generated_at": "2026-12-14T10:45:00Z"
+}

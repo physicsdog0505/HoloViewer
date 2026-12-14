@@ -1,0 +1,111 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "rzDFwJvUOvI",
+  "channel_id": "UC-hM6YJuNYVAmUWxeIr9FeA",
+  "channel_name": "Sakura Miko",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【  #ホロクリスマス歌枠リレー 】ラスト🌟歌うぞぉおおお！大トリとかいうプレッシャーは禁止します。🎄【ホロライブ/さくらみこ】",
+  "published_at": "2021-12-25T15:19:31Z",
+  "duration_seconds": 1868,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Sakura Miko",
+    "Ookami Mio"
+  ],
+  "stream_summary_zh_tw": "本場為 hololive 聖誕歌回接力壓軸場，櫻巫女演唱三首歌曲為接力畫下句點，並在唱完後邀請主辦人大神澪上線對談，回顧接力企劃與預告年末新年活動。",
+  "track_count": 3,
+  "playable_track_count": 3,
+  "talk_chapter_count": 4,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_55e5456aba",
+      "start_seconds": 95,
+      "end_seconds": 376,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "キラメキライダー☆ / hololive IDOL PROJECT",
+      "title_canonical": "キラメキライダー☆",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "Sakura Miko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_7dd0f0cdff",
+      "start_seconds": 465,
+      "end_seconds": 740,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "星が瞬くこんな夜に / supercell",
+      "title_canonical": "星が瞬くこんな夜に",
+      "original_artist": "supercell",
+      "singers": [
+        "Sakura Miko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_9018514475",
+      "start_seconds": 848,
+      "end_seconds": 1165,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "世界はそれを愛と呼ぶんだぜ / サンボマスター",
+      "title_canonical": "世界はそれを愛と呼ぶんだぜ",
+      "original_artist": "サンボマスター",
+      "singers": [
+        "Sakura Miko"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 94,
+      "title_zh_tw": "開場準備",
+      "summary_zh_tw": "直播開場等待與試音準備，隨即進入第一首歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 376,
+      "end_seconds": 464,
+      "title_zh_tw": "聖誕問候與接力感想",
+      "summary_zh_tw": "向觀眾祝賀聖誕快樂，感謝主辦人大神澪並談及擔任壓軸的心情與選曲安排。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 740,
+      "end_seconds": 847,
+      "title_zh_tw": "歌單說明與壓軸選曲",
+      "summary_zh_tw": "說明整理歌單並感嘆時間過得很快，隨後介紹獻給所有參與者與觀眾的最後一首歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1165,
+      "end_seconds": 1867,
+      "title_zh_tw": "大神澪對談與活動預告",
+      "summary_zh_tw": "唱完後邀請大神澪通話對談，聊到擔任壓軸的幕後安排、接力感想，並宣傳新年企劃、冬コミ與三週年周邊後道別。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b060",
+  "source_generated_at": "2026-12-14T10:20:13Z"
+}

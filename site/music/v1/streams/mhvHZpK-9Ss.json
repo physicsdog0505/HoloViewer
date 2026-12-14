@@ -1,0 +1,203 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "mhvHZpK-9Ss",
+  "channel_id": "UCvzGlP9oQwU--Y0r9id_jnA",
+  "channel_name": "Oozora Subaru",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【#大空スバル３周年】おまたせ！今日はたのしんでってな～！！！！：SUBARU 3rd anniversary Live【ホロライブ】",
+  "published_at": "2021-10-07T13:10:00Z",
+  "duration_seconds": 3526,
+  "category": "music_live",
+  "type_bucket": "karaoke",
+  "verification_status": "partial_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "大空スバル",
+    "癒月ちょこ",
+    "姫森ルーナ",
+    "獅白ぼたん"
+  ],
+  "stream_summary_zh_tw": "大空昴三週年紀念 3D 演唱會《ぷ・れ・あ・で・す！》，邀請癒月巧可、姬森璐娜與獅白牡丹擔任來賓共同登台。除了演唱〈ただ君に晴れ〉、〈太陽少女〉、〈ファンサ〉、〈愛言葉Ⅲ〉與〈ヴァンパイア〉等人氣曲目外，也與組合「スバちょこルーナ」合唱〈You & Me〉，並在尾聲公開第二首原創曲〈ぷ・れ・あ・で・す！〉。",
+  "track_count": 8,
+  "playable_track_count": 8,
+  "talk_chapter_count": 5,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_ba0359d16e",
+      "start_seconds": 433,
+      "end_seconds": 618,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ただ君に晴れ",
+      "title_canonical": "ただ君に晴れ",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "大空スバル"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_75c9490da1",
+      "start_seconds": 748,
+      "end_seconds": 988,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "太陽少女",
+      "title_canonical": "太陽少女",
+      "original_artist": "大空スバル",
+      "singers": [
+        "大空スバル"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_0432370895",
+      "start_seconds": 1015,
+      "end_seconds": 1213,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ファンサ",
+      "title_canonical": "ファンサ",
+      "original_artist": "mona (CV: 夏川椎菜)",
+      "singers": [
+        "大空スバル"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_1fa9fdfb78",
+      "start_seconds": 1313,
+      "end_seconds": 1568,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "愛言葉Ⅲ",
+      "title_canonical": "愛言葉Ⅲ",
+      "original_artist": "DECO*27",
+      "singers": [
+        "大空スバル"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_797f1e86ee",
+      "start_seconds": 1597,
+      "end_seconds": 1790,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ヴァンパイア",
+      "title_canonical": "ヴァンパイア",
+      "original_artist": "DECO*27",
+      "singers": [
+        "大空スバル"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_716202f3ca",
+      "start_seconds": 1935,
+      "end_seconds": 2153,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "You & Me",
+      "title_canonical": "You & Me",
+      "original_artist": "スバちょこルーナ",
+      "singers": [
+        "大空スバル",
+        "癒月ちょこ",
+        "姫森ルーナ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_dd2aa4ea9b",
+      "start_seconds": 2481,
+      "end_seconds": 2733,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "夜もすがら君想う",
+      "title_canonical": "夜もすがら君想う",
+      "original_artist": "TOKOTOKO (西沢さんP)",
+      "singers": [
+        "大空スバル"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_081b294987",
+      "start_seconds": 2980,
+      "end_seconds": 3240,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ぷ・れ・あ・で・す！",
+      "title_canonical": "ぷ・れ・あ・で・す！",
+      "original_artist": "大空スバル",
+      "singers": [
+        "大空スバル"
+      ],
+      "version_note": "初披露新曲",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 638,
+      "end_seconds": 745,
+      "title_zh_tw": "Call & Response 練習與原創曲介紹",
+      "summary_zh_tw": "與觀眾互動練習應援口號，並介紹接下來的〈太陽少女〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1213,
+      "end_seconds": 1310,
+      "title_zh_tw": "換裝展示與中場串場",
+      "summary_zh_tw": "展示偶像服裝並喝水休息，預告即將演唱新挑戰曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1790,
+      "end_seconds": 1935,
+      "title_zh_tw": "預告來賓登場",
+      "summary_zh_tw": "感嘆舞蹈體力消耗後，邀請來賓成員登場準備合唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 2160,
+      "end_seconds": 2480,
+      "title_zh_tw": "來賓互動與拍照姿勢環節",
+      "summary_zh_tw": "與來賓成員一起擺姿勢供觀眾截圖留念並熱鬧互動。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 2733,
+      "end_seconds": 2978,
+      "title_zh_tw": "三週年紀念周邊與新歌發表",
+      "summary_zh_tw": "介紹三週年紀念周邊商品，並宣布新曲〈ぷ・れ・あ・で・す！〉數位發行情報。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b068",
+  "source_generated_at": "2026-12-14T09:15:00Z"
+}

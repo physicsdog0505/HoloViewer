@@ -1,0 +1,302 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "wpzylLUniGI",
+  "channel_id": "UC1uv2Oq6kNxgATlCiez59hw",
+  "channel_name": "Tokoyami Towa",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】バラード【常闇トワ】",
+  "published_at": "2022-01-20T14:20:30Z",
+  "duration_seconds": 6037,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "partial_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Tokoyami Towa"
+  ],
+  "stream_summary_zh_tw": "常闇永遠的抒情歌回，深情詮釋多首動人抒情金曲與動畫配樂，包含升調重唱、清唱嘗試與原創曲「Palette」壓軸。",
+  "track_count": 15,
+  "playable_track_count": 15,
+  "talk_chapter_count": 4,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_5f667ea418",
+      "start_seconds": 209,
+      "end_seconds": 493,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Good-bye days",
+      "title_canonical": "Good-bye days",
+      "original_artist": "YUI",
+      "singers": [
+        "Tokoyami Towa"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_25c6c49a8c",
+      "start_seconds": 613,
+      "end_seconds": 1055,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ドライフラワー",
+      "title_canonical": "ドライフラワー",
+      "original_artist": "優里",
+      "singers": [
+        "Tokoyami Towa"
+      ],
+      "version_note": "原調與升2Key演唱兩次",
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_f978a508a1",
+      "start_seconds": 1284,
+      "end_seconds": 1542,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "炎",
+      "title_canonical": "炎",
+      "original_artist": "LiSA",
+      "singers": [
+        "Tokoyami Towa"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_39c63b810c",
+      "start_seconds": 1819,
+      "end_seconds": 2182,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "別の人の彼女になったよ",
+      "title_canonical": "別の人の彼女になったよ",
+      "original_artist": "wacci",
+      "singers": [
+        "Tokoyami Towa"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_34d6add741",
+      "start_seconds": 2284,
+      "end_seconds": 2382,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "さよならの前に",
+      "title_canonical": "さよならの前に",
+      "original_artist": "AAA",
+      "singers": [
+        "Tokoyami Towa"
+      ],
+      "version_note": "アカペラ",
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_f35f9e7866",
+      "start_seconds": 2640,
+      "end_seconds": 3015,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "銀色飛行船",
+      "title_canonical": "銀色飛行船",
+      "original_artist": "supercell",
+      "singers": [
+        "Tokoyami Towa"
+      ],
+      "version_note": "歌詞不足のため途中終了",
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_de771fff97",
+      "start_seconds": 3068,
+      "end_seconds": 3214,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "エウテルペ",
+      "title_canonical": "エウテルペ",
+      "original_artist": "EGOIST",
+      "singers": [
+        "Tokoyami Towa"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_1b51587152",
+      "start_seconds": 3280,
+      "end_seconds": 3405,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "うたかた花火",
+      "title_canonical": "うたかた花火",
+      "original_artist": "supercell",
+      "singers": [
+        "Tokoyami Towa"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_275a00d7a8",
+      "start_seconds": 3625,
+      "end_seconds": 3710,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ぎゅっと。",
+      "title_canonical": "ぎゅっと。",
+      "original_artist": "もさを。",
+      "singers": [
+        "Tokoyami Towa"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_7b4f319c89",
+      "start_seconds": 3855,
+      "end_seconds": 3995,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "もののけ姫",
+      "title_canonical": "もののけ姫",
+      "original_artist": "米良美一",
+      "singers": [
+        "Tokoyami Towa"
+      ],
+      "version_note": "ショート・モノマネ",
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_2ee003a8ae",
+      "start_seconds": 4266,
+      "end_seconds": 4455,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "からくりピエロ",
+      "title_canonical": "からくりピエロ",
+      "original_artist": "40mP",
+      "singers": [
+        "Tokoyami Towa"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_155181613d",
+      "start_seconds": 4581,
+      "end_seconds": 4925,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "変わらないもの",
+      "title_canonical": "変わらないもの",
+      "original_artist": "奥華子",
+      "singers": [
+        "Tokoyami Towa"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_50c24bf7bb",
+      "start_seconds": 5038,
+      "end_seconds": 5324,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "蝶々結び",
+      "title_canonical": "蝶々結び",
+      "original_artist": "Aimer",
+      "singers": [
+        "Tokoyami Towa"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_4af103d803",
+      "start_seconds": 5408,
+      "end_seconds": 5540,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "未確認楽曲（1番のみ）",
+      "title_canonical": "Unknown (1st verse only)",
+      "original_artist": null,
+      "singers": [
+        "Tokoyami Towa"
+      ],
+      "version_note": "1番のみ・曲名未特定",
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_0f813ae7f0",
+      "start_seconds": 5693,
+      "end_seconds": 5894,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Palette",
+      "title_canonical": "Palette",
+      "original_artist": "常闇トワ",
+      "singers": [
+        "Tokoyami Towa"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 209,
+      "title_zh_tw": "開場問候與抒情歌回說明",
+      "summary_zh_tw": "向觀眾打招呼並介紹本次以抒情曲為主的歌回主題。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1055,
+      "end_seconds": 1284,
+      "title_zh_tw": "升調重唱後的雜談",
+      "summary_zh_tw": "聊到剛才升調挑戰的感想，並與觀眾互動挑選下一首曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 3405,
+      "end_seconds": 3625,
+      "title_zh_tw": "中段閒聊與氣氛調整",
+      "summary_zh_tw": "在演唱多首抒情曲後與聊天室輕鬆對話並準備接續曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 5894,
+      "end_seconds": 6037,
+      "title_zh_tw": "謝幕感謝與道別",
+      "summary_zh_tw": "演唱原創曲「Palette」後感謝觀眾收聽與留言支持並結束直播。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b058",
+  "source_generated_at": "2026-12-14T10:20:00Z"
+}

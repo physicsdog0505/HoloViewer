@@ -1,0 +1,262 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "qA7vgRZ0M0g",
+  "channel_id": "UCqm3BQLlJfvkTsX_hvm0UmA",
+  "channel_name": "Tsunomaki Watame",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】第８７回！わためぇ Night Fever!!【角巻わため/ホロライブ４期生】",
+  "published_at": "2022-06-26T18:49:58Z",
+  "duration_seconds": 16203,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Tsunomaki Watame"
+  ],
+  "stream_summary_zh_tw": "角卷綿芽舉辦的夏日祭典與巴卡塔雷馬戲團兩週年紀念歌回，開場先帶來一段放錯片尾片頭曲的小短劇並介紹紀念周邊與〈ススメ！バカタレーション〉MV。全場共演唱 13 首曲目，包含〈ガッツだぜ!!〉、〈HOT LIMIT〉、〈あー夏休み〉、〈夏祭り〉、〈魂のルフラン〉、〈上海ハニー〉等夏日與懷舊名曲，安可段還演唱了〈ししわたクッキング〉、帶有合聲的〈キングゲイナー・オーバー！〉以及原創曲〈夢見る羊〉，最後進入截圖時間與長時間的超級留言感謝。",
+  "track_count": 13,
+  "playable_track_count": 13,
+  "talk_chapter_count": 3,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_44f5880ae8",
+      "start_seconds": 730,
+      "end_seconds": 955,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ガッツだぜ!!",
+      "title_canonical": "ガッツだぜ!!",
+      "original_artist": "ウルフルズ",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_de012e3af7",
+      "start_seconds": 1153,
+      "end_seconds": 1410,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "妄想感傷代償連盟",
+      "title_canonical": "妄想感傷代償連盟",
+      "original_artist": "DECO*27",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_f3b781ecda",
+      "start_seconds": 1632,
+      "end_seconds": 1830,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "HOT LIMIT",
+      "title_canonical": "HOT LIMIT",
+      "original_artist": "T.M.Revolution",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_a22c0cd3be",
+      "start_seconds": 1931,
+      "end_seconds": 2187,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "あー夏休み",
+      "title_canonical": "あー夏休み",
+      "original_artist": "TUBE",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_fe6510e93b",
+      "start_seconds": 2390,
+      "end_seconds": 2600,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "夏祭り",
+      "title_canonical": "夏祭り",
+      "original_artist": "Whiteberry",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_6a3e4b47b1",
+      "start_seconds": 2763,
+      "end_seconds": 3020,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ミュージック・アワー",
+      "title_canonical": "ミュージック・アワー",
+      "original_artist": "ポルノグラフィティ",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_0fa5b81334",
+      "start_seconds": 3224,
+      "end_seconds": 3460,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "YATTA!",
+      "title_canonical": "YATTA!",
+      "original_artist": "はっぱ隊",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_cfafc2ad9d",
+      "start_seconds": 3771,
+      "end_seconds": 4050,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "魂のルフラン",
+      "title_canonical": "魂のルフラン",
+      "original_artist": "高橋洋子",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_61943005f8",
+      "start_seconds": 4437,
+      "end_seconds": 4705,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "secret base ～君がくれたもの～",
+      "title_canonical": "secret base ～君がくれたもの～",
+      "original_artist": "ZONE",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_5282b40b20",
+      "start_seconds": 5800,
+      "end_seconds": 5980,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "上海ハニー",
+      "title_canonical": "上海ハニー",
+      "original_artist": "ORANGE RANGE",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_f4d613b08b",
+      "start_seconds": 6202,
+      "end_seconds": 6465,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ししわたクッキング",
+      "title_canonical": "ししわたクッキング",
+      "original_artist": "角巻わため・獅白ぼたん",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": "獅白ぼたんパート音源入り",
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_5c72b30171",
+      "start_seconds": 6721,
+      "end_seconds": 7005,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "キングゲイナー・オーバー！",
+      "title_canonical": "キングゲイナー・オーバー！",
+      "original_artist": "福山芳樹",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": "バカタレコーラスver.",
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_da2af5381b",
+      "start_seconds": 7291,
+      "end_seconds": 7500,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "夢見る羊",
+      "title_canonical": "夢見る羊",
+      "original_artist": "角巻わため",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 730,
+      "title_zh_tw": "開場短劇與巴卡塔雷兩週年宣傳",
+      "summary_zh_tw": "以放錯片尾曲的小短劇開場，接著介紹巴卡塔雷馬戲團兩週年紀念周邊與〈ススメ！バカタレーション〉MV。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 4810,
+      "end_seconds": 5800,
+      "title_zh_tw": "安可前中場休息與雜談",
+      "summary_zh_tw": "前半場結束後進行短暫洗手間休息，並與觀眾互動聊天準備進入安可階段。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 7500,
+      "end_seconds": 16202,
+      "title_zh_tw": "原創曲感想、截圖時間與超級留言感謝",
+      "summary_zh_tw": "分享演唱〈夢見る羊〉的感想並進行截圖時間，隨後進入長達兩個多小時的超級留言感謝與收尾雜談。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b044",
+  "source_generated_at": "2026-12-14T09:06:00Z"
+}

@@ -1,0 +1,270 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "GhmMgtBpCxw",
+  "channel_id": "UCAWSyEs_Io8MtpY3m-zqILA",
+  "channel_name": "Momosuzu Nene",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【 歌枠 】歌いたい！！！！！気分！！！！！！【 桃鈴ねね / ホロライブ 】",
+  "published_at": "2022-11-07T12:06:04Z",
+  "duration_seconds": 9196,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Momosuzu Nene"
+  ],
+  "stream_summary_zh_tw": "桃鈴音音（Momosuzu Nene）的自由歌回與長篇雜談直播。前半段演唱《你的名字。》、《銀魂》、《涼宮春日的憂鬱》、RADWIMPS 與 BUMP OF CHICKEN 等 13 首曲目；後半段與觀眾進行 hololive 官方節目同時視聽，並聊及鋼彈動畫、聲優與運動會心得。",
+  "track_count": 13,
+  "playable_track_count": 13,
+  "talk_chapter_count": 4,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_cf140147b4",
+      "start_seconds": 580,
+      "end_seconds": 837,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "前前前世",
+      "title_canonical": "前前前世",
+      "original_artist": "RADWIMPS",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_c24baf140a",
+      "start_seconds": 938,
+      "end_seconds": 1230,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "プルメリア 〜花唄〜",
+      "title_canonical": "プルメリア 〜花唄〜",
+      "original_artist": "Aqua Timez",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_37504c756c",
+      "start_seconds": 1551,
+      "end_seconds": 1724,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Rolling star",
+      "title_canonical": "Rolling star",
+      "original_artist": "YUI",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": "配合觀眾要求的低沉（ダウナー）情緒演繹",
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_1ef13d429e",
+      "start_seconds": 1795,
+      "end_seconds": 2040,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ハッピー☆クレセント",
+      "title_canonical": "ハッピー☆クレセント",
+      "original_artist": "中川かのん starring 東山奈央",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": "開頭唱錯一小段後於1855秒重新演唱",
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_19f7834eea",
+      "start_seconds": 2260,
+      "end_seconds": 2441,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Stairway Generation",
+      "title_canonical": "Stairway Generation",
+      "original_artist": "Base Ball Bear",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_5d22256b92",
+      "start_seconds": 2497,
+      "end_seconds": 2722,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ウォーアイニー",
+      "title_canonical": "ウォーアイニー",
+      "original_artist": "高橋瞳 × BEAT CRUSADERS",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_acdcf15790",
+      "start_seconds": 2926,
+      "end_seconds": 3301,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "スパークル",
+      "title_canonical": "スパークル",
+      "original_artist": "RADWIMPS",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_fa117a487d",
+      "start_seconds": 3321,
+      "end_seconds": 3632,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "なんでもないや",
+      "title_canonical": "なんでもないや",
+      "original_artist": "RADWIMPS",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_1a8b0c051b",
+      "start_seconds": 3781,
+      "end_seconds": 3990,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ハレ晴レユカイ",
+      "title_canonical": "ハレ晴レユカイ",
+      "original_artist": "平野綾・茅原実里・後藤邑子",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_3988f2361b",
+      "start_seconds": 4203,
+      "end_seconds": 4497,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "God knows...",
+      "title_canonical": "God knows...",
+      "original_artist": "涼宮ハルヒ (C.V.平野綾)",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": "4241秒處重唱",
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_12f1ae7192",
+      "start_seconds": 4710,
+      "end_seconds": 4940,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "セカイ",
+      "title_canonical": "セカイ",
+      "original_artist": "DECO*27 × 堀江晶太(kemu)",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_fb1bf47087",
+      "start_seconds": 5247,
+      "end_seconds": 5498,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ハンマーソングと痛みの塔",
+      "title_canonical": "ハンマーソングと痛みの塔",
+      "original_artist": "BUMP OF CHICKEN",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_bef89f8baf",
+      "start_seconds": 6240,
+      "end_seconds": 6516,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Pretender",
+      "title_canonical": "Pretender",
+      "original_artist": "Official髭男dism",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 580,
+      "title_zh_tw": "開場與近況雜談",
+      "summary_zh_tw": "以泳裝造型登場，分享牙醫就診趣事、觀看《機動戰士鋼彈 水星的魔女》與《鋼彈00》的心得，並提及想唱《你的名字。》歌曲的契機。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 5498,
+      "end_seconds": 6240,
+      "title_zh_tw": "模仿秀與失戀曲點歌雜談",
+      "summary_zh_tw": "穿插誇張版 hololive 成員模仿、聊到從未見過 YAGOO 本人的話題，進而挑選失戀歌曲《Pretender》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 6980,
+      "end_seconds": 7920,
+      "title_zh_tw": "官方節目同時視聽",
+      "summary_zh_tw": "發現誤記 hololive 官方ねねラミ節目播出時間，改為現場與觀眾同時視聽並進行反省會雜談。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 7920,
+      "end_seconds": 9195,
+      "title_zh_tw": "動畫聲優、運動會與晚餐雜談",
+      "summary_zh_tw": "暢聊喜愛的聲優（三木眞一郎、立木文彦）、hololive 運動會的悔恨與幕後，以及與觀眾討論晚餐菜單後道別。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b035",
+  "source_generated_at": "2026-12-14T06:05:00Z"
+}

@@ -1,0 +1,198 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "lFUXNby9svA",
+  "channel_id": "UChAnqc_AY5_I3Px5dig3X1Q",
+  "channel_name": "Inugami Korone",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】I Love Youtube…please…I want to sing…【ホロライブ/戌神ころね】",
+  "published_at": "2021-03-17T15:28:50Z",
+  "duration_seconds": 4454,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "partial_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "戌神ころね"
+  ],
+  "stream_summary_zh_tw": "戌神沁音在 YouTube 串流持續卡頓轉圈的狀況下，努力調整設定並完成了一場溫馨歡樂的歌回。曲目涵蓋懷舊動畫、〈もぐもぐYUMMY!〉、〈ぺこらんだむぶれいん!〉等成員原創曲與人氣流行歌。",
+  "track_count": 9,
+  "playable_track_count": 9,
+  "talk_chapter_count": 3,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_0b736f28bb",
+      "start_seconds": 337,
+      "end_seconds": 482,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "きてよパーマン",
+      "title_canonical": "きてよパーマン",
+      "original_artist": "三輪勝恵",
+      "singers": [
+        "戌神ころね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_0746883eb9",
+      "start_seconds": 670,
+      "end_seconds": 848,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ハッピー・ジャムジャム",
+      "title_canonical": "ハッピー・ジャムジャム",
+      "original_artist": "M.S.J",
+      "singers": [
+        "戌神ころね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_4eed2c16dc",
+      "start_seconds": 992,
+      "end_seconds": 1192,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "経験値上昇中☆",
+      "title_canonical": "経験値上昇中☆",
+      "original_artist": "佐藤利奈・井上麻里奈・茅原実里",
+      "singers": [
+        "戌神ころね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_20d6a25e73",
+      "start_seconds": 1306,
+      "end_seconds": 1483,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ヴィーナスとジーザス",
+      "title_canonical": "ヴィーナスとジーザス",
+      "original_artist": "やくしまるえつこ",
+      "singers": [
+        "戌神ころね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_134c15b010",
+      "start_seconds": 2185,
+      "end_seconds": 2430,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "もぐもぐYUMMY!",
+      "title_canonical": "もぐもぐYUMMY!",
+      "original_artist": "猫又おかゆ",
+      "singers": [
+        "戌神ころね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_b4ca1417a3",
+      "start_seconds": 2522,
+      "end_seconds": 2770,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "うっせぇわ",
+      "title_canonical": "うっせぇわ",
+      "original_artist": "Ado",
+      "singers": [
+        "戌神ころね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_389ee25c3f",
+      "start_seconds": 3184,
+      "end_seconds": 3430,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "僕らは今のなかで",
+      "title_canonical": "僕らは今のなかで",
+      "original_artist": "μ's",
+      "singers": [
+        "戌神ころね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_7df22f236a",
+      "start_seconds": 3575,
+      "end_seconds": 3815,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ぺこらんだむぶれいん!",
+      "title_canonical": "ぺこらんだむぶれいん!",
+      "original_artist": "兎田ぺこら",
+      "singers": [
+        "戌神ころね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_4bdd38ed74",
+      "start_seconds": 4034,
+      "end_seconds": 4234,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "恋愛サーキュレーション",
+      "title_canonical": "恋愛サーキュレーション",
+      "original_artist": "千石撫子（花澤香菜）",
+      "singers": [
+        "戌神ころね"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 51,
+      "end_seconds": 330,
+      "title_zh_tw": "串流卡頓狀況確認與試音",
+      "summary_zh_tw": "向觀眾確認畫面延遲與畫質調整方式。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1870,
+      "end_seconds": 2150,
+      "title_zh_tw": "展示特製遊戲控制器",
+      "summary_zh_tw": "向觀眾介紹並展示自己的特製控制器。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 4240,
+      "end_seconds": 4386,
+      "title_zh_tw": "結尾感謝與明日預告",
+      "summary_zh_tw": "因串流不穩決定提前收尾，並預告隔天的《勇者鬥惡龍》實況。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b087",
+  "source_generated_at": "2026-12-14T10:48:34Z"
+}

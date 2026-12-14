@@ -1,0 +1,422 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "3CpSoQJZYSA",
+  "channel_id": "UCvInZx9h3jC2JzsIzoOebWg",
+  "channel_name": "Shiranui Flare",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】 sing sing sing🎤【不知火フレア/ホロライブ】",
+  "published_at": "2023-03-15T18:40:16Z",
+  "duration_seconds": 19221,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Shiranui Flare"
+  ],
+  "stream_summary_zh_tw": "不知火芙蕾雅長達逾 5 小時的歌回與雜談直播。前兩小時連續演唱 23 首歌曲，涵蓋 DECO*27、ヨルシカ、supercell 等多首經典 Vocaloid 與人氣動漫流行曲（如《モザイクロール》、《ゴーストルール》、《Stellar Stellar》、《ミックスナッツ》）；後半段則進行近 3 小時的活動告知與 Super Chat 唸讀雜談。",
+  "track_count": 23,
+  "playable_track_count": 23,
+  "talk_chapter_count": 3,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_0d547a2a67",
+      "start_seconds": 543,
+      "end_seconds": 745,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "モザイクロール",
+      "title_canonical": "モザイクロール",
+      "original_artist": "DECO*27",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_b472cd4c0f",
+      "start_seconds": 822,
+      "end_seconds": 1085,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ルカルカ★ナイトフィーバー",
+      "title_canonical": "ルカルカ★ナイトフィーバー",
+      "original_artist": "samfree feat. 巡音ルカ",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_ff82d26a62",
+      "start_seconds": 1132,
+      "end_seconds": 1455,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ループ",
+      "title_canonical": "ループ",
+      "original_artist": "坂本真綾",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_caaa1dac7a",
+      "start_seconds": 1497,
+      "end_seconds": 1742,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "千本桜",
+      "title_canonical": "千本桜",
+      "original_artist": "黒うさP",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_611b8e0241",
+      "start_seconds": 1767,
+      "end_seconds": 1985,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ゴーストルール",
+      "title_canonical": "ゴーストルール",
+      "original_artist": "DECO*27",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_f1700fbb9f",
+      "start_seconds": 2044,
+      "end_seconds": 2305,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "かかわり",
+      "title_canonical": "かかわり",
+      "original_artist": "TrySail",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_acdcf15790",
+      "start_seconds": 2340,
+      "end_seconds": 2725,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "スパークル",
+      "title_canonical": "スパークル",
+      "original_artist": "RADWIMPS",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_bcd481d6c0",
+      "start_seconds": 2766,
+      "end_seconds": 3070,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Stellar Stellar",
+      "title_canonical": "Stellar Stellar",
+      "original_artist": "星街すいせい",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_1ad4d10d3b",
+      "start_seconds": 3100,
+      "end_seconds": 3440,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "約束の星",
+      "title_canonical": "約束の星",
+      "original_artist": "rino (CooRie)",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_a79c6ad957",
+      "start_seconds": 3495,
+      "end_seconds": 3790,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "愛言葉",
+      "title_canonical": "愛言葉",
+      "original_artist": "DECO*27",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_3d02460469",
+      "start_seconds": 3849,
+      "end_seconds": 4050,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ヴァンパイア",
+      "title_canonical": "ヴァンパイア",
+      "original_artist": "DECO*27 feat. 初音ミク",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_2d4ed9990b",
+      "start_seconds": 4095,
+      "end_seconds": 4270,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "シンデレラ",
+      "title_canonical": "シンデレラ",
+      "original_artist": "DECO*27",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_eeedef304a",
+      "start_seconds": 4403,
+      "end_seconds": 4615,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ヒバナ",
+      "title_canonical": "ヒバナ",
+      "original_artist": "DECO*27",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_923b9dd327",
+      "start_seconds": 4649,
+      "end_seconds": 4835,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "天ノ弱",
+      "title_canonical": "天ノ弱",
+      "original_artist": "164 feat. GUMI",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_bac5100873",
+      "start_seconds": 4856,
+      "end_seconds": 5110,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ミックスナッツ",
+      "title_canonical": "ミックスナッツ",
+      "original_artist": "Official髭男dism",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_fbc6af5cbb",
+      "start_seconds": 5146,
+      "end_seconds": 5400,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "花に亡霊",
+      "title_canonical": "花に亡霊",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 17,
+      "song_id": "song_77340b24d5",
+      "start_seconds": 5433,
+      "end_seconds": 5680,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "藍二乗",
+      "title_canonical": "藍二乗",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 18,
+      "song_id": "song_a1a59f9cda",
+      "start_seconds": 5703,
+      "end_seconds": 6010,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "初めての恋が終わる時",
+      "title_canonical": "初めての恋が終わる時",
+      "original_artist": "ryo (supercell)",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 19,
+      "song_id": "song_970061e06a",
+      "start_seconds": 6038,
+      "end_seconds": 6280,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "メルト",
+      "title_canonical": "メルト",
+      "original_artist": "ryo (supercell)",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 20,
+      "song_id": "song_bd0784c641",
+      "start_seconds": 6309,
+      "end_seconds": 6515,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "フォニィ",
+      "title_canonical": "フォニィ",
+      "original_artist": "ツミキ feat. 可不",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 21,
+      "song_id": "song_a85e274b92",
+      "start_seconds": 6547,
+      "end_seconds": 6780,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ベノム",
+      "title_canonical": "ベノム",
+      "original_artist": "かいりきベア feat. flower",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 22,
+      "song_id": "song_cb3035b059",
+      "start_seconds": 6823,
+      "end_seconds": 7045,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "東京テディベア",
+      "title_canonical": "東京テディベア",
+      "original_artist": "Neru",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 23,
+      "song_id": "song_68269379c2",
+      "start_seconds": 7072,
+      "end_seconds": 7382,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "アイネクライネ",
+      "title_canonical": "アイネクライネ",
+      "original_artist": "米津玄師",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 275,
+      "end_seconds": 540,
+      "title_zh_tw": "開場與麥克風設定調整",
+      "summary_zh_tw": "片頭曲結束後調整 OBS 音量、殘響效果與麥克風設定，說明今日歌唱曲風安排。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 7482,
+      "end_seconds": 8185,
+      "title_zh_tw": "歌唱環節結束與活動告知",
+      "summary_zh_tw": "完成 23 首演唱後休息喝水，分享近期活動與相關告知資訊。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 8189,
+      "end_seconds": 19220,
+      "title_zh_tw": "長篇 Super Chat 感謝雜談",
+      "summary_zh_tw": "長達約三小時的 Super Chat 唸讀與日常聊天時間。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b025",
+  "source_generated_at": "2026-12-14T10:40:00Z"
+}

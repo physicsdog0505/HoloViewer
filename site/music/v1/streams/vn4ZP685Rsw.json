@@ -1,0 +1,350 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "vn4ZP685Rsw",
+  "channel_id": "UCK9V2B22uJYu3N7eR_BT9QA",
+  "channel_name": "Omaru Polka",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠/KARAOKE】心が歌いたがっているんだ！！！！！【尾丸ポルカ/ホロライブ】",
+  "published_at": "2024-06-06T15:22:00Z",
+  "duration_seconds": 6320,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "尾丸ポルカ"
+  ],
+  "stream_summary_zh_tw": "尾丸ポルカ的懷舊動畫與聲優歌曲歌回，演唱水樹奈奈、川田まみ、YOASOBI、米津玄師、數碼寶貝、網球王子音樂劇等共 19 首熱血與經典曲目，並穿插輕鬆幽默的互動雜談。",
+  "track_count": 19,
+  "playable_track_count": 19,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_77179301cf",
+      "start_seconds": 465,
+      "end_seconds": 769,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ETERNAL BLAZE",
+      "title_canonical": "ETERNAL BLAZE",
+      "original_artist": "水樹奈々",
+      "singers": [
+        "尾丸ポルカ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_701172b95d",
+      "start_seconds": 782,
+      "end_seconds": 1025,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "DISCOTHEQUE",
+      "title_canonical": "DISCOTHEQUE",
+      "original_artist": "水樹奈々",
+      "singers": [
+        "尾丸ポルカ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_7947ed93e2",
+      "start_seconds": 1080,
+      "end_seconds": 1265,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "怪物",
+      "title_canonical": "怪物",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "尾丸ポルカ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_b42b5cd9de",
+      "start_seconds": 1306,
+      "end_seconds": 1553,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "群青",
+      "title_canonical": "群青",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "尾丸ポルカ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_a4a6731ec0",
+      "start_seconds": 1675,
+      "end_seconds": 1905,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "I SAY YES",
+      "title_canonical": "I SAY YES",
+      "original_artist": "ICHIKO",
+      "singers": [
+        "尾丸ポルカ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_0c67e8351d",
+      "start_seconds": 1981,
+      "end_seconds": 2213,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Sparkling Daydream",
+      "title_canonical": "Sparkling Daydream",
+      "original_artist": "ZAQ",
+      "singers": [
+        "尾丸ポルカ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_6d80b3b488",
+      "start_seconds": 2241,
+      "end_seconds": 2465,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "JOINT",
+      "title_canonical": "JOINT",
+      "original_artist": "川田まみ",
+      "singers": [
+        "尾丸ポルカ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_7f77f4c2cc",
+      "start_seconds": 2504,
+      "end_seconds": 2690,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "No buts!",
+      "title_canonical": "No buts!",
+      "original_artist": "川田まみ",
+      "singers": [
+        "尾丸ポルカ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_d20a8a9b9b",
+      "start_seconds": 2798,
+      "end_seconds": 3025,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "1000%SPARKING!",
+      "title_canonical": "1000%SPARKING!",
+      "original_artist": "ネギ・スプリングフィールド(佐藤利奈) 他",
+      "singers": [
+        "尾丸ポルカ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_2eb011afad",
+      "start_seconds": 3110,
+      "end_seconds": 3331,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "砂の惑星",
+      "title_canonical": "砂の惑星 feat. 初音ミク",
+      "original_artist": "ハチ",
+      "singers": [
+        "尾丸ポルカ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_ed29c8db6c",
+      "start_seconds": 3431,
+      "end_seconds": 3724,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "進化でガッツ!",
+      "title_canonical": "進化でガッツ!",
+      "original_artist": "デジモンシンカーズ",
+      "singers": [
+        "尾丸ポルカ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_ae6aea4fb8",
+      "start_seconds": 3764,
+      "end_seconds": 3995,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "アシタハアタシノカゼガフク",
+      "title_canonical": "アシタハアタシノカゼガフク",
+      "original_artist": "AiM",
+      "singers": [
+        "尾丸ポルカ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_43725823eb",
+      "start_seconds": 4027,
+      "end_seconds": 4195,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "大切なもの",
+      "title_canonical": "大切なもの",
+      "original_artist": "ロードオブメジャー",
+      "singers": [
+        "尾丸ポルカ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_54c755d0de",
+      "start_seconds": 4344,
+      "end_seconds": 4505,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ローリンガール",
+      "title_canonical": "ローリンガール",
+      "original_artist": "wowaka",
+      "singers": [
+        "尾丸ポルカ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_0029f1c9e8",
+      "start_seconds": 4545,
+      "end_seconds": 4710,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "KICK BACK",
+      "title_canonical": "KICK BACK",
+      "original_artist": "米津玄師",
+      "singers": [
+        "尾丸ポルカ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_66acbfade3",
+      "start_seconds": 4773,
+      "end_seconds": 5235,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "あいつこそがテニスの王子様",
+      "title_canonical": "あいつこそがテニスの王子様",
+      "original_artist": "ミュージカル『テニスの王子様』",
+      "singers": [
+        "尾丸ポルカ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 17,
+      "song_id": "song_7df8d38cb5",
+      "start_seconds": 5450,
+      "end_seconds": 5685,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Destin Histoire",
+      "title_canonical": "Destin Histoire",
+      "original_artist": "吉木りさ",
+      "singers": [
+        "尾丸ポルカ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 18,
+      "song_id": "song_7941933d8b",
+      "start_seconds": 5754,
+      "end_seconds": 5975,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ガチャガチャきゅ〜と・ふぃぎゅ@メイト",
+      "title_canonical": "ガチャガチャきゅ〜と・ふぃぎゅ@メイト",
+      "original_artist": "MOSAIC.WAV",
+      "singers": [
+        "尾丸ポルカ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 19,
+      "song_id": "song_a60f25e5e5",
+      "start_seconds": 6031,
+      "end_seconds": 6195,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Bling-Bang-Bang-Born",
+      "title_canonical": "Bling-Bang-Bang-Born",
+      "original_artist": "Creepy Nuts",
+      "singers": [
+        "尾丸ポルカ"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 465,
+      "title_zh_tw": "開場問候與設備調整",
+      "summary_zh_tw": "尾丸ポルカ開場處理畫面調整與打招呼，並提及剛看完角巻わため的生日 Live。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 6195,
+      "end_seconds": 6320,
+      "title_zh_tw": "謝幕與朝活預告",
+      "summary_zh_tw": "唱完安可後與觀眾道別，約定隔天早上六點朝活直播見。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w3-b016",
+  "source_generated_at": "2026-12-14T05:53:00Z"
+}

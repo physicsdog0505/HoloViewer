@@ -1,0 +1,261 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "F9lbxgimNIE",
+  "channel_id": "UCIBY1ollUsauvVi4hW4cumw",
+  "channel_name": "Sakamata Chloe",
+  "group": "JP",
+  "member_status": "affiliate",
+  "title": "【 ごちそうさまでした 】沙花叉クロヱ卒業ライブ【ホロライブ/沙花叉クロヱ】",
+  "published_at": "2025-01-26T13:28:14Z",
+  "duration_seconds": 5328,
+  "category": "music_live",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "Sakamata Chloe",
+    "Hoshimachi Suisei",
+    "Usada Pekora",
+    "Amane Kanata",
+    "AZKi",
+    "Hakui Koyori",
+    "Murasaki Shion",
+    "La+ Darknesss",
+    "Takane Lui",
+    "Kazama Iroha"
+  ],
+  "stream_summary_zh_tw": "本場為沙花叉克羅ヱ的 hololive 畢業 3D Live 演唱會，與星街彗星、兔田佩克拉、かなけん（天音彼方、AZKi）、紫咲詩音及秘密結社 holoX 成員同台獻唱多首代表曲與個人原創曲《擬態ごっこ》。演出中段穿插 YAGOO 的祝福影片、與來賓及 holoX 夥伴的感性與搞笑互動，最後在水族館舞台朗讀經紀人驚喜信件與給飼育員的感謝信後，以米津玄師的《海の幽霊》溫柔畫下句點。",
+  "track_count": 10,
+  "playable_track_count": 10,
+  "talk_chapter_count": 6,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_1aa47a8f60",
+      "start_seconds": 813,
+      "end_seconds": 1075,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Our Bright Parade / Hololive IDOL PROJECT",
+      "title_canonical": "Our Bright Parade",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_427d9c45db",
+      "start_seconds": 1091,
+      "end_seconds": 1290,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "あのバンド / 結束バンド",
+      "title_canonical": "あのバンド",
+      "original_artist": "結束バンド",
+      "singers": [
+        "Sakamata Chloe",
+        "Hoshimachi Suisei",
+        "Usada Pekora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_b26fa13a4c",
+      "start_seconds": 1316,
+      "end_seconds": 1518,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ビターチョコデコレーション / Syudou",
+      "title_canonical": "ビターチョコデコレーション",
+      "original_artist": "syudou",
+      "singers": [
+        "Sakamata Chloe",
+        "Amane Kanata",
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_9258de0263",
+      "start_seconds": 1530,
+      "end_seconds": 1682,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "擬態ごっこ / 沙花叉クロヱ",
+      "title_canonical": "擬態ごっこ",
+      "original_artist": "沙花叉クロヱ",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_1205885c68",
+      "start_seconds": 1972,
+      "end_seconds": 2160,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "偽物人間40号 / ¿? feat.flower",
+      "title_canonical": "偽物人間40号",
+      "original_artist": "¿?shimon feat. flower",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_a3bffa7d2a",
+      "start_seconds": 2179,
+      "end_seconds": 2432,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "コネクト / ClariS",
+      "title_canonical": "コネクト",
+      "original_artist": "ClariS",
+      "singers": [
+        "Sakamata Chloe",
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_d2afba61d5",
+      "start_seconds": 2462,
+      "end_seconds": 2648,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "メイジ・オブ・ヴァイオレット / 紫咲シオン",
+      "title_canonical": "メイジ・オブ・ヴァイオレット",
+      "original_artist": "紫咲シオン",
+      "singers": [
+        "Sakamata Chloe",
+        "Murasaki Shion"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_235040794f",
+      "start_seconds": 3115,
+      "end_seconds": 3383,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "常夜リペイント / 秘密結社holoX",
+      "title_canonical": "常夜リペイント",
+      "original_artist": "秘密結社holoX",
+      "singers": [
+        "Sakamata Chloe",
+        "La+ Darknesss",
+        "Takane Lui",
+        "Hakui Koyori",
+        "Kazama Iroha"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_6ea02c6c38",
+      "start_seconds": 3746,
+      "end_seconds": 4000,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "サマータイムレコード / じん",
+      "title_canonical": "サマータイムレコード",
+      "original_artist": "じん (自然の敵P)",
+      "singers": [
+        "Sakamata Chloe",
+        "La+ Darknesss",
+        "Takane Lui",
+        "Hakui Koyori",
+        "Kazama Iroha"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_bdce431cb9",
+      "start_seconds": 4780,
+      "end_seconds": 5024,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "海の幽霊 / 米津玄師",
+      "title_canonical": "海の幽霊",
+      "original_artist": "米津玄師",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 813,
+      "title_zh_tw": "待機畫面 BGM 與卒業 Live 開場動畫",
+      "summary_zh_tw": "依序播放原創與翻唱曲 BGM，接著進入 3D 畢業演唱會開場動畫與 holoX 基地場景。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1682,
+      "end_seconds": 1972,
+      "title_zh_tw": "MC① 感謝致詞與 YAGOO 祝福影片",
+      "summary_zh_tw": "感謝觀眾參與畢業 Live 並介紹前半段來賓，隨後播放社長 YAGOO 的祝福影片信，最後預告下一首初期翻唱曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 2648,
+      "end_seconds": 3115,
+      "title_zh_tw": "MC② 與紫咲詩音的回憶及趣味互動",
+      "summary_zh_tw": "與嘉賓紫咲詩音回顧過去一起出外景、去水族館的點滴，並趁著畢業前的「最後請求」實現被當成小狗摸頭與輕踢等趣味心願。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 3383,
+      "end_seconds": 3746,
+      "title_zh_tw": "MC③ 與秘密結社 holoX 成員的告別對話",
+      "summary_zh_tw": "與 holoX 全員暢談過往演唱會回憶與各自想傳達的心意，五人互相鼓勵並約定未來在基地也能繼續一起唱歌。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 4035,
+      "end_seconds": 4780,
+      "title_zh_tw": "MC④、水族館舞台換場與感謝信朗讀",
+      "summary_zh_tw": "說明來賓環節的錄製插曲後移動至具紀念意義的水族館舞台，預告原創曲《光あれ》與 holoX 翻唱公開時間，並朗讀經紀人驚喜手寫信及沙花叉寫給飼育員的感謝信。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 5024,
+      "end_seconds": 5328,
+      "title_zh_tw": "片尾名單與 holoX 結尾彩蛋",
+      "summary_zh_tw": "播放畢業演唱會製作團隊片尾名單，最後由 holoX 成員在幕後閒聊肚子餓想去吃燒肉作為溫馨收尾。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w2-b029",
+  "source_generated_at": "2026-12-14T04:43:00Z"
+}

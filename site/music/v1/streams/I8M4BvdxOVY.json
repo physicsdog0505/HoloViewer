@@ -1,0 +1,172 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "I8M4BvdxOVY",
+  "channel_id": "UCHsx4Hqa-1ORjQTh9TYDhww",
+  "channel_name": "Takanashi Kiara",
+  "group": "EN",
+  "member_status": "active",
+  "title": "【TAKAMORI CONCERT】I wanna see you again sometime Part 2 (Archived) #TAKAMORI",
+  "published_at": "2021-02-20T06:55:26Z",
+  "duration_seconds": 3488,
+  "category": "music_live",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Takanashi Kiara",
+    "Calliope Mori"
+  ],
+  "stream_summary_zh_tw": "小鳥遊琪亞拉與森美聲的雙人線下演唱會「TAKAMORI CONCERT」第二部分留檔，兩人接連合唱與獨唱七首動畫歌曲及各自原創曲，曲間穿插法式吐司與日常互動聊天，氣氛溫馨熱烈。",
+  "track_count": 7,
+  "playable_track_count": 7,
+  "talk_chapter_count": 3,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_aaa2cb58a6",
+      "start_seconds": 172,
+      "end_seconds": 485,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "空色デイズ",
+      "title_canonical": "空色デイズ",
+      "original_artist": "中川翔子",
+      "singers": [
+        "Takanashi Kiara",
+        "Calliope Mori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_4f577b5395",
+      "start_seconds": 708,
+      "end_seconds": 993,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "打上花火",
+      "title_canonical": "打上花火",
+      "original_artist": "DAOKO × 米津玄師",
+      "singers": [
+        "Takanashi Kiara",
+        "Calliope Mori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_cad69e2d32",
+      "start_seconds": 1089,
+      "end_seconds": 1426,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ライオン",
+      "title_canonical": "ライオン",
+      "original_artist": "May'n / 中島愛",
+      "singers": [
+        "Takanashi Kiara",
+        "Calliope Mori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_931c86b77d",
+      "start_seconds": 1554,
+      "end_seconds": 1782,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "HINOTORI",
+      "title_canonical": "HINOTORI",
+      "original_artist": "Takanashi Kiara",
+      "singers": [
+        "Takanashi Kiara"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_3988f2361b",
+      "start_seconds": 1902,
+      "end_seconds": 2139,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "God knows...",
+      "title_canonical": "God knows...",
+      "original_artist": "涼宮ハルヒ (CV: 平野綾)",
+      "singers": [
+        "Calliope Mori"
+      ],
+      "version_note": "森美聲獨唱，小鳥遊琪亞拉伴唱合聲",
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_828a6fd0e1",
+      "start_seconds": 2845,
+      "end_seconds": 3025,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Live Again",
+      "title_canonical": "Live Again",
+      "original_artist": "Calliope Mori",
+      "singers": [
+        "Takanashi Kiara",
+        "Calliope Mori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_a3bcf63064",
+      "start_seconds": 3186,
+      "end_seconds": 3360,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "失礼しますが、RIP♡",
+      "title_canonical": "失礼しますが、RIP♡",
+      "original_artist": "Calliope Mori",
+      "singers": [
+        "Takanashi Kiara",
+        "Calliope Mori"
+      ],
+      "version_note": "安可曲",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 170,
+      "title_zh_tw": "Part 2 開場與情緒轉換",
+      "summary_zh_tw": "接續前段直播開場，兩人調整氣氛準備演唱輕快動畫歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 500,
+      "end_seconds": 700,
+      "title_zh_tw": "法式吐司與 Nutella 閒聊",
+      "summary_zh_tw": "兩人分享法式吐司做法與桌面上的巧克力醬趣事。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 2145,
+      "end_seconds": 2840,
+      "title_zh_tw": "中場雜談與原創曲介紹",
+      "summary_zh_tw": "聊到各自近況與音樂創作，準備進入最後原創曲合唱。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b089",
+  "source_generated_at": "2026-12-14T10:50:00Z"
+}

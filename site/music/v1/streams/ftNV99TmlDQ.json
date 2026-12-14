@@ -1,0 +1,302 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "ftNV99TmlDQ",
+  "channel_id": "UC9p_lqQ0FEDz327Vgf5JwqA",
+  "channel_name": "Koseki Bijou",
+  "group": "EN",
+  "member_status": "active",
+  "title": "【FIRST KARAOKE】A Rock That Sings?",
+  "published_at": "2023-08-14T01:19:05Z",
+  "duration_seconds": 7742,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Koseki Bijou"
+  ],
+  "stream_summary_zh_tw": "Koseki Bijou 出道後的首次留檔歌回，以 Advent 團體曲〈Rebellion〉揭開序幕並安可收尾，中間橫跨遊戲歌曲、Vocaloid、City Pop 與多首經典動畫主題曲共 16 首。",
+  "track_count": 16,
+  "playable_track_count": 16,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_37e2eacd09",
+      "start_seconds": 849,
+      "end_seconds": 1083,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Rebellion",
+      "title_canonical": "Rebellion",
+      "original_artist": "hololive English -Advent-",
+      "singers": [
+        "Koseki Bijou"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_9ec70cf6fb",
+      "start_seconds": 1280,
+      "end_seconds": 1585,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Baka Mitai",
+      "title_canonical": "ばかみたい",
+      "original_artist": "黒田崇矢",
+      "singers": [
+        "Koseki Bijou"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_0016f34e66",
+      "start_seconds": 1798,
+      "end_seconds": 2095,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Starry Heavens",
+      "title_canonical": "Starry Heavens",
+      "original_artist": "day after tomorrow",
+      "singers": [
+        "Koseki Bijou"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_0b407a6c74",
+      "start_seconds": 2290,
+      "end_seconds": 2596,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "World is Mine",
+      "title_canonical": "ワールドイズマイン",
+      "original_artist": "supercell feat. 初音ミク",
+      "singers": [
+        "Koseki Bijou"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_3ca12f323a",
+      "start_seconds": 2870,
+      "end_seconds": 3115,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Love is War",
+      "title_canonical": "恋は戦争",
+      "original_artist": "supercell feat. 初音ミク",
+      "singers": [
+        "Koseki Bijou"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_10da123f2a",
+      "start_seconds": 3277,
+      "end_seconds": 3538,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Aishite Aishite Aishite",
+      "title_canonical": "愛して愛して愛して",
+      "original_artist": "きくお feat. 初音ミク",
+      "singers": [
+        "Koseki Bijou"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_1d1bbcfcdf",
+      "start_seconds": 3685,
+      "end_seconds": 3870,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "KING",
+      "title_canonical": "KING",
+      "original_artist": "Kanaria feat. GUMI",
+      "singers": [
+        "Koseki Bijou"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_fe9382a87d",
+      "start_seconds": 4010,
+      "end_seconds": 4297,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Stay With Me",
+      "title_canonical": "真夜中のドア〜Stay With Me",
+      "original_artist": "松原みき",
+      "singers": [
+        "Koseki Bijou"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_be9132c6fa",
+      "start_seconds": 4470,
+      "end_seconds": 4735,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Cruel Angel's Thesis",
+      "title_canonical": "残酷な天使のテーゼ",
+      "original_artist": "高橋洋子",
+      "singers": [
+        "Koseki Bijou"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_ff9563559e",
+      "start_seconds": 4870,
+      "end_seconds": 5135,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "One Last Kiss",
+      "title_canonical": "One Last Kiss",
+      "original_artist": "宇多田ヒカル",
+      "singers": [
+        "Koseki Bijou"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_be35b72e44",
+      "start_seconds": 5290,
+      "end_seconds": 5610,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Beautiful World",
+      "title_canonical": "Beautiful World",
+      "original_artist": "宇多田ヒカル",
+      "singers": [
+        "Koseki Bijou"
+      ],
+      "version_note": "bonus song",
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_561cfeab3f",
+      "start_seconds": 5720,
+      "end_seconds": 5945,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Idol",
+      "title_canonical": "アイドル",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Koseki Bijou"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_53ab4eecda",
+      "start_seconds": 6052,
+      "end_seconds": 6391,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Naraka No Hana",
+      "title_canonical": "奈落の花",
+      "original_artist": "島みやえい子",
+      "singers": [
+        "Koseki Bijou"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_c52fc6757c",
+      "start_seconds": 6457,
+      "end_seconds": 6731,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Hikaru Nara",
+      "title_canonical": "光るなら",
+      "original_artist": "Goose house",
+      "singers": [
+        "Koseki Bijou"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_df6422225b",
+      "start_seconds": 6800,
+      "end_seconds": 7055,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Unravel",
+      "title_canonical": "unravel",
+      "original_artist": "TK from 凛として時雨",
+      "singers": [
+        "Koseki Bijou"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_37e2eacd09",
+      "start_seconds": 7150,
+      "end_seconds": 7390,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Rebellion",
+      "title_canonical": "Rebellion",
+      "original_artist": "hololive English -Advent-",
+      "singers": [
+        "Koseki Bijou"
+      ],
+      "version_note": "encore",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 217,
+      "end_seconds": 845,
+      "title_zh_tw": "首次歌回開場與音量測試",
+      "summary_zh_tw": "向 Pebbles 打招呼並說明本次為留檔歌回、以日文歌為主，並展示小麥克風與調整伴奏音量。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 7395,
+      "end_seconds": 7714,
+      "title_zh_tw": "安可感想與下週直播預告",
+      "summary_zh_tw": "分享首次歌回的心得與未來想嘗試的主題歌回（電玩、迷因曲），預告下週直播與感謝觀眾。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b015",
+  "source_generated_at": "2026-12-14T08:53:00Z"
+}

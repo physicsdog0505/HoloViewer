@@ -1,0 +1,334 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "FHZ1wF_upDs",
+  "channel_id": "UCCzUftO8KOVkV4wQG1vkUvg",
+  "channel_name": "Houshou Marine",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌ってみた】アニソンばっかり歌う船長/singing Anime songs【ホロライブ/宝鐘マリン】",
+  "published_at": "2021-03-23T13:50:09Z",
+  "duration_seconds": 8770,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Houshou Marine"
+  ],
+  "stream_summary_zh_tw": "宝鐘マリン帶來的動畫歌曲主題歌回，連續獻唱 18 首經典動畫名曲與個人原創曲《Ahoy!! 我ら宝鐘海賊団☆》，涵蓋《Code Geass》、《銀魂》、《JoJo 的奇妙冒險》、《涼宮春日的憂鬱》與《寶可夢》等作品，演唱結束後並進行長段英文學習分享與超級留言感謝。",
+  "track_count": 18,
+  "playable_track_count": 18,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_dad026a387",
+      "start_seconds": 282,
+      "end_seconds": 532,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "モザイクカケラ",
+      "title_canonical": "モザイクカケラ",
+      "original_artist": "SunSet Swish",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_fc0c769a78",
+      "start_seconds": 600,
+      "end_seconds": 872,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ジョジョ その血の記憶～end of THE WORLD～",
+      "title_canonical": "ジョジョ その血の記憶～end of THE WORLD～",
+      "original_artist": "JO☆STARS ～TOMMY, Coda, JIN～",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_f42aea4ace",
+      "start_seconds": 913,
+      "end_seconds": 1130,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "COLORS",
+      "title_canonical": "COLORS",
+      "original_artist": "FLOW",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_750a79265d",
+      "start_seconds": 1171,
+      "end_seconds": 1375,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "DAN DAN 心魅かれてく",
+      "title_canonical": "DAN DAN 心魅かれてく",
+      "original_artist": "FIELD OF VIEW",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_8f6fe91bac",
+      "start_seconds": 1448,
+      "end_seconds": 1705,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "曇天",
+      "title_canonical": "曇天",
+      "original_artist": "DOES",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_cc4fbdab92",
+      "start_seconds": 1810,
+      "end_seconds": 1985,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "カルマ",
+      "title_canonical": "カルマ",
+      "original_artist": "BUMP OF CHICKEN",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_2d7d13d3c5",
+      "start_seconds": 2058,
+      "end_seconds": 2298,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "青空のナミダ",
+      "title_canonical": "青空のナミダ",
+      "original_artist": "高橋瞳",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_e290d796dd",
+      "start_seconds": 2354,
+      "end_seconds": 2643,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Ahoy!! 我ら宝鐘海賊団☆",
+      "title_canonical": "Ahoy!! 我ら宝鐘海賊団☆",
+      "original_artist": "宝鐘マリン",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_2c4da3a778",
+      "start_seconds": 2785,
+      "end_seconds": 3040,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Don't say \"lazy\"",
+      "title_canonical": "Don't say \"lazy\"",
+      "original_artist": "桜高軽音部",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_4bdd38ed74",
+      "start_seconds": 3132,
+      "end_seconds": 3391,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "恋愛サーキュレーション",
+      "title_canonical": "恋愛サーキュレーション",
+      "original_artist": "千石撫子 (花澤香菜)",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_a969969e10",
+      "start_seconds": 3482,
+      "end_seconds": 3715,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "シュガーソングとビターステップ",
+      "title_canonical": "シュガーソングとビターステップ",
+      "original_artist": "UNISON SQUARE GARDEN",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_ff82d26a62",
+      "start_seconds": 3841,
+      "end_seconds": 4137,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ループ",
+      "title_canonical": "ループ",
+      "original_artist": "坂本真綾",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_c069b354c2",
+      "start_seconds": 4199,
+      "end_seconds": 4425,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "鳥の詩",
+      "title_canonical": "鳥の詩",
+      "original_artist": "Lia",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_2e28c7e2a6",
+      "start_seconds": 4513,
+      "end_seconds": 4601,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Lost my music",
+      "title_canonical": "Lost my music",
+      "original_artist": "平野綾",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": "1 chorus",
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_95328c6986",
+      "start_seconds": 4670,
+      "end_seconds": 4834,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "やさしさに包まれたなら",
+      "title_canonical": "やさしさに包まれたなら",
+      "original_artist": "荒井由実",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_64d6b5450b",
+      "start_seconds": 5035,
+      "end_seconds": 5197,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "プライド革命",
+      "title_canonical": "プライド革命",
+      "original_artist": "CHiCO with HoneyWorks",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 17,
+      "song_id": "song_43894f0a92",
+      "start_seconds": 5353,
+      "end_seconds": 5565,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ポケットにファンタジー",
+      "title_canonical": "ポケットにファンタジー",
+      "original_artist": "さち&じゅり",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 18,
+      "song_id": "song_c4d4bc42f8",
+      "start_seconds": 5605,
+      "end_seconds": 5773,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "前向きロケット団!",
+      "title_canonical": "前向きロケット団!",
+      "original_artist": "ロケット団",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 282,
+      "title_zh_tw": "開場問候與歌回主題說明",
+      "summary_zh_tw": "宝鐘マリン向觀眾打招呼，說明本次主題為動畫歌曲連唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 5773,
+      "end_seconds": 8769,
+      "title_zh_tw": "英文會話趣談與超級留言感謝",
+      "summary_zh_tw": "演唱結束後分享當日英文會話課學到的單字與趣事，並逐一讀出觀眾超級留言及討論商品企劃等話題。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b086",
+  "source_generated_at": "2026-12-14T10:35:00Z"
+}

@@ -1,0 +1,206 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "UWo3PtARnJc",
+  "channel_id": "UC6eWCld0KwmyHFbAqK3V-Rw",
+  "channel_name": "Hakui Koyori",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】KOYORINIUM STATION略してこよステ開始！2025年、定期的に歌枠やっていけるように頑張るの巻！ #1 【博衣こより/ホロライブ】",
+  "published_at": "2025-01-24T12:32:05Z",
+  "duration_seconds": 8474,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "Hakui Koyori"
+  ],
+  "stream_summary_zh_tw": "本場為博衣小夜璃（Hakui Koyori）於 2025 年 1 月 24 日啟動的定期歌回新企劃《KOYORINIUM STATION》第 1 回，前半段約一小時內演唱 7 首涵蓋動畫、Vocaloid 與原創曲的作品（包含首度於歌回演唱的《シアワセ√コヨリニウム》）。後半段轉入長篇雜談與 Super Chat 感謝，分享與夥伴去鬼屋及解謎的出遊趣事，並在結尾成功見證頻道訂閱數達到 1234567。",
+  "track_count": 7,
+  "playable_track_count": 7,
+  "talk_chapter_count": 8,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_63799ee32e",
+      "start_seconds": 552,
+      "end_seconds": 830,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "花の塔(hananotou) / さユり(sayuri)",
+      "title_canonical": "花の塔",
+      "original_artist": "さユり",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_9258de0263",
+      "start_seconds": 1097,
+      "end_seconds": 1245,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "擬態ごっこ(Marionette) / 沙花叉クロヱ(Sakamata Chloe )",
+      "title_canonical": "擬態ごっこ",
+      "original_artist": "沙花叉クロヱ",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_1f041d138e",
+      "start_seconds": 1537,
+      "end_seconds": 1785,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "から僕は音楽を辞めた (Dakara Boku wa Ongaku o Yameta) / ヨルシカ(Yorushika)",
+      "title_canonical": "だから僕は音楽を辞めた",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_4d3c54a251",
+      "start_seconds": 1975,
+      "end_seconds": 2118,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "テトリス(Tetoris) / 柊マグネタイト(HiiragiMagnetite)",
+      "title_canonical": "テトリス",
+      "original_artist": "柊マグネタイト",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_d5eacace1c",
+      "start_seconds": 2427,
+      "end_seconds": 2724,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "深愛(Shinai) / 水樹奈々(mizuki nana)",
+      "title_canonical": "深愛",
+      "original_artist": "水樹奈々",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_9cb5a48180",
+      "start_seconds": 2916,
+      "end_seconds": 3124,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "シアワセ√コヨリニウム(Shiawase√Koyoriniumu)",
+      "title_canonical": "シアワセ√コヨリニウム",
+      "original_artist": "博衣こより",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_29adc19516",
+      "start_seconds": 3464,
+      "end_seconds": 3708,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "暁光クロニクル(Gyoukou Chronicle) / 秘密結社holoX",
+      "title_canonical": "暁光クロニクル",
+      "original_artist": "秘密結社holoX",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 552,
+      "title_zh_tw": "開場問候與新企劃《KOYORINIUM STATION》說明",
+      "summary_zh_tw": "播放開場影片並測試新背景音樂，宣布 2025 年起將定期舉辦命名並編號的歌回企劃，同時預告想趁機見證頻道訂閱數達到 1234567 的瞬間。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 830,
+      "end_seconds": 1097,
+      "title_zh_tw": "分享《花の塔》翻唱合作幕後",
+      "summary_zh_tw": "談到前晚剛公開與沙花叉克蘿伊合唱的《花の塔》翻唱影片，回顧兩人去年 12 月放學後卡拉OK歌回的契機，並預告下一首想挑戰初次在歌回演唱的《擬態ごっこ》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1245,
+      "end_seconds": 1537,
+      "title_zh_tw": "實境解謎外景拍攝幕後趣事",
+      "summary_zh_tw": "安撫觀眾稍早的畫面波動，分享與克蘿伊一起挑戰高人氣實境逃脫遊戲外景的幕後故事，以及事後私下再訪店家時與工作人員擦身而過的趣聞。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1785,
+      "end_seconds": 1975,
+      "title_zh_tw": "《だから僕は音楽を辞めた》歌詞共鳴與訂閱數呼籲",
+      "summary_zh_tw": "分享對《だから僕は音楽を辞めた》歌詞「長大後什麼也沒做成」的深切共鳴，隨後呼籲觀眾幫忙訂閱朝 1234567 邁進，並準備開唱《テトリス》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 2118,
+      "end_seconds": 2427,
+      "title_zh_tw": "宅錄翻唱與昔日一人卡拉OK錄音往事",
+      "summary_zh_tw": "笑談生歌演唱《テトリス》幾乎沒有換氣空檔，並聊起翻唱作品大多在家自行宅錄，以及學生時期去一人卡拉OK買專用 CD 錄音的往事。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 2724,
+      "end_seconds": 2916,
+      "title_zh_tw": "新年首場歌回與《シアワセ√コヨリニウム》介紹",
+      "summary_zh_tw": "感嘆《深愛》尾段副歌轉調容易唱混並期許日後雪恥，接著說明因近期錄音行程滿檔而將本場作為 2025 年首場歌回，並首度在歌回現場演唱新曲《シアワセ√コヨリニウム》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 3124,
+      "end_seconds": 3464,
+      "title_zh_tw": "新曲 MV 結局解析與節目梗發想",
+      "summary_zh_tw": "解說《シアワセ√コヨリニウム》MV 結尾的實驗室大爆炸夢境彩蛋，接著在尋找壓軸伴奏時發現節目縮寫與知名主持人撞梗，笑稱想開外景節目《ブラこより》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 3708,
+      "end_seconds": 8474,
+      "title_zh_tw": "歌回結尾預告、雜談與 Super Chat 感謝",
+      "summary_zh_tw": "宣布首場《こよステ》歌回結束並預告稍晚 22 點的彩虹社、hololive 聯動麻將，隨後進行長段雜談（包含理科冷知識、胃鏡健檢經驗、與波爾卡及莉莉華的鬼屋與解謎出遊趣事、假紀錄片恐怖體驗等）及讀取前幾日與本場的 Super Chat 感謝，最後在觀眾協助下順利達成並見證 1234567 訂閱數。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w2-b030",
+  "source_generated_at": "2026-12-14T04:45:00Z"
+}

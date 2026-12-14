@@ -1,0 +1,206 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "nmz2qqjQi0M",
+  "channel_id": "UCvaTdHTWBGv3MKj3KVqJVCw",
+  "channel_name": "Nekomata Okayu",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】ピアノ縛り！たくさん歌う🎶【猫又おかゆ/ホロライブ】",
+  "published_at": "2021-02-14T16:13:34Z",
+  "duration_seconds": 8358,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "猫又おかゆ"
+  ],
+  "stream_summary_zh_tw": "貓又小粥於情人節舉辦的鋼琴伴奏縛り歌回。開場暢談《鬼滅之刃》第二季消息並調整音訊，隨後在鋼琴伴奏下深情演唱《メトロノーム》、《さよならエレジー》、《灰色と青》、《月のワルツ》、《ハッピーエンド》、《アイネクライネ》等 9 首歌曲，並挑戰降 5 Key 與原曲 Key 兩版《うっせぇわ》及降 6 Key 版《炎》，最後進行超過一小時的超級留言感謝。",
+  "track_count": 9,
+  "playable_track_count": 9,
+  "talk_chapter_count": 4,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_967f23efed",
+      "start_seconds": 307,
+      "end_seconds": 540,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "メトロノーム",
+      "title_canonical": "メトロノーム",
+      "original_artist": "米津玄師",
+      "singers": [
+        "猫又おかゆ"
+      ],
+      "version_note": "ピアノアレンジ",
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_ad1241f66d",
+      "start_seconds": 794,
+      "end_seconds": 1017,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "さよならエレジー",
+      "title_canonical": "さよならエレジー",
+      "original_artist": "菅田将暉",
+      "singers": [
+        "猫又おかゆ"
+      ],
+      "version_note": "ピアノアレンジ",
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_cf2989023b",
+      "start_seconds": 1272,
+      "end_seconds": 1590,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "灰色と青",
+      "title_canonical": "灰色と青",
+      "original_artist": "米津玄師 (+菅田将暉)",
+      "singers": [
+        "猫又おかゆ"
+      ],
+      "version_note": "ピアノアレンジ",
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_b4ca1417a3",
+      "start_seconds": 1715,
+      "end_seconds": 1920,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "うっせぇわ",
+      "title_canonical": "うっせぇわ",
+      "original_artist": "Ado",
+      "singers": [
+        "猫又おかゆ"
+      ],
+      "version_note": "ピアノアレンジ / -5キー",
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_b4ca1417a3",
+      "start_seconds": 2053,
+      "end_seconds": 2257,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "うっせぇわ",
+      "title_canonical": "うっせぇわ",
+      "original_artist": "Ado",
+      "singers": [
+        "猫又おかゆ"
+      ],
+      "version_note": "ピアノアレンジ / 原曲キーチャレンジ",
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_37aaa935f1",
+      "start_seconds": 2340,
+      "end_seconds": 2613,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "月のワルツ",
+      "title_canonical": "月のワルツ",
+      "original_artist": "諫山実生",
+      "singers": [
+        "猫又おかゆ"
+      ],
+      "version_note": "ピアノアレンジ",
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_1fe7d7c334",
+      "start_seconds": 2880,
+      "end_seconds": 3170,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ハッピーエンド",
+      "title_canonical": "ハッピーエンド",
+      "original_artist": "back number",
+      "singers": [
+        "猫又おかゆ"
+      ],
+      "version_note": "ピアノアレンジ",
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_f978a508a1",
+      "start_seconds": 3237,
+      "end_seconds": 3487,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "炎",
+      "title_canonical": "炎",
+      "original_artist": "LiSA",
+      "singers": [
+        "猫又おかゆ"
+      ],
+      "version_note": "ピアノアレンジ / -6キー",
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_68269379c2",
+      "start_seconds": 3596,
+      "end_seconds": 3882,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "アイネクライネ",
+      "title_canonical": "アイネクライネ",
+      "original_artist": "米津玄師",
+      "singers": [
+        "猫又おかゆ"
+      ],
+      "version_note": "ピアノアレンジ",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 306,
+      "title_zh_tw": "開場與鬼滅之刃話題",
+      "summary_zh_tw": "測試鋼琴伴奏與麥克風音量，並分享對《鬼滅之刃》第二季的期待。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1018,
+      "end_seconds": 1271,
+      "title_zh_tw": "動畫雜談",
+      "summary_zh_tw": "聊到《鬼滅之刃》、《NO GAME NO LIFE 遊戲人生》與《閃電十一人》等作品。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 2614,
+      "end_seconds": 2879,
+      "title_zh_tw": "電影感想分享",
+      "summary_zh_tw": "分享觀看電影《明天，我要和昨天的妳約會》的心得。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 3883,
+      "end_seconds": 8358,
+      "title_zh_tw": "長篇超級留言感謝",
+      "summary_zh_tw": "演唱結束後進行長篇超級留言唸讀，聊到巧可老師生日與近期成員互動。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b089",
+  "source_generated_at": "2026-12-14T10:55:00Z"
+}

@@ -1,0 +1,190 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "IdnKqHIgrkY",
+  "channel_id": "UCgmPnx-EEeOrZSg5Tiw7ZRQ",
+  "channel_name": "Hakos Baelz",
+  "group": "EN",
+  "member_status": "active",
+  "title": "≪HOLOEN KARAOKE RELAY≫ IT'S TIME TO SING!!",
+  "published_at": "2022-01-01T02:30:18Z",
+  "duration_seconds": 3302,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Hakos Baelz"
+  ],
+  "stream_summary_zh_tw": "Hakos Baelz 參與 HoloEN 新年歌回接力的個人歌枠，接棒在一伊那爾栖之後登場。全場演唱八首日語流行與動畫經典歌曲，包含〈打上花火〉、嵐的〈One Love〉、西野加奈的〈トリセツ〉、RADWIMPS 的〈スパークル〉、LiSA 的〈炎〉、〈千本桜〉、HOME MADE 家族的〈流れ星〜Shooting Star〜〉，最後以星野源的〈恋〉熱鬧收尾，並預告下一棒七詩無銘與 Ouro Kronii 的接力演出。",
+  "track_count": 8,
+  "playable_track_count": 8,
+  "talk_chapter_count": 4,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_4f577b5395",
+      "start_seconds": 209,
+      "end_seconds": 454,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "UCHIAGE HANABI",
+      "title_canonical": "打上花火",
+      "original_artist": "DAOKO × 米津玄師",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_5aa90c05bc",
+      "start_seconds": 596,
+      "end_seconds": 817,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ONE LOVE",
+      "title_canonical": "One Love",
+      "original_artist": "嵐",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_7b23b2cb51",
+      "start_seconds": 967,
+      "end_seconds": 1201,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "TORISETSU",
+      "title_canonical": "トリセツ",
+      "original_artist": "西野カナ",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_acdcf15790",
+      "start_seconds": 1334,
+      "end_seconds": 1737,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "SPARKLE",
+      "title_canonical": "スパークル",
+      "original_artist": "RADWIMPS",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_f978a508a1",
+      "start_seconds": 1822,
+      "end_seconds": 2067,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "HOMURA",
+      "title_canonical": "炎",
+      "original_artist": "LiSA",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_49e076ac12",
+      "start_seconds": 2186,
+      "end_seconds": 2363,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "SENBONZAKURA",
+      "title_canonical": "千本桜",
+      "original_artist": "黒うさP feat. 初音ミク",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_93d091e809",
+      "start_seconds": 2480,
+      "end_seconds": 2725,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "NAGAREBOSHI",
+      "title_canonical": "流れ星〜Shooting Star〜",
+      "original_artist": "HOME MADE 家族",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_42b7e0a3a6",
+      "start_seconds": 2842,
+      "end_seconds": 3081,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "KOI",
+      "title_canonical": "恋",
+      "original_artist": "星野源",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 209,
+      "title_zh_tw": "開場問候與接力介紹",
+      "summary_zh_tw": "向觀眾拜年並接棒一伊那爾栖的新年歌回接力，準備開始演唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 454,
+      "end_seconds": 596,
+      "title_zh_tw": "歌單與跨年閒聊",
+      "summary_zh_tw": "聊到選曲心情與新年氣氛，準備第二首歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1201,
+      "end_seconds": 1334,
+      "title_zh_tw": "中場互動與準備下首歌",
+      "summary_zh_tw": "與聊天室互動並喝水休息，預告接下來的《你的名字》主題曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 3081,
+      "end_seconds": 3302,
+      "title_zh_tw": "結尾致謝與接力交棒",
+      "summary_zh_tw": "感謝觀眾收聽全場八首曲目，並引導觀眾前往下一棒七詩無銘與 Ouro Kronii 的頻道。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b059",
+  "source_generated_at": "2026-12-14T10:20:00Z"
+}

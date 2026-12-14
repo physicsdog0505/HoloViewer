@@ -1,0 +1,230 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "0wVKe_Mv0bA",
+  "channel_id": "UC1uv2Oq6kNxgATlCiez59hw",
+  "channel_name": "Tokoyami Towa",
+  "group": "JP",
+  "member_status": "active",
+  "title": "歌枠 / Singing Stream",
+  "published_at": "2024-01-28T14:50:55Z",
+  "duration_seconds": 5993,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Tokoyami Towa"
+  ],
+  "stream_summary_zh_tw": "常闇永遠剛回家便無計畫突發開啟的約 100 分鐘歌回，前半段以演唱多首個人原創曲為主，並穿插《Lemon》、《月陽 -ツキアカリ-》及代表翻唱曲《ERROR》等共 8 首曲目。直播中段宣傳了新單曲《S.T.Y.》與四週年紀念周邊，後半段則進行了長達半小時以上的 Superchat 讀信雜談，分享自動貓砂機清理慘案與隔天參加 APEX 比賽的預告。",
+  "track_count": 8,
+  "playable_track_count": 8,
+  "talk_chapter_count": 9,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_e8d5c044d2",
+      "start_seconds": 445,
+      "end_seconds": 653,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Purple Disease",
+      "title_canonical": "Purple Disease",
+      "original_artist": "常闇トワ",
+      "singers": [
+        "Tokoyami Towa"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_784c335cb7",
+      "start_seconds": 931,
+      "end_seconds": 1114,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "タイダナワンダー",
+      "title_canonical": "タイダナワンダー",
+      "original_artist": "常闇トワ",
+      "singers": [
+        "Tokoyami Towa"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_561753f5be",
+      "start_seconds": 1307,
+      "end_seconds": 1480,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "AKUMA",
+      "title_canonical": "AKUMA",
+      "original_artist": "常闇トワ",
+      "singers": [
+        "Tokoyami Towa"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_d081b08393",
+      "start_seconds": 1774,
+      "end_seconds": 2034,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Lemon",
+      "title_canonical": "Lemon",
+      "original_artist": "米津玄師",
+      "singers": [
+        "Tokoyami Towa"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_057e1ceacd",
+      "start_seconds": 2217,
+      "end_seconds": 2311,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ライメイ",
+      "title_canonical": "ライメイ",
+      "original_artist": "常闇トワ",
+      "singers": [
+        "Tokoyami Towa"
+      ],
+      "version_note": "副歌短版",
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_7b27703586",
+      "start_seconds": 2411,
+      "end_seconds": 2614,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "月陽 -ツキアカリ-",
+      "title_canonical": "月陽 -ツキアカリ-",
+      "original_artist": "みきとP",
+      "singers": [
+        "Tokoyami Towa"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_6f79bef2e4",
+      "start_seconds": 2932,
+      "end_seconds": 3125,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "FACT",
+      "title_canonical": "FACT",
+      "original_artist": "常闇トワ",
+      "singers": [
+        "Tokoyami Towa"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_737e930feb",
+      "start_seconds": 3645,
+      "end_seconds": 3865,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ERROR",
+      "title_canonical": "ERROR",
+      "original_artist": "niki",
+      "singers": [
+        "Tokoyami Towa"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 444,
+      "title_zh_tw": "開場問候與突發歌回說明",
+      "summary_zh_tw": "剛回到家便毫無計畫地直接開播，表示自 1 月 3 日以來久違開唱，調整音量後決定以原創曲《Purple Disease》作為開場。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 654,
+      "end_seconds": 930,
+      "title_zh_tw": "曲後感言與單曲《S.T.Y.》宣傳",
+      "summary_zh_tw": "感嘆自演唱會後許久未唱《Purple Disease》，同時宣傳收錄《至上主義アドトラック》的新單曲與說明欄購買連結。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1115,
+      "end_seconds": 1306,
+      "title_zh_tw": "回憶演唱會與四週年周邊宣傳",
+      "summary_zh_tw": "回顧演唱《タイダナワンダー》時的舞台走位記憶，並介紹即將截止的四週年紀念周邊與首張完整專輯《Aster》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1481,
+      "end_seconds": 1773,
+      "title_zh_tw": "曲後休息與挑選抒情歌",
+      "summary_zh_tw": "唱完《AKUMA》後補擦護唇膏，表示想換唱節奏較平緩的歌曲，確認音調後決定久違演唱《Lemon》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 2035,
+      "end_seconds": 2216,
+      "title_zh_tw": "《Lemon》懷舊感言與曲目切換",
+      "summary_zh_tw": "笑說《Lemon》已經成了懷舊金曲，隨後從清單中挑出《ライメイ》試唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 2312,
+      "end_seconds": 2410,
+      "title_zh_tw": "換唱經典翻唱《月陽 -ツキアカリ-》",
+      "summary_zh_tw": "感嘆《ライメイ》曲風太強烈難唱，改為演唱過去常唱的《月陽 -ツキアカリ-》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 2615,
+      "end_seconds": 2931,
+      "title_zh_tw": "貓咪迷因與原創曲播放量話題",
+      "summary_zh_tw": "聊到近期流行的貓咪迷因後開始挑選下一首歌，驚訝表示《FACT》的播放數已經超越《Palette》，隨後正式演唱《FACT》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 3126,
+      "end_seconds": 3644,
+      "title_zh_tw": "中場休息與喉嚨暖嗓清唱",
+      "summary_zh_tw": "暫離去廁所後回到座位，回應會員限定曲話題並測試喉嚨清唱了幾句，接著配合貓咪迷因炒熱氣氛，準備壓軸演唱《ERROR》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 3866,
+      "end_seconds": 5992,
+      "title_zh_tw": "Superchat 讀信與長篇雜談收播",
+      "summary_zh_tw": "唱完《ERROR》後進入超過半小時的 Superchat 感謝時段，分享展示櫃獎盃、清理貓咪軟便與自動貓砂機的慘案、被咬壞的耳機、幫韓文觀眾慶生與試唱一小段《至上主義アドトラック》，最後預告隔天的 APEX 休閒賽並道別。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b002",
+  "source_generated_at": "2026-12-14T05:02:00Z"
+}

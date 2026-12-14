@@ -1,0 +1,238 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "ufIPJ4N_lXY",
+  "channel_id": "UCp6993wxpyDPHUpavwDFqgg",
+  "channel_name": "Tokino Sora",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【告知あり】歌を歌っていくよ！！【#ときのそら生放送】",
+  "published_at": "2022-10-27T13:43:46Z",
+  "duration_seconds": 5283,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Tokino Sora"
+  ],
+  "stream_summary_zh_tw": "本場為時乃空的歌回兼重要告知直播，挑戰多首首次搭配伴奏演唱的動畫與經典流行曲目，並當場比較〈さくらびと〉不同升降調版本的演唱效果；中段正式告知 10 月 30 日 3D 萬聖節派對直播消息。",
+  "track_count": 10,
+  "playable_track_count": 10,
+  "talk_chapter_count": 6,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_dd16b2fbf8",
+      "start_seconds": 297,
+      "end_seconds": 455,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "残響散歌",
+      "title_canonical": "残響散歌",
+      "original_artist": "Aimer",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_b01522012a",
+      "start_seconds": 736,
+      "end_seconds": 1010,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "さくらびと",
+      "title_canonical": "さくらびと",
+      "original_artist": "SunSet Swish",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": "+3キー（ちょい高）",
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_b01522012a",
+      "start_seconds": 1106,
+      "end_seconds": 1365,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "さくらびと",
+      "title_canonical": "さくらびと",
+      "original_artist": "SunSet Swish",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": "+6キー（高い）",
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_b01522012a",
+      "start_seconds": 1485,
+      "end_seconds": 1565,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "さくらびと",
+      "title_canonical": "さくらびと",
+      "original_artist": "SunSet Swish",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": "原キー（試唱片段）",
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_31772e279e",
+      "start_seconds": 2257,
+      "end_seconds": 2450,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "VALENTI",
+      "title_canonical": "VALENTI",
+      "original_artist": "BoA",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_027731bd3b",
+      "start_seconds": 2947,
+      "end_seconds": 3183,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "oath sign",
+      "title_canonical": "oath sign",
+      "original_artist": "LiSA",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_20916d149e",
+      "start_seconds": 3381,
+      "end_seconds": 3600,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "月光花",
+      "title_canonical": "月光花",
+      "original_artist": "Janne Da Arc",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": "+3キー",
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_b88df777d3",
+      "start_seconds": 3785,
+      "end_seconds": 4005,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ロマンスの神様",
+      "title_canonical": "ロマンスの神様",
+      "original_artist": "広瀬香美",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_0ab0e4ecc7",
+      "start_seconds": 4355,
+      "end_seconds": 4560,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "to the beginning",
+      "title_canonical": "to the beginning",
+      "original_artist": "Kalafina",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_0c8b8c720c",
+      "start_seconds": 4955,
+      "end_seconds": 5135,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Northern lights",
+      "title_canonical": "Northern lights",
+      "original_artist": "林原めぐみ",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 81,
+      "end_seconds": 296,
+      "title_zh_tw": "開場問候與音量調整",
+      "summary_zh_tw": "向觀眾打招呼並調整耳機與麥克風音量，準備進入第一首練習曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 455,
+      "end_seconds": 735,
+      "title_zh_tw": "〈さくらびと〉升調試唱說明",
+      "summary_zh_tw": "說明準備了 +3 與 +6 兩種升調伴奏，請觀眾幫忙比較哪個音域較合適。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1565,
+      "end_seconds": 2256,
+      "title_zh_tw": "3D 萬聖節派對直播告知",
+      "summary_zh_tw": "宣傳個人專場演唱會售票，並正式告知 10 月 30 日 21 點將舉辦邀請 AZKi 與櫻巫女等嘉賓的 3D 萬聖節派對。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 2450,
+      "end_seconds": 2946,
+      "title_zh_tw": "BoA 專輯回憶與歌單閒聊",
+      "summary_zh_tw": "分享過去購買精選輯的回憶，並提到許多過往僅清唱過的歌曲這次終於找到伴奏。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 4005,
+      "end_seconds": 4354,
+      "title_zh_tw": "季節感閒聊與延長加唱",
+      "summary_zh_tw": "聊到天氣轉冷與秋天變短的話題後，決定追加演唱幾首經典曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 5135,
+      "end_seconds": 5282,
+      "title_zh_tw": "謝幕與直播收尾",
+      "summary_zh_tw": "再次提醒萬聖節派對與專場演唱會資訊，感謝觀眾陪伴。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b036",
+  "source_generated_at": "2026-12-14T06:05:00Z"
+}

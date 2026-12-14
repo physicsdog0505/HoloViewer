@@ -1,0 +1,134 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "-bZEzUY4B0I",
+  "channel_id": "UCCzUftO8KOVkV4wQG1vkUvg",
+  "channel_name": "Houshou Marine",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【#ホロサマ歌枠リレー 】水着で歌っちゃいます！！！！！！！【ホロライブ/宝鐘マリン】",
+  "published_at": "2023-07-30T10:22:19Z",
+  "duration_seconds": 1243,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "Houshou Marine"
+  ],
+  "stream_summary_zh_tw": "本場為寶鐘瑪琳參與 hololive Summer 2023 泳裝歌回接力的個人時段，同時適逢她的生日與頻道達成 250 萬訂閱里程碑。儘管直播過程中網路連線數度不穩導致瀏覽器伴奏卡頓、曲序臨時調整，她仍以自備離線伴奏與短版歌曲順利完成 5 首曲目的演出，並預告當晚的生日 3D Live 與重大發表。",
+  "track_count": 5,
+  "playable_track_count": 5,
+  "talk_chapter_count": 3,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_258e58247d",
+      "start_seconds": 245,
+      "end_seconds": 448,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "め組のひと / Megumi no Hito",
+      "title_canonical": "め組のひと",
+      "original_artist": "ラッツ&スター",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_48050c149b",
+      "start_seconds": 475,
+      "end_seconds": 620,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "君の知らない物語 / Kimi no Shiranai Monogatari",
+      "title_canonical": "君の知らない物語",
+      "original_artist": "supercell",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": "部分演唱（因網路不穩中斷）",
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_718f90d394",
+      "start_seconds": 627,
+      "end_seconds": 795,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "強風オールバック / Kyoufuu All Back",
+      "title_canonical": "強風オールバック",
+      "original_artist": "ゆこぴ feat. 歌愛ユキ",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_30fcce08ce",
+      "start_seconds": 839,
+      "end_seconds": 1085,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "I’m Your Treasure Box ＊あなたは マリンせんちょうを たからばこからみつけた。",
+      "title_canonical": "I’m Your Treasure Box ＊あなたは マリンせんちょうを たからばこからみつけた。",
+      "original_artist": "宝鐘マリン",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_e290d796dd",
+      "start_seconds": 1113,
+      "end_seconds": 1210,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Ahoy!!我ら宝鐘海賊団☆ / Ahoy!!Warera Houshou Kaizokudan☆",
+      "title_canonical": "Ahoy!! 我ら宝鐘海賊団☆",
+      "original_artist": "宝鐘マリン",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": "短版",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 245,
+      "title_zh_tw": "開場閒聊與網路故障排除",
+      "summary_zh_tw": "與觀眾打招呼並祈禱在 20 分鐘內突破 250 萬訂閱，隨後因 YouTube 與網路連線不穩而調整曲目順序。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 795,
+      "end_seconds": 839,
+      "title_zh_tw": "一週年紀念感言與選曲說明",
+      "summary_zh_tw": "感謝達成 250 萬訂閱，並說明因當日適逢原創曲《I'm Your Treasure Box》一週年而選擇離線伴奏演唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1210,
+      "end_seconds": 1243,
+      "title_zh_tw": "結尾感謝與當晚活動預告",
+      "summary_zh_tw": "感謝觀眾見證 250 萬訂閱，並預告當晚 21 點的生日 Live 與 22 點的重大發表首播。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b017",
+  "source_generated_at": "2026-12-14T09:15:00Z"
+}

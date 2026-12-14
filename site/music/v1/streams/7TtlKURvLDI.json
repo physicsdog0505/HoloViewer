@@ -1,0 +1,228 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "7TtlKURvLDI",
+  "channel_id": "UC0TXe_LYZ4scaW2XMyi5_kw",
+  "channel_name": "AZKi",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【3D新衣装お披露目】AZKi 5th Anniversary Live \"with U -みんなと一緒にこれからも-\"【#AZKi5周年ライブ】",
+  "published_at": "2023-11-15T12:04:08Z",
+  "duration_seconds": 3679,
+  "category": "music_live",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "AZKi",
+    "Amane Kanata",
+    "Sakamata Chloe",
+    "Kazama Iroha"
+  ],
+  "stream_summary_zh_tw": "AZKi 活動五週年紀念 3D 演唱會「with U -みんなと一緒にこれからも-」，現場首度公開開拓者 3D 化與全新演唱會禮服造型，並邀請天音彼方、沙花叉克蘿耶、風真伊呂波擔任嘉賓合唱，最後揭曉五週年紀念周邊、LINE 貼圖與 SorAZ 首場大型演唱會資訊，並以出道原點曲〈Creating World〉作結。",
+  "track_count": 9,
+  "playable_track_count": 9,
+  "talk_chapter_count": 6,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_c0b5d259d1",
+      "start_seconds": 136,
+      "end_seconds": 385,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "from A to Z",
+      "title_canonical": "from A to Z",
+      "original_artist": "AZKi",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_4ced59f250",
+      "start_seconds": 528,
+      "end_seconds": 705,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ω猫",
+      "title_canonical": "ω猫",
+      "original_artist": "AZKi",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_579ab83edc",
+      "start_seconds": 717,
+      "end_seconds": 907,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "フリージア",
+      "title_canonical": "フリージア",
+      "original_artist": "AZKi",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_76d506052e",
+      "start_seconds": 1041,
+      "end_seconds": 1321,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "トライアングラー",
+      "title_canonical": "トライアングラー",
+      "original_artist": "坂本真綾",
+      "singers": [
+        "AZKi",
+        "Amane Kanata",
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_561cfeab3f",
+      "start_seconds": 1508,
+      "end_seconds": 1715,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "アイドル",
+      "title_canonical": "アイドル",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "AZKi",
+        "Kazama Iroha"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_1dce9d0434",
+      "start_seconds": 1981,
+      "end_seconds": 2258,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Sincerely",
+      "title_canonical": "Sincerely",
+      "original_artist": "TRUE",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_5a467285fa",
+      "start_seconds": 2523,
+      "end_seconds": 2728,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "藍深く",
+      "title_canonical": "藍深く",
+      "original_artist": "AZKi",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_0bcca684ac",
+      "start_seconds": 2741,
+      "end_seconds": 3008,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "いのち",
+      "title_canonical": "いのち",
+      "original_artist": "AZKi",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_66697064d3",
+      "start_seconds": 3322,
+      "end_seconds": 3565,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Creating World",
+      "title_canonical": "Creating World",
+      "original_artist": "AZKi",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 385,
+      "end_seconds": 527,
+      "title_zh_tw": "開場問候與開拓者 3D 化介紹",
+      "summary_zh_tw": "AZKi 感謝觀眾參與五週年紀念演唱會，介紹舞台後方首次 3D 化的開拓者模型，並戴上貓耳準備下一首演出。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 907,
+      "end_seconds": 1040,
+      "title_zh_tw": "舞台地球儀演出與五週年感言",
+      "summary_zh_tw": "分享舞台地球儀與 GeoGuessr 相關演出巧思，回顧 2023 年主流出道與活動點滴，並預告嘉賓登場。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1321,
+      "end_seconds": 1505,
+      "title_zh_tw": "嘉賓 MC：天音彼方、沙花叉克蘿耶",
+      "summary_zh_tw": "與天音彼方、沙花叉克蘿耶（かなけん）同台閒聊，分享選曲由來與未來想一起製作原創曲的期待。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1730,
+      "end_seconds": 1975,
+      "title_zh_tw": "嘉賓 MC：風真伊呂波",
+      "summary_zh_tw": "與風真伊呂波（あずいろ）慶祝組合結成一週年與今年夏天的回憶，並預告接下來將換上新衣裝。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 2258,
+      "end_seconds": 2516,
+      "title_zh_tw": "3D 新衣裝「音樂會禮服」揭曉與攝影時間",
+      "summary_zh_tw": "在雪花菈米借出的湖畔舞台上正式公開全新演唱會禮服造型、專屬麥克風與側馬尾漸層髮色，並進行截圖時間。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 3008,
+      "end_seconds": 3294,
+      "title_zh_tw": "五週年紀念周邊與活動告知",
+      "summary_zh_tw": "展示無外套版新造型，依序介紹五週年紀念周邊、LINE 官方貼圖與 SorAZ 首場大型演唱會情報。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b009",
+  "source_generated_at": "2026-12-14T06:40:00Z"
+}

@@ -1,0 +1,190 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "IbCv5mSzkEg",
+  "channel_id": "UCHsx4Hqa-1ORjQTh9TYDhww",
+  "channel_name": "Takanashi Kiara",
+  "group": "EN",
+  "member_status": "active",
+  "title": "【BIRBDAY!お誕生日】PARTY with FRIENDS, KARAOKE, ANNOUNCEMENTS! #KiaraBirbday2021",
+  "published_at": "2021-07-06T17:20:22Z",
+  "duration_seconds": 10589,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Takanashi Kiara"
+  ],
+  "stream_summary_zh_tw": "Takanashi Kiara 的 2021 年生日派對直播，前半段與好友連線慶生並公布多項誕生日告知，後半段進入卡拉OK環節，演唱原創曲《HINOTORI》、《Heart Challenger》與多首偶像及動畫名曲。",
+  "track_count": 9,
+  "playable_track_count": 9,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_931c86b77d",
+      "start_seconds": 6496,
+      "end_seconds": 6715,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "HINOTORI",
+      "title_canonical": "HINOTORI",
+      "original_artist": "Takanashi Kiara",
+      "singers": [
+        "Takanashi Kiara"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_511a67e3ec",
+      "start_seconds": 6770,
+      "end_seconds": 7055,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Heart Challenger",
+      "title_canonical": "Heart Challenger",
+      "original_artist": "Takanashi Kiara",
+      "singers": [
+        "Takanashi Kiara"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_5d718581c0",
+      "start_seconds": 7210,
+      "end_seconds": 7546,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ファンサ",
+      "title_canonical": "ファンサ",
+      "original_artist": "mona (HoneyWorks)",
+      "singers": [
+        "Takanashi Kiara"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_1d06fa0897",
+      "start_seconds": 7685,
+      "end_seconds": 7935,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ふりそでーしょん",
+      "title_canonical": "ふりそでーしょん",
+      "original_artist": "きゃりーぱみゅぱみゅ",
+      "singers": [
+        "Takanashi Kiara"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_c607610847",
+      "start_seconds": 8024,
+      "end_seconds": 8273,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "女々しくて",
+      "title_canonical": "女々しくて",
+      "original_artist": "ゴールデンボンバー",
+      "singers": [
+        "Takanashi Kiara"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_ed26a02772",
+      "start_seconds": 8356,
+      "end_seconds": 8565,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "初恋サイダー",
+      "title_canonical": "初恋サイダー",
+      "original_artist": "Buono!",
+      "singers": [
+        "Takanashi Kiara"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_8ba2729f1e",
+      "start_seconds": 8610,
+      "end_seconds": 8883,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "星間飛行",
+      "title_canonical": "星間飛行",
+      "original_artist": "ランカ・リー＝中島愛",
+      "singers": [
+        "Takanashi Kiara"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_13373ff881",
+      "start_seconds": 8960,
+      "end_seconds": 9224,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "U&I",
+      "title_canonical": "U&I",
+      "original_artist": "放課後ティータイム",
+      "singers": [
+        "Takanashi Kiara"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_395684cc42",
+      "start_seconds": 9352,
+      "end_seconds": 9632,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "adrenaline!!!",
+      "title_canonical": "adrenaline!!!",
+      "original_artist": "TrySail",
+      "singers": [
+        "Takanashi Kiara"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 6496,
+      "title_zh_tw": "生日派對通話與重大告知",
+      "summary_zh_tw": "與多位好友進行生日連線祝賀，展示生日賀圖並揭曉週邊與活動告知。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 9632,
+      "end_seconds": 10589,
+      "title_zh_tw": "生日感言與收尾",
+      "summary_zh_tw": "感謝粉絲們的生日祝福與陪伴，感性分享感想後結束派對直播。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b076",
+  "source_generated_at": "2026-12-14T09:45:00Z"
+}

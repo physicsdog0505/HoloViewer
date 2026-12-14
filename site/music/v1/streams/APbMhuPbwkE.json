@@ -1,0 +1,254 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "APbMhuPbwkE",
+  "channel_id": "UC1uv2Oq6kNxgATlCiez59hw",
+  "channel_name": "Tokoyami Towa",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【#常闇トワ4周年記念LIVE】Special Thank U!! J Medley 【3DLIVE】",
+  "published_at": "2024-01-03T12:00:27Z",
+  "duration_seconds": 3383,
+  "category": "3d_live",
+  "type_bucket": "3d_live",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "Tokoyami Towa"
+  ],
+  "stream_summary_zh_tw": "本場為常闇永遠於 2024 年 1 月 3 日舉辦的四週年紀念 3D 演唱會「Special Thank U!! J Medley」，以十首不間斷的 J-POP 流行與動畫金曲組曲開場（涵蓋 Cö shu Nie、YOASOBI、Official髭男dism、MY FIRST STORY、ちゃんみな、米津玄師、須田景凪、女王蜂等作品），中後段發表四週年紀念周邊與首度舉辦的會員限定 Live，並壓軸首唱由 buzzG 操刀的全新原創曲〈S.T.Y.〉。",
+  "track_count": 12,
+  "playable_track_count": 12,
+  "talk_chapter_count": 4,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_4ad0636039",
+      "start_seconds": 193,
+      "end_seconds": 351,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "bullet",
+      "title_canonical": "bullet",
+      "original_artist": "Cö shu Nie",
+      "singers": [
+        "Tokoyami Towa"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_ffa4089d15",
+      "start_seconds": 358,
+      "end_seconds": 533,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ノイズ(Noise)",
+      "title_canonical": "ノイズ",
+      "original_artist": "ミオヤマザキ",
+      "singers": [
+        "Tokoyami Towa"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_2f2d03c6a5",
+      "start_seconds": 543,
+      "end_seconds": 796,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Here",
+      "title_canonical": "Here",
+      "original_artist": "JUNNA",
+      "singers": [
+        "Tokoyami Towa"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_3b593a8bb3",
+      "start_seconds": 806,
+      "end_seconds": 1006,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "セブンティーン(Seventeen)",
+      "title_canonical": "セブンティーン",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Tokoyami Towa"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_6c535d576c",
+      "start_seconds": 1009,
+      "end_seconds": 1262,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ホワイトノイズ(White Noise)",
+      "title_canonical": "ホワイトノイズ",
+      "original_artist": "Official髭男dism",
+      "singers": [
+        "Tokoyami Towa"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_bd65b6474c",
+      "start_seconds": 1270,
+      "end_seconds": 1517,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "I'm a mess",
+      "title_canonical": "I'm a mess",
+      "original_artist": "MY FIRST STORY",
+      "singers": [
+        "Tokoyami Towa"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_41401d36af",
+      "start_seconds": 1526,
+      "end_seconds": 1724,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ハレンチ(Harenchi)",
+      "title_canonical": "ハレンチ",
+      "original_artist": "ちゃんみな",
+      "singers": [
+        "Tokoyami Towa"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_cbf5d890b2",
+      "start_seconds": 1732,
+      "end_seconds": 1983,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "月を見ていた(Tsuki Wo Miteita)",
+      "title_canonical": "月を見ていた",
+      "original_artist": "米津玄師",
+      "singers": [
+        "Tokoyami Towa"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_9fde72cc6b",
+      "start_seconds": 1990,
+      "end_seconds": 2137,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ダーリン(Darling )",
+      "title_canonical": "ダーリン",
+      "original_artist": "須田景凪",
+      "singers": [
+        "Tokoyami Towa"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_12d7f12fac",
+      "start_seconds": 2143,
+      "end_seconds": 2373,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "メフィスト(Mephisto)",
+      "title_canonical": "メフィスト",
+      "original_artist": "女王蜂",
+      "singers": [
+        "Tokoyami Towa"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_01143b0e71",
+      "start_seconds": 2474,
+      "end_seconds": 2677,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "アドベンチャー(Adventure)",
+      "title_canonical": "アドベンチャー",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Tokoyami Towa"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_5fd7674323",
+      "start_seconds": 3039,
+      "end_seconds": 3247,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "S.T.Y  / (新オリ曲 / New OG song)",
+      "title_canonical": "S.T.Y.",
+      "original_artist": "常闇トワ",
+      "singers": [
+        "Tokoyami Towa"
+      ],
+      "version_note": "新原創曲初披露",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 193,
+      "title_zh_tw": "開場待機與OP動畫",
+      "summary_zh_tw": "直播開場待機後播放本次四週年紀念演唱會的開場動畫，正式揭開「Special Thank U!! J Medley」的序幕。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 2373,
+      "end_seconds": 2474,
+      "title_zh_tw": "MC①：J-POP組曲感言與曲風分享",
+      "summary_zh_tw": "結束十首不間斷 J-POP 組曲後向觀眾致意，提到過去週年演出多唱 hololive 歌曲，這次首度嘗試大量流行金曲並精簡談話時間，並預告部分曲目未來想製作成翻唱影片。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 2677,
+      "end_seconds": 3039,
+      "title_zh_tw": "四週年紀念周邊、會員限定Live與新曲告知",
+      "summary_zh_tw": "介紹四週年紀念周邊（B2掛軸、眷屬長袖T恤、Bibi絨毛鑰匙圈與限量親簽明信片），首度預告會後將舉辦會員限定安可Live，並驚喜發表由 buzzG 創作的新原創曲〈S.T.Y.〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 3247,
+      "end_seconds": 3383,
+      "title_zh_tw": "謝幕感謝與新曲發行資訊",
+      "summary_zh_tw": "向觀眾致謝並期許邁向五週年，說明演唱會標題正是呼應新曲〈S.T.Y.〉，同時公告單曲CD、串流上架時間及〈至上主義アドトラック〉翻唱版收錄資訊後正式謝幕。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b003",
+  "source_generated_at": "2026-12-14T05:15:00Z"
+}

@@ -1,0 +1,526 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "ou8DmIc0qx8",
+  "channel_id": "UCvInZx9h3jC2JzsIzoOebWg",
+  "channel_name": "Shiranui Flare",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】40万人まで歌い続けろ！🎤Aim! 400,000 people! sing【ホロライブ/不知火フレア】",
+  "published_at": "2020-12-04T11:45:42Z",
+  "duration_seconds": 10995,
+  "category": "endurance_karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "不知火フレア"
+  ],
+  "stream_summary_zh_tw": "不知火フレア挑戰訂閱數突破40萬人的歌回。她從《ブルーバード》與《コネクト》唱起，歷經三個小時接連獻唱30首涵蓋動漫、J-POP與Vocaloid的經典歌曲，並在尾聲接連演唱《手紙 〜拝啓 十五の君へ〜》與《未来へ》後順利達成40萬訂閱目標。",
+  "track_count": 30,
+  "playable_track_count": 30,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_20e2fe7f10",
+      "start_seconds": 410,
+      "end_seconds": 625,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ブルーバード",
+      "title_canonical": "ブルーバード",
+      "original_artist": "いきものがかり",
+      "singers": [
+        "不知火フレア"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_ac0f4dea3a",
+      "start_seconds": 742,
+      "end_seconds": 831,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "みくみくにしてあげる♪【してやんよ】",
+      "title_canonical": "みくみくにしてあげる♪【してやんよ】",
+      "original_artist": "ika",
+      "singers": [
+        "不知火フレア"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_a3bffa7d2a",
+      "start_seconds": 886,
+      "end_seconds": 1153,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "コネクト",
+      "title_canonical": "コネクト",
+      "original_artist": "ClariS",
+      "singers": [
+        "不知火フレア"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_32b3ddc23b",
+      "start_seconds": 1263,
+      "end_seconds": 1496,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Startear",
+      "title_canonical": "Startear",
+      "original_artist": "春奈るな",
+      "singers": [
+        "不知火フレア"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_d541b66577",
+      "start_seconds": 1681,
+      "end_seconds": 1845,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "シャカビーチ〜Laka Laka La〜",
+      "title_canonical": "シャカビーチ〜Laka Laka La〜",
+      "original_artist": "UVERworld",
+      "singers": [
+        "不知火フレア"
+      ],
+      "version_note": "唱至第2段",
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_77850f5abf",
+      "start_seconds": 1893,
+      "end_seconds": 2153,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "恋しさと せつなさと 心強さと",
+      "title_canonical": "恋しさと せつなさと 心強さと",
+      "original_artist": "篠原涼子 with t.komuro",
+      "singers": [
+        "不知火フレア"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_76d506052e",
+      "start_seconds": 2259,
+      "end_seconds": 2517,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "トライアングラー",
+      "title_canonical": "トライアングラー",
+      "original_artist": "坂本真綾",
+      "singers": [
+        "不知火フレア"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_34151fd1a2",
+      "start_seconds": 2626,
+      "end_seconds": 2889,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "チェリー",
+      "title_canonical": "チェリー",
+      "original_artist": "スピッツ",
+      "singers": [
+        "不知火フレア"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_2c4da3a778",
+      "start_seconds": 2997,
+      "end_seconds": 3177,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Don't say \"lazy\"",
+      "title_canonical": "Don't say \"lazy\"",
+      "original_artist": "桜高軽音部",
+      "singers": [
+        "不知火フレア"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_743c8e877b",
+      "start_seconds": 3272,
+      "end_seconds": 3581,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ガーネット",
+      "title_canonical": "ガーネット",
+      "original_artist": "奥華子",
+      "singers": [
+        "不知火フレア"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_0951f38e83",
+      "start_seconds": 3735,
+      "end_seconds": 4005,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "炉心融解",
+      "title_canonical": "炉心融解",
+      "original_artist": "iroha(sasaki)",
+      "singers": [
+        "不知火フレア"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_ba1e41747e",
+      "start_seconds": 4116,
+      "end_seconds": 4392,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "コイスルオトメ",
+      "title_canonical": "コイスルオトメ",
+      "original_artist": "いきものがかり",
+      "singers": [
+        "不知火フレア"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_89655055d1",
+      "start_seconds": 4616,
+      "end_seconds": 4876,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "創聖のアクエリオン",
+      "title_canonical": "創聖のアクエリオン",
+      "original_artist": "AKINO",
+      "singers": [
+        "不知火フレア"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_33c49799c1",
+      "start_seconds": 4985,
+      "end_seconds": 5157,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ワールズエンド・ダンスホール",
+      "title_canonical": "ワールズエンド・ダンスホール",
+      "original_artist": "wowaka",
+      "singers": [
+        "不知火フレア"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_eb681a81c3",
+      "start_seconds": 5418,
+      "end_seconds": 5681,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "LOVE DESTINY",
+      "title_canonical": "LOVE DESTINY",
+      "original_artist": "堀江由衣",
+      "singers": [
+        "不知火フレア"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_96714bb3ec",
+      "start_seconds": 5801,
+      "end_seconds": 6068,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "明日への扉",
+      "title_canonical": "明日への扉",
+      "original_artist": "I WiSH",
+      "singers": [
+        "不知火フレア"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 17,
+      "song_id": "song_aaa2cb58a6",
+      "start_seconds": 6166,
+      "end_seconds": 6394,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "空色デイズ",
+      "title_canonical": "空色デイズ",
+      "original_artist": "中川翔子",
+      "singers": [
+        "不知火フレア"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 18,
+      "song_id": "song_69b4660e38",
+      "start_seconds": 6535,
+      "end_seconds": 6800,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "明日への手紙",
+      "title_canonical": "明日への手紙",
+      "original_artist": "手嶌葵",
+      "singers": [
+        "不知火フレア"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 19,
+      "song_id": "song_5b0e4fdeb4",
+      "start_seconds": 6847,
+      "end_seconds": 7079,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "こんなに近くで...",
+      "title_canonical": "こんなに近くで...",
+      "original_artist": "Crystal Kay",
+      "singers": [
+        "不知火フレア"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 20,
+      "song_id": "song_48050c149b",
+      "start_seconds": 7159,
+      "end_seconds": 7501,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "君の知らない物語",
+      "title_canonical": "君の知らない物語",
+      "original_artist": "supercell",
+      "singers": [
+        "不知火フレア"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 21,
+      "song_id": "song_ba0359d16e",
+      "start_seconds": 7517,
+      "end_seconds": 7737,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ただ君に晴れ",
+      "title_canonical": "ただ君に晴れ",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "不知火フレア"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 22,
+      "song_id": "song_be9132c6fa",
+      "start_seconds": 7762,
+      "end_seconds": 8000,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "残酷な天使のテーゼ",
+      "title_canonical": "残酷な天使のテーゼ",
+      "original_artist": "高橋洋子",
+      "singers": [
+        "不知火フレア"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 23,
+      "song_id": "song_d541b66577",
+      "start_seconds": 8144,
+      "end_seconds": 8260,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "シャカビーチ〜Laka Laka La〜",
+      "title_canonical": "シャカビーチ〜Laka Laka La〜",
+      "original_artist": "UVERworld",
+      "singers": [
+        "不知火フレア"
+      ],
+      "version_note": "再度演唱",
+      "clips": []
+    },
+    {
+      "track_index": 24,
+      "song_id": "song_bef89f8baf",
+      "start_seconds": 8428,
+      "end_seconds": 8710,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Pretender",
+      "title_canonical": "Pretender",
+      "original_artist": "Official髭男dism",
+      "singers": [
+        "不知火フレア"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 25,
+      "song_id": "song_74cdd4673b",
+      "start_seconds": 8842,
+      "end_seconds": 9079,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Wonderful Life",
+      "title_canonical": "Wonderful Life",
+      "original_artist": "酒井ミキオ",
+      "singers": [
+        "不知火フレア"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 26,
+      "song_id": "song_de6c49a00a",
+      "start_seconds": 9214,
+      "end_seconds": 9450,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "革命デュアリズム",
+      "title_canonical": "革命デュアリズム",
+      "original_artist": "水樹奈々×T.M.Revolution",
+      "singers": [
+        "不知火フレア"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 27,
+      "song_id": "song_e02ad43cd5",
+      "start_seconds": 9583,
+      "end_seconds": 9812,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "教室モノクローム",
+      "title_canonical": "教室モノクローム",
+      "original_artist": "雪音クリス (CV: 高垣彩陽)",
+      "singers": [
+        "不知火フレア"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 28,
+      "song_id": "song_4d40c693a5",
+      "start_seconds": 9863,
+      "end_seconds": 10089,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "限界突破×サバイバー",
+      "title_canonical": "限界突破×サバイバー",
+      "original_artist": "氷川きよし",
+      "singers": [
+        "不知火フレア"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 29,
+      "song_id": "song_c97455c07e",
+      "start_seconds": 10161,
+      "end_seconds": 10459,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "手紙 〜拝啓 十五の君へ〜",
+      "title_canonical": "手紙 〜拝啓 十五の君へ〜",
+      "original_artist": "アンジェラ・アキ",
+      "singers": [
+        "不知火フレア"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 30,
+      "song_id": "song_1e7821a915",
+      "start_seconds": 10521,
+      "end_seconds": 10673,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "未来へ",
+      "title_canonical": "未来へ",
+      "original_artist": "Kiroro",
+      "singers": [
+        "不知火フレア"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 188,
+      "end_seconds": 409,
+      "title_zh_tw": "開場問候與40萬訂閱耐久說明",
+      "summary_zh_tw": "フレア向觀眾打招呼，說明本次衝刺40萬訂閱的耐久歌回。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 10674,
+      "end_seconds": 10995,
+      "title_zh_tw": "達成40萬訂閱感言與道別",
+      "summary_zh_tw": "順利達成40萬訂閱目標，フレア向觀眾致謝並道別。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b097",
+  "source_generated_at": "2026-12-14T10:52:00Z"
+}

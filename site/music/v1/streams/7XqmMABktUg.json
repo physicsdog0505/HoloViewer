@@ -1,0 +1,166 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "7XqmMABktUg",
+  "channel_id": "UCXTpFs_3PqI41qX2d9tL2Rw",
+  "channel_name": "Murasaki Shion",
+  "group": "JP",
+  "member_status": "graduated",
+  "title": "【歌枠/雑談】おひさしぶり～～～歌う！！【ホロライブ/紫咲シオン】",
+  "published_at": "2022-09-15T15:35:08Z",
+  "duration_seconds": 5143,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Murasaki Shion"
+  ],
+  "stream_summary_zh_tw": "紫咲詩音久違舉行的歌回兼雜談直播。開場先與觀眾閒聊近況，隨後演唱 7 首偶像、VOCALOID 與流行曲目，期間曾短暫清唱嘗試〈高嶺の花子さん〉但因難唱而作罷，最後以輕鬆聊天作結。",
+  "track_count": 7,
+  "playable_track_count": 7,
+  "talk_chapter_count": 3,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_f61e63015c",
+      "start_seconds": 1369,
+      "end_seconds": 1574,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "だいしきゅーだいしゅき",
+      "title_canonical": "だいしきゅーだいしゅき",
+      "original_artist": "femme fatale",
+      "singers": [
+        "Murasaki Shion"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_459706bf5c",
+      "start_seconds": 1871,
+      "end_seconds": 2016,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "食虫植物",
+      "title_canonical": "食虫植物",
+      "original_artist": "理芽",
+      "singers": [
+        "Murasaki Shion"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_041b016685",
+      "start_seconds": 2380,
+      "end_seconds": 2490,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "キャットラビング",
+      "title_canonical": "キャットラビング",
+      "original_artist": "香椎モイミ",
+      "singers": [
+        "Murasaki Shion"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_fbc6af5cbb",
+      "start_seconds": 2920,
+      "end_seconds": 3163,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "花に亡霊",
+      "title_canonical": "花に亡霊",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Murasaki Shion"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_06e777b889",
+      "start_seconds": 3285,
+      "end_seconds": 3481,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "グリズリーに襲われたら♡",
+      "title_canonical": "グリズリーに襲われたら♡",
+      "original_artist": "神宿",
+      "singers": [
+        "Murasaki Shion"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_de031500d0",
+      "start_seconds": 3712,
+      "end_seconds": 3904,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "シル・ヴ・プレジデント",
+      "title_canonical": "シル・ヴ・プレジデント",
+      "original_artist": "P丸様。",
+      "singers": [
+        "Murasaki Shion"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_ccdaaea54b",
+      "start_seconds": 4364,
+      "end_seconds": 4553,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "お願いダーリン",
+      "title_canonical": "お願いダーリン",
+      "original_artist": "ナナホシ管弦楽団",
+      "singers": [
+        "Murasaki Shion"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 1369,
+      "title_zh_tw": "久違開台開場雜談",
+      "summary_zh_tw": "久違的歌回兼雜談直播開場，與觀眾寒暄近況。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 2490,
+      "end_seconds": 2920,
+      "title_zh_tw": "曲間閒聊與清唱嘗試",
+      "summary_zh_tw": "聊起近況並短暫清唱嘗試〈高嶺の花子さん〉後決定跳過。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 4553,
+      "end_seconds": 5143,
+      "title_zh_tw": "結尾閒聊與道別",
+      "summary_zh_tw": "演唱結束後的收尾談話與晚安道別。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b039",
+  "source_generated_at": "2026-12-14T07:07:00Z"
+}

@@ -1,0 +1,214 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "k0b8vPsTYVc",
+  "channel_id": "UC3n5uGu18FoCy23ggWWp8tA",
+  "channel_name": "Nanashi Mumei",
+  "group": "EN",
+  "member_status": "graduated",
+  "title": "【SINGING】A Weird Singing Practice",
+  "published_at": "2022-09-07T04:54:45Z",
+  "duration_seconds": 5990,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Nanashi Mumei"
+  ],
+  "stream_summary_zh_tw": "Nanashi Mumei 的特別歌唱練習直播，前段進行發聲暖嗓與趣味繞口令練習，接著以清唱、自製人聲伴奏及試唱方式反覆練習多首日語動畫與流行歌曲。",
+  "track_count": 11,
+  "playable_track_count": 11,
+  "talk_chapter_count": 1,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_6f52deb7f7",
+      "start_seconds": 1778,
+      "end_seconds": 2115,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "言って。",
+      "title_canonical": "言って。",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Nanashi Mumei"
+      ],
+      "version_note": "清唱練習",
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_b4ca1417a3",
+      "start_seconds": 2220,
+      "end_seconds": 2240,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "うっせぇわ",
+      "title_canonical": "うっせぇわ",
+      "original_artist": "Ado",
+      "singers": [
+        "Nanashi Mumei"
+      ],
+      "version_note": "清唱短片段",
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_6f52deb7f7",
+      "start_seconds": 2301,
+      "end_seconds": 2730,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "言って。",
+      "title_canonical": "言って。",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Nanashi Mumei"
+      ],
+      "version_note": "第二次清唱練習",
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_ec0387cf00",
+      "start_seconds": 2783,
+      "end_seconds": 3145,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "悪魔の子",
+      "title_canonical": "悪魔の子",
+      "original_artist": "ヒグチアイ",
+      "singers": [
+        "Nanashi Mumei"
+      ],
+      "version_note": "清唱練習",
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_065e4a0b09",
+      "start_seconds": 3262,
+      "end_seconds": 3595,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ないものねだり",
+      "title_canonical": "ないものねだり",
+      "original_artist": "KANA-BOON",
+      "singers": [
+        "Nanashi Mumei"
+      ],
+      "version_note": "搭配自製人聲節奏伴奏練習",
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_065e4a0b09",
+      "start_seconds": 3818,
+      "end_seconds": 3885,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ないものねだり",
+      "title_canonical": "ないものねだり",
+      "original_artist": "KANA-BOON",
+      "singers": [
+        "Nanashi Mumei"
+      ],
+      "version_note": "搭配預錄音軌合唱",
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_8c199ca2c2",
+      "start_seconds": 4090,
+      "end_seconds": 4292,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "シルエット",
+      "title_canonical": "シルエット",
+      "original_artist": "KANA-BOON",
+      "singers": [
+        "Nanashi Mumei"
+      ],
+      "version_note": "搭配自製伴奏練習",
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_aaa2cb58a6",
+      "start_seconds": 4500,
+      "end_seconds": 4795,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "空色デイズ",
+      "title_canonical": "空色デイズ",
+      "original_artist": "中川翔子",
+      "singers": [
+        "Nanashi Mumei"
+      ],
+      "version_note": "清唱練習",
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_a3bffa7d2a",
+      "start_seconds": 5052,
+      "end_seconds": 5205,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "コネクト",
+      "title_canonical": "コネクト",
+      "original_artist": "ClariS",
+      "singers": [
+        "Nanashi Mumei"
+      ],
+      "version_note": "清唱練習",
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_be9132c6fa",
+      "start_seconds": 5330,
+      "end_seconds": 5545,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "残酷な天使のテーゼ",
+      "title_canonical": "残酷な天使のテーゼ",
+      "original_artist": "高橋洋子",
+      "singers": [
+        "Nanashi Mumei"
+      ],
+      "version_note": "清唱練習",
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_ae30dac9cf",
+      "start_seconds": 5671,
+      "end_seconds": 5975,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "again",
+      "title_canonical": "again",
+      "original_artist": "YUI",
+      "singers": [
+        "Nanashi Mumei"
+      ],
+      "version_note": "清唱練習",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 1560,
+      "title_zh_tw": "開場與發聲暖嗓練習",
+      "summary_zh_tw": "進行多種發聲練習與趣味繞口令暖嗓，說明本次獨特的歌唱練習直播形式。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b039",
+  "source_generated_at": "2026-12-14T07:07:00Z"
+}

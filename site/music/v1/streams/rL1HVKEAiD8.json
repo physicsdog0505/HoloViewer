@@ -1,0 +1,134 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "rL1HVKEAiD8",
+  "channel_id": "UCtyWhCj3AqKh2dXctLkDtng",
+  "channel_name": "Ichijou Ririka",
+  "group": "DEV_IS",
+  "member_status": "active",
+  "title": "【#ホロクリスマス歌枠リレー】Merry Xmas！！🎅一緒に楽しも～💕【#一条莉々華/#hololiveDEV_IS #ReGLOSS 】",
+  "published_at": "2023-12-25T05:21:46Z",
+  "duration_seconds": 1219,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "description",
+  "participants": [
+    "Ichijou Ririka"
+  ],
+  "stream_summary_zh_tw": "一条莉々華參與 hololive 聖誕歌回接力，開場雖因伴奏音軌異常意外以清唱開啟《雪の華》，但迅速排除狀況後完整重唱這首冬日名曲，隨後在緊張情緒下接續演唱《変わらないもの》與《ただ君に晴れ》，最後向觀眾道謝並交棒給白銀諾艾爾。",
+  "track_count": 4,
+  "playable_track_count": 4,
+  "talk_chapter_count": 5,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_02253d9119",
+      "start_seconds": 195,
+      "end_seconds": 223,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "雪の華 アカペラ！",
+      "title_canonical": "雪の華",
+      "original_artist": "中島美嘉",
+      "singers": [
+        "Ichijou Ririka"
+      ],
+      "version_note": "アカペラ・途中中断",
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_02253d9119",
+      "start_seconds": 314,
+      "end_seconds": 654,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "雪の華 ～中島美嘉～",
+      "title_canonical": "雪の華",
+      "original_artist": "中島美嘉",
+      "singers": [
+        "Ichijou Ririka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_155181613d",
+      "start_seconds": 737,
+      "end_seconds": 1025,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "変わらないもの 映画 時をかける少女 挿入歌 ～奥華子～",
+      "title_canonical": "変わらないもの",
+      "original_artist": "奥華子",
+      "singers": [
+        "Ichijou Ririka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_ba0359d16e",
+      "start_seconds": 1054,
+      "end_seconds": 1173,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ただ君に晴れ ～ヨルシカ～",
+      "title_canonical": "ただ君に晴れ",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Ichijou Ririka"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 195,
+      "title_zh_tw": "開場問候與選曲介紹",
+      "summary_zh_tw": "以招牌社畜偶像口號開場，祝大家聖誕快樂並表示非常緊張，預告將演唱冬日風格歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 223,
+      "end_seconds": 314,
+      "title_zh_tw": "音訊故障排除",
+      "summary_zh_tw": "發現聽不到伴奏音樂變成意外清唱，急忙檢查並重新調整音訊設定。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 654,
+      "end_seconds": 737,
+      "title_zh_tw": "《雪の華》感想與舒緩緊張",
+      "summary_zh_tw": "為開頭音訊小狀況致歉並感謝大家鼓勵，分享緊張到雙腳發抖的心情後預告下一首抒情曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1025,
+      "end_seconds": 1054,
+      "title_zh_tw": "最後一曲前串場",
+      "summary_zh_tw": "說明這將是最後一首，並預告下一棒要交給白銀諾艾爾。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 1173,
+      "end_seconds": 1218,
+      "title_zh_tw": "結尾道別與頻道宣傳",
+      "summary_zh_tw": "邀請觀眾繼續享受聖誕歌回接力，並呼籲訂閱按讚後道別。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b004",
+  "source_generated_at": "2026-12-14T05:55:00Z"
+}

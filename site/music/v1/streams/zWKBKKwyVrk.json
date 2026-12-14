@@ -1,0 +1,550 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "zWKBKKwyVrk",
+  "channel_id": "UChAnqc_AY5_I3Px5dig3X1Q",
+  "channel_name": "Inugami Korone",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌わせて】ライブおつかれさまと、みんなにありがとう【ホロライブ/戌神ころね】",
+  "published_at": "2020-12-23T18:19:57Z",
+  "duration_seconds": 17370,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "戌神ころね"
+  ],
+  "stream_summary_zh_tw": "戌神沁音在結束大型演唱會後舉辦的感謝與慶功歌回，全程將近五小時、共演唱 31 首曲目（含數段清唱片段）。選曲橫跨昭和與平成懷舊動畫特攝歌（如小超人帕門、電擊戰隊、太陽戰隊、金肉人）、早安少女組、氣志團、K-ON! 輕音部多首曲目，以及近年的 J-POP（如 King Gnu、Official髭男dism、LiSA、MISIA）與 VOCALOID、任天堂《MOTHER》經典曲目，並穿插感謝觀眾與分享演唱會感想的長篇雜談。",
+  "track_count": 31,
+  "playable_track_count": 31,
+  "talk_chapter_count": 3,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_0b736f28bb",
+      "start_seconds": 969,
+      "end_seconds": 1100,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "きてよパーマン",
+      "title_canonical": "きてよパーマン",
+      "original_artist": "三輪勝恵",
+      "singers": [
+        "戌神ころね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_457d5ebd00",
+      "start_seconds": 1151,
+      "end_seconds": 1395,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "はじめてのチュウ",
+      "title_canonical": "はじめてのチュウ",
+      "original_artist": "あんしんパパ",
+      "singers": [
+        "戌神ころね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_2139a0d2ac",
+      "start_seconds": 1606,
+      "end_seconds": 1760,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "電撃戦隊チェンジマン",
+      "title_canonical": "電撃戦隊チェンジマン",
+      "original_artist": "KAGE",
+      "singers": [
+        "戌神ころね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_77179301cf",
+      "start_seconds": 2208,
+      "end_seconds": 2501,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ETERNAL BLAZE",
+      "title_canonical": "ETERNAL BLAZE",
+      "original_artist": "水樹奈々",
+      "singers": [
+        "戌神ころね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_47ca24a634",
+      "start_seconds": 2903,
+      "end_seconds": 3025,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "キツネのコンピューター",
+      "title_canonical": "コンピューターおばあちゃん",
+      "original_artist": "酒井司優子",
+      "singers": [
+        "戌神ころね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_3035e1f51e",
+      "start_seconds": 3280,
+      "end_seconds": 3493,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ふわふわ時間",
+      "title_canonical": "ふわふわ時間",
+      "original_artist": "桜高軽音部",
+      "singers": [
+        "戌神ころね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_0b4a543e52",
+      "start_seconds": 3552,
+      "end_seconds": 3803,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Just Be Friends",
+      "title_canonical": "Just Be Friends",
+      "original_artist": "Dixie Flatline feat. 巡音ルカ",
+      "singers": [
+        "戌神ころね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_f0b6fee392",
+      "start_seconds": 4033,
+      "end_seconds": 4286,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ハッピーサマーウェディング",
+      "title_canonical": "ハッピーサマーウェディング",
+      "original_artist": "モーニング娘。",
+      "singers": [
+        "戌神ころね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_a6acb12ebc",
+      "start_seconds": 4350,
+      "end_seconds": 4602,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "One Night Carnival",
+      "title_canonical": "One Night Carnival",
+      "original_artist": "氣志團",
+      "singers": [
+        "戌神ころね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_62ecc1c1dd",
+      "start_seconds": 4663,
+      "end_seconds": 4897,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "GO! GO! MANIAC",
+      "title_canonical": "GO! GO! MANIAC",
+      "original_artist": "放課後ティータイム",
+      "singers": [
+        "戌神ころね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_4acff0709d",
+      "start_seconds": 5008,
+      "end_seconds": 5195,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "太陽戦隊サンバルカン",
+      "title_canonical": "太陽戦隊サンバルカン",
+      "original_artist": "串田アキラ",
+      "singers": [
+        "戌神ころね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_d50e922ed2",
+      "start_seconds": 5453,
+      "end_seconds": 5662,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "キン肉マンGo Fight!",
+      "title_canonical": "キン肉マンGo Fight!",
+      "original_artist": "串田アキラ",
+      "singers": [
+        "戌神ころね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_3f51625011",
+      "start_seconds": 7147,
+      "end_seconds": 7335,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "クリスマス・イブ",
+      "title_canonical": "クリスマス・イブ",
+      "original_artist": "山下達郎",
+      "singers": [
+        "戌神ころね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_aed98194d8",
+      "start_seconds": 9779,
+      "end_seconds": 10035,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "白日",
+      "title_canonical": "白日",
+      "original_artist": "King Gnu",
+      "singers": [
+        "戌神ころね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_bef89f8baf",
+      "start_seconds": 10115,
+      "end_seconds": 10385,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Pretender",
+      "title_canonical": "Pretender",
+      "original_artist": "Official髭男dism",
+      "singers": [
+        "戌神ころね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_a4876d4897",
+      "start_seconds": 10481,
+      "end_seconds": 10535,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "香水",
+      "title_canonical": "香水",
+      "original_artist": "瑛人",
+      "singers": [
+        "戌神ころね"
+      ],
+      "version_note": "interrupted",
+      "clips": []
+    },
+    {
+      "track_index": 17,
+      "song_id": "song_a3bffa7d2a",
+      "start_seconds": 10601,
+      "end_seconds": 10850,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "コネクト",
+      "title_canonical": "コネクト",
+      "original_artist": "ClariS",
+      "singers": [
+        "戌神ころね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 18,
+      "song_id": "song_4dc526b546",
+      "start_seconds": 11161,
+      "end_seconds": 11375,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "紅蓮華",
+      "title_canonical": "紅蓮華",
+      "original_artist": "LiSA",
+      "singers": [
+        "戌神ころね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 19,
+      "song_id": "song_3dd66696c9",
+      "start_seconds": 11444,
+      "end_seconds": 11600,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ねぇ",
+      "title_canonical": "ねぇ",
+      "original_artist": "Perfume",
+      "singers": [
+        "戌神ころね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 20,
+      "song_id": "song_258f1c1293",
+      "start_seconds": 11933,
+      "end_seconds": 12171,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "車輪の唄",
+      "title_canonical": "車輪の唄",
+      "original_artist": "BUMP OF CHICKEN",
+      "singers": [
+        "戌神ころね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 21,
+      "song_id": "song_a400f0d541",
+      "start_seconds": 12475,
+      "end_seconds": 12830,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Everything",
+      "title_canonical": "Everything",
+      "original_artist": "MISIA",
+      "singers": [
+        "戌神ころね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 22,
+      "song_id": "song_7fed5daf24",
+      "start_seconds": 13045,
+      "end_seconds": 13354,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ポリアンナ",
+      "title_canonical": "Pollyanna (I Believe in You)",
+      "original_artist": "Catherine Warwick",
+      "singers": [
+        "戌神ころね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 23,
+      "song_id": "song_be9132c6fa",
+      "start_seconds": 13960,
+      "end_seconds": 14195,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "残酷な天使のテーゼ",
+      "title_canonical": "残酷な天使のテーゼ",
+      "original_artist": "高橋洋子",
+      "singers": [
+        "戌神ころね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 24,
+      "song_id": "song_b4ce1f15ee",
+      "start_seconds": 14580,
+      "end_seconds": 14783,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ハロハロナリヤンス音頭",
+      "title_canonical": "ハロハロナリヤンス音頭",
+      "original_artist": "戌神ころね",
+      "singers": [
+        "戌神ころね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 25,
+      "song_id": "song_2ba83abf13",
+      "start_seconds": 14920,
+      "end_seconds": 15140,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ボンバーキングのテーマ",
+      "title_canonical": "ボンバーキングのテーマ (GO! GO! ボンバーキング)",
+      "original_artist": "高橋名人",
+      "singers": [
+        "戌神ころね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 26,
+      "song_id": "song_09e9002afa",
+      "start_seconds": 15281,
+      "end_seconds": 15350,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "メテオ",
+      "title_canonical": "メテオ",
+      "original_artist": "じょん feat. 初音ミク",
+      "singers": [
+        "戌神ころね"
+      ],
+      "version_note": "acapella snippet",
+      "clips": []
+    },
+    {
+      "track_index": 27,
+      "song_id": "song_6bd2318fe8",
+      "start_seconds": 15467,
+      "end_seconds": 15622,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ひこうき雲",
+      "title_canonical": "ひこうき雲",
+      "original_artist": "荒井由実",
+      "singers": [
+        "戌神ころね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 28,
+      "song_id": "song_aa8fe322a0",
+      "start_seconds": 15691,
+      "end_seconds": 15773,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "テルーの唄",
+      "title_canonical": "テルーの唄",
+      "original_artist": "手嶌葵",
+      "singers": [
+        "戌神ころね"
+      ],
+      "version_note": "acapella",
+      "clips": []
+    },
+    {
+      "track_index": 29,
+      "song_id": "song_73a1b8439f",
+      "start_seconds": 15880,
+      "end_seconds": 15912,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "そばかす",
+      "title_canonical": "そばかす",
+      "original_artist": "JUDY AND MARY",
+      "singers": [
+        "戌神ころね"
+      ],
+      "version_note": "acapella snippet",
+      "clips": []
+    },
+    {
+      "track_index": 30,
+      "song_id": "song_468cbbdfc5",
+      "start_seconds": 16030,
+      "end_seconds": 16240,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "空耳ケーキ",
+      "title_canonical": "空耳ケーキ",
+      "original_artist": "Oranges & Lemons",
+      "singers": [
+        "戌神ころね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 31,
+      "song_id": "song_3da1b4ffa6",
+      "start_seconds": 16660,
+      "end_seconds": 16940,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "イエスタデイ",
+      "title_canonical": "イエスタデイ",
+      "original_artist": "Official髭男dism",
+      "singers": [
+        "戌神ころね"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 965,
+      "title_zh_tw": "開場問候與演唱會後雜談",
+      "summary_zh_tw": "沁音向大家打招呼，分享剛結束大型演唱會的心情與感謝。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 5665,
+      "end_seconds": 9775,
+      "title_zh_tw": "中場長篇雜談與聖誕歌曲插曲",
+      "summary_zh_tw": "聊到演唱會幕後花絮與日常話題，期間即興演唱山下達郎的《クリスマス・イブ》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 16945,
+      "end_seconds": 17370,
+      "title_zh_tw": "結尾感想與道別",
+      "summary_zh_tw": "感謝觀眾長達近五小時的陪伴，並道晚安結束直播。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b096",
+  "source_generated_at": "2026-12-14T10:50:00Z"
+}

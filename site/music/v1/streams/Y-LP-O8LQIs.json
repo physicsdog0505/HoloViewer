@@ -1,0 +1,166 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "Y-LP-O8LQIs",
+  "channel_id": "UCdn5BQ06XqgXoAxIhbqw5Rg",
+  "channel_name": "Shirakami Fubuki",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】２００万人耐久というやつでございます。/　#白上フブキ200万人耐久【ホロライブ/白上フブキ】",
+  "published_at": "2022-10-25T13:19:55Z",
+  "duration_seconds": 3956,
+  "category": "endurance_karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Shirakami Fubuki"
+  ],
+  "stream_summary_zh_tw": "本場為白上吹雪挑戰 YouTube 頻道 200 萬訂閱的耐久歌回，開播不久唱到第 2 首便順利突破 200 萬大關，隨後繼續延長加唱並分享達成感言與未來舉辦個人演唱會等夢想，全場共演唱 6 首曲目。",
+  "track_count": 6,
+  "playable_track_count": 6,
+  "talk_chapter_count": 5,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_ab2daf0b3a",
+      "start_seconds": 418,
+      "end_seconds": 662,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "鬼灯日和",
+      "title_canonical": "鬼灯日和",
+      "original_artist": "いろはにほへっと あやふぶみ",
+      "singers": [
+        "Shirakami Fubuki"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_29b04f13b4",
+      "start_seconds": 910,
+      "end_seconds": 1060,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "KONKON Beats",
+      "title_canonical": "KONKON Beats",
+      "original_artist": "白上フブキ",
+      "singers": [
+        "Shirakami Fubuki"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_0432370895",
+      "start_seconds": 1675,
+      "end_seconds": 1915,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ファンサ",
+      "title_canonical": "ファンサ",
+      "original_artist": "mona (CV：夏川椎菜)",
+      "singers": [
+        "Shirakami Fubuki"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_de031500d0",
+      "start_seconds": 2033,
+      "end_seconds": 2236,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "シル・ヴ・プレジデント",
+      "title_canonical": "シル・ヴ・プレジデント",
+      "original_artist": "P丸様。",
+      "singers": [
+        "Shirakami Fubuki"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_fd9f635288",
+      "start_seconds": 2460,
+      "end_seconds": 2645,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ダーリンダンス",
+      "title_canonical": "ダーリンダンス",
+      "original_artist": "かいりきベア",
+      "singers": [
+        "Shirakami Fubuki"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_a969969e10",
+      "start_seconds": 3578,
+      "end_seconds": 3810,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "シュガーソングとビターステップ",
+      "title_canonical": "シュガーソングとビターステップ",
+      "original_artist": "UNISON SQUARE GARDEN",
+      "singers": [
+        "Shirakami Fubuki"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 110,
+      "end_seconds": 417,
+      "title_zh_tw": "緊張開場與訂閱數倒數",
+      "summary_zh_tw": "坦言開播前因過度緊張而肚子痛，看著只差約千人的訂閱數飛快上升。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 662,
+      "end_seconds": 909,
+      "title_zh_tw": "唱完兩首火速達成 200 萬訂閱",
+      "summary_zh_tw": "第一首歌唱完便突破 200 萬人，與觀眾開玩笑互動後決定再繼續唱下去。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1060,
+      "end_seconds": 1674,
+      "title_zh_tw": "達成感想、超商連動與運動會",
+      "summary_zh_tw": "分享對訂閱數字的心境、羅森連動抽獎周邊與即將到來的運動會分隊。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 2645,
+      "end_seconds": 3577,
+      "title_zh_tw": "200 萬訂閱後的目標與周邊介紹",
+      "summary_zh_tw": "暢談想舉辦個人演唱會、聯名咖啡廳與粉絲見面會的夢想，並介紹生日周邊與布偶。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 3810,
+      "end_seconds": 3955,
+      "title_zh_tw": "謝幕與感謝問候",
+      "summary_zh_tw": "感謝所有前來見證里程碑的觀眾並道別。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b036",
+  "source_generated_at": "2026-12-14T06:05:00Z"
+}

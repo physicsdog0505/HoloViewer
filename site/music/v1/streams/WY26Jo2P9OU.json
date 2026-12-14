@@ -1,0 +1,258 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "WY26Jo2P9OU",
+  "channel_id": "UCa9Y57gfeY0Zro_noHRVrnw",
+  "channel_name": "Himemori Luna",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【 生誕祭 / 3D LIVE 】Cute Is Justice !!!【 #姫森ルーナ生誕祭2023 】",
+  "published_at": "2023-10-10T12:06:54Z",
+  "duration_seconds": 3651,
+  "category": "3d_live",
+  "type_bucket": "3d_live",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Himemori Luna",
+    "Omaru Polka",
+    "Momosuzu Nene",
+    "Amane Kanata",
+    "Oozora Subaru",
+    "Yuzuki Choco",
+    "Shishiro Botan"
+  ],
+  "stream_summary_zh_tw": "姫森ルーナ以「Cute Is Justice !!!」為主題的 2023 年生日紀念 3D LIVE，在英式花園舞台上演唱十二首可愛與經典曲目，並邀請尾丸ポルカ、桃鈴ねね、天音かなた與スバちょこるなたん成員同台演出，最後首唱第三首原創單曲〈まんなかちてん〉。",
+  "track_count": 12,
+  "playable_track_count": 12,
+  "talk_chapter_count": 3,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_af883400fc",
+      "start_seconds": 35,
+      "end_seconds": 245,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "可愛くてごめん",
+      "title_canonical": "可愛くてごめん",
+      "original_artist": "HoneyWorks feat. ちゅーたん (CV: 早見沙織)",
+      "singers": [
+        "Himemori Luna"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_6f50273864",
+      "start_seconds": 395,
+      "end_seconds": 725,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "粉雪",
+      "title_canonical": "粉雪",
+      "original_artist": "レミオロメン",
+      "singers": [
+        "Himemori Luna"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_989f4ad18d",
+      "start_seconds": 744,
+      "end_seconds": 920,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ドレミファロンド",
+      "title_canonical": "ドレミファロンド",
+      "original_artist": "40mP feat. 初音ミク",
+      "singers": [
+        "Himemori Luna"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_24d684e0bc",
+      "start_seconds": 929,
+      "end_seconds": 1145,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "メランコリック",
+      "title_canonical": "メランコリック",
+      "original_artist": "Junky feat. 鏡音リン",
+      "singers": [
+        "Himemori Luna"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_227c96b430",
+      "start_seconds": 1170,
+      "end_seconds": 1385,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ロマンティックあげるよ",
+      "title_canonical": "ロマンティックあげるよ",
+      "original_artist": "橋本潮",
+      "singers": [
+        "Himemori Luna"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_22f5f4f105",
+      "start_seconds": 1418,
+      "end_seconds": 1620,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Catch You Catch Me",
+      "title_canonical": "Catch You Catch Me",
+      "original_artist": "グミ",
+      "singers": [
+        "Himemori Luna"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_f61e63015c",
+      "start_seconds": 1638,
+      "end_seconds": 1835,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "だいしきゅーだいしゅき",
+      "title_canonical": "だいしきゅーだいしゅき",
+      "original_artist": "femme fatale",
+      "singers": [
+        "Himemori Luna",
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_72182a737b",
+      "start_seconds": 1865,
+      "end_seconds": 2100,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "わたしの一番かわいいところ",
+      "title_canonical": "わたしの一番かわいいところ",
+      "original_artist": "FRUITS ZIPPER",
+      "singers": [
+        "Himemori Luna",
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_0f4d615b21",
+      "start_seconds": 2119,
+      "end_seconds": 2392,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "動く、動く",
+      "title_canonical": "動く、動く",
+      "original_artist": "チト (CV: 水瀬いのり) & ユーリ (CV: 久保ユリカ)",
+      "singers": [
+        "Himemori Luna",
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_00e835022b",
+      "start_seconds": 2561,
+      "end_seconds": 2795,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Candy-Go-Round",
+      "title_canonical": "Candy-Go-Round",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "Himemori Luna",
+        "Oozora Subaru",
+        "Yuzuki Choco",
+        "Shishiro Botan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_36296c25d3",
+      "start_seconds": 2842,
+      "end_seconds": 3085,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "メルト",
+      "title_canonical": "メルト",
+      "original_artist": "supercell feat. 初音ミク",
+      "singers": [
+        "Himemori Luna"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_3f431bf1b7",
+      "start_seconds": 3264,
+      "end_seconds": 3510,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "まんなかちてん",
+      "title_canonical": "まんなかちてん",
+      "original_artist": "姫森ルーナ",
+      "singers": [
+        "Himemori Luna"
+      ],
+      "version_note": "original_premiere",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 246,
+      "end_seconds": 394,
+      "title_zh_tw": "開場問候與 3D 舞台導覽",
+      "summary_zh_tw": "慶祝第三次生日並介紹以英式花園與「Cute Is Justice」為主題設計的城堡、糖果噴泉與月之騎士等 3D 舞台布景。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 2397,
+      "end_seconds": 2560,
+      "title_zh_tw": "スバちょこるなたん時空穿越短劇",
+      "summary_zh_tw": "演出距離開演只剩兩分鐘的搞笑小劇場，誤觸神秘按鈕穿越至恐龍時代後趕往演唱會舞台。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 3086,
+      "end_seconds": 3263,
+      "title_zh_tw": "來賓致謝、生日周邊與新曲告知",
+      "summary_zh_tw": "感謝所有來賓與負責演出的尾丸ポルカ，詳細介紹生日紀念帽T、布偶與月之騎士證書等周邊，並預告第三首原創曲〈まんなかちてん〉MV 即將公開。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b011",
+  "source_generated_at": "2026-12-14T08:00:00Z"
+}

@@ -1,0 +1,206 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "Udx_s78zzRM",
+  "channel_id": "UCAWSyEs_Io8MtpY3m-zqILA",
+  "channel_name": "Momosuzu Nene",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【KARAOKE】🍑おうち3Dで歌枠に挑戦！🍑 【桃鈴ねね/ホロライブ/ #ねねいろらいぶ 】",
+  "published_at": "2021-12-06T13:39:38Z",
+  "duration_seconds": 11033,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "桃鈴ねね"
+  ],
+  "stream_summary_zh_tw": "桃鈴音音首次使用居家 3D 挑戰歌回，第一小時內活力滿滿地演唱十首曲目（含動畫歌曲、J-POP 與個人原創曲〈ねねねねねねねね！大爆走〉），後續約兩小時則進行「特典會」與 Superchat 讀信互動至關台。",
+  "track_count": 10,
+  "playable_track_count": 10,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_cc4fbdab92",
+      "start_seconds": 302,
+      "end_seconds": 496,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "カルマ",
+      "title_canonical": "カルマ",
+      "original_artist": "BUMP OF CHICKEN",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_48050c149b",
+      "start_seconds": 721,
+      "end_seconds": 1066,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "君の知らない物語",
+      "title_canonical": "君の知らない物語",
+      "original_artist": "supercell",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_958d7993ce",
+      "start_seconds": 1150,
+      "end_seconds": 1456,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ヒーロー",
+      "title_canonical": "ヒーロー",
+      "original_artist": "supercell",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_a31b9fb639",
+      "start_seconds": 1493,
+      "end_seconds": 1725,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "YUME日和",
+      "title_canonical": "YUME日和",
+      "original_artist": "島谷ひとみ",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_fd89b41a7c",
+      "start_seconds": 1797,
+      "end_seconds": 2097,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ハナミズキ",
+      "title_canonical": "ハナミズキ",
+      "original_artist": "一青窈",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_5220fb5704",
+      "start_seconds": 2250,
+      "end_seconds": 2410,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "アンパンマンのマーチ",
+      "title_canonical": "アンパンマンのマーチ",
+      "original_artist": "ドリーミング",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": "調整音準後重新演唱",
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_bf8a36a912",
+      "start_seconds": 2476,
+      "end_seconds": 2706,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "天体観測",
+      "title_canonical": "天体観測",
+      "original_artist": "BUMP OF CHICKEN",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_f7ba675332",
+      "start_seconds": 2912,
+      "end_seconds": 3143,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "お願いマッスル",
+      "title_canonical": "お願いマッスル",
+      "original_artist": "紗倉ひびき & 街雄鳴造",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_4dc526b546",
+      "start_seconds": 3215,
+      "end_seconds": 3455,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "紅蓮華",
+      "title_canonical": "紅蓮華",
+      "original_artist": "LiSA",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_d06f133b54",
+      "start_seconds": 3578,
+      "end_seconds": 3838,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ねねねねねねねね！大爆走",
+      "title_canonical": "ねねねねねねねね！大爆走",
+      "original_artist": "桃鈴ねね",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 302,
+      "title_zh_tw": "居家 3D 開場與設備調整",
+      "summary_zh_tw": "展示居家 3D 模型動作並與觀眾問候，準備開始歌回。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 3838,
+      "end_seconds": 11032,
+      "title_zh_tw": "特典會與 Superchat 讀信",
+      "summary_zh_tw": "歌唱環節結束後進入約兩小時的「特典會」互動與 Superchat 朗讀時間。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b063",
+  "source_generated_at": "2026-12-14T08:15:00Z"
+}

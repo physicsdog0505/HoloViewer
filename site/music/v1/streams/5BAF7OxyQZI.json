@@ -1,0 +1,334 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "5BAF7OxyQZI",
+  "channel_id": "UCENwRMx5Yh42zWpzURebzTw",
+  "channel_name": "La+ Darknesss",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠│SINGING】JOYSOUND提供のカラオケアプリ！？すごー！なに歌えるかな！？【ラプラス・ダークネス/ホロライブ】",
+  "published_at": "2023-04-11T11:01:38Z",
+  "duration_seconds": 5270,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "La+ Darknesss"
+  ],
+  "stream_summary_zh_tw": "ラプラス・ダークネス試用 JOYSOUND 音源提供的 hololive 專用卡拉OK App 歌回，一口氣試唱 18 首 Vocaloid、J-POP 與動畫歌曲（含多首一段或試唱挑戰），並於後半段讀完超級留言後結束。",
+  "track_count": 18,
+  "playable_track_count": 18,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_1e20ec7d36",
+      "start_seconds": 251,
+      "end_seconds": 392,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "アイデンティティ",
+      "title_canonical": "アイデンティティ",
+      "original_artist": "Kanaria",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_a7e07ffb45",
+      "start_seconds": 423,
+      "end_seconds": 492,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "愛を伝えたいだとか",
+      "title_canonical": "愛を伝えたいだとか",
+      "original_artist": "あいみょん",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": "partial",
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_a789420645",
+      "start_seconds": 560,
+      "end_seconds": 608,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "悪魔の踊り方",
+      "title_canonical": "悪魔の踊り方",
+      "original_artist": "キタニタツヤ（こんにちは谷田さん）",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": "partial",
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_9ed4c2ec11",
+      "start_seconds": 783,
+      "end_seconds": 975,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "廻廻奇譚",
+      "title_canonical": "廻廻奇譚",
+      "original_artist": "Eve",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_8cb3de8624",
+      "start_seconds": 1227,
+      "end_seconds": 1425,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "長く短い祭",
+      "title_canonical": "長く短い祭",
+      "original_artist": "椎名林檎",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_b26fa13a4c",
+      "start_seconds": 1506,
+      "end_seconds": 1692,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ビターチョコデコレーション",
+      "title_canonical": "ビターチョコデコレーション",
+      "original_artist": "syudou",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_05abda5986",
+      "start_seconds": 1732,
+      "end_seconds": 1842,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "フラジール",
+      "title_canonical": "フラジール",
+      "original_artist": "ぬゆり",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": "partial",
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_429cf1e55e",
+      "start_seconds": 1990,
+      "end_seconds": 2175,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "幽霊東京",
+      "title_canonical": "幽霊東京",
+      "original_artist": "Ayase",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_b07c72ba80",
+      "start_seconds": 2262,
+      "end_seconds": 2475,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "妄想税",
+      "title_canonical": "妄想税",
+      "original_artist": "DECO*27",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_ceef3ed493",
+      "start_seconds": 2557,
+      "end_seconds": 2770,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "マトリョシカ",
+      "title_canonical": "マトリョシカ",
+      "original_artist": "ハチ",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_75e8049e3f",
+      "start_seconds": 2824,
+      "end_seconds": 3038,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "マジLOVE1000%",
+      "title_canonical": "マジLOVE1000%",
+      "original_artist": "ST☆RISH",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_fbb69f85a0",
+      "start_seconds": 3153,
+      "end_seconds": 3255,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ブリキノダンス",
+      "title_canonical": "ブリキノダンス",
+      "original_artist": "日向電工",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": "partial",
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_89de73ccdf",
+      "start_seconds": 3330,
+      "end_seconds": 3392,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "フィクサー",
+      "title_canonical": "フィクサー",
+      "original_artist": "ぬゆり",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": "partial",
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_fbc6af5cbb",
+      "start_seconds": 3430,
+      "end_seconds": 3795,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "花に亡霊",
+      "title_canonical": "花に亡霊",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_065e4a0b09",
+      "start_seconds": 3902,
+      "end_seconds": 4138,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ないものねだり",
+      "title_canonical": "ないものねだり",
+      "original_artist": "KANA-BOON",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_98702e4c5d",
+      "start_seconds": 4184,
+      "end_seconds": 4270,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "とても素敵な六月でした",
+      "title_canonical": "とても素敵な六月でした",
+      "original_artist": "Eight",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": "partial",
+      "clips": []
+    },
+    {
+      "track_index": 17,
+      "song_id": "song_4c127d17d7",
+      "start_seconds": 4307,
+      "end_seconds": 4390,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "帝国少女",
+      "title_canonical": "帝国少女",
+      "original_artist": "R Sound Design",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": "partial",
+      "clips": []
+    },
+    {
+      "track_index": 18,
+      "song_id": "song_ee9fc4a3e4",
+      "start_seconds": 4452,
+      "end_seconds": 4625,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ボッカデラベリタ",
+      "title_canonical": "ボッカデラベリタ",
+      "original_artist": "柊キライ",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 250,
+      "title_zh_tw": "開場介紹 JOYSOUND 卡拉OK App",
+      "summary_zh_tw": "向觀眾打招呼並介紹新登場的 JOYSOUND 音源提供卡拉OK App 與介面操作。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 4668,
+      "end_seconds": 5269,
+      "title_zh_tw": "超級留言讀信與 APEX 閒聊收尾",
+      "summary_zh_tw": "久違地唸讀本場超級留言感謝觀眾，聊到最近遊玩 APEX 的積分近況並預告下一場配信。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b023",
+  "source_generated_at": "2026-12-14T10:15:00Z"
+}

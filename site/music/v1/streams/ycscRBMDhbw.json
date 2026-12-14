@@ -1,0 +1,198 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "ycscRBMDhbw",
+  "channel_id": "UCQ0UDLQCjY0rmuxCDE38FGg",
+  "channel_name": "Natsuiro Matsuri",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】アイドル曲をスーパー最強アイドルが歌うッ❤【ホロライブ/夏色まつり】",
+  "published_at": "2022-11-20T10:33:53Z",
+  "duration_seconds": 5090,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Natsuiro Matsuri"
+  ],
+  "stream_summary_zh_tw": "夏色祭以「偶像歌曲」為主題的歌回直播，接連演唱《Love Live!》、《偶像大師灰姑娘女孩》、AKB48、HoneyWorks、℃-ute 與個人原創曲等共 8 首曲目，後段進行 Super Chat 讀寫並以《可愛くてごめん》作為安可結束。",
+  "track_count": 9,
+  "playable_track_count": 9,
+  "talk_chapter_count": 3,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_ef1530af20",
+      "start_seconds": 301,
+      "end_seconds": 556,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "START:DASH!!",
+      "title_canonical": "START:DASH!!",
+      "original_artist": "μ's",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_342819ca6b",
+      "start_seconds": 660,
+      "end_seconds": 912,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "お願い!シンデレラ",
+      "title_canonical": "お願い!シンデレラ",
+      "original_artist": "THE IDOLM@STER CINDERELLA GIRLS",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_877d710797",
+      "start_seconds": 1093,
+      "end_seconds": 1368,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ヘビーローテーション",
+      "title_canonical": "ヘビーローテーション",
+      "original_artist": "AKB48",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_deb257826d",
+      "start_seconds": 1892,
+      "end_seconds": 2126,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "誇り高きアイドル",
+      "title_canonical": "誇り高きアイドル",
+      "original_artist": "HoneyWorks feat. Kotoha",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_9f2617eb63",
+      "start_seconds": 2470,
+      "end_seconds": 2715,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "まっさらブルージーンズ",
+      "title_canonical": "まっさらブルージーンズ",
+      "original_artist": "℃-ute",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_a558c8fb14",
+      "start_seconds": 2969,
+      "end_seconds": 3185,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ネバギバ夏色ストーリー",
+      "title_canonical": "ネバギバ夏色ストーリー",
+      "original_artist": "夏色まつり",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_b8b60b86e9",
+      "start_seconds": 3461,
+      "end_seconds": 3709,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Suspect",
+      "title_canonical": "Suspect",
+      "original_artist": "ロボ子さん、アキ・ローゼンタール、百鬼あやめ",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_f24bb090fd",
+      "start_seconds": 4464,
+      "end_seconds": 4480,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "シュキピ",
+      "title_canonical": "シュキピ",
+      "original_artist": "=LOVE",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": "清唱短片段",
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_516da7f90d",
+      "start_seconds": 4797,
+      "end_seconds": 5001,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "可愛くてごめん",
+      "title_canonical": "可愛くてごめん",
+      "original_artist": "HoneyWorks feat. かぴ",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": "安可曲（C-part）",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 118,
+      "end_seconds": 300,
+      "title_zh_tw": "開場問候與主題說明",
+      "summary_zh_tw": "向觀眾打招呼並聊到低氣壓影響，宣布本次為不限二次元或三次元的偶像曲限定歌回。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1370,
+      "end_seconds": 1890,
+      "title_zh_tw": "學生時代吹奏樂部與飲食習慣閒聊",
+      "summary_zh_tw": "分享學園祭跳《Heavy Rotation》的回憶、吹長號的理由，以及自己急性子連便當都直接吃冷食的趣事。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 3710,
+      "end_seconds": 4796,
+      "title_zh_tw": "結束致詞與 Super Chat 讀寫",
+      "summary_zh_tw": "預告即將與 Hololive 成員過夜約會，隨後唸讀並感謝觀眾的 Super Chat 與會員支持。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b034",
+  "source_generated_at": "2026-12-14T06:05:00Z"
+}

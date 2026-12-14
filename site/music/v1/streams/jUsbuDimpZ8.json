@@ -1,0 +1,276 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "jUsbuDimpZ8",
+  "channel_id": "UCt9H_RpQzhxzlyBxFqrdHqA",
+  "channel_name": "Fuwawa Abyssgard / Mococo Abyssgard",
+  "group": "EN",
+  "member_status": "active",
+  "title": "【FUWAMOCO ROCK N' RAWR PARTY】time to get pumped ✨🐾【BIG ANNOUNCEMENT 重大告知】#FWMCbeats",
+  "published_at": "2024-02-25T07:34:43Z",
+  "duration_seconds": 18631,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "Fuwawa Abyssgard",
+    "Mococo Abyssgard"
+  ],
+  "stream_summary_zh_tw": "本場為 FUWAMOCO 的歌回暨重大告知直播，雙胞胎以「ROCK N' RAWR PARTY」為主軸帶來 13 首涵蓋偶像團體、動畫主題曲與懷舊金曲的合唱曲目，並透過改編〈俺ら東京さ行ぐだ〉歌詞驚喜宣布即將移居日本的重大消息。後半段則朗讀給 Ruffians 的感謝信，並花超過三小時唸完 Super Chat 與觀眾深度談心。",
+  "track_count": 13,
+  "playable_track_count": 13,
+  "talk_chapter_count": 3,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_357d512492",
+      "start_seconds": 587,
+      "end_seconds": 865,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Future Driver / でんぱ組.inc (Dempagumi.inc)",
+      "title_canonical": "Future Diver",
+      "original_artist": "でんぱ組.inc",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_008d177b07",
+      "start_seconds": 1009,
+      "end_seconds": 1224,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "DANZEN!ふたりはプリキュア (Futari wa PrettyCure) / 五條真由美 (Gojo Mayumi)",
+      "title_canonical": "DANZEN! ふたりはプリキュア",
+      "original_artist": "五條真由美",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_2363404532",
+      "start_seconds": 1374,
+      "end_seconds": 1650,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "SOULTAKER / JAM Project",
+      "title_canonical": "SOULTAKER",
+      "original_artist": "JAM Project",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_354c130cbc",
+      "start_seconds": 1880,
+      "end_seconds": 2230,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "オーケストラ (Orchestra) / BiSH",
+      "title_canonical": "オーケストラ",
+      "original_artist": "BiSH",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_33f7fd0d55",
+      "start_seconds": 2499,
+      "end_seconds": 2746,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "おんなじキモチ (Onnaji kimochi) / 東京女子流 (Tokyo Girls' Style)",
+      "title_canonical": "おんなじキモチ",
+      "original_artist": "東京女子流",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_08131f0461",
+      "start_seconds": 2870,
+      "end_seconds": 3171,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Plastic Love / 竹内 まりや (Takeuchi Mariya)",
+      "title_canonical": "Plastic Love",
+      "original_artist": "竹内まりや",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_8d1bf5e537",
+      "start_seconds": 3354,
+      "end_seconds": 3630,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "くじびきアンバランス (Kujibiki Unbalance) / UNDER 17",
+      "title_canonical": "くじびきアンバランス",
+      "original_artist": "UNDER 17",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_30c0e35551",
+      "start_seconds": 3823,
+      "end_seconds": 4065,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "キラキラチューン (Kira Kira Tune) / でんぱ組.inc (Dempagumi.inc)",
+      "title_canonical": "キラキラチューン",
+      "original_artist": "でんぱ組.inc",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_96487214d5",
+      "start_seconds": 4216,
+      "end_seconds": 4463,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Adesso e fortuna ～炎と永遠～ / 加藤いづみ (Sherry / Kato Izumi)",
+      "title_canonical": "Adesso e fortuna ～炎と永遠～",
+      "original_artist": "Sherry (加藤いづみ)",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_e050525f00",
+      "start_seconds": 4603,
+      "end_seconds": 4885,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "GONG / JAM Project",
+      "title_canonical": "GONG",
+      "original_artist": "JAM Project",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_72182a737b",
+      "start_seconds": 5049,
+      "end_seconds": 5305,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "わたしの一番かわいいところ (Watashi no Ichiban Kawaii Tokoro) / FRUITS ZIPPER",
+      "title_canonical": "わたしの一番かわいいところ",
+      "original_artist": "FRUITS ZIPPER",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_b586542568",
+      "start_seconds": 5304,
+      "end_seconds": 5500,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "俺ら東京さ行ぐだ (Ora Tokyo sa lguda) / 吉幾三 (Yoshi Ikuzo)",
+      "title_canonical": "俺ら東京さ行ぐだ",
+      "original_artist": "吉幾三",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": "改編歌詞告知移居日本",
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_55e5456aba",
+      "start_seconds": 6021,
+      "end_seconds": 6302,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "キラメキライダー☆ (kirameki rider) / hololive IDOL PROJECT",
+      "title_canonical": "キラメキライダー☆",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": "安可曲",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 586,
+      "title_zh_tw": "開場問候與重大告知前的緊張心情",
+      "summary_zh_tw": "雙胞胎以招牌問候開啟 ROCK N' RAWR PARTY，坦言因即將宣布重大消息而既興奮又緊張，並介紹本場充滿夢想與回憶的選曲方向。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 5500,
+      "end_seconds": 6020,
+      "title_zh_tw": "重大告知「移居日本」與給 Ruffians 的信",
+      "summary_zh_tw": "唱完改編歌詞後正式宣布將移居日本，接著朗讀寫給 Ruffians 的長信，回顧一路走來的艱辛與夢想成真的感動，並承諾開台時段與早安節目不會改變。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 6303,
+      "end_seconds": 18630,
+      "title_zh_tw": "安可後感言、讀 SC 感謝與行前雜談",
+      "summary_zh_tw": "安可曲結束後開始長達三個多小時的讀 SC 時段，感謝全球粉絲的祝福，聊到打包行李、搭機打發時間的方式、未來在日本舉辦專場的夢想，最後溫馨道別。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b003",
+  "source_generated_at": "2026-12-14T05:05:00Z"
+}

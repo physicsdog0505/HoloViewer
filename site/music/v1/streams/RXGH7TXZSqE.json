@@ -1,0 +1,198 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "RXGH7TXZSqE",
+  "channel_id": "UCQ0UDLQCjY0rmuxCDE38FGg",
+  "channel_name": "Natsuiro Matsuri",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】アニソン歌うしかねぇよなぁ！？ / singing anime song【ホロライブ/夏色まつり】",
+  "published_at": "2021-10-15T16:42:28Z",
+  "duration_seconds": 8810,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Natsuiro Matsuri"
+  ],
+  "stream_summary_zh_tw": "夏色祭的動畫歌曲專場歌回，前半段回應觀眾點歌獻唱九首經典動畫與寶可夢相關曲目（包含兩首僅唱一段的版本），後半段則轉為長達一小時以上的雜談與 Superchat 讀信。",
+  "track_count": 9,
+  "playable_track_count": 9,
+  "talk_chapter_count": 3,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_cfafc2ad9d",
+      "start_seconds": 469,
+      "end_seconds": 774,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "魂のルフラン",
+      "title_canonical": "魂のルフラン",
+      "original_artist": "高橋洋子",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_2c4da3a778",
+      "start_seconds": 977,
+      "end_seconds": 1242,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Don't say \"lazy\"",
+      "title_canonical": "Don't say \"lazy\"",
+      "original_artist": "桜高軽音部",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_01fa37e5d4",
+      "start_seconds": 1457,
+      "end_seconds": 1580,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "only my railgun",
+      "title_canonical": "only my railgun",
+      "original_artist": "fripSide",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": "1st verse only",
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_59bc619989",
+      "start_seconds": 1747,
+      "end_seconds": 1981,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "撲殺天使ドクロちゃん",
+      "title_canonical": "撲殺天使ドクロちゃん",
+      "original_artist": "千葉紗子",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_29902556f1",
+      "start_seconds": 2105,
+      "end_seconds": 2371,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "God knows...",
+      "title_canonical": "God knows...",
+      "original_artist": "平野綾",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_3caa8805f5",
+      "start_seconds": 2591,
+      "end_seconds": 2666,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "回レ!雪月花",
+      "title_canonical": "回レ!雪月花",
+      "original_artist": "歌組雪月花",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": "1st verse only",
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_03b286c580",
+      "start_seconds": 3053,
+      "end_seconds": 3285,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "めざせポケモンマスター",
+      "title_canonical": "めざせポケモンマスター",
+      "original_artist": "松本梨香",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_f0306868ed",
+      "start_seconds": 3461,
+      "end_seconds": 3713,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ポケモン言えるかな？",
+      "title_canonical": "ポケモン言えるかな？",
+      "original_artist": "イマクニ？",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_7683859650",
+      "start_seconds": 3995,
+      "end_seconds": 4260,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "いけないボーダーライン",
+      "title_canonical": "いけないボーダーライン",
+      "original_artist": "ワルキューレ",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 469,
+      "title_zh_tw": "開場問候與點歌募集",
+      "summary_zh_tw": "剛起床不久開場致意並向觀眾募集動畫歌曲點歌。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 2666,
+      "end_seconds": 3053,
+      "title_zh_tw": "曲間雜談與寶可夢話題",
+      "summary_zh_tw": "聊到推特互動與寶可夢相關話題，接著進入寶可夢歌曲時段。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 4260,
+      "end_seconds": 8809,
+      "title_zh_tw": "後半場雜談與 Superchat 感謝",
+      "summary_zh_tw": "歌唱時段結束後與觀眾大聊立川與地方話題，並讀取 Superchat 直到收尾。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b067",
+  "source_generated_at": "2026-12-14T09:15:00Z"
+}

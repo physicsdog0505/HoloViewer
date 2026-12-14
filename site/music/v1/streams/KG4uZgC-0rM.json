@@ -1,0 +1,206 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "KG4uZgC-0rM",
+  "channel_id": "UCQ0UDLQCjY0rmuxCDE38FGg",
+  "channel_name": "Natsuiro Matsuri",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】バラード / Ballad only KARAOKE【ホロライブ/夏色まつり】",
+  "published_at": "2022-06-12T11:23:49Z",
+  "duration_seconds": 4156,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Natsuiro Matsuri"
+  ],
+  "stream_summary_zh_tw": "夏色まつり的抒情歌限定歌回，應觀眾點歌陸續演唱〈いのちの名前〉、〈花に亡霊〉、〈ハロ／ハワユ〉、〈だから僕は音楽を辞めた〉、〈瞬き〉、〈カブトムシ〉、〈夜明けと蛍〉、〈ココロ〉、〈しわ〉與〈rain stops, good-bye〉共 10 首歌曲。",
+  "track_count": 10,
+  "playable_track_count": 10,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_a0a2d2078c",
+      "start_seconds": 193,
+      "end_seconds": 407,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "いのちの名前",
+      "title_canonical": "いのちの名前",
+      "original_artist": "木村弓",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": "木吉他伴奏版",
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_fbc6af5cbb",
+      "start_seconds": 514,
+      "end_seconds": 753,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "花に亡霊",
+      "title_canonical": "花に亡霊",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_62b9d99249",
+      "start_seconds": 834,
+      "end_seconds": 1104,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ハロ／ハワユ",
+      "title_canonical": "ハロ／ハワユ",
+      "original_artist": "ナノウ",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_1f041d138e",
+      "start_seconds": 1231,
+      "end_seconds": 1478,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "だから僕は音楽を辞めた",
+      "title_canonical": "だから僕は音楽を辞めた",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_0816a8ddda",
+      "start_seconds": 1638,
+      "end_seconds": 1949,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "瞬き",
+      "title_canonical": "瞬き",
+      "original_artist": "back number",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_8ca26acd60",
+      "start_seconds": 2051,
+      "end_seconds": 2335,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "カブトムシ",
+      "title_canonical": "カブトムシ",
+      "original_artist": "aiko",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_ac21b1032c",
+      "start_seconds": 2478,
+      "end_seconds": 2749,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "夜明けと蛍",
+      "title_canonical": "夜明けと蛍",
+      "original_artist": "n-buna",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_08d1e89b69",
+      "start_seconds": 2905,
+      "end_seconds": 3125,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ココロ",
+      "title_canonical": "ココロ",
+      "original_artist": "トラボルタ",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": "鋼琴伴奏版",
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_f2fe40fca3",
+      "start_seconds": 3282,
+      "end_seconds": 3615,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "しわ",
+      "title_canonical": "しわ",
+      "original_artist": "buzzG",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_dcd75eaa6b",
+      "start_seconds": 3739,
+      "end_seconds": 4016,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "rain stops, good-bye",
+      "title_canonical": "rain stops, good-bye",
+      "original_artist": "におP",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": "結尾失誤中斷",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 122,
+      "end_seconds": 193,
+      "title_zh_tw": "開場問候與抒情歌回說明",
+      "summary_zh_tw": "夏色まつり開場向觀眾打招呼，說明本次為抒情慢歌限定歌回並開放點歌。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 4020,
+      "end_seconds": 4130,
+      "title_zh_tw": "謝幕與明日直播預告",
+      "summary_zh_tw": "感謝觀眾收聽與斗內支持，預告隔日直播時段並以「お祭りわっしょい」口號道別。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b045",
+  "source_generated_at": "2026-12-14T09:06:00Z"
+}

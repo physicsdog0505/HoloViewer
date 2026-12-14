@@ -1,0 +1,259 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "BvCUxFEa23A",
+  "channel_id": "UCt9H_RpQzhxzlyBxFqrdHqA",
+  "channel_name": "Fuwawa Abyssgard / Mococo Abyssgard",
+  "group": "EN",
+  "member_status": "active",
+  "title": "【FUWAMOCO ROCK N' RAWR PARTY】best of times with the best of friends ♪【ホロ曲縛り】",
+  "published_at": "2023-11-19T05:34:53Z",
+  "duration_seconds": 11130,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Fuwawa Abyssgard",
+    "Mococo Abyssgard"
+  ],
+  "stream_summary_zh_tw": "FUWAMOCO 於 Anime NYC 活動同日夜晚舉行的「ROCK N' RAWR PARTY」歌回，主題為ホロライブ原創曲限定。兩位雙子陸續合唱〈Suspect〉、〈さくら色ハイテンション！〉（伴奏中斷後即興清唱）、〈Rose of the Lamp〉、〈ぽ〉、〈Over Time〉、〈ChikuTaku〉、〈Without U〉、〈リルビ -little bit-〉、〈STARDUST SONG〉、〈ぺこらんだむぶれいん!〉與〈Ahoy!! 我ら宝鐘海賊団☆〉等 11 首歌曲，並在安可投票後再次演唱〈Suspect〉，後半段則公開下週行程表並朗讀大量 Super Chat。",
+  "track_count": 12,
+  "playable_track_count": 12,
+  "talk_chapter_count": 3,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_4b08e86322",
+      "start_seconds": 495,
+      "end_seconds": 758,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Suspect",
+      "title_canonical": "Suspect",
+      "original_artist": "hololive IDOL PROJECT (ロボ子さん, アキ・ローゼンタール, 百鬼あやめ)",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_0640f4d86b",
+      "start_seconds": 920,
+      "end_seconds": 1235,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "さくら色ハイテンション！",
+      "title_canonical": "さくら色ハイテンション！",
+      "original_artist": "さくらみこ",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": "Ending acapella due to backing track stop",
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_70bae613d5",
+      "start_seconds": 1375,
+      "end_seconds": 1608,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Rose of the Lamp",
+      "title_canonical": "Rose of the Lamp",
+      "original_artist": "アキ・ローゼンタール",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_44da0314cc",
+      "start_seconds": 1736,
+      "end_seconds": 1765,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ぽ",
+      "title_canonical": "ぽ",
+      "original_artist": "尾丸ポルカ",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_f347531b14",
+      "start_seconds": 1917,
+      "end_seconds": 2225,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Over Time",
+      "title_canonical": "Over Time",
+      "original_artist": "ORIO (天音かなた, 常闇トワ)",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_a704b6bfe4",
+      "start_seconds": 2335,
+      "end_seconds": 2556,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ChikuTaku",
+      "title_canonical": "ChikuTaku",
+      "original_artist": "Watson Amelia",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_f54b411f05",
+      "start_seconds": 2696,
+      "end_seconds": 2975,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Without U",
+      "title_canonical": "Without U",
+      "original_artist": "湊あくあ",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_69904a9764",
+      "start_seconds": 3145,
+      "end_seconds": 3358,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "リルビ -little bit-",
+      "title_canonical": "リルビ -little bit-",
+      "original_artist": "ロボ子さん",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_523a978cb1",
+      "start_seconds": 3480,
+      "end_seconds": 3718,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "STARDUST SONG",
+      "title_canonical": "STARDUST SONG",
+      "original_artist": "hololive IDOL PROJECT (不知火フレア, 天音かなた, 星街すいせい)",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_7df22f236a",
+      "start_seconds": 3940,
+      "end_seconds": 4202,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ぺこらんだむぶれいん!",
+      "title_canonical": "ぺこらんだむぶれいん!",
+      "original_artist": "兎田ぺこら",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_e290d796dd",
+      "start_seconds": 4310,
+      "end_seconds": 4635,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Ahoy!! 我ら宝鐘海賊団☆",
+      "title_canonical": "Ahoy!! 我ら宝鐘海賊団☆",
+      "original_artist": "宝鐘マリン",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_4b08e86322",
+      "start_seconds": 4880,
+      "end_seconds": 5150,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Suspect",
+      "title_canonical": "Suspect",
+      "original_artist": "hololive IDOL PROJECT (ロボ子さん, アキ・ローゼンタール, 百鬼あやめ)",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": "Encore",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 495,
+      "title_zh_tw": "待機與開場問候・Anime NYC 迷你場感想",
+      "summary_zh_tw": "待機結束後向 Ruffians 打招呼，提及稍早在 Anime NYC 舉辦的迷你 Rock N' Rawr Party，並宣布本場為ホロライブ原創曲限定歌回。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 4635,
+      "end_seconds": 4880,
+      "title_zh_tw": "安可曲投票時間",
+      "summary_zh_tw": "主歌單結束後開放觀眾投票選擇安可曲，最終由〈Suspect〉勝出。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 5150,
+      "end_seconds": 11130,
+      "title_zh_tw": "下週行程表公開與長篇 Super Chat 朗讀",
+      "summary_zh_tw": "公開 11 月 20 日至 26 日的直播行程（含與鷹嶺ルイ的初連動與新翻唱曲），隨後朗讀大量關於 Anime NYC 現場演出的 Super Chat 並向觀眾道別。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b008",
+  "source_generated_at": "2026-12-14T06:40:00Z"
+}

@@ -1,0 +1,297 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "dVlNi7Pby0w",
+  "channel_id": "UCCzUftO8KOVkV4wQG1vkUvg",
+  "channel_name": "Houshou Marine",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【#宝鐘マリン生誕祭2021】3DLIVE/ゲスト大勢！重大告知もりもり！【ホロライブ】",
+  "published_at": "2021-07-30T13:41:35Z",
+  "duration_seconds": 5258,
+  "category": "3d_live",
+  "type_bucket": "3d_live",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "Houshou Marine",
+    "Shirakami Fubuki",
+    "Sakura Miko",
+    "Himemori Luna",
+    "Inugami Korone",
+    "Roboco-san",
+    "Nakiri Ayame",
+    "Yukihana Lamy",
+    "Shiranui Flare",
+    "Minato Aqua",
+    "Uruha Rushia",
+    "Tokoyami Towa",
+    "Nekomata Okayu",
+    "Hoshimachi Suisei"
+  ],
+  "stream_summary_zh_tw": "本場為寶鐘瑪琳 2021 年生日紀念 3D LIVE，邀請白上吹雪、櫻巫女、姬森璐娜、戌神沁音、蘿蔔子、百鬼綾目、雪花菈米、不知火芙蕾雅、湊阿庫婭、潤羽露西婭、常闇永遠、貓又小粥與星街彗星等眾多嘉賓同台合唱。前段因技術問題短暫中斷後於 30 分鐘處重新開演，尾聲並公布多項重大告知。",
+  "track_count": 14,
+  "playable_track_count": 14,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_6a3e4b47b1",
+      "start_seconds": 185,
+      "end_seconds": 395,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ミュージック・アワー / Music Hour",
+      "title_canonical": "ミュージック・アワー",
+      "original_artist": "ポルノグラフィティ",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": "中斷前演出",
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_842c624728",
+      "start_seconds": 504,
+      "end_seconds": 630,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Happiness World",
+      "title_canonical": "ハピネスワールド",
+      "original_artist": "桃井はるこ",
+      "singers": [
+        "Houshou Marine",
+        "Shirakami Fubuki"
+      ],
+      "version_note": "中斷前演出",
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_6a3e4b47b1",
+      "start_seconds": 1841,
+      "end_seconds": 2055,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ミュージック・アワー / Music Hour",
+      "title_canonical": "ミュージック・アワー",
+      "original_artist": "ポルノグラフィティ",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": "中斷後重唱",
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_842c624728",
+      "start_seconds": 2160,
+      "end_seconds": 2370,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Happiness World",
+      "title_canonical": "ハピネスワールド",
+      "original_artist": "桃井はるこ",
+      "singers": [
+        "Houshou Marine",
+        "Shirakami Fubuki"
+      ],
+      "version_note": "中斷後重唱",
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_cd083746a1",
+      "start_seconds": 2446,
+      "end_seconds": 2700,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "さくらんぼキッス ～爆発だも～ん～ / Sakuranbo Kiss ～Bakuhatsu da mo-n～",
+      "title_canonical": "さくらんぼキッス 〜爆発だも〜ん〜",
+      "original_artist": "KOTOKO",
+      "singers": [
+        "Houshou Marine",
+        "Sakura Miko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_faf2d24702",
+      "start_seconds": 2713,
+      "end_seconds": 2850,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "sweets parade",
+      "title_canonical": "sweets parade",
+      "original_artist": "髏々宮カルタ（花澤香菜）",
+      "singers": [
+        "Houshou Marine",
+        "Himemori Luna"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_71f74e578d",
+      "start_seconds": 2956,
+      "end_seconds": 3165,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "サウスポー / Southpaw",
+      "title_canonical": "サウスポー",
+      "original_artist": "ピンク・レディー",
+      "singers": [
+        "Houshou Marine",
+        "Inugami Korone"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_c689159005",
+      "start_seconds": 3184,
+      "end_seconds": 3400,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ロキ / Roki",
+      "title_canonical": "ロキ",
+      "original_artist": "みきとP",
+      "singers": [
+        "Houshou Marine",
+        "Roboco-san"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_6606c32e12",
+      "start_seconds": 3420,
+      "end_seconds": 3655,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ぼなぺてぃーと♡S / Bonapethi-to ♡S",
+      "title_canonical": "ぼなぺてぃーと♡S",
+      "original_artist": "ブレンド・A",
+      "singers": [
+        "Houshou Marine",
+        "Nakiri Ayame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_520261c389",
+      "start_seconds": 3674,
+      "end_seconds": 3915,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "白い雪のプリンセスは / Shiroi Yuki no Princess ha",
+      "title_canonical": "白い雪のプリンセスは",
+      "original_artist": "のぼる↑",
+      "singers": [
+        "Houshou Marine",
+        "Yukihana Lamy"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_4ef6bc60c7",
+      "start_seconds": 3943,
+      "end_seconds": 4165,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ヒャダインのじょーじょーゆーじょー / HYADAIN no Jo-Jo-Yu-Jo-",
+      "title_canonical": "ヒャダインのじょーじょーゆーじょー",
+      "original_artist": "ヒャダイン",
+      "singers": [
+        "Houshou Marine",
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_abce795b91",
+      "start_seconds": 4197,
+      "end_seconds": 4385,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "DEEP BLUE TOWNへおいでよ / DEEP BLUE TOWN he Oideyo",
+      "title_canonical": "DEEP BLUE TOWNへおいでよ",
+      "original_artist": "teamうみフレ",
+      "singers": [
+        "Houshou Marine",
+        "Minato Aqua"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_c607610847",
+      "start_seconds": 4401,
+      "end_seconds": 4635,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "女々しくて / Memeshikute",
+      "title_canonical": "女々しくて",
+      "original_artist": "ゴールデンボンバー",
+      "singers": [
+        "Houshou Marine",
+        "Uruha Rushia",
+        "Tokoyami Towa",
+        "Nekomata Okayu",
+        "Hoshimachi Suisei"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_e290d796dd",
+      "start_seconds": 4662,
+      "end_seconds": 4955,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Ahoy!!我ら宝鐘海賊団☆ / Ahoy!!Warera Houshou Kaizokudan☆",
+      "title_canonical": "Ahoy!! 我ら宝鐘海賊団☆",
+      "original_artist": "宝鐘マリン",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 630,
+      "end_seconds": 1840,
+      "title_zh_tw": "直播技術中斷與待機時間",
+      "summary_zh_tw": "因畫面與連線異常暫時中斷，調整設備後重新開場。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 4960,
+      "end_seconds": 5258,
+      "title_zh_tw": "重大告知與生日感言",
+      "summary_zh_tw": "於演唱壓軸曲後公布多項生日紀念周邊與活動重大告知並感謝觀眾。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b074",
+  "source_generated_at": "2026-12-14T09:30:00Z"
+}

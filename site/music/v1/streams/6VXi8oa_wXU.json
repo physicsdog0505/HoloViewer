@@ -1,0 +1,158 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "6VXi8oa_wXU",
+  "channel_id": "UC5CwaMl1eIgY8h02uZw7u8A",
+  "channel_name": "Hoshimachi Suisei",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【案件歌枠】Spotifyまとめ公開記念！ホロ曲縛り歌枠✨【ホロライブ / 星街すいせい】",
+  "published_at": "2022-12-01T13:02:01Z",
+  "duration_seconds": 3278,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Hoshimachi Suisei"
+  ],
+  "stream_summary_zh_tw": "星街彗星為紀念 Spotify Wrapped 公開舉辦的工商限定歌回。全場採用 hololive 成員原創歌曲限定規則，依序翻唱了白銀諾艾爾、櫻巫女、AZKi、亞綺·羅森塔爾、蘿蔔子、戌神沁音與常闇永遠共 7 位成員的代表曲，並於前後段詳細介紹 Spotify 年度回顧功能。",
+  "track_count": 7,
+  "playable_track_count": 7,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_92c726e285",
+      "start_seconds": 901,
+      "end_seconds": 1185,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ours",
+      "title_canonical": "ours",
+      "original_artist": "白銀ノエル",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_c138ed53f1",
+      "start_seconds": 1291,
+      "end_seconds": 1472,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ベイビーダンス",
+      "title_canonical": "ベイビーダンス",
+      "original_artist": "さくらみこ",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_ad967fccad",
+      "start_seconds": 1531,
+      "end_seconds": 1743,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Intersection",
+      "title_canonical": "Intersection",
+      "original_artist": "AZKi",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_003fb8d7c3",
+      "start_seconds": 1893,
+      "end_seconds": 2183,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "シャルイース",
+      "title_canonical": "シャルイース",
+      "original_artist": "アキ・ローゼンタール",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_3702a94df5",
+      "start_seconds": 2329,
+      "end_seconds": 2520,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "リルビ",
+      "title_canonical": "リルビ",
+      "original_artist": "ロボ子さん",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_77e4212e05",
+      "start_seconds": 2607,
+      "end_seconds": 2790,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Doggy God's Street",
+      "title_canonical": "Doggy God's Street",
+      "original_artist": "戌神ころね",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_6f79bef2e4",
+      "start_seconds": 2883,
+      "end_seconds": 3082,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "FACT",
+      "title_canonical": "FACT",
+      "original_artist": "常闇トワ",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 901,
+      "title_zh_tw": "待機與 Spotify Wrapped 2022 工商介紹",
+      "summary_zh_tw": "開場問候並介紹 Spotify Wrapped 2022 年度總結功能與本次歌回限定規則。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 3082,
+      "end_seconds": 3278,
+      "title_zh_tw": "結尾工商與道別",
+      "summary_zh_tw": "再次推廣 Spotify 年度回顧與歌單收聽方式，並向觀眾道別。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b033",
+  "source_generated_at": "2026-12-14T05:38:00Z"
+}

@@ -1,0 +1,206 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "7YvhFQOu9aY",
+  "channel_id": "UCXTpFs_3PqI41qX2d9tL2Rw",
+  "channel_name": "Murasaki Shion",
+  "group": "JP",
+  "member_status": "graduated",
+  "title": "【歌枠】まったり歌う～～！！深夜のお歌🎤【ホロライブ/紫咲シオン】",
+  "published_at": "2021-08-24T17:53:29Z",
+  "duration_seconds": 8998,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Murasaki Shion"
+  ],
+  "stream_summary_zh_tw": "結束一整天錄音後的深夜放鬆歌回，開場先分享與湊阿庫婭、貓又小粥組裝巨大流水麵機的趣事，隨後演唱ヨルシカ、P丸様。、DECO*27、Official髭男dism、Ado 與個人原創曲《メイジ・オブ・ヴァイオレット》，後半段為長篇 SC 感謝雜談。",
+  "track_count": 10,
+  "playable_track_count": 10,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_fbc6af5cbb",
+      "start_seconds": 1219,
+      "end_seconds": 1480,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "花に亡霊",
+      "title_canonical": "花に亡霊",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Murasaki Shion"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_de031500d0",
+      "start_seconds": 1702,
+      "end_seconds": 1894,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "シル・ヴ・プレジデント",
+      "title_canonical": "シル・ヴ・プレジデント",
+      "original_artist": "P丸様。",
+      "singers": [
+        "Murasaki Shion"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_797f1e86ee",
+      "start_seconds": 2195,
+      "end_seconds": 2387,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ヴァンパイア",
+      "title_canonical": "ヴァンパイア",
+      "original_artist": "DECO*27",
+      "singers": [
+        "Murasaki Shion"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_28537f6515",
+      "start_seconds": 2867,
+      "end_seconds": 3035,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "インドア系ならトラックメイカー",
+      "title_canonical": "インドア系ならトラックメイカー",
+      "original_artist": "Yunomi & nicamoq",
+      "singers": [
+        "Murasaki Shion"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_3a41d0ed0e",
+      "start_seconds": 3189,
+      "end_seconds": 3420,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "summertime",
+      "title_canonical": "summertime",
+      "original_artist": "cinnamons × evening cinema",
+      "singers": [
+        "Murasaki Shion"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_b06c9f7e22",
+      "start_seconds": 3576,
+      "end_seconds": 3800,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "少女レイ",
+      "title_canonical": "少女レイ",
+      "original_artist": "みきとP",
+      "singers": [
+        "Murasaki Shion"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_5815ac902d",
+      "start_seconds": 3903,
+      "end_seconds": 4141,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Cry Baby",
+      "title_canonical": "Cry Baby",
+      "original_artist": "Official髭男dism",
+      "singers": [
+        "Murasaki Shion"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_79e7f1c82f",
+      "start_seconds": 4295,
+      "end_seconds": 4505,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "踊",
+      "title_canonical": "踊",
+      "original_artist": "Ado",
+      "singers": [
+        "Murasaki Shion"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_8ad11b9004",
+      "start_seconds": 4678,
+      "end_seconds": 4860,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "廻る空うさぎ",
+      "title_canonical": "廻る空うさぎ",
+      "original_artist": "Orangestar",
+      "singers": [
+        "Murasaki Shion"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_d2afba61d5",
+      "start_seconds": 5167,
+      "end_seconds": 5333,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "メイジ・オブ・ヴァイオレット",
+      "title_canonical": "メイジ・オブ・ヴァイオレット",
+      "original_artist": "紫咲シオン",
+      "singers": [
+        "Murasaki Shion"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 1219,
+      "title_zh_tw": "錄音近況與巨大流水麵機趣事",
+      "summary_zh_tw": "分享剛結束錄音工作，以及與湊阿庫婭、貓又小粥一起組裝巨大流水麵機的趣事。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 5333,
+      "end_seconds": 8998,
+      "title_zh_tw": "深夜 SC 感謝與雜談時間",
+      "summary_zh_tw": "唱完原創曲後進入長篇超級留言感謝與深夜閒聊。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b071",
+  "source_generated_at": "2026-12-14T09:19:35Z"
+}

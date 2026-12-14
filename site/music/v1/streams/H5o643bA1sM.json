@@ -1,0 +1,214 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "H5o643bA1sM",
+  "channel_id": "UC1CfXB_kRs3C-zaeTG3oGyg",
+  "channel_name": "Akai Haato",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】ジブリ縛り！トトロいるもももん！！！#SINGCHAMA【ホロライブ/はあちゃま】",
+  "published_at": "2022-02-19T12:08:36Z",
+  "duration_seconds": 3424,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "赤井はあと"
+  ],
+  "stream_summary_zh_tw": "赤井心（はあちゃま）的吉卜力動畫歌曲限定歌回，一連演唱《龍貓》、《崖上的波妞》、《貓的報恩》、《魔女宅急便》、《來自紅花坂》、《風起》、《心之谷》、《天空之城》與《霍爾的移動城堡》等 10 首經典吉卜力名曲，尾聲更化身《神隱少女》千尋與白龍帶來即興角色配音與歡樂互動。",
+  "track_count": 10,
+  "playable_track_count": 10,
+  "talk_chapter_count": 3,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_043dd82d5b",
+      "start_seconds": 329,
+      "end_seconds": 590,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "となりのトトロ",
+      "title_canonical": "となりのトトロ",
+      "original_artist": "井上あずみ",
+      "singers": [
+        "赤井はあと"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_a761a6f6fe",
+      "start_seconds": 613,
+      "end_seconds": 765,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "さんぽ",
+      "title_canonical": "さんぽ",
+      "original_artist": "井上あずみ",
+      "singers": [
+        "赤井はあと"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_d25dbfa958",
+      "start_seconds": 798,
+      "end_seconds": 993,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "崖の上のポニョ",
+      "title_canonical": "崖の上のポニョ",
+      "original_artist": "藤岡藤巻と大橋のぞみ",
+      "singers": [
+        "赤井はあと"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_c20b76eae8",
+      "start_seconds": 996,
+      "end_seconds": 1223,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "風になる",
+      "title_canonical": "風になる",
+      "original_artist": "つじあやの",
+      "singers": [
+        "赤井はあと"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_95328c6986",
+      "start_seconds": 1258,
+      "end_seconds": 1477,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "やさしさに包まれたなら",
+      "title_canonical": "やさしさに包まれたなら",
+      "original_artist": "荒井由実",
+      "singers": [
+        "赤井はあと"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_003a2cd752",
+      "start_seconds": 1511,
+      "end_seconds": 1800,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "さよならの夏 ～コクリコ坂から～",
+      "title_canonical": "さよならの夏 ～コクリコ坂から～",
+      "original_artist": "手嶌葵",
+      "singers": [
+        "赤井はあと"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_6bd2318fe8",
+      "start_seconds": 1896,
+      "end_seconds": 2117,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ひこうき雲",
+      "title_canonical": "ひこうき雲",
+      "original_artist": "荒井由実",
+      "singers": [
+        "赤井はあと"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_a0458c94cb",
+      "start_seconds": 2190,
+      "end_seconds": 2376,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "カントリー・ロード",
+      "title_canonical": "カントリー・ロード",
+      "original_artist": "本名陽子",
+      "singers": [
+        "赤井はあと"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_356633fbed",
+      "start_seconds": 2426,
+      "end_seconds": 2634,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "君をのせて",
+      "title_canonical": "君をのせて",
+      "original_artist": "井上あずみ",
+      "singers": [
+        "赤井はあと"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_89092a853c",
+      "start_seconds": 2844,
+      "end_seconds": 3087,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "世界の約束",
+      "title_canonical": "世界の約束",
+      "original_artist": "倍賞千恵子",
+      "singers": [
+        "赤井はあと"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 328,
+      "title_zh_tw": "開場問候與吉卜力主題說明",
+      "summary_zh_tw": "赤井心向觀眾打招呼，介紹本次吉卜力歌曲限定歌回主題與直播氛圍。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 2635,
+      "end_seconds": 2843,
+      "title_zh_tw": "歸國子女與閱讀習慣雜談",
+      "summary_zh_tw": "聊到自己開始多看書與漢字閱讀進步，並對「歸國子女」這個詞彙的漢字順序展開趣味吐槽。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 3088,
+      "end_seconds": 3424,
+      "title_zh_tw": "《神隱少女》角色模仿與收尾告別",
+      "summary_zh_tw": "在尾聲模仿《神隱少女》與《紅豬》台詞橋段逗樂觀眾，隨後向大家道別結束直播。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b055",
+  "source_generated_at": "2026-12-14T10:05:00Z"
+}

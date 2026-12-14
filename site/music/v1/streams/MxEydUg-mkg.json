@@ -1,0 +1,238 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "MxEydUg-mkg",
+  "channel_id": "UCp-5t9SrOQwXMU7iIjQfARg",
+  "channel_name": "Ookami Mio",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】おうち３Dでうたってみちゃう【ホロライブ/大神ミオ】",
+  "published_at": "2021-10-04T14:46:48Z",
+  "duration_seconds": 5717,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "大神ミオ"
+  ],
+  "stream_summary_zh_tw": "大神澪使用更新後嘴型追蹤的自家 3D 模組舉辦的歌回直播。全場演唱十一首涵蓋 YOASOBI、米津玄師、King Gnu、中島美嘉與 RADWIMPS 等知名歌手的代表作，並與觀眾測試新 3D 動作表現及為早安澪睡過頭一事致歉。",
+  "track_count": 11,
+  "playable_track_count": 11,
+  "talk_chapter_count": 4,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_7947ed93e2",
+      "start_seconds": 478,
+      "end_seconds": 684,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "怪物",
+      "title_canonical": "怪物",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "大神ミオ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_37aaa935f1",
+      "start_seconds": 800,
+      "end_seconds": 1080,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "月のワルツ",
+      "title_canonical": "月のワルツ",
+      "original_artist": "諫山実生",
+      "singers": [
+        "大神ミオ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_6f50273864",
+      "start_seconds": 1260,
+      "end_seconds": 1561,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "粉雪",
+      "title_canonical": "粉雪",
+      "original_artist": "レミオロメン",
+      "singers": [
+        "大神ミオ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_3355df1049",
+      "start_seconds": 1707,
+      "end_seconds": 1954,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "感電",
+      "title_canonical": "感電",
+      "original_artist": "米津玄師",
+      "singers": [
+        "大神ミオ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_5a2c63ecbb",
+      "start_seconds": 2141,
+      "end_seconds": 2403,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "夜に駆ける",
+      "title_canonical": "夜に駆ける",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "大神ミオ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_d33c1988a3",
+      "start_seconds": 2662,
+      "end_seconds": 2945,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "オルフェンズの涙",
+      "title_canonical": "オルフェンズの涙",
+      "original_artist": "MISIA",
+      "singers": [
+        "大神ミオ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_aed98194d8",
+      "start_seconds": 3193,
+      "end_seconds": 3471,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "白日",
+      "title_canonical": "白日",
+      "original_artist": "King Gnu",
+      "singers": [
+        "大神ミオ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_b733cf24f0",
+      "start_seconds": 3690,
+      "end_seconds": 3968,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "青空のラプソディ",
+      "title_canonical": "青空のラプソディ",
+      "original_artist": "fhána",
+      "singers": [
+        "大神ミオ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_19b4a06a9e",
+      "start_seconds": 4156,
+      "end_seconds": 4441,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "桜色舞うころ",
+      "title_canonical": "桜色舞うころ",
+      "original_artist": "中島美嘉",
+      "singers": [
+        "大神ミオ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_e011d05649",
+      "start_seconds": 4562,
+      "end_seconds": 4793,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "涙そうそう",
+      "title_canonical": "涙そうそう",
+      "original_artist": "夏川りみ",
+      "singers": [
+        "大神ミオ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_acdcf15790",
+      "start_seconds": 5067,
+      "end_seconds": 5456,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "スパークル",
+      "title_canonical": "スパークル",
+      "original_artist": "RADWIMPS",
+      "singers": [
+        "大神ミオ"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 475,
+      "title_zh_tw": "自家 3D 新嘴型追蹤測試",
+      "summary_zh_tw": "向觀眾展示更新後的自家 3D 嘴型追蹤效果，準備開始歌回。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1561,
+      "end_seconds": 1705,
+      "title_zh_tw": "米津玄師讀音玩笑與選曲雜談",
+      "summary_zh_tw": "開玩笑唸錯米津玄師的名字，炒熱氣氛後進入下一首演唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 3471,
+      "end_seconds": 3690,
+      "title_zh_tw": "中場喝茶休息",
+      "summary_zh_tw": "唱完〈白日〉後稍作休息喝茶，與觀眾聊天調整喉嚨。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 5456,
+      "end_seconds": 5717,
+      "title_zh_tw": "自家 3D 感想與早安澪致歉收尾",
+      "summary_zh_tw": "總結本次自家 3D 歌回的感想，並為早安澪睡過頭一事再次向觀眾致歉。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b068",
+  "source_generated_at": "2026-12-14T09:15:00Z"
+}

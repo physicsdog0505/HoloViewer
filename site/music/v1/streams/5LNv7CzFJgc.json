@@ -1,0 +1,226 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "5LNv7CzFJgc",
+  "channel_id": "UCHsx4Hqa-1ORjQTh9TYDhww",
+  "channel_name": "Takanashi Kiara",
+  "group": "EN",
+  "member_status": "active",
+  "title": "【3D CONCERT】Takanashi Kiara End Of The Year / Birthday Live 2023 小鳥遊キアラ生誕祭2023 #KFParty2023",
+  "published_at": "2023-12-17T13:57:32Z",
+  "duration_seconds": 3126,
+  "category": "3d_live",
+  "type_bucket": "3d_live",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Takanashi Kiara",
+    "Pavolia Reine",
+    "Natsuiro Matsuri",
+    "Aki Rosenthal",
+    "Amane Kanata",
+    "Takane Lui",
+    "Mori Calliope"
+  ],
+  "stream_summary_zh_tw": "本場為小鳥遊キアラ 2023 年歲末暨生誕祭 3D 演唱會（#KFParty2023），邀請 Pavolia Reine、夏色まつり、アキ・ローゼンタール、天音かなた、鷹嶺ルイ與森カリオペ多位來賓同台唱跳。演出包含首張專輯《Point of View》收錄曲、多首日語人氣合唱，以及與森カリオペ首次公開演出的新原創對唱曲〈Fire N Ice〉，最後預告會限安可場並向粉絲致謝。",
+  "track_count": 9,
+  "playable_track_count": 9,
+  "talk_chapter_count": 5,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_9569770556",
+      "start_seconds": 278,
+      "end_seconds": 478,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Pineapple",
+      "title_canonical": "Pineapple",
+      "original_artist": "Takanashi Kiara",
+      "singers": [
+        "Takanashi Kiara"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_6d93c00d9e",
+      "start_seconds": 483,
+      "end_seconds": 705,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "VOICE",
+      "title_canonical": "VOICE",
+      "original_artist": "KIRA feat. Hatsune Miku & GUMI",
+      "singers": [
+        "Takanashi Kiara",
+        "Pavolia Reine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_b09d7a5c99",
+      "start_seconds": 720,
+      "end_seconds": 925,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ロボキッス",
+      "title_canonical": "ロボキッス",
+      "original_artist": "W (ダブルユー)",
+      "singers": [
+        "Takanashi Kiara",
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_5a3efa7267",
+      "start_seconds": 935,
+      "end_seconds": 1208,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "恋愛サーキュレーション",
+      "title_canonical": "恋愛サーキュレーション",
+      "original_artist": "千石撫子 (CV: 花澤香菜)",
+      "singers": [
+        "Takanashi Kiara",
+        "Aki Rosenthal"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_fb66e3916e",
+      "start_seconds": 1410,
+      "end_seconds": 1650,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "雑草のうた",
+      "title_canonical": "雑草のうた",
+      "original_artist": "Buono!",
+      "singers": [
+        "Takanashi Kiara",
+        "Amane Kanata",
+        "Takane Lui"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_1dfbe1916b",
+      "start_seconds": 1665,
+      "end_seconds": 1840,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Fire N Ice",
+      "title_canonical": "Fire N Ice",
+      "original_artist": "Takanashi Kiara × Mori Calliope",
+      "singers": [
+        "Takanashi Kiara",
+        "Mori Calliope"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_133e0ae234",
+      "start_seconds": 2065,
+      "end_seconds": 2345,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "粛聖!! ロリ神レクイエム☆",
+      "title_canonical": "粛聖!! ロリ神レクイエム☆",
+      "original_artist": "しぐれうい",
+      "singers": [
+        "Takanashi Kiara"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_03e5f01964",
+      "start_seconds": 2370,
+      "end_seconds": 2582,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "The Great Wanderer",
+      "title_canonical": "The Great Wanderer",
+      "original_artist": "Takanashi Kiara",
+      "singers": [
+        "Takanashi Kiara"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_351e4a281a",
+      "start_seconds": 2760,
+      "end_seconds": 2985,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Sleep Talking",
+      "title_canonical": "Sleep Talking",
+      "original_artist": "Takanashi Kiara",
+      "singers": [
+        "Takanashi Kiara"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 278,
+      "title_zh_tw": "開場倒數與片頭動畫",
+      "summary_zh_tw": "播放演唱會開場倒數與動畫，隨後進入第一首演出。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1208,
+      "end_seconds": 1410,
+      "title_zh_tw": "與夏色まつり、アキ・ローゼンタール MC 訪談",
+      "summary_zh_tw": "小鳥遊キアラ與兩位來賓聊聊今年最開心的事以及 2024 年想一起嘗試的企劃。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1840,
+      "end_seconds": 2065,
+      "title_zh_tw": "與森カリオペ MC 介紹新曲〈Fire N Ice〉",
+      "summary_zh_tw": "兩人從高台跳下舞台，分享歷時兩年製作〈Fire N Ice〉的幕後、TeddyLoid 編曲與封面繪師資訊。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 2582,
+      "end_seconds": 2760,
+      "title_zh_tw": "專輯《Point of View》感言與最後一首預告",
+      "summary_zh_tw": "回顧 2023 年推出首張專輯的感想、預告會限安可場，並介紹壓軸曲〈Sleep Talking〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 2985,
+      "end_seconds": 3126,
+      "title_zh_tw": "謝幕與片尾工作人員名單",
+      "summary_zh_tw": "播放片尾製作名單與〈Pineapple〉伴奏，演唱會圓滿結束。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b006",
+  "source_generated_at": "2026-12-14T06:00:00Z"
+}

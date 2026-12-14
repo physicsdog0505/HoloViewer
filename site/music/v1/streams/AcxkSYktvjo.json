@@ -1,0 +1,182 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "AcxkSYktvjo",
+  "channel_id": "UC1uv2Oq6kNxgATlCiez59hw",
+  "channel_name": "Tokoyami Towa",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】トワからの珍しい告知があるってﾏｼﾞ！？みんなｶﾓﾝ！【常闇トワ】",
+  "published_at": "2022-07-19T13:04:45Z",
+  "duration_seconds": 6885,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Tokoyami Towa"
+  ],
+  "stream_summary_zh_tw": "常闇永遠於 2022 年 7 月 19 日舉辦的附帶重大告知歌回直播。上半場演唱了〈オリオンをなぞる〉、〈気まぐれロマンティック〉、〈変わらないもの〉、〈星が瞬くこんな夜に〉與〈残響散歌〉等動漫與流行名曲，中場正式宣布將於 7 月 21 日公開全新服裝並演唱原創曲〈Born to be real〉，後半段則進行了將近一小時的舞蹈練習趣事、Apex 排位賽及 Super Chat 感謝雜談。",
+  "track_count": 6,
+  "playable_track_count": 6,
+  "talk_chapter_count": 7,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_9400c5666c",
+      "start_seconds": 329,
+      "end_seconds": 560,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "オリオンをなぞる",
+      "title_canonical": "オリオンをなぞる",
+      "original_artist": "UNISON SQUARE GARDEN",
+      "singers": [
+        "Tokoyami Towa"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_ab5df6e50f",
+      "start_seconds": 825,
+      "end_seconds": 1036,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "気まぐれロマンティック",
+      "title_canonical": "気まぐれロマンティック",
+      "original_artist": "いきものがかり",
+      "singers": [
+        "Tokoyami Towa"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_155181613d",
+      "start_seconds": 1335,
+      "end_seconds": 1555,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "変わらないもの",
+      "title_canonical": "変わらないもの",
+      "original_artist": "奥華子",
+      "singers": [
+        "Tokoyami Towa"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_7dd0f0cdff",
+      "start_seconds": 1857,
+      "end_seconds": 2130,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "星が瞬くこんな夜に",
+      "title_canonical": "星が瞬くこんな夜に",
+      "original_artist": "supercell",
+      "singers": [
+        "Tokoyami Towa"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_dd16b2fbf8",
+      "start_seconds": 2325,
+      "end_seconds": 2508,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "残響散歌",
+      "title_canonical": "残響散歌",
+      "original_artist": "Aimer",
+      "singers": [
+        "Tokoyami Towa"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_fa04e0e371",
+      "start_seconds": 3074,
+      "end_seconds": 3260,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Born to be real",
+      "title_canonical": "Born to be real",
+      "original_artist": "常闇トワ",
+      "singers": [
+        "Tokoyami Towa"
+      ],
+      "version_note": "常闇永遠原創曲",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 120,
+      "end_seconds": 328,
+      "title_zh_tw": "麥克風調整、寵物貓咪與告知預告",
+      "summary_zh_tw": "調整麥克風與音樂設定，分享自家貓咪日常並預告稍後將有特別告知。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 573,
+      "end_seconds": 824,
+      "title_zh_tw": "感謝留言與《傘學院》推薦",
+      "summary_zh_tw": "回應觀眾留言並大力推薦最近沉迷的 Netflix 影集《雨傘學院》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1055,
+      "end_seconds": 1334,
+      "title_zh_tw": "口腔潰瘍閒聊與下首預告",
+      "summary_zh_tw": "聊到最近長口腔潰瘍的不適，並預告下一首將演唱〈変わらないもの〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1582,
+      "end_seconds": 1856,
+      "title_zh_tw": "歌詞感言與禁英語小遊戲",
+      "summary_zh_tw": "討論歌曲歌詞意境，並在曲間和聊天室玩起短暫的禁英語挑戰。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 2130,
+      "end_seconds": 2324,
+      "title_zh_tw": "喝茶休息與飲品喜好",
+      "summary_zh_tw": "中場喝茶潤喉休息，與觀眾分享自己平常喜歡的茶飲口味。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 2512,
+      "end_seconds": 3073,
+      "title_zh_tw": "7 月 21 日新衣裝公開重大告知",
+      "summary_zh_tw": "正式公開將於 7 月 21 日舉辦新衣裝發表會的消息，分享新造型的設計構想與期待心情。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 3260,
+      "end_seconds": 6550,
+      "title_zh_tw": "歌回後雜談與 Super Chat 感謝唸讀",
+      "summary_zh_tw": "演唱原創曲後進入長時間雜談，分享近期舞蹈練習趣事、Apex 排位賽近況並逐一唸讀感謝 Super Chat。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b043",
+  "source_generated_at": "2026-12-14T09:06:00Z"
+}

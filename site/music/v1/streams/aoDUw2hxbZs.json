@@ -1,0 +1,278 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "aoDUw2hxbZs",
+  "channel_id": "UCqm3BQLlJfvkTsX_hvm0UmA",
+  "channel_name": "Tsunomaki Watame",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】第６８回！わためぇ Night Fever!!【角巻わため/ホロライブ４期生】",
+  "published_at": "2021-12-05T18:26:31Z",
+  "duration_seconds": 12456,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "partial_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Tsunomaki Watame"
+  ],
+  "stream_summary_zh_tw": "角巻わため的第 68 回「わためぇ Night Fever!!」歌回直播。開場與觀眾閒聊並清唱一小段生日快樂歌後，從第 22 分鐘左右正式開唱，帶來 KANA-BOON、放課後ティータイム、白銀ノエル、中森明菜、Vaundy、Ado 與 VOCALOID 等共 14 首曲目（含 3 首安可曲，其中第 5 首因字幕辨識失真暫無法確認原曲）。演唱結束後進行長時間的 Superchat 感謝與雜談環節。",
+  "track_count": 14,
+  "playable_track_count": 14,
+  "talk_chapter_count": 3,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_065e4a0b09",
+      "start_seconds": 1314,
+      "end_seconds": 1604,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ないものねだり",
+      "title_canonical": "ないものねだり",
+      "original_artist": "KANA-BOON",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_61b141b110",
+      "start_seconds": 1868,
+      "end_seconds": 2098,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ふわふわ時間",
+      "title_canonical": "ふわふわ時間",
+      "original_artist": "放課後ティータイム",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_4da01ec27c",
+      "start_seconds": 2359,
+      "end_seconds": 2600,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ほめのび",
+      "title_canonical": "ほめのび",
+      "original_artist": "白銀ノエル",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_15a56b094b",
+      "start_seconds": 2877,
+      "end_seconds": 3138,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "飾りじゃないのよ涙は",
+      "title_canonical": "飾りじゃないのよ涙は",
+      "original_artist": "中森明菜",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_455c97db27",
+      "start_seconds": 3310,
+      "end_seconds": 3537,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "不明曲目（字幕語音辨識無法確認）",
+      "title_canonical": "Unidentified Song",
+      "original_artist": null,
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": "字幕語音辨識失真，僅可辨識零星詞彙（如「戸惑い」「見つめろ」），無法確認確切曲名與原唱。",
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_d8e6c2bd9c",
+      "start_seconds": 3745,
+      "end_seconds": 3925,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "回る空うさぎ",
+      "title_canonical": "回る空うさぎ",
+      "original_artist": "Orangestar feat. 初音ミク",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_23780c5971",
+      "start_seconds": 4049,
+      "end_seconds": 4378,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "炉心融解",
+      "title_canonical": "炉心融解",
+      "original_artist": "iroha(sasaki) feat. 鏡音リン",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_8d17bf61db",
+      "start_seconds": 4585,
+      "end_seconds": 4843,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ギラギラ",
+      "title_canonical": "ギラギラ",
+      "original_artist": "Ado",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_20c3229dc0",
+      "start_seconds": 5132,
+      "end_seconds": 5410,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "不可幸力",
+      "title_canonical": "不可幸力",
+      "original_artist": "Vaundy",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_520894f842",
+      "start_seconds": 5529,
+      "end_seconds": 5621,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "フォニイ",
+      "title_canonical": "フォニイ",
+      "original_artist": "ツミキ feat. 可不",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": "清唱 / アカペラ（ワンコーラス）",
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_6eb5c7069d",
+      "start_seconds": 5911,
+      "end_seconds": 6142,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "シスター",
+      "title_canonical": "シスター",
+      "original_artist": "ポルノグラフィティ",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_53aee4a75d",
+      "start_seconds": 6814,
+      "end_seconds": 7045,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "吉原ラメント",
+      "title_canonical": "吉原ラメント",
+      "original_artist": "亜沙 feat. 重音テト",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": "安可曲",
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_cad69e2d32",
+      "start_seconds": 7150,
+      "end_seconds": 7423,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ライオン",
+      "title_canonical": "ライオン",
+      "original_artist": "May'n / 中島愛",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": "安可曲",
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_3fafcbbf7d",
+      "start_seconds": 7651,
+      "end_seconds": 7894,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "オドループ",
+      "title_canonical": "オドループ",
+      "original_artist": "フレデリック",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": "安可曲",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 1314,
+      "title_zh_tw": "開場問候與清唱慶生",
+      "summary_zh_tw": "與觀眾打招呼、閒聊近況，並在開唱前即興清唱一小段生日快樂歌。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 3537,
+      "end_seconds": 3745,
+      "title_zh_tw": "中場雜談與活動感想",
+      "summary_zh_tw": "聊到與大家一起唱歌、玩遊戲和聊天的珍貴時光，並談及大前輩宣布無限期活動休止的感想。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 8373,
+      "end_seconds": 12445,
+      "title_zh_tw": "Superchat 感謝與深夜雜談",
+      "summary_zh_tw": "安可曲結束稍作休息後，逐一念出並感謝觀眾的 Superchat，持續進行深夜雜談至關台。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b064",
+  "source_generated_at": "2026-12-14T08:40:00Z"
+}

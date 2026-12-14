@@ -1,0 +1,222 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "Awcoe_UaZEI",
+  "channel_id": "UC0TXe_LYZ4scaW2XMyi5_kw",
+  "channel_name": "AZKi",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】ヨルシカさん縛り！夜にしっとり歌うよ…🌙Singing Stream【#あずきんち】",
+  "published_at": "2021-06-22T14:33:43Z",
+  "duration_seconds": 4846,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "AZKi"
+  ],
+  "stream_summary_zh_tw": "AZKi 舉辦的 Yorushika（ヨルシカ）專場限定歌回，在夜晚氛圍中深情演唱〈心に穴が空いた〉、〈花に亡霊〉、〈ただ君に晴れ〉與〈春泥棒〉等 10 首代表作，安可投票再次加唱〈花に亡霊〉，並於結尾閱讀 Super Chat 感謝觀眾。",
+  "track_count": 11,
+  "playable_track_count": 11,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_9c40a38c38",
+      "start_seconds": 314,
+      "end_seconds": 586,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "心に穴が空いた",
+      "title_canonical": "心に穴が空いた",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_fbc6af5cbb",
+      "start_seconds": 648,
+      "end_seconds": 900,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "花に亡霊",
+      "title_canonical": "花に亡霊",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_8f0c79ec9b",
+      "start_seconds": 945,
+      "end_seconds": 1146,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "夜行",
+      "title_canonical": "夜行",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_1f041d138e",
+      "start_seconds": 1184,
+      "end_seconds": 1444,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "だから僕は音楽を辞めた",
+      "title_canonical": "だから僕は音楽を辞めた",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_5689c6db09",
+      "start_seconds": 1595,
+      "end_seconds": 1901,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "パレード",
+      "title_canonical": "パレード",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_ba0359d16e",
+      "start_seconds": 1963,
+      "end_seconds": 2172,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ただ君に晴れ",
+      "title_canonical": "ただ君に晴れ",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_68bea94a91",
+      "start_seconds": 2243,
+      "end_seconds": 2502,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "思想犯",
+      "title_canonical": "思想犯",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_26d9cfb899",
+      "start_seconds": 2553,
+      "end_seconds": 2822,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "風を食む",
+      "title_canonical": "風を食む",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_77340b24d5",
+      "start_seconds": 2862,
+      "end_seconds": 3120,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "藍二乗",
+      "title_canonical": "藍二乗",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": "Piano version",
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_fd78391795",
+      "start_seconds": 3225,
+      "end_seconds": 3504,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "春泥棒",
+      "title_canonical": "春泥棒",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_fbc6af5cbb",
+      "start_seconds": 3916,
+      "end_seconds": 4168,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "花に亡霊",
+      "title_canonical": "花に亡霊",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": "Encore (poll winner)",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 3505,
+      "end_seconds": 3915,
+      "title_zh_tw": "本篇結束與安可曲投票時間",
+      "summary_zh_tw": "完成表定 10 首 Yorushika 曲目後，舉辦觀眾投票選出安可演唱曲目〈花に亡霊〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 4183,
+      "end_seconds": 4820,
+      "title_zh_tw": "Super Chat 讀信感謝與晚安道別",
+      "summary_zh_tw": "感謝開拓者們陪伴度過夜晚歌回，並逐一念出 Super Chat 留言后溫柔道別。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b078",
+  "source_generated_at": "2026-12-14T09:45:00Z"
+}

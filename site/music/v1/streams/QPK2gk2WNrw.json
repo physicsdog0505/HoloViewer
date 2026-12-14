@@ -1,0 +1,289 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "QPK2gk2WNrw",
+  "channel_id": "UCL_qhgtOy0dy1Agp8vkySQg",
+  "channel_name": "Mori Calliope",
+  "group": "EN",
+  "member_status": "active",
+  "title": "【KARAOKE COLLAB】Calliope Mori X Milky Queen! (ARCHIVED) #hololiveEnglish",
+  "published_at": "2021-08-14T15:52:01Z",
+  "duration_seconds": 5252,
+  "category": "collab_karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Mori Calliope",
+    "Milky Queen"
+  ],
+  "stream_summary_zh_tw": "Mori Calliope 與特別來賓 Milky Queen 合作的留檔歌回直播，兩人共同合唱 10 首經典動畫歌曲與日語流行曲，包含《残酷な天使のテーゼ》、《コネクト》、《Pretender》、《BLUE CLAPPER》、《Beautiful World》、《Butter-Fly》、《again》、《God knows...》與《シュガーソングとビターステップ》等，並在曲間暢聊兩人對音樂與饒舌的熱情。",
+  "track_count": 10,
+  "playable_track_count": 10,
+  "talk_chapter_count": 11,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_be9132c6fa",
+      "start_seconds": 714,
+      "end_seconds": 950,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "残酷な天使のテーゼ",
+      "title_canonical": "残酷な天使のテーゼ",
+      "original_artist": "高橋洋子",
+      "singers": [
+        "Mori Calliope",
+        "Milky Queen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_a3bffa7d2a",
+      "start_seconds": 1092,
+      "end_seconds": 1361,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "コネクト",
+      "title_canonical": "コネクト",
+      "original_artist": "ClariS",
+      "singers": [
+        "Mori Calliope",
+        "Milky Queen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_bef89f8baf",
+      "start_seconds": 1475,
+      "end_seconds": 1775,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Pretender",
+      "title_canonical": "Pretender",
+      "original_artist": "Official髭男dism",
+      "singers": [
+        "Mori Calliope",
+        "Milky Queen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_cad69e2d32",
+      "start_seconds": 1940,
+      "end_seconds": 2212,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ライオン",
+      "title_canonical": "ライオン",
+      "original_artist": "May'n / 中島愛",
+      "singers": [
+        "Mori Calliope",
+        "Milky Queen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_2192d7611c",
+      "start_seconds": 2360,
+      "end_seconds": 2652,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "BLUE CLAPPER",
+      "title_canonical": "BLUE CLAPPER",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "Mori Calliope",
+        "Milky Queen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_be35b72e44",
+      "start_seconds": 2850,
+      "end_seconds": 3094,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Beautiful World",
+      "title_canonical": "Beautiful World",
+      "original_artist": "宇多田ヒカル",
+      "singers": [
+        "Mori Calliope",
+        "Milky Queen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_b8d1bac5b9",
+      "start_seconds": 3235,
+      "end_seconds": 3492,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Butter-Fly",
+      "title_canonical": "Butter-Fly",
+      "original_artist": "和田光司",
+      "singers": [
+        "Mori Calliope",
+        "Milky Queen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_ae30dac9cf",
+      "start_seconds": 3820,
+      "end_seconds": 4053,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "again",
+      "title_canonical": "again",
+      "original_artist": "YUI",
+      "singers": [
+        "Mori Calliope",
+        "Milky Queen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_3988f2361b",
+      "start_seconds": 4280,
+      "end_seconds": 4535,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "God knows...",
+      "title_canonical": "God knows...",
+      "original_artist": "涼宮ハルヒ (CV. 平野綾)",
+      "singers": [
+        "Mori Calliope",
+        "Milky Queen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_a969969e10",
+      "start_seconds": 4760,
+      "end_seconds": 5006,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "シュガーソングとビターステップ",
+      "title_canonical": "シュガーソングとビターステップ",
+      "original_artist": "UNISON SQUARE GARDEN",
+      "singers": [
+        "Mori Calliope",
+        "Milky Queen"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 713,
+      "title_zh_tw": "開場介紹與來賓 Milky Queen 登場",
+      "summary_zh_tw": "Calliope 熱情介紹特別來賓 Milky Queen 登場，兩人分享彼此音樂欣賞與開播前歌詞散落的小插曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 951,
+      "end_seconds": 1091,
+      "title_zh_tw": "《福音戰士》話題與下首預告",
+      "summary_zh_tw": "聊到剛上映的福音戰士新劇場版並呼籲不要劇透，隨後介紹下一首《コネクト》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1362,
+      "end_seconds": 1474,
+      "title_zh_tw": "《コネクト》感想與便利商店名曲猜謎",
+      "summary_zh_tw": "稱讚彼此的演唱表現，並用「兩年前便利商店常播的歌」提示下一首《Pretender》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1776,
+      "end_seconds": 1939,
+      "title_zh_tw": "顫音交流與饒舌話題",
+      "summary_zh_tw": "互相稱讚顫音技巧與饒舌創作（米飯饒舌與麵包饒舌），接著準備合唱《ライオン》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 2213,
+      "end_seconds": 2359,
+      "title_zh_tw": "合唱分部趣事與下首 BGM 猜謎",
+      "summary_zh_tw": "笑談剛剛翻頁看錯歌詞分部的趣事，隨後讓聊天室猜出 Milky Queen 挑選的 hololive 歌曲《BLUE CLAPPER》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 2653,
+      "end_seconds": 2849,
+      "title_zh_tw": "偶像曲挑戰心得與宇多田光話題",
+      "summary_zh_tw": "分享演唱偶像曲的緊張心情，並大讚宇多田光的唱功，準備合唱《Beautiful World》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 3095,
+      "end_seconds": 3234,
+      "title_zh_tw": "經典動畫歌《Butter-Fly》預告",
+      "summary_zh_tw": "誤觸麥克風後迅速調整，介紹 Milky Queen 推薦的經典熱血動畫歌《Butter-Fly》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 3493,
+      "end_seconds": 3819,
+      "title_zh_tw": "中場休息與嗨啾糖 ASMR",
+      "summary_zh_tw": "暫時休息喝熱水潤喉，分享不同口味的嗨啾軟糖並預告難度極高的快嘴歌《again》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 4054,
+      "end_seconds": 4279,
+      "title_zh_tw": "聲線契合度感想與《God knows...》介紹",
+      "summary_zh_tw": "驚喜兩人聲線非常契合並約定未來挑戰饒舌對決，臨時換曲演唱 Calliope 拿手的《God knows...》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 10,
+      "start_seconds": 4536,
+      "end_seconds": 4759,
+      "title_zh_tw": "懷舊動畫回憶與壓軸曲預告",
+      "summary_zh_tw": "聊到各自看的第一部動畫《涼宮春日》與《東京喵喵》，並介紹留檔場壓軸曲《シュガーソングとビターステップ》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 11,
+      "start_seconds": 5007,
+      "end_seconds": 5251,
+      "title_zh_tw": "留檔場結尾與不留檔場預告",
+      "summary_zh_tw": "感謝 Deadbeats 與觀眾收聽，預告休息約 30 分鐘後將繼續進行不留檔歌回。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b072",
+  "source_generated_at": "2026-12-14T09:15:00Z"
+}

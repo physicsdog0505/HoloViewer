@@ -1,0 +1,302 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "0i8hw1AJDwg",
+  "channel_id": "UCp6993wxpyDPHUpavwDFqgg",
+  "channel_name": "Tokino Sora",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠/Sing】ボカロ曲歌いたいのそら！！【ときのそら/Tokinosora/ホロライブ 】",
+  "published_at": "2023-08-06T08:16:07Z",
+  "duration_seconds": 4153,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Tokino Sora"
+  ],
+  "stream_summary_zh_tw": "ときのそら久違舉辦的 Vocaloid 主題歌回，因近期〈エイリアンエイリアン〉翻唱再度受到關注且常被誤認為人力 Vocaloid，特地現場連唱 10 首經典高音與快節奏 Vocaloid 名曲並加碼安可〈愛言葉Ⅲ〉，展現穩定的現場唱功與高音實力。",
+  "track_count": 11,
+  "playable_track_count": 11,
+  "talk_chapter_count": 12,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_4b1b5805d3",
+      "start_seconds": 230,
+      "end_seconds": 472,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "惑星ループ",
+      "title_canonical": "惑星ループ",
+      "original_artist": "ナユタン星人",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_611b8e0241",
+      "start_seconds": 562,
+      "end_seconds": 787,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ゴーストルール",
+      "title_canonical": "ゴーストルール",
+      "original_artist": "DECO*27",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_eeedef304a",
+      "start_seconds": 957,
+      "end_seconds": 1177,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ヒバナ",
+      "title_canonical": "ヒバナ",
+      "original_artist": "DECO*27",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_ee9fc4a3e4",
+      "start_seconds": 1320,
+      "end_seconds": 1546,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ボッカデラベリタ",
+      "title_canonical": "ボッカデラベリタ",
+      "original_artist": "柊キライ",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_067d734d7e",
+      "start_seconds": 1712,
+      "end_seconds": 1930,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "テオ",
+      "title_canonical": "テオ",
+      "original_artist": "Omoi",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_12244b6d90",
+      "start_seconds": 2020,
+      "end_seconds": 2217,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "エイリアンエイリアン",
+      "title_canonical": "エイリアンエイリアン",
+      "original_artist": "ナユタン星人",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_83dfb1823c",
+      "start_seconds": 2321,
+      "end_seconds": 2547,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "太陽系デスコ",
+      "title_canonical": "太陽系デスコ",
+      "original_artist": "ナユタン星人",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_74e9b5cd42",
+      "start_seconds": 2738,
+      "end_seconds": 2936,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "コールボーイ",
+      "title_canonical": "コールボーイ",
+      "original_artist": "syudou",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": "升調 +3",
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_483f2df354",
+      "start_seconds": 3023,
+      "end_seconds": 3321,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "地球最後の告白を",
+      "title_canonical": "地球最後の告白を",
+      "original_artist": "kemu",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_7c72d765e9",
+      "start_seconds": 3423,
+      "end_seconds": 3662,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "シャルル",
+      "title_canonical": "シャルル",
+      "original_artist": "バルーン",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_1fa9fdfb78",
+      "start_seconds": 3790,
+      "end_seconds": 4045,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "愛言葉Ⅲ",
+      "title_canonical": "愛言葉Ⅲ",
+      "original_artist": "DECO*27",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": "安可曲",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 229,
+      "title_zh_tw": "開場試音與歌回主題說明",
+      "summary_zh_tw": "調整麥克風回音與伴奏音量，宣布今天將久違地舉辦 Vocaloid 歌曲歌回。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 473,
+      "end_seconds": 561,
+      "title_zh_tw": "首曲感言與曲序安排",
+      "summary_zh_tw": "表示雖然沒排定固定順序，但準備了許多 Vocaloid 名曲，接著挑選〈ゴーストルール〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 788,
+      "end_seconds": 956,
+      "title_zh_tw": "麥克風收音與防噴罩雜談",
+      "summary_zh_tw": "確認沒有音訊延遲後，分享歌回時為了讓歌聲不被伴奏蓋過而拆掉防噴罩的習慣。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1178,
+      "end_seconds": 1319,
+      "title_zh_tw": "企劃緣起與人力 Vocaloid 趣聞",
+      "summary_zh_tw": "提到最近〈エイリアンエイリアン〉再度受到關注，因常被誤認為人力 Vocaloid 而想現場證明是本人演唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 1547,
+      "end_seconds": 1711,
+      "title_zh_tw": "畫面延遲狀況與坐姿發聲討論",
+      "summary_zh_tw": "吐槽自己的監看畫面嚴重延遲，並與觀眾聊到在家坐著唱歌比舞台唱跳更容易發聲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 1931,
+      "end_seconds": 2019,
+      "title_zh_tw": "現場表現話題與代表曲預告",
+      "summary_zh_tw": "開玩笑問觀眾如果演唱會只坐著唱誰會開心，接著準備演唱代表翻唱曲〈エイリアンエイリアン〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 2218,
+      "end_seconds": 2320,
+      "title_zh_tw": "高音消耗感想與ナユタン星人連唱",
+      "summary_zh_tw": "笑稱人類真的能唱這麼高的歌，隨後趁著氣勢連唱同作者的〈太陽系デスコ〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 2548,
+      "end_seconds": 2737,
+      "title_zh_tw": "中場換氣與調音高討論",
+      "summary_zh_tw": "表示連唱高音曲相當耗費體力，決定選唱原曲偏低的〈コールボーイ〉並測試升三個 Key。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 2937,
+      "end_seconds": 3022,
+      "title_zh_tw": "歌詞玩笑與柔和選曲",
+      "summary_zh_tw": "笑稱自己杯子裡喝的是果汁不是酒，下半場安排較輕鬆的曲目讓喉嚨喘口氣。",
+      "clips": []
+    },
+    {
+      "chapter_index": 10,
+      "start_seconds": 3322,
+      "end_seconds": 3422,
+      "title_zh_tw": "近尾聲感言與第十首預告",
+      "summary_zh_tw": "感謝新舊觀眾收看並邀請訂閱按讚，宣布第十首壓軸將演唱熟悉的〈シャルル〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 11,
+      "start_seconds": 3663,
+      "end_seconds": 3789,
+      "title_zh_tw": "十首達成感言與安可準備",
+      "summary_zh_tw": "慶祝順利唱完準備好的十首歌，決定加碼安可〈愛言葉Ⅲ〉並重啟故障的伴奏軟體。",
+      "clips": []
+    },
+    {
+      "chapter_index": 12,
+      "start_seconds": 4046,
+      "end_seconds": 4152,
+      "title_zh_tw": "結尾道謝與音效揭秘",
+      "summary_zh_tw": "向觀眾道謝告別，並透露整場直播開啟了現場演唱會般的歌聲空間音效。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b015",
+  "source_generated_at": "2026-12-14T08:52:00Z"
+}

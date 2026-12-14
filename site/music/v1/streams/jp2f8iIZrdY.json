@@ -1,0 +1,364 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "jp2f8iIZrdY",
+  "channel_id": "UCt9H_RpQzhxzlyBxFqrdHqA",
+  "channel_name": "Fuwawa Abyssgard / Mococo Abyssgard",
+  "group": "EN",
+  "member_status": "active",
+  "title": "【FUWAMOCO ROCK N' RAWR PARTY】soft fluffy fuzzy lullabies only 💤 #FWMCbeats",
+  "published_at": "2024-03-24T04:15:36Z",
+  "duration_seconds": 11522,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "Fuwawa Abyssgard",
+    "Mococo Abyssgard"
+  ],
+  "stream_summary_zh_tw": "本場為 FUWAMOCO 因應暫時無法大聲喧嘩的處境，改以極輕柔清唱搖籃曲形式舉辦的特別歌回「Rock N' Rawr Party」，兩人壓低嗓音合唱十三首（含安可一次）動畫與原創曲目，包含〈ムーンライト伝説〉、〈secret base ～君がくれたもの～〉、〈旅の途中〉、〈Shiny Smily Story〉、〈マジンガーZ〉、〈gravity〉以及收尾與安可的個人原創曲〈Lifetime Showtime〉；曲間穿插香蕉抱枕搶奪戰、寶特瓶突發巨響驚嚇等生活趣事，後半段則以輕聲朗讀 Superchat 並向觀眾道晚安。",
+  "track_count": 13,
+  "playable_track_count": 13,
+  "talk_chapter_count": 14,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_c9a04e32da",
+      "start_seconds": 759,
+      "end_seconds": 978,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ムーンライト伝説(Moonlight Densetsu) / DALI",
+      "title_canonical": "ムーンライト伝説",
+      "original_artist": "DALI",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": "アカペラ / 輕聲清唱",
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_61943005f8",
+      "start_seconds": 1319,
+      "end_seconds": 1663,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Secret base~君がくれたもの~(Secret base ~Kimi ga kureta mono~) / ZONE",
+      "title_canonical": "secret base ～君がくれたもの～",
+      "original_artist": "ZONE",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": "アカペラ / 輕聲清唱",
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_457d5ebd00",
+      "start_seconds": 1995,
+      "end_seconds": 2216,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "はじめてのチュウ(Hajimete no Chuu) / あんしんパパ(Anshin Papa)",
+      "title_canonical": "はじめてのチュウ",
+      "original_artist": "あんしんパパ",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": "アカペラ / 輕聲清唱",
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_c27c4ffa4b",
+      "start_seconds": 2377,
+      "end_seconds": 2685,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "旅の途中(Tabi no tochuu) / 清浦夏実(Kiyoura Natsumi)",
+      "title_canonical": "旅の途中",
+      "original_artist": "清浦夏実",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": "アカペラ / 輕聲清唱",
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_06cdb8f151",
+      "start_seconds": 2872,
+      "end_seconds": 3160,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "かがやきサイリューム (Kagayaki Cyalume) / Under17(桃井はるこ / Momoi Haruko)",
+      "title_canonical": "かがやきサイリューム",
+      "original_artist": "UNDER17",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": "アカペラ / 輕聲清唱",
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_f8df3a45a1",
+      "start_seconds": 3374,
+      "end_seconds": 3764,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Shiny Smily Story / hololive IDOL PROJECT",
+      "title_canonical": "Shiny Smily Story",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": "アカペラ / 輕聲清唱",
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_9fb4152bb1",
+      "start_seconds": 3910,
+      "end_seconds": 4052,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "マジンガーZ (Mazinger Z) / 水木一郎 (Mizuki Ichiro)",
+      "title_canonical": "マジンガーZ",
+      "original_artist": "水木一郎",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": "アカペラ / 輕聲清唱",
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_17ef95bea3",
+      "start_seconds": 4349,
+      "end_seconds": 4613,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Let me love you / 桃井はるこ(Momoi Haruko)",
+      "title_canonical": "Let me love you",
+      "original_artist": "桃井はるこ",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": "アカペラ / 輕聲清唱",
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_86b3e06fa9",
+      "start_seconds": 4846,
+      "end_seconds": 5052,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "A Wish For The Stars / いとうかなこ(Ito Kanako)",
+      "title_canonical": "A Wish For The Stars",
+      "original_artist": "いとうかなこ",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": "アカペラ / 輕聲清唱",
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_1e0392c13a",
+      "start_seconds": 5259,
+      "end_seconds": 5400,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "gravity / 坂本真綾(Sakamoto Maaya)",
+      "title_canonical": "gravity",
+      "original_artist": "坂本真綾",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": "アカペラ / 輕聲清唱",
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_1c0cfdcb77",
+      "start_seconds": 5473,
+      "end_seconds": 5738,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ガラスのくつ(Garasu no Kutsu) / いとうかなこ(Ito Kanako)",
+      "title_canonical": "ガラスのくつ",
+      "original_artist": "いとうかなこ",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": "アカペラ / 輕聲清唱",
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_c4909f7705",
+      "start_seconds": 5943,
+      "end_seconds": 6098,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Lifetime Showtime / FUWAMOCO",
+      "title_canonical": "Lifetime Showtime",
+      "original_artist": "FUWAMOCO",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": "アカペラ / 輕聲清唱",
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_c4909f7705",
+      "start_seconds": 6375,
+      "end_seconds": 6525,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "(Encore)Lifetime Showtime / FUWAMOCO",
+      "title_canonical": "Lifetime Showtime",
+      "original_artist": "FUWAMOCO",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": "アンコール / アカペラ / 輕聲清唱",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 758,
+      "title_zh_tw": "開場問候與「輕聲安靜歌回」規則說明",
+      "summary_zh_tw": "兩人以極輕柔的聲音登場，解釋因為目前待在「紙箱」裡不能大聲喧嘩與嚎叫，但隔了一個多月沒唱歌實在太想唱，決定偷偷「按摩規則」，用輕柔清唱搖籃曲的方式陪伴大家。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 979,
+      "end_seconds": 1318,
+      "title_zh_tw": "爵士手勢鼓掌與鄰居香腸香氣閒聊",
+      "summary_zh_tw": "唱完第一首後笑談怎麼安靜鼓掌而不吵到人，接著聞到鄰居煮香腸的香味，兩人聊起還沒吃正餐只好先「吃枕頭」止餓，隨即準備下一首歌。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1664,
+      "end_seconds": 1994,
+      "title_zh_tw": "香蕉抱枕搶奪戰與 Nerissa 來訪趣事",
+      "summary_zh_tw": "吐槽剛剛好像唱得稍微大聲了一點，接著聊到香蕉抱枕讓紙箱變得更舒服，兩人還為了抱枕與斜躺睡姿拌嘴，並笑談先前若讓 Nerissa 來擠單人床乾脆把她當羽毛枕頭。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 2217,
+      "end_seconds": 2376,
+      "title_zh_tw": "〈はじめてのチュウ〉唱後感與口哨討論",
+      "summary_zh_tw": "互相討論吹口哨的方式與如何輕聲吹奏，隨後準備演唱下一首溫柔歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 2686,
+      "end_seconds": 2871,
+      "title_zh_tw": "媽媽最愛的歌與雨雪天放鬆話題",
+      "summary_zh_tw": "提到媽媽也很喜歡〈旅の途中〉，並聊到下雨、下雪或暴風雨停電時待在室內放鬆的氛圍，接著準備演唱下一首。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 3161,
+      "end_seconds": 3373,
+      "title_zh_tw": "情緒投入差點破功與音量控制插曲",
+      "summary_zh_tw": "坦言唱到激動處不小心越唱越大聲，趕緊互相提醒要繼續保持安靜溫柔，接著準備獻唱〈Shiny Smily Story〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 3765,
+      "end_seconds": 3909,
+      "title_zh_tw": "舒眠氣氛與美夢話題",
+      "summary_zh_tw": "聊到睡個好覺與在夢中保護大家笑容的可愛想法，隨即送上節奏反差萌的輕聲版〈マジンガーZ〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 4053,
+      "end_seconds": 4348,
+      "title_zh_tw": "「LIL」內心偷笑與鬆軟毛巾大辯論",
+      "summary_zh_tw": "為了不笑出聲而發明「Laugh Inwardly (LIL)」，接著展開偏好蓬鬆柔軟毛巾還是硬脆乾毛巾的無厘頭辯論。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 4614,
+      "end_seconds": 4845,
+      "title_zh_tw": "夜空與流星許願閒聊",
+      "summary_zh_tw": "慶幸依然安靜沒惹麻煩，並聊起有沒有看過流星、對著星星許願的話題，隨即演唱〈A Wish For The Stars〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 10,
+      "start_seconds": 5053,
+      "end_seconds": 5258,
+      "title_zh_tw": "小睡片刻與「小狗日」特別選曲",
+      "summary_zh_tw": "鼓勵疲憊的觀眾可以安心打個盹，並提到當天是「小狗日」(Puppy Day)，特別挑選媽媽也很喜歡的動畫片尾曲〈gravity〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 11,
+      "start_seconds": 5401,
+      "end_seconds": 5472,
+      "title_zh_tw": "慶祝小狗日與銜接下一曲",
+      "summary_zh_tw": "笑稱身為毛茸茸小狗當然要慶祝小狗日，看見大家越來越想睡後順勢進入下一首舒眠曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 12,
+      "start_seconds": 5739,
+      "end_seconds": 5942,
+      "title_zh_tw": "寶特瓶突發巨響驚嚇事件",
+      "summary_zh_tw": "大寶特瓶突然發出「啵」的一聲巨響嚇壞兩人，笑稱差點像受驚的山羊一樣僵住，隨後預告演唱當天最後一首曲目〈Lifetime Showtime〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 13,
+      "start_seconds": 6099,
+      "end_seconds": 6374,
+      "title_zh_tw": "安可呼聲與重溫原創曲",
+      "summary_zh_tw": "感謝大家喜歡這麼輕柔特別的歌回，聽到觀眾喊安可後雖然無法全部重唱，仍決定再次輕聲獻唱〈Lifetime Showtime〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 14,
+      "start_seconds": 6526,
+      "end_seconds": 11521,
+      "title_zh_tw": "安可感言與輕聲 Superchat 感謝",
+      "summary_zh_tw": "再次感謝觀眾在特別時期的陪伴並期盼早日搬進新狗屋，接著全程以輕柔嗓音朗讀 Superchat，聊到理想住處條件、與雙子並肩的感想、為考生加油與為壽星輕唱生日快樂歌，最後道晚安結束這場舒眠歌回。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b003",
+  "source_generated_at": "2026-12-14T05:01:00Z"
+}

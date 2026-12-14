@@ -1,0 +1,249 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "RDHf9Tmdvpk",
+  "channel_id": "UC5CwaMl1eIgY8h02uZw7u8A",
+  "channel_name": "Hoshimachi Suisei",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【3D LIVE】Selfish of a Rough Stone【#星街すいせい４周年LIVE 】",
+  "published_at": "2022-03-31T13:07:05Z",
+  "duration_seconds": 3712,
+  "category": "3d_live",
+  "type_bucket": "3d_live",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Hoshimachi Suisei",
+    "Mori Calliope"
+  ],
+  "stream_summary_zh_tw": "星街彗星（星街すいせい）的四週年紀念 3D LIVE「Selfish of a Rough Stone」，邀請森美聲（Mori Calliope）擔任特別嘉賓合唱〈Ready Steady〉並首度披露新曲〈Wicked〉，現場同時揭曉全新 3D 服裝與外套造型，最後以〈駆けろ〉、〈天球、彗星は夜を跨いで〉與〈TEMPLATE〉等原創代表作與告知收尾。",
+  "track_count": 12,
+  "playable_track_count": 12,
+  "talk_chapter_count": 3,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_50ca80f926",
+      "start_seconds": 215,
+      "end_seconds": 423,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "in this unstable world",
+      "title_canonical": "in this unstable world",
+      "original_artist": "石川綾子 / 畑亜貴・神谷礼",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_53587d945e",
+      "start_seconds": 507,
+      "end_seconds": 664,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "U",
+      "title_canonical": "U",
+      "original_artist": "millennium parade × Belle",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_f73ec5947c",
+      "start_seconds": 681,
+      "end_seconds": 900,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "鏡面の波",
+      "title_canonical": "鏡面の波",
+      "original_artist": "YURiKA",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_e9d8b1398f",
+      "start_seconds": 940,
+      "end_seconds": 1170,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "覚醒",
+      "title_canonical": "覚醒",
+      "original_artist": "Superfly",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_fd6fd539f8",
+      "start_seconds": 1257,
+      "end_seconds": 1435,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Ready Steady",
+      "title_canonical": "Ready Steady",
+      "original_artist": "Giga feat. 初音ミク・鏡音リン・鏡音レン",
+      "singers": [
+        "Hoshimachi Suisei",
+        "Mori Calliope"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_c0b56bed22",
+      "start_seconds": 1626,
+      "end_seconds": 1780,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Wicked feat. Mori Calliope",
+      "title_canonical": "Wicked feat. Mori Calliope",
+      "original_artist": "星街すいせい",
+      "singers": [
+        "Hoshimachi Suisei",
+        "Mori Calliope"
+      ],
+      "version_note": "新曲初披露",
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_c816ca5491",
+      "start_seconds": 1840,
+      "end_seconds": 2155,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "季節は次々死んでいく",
+      "title_canonical": "季節は次々死んでいく",
+      "original_artist": "amazarashi",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_80b289b3da",
+      "start_seconds": 2172,
+      "end_seconds": 2355,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "今夜はから騒ぎ",
+      "title_canonical": "今夜はから騒ぎ",
+      "original_artist": "東京事変",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_fd301a404c",
+      "start_seconds": 2408,
+      "end_seconds": 2563,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "エゴロック",
+      "title_canonical": "エゴロック",
+      "original_artist": "すりぃ",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_d4c40c71cd",
+      "start_seconds": 2816,
+      "end_seconds": 3015,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "駆けろ",
+      "title_canonical": "駆けろ",
+      "original_artist": "星街すいせい",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_0533712e27",
+      "start_seconds": 3060,
+      "end_seconds": 3270,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "天球、彗星は夜を跨いで",
+      "title_canonical": "天球、彗星は夜を跨いで",
+      "original_artist": "星街すいせい",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_198d9f2675",
+      "start_seconds": 3313,
+      "end_seconds": 3500,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "TEMPLATE",
+      "title_canonical": "TEMPLATE",
+      "original_artist": "星街すいせい",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 1435,
+      "end_seconds": 1626,
+      "title_zh_tw": "與森美聲的嘉賓 MC 環節",
+      "summary_zh_tw": "與特別嘉賓森美聲互動聊天，並介紹即將首度公開的合作新曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 2563,
+      "end_seconds": 2816,
+      "title_zh_tw": "全新 3D 服裝與外套公開",
+      "summary_zh_tw": "在舞台上展示四週年新 3D 造型與外套細節。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 3500,
+      "end_seconds": 3712,
+      "title_zh_tw": "重大告知與 Midnight Grand Orchestra 預告",
+      "summary_zh_tw": "公布 EP 與〈TEMPLATE〉發行資訊、四週年紀念周邊，以及 Midnight Grand Orchestra 相關預告。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b051",
+  "source_generated_at": "2026-12-14T09:35:00Z"
+}

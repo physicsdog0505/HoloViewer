@@ -1,0 +1,159 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "VXWQN2wVrXA",
+  "channel_id": "UCFTLzh12_nrtzqBPsTCqenA",
+  "channel_name": "Aki Rosenthal",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【3D歌枠】25万人記念配信！Acoustic Session Live 1st 【ホロライブ/アキロゼ】",
+  "published_at": "2020-08-31T16:37:34Z",
+  "duration_seconds": 4395,
+  "category": "3d_live",
+  "type_bucket": "3d_live",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Aki Rosenthal",
+    "ASHINO"
+  ],
+  "stream_summary_zh_tw": "亞綺・羅森塔爾於 2020 年 8 月 31 日舉辦的 25 萬訂閱紀念不插電 3D 演唱會，邀請吉他手 ASHINO 進行現場伴奏。全場演唱《Part of Your World》、《月のワルツ》、《Fly Me to the Moon》、《フリージア》、《香水》與原創曲《輪廻るセカイと罪ノ果実》，安可時再度挑戰《Part of Your World》英語與日語版本，氣氛溫馨動人。",
+  "track_count": 7,
+  "playable_track_count": 7,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_54984aa7ed",
+      "start_seconds": 529,
+      "end_seconds": 673,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Part of Your World",
+      "title_canonical": "Part of Your World",
+      "original_artist": "Jodi Benson",
+      "singers": [
+        "Aki Rosenthal"
+      ],
+      "version_note": "英語ver.（歌詞表示順の都合で途中中断）",
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_37aaa935f1",
+      "start_seconds": 937,
+      "end_seconds": 1195,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "月のワルツ",
+      "title_canonical": "月のワルツ",
+      "original_artist": "諫山実生",
+      "singers": [
+        "Aki Rosenthal"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_af02abb0fb",
+      "start_seconds": 1427,
+      "end_seconds": 1609,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Fly Me to the Moon",
+      "title_canonical": "Fly Me to the Moon",
+      "original_artist": "Bart Howard",
+      "singers": [
+        "Aki Rosenthal"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_45389628d3",
+      "start_seconds": 2129,
+      "end_seconds": 2390,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "フリージア",
+      "title_canonical": "フリージア",
+      "original_artist": "Uru",
+      "singers": [
+        "Aki Rosenthal"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_a4876d4897",
+      "start_seconds": 2766,
+      "end_seconds": 2993,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "香水",
+      "title_canonical": "香水",
+      "original_artist": "瑛人",
+      "singers": [
+        "Aki Rosenthal"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_66829c1973",
+      "start_seconds": 3290,
+      "end_seconds": 3497,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "輪廻るセカイと罪ノ果実",
+      "title_canonical": "輪廻るセカイと罪ノ果実",
+      "original_artist": "アキ・ローゼンタール",
+      "singers": [
+        "Aki Rosenthal"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_54984aa7ed",
+      "start_seconds": 3745,
+      "end_seconds": 4224,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Part of Your World",
+      "title_canonical": "Part of Your World",
+      "original_artist": "Jodi Benson",
+      "singers": [
+        "Aki Rosenthal"
+      ],
+      "version_note": "アンコール（英語ver.再挑戦後、日本語ver.歌唱）",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 529,
+      "title_zh_tw": "開場問候與不插電 3D 演唱會介紹",
+      "summary_zh_tw": "感謝達成 25 萬訂閱並介紹負責不插電吉他伴奏的 ASHINO。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 3497,
+      "end_seconds": 3745,
+      "title_zh_tw": "本篇感言與安可互動",
+      "summary_zh_tw": "演唱原創曲後發表本篇感言，並回應觀眾安可請求準備再次演唱。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b106",
+  "source_generated_at": "2026-12-14T11:00:00Z"
+}

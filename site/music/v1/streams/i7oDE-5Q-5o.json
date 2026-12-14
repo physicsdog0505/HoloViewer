@@ -1,0 +1,238 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "i7oDE-5Q-5o",
+  "channel_id": "UC5CwaMl1eIgY8h02uZw7u8A",
+  "channel_name": "Hoshimachi Suisei",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】急に歌いたくなるんよ / SINGING STREAM【ホロライブ / 星街すいせい】",
+  "published_at": "2021-08-29T15:20:45Z",
+  "duration_seconds": 3971,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Hoshimachi Suisei"
+  ],
+  "stream_summary_zh_tw": "睽違一個月的突擊歌回，中段因伴奏網頁卡頓而改為純清唱《RE:I AM》並切換瀏覽器續唱，收錄 Ado、Eve、ヨルシカ、YOASOBI 與個人歌曲《バイバイレイニー》。",
+  "track_count": 12,
+  "playable_track_count": 12,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_d2afba61d5",
+      "start_seconds": 92,
+      "end_seconds": 256,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "メイジ・オブ・ヴァイオレット",
+      "title_canonical": "メイジ・オブ・ヴァイオレット",
+      "original_artist": "紫咲シオン",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_be35b72e44",
+      "start_seconds": 428,
+      "end_seconds": 713,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Beautiful World",
+      "title_canonical": "Beautiful World",
+      "original_artist": "宇多田ヒカル",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_a454da241e",
+      "start_seconds": 800,
+      "end_seconds": 1064,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "RE:I AM",
+      "title_canonical": "RE:I AM",
+      "original_artist": "Aimer",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": "伴奏卡頓中斷",
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_a454da241e",
+      "start_seconds": 1080,
+      "end_seconds": 1261,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "RE:I AM",
+      "title_canonical": "RE:I AM",
+      "original_artist": "Aimer",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": "純清唱版",
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_3355df1049",
+      "start_seconds": 1279,
+      "end_seconds": 1610,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "感電",
+      "title_canonical": "感電",
+      "original_artist": "米津玄師",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_9ed4c2ec11",
+      "start_seconds": 1704,
+      "end_seconds": 1905,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "廻廻奇譚",
+      "title_canonical": "廻廻奇譚",
+      "original_artist": "Eve",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_6bc2188e23",
+      "start_seconds": 1951,
+      "end_seconds": 2173,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "レディメイド",
+      "title_canonical": "レディメイド",
+      "original_artist": "Ado",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_79e7f1c82f",
+      "start_seconds": 2214,
+      "end_seconds": 2431,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "踊",
+      "title_canonical": "踊",
+      "original_artist": "Ado",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_7947ed93e2",
+      "start_seconds": 2481,
+      "end_seconds": 2684,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "怪物",
+      "title_canonical": "怪物",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_d33cd4a556",
+      "start_seconds": 2757,
+      "end_seconds": 2983,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ヒッチコック",
+      "title_canonical": "ヒッチコック",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_6f52deb7f7",
+      "start_seconds": 3028,
+      "end_seconds": 3240,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "言って。",
+      "title_canonical": "言って。",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_9ec8e45f5a",
+      "start_seconds": 3392,
+      "end_seconds": 3578,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "バイバイレイニー",
+      "title_canonical": "バイバイレイニー",
+      "original_artist": "星街すいせい",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 92,
+      "title_zh_tw": "突擊開台問候",
+      "summary_zh_tw": "久違一個月開歌回，簡單問候後隨即進入演唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 3578,
+      "end_seconds": 3970,
+      "title_zh_tw": "收尾感言與活動宣傳",
+      "summary_zh_tw": "演唱個人新曲後與觀眾道別並宣傳近期活動。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b071",
+  "source_generated_at": "2026-12-14T09:19:35Z"
+}

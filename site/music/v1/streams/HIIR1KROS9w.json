@@ -1,0 +1,222 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "HIIR1KROS9w",
+  "channel_id": "UCWQtYtq9EOB4-I5P-3fh8lA",
+  "channel_name": "Otonose Kanade",
+  "group": "DEV_IS",
+  "member_status": "active",
+  "title": "【歌枠 / Singing】ボカロ縛りの歌枠【音乃瀬奏】",
+  "published_at": "2023-10-04T12:06:44Z",
+  "duration_seconds": 3651,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Otonose Kanade"
+  ],
+  "stream_summary_zh_tw": "音乃瀬奏（ReGLOSS）的Vocaloid主題限定歌回，從〈またねがあれば〉開場，接連演唱ジミーサムP、ポリスピカデリー、40mP、かいりきベア、n-buna、DECO*27與niki等人氣Vocaloid名曲，期間確認經紀人對混音平衡的回饋，並感謝首支翻唱〈名前のない怪物〉突破百萬再生，同時立下兩年內破千萬的目標。",
+  "track_count": 9,
+  "playable_track_count": 9,
+  "talk_chapter_count": 6,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_b2ed94f695",
+      "start_seconds": 350,
+      "end_seconds": 705,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "またねがあれば",
+      "title_canonical": "またねがあれば",
+      "original_artist": "當山みれい",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_e4407430e2",
+      "start_seconds": 788,
+      "end_seconds": 1045,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "No Logic",
+      "title_canonical": "No Logic",
+      "original_artist": "ジミーサムP feat. 巡音ルカ",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_59ad0aa33f",
+      "start_seconds": 1210,
+      "end_seconds": 1395,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ルーマー",
+      "title_canonical": "ルーマー",
+      "original_artist": "ポリスピカデリー",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_46645a5161",
+      "start_seconds": 1515,
+      "end_seconds": 1725,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "恋愛裁判",
+      "title_canonical": "恋愛裁判",
+      "original_artist": "40mP",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_2315e34563",
+      "start_seconds": 1794,
+      "end_seconds": 1995,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ベノム",
+      "title_canonical": "ベノム",
+      "original_artist": "かいりきベア",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_ac21b1032c",
+      "start_seconds": 2108,
+      "end_seconds": 2405,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "夜明けと蛍",
+      "title_canonical": "夜明けと蛍",
+      "original_artist": "n-buna",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_6eb89a7fc8",
+      "start_seconds": 2460,
+      "end_seconds": 2688,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "メリュー",
+      "title_canonical": "メリュー",
+      "original_artist": "n-buna",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_611b8e0241",
+      "start_seconds": 2853,
+      "end_seconds": 3062,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ゴーストルール",
+      "title_canonical": "ゴーストルール",
+      "original_artist": "DECO*27",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_737e930feb",
+      "start_seconds": 3174,
+      "end_seconds": 3405,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ERROR",
+      "title_canonical": "ERROR",
+      "original_artist": "niki",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 245,
+      "end_seconds": 345,
+      "title_zh_tw": "慌張開場與設定調整",
+      "summary_zh_tw": "發現忘了關殘響與發推告知開播，手忙腳亂準備歌詞與飲水後開始第一首歌。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1045,
+      "end_seconds": 1205,
+      "title_zh_tw": "BGM〈アホの子〉閒聊與音量確認",
+      "summary_zh_tw": "回應聊天室關於BGM名稱的話題，並查看Discord確認經紀人是否有音量建議。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1995,
+      "end_seconds": 2105,
+      "title_zh_tw": "懷舊曲定義討論",
+      "summary_zh_tw": "唱完〈ベノム〉後與觀眾討論這首歌是否算懷舊Vocaloid曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 2405,
+      "end_seconds": 2460,
+      "title_zh_tw": "談論n-buna作品",
+      "summary_zh_tw": "表達對n-buna（ヨルシカ）歌曲的喜愛，特別提到每年春天都會聽的作品。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 2688,
+      "end_seconds": 2850,
+      "title_zh_tw": "聊到唱見Reol的翻唱",
+      "summary_zh_tw": "分享過去常聽れをる(Reol)版本的〈メリュー〉，可能會不小心帶入對方的即興唱腔。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 3405,
+      "end_seconds": 3651,
+      "title_zh_tw": "〈名前のない怪物〉百萬賀喜與結語",
+      "summary_zh_tw": "唱完高音壓軸曲後直呼喉嚨快炸裂，感謝首支翻唱破百萬再生並立下兩年千萬目標，最後提醒訂閱與每週三歌回。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b011",
+  "source_generated_at": "2026-12-14T08:00:00Z"
+}

@@ -1,0 +1,301 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "PsJDl32iCdk",
+  "channel_id": "UC9p_lqQ0FEDz327Vgf5JwqA",
+  "channel_name": "Koseki Bijou",
+  "group": "EN",
+  "member_status": "active",
+  "title": "【BIBOO'S BIRTHDAY 2024】Sleepover Party START!! ??? Karaoke with GUESTS 【PART 1】#tanjouBIBOO",
+  "published_at": "2024-04-15T01:21:21Z",
+  "duration_seconds": 7988,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Koseki Bijou",
+    "Ninomae Ina'nis",
+    "Vestia Zeta",
+    "Ouro Kronii",
+    "Moona Hoshinova",
+    "Takanashi Kiara",
+    "Pavolia Reine",
+    "Hakos Baelz",
+    "Kaela Kovalskia",
+    "Mori Calliope",
+    "Kobo Kanaeru",
+    "Ceres Fauna",
+    "IRyS",
+    "Anya Melfissa",
+    "Nanashi Mumei",
+    "Gawr Gura"
+  ],
+  "stream_summary_zh_tw": "古石ビジュー的 2024 年生日睡衣派對來賓合唱歌回直播，邀請多位 hololive EN 與 ID 前輩同台，依序合唱了《VIOLET》、《You're Mine》、《Daydream》、《DO U》、《Illusion Night》、《Play Dice!》、《BACKSEAT》、《CapSule》、《HELP!!》、《mumei》與《FULL COLOR》等共 15 首原創曲，中段穿插生日周邊介紹與雜談。",
+  "track_count": 15,
+  "playable_track_count": 0,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_e6d13da20b",
+      "start_seconds": 808,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "VIOLET",
+      "title_canonical": "VIOLET",
+      "original_artist": "Ninomae Ina'nis",
+      "singers": [
+        "Koseki Bijou"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_07a98d1863",
+      "start_seconds": 1125,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "You're Mine",
+      "title_canonical": "You're Mine",
+      "original_artist": "Vestia Zeta",
+      "singers": [
+        "Koseki Bijou"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_29dbbd482e",
+      "start_seconds": 1500,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "Daydream",
+      "title_canonical": "Daydream",
+      "original_artist": "Ouro Kronii",
+      "singers": [
+        "Koseki Bijou"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_89bcf760e4",
+      "start_seconds": 1921,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "Who's Toxic? It's You!",
+      "title_canonical": "Who's Toxic? It's You!",
+      "original_artist": "Moona Hoshinova",
+      "singers": [
+        "Koseki Bijou"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_92343d7c0d",
+      "start_seconds": 2292,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "DO U",
+      "title_canonical": "DO U",
+      "original_artist": "Takanashi Kiara",
+      "singers": [
+        "Koseki Bijou"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_a1ea14ad7b",
+      "start_seconds": 2636,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "Illusion Night",
+      "title_canonical": "Illusion Night",
+      "original_artist": "Pavolia Reine",
+      "singers": [
+        "Koseki Bijou"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_2bfd93d751",
+      "start_seconds": 4074,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "Play Dice!",
+      "title_canonical": "Play Dice!",
+      "original_artist": "Hakos Baelz",
+      "singers": [
+        "Koseki Bijou"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_a47d1b70c6",
+      "start_seconds": 4700,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "BACKSEAT",
+      "title_canonical": "BACKSEAT",
+      "original_artist": "Kaela Kovalskia",
+      "singers": [
+        "Koseki Bijou"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_7d4fdeda1f",
+      "start_seconds": 5273,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "CapSule",
+      "title_canonical": "CapSule",
+      "original_artist": "Mori Calliope & 星街すいせい",
+      "singers": [
+        "Koseki Bijou"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_877874cfd2",
+      "start_seconds": 5703,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "HELP!!",
+      "title_canonical": "HELP!!",
+      "original_artist": "Kobo Kanaeru",
+      "singers": [
+        "Koseki Bijou"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_bee3207c64",
+      "start_seconds": 6062,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "Let Me Stay Here",
+      "title_canonical": "Let Me Stay Here",
+      "original_artist": "Ceres Fauna",
+      "singers": [
+        "Koseki Bijou"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_f5d2aeb2cf",
+      "start_seconds": 6438,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "Caesura of Despair",
+      "title_canonical": "Caesura of Despair",
+      "original_artist": "IRyS",
+      "singers": [
+        "Koseki Bijou"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_d66a25a8c6",
+      "start_seconds": 6877,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "Everlasting Night",
+      "title_canonical": "Everlasting Night",
+      "original_artist": "Anya Melfissa",
+      "singers": [
+        "Koseki Bijou"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_8fee0a9f92",
+      "start_seconds": 7250,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "mumei",
+      "title_canonical": "mumei",
+      "original_artist": "Nanashi Mumei",
+      "singers": [
+        "Koseki Bijou"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_c2af13bd0f",
+      "start_seconds": 7602,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "FULL COLOR",
+      "title_canonical": "FULL COLOR",
+      "original_artist": "Gawr Gura",
+      "singers": [
+        "Koseki Bijou"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 808,
+      "title_zh_tw": "",
+      "summary_zh_tw": "開場問候與生日派對企劃說明",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 2950,
+      "end_seconds": 3920,
+      "title_zh_tw": "",
+      "summary_zh_tw": "中場休息與生日紀念周邊商品介紹",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w3-b019",
+  "source_generated_at": "2026-12-14T07:00:00Z"
+}

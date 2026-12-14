@@ -1,0 +1,230 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "ofxv4Xn2UY8",
+  "channel_id": "UC1opHUrw8rvnsadT-iGp7Cg",
+  "channel_name": "Minato Aqua",
+  "group": "JP",
+  "member_status": "graduated",
+  "title": "【歌枠】はっぴーばれんたいんっ！恋愛ソング縛り！Love song KARAOKE♡【湊あくあ/ホロライブ】",
+  "published_at": "2021-02-14T15:28:06Z",
+  "duration_seconds": 4593,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "湊あくあ"
+  ],
+  "stream_summary_zh_tw": "湊阿庫婭於情人節舉辦的戀愛歌曲縛り歌回。開場預告直播尾聲將有重要告知，接著演唱《さくらんぼ》、《バレンタイン・キッス》、《恋》、《風になる》與原創曲《あくあ色ぱれっと》等 10 首歌曲；中場也聊到 hololive IDOL PROJECT 首次演唱會「Bloom,」、Hologra 登場以及對粉絲推特鼓勵的感謝。",
+  "track_count": 10,
+  "playable_track_count": 10,
+  "talk_chapter_count": 5,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_46ed5a8beb",
+      "start_seconds": 174,
+      "end_seconds": 395,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "さくらんぼ",
+      "title_canonical": "さくらんぼ",
+      "original_artist": "大塚愛",
+      "singers": [
+        "湊あくあ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_06f468dace",
+      "start_seconds": 558,
+      "end_seconds": 797,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "バレンタイン・キッス",
+      "title_canonical": "バレンタイン・キッス",
+      "original_artist": "国生さゆり with おニャン子クラブ",
+      "singers": [
+        "湊あくあ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_e5ed4d77ae",
+      "start_seconds": 810,
+      "end_seconds": 1042,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ウラオモテ・フォーチュン",
+      "title_canonical": "ウラオモテ・フォーチュン",
+      "original_artist": "佐倉千代(CV:小澤亜李)",
+      "singers": [
+        "湊あくあ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_fb5f9d8e64",
+      "start_seconds": 1480,
+      "end_seconds": 1764,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ラムのラブソング",
+      "title_canonical": "ラムのラブソング",
+      "original_artist": "松谷祐子",
+      "singers": [
+        "湊あくあ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_42b7e0a3a6",
+      "start_seconds": 1767,
+      "end_seconds": 2040,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "恋",
+      "title_canonical": "恋",
+      "original_artist": "星野源",
+      "singers": [
+        "湊あくあ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_6606c32e12",
+      "start_seconds": 2511,
+      "end_seconds": 2769,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ぼなぺてぃーと♡S",
+      "title_canonical": "ぼなぺてぃーと♡S",
+      "original_artist": "ブレンド・A",
+      "singers": [
+        "湊あくあ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_c20b76eae8",
+      "start_seconds": 2775,
+      "end_seconds": 3066,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "風になる",
+      "title_canonical": "風になる",
+      "original_artist": "つじあやの",
+      "singers": [
+        "湊あくあ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_b44eed1474",
+      "start_seconds": 3455,
+      "end_seconds": 3685,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "アイマイモコ",
+      "title_canonical": "アイマイモコ",
+      "original_artist": "水瀬いのり",
+      "singers": [
+        "湊あくあ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_dca8b1c0b2",
+      "start_seconds": 3703,
+      "end_seconds": 3976,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "君色シグナル",
+      "title_canonical": "君色シグナル",
+      "original_artist": "春奈るな",
+      "singers": [
+        "湊あくあ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_084185edc5",
+      "start_seconds": 4258,
+      "end_seconds": 4530,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "あくあ色ぱれっと",
+      "title_canonical": "あくあ色ぱれっと",
+      "original_artist": "湊あくあ",
+      "singers": [
+        "湊あくあ"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 173,
+      "title_zh_tw": "開場與情人節歌回說明",
+      "summary_zh_tw": "向觀眾問候並介紹本次為戀愛歌曲主題歌回，預告尾聲有消息公布。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1043,
+      "end_seconds": 1479,
+      "title_zh_tw": "Bloom, 演唱會話題",
+      "summary_zh_tw": "聊到即將登場的 hololive IDOL PROJECT 1st Live「Bloom,」與團名逗號趣事。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 2041,
+      "end_seconds": 2510,
+      "title_zh_tw": "Hologra 與 D4DJ 合作雜談",
+      "summary_zh_tw": "分享 Hologra 登場以及《あくあ色ぱれっと》加入 D4DJ 遊戲的話題。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 3067,
+      "end_seconds": 3454,
+      "title_zh_tw": "會員限定情人節音聲告知",
+      "summary_zh_tw": "介紹即將公開的會員限定情人節語音影片內容。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 3977,
+      "end_seconds": 4257,
+      "title_zh_tw": "感性致謝與心境分享",
+      "summary_zh_tw": "感謝粉絲在自己低潮時透過推特留言鼓勵，氣氛溫馨感人。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b089",
+  "source_generated_at": "2026-12-14T10:55:00Z"
+}

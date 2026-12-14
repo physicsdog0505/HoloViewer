@@ -1,0 +1,246 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "hwuiAfQpKNQ",
+  "channel_id": "UC-hM6YJuNYVAmUWxeIr9FeA",
+  "channel_name": "Sakura Miko",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【 目指せ! #みこち100万人 】みんなと見届けたい！歌うぞ～～～！🌸🎉 Let's Go Million singing!!【ホロライブ/さくらみこ】",
+  "published_at": "2021-04-30T14:02:03Z",
+  "duration_seconds": 6375,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "Sakura Miko"
+  ],
+  "stream_summary_zh_tw": "本場為櫻巫女挑戰突破 YouTube 頻道 100 萬訂閱的紀念歌回，全場共演唱 12 首歌曲；直播中段順利達成百萬訂閱里程碑，並朗讀母親、35P 與自己的感性信件，氣氛溫馨感人。",
+  "track_count": 12,
+  "playable_track_count": 12,
+  "talk_chapter_count": 3,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_89655055d1",
+      "start_seconds": 622,
+      "end_seconds": 909,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "創聖のアクエリオン / AKINO",
+      "title_canonical": "創聖のアクエリオン",
+      "original_artist": "AKINO",
+      "singers": [
+        "Sakura Miko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_e695adaeca",
+      "start_seconds": 1012,
+      "end_seconds": 1242,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ころねの最凶天災☆わんだふぉーわーるど / 戌神ころね",
+      "title_canonical": "ころねの最凶天災☆わんだふぉーわーるど",
+      "original_artist": "戌神ころね",
+      "singers": [
+        "Sakura Miko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_f59aff16ae",
+      "start_seconds": 1364,
+      "end_seconds": 1609,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "PONPONPON / きゃりーぱみゅぱみゅ",
+      "title_canonical": "PONPONPON",
+      "original_artist": "きゃりーぱみゅぱみゅ",
+      "singers": [
+        "Sakura Miko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_e2034b0c5b",
+      "start_seconds": 1681,
+      "end_seconds": 1986,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ハイタッチ☆メモリー / 小倉唯",
+      "title_canonical": "ハイタッチ☆メモリー",
+      "original_artist": "小倉唯",
+      "singers": [
+        "Sakura Miko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_fd445bbcae",
+      "start_seconds": 2046,
+      "end_seconds": 2339,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "愛をこめて花束を / Superfly",
+      "title_canonical": "愛をこめて花束を",
+      "original_artist": "Superfly",
+      "singers": [
+        "Sakura Miko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_5889f84d74",
+      "start_seconds": 3462,
+      "end_seconds": 3701,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "サクラカゼ / さくらみこ",
+      "title_canonical": "サクラカゼ",
+      "original_artist": "さくらみこ",
+      "singers": [
+        "Sakura Miko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_baeedb35b1",
+      "start_seconds": 3802,
+      "end_seconds": 4126,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "おかえり / 宮内れんげ（小岩井ことり）、一条蛍（村川梨衣）、越谷夏海（佐倉綾音）、越谷小鞠（阿澄佳奈）",
+      "title_canonical": "おかえり",
+      "original_artist": "宮内れんげ（小岩井ことり）、一条蛍（村川梨衣）、越谷夏海（佐倉綾音）、越谷小鞠（阿澄佳奈）",
+      "singers": [
+        "Sakura Miko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_6d28e4bbae",
+      "start_seconds": 4219,
+      "end_seconds": 4565,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "SKILL / JAM Project",
+      "title_canonical": "SKILL",
+      "original_artist": "JAM Project",
+      "singers": [
+        "Sakura Miko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_8eab0684ee",
+      "start_seconds": 4640,
+      "end_seconds": 4912,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "W:Wonder tale / 田村ゆかり",
+      "title_canonical": "W:Wonder tale",
+      "original_artist": "田村ゆかり",
+      "singers": [
+        "Sakura Miko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_fa117a487d",
+      "start_seconds": 5011,
+      "end_seconds": 5352,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "なんでもないや / RADWIMPS",
+      "title_canonical": "なんでもないや",
+      "original_artist": "RADWIMPS",
+      "singers": [
+        "Sakura Miko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_02f7792a40",
+      "start_seconds": 5510,
+      "end_seconds": 5785,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "あすいろClearSky / hololive IDOL PROJECT",
+      "title_canonical": "あすいろClearSky",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "Sakura Miko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_f8df3a45a1",
+      "start_seconds": 5824,
+      "end_seconds": 6078,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Shiny Smily Story / hololive IDOL PROJECT",
+      "title_canonical": "Shiny Smily Story",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "Sakura Miko"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 621,
+      "title_zh_tw": "開場衝刺百萬訂閱",
+      "summary_zh_tw": "與觀眾一同倒數迎接百萬訂閱並說明今日歌回安排。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 2340,
+      "end_seconds": 3461,
+      "title_zh_tw": "達成 100 萬訂閱慶祝與讀信感言",
+      "summary_zh_tw": "正式突破 100 萬訂閱後激動致謝，並朗讀母親與粉絲信件及展示百萬金盾慶祝圖。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 6079,
+      "end_seconds": 6374,
+      "title_zh_tw": "結尾感謝與未來展望",
+      "summary_zh_tw": "再次感謝 35P 一路相伴並分享達成百萬訂閱後的心境與目標。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b082",
+  "source_generated_at": "2026-12-14T10:30:00Z"
+}

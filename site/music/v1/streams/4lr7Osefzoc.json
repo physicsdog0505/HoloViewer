@@ -1,0 +1,374 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "4lr7Osefzoc",
+  "channel_id": "UC7fk0CB07ly8oSl0aqKkqFg",
+  "channel_name": "Nakiri Ayame",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】新しいマイクで初の歌枠挑戦！！！🎤🎤✨",
+  "published_at": "2021-08-16T17:43:19Z",
+  "duration_seconds": 9217,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Nakiri Ayame"
+  ],
+  "stream_summary_zh_tw": "百鬼綾目使用新麥克風在家中挑戰的首次歌回，共演唱 14 首歌曲，包含ヨルシカ多首作品、《炎》、《秒針を噛む》、《Cry Baby》、《God knows...》、《うまぴょい伝説》與《ebb and flow》等，最後進行 Superchat 感謝與愛貓近況閒聊。",
+  "track_count": 14,
+  "playable_track_count": 14,
+  "talk_chapter_count": 15,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_c20b76eae8",
+      "start_seconds": 665,
+      "end_seconds": 995,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "風になる",
+      "title_canonical": "風になる",
+      "original_artist": "つじあやの",
+      "singers": [
+        "Nakiri Ayame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_ba0359d16e",
+      "start_seconds": 1237,
+      "end_seconds": 1443,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ただ君に晴れ",
+      "title_canonical": "ただ君に晴れ",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Nakiri Ayame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_6f52deb7f7",
+      "start_seconds": 1583,
+      "end_seconds": 1830,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "言って。 (Piano ver.)",
+      "title_canonical": "言って。",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Nakiri Ayame"
+      ],
+      "version_note": "Piano ver.",
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_8a5e43cc63",
+      "start_seconds": 1908,
+      "end_seconds": 2118,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "カタオモイ",
+      "title_canonical": "カタオモイ",
+      "original_artist": "Aimer",
+      "singers": [
+        "Nakiri Ayame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_f978a508a1",
+      "start_seconds": 2350,
+      "end_seconds": 2617,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "炎",
+      "title_canonical": "炎",
+      "original_artist": "LiSA",
+      "singers": [
+        "Nakiri Ayame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_aeabb36ab6",
+      "start_seconds": 3068,
+      "end_seconds": 3313,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "秒針を噛む",
+      "title_canonical": "秒針を噛む",
+      "original_artist": "ずっと真夜中でいいのに。",
+      "singers": [
+        "Nakiri Ayame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_9d5f18c955",
+      "start_seconds": 3544,
+      "end_seconds": 3795,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "あの夢をなぞって",
+      "title_canonical": "あの夢をなぞって",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Nakiri Ayame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_5815ac902d",
+      "start_seconds": 4077,
+      "end_seconds": 4319,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Cry Baby",
+      "title_canonical": "Cry Baby",
+      "original_artist": "Official髭男dism",
+      "singers": [
+        "Nakiri Ayame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_3988f2361b",
+      "start_seconds": 4518,
+      "end_seconds": 4778,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "God knows...",
+      "title_canonical": "God knows...",
+      "original_artist": "涼宮ハルヒ (CV. 平野綾)",
+      "singers": [
+        "Nakiri Ayame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_1b51587152",
+      "start_seconds": 4940,
+      "end_seconds": 5290,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "うたかた花火",
+      "title_canonical": "うたかた花火",
+      "original_artist": "supercell",
+      "singers": [
+        "Nakiri Ayame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_a94c5a9e37",
+      "start_seconds": 5426,
+      "end_seconds": 5700,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "春擬き",
+      "title_canonical": "春擬き",
+      "original_artist": "やなぎなぎ",
+      "singers": [
+        "Nakiri Ayame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_39b595a066",
+      "start_seconds": 5849,
+      "end_seconds": 6160,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "10月無口な君を忘れる",
+      "title_canonical": "10月無口な君を忘れる",
+      "original_artist": "あたらよ",
+      "singers": [
+        "Nakiri Ayame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_374a5525d2",
+      "start_seconds": 6586,
+      "end_seconds": 6828,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "うまぴょい伝説",
+      "title_canonical": "うまぴょい伝説",
+      "original_artist": "ウマ娘 プリティーダービー",
+      "singers": [
+        "Nakiri Ayame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_abc95445ee",
+      "start_seconds": 7189,
+      "end_seconds": 7454,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ebb and flow",
+      "title_canonical": "ebb and flow",
+      "original_artist": "Ray",
+      "singers": [
+        "Nakiri Ayame"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 664,
+      "title_zh_tw": "開場音質測試與近況閒聊",
+      "summary_zh_tw": "測試新麥克風音量與環境設定，聊到近期 HoloGra 分身回反響與首次在家舉辦歌回的心情。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 996,
+      "end_seconds": 1236,
+      "title_zh_tw": "新麥克風音質討論與點歌互動",
+      "summary_zh_tw": "詢問觀眾新麥克風與過去錄音室音質的差異，並挑選下一首輕鬆曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1444,
+      "end_seconds": 1582,
+      "title_zh_tw": "字幕設定與下首準備",
+      "summary_zh_tw": "調整畫面上顯示的曲名標題，準備演唱ヨルシカ鋼琴版歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1831,
+      "end_seconds": 1907,
+      "title_zh_tw": "點歌回應與《カタオモイ》介紹",
+      "summary_zh_tw": "查看聊天室點歌，決定久違地挑戰 Aimer 的《カタオモイ》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 2119,
+      "end_seconds": 2349,
+      "title_zh_tw": "聲線反應與電腦字體話題",
+      "summary_zh_tw": "回應觀眾對歌聲的讚美，聊到鬼滅之刃字體特賣與《炎》的準備。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 2618,
+      "end_seconds": 3067,
+      "title_zh_tw": "冷氣溫度、壽司與襪子日常雜談",
+      "summary_zh_tw": "演唱後喘息降溫，與觀眾聊起喜愛的壽司配料、茶碗蒸與穿毛絨襪子的習慣。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 3314,
+      "end_seconds": 3543,
+      "title_zh_tw": "花朵造型洗手乳趣事",
+      "summary_zh_tw": "分享近期迷上能按壓出花朵形狀泡沫的洗手乳，接著挑戰首次演唱《あの夢をなぞって》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 3796,
+      "end_seconds": 4076,
+      "title_zh_tw": "動畫《東京復仇者》與打鬥番感想",
+      "summary_zh_tw": "談論對《東京復仇者》的觀後感，比較異能戰鬥與寫實打鬥作品的差異。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 4320,
+      "end_seconds": 4517,
+      "title_zh_tw": "校園祭動畫名曲回憶",
+      "summary_zh_tw": "想唱一首熱鬧的動畫歌轉換抒情氛圍，決定挑戰《God knows...》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 10,
+      "start_seconds": 4779,
+      "end_seconds": 4939,
+      "title_zh_tw": "夏日祭典與煙火話題",
+      "summary_zh_tw": "感嘆近期難以參加煙火大會，決定用《うたかた花火》帶來夏日祭典氣氛。",
+      "clips": []
+    },
+    {
+      "chapter_index": 11,
+      "start_seconds": 5291,
+      "end_seconds": 5425,
+      "title_zh_tw": "やなぎなぎ 歌聲讚嘆與選曲",
+      "summary_zh_tw": "稱讚やなぎなぎ清澈的嗓音，準備演唱《春擬き》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 12,
+      "start_seconds": 5701,
+      "end_seconds": 5848,
+      "title_zh_tw": "抒情連發與下首準備",
+      "summary_zh_tw": "準備延續抒情路線演唱《10月無口な君を忘れる》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 13,
+      "start_seconds": 6161,
+      "end_seconds": 6585,
+      "title_zh_tw": "尋找伴奏音源與語速話題",
+      "summary_zh_tw": "花時間確認《うまぴょい伝説》伴奏與授權，準備以嗨歌炒熱氣氛。",
+      "clips": []
+    },
+    {
+      "chapter_index": 14,
+      "start_seconds": 6829,
+      "end_seconds": 7188,
+      "title_zh_tw": "翻找《來自風平浪靜的明天》音源",
+      "summary_zh_tw": "尋獲《ebb and flow》伴奏並笑談自己平時說話速度較慢，隨後演唱壓軸曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 15,
+      "start_seconds": 7455,
+      "end_seconds": 9217,
+      "title_zh_tw": "歌回結尾、Superchat 感謝與愛貓日常",
+      "summary_zh_tw": "結束 14 首歌的演唱後開始感謝 Superchat，並分享愛貓自己玩耍與撒嬌的可愛日常。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b072",
+  "source_generated_at": "2026-12-14T09:15:00Z"
+}

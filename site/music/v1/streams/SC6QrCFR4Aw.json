@@ -1,0 +1,182 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "SC6QrCFR4Aw",
+  "channel_id": "UCAWSyEs_Io8MtpY3m-zqILA",
+  "channel_name": "Momosuzu Nene",
+  "group": "JP",
+  "member_status": "active",
+  "title": "最近のあれやこれやの話、雑談歌枠【ホロライブ/桃鈴ねね】",
+  "published_at": "2023-11-09T11:01:26Z",
+  "duration_seconds": 5941,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Momosuzu Nene"
+  ],
+  "stream_summary_zh_tw": "本場為桃鈴ねね的雜談兼歌回，開場先分享練舞造成的全身肌肉痠痛、Hoshimatic Project 排練時與成員們的互動趣事以及 X（Twitter）發文心得，隨後穿插演唱〈テロル〉、〈ワンダーランドと羊の歌〉、〈僕のこと〉、〈独りんぼエンヴィー〉、〈イマジネーション〉、〈世界寿命と最後の一日〉與〈地球最後の告白を〉共 7 首歌曲，並預告 11 月 11 日即將舉辦的四週年紀念 3D LIVE。",
+  "track_count": 7,
+  "playable_track_count": 7,
+  "talk_chapter_count": 5,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_3c0d522c5f",
+      "start_seconds": 1553,
+      "end_seconds": 1755,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "テロル",
+      "title_canonical": "テロル",
+      "original_artist": "Neru feat. 鏡音リン",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": "25:30 誤跳過開頭後於 25:53 重新演唱",
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_dae6a04f1c",
+      "start_seconds": 1822,
+      "end_seconds": 2068,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ワンダーランドと羊の歌",
+      "title_canonical": "ワンダーランドと羊の歌",
+      "original_artist": "ハチ feat. 初音ミク",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_ae628acaaf",
+      "start_seconds": 2160,
+      "end_seconds": 2482,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "僕のこと",
+      "title_canonical": "僕のこと",
+      "original_artist": "Mrs. GREEN APPLE",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_9425a605dc",
+      "start_seconds": 3054,
+      "end_seconds": 3248,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "独りんぼエンヴィー",
+      "title_canonical": "独りんぼエンヴィー",
+      "original_artist": "koyori (電ポルP) feat. 初音ミク",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_a9aa6d8a72",
+      "start_seconds": 3639,
+      "end_seconds": 3863,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "イマジネーション",
+      "title_canonical": "イマジネーション",
+      "original_artist": "SPYAIR",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_f3187a913c",
+      "start_seconds": 3874,
+      "end_seconds": 4105,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "世界寿命と最後の一日",
+      "title_canonical": "世界寿命と最後の一日",
+      "original_artist": "スズム feat. GUMI",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_006e84dcca",
+      "start_seconds": 5319,
+      "end_seconds": 5588,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "地球最後の告白を",
+      "title_canonical": "地球最後の告白を",
+      "original_artist": "kemu feat. GUMI",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 1525,
+      "title_zh_tw": "開場雜談：練舞痠痛、Hoshimatic 排練趣事與社群話題",
+      "summary_zh_tw": "大聊練舞後背肌劇痛的慘況、與成員們排練時的搞笑互動，以及近期觀察社群貼文曝光數的心得。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 2490,
+      "end_seconds": 3050,
+      "title_zh_tw": "中場雜談：練舞後話題與日常保養",
+      "summary_zh_tw": "延續練舞後的日常話題，與觀眾輕鬆互動並挑選下一首歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 3260,
+      "end_seconds": 3630,
+      "title_zh_tw": "中場雜談：與 hololive 成員的交流與澀谷話題",
+      "summary_zh_tw": "提到近一年與許多成員交流變多，開玩笑說自己快變成外向角色並想去澀谷逛街。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 4115,
+      "end_seconds": 5310,
+      "title_zh_tw": "挑歌時間與 hololive 成員稱呼趣談",
+      "summary_zh_tw": "邊尋找想唱的抒情曲邊回答觀眾提問，聊到與前輩及後輩（包含 holoX 與 DEV_IS）之間的稱呼與距離感。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 5590,
+      "end_seconds": 5940,
+      "title_zh_tw": "練舞室預約趣事、四週年 LIVE 預告與散場",
+      "summary_zh_tw": "分享待會要去自己預約的練習室自主練習，並預告 11 月 11 日的週年紀念 3D LIVE 後道別。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b009",
+  "source_generated_at": "2026-12-14T06:40:00Z"
+}

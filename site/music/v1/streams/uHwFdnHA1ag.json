@@ -1,0 +1,246 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "uHwFdnHA1ag",
+  "channel_id": "UCqm3BQLlJfvkTsX_hvm0UmA",
+  "channel_name": "Tsunomaki Watame",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】第１０６回！わためぇ Night Fever!!【角巻わため/ホロライブ４期生】",
+  "published_at": "2023-06-24T17:53:32Z",
+  "duration_seconds": 13143,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Tsunomaki Watame"
+  ],
+  "stream_summary_zh_tw": "角巻わため第 106 回「わためぇ Night Fever!!」歌回。本場意外形成從 A 到 I 的英文字母接龍歌單挑戰，熱唱多首經典動畫與流行搖滾曲目，並包含原創曲〈Fins〉；安可時段換上泳裝造型，並與觀眾進行長段雜談、3D 互動與猜拳。",
+  "track_count": 12,
+  "playable_track_count": 12,
+  "talk_chapter_count": 3,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_5405bbd369",
+      "start_seconds": 1023,
+      "end_seconds": 1260,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "AMBITIOUS JAPAN!",
+      "title_canonical": "AMBITIOUS JAPAN!",
+      "original_artist": "TOKIO",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_bb367f1e7c",
+      "start_seconds": 1435,
+      "end_seconds": 1682,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "BOY",
+      "title_canonical": "BOY",
+      "original_artist": "King Gnu",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_5815ac902d",
+      "start_seconds": 1880,
+      "end_seconds": 2118,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Cry Baby",
+      "title_canonical": "Cry Baby",
+      "original_artist": "Official髭男dism",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_750a79265d",
+      "start_seconds": 2400,
+      "end_seconds": 2614,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "DAN DAN 心魅かれてく",
+      "title_canonical": "DAN DAN 心魅かれてく",
+      "original_artist": "FIELD OF VIEW",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_77179301cf",
+      "start_seconds": 2801,
+      "end_seconds": 3105,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ETERNAL BLAZE",
+      "title_canonical": "ETERNAL BLAZE",
+      "original_artist": "水樹奈々",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_8dd01de00b",
+      "start_seconds": 3440,
+      "end_seconds": 3698,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Fins",
+      "title_canonical": "Fins",
+      "original_artist": "角巻わため",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_3988f2361b",
+      "start_seconds": 4060,
+      "end_seconds": 4325,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "God knows...",
+      "title_canonical": "God knows...",
+      "original_artist": "涼宮ハルヒ (CV. 平野綾)",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_f3b781ecda",
+      "start_seconds": 4700,
+      "end_seconds": 4907,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "HOT LIMIT",
+      "title_canonical": "HOT LIMIT",
+      "original_artist": "T.M.Revolution",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_01de4237c4",
+      "start_seconds": 5270,
+      "end_seconds": 5508,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "INVOKE -インヴォーク-",
+      "title_canonical": "INVOKE -インヴォーク-",
+      "original_artist": "T.M.Revolution",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_646b7a3d51",
+      "start_seconds": 6670,
+      "end_seconds": 6965,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "サボテン",
+      "title_canonical": "サボテン",
+      "original_artist": "ポルノグラフィティ",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": "アンコール",
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_cfafc2ad9d",
+      "start_seconds": 7155,
+      "end_seconds": 7470,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "魂のルフラン",
+      "title_canonical": "魂のルフラン",
+      "original_artist": "高橋洋子",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": "アンコール",
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_b24a12352b",
+      "start_seconds": 7664,
+      "end_seconds": 7896,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "イケナイ太陽",
+      "title_canonical": "イケナイ太陽",
+      "original_artist": "ORANGE RANGE",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": "アンコール",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 1023,
+      "title_zh_tw": "開場動畫與出差準備近況",
+      "summary_zh_tw": "結束開場動畫後向觀眾問候，分享隔天即將出遠門拍攝外景的準備狀況，以及預告 26 日公開與白上吹雪對戰的寶可夢卡牌《Have a Nice Day》企劃。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 5508,
+      "end_seconds": 6670,
+      "title_zh_tw": "本篇結束與泳裝安可準備",
+      "summary_zh_tw": "結束 A 到 I 的字母歌單本篇後換上泳裝造型，短暫離席後回來分享街頭螢幕播放自己直播存檔的趣事，並與觀眾挑選安可曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 7896,
+      "end_seconds": 13140,
+      "title_zh_tw": "安可後 3D 互動、猜拳與長篇雜談",
+      "summary_zh_tw": "唱完〈イケナイ太陽〉後與觀眾聊起未來現場演唱會想做的周邊與互動企劃，進行 3D 姿勢拍照與猜拳環節，最後在後半段暢聊旅行趣聞、遊戲清單、與大空昴等成員的互動及生日周邊情報。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b019",
+  "source_generated_at": "2026-12-14T09:35:00Z"
+}

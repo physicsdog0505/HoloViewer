@@ -1,0 +1,150 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "1EQBU1fcl-4",
+  "channel_id": "UC1iA6_NT4mtAcIII6ygrvCw",
+  "channel_name": "Todoroki Hajime",
+  "group": "DEV_IS",
+  "member_status": "active",
+  "title": "【 #ReGLOSS歌枠リレー 】4番手！ばーんちょう！とーじょう！【轟はじめ/ReGLOSS】#hololivedev_is",
+  "published_at": "2024-05-05T08:33:29Z",
+  "duration_seconds": 1837,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "轟はじめ"
+  ],
+  "stream_summary_zh_tw": "ReGLOSS 歌枠接力第 4 棒（轟はじめ），依逐字稿重建完整 7 首曲目，包含《Bling-Bang-Bang-Born》、《パンダヒーロー》、《丸ノ内サディスティック》、《残機》與團體曲《シンメトリー》。",
+  "track_count": 7,
+  "playable_track_count": 0,
+  "talk_chapter_count": 1,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_a60f25e5e5",
+      "start_seconds": 110,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "Bling-Bang-Bang-Born",
+      "title_canonical": "Bling-Bang-Bang-Born",
+      "original_artist": "Creepy Nuts",
+      "singers": [
+        "Todoroki Hajime"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_91eaf64c05",
+      "start_seconds": 315,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "パンダヒーロー",
+      "title_canonical": "パンダヒーロー",
+      "original_artist": "ハチ",
+      "singers": [
+        "Todoroki Hajime"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_a9631e2a57",
+      "start_seconds": 561,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "丸ノ内サディスティック",
+      "title_canonical": "丸ノ内サディスティック",
+      "original_artist": "椎名林檎",
+      "singers": [
+        "Todoroki Hajime"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_6fec76bca4",
+      "start_seconds": 780,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "ダダダダ天使",
+      "title_canonical": "ダダダダ天使",
+      "original_artist": "ナナヲアカリ",
+      "singers": [
+        "Todoroki Hajime"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_1f041d138e",
+      "start_seconds": 1065,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "だから僕は音楽を辞めた",
+      "title_canonical": "だから僕は音楽を辞めた",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Todoroki Hajime"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_9716a27ee3",
+      "start_seconds": 1341,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "残機",
+      "title_canonical": "残機",
+      "original_artist": "ずっと真夜中でいいのに。",
+      "singers": [
+        "Todoroki Hajime"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_52ab38a98e",
+      "start_seconds": 1580,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "シンメトリー",
+      "title_canonical": "シンメトリー",
+      "original_artist": "ReGLOSS",
+      "singers": [
+        "Todoroki Hajime"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 110,
+      "title_zh_tw": "",
+      "summary_zh_tw": "開場準備與接力暖身",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w3-b018",
+  "source_generated_at": "2026-12-14T06:48:00Z"
+}

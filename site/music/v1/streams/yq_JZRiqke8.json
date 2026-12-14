@@ -1,0 +1,382 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "yq_JZRiqke8",
+  "channel_id": "UCAoy6rzhSf4ydcYjJw3WoVg",
+  "channel_name": "Airani Iofifteen",
+  "group": "ID",
+  "member_status": "active",
+  "title": "【 歌枠/KARAOKE 】SUPER DUPER ULTRA RARE 500K AND HAPPY NEW YEAR KARAOKE【 iofi / イオフィ 】",
+  "published_at": "2022-01-04T15:42:16Z",
+  "duration_seconds": 8899,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Airani Iofifteen"
+  ],
+  "stream_summary_zh_tw": "Airani Iofifteen慶祝50萬訂閱暨新年歌回，以〈id:entity voices〉開場與壓軸（日文版），期間演唱多首動畫主題曲、J-POP、Love Live!系列歌曲與印尼童謠，最後進行Super Chat唸讀。",
+  "track_count": 21,
+  "playable_track_count": 21,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_f8d541bb75",
+      "start_seconds": 707,
+      "end_seconds": 942,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "id:entity voices",
+      "title_canonical": "id:entity voices",
+      "original_artist": "hololive Indonesia",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_9925292a42",
+      "start_seconds": 1020,
+      "end_seconds": 1315,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Follow Me",
+      "title_canonical": "Follow Me",
+      "original_artist": "E-girls",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_6792f634d5",
+      "start_seconds": 1321,
+      "end_seconds": 1565,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ごめんなさいのKissing You",
+      "title_canonical": "ごめんなさいのKissing You",
+      "original_artist": "E-girls",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_73a1b8439f",
+      "start_seconds": 1670,
+      "end_seconds": 1913,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "そばかす",
+      "title_canonical": "そばかす",
+      "original_artist": "JUDY AND MARY",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_846b6dee84",
+      "start_seconds": 2053,
+      "end_seconds": 2318,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "sweets parade",
+      "title_canonical": "sweets parade",
+      "original_artist": "髏々宮カルタ (CV.花澤香菜)",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_008d177b07",
+      "start_seconds": 2433,
+      "end_seconds": 2642,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "DANZEN! ふたりはプリキュア",
+      "title_canonical": "DANZEN! ふたりはプリキュア",
+      "original_artist": "五條真由美",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_c9a04e32da",
+      "start_seconds": 2732,
+      "end_seconds": 2880,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ムーンライト伝説",
+      "title_canonical": "ムーンライト伝説",
+      "original_artist": "DALI",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_a3bffa7d2a",
+      "start_seconds": 2970,
+      "end_seconds": 3220,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "コネクト",
+      "title_canonical": "コネクト",
+      "original_artist": "ClariS",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_a4876d4897",
+      "start_seconds": 3282,
+      "end_seconds": 3478,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "香水",
+      "title_canonical": "香水",
+      "original_artist": "瑛人",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_f686f5e847",
+      "start_seconds": 3634,
+      "end_seconds": 3898,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "キセキ",
+      "title_canonical": "キセキ",
+      "original_artist": "GReeeeN",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_b4bd49aa02",
+      "start_seconds": 3968,
+      "end_seconds": 4295,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "月光",
+      "title_canonical": "月光",
+      "original_artist": "鬼束ちひろ",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_3e3fb13def",
+      "start_seconds": 4342,
+      "end_seconds": 4595,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "眩暈",
+      "title_canonical": "眩暈",
+      "original_artist": "鬼束ちひろ",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_155181613d",
+      "start_seconds": 4661,
+      "end_seconds": 4950,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "変わらないもの",
+      "title_canonical": "変わらないもの",
+      "original_artist": "奥華子",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_743c8e877b",
+      "start_seconds": 5001,
+      "end_seconds": 5290,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ガーネット",
+      "title_canonical": "ガーネット",
+      "original_artist": "奥華子",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_5815ac902d",
+      "start_seconds": 5415,
+      "end_seconds": 5635,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Cry Baby",
+      "title_canonical": "Cry Baby",
+      "original_artist": "Official髭男dism",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_79d87196ec",
+      "start_seconds": 5742,
+      "end_seconds": 5885,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ドラえもんのうた",
+      "title_canonical": "ドラえもんのうた",
+      "original_artist": "大杉久美子",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 17,
+      "song_id": "song_4536c46a54",
+      "start_seconds": 6048,
+      "end_seconds": 6305,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "僕たちはひとつの光",
+      "title_canonical": "僕たちはひとつの光",
+      "original_artist": "μ's",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 18,
+      "song_id": "song_d1bce572dc",
+      "start_seconds": 6451,
+      "end_seconds": 6670,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Snow halation",
+      "title_canonical": "Snow halation",
+      "original_artist": "μ's",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 19,
+      "song_id": "song_a47aaf4c29",
+      "start_seconds": 6743,
+      "end_seconds": 6988,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "SUNNY DAY SONG",
+      "title_canonical": "SUNNY DAY SONG",
+      "original_artist": "μ's",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 20,
+      "song_id": "song_70386fa383",
+      "start_seconds": 7092,
+      "end_seconds": 7130,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Balonku Ada Lima & Bintang Kecil",
+      "title_canonical": "Balonku Ada Lima & Bintang Kecil",
+      "original_artist": "Traditional (Indonesian Children's Songs)",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": "短版メドレー",
+      "clips": []
+    },
+    {
+      "track_index": 21,
+      "song_id": "song_f8d541bb75",
+      "start_seconds": 7320,
+      "end_seconds": 7542,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "id:entity voices (Japanese ver.)",
+      "title_canonical": "id:entity voices",
+      "original_artist": "hololive Indonesia",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": "日本語Ver.",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 706,
+      "title_zh_tw": "開場問候與50萬訂閱感言",
+      "summary_zh_tw": "向觀眾拜年並感謝達成50萬訂閱，準備開始慶祝歌回。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 7543,
+      "end_seconds": 8898,
+      "title_zh_tw": "Super Chat唸讀與雜談",
+      "summary_zh_tw": "感謝觀眾斗內並聊起趣味迷因話題與結尾道別。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b059",
+  "source_generated_at": "2026-12-14T10:20:00Z"
+}

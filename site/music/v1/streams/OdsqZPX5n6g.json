@@ -1,0 +1,382 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "OdsqZPX5n6g",
+  "channel_id": "UCvInZx9h3jC2JzsIzoOebWg",
+  "channel_name": "Shiranui Flare",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】明日から長期休暇！お休み前の歌枠！【不知火フレア/ホロライブ】",
+  "published_at": "2023-11-03T15:28:08Z",
+  "duration_seconds": 11660,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Shiranui Flare"
+  ],
+  "stream_summary_zh_tw": "不知火芙蕾雅在返鄉長假前夕舉辦的告別歌回，前半場獻唱個人原創曲《SKYSONAR》、Vocaloid、懷舊動畫歌與《鬼滅之刃》主題曲，安可更連續加碼五首Sound Horizon經典曲目，後半段則是長達一小時以上的Super Chat感謝與斯普拉遁雜談。",
+  "track_count": 20,
+  "playable_track_count": 20,
+  "talk_chapter_count": 4,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_a1ae392617",
+      "start_seconds": 24,
+      "end_seconds": 272,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "SKYSONAR",
+      "title_canonical": "SKYSONAR",
+      "original_artist": "不知火フレア",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_6160a317fd",
+      "start_seconds": 452,
+      "end_seconds": 645,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "裏表ラバーズ",
+      "title_canonical": "裏表ラバーズ",
+      "original_artist": "wowaka feat. 初音ミク",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_39577e33db",
+      "start_seconds": 693,
+      "end_seconds": 972,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "それが大事",
+      "title_canonical": "それが大事",
+      "original_artist": "大事MANブラザーズバンド",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_408b30b1eb",
+      "start_seconds": 1063,
+      "end_seconds": 1262,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "悲しみよこんにちは",
+      "title_canonical": "悲しみよこんにちは",
+      "original_artist": "斉藤由貴",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_c33e2163e1",
+      "start_seconds": 1361,
+      "end_seconds": 1538,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "六兆年と一夜物語",
+      "title_canonical": "六兆年と一夜物語",
+      "original_artist": "kemu feat. IA",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_ecedb421ac",
+      "start_seconds": 1590,
+      "end_seconds": 1790,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "brave heart",
+      "title_canonical": "brave heart",
+      "original_artist": "林原めぐみ",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_acb5a9e257",
+      "start_seconds": 1863,
+      "end_seconds": 2072,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "KOIBUMI",
+      "title_canonical": "KOIBUMI",
+      "original_artist": "林原めぐみ",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_cfafc2ad9d",
+      "start_seconds": 2163,
+      "end_seconds": 2454,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "魂のルフラン",
+      "title_canonical": "魂のルフラン",
+      "original_artist": "高橋洋子",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_409dc868a5",
+      "start_seconds": 2525,
+      "end_seconds": 2705,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "トウキョウ・シャンディ・ランデヴ",
+      "title_canonical": "トウキョウ・シャンディ・ランデヴ",
+      "original_artist": "MAISONdes feat. 花譜, ツミキ",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_9bb5456042",
+      "start_seconds": 2784,
+      "end_seconds": 3020,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "檄!帝国華撃団",
+      "title_canonical": "檄!帝国華撃団",
+      "original_artist": "真宮寺さくら(横山智佐)&帝国歌劇団",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_dd16b2fbf8",
+      "start_seconds": 3043,
+      "end_seconds": 3205,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "残響散歌",
+      "title_canonical": "残響散歌",
+      "original_artist": "Aimer",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_37fc277f0a",
+      "start_seconds": 3285,
+      "end_seconds": 3498,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Overlap",
+      "title_canonical": "Overlap",
+      "original_artist": "Kimeru",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_6f52deb7f7",
+      "start_seconds": 3623,
+      "end_seconds": 3852,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "言って。",
+      "title_canonical": "言って。",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_4b1b5805d3",
+      "start_seconds": 3893,
+      "end_seconds": 4076,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "惑星ループ",
+      "title_canonical": "惑星ループ",
+      "original_artist": "ナユタン星人",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_b661626370",
+      "start_seconds": 4178,
+      "end_seconds": 4395,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "夢日和",
+      "title_canonical": "夢日和",
+      "original_artist": "島谷ひとみ",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": "Encore",
+      "clips": []
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_8cc937067a",
+      "start_seconds": 4499,
+      "end_seconds": 4885,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "星屑の革紐",
+      "title_canonical": "星屑の革紐",
+      "original_artist": "Sound Horizon",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": "Encore",
+      "clips": []
+    },
+    {
+      "track_index": 17,
+      "song_id": "song_a12c71bf2e",
+      "start_seconds": 4960,
+      "end_seconds": 5275,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "澪音の世界",
+      "title_canonical": "澪音の世界",
+      "original_artist": "Sound Horizon",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": "Encore",
+      "clips": []
+    },
+    {
+      "track_index": 18,
+      "song_id": "song_541265b344",
+      "start_seconds": 5326,
+      "end_seconds": 5635,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "魔法使いサラバント",
+      "title_canonical": "魔法使いサラバント",
+      "original_artist": "Sound Horizon",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": "Encore",
+      "clips": []
+    },
+    {
+      "track_index": 19,
+      "song_id": "song_d555e84ed3",
+      "start_seconds": 5760,
+      "end_seconds": 6265,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "硝子の棺で眠る姫君",
+      "title_canonical": "硝子の棺で眠る姫君",
+      "original_artist": "Sound Horizon",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": "Encore",
+      "clips": []
+    },
+    {
+      "track_index": 20,
+      "song_id": "song_8a0c8dad1b",
+      "start_seconds": 6745,
+      "end_seconds": 7055,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "エルの楽園 [→ side:E →]",
+      "title_canonical": "エルの楽園 [→ side:E →]",
+      "original_artist": "Sound Horizon",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": "Encore",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 272,
+      "end_seconds": 452,
+      "title_zh_tw": "長期休假前夕問候與音響調整",
+      "summary_zh_tw": "說明明天起將返鄉休長假至24或25日，並調整BGM與殘響設定。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 2705,
+      "end_seconds": 2784,
+      "title_zh_tw": "換裝與雜談",
+      "summary_zh_tw": "為了搭配下一首曲目特地換上和服造型。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 6265,
+      "end_seconds": 6745,
+      "title_zh_tw": "Sound Horizon入坑推薦",
+      "summary_zh_tw": "介紹Sound Horizon各張專輯特色，推薦新手從格林童話主題的《Märchen》入門。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 7220,
+      "end_seconds": 11660,
+      "title_zh_tw": "Super Chat感謝與斯普拉遁雜談",
+      "summary_zh_tw": "切換麥克風與短暫休息後，唸讀Super Chat並聊起與IRyS玩斯普拉遁打工、採買AirPods等生活趣事。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b009",
+  "source_generated_at": "2026-12-14T06:40:00Z"
+}

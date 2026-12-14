@@ -1,0 +1,126 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "iyoHEXZVKGM",
+  "channel_id": "UCK9V2B22uJYu3N7eR_BT9QA",
+  "channel_name": "Omaru Polka",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【#ホロクリスマス歌枠リレー】ポル🎅！うたう！！！【ホロライブ/尾丸ポルカ】",
+  "published_at": "2022-12-25T07:23:23Z",
+  "duration_seconds": 1240,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Omaru Polka"
+  ],
+  "stream_summary_zh_tw": "尾丸波爾卡於 2022 年聖誕歌枠接力中的演出，全程以不停歇組曲形式連續演唱五首 hololive 官方團體歌曲，展現滿滿活力與舞台魅力。",
+  "track_count": 5,
+  "playable_track_count": 5,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_1010898011",
+      "start_seconds": 41,
+      "end_seconds": 286,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "プリズムメロディ",
+      "title_canonical": "プリズムメロディ",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_0fc94ee702",
+      "start_seconds": 290,
+      "end_seconds": 545,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "飛んでK！ホロライブサマー",
+      "title_canonical": "飛んでK！ホロライブサマー",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_60a2b6fb87",
+      "start_seconds": 557,
+      "end_seconds": 775,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Suspect",
+      "title_canonical": "Suspect",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_2192d7611c",
+      "start_seconds": 781,
+      "end_seconds": 958,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "BLUE CLAPPER",
+      "title_canonical": "BLUE CLAPPER",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_55e5456aba",
+      "start_seconds": 960,
+      "end_seconds": 1231,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "キラメキライダー☆",
+      "title_canonical": "キラメキライダー☆",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 41,
+      "title_zh_tw": "開場問候與不停歇演唱預告",
+      "summary_zh_tw": "確認觀眾移動完畢與設備狀況，預告本次將以不停歇形式連續演唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1231,
+      "end_seconds": 1240,
+      "title_zh_tw": "結尾致謝與聖誕祝福",
+      "summary_zh_tw": "向觀眾道謝並送上聖誕與新年祝福，結束本次接力棒次。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b031",
+  "source_generated_at": "2026-12-14T05:38:00Z"
+}

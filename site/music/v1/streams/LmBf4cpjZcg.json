@@ -1,0 +1,222 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "LmBf4cpjZcg",
+  "channel_id": "UCCzUftO8KOVkV4wQG1vkUvg",
+  "channel_name": "Houshou Marine",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【重大告知!!】Ver3.0お披露目＆KARAOKE♪【ホロライブ/宝鐘マリン】",
+  "published_at": "2023-07-22T14:52:03Z",
+  "duration_seconds": 9775,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Houshou Marine"
+  ],
+  "stream_summary_zh_tw": "本場為寶鐘瑪琳的 Ver3.0 表情模組お披露目暨重大告知歌回，前半段挑戰了《melt bitter》、《きゅーくらりん》、《アイドル》、《オトナブルー》等多首新世代熱門曲與經典歌曲，中段展示豐富的 Ver3.0 臉部表情並宣布生日倒數真17歲 OL 差分與三期生女子樂團生誕祭 Live，最後以長時間超級留言互動收尾。",
+  "track_count": 10,
+  "playable_track_count": 10,
+  "talk_chapter_count": 4,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_227c96b430",
+      "start_seconds": 505,
+      "end_seconds": 720,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ロマンティックあげるよ",
+      "title_canonical": "ロマンティックあげるよ",
+      "original_artist": "橋本潮",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_e245b62183",
+      "start_seconds": 825,
+      "end_seconds": 1110,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "melt bitter",
+      "title_canonical": "melt bitter",
+      "original_artist": "さとうもか",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_4f577b5395",
+      "start_seconds": 1290,
+      "end_seconds": 1545,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "打上花火",
+      "title_canonical": "打上花火",
+      "original_artist": "DAOKO × 米津玄師",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_30e3bddd27",
+      "start_seconds": 1700,
+      "end_seconds": 1895,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "きゅーくらりん",
+      "title_canonical": "きゅーくらりん",
+      "original_artist": "いよわ feat. 可不",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_561cfeab3f",
+      "start_seconds": 2820,
+      "end_seconds": 3020,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "アイドル",
+      "title_canonical": "アイドル",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_718f90d394",
+      "start_seconds": 3520,
+      "end_seconds": 3655,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "強風オールバック",
+      "title_canonical": "強風オールバック",
+      "original_artist": "ゆこぴ feat. 歌愛ユキ",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_fe9382a87d",
+      "start_seconds": 3780,
+      "end_seconds": 4025,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "真夜中のドア〜Stay With Me",
+      "title_canonical": "真夜中のドア〜Stay With Me",
+      "original_artist": "松原みき",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_33255cfb0a",
+      "start_seconds": 4380,
+      "end_seconds": 4548,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "オトナブルー",
+      "title_canonical": "オトナブルー",
+      "original_artist": "新しい学校のリーダーズ",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_9400c5666c",
+      "start_seconds": 4955,
+      "end_seconds": 5195,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "オリオンをなぞる",
+      "title_canonical": "オリオンをなぞる",
+      "original_artist": "UNISON SQUARE GARDEN",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_1ca706f3a8",
+      "start_seconds": 5245,
+      "end_seconds": 5495,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "イヤホンロマンス",
+      "title_canonical": "イヤホンロマンス",
+      "original_artist": "宝鐘マリン",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 141,
+      "end_seconds": 504,
+      "title_zh_tw": "開場問候、音量調整與近況雜談",
+      "summary_zh_tw": "調整麥克風音量並分享半夜吃薯條導致腸胃不適的趣事，預告今天會嘗試多首平常少唱的新歌。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1895,
+      "end_seconds": 2819,
+      "title_zh_tw": "Ver3.0 新模組公開與表情測試",
+      "summary_zh_tw": "從 2.0 切換至 3.0 模組，現場展示流淚、愛心眼、鼓臉頰與各種生動表情功能。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 3020,
+      "end_seconds": 3519,
+      "title_zh_tw": "重大告知：生日新差分與三期生樂團 Live",
+      "summary_zh_tw": "公布 7 月 29 日生日倒數將公開 OL 服裝「真 17 歲」差分，以及 7 月 30 日生誕祭將舉辦三期生女子樂團 Live 與泳裝公開。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 5495,
+      "end_seconds": 9775,
+      "title_zh_tw": "超級留言感謝與 3.0 表情互動",
+      "summary_zh_tw": "聊到 250 萬訂閱耐久想法與人偶劇計畫，並配合觀眾超級留言的要求不斷測試各種 Ver3.0 表情與互動。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b018",
+  "source_generated_at": "2026-12-14T09:30:00Z"
+}

@@ -1,0 +1,566 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "gp177qzYsJs",
+  "channel_id": "UCAoy6rzhSf4ydcYjJw3WoVg",
+  "channel_name": "Airani Iofifteen",
+  "group": "ID",
+  "member_status": "active",
+  "title": "【Karaoke / 歌枠】Monthly Karaoke！ Nyanyi Aja Dulu Yang Penting Seru~【iofi / イオフィ】",
+  "published_at": "2021-08-12T16:57:46Z",
+  "duration_seconds": 9818,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Airani Iofifteen"
+  ],
+  "stream_summary_zh_tw": "Airani Iofifteen 的每月例行歌回，精選多首充滿懷舊感的動畫主題曲與 J-POP，涵蓋《名偵探柯南》、《BLEACH》、《海賊王》、《哆啦A夢》、《AKB0048》與《Love Live!》等作品歌曲，並穿插升 Key 挑戰與清唱小段。",
+  "track_count": 32,
+  "playable_track_count": 32,
+  "talk_chapter_count": 3,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_9ba3300095",
+      "start_seconds": 542,
+      "end_seconds": 810,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "恋はスリル、ショック、サスペンス",
+      "title_canonical": "恋はスリル、ショック、サスペンス",
+      "original_artist": "愛内里菜",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_9812c842ec",
+      "start_seconds": 934,
+      "end_seconds": 1195,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "大声ダイヤモンド",
+      "title_canonical": "大声ダイヤモンド",
+      "original_artist": "AKB48",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_9c5647cc75",
+      "start_seconds": 1287,
+      "end_seconds": 1470,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ゆめゆめ",
+      "title_canonical": "ゆめゆめ",
+      "original_artist": "DECO*27 feat. 初音ミク",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_ef70178ddf",
+      "start_seconds": 1512,
+      "end_seconds": 1740,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "二息歩行",
+      "title_canonical": "二息歩行",
+      "original_artist": "DECO*27 feat. 初音ミク",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_bef89f8baf",
+      "start_seconds": 1990,
+      "end_seconds": 2288,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Pretender",
+      "title_canonical": "Pretender",
+      "original_artist": "Official髭男dism",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_82e6405f50",
+      "start_seconds": 2411,
+      "end_seconds": 2655,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Hope",
+      "title_canonical": "Hope",
+      "original_artist": "安室奈美恵",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_433e2dbb0a",
+      "start_seconds": 2773,
+      "end_seconds": 3013,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Fight Together",
+      "title_canonical": "Fight Together",
+      "original_artist": "安室奈美恵",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_9d0cb8b328",
+      "start_seconds": 3120,
+      "end_seconds": 3300,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "おどるポンポコリン",
+      "title_canonical": "おどるポンポコリン",
+      "original_artist": "B.B.クィーンズ",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_1dca35c482",
+      "start_seconds": 3361,
+      "end_seconds": 3520,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ドラえもんのうた",
+      "title_canonical": "ドラえもんのうた",
+      "original_artist": "山野さと子",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": "Acapella, Short version",
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_24ff5d285e",
+      "start_seconds": 3556,
+      "end_seconds": 3635,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "夢をかなえてドラえもん",
+      "title_canonical": "夢をかなえてドラえもん",
+      "original_artist": "mao",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": "Acapella, Short version",
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_d8bc387bca",
+      "start_seconds": 3672,
+      "end_seconds": 3750,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "す、好きなんかじゃない！",
+      "title_canonical": "す、好きなんかじゃない！",
+      "original_artist": "市ヶ谷有咲(CV.伊藤彩沙)",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": "Acapella, Short version",
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_73a1b8439f",
+      "start_seconds": 3862,
+      "end_seconds": 4138,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "そばかす",
+      "title_canonical": "そばかす",
+      "original_artist": "JUDY AND MARY",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_d80a2ba47e",
+      "start_seconds": 4240,
+      "end_seconds": 4480,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "INNOCENT SORROW",
+      "title_canonical": "INNOCENT SORROW",
+      "original_artist": "abingdon boys school",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_6900ce130f",
+      "start_seconds": 4560,
+      "end_seconds": 4880,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Life is Like a Boat",
+      "title_canonical": "Life is Like a Boat",
+      "original_artist": "Rie fu",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_aa2313e0c9",
+      "start_seconds": 4996,
+      "end_seconds": 5035,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "FALCO-ファルコ-",
+      "title_canonical": "FALCO-ファルコ-",
+      "original_artist": "島谷ひとみ",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": "Acapella, Short version",
+      "clips": []
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_75aeef4a79",
+      "start_seconds": 5117,
+      "end_seconds": 5158,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "プレイバックPart2",
+      "title_canonical": "プレイバックPart2",
+      "original_artist": "山口百恵",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": "Acapella, Short version",
+      "clips": []
+    },
+    {
+      "track_index": 17,
+      "song_id": "song_1bfa9e8b25",
+      "start_seconds": 5191,
+      "end_seconds": 5248,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "揺れる想い",
+      "title_canonical": "揺れる想い",
+      "original_artist": "ZARD",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": "Acapella, Short version",
+      "clips": []
+    },
+    {
+      "track_index": 18,
+      "song_id": "song_a55f43588d",
+      "start_seconds": 5251,
+      "end_seconds": 5275,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ハム太郎とっとこうた",
+      "title_canonical": "ハム太郎とっとこうた",
+      "original_artist": "ハムちゃんず",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": "Acapella, Short version",
+      "clips": []
+    },
+    {
+      "track_index": 19,
+      "song_id": "song_1e86625ef0",
+      "start_seconds": 5384,
+      "end_seconds": 5678,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "猫",
+      "title_canonical": "猫",
+      "original_artist": "DISH//",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 20,
+      "song_id": "song_096db2ef4d",
+      "start_seconds": 5785,
+      "end_seconds": 6008,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "my sweet heart",
+      "title_canonical": "my sweet heart",
+      "original_artist": "小松里賀",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 21,
+      "song_id": "song_bba1022f42",
+      "start_seconds": 6040,
+      "end_seconds": 6085,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "フライングゲット",
+      "title_canonical": "フライングゲット",
+      "original_artist": "AKB48",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": "Acapella, Short version",
+      "clips": []
+    },
+    {
+      "track_index": 22,
+      "song_id": "song_0641136fb7",
+      "start_seconds": 6210,
+      "end_seconds": 6415,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "希望について",
+      "title_canonical": "希望について",
+      "original_artist": "NO NAME",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 23,
+      "song_id": "song_e95642be1a",
+      "start_seconds": 6506,
+      "end_seconds": 6718,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "夢は何度も生まれ変わる",
+      "title_canonical": "夢は何度も生まれ変わる",
+      "original_artist": "NO NAME",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 24,
+      "song_id": "song_78294cc16c",
+      "start_seconds": 6780,
+      "end_seconds": 7287,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "かくれんぼ",
+      "title_canonical": "かくれんぼ",
+      "original_artist": "AliA",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": "+6 key",
+      "clips": []
+    },
+    {
+      "track_index": 25,
+      "song_id": "song_25c6c49a8c",
+      "start_seconds": 7412,
+      "end_seconds": 7645,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ドライフラワー",
+      "title_canonical": "ドライフラワー",
+      "original_artist": "優里",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": "+3 key",
+      "clips": []
+    },
+    {
+      "track_index": 26,
+      "song_id": "song_5f8e7296ae",
+      "start_seconds": 7762,
+      "end_seconds": 7875,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Happiness",
+      "title_canonical": "Happiness",
+      "original_artist": "シェネル",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": "Acapella, Short version",
+      "clips": []
+    },
+    {
+      "track_index": 27,
+      "song_id": "song_ce4e8130c6",
+      "start_seconds": 7910,
+      "end_seconds": 8010,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "memories",
+      "title_canonical": "memories",
+      "original_artist": "大槻マキ",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": "Acapella, Short version",
+      "clips": []
+    },
+    {
+      "track_index": 28,
+      "song_id": "song_4536c46a54",
+      "start_seconds": 8054,
+      "end_seconds": 8295,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "僕たちはひとつの光",
+      "title_canonical": "僕たちはひとつの光",
+      "original_artist": "μ's",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 29,
+      "song_id": "song_d1bce572dc",
+      "start_seconds": 8522,
+      "end_seconds": 8710,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Snow halation",
+      "title_canonical": "Snow halation",
+      "original_artist": "μ's",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 30,
+      "song_id": "song_6792f634d5",
+      "start_seconds": 8831,
+      "end_seconds": 8858,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ごめんなさいのKissing You",
+      "title_canonical": "ごめんなさいのKissing You",
+      "original_artist": "E-girls",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": "Acapella, Short version",
+      "clips": []
+    },
+    {
+      "track_index": 31,
+      "song_id": "song_8ba2729f1e",
+      "start_seconds": 8953,
+      "end_seconds": 9138,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "星間飛行",
+      "title_canonical": "星間飛行",
+      "original_artist": "ランカ・リー＝中島愛",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 32,
+      "song_id": "song_bed2775d84",
+      "start_seconds": 9272,
+      "end_seconds": 9395,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "PERFECT HUMAN",
+      "title_canonical": "PERFECT HUMAN",
+      "original_artist": "RADIO FISH",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": "Ending gag",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 113,
+      "end_seconds": 541,
+      "title_zh_tw": "開場問候與音效測試",
+      "summary_zh_tw": "以印尼語、日語與英語向觀眾打招呼，確認卡拉 OK 音量設定並希望大家一起合唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 9139,
+      "end_seconds": 9271,
+      "title_zh_tw": "感謝訊息與連動預告",
+      "summary_zh_tw": "感謝觀眾今日的收聽與超級留言，並預告隔天的 Gartic Phone 連動直播。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 9396,
+      "end_seconds": 9816,
+      "title_zh_tw": "漢字「上手」讀錯趣事與收播道別",
+      "summary_zh_tw": "解釋把「上手」唸成「うえて」的經典梗起源，最後在歡樂歌聲中向大家道別。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b073",
+  "source_generated_at": "2026-12-14T09:40:00Z"
+}

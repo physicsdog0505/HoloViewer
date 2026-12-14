@@ -1,0 +1,245 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "q4XGBW-UGg0",
+  "channel_id": "UCENwRMx5Yh42zWpzURebzTw",
+  "channel_name": "La+ Darknesss",
+  "group": "JP",
+  "member_status": "active",
+  "title": "🛸【ラプ様生誕祭2024】う、うまれる！#ラプ様と愉快な仲間たち【3D LIVE】💜",
+  "published_at": "2024-05-25T12:09:04Z",
+  "duration_seconds": 4141,
+  "category": "3d_live",
+  "type_bucket": "3d_live",
+  "verification_status": "verified_setlist",
+  "setlist_source": "description",
+  "participants": [
+    "La+ Darknesss",
+    "えなこ",
+    "スタンミジャパン",
+    "天鬼ぷるる",
+    "赤見かるび",
+    "橘ひなの",
+    "蛇足",
+    "Daoko",
+    "けんき",
+    "しろまんた",
+    "羽継烏有",
+    "k4sen"
+  ],
+  "stream_summary_zh_tw": "拉普拉斯·達克妮絲於 2024 年 5 月 25 日舉辦的 2024 生日紀念 3D LIVE，邀請多位來賓共演多首熱門歌曲、進行心電感應姿勢挑戰與特別企劃，並於壓軸首次披露新原創曲《drop candy》。",
+  "track_count": 8,
+  "playable_track_count": 8,
+  "talk_chapter_count": 8,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_8d4776c923",
+      "start_seconds": 470,
+      "end_seconds": 750,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "シャイニングスター",
+      "title_canonical": "シャイニングスター",
+      "original_artist": "詩歩",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": "1年振り返り",
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_825be2f8ea",
+      "start_seconds": 750,
+      "end_seconds": 960,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "LADY",
+      "title_canonical": "LADY",
+      "original_artist": "米津玄師",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_8cb3de8624",
+      "start_seconds": 1020,
+      "end_seconds": 1279,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "長く短い祭り",
+      "title_canonical": "長く短い祭",
+      "original_artist": "椎名林檎",
+      "singers": [
+        "La+ Darknesss",
+        "スタンミジャパン"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_6939ebc36b",
+      "start_seconds": 1479,
+      "end_seconds": 1704,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "INTERNET OVERDOSE",
+      "title_canonical": "INTERNET OVERDOSE",
+      "original_artist": "Aiobahn feat. KOTOKO",
+      "singers": [
+        "La+ Darknesss",
+        "天鬼ぷるる",
+        "赤見かるび",
+        "橘ひなの"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_d081b08393",
+      "start_seconds": 1954,
+      "end_seconds": 2214,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Lemon",
+      "title_canonical": "Lemon",
+      "original_artist": "米津玄師",
+      "singers": [
+        "La+ Darknesss",
+        "蛇足"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_cd2527521d",
+      "start_seconds": 2415,
+      "end_seconds": 2618,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Easy Breezy",
+      "title_canonical": "Easy Breezy",
+      "original_artist": "chelmico",
+      "singers": [
+        "La+ Darknesss",
+        "Daoko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_3fafcbbf7d",
+      "start_seconds": 2772,
+      "end_seconds": 3029,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "オドループ",
+      "title_canonical": "オドループ",
+      "original_artist": "フレデリック",
+      "singers": [
+        "La+ Darknesss",
+        "蛇足",
+        "スタンミジャパン",
+        "けんき",
+        "天鬼ぷるる",
+        "しろまんた",
+        "羽継烏有"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_10ca6e9702",
+      "start_seconds": 3302,
+      "end_seconds": 3453,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "drop candy",
+      "title_canonical": "drop candy",
+      "original_artist": "La+ Darknesss",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": "新曲",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 470,
+      "title_zh_tw": "開場與短片總集",
+      "summary_zh_tw": "直播開場及過去短片總集回顧。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 960,
+      "end_seconds": 1020,
+      "title_zh_tw": "MC 與姿勢挑戰 ①",
+      "summary_zh_tw": "第一段 MC 談話及與えなこ的心電感應姿勢挑戰。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1279,
+      "end_seconds": 1479,
+      "title_zh_tw": "MC 與姿勢挑戰 ②",
+      "summary_zh_tw": "第二段 MC 談話及與えなこ的心電感應姿勢挑戰。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1704,
+      "end_seconds": 1954,
+      "title_zh_tw": "MC 與姿勢挑戰 ③",
+      "summary_zh_tw": "第三段 MC 談話及與えなこ的心電感應姿勢挑戰。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 2214,
+      "end_seconds": 2415,
+      "title_zh_tw": "MC 與姿勢挑戰 ④",
+      "summary_zh_tw": "第四段 MC 談話及與えなこ的心電感應姿勢挑戰。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 2618,
+      "end_seconds": 2772,
+      "title_zh_tw": "MC 與姿勢挑戰 ⑤",
+      "summary_zh_tw": "第五段 MC 談話及與えなこ的心電感應姿勢挑戰。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 3029,
+      "end_seconds": 3302,
+      "title_zh_tw": "MC ⑥",
+      "summary_zh_tw": "第六段 MC 談話與新曲發表前談話。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 3453,
+      "end_seconds": 4140,
+      "title_zh_tw": "周邊告知與特別企劃",
+      "summary_zh_tw": "2024 生誕紀念周邊商品告知，以及與來賓進行的「黑暗骰子勝負」特別企劃。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w3-b017",
+  "source_generated_at": "2026-12-14T06:36:00Z"
+}

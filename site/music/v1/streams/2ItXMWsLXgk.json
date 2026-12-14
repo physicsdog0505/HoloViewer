@@ -1,0 +1,150 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "2ItXMWsLXgk",
+  "channel_id": "UC5CwaMl1eIgY8h02uZw7u8A",
+  "channel_name": "Hoshimachi Suisei",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【ショート歌枠】急に始めます【ホロライブ / 星街すいせい】",
+  "published_at": "2023-01-22T13:12:56Z",
+  "duration_seconds": 2271,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "Hoshimachi Suisei"
+  ],
+  "stream_summary_zh_tw": "本場為星街彗星在 THE FIRST TAKE 創下 VTuber 史上首次登台並突破 400 萬次觀看後，臨時開啟的 30 分鐘短篇突擊歌回，共演唱 6 首曲目。期間分享了首登 THE FIRST TAKE 的迴響與搞笑留言，依觀眾點歌帶來《夜もすがら君想ふ》、《トウキョウ・シャンディ・ランデヴ》、《可愛くてごめん》與《イエスタデイ》，最後以拿手曲《丸の内サディスティック》收尾並預告隨後湊阿庫婭的歌回。",
+  "track_count": 6,
+  "playable_track_count": 6,
+  "talk_chapter_count": 3,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_f92141f49f",
+      "start_seconds": 471,
+      "end_seconds": 692,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Yomosugara Kimi Omofu / 夜もすがら君想ふ - Nishizawasan-P",
+      "title_canonical": "夜もすがら君想ふ",
+      "original_artist": "TOKOTOKO（西沢さんP）",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_409dc868a5",
+      "start_seconds": 798,
+      "end_seconds": 985,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Tokyo Shandy Rendezvous / トウキョウ・シャンディ・ランデヴ - MAISONdes",
+      "title_canonical": "トウキョウ・シャンディ・ランデヴ",
+      "original_artist": "MAISONdes feat. 花譜, ツミキ",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_516da7f90d",
+      "start_seconds": 1063,
+      "end_seconds": 1140,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Kawaikute Gomen / 可愛くてごめん - HoneyWorks",
+      "title_canonical": "可愛くてごめん",
+      "original_artist": "HoneyWorks feat. かぴ",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": "ショート",
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_3da1b4ffa6",
+      "start_seconds": 1167,
+      "end_seconds": 1460,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Yesterday / イエスタデイ - Official HIGE DANdism",
+      "title_canonical": "イエスタデイ",
+      "original_artist": "Official髭男dism",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_dd3d40c3e0",
+      "start_seconds": 1601,
+      "end_seconds": 1845,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Suzume / すずめ - RADWIMPS",
+      "title_canonical": "すずめ",
+      "original_artist": "RADWIMPS feat. 十明",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_09e1faec1b",
+      "start_seconds": 1996,
+      "end_seconds": 2200,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Marunouchi Sadistic / 丸の内サディスティック - Shiina Ringo",
+      "title_canonical": "丸の内サディスティック",
+      "original_artist": "椎名林檎",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 214,
+      "end_seconds": 470,
+      "title_zh_tw": "開場問候與 THE FIRST TAKE 感想分享",
+      "summary_zh_tw": "談到首次登上 THE FIRST TAKE 突破 400 萬次觀看的反響，笑聊網路留言對自己平時形象的誤解，並說明今天只輕鬆唱 30 分鐘。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1461,
+      "end_seconds": 1600,
+      "title_zh_tw": "點歌互動與近況閒聊",
+      "summary_zh_tw": "與聊天室互動挑選最後階段的曲目，並討論聲音狀態與適合演唱的歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 2201,
+      "end_seconds": 2265,
+      "title_zh_tw": "專輯與演唱會宣傳及接棒預告",
+      "summary_zh_tw": "再次宣傳第二張專輯《Specter》與個人演唱會資訊，並提醒觀眾接著可以去看湊阿庫婭的歌回後道別。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b028",
+  "source_generated_at": "2026-12-14T11:32:00Z"
+}

@@ -1,0 +1,234 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "abXN62S7pyU",
+  "channel_id": "UCENwRMx5Yh42zWpzURebzTw",
+  "channel_name": "La+ Darknesss",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【 #ラプラス2周年LIVE 】アイドルLIVE！？やります！🔥 [ 超最強ゲスト多数参戦！]【3D LIVE】",
+  "published_at": "2023-11-26T12:04:48Z",
+  "duration_seconds": 3571,
+  "category": "3d_live",
+  "type_bucket": "3d_live",
+  "verification_status": "verified_setlist",
+  "setlist_source": "description",
+  "participants": [
+    "La+ Darknesss",
+    "Momosuzu Nene",
+    "Omaru Polka",
+    "Tokino Sora",
+    "AZKi",
+    "Shiranui Flare",
+    "Takane Lui",
+    "Hakui Koyori",
+    "Sakamata Chloe",
+    "Kazama Iroha",
+    "Tanaka Hime",
+    "Suzuki Hina",
+    "Yuki Chihiro",
+    "Kaga Sumire"
+  ],
+  "stream_summary_zh_tw": "ラプラス・ダークネス兩週年紀念 3D LIVE，以「偶像 LIVE」為題邀請 hololive 成員、holoX 全員，以及跨社嘉賓 HIMEHINA（田中ヒメ、鈴木ヒナ）、勇氣ちひろ與花芽すみれ同台獻唱多首偶像名曲與燃曲，展現跨界陣容的豪華舞台。",
+  "track_count": 8,
+  "playable_track_count": 8,
+  "talk_chapter_count": 6,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_9ff24f6df0",
+      "start_seconds": 289,
+      "end_seconds": 585,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Signalize!",
+      "title_canonical": "Signalize!",
+      "original_artist": "わか・ふうり・すなお・りすこ from STAR☆ANIS",
+      "singers": [
+        "La+ Darknesss",
+        "Momosuzu Nene",
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_97e4ee6c4c",
+      "start_seconds": 600,
+      "end_seconds": 840,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "夕映えプレゼント",
+      "title_canonical": "夕映えプレゼント",
+      "original_artist": "765PRO ALLSTARS",
+      "singers": [
+        "La+ Darknesss",
+        "Tokino Sora",
+        "AZKi",
+        "Shiranui Flare",
+        "Momosuzu Nene",
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_1edfd92378",
+      "start_seconds": 855,
+      "end_seconds": 1125,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Dive to Blue",
+      "title_canonical": "Dive to Blue",
+      "original_artist": "アイマリン (CV: 内田彩)",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_c06f748a5b",
+      "start_seconds": 1136,
+      "end_seconds": 1375,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ドキドキラビリンス",
+      "title_canonical": "ドキドキラビリンス",
+      "original_artist": "小倉唯",
+      "singers": [
+        "La+ Darknesss",
+        "Takane Lui",
+        "Hakui Koyori",
+        "Sakamata Chloe",
+        "Kazama Iroha"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_9dead76e74",
+      "start_seconds": 1703,
+      "end_seconds": 1938,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "劣等上等",
+      "title_canonical": "劣等上等",
+      "original_artist": "Giga feat. 鏡音リン・レン",
+      "singers": [
+        "La+ Darknesss",
+        "Tanaka Hime",
+        "Suzuki Hina"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_2b9858b2a9",
+      "start_seconds": 2191,
+      "end_seconds": 2435,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Mela!",
+      "title_canonical": "Mela!",
+      "original_artist": "緑黄色社会",
+      "singers": [
+        "La+ Darknesss",
+        "Yuki Chihiro",
+        "Kaga Sumire"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_9967e3d147",
+      "start_seconds": 2606,
+      "end_seconds": 2885,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "メルヘンデビュー！",
+      "title_canonical": "メルヘンデビュー！",
+      "original_artist": "安部菜々 (CV: 三宅麻理恵)",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_c2e571f13a",
+      "start_seconds": 3230,
+      "end_seconds": 3485,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "IDOL SONG",
+      "title_canonical": "IDOL SONG",
+      "original_artist": "大森靖子",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 288,
+      "title_zh_tw": "開場待機與偶像 LIVE 開幕",
+      "summary_zh_tw": "兩週年 3D LIVE 開場等待與舞台前導介紹。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1376,
+      "end_seconds": 1702,
+      "title_zh_tw": "MC1：holoX 兩週年回顧與來賓介紹",
+      "summary_zh_tw": "ラプラス與觀眾及來賓寒暄，介紹本次偶像主題與豪華共演陣容。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1941,
+      "end_seconds": 2190,
+      "title_zh_tw": "MC2：與 HIMEHINA 對談",
+      "summary_zh_tw": "與田中ヒメ、鈴木ヒナ聊聊合作契機與演出感想。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 2436,
+      "end_seconds": 2605,
+      "title_zh_tw": "MC3：與勇氣ちひろ、花芽すみれ對談",
+      "summary_zh_tw": "與平時一起玩遊戲的好友勇氣ちひろ、花芽すみれ在 3D 舞台上輕鬆互動。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 2887,
+      "end_seconds": 3229,
+      "title_zh_tw": "MC4：獨唱感想與兩週年紀念周邊告知",
+      "summary_zh_tw": "分享兩週年心情與特別感謝，並公開兩週年紀念周邊商品資訊。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 3489,
+      "end_seconds": 3571,
+      "title_zh_tw": "謝幕與道別",
+      "summary_zh_tw": "感謝所有來賓與觀眾支持，圓滿結束兩週年紀念 LIVE。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b008",
+  "source_generated_at": "2026-12-14T06:45:00Z"
+}

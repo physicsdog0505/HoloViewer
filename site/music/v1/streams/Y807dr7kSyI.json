@@ -1,0 +1,198 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "Y807dr7kSyI",
+  "channel_id": "UCQ0UDLQCjY0rmuxCDE38FGg",
+  "channel_name": "Natsuiro Matsuri",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠/Singing KARAOKE】やみかわ歌枠👿【ホロライブ/夏色まつり】",
+  "published_at": "2024-02-04T13:17:05Z",
+  "duration_seconds": 4325,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "Natsuiro Matsuri"
+  ],
+  "stream_summary_zh_tw": "本場為夏色祭以「病嬌可愛（やみかわ）」為主題的休養復出歌回。開場先向觀眾報平安並分享近況與測試 Super Chat 愛心功能，隨後接連演唱 9 首帶有病嬌、依戀與闇黑可愛氛圍的熱門歌曲，最後在結尾讀 SC 時感謝大家對生日周邊的支持並親切互動道別。",
+  "track_count": 9,
+  "playable_track_count": 9,
+  "talk_chapter_count": 3,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_fd9f635288",
+      "start_seconds": 396,
+      "end_seconds": 603,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ダーリンダンス",
+      "title_canonical": "ダーリンダンス",
+      "original_artist": "かいりきベア",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_9fde72cc6b",
+      "start_seconds": 751,
+      "end_seconds": 905,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ダーリン",
+      "title_canonical": "ダーリン",
+      "original_artist": "須田景凪",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": "key +2",
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_3d94e9ad7a",
+      "start_seconds": 1061,
+      "end_seconds": 1332,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "貴方解剖純愛歌~○ね~",
+      "title_canonical": "貴方解剖純愛歌〜死ね〜",
+      "original_artist": "あいみょん",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_041b016685",
+      "start_seconds": 1502,
+      "end_seconds": 1622,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "キャットラビング",
+      "title_canonical": "キャットラビング",
+      "original_artist": "香椎モイミ",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_660b704a5a",
+      "start_seconds": 1755,
+      "end_seconds": 1893,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "けーたいみしてよ",
+      "title_canonical": "けーたいみしてよ",
+      "original_artist": "MAISONdes",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_cac9c1a0f2",
+      "start_seconds": 2148,
+      "end_seconds": 2403,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "タナタロ",
+      "title_canonical": "タナタロ",
+      "original_artist": "HoneyWorks",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_ea82fe7be6",
+      "start_seconds": 2544,
+      "end_seconds": 2796,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "愛して愛して愛して",
+      "title_canonical": "愛して愛して愛して",
+      "original_artist": "きくお",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_802eca5f35",
+      "start_seconds": 3013,
+      "end_seconds": 3135,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ド屑",
+      "title_canonical": "ド屑",
+      "original_artist": "なきそ",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_6c01255c9d",
+      "start_seconds": 3270,
+      "end_seconds": 3502,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "乙女解剖",
+      "title_canonical": "乙女解剖",
+      "original_artist": "DECO*27",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 395,
+      "title_zh_tw": "開場問候、休養近況報告與新功能體驗",
+      "summary_zh_tw": "隔了近一週開台向觀眾打招呼，說明先前因壓力身體不適而休息看日常番調養，並驚喜發現 YouTube 開放對 Super Chat 按讚與給愛心的新功能。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 3503,
+      "end_seconds": 3691,
+      "title_zh_tw": "歌回感言與片尾謝幕",
+      "summary_zh_tw": "笑稱今天選的病嬌歌單陣容超猛且音域頗高，向擔心的粉絲報平安並預告後續開台計畫後進入片尾曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 3692,
+      "end_seconds": 4324,
+      "title_zh_tw": "讀 SC 感謝、生日周邊反饋與道別",
+      "summary_zh_tw": "逐一念出觀眾的 Super Chat，開心聽到大家收到生日隨行杯與壓克力立牌，還向剛滿 20 歲的粉絲推薦梅酒加可爾必思喝法，最後互道晚安。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b001",
+  "source_generated_at": "2026-12-14T04:58:00Z"
+}

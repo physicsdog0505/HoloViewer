@@ -1,0 +1,230 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "Wp2_jEyhLEs",
+  "channel_id": "UChgTyjG-pdNvxxhdsXfHQ5Q",
+  "channel_name": "Pavolia Reine",
+  "group": "ID",
+  "member_status": "active",
+  "title": "【#R3INEversary KARAOKE】ARCHIVED SINGING!! THANK YOU FOR COMING 【Pavolia Reine/hololiveID 2nd gen】",
+  "published_at": "2023-12-06T18:01:26Z",
+  "duration_seconds": 5250,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Pavolia Reine"
+  ],
+  "stream_summary_zh_tw": "Pavolia Reine 三週年紀念馬拉松的壓軸留檔歌回，雖然從清晨連續直播導致嗓音略顯疲憊，仍熱情獻唱十首經典動畫歌曲與 Porno Graffitti 連發曲目，並在跨夜後預告隔天的 HoloID 二期生官方連動節目。",
+  "track_count": 10,
+  "playable_track_count": 10,
+  "talk_chapter_count": 5,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_a3dd6f93de",
+      "start_seconds": 280,
+      "end_seconds": 485,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ウィーアー！",
+      "title_canonical": "ウィーアー！",
+      "original_artist": "きただにひろし",
+      "singers": [
+        "Pavolia Reine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_5c5d050f7e",
+      "start_seconds": 568,
+      "end_seconds": 754,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "はなまるぴっぴはよいこだけ",
+      "title_canonical": "はなまるぴっぴはよいこだけ",
+      "original_artist": "A応P",
+      "singers": [
+        "Pavolia Reine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_8c199ca2c2",
+      "start_seconds": 968,
+      "end_seconds": 1200,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "シルエット",
+      "title_canonical": "シルエット",
+      "original_artist": "KANA-BOON",
+      "singers": [
+        "Pavolia Reine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_f42aea4ace",
+      "start_seconds": 1345,
+      "end_seconds": 1555,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "COLORS",
+      "title_canonical": "COLORS",
+      "original_artist": "FLOW",
+      "singers": [
+        "Pavolia Reine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_56285f51ec",
+      "start_seconds": 1946,
+      "end_seconds": 2182,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "しおり",
+      "title_canonical": "しおり",
+      "original_artist": "Aqua Timez",
+      "singers": [
+        "Pavolia Reine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_2367c6bf2b",
+      "start_seconds": 2305,
+      "end_seconds": 2474,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "サムライハート (Some Like It Hot!!)",
+      "title_canonical": "サムライハート (Some Like It Hot!!)",
+      "original_artist": "SPYAIR",
+      "singers": [
+        "Pavolia Reine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_6a3e4b47b1",
+      "start_seconds": 2720,
+      "end_seconds": 2955,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ミュージック・アワー",
+      "title_canonical": "ミュージック・アワー",
+      "original_artist": "ポルノグラフィティ",
+      "singers": [
+        "Pavolia Reine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_56971f5c81",
+      "start_seconds": 3058,
+      "end_seconds": 3314,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ヒトリノ夜",
+      "title_canonical": "ヒトリノ夜",
+      "original_artist": "ポルノグラフィティ",
+      "singers": [
+        "Pavolia Reine"
+      ],
+      "version_note": "原八度低音演唱",
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_d1886bcc4c",
+      "start_seconds": 3560,
+      "end_seconds": 3785,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "メリッサ",
+      "title_canonical": "メリッサ",
+      "original_artist": "ポルノグラフィティ",
+      "singers": [
+        "Pavolia Reine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_b5853d3eae",
+      "start_seconds": 3920,
+      "end_seconds": 4142,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "DADDY ! DADDY ! DO !",
+      "title_canonical": "DADDY ! DADDY ! DO !",
+      "original_artist": "鈴木雅之 feat. 鈴木愛理",
+      "singers": [
+        "Pavolia Reine"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 86,
+      "end_seconds": 279,
+      "title_zh_tw": "開場問候與三週年馬拉松回顧",
+      "summary_zh_tw": "感謝大家一整天的陪伴，分享從早起準備到完成健身環等企劃後的體力狀況。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1563,
+      "end_seconds": 1945,
+      "title_zh_tw": "歌單調整與三週年情境劇趣事",
+      "summary_zh_tw": "邊調整歌詞邊與觀眾聊聊上午的即興情境劇企劃與經典搞笑片段。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 2521,
+      "end_seconds": 2719,
+      "title_zh_tw": "聊天室互動與跨夜倒數",
+      "summary_zh_tw": "與觀眾輕鬆閒聊並準備迎接午夜十二點的到來。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 3333,
+      "end_seconds": 3559,
+      "title_zh_tw": "宣傳 HoloID 二期生連動與生日周邊",
+      "summary_zh_tw": "預告 12 月 7 日官方頻道的 HoloID 二期生特別節目，並提醒生日紀念周邊即將截止販售。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 4143,
+      "end_seconds": 5149,
+      "title_zh_tw": "結尾感言與三週年深刻反思",
+      "summary_zh_tw": "回顧一整天的連動嘉賓與驚喜，感性分享出道三年來找到自己在 HoloID 中推廣印尼文化定位的心路歷程。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b007",
+  "source_generated_at": "2026-12-14T06:40:00Z"
+}

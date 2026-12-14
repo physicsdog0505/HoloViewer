@@ -1,0 +1,134 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "SYpav750iYc",
+  "channel_id": "UCIBY1ollUsauvVi4hW4cumw",
+  "channel_name": "Sakamata Chloe",
+  "group": "JP",
+  "member_status": "affiliate",
+  "title": "【#ホロサマ歌枠リレー】水着お披露目＆夏っぽい歌！【ホロライブ/沙花叉クロヱ】",
+  "published_at": "2023-07-29T17:04:45Z",
+  "duration_seconds": 1353,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "Sakamata Chloe"
+  ],
+  "stream_summary_zh_tw": "沙花叉克蘿耶於 Hololive Summer 歌回接力中克服設備突發狀況後開唱，展示全新泳裝造型並獻唱《なんでもないや》、《花火》、《ただ君に晴れ》與《高嶺の花子さん》四首夏日曲目。",
+  "track_count": 4,
+  "playable_track_count": 4,
+  "talk_chapter_count": 5,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_fa117a487d",
+      "start_seconds": 117,
+      "end_seconds": 422,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "なんでもないや (Nandemonaiya) / RADWIMPS",
+      "title_canonical": "なんでもないや",
+      "original_artist": "RADWIMPS",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_87c53e60c6",
+      "start_seconds": 456,
+      "end_seconds": 723,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "花火 (Hanabi) / aiko",
+      "title_canonical": "花火",
+      "original_artist": "aiko",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_ba0359d16e",
+      "start_seconds": 760,
+      "end_seconds": 962,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ただ君に晴れ (Tada Kimi ni Hare) / ヨルシカ",
+      "title_canonical": "ただ君に晴れ",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_e84c920498",
+      "start_seconds": 984,
+      "end_seconds": 1252,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "高嶺の花子さん (Takaneno Hanakosan) / back number",
+      "title_canonical": "高嶺の花子さん",
+      "original_artist": "back number",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 117,
+      "title_zh_tw": "排除設備狀況與新泳裝披露",
+      "summary_zh_tw": "從不知火芙蕾雅手中接棒，慶幸設備問題順利排除並向觀眾展示新泳裝造型，調整伴奏音量後展開演唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 422,
+      "end_seconds": 456,
+      "title_zh_tw": "曲間感謝與夏日曲目預告",
+      "summary_zh_tw": "表示未經練習有點緊張但感謝觀眾鼓勵，接著演唱為了這次接力特地惡補的夏日歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 723,
+      "end_seconds": 760,
+      "title_zh_tw": "撞曲趣談與下一首介紹",
+      "summary_zh_tw": "提到雖沒來得及準備煙火背景仍順利唱完，並笑稱下一首剛好與前棒不知火芙蕾雅撞曲但已來不及換歌。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 962,
+      "end_seconds": 984,
+      "title_zh_tw": "壓軸即興曲目互動",
+      "summary_zh_tw": "預告最後一首是臨時記憶的高難度曲目，邀請觀眾在歌曲中段一起喊出冰淇淋口味。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 1252,
+      "end_seconds": 1352,
+      "title_zh_tw": "謝幕感言與感謝觀眾",
+      "summary_zh_tw": "向協助接力的前輩、營運人員與耐心等待設備修復並給予鼓勵的觀眾表達真摯感謝。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b017",
+  "source_generated_at": "2026-12-14T09:15:00Z"
+}

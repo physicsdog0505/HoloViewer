@@ -1,0 +1,310 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "d9hGaN577nc",
+  "channel_id": "UCt9H_RpQzhxzlyBxFqrdHqA",
+  "channel_name": "Fuwawa Abyssgard / Mococo Abyssgard",
+  "group": "EN",
+  "member_status": "active",
+  "title": "【FUWAMOCO ROCK N' RAWR PARTY】jammin' to the anime classics ♪",
+  "published_at": "2023-09-10T05:04:35Z",
+  "duration_seconds": 13987,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Fuwawa Abyssgard",
+    "Mococo Abyssgard"
+  ],
+  "stream_summary_zh_tw": "FUWAMOCO 的經典動畫歌曲主題歌回「ROCK N' RAWR PARTY」，兩人合唱從昭和到平成年代的多首熱血與懷舊動畫名曲，包括〈めざせポケモンマスター〉、〈God knows...〉、〈only my railgun〉、〈unravel〉與〈ジョジョ 〜その血の運命〜〉，後半段則進行長時間的會員配信感想回顧與 Superchat 致謝雜談。",
+  "track_count": 15,
+  "playable_track_count": 15,
+  "talk_chapter_count": 3,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_03b286c580",
+      "start_seconds": 545,
+      "end_seconds": 838,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "めざせポケモンマスター",
+      "title_canonical": "めざせポケモンマスター",
+      "original_artist": "松本梨香",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_f42aea4ace",
+      "start_seconds": 963,
+      "end_seconds": 1215,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "COLORS",
+      "title_canonical": "COLORS",
+      "original_artist": "FLOW",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_a36aebda0b",
+      "start_seconds": 1365,
+      "end_seconds": 1580,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "TOUGH BOY",
+      "title_canonical": "TOUGH BOY",
+      "original_artist": "TOM★CAT",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_a0bdcb3e9a",
+      "start_seconds": 1723,
+      "end_seconds": 1996,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "God knows...",
+      "title_canonical": "God knows...",
+      "original_artist": "涼宮ハルヒ (平野綾)",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_01fa37e5d4",
+      "start_seconds": 2135,
+      "end_seconds": 2380,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "only my railgun",
+      "title_canonical": "only my railgun",
+      "original_artist": "fripSide",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_419456e674",
+      "start_seconds": 2520,
+      "end_seconds": 2726,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "キャンディ・キャンディ",
+      "title_canonical": "キャンディ・キャンディ",
+      "original_artist": "堀江美都子",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_0bd6a97b93",
+      "start_seconds": 2865,
+      "end_seconds": 3121,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "CHA-LA HEAD-CHA-LA",
+      "title_canonical": "CHA-LA HEAD-CHA-LA",
+      "original_artist": "影山ヒロノブ",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_779bc037da",
+      "start_seconds": 3272,
+      "end_seconds": 3525,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "For フルーツバスケット",
+      "title_canonical": "For フルーツバスケット",
+      "original_artist": "岡崎律子",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_df6422225b",
+      "start_seconds": 3735,
+      "end_seconds": 3993,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "unravel",
+      "title_canonical": "unravel",
+      "original_artist": "TK from 凛として時雨",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_18661816c9",
+      "start_seconds": 4105,
+      "end_seconds": 4287,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ドラえもんのうた",
+      "title_canonical": "ドラえもんのうた",
+      "original_artist": "大杉久美子 / 山野さと子",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_c9a04e32da",
+      "start_seconds": 4395,
+      "end_seconds": 4585,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ムーンライト伝説",
+      "title_canonical": "ムーンライト伝説",
+      "original_artist": "DALI",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_e20bc83c87",
+      "start_seconds": 4695,
+      "end_seconds": 4929,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "デリケートに好きして",
+      "title_canonical": "デリケートに好きして",
+      "original_artist": "太田貴子",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_89655055d1",
+      "start_seconds": 5065,
+      "end_seconds": 5349,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "創聖のアクエリオン",
+      "title_canonical": "創聖のアクエリオン",
+      "original_artist": "AKINO",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_4bdd38ed74",
+      "start_seconds": 5503,
+      "end_seconds": 5782,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "恋愛サーキュレーション",
+      "title_canonical": "恋愛サーキュレーション",
+      "original_artist": "千石撫子 (花澤香菜)",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_ac859d6201",
+      "start_seconds": 6005,
+      "end_seconds": 6310,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ジョジョ 〜その血の運命〜",
+      "title_canonical": "ジョジョ 〜その血の運命〜",
+      "original_artist": "富永TOMMY弘明",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 328,
+      "end_seconds": 540,
+      "title_zh_tw": "開場問候與選曲說明",
+      "summary_zh_tw": "說明向 Ruffians 募集經典動畫歌單的過程，並確認音響與麥克風狀況。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 6315,
+      "end_seconds": 6810,
+      "title_zh_tw": "歌回感想與下週配信預告",
+      "summary_zh_tw": "回顧本場最受歡迎曲目並介紹下週 Minecraft、The Closing Shift、River City Girls、Mario Kart 8 等預定行程。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 7040,
+      "end_seconds": 13860,
+      "title_zh_tw": "Superchat 感謝與長篇雜談",
+      "summary_zh_tw": "補讀首次會員配信與本場的 Superchat，聊及雙胞胎同步作息、格鬥遊戲、蘑菇料理、日文學習與動畫話題，最後再次預告下週行程。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b013",
+  "source_generated_at": "2026-12-14T08:50:00Z"
+}

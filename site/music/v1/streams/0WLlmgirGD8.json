@@ -1,0 +1,246 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "0WLlmgirGD8",
+  "channel_id": "UCp-5t9SrOQwXMU7iIjQfARg",
+  "channel_name": "Ookami Mio",
+  "group": "JP",
+  "member_status": "active",
+  "title": "大神ミオ４周年記念ライブ - Mio Forest night party -",
+  "published_at": "2022-12-07T12:08:34Z",
+  "duration_seconds": 3821,
+  "category": "music_live",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Ookami Mio",
+    "Shiranui Flare",
+    "Tsunomaki Watame",
+    "Amane Kanata",
+    "AZKi",
+    "Takane Lui",
+    "Hakui Koyori",
+    "Shirakami Fubuki",
+    "Nakiri Ayame"
+  ],
+  "stream_summary_zh_tw": "大神ミオ活動 4 週年紀念 3D 演唱會「Mio Forest night party」，邀請不知火フレア、角巻わため、天音かなた、AZKi、鷹嶺ルイ、博衣こより、白上フブキ與百鬼あやめ共 8 位嘉賓輪番同台合唱，並於全新森林夜宴舞台首次公開新原創曲《夜光通信》，共計演出 11 首曲目。",
+  "track_count": 11,
+  "playable_track_count": 11,
+  "talk_chapter_count": 3,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_5ffafea208",
+      "start_seconds": 240,
+      "end_seconds": 425,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Howling",
+      "title_canonical": "Howling",
+      "original_artist": "大神ミオ",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_bb6496fb9e",
+      "start_seconds": 529,
+      "end_seconds": 735,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "STARDUST SONG",
+      "title_canonical": "STARDUST SONG",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "Ookami Mio",
+        "Shiranui Flare",
+        "Tsunomaki Watame"
+      ],
+      "version_note": "與不知火フレア、角巻わため合唱",
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_611b8e0241",
+      "start_seconds": 769,
+      "end_seconds": 960,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ゴーストルール",
+      "title_canonical": "ゴーストルール",
+      "original_artist": "DECO*27",
+      "singers": [
+        "Ookami Mio",
+        "Amane Kanata"
+      ],
+      "version_note": "與天音かなた合唱",
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_d795311a70",
+      "start_seconds": 995,
+      "end_seconds": 1215,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "至上主義アドトラック",
+      "title_canonical": "至上主義アドトラック",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "Ookami Mio",
+        "AZKi",
+        "Takane Lui"
+      ],
+      "version_note": "與 AZKi、鷹嶺ルイ合唱",
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_d5eacace1c",
+      "start_seconds": 1244,
+      "end_seconds": 1515,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "深愛",
+      "title_canonical": "深愛",
+      "original_artist": "水樹奈々",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_f92141f49f",
+      "start_seconds": 1637,
+      "end_seconds": 1840,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "夜もすがら君想ふ",
+      "title_canonical": "夜もすがら君想ふ",
+      "original_artist": "TOKOTOKO (西沢さんP)",
+      "singers": [
+        "Ookami Mio",
+        "Hakui Koyori"
+      ],
+      "version_note": "與博衣こより合唱",
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_69973ef15f",
+      "start_seconds": 1897,
+      "end_seconds": 2185,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ストロボナイツ",
+      "title_canonical": "ストロボナイツ",
+      "original_artist": "livetune feat. 初音ミク",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_ab2daf0b3a",
+      "start_seconds": 2237,
+      "end_seconds": 2480,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "鬼灯日和",
+      "title_canonical": "鬼灯日和",
+      "original_artist": "いろはにほへっと あやふぶみ",
+      "singers": [
+        "Ookami Mio",
+        "Shirakami Fubuki",
+        "Nakiri Ayame"
+      ],
+      "version_note": "與白上フブキ、百鬼あやめ合唱",
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_acdcf15790",
+      "start_seconds": 2520,
+      "end_seconds": 2860,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "スパークル",
+      "title_canonical": "スパークル",
+      "original_artist": "RADWIMPS",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_ca91d012ef",
+      "start_seconds": 3070,
+      "end_seconds": 3295,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "サヨナラは、まだ",
+      "title_canonical": "サヨナラは、まだ",
+      "original_artist": "大神ミオ",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_9efd1886ea",
+      "start_seconds": 3334,
+      "end_seconds": 3535,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "夜光通信",
+      "title_canonical": "夜光通信",
+      "original_artist": "大神ミオ",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": "4週年紀念演唱會首次公開",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 239,
+      "title_zh_tw": "開場與 4 週年紀念 3D 演唱會序幕",
+      "summary_zh_tw": "大神ミオ歡迎觀眾來到 4 週年紀念 3D 演唱會並揭開演出序幕。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 2861,
+      "end_seconds": 3069,
+      "title_zh_tw": "中場感謝談話與嘉賓回顧",
+      "summary_zh_tw": "大神ミオ感謝各位嘉賓的參與並介紹最後的獨唱段落與新曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 3536,
+      "end_seconds": 3820,
+      "title_zh_tw": "讀信致謝與 4 週年告知",
+      "summary_zh_tw": "演出結束後朗讀寫給粉絲的感謝信並公布 4 週年紀念周邊與原創曲公開資訊。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b032",
+  "source_generated_at": "2026-12-14T05:38:00Z"
+}

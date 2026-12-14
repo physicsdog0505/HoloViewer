@@ -1,0 +1,282 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "aelRhCHNP0s",
+  "channel_id": "UC-hM6YJuNYVAmUWxeIr9FeA",
+  "channel_name": "Sakura Miko",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【 #さくらみこ4周年 】ゲストあり！Baby Dance Live 🎉4th Anniversary 3D LIVE【ホロライブ/さくらみこ】",
+  "published_at": "2022-08-01T13:26:57Z",
+  "duration_seconds": 4793,
+  "category": "3d_live",
+  "type_bucket": "3d_live",
+  "verification_status": "verified_setlist",
+  "setlist_source": "description",
+  "participants": [
+    "Sakura Miko",
+    "Akai Haato",
+    "Ookami Mio",
+    "Hoshimachi Suisei",
+    "Shiranui Flare",
+    "Omaru Polka",
+    "Shirogane Noel"
+  ],
+  "stream_summary_zh_tw": "櫻巫女四週年紀念 3D Live「Baby Dance Live」，邀請赤井心、大神澪、星街彗星與不知火建設成員擔任嘉賓合唱多首曲目，並於安可時段朗讀社長 YAGOO 的信件、公布新週邊告知與公開原創新曲〈ベイビーダンス〉。",
+  "track_count": 13,
+  "playable_track_count": 13,
+  "talk_chapter_count": 4,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_a9ecb610d5",
+      "start_seconds": 775,
+      "end_seconds": 1056,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "TOMORROW",
+      "title_canonical": "TOMORROW",
+      "original_artist": "岡本真夜",
+      "singers": [
+        "Sakura Miko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_2fb6d0372d",
+      "start_seconds": 1056,
+      "end_seconds": 1371,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "マイネームイズエリート☆",
+      "title_canonical": "マイネームイズエリート☆",
+      "original_artist": "さくらみこ",
+      "singers": [
+        "Sakura Miko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_7338fe6e8d",
+      "start_seconds": 1371,
+      "end_seconds": 1629,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "CLEAR",
+      "title_canonical": "CLEAR",
+      "original_artist": "坂本真綾",
+      "singers": [
+        "Sakura Miko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_bef1cfa37b",
+      "start_seconds": 1629,
+      "end_seconds": 1886,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "竹取オーバーナイトセンセーション w.赤井はあと",
+      "title_canonical": "竹取オーバーナイトセンセーション",
+      "original_artist": "HoneyWorks",
+      "singers": [
+        "Sakura Miko",
+        "Akai Haato"
+      ],
+      "version_note": "w/ 赤井はあと",
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_b0062b0143",
+      "start_seconds": 1886,
+      "end_seconds": 2100,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "小悪魔だってかまわない！",
+      "title_canonical": "小悪魔だってかまわない！",
+      "original_artist": "めいちゃん",
+      "singers": [
+        "Sakura Miko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_422039025a",
+      "start_seconds": 2100,
+      "end_seconds": 2307,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "咲かせや咲かせ w.大神ミオ",
+      "title_canonical": "咲かせや咲かせ",
+      "original_artist": "EGOIST",
+      "singers": [
+        "Sakura Miko",
+        "Ookami Mio"
+      ],
+      "version_note": "w/ 大神ミオ",
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_706e0b646b",
+      "start_seconds": 2307,
+      "end_seconds": 2587,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "My Soul, Your Beats",
+      "title_canonical": "My Soul, Your Beats!",
+      "original_artist": "Lia",
+      "singers": [
+        "Sakura Miko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_b6d4f17a99",
+      "start_seconds": 2587,
+      "end_seconds": 2837,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "夢ファンファーレ w.星街すいせい",
+      "title_canonical": "夢ファンファーレ",
+      "original_artist": "LIP×LIP",
+      "singers": [
+        "Sakura Miko",
+        "Hoshimachi Suisei"
+      ],
+      "version_note": "w/ 星街すいせい",
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_c52fc6757c",
+      "start_seconds": 2837,
+      "end_seconds": 3327,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "光るなら w.しら建",
+      "title_canonical": "光るなら",
+      "original_artist": "Goose house",
+      "singers": [
+        "Sakura Miko",
+        "Shiranui Flare",
+        "Omaru Polka",
+        "Shirogane Noel"
+      ],
+      "version_note": "w/ 不知火建設",
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_0661200823",
+      "start_seconds": 3327,
+      "end_seconds": 3600,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "らしさ",
+      "title_canonical": "らしさ",
+      "original_artist": "SUPER BEAVER",
+      "singers": [
+        "Sakura Miko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_d587cd48ea",
+      "start_seconds": 3600,
+      "end_seconds": 4048,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "推し変なんて許さない！",
+      "title_canonical": "推し変なんて許さない!",
+      "original_artist": "HoneyWorks feat. 可不",
+      "singers": [
+        "Sakura Miko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_c138ed53f1",
+      "start_seconds": 4336,
+      "end_seconds": 4528,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "新曲🌸ベイビーダンス",
+      "title_canonical": "ベイビーダンス",
+      "original_artist": "さくらみこ",
+      "singers": [
+        "Sakura Miko"
+      ],
+      "version_note": "新曲初披露",
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_481c57f133",
+      "start_seconds": 4528,
+      "end_seconds": 4792,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "愛言葉Ⅳ",
+      "title_canonical": "愛言葉Ⅳ",
+      "original_artist": "DECO*27",
+      "singers": [
+        "Sakura Miko"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 700,
+      "title_zh_tw": "開場（放送事故插曲）",
+      "summary_zh_tw": "正式開場前因設備狀況延遲並發生短暫放送事故。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 700,
+      "end_seconds": 775,
+      "title_zh_tw": "OP 影片",
+      "summary_zh_tw": "播放四週年紀念 3D Live 開場影片。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 4048,
+      "end_seconds": 4247,
+      "title_zh_tw": "社長 YAGOO 的信",
+      "summary_zh_tw": "朗讀來自 Cover 社長 YAGOO 給櫻巫女的四週年祝福信。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 4247,
+      "end_seconds": 4336,
+      "title_zh_tw": "四週年告知",
+      "summary_zh_tw": "宣布櫻巫女四週年紀念週邊商品與會員限定後夜祭等資訊。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b042",
+  "source_generated_at": "2026-12-14T08:07:00Z"
+}

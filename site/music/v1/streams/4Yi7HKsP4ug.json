@@ -1,0 +1,230 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "4Yi7HKsP4ug",
+  "channel_id": "UCCzUftO8KOVkV4wQG1vkUvg",
+  "channel_name": "Houshou Marine",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【発表あり!】チャンネル60万人まで歌うっきゃない！【ホロライブ/宝鐘マリン】",
+  "published_at": "2020-09-11T13:06:23Z",
+  "duration_seconds": 6607,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Houshou Marine"
+  ],
+  "stream_summary_zh_tw": "寶鐘瑪琳挑戰訂閱突破六十萬人的紀念歌回，前半段熱唱多首熱血動畫歌與原創代表曲，順利達標後公布翻唱 MV 首播消息，後半段以全球粉絲 Super Chat 感謝收尾。",
+  "track_count": 11,
+  "playable_track_count": 11,
+  "talk_chapter_count": 3,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_a969969e10",
+      "start_seconds": 806,
+      "end_seconds": 1082,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "シュガーソングとビターステップ",
+      "title_canonical": "シュガーソングとビターステップ",
+      "original_artist": "UNISON SQUARE GARDEN",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_8b9afe8446",
+      "start_seconds": 1249,
+      "end_seconds": 1485,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "インビジブル・センセーション",
+      "title_canonical": "インビジブル・センセーション",
+      "original_artist": "UNISON SQUARE GARDEN",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_e290d796dd",
+      "start_seconds": 1753,
+      "end_seconds": 2074,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Ahoy!! 我ら宝鐘海賊団☆",
+      "title_canonical": "Ahoy!! 我ら宝鐘海賊団☆",
+      "original_artist": "宝鐘マリン",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_04d7198cfa",
+      "start_seconds": 2523,
+      "end_seconds": 2618,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "魔訶不思議アドベンチャー!",
+      "title_canonical": "魔訶不思議アドベンチャー!",
+      "original_artist": "高橋洋樹",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_0bd6a97b93",
+      "start_seconds": 2644,
+      "end_seconds": 2845,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "CHA-LA HEAD-CHA-LA",
+      "title_canonical": "CHA-LA HEAD-CHA-LA",
+      "original_artist": "影山ヒロノブ",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_a3dd6f93de",
+      "start_seconds": 2917,
+      "end_seconds": 3015,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ウィーアー!",
+      "title_canonical": "ウィーアー!",
+      "original_artist": "きただにひろし",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_3987574b30",
+      "start_seconds": 3184,
+      "end_seconds": 3285,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "心絵",
+      "title_canonical": "心絵",
+      "original_artist": "ロードオブメジャー",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_4752215de6",
+      "start_seconds": 3323,
+      "end_seconds": 3410,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "V.I.P",
+      "title_canonical": "V.I.P",
+      "original_artist": "シド",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_01fa37e5d4",
+      "start_seconds": 3533,
+      "end_seconds": 3607,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "only my railgun",
+      "title_canonical": "only my railgun",
+      "original_artist": "fripSide",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_aaa2cb58a6",
+      "start_seconds": 3691,
+      "end_seconds": 3760,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "空色デイズ",
+      "title_canonical": "空色デイズ",
+      "original_artist": "中川翔子",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_b8d1bac5b9",
+      "start_seconds": 3824,
+      "end_seconds": 4099,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Butter-Fly",
+      "title_canonical": "Butter-Fly",
+      "original_artist": "和田光司",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 806,
+      "title_zh_tw": "開場問候與六十萬人耐久說明",
+      "summary_zh_tw": "向觀眾打招呼，分享邁向六十萬訂閱的心情與暖場閒聊。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 4140,
+      "end_seconds": 4430,
+      "title_zh_tw": "六十萬訂閱達成感言與新翻唱公布",
+      "summary_zh_tw": "慶祝達成六十萬訂閱里程碑，並公布翻唱曲《人間が大好きなこわれた妖怪の唄》MV 首播資訊。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 4430,
+      "end_seconds": 6606,
+      "title_zh_tw": "Super Chat 感謝與海外翻譯組互動",
+      "summary_zh_tw": "唸讀來自世界各地觀眾的 Super Chat，並感謝各語系翻譯組的支持。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b105",
+  "source_generated_at": "2026-12-14T11:00:00Z"
+}

@@ -1,0 +1,150 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "5BZwgTurLoc",
+  "channel_id": "UCZlDXzGoo7d44bwdNObFacg",
+  "channel_name": "Amane Kanata",
+  "group": "JP",
+  "member_status": "graduated",
+  "title": "【歌枠】歌わせていただきます / SINGING STREAM【天音かなた/ホロライブ】",
+  "published_at": "2023-11-25T13:05:08Z",
+  "duration_seconds": 3613,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Amane Kanata"
+  ],
+  "stream_summary_zh_tw": "天音かなた的個人歌回，開場即預告本次共準備六首風格跨度極大的曲目，從山口百惠《イミテーション・ゴールド》、松原みき《真夜中のドア〜stay with me》、石川さゆり《天城越え》等昭和經典與演歌，到《青のすみか》、《粛聖!! ロリ神レクイエム☆》及壓軸《唱》，展現深厚唱功與多變表現力。",
+  "track_count": 6,
+  "playable_track_count": 6,
+  "talk_chapter_count": 3,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_4c6167de32",
+      "start_seconds": 724,
+      "end_seconds": 915,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "イミテーション・ゴールド",
+      "title_canonical": "イミテーション・ゴールド",
+      "original_artist": "山口百恵",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_fe9382a87d",
+      "start_seconds": 1210,
+      "end_seconds": 1472,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "真夜中のドア〜stay with me",
+      "title_canonical": "真夜中のドア〜stay with me",
+      "original_artist": "松原みき",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_be8a0957eb",
+      "start_seconds": 1692,
+      "end_seconds": 1884,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "青のすみか",
+      "title_canonical": "青のすみか",
+      "original_artist": "キタニタツヤ",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_ca7bdbbcdd",
+      "start_seconds": 2310,
+      "end_seconds": 2584,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "天城越え",
+      "title_canonical": "天城越え",
+      "original_artist": "石川さゆり",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_a679076966",
+      "start_seconds": 2840,
+      "end_seconds": 3125,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "粛聖!! ロリ神レクイエム☆",
+      "title_canonical": "粛聖!! ロリ神レクイエム☆",
+      "original_artist": "しぐれうい (9さい)",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_b67a09ef97",
+      "start_seconds": 3245,
+      "end_seconds": 3438,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "唱",
+      "title_canonical": "唱",
+      "original_artist": "Ado",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 723,
+      "title_zh_tw": "開場問候與今日六首歌單預告",
+      "summary_zh_tw": "天音かなた與觀眾打招呼，說明本次歌單涵蓋昭和金曲、演歌到流行曲的多元選曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1885,
+      "end_seconds": 2309,
+      "title_zh_tw": "中場雜談：City Pop 與演歌挑戰",
+      "summary_zh_tw": "聊起剛剛演唱的《真夜中のドア》與《青のすみか》，並為下一首高難度演歌《天城越え》做準備。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 3439,
+      "end_seconds": 3612,
+      "title_zh_tw": "結尾感想與道別",
+      "summary_zh_tw": "唱完壓軸曲《唱》後分享演唱心得，感謝大家收聽並向觀眾道別。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b008",
+  "source_generated_at": "2026-12-14T06:45:00Z"
+}

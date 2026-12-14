@@ -1,0 +1,182 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "1e78VZe27_M",
+  "channel_id": "UCdyqAaZDKHXg4Ahi7VENThQ",
+  "channel_name": "Shirogane Noel",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】夏がくるぞおおおおおおお【白銀ノエル/ホロライブ】",
+  "published_at": "2021-07-22T12:11:42Z",
+  "duration_seconds": 7104,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Shirogane Noel"
+  ],
+  "stream_summary_zh_tw": "白銀諾艾爾以「夏天來了」為主題的活力歌回，前半段連續演唱〈シャカビーチ〉、〈ミュージック・アワー〉、〈secret base〉、〈睡蓮花〉、〈楽園ベイベー〉、〈SHAMROCK〉與〈打上花火〉等 7 首夏日經典；後半段則展開長達近一小時的 Super Chat 感謝與夏季近況雜談。",
+  "track_count": 7,
+  "playable_track_count": 7,
+  "talk_chapter_count": 5,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_d541b66577",
+      "start_seconds": 402,
+      "end_seconds": 630,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "シャカビーチ〜Laka Laka La〜",
+      "title_canonical": "シャカビーチ〜Laka Laka La〜",
+      "original_artist": "UVERworld",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_6a3e4b47b1",
+      "start_seconds": 806,
+      "end_seconds": 1060,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ミュージック・アワー",
+      "title_canonical": "ミュージック・アワー",
+      "original_artist": "ポルノグラフィティ",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_c4696d2e53",
+      "start_seconds": 1191,
+      "end_seconds": 1640,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "secret base 〜君がくれたもの〜",
+      "title_canonical": "secret base 〜君がくれたもの〜",
+      "original_artist": "ZONE",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_19e017c076",
+      "start_seconds": 1745,
+      "end_seconds": 2105,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "睡蓮花",
+      "title_canonical": "睡蓮花",
+      "original_artist": "湘南乃風",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_566fa35376",
+      "start_seconds": 2333,
+      "end_seconds": 2585,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "楽園ベイベー",
+      "title_canonical": "楽園ベイベー",
+      "original_artist": "RIP SLYME",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_825bf661a1",
+      "start_seconds": 2724,
+      "end_seconds": 2941,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "SHAMROCK",
+      "title_canonical": "SHAMROCK",
+      "original_artist": "UVERworld",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_4f577b5395",
+      "start_seconds": 3137,
+      "end_seconds": 3365,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "打上花火",
+      "title_canonical": "打上花火",
+      "original_artist": "DAOKO × 米津玄師",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 113,
+      "end_seconds": 400,
+      "title_zh_tw": "開場問候與選曲趣事",
+      "summary_zh_tw": "向團員們問候並聊到四連休與稍晚祭前輩的 21:00 生日 Live，原本想唱〈ミュージック・アワー〉卻不小心點成〈シャカビーチ〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 630,
+      "end_seconds": 805,
+      "title_zh_tw": "感謝與新會員貼圖預告",
+      "summary_zh_tw": "喝水休息並感謝 Super Chat 與會員，透露已委託繪師製作新的會員專屬表情符號。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 2105,
+      "end_seconds": 2332,
+      "title_zh_tw": "聊天室互動與投票選曲",
+      "summary_zh_tw": "向湘南乃風粉絲致歉歌詞不熟，與前來留言的芙蕾雅互動並請觀眾挑選 RIP SLYME 的歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 3365,
+      "end_seconds": 3765,
+      "title_zh_tw": "歌唱環節結束與未來歌回企劃",
+      "summary_zh_tw": "討論夏天的居家消暑計畫，蒐集下次 Vocaloid 或原創曲歌回的想法，並預告 23:00 的 ASMR 直播。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 3765,
+      "end_seconds": 7080,
+      "title_zh_tw": "Super Chat 讀信與長篇雜談",
+      "summary_zh_tw": "感謝所有觀眾的 Super Chat，聊到夏バテ吃螺絲、露西亞與瑪琳的趣事、Minecraft 與 GTA 賭場好運、年齡話題與大分縣觀光大使等話題，最後提醒大家前往收看祭前輩的生日 3D Live。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b075",
+  "source_generated_at": "2026-12-14T09:25:00Z"
+}

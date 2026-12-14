@@ -1,0 +1,238 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "o5UeUun5SAU",
+  "channel_id": "UCCzUftO8KOVkV4wQG1vkUvg",
+  "channel_name": "Houshou Marine",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【マリンたん７さい】声が老けるまで、うたうお！/Young Marin sings【ホロライブ/宝鐘マリン】",
+  "published_at": "2021-06-08T13:01:26Z",
+  "duration_seconds": 6548,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "partial_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Houshou Marine"
+  ],
+  "stream_summary_zh_tw": "寶鐘瑪琳以「七歲瑪琳炭」幼女聲線企劃開唱的特別歌回，從昭和懷舊金曲、動畫主題曲唱到中段切回本音復仇，最後在聲線與觀眾互動笑聲中圓滿落幕。",
+  "track_count": 12,
+  "playable_track_count": 12,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_17947f5007",
+      "start_seconds": 298,
+      "end_seconds": 509,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ダンシング・ヒーロー (Eat You Up)",
+      "title_canonical": "ダンシング・ヒーロー (Eat You Up)",
+      "original_artist": "荻野目洋子",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": "七歲瑪琳炭聲線",
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_008d177b07",
+      "start_seconds": 564,
+      "end_seconds": 793,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "DANZEN! ふたりはプリキュア",
+      "title_canonical": "DANZEN! ふたりはプリキュア",
+      "original_artist": "五條真由美",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": "七歲瑪琳炭聲線",
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_01fa37e5d4",
+      "start_seconds": 914,
+      "end_seconds": 1155,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "only my railgun",
+      "title_canonical": "only my railgun",
+      "original_artist": "fripSide",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": "七歲瑪琳炭聲線",
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_be9132c6fa",
+      "start_seconds": 1244,
+      "end_seconds": 1511,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "残酷な天使のテーゼ",
+      "title_canonical": "残酷な天使のテーゼ",
+      "original_artist": "高橋洋子",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": "七歲瑪琳炭聲線",
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_f3575cbbe4",
+      "start_seconds": 1784,
+      "end_seconds": 2000,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "風立ちぬ",
+      "title_canonical": "風立ちぬ",
+      "original_artist": "松田聖子",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": "七歲瑪琳炭聲線",
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_f6923c6f1a",
+      "start_seconds": 2094,
+      "end_seconds": 2307,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Over Soul",
+      "title_canonical": "Over Soul",
+      "original_artist": "林原めぐみ",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": "七歲瑪琳炭聲線",
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_43894f0a92",
+      "start_seconds": 2470,
+      "end_seconds": 2640,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ポケットにファンタジー",
+      "title_canonical": "ポケットにファンタジー",
+      "original_artist": "さち&じゅり",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": "一人分飾七歲與媽媽雙聲線合唱",
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_043dd82d5b",
+      "start_seconds": 2766,
+      "end_seconds": 3011,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "となりのトトロ",
+      "title_canonical": "となりのトトロ",
+      "original_artist": "井上あずみ",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": "七歲瑪琳炭聲線",
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_b4ca1417a3",
+      "start_seconds": 3059,
+      "end_seconds": 3260,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "うっせぇわ",
+      "title_canonical": "うっせぇわ",
+      "original_artist": "Ado",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": "七歲瑪琳炭聲線",
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_e290d796dd",
+      "start_seconds": 3297,
+      "end_seconds": 3623,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Ahoy!! 我ら宝鐘海賊団☆",
+      "title_canonical": "Ahoy!! 我ら宝鐘海賊団☆",
+      "original_artist": "宝鐘マリン",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": "七歲瑪琳炭聲線",
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_f6923c6f1a",
+      "start_seconds": 3832,
+      "end_seconds": 4055,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Over Soul",
+      "title_canonical": "Over Soul",
+      "original_artist": "林原めぐみ",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": "正常聲線復仇版",
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_0c8b8c720c",
+      "start_seconds": 4111,
+      "end_seconds": 4337,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Northern lights",
+      "title_canonical": "Northern lights",
+      "original_artist": "林原めぐみ",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": "正常聲線",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 3,
+      "end_seconds": 298,
+      "title_zh_tw": "七歲瑪琳炭登場問候",
+      "summary_zh_tw": "寶鐘瑪琳以七歲小女孩聲線登場，說明這次趁聲音還沒變老前盡情唱歌的企劃。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 4337,
+      "end_seconds": 6534,
+      "title_zh_tw": "結尾雜談與感想分享",
+      "summary_zh_tw": "演唱結束後切換回平時的輕鬆對話，與觀眾回顧企劃並道別。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b079",
+  "source_generated_at": "2026-12-14T10:05:00Z"
+}

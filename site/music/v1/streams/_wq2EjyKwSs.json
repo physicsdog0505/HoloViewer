@@ -1,0 +1,222 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "_wq2EjyKwSs",
+  "channel_id": "UCQ0UDLQCjY0rmuxCDE38FGg",
+  "channel_name": "Natsuiro Matsuri",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】歌を届けます！ / Singing KARAOKE【ホロライブ/夏色まつり】",
+  "published_at": "2022-03-02T16:33:05Z",
+  "duration_seconds": 6951,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Natsuiro Matsuri"
+  ],
+  "stream_summary_zh_tw": "夏色祭因睡過頭在開場向觀眾致歉後展開歌回，演唱多首 Vocaloid、動畫歌曲與 J-POP，其中〈命に嫌われている。〉於演唱途中中斷，後半段則與觀眾閒聊並朗讀 Super Chat。",
+  "track_count": 11,
+  "playable_track_count": 11,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_8f459278fe",
+      "start_seconds": 468,
+      "end_seconds": 673,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "フォニー",
+      "title_canonical": "フォニー",
+      "original_artist": "ツミキ",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_f92141f49f",
+      "start_seconds": 815,
+      "end_seconds": 1033,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "夜もすがら君想ふ",
+      "title_canonical": "夜もすがら君想ふ",
+      "original_artist": "TOKOTOKO（西沢さんP）",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_4e53aa9227",
+      "start_seconds": 1205,
+      "end_seconds": 1478,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "心做し",
+      "title_canonical": "心做し",
+      "original_artist": "papiyon（蝶々P）",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_8624e9b17b",
+      "start_seconds": 1559,
+      "end_seconds": 1826,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "天使にふれたよ！",
+      "title_canonical": "天使にふれたよ！",
+      "original_artist": "放課後ティータイム",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_fbc6af5cbb",
+      "start_seconds": 1894,
+      "end_seconds": 2135,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "花に亡霊",
+      "title_canonical": "花に亡霊",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_ef178c4249",
+      "start_seconds": 2251,
+      "end_seconds": 2425,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "グッバイ宣言",
+      "title_canonical": "グッバイ宣言",
+      "original_artist": "Chinozo",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_f8b5aa6e41",
+      "start_seconds": 2685,
+      "end_seconds": 2967,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "マリーゴールド",
+      "title_canonical": "マリーゴールド",
+      "original_artist": "あいみょん",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_41ffaa12b5",
+      "start_seconds": 3522,
+      "end_seconds": 3731,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "くるみ☆ぽんちお",
+      "title_canonical": "くるみ☆ぽんちお",
+      "original_artist": "まだ仔",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_700c8b664c",
+      "start_seconds": 3958,
+      "end_seconds": 4267,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "手紙 ～拝啓 十五の君へ～",
+      "title_canonical": "手紙 ～拝啓 十五の君へ～",
+      "original_artist": "アンジェラ・アキ",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_ecd4b2c830",
+      "start_seconds": 4404,
+      "end_seconds": 4621,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "命に嫌われている。",
+      "title_canonical": "命に嫌われている。",
+      "original_artist": "カンザキイオリ",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": "途中中斷",
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_b733cf24f0",
+      "start_seconds": 4889,
+      "end_seconds": 5150,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "青空のラプソディ",
+      "title_canonical": "青空のラプソディ",
+      "original_artist": "fhána",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 467,
+      "title_zh_tw": "開場致歉與暖身閒聊",
+      "summary_zh_tw": "因為睡過頭向觀眾致歉，整理狀態後準備開始唱歌。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 5151,
+      "end_seconds": 6934,
+      "title_zh_tw": "唱後閒聊與讀 SC",
+      "summary_zh_tw": "感謝觀眾收看並逐一朗讀 Super Chat 回應大家。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b054",
+  "source_generated_at": "2026-12-14T09:45:00Z"
+}

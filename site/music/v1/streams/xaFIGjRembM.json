@@ -1,0 +1,222 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "xaFIGjRembM",
+  "channel_id": "UC7fk0CB07ly8oSl0aqKkqFg",
+  "channel_name": "Nakiri Ayame",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】お歌の深夜練習会:(っ`ω´c):",
+  "published_at": "2021-12-09T19:18:52Z",
+  "duration_seconds": 12629,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Nakiri Ayame"
+  ],
+  "stream_summary_zh_tw": "百鬼綾目於深夜舉行的練習歌回，全場共演唱 10 首曲目（尾聲本人亦明確提到唱了 10 首歌）。前半段唱了 back number、UNISON SQUARE GARDEN、薄櫻鬼、Snow halation 與 Ado 的歌曲，中後段帶來 YOASOBI、fripSide、藍井艾露、やなぎなぎ與 supercell；唱完後進行超過一小時半的長篇深夜雜談與超級留言感謝，聊到經紀人發音趣事、愛貓誕生日、發聲訓練老師以及隔日與大神澪的夾娃娃機連動。",
+  "track_count": 10,
+  "playable_track_count": 10,
+  "talk_chapter_count": 4,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_99d70ae68b",
+      "start_seconds": 884,
+      "end_seconds": 1213,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "クリスマスソング",
+      "title_canonical": "クリスマスソング",
+      "original_artist": "back number",
+      "singers": [
+        "Nakiri Ayame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_9400c5666c",
+      "start_seconds": 1442,
+      "end_seconds": 1605,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "オリオンをなぞる",
+      "title_canonical": "オリオンをなぞる",
+      "original_artist": "UNISON SQUARE GARDEN",
+      "singers": [
+        "Nakiri Ayame"
+      ],
+      "version_note": "僅演唱第一段（1番）",
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_e58b1f521b",
+      "start_seconds": 1850,
+      "end_seconds": 2085,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "十六夜涙",
+      "title_canonical": "十六夜涙",
+      "original_artist": "吉岡亜衣加",
+      "singers": [
+        "Nakiri Ayame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_d1bce572dc",
+      "start_seconds": 2290,
+      "end_seconds": 2545,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Snow halation",
+      "title_canonical": "Snow halation",
+      "original_artist": "μ's",
+      "singers": [
+        "Nakiri Ayame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_8d17bf61db",
+      "start_seconds": 2714,
+      "end_seconds": 2982,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ギラギラ",
+      "title_canonical": "ギラギラ",
+      "original_artist": "Ado",
+      "singers": [
+        "Nakiri Ayame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_9d5f18c955",
+      "start_seconds": 3690,
+      "end_seconds": 3945,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "あの夢をなぞって",
+      "title_canonical": "あの夢をなぞって",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Nakiri Ayame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_e8890b3991",
+      "start_seconds": 4180,
+      "end_seconds": 4425,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "LEVEL5-judgelight-",
+      "title_canonical": "LEVEL5-judgelight-",
+      "original_artist": "fripSide",
+      "singers": [
+        "Nakiri Ayame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_e6aa1af623",
+      "start_seconds": 4520,
+      "end_seconds": 4805,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "INNOCENCE",
+      "title_canonical": "INNOCENCE",
+      "original_artist": "藍井エイル",
+      "singers": [
+        "Nakiri Ayame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_a94c5a9e37",
+      "start_seconds": 5327,
+      "end_seconds": 5605,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "春擬き",
+      "title_canonical": "春擬き",
+      "original_artist": "やなぎなぎ",
+      "singers": [
+        "Nakiri Ayame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_05395fce0e",
+      "start_seconds": 5670,
+      "end_seconds": 6055,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "さよならメモリーズ",
+      "title_canonical": "さよならメモリーズ",
+      "original_artist": "supercell",
+      "singers": [
+        "Nakiri Ayame"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 235,
+      "end_seconds": 884,
+      "title_zh_tw": "開場雜談與經紀人發音趣事",
+      "summary_zh_tw": "確認位元率警告與日期筆誤，並分享經紀人唸成「ポニー」的可愛發音趣事。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 2982,
+      "end_seconds": 3690,
+      "title_zh_tw": "等待朋友的耐心與 LINE 話題",
+      "summary_zh_tw": "聊到自己很能等遲到的人，以及朋友未讀未回 LINE 的小故事。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 4805,
+      "end_seconds": 5327,
+      "title_zh_tw": "貓咪生日與動畫話題",
+      "summary_zh_tw": "談論動畫《陰陽眼見子》，祝福吉爾醬兩歲生日與白上吹雪愛貓 Leo 的生日，並分享貓咪打翻垃圾桶的日常。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 6055,
+      "end_seconds": 12540,
+      "title_zh_tw": "長篇深夜雜談、SC 感謝與連動預告",
+      "summary_zh_tw": "分享發聲訓練老師的故事、連帽衫再販詢問、入浴劑與零食話題、經紀人送的抹茶拿鐵，唸完超級留言並預告隔晚 20 點與大神澪的夾娃娃機連動。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b063",
+  "source_generated_at": "2026-12-14T08:15:00Z"
+}

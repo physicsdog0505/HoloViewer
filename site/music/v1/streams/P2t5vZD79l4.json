@@ -1,0 +1,254 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "P2t5vZD79l4",
+  "channel_id": "UCdyqAaZDKHXg4Ahi7VENThQ",
+  "channel_name": "Shirogane Noel",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】春陽気に包まれてほのぼのと！色々歌いたい～🎶【白銀ノエル/ホロライブ】",
+  "published_at": "2023-03-24T11:23:36Z",
+  "duration_seconds": 4444,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "Shirogane Noel"
+  ],
+  "stream_summary_zh_tw": "本場為白銀諾艾爾以「溫暖春陽」為主題的悠閒歌回，前半段回應觀眾點歌演唱多首春季代表作與懷舊名曲，後半段則接連獻唱個人原創曲〈はっぴー〉與〈リリカルモンスター〉，最後分享搶購 hololive friends 玩偶與 3 期生雜談。",
+  "track_count": 9,
+  "playable_track_count": 9,
+  "talk_chapter_count": 10,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_6afab1dd8d",
+      "start_seconds": 438,
+      "end_seconds": 640,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "春を告げる",
+      "title_canonical": "春を告げる",
+      "original_artist": "yama",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_49970a6362",
+      "start_seconds": 725,
+      "end_seconds": 1011,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "春よ、来い",
+      "title_canonical": "春よ、来い",
+      "original_artist": "松任谷由実",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_f0fad5f847",
+      "start_seconds": 1134,
+      "end_seconds": 1275,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "PAKU",
+      "title_canonical": "PAKU",
+      "original_artist": "asmi",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_5ffca808cb",
+      "start_seconds": 1425,
+      "end_seconds": 1675,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ロビンソン",
+      "title_canonical": "ロビンソン",
+      "original_artist": "スピッツ",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_484b664e26",
+      "start_seconds": 1854,
+      "end_seconds": 2165,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "さくら（ケツメイシさん）",
+      "title_canonical": "さくら",
+      "original_artist": "ケツメイシ",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_796b330dd6",
+      "start_seconds": 2347,
+      "end_seconds": 2535,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "CHE.R.RY",
+      "title_canonical": "CHE.R.RY",
+      "original_artist": "YUI",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_05395fce0e",
+      "start_seconds": 2792,
+      "end_seconds": 3153,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "さよならメモリーズ",
+      "title_canonical": "さよならメモリーズ",
+      "original_artist": "supercell",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_089d3ca32b",
+      "start_seconds": 3335,
+      "end_seconds": 3506,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "はっぴー（ノエルさんオリジナル）",
+      "title_canonical": "はっぴー",
+      "original_artist": "白銀ノエル",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_a7e11bf612",
+      "start_seconds": 3628,
+      "end_seconds": 3895,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "リリカルモンスター（ノエルさんオリジナル）",
+      "title_canonical": "リリカルモンスター",
+      "original_artist": "白銀ノエル",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 195,
+      "title_zh_tw": "開場待機與靜音插曲",
+      "summary_zh_tw": "播放原創曲片頭待機後，因忘記開麥克風靜音講話一小段才發現。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 195,
+      "end_seconds": 438,
+      "title_zh_tw": "開場問候與全裸午睡著涼趣事",
+      "summary_zh_tw": "笑說洗完澡全裸大字躺著吹涼結果著涼肚子痛，順便宣傳 hololive friends 第 3 彈玩偶與明日《薩爾達傳說 黃昏公主》最終回。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 640,
+      "end_seconds": 725,
+      "title_zh_tw": "Niconico 懷舊話題與〈春よ、来い〉選曲",
+      "summary_zh_tw": "從 yama 的出道時間聊到 Niconico 動畫世代話題，並決定下一首唱經典春曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1275,
+      "end_seconds": 1425,
+      "title_zh_tw": "跨年四人合唱回憶與〈ロビンソン〉點歌",
+      "summary_zh_tw": "笑說〈PAKU〉原本是跨年和四人一起唱的歌，一個人唱快要喘不過氣，接著從聊天室點歌挑出 Spitz 名曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 1675,
+      "end_seconds": 1854,
+      "title_zh_tw": "確認〈マリ箱〉卡拉OK上線資訊",
+      "summary_zh_tw": "查詢寶鐘瑪琳推特確認〈マリ箱〉在 DAM 卡拉OK實裝的正確情報，隨後準備挑戰決明子〈さくら〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 2165,
+      "end_seconds": 2347,
+      "title_zh_tw": "MV 鈴木惠美鉛筆盒回憶",
+      "summary_zh_tw": "分享自己小時候也用過〈さくら〉MV 中鈴木惠美同款百元店粉紅點點鉛筆盒的趣事。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 2535,
+      "end_seconds": 2792,
+      "title_zh_tw": "2000 年代世代感與 4th Fes 免費片段宣傳",
+      "summary_zh_tw": "感嘆 2007 年其實已經是 16 年前，並提及 4th Fes 官方免費公開片段看得到自己的〈リリカルモンスター〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 3153,
+      "end_seconds": 3335,
+      "title_zh_tw": "挑戰高音〈さよならメモリーズ〉與新曲預告",
+      "summary_zh_tw": "鬆了一口氣順利唱完超高音曲目，並介紹生誕祭首次公開的原創曲〈はっぴー〉MV 正在製作中。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 3506,
+      "end_seconds": 3628,
+      "title_zh_tw": "「リリモン」簡稱由來與壓軸預告",
+      "summary_zh_tw": "說明 4th Fes 選唱〈リリカルモンスター〉的原因，並首次將歌名簡稱為「リリモン」。",
+      "clips": []
+    },
+    {
+      "chapter_index": 10,
+      "start_seconds": 3895,
+      "end_seconds": 4444,
+      "title_zh_tw": "結尾雜談：4th Fes 幕後、搶購玩偶與 3 期生期待",
+      "summary_zh_tw": "分享〈リリカルモンスター〉MV 斥資重金與半日拍攝的辛苦過程，得意炫耀自己準時 18 時搶到星街娃娃再販，並期待未來佩克拉等 3 期生全員玩偶齊聚後才道別。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b024",
+  "source_generated_at": "2026-12-14T10:30:00Z"
+}

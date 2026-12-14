@@ -1,0 +1,254 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "korlBAEKrvw",
+  "channel_id": "UC1iA6_NT4mtAcIII6ygrvCw",
+  "channel_name": "Todoroki Hajime",
+  "group": "DEV_IS",
+  "member_status": "active",
+  "title": "【記念歌枠】デビューから半年経った！！届け感謝のお歌！！【轟はじめ/ReGLOSS】＃hololiveDEV_IS",
+  "published_at": "2024-03-09T16:43:48Z",
+  "duration_seconds": 9384,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "轟はじめ"
+  ],
+  "stream_summary_zh_tw": "轟はじめ為慶祝 ReGLOSS 出道半週年舉辦的紀念歌回，共演唱了 11 首歌曲，曲風涵蓋 hololive 團體曲、《傳奇》系列遊戲主題曲、經典畢業季抒情歌與動漫歌曲。後半段為感謝粉絲支持的長時段 Superchat 唸讀與半週年活動心得雜談。",
+  "track_count": 11,
+  "playable_track_count": 11,
+  "talk_chapter_count": 6,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_55e5456aba",
+      "start_seconds": 290,
+      "end_seconds": 574,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "キラメキライダー☆",
+      "title_canonical": "キラメキライダー☆",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "轟はじめ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_a55f43588d",
+      "start_seconds": 746,
+      "end_seconds": 814,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ハム太郎とっとこうた",
+      "title_canonical": "ハム太郎とっとこうた",
+      "original_artist": "ハムちゃんず",
+      "singers": [
+        "轟はじめ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_645518bac7",
+      "start_seconds": 1056,
+      "end_seconds": 1247,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "まもりたい 〜White Wishes〜",
+      "title_canonical": "まもりたい 〜White Wishes〜",
+      "original_artist": "BoA",
+      "singers": [
+        "轟はじめ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_31fe59cc21",
+      "start_seconds": 1430,
+      "end_seconds": 1697,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "progress",
+      "title_canonical": "progress",
+      "original_artist": "浜崎あゆみ",
+      "singers": [
+        "轟はじめ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_1585c9a858",
+      "start_seconds": 1875,
+      "end_seconds": 2215,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "SAKURA",
+      "title_canonical": "SAKURA",
+      "original_artist": "いきものがかり",
+      "singers": [
+        "轟はじめ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_3eb62a612f",
+      "start_seconds": 2382,
+      "end_seconds": 2481,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "サンキュー。",
+      "title_canonical": "サンキュー。",
+      "original_artist": "大原櫻子",
+      "singers": [
+        "轟はじめ"
+      ],
+      "version_note": "清唱（アカペラ）",
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_b484d62b7f",
+      "start_seconds": 2580,
+      "end_seconds": 2793,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "美少女無罪♡パイレーツ",
+      "title_canonical": "美少女無罪♡パイレーツ",
+      "original_artist": "宝鐘マリン",
+      "singers": [
+        "轟はじめ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_caffc727ff",
+      "start_seconds": 2972,
+      "end_seconds": 3207,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "暗く黒く",
+      "title_canonical": "暗く黒く",
+      "original_artist": "ずっと真夜中でいいのに。",
+      "singers": [
+        "轟はじめ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_7624d8e204",
+      "start_seconds": 3270,
+      "end_seconds": 3512,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "晴れてハレルヤ",
+      "title_canonical": "晴れてハレルヤ",
+      "original_artist": "奥井亜紀",
+      "singers": [
+        "轟はじめ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_7602073ca8",
+      "start_seconds": 4070,
+      "end_seconds": 4407,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ありがとう",
+      "title_canonical": "ありがとう",
+      "original_artist": "いきものがかり",
+      "singers": [
+        "轟はじめ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_c34d85feb4",
+      "start_seconds": 4524,
+      "end_seconds": 4720,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "瞬間ハートビート",
+      "title_canonical": "瞬間ハートビート",
+      "original_artist": "ReGLOSS",
+      "singers": [
+        "轟はじめ"
+      ],
+      "version_note": "Solo ver.",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 126,
+      "end_seconds": 290,
+      "title_zh_tw": "開場問候與半週年開播說明",
+      "summary_zh_tw": "發現忘記準備背景音樂並與觀眾打招呼，說明 3 月 10 日為 ReGLOSS 出道半週年，因官方活動安排而提前跨夜開唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 574,
+      "end_seconds": 1056,
+      "title_zh_tw": "BGM 雙重播放趣事與咬字話題",
+      "summary_zh_tw": "聊到更換新電腦後尚未設好時鐘顯示，以及之前誤將 BGM 重疊播放、還有前輩節目中提到自己獨特咬字的趣事。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1247,
+      "end_seconds": 1875,
+      "title_zh_tw": "《傳奇》系列樂曲回憶",
+      "summary_zh_tw": "分享自己非常喜歡《美德傳奇》與《無盡傳奇》的樂曲，並坦言沒有完整破關過遊戲但對曲目印象深刻。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 2215,
+      "end_seconds": 2972,
+      "title_zh_tw": "畢業歌音準話題與 3 月 9 日清唱決定",
+      "summary_zh_tw": "談到《SAKURA》部分高音難抓的困擾，因逢 3 月 9 日「Thank You 日」臨時決定清唱，並聊到前一日與宝鐘マリン連動的事。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 3512,
+      "end_seconds": 4070,
+      "title_zh_tw": "出道半年心境回顧與 YouTube 斷線插曲",
+      "summary_zh_tw": "回顧出道半年來對企劃發想的煩惱與隊友、前輩及工作人員的溫暖支持，途中遇上 YouTube 頁面短暫被踢出的插曲，並鼓勵大家兼顧現實生活。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 4720,
+      "end_seconds": 9384,
+      "title_zh_tw": "錄製出道曲幕後花絮與 Superchat 唸讀",
+      "summary_zh_tw": "分享當年錄製《瞬間ハートビート》時被指導調整唱腔的回憶，隨後一路唸讀大量觀眾的半週年祝賀 Superchat 並道別。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w3-b021",
+  "source_generated_at": "2026-12-14T07:22:00Z"
+}

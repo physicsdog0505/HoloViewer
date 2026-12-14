@@ -1,0 +1,206 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "zZEmIIrz5qk",
+  "channel_id": "UCXTpFs_3PqI41qX2d9tL2Rw",
+  "channel_name": "Murasaki Shion",
+  "group": "JP",
+  "member_status": "graduated",
+  "title": "【歌枠】深夜のおうた！KARAOKE Singing！【ホロライブ/紫咲シオン】",
+  "published_at": "2022-07-16T17:43:45Z",
+  "duration_seconds": 7216,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Murasaki Shion"
+  ],
+  "stream_summary_zh_tw": "紫咲詩音於 2022 年 7 月 16 日深夜舉辦的輕鬆歌回兼雜談直播。伴隨飲酒話題與百萬訂閱紀念抱枕套介紹，接連演唱〈同担☆拒否〉、〈風になる〉、〈わたしのアール〉、〈Wishing〉、〈ふわふわ時間〉、〈GO! GO! MANIAC〉與〈六月無口な君を忘れる〉共 7 首歌曲，並在曲間暢聊記歌技巧、爬蟲類喜好、HoloLive Summer、魔物獵人與 Mister Donut 等豐富日常話題。",
+  "track_count": 7,
+  "playable_track_count": 7,
+  "talk_chapter_count": 8,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_6cb1ca4449",
+      "start_seconds": 1177,
+      "end_seconds": 1411,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "同担☆拒否",
+      "title_canonical": "同担☆拒否",
+      "original_artist": "HoneyWorks feat. かぴ",
+      "singers": [
+        "Murasaki Shion"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_c20b76eae8",
+      "start_seconds": 1737,
+      "end_seconds": 1945,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "風になる",
+      "title_canonical": "風になる",
+      "original_artist": "つじあやの",
+      "singers": [
+        "Murasaki Shion"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_b698e63be3",
+      "start_seconds": 2421,
+      "end_seconds": 2675,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "わたしのアール",
+      "title_canonical": "わたしのアール",
+      "original_artist": "和田たけあき (くらげP)",
+      "singers": [
+        "Murasaki Shion"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_c0ffa6a9b9",
+      "start_seconds": 3497,
+      "end_seconds": 3825,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Wishing",
+      "title_canonical": "Wishing",
+      "original_artist": "レム (CV: 水瀬いのり)",
+      "singers": [
+        "Murasaki Shion"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_3035e1f51e",
+      "start_seconds": 4663,
+      "end_seconds": 4887,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ふわふわ時間",
+      "title_canonical": "ふわふわ時間",
+      "original_artist": "桜高軽音部",
+      "singers": [
+        "Murasaki Shion"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_62ecc1c1dd",
+      "start_seconds": 5112,
+      "end_seconds": 5345,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "GO! GO! MANIAC",
+      "title_canonical": "GO! GO! MANIAC",
+      "original_artist": "放課後ティータイム",
+      "singers": [
+        "Murasaki Shion"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_313e04acc8",
+      "start_seconds": 5535,
+      "end_seconds": 5840,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "六月無口な君を忘れる",
+      "title_canonical": "六月無口な君を忘れる",
+      "original_artist": "あたらよ",
+      "singers": [
+        "Murasaki Shion"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 225,
+      "end_seconds": 1176,
+      "title_zh_tw": "開場問候、飲酒話題與百萬紀念抱枕套介紹",
+      "summary_zh_tw": "向深夜收看的觀眾打招呼並聊到邊喝梅酒邊直播，介紹會員徽章與百萬訂閱紀念抱枕套。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1411,
+      "end_seconds": 1736,
+      "title_zh_tw": "同担拒否話題與小智話題",
+      "summary_zh_tw": "唱完〈同担☆拒否〉後聊到偶像應援心理與各種趣談。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1945,
+      "end_seconds": 2420,
+      "title_zh_tw": "記歌技巧與考試回憶",
+      "summary_zh_tw": "分享自己記憶歌詞的方法與學生時期背書考試的回憶。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 2675,
+      "end_seconds": 3496,
+      "title_zh_tw": "《School Days》、爬蟲類與童年被兔子咬的陰影",
+      "summary_zh_tw": "聊到動畫《School Days》、喜歡爬蟲類動物的話題，以及小時候曾被兔子咬傷的童年陰影。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 3825,
+      "end_seconds": 4662,
+      "title_zh_tw": "HoloLive Summer 與魔物獵人崛起：破曉話題",
+      "summary_zh_tw": "談論 HoloLive Summer 企劃期待、最近遊玩《魔物獵人崛起：破曉》的心得與網路留言感想。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 4887,
+      "end_seconds": 5111,
+      "title_zh_tw": "錄音前不吃飯與燕麥話題",
+      "summary_zh_tw": "分享錄音或唱歌前通常不吃正餐的習慣以及最近吃的燕麥飲食。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 5345,
+      "end_seconds": 5534,
+      "title_zh_tw": "平澤唯滑舌話題與 Mister Donut 思念",
+      "summary_zh_tw": "聊到唱〈GO! GO! MANIAC〉時平澤唯的快嘴難度，並大喊好想吃 Mister Donut 甜甜圈。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 5840,
+      "end_seconds": 7135,
+      "title_zh_tw": "Super Chat 感謝唸讀與甜甜圈話題",
+      "summary_zh_tw": "演唱結束後唸讀感謝觀眾的 Super Chat，並繼續與聊天室暢聊波堤獅與甜甜圈口味。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b043",
+  "source_generated_at": "2026-12-14T09:06:00Z"
+}

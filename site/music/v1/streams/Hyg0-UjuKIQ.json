@@ -1,0 +1,478 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "Hyg0-UjuKIQ",
+  "channel_id": "UCOyYb1c43VlX9rc_lT6NKQw",
+  "channel_name": "Ayunda Risu",
+  "group": "ID",
+  "member_status": "active",
+  "title": "【Acapella Night】LET'S MYEEEEEEEEEEEEEEEEEEEEEEEE【Ayunda Risu】",
+  "published_at": "2023-04-22T16:18:16Z",
+  "duration_seconds": 10321,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Ayunda Risu"
+  ],
+  "stream_summary_zh_tw": "本場為 Ayunda Risu 的純清唱（Acapella）歌回直播，全程不插電清唱多達 26 首歌曲，曲風橫跨西洋流行、K-POP（PLAVE）、日本音樂遊戲《Cytus》、線上遊戲《艾爾之光》合作曲，以及大量經典與近期 VOCALOID 曲目與日語抒情歌，尾聲並朗讀觀眾斗內與道謝。",
+  "track_count": 26,
+  "playable_track_count": 26,
+  "talk_chapter_count": 4,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_5885d48610",
+      "start_seconds": 581,
+      "end_seconds": 749,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Loving You Girl",
+      "title_canonical": "Loving You Girl",
+      "original_artist": "Peder Elias",
+      "singers": [
+        "Ayunda Risu"
+      ],
+      "version_note": "清唱（Acapella）",
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_93b4be2914",
+      "start_seconds": 842,
+      "end_seconds": 943,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Knight of Firmament",
+      "title_canonical": "Knight of Firmament",
+      "original_artist": "EYE_XY feat. Yoneko",
+      "singers": [
+        "Ayunda Risu"
+      ],
+      "version_note": "清唱（Acapella）",
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_f303cfe2e7",
+      "start_seconds": 1088,
+      "end_seconds": 1259,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Last Song",
+      "title_canonical": "Last Song",
+      "original_artist": "Girls Dead Monster",
+      "singers": [
+        "Ayunda Risu"
+      ],
+      "version_note": "清唱（Acapella）",
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_ee4daa2e10",
+      "start_seconds": 1334,
+      "end_seconds": 1606,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Deja Vu",
+      "title_canonical": "Deja Vu",
+      "original_artist": "CircusP",
+      "singers": [
+        "Ayunda Risu"
+      ],
+      "version_note": "清唱（Acapella）",
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_805de604d9",
+      "start_seconds": 1745,
+      "end_seconds": 1965,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "REWRITER",
+      "title_canonical": "REWRITER",
+      "original_artist": "八王子P feat. GUMI",
+      "singers": [
+        "Ayunda Risu"
+      ],
+      "version_note": "清唱（Acapella）",
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_c997fe5f85",
+      "start_seconds": 1974,
+      "end_seconds": 2248,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "パラレルワールド",
+      "title_canonical": "パラレルワールド",
+      "original_artist": "前山田健一 feat. GUMI",
+      "singers": [
+        "Ayunda Risu"
+      ],
+      "version_note": "清唱（Acapella）",
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_c9f299a5ee",
+      "start_seconds": 2322,
+      "end_seconds": 2631,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Never ending story",
+      "title_canonical": "Never ending story",
+      "original_artist": "MARKOV feat. GUMI",
+      "singers": [
+        "Ayunda Risu"
+      ],
+      "version_note": "清唱（Acapella）",
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_2adda4da0d",
+      "start_seconds": 2681,
+      "end_seconds": 3020,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Awake",
+      "title_canonical": "Awake",
+      "original_artist": "kz (livetune) feat. イヴ (CV: 能登麻美子)",
+      "singers": [
+        "Ayunda Risu"
+      ],
+      "version_note": "清唱（Acapella）",
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_5511fa2c1d",
+      "start_seconds": 3200,
+      "end_seconds": 3375,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Pixel World",
+      "title_canonical": "Pixel World",
+      "original_artist": "PLAVE",
+      "singers": [
+        "Ayunda Risu"
+      ],
+      "version_note": "清唱（Acapella）",
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_d4d18f5b4e",
+      "start_seconds": 3406,
+      "end_seconds": 3642,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "기다릴게 (Wait For You)",
+      "title_canonical": "기다릴게 (Wait For You)",
+      "original_artist": "PLAVE",
+      "singers": [
+        "Ayunda Risu"
+      ],
+      "version_note": "清唱（Acapella）",
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_16ab62ea97",
+      "start_seconds": 3832,
+      "end_seconds": 4024,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Know Me Too Well",
+      "title_canonical": "Know Me Too Well",
+      "original_artist": "New Hope Club",
+      "singers": [
+        "Ayunda Risu"
+      ],
+      "version_note": "清唱（Acapella）",
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_d26268fa6b",
+      "start_seconds": 4040,
+      "end_seconds": 4074,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Señorita",
+      "title_canonical": "Señorita",
+      "original_artist": "Shawn Mendes & Camila Cabello",
+      "singers": [
+        "Ayunda Risu"
+      ],
+      "version_note": "清唱（Acapella）／短版",
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_94ac4b1df9",
+      "start_seconds": 4179,
+      "end_seconds": 4230,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "スーパー・ノヴァ",
+      "title_canonical": "スーパー・ノヴァ",
+      "original_artist": "古川本舗 feat. miki",
+      "singers": [
+        "Ayunda Risu"
+      ],
+      "version_note": "清唱（Acapella）／片段",
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_25fef090e4",
+      "start_seconds": 4313,
+      "end_seconds": 4445,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "桜ノ雨",
+      "title_canonical": "桜ノ雨",
+      "original_artist": "halyosy feat. 初音ミク",
+      "singers": [
+        "Ayunda Risu"
+      ],
+      "version_note": "清唱（Acapella）",
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_34d607c699",
+      "start_seconds": 4625,
+      "end_seconds": 5010,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "い〜やい〜やい〜や",
+      "title_canonical": "い〜やい〜やい〜や",
+      "original_artist": "Neru & z'5",
+      "singers": [
+        "Ayunda Risu"
+      ],
+      "version_note": "清唱（Acapella）",
+      "clips": []
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_d9f8a7ad97",
+      "start_seconds": 5050,
+      "end_seconds": 5359,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "スノッビズム",
+      "title_canonical": "スノッビズム",
+      "original_artist": "Neru",
+      "singers": [
+        "Ayunda Risu"
+      ],
+      "version_note": "清唱（Acapella）",
+      "clips": []
+    },
+    {
+      "track_index": 17,
+      "song_id": "song_cb8f44f08e",
+      "start_seconds": 5478,
+      "end_seconds": 5716,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ユニバース",
+      "title_canonical": "ユニバース",
+      "original_artist": "夏代孝明",
+      "singers": [
+        "Ayunda Risu"
+      ],
+      "version_note": "清唱（Acapella）",
+      "clips": []
+    },
+    {
+      "track_index": 18,
+      "song_id": "song_71fb1ece5d",
+      "start_seconds": 5820,
+      "end_seconds": 6100,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ロウワー",
+      "title_canonical": "ロウワー",
+      "original_artist": "ぬゆり",
+      "singers": [
+        "Ayunda Risu"
+      ],
+      "version_note": "清唱（Acapella）",
+      "clips": []
+    },
+    {
+      "track_index": 19,
+      "song_id": "song_bdb775785d",
+      "start_seconds": 6120,
+      "end_seconds": 6380,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "フォニイ",
+      "title_canonical": "フォニイ",
+      "original_artist": "ツミキ",
+      "singers": [
+        "Ayunda Risu"
+      ],
+      "version_note": "清唱（Acapella）",
+      "clips": []
+    },
+    {
+      "track_index": 20,
+      "song_id": "song_6c01255c9d",
+      "start_seconds": 6412,
+      "end_seconds": 6622,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "乙女解剖",
+      "title_canonical": "乙女解剖",
+      "original_artist": "DECO*27",
+      "singers": [
+        "Ayunda Risu"
+      ],
+      "version_note": "清唱（Acapella）",
+      "clips": []
+    },
+    {
+      "track_index": 21,
+      "song_id": "song_0581f1fba5",
+      "start_seconds": 6715,
+      "end_seconds": 6934,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ピエロ",
+      "title_canonical": "ピエロ",
+      "original_artist": "KEI",
+      "singers": [
+        "Ayunda Risu"
+      ],
+      "version_note": "清唱（Acapella）",
+      "clips": []
+    },
+    {
+      "track_index": 22,
+      "song_id": "song_02c808dae8",
+      "start_seconds": 6998,
+      "end_seconds": 7208,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "迷子の僕に",
+      "title_canonical": "迷子の僕に",
+      "original_artist": "KEI",
+      "singers": [
+        "Ayunda Risu"
+      ],
+      "version_note": "清唱（Acapella）",
+      "clips": []
+    },
+    {
+      "track_index": 23,
+      "song_id": "song_99363f05e3",
+      "start_seconds": 7463,
+      "end_seconds": 7650,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Come Back To Me",
+      "title_canonical": "Come Back To Me",
+      "original_artist": "Utada",
+      "singers": [
+        "Ayunda Risu"
+      ],
+      "version_note": "清唱（Acapella）",
+      "clips": []
+    },
+    {
+      "track_index": 24,
+      "song_id": "song_414202b378",
+      "start_seconds": 7800,
+      "end_seconds": 7975,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "センチメンタルな愛慕心",
+      "title_canonical": "センチメンタルな愛慕心",
+      "original_artist": "なつめ千秋 feat. 初音ミク",
+      "singers": [
+        "Ayunda Risu"
+      ],
+      "version_note": "清唱（Acapella）",
+      "clips": []
+    },
+    {
+      "track_index": 25,
+      "song_id": "song_e910a62712",
+      "start_seconds": 8035,
+      "end_seconds": 8245,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Gears of Love",
+      "title_canonical": "Gears of Love",
+      "original_artist": "ギガP×レタスP feat. GUMI",
+      "singers": [
+        "Ayunda Risu"
+      ],
+      "version_note": "清唱（Acapella）",
+      "clips": []
+    },
+    {
+      "track_index": 26,
+      "song_id": "song_e4b0426c78",
+      "start_seconds": 8422,
+      "end_seconds": 8750,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Endless Tears",
+      "title_canonical": "Endless Tears",
+      "original_artist": "CLIFF EDGE feat. 中村舞子",
+      "singers": [
+        "Ayunda Risu"
+      ],
+      "version_note": "清唱（Acapella）",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 580,
+      "title_zh_tw": "開場問候與清唱企劃說明",
+      "summary_zh_tw": "向觀眾打招呼、測試聲音與設備狀況，並說明今晚將以輕鬆的純清唱形式唱歌。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 3020,
+      "end_seconds": 3200,
+      "title_zh_tw": "中場雜談與推薦 K-POP 男團",
+      "summary_zh_tw": "結束《艾爾之光》相關組曲後與聊天室互動，分享並推薦虛擬男團 PLAVE 的歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 7208,
+      "end_seconds": 7463,
+      "title_zh_tw": "休息喝水與近況聊天",
+      "summary_zh_tw": "連唱多首 VOCALOID 歌曲後稍作休息、補充水分並與觀眾閒聊。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 8750,
+      "end_seconds": 10320,
+      "title_zh_tw": "朗讀斗內與收播道別",
+      "summary_zh_tw": "結束演唱後感謝觀眾陪伴，逐一朗讀 Super Chat 與 Streamlabs 斗內留言並道別。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b022",
+  "source_generated_at": "2026-12-14T10:15:00Z"
+}

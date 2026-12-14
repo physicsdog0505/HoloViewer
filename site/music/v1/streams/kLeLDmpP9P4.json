@@ -1,0 +1,150 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "kLeLDmpP9P4",
+  "channel_id": "UC1iA6_NT4mtAcIII6ygrvCw",
+  "channel_name": "Todoroki Hajime",
+  "group": "DEV_IS",
+  "member_status": "active",
+  "title": "【 #ReGLOSS歌枠リレー 】七夕だ～！リクエスト曲に応えるぜ！！【轟はじめ/ReGLOSS】#hololivedev_is",
+  "published_at": "2024-07-07T11:33:02Z",
+  "duration_seconds": 1810,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "轟はじめ"
+  ],
+  "stream_summary_zh_tw": "轟一（轟はじめ）參與 ReGLOSS 七夕歌枠接力直播，依觀眾事先募集的願望清單演唱了〈Starry Heavens〉、〈シリョクケンサ〉、〈君の知らない物語〉、〈貴方の恋人になりたい〉、〈星間飛行〉、〈フォニイ〉與〈シャングリラ〉等 7 首與星空、七夕相呼應的歌曲，最後將接力棒交給下一棒火威青。",
+  "track_count": 7,
+  "playable_track_count": 7,
+  "talk_chapter_count": 1,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_0016f34e66",
+      "start_seconds": 95,
+      "end_seconds": 345,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Starry Heavens",
+      "title_canonical": "Starry Heavens",
+      "original_artist": "day after tomorrow",
+      "singers": [
+        "轟はじめ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_b86fcc93c1",
+      "start_seconds": 432,
+      "end_seconds": 670,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "シリョクケンサ",
+      "title_canonical": "シリョクケンサ",
+      "original_artist": "40mP",
+      "singers": [
+        "轟はじめ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_48050c149b",
+      "start_seconds": 712,
+      "end_seconds": 1035,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "君の知らない物語",
+      "title_canonical": "君の知らない物語",
+      "original_artist": "supercell",
+      "singers": [
+        "轟はじめ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_7f15d4c9dd",
+      "start_seconds": 1083,
+      "end_seconds": 1315,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "貴方の恋人になりたい",
+      "title_canonical": "貴方の恋人になりたい",
+      "original_artist": "チョーキューメイ",
+      "singers": [
+        "轟はじめ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_bffb8e58f7",
+      "start_seconds": 1343,
+      "end_seconds": 1545,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "星間飛行",
+      "title_canonical": "星間飛行",
+      "original_artist": "ランカ・リー (中島愛)",
+      "singers": [
+        "轟はじめ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_bdb775785d",
+      "start_seconds": 1568,
+      "end_seconds": 1650,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "フォニイ",
+      "title_canonical": "フォニイ",
+      "original_artist": "ツミキ",
+      "singers": [
+        "轟はじめ"
+      ],
+      "version_note": "1番のみ",
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_42db4a204b",
+      "start_seconds": 1692,
+      "end_seconds": 1785,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "シャングリラ",
+      "title_canonical": "シャングリラ",
+      "original_artist": "チャットモンチー",
+      "singers": [
+        "轟はじめ"
+      ],
+      "version_note": "1番のみ",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 95,
+      "title_zh_tw": "開場問候與七夕接力說明",
+      "summary_zh_tw": "轟一接棒登場，向觀眾打招呼並介紹七夕歌枠接力活動。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w3-b014",
+  "source_generated_at": "2026-12-14T05:35:00Z"
+}

@@ -1,0 +1,234 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "_4tWosZ5iJY",
+  "channel_id": "UCHsx4Hqa-1ORjQTh9TYDhww",
+  "channel_name": "Takanashi Kiara",
+  "group": "EN",
+  "member_status": "active",
+  "title": "【KIARAxNENE】 O'riends 2nd CONCERT【Oレンズです！】#oRiends​ #Oレンズ",
+  "published_at": "2021-02-21T06:31:45Z",
+  "duration_seconds": 4862,
+  "category": "music_live",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Takanashi Kiara",
+    "Momosuzu Nene"
+  ],
+  "stream_summary_zh_tw": "小鳥遊琪亞拉與桃鈴音音的雙人組合「O'riends」第二次演唱會直播，共合唱與連唱十一首涵蓋動畫、VOCALOID 及兩人各自的原創曲目，曲間充滿輕鬆互動與舞台感對話。",
+  "track_count": 11,
+  "playable_track_count": 11,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_24d684e0bc",
+      "start_seconds": 476,
+      "end_seconds": 675,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "メランコリック",
+      "title_canonical": "メランコリック",
+      "original_artist": "Junky feat. 鏡音リン",
+      "singers": [
+        "Takanashi Kiara",
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_16688cc68f",
+      "start_seconds": 795,
+      "end_seconds": 1004,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "バレンタイン・キッス",
+      "title_canonical": "バレンタイン・キッス",
+      "original_artist": "国生さゆり",
+      "singers": [
+        "Takanashi Kiara",
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_ed26a02772",
+      "start_seconds": 1090,
+      "end_seconds": 1302,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "初恋サイダー",
+      "title_canonical": "初恋サイダー",
+      "original_artist": "Buono!",
+      "singers": [
+        "Takanashi Kiara",
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_5a3efa7267",
+      "start_seconds": 1446,
+      "end_seconds": 1695,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "恋愛サーキュレーション",
+      "title_canonical": "恋愛サーキュレーション",
+      "original_artist": "千石撫子 (CV: 花澤香菜)",
+      "singers": [
+        "Takanashi Kiara",
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_64d6b5450b",
+      "start_seconds": 1863,
+      "end_seconds": 2075,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "プライド革命",
+      "title_canonical": "プライド革命",
+      "original_artist": "CHiCO with HoneyWorks",
+      "singers": [
+        "Takanashi Kiara",
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_7683859650",
+      "start_seconds": 2255,
+      "end_seconds": 2495,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "いけないボーダーライン",
+      "title_canonical": "いけないボーダーライン",
+      "original_artist": "ワルキューレ",
+      "singers": [
+        "Takanashi Kiara",
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_62ecc1c1dd",
+      "start_seconds": 2699,
+      "end_seconds": 2944,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "GO! GO! MANIAC",
+      "title_canonical": "GO! GO! MANIAC",
+      "original_artist": "放課後ティータイム",
+      "singers": [
+        "Takanashi Kiara",
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_cd73c764ab",
+      "start_seconds": 3045,
+      "end_seconds": 3289,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "シリョクケンサ",
+      "title_canonical": "シリョクケンサ",
+      "original_artist": "40mP feat. GUMI",
+      "singers": [
+        "Takanashi Kiara",
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_2192d7611c",
+      "start_seconds": 3422,
+      "end_seconds": 3672,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "BLUE CLAPPER",
+      "title_canonical": "BLUE CLAPPER",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "Takanashi Kiara",
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_511a67e3ec",
+      "start_seconds": 3842,
+      "end_seconds": 4111,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Heart Challenger",
+      "title_canonical": "Heart Challenger",
+      "original_artist": "Takanashi Kiara",
+      "singers": [
+        "Takanashi Kiara",
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_a3bffa7d2a",
+      "start_seconds": 4245,
+      "end_seconds": 4491,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "コネクト",
+      "title_canonical": "コネクト",
+      "original_artist": "ClariS",
+      "singers": [
+        "Takanashi Kiara",
+        "Momosuzu Nene"
+      ],
+      "version_note": "安可曲",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 470,
+      "title_zh_tw": "開場待機與雙人問候",
+      "summary_zh_tw": "O'riends 兩人開場打招呼並預告第二次演唱會流程。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 4510,
+      "end_seconds": 4861,
+      "title_zh_tw": "安可結束與感謝結語",
+      "summary_zh_tw": "安可曲演唱完畢後互相道謝並與觀眾告別。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b089",
+  "source_generated_at": "2026-12-14T10:50:00Z"
+}

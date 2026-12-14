@@ -1,0 +1,326 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "0_VryhoppbE",
+  "channel_id": "UCp6993wxpyDPHUpavwDFqgg",
+  "channel_name": "Tokino Sora",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】バレンタインだね～ライブ先行情報あり！～【ホロライブ/ときのそら】",
+  "published_at": "2024-02-14T12:44:32Z",
+  "duration_seconds": 5797,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "Tokino Sora"
+  ],
+  "stream_summary_zh_tw": "本場為ときのそら於 2024 年 2 月 14 日舉行的情人節主題歌回直播，全場共演唱 12 首歌曲。上半場以情人節應景曲與多首可愛、偶像風格的人氣翻唱曲為主，中段安排告知環節，公布與 ReGLOSS 成員於官方 Fan Club 的特別合作直播，並詳細介紹六週年個人演唱會一般先行售票情報、主視覺圖與各項周邊商品；下半場則接連獻唱多首個人原創曲，最後以高音經典曲目作為壓軸。",
+  "track_count": 12,
+  "playable_track_count": 12,
+  "talk_chapter_count": 13,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_e7e3341925",
+      "start_seconds": 381,
+      "end_seconds": 605,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "メランコリック / melancholic - Junky",
+      "title_canonical": "メランコリック",
+      "original_artist": "Junky",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_83bbb48bff",
+      "start_seconds": 724,
+      "end_seconds": 1030,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "恋するフォーチュンクッキー / the fall-in-love fortune cookie - AKB48",
+      "title_canonical": "恋するフォーチュンクッキー",
+      "original_artist": "AKB48",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_fd9f635288",
+      "start_seconds": 1171,
+      "end_seconds": 1376,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ダーリンダンス / Darling Dance - かいりきベア",
+      "title_canonical": "ダーリンダンス",
+      "original_artist": "かいりきベア",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_16688cc68f",
+      "start_seconds": 1520,
+      "end_seconds": 1737,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "バレンタイン・キッス / Valentine's Kiss - 国生 さゆり",
+      "title_canonical": "バレンタイン・キッス",
+      "original_artist": "国生さゆり",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_561cfeab3f",
+      "start_seconds": 1898,
+      "end_seconds": 2115,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "アイドル / Idol - YOASOBI",
+      "title_canonical": "アイドル",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_8793696e75",
+      "start_seconds": 2255,
+      "end_seconds": 2576,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "世界は恋に落ちている / the world is fall in love - CHiCO with HoneyWorks",
+      "title_canonical": "世界は恋に落ちている",
+      "original_artist": "CHiCO with HoneyWorks",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_de012e3af7",
+      "start_seconds": 2713,
+      "end_seconds": 2982,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "妄想感傷代償連盟 / Delusional Sentimental Compensation Federation - DECO*27",
+      "title_canonical": "妄想感傷代償連盟",
+      "original_artist": "DECO*27",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_deb257826d",
+      "start_seconds": 3240,
+      "end_seconds": 3494,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "誇り高きアイドル / proud idol - HoneyWorks feat. Kotoha",
+      "title_canonical": "誇り高きアイドル",
+      "original_artist": "HoneyWorks feat. Kotoha",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_d636880729",
+      "start_seconds": 4403,
+      "end_seconds": 4580,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "エレクトリカルサーフィン / electrical surfing",
+      "title_canonical": "エレクトリカルサーフィン",
+      "original_artist": "ときのそら",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_2674e3b952",
+      "start_seconds": 4787,
+      "end_seconds": 5006,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "君と僕はアルビレオ 惹かれ合う彗星テイル / you and I are Albireo, attracted commet-tails",
+      "title_canonical": "君と僕はアルビレオ 惹かれ合う彗星テイル",
+      "original_artist": "ときのそら",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_c9a3edec24",
+      "start_seconds": 5063,
+      "end_seconds": 5301,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "テレパシー / telepathy",
+      "title_canonical": "テレパシー",
+      "original_artist": "ときのそら",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_12244b6d90",
+      "start_seconds": 5499,
+      "end_seconds": 5678,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "エイリアンエイリアン / alien alien - ナユタン星人",
+      "title_canonical": "エイリアンエイリアン",
+      "original_artist": "ナユタン星人",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 380,
+      "title_zh_tw": "開場片頭、問候與情人節選曲說明",
+      "summary_zh_tw": "播放開場動畫與片頭曲後向觀眾問候，聊到情人節與雙馬尾造型，並預告本場將演唱多首可愛曲風與懷舊歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 606,
+      "end_seconds": 723,
+      "title_zh_tw": "感謝會員贈禮與情人節感言",
+      "summary_zh_tw": "感謝觀眾的會員贈禮與留言支持，分享對情人節的想法並準備演唱下一首歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1031,
+      "end_seconds": 1170,
+      "title_zh_tw": "歡迎新觀眾與留言區互動",
+      "summary_zh_tw": "親切歡迎初次收看與從翻唱作品前來的觀眾，提醒大家輕鬆留言互動並準備進入下一首曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1377,
+      "end_seconds": 1519,
+      "title_zh_tw": "選曲背景與首次挑戰經典情人節歌曲",
+      "summary_zh_tw": "回應觀眾對歌聲與曲風的感想，提到接下來將挑戰自己過去從未在直播唱過的經典情人節歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 1738,
+      "end_seconds": 1897,
+      "title_zh_tw": "歌詞長度趣談與雜談互動",
+      "summary_zh_tw": "笑談方才歌曲尾奏歌詞仍在繼續的趣事，與觀眾輕鬆對話並順勢切換至下一首偶像歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 2116,
+      "end_seconds": 2254,
+      "title_zh_tw": "忘詞小插曲與演唱會先行情報預告",
+      "summary_zh_tw": "分享剛才副歌突然忘詞的小插曲，並簡短預告稍後將公布個人演唱會一般先行抽選的相關資訊。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 2577,
+      "end_seconds": 2712,
+      "title_zh_tw": "曲目感想與尋找歌詞漢字插曲",
+      "summary_zh_tw": "聊聊剛唱完的歌曲感想，在準備下一首歌時因找不到漢字而向觀眾求助，互動相當熱絡。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 2983,
+      "end_seconds": 3239,
+      "title_zh_tw": "直播畫面延遲狀況與晚間告知前雜談",
+      "summary_zh_tw": "提到直播畫面與留言出現延遲狀況，說明因情人節主題調整了部分選曲，並準備在九點前再唱一首後進行正式告知。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 3495,
+      "end_seconds": 4402,
+      "title_zh_tw": "合作直播預告與六週年個人演唱會先行情報・周邊公開",
+      "summary_zh_tw": "公布與 ReGLOSS 成員於官方 Fan Club 舉辦特別合作直播的消息，接著詳細說明六週年個人演唱會一般先行售票（含日本國內與海外購票狀況）、晝夜場特典、主視覺圖與各項現場及紀念周邊商品，並實際示範周邊穿搭效果，最後回歸歌回並回應觀眾點歌。",
+      "clips": []
+    },
+    {
+      "chapter_index": 10,
+      "start_seconds": 4581,
+      "end_seconds": 4786,
+      "title_zh_tw": "原創曲挑選與歌名長度趣談",
+      "summary_zh_tw": "與觀眾討論接下來要演唱的個人原創曲，並笑稱下一首曲目名稱相當長，調整字體大小後準備開唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 11,
+      "start_seconds": 5007,
+      "end_seconds": 5062,
+      "title_zh_tw": "回應初見觀眾與下一首原創曲準備",
+      "summary_zh_tw": "感謝初次到場的觀眾支持，確認下一首原創曲的伴奏音軌與音域後準備開唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 12,
+      "start_seconds": 5302,
+      "end_seconds": 5498,
+      "title_zh_tw": "壓軸高音曲目討論與最後選曲決定",
+      "summary_zh_tw": "與觀眾討論原創曲高音與翻唱壓軸曲目，在幾首高音歌曲間猶豫後決定以經典高音曲作為本場壓軸。",
+      "clips": []
+    },
+    {
+      "chapter_index": 13,
+      "start_seconds": 5679,
+      "end_seconds": 5796,
+      "title_zh_tw": "結尾道謝與情人節特別告白",
+      "summary_zh_tw": "感謝觀眾收看並提醒訂閱與按讚，最後送上情人節特別告白並以晚安問候結束直播。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b001",
+  "source_generated_at": "2026-12-14T04:53:10Z"
+}

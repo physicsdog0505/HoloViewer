@@ -1,0 +1,406 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "DFLvAwzbjcw",
+  "channel_id": "UCAWSyEs_Io8MtpY3m-zqILA",
+  "channel_name": "Momosuzu Nene",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【KARAOKE】🍑うたうぞおおおおお～～🍑【桃鈴ねね/ ホロライブ】",
+  "published_at": "2021-07-01T09:26:12Z",
+  "duration_seconds": 7744,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "桃鈴ねね"
+  ],
+  "stream_summary_zh_tw": "桃鈴ねね長達兩個多小時的超滿足馬拉松歌回直播，共計熱唱 22 首歌曲，橫跨搖滾、動畫歌曲、VOCALOID 名曲與 J-POP 經典，包含〈Rolling star〉、〈だから僕は音楽を辞めた〉、〈ファンサ〉、〈ロキ〉、〈手紙 〜拝啓 十五の君へ〜〉、〈Ahoy!! 我ら宝鐘海賊団☆〉、〈怪物〉與〈ふわふわ時間〉等。",
+  "track_count": 22,
+  "playable_track_count": 22,
+  "talk_chapter_count": 3,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_37504c756c",
+      "start_seconds": 346,
+      "end_seconds": 521,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Rolling star",
+      "title_canonical": "Rolling star",
+      "original_artist": "YUI",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_1cb5a53f25",
+      "start_seconds": 655,
+      "end_seconds": 838,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "夢見る少女じゃいられない",
+      "title_canonical": "夢見る少女じゃいられない",
+      "original_artist": "相川七瀬",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_1f041d138e",
+      "start_seconds": 949,
+      "end_seconds": 1193,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "だから僕は音楽を辞めた",
+      "title_canonical": "だから僕は音楽を辞めた",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_8793696e75",
+      "start_seconds": 1235,
+      "end_seconds": 1542,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "世界は恋に落ちている",
+      "title_canonical": "世界は恋に落ちている",
+      "original_artist": "CHiCO with HoneyWorks",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_9a936a5f68",
+      "start_seconds": 1621,
+      "end_seconds": 1880,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "有心論",
+      "title_canonical": "有心論",
+      "original_artist": "RADWIMPS",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_27592c5ab4",
+      "start_seconds": 1923,
+      "end_seconds": 2172,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ファンサ",
+      "title_canonical": "ファンサ",
+      "original_artist": "mona (CV. 夏川椎菜) / HoneyWorks",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_7dd0f0cdff",
+      "start_seconds": 2271,
+      "end_seconds": 2504,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "星が瞬くこんな夜に",
+      "title_canonical": "星が瞬くこんな夜に",
+      "original_artist": "supercell",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_fd5289b67a",
+      "start_seconds": 2572,
+      "end_seconds": 2808,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "生きてこそ",
+      "title_canonical": "生きてこそ",
+      "original_artist": "Kiroro",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_155181613d",
+      "start_seconds": 2845,
+      "end_seconds": 3111,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "変わらないもの",
+      "title_canonical": "変わらないもの",
+      "original_artist": "奥華子",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_65f08e372f",
+      "start_seconds": 3193,
+      "end_seconds": 3381,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ケロッ!とマーチ",
+      "title_canonical": "ケロッ!とマーチ",
+      "original_artist": "角田信朗&いはたじゅり",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_e65c2ac6f5",
+      "start_seconds": 3511,
+      "end_seconds": 3575,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ヤッターマンの歌",
+      "title_canonical": "ヤッターマンの歌",
+      "original_artist": "山本まさゆき・少年少女合唱団みずうみ",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": "1番のみ",
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_f101c54030",
+      "start_seconds": 3620,
+      "end_seconds": 3846,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ニッポン笑顔百景",
+      "title_canonical": "ニッポン笑顔百景",
+      "original_artist": "桃黒亭一門",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_f92141f49f",
+      "start_seconds": 3945,
+      "end_seconds": 4156,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "夜もすがら君想ふ",
+      "title_canonical": "夜もすがら君想ふ",
+      "original_artist": "TOKOTOKO (西沢さんP)",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_923b9dd327",
+      "start_seconds": 4241,
+      "end_seconds": 4437,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "天ノ弱",
+      "title_canonical": "天ノ弱",
+      "original_artist": "164 feat. GUMI",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_1cc4bc5b2d",
+      "start_seconds": 4511,
+      "end_seconds": 4728,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ロキ",
+      "title_canonical": "ロキ",
+      "original_artist": "みきとP feat. 鏡音リン",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_53aee4a75d",
+      "start_seconds": 4863,
+      "end_seconds": 5106,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "吉原ラメント",
+      "title_canonical": "吉原ラメント",
+      "original_artist": "亜沙 feat. 重音テト",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 17,
+      "song_id": "song_04345dd2a7",
+      "start_seconds": 5278,
+      "end_seconds": 5566,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "奏(かなで)",
+      "title_canonical": "奏(かなで)",
+      "original_artist": "スキマスイッチ",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 18,
+      "song_id": "song_c97455c07e",
+      "start_seconds": 5617,
+      "end_seconds": 5904,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "手紙 〜拝啓 十五の君へ〜",
+      "title_canonical": "手紙 〜拝啓 十五の君へ〜",
+      "original_artist": "アンジェラ・アキ",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 19,
+      "song_id": "song_e290d796dd",
+      "start_seconds": 6066,
+      "end_seconds": 6368,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Ahoy!! 我ら宝鐘海賊団☆",
+      "title_canonical": "Ahoy!! 我ら宝鐘海賊団☆",
+      "original_artist": "宝鐘マリン",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 20,
+      "song_id": "song_7947ed93e2",
+      "start_seconds": 6641,
+      "end_seconds": 6847,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "怪物",
+      "title_canonical": "怪物",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 21,
+      "song_id": "song_8624e9b17b",
+      "start_seconds": 7126,
+      "end_seconds": 7368,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "天使にふれたよ!",
+      "title_canonical": "天使にふれたよ!",
+      "original_artist": "放課後ティータイム",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 22,
+      "song_id": "song_61b141b110",
+      "start_seconds": 7403,
+      "end_seconds": 7625,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ふわふわ時間",
+      "title_canonical": "ふわふわ時間",
+      "original_artist": "放課後ティータイム",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 340,
+      "title_zh_tw": "開場問候與歌回暖身",
+      "summary_zh_tw": "桃鈴ねね活力滿滿地向觀眾打招呼，準備展開馬拉松歌回。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 6370,
+      "end_seconds": 6635,
+      "title_zh_tw": "中場休息與曲間雜談",
+      "summary_zh_tw": "唱完〈Ahoy!! 我ら宝鐘海賊団☆〉後稍作休息，與觀眾聊天並準備最後衝刺。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 7630,
+      "end_seconds": 7744,
+      "title_zh_tw": "結尾感謝與收播道別",
+      "summary_zh_tw": "連唱 22 首歌後向大家道謝，活力十足地結束直播。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b077",
+  "source_generated_at": "2026-12-14T09:50:00Z"
+}

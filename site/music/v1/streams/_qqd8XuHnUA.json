@@ -1,0 +1,281 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "_qqd8XuHnUA",
+  "channel_id": "UC0TXe_LYZ4scaW2XMyi5_kw",
+  "channel_name": "AZKi",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【3D LIVE】AZKi対バン企画 LAST V STANDiNG vol.3 #LVS3【GUEST:MaiR】",
+  "published_at": "2021-06-13T11:45:01Z",
+  "duration_seconds": 6178,
+  "category": "3d_live",
+  "type_bucket": "3d_live",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "AZKi",
+    "MaiR"
+  ],
+  "stream_summary_zh_tw": "AZKi 主辦的 3D 對邦企劃「LAST V STANDiNG vol.3」，邀請嘉賓 MaiR 同台演出，雙方除了接力演唱各自原創曲並交換翻唱彼此代表作外，也在開場與安可帶來雙人合唱。",
+  "track_count": 14,
+  "playable_track_count": 14,
+  "talk_chapter_count": 3,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_9dd68de6f4",
+      "start_seconds": 626,
+      "end_seconds": 905,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Eternity Bright",
+      "title_canonical": "Eternity Bright",
+      "original_artist": "AZKi",
+      "singers": [
+        "AZKi",
+        "MaiR"
+      ],
+      "version_note": "雙人合唱",
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_66697064d3",
+      "start_seconds": 1067,
+      "end_seconds": 1337,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Creating world",
+      "title_canonical": "Creating world",
+      "original_artist": "AZKi",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_040596d5da",
+      "start_seconds": 1345,
+      "end_seconds": 1667,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Take me to Heaven",
+      "title_canonical": "Take me to Heaven",
+      "original_artist": "AZKi",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_7a2dc9458a",
+      "start_seconds": 1731,
+      "end_seconds": 2015,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "リアルメランコリー",
+      "title_canonical": "リアルメランコリー",
+      "original_artist": "AZKi",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_b1dd184f26",
+      "start_seconds": 2023,
+      "end_seconds": 2265,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "フェリシア",
+      "title_canonical": "フェリシア",
+      "original_artist": "AZKi",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_bf57bb9917",
+      "start_seconds": 2322,
+      "end_seconds": 2638,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "発光体ソーラーサイクル",
+      "title_canonical": "発光体ソーラーサイクル",
+      "original_artist": "AZKi",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_adb680f45a",
+      "start_seconds": 2656,
+      "end_seconds": 2904,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ドリームトリップ",
+      "title_canonical": "ドリームトリップ",
+      "original_artist": "MaiR",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": "AZKi 翻唱 MaiR 樂曲",
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_5ca3627cca",
+      "start_seconds": 3084,
+      "end_seconds": 3332,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "GROUND-ZERO",
+      "title_canonical": "GROUND-ZERO",
+      "original_artist": "MaiR",
+      "singers": [
+        "MaiR"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_10bb5de250",
+      "start_seconds": 3375,
+      "end_seconds": 3632,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "サマー☆フロート",
+      "title_canonical": "サマー☆フロート",
+      "original_artist": "MaiR",
+      "singers": [
+        "MaiR"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_ee55a81e2f",
+      "start_seconds": 3762,
+      "end_seconds": 3993,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "夢の扉",
+      "title_canonical": "夢の扉",
+      "original_artist": "MaiR",
+      "singers": [
+        "MaiR"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_1ee42ea35f",
+      "start_seconds": 4034,
+      "end_seconds": 4238,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "星空のglitter",
+      "title_canonical": "星空のglitter",
+      "original_artist": "MaiR",
+      "singers": [
+        "MaiR"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_11f2b46e86",
+      "start_seconds": 4267,
+      "end_seconds": 4461,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "I can't control myself",
+      "title_canonical": "I can't control myself",
+      "original_artist": "AZKi",
+      "singers": [
+        "MaiR"
+      ],
+      "version_note": "MaiR 翻唱 AZKi 樂曲",
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_6dca64bde9",
+      "start_seconds": 4694,
+      "end_seconds": 4940,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "キミとミライ",
+      "title_canonical": "キミとミライ",
+      "original_artist": "MaiR",
+      "singers": [
+        "MaiR"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_5044dfd98d",
+      "start_seconds": 5513,
+      "end_seconds": 5746,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Step up Super Star!!",
+      "title_canonical": "Step up Super Star!!",
+      "original_artist": "MaiR",
+      "singers": [
+        "AZKi",
+        "MaiR"
+      ],
+      "version_note": "雙人合唱安可曲",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 626,
+      "title_zh_tw": "開場介紹與對邦企劃說明",
+      "summary_zh_tw": "AZKi 與嘉賓 MaiR 登場問候，介紹 LAST V STANDiNG vol.3 3D 對邦演唱會。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 4940,
+      "end_seconds": 5513,
+      "title_zh_tw": "雙人對談與感想分享",
+      "summary_zh_tw": "雙方演唱環節結束後同台進行 MC 對談，分享互唱彼此歌曲的心得。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 5746,
+      "end_seconds": 6178,
+      "title_zh_tw": "安可謝幕與工商告知",
+      "summary_zh_tw": "合唱安可曲後向觀眾致謝、進行周邊與活動宣傳並圓滿落幕。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b079",
+  "source_generated_at": "2026-12-14T10:05:00Z"
+}

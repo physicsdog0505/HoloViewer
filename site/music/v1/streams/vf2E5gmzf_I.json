@@ -1,0 +1,158 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "vf2E5gmzf_I",
+  "channel_id": "UCQ0UDLQCjY0rmuxCDE38FGg",
+  "channel_name": "Natsuiro Matsuri",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】恋愛ソング縛りでガチ恋させるッ！【ホロライブ/夏色まつり】",
+  "published_at": "2020-12-04T13:07:56Z",
+  "duration_seconds": 3805,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "夏色まつり"
+  ],
+  "stream_summary_zh_tw": "夏色まつり以「戀愛歌曲限定」為主題的歌回。她精選《マリーゴールド》、《おじゃま虫》、《恋愛サーキュレーション》、《恋愛裁判》及《世界は恋に落ちている》等7首甜美戀愛曲目，在溫柔與活潑兼具的歌聲中與觀眾共度浪漫的夜晚。",
+  "track_count": 7,
+  "playable_track_count": 7,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_f8b5aa6e41",
+      "start_seconds": 316,
+      "end_seconds": 625,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "マリーゴールド",
+      "title_canonical": "マリーゴールド",
+      "original_artist": "あいみょん",
+      "singers": [
+        "夏色まつり"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_1759cb807d",
+      "start_seconds": 794,
+      "end_seconds": 1026,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "おじゃま虫",
+      "title_canonical": "おじゃま虫",
+      "original_artist": "DECO*27",
+      "singers": [
+        "夏色まつり"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_5a3efa7267",
+      "start_seconds": 1361,
+      "end_seconds": 1630,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "恋愛サーキュレーション",
+      "title_canonical": "恋愛サーキュレーション",
+      "original_artist": "千石撫子 (CV: 花澤香菜)",
+      "singers": [
+        "夏色まつり"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_5f5e3595c0",
+      "start_seconds": 1919,
+      "end_seconds": 2175,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "チェリボム",
+      "title_canonical": "チェリボム",
+      "original_artist": "Silent Siren",
+      "singers": [
+        "夏色まつり"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_c41100a12b",
+      "start_seconds": 2438,
+      "end_seconds": 2637,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "君色に染まる",
+      "title_canonical": "君色に染まる",
+      "original_artist": "TOKOTOKO (西沢さんP)",
+      "singers": [
+        "夏色まつり"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_46645a5161",
+      "start_seconds": 2801,
+      "end_seconds": 3034,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "恋愛裁判",
+      "title_canonical": "恋愛裁判",
+      "original_artist": "40mP",
+      "singers": [
+        "夏色まつり"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_8793696e75",
+      "start_seconds": 3344,
+      "end_seconds": 3671,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "世界は恋に落ちている",
+      "title_canonical": "世界は恋に落ちている",
+      "original_artist": "CHiCO with HoneyWorks",
+      "singers": [
+        "夏色まつり"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 315,
+      "title_zh_tw": "開場問候與戀愛歌曲主題說明",
+      "summary_zh_tw": "まつり向觀眾打招呼，介紹本次「戀愛歌曲限定」歌回的主題。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 3672,
+      "end_seconds": 3805,
+      "title_zh_tw": "結尾感想與道別",
+      "summary_zh_tw": "感謝觀眾收聽並預告後續活動後向大家道別。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b097",
+  "source_generated_at": "2026-12-14T10:50:00Z"
+}

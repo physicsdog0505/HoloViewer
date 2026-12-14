@@ -1,0 +1,182 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "HEeUk-nfBoU",
+  "channel_id": "UCAWSyEs_Io8MtpY3m-zqILA",
+  "channel_name": "Momosuzu Nene",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【 歌枠 】ねねちー春のアップデートお披露目でさらにかわいく…♡【 桃鈴ねね / ホロライブ 】",
+  "published_at": "2022-03-31T12:12:44Z",
+  "duration_seconds": 10125,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Momosuzu Nene"
+  ],
+  "stream_summary_zh_tw": "桃鈴音音（桃鈴ねね）的春季造型更新揭曉與歌回直播，開場展示了全新春季髮型與袴裝外觀，隨後配合畢業季氛圍演唱〈旅立ちの日に〉、〈翼をください〉、〈天使にふれたよ!〉、〈3月9日〉等 8 首溫暖青春的歌曲，後半段則暢聊舞蹈課程、天氣與紅牛並進行長時間的 Super Chat 感謝。",
+  "track_count": 8,
+  "playable_track_count": 8,
+  "talk_chapter_count": 3,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_69795bb98e",
+      "start_seconds": 1198,
+      "end_seconds": 1467,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "旅立ちの日に",
+      "title_canonical": "旅立ちの日に",
+      "original_artist": "坂本浩美・小嶋登",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_0cca048893",
+      "start_seconds": 1614,
+      "end_seconds": 1807,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "翼をください",
+      "title_canonical": "翼をください",
+      "original_artist": "赤い鳥",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_8624e9b17b",
+      "start_seconds": 1910,
+      "end_seconds": 2176,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "天使にふれたよ!",
+      "title_canonical": "天使にふれたよ!",
+      "original_artist": "放課後ティータイム",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_998b376a92",
+      "start_seconds": 2370,
+      "end_seconds": 2604,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "愛唄",
+      "title_canonical": "愛唄",
+      "original_artist": "GReeeeN",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_adede3d995",
+      "start_seconds": 2664,
+      "end_seconds": 2895,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "青い春",
+      "title_canonical": "青い春",
+      "original_artist": "back number",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_ab32d8a0fb",
+      "start_seconds": 2969,
+      "end_seconds": 3225,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "3月9日",
+      "title_canonical": "3月9日",
+      "original_artist": "レミオロメン",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_25c6c49a8c",
+      "start_seconds": 3305,
+      "end_seconds": 3576,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ドライフラワー",
+      "title_canonical": "ドライフラワー",
+      "original_artist": "優里",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_a19081a0d1",
+      "start_seconds": 3698,
+      "end_seconds": 3935,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "恋色に咲け",
+      "title_canonical": "恋色に咲け",
+      "original_artist": "CHiCO with HoneyWorks",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 230,
+      "end_seconds": 1198,
+      "title_zh_tw": "春季新髮型與袴裝更新公開",
+      "summary_zh_tw": "展示春季更新後的可愛髮型與袴裝造型並與觀眾互動。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 2176,
+      "end_seconds": 2370,
+      "title_zh_tw": "福音戰士話題閒聊",
+      "summary_zh_tw": "在歌回中段聊聊《新世紀福音戰士》相關話題。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 3935,
+      "end_seconds": 10125,
+      "title_zh_tw": "近況雜談與 Super Chat 感謝",
+      "summary_zh_tw": "分享舞蹈課、紅牛、天氣等日常近況，並進行長時間的 Super Chat 感謝環節。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b051",
+  "source_generated_at": "2026-12-14T09:35:00Z"
+}

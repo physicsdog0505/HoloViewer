@@ -1,0 +1,214 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "-ObChYVO5kE",
+  "channel_id": "UCCzUftO8KOVkV4wQG1vkUvg",
+  "channel_name": "Houshou Marine",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌ってみた】懐かしのアニメソング！（昭和じゃない）【ホロライブ/宝鐘マリン】",
+  "published_at": "2020-09-03T12:17:41Z",
+  "duration_seconds": 3764,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Houshou Marine"
+  ],
+  "stream_summary_zh_tw": "寶鐘瑪琳於 2020 年 9 月 3 日進行的懷舊動畫歌曲歌回直播（非昭和時期動畫主題）。演唱了《オリオンをなぞる》、《微笑みの爆弾》、《もってけ！セーラーふく》、《ETERNAL BLAZE》、《ノーザンクロス》、《そばかす》與《檄！帝国華撃団》等共 11 首經典動畫歌曲，中間偶有僅唱一段或因 BGM 重疊而重唱的趣味插曲。",
+  "track_count": 11,
+  "playable_track_count": 11,
+  "talk_chapter_count": 1,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_9400c5666c",
+      "start_seconds": 359,
+      "end_seconds": 596,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "オリオンをなぞる",
+      "title_canonical": "オリオンをなぞる",
+      "original_artist": "UNISON SQUARE GARDEN",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_c85ef5780a",
+      "start_seconds": 785,
+      "end_seconds": 1010,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "微笑みの爆弾",
+      "title_canonical": "微笑みの爆弾",
+      "original_artist": "馬渡松子",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_0c325cba34",
+      "start_seconds": 1119,
+      "end_seconds": 1184,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "太陽がまた輝くとき",
+      "title_canonical": "太陽がまた輝くとき",
+      "original_artist": "高橋ひろ",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": "途中まで",
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_268dfd1fcb",
+      "start_seconds": 1340,
+      "end_seconds": 1550,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "もってけ！セーラーふく",
+      "title_canonical": "もってけ！セーラーふく",
+      "original_artist": "泉こなた(CV:平野綾)、柊かがみ(CV:加藤英美里)、柊つかさ(CV:福原香織)、高良みゆき(CV:遠藤綾)",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_77179301cf",
+      "start_seconds": 1730,
+      "end_seconds": 2015,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ETERNAL BLAZE",
+      "title_canonical": "ETERNAL BLAZE",
+      "original_artist": "水樹奈々",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": "27:45頃のBGM重なりにより28:50から歌い直し",
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_cad69e2d32",
+      "start_seconds": 2190,
+      "end_seconds": 2297,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ライオン",
+      "title_canonical": "ライオン",
+      "original_artist": "May'n・中島愛",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": "途中まで",
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_0a7e8aee66",
+      "start_seconds": 2421,
+      "end_seconds": 2635,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ノーザンクロス",
+      "title_canonical": "ノーザンクロス",
+      "original_artist": "シェリル・ノーム starring May'n",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_b2a468387c",
+      "start_seconds": 2749,
+      "end_seconds": 2845,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "一番の宝物",
+      "title_canonical": "一番の宝物",
+      "original_artist": "Girls Dead Monster STARRING LiSA",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": "1番のみ",
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_8624e9b17b",
+      "start_seconds": 2889,
+      "end_seconds": 2958,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "天使にふれたよ!",
+      "title_canonical": "天使にふれたよ!",
+      "original_artist": "放課後ティータイム",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": "途中まで",
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_73a1b8439f",
+      "start_seconds": 3112,
+      "end_seconds": 3317,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "そばかす",
+      "title_canonical": "そばかす",
+      "original_artist": "JUDY AND MARY",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_9bb5456042",
+      "start_seconds": 3434,
+      "end_seconds": 3628,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "檄！帝国華撃団",
+      "title_canonical": "檄！帝国華撃団",
+      "original_artist": "真宮寺さくら（横山智佐）＆帝国歌劇団",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 359,
+      "title_zh_tw": "開場雜談與懷舊動畫歌主題介紹",
+      "summary_zh_tw": "與觀眾打招呼並說明本次挑選非昭和時期的懷舊動畫歌曲作為歌回主題。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b106",
+  "source_generated_at": "2026-12-14T11:00:00Z"
+}

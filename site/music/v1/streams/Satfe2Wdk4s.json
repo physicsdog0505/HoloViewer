@@ -1,0 +1,446 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "Satfe2Wdk4s",
+  "channel_id": "UCK9V2B22uJYu3N7eR_BT9QA",
+  "channel_name": "Omaru Polka",
+  "group": "JP",
+  "member_status": "active",
+  "title": "POLKA＊March＊LIVE＊2021 #ぽるうた 【ホロライブ/尾丸ポルカ】",
+  "published_at": "2021-03-30T16:18:26Z",
+  "duration_seconds": 7328,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Omaru Polka"
+  ],
+  "stream_summary_zh_tw": "尾丸波爾卡 2021 年 3 月定期歌回企劃「POLKA＊March＊LIVE＊2021」，分為偶像可愛組曲、東京事變特輯、搖滾與 J-POP 經典以及動畫熱血安可四大段落，共演唱 24 首歌曲。",
+  "track_count": 24,
+  "playable_track_count": 24,
+  "talk_chapter_count": 4,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_3d8aef4568",
+      "start_seconds": 306,
+      "end_seconds": 455,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "エゴママ",
+      "title_canonical": "エゴママ",
+      "original_artist": "DECO*27",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_eeedef304a",
+      "start_seconds": 486,
+      "end_seconds": 694,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ヒバナ",
+      "title_canonical": "ヒバナ",
+      "original_artist": "DECO*27",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_701172b95d",
+      "start_seconds": 714,
+      "end_seconds": 945,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "DISCOTHEQUE",
+      "title_canonical": "DISCOTHEQUE",
+      "original_artist": "水樹奈々",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_676161f0ce",
+      "start_seconds": 1073,
+      "end_seconds": 1315,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "fancy baby doll",
+      "title_canonical": "fancy baby doll",
+      "original_artist": "田村ゆかり",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_ae6feefecc",
+      "start_seconds": 1368,
+      "end_seconds": 1575,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "苺コンプリート",
+      "title_canonical": "苺コンプリート",
+      "original_artist": "千佳・美羽・茉莉・アナ",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_656105e659",
+      "start_seconds": 1595,
+      "end_seconds": 1810,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ラブノベルス",
+      "title_canonical": "ラブノベルス",
+      "original_artist": "BiBi",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_08ce1ef5d3",
+      "start_seconds": 1929,
+      "end_seconds": 2125,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "JOY",
+      "title_canonical": "JOY",
+      "original_artist": "YUKI",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_bbd3a2b5dc",
+      "start_seconds": 2195,
+      "end_seconds": 2385,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "群青日和",
+      "title_canonical": "群青日和",
+      "original_artist": "東京事変",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_cb9f5a7a79",
+      "start_seconds": 2407,
+      "end_seconds": 2740,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "閃光少女",
+      "title_canonical": "閃光少女",
+      "original_artist": "東京事変",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_34777e9fe3",
+      "start_seconds": 2809,
+      "end_seconds": 3011,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "透明人間",
+      "title_canonical": "透明人間",
+      "original_artist": "東京事変",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_42f78d4ccc",
+      "start_seconds": 3051,
+      "end_seconds": 3180,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "遭難",
+      "title_canonical": "遭難",
+      "original_artist": "東京事変",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_57c86663c1",
+      "start_seconds": 3391,
+      "end_seconds": 3550,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "生きていたんだよな",
+      "title_canonical": "生きていたんだよな",
+      "original_artist": "あいみょん",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_1f041d138e",
+      "start_seconds": 3562,
+      "end_seconds": 3805,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "だから僕は音楽を辞めた",
+      "title_canonical": "だから僕は音楽を辞めた",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_1cb5a53f25",
+      "start_seconds": 3832,
+      "end_seconds": 4055,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "夢見る少女じゃいられない",
+      "title_canonical": "夢見る少女じゃいられない",
+      "original_artist": "相川七瀬",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_3ee7f4fe56",
+      "start_seconds": 4081,
+      "end_seconds": 4292,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "TRAIN-TRAIN",
+      "title_canonical": "TRAIN-TRAIN",
+      "original_artist": "THE BLUE HEARTS",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_9e5110aa49",
+      "start_seconds": 4329,
+      "end_seconds": 4542,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ヘッドライト・テールライト",
+      "title_canonical": "ヘッドライト・テールライト",
+      "original_artist": "中島みゆき",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 17,
+      "song_id": "song_b7f5d268d8",
+      "start_seconds": 4744,
+      "end_seconds": 4903,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "天ノ弱",
+      "title_canonical": "天ノ弱",
+      "original_artist": "164",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 18,
+      "song_id": "song_22ab31834c",
+      "start_seconds": 4954,
+      "end_seconds": 5169,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "砂の惑星",
+      "title_canonical": "砂の惑星",
+      "original_artist": "ハチ",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 19,
+      "song_id": "song_ceef3ed493",
+      "start_seconds": 5189,
+      "end_seconds": 5354,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "マトリョシカ",
+      "title_canonical": "マトリョシカ",
+      "original_artist": "ハチ",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 20,
+      "song_id": "song_be35b72e44",
+      "start_seconds": 5592,
+      "end_seconds": 5860,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Beautiful World",
+      "title_canonical": "Beautiful World",
+      "original_artist": "宇多田ヒカル",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 21,
+      "song_id": "song_be9132c6fa",
+      "start_seconds": 5903,
+      "end_seconds": 6118,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "残酷な天使のテーゼ",
+      "title_canonical": "残酷な天使のテーゼ",
+      "original_artist": "高橋洋子",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 22,
+      "song_id": "song_20e2fe7f10",
+      "start_seconds": 6241,
+      "end_seconds": 6431,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ブルーバード",
+      "title_canonical": "ブルーバード",
+      "original_artist": "いきものがかり",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 23,
+      "song_id": "song_e4ecae1025",
+      "start_seconds": 6584,
+      "end_seconds": 6810,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "GO!!!",
+      "title_canonical": "GO!!!",
+      "original_artist": "FLOW",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": "雙安可",
+      "clips": []
+    },
+    {
+      "track_index": 24,
+      "song_id": "song_2c6eb2ba85",
+      "start_seconds": 6833,
+      "end_seconds": 6944,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "GO MY WAY!!",
+      "title_canonical": "GO MY WAY!!",
+      "original_artist": "765PRO ALLSTARS",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": "雙安可",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 305,
+      "title_zh_tw": "開場問候與定期 Live 說明",
+      "summary_zh_tw": "介紹每月定期歌回企劃與活動標籤，隨後正式開唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1811,
+      "end_seconds": 1928,
+      "title_zh_tw": "偶像曲段回顧與轉場",
+      "summary_zh_tw": "分享 Love Live! BiBi 的喜好，預告接下來進入東京事變與椎名林檎段落。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 3181,
+      "end_seconds": 3390,
+      "title_zh_tw": "東京事變段落感言",
+      "summary_zh_tw": "暢談對東京事變《群青日和》與《閃光少女》MV 與廣告的印象。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 6945,
+      "end_seconds": 7327,
+      "title_zh_tw": "謝幕與近期預告",
+      "summary_zh_tw": "感謝觀眾陪伴度過三月尾聲，預告接下來與夥伴的連動與收錄行程。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b085",
+  "source_generated_at": "2026-12-14T10:35:00Z"
+}

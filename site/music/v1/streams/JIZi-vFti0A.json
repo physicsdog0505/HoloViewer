@@ -1,0 +1,222 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "JIZi-vFti0A",
+  "channel_id": "UC5CwaMl1eIgY8h02uZw7u8A",
+  "channel_name": "Hoshimachi Suisei",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】収益化復活祭 / Singing【ホロライブ / 星街すいせい】",
+  "published_at": "2021-02-26T13:07:19Z",
+  "duration_seconds": 3542,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Hoshimachi Suisei"
+  ],
+  "stream_summary_zh_tw": "星街彗星的收益化復活紀念歌回，以〈ロキ〉與〈うっせぇわ〉強勢開場，接連演唱〈BLUE BIRD〉、〈GETCHA!〉、〈廻廻奇譚〉、〈思想犯〉與〈群青日和〉等高難度搖滾與話題曲，最後以〈シュガーソングとビターステップ〉熱烈慶祝回歸。",
+  "track_count": 10,
+  "playable_track_count": 10,
+  "talk_chapter_count": 4,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_1cc4bc5b2d",
+      "start_seconds": 251,
+      "end_seconds": 461,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ロキ",
+      "title_canonical": "ロキ",
+      "original_artist": "みきとP feat. 鏡音リン",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_b4ca1417a3",
+      "start_seconds": 724,
+      "end_seconds": 930,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "うっせぇわ",
+      "title_canonical": "うっせぇわ",
+      "original_artist": "Ado",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_25c9c2cbb6",
+      "start_seconds": 948,
+      "end_seconds": 1184,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "BLUE BIRD",
+      "title_canonical": "BLUE BIRD",
+      "original_artist": "浜崎あゆみ",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_976cc631e7",
+      "start_seconds": 1317,
+      "end_seconds": 1570,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "GETCHA!",
+      "title_canonical": "GETCHA!",
+      "original_artist": "Giga & KIRA feat. 初音ミク・GUMI",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_64f3e7101f",
+      "start_seconds": 1608,
+      "end_seconds": 1874,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ステップアップLOVE",
+      "title_canonical": "ステップアップLOVE",
+      "original_artist": "DAOKO × 岡村靖幸",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_9ed4c2ec11",
+      "start_seconds": 2004,
+      "end_seconds": 2210,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "廻廻奇譚",
+      "title_canonical": "廻廻奇譚",
+      "original_artist": "Eve",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_68bea94a91",
+      "start_seconds": 2267,
+      "end_seconds": 2492,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "思想犯",
+      "title_canonical": "思想犯",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_bbd3a2b5dc",
+      "start_seconds": 2499,
+      "end_seconds": 2713,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "群青日和",
+      "title_canonical": "群青日和",
+      "original_artist": "東京事変",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_102a668738",
+      "start_seconds": 2945,
+      "end_seconds": 3160,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "in this unstable world",
+      "title_canonical": "in this unstable world",
+      "original_artist": "津島善子（CV.小林愛香）",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_a969969e10",
+      "start_seconds": 3243,
+      "end_seconds": 3460,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "シュガーソングとビターステップ",
+      "title_canonical": "シュガーソングとビターステップ",
+      "original_artist": "UNISON SQUARE GARDEN",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 248,
+      "title_zh_tw": "收益化復活開場問候",
+      "summary_zh_tw": "慶祝頻道收益化恢復並向星詠者們打招呼。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 463,
+      "end_seconds": 722,
+      "title_zh_tw": "收益化恢復經過與SuperChat開放聊",
+      "summary_zh_tw": "談論收益化審查與復活過程，準備進入下一首熱門曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 2715,
+      "end_seconds": 2942,
+      "title_zh_tw": "後半段曲間雜談",
+      "summary_zh_tw": "喝水休息並與觀眾聊起近期選曲與音域挑戰。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 3463,
+      "end_seconds": 3542,
+      "title_zh_tw": "結尾致謝與告別",
+      "summary_zh_tw": "感謝大家前來慶祝並結束本次歌回。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b088",
+  "source_generated_at": "2026-12-14T10:50:00Z"
+}

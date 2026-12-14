@@ -1,0 +1,198 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "BJlB8bD0dSI",
+  "channel_id": "UCXTpFs_3PqI41qX2d9tL2Rw",
+  "channel_name": "Murasaki Shion",
+  "group": "JP",
+  "member_status": "graduated",
+  "title": "【歌枠】眠れない悪い子が来る配信。【ホロライブ/紫咲シオン】",
+  "published_at": "2021-03-19T19:06:12Z",
+  "duration_seconds": 8710,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Murasaki Shion"
+  ],
+  "stream_summary_zh_tw": "紫咲シオン的深夜陪伴歌回，演唱《3月9日》、鋼琴版《吉原ラメント》、《からくりピエロ》、《残酷な天使のテーゼ》、《ベノム》、《ギラギラ》、《点描の唄》等 9 首歌曲，最後以《Ahoy!! 我ら宝鐘海賊団☆》作結並進行超級留言感謝雜談。",
+  "track_count": 9,
+  "playable_track_count": 9,
+  "talk_chapter_count": 3,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_ab32d8a0fb",
+      "start_seconds": 1240,
+      "end_seconds": 1496,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "3月9日",
+      "title_canonical": "3月9日",
+      "original_artist": "レミオロメン",
+      "singers": [
+        "Murasaki Shion"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_8e4fcdc01e",
+      "start_seconds": 2295,
+      "end_seconds": 2541,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "吉原ラメント",
+      "title_canonical": "吉原ラメント",
+      "original_artist": "亜沙",
+      "singers": [
+        "Murasaki Shion"
+      ],
+      "version_note": "Piano ver.",
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_825b6a2219",
+      "start_seconds": 2857,
+      "end_seconds": 3100,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "からくりピエロ",
+      "title_canonical": "からくりピエロ",
+      "original_artist": "40mP feat. 初音ミク",
+      "singers": [
+        "Murasaki Shion"
+      ],
+      "version_note": "Piano ver.",
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_be9132c6fa",
+      "start_seconds": 3372,
+      "end_seconds": 3626,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "残酷な天使のテーゼ",
+      "title_canonical": "残酷な天使のテーゼ",
+      "original_artist": "高橋洋子",
+      "singers": [
+        "Murasaki Shion"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_2315e34563",
+      "start_seconds": 3821,
+      "end_seconds": 4011,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ベノム",
+      "title_canonical": "ベノム",
+      "original_artist": "かいりきベア",
+      "singers": [
+        "Murasaki Shion"
+      ],
+      "version_note": "Piano ver.",
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_8d17bf61db",
+      "start_seconds": 4856,
+      "end_seconds": 5110,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ギラギラ",
+      "title_canonical": "ギラギラ",
+      "original_artist": "Ado",
+      "singers": [
+        "Murasaki Shion"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_9d9656e6f0",
+      "start_seconds": 5309,
+      "end_seconds": 5568,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "点描の唄",
+      "title_canonical": "点描の唄",
+      "original_artist": "Mrs. GREEN APPLE feat. 井上苑子",
+      "singers": [
+        "Murasaki Shion"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_ef178c4249",
+      "start_seconds": 5839,
+      "end_seconds": 5906,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "グッバイ宣言",
+      "title_canonical": "グッバイ宣言",
+      "original_artist": "Chinozo",
+      "singers": [
+        "Murasaki Shion"
+      ],
+      "version_note": "Piano ver. (cut off)",
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_e290d796dd",
+      "start_seconds": 6143,
+      "end_seconds": 6430,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Ahoy!! 我ら宝鐘海賊団☆",
+      "title_canonical": "Ahoy!! 我ら宝鐘海賊団☆",
+      "original_artist": "宝鐘マリン",
+      "singers": [
+        "Murasaki Shion"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 1240,
+      "title_zh_tw": "深夜開場雜談",
+      "summary_zh_tw": "紫咲シオン與睡不著的觀眾聊天問候，準備深夜歌回曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 4011,
+      "end_seconds": 4856,
+      "title_zh_tw": "中場校園與游泳課話題雜談",
+      "summary_zh_tw": "聊到線上課程、發聲練習與學生時期最討厭早晨游泳課的回憶。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 6430,
+      "end_seconds": 8710,
+      "title_zh_tw": "結尾超級留言感謝",
+      "summary_zh_tw": "演唱完畢後與觀眾互動並逐一感謝超級留言。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b086",
+  "source_generated_at": "2026-12-14T10:35:00Z"
+}

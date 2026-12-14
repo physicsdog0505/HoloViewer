@@ -1,0 +1,134 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "LvJqBk64_-Y",
+  "channel_id": "UCMGfV7TVTmHhEErVJg1oHBQ",
+  "channel_name": "Hiodoshi Ao",
+  "group": "DEV_IS",
+  "member_status": "graduated",
+  "title": "【 #ReGLOSS歌枠リレー／KARAOKE 】２番手は青くんだよ～！カッコイイ歌、歌います！【火威青 】#hololiveDEV_IS #ReGLOSS",
+  "published_at": "2024-05-05T07:33:30Z",
+  "duration_seconds": 1816,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "火威青"
+  ],
+  "stream_summary_zh_tw": "ReGLOSS 歌枠接力第 2 棒（火威青），依逐字稿重建完整 6 首曲目，包含《Bling-Bang-Bang-Born》、《オーバードーズ》、《KICK BACK》與團體曲《シンメトリー》。",
+  "track_count": 6,
+  "playable_track_count": 0,
+  "talk_chapter_count": 1,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_a60f25e5e5",
+      "start_seconds": 164,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "Bling-Bang-Bang-Born",
+      "title_canonical": "Bling-Bang-Bang-Born",
+      "original_artist": "Creepy Nuts",
+      "singers": [
+        "Hiodoshi Ao"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_ccecaf7852",
+      "start_seconds": 430,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "オーバードーズ",
+      "title_canonical": "オーバードーズ",
+      "original_artist": "なとり",
+      "singers": [
+        "Hiodoshi Ao"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_4ded9537b5",
+      "start_seconds": 763,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "ソングオブザデッド",
+      "title_canonical": "ソングオブザデッド",
+      "original_artist": "KANA-BOON",
+      "singers": [
+        "Hiodoshi Ao"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_0029f1c9e8",
+      "start_seconds": 1065,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "KICK BACK",
+      "title_canonical": "KICK BACK",
+      "original_artist": "米津玄師",
+      "singers": [
+        "Hiodoshi Ao"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_bac5100873",
+      "start_seconds": 1320,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "ミックスナッツ",
+      "title_canonical": "ミックスナッツ",
+      "original_artist": "Official髭男dism",
+      "singers": [
+        "Hiodoshi Ao"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_52ab38a98e",
+      "start_seconds": 1587,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "シンメトリー",
+      "title_canonical": "シンメトリー",
+      "original_artist": "ReGLOSS",
+      "singers": [
+        "Hiodoshi Ao"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 164,
+      "title_zh_tw": "",
+      "summary_zh_tw": "開場問候與準備",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w3-b018",
+  "source_generated_at": "2026-12-14T06:48:00Z"
+}

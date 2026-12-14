@@ -1,0 +1,270 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "XJj1lqmK1EE",
+  "channel_id": "UCqm3BQLlJfvkTsX_hvm0UmA",
+  "channel_name": "Tsunomaki Watame",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】第５１回！わためぇ Night Fever!!【角巻わため/ホロライブ４期生】",
+  "published_at": "2021-04-19T17:08:21Z",
+  "duration_seconds": 13544,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "角巻わため"
+  ],
+  "stream_summary_zh_tw": "角卷綿芽的第 51 回「わためぇ Night Fever!!」深夜歌回。前半段以多首充滿活力的日本搖滾、放克與動畫經典曲目熱唱，包含 Ulfuls、Creepy Nuts、T.M.Revolution 等作品；中段穿插假結尾安可互動與演唱《ブリキノダンス》、《キセキ》，後半段則進行長時間的超級留言感謝與發聲練習雜談，並為壽星觀眾清唱生日快樂歌。",
+  "track_count": 13,
+  "playable_track_count": 13,
+  "talk_chapter_count": 4,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_44f5880ae8",
+      "start_seconds": 671,
+      "end_seconds": 890,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ガッツだぜ!!",
+      "title_canonical": "ガッツだぜ!!",
+      "original_artist": "ウルフルズ",
+      "singers": [
+        "角巻わため"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_139f93e1b9",
+      "start_seconds": 1063,
+      "end_seconds": 1295,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "テレキャスター・ストライプ",
+      "title_canonical": "テレキャスター・ストライプ",
+      "original_artist": "ポルカドットスティングレイ",
+      "singers": [
+        "角巻わため"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_7a4ba89ac2",
+      "start_seconds": 1475,
+      "end_seconds": 1685,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "かつて天才だった俺たちへ",
+      "title_canonical": "かつて天才だった俺たちへ",
+      "original_artist": "Creepy Nuts",
+      "singers": [
+        "角巻わため"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_566fa35376",
+      "start_seconds": 1915,
+      "end_seconds": 2175,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "楽園ベイベー",
+      "title_canonical": "楽園ベイベー",
+      "original_artist": "RIP SLYME",
+      "singers": [
+        "角巻わため"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_fcc6a0726c",
+      "start_seconds": 2455,
+      "end_seconds": 2675,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ネオメロドラマティック",
+      "title_canonical": "ネオメロドラマティック",
+      "original_artist": "ポルノグラフィティ",
+      "singers": [
+        "角巻わため"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_d63bcaa5e9",
+      "start_seconds": 2840,
+      "end_seconds": 3040,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "さぁ",
+      "title_canonical": "さぁ",
+      "original_artist": "SURFACE",
+      "singers": [
+        "角巻わため"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_c7f71131db",
+      "start_seconds": 3200,
+      "end_seconds": 3425,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "JAP",
+      "title_canonical": "JAP",
+      "original_artist": "abingdon boys school",
+      "singers": [
+        "角巻わため"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_016a0baa2e",
+      "start_seconds": 3587,
+      "end_seconds": 3844,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "蒼い霹靂",
+      "title_canonical": "蒼い霹靂",
+      "original_artist": "T.M.Revolution",
+      "singers": [
+        "角巻わため"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_8d17bf61db",
+      "start_seconds": 4037,
+      "end_seconds": 4073,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ギラギラ",
+      "title_canonical": "ギラギラ",
+      "original_artist": "Ado",
+      "singers": [
+        "角巻わため"
+      ],
+      "version_note": "アカペラ（サビのみ）",
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_f59aff16ae",
+      "start_seconds": 4095,
+      "end_seconds": 4335,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "PONPONPON",
+      "title_canonical": "PONPONPON",
+      "original_artist": "きゃりーぱみゅぱみゅ",
+      "singers": [
+        "角巻わため"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_fbb69f85a0",
+      "start_seconds": 4954,
+      "end_seconds": 5144,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ブリキノダンス",
+      "title_canonical": "ブリキノダンス",
+      "original_artist": "日向電工",
+      "singers": [
+        "角巻わため"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_f686f5e847",
+      "start_seconds": 5361,
+      "end_seconds": 5614,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "キセキ",
+      "title_canonical": "キセキ",
+      "original_artist": "GReeeeN",
+      "singers": [
+        "角巻わため"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_8040faa800",
+      "start_seconds": 7515,
+      "end_seconds": 7600,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Happy Birthday to You",
+      "title_canonical": "Happy Birthday to You",
+      "original_artist": "Traditional",
+      "singers": [
+        "角巻わため"
+      ],
+      "version_note": "リスナー向け誕生日祝い",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 670,
+      "title_zh_tw": "開場問候與近況雜談",
+      "summary_zh_tw": "開場與觀眾打招呼，聊到和獅白牡丹一起去牛郎店的話題、參加貓又小粥凸待以及《わためのうた》相關近況。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 4415,
+      "end_seconds": 4953,
+      "title_zh_tw": "假結尾與安可互動",
+      "summary_zh_tw": "假裝準備結束直播，在觀眾的安可呼聲下重新回到舞台繼續加碼演唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 6126,
+      "end_seconds": 7514,
+      "title_zh_tw": "超級留言感謝與雜談（前段）",
+      "summary_zh_tw": "閱讀並感謝觀眾的超級留言，穿插發聲練習與輕鬆聊天。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 7601,
+      "end_seconds": 13543,
+      "title_zh_tw": "超級留言感謝與結尾",
+      "summary_zh_tw": "繼續朗讀超級留言至直播尾聲並向大家道晚安。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b085",
+  "source_generated_at": "2026-12-14T10:31:16Z"
+}

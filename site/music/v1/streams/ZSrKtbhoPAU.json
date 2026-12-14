@@ -1,0 +1,134 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "ZSrKtbhoPAU",
+  "channel_id": "UC6eWCld0KwmyHFbAqK3V-Rw",
+  "channel_name": "Hakui Koyori",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【#ホロクリスマス歌枠リレー】メリクリ！！先輩がたと歌のバトンを繋げるなんて幸せ～！！【博衣こより/ホロライブ】",
+  "published_at": "2021-12-25T11:44:20Z",
+  "duration_seconds": 1236,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Hakui Koyori"
+  ],
+  "stream_summary_zh_tw": "本場為 2021 年 hololive 聖誕歌回接力的博衣小夜璃場次，也是 holoX 出道後首次參與接力，演唱〈ロマンスの神様〉（第一段）、演歌〈津軽海峡・冬景色〉、〈いつかのメリークリスマス〉與〈トライアングラー〉共四首曲目。",
+  "track_count": 4,
+  "playable_track_count": 4,
+  "talk_chapter_count": 5,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_b88df777d3",
+      "start_seconds": 88,
+      "end_seconds": 185,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ロマンスの神様",
+      "title_canonical": "ロマンスの神様",
+      "original_artist": "広瀬香美",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": "1番のみ（僅演唱第一段）",
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_7ca830d88f",
+      "start_seconds": 225,
+      "end_seconds": 300,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "津軽海峡・冬景色",
+      "title_canonical": "津軽海峡・冬景色",
+      "original_artist": "石川さゆり",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_5e0938aef1",
+      "start_seconds": 432,
+      "end_seconds": 775,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "いつかのメリークリスマス",
+      "title_canonical": "いつかのメリークリスマス",
+      "original_artist": "B'z",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_b8a6ba38fd",
+      "start_seconds": 905,
+      "end_seconds": 1195,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "トライアングラー (fight on stage)",
+      "title_canonical": "トライアングラー",
+      "original_artist": "坂本真綾 / シェリル・ノーム starring May'n & ランカ・リー=中島愛",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": "fight on stage",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 87,
+      "title_zh_tw": "開場問候與臨時加歌說明",
+      "summary_zh_tw": "從兔田佩克拉手中接棒，表示因選曲撞歌臨時加入一首並以第一段方式呈現。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 186,
+      "end_seconds": 224,
+      "title_zh_tw": "動物時段串場與演歌預告",
+      "summary_zh_tw": "笑稱 20 時段是兔、郊狼到獅子的動物接力，介紹自己喜愛的演歌〈津軽海峡・冬景色〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 301,
+      "end_seconds": 431,
+      "title_zh_tw": "演歌感想與八音盒 BGM 分享",
+      "summary_zh_tw": "分享練習演歌的心得並感謝前輩製作的〈キラメキライダー☆〉八音盒版本，預告下一首男性主唱曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 776,
+      "end_seconds": 904,
+      "title_zh_tw": "參與接力感言與耐久台宣傳",
+      "summary_zh_tw": "表達去年身為觀眾看接力、今年能與 holoX 一同參戰的感動，並預告隔天 Jump King 12 小時耐久實況。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 1196,
+      "end_seconds": 1236,
+      "title_zh_tw": "結尾道別與交棒給獅白牡丹",
+      "summary_zh_tw": "感謝觀眾收看並交棒給下一棒獅白牡丹。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b060",
+  "source_generated_at": "2026-12-14T10:15:00Z"
+}

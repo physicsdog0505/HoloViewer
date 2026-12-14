@@ -1,0 +1,214 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "6SmU6vS3C_s",
+  "channel_id": "UCAWSyEs_Io8MtpY3m-zqILA",
+  "channel_name": "Momosuzu Nene",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【縦型歌枠】雑談と歌！癒されたい【 桃鈴ねね / hololive 】",
+  "published_at": "2024-02-10T12:49:26Z",
+  "duration_seconds": 9665,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "Momosuzu Nene"
+  ],
+  "stream_summary_zh_tw": "本場為桃鈴ねね的直式歌回兼雜談直播，共演唱 10 首歌曲，包含情人節應景曲、hololive 團體曲、VOCALOID 經典曲以及多首《銀魂》動畫主題曲；後半段則展開長篇懷舊雜談，大聊童年網路啟蒙、中二時期黑歷史與外語互動挑戰。",
+  "track_count": 10,
+  "playable_track_count": 10,
+  "talk_chapter_count": 3,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_16688cc68f",
+      "start_seconds": 1192,
+      "end_seconds": 1428,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "バレンタイン・キッス (Valentine Kiss)",
+      "title_canonical": "バレンタイン・キッス",
+      "original_artist": "国生さゆり",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_55e5456aba",
+      "start_seconds": 1584,
+      "end_seconds": 1872,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "キラメキライダー (Kirameki Rider)",
+      "title_canonical": "キラメキライダー☆",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_1759cb807d",
+      "start_seconds": 2121,
+      "end_seconds": 2345,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "おじゃま虫 (Ojama Mushi)",
+      "title_canonical": "おじゃま虫",
+      "original_artist": "DECO*27",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_12006cec48",
+      "start_seconds": 2990,
+      "end_seconds": 3188,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "勇者 (Yuusha)",
+      "title_canonical": "勇者",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_ab5df6e50f",
+      "start_seconds": 3278,
+      "end_seconds": 3530,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "氣まぐれロマンティック (Kimagure Romantic)",
+      "title_canonical": "気まぐれロマンティック",
+      "original_artist": "いきものがかり",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_f8df05d72d",
+      "start_seconds": 3597,
+      "end_seconds": 3846,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Cagayake! GIRLS",
+      "title_canonical": "Cagayake! GIRLS",
+      "original_artist": "放課後ティータイム",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_b07c72ba80",
+      "start_seconds": 4001,
+      "end_seconds": 4228,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "妄想税 (Mousou Zei)",
+      "title_canonical": "妄想税",
+      "original_artist": "DECO*27",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_64d6b5450b",
+      "start_seconds": 4321,
+      "end_seconds": 4564,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "プライド革命 (Pride Kakumei)",
+      "title_canonical": "プライド革命",
+      "original_artist": "CHiCO with HoneyWorks",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_ac6864fd2c",
+      "start_seconds": 4575,
+      "end_seconds": 4766,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "バクチ・ダンサー (Bakuchi Dancer)",
+      "title_canonical": "バクチ・ダンサー",
+      "original_artist": "DOES",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_84d5c2504a",
+      "start_seconds": 4780,
+      "end_seconds": 4985,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "KNOW KNOW KNOW",
+      "title_canonical": "KNOW KNOW KNOW",
+      "original_artist": "DOES",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 1191,
+      "title_zh_tw": "開場問候、懷舊計數器與近況雜談",
+      "summary_zh_tw": "以懷舊個人網站風格的來場計數器開場，聊到近期忙碌想找回初心、YouTube 開放對 Super Chat 按讚的新功能、中藥與情人節話題，以及錄製翻唱曲與貓咪迷因。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 2346,
+      "end_seconds": 2989,
+      "title_zh_tw": "服飾聯名搶購失敗與練舞放屁趣事",
+      "summary_zh_tw": "分享沒搶到實況主聯名 T 恤、向經紀人推坑潮流話題的經過，以及練嘻哈舞步時因慣性定律不小心放屁的爆笑幕後故事。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 4986,
+      "end_seconds": 9664,
+      "title_zh_tw": "動畫懷舊曲談、網路中二黑歷史與外語互動結尾",
+      "summary_zh_tw": "回顧《家庭教師HITMAN REBORN!》、《男子高校生的日常》與《妄想學生會》等動畫歌曲後，大聊小學時期獲得免費電子信箱、接觸 NicoNico 動畫與 Ameba Pigg、用三色原子筆畫假傷口及製作魔法杖與「召喚風的藥草」等黑歷史，最後挑戰中文與英文即時對話並以中二風格道別收尾。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b001",
+  "source_generated_at": "2026-12-14T04:58:00Z"
+}

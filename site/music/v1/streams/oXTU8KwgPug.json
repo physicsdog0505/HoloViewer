@@ -1,0 +1,174 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "oXTU8KwgPug",
+  "channel_id": "UCZlDXzGoo7d44bwdNObFacg",
+  "channel_name": "Amane Kanata",
+  "group": "JP",
+  "member_status": "graduated",
+  "title": "【歌枠】DECO*27さん縛り歌枠！！holo*27ステージまであと少し😊/SINGING STREAM【天音かなた/ホロライブ】",
+  "published_at": "2023-03-15T12:07:09Z",
+  "duration_seconds": 3480,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Amane Kanata"
+  ],
+  "stream_summary_zh_tw": "天音彼方為迎接 hololive 4th fes.「holo*27」舞台所舉辦的 DECO*27 樂曲限定歌回。約一小時的直播中共獻唱 8 首 DECO*27 經典曲目與專屬原創合作曲，包含《二息歩行》、《ヒバナ》、《ヴァンパイア》、《乙女解剖》以及於該舞台擔綱演唱的《ヒル》。",
+  "track_count": 8,
+  "playable_track_count": 8,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_39e7dd20ee",
+      "start_seconds": 422,
+      "end_seconds": 604,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "二息歩行",
+      "title_canonical": "二息歩行",
+      "original_artist": "DECO*27",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_eeedef304a",
+      "start_seconds": 694,
+      "end_seconds": 909,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ヒバナ",
+      "title_canonical": "ヒバナ",
+      "original_artist": "DECO*27",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_797f1e86ee",
+      "start_seconds": 1020,
+      "end_seconds": 1207,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ヴァンパイア",
+      "title_canonical": "ヴァンパイア",
+      "original_artist": "DECO*27",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_a6e8ffa362",
+      "start_seconds": 1406,
+      "end_seconds": 1654,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "弱虫モンブラン",
+      "title_canonical": "弱虫モンブラン",
+      "original_artist": "DECO*27",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_b07c72ba80",
+      "start_seconds": 1887,
+      "end_seconds": 2112,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "妄想税",
+      "title_canonical": "妄想税",
+      "original_artist": "DECO*27",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_6c01255c9d",
+      "start_seconds": 2317,
+      "end_seconds": 2548,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "乙女解剖",
+      "title_canonical": "乙女解剖",
+      "original_artist": "DECO*27",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_1a8faa8620",
+      "start_seconds": 2737,
+      "end_seconds": 2916,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "愛迷エレジー",
+      "title_canonical": "愛迷エレジー",
+      "original_artist": "DECO*27",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_9cca9da702",
+      "start_seconds": 3096,
+      "end_seconds": 3291,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ヒル",
+      "title_canonical": "ヒル",
+      "original_artist": "天音かなた / DECO*27",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 170,
+      "end_seconds": 420,
+      "title_zh_tw": "開場問候與 DECO*27 歌回說明",
+      "summary_zh_tw": "確認麥克風與音源狀況後，介紹本次為呼應 holo*27 舞台特別企劃的 DECO*27 限定歌回。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 3295,
+      "end_seconds": 3479,
+      "title_zh_tw": "結語與 holo*27 舞台宣傳",
+      "summary_zh_tw": "總結本次共演唱 8 首歌曲，呼籲觀眾期待即將登場的 hololive 4th fes. 與 holo*27 舞台。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b025",
+  "source_generated_at": "2026-12-14T10:40:00Z"
+}

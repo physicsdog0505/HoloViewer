@@ -1,0 +1,566 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "wqEeUQr2d30",
+  "channel_id": "UCENwRMx5Yh42zWpzURebzTw",
+  "channel_name": "La+ Darknesss",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠│SINGING】♪久しぶりに歌お！カラオケアプリ曲増えてる！すごいよ！♪【ラプラス・ダークネス/ホロライブ】",
+  "published_at": "2023-04-21T12:26:24Z",
+  "duration_seconds": 4753,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "La+ Darknesss"
+  ],
+  "stream_summary_zh_tw": "ラプラス・ダークネス久違開唱的卡拉 OK 歌回，因新卡拉 OK 應用程式曲庫大幅擴充而興致勃勃地連唱 22 首曲目（含多首第一段或副歌片段試唱），涵蓋〈again〉、〈アニマル〉、〈ボッカデラベリタ〉、〈死神〉、〈SHANTI〉、〈トウキョウ・シャンディ・ランデヴ〉、〈桃色片想い〉與〈酔いどれ知らず〉等多元風格，曲間並穿插嵐推し好友趣事與聽歌原則等輕鬆雜談。",
+  "track_count": 22,
+  "playable_track_count": 22,
+  "talk_chapter_count": 23,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_ae30dac9cf",
+      "start_seconds": 270,
+      "end_seconds": 497,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "again",
+      "title_canonical": "again",
+      "original_artist": "YUI",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_63c8d9371f",
+      "start_seconds": 544,
+      "end_seconds": 654,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "アニマル",
+      "title_canonical": "アニマル",
+      "original_artist": "DECO*27",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_ee9fc4a3e4",
+      "start_seconds": 752,
+      "end_seconds": 950,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ボッカデラベリタ",
+      "title_canonical": "ボッカデラベリタ",
+      "original_artist": "柊キライ",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_1759cb807d",
+      "start_seconds": 1050,
+      "end_seconds": 1148,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "おじゃま虫",
+      "title_canonical": "おじゃま虫",
+      "original_artist": "DECO*27",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": "只唱第一段",
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_0029f1c9e8",
+      "start_seconds": 1194,
+      "end_seconds": 1252,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "KICK BACK",
+      "title_canonical": "KICK BACK",
+      "original_artist": "米津玄師",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": "中途停止（第一段副歌前）",
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_1b0f955bce",
+      "start_seconds": 1341,
+      "end_seconds": 1505,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "死神",
+      "title_canonical": "死神",
+      "original_artist": "米津玄師",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_42b7e0a3a6",
+      "start_seconds": 1554,
+      "end_seconds": 1618,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "恋",
+      "title_canonical": "恋",
+      "original_artist": "星野源",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": "只唱到第一段副歌",
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_611b8e0241",
+      "start_seconds": 1670,
+      "end_seconds": 1875,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ゴーストルール",
+      "title_canonical": "ゴーストルール",
+      "original_artist": "DECO*27",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_615d2d8ac3",
+      "start_seconds": 1926,
+      "end_seconds": 1955,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "あなたクランケン",
+      "title_canonical": "あなたクランケン",
+      "original_artist": "水槽",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": "副歌清唱片段",
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_ab59b8a9d0",
+      "start_seconds": 2022,
+      "end_seconds": 2063,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Rapport",
+      "title_canonical": "Rapport",
+      "original_artist": "キタニタツヤ",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": "第一段副歌片段",
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_d9fa752763",
+      "start_seconds": 2161,
+      "end_seconds": 2355,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "SHANTI",
+      "title_canonical": "SHANTI",
+      "original_artist": "wotaku",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_28fec16a69",
+      "start_seconds": 2453,
+      "end_seconds": 2510,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "第六感",
+      "title_canonical": "第六感",
+      "original_artist": "Reol",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": "只唱第一段",
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_1f041d138e",
+      "start_seconds": 2530,
+      "end_seconds": 2615,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "だから僕は音楽を辞めた",
+      "title_canonical": "だから僕は音楽を辞めた",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": "只唱第一段",
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_17947f5007",
+      "start_seconds": 2678,
+      "end_seconds": 2743,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ダンシング・ヒーロー (Eat You Up)",
+      "title_canonical": "ダンシング・ヒーロー (Eat You Up)",
+      "original_artist": "荻野目洋子",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": "只唱第一段",
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_74ae06fd12",
+      "start_seconds": 2820,
+      "end_seconds": 2873,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "罪と罰",
+      "title_canonical": "罪と罰",
+      "original_artist": "椎名林檎",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": "只唱第一段主副歌",
+      "clips": []
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_fb56fcf8d0",
+      "start_seconds": 3007,
+      "end_seconds": 3080,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "虹",
+      "title_canonical": "虹",
+      "original_artist": "二宮和也 (嵐)",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": "第一段中途因感動停唱",
+      "clips": []
+    },
+    {
+      "track_index": 17,
+      "song_id": "song_bc2e975d76",
+      "start_seconds": 3340,
+      "end_seconds": 3463,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ハワユ",
+      "title_canonical": "ハワユ",
+      "original_artist": "ナノウ",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 18,
+      "song_id": "song_bac5100873",
+      "start_seconds": 3581,
+      "end_seconds": 3672,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ミックスナッツ",
+      "title_canonical": "ミックスナッツ",
+      "original_artist": "Official髭男dism",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": "只唱第一段主副歌",
+      "clips": []
+    },
+    {
+      "track_index": 19,
+      "song_id": "song_b9239fe05f",
+      "start_seconds": 3862,
+      "end_seconds": 3906,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "StarRingChild",
+      "title_canonical": "StarRingChild",
+      "original_artist": "Aimer",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": "歌詞不熟中途停唱",
+      "clips": []
+    },
+    {
+      "track_index": 20,
+      "song_id": "song_409dc868a5",
+      "start_seconds": 4030,
+      "end_seconds": 4193,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "トウキョウ・シャンディ・ランデヴ",
+      "title_canonical": "トウキョウ・シャンディ・ランデヴ",
+      "original_artist": "MAISONdes feat. 花譜, ツミキ",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 21,
+      "song_id": "song_acd0c961df",
+      "start_seconds": 4264,
+      "end_seconds": 4498,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "桃色片想い",
+      "title_canonical": "桃色片想い",
+      "original_artist": "松浦亜弥",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 22,
+      "song_id": "song_bd92482deb",
+      "start_seconds": 4540,
+      "end_seconds": 4665,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "酔いどれ知らず",
+      "title_canonical": "酔いどれ知らず",
+      "original_artist": "Kanaria",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 270,
+      "title_zh_tw": "開場問候與卡拉 OK 新曲庫試音",
+      "summary_zh_tw": "ラプラス・ダークネス興奮分享卡拉 OK 應用程式新增大量曲目，並調整人聲與伴奏音量平衡後開唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 498,
+      "end_seconds": 544,
+      "title_zh_tw": "微調麥克風與伴奏比例",
+      "summary_zh_tw": "唱完第一首失誤的地方後笑著道歉，稍微調整混響與伴奏大小。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 655,
+      "end_seconds": 752,
+      "title_zh_tw": "調整麥克風增益並點選柊キライ曲目",
+      "summary_zh_tw": "修正聲音增益設定後挑選柊キライ的歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 951,
+      "end_seconds": 1050,
+      "title_zh_tw": "滑歌單選曲與〈おじゃま虫〉決定",
+      "summary_zh_tw": "邊翻找曲庫邊哼唱數句，決定只唱一段〈おじゃま虫〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 1149,
+      "end_seconds": 1194,
+      "title_zh_tw": "吐槽歌詞與挑戰低音曲目",
+      "summary_zh_tw": "幽默吐槽〈おじゃま虫〉後切換至音域偏低的〈KICK BACK〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 1253,
+      "end_seconds": 1341,
+      "title_zh_tw": "分享對流行曲的聽歌習慣",
+      "summary_zh_tw": "因〈KICK BACK〉太吵中止演唱，坦言自己平常較少主動聽當紅流行歌，改唱〈死神〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 1506,
+      "end_seconds": 1554,
+      "title_zh_tw": "高難度吐槽與切換輕快曲風",
+      "summary_zh_tw": "直呼〈死神〉節奏與歌詞太難，決定改唱星野源的〈恋〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 1619,
+      "end_seconds": 1670,
+      "title_zh_tw": "星野源曲風心得與祝賀 HIKAKIN 生日",
+      "summary_zh_tw": "稱讚唱星野源的歌很開心，並順道祝賀 YouTuber HIKAKIN 生日快樂。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 1876,
+      "end_seconds": 1926,
+      "title_zh_tw": "放棄困難段落與選唱封面曲目",
+      "summary_zh_tw": "笑說〈ゴーストルール〉後半段太難，轉而清唱曾當作直播封面的歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 10,
+      "start_seconds": 1956,
+      "end_seconds": 2022,
+      "title_zh_tw": "介紹摯愛歌曲前奏",
+      "summary_zh_tw": "分享自己超級喜歡接下來要哼唱的作品。",
+      "clips": []
+    },
+    {
+      "chapter_index": 11,
+      "start_seconds": 2064,
+      "end_seconds": 2161,
+      "title_zh_tw": "告白人生最愛曲與準備饒舌挑戰",
+      "summary_zh_tw": "表示若人生只能聽一首歌會選〈Rapport〉，隨後轉換氣勢準備挑戰快嘴饒舌。",
+      "clips": []
+    },
+    {
+      "chapter_index": 12,
+      "start_seconds": 2356,
+      "end_seconds": 2453,
+      "title_zh_tw": "饒舌挑戰感想與選唱〈第六感〉",
+      "summary_zh_tw": "笑稱〈SHANTI〉節奏太忙差點跟不上，接著挑選一段〈第六感〉來唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 13,
+      "start_seconds": 2511,
+      "end_seconds": 2530,
+      "title_zh_tw": "婉拒流行點歌與切換ヨルシカ",
+      "summary_zh_tw": "向觀眾坦言對太紅的曲目不熟，改唱ヨルシカ的作品。",
+      "clips": []
+    },
+    {
+      "chapter_index": 14,
+      "start_seconds": 2616,
+      "end_seconds": 2678,
+      "title_zh_tw": "只記得自己負責的段落",
+      "summary_zh_tw": "表示這首歌只記得自己唱過的部分，隨即換下一首拿手復古舞曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 15,
+      "start_seconds": 2744,
+      "end_seconds": 2820,
+      "title_zh_tw": "期待曲庫擴充與選唱椎名林檎",
+      "summary_zh_tw": "稱讚〈ダンシング・ヒーロー〉很可愛並期待未來曲庫更豐富，接著唱起〈罪と罰〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 16,
+      "start_seconds": 2874,
+      "end_seconds": 3007,
+      "title_zh_tw": "婉拒《【我推的孩子】》點歌與介紹友人愛曲",
+      "summary_zh_tw": "再次請大家別點太新的流行歌，轉而介紹一首讓她深受感動的嵐名曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 17,
+      "start_seconds": 3081,
+      "end_seconds": 3340,
+      "title_zh_tw": "嵐推し好友團與卡拉 OK 趣事",
+      "summary_zh_tw": "笑談五人好友中有三位都是嵐粉絲（且推不同成員完美避開同擔拒否），當年在 KTV 被這首〈虹〉歌詞逼哭的往事。",
+      "clips": []
+    },
+    {
+      "chapter_index": 18,
+      "start_seconds": 3464,
+      "end_seconds": 3581,
+      "title_zh_tw": "充電器故障插曲與試唱〈ミックスナッツ〉",
+      "summary_zh_tw": "發現充電器故障並哼了幾句 BUMP OF CHICKEN，決定試唱僅聽過幾次的〈ミックスナッツ〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 19,
+      "start_seconds": 3673,
+      "end_seconds": 3862,
+      "title_zh_tw": "「等退燒才聽」的堅持與點歌回應",
+      "summary_zh_tw": "分享自己刻意避開當紅歌、等熱潮過後才欣賞 MV 的習慣，並表示 hololive 成員的翻唱都會聽。",
+      "clips": []
+    },
+    {
+      "chapter_index": 20,
+      "start_seconds": 3907,
+      "end_seconds": 4030,
+      "title_zh_tw": "忘詞停唱並改唱拿手流行曲",
+      "summary_zh_tw": "因想不起歌詞而中止，挑選平時常唱的〈トウキョウ・シャンディ・ランデヴ〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 21,
+      "start_seconds": 4194,
+      "end_seconds": 4264,
+      "title_zh_tw": "轉換偶像曲風",
+      "summary_zh_tw": "唱完後決定來一首可愛的偶像經典歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 22,
+      "start_seconds": 4499,
+      "end_seconds": 4540,
+      "title_zh_tw": "預告最後一首完整版挑戰",
+      "summary_zh_tw": "宣布接下來要挑戰完整唱完〈酔いどれ知らず〉作為壓軸。",
+      "clips": []
+    },
+    {
+      "chapter_index": 23,
+      "start_seconds": 4666,
+      "end_seconds": 4752,
+      "title_zh_tw": "結束道別與後續實況預告",
+      "summary_zh_tw": "順利唱完最後一首後向觀眾道別，順帶提及原本想開的遊戲台插曲。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b022",
+  "source_generated_at": "2026-12-14T10:12:00Z"
+}

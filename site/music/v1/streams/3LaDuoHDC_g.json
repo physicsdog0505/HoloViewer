@@ -1,0 +1,279 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "3LaDuoHDC_g",
+  "channel_id": "UCCzUftO8KOVkV4wQG1vkUvg",
+  "channel_name": "Houshou Marine",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【ゲスト多数！新髪型お披露目！】昭和老人会♪宝鐘マリン3周年記念歌謡祭【hololive/宝鐘マリン】",
+  "published_at": "2022-11-03T13:05:57Z",
+  "duration_seconds": 3560,
+  "category": "music_live",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Houshou Marine",
+    "Shirakami Fubuki",
+    "Ookami Mio",
+    "Akai Haato",
+    "Aki Rosenthal",
+    "Minato Aqua",
+    "Yuzuki Choco",
+    "Oozora Subaru",
+    "Inugami Korone",
+    "Usada Pekora",
+    "Shiranui Flare",
+    "Shirogane Noel",
+    "Yukihana Lamy",
+    "Shishiro Botan",
+    "Tokoyami Towa",
+    "Kazama Iroha",
+    "Ninomae Ina'nis",
+    "Gawr Gura"
+  ],
+  "stream_summary_zh_tw": "寶鐘瑪琳（Houshou Marine）3 週年紀念 3D 企劃「昭和老人會♪昭和歌謠祭」。由白上吹雪與大神澪擔任雙主持，寶鐘瑪琳與 15 位 hololive 成員嘉賓輪番合唱共 12 首經典昭和歌謠與懷舊名曲，並於尾聲揭曉新髮型、耳環造型與 3 週年紀念周邊及 LINE 貼圖。",
+  "track_count": 12,
+  "playable_track_count": 12,
+  "talk_chapter_count": 3,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_8b29b773a6",
+      "start_seconds": 185,
+      "end_seconds": 331,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "センチメンタル・ジャーニー",
+      "title_canonical": "センチメンタル・ジャーニー",
+      "original_artist": "松本伊代",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": "改詞演唱「マリンはまだ17だから」",
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_9216843041",
+      "start_seconds": 420,
+      "end_seconds": 600,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "赤いスイートピー",
+      "title_canonical": "赤いスイートピー",
+      "original_artist": "松田聖子",
+      "singers": [
+        "Houshou Marine",
+        "Akai Haato"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_9c3ce2f990",
+      "start_seconds": 684,
+      "end_seconds": 863,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "年下の男の子",
+      "title_canonical": "年下の男の子",
+      "original_artist": "キャンディーズ",
+      "singers": [
+        "Houshou Marine",
+        "Aki Rosenthal",
+        "Yuzuki Choco"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_bf7154fe89",
+      "start_seconds": 950,
+      "end_seconds": 1140,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "私がオバさんになっても",
+      "title_canonical": "私がオバさんになっても",
+      "original_artist": "森高千里",
+      "singers": [
+        "Houshou Marine",
+        "Kazama Iroha"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_a7b438f88e",
+      "start_seconds": 1252,
+      "end_seconds": 1398,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "夢の中へ",
+      "title_canonical": "夢の中へ",
+      "original_artist": "井上陽水",
+      "singers": [
+        "Houshou Marine",
+        "Shishiro Botan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_1a08771616",
+      "start_seconds": 1460,
+      "end_seconds": 1712,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "DESIRE -情熱-",
+      "title_canonical": "DESIRE -情熱-",
+      "original_artist": "中森明菜",
+      "singers": [
+        "Houshou Marine",
+        "Tokoyami Towa"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_be072988f8",
+      "start_seconds": 1770,
+      "end_seconds": 1980,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "初恋",
+      "title_canonical": "初恋",
+      "original_artist": "村下孝蔵",
+      "singers": [
+        "Houshou Marine",
+        "Oozora Subaru"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_431be08bd6",
+      "start_seconds": 2040,
+      "end_seconds": 2189,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "学園天国",
+      "title_canonical": "学園天国",
+      "original_artist": "フィンガー5",
+      "singers": [
+        "Houshou Marine",
+        "Inugami Korone",
+        "Shirogane Noel",
+        "Yukihana Lamy"
+      ],
+      "version_note": "以「やかまし娘」名義合唱",
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_ddf3c58520",
+      "start_seconds": 2280,
+      "end_seconds": 2400,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "夏のお嬢さん",
+      "title_canonical": "夏のお嬢さん",
+      "original_artist": "榊原郁恵",
+      "singers": [
+        "Houshou Marine",
+        "Minato Aqua"
+      ],
+      "version_note": "夏日海洋三連發第1首",
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_05ea8b36fe",
+      "start_seconds": 2433,
+      "end_seconds": 2561,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "渚のシンドバッド",
+      "title_canonical": "渚のシンドバッド",
+      "original_artist": "ピンク・レディー",
+      "singers": [
+        "Houshou Marine",
+        "Ninomae Ina'nis"
+      ],
+      "version_note": "夏日海洋三連發第2首",
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_678b1d4702",
+      "start_seconds": 2585,
+      "end_seconds": 2851,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "RIDE ON TIME",
+      "title_canonical": "RIDE ON TIME",
+      "original_artist": "山下達郎",
+      "singers": [
+        "Houshou Marine",
+        "Gawr Gura"
+      ],
+      "version_note": "夏日海洋三連發第3首",
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_b5886b6144",
+      "start_seconds": 2978,
+      "end_seconds": 3201,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "なんてったってアイドル",
+      "title_canonical": "なんてったってアイドル",
+      "original_artist": "小泉今日子",
+      "singers": [
+        "Houshou Marine",
+        "Usada Pekora",
+        "Shiranui Flare",
+        "Shirogane Noel"
+      ],
+      "version_note": "hololive 3期生合唱，瑪琳於本曲揭曉新髮型",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 118,
+      "end_seconds": 185,
+      "title_zh_tw": "歌謠祭開場介紹",
+      "summary_zh_tw": "司儀介紹「寶鐘瑪琳 3 週年紀念企劃・hololive 昭和歌謠祭」正式開幕。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 331,
+      "end_seconds": 2978,
+      "title_zh_tw": "MC 串場與嘉賓幕後花絮",
+      "summary_zh_tw": "白上吹雪與大神澪於每首合唱結束後進行昭和風格播報與串場，分享各嘉賓選曲理由與趣聞。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 3219,
+      "end_seconds": 3560,
+      "title_zh_tw": "新髮型披露與 3 週年周邊告知",
+      "summary_zh_tw": "瑪琳登場致謝 MC 與嘉賓，展示新雙馬尾造型與愛心耳環，並詳細介紹 3 週年宅飲套組周邊與親繪 LINE 貼圖。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b035",
+  "source_generated_at": "2026-12-14T06:05:00Z"
+}

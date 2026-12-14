@@ -1,0 +1,232 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "dLybZ8wDxVo",
+  "channel_id": "UCs9_O1tRPMQTHQ-N_L6FU2g",
+  "channel_name": "Takane Lui",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【 超重大告知あり‼ 】#鷹嶺ルイ生誕バンドLIVE 『L -challenger-』【生バンド3D LIVE】",
+  "published_at": "2024-06-11T12:08:30Z",
+  "duration_seconds": 3869,
+  "category": "3d_live",
+  "type_bucket": "3d_live",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "鷹嶺ルイ",
+    "秘密結社holoX",
+    "Mori Calliope",
+    "猫又おかゆ",
+    "宝鐘マリン",
+    "常闇トワ"
+  ],
+  "stream_summary_zh_tw": "鷹嶺ルイ的生誕紀念樂團 3D LIVE，邀請 holoX 成員與多位ホロライブ夥伴（Mori Calliope、猫又おかゆ、宝鐘マリン、常闇トワ）共同演出，以個人原創曲目為主軸，最後以〈夢ができたの〉與〈TSUBASA〉帶來精彩安可，共演出 11 首歌曲。",
+  "track_count": 11,
+  "playable_track_count": 11,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_b659f9984d",
+      "start_seconds": 447,
+      "end_seconds": 664,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "迷宮なラビリンス",
+      "title_canonical": "迷宮なラビリンス",
+      "original_artist": "秘密結社holoX",
+      "singers": [
+        "鷹嶺ルイ",
+        "秘密結社holoX"
+      ],
+      "version_note": "pre-recorded",
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_36d990de78",
+      "start_seconds": 797,
+      "end_seconds": 983,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Tori To Re:TreaT",
+      "title_canonical": "Tori To Re:TreaT",
+      "original_artist": "鷹嶺ルイ",
+      "singers": [
+        "鷹嶺ルイ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_9676f38bcc",
+      "start_seconds": 983,
+      "end_seconds": 1149,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ばかばっか",
+      "title_canonical": "ばかばっか",
+      "original_artist": "鷹嶺ルイ",
+      "singers": [
+        "鷹嶺ルイ",
+        "Mori Calliope"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_d3cdd0674c",
+      "start_seconds": 1284,
+      "end_seconds": 1497,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ホロホーク",
+      "title_canonical": "ホロホーク",
+      "original_artist": "鷹嶺ルイ",
+      "singers": [
+        "鷹嶺ルイ",
+        "猫又おかゆ"
+      ],
+      "version_note": "pre-recorded",
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_38ee8f317d",
+      "start_seconds": 1497,
+      "end_seconds": 1703,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "オーバード",
+      "title_canonical": "オーバード",
+      "original_artist": "鷹嶺ルイ",
+      "singers": [
+        "鷹嶺ルイ",
+        "宝鐘マリン"
+      ],
+      "version_note": "pre-recorded",
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_93567c2a98",
+      "start_seconds": 1703,
+      "end_seconds": 1916,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "FIRST CRY",
+      "title_canonical": "FIRST CRY",
+      "original_artist": "鷹嶺ルイ",
+      "singers": [
+        "鷹嶺ルイ",
+        "常闇トワ"
+      ],
+      "version_note": "pre-recorded",
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_a44f5ad1a3",
+      "start_seconds": 1916,
+      "end_seconds": 2084,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "CHARISMA",
+      "title_canonical": "CHARISMA",
+      "original_artist": "鷹嶺ルイ",
+      "singers": [
+        "鷹嶺ルイ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_28d77f88f3",
+      "start_seconds": 2248,
+      "end_seconds": 2438,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ひみつのおしごと",
+      "title_canonical": "ひみつのおしごと",
+      "original_artist": "鷹嶺ルイ",
+      "singers": [
+        "鷹嶺ルイ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_8c13379366",
+      "start_seconds": 2438,
+      "end_seconds": 2647,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "魔眼ウインク",
+      "title_canonical": "魔眼ウインク",
+      "original_artist": "鷹嶺ルイ",
+      "singers": [
+        "鷹嶺ルイ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_d2b999cf56",
+      "start_seconds": 3305,
+      "end_seconds": 3503,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "夢ができたの",
+      "title_canonical": "夢ができたの",
+      "original_artist": "鷹嶺ルイ",
+      "singers": [
+        "鷹嶺ルイ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_da311898ba",
+      "start_seconds": 3596,
+      "end_seconds": 3820,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "TSUBASA",
+      "title_canonical": "TSUBASA",
+      "original_artist": "鷹嶺ルイ",
+      "singers": [
+        "鷹嶺ルイ"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 447,
+      "title_zh_tw": "生誕 LIVE 開場與介紹",
+      "summary_zh_tw": "鷹嶺ルイ為生誕樂團 LIVE 開場並介紹嘉賓與演出內容。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 2647,
+      "end_seconds": 3305,
+      "title_zh_tw": "中場 MC 與感謝感言",
+      "summary_zh_tw": "鷹嶺ルイ分享生誕紀念心得並準備安可演出。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w3-b016",
+  "source_generated_at": "2026-12-14T05:45:00Z"
+}

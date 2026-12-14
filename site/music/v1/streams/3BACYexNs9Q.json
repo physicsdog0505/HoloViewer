@@ -1,0 +1,342 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "3BACYexNs9Q",
+  "channel_id": "UCp-5t9SrOQwXMU7iIjQfARg",
+  "channel_name": "Ookami Mio",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】アニソンJPOPだいすきな歌をうたう！【 ホロライブ / 大神ミオ 】",
+  "published_at": "2021-08-07T11:40:37Z",
+  "duration_seconds": 5183,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Ookami Mio"
+  ],
+  "stream_summary_zh_tw": "本場為大神澪的動畫與J-POP主題歌回，精選十三首橫跨不同世代的熱門動畫主題曲與抒情金曲，從〈コネクト〉、〈怪物〉唱到壓軸的〈secret base 〜君がくれたもの〜〉，展現溫暖且充滿張力的歌聲。",
+  "track_count": 13,
+  "playable_track_count": 13,
+  "talk_chapter_count": 13,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_a3bffa7d2a",
+      "start_seconds": 345,
+      "end_seconds": 614,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "コネクト",
+      "title_canonical": "コネクト",
+      "original_artist": "ClariS",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_b733cf24f0",
+      "start_seconds": 720,
+      "end_seconds": 1005,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "青空のラプソディ",
+      "title_canonical": "青空のラプソディ",
+      "original_artist": "fhána",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_709f2cdbd4",
+      "start_seconds": 1075,
+      "end_seconds": 1340,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "プラチナ",
+      "title_canonical": "プラチナ",
+      "original_artist": "坂本真綾",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_95328c6986",
+      "start_seconds": 1470,
+      "end_seconds": 1665,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "やさしさに包まれたなら",
+      "title_canonical": "やさしさに包まれたなら",
+      "original_artist": "荒井由実",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_7947ed93e2",
+      "start_seconds": 1800,
+      "end_seconds": 2018,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "怪物",
+      "title_canonical": "怪物",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_fccba5cb9e",
+      "start_seconds": 2065,
+      "end_seconds": 2298,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "優しい彗星",
+      "title_canonical": "優しい彗星",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_c6ec72b55a",
+      "start_seconds": 2385,
+      "end_seconds": 2660,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Catch the Moment",
+      "title_canonical": "Catch the Moment",
+      "original_artist": "LiSA",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_48050c149b",
+      "start_seconds": 2760,
+      "end_seconds": 3112,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "君の知らない物語",
+      "title_canonical": "君の知らない物語",
+      "original_artist": "supercell",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_cad69e2d32",
+      "start_seconds": 3230,
+      "end_seconds": 3543,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ライオン",
+      "title_canonical": "ライオン",
+      "original_artist": "May'n / 中島愛",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_a969969e10",
+      "start_seconds": 3620,
+      "end_seconds": 3877,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "シュガーソングとビターステップ",
+      "title_canonical": "シュガーソングとビターステップ",
+      "original_artist": "UNISON SQUARE GARDEN",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_89655055d1",
+      "start_seconds": 3962,
+      "end_seconds": 4245,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "創聖のアクエリオン",
+      "title_canonical": "創聖のアクエリオン",
+      "original_artist": "AKINO",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_4dc526b546",
+      "start_seconds": 4400,
+      "end_seconds": 4648,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "紅蓮華",
+      "title_canonical": "紅蓮華",
+      "original_artist": "LiSA",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_c4696d2e53",
+      "start_seconds": 4775,
+      "end_seconds": 5090,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "secret base 〜君がくれたもの〜",
+      "title_canonical": "secret base 〜君がくれたもの〜",
+      "original_artist": "ZONE",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 344,
+      "title_zh_tw": "開場問候與動畫歌單介紹",
+      "summary_zh_tw": "向Miofa打招呼，介紹本次歌回將演唱喜愛的動畫歌曲與J-POP。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 615,
+      "end_seconds": 719,
+      "title_zh_tw": "曲間雜談",
+      "summary_zh_tw": "聊聊《魔法少女小圓》並準備下一首《小林家的龍女僕》主題曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1006,
+      "end_seconds": 1074,
+      "title_zh_tw": "童年動畫回憶",
+      "summary_zh_tw": "簡短分享對《庫洛魔法使》的喜愛。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1341,
+      "end_seconds": 1469,
+      "title_zh_tw": "吉卜力動畫話題",
+      "summary_zh_tw": "聊起《魔女宅急便》並切換到溫暖舒緩的曲風。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 1666,
+      "end_seconds": 1799,
+      "title_zh_tw": "YOASOBI曲目連唱前導",
+      "summary_zh_tw": "和聊天室討論《BEASTARS》並準備連唱兩首YOASOBI作品。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 2299,
+      "end_seconds": 2384,
+      "title_zh_tw": "中場休息與LiSA話題",
+      "summary_zh_tw": "喝水休息並準備演唱《刀劍神域》劇場版主題曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 2661,
+      "end_seconds": 2759,
+      "title_zh_tw": "曲間互動",
+      "summary_zh_tw": "與觀眾聊起《物語》系列名曲〈君の知らない物語〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 3113,
+      "end_seconds": 3229,
+      "title_zh_tw": "超時空要塞F話題",
+      "summary_zh_tw": "分享對〈ライオン〉這首雙人合唱名曲的喜愛。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 3544,
+      "end_seconds": 3619,
+      "title_zh_tw": "曲間休息",
+      "summary_zh_tw": "簡短喘息並準備演唱節奏明快的《血界戰線》片尾曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 10,
+      "start_seconds": 3878,
+      "end_seconds": 3961,
+      "title_zh_tw": "經典機器人動畫金曲話題",
+      "summary_zh_tw": "和觀眾聊起耳熟能詳的〈創聖のアクエリオン〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 11,
+      "start_seconds": 4246,
+      "end_seconds": 4399,
+      "title_zh_tw": "尾聲選曲討論",
+      "summary_zh_tw": "預告最後兩首高人氣動畫金曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 12,
+      "start_seconds": 4649,
+      "end_seconds": 4774,
+      "title_zh_tw": "壓軸曲前致詞",
+      "summary_zh_tw": "感謝大家陪伴，準備獻唱壓軸曲〈secret base 〜君がくれたもの〜〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 13,
+      "start_seconds": 5091,
+      "end_seconds": 5183,
+      "title_zh_tw": "道別收尾",
+      "summary_zh_tw": "向觀眾道謝並結束本場歌回。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b073",
+  "source_generated_at": "2026-12-14T09:30:00Z"
+}

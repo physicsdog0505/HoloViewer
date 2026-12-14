@@ -1,0 +1,230 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "jjn1xa2O-vk",
+  "channel_id": "UCa9Y57gfeY0Zro_noHRVrnw",
+  "channel_name": "Himemori Luna",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【 ロリ歌枠 】びーずうたうのら～🎵B'z歌う～酔いどれ編 Karaoke【姫森ルーナ/ホロライブ】",
+  "published_at": "2023-04-15T17:34:33Z",
+  "duration_seconds": 5481,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Himemori Luna"
+  ],
+  "stream_summary_zh_tw": "姫森ルーナ久違約半年的微醺蘿莉聲線 B'z 主題歌回，邊喝 14% 紅酒邊熱唱 11 首 B'z 經典曲目，並於後半段分享現場樂團與電風琴演出等雜談。",
+  "track_count": 11,
+  "playable_track_count": 11,
+  "talk_chapter_count": 3,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_11f1515e57",
+      "start_seconds": 427,
+      "end_seconds": 610,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "BE THERE",
+      "title_canonical": "BE THERE",
+      "original_artist": "B'z",
+      "singers": [
+        "Himemori Luna"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_2c4cb81895",
+      "start_seconds": 782,
+      "end_seconds": 975,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "BLOWIN'",
+      "title_canonical": "BLOWIN'",
+      "original_artist": "B'z",
+      "singers": [
+        "Himemori Luna"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_f2230373d3",
+      "start_seconds": 1167,
+      "end_seconds": 1370,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "愛のままにわがままに 僕は君だけを傷つけない",
+      "title_canonical": "愛のままにわがままに 僕は君だけを傷つけない",
+      "original_artist": "B'z",
+      "singers": [
+        "Himemori Luna"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_58dbc4ee21",
+      "start_seconds": 1471,
+      "end_seconds": 1685,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "もう一度キスしたかった",
+      "title_canonical": "もう一度キスしたかった",
+      "original_artist": "B'z",
+      "singers": [
+        "Himemori Luna"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_929d7cd594",
+      "start_seconds": 1858,
+      "end_seconds": 2058,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "裸足の女神",
+      "title_canonical": "裸足の女神",
+      "original_artist": "B'z",
+      "singers": [
+        "Himemori Luna"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_2906c69e8b",
+      "start_seconds": 2164,
+      "end_seconds": 2422,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "LOVE PHANTOM",
+      "title_canonical": "LOVE PHANTOM",
+      "original_artist": "B'z",
+      "singers": [
+        "Himemori Luna"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_3bf6ae04cb",
+      "start_seconds": 2538,
+      "end_seconds": 2775,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Easy Come, Easy Go!",
+      "title_canonical": "Easy Come, Easy Go!",
+      "original_artist": "B'z",
+      "singers": [
+        "Himemori Luna"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_4e2605bb85",
+      "start_seconds": 2885,
+      "end_seconds": 3075,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "太陽のKomachi Angel",
+      "title_canonical": "太陽のKomachi Angel",
+      "original_artist": "B'z",
+      "singers": [
+        "Himemori Luna"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_1f89e9239a",
+      "start_seconds": 3238,
+      "end_seconds": 3565,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ALONE",
+      "title_canonical": "ALONE",
+      "original_artist": "B'z",
+      "singers": [
+        "Himemori Luna"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_84ba978384",
+      "start_seconds": 3709,
+      "end_seconds": 3885,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "LOVE ME, I LOVE YOU",
+      "title_canonical": "LOVE ME, I LOVE YOU",
+      "original_artist": "B'z",
+      "singers": [
+        "Himemori Luna"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_36dadc52bb",
+      "start_seconds": 4003,
+      "end_seconds": 4215,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "LADY NAVIGATION",
+      "title_canonical": "LADY NAVIGATION",
+      "original_artist": "B'z",
+      "singers": [
+        "Himemori Luna"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 426,
+      "title_zh_tw": "開場微醺問候與伴奏準備",
+      "summary_zh_tw": "分享剛喝了 14% 紅酒的微醺狀態，並調整瀏覽器與伴奏播放設定準備開唱 B'z 歌單。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1686,
+      "end_seconds": 1857,
+      "title_zh_tw": "歌詞解讀與失戀曲感想",
+      "summary_zh_tw": "演唱完悲傷情歌後與觀眾討論歌詞含意，原本以為是生離死別後來才發現是失戀歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 4216,
+      "end_seconds": 5480,
+      "title_zh_tw": "全場回顧、念感謝名單與明日預告",
+      "summary_zh_tw": "回顧本次 11 首 B'z 曲目與現場樂團吉他話題，唸讀觀眾留言與感謝名單並預告隔天的電風琴配信。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b023",
+  "source_generated_at": "2026-12-14T10:15:00Z"
+}

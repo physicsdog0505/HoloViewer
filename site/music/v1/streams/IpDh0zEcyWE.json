@@ -1,0 +1,238 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "IpDh0zEcyWE",
+  "channel_id": "UCvInZx9h3jC2JzsIzoOebWg",
+  "channel_name": "Shiranui Flare",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】おうたきいて🎤A smaller singing stream【不知火フレア/ホロライブ】",
+  "published_at": "2021-08-28T13:33:15Z",
+  "duration_seconds": 3780,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "partial_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Shiranui Flare"
+  ],
+  "stream_summary_zh_tw": "以可愛聲線挑戰的迷你歌回，應宝鐘マリン要求開唱，選曲包含《Smile & Go!!》、多首兒童向與懷舊動畫歌曲、白上フブキ原創曲及《シル・ヴ・プレジデント》等。",
+  "track_count": 12,
+  "playable_track_count": 12,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_9cefcba806",
+      "start_seconds": 41,
+      "end_seconds": 114,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Smile & Go!!",
+      "title_canonical": "Smile & Go!!",
+      "original_artist": "不知火フレア",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": "開場試唱",
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_a9c1f94ca5",
+      "start_seconds": 274,
+      "end_seconds": 420,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "バビル2世",
+      "title_canonical": "バビル2世",
+      "original_artist": "水木一郎",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_a4876d4897",
+      "start_seconds": 469,
+      "end_seconds": 704,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "香水",
+      "title_canonical": "香水",
+      "original_artist": "瑛人",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_d541b66577",
+      "start_seconds": 763,
+      "end_seconds": 960,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "シャカビーチ〜Laka Laka La〜",
+      "title_canonical": "シャカビーチ〜Laka Laka La〜",
+      "original_artist": "UVERworld",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_9cefcba806",
+      "start_seconds": 1080,
+      "end_seconds": 1339,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Smile & Go!!",
+      "title_canonical": "Smile & Go!!",
+      "original_artist": "不知火フレア",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_a874be47a3",
+      "start_seconds": 1380,
+      "end_seconds": 1488,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Say!ファンファーレ!",
+      "title_canonical": "Say!ファンファーレ!",
+      "original_artist": "白上フブキ",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": "僅唱第一段",
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_e290d796dd",
+      "start_seconds": 1912,
+      "end_seconds": 2195,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Ahoy!! 我ら宝鐘海賊団☆",
+      "title_canonical": "Ahoy!! 我ら宝鐘海賊団☆",
+      "original_artist": "宝鐘マリン",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": "片段混合版",
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_de031500d0",
+      "start_seconds": 2232,
+      "end_seconds": 2433,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "シル・ヴ・プレジデント",
+      "title_canonical": "シル・ヴ・プレジデント",
+      "original_artist": "P丸様。",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_7947ed93e2",
+      "start_seconds": 2700,
+      "end_seconds": 2880,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "怪物",
+      "title_canonical": "怪物",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_5220fb5704",
+      "start_seconds": 3033,
+      "end_seconds": 3180,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "アンパンマンのマーチ",
+      "title_canonical": "アンパンマンのマーチ",
+      "original_artist": "ドリーミング",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": "第二段為主",
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_fd10e0d02b",
+      "start_seconds": 3214,
+      "end_seconds": 3396,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "勇気100%",
+      "title_canonical": "勇気100%",
+      "original_artist": "光GENJI",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_706eb74867",
+      "start_seconds": 3461,
+      "end_seconds": 3733,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "友よ 〜 この先もずっと…",
+      "title_canonical": "友よ 〜 この先もずっと…",
+      "original_artist": "ケツメイシ",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 114,
+      "end_seconds": 274,
+      "title_zh_tw": "開場閒聊與聲線企劃說明",
+      "summary_zh_tw": "說明本次迷你歌回緣由與可愛聲線挑戰主題。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 3733,
+      "end_seconds": 3779,
+      "title_zh_tw": "片尾致謝與道別",
+      "summary_zh_tw": "感謝觀眾收聽這次輕鬆的迷你歌回並道別。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b071",
+  "source_generated_at": "2026-12-14T09:19:35Z"
+}

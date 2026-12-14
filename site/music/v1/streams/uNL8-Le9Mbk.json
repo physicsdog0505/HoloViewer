@@ -1,0 +1,454 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "uNL8-Le9Mbk",
+  "channel_id": "UCAWSyEs_Io8MtpY3m-zqILA",
+  "channel_name": "Momosuzu Nene",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【 歌枠 】お年玉くれなぁ～～～～い？ﾆﾔ～（冗談やで！）【 桃鈴ねね / ホロライブ 】",
+  "published_at": "2023-01-01T17:12:11Z",
+  "duration_seconds": 10796,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Momosuzu Nene"
+  ],
+  "stream_summary_zh_tw": "桃鈴ねね 2023 年元旦深夜長達 3 小時的歌回與跨年雜談直播，前兩小時接連演唱經典動畫歌、Vocaloid 名曲與懷舊兒歌等 24 段演唱（含部分清唱與重唱練習），後段則與ねっ子聊動畫《BLEACH》《七龍珠》、夜班話題與「2023 年也要活下去」的新年目標。",
+  "track_count": 24,
+  "playable_track_count": 24,
+  "talk_chapter_count": 5,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_a3d8b7f267",
+      "start_seconds": 54,
+      "end_seconds": 135,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "青春コンプレックス",
+      "title_canonical": "青春コンプレックス",
+      "original_artist": "結束バンド",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": "開播前麥克風未關的清唱練習片段",
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_24ff5d285e",
+      "start_seconds": 809,
+      "end_seconds": 1050,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "夢をかなえてドラえもん",
+      "title_canonical": "夢をかなえてドラえもん",
+      "original_artist": "mao",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_ca959828a2",
+      "start_seconds": 1244,
+      "end_seconds": 1530,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "T.W.L",
+      "title_canonical": "T.W.L",
+      "original_artist": "関ジャニ∞",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": "開頭試唱因音域偏低於 00:21:53 重新演唱",
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_ac3d4ac5d5",
+      "start_seconds": 1700,
+      "end_seconds": 1963,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ロミオとシンデレラ",
+      "title_canonical": "ロミオとシンデレラ",
+      "original_artist": "doriko feat. 初音ミク",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_cb3797bef2",
+      "start_seconds": 2113,
+      "end_seconds": 2341,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "メルト",
+      "title_canonical": "メルト",
+      "original_artist": "ryo (supercell) feat. 初音ミク",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_a3d8b7f267",
+      "start_seconds": 2404,
+      "end_seconds": 2455,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "青春コンプレックス",
+      "title_canonical": "青春コンプレックス",
+      "original_artist": "結束バンド",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": "1段副歌練習（ワンコーラス）",
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_a9aa6d8a72",
+      "start_seconds": 2502,
+      "end_seconds": 2765,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "イマジネーション",
+      "title_canonical": "イマジネーション",
+      "original_artist": "SPYAIR",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_2367c6bf2b",
+      "start_seconds": 2838,
+      "end_seconds": 3015,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "サムライハート (Some Like It Hot!!)",
+      "title_canonical": "サムライハート (Some Like It Hot!!)",
+      "original_artist": "SPYAIR",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_a94c5a9e37",
+      "start_seconds": 3120,
+      "end_seconds": 3262,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "春擬き",
+      "title_canonical": "春擬き",
+      "original_artist": "やなぎなぎ",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": "試唱後因嗆到中斷",
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_a94c5a9e37",
+      "start_seconds": 3455,
+      "end_seconds": 3714,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "春擬き",
+      "title_canonical": "春擬き",
+      "original_artist": "やなぎなぎ",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": "重新完整演唱",
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_533fcb5aff",
+      "start_seconds": 3766,
+      "end_seconds": 3934,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "テレキャスタービーボーイ",
+      "title_canonical": "テレキャスタービーボーイ",
+      "original_artist": "すりぃ feat. 鏡音レン",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_5d22256b92",
+      "start_seconds": 4000,
+      "end_seconds": 4211,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ウォーアイニー",
+      "title_canonical": "ウォーアイニー",
+      "original_artist": "高橋瞳×BEAT CRUSADERS",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_367e1af65f",
+      "start_seconds": 4281,
+      "end_seconds": 4515,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Hello,world!",
+      "title_canonical": "Hello,world!",
+      "original_artist": "BUMP OF CHICKEN",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_50006f6a9f",
+      "start_seconds": 4546,
+      "end_seconds": 4700,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Booo!",
+      "title_canonical": "Booo!",
+      "original_artist": "TOKOTOKO (西沢さんP)",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_b5671cabd9",
+      "start_seconds": 4795,
+      "end_seconds": 4984,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "トンデモワンダーズ",
+      "title_canonical": "トンデモワンダーズ",
+      "original_artist": "sasakure.UK",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_95555387c4",
+      "start_seconds": 5011,
+      "end_seconds": 5195,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "嗚呼、素晴らしきニャン生",
+      "title_canonical": "嗚呼、素晴らしきニャン生",
+      "original_artist": "Nem",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 17,
+      "song_id": "song_058d803088",
+      "start_seconds": 5258,
+      "end_seconds": 5470,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "神のまにまに",
+      "title_canonical": "神のまにまに",
+      "original_artist": "れるりり",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 18,
+      "song_id": "song_abcd0b86e2",
+      "start_seconds": 5511,
+      "end_seconds": 5742,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ハッピーシンセサイザ",
+      "title_canonical": "ハッピーシンセサイザ",
+      "original_artist": "EasyPop",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 19,
+      "song_id": "song_ce9e251ed7",
+      "start_seconds": 5812,
+      "end_seconds": 5870,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Perfect Day",
+      "title_canonical": "Perfect Day",
+      "original_artist": "supercell",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": "無伴奏清唱片段",
+      "clips": []
+    },
+    {
+      "track_index": 20,
+      "song_id": "song_df37147af3",
+      "start_seconds": 6030,
+      "end_seconds": 6315,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ワールドイズマイン",
+      "title_canonical": "ワールドイズマイン",
+      "original_artist": "ryo (supercell) feat. 初音ミク",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 21,
+      "song_id": "song_78efad82d5",
+      "start_seconds": 6533,
+      "end_seconds": 6650,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ODDS&ENDS",
+      "title_canonical": "ODDS&ENDS",
+      "original_artist": "ryo (supercell) feat. 初音ミク",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": "致敬初音ミク的短版演唱",
+      "clips": []
+    },
+    {
+      "track_index": 22,
+      "song_id": "song_c4d4bc42f8",
+      "start_seconds": 7253,
+      "end_seconds": 7417,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "前向きロケット団!",
+      "title_canonical": "前向きロケット団!",
+      "original_artist": "ロケット団",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 23,
+      "song_id": "song_b79c585fff",
+      "start_seconds": 7541,
+      "end_seconds": 7675,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ヤッターマンの歌",
+      "title_canonical": "ヤッターマンの歌",
+      "original_artist": "山本正之",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 24,
+      "song_id": "song_a55f43588d",
+      "start_seconds": 7732,
+      "end_seconds": 7815,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ハム太郎とっとこうた",
+      "title_canonical": "ハム太郎とっとこうた",
+      "original_artist": "ハムちゃんず",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 176,
+      "end_seconds": 805,
+      "title_zh_tw": "元旦問候、買點心整理券與新年計畫",
+      "summary_zh_tw": "補發新年問候並尷尬發現開播前清唱被收音，分享早上七點排隊拿點心整理券及去寶可夢中心買蓋歐卡玩偶的日常，接著聊到年末翻唱表現與「每三個月發一首翻唱」目標。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1054,
+      "end_seconds": 1240,
+      "title_zh_tw": "哆啦A夢模仿秀與選曲思考",
+      "summary_zh_tw": "即興模仿哆啦A夢與大雄的新年壓歲錢對話，接著挑選下一首炒熱氣氛的歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 3265,
+      "end_seconds": 3450,
+      "title_zh_tw": "嗆到中斷雜談與豆皮烏龍麵吃法",
+      "summary_zh_tw": "試唱「春擬き」時不小心嗆到而暫停，順道分享吃日清どん兵衛豆皮烏龍麵的獨門水深與配料吃法，並脫掉外衣重新挑戰。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 6655,
+      "end_seconds": 7250,
+      "title_zh_tw": "初音ミク回憶與 Vocaloid 調教用語趣事",
+      "summary_zh_tw": "感性分享「ODDS&ENDS」中初音ミク喘息聲帶來的感動，並笑談小時候誤把鋼琴「調律」聽成「調教」的往事，隨後回憶童年寶可夢 CD。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 7825,
+      "end_seconds": 10795,
+      "title_zh_tw": "深夜動畫雜談、新年目標與睡前道別",
+      "summary_zh_tw": "聊到《孤獨搖滾!》專輯、《BLEACH 死神 千年血戰篇》完結感想、弟弟迷上《七龍珠》、年終獎金與夜班話題，並提出「2023 年也要活下去」的新年目標，最後預告隔日さくらみこ新春衣裝發表並向大家道晚安。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b030",
+  "source_generated_at": "2026-12-14T11:25:00Z"
+}

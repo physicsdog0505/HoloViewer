@@ -1,0 +1,470 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "c2VP3Nt4MeM",
+  "channel_id": "UC8rcEBzJSleTkf_-agPM20g",
+  "channel_name": "IRyS",
+  "group": "EN",
+  "member_status": "active",
+  "title": "【Karaoke Stream / 歌枠】Singing using the Hololive Karaoke App!",
+  "published_at": "2023-05-10T17:08:17Z",
+  "duration_seconds": 10127,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "IRyS"
+  ],
+  "stream_summary_zh_tw": "IRyS 測試全新 Hololive 卡拉 OK App 升降 Key 功能的深夜歌回，精選多首 80 至 90 年代昭和與平成懷舊金曲、吉卜力電影配樂、動畫主題曲與 Vocaloid 作品，包含一段未完成的試唱與兩輪觀眾投票安可，共計 18 筆演唱紀錄，最後於讀完 Super Chat 後道別。",
+  "track_count": 18,
+  "playable_track_count": 18,
+  "talk_chapter_count": 19,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_810a09aae1",
+      "start_seconds": 717,
+      "end_seconds": 971,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Ruriiro No Chikyuu - Matsuda Seiko",
+      "title_canonical": "瑠璃色の地球",
+      "original_artist": "松田聖子",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_9552b3c49a",
+      "start_seconds": 1164,
+      "end_seconds": 1400,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Fiction - sumika",
+      "title_canonical": "フィクション",
+      "original_artist": "sumika",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_6dbcc0d8a0",
+      "start_seconds": 1521,
+      "end_seconds": 1580,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Koini Ochite - Olivia Ong（嘗試演唱未完成）",
+      "title_canonical": "恋におちて -Fall in love-",
+      "original_artist": "小林明子 / Olivia Ong",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": "嘗試演唱未完成",
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_707fc22a41",
+      "start_seconds": 1609,
+      "end_seconds": 1924,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Love Story Wa Totsuzen ni - Kazumasa Oda",
+      "title_canonical": "ラブ・ストーリーは突然に",
+      "original_artist": "小田和正",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_4ecc341674",
+      "start_seconds": 2070,
+      "end_seconds": 2260,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Mabel (メーベル) - balloon ft. flower",
+      "title_canonical": "メーベル",
+      "original_artist": "バルーン feat. flower",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_27ab710ee7",
+      "start_seconds": 2375,
+      "end_seconds": 2583,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Hitorinbo Envy - Koyori",
+      "title_canonical": "独りんぼエンヴィー",
+      "original_artist": "koyori (電ポルP)",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_1b8f000d94",
+      "start_seconds": 2752,
+      "end_seconds": 3002,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Mononoke Hime - Joe Hisaish",
+      "title_canonical": "もののけ姫",
+      "original_artist": "米良美一 / 久石譲",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_a3bffa7d2a",
+      "start_seconds": 3191,
+      "end_seconds": 3474,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Connect - ClariS",
+      "title_canonical": "コネクト",
+      "original_artist": "ClariS",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_e9f3439bf6",
+      "start_seconds": 3634,
+      "end_seconds": 3935,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Fragile - Every Little thing",
+      "title_canonical": "fragile",
+      "original_artist": "Every Little Thing",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_64d6b5450b",
+      "start_seconds": 4085,
+      "end_seconds": 4340,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Pride Kakumei - CHiCO with HoneyWorks",
+      "title_canonical": "プライド革命",
+      "original_artist": "CHiCO with HoneyWorks",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_4b1b5805d3",
+      "start_seconds": 4486,
+      "end_seconds": 4720,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Wakusei Loop - Nayutan Seijin",
+      "title_canonical": "惑星ループ",
+      "original_artist": "ナユタン星人",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_6fd2b17e9a",
+      "start_seconds": 4805,
+      "end_seconds": 5051,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Kimi wo nosete - Joe Hisaishi",
+      "title_canonical": "君をのせて",
+      "original_artist": "井上あずみ / 久石譲",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_28e73d0003",
+      "start_seconds": 5147,
+      "end_seconds": 5400,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Old Fashion",
+      "title_canonical": "オールドファッション",
+      "original_artist": "back number",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_b08df1c761",
+      "start_seconds": 5799,
+      "end_seconds": 5993,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Telecaster B Boy - Surii/Three",
+      "title_canonical": "テレキャスタービーボーイ",
+      "original_artist": "すりぃ",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_96714bb3ec",
+      "start_seconds": 6083,
+      "end_seconds": 6390,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Asu e no Tobira - I Wish",
+      "title_canonical": "明日への扉",
+      "original_artist": "I WiSH",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_4bd628d000",
+      "start_seconds": 6560,
+      "end_seconds": 6762,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Churrila Churrila Da - KurageP Ft. Yuzuki Yukari",
+      "title_canonical": "チュルリラ・チュルリラ・ダッダッダ！",
+      "original_artist": "くらげP feat. 結月ゆかり",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 17,
+      "song_id": "song_ae30dac9cf",
+      "start_seconds": 7091,
+      "end_seconds": 7392,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Again - Yui",
+      "title_canonical": "again",
+      "original_artist": "YUI",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 18,
+      "song_id": "song_79e7f1c82f",
+      "start_seconds": 7666,
+      "end_seconds": 7897,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Odo - Ado",
+      "title_canonical": "踊",
+      "original_artist": "Ado",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 717,
+      "title_zh_tw": "開場閒聊與卡拉 OK App 測試",
+      "summary_zh_tw": "聊起晚睡作息與護嗓蒸氣浴，並介紹新版本 Hololive 卡拉 OK App 的升降 Key 功能與我的最愛會重置的 Bug。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 971,
+      "end_seconds": 1164,
+      "title_zh_tw": "懷舊年代曲目閒聊",
+      "summary_zh_tw": "查詢後發現《瑠璃色の地球》是 1986 年名曲，決定換唱較近期的歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1400,
+      "end_seconds": 1521,
+      "title_zh_tw": "《フィクション》心得與下首準備",
+      "summary_zh_tw": "開心表示之前想唱但找不到合適 Key 的伴奏，現在終於能用 App 順利演唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1580,
+      "end_seconds": 1609,
+      "title_zh_tw": "試唱中斷與曲目保留",
+      "summary_zh_tw": "因對第二段歌詞還不夠熟悉，決定先保留《恋におちて》待下次再唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 1924,
+      "end_seconds": 2070,
+      "title_zh_tw": "日劇名曲與 Vocaloid 切換",
+      "summary_zh_tw": "聊到 Chris Hart 翻唱版本的驚艷表現，接著挑選 Vocaloid 歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 2260,
+      "end_seconds": 2375,
+      "title_zh_tw": "Vocaloid 曲庫許願",
+      "summary_zh_tw": "表示希望 App 之後能收錄更多同一位 P 主的作品。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 2583,
+      "end_seconds": 2752,
+      "title_zh_tw": "吉卜力曲目搜尋",
+      "summary_zh_tw": "在龐大的歌單頁面中尋找當天剛練好的《もののけ姫》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 3002,
+      "end_seconds": 3191,
+      "title_zh_tw": "唱後感與沙拉醬雜談",
+      "summary_zh_tw": "提到在喝沙拉並與觀眾聊起喜歡的沙拉醬口味，接著準備唱經典動畫歌。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 3474,
+      "end_seconds": 3634,
+      "title_zh_tw": "動畫續作閒聊與尋歌",
+      "summary_zh_tw": "聊到《魔法少女小圓》劇場版續作消息，並尋找下一首懷舊金曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 10,
+      "start_seconds": 3935,
+      "end_seconds": 4085,
+      "title_zh_tw": "首次實況演唱與延遲確認",
+      "summary_zh_tw": "表示這可能是第一次在直播上唱《fragile》，並關心部分地區觀眾的畫面卡頓狀況。",
+      "clips": []
+    },
+    {
+      "chapter_index": 11,
+      "start_seconds": 4340,
+      "end_seconds": 4486,
+      "title_zh_tw": "Vocaloid 選曲繼續",
+      "summary_zh_tw": "挑選先前找不到合適 Key、現在終於能唱的 Vocaloid 歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 12,
+      "start_seconds": 4720,
+      "end_seconds": 4805,
+      "title_zh_tw": "更新歌單與吉卜力尋歌",
+      "summary_zh_tw": "整理剛唱完的曲目後，找到《天空之城》主題曲《君をのせて》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 13,
+      "start_seconds": 5051,
+      "end_seconds": 5147,
+      "title_zh_tw": "催淚日劇主題曲前導",
+      "summary_zh_tw": "分享接下來要唱的歌曲出自讓她哭得像嬰兒一樣的感人日劇。",
+      "clips": []
+    },
+    {
+      "chapter_index": 14,
+      "start_seconds": 5400,
+      "end_seconds": 5799,
+      "title_zh_tw": "App 卡頓重開與截圖保存",
+      "summary_zh_tw": "遇到歌曲資料讀取失敗必須重開 App，趕緊先將 13 頁我的最愛歌單截圖保留。",
+      "clips": []
+    },
+    {
+      "chapter_index": 15,
+      "start_seconds": 5993,
+      "end_seconds": 6083,
+      "title_zh_tw": "找回 2003 年名曲",
+      "summary_zh_tw": "終於想起重開前想唱的 2003 年名曲《明日への扉》，並預告接近尾聲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 16,
+      "start_seconds": 6390,
+      "end_seconds": 6560,
+      "title_zh_tw": "安可加碼環節",
+      "summary_zh_tw": "應觀眾熱情要求查看截圖清單，加碼演唱一首尚未在直播唱過的歌。",
+      "clips": []
+    },
+    {
+      "chapter_index": 17,
+      "start_seconds": 6762,
+      "end_seconds": 7091,
+      "title_zh_tw": "第一輪安可投票",
+      "summary_zh_tw": "在《again》與《踊》之間開啟聊天室投票，最終由《again》勝出。",
+      "clips": []
+    },
+    {
+      "chapter_index": 18,
+      "start_seconds": 7392,
+      "end_seconds": 7666,
+      "title_zh_tw": "最終安可投票",
+      "summary_zh_tw": "再次開啟投票讓觀眾選擇要聽抒情歌還是《踊》，結果由《踊》勝出。",
+      "clips": []
+    },
+    {
+      "chapter_index": 19,
+      "start_seconds": 7897,
+      "end_seconds": 10126,
+      "title_zh_tw": "歌回總結與 Super Chat 感謝",
+      "summary_zh_tw": "感謝觀眾收聽深夜歌回，逐一唸讀 Super Chat 並聊起新家隔音、歌單感想與隔天的大亂鬥聯動。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b021",
+  "source_generated_at": "2026-12-14T09:55:00Z"
+}

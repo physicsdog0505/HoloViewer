@@ -1,0 +1,238 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "x0BQoRca0wg",
+  "channel_id": "UCp-5t9SrOQwXMU7iIjQfARg",
+  "channel_name": "Ookami Mio",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】元気になる歌うたいたい！！！【 ホロライブ / 大神ミオ 】",
+  "published_at": "2021-07-06T11:24:53Z",
+  "duration_seconds": 4560,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "大神ミオ"
+  ],
+  "stream_summary_zh_tw": "大神澪以「讓人打起精神的歌曲」為主題的歌回，帶來《夏祭り》、《God knows...》、《空色デイズ》、《千本桜》與《Catch the Moment》等 12 首充滿活力的經典曲目。",
+  "track_count": 12,
+  "playable_track_count": 12,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_fe6510e93b",
+      "start_seconds": 240,
+      "end_seconds": 470,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "夏祭り",
+      "title_canonical": "夏祭り",
+      "original_artist": "Whiteberry",
+      "singers": [
+        "大神ミオ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_9400c5666c",
+      "start_seconds": 574,
+      "end_seconds": 824,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "オリオンをなぞる",
+      "title_canonical": "オリオンをなぞる",
+      "original_artist": "UNISON SQUARE GARDEN",
+      "singers": [
+        "大神ミオ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_a0bdcb3e9a",
+      "start_seconds": 942,
+      "end_seconds": 1180,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "God knows...",
+      "title_canonical": "God knows...",
+      "original_artist": "涼宮ハルヒ (平野綾)",
+      "singers": [
+        "大神ミオ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_aaa2cb58a6",
+      "start_seconds": 1302,
+      "end_seconds": 1537,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "空色デイズ",
+      "title_canonical": "空色デイズ",
+      "original_artist": "中川翔子",
+      "singers": [
+        "大神ミオ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_be9132c6fa",
+      "start_seconds": 1667,
+      "end_seconds": 1910,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "残酷な天使のテーゼ",
+      "title_canonical": "残酷な天使のテーゼ",
+      "original_artist": "高橋洋子",
+      "singers": [
+        "大神ミオ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_bba1022f42",
+      "start_seconds": 2009,
+      "end_seconds": 2250,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "フライングゲット",
+      "title_canonical": "フライングゲット",
+      "original_artist": "AKB48",
+      "singers": [
+        "大神ミオ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_77179301cf",
+      "start_seconds": 2342,
+      "end_seconds": 2646,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ETERNAL BLAZE",
+      "title_canonical": "ETERNAL BLAZE",
+      "original_artist": "水樹奈々",
+      "singers": [
+        "大神ミオ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_b733cf24f0",
+      "start_seconds": 2795,
+      "end_seconds": 3055,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "青空のラプソディ",
+      "title_canonical": "青空のラプソディ",
+      "original_artist": "fhána",
+      "singers": [
+        "大神ミオ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_8ba2729f1e",
+      "start_seconds": 3175,
+      "end_seconds": 3403,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "星間飛行",
+      "title_canonical": "星間飛行",
+      "original_artist": "ランカ・リー＝中島愛",
+      "singers": [
+        "大神ミオ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_49e076ac12",
+      "start_seconds": 3532,
+      "end_seconds": 3753,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "千本桜",
+      "title_canonical": "千本桜",
+      "original_artist": "黒うさP feat. 初音ミク",
+      "singers": [
+        "大神ミオ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_c689159005",
+      "start_seconds": 3841,
+      "end_seconds": 4051,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ロキ",
+      "title_canonical": "ロキ",
+      "original_artist": "みきとP",
+      "singers": [
+        "大神ミオ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_c6ec72b55a",
+      "start_seconds": 4175,
+      "end_seconds": 4440,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Catch the Moment",
+      "title_canonical": "Catch the Moment",
+      "original_artist": "LiSA",
+      "singers": [
+        "大神ミオ"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 240,
+      "title_zh_tw": "開場打招呼與主題說明",
+      "summary_zh_tw": "向觀眾問候，分享想唱能讓人充滿元氣的歌曲的心情。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 4440,
+      "end_seconds": 4559,
+      "title_zh_tw": "收尾感謝",
+      "summary_zh_tw": "感謝大家一起嗨到最後，道別結束歌回。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b076",
+  "source_generated_at": "2026-12-14T09:45:00Z"
+}

@@ -1,0 +1,294 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "LAFlvS-NY_s",
+  "channel_id": "UCqm3BQLlJfvkTsX_hvm0UmA",
+  "channel_name": "Tsunomaki Watame",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】第１１０回！わためぇ Night Fever!!【角巻わため/ホロライブ４期生】",
+  "published_at": "2023-09-03T19:47:15Z",
+  "duration_seconds": 19597,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Tsunomaki Watame"
+  ],
+  "stream_summary_zh_tw": "角卷綿芽第 110 回「わためぇ Night Fever!!」歌枠，本編演唱了〈ウィーアー!〉、〈ロキ〉、色情塗鴉三連發（〈アゲハ蝶〉、〈サウダージ〉、〈THE DAY〉）、〈炉心融解〉、〈天ノ弱〉、個人原創曲〈mayday,mayday〉、〈やさしい気持ち〉、〈fragile〉與〈secret base ~君がくれたもの~〉，安可加碼演唱〈Shangri-La〉、〈太陽系デスコ〉、〈Addiction〉與〈Happy day to you!〉，最後進行長達三小時的 Superchat 讀念與皮克敏 4 等話題雜談。",
+  "track_count": 15,
+  "playable_track_count": 15,
+  "talk_chapter_count": 3,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_a3dd6f93de",
+      "start_seconds": 1001,
+      "end_seconds": 1240,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ウィーアー!",
+      "title_canonical": "ウィーアー!",
+      "original_artist": "きただにひろし",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_c689159005",
+      "start_seconds": 1420,
+      "end_seconds": 1640,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ロキ",
+      "title_canonical": "ロキ",
+      "original_artist": "みきとP",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_7e616def9b",
+      "start_seconds": 1810,
+      "end_seconds": 2091,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "アゲハ蝶",
+      "title_canonical": "アゲハ蝶",
+      "original_artist": "ポルノグラフィティ",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_283012b50d",
+      "start_seconds": 2290,
+      "end_seconds": 2540,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "サウダージ",
+      "title_canonical": "サウダージ",
+      "original_artist": "ポルノグラフィティ",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_336a756599",
+      "start_seconds": 2787,
+      "end_seconds": 3031,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "THE DAY",
+      "title_canonical": "THE DAY",
+      "original_artist": "ポルノグラフィティ",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_0951f38e83",
+      "start_seconds": 3258,
+      "end_seconds": 3561,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "炉心融解",
+      "title_canonical": "炉心融解",
+      "original_artist": "iroha(sasaki)",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_b7f5d268d8",
+      "start_seconds": 3763,
+      "end_seconds": 3950,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "天ノ弱",
+      "title_canonical": "天ノ弱",
+      "original_artist": "164",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_9bb264d30c",
+      "start_seconds": 4263,
+      "end_seconds": 4520,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "mayday,mayday",
+      "title_canonical": "mayday,mayday",
+      "original_artist": "角巻わため",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_4974c631b1",
+      "start_seconds": 4743,
+      "end_seconds": 4965,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "やさしい気持ち",
+      "title_canonical": "やさしい気持ち",
+      "original_artist": "Chara",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_e9f3439bf6",
+      "start_seconds": 5151,
+      "end_seconds": 5430,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "fragile",
+      "title_canonical": "fragile",
+      "original_artist": "Every Little Thing",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_61943005f8",
+      "start_seconds": 5841,
+      "end_seconds": 6121,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "secret base ~君がくれたもの~",
+      "title_canonical": "secret base ~君がくれたもの~",
+      "original_artist": "ZONE",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_086c815fb6",
+      "start_seconds": 6918,
+      "end_seconds": 7195,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Shangri-La",
+      "title_canonical": "Shangri-La",
+      "original_artist": "angela",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": "安可曲",
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_83dfb1823c",
+      "start_seconds": 7250,
+      "end_seconds": 7460,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "太陽系デスコ",
+      "title_canonical": "太陽系デスコ",
+      "original_artist": "ナユタン星人",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": "安可曲",
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_47dae025f4",
+      "start_seconds": 7682,
+      "end_seconds": 7875,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Addiction",
+      "title_canonical": "Addiction",
+      "original_artist": "GigaReol×EVO+",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": "安可曲",
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_4d11b774df",
+      "start_seconds": 8000,
+      "end_seconds": 8185,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Happy day to you!",
+      "title_canonical": "Happy day to you!",
+      "original_artist": "角巻わため",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": "安可曲",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 358,
+      "end_seconds": 1001,
+      "title_zh_tw": "開場問候、航海王空島心得與新電腦話題",
+      "summary_zh_tw": "角卷綿芽在片頭動畫後登場，與觀眾分享補看《航海王》空島篇的感想與新電腦設備近況。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 6121,
+      "end_seconds": 6918,
+      "title_zh_tw": "本編結束與安可茶番互動",
+      "summary_zh_tw": "唱完〈secret base ~君がくれたもの~〉結束本編後，與觀眾進行慣例的安可呼喊茶番互動，接著展開安可曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 8185,
+      "end_seconds": 19595,
+      "title_zh_tw": "截圖時間與超長 Superchat 讀念雜談",
+      "summary_zh_tw": "安可結束後開放截圖時間，並進行長達三小時以上的 Superchat 讀念與感謝，分享《皮克敏 4》與周邊商品等生活話題。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b014",
+  "source_generated_at": "2026-12-14T08:50:00Z"
+}

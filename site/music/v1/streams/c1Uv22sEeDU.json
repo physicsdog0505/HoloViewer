@@ -1,0 +1,182 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "c1Uv22sEeDU",
+  "channel_id": "UCqm3BQLlJfvkTsX_hvm0UmA",
+  "channel_name": "Tsunomaki Watame",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】歌って告知！してもいいですか？！？！【角巻わため/ホロライブ４期生】",
+  "published_at": "2023-06-04T17:43:38Z",
+  "duration_seconds": 19490,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "Tsunomaki Watame"
+  ],
+  "stream_summary_zh_tw": "角卷綿芽的「歌って告知」歌回暨生誕祭前夜預告配信，前半場連續演唱〈脱法ロック〉、〈死神〉、〈酔いどれ知らず〉、〈ミュージック・アワー〉、〈フォニイ〉、〈アイワナムチュー〉與〈青空のラプソディ〉共 7 首歌曲，隨後公布 ABEMA 1st Live 免費放送及 6 月 6 日生誕祭 3D Live 與重大告知預告，安可演唱〈怪獣の花唄〉後進入長達數小時的 Super Chat 讀信感謝環節。",
+  "track_count": 8,
+  "playable_track_count": 8,
+  "talk_chapter_count": 3,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_aaa0982e54",
+      "start_seconds": 487,
+      "end_seconds": 678,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "脱法ロック [Law-evading Rock] / Neru",
+      "title_canonical": "脱法ロック",
+      "original_artist": "Neru",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_1b0f955bce",
+      "start_seconds": 794,
+      "end_seconds": 976,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "死神 [Shinigami] / 米津玄師",
+      "title_canonical": "死神",
+      "original_artist": "米津玄師",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_bd92482deb",
+      "start_seconds": 1076,
+      "end_seconds": 1210,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "酔いどれ知らず [Yoidore Shirazu] / Kanaria",
+      "title_canonical": "酔いどれ知らず",
+      "original_artist": "Kanaria",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_6a3e4b47b1",
+      "start_seconds": 1336,
+      "end_seconds": 1612,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ミュージック・アワー [Music Hour] / ポルノグラフィティ",
+      "title_canonical": "ミュージック・アワー",
+      "original_artist": "ポルノグラフィティ",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_5892ca91b5",
+      "start_seconds": 1704,
+      "end_seconds": 1902,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "フォニイ [Phony] / ツミキ feat. 可不(KAFU)",
+      "title_canonical": "フォニイ",
+      "original_artist": "ツミキ feat. 可不(KAFU)",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_30e0c12bc7",
+      "start_seconds": 2025,
+      "end_seconds": 2233,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "アイワナムチュー [Love Trap Muchu] / MAISONdes feat. asmi, すりぃ",
+      "title_canonical": "アイワナムチュー",
+      "original_artist": "MAISONdes feat. asmi, すりぃ",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_b733cf24f0",
+      "start_seconds": 2388,
+      "end_seconds": 2665,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "青空のラプソディ [Aozora no Rhapsody] / fhána",
+      "title_canonical": "青空のラプソディ",
+      "original_artist": "fhána",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_9d14188033",
+      "start_seconds": 3602,
+      "end_seconds": 3827,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "怪獣の花唄 [Kaijuu no Hanauta] / Vaundy",
+      "title_canonical": "怪獣の花唄",
+      "original_artist": "Vaundy",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": "アンコール",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 486,
+      "title_zh_tw": "開場影片與問候",
+      "summary_zh_tw": "播放開場動畫後向觀眾打招呼，預告將先唱歌再於 45 分左右公布告知。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 2666,
+      "end_seconds": 3601,
+      "title_zh_tw": "生誕祭與 ABEMA 放送重大告知",
+      "summary_zh_tw": "宣布 6 月 5 日 ABEMA 免費播出 1st Live 全編及倒數燒肉雜談，並預告 6 月 6 日生誕祭全獨唱 3D Live 與重大告知。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 3828,
+      "end_seconds": 19489,
+      "title_zh_tw": "Super Chat 讀信與長時間感謝雜談",
+      "summary_zh_tw": "安可結束後回到座位感謝觀眾，分享近期活動、遊戲與電腦設備等話題，並逐一朗讀 Super Chat。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b020",
+  "source_generated_at": "2026-12-14T09:46:00Z"
+}

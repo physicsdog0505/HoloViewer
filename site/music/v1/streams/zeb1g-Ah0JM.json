@@ -1,0 +1,382 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "zeb1g-Ah0JM",
+  "channel_id": "UC8rcEBzJSleTkf_-agPM20g",
+  "channel_name": "IRyS",
+  "group": "EN",
+  "member_status": "active",
+  "title": "【Karaoke Stream / 歌枠】Lala Haha",
+  "published_at": "2023-07-27T07:29:01Z",
+  "duration_seconds": 11090,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "IRyS"
+  ],
+  "stream_summary_zh_tw": "IRyS 的三小時歌回直播，前兩小時接連演唱 15 首日語動漫、Vocaloid 與流行歌曲，包含剛學的〈オトナブルー〉、吉卜力新作主題曲〈地球儀〉以及多首ヨルシカ作品；最後一小時則進行 Super Chat 讀賣並暢聊《Pokémon Sleep》、迪士尼海洋「龜龜漫談」與客製化鍵盤話題。",
+  "track_count": 15,
+  "playable_track_count": 15,
+  "talk_chapter_count": 14,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_707fc22a41",
+      "start_seconds": 480,
+      "end_seconds": 734,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Love story wa totsuzen ni",
+      "title_canonical": "ラブ・ストーリーは突然に",
+      "original_artist": "小田和正",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_33255cfb0a",
+      "start_seconds": 915,
+      "end_seconds": 1137,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Otona Blue",
+      "title_canonical": "オトナブルー",
+      "original_artist": "新しい学校のリーダーズ",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_5b95a59401",
+      "start_seconds": 1345,
+      "end_seconds": 1525,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Ai no uta",
+      "title_canonical": "愛のうた",
+      "original_artist": "ストロベリー・フラワー",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_c10bd4234a",
+      "start_seconds": 1844,
+      "end_seconds": 2169,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Chikyuugi",
+      "title_canonical": "地球儀",
+      "original_artist": "米津玄師",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_ec0387cf00",
+      "start_seconds": 2305,
+      "end_seconds": 2593,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Akuma no Ko",
+      "title_canonical": "悪魔の子",
+      "original_artist": "ヒグチアイ",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_b06c9f7e22",
+      "start_seconds": 2700,
+      "end_seconds": 2962,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Shoujo Rei",
+      "title_canonical": "少女レイ",
+      "original_artist": "みきとP",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_645518bac7",
+      "start_seconds": 3175,
+      "end_seconds": 3403,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Mamoritai White Wishes",
+      "title_canonical": "まもりたい 〜White Wishes〜",
+      "original_artist": "BoA",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_ba296c0e35",
+      "start_seconds": 3490,
+      "end_seconds": 3841,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "seishoujo ryouiki",
+      "title_canonical": "聖少女領域",
+      "original_artist": "ALI PROJECT",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_fbc6af5cbb",
+      "start_seconds": 4078,
+      "end_seconds": 4354,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Hana ni Bourei",
+      "title_canonical": "花に亡霊",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_d33cd4a556",
+      "start_seconds": 4559,
+      "end_seconds": 4804,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Hitchcock",
+      "title_canonical": "ヒッチコック",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_25c6c49a8c",
+      "start_seconds": 5115,
+      "end_seconds": 5378,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Dry Flower",
+      "title_canonical": "ドライフラワー",
+      "original_artist": "優里",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": "Piano ver.",
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_db0143f796",
+      "start_seconds": 5665,
+      "end_seconds": 5933,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Shayou",
+      "title_canonical": "斜陽",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_f82ec4eada",
+      "start_seconds": 6295,
+      "end_seconds": 6531,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Kurutto mawatte ikkaiten",
+      "title_canonical": "くるっと・まわって・いっかいてん",
+      "original_artist": "キグルミ",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_e5af958d8d",
+      "start_seconds": 6735,
+      "end_seconds": 7071,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Last Stardust",
+      "title_canonical": "LAST STARDUST",
+      "original_artist": "Aimer",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_41e150d0d7",
+      "start_seconds": 7111,
+      "end_seconds": 7274,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Kyoufuu All Back",
+      "title_canonical": "強風オールバック",
+      "original_artist": "ゆこぴ",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 480,
+      "title_zh_tw": "開場問候與 Google 翻譯趣事",
+      "summary_zh_tw": "向觀眾打招呼並聊起社群上「お散歩」被 Google 翻譯誤譯的趣事，泡好茶後調整音量準備開唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 734,
+      "end_seconds": 915,
+      "title_zh_tw": "聊歌名長度與翻譯話題",
+      "summary_zh_tw": "笑談第一首歌的歌名很長，並再度聊到成員們曾碰過的 Google 翻譯烏龍事件。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1137,
+      "end_seconds": 1345,
+      "title_zh_tw": "杯墊黏住馬克杯與模型切換",
+      "summary_zh_tw": "抱怨杯墊每次都會黏在馬克杯底部掉下來，並聊到今天使用 Home 3D 模型與手部追蹤的狀況。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1525,
+      "end_seconds": 1844,
+      "title_zh_tw": "吐槽《皮克敏》與聊吉卜力新片",
+      "summary_zh_tw": "大聊《皮克敏》歌詞其實很殘酷，接著分享去電影院無劇透觀看吉卜力新作《蒼鷺與少年》的體驗。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 2169,
+      "end_seconds": 2305,
+      "title_zh_tw": "聊《進擊的巨人》與動畫品質",
+      "summary_zh_tw": "稱讚吉卜力新作的動畫水準，並提到自己雖看過《進擊的巨人》漫畫但還沒追最新一季動畫。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 2593,
+      "end_seconds": 2700,
+      "title_zh_tw": "自動販賣機異世界與麥塊梗",
+      "summary_zh_tw": "對觀眾提到的自動販賣機異世界動畫感到新奇，並聊起 Minecraft 裡的牛奶與餅乾販賣機。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 2962,
+      "end_seconds": 3175,
+      "title_zh_tw": "聊《時空幻境》系列動畫",
+      "summary_zh_tw": "發現剛才唱的曲目出自《時空幻境》系列，聊到自己看過動畫版並稱讚 ufotable 的作畫。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 3841,
+      "end_seconds": 4078,
+      "title_zh_tw": "聊《薔薇少女》與《Another》陰影",
+      "summary_zh_tw": "提到有看過《薔薇少女》的觀眾就會認識這首歌，並笑說每次提到《Another》都會想起雨傘樓梯名場面。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 4354,
+      "end_seconds": 4559,
+      "title_zh_tw": "聊貓咪動畫電影英日片名差異",
+      "summary_zh_tw": "分享對動畫電影《想哭的我戴上了貓的面具》的感想，驚訝於英文片名《A Whisker Away》與日文原名差異很大。",
+      "clips": []
+    },
+    {
+      "chapter_index": 10,
+      "start_seconds": 4804,
+      "end_seconds": 5115,
+      "title_zh_tw": "單邊耳機戴法與接聽觀眾點歌",
+      "summary_zh_tw": "解釋自己唱歌時習慣像 DJ 一樣只戴一邊耳機以聽清楚歌聲，接著回應觀眾點歌挑選〈ドライフラワー〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 11,
+      "start_seconds": 5378,
+      "end_seconds": 5665,
+      "title_zh_tw": "吐槽 Twitter 改名為 X",
+      "summary_zh_tw": "邊關分頁邊抱怨找不到 Twitter 分頁圖示，好奇一年後大家是否真的會改口稱呼它為 X。",
+      "clips": []
+    },
+    {
+      "chapter_index": 12,
+      "start_seconds": 5933,
+      "end_seconds": 6295,
+      "title_zh_tw": "聊〈メフィスト〉與童年回憶曲",
+      "summary_zh_tw": "討論自己還沒學好完整版〈メフィスト〉，接著預告將演唱昨天才學會的童年動畫歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 13,
+      "start_seconds": 6531,
+      "end_seconds": 6735,
+      "title_zh_tw": "重溫《Fate》系列與準備尾聲曲目",
+      "summary_zh_tw": "應觀眾要求挑選〈LAST STARDUST〉，並提到自己最近剛重溫完整部《Fate》系列。",
+      "clips": []
+    },
+    {
+      "chapter_index": 14,
+      "start_seconds": 7274,
+      "end_seconds": 11090,
+      "title_zh_tw": "Super Chat 讀賣與雜談收尾",
+      "summary_zh_tw": "唱完 15 首歌後進入長篇 Super Chat 讀賣，暢聊《Pokémon Sleep》體驗、百老匯音樂劇、迪士尼海洋「龜龜漫談」與鍵盤收藏後結束直播。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b017",
+  "source_generated_at": "2026-12-14T09:26:00Z"
+}

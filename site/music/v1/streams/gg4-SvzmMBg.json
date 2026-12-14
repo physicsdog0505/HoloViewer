@@ -1,0 +1,230 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "gg4-SvzmMBg",
+  "channel_id": "UCWQtYtq9EOB4-I5P-3fh8lA",
+  "channel_name": "Otonose Kanade",
+  "group": "DEV_IS",
+  "member_status": "active",
+  "title": "【歌枠 / Singing】リレー、トップバッターでーす！✨ るんるん ReGLOSS歌枠リレー【音乃瀬奏】#hololiveDEV_IS #ReGLOSS",
+  "published_at": "2023-12-05T09:05:31Z",
+  "duration_seconds": 3629,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Otonose Kanade"
+  ],
+  "stream_summary_zh_tw": "音乃瀨奏擔任 ReGLOSS 歌回接力的第一棒，在限時一小時內獻唱十首風格多元的曲目，包含多首自己平時愛聽並提前申請伴奏的歌曲，以及團體出道曲〈瞬間ハートビート〉與下一棒一條莉莉華翻唱過的〈アイドル〉。",
+  "track_count": 10,
+  "playable_track_count": 10,
+  "talk_chapter_count": 5,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_77f8356844",
+      "start_seconds": 184,
+      "end_seconds": 400,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Calc.",
+      "title_canonical": "Calc.",
+      "original_artist": "ジミーサムP feat. 初音ミク",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_9d14188033",
+      "start_seconds": 543,
+      "end_seconds": 795,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "怪獣の花唄",
+      "title_canonical": "怪獣の花唄",
+      "original_artist": "Vaundy",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_191686ad6f",
+      "start_seconds": 913,
+      "end_seconds": 1084,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "絶頂讃歌",
+      "title_canonical": "絶頂讃歌",
+      "original_artist": "和ぬか",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_8d408aded4",
+      "start_seconds": 1178,
+      "end_seconds": 1368,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Q",
+      "title_canonical": "Q",
+      "original_artist": "女王蜂",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_6b78fc7698",
+      "start_seconds": 1475,
+      "end_seconds": 1805,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "雨",
+      "title_canonical": "雨",
+      "original_artist": "ペトロールズ",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_8ca26acd60",
+      "start_seconds": 1927,
+      "end_seconds": 2223,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "カブトムシ",
+      "title_canonical": "カブトムシ",
+      "original_artist": "aiko",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_70ec3bba4c",
+      "start_seconds": 2314,
+      "end_seconds": 2540,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "佐賀事変",
+      "title_canonical": "佐賀事変",
+      "original_artist": "フランシュシュ",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_c2d0fcb35f",
+      "start_seconds": 2727,
+      "end_seconds": 2906,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Pool",
+      "title_canonical": "Pool",
+      "original_artist": "SIRUP",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_c34d85feb4",
+      "start_seconds": 3029,
+      "end_seconds": 3228,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "瞬間ハートビート",
+      "title_canonical": "瞬間ハートビート",
+      "original_artist": "ReGLOSS",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_561cfeab3f",
+      "start_seconds": 3374,
+      "end_seconds": 3575,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "アイドル",
+      "title_canonical": "アイドル",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 100,
+      "end_seconds": 183,
+      "title_zh_tw": "開場問候與音量確認",
+      "summary_zh_tw": "以 ReGLOSS 歌回接力第一棒身分向觀眾打招呼，並確認麥克風與伴奏音量。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 401,
+      "end_seconds": 542,
+      "title_zh_tw": "童年回憶與早場開播原因",
+      "summary_zh_tw": "聊到小學時就很喜歡〈Calc.〉，也說明因後續有行程才在較早時段開播。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1369,
+      "end_seconds": 1474,
+      "title_zh_tw": "分享選曲糾結與歌詞感想",
+      "summary_zh_tw": "談論〈Q〉令人深思的歌詞，接著介紹姊姊常聽的歌曲〈雨〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 2545,
+      "end_seconds": 2726,
+      "title_zh_tw": "前輩翻唱與伴奏申請幕後",
+      "summary_zh_tw": "提到因星街彗星與三期生前輩翻唱而愛上〈佐賀事変〉，並分享今天多首歌曲都是自己提前申請伴奏才得以實現。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 3229,
+      "end_seconds": 3373,
+      "title_zh_tw": "宣傳個人翻唱與交棒預告",
+      "summary_zh_tw": "宣傳即將突破百萬播放的〈DAYBREAK FRONTLINE〉翻唱，並預告下一棒一條莉莉華後加碼演唱〈アイドル〉。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b007",
+  "source_generated_at": "2026-12-14T06:40:00Z"
+}

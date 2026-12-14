@@ -1,0 +1,198 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "H9Ku0sj9WKE",
+  "channel_id": "UCHsx4Hqa-1ORjQTh9TYDhww",
+  "channel_name": "Takanashi Kiara",
+  "group": "EN",
+  "member_status": "active",
+  "title": "【KARAOKE】NEW YEARS PARTYYYYYYYYYYYY #HoloENNYRelay",
+  "published_at": "2021-12-31T20:35:46Z",
+  "duration_seconds": 3529,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Takanashi Kiara"
+  ],
+  "stream_summary_zh_tw": "小鳥遊琪亞拉於 2021 年除夕夜舉辦的 HoloEN 新年歌回接力活動之一，作為該時段演出帶來熱鬧的新年派對歌枠。全場共演唱九首日語遊戲、動畫與流行歌曲，包含《節奏天國》的〈DOKI!! こういうのが恋なの?〉、〈青空のラプソディ〉、〈ハレ晴レユカイ〉、〈ばかみたい〉、〈きらきらキラー〉、〈Pretender〉、〈女々しくて〉、〈ノーザンクロス〉，以及作為壓軸的〈愛言葉III〉。",
+  "track_count": 9,
+  "playable_track_count": 9,
+  "talk_chapter_count": 3,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_15440b3c61",
+      "start_seconds": 590,
+      "end_seconds": 731,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "DOKI!! Kouiu no ga koi nano?",
+      "title_canonical": "ドキッ! こういうのが恋なの?",
+      "original_artist": "えり〜な (CV: 橋口いくよ)",
+      "singers": [
+        "Takanashi Kiara"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_b733cf24f0",
+      "start_seconds": 821,
+      "end_seconds": 1111,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Aozora no Rhapsody",
+      "title_canonical": "青空のラプソディ",
+      "original_artist": "fhána",
+      "singers": [
+        "Takanashi Kiara"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_1a8b0c051b",
+      "start_seconds": 1270,
+      "end_seconds": 1487,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Hare Hare Yukai",
+      "title_canonical": "ハレ晴レユカイ",
+      "original_artist": "平野綾・茅原実里・後藤邑子",
+      "singers": [
+        "Takanashi Kiara"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_672f10893d",
+      "start_seconds": 1562,
+      "end_seconds": 1874,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Baka mitai",
+      "title_canonical": "ばかみたい",
+      "original_artist": "桐生一馬 (CV: 黒田崇矢)",
+      "singers": [
+        "Takanashi Kiara"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_6eef94781c",
+      "start_seconds": 1930,
+      "end_seconds": 2210,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Kira Kira Killer",
+      "title_canonical": "きらきらキラー",
+      "original_artist": "きゃりーぱみゅぱみゅ",
+      "singers": [
+        "Takanashi Kiara"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_bef89f8baf",
+      "start_seconds": 2292,
+      "end_seconds": 2589,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Pretender",
+      "title_canonical": "Pretender",
+      "original_artist": "Official髭男dism",
+      "singers": [
+        "Takanashi Kiara"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_c607610847",
+      "start_seconds": 2631,
+      "end_seconds": 2888,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Memeshikute",
+      "title_canonical": "女々しくて",
+      "original_artist": "ゴールデンボンバー",
+      "singers": [
+        "Takanashi Kiara"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_0a7e8aee66",
+      "start_seconds": 2940,
+      "end_seconds": 3223,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Northern Cross",
+      "title_canonical": "ノーザンクロス",
+      "original_artist": "シェリル・ノーム starring May'n",
+      "singers": [
+        "Takanashi Kiara"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_3f36925095",
+      "start_seconds": 3250,
+      "end_seconds": 3497,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "AIKOTOBA III",
+      "title_canonical": "愛言葉III",
+      "original_artist": "DECO*27 feat. 初音ミク",
+      "singers": [
+        "Takanashi Kiara"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 590,
+      "title_zh_tw": "開場問候與新年接力時程說明",
+      "summary_zh_tw": "歡迎觀眾參加 HoloEN 新年歌回接力派對，說明接力時間表與活動規則。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1111,
+      "end_seconds": 1270,
+      "title_zh_tw": "中場閒聊與時間表確認",
+      "summary_zh_tw": "與聊天室互動並確認接力直播剩餘時間。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 3497,
+      "end_seconds": 3529,
+      "title_zh_tw": "結尾致謝與交棒預告",
+      "summary_zh_tw": "感謝大家陪她度過 2021 年最後時光，並引導觀眾前往下一棒。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b059",
+  "source_generated_at": "2026-12-14T10:20:00Z"
+}

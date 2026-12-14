@@ -1,0 +1,254 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "YqPVwYLcvrY",
+  "channel_id": "UCp-5t9SrOQwXMU7iIjQfARg",
+  "channel_name": "Ookami Mio",
+  "group": "JP",
+  "member_status": "active",
+  "title": "大神ミオ５周年記念ライブ『ナイトループ』【 ホロライブ / 大神ミオ 】",
+  "published_at": "2023-12-07T12:57:48Z",
+  "duration_seconds": 3196,
+  "category": "music_live",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Ookami Mio",
+    "Nakiri Ayame",
+    "Shirakami Fubuki",
+    "Inugami Korone",
+    "Nekomata Okayu"
+  ],
+  "stream_summary_zh_tw": "大神澪五週年紀念 3D 演唱會《ナイトループ》，以首張個人專輯《Night walk》及「夜」為主題串聯全場演出，並邀請百鬼綾目與 hololive GAMERS 成員白上吹雪、貓又小粥、戌神沁音同台合唱，最後以同名主打曲〈ナイトループ〉與安可曲〈Sirius〉為五週年寫下感動句點。",
+  "track_count": 10,
+  "playable_track_count": 10,
+  "talk_chapter_count": 7,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_9efd1886ea",
+      "start_seconds": 223,
+      "end_seconds": 423,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "夜光通信",
+      "title_canonical": "夜光通信",
+      "original_artist": "大神ミオ",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_1f7d9629f7",
+      "start_seconds": 442,
+      "end_seconds": 660,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "永遠の銀",
+      "title_canonical": "永遠の銀",
+      "original_artist": "キィ (CV:峯田茉優)",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_ac03f84f81",
+      "start_seconds": 761,
+      "end_seconds": 980,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "夜と雨 feat.百鬼あやめ",
+      "title_canonical": "夜と雨 feat.百鬼あやめ",
+      "original_artist": "大神ミオ feat. 百鬼あやめ",
+      "singers": [
+        "Ookami Mio",
+        "Nakiri Ayame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_aba1e4c117",
+      "start_seconds": 992,
+      "end_seconds": 1238,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "カメリア",
+      "title_canonical": "カメリア",
+      "original_artist": "大神ミオ",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_429cf1e55e",
+      "start_seconds": 1305,
+      "end_seconds": 1500,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "幽霊東京",
+      "title_canonical": "幽霊東京",
+      "original_artist": "Ayase",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_1f88d4fe79",
+      "start_seconds": 1506,
+      "end_seconds": 1706,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "夜明けのメロウ",
+      "title_canonical": "夜明けのメロウ",
+      "original_artist": "大神ミオ",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_30a1982a37",
+      "start_seconds": 1785,
+      "end_seconds": 2040,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "深く紺になる",
+      "title_canonical": "深く紺になる",
+      "original_artist": "大神ミオ",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_3d38f2b903",
+      "start_seconds": 2055,
+      "end_seconds": 2276,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "わくわくエブリデイ",
+      "title_canonical": "わくわくエブリデイ",
+      "original_artist": "白上フブキ・大神ミオ",
+      "singers": [
+        "Ookami Mio",
+        "Shirakami Fubuki",
+        "Nekomata Okayu",
+        "Inugami Korone"
+      ],
+      "version_note": "hololive GAMERS 4人合唱",
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_e9e28f6155",
+      "start_seconds": 2542,
+      "end_seconds": 2730,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ナイトループ",
+      "title_canonical": "ナイトループ",
+      "original_artist": "大神ミオ",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_3e199a2ca6",
+      "start_seconds": 2795,
+      "end_seconds": 3086,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Sirius",
+      "title_canonical": "Sirius",
+      "original_artist": "大神ミオ",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": "安可曲",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 222,
+      "title_zh_tw": "開場白與五週年紀念演唱會序幕",
+      "summary_zh_tw": "說明演唱會以《Night walk》專輯的「夜」為主題，並以回顧五年來的無數夜晚揭開序幕。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 685,
+      "end_seconds": 755,
+      "title_zh_tw": "與百鬼綾目的過場對話",
+      "summary_zh_tw": "在雨夜場景中與百鬼綾目相遇並簡短敘舊。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1240,
+      "end_seconds": 1304,
+      "title_zh_tw": "回顧五週年歷程與感謝觀眾",
+      "summary_zh_tw": "感性提到出道五年來的點滴與能與粉絲相遇的喜悅。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1707,
+      "end_seconds": 1784,
+      "title_zh_tw": "談論首張個人專輯與歌唱心境",
+      "summary_zh_tw": "分享得知能發行首張專輯時的感動，以及在粉絲等待與支持下感受到自己的成長。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 2279,
+      "end_seconds": 2541,
+      "title_zh_tw": "五週年紀念周邊商品介紹",
+      "summary_zh_tw": "逐一介紹泉彩繪製的酒吧鏡、硬幣包、相框、森林住民卡及全套特典，並預告演唱會結束後將公開〈ナイトループ〉MV。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 2733,
+      "end_seconds": 2794,
+      "title_zh_tw": "安可前感言與第六年展望",
+      "summary_zh_tw": "延續開場白呼應「跳出循環」，邀請大家一起迎接充滿期待的第六年。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 3087,
+      "end_seconds": 3195,
+      "title_zh_tw": "片尾工作人員名單與感謝訊息",
+      "summary_zh_tw": "播放片尾製作名單與過往片段回顧，最後呈現大神澪的手寫五週年感謝信。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b007",
+  "source_generated_at": "2026-12-14T06:40:00Z"
+}

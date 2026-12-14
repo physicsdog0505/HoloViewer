@@ -1,0 +1,158 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "-bVJSZvDfh0",
+  "channel_id": "UCXTpFs_3PqI41qX2d9tL2Rw",
+  "channel_name": "Murasaki Shion",
+  "group": "JP",
+  "member_status": "graduated",
+  "title": "【歌枠】お話とお歌の時間ですよ～～！！【ホロライブ/紫咲シオン】",
+  "published_at": "2022-06-03T15:38:06Z",
+  "duration_seconds": 5001,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Murasaki Shion"
+  ],
+  "stream_summary_zh_tw": "紫咲詩音的雜談兼歌回直播，前段與觀眾輕鬆聊天近況，中後段共演唱 7 首抒情與流行日語歌曲，並包含〈タバコ〉等深情慢歌。",
+  "track_count": 7,
+  "playable_track_count": 7,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_520261c389",
+      "start_seconds": 1017,
+      "end_seconds": 1245,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "のぼる↑ - 白い雪のプリンセスは",
+      "title_canonical": "白い雪のプリンセスは",
+      "original_artist": "のぼる↑",
+      "singers": [
+        "Murasaki Shion"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_1605a413e1",
+      "start_seconds": 1651,
+      "end_seconds": 1830,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "優里 - ベテルギウス",
+      "title_canonical": "ベテルギウス",
+      "original_artist": "優里",
+      "singers": [
+        "Murasaki Shion"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_5835c7b703",
+      "start_seconds": 2135,
+      "end_seconds": 2365,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "優里 - シャッター",
+      "title_canonical": "シャッター",
+      "original_artist": "優里",
+      "singers": [
+        "Murasaki Shion"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_d33cd4a556",
+      "start_seconds": 2463,
+      "end_seconds": 2675,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ヨルシカ - ヒッチコック",
+      "title_canonical": "ヒッチコック",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Murasaki Shion"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_dd16b2fbf8",
+      "start_seconds": 2996,
+      "end_seconds": 3146,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Aimer - 残響散歌",
+      "title_canonical": "残響散歌",
+      "original_artist": "Aimer",
+      "singers": [
+        "Murasaki Shion"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_041b016685",
+      "start_seconds": 3467,
+      "end_seconds": 3580,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "香椎モイミ - キャットラビング",
+      "title_canonical": "キャットラビング",
+      "original_artist": "香椎モイミ",
+      "singers": [
+        "Murasaki Shion"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_447a497826",
+      "start_seconds": 3872,
+      "end_seconds": 4165,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "コレサワ - タバコ",
+      "title_canonical": "タバコ",
+      "original_artist": "コレサワ",
+      "singers": [
+        "Murasaki Shion"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 1016,
+      "title_zh_tw": "開場問候與雜談",
+      "summary_zh_tw": "與觀眾打招呼並進行約 17 分鐘的近況閒聊後進入歌唱環節。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 4166,
+      "end_seconds": 5001,
+      "title_zh_tw": "歌後雜談與收尾",
+      "summary_zh_tw": "結束歌唱後繼續與觀眾聊天互動並準備結束直播。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b046",
+  "source_generated_at": "2026-12-14T09:26:00Z"
+}

@@ -1,0 +1,224 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "hURqBaVxnSg",
+  "channel_id": "UCFTLzh12_nrtzqBPsTCqenA",
+  "channel_name": "Aki Rosenthal",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【 #アキロゼ5周年Live 】ーHistoric ROUTE ５ー￤3DLIVE【ホロライブ/アキ・ローゼンタール】",
+  "published_at": "2023-06-01T13:21:59Z",
+  "duration_seconds": 4805,
+  "category": "3d_live",
+  "type_bucket": "3d_live",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "Aki Rosenthal",
+    "Yozora Mel",
+    "Shirakami Fubuki",
+    "Natsuiro Matsuri",
+    "Tokino Sora",
+    "Sakura Miko",
+    "AZKi",
+    "Tokoyami Towa",
+    "Takane Lui",
+    "Takanashi Kiara",
+    "Kureiji Ollie",
+    "Houshou Marine",
+    "Momosuzu Nene",
+    "Kazama Iroha",
+    "Ayunda Risu",
+    "Moona Hoshinova",
+    "YOKOHAMA ROBINS"
+  ],
+  "stream_summary_zh_tw": "亞綺・羅森塔爾 5 週年紀念 3D Live「Historic ROUTE 5」，以「5」為主題邀請多組 hololive 成員組成五人編制共演，並特別與日本知名行進樂隊 YOKOHAMA ROBINS 合作演出〈Our Bright Parade〉，同時首次公開演唱新原創曲〈キミにまつわる運命事情〉，最後朗讀給ロゼ隊的感謝信並公布 5 週年紀念周邊。",
+  "track_count": 8,
+  "playable_track_count": 8,
+  "talk_chapter_count": 4,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_e5c25680c7",
+      "start_seconds": 323,
+      "end_seconds": 583,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "BLOODY STREAM／Coda",
+      "title_canonical": "BLOODY STREAM",
+      "original_artist": "Coda",
+      "singers": [
+        "Aki Rosenthal"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_1414bdfc09",
+      "start_seconds": 736,
+      "end_seconds": 990,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Plasmagic Seasons! / ホロライブ1期生（w/夜空メル、白上フブキ、夏色まつり）",
+      "title_canonical": "Plasmagic Seasons!",
+      "original_artist": "ホロライブ1期生",
+      "singers": [
+        "Aki Rosenthal",
+        "Yozora Mel",
+        "Shirakami Fubuki",
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_7f427c626f",
+      "start_seconds": 1893,
+      "end_seconds": 2062,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "マイウェイ／YOKOHAMA ROBINS（スペシャルパフォーマンス）",
+      "title_canonical": "My Way",
+      "original_artist": "YOKOHAMA ROBINS",
+      "singers": [
+        "YOKOHAMA ROBINS"
+      ],
+      "version_note": "スペシャルパフォーマンス",
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_1aa47a8f60",
+      "start_seconds": 2342,
+      "end_seconds": 2555,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Our Bright Parade／hololive IDOL PROJECT（w/夜空メル、白上フブキ、夏色まつり、YOKOHAMA ROBINS）",
+      "title_canonical": "Our Bright Parade",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "Aki Rosenthal",
+        "Yozora Mel",
+        "Shirakami Fubuki",
+        "Natsuiro Matsuri"
+      ],
+      "version_note": "w/ YOKOHAMA ROBINS",
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_7096a1b8ec",
+      "start_seconds": 2663,
+      "end_seconds": 2895,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "キミにまつわる運命事情／アキ・ローゼンタール",
+      "title_canonical": "キミにまつわる運命事情",
+      "original_artist": "アキ・ローゼンタール",
+      "singers": [
+        "Aki Rosenthal"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_70bae613d5",
+      "start_seconds": 2960,
+      "end_seconds": 3186,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ROSE of the LAMP／アキ・ローゼンタール（w/常闇トワ、鷹嶺ルイ、クレイジー・オリー、小鳥遊キアラ）",
+      "title_canonical": "ROSE of the LAMP",
+      "original_artist": "アキ・ローゼンタール",
+      "singers": [
+        "Aki Rosenthal",
+        "Tokoyami Towa",
+        "Takane Lui",
+        "Kureiji Ollie",
+        "Takanashi Kiara"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_a3c3f3d2f1",
+      "start_seconds": 3187,
+      "end_seconds": 3395,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ヒロインオーディション／アキ・ローゼンタール（w/さくらみこ、宝鐘マリン、桃鈴ねね、風真いろは）",
+      "title_canonical": "ヒロインオーディション",
+      "original_artist": "アキ・ローゼンタール",
+      "singers": [
+        "Aki Rosenthal",
+        "Sakura Miko",
+        "Houshou Marine",
+        "Momosuzu Nene",
+        "Kazama Iroha"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_003fb8d7c3",
+      "start_seconds": 3406,
+      "end_seconds": 3630,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "シャルイース／アキ・ローゼンタール（w/ときのそら、AZKi、アユンダ・リス、ムーナ・ホシノヴァ）",
+      "title_canonical": "シャルイース",
+      "original_artist": "アキ・ローゼンタール",
+      "singers": [
+        "Aki Rosenthal",
+        "Tokino Sora",
+        "AZKi",
+        "Ayunda Risu",
+        "Moona Hoshinova"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 584,
+      "end_seconds": 735,
+      "title_zh_tw": "開場白與一期生來賓介紹",
+      "summary_zh_tw": "亞綺與愛車登場後向觀眾問好，並介紹白上吹雪、夏色祭與夜空梅露登場。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 991,
+      "end_seconds": 1892,
+      "title_zh_tw": "一期生近況宣傳與行進樂隊合作企劃幕後",
+      "summary_zh_tw": "一期生各自宣傳近期活動後，播放亞綺造訪橫濱當地知名行進樂隊 YOKOHAMA ROBINS 並邀請合作演出的紀錄影片。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 2063,
+      "end_seconds": 2341,
+      "title_zh_tw": "樂隊演奏感想與聯名共演準備",
+      "summary_zh_tw": "一期生與 YOKOHAMA ROBINS 隊長進行訪談互動，隨即準備合作演出。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 3772,
+      "end_seconds": 4805,
+      "title_zh_tw": "五週年紀念周邊介紹與親筆信朗讀",
+      "summary_zh_tw": "回顧本次 5 週年舞台設計並介紹紀念周邊商品，接著朗讀寫給粉絲ロゼ隊的親筆信，最後宣布會後感想配信。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b020",
+  "source_generated_at": "2026-12-14T09:48:00Z"
+}

@@ -1,0 +1,190 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "m4nL-6qP6mo",
+  "channel_id": "UC6eWCld0KwmyHFbAqK3V-Rw",
+  "channel_name": "Hakui Koyori",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】告知アリ！ひさびさに歌うよ～～～～～🎶【博衣こより/ホロライブ】",
+  "published_at": "2023-11-19T11:59:13Z",
+  "duration_seconds": 6633,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Hakui Koyori"
+  ],
+  "stream_summary_zh_tw": "博衣こより睽違約兩個月舉行的個人歌回兼告知直播，上半場演唱〈ウィーアー!〉、〈オトナブルー〉、〈丸の内サディスティック〉、〈美少女無罪♡パイレーツ〉、〈赤いスイートピー〉與首次現場完整挑戰的〈粛聖!! ロリ神レクイエム☆〉等 8 首歌曲。後半段則正式宣布 11 月 28 日舉辦兩週年紀念 LIVE 及 11 月 23 日挑戰《桃太郎電鐵世界》100 年單人耐久企劃，並進行長篇雜談與讀 SC。",
+  "track_count": 8,
+  "playable_track_count": 8,
+  "talk_chapter_count": 4,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_a3dd6f93de",
+      "start_seconds": 480,
+      "end_seconds": 690,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ウィーアー!",
+      "title_canonical": "ウィーアー!",
+      "original_artist": "きただにひろし",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_33255cfb0a",
+      "start_seconds": 878,
+      "end_seconds": 1058,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "オトナブルー",
+      "title_canonical": "オトナブルー",
+      "original_artist": "新しい学校のリーダーズ",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_09e1faec1b",
+      "start_seconds": 1192,
+      "end_seconds": 1408,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "丸の内サディスティック",
+      "title_canonical": "丸の内サディスティック",
+      "original_artist": "椎名林檎",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_b484d62b7f",
+      "start_seconds": 1508,
+      "end_seconds": 1726,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "美少女無罪♡パイレーツ",
+      "title_canonical": "美少女無罪♡パイレーツ",
+      "original_artist": "宝鐘マリン",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_9216843041",
+      "start_seconds": 1886,
+      "end_seconds": 2088,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "赤いスイートピー",
+      "title_canonical": "赤いスイートピー",
+      "original_artist": "松田聖子",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_133e0ae234",
+      "start_seconds": 2165,
+      "end_seconds": 2440,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "粛聖!! ロリ神レクイエム☆",
+      "title_canonical": "粛聖!! ロリ神レクイエム☆",
+      "original_artist": "しぐれうい",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_deb257826d",
+      "start_seconds": 2705,
+      "end_seconds": 2942,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "誇り高きアイドル",
+      "title_canonical": "誇り高きアイドル",
+      "original_artist": "HoneyWorks feat. Kotoha",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_3988f2361b",
+      "start_seconds": 3064,
+      "end_seconds": 3312,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "God knows...",
+      "title_canonical": "God knows...",
+      "original_artist": "涼宮ハルヒ (CV: 平野綾)",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 480,
+      "title_zh_tw": "開場問候與 OBS 小插曲",
+      "summary_zh_tw": "待機後遭遇角色畫面短暫消失的 OBS 狀況，恢復後向觀眾打招呼並預告本場將有兩項告知。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 690,
+      "end_seconds": 878,
+      "title_zh_tw": "《人中之龍7外傳》趣事與〈オトナブルー〉幕後",
+      "summary_zh_tw": "聊到遊戲中讓桐生一馬打扮成魯夫的趣事，並分享先前擔任桃鈴ねね LIVE 來賓時原訂合唱〈オトナブルー〉的幕後花絮。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 2440,
+      "end_seconds": 2705,
+      "title_zh_tw": "阿佐ヶ谷姉妹和聲梗與 HoneyWorks 合作話題",
+      "summary_zh_tw": "談及自己上傳的〈粛聖!! ロリ神レクイエム☆〉Shorts 被留言說合聲像阿佐ヶ谷姉妹的趣聞，並帶出接下來的 HoneyWorks 曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 3312,
+      "end_seconds": 6632,
+      "title_zh_tw": "兩大告知發表與尾聲讀 SC 雜談",
+      "summary_zh_tw": "依序公布 11 月 28 日兩週年紀念 LIVE 與 11 月 23 日《桃太郎電鐵世界》100 年單人對決企劃，隨後進行長篇雜談與讀取 Super Chat 直到結束。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b008",
+  "source_generated_at": "2026-12-14T06:40:00Z"
+}

@@ -1,0 +1,190 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "kLaCHy7UxXY",
+  "channel_id": "UCp6993wxpyDPHUpavwDFqgg",
+  "channel_name": "Tokino Sora",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【重大告知】しながら歌います！！【#ときのそら生放送】",
+  "published_at": "2023-01-23T13:17:43Z",
+  "duration_seconds": 4186,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "Tokino Sora"
+  ],
+  "stream_summary_zh_tw": "本場為時乃空的重大告知兼拿手曲歌回，共演唱 8 首曲目。上半場帶來《サヨナラの意味》、《光の旋律》、《月光》與《ETERNAL BLAZE》等代表翻唱曲，中段正式宣布將於 1 月 29 日舉辦 100 萬訂閱紀念特別直播並透露嘉賓線索，後半再加碼《VALENTI》、《月光花》與《Grip!》並慶祝頻道突破 106 萬訂閱。",
+  "track_count": 8,
+  "playable_track_count": 8,
+  "talk_chapter_count": 4,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_91f4116a5e",
+      "start_seconds": 292,
+      "end_seconds": 580,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "サヨナラの意味",
+      "title_canonical": "サヨナラの意味",
+      "original_artist": "乃木坂46",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_2aa363a8ca",
+      "start_seconds": 762,
+      "end_seconds": 1130,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "光の旋律",
+      "title_canonical": "光の旋律",
+      "original_artist": "Kalafina",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_b4bd49aa02",
+      "start_seconds": 1345,
+      "end_seconds": 1640,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "月光",
+      "title_canonical": "月光",
+      "original_artist": "鬼束ちひろ",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_77179301cf",
+      "start_seconds": 1739,
+      "end_seconds": 2055,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ETERNAL BLAZE",
+      "title_canonical": "ETERNAL BLAZE",
+      "original_artist": "水樹奈々",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_ed8eb989ca",
+      "start_seconds": 2262,
+      "end_seconds": 2600,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "もっと…",
+      "title_canonical": "もっと…",
+      "original_artist": "西野カナ",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_31772e279e",
+      "start_seconds": 3082,
+      "end_seconds": 3335,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "VALENTI",
+      "title_canonical": "VALENTI",
+      "original_artist": "BoA",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_20916d149e",
+      "start_seconds": 3401,
+      "end_seconds": 3693,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "月光花",
+      "title_canonical": "月光花",
+      "original_artist": "Janne Da Arc",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_9bddc63cd4",
+      "start_seconds": 3788,
+      "end_seconds": 4060,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Grip!",
+      "title_canonical": "Grip!",
+      "original_artist": "Every Little Thing",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 139,
+      "end_seconds": 291,
+      "title_zh_tw": "開場問候、延遲調整與歌回主題說明",
+      "summary_zh_tw": "向觀眾打招呼並確認約 10 秒的直播延遲，說明今天將以自己喜歡且常唱的拿手曲為主並穿插告知。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1131,
+      "end_seconds": 1344,
+      "title_zh_tw": "長笛練習近況與曲風分享",
+      "summary_zh_tw": "分享《光の旋律》三聲部練習心得與重拾長笛的苦戰，並預告接下來會多唱抒情曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 2650,
+      "end_seconds": 3081,
+      "title_zh_tw": "重大告知：100 萬訂閱紀念直播預告",
+      "summary_zh_tw": "正式宣布將於 1 月 29 日晚間舉辦 100 萬訂閱紀念直播，預告將以回顧五年歷程的訪談與合唱為主，並從隔天起逐日公開來賓。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 4061,
+      "end_seconds": 4120,
+      "title_zh_tw": "歌回感想與道別",
+      "summary_zh_tw": "感謝觀眾前來收聽，再次提醒 29 日紀念直播並道別。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b028",
+  "source_generated_at": "2026-12-14T11:20:00Z"
+}

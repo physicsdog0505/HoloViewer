@@ -1,0 +1,238 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "XKBbbN7M44E",
+  "channel_id": "UC1suqwovbL1kzsoaZgFZLKg",
+  "channel_name": "Yuzuki Choco",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【#癒月ちょこ4周年LIVE】ちょこから感謝を込めて4周年3ＤLIVE‼【ホロライブ/癒月ちょこ】",
+  "published_at": "2022-09-04T12:04:29Z",
+  "duration_seconds": 3579,
+  "category": "music_live",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Yuzuki Choco",
+    "Shigure Ui",
+    "Takane Lui",
+    "Yukihana Lamy",
+    "Shirogane Noel",
+    "Oozora Subaru",
+    "Himemori Luna",
+    "Shishiro Botan",
+    "La+ Darknesss",
+    "Tokoyami Towa"
+  ],
+  "stream_summary_zh_tw": "癒月ちょこ為紀念出道 4 週年舉辦的 3D 紀念 LIVE，邀請時雨羽衣、雪花ラミィ、白銀ノエル、常闇トワ、ラプラス・ダークネス、鷹嶺ルイ、大空スバル、姫森ルーナ、獅白ぼたん等 9 位豪華來賓輪番合唱與互動，壓軸更首次披露 4 週年全新原創曲《NoDistance》。",
+  "track_count": 9,
+  "playable_track_count": 9,
+  "talk_chapter_count": 6,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_1494fa396d",
+      "start_seconds": 175,
+      "end_seconds": 425,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Secret Class",
+      "title_canonical": "Secret Class",
+      "original_artist": "癒月ちょこ",
+      "singers": [
+        "Yuzuki Choco"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_9d67f22636",
+      "start_seconds": 480,
+      "end_seconds": 695,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Choco♡Melty",
+      "title_canonical": "Choco♡Melty",
+      "original_artist": "癒月ちょこ & 夜空メル",
+      "singers": [
+        "Yuzuki Choco"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_b0062b0143",
+      "start_seconds": 809,
+      "end_seconds": 1005,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "小悪魔だってかまわない！",
+      "title_canonical": "小悪魔だってかまわない！",
+      "original_artist": "めいちゃん",
+      "singers": [
+        "Yuzuki Choco",
+        "Shigure Ui"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_a601e84c5e",
+      "start_seconds": 1227,
+      "end_seconds": 1500,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "アノーイング！さんさんウィーク！",
+      "title_canonical": "アノーイング！さんさんウィーク！",
+      "original_artist": "五十嵐双葉(CV:楠木ともり)、桜井桃子(CV:早見沙織)、黒部夏美(CV:青山玲菜)、月城モナ(CV:古賀葵)",
+      "singers": [
+        "Yuzuki Choco",
+        "Yukihana Lamy",
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_8952bfe6dc",
+      "start_seconds": 1662,
+      "end_seconds": 1925,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "デビきゅー",
+      "title_canonical": "デビきゅー",
+      "original_artist": "芹澤優",
+      "singers": [
+        "Yuzuki Choco",
+        "Tokoyami Towa",
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_b7945608c4",
+      "start_seconds": 2120,
+      "end_seconds": 2325,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "イカサマ⇔カジノ",
+      "title_canonical": "イカサマ⇔カジノ",
+      "original_artist": "ひとしずく×やま△",
+      "singers": [
+        "Yuzuki Choco",
+        "Takane Lui"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_c52fc6757c",
+      "start_seconds": 2505,
+      "end_seconds": 2715,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "光るなら",
+      "title_canonical": "光るなら",
+      "original_artist": "Goose house",
+      "singers": [],
+      "version_note": "合唱陣容未於 MC 明言",
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_80bad4b86f",
+      "start_seconds": 2748,
+      "end_seconds": 2995,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "POP STAR",
+      "title_canonical": "POP STAR",
+      "original_artist": "平井堅",
+      "singers": [
+        "Yuzuki Choco",
+        "Oozora Subaru",
+        "Himemori Luna",
+        "Shishiro Botan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_3698856015",
+      "start_seconds": 3324,
+      "end_seconds": 3465,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "NoDistance",
+      "title_canonical": "NoDistance",
+      "original_artist": "癒月ちょこ",
+      "singers": [
+        "Yuzuki Choco"
+      ],
+      "version_note": "4週年紀念新原創曲初披露",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 174,
+      "title_zh_tw": "4 週年 3D LIVE 開場",
+      "summary_zh_tw": "4 週年紀念 3D LIVE 開場動畫與導言。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1006,
+      "end_seconds": 1226,
+      "title_zh_tw": "與時雨羽衣 MC 互動",
+      "summary_zh_tw": "與來賓時雨羽衣進行 4 週年祝賀對話與互動。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1501,
+      "end_seconds": 1661,
+      "title_zh_tw": "與大姊姊組 MC 互動",
+      "summary_zh_tw": "與雪花ラミィ、白銀ノエル聊天並要求被兩位溫柔寵愛鼓勵。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1926,
+      "end_seconds": 2119,
+      "title_zh_tw": "與惡魔組 MC 互動",
+      "summary_zh_tw": "與常闇トワ、ラプラス・ダークネス談論惡魔位階與擺出誘惑姿勢。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 2326,
+      "end_seconds": 2504,
+      "title_zh_tw": "與鷹嶺ルイ MC 與飛鏢遊戲",
+      "summary_zh_tw": "與鷹嶺ルイ拍照互動並驚喜安排飛鏢挑戰。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 3022,
+      "end_seconds": 3323,
+      "title_zh_tw": "與大空スバル、姫森ルーナ、獅白ぼたん MC 與告知",
+      "summary_zh_tw": "與來賓聊聊選唱《POP STAR》的緣由，隨後介紹 4 週年紀念周邊並預告全新原創曲。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b039",
+  "source_generated_at": "2026-12-14T07:07:00Z"
+}

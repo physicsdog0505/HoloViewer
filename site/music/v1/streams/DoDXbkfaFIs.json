@@ -1,0 +1,158 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "DoDXbkfaFIs",
+  "channel_id": "UCMGfV7TVTmHhEErVJg1oHBQ",
+  "channel_name": "Hiodoshi Ao",
+  "group": "DEV_IS",
+  "member_status": "graduated",
+  "title": "【#ReGLOSS歌枠リレー③】300万の感謝を込めて！【火威青 】#hololiveDEV_IS #ReGLOSS",
+  "published_at": "2023-12-05T13:29:13Z",
+  "duration_seconds": 3713,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Hiodoshi Ao"
+  ],
+  "stream_summary_zh_tw": "本場為火威青擔任壓軸的第三回 ReGLOSS 歌回接力，並慶祝出道曲〈瞬間ハートビート〉MV 突破 300 萬次觀看。火威青以「ReGLOSS 成員印象曲與想聽成員翻唱的歌曲」為主題選唱 5 首曲目，過程中因臨時更換錄音環境而略帶音訊延遲，並熱情分享對轟はじめ、儒烏風亭らでん、音乃瀬奏與一条莉々華的喜愛與幕後小故事。",
+  "track_count": 5,
+  "playable_track_count": 5,
+  "talk_chapter_count": 6,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_f23516a19c",
+      "start_seconds": 570,
+      "end_seconds": 825,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "喧嘩上等",
+      "title_canonical": "喧嘩上等",
+      "original_artist": "氣志團",
+      "singers": [
+        "Hiodoshi Ao"
+      ],
+      "version_note": "轟はじめ印象曲選曲",
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_f101c54030",
+      "start_seconds": 1265,
+      "end_seconds": 1505,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ニッポン笑顔百景",
+      "title_canonical": "ニッポン笑顔百景",
+      "original_artist": "桃黒亭一門",
+      "singers": [
+        "Hiodoshi Ao"
+      ],
+      "version_note": "儒烏風亭らでん印象曲選曲",
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_f102a09b8d",
+      "start_seconds": 1740,
+      "end_seconds": 1955,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "あした地球がこなごなになっても",
+      "title_canonical": "あした地球がこなごなになっても",
+      "original_artist": "でんぱ組.inc",
+      "singers": [
+        "Hiodoshi Ao"
+      ],
+      "version_note": "音乃瀬奏翻唱許願選曲",
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_8cb2948357",
+      "start_seconds": 2435,
+      "end_seconds": 2630,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "魔法少女とチョコレゐト",
+      "title_canonical": "魔法少女とチョコレゐト",
+      "original_artist": "ピノキオピー",
+      "singers": [
+        "Hiodoshi Ao"
+      ],
+      "version_note": "一条莉々華翻唱許願選曲",
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_c34d85feb4",
+      "start_seconds": 3075,
+      "end_seconds": 3265,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "瞬間ハートビート",
+      "title_canonical": "瞬間ハートビート",
+      "original_artist": "ReGLOSS",
+      "singers": [
+        "Hiodoshi Ao"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 570,
+      "title_zh_tw": "開場問候與器材環境說明",
+      "summary_zh_tw": "說明因臨時更換直播環境與器材而可能有些許音訊延遲，並介紹本次以 ReGLOSS 成員印象曲為主題的歌回企劃。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 825,
+      "end_seconds": 1265,
+      "title_zh_tw": "暢談轟はじめ的魅力與關懷",
+      "summary_zh_tw": "分享自己從出道前就覺得〈喧嘩上等〉很適合轟はじめ，並稱讚番長平時總能細心察覺成員煩惱的溫柔一面。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1505,
+      "end_seconds": 1740,
+      "title_zh_tw": "談論儒烏風亭らでん與選曲時間分配",
+      "summary_zh_tw": "提到曾拜託らでん在歌回唱〈ニッポン笑顔百景〉並如願以償，接著感嘆 1 小時接力時間緊湊、準備了約 20 首歌卻唱不完。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1955,
+      "end_seconds": 2435,
+      "title_zh_tw": "對音乃瀬奏與一条莉々華的推活告白",
+      "summary_zh_tw": "熱烈分析〈あした地球がこなごなになっても〉歌詞與音乃瀬奏的契合度，並談到想看一条莉々華在翻唱時穿上魔法少女服裝。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 2630,
+      "end_seconds": 3075,
+      "title_zh_tw": "接力時間提醒與〈瞬間ハートビート〉300 萬再生感言",
+      "summary_zh_tw": "在觀眾提醒時間所剩不多後決定將最後一首獻給出道曲〈瞬間ハートビート〉，感謝大家讓 MV 達成 300 萬次觀看。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 3265,
+      "end_seconds": 3712,
+      "title_zh_tw": "〈瞬間ハートビート〉歌詞解析與收尾道別",
+      "summary_zh_tw": "逐段分享〈瞬間ハートビート〉中最喜歡的成員唱段與歌詞伏筆，並在幽默互動與感謝觀眾後結束本次接力歌回。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b007",
+  "source_generated_at": "2026-12-14T06:40:00Z"
+}

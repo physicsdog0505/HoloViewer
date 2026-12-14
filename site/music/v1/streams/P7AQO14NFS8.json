@@ -1,0 +1,118 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "P7AQO14NFS8",
+  "channel_id": "UCyl1z3jo3XHR1riLFKG5UAg",
+  "channel_name": "Watson Amelia",
+  "group": "EN",
+  "member_status": "affiliate",
+  "title": "【BIRTHDAY LIVE】I'm the B-Day Girl!!!!!!!",
+  "published_at": "2022-01-07T00:55:41Z",
+  "duration_seconds": 5734,
+  "category": "music_live",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Watson Amelia",
+    "Ninomae Ina'nis",
+    "Takanashi Kiara",
+    "Ceres Fauna",
+    "Gawr Gura",
+    "Ouro Kronii",
+    "Hakos Baelz",
+    "Nanashi Mumei",
+    "IRyS"
+  ],
+  "stream_summary_zh_tw": "Watson Amelia的生日特別企劃直播，主軸為3D「Buff Ame」模型登場與hololive EN成員Call-in慶生、500頁粉絲畫冊及生日周邊介紹，期間穿插Ceres Fauna卡林巴琴自彈自唱生日快樂歌，尾聲搶先公開〈アニマル〉翻唱預覽片段。",
+  "track_count": 2,
+  "playable_track_count": 2,
+  "talk_chapter_count": 6,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_8040faa800",
+      "start_seconds": 2472,
+      "end_seconds": 2502,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Happy Birthday to You",
+      "title_canonical": "Happy Birthday to You",
+      "original_artist": "Traditional",
+      "singers": [
+        "Ceres Fauna"
+      ],
+      "version_note": "カリムバ弾き語り",
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_63c8d9371f",
+      "start_seconds": 5515,
+      "end_seconds": 5545,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "アニマル",
+      "title_canonical": "アニマル",
+      "original_artist": "DECO*27",
+      "singers": [
+        "Watson Amelia"
+      ],
+      "version_note": "30秒プレビュー (カバー音源)",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 720,
+      "title_zh_tw": "開場與祝賀影片",
+      "summary_zh_tw": "向觀眾問候並播放生日祝賀影片。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 720,
+      "end_seconds": 1495,
+      "title_zh_tw": "便服造型與粉絲畫冊介紹",
+      "summary_zh_tw": "展示便服造型並翻閱500頁粉絲紀念畫冊。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1638,
+      "end_seconds": 2471,
+      "title_zh_tw": "Buff Ame 3D登場與EN成員Call-in（前半）",
+      "summary_zh_tw": "以3D肌肉阿梅造型登場並與Ina、Kiara、Fauna通話慶生。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 2503,
+      "end_seconds": 4965,
+      "title_zh_tw": "EN成員Call-in（後半）",
+      "summary_zh_tw": "陸續與Gura、Kronii、Baelz、Mumei及IRyS通話互動。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 4980,
+      "end_seconds": 5410,
+      "title_zh_tw": "生日周邊與YAGOO展示",
+      "summary_zh_tw": "介紹誕生日紀念周邊商品並進行趣味展示。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 5410,
+      "end_seconds": 5733,
+      "title_zh_tw": "翻唱預告與結尾致謝",
+      "summary_zh_tw": "預告翻唱曲目並感謝所有觀眾與夥伴的祝福。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b059",
+  "source_generated_at": "2026-12-14T10:20:00Z"
+}

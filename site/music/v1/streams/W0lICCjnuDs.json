@@ -1,0 +1,243 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "W0lICCjnuDs",
+  "channel_id": "UCHsx4Hqa-1ORjQTh9TYDhww",
+  "channel_name": "Takanashi Kiara",
+  "group": "EN",
+  "member_status": "active",
+  "title": "【#Kiara3DBirbday】DANCING TILL DAWN! 3D Birthday Concert!✨✨",
+  "published_at": "2022-07-06T18:28:18Z",
+  "duration_seconds": 4683,
+  "category": "music_live",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Takanashi Kiara",
+    "Momosuzu Nene",
+    "Nanashi Mumei",
+    "Pavolia Reine",
+    "Gawr Gura",
+    "Mori Calliope"
+  ],
+  "stream_summary_zh_tw": "Takanashi Kiara 舉辦的 3D 生日紀念演唱會，結合原創曲與多首英文、日文翻唱歌舞演出，並邀請桃鈴ねね、七詩ムメイ、Pavolia Reine、Gawr Gura 與 Mori Calliope 擔任互動遊戲與問答環節的特別嘉賓。",
+  "track_count": 11,
+  "playable_track_count": 11,
+  "talk_chapter_count": 4,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_d4c3a261b0",
+      "start_seconds": 11,
+      "end_seconds": 180,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Fever Night",
+      "title_canonical": "Fever Night",
+      "original_artist": "Takanashi Kiara",
+      "singers": [
+        "Takanashi Kiara"
+      ],
+      "version_note": "Opening sequence",
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_cc83158ad5",
+      "start_seconds": 248,
+      "end_seconds": 422,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Ladylike",
+      "title_canonical": "Ladylike",
+      "original_artist": "KIRA feat. GUMI",
+      "singers": [
+        "Takanashi Kiara"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_ad16e0c731",
+      "start_seconds": 447,
+      "end_seconds": 639,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "4BLOOD",
+      "title_canonical": "4BLOOD",
+      "original_artist": "KIRA feat. Hatsune Miku",
+      "singers": [
+        "Takanashi Kiara"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_38fc7f725a",
+      "start_seconds": 1121,
+      "end_seconds": 1295,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "SPARKS",
+      "title_canonical": "SPARKS",
+      "original_artist": "Takanashi Kiara",
+      "singers": [
+        "Takanashi Kiara"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_5830dd8730",
+      "start_seconds": 1321,
+      "end_seconds": 1500,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Digital Girl",
+      "title_canonical": "Digital Girl",
+      "original_artist": "KIRA feat. Hatsune Miku",
+      "singers": [
+        "Takanashi Kiara"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_61859bb9fb",
+      "start_seconds": 1530,
+      "end_seconds": 1755,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ザ☆美学",
+      "title_canonical": "ザ☆美学",
+      "original_artist": "松浦亜弥",
+      "singers": [
+        "Takanashi Kiara"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_9de7a93345",
+      "start_seconds": 1766,
+      "end_seconds": 2000,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "金曜日のおはよう",
+      "title_canonical": "金曜日のおはよう",
+      "original_artist": "HoneyWorks feat. GUMI",
+      "singers": [
+        "Takanashi Kiara"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_d4c3a261b0",
+      "start_seconds": 2456,
+      "end_seconds": 2630,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Fever Night",
+      "title_canonical": "Fever Night",
+      "original_artist": "Takanashi Kiara",
+      "singers": [
+        "Takanashi Kiara"
+      ],
+      "version_note": "Full 3D stage performance",
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_931c86b77d",
+      "start_seconds": 2678,
+      "end_seconds": 2895,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "HINOTORI",
+      "title_canonical": "HINOTORI",
+      "original_artist": "Takanashi Kiara",
+      "singers": [
+        "Takanashi Kiara"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_511a67e3ec",
+      "start_seconds": 3690,
+      "end_seconds": 3950,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Heart Challenger",
+      "title_canonical": "Heart Challenger",
+      "original_artist": "Takanashi Kiara",
+      "singers": [
+        "Takanashi Kiara"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_58301ca5a1",
+      "start_seconds": 4159,
+      "end_seconds": 4432,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ブラック★ロックシューター",
+      "title_canonical": "ブラック★ロックシューター",
+      "original_artist": "supercell feat. 初音ミク",
+      "singers": [
+        "Takanashi Kiara"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 640,
+      "end_seconds": 1090,
+      "title_zh_tw": "嘉賓桃鈴ねね登場與偶像接龍遊戲",
+      "summary_zh_tw": "桃鈴ねね作為首位嘉賓登場，與 Kiara 進行限用可愛偶像詞彙的日文接龍（Idol Shiritori）挑戰。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 2003,
+      "end_seconds": 2430,
+      "title_zh_tw": "Holotori 鳥類組比手畫腳猜謎",
+      "summary_zh_tw": "七詩ムメイ與 Pavolia Reine 登場，和 Kiara 一起進行比手畫腳猜詞遊戲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 2904,
+      "end_seconds": 3678,
+      "title_zh_tw": "Gura 與 Calli 登場及 Kiwawa 知識王問答",
+      "summary_zh_tw": "Gawr Gura 與 Mori Calliope 擔任壓軸嘉賓，挑戰關於 Kiara 的五道問答題贏取免費晚餐。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 3960,
+      "end_seconds": 4155,
+      "title_zh_tw": "感謝致詞與幕後成員致意",
+      "summary_zh_tw": "感謝 Amelia Watson 提供錄製工作室與協助的團隊成員，以及 KFP 粉絲一路以來的支持。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b044",
+  "source_generated_at": "2026-12-14T09:06:00Z"
+}

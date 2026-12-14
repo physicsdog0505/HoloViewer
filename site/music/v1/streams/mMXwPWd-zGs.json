@@ -1,0 +1,246 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "mMXwPWd-zGs",
+  "channel_id": "UC1opHUrw8rvnsadT-iGp7Cg",
+  "channel_name": "Minato Aqua",
+  "group": "JP",
+  "member_status": "graduated",
+  "title": "【歌枠】明日はバレンタインだ！！！Love Song KARAOKE♪【湊あくあ/ホロライブ】",
+  "published_at": "2022-02-13T14:11:30Z",
+  "duration_seconds": 10588,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "湊あくあ"
+  ],
+  "stream_summary_zh_tw": "湊阿庫婭的情人節前夜情歌歌回，演唱了《情人節之吻》、《Baby Sweet Berry Love》、《單相思》、《Pretender》與《你不知道的故事》等戀愛名曲，並獻唱兩首原創曲《超喜歡阿庫婭之歌》與《阿庫婭色調色盤》，後半段還清唱了一段《使用說明書》並進行長時間SuperChat感謝。",
+  "track_count": 12,
+  "playable_track_count": 12,
+  "talk_chapter_count": 3,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_16688cc68f",
+      "start_seconds": 422,
+      "end_seconds": 662,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "バレンタイン・キッス",
+      "title_canonical": "バレンタイン・キッス",
+      "original_artist": "国生さゆり",
+      "singers": [
+        "湊あくあ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_7ecf5ca572",
+      "start_seconds": 841,
+      "end_seconds": 1112,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Baby Sweet Berry Love",
+      "title_canonical": "Baby Sweet Berry Love",
+      "original_artist": "小倉唯",
+      "singers": [
+        "湊あくあ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_a027cb9414",
+      "start_seconds": 1272,
+      "end_seconds": 1578,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "あくたんのこと好きすぎ☆ソング",
+      "title_canonical": "あくたんのこと好きすぎ☆ソング",
+      "original_artist": "湊あくあ",
+      "singers": [
+        "湊あくあ"
+      ],
+      "version_note": "原創曲",
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_b44eed1474",
+      "start_seconds": 1875,
+      "end_seconds": 2111,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "アイマイモコ",
+      "title_canonical": "アイマイモコ",
+      "original_artist": "水瀬いのり",
+      "singers": [
+        "湊あくあ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_8a5e43cc63",
+      "start_seconds": 2203,
+      "end_seconds": 2450,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "カタオモイ",
+      "title_canonical": "カタオモイ",
+      "original_artist": "Aimer",
+      "singers": [
+        "湊あくあ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_9d5f18c955",
+      "start_seconds": 2570,
+      "end_seconds": 2831,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "あの夢をなぞって",
+      "title_canonical": "あの夢をなぞって",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "湊あくあ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_bef89f8baf",
+      "start_seconds": 3075,
+      "end_seconds": 3379,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Pretender",
+      "title_canonical": "Pretender",
+      "original_artist": "Official髭男dism",
+      "singers": [
+        "湊あくあ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_25c6c49a8c",
+      "start_seconds": 3493,
+      "end_seconds": 3806,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ドライフラワー",
+      "title_canonical": "ドライフラワー",
+      "original_artist": "優里",
+      "singers": [
+        "湊あくあ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_8793696e75",
+      "start_seconds": 4005,
+      "end_seconds": 4340,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "世界は恋に落ちている",
+      "title_canonical": "世界は恋に落ちている",
+      "original_artist": "CHiCO with HoneyWorks",
+      "singers": [
+        "湊あくあ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_48050c149b",
+      "start_seconds": 4481,
+      "end_seconds": 4833,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "君の知らない物語",
+      "title_canonical": "君の知らない物語",
+      "original_artist": "supercell",
+      "singers": [
+        "湊あくあ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_084185edc5",
+      "start_seconds": 5171,
+      "end_seconds": 5461,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "あくあ色ぱれっと",
+      "title_canonical": "あくあ色ぱれっと",
+      "original_artist": "湊あくあ",
+      "singers": [
+        "湊あくあ"
+      ],
+      "version_note": "原創曲",
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_7b23b2cb51",
+      "start_seconds": 6555,
+      "end_seconds": 6676,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "トリセツ",
+      "title_canonical": "トリセツ",
+      "original_artist": "西野カナ",
+      "singers": [
+        "湊あくあ"
+      ],
+      "version_note": "清唱第一段",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 157,
+      "title_zh_tw": "開場待機",
+      "summary_zh_tw": "直播開始前的待機畫面。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 157,
+      "end_seconds": 422,
+      "title_zh_tw": "開場問候",
+      "summary_zh_tw": "向觀眾打招呼並介紹情人節前夜的情歌歌回主題。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 6676,
+      "end_seconds": 10579,
+      "title_zh_tw": "SuperChat感謝與雜談",
+      "summary_zh_tw": "讀完觀眾留言並進行長時間的SuperChat感謝與交流，最後道別結束。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b056",
+  "source_generated_at": "2026-12-14T10:05:00Z"
+}

@@ -1,0 +1,230 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "XY2tm_4411U",
+  "channel_id": "UCvInZx9h3jC2JzsIzoOebWg",
+  "channel_name": "Shiranui Flare",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】楽しく歌うぞっ！🎤【不知火フレア/ホロライブ】",
+  "published_at": "2023-07-12T11:14:48Z",
+  "duration_seconds": 4138,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Shiranui Flare"
+  ],
+  "stream_summary_zh_tw": "不知火芙蕾雅以輕快愉悅氣氛進行的歌回，從 Vocaloid 經典《シリョクケンサ》與《ハッピーシンセサイザ》開場，接連演唱《アイドル》、《トウキョウ・シャンディ・ランデヴ》、《ガーネット》等 11 首人氣歌曲。後半段也正式告知將於 2023 年 7 月 15 日晚間 21 點舉辦與 VARK 合作的預錄 3D 生日迷你演唱會。",
+  "track_count": 11,
+  "playable_track_count": 11,
+  "talk_chapter_count": 3,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_cd73c764ab",
+      "start_seconds": 470,
+      "end_seconds": 715,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "視力検査",
+      "title_canonical": "シリョクケンサ",
+      "original_artist": "40mP feat. GUMI",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_abcd0b86e2",
+      "start_seconds": 802,
+      "end_seconds": 1028,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ハッピーシンセサイザ",
+      "title_canonical": "ハッピーシンセサイザ",
+      "original_artist": "EasyPop",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_78f1a18a54",
+      "start_seconds": 1083,
+      "end_seconds": 1282,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "だってアタシのヒーロー。",
+      "title_canonical": "だってアタシのヒーロー。",
+      "original_artist": "LiSA",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_a532a4a12e",
+      "start_seconds": 1337,
+      "end_seconds": 1495,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ヴェノム",
+      "title_canonical": "ヴェノム",
+      "original_artist": "かいりきベア",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_9bb5456042",
+      "start_seconds": 1581,
+      "end_seconds": 1742,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "檄！帝国華撃団",
+      "title_canonical": "檄！帝国華撃団",
+      "original_artist": "真宮寺さくら（横山智佐）＆帝国歌劇団",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_561cfeab3f",
+      "start_seconds": 1794,
+      "end_seconds": 2005,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "アイドル",
+      "title_canonical": "アイドル",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_4510d546ce",
+      "start_seconds": 2036,
+      "end_seconds": 2210,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "トウキョウ・シャンディ・ランデヴ",
+      "title_canonical": "トウキョウ・シャンディ・ランデヴ",
+      "original_artist": "MAISONdes",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_743c8e877b",
+      "start_seconds": 2246,
+      "end_seconds": 2532,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ガーネット",
+      "title_canonical": "ガーネット",
+      "original_artist": "奥華子",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_6f52deb7f7",
+      "start_seconds": 2589,
+      "end_seconds": 2805,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "言って。",
+      "title_canonical": "言って。",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_ce4e8130c6",
+      "start_seconds": 2913,
+      "end_seconds": 3140,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "memories",
+      "title_canonical": "memories",
+      "original_artist": "大槻マキ",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_f04342984b",
+      "start_seconds": 3682,
+      "end_seconds": 3875,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ともに",
+      "title_canonical": "ともに",
+      "original_artist": "WANIMA",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 240,
+      "end_seconds": 469,
+      "title_zh_tw": "片頭待機結束與開場問候",
+      "summary_zh_tw": "在片頭動畫播放完畢後正式登場，與觀眾打招呼並準備開始唱歌。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 3145,
+      "end_seconds": 3675,
+      "title_zh_tw": "告知 2023 生日迷你演唱會情報",
+      "summary_zh_tw": "宣布將於 2023 年 7 月 15 日晚間 21 點播出與 VARK 合作的預錄 3D 生日迷你演唱會，長度約半小時。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 3876,
+      "end_seconds": 4130,
+      "title_zh_tw": "結尾感想與片尾動畫",
+      "summary_zh_tw": "唱完最後一首《ともに》後與觀眾道別，並播放片尾動畫《ユグドラシル》結束直播。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b018",
+  "source_generated_at": "2026-12-14T09:30:00Z"
+}

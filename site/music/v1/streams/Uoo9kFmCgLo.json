@@ -1,0 +1,142 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "Uoo9kFmCgLo",
+  "channel_id": "UCYz_5n-uDuChHtLo7My1HnQ",
+  "channel_name": "Kureiji Ollie",
+  "group": "ID",
+  "member_status": "active",
+  "title": "Kureiji Ollie - Singing Hololive Songs in Indonesian!! 【YouTube Music Weekend】",
+  "published_at": "2022-05-06T17:20:20Z",
+  "duration_seconds": 1850,
+  "category": "music_live",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Kureiji Ollie"
+  ],
+  "stream_summary_zh_tw": "Kureiji Ollie 為 YouTube Music Weekend 製作的特別歌唱企劃，將〈Shiny Smily Story〉、〈あの青空のせいだ〉、〈Journey Like a Thousand Years〉、〈Journey to Find Stars〉、〈Caesura of Despair〉與〈Stellar Stellar〉等 6 首 hololive 團體與成員原創曲改編為印尼語歌詞獻唱。",
+  "track_count": 6,
+  "playable_track_count": 6,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_f8df3a45a1",
+      "start_seconds": 105,
+      "end_seconds": 357,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Shiny Smily Story",
+      "title_canonical": "Shiny Smily Story",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "Kureiji Ollie"
+      ],
+      "version_note": "印尼語翻唱版",
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_d697d4e779",
+      "start_seconds": 385,
+      "end_seconds": 583,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "あの青空のせいだ",
+      "title_canonical": "あの青空のせいだ",
+      "original_artist": "Pavolia Reine",
+      "singers": [
+        "Kureiji Ollie"
+      ],
+      "version_note": "印尼語翻唱版",
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_65f689a643",
+      "start_seconds": 625,
+      "end_seconds": 845,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Journey Like a Thousand Years 〜千年の旅〜",
+      "title_canonical": "Journey Like a Thousand Years 〜千年の旅〜",
+      "original_artist": "hololive English -Myth-",
+      "singers": [
+        "Kureiji Ollie"
+      ],
+      "version_note": "印尼語翻唱版",
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_1e4dbb5db4",
+      "start_seconds": 880,
+      "end_seconds": 1135,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Journey to Find Stars",
+      "title_canonical": "Journey to Find Stars",
+      "original_artist": "HOLOSTARS",
+      "singers": [
+        "Kureiji Ollie"
+      ],
+      "version_note": "印尼語翻唱版",
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_f5d2aeb2cf",
+      "start_seconds": 1165,
+      "end_seconds": 1435,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Caesura of Despair",
+      "title_canonical": "Caesura of Despair",
+      "original_artist": "IRyS",
+      "singers": [
+        "Kureiji Ollie"
+      ],
+      "version_note": "印尼語翻唱版",
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_bcd481d6c0",
+      "start_seconds": 1465,
+      "end_seconds": 1762,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Stellar Stellar",
+      "title_canonical": "Stellar Stellar",
+      "original_artist": "星街すいせい",
+      "singers": [
+        "Kureiji Ollie"
+      ],
+      "version_note": "印尼語翻唱版",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 104,
+      "title_zh_tw": "企劃開場與介紹",
+      "summary_zh_tw": "Kureiji Ollie 歡迎觀眾收看 YouTube Music Weekend 特別企劃，說明將全程以印尼語翻唱 hololive 歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1763,
+      "end_seconds": 1850,
+      "title_zh_tw": "結尾感謝與感想",
+      "summary_zh_tw": "分享改編及演唱 6 首印尼語版歌曲的心得並向觀眾道謝。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b048",
+  "source_generated_at": "2026-12-14T09:30:00Z"
+}

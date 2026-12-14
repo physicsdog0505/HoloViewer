@@ -1,0 +1,318 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "dFcNmvKwJLk",
+  "channel_id": "UCjLEmnpCNeisMxy134KPwWw",
+  "channel_name": "Kobo Kanaeru",
+  "group": "ID",
+  "member_status": "active",
+  "title": "【KARAOKE】singing my senpais' songs~【Kobo Kanaeru / hololive ID】",
+  "published_at": "2022-04-30T15:35:56Z",
+  "duration_seconds": 8391,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Kobo Kanaeru"
+  ],
+  "stream_summary_zh_tw": "Kobo Kanaeru 的「前輩原創曲」主題歌回，共演唱17首曲目，涵蓋 hololive ID、EN 與 JP 多位前輩的代表性原創歌曲，其中也包含多段吉他自彈自唱演出，最後以自己的出道原創曲〈Mantra Hujan〉木吉他版作結。",
+  "track_count": 17,
+  "playable_track_count": 17,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_f8d541bb75",
+      "start_seconds": 420,
+      "end_seconds": 641,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "id:entity voices",
+      "title_canonical": "id:entity voices",
+      "original_artist": "hololive Indonesia",
+      "singers": [
+        "Kobo Kanaeru"
+      ],
+      "version_note": "Indonesian ver.",
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_8e0c01e3d0",
+      "start_seconds": 980,
+      "end_seconds": 1190,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "HI-15",
+      "title_canonical": "HI-15",
+      "original_artist": "hololive Indonesia Gen 1 (Moona Hoshinova, Ayunda Risu, Airani Iofifteen)",
+      "singers": [
+        "Kobo Kanaeru"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_f10792f0db",
+      "start_seconds": 1382,
+      "end_seconds": 1600,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "JOLLIE JOLLIE",
+      "title_canonical": "JOLLIE JOLLIE",
+      "original_artist": "Kureiji Ollie",
+      "singers": [
+        "Kobo Kanaeru"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_4b31d1dedb",
+      "start_seconds": 1786,
+      "end_seconds": 1955,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Buka Gerbang Keajaiban (Gate of Wonders Indonesian ver.)",
+      "title_canonical": "Gate of Wonders",
+      "original_artist": "Pavolia Reine",
+      "singers": [
+        "Kobo Kanaeru"
+      ],
+      "version_note": "Indonesian ver., followed by brief acoustic guitar chorus snippets",
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_4587c9ea55",
+      "start_seconds": 2400,
+      "end_seconds": 2645,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ALiCE&u",
+      "title_canonical": "ALiCE&u",
+      "original_artist": "Ayunda Risu",
+      "singers": [
+        "Kobo Kanaeru"
+      ],
+      "version_note": "Restarted at 40:00 after earlier attempt",
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_6813dc55c2",
+      "start_seconds": 2980,
+      "end_seconds": 3211,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Q&A=E | Kyawaii",
+      "title_canonical": "Q&A=E | Kyawaii",
+      "original_artist": "Airani Iofifteen",
+      "singers": [
+        "Kobo Kanaeru"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_de96f7a1fb",
+      "start_seconds": 3525,
+      "end_seconds": 3735,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "High Tide",
+      "title_canonical": "High Tide",
+      "original_artist": "Moona Hoshinova",
+      "singers": [
+        "Kobo Kanaeru"
+      ],
+      "version_note": "Restarted at 58:45 after earlier attempt",
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_134c15b010",
+      "start_seconds": 3880,
+      "end_seconds": 4100,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "もぐもぐYUMMY!",
+      "title_canonical": "もぐもぐYUMMY!",
+      "original_artist": "猫又おかゆ",
+      "singers": [
+        "Kobo Kanaeru"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_38fc7f725a",
+      "start_seconds": 4152,
+      "end_seconds": 4345,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "SPARKS",
+      "title_canonical": "SPARKS",
+      "original_artist": "Takanashi Kiara",
+      "singers": [
+        "Kobo Kanaeru"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_91b56f3550",
+      "start_seconds": 4505,
+      "end_seconds": 4725,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "REFLECT",
+      "title_canonical": "REFLECT",
+      "original_artist": "Gawr Gura",
+      "singers": [
+        "Kobo Kanaeru"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_43055b72e9",
+      "start_seconds": 5110,
+      "end_seconds": 5340,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Dead Beats",
+      "title_canonical": "Dead Beats",
+      "original_artist": "Mori Calliope",
+      "singers": [
+        "Kobo Kanaeru"
+      ],
+      "version_note": "Lo-fi / jazz remix ver.",
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_85e8ae1201",
+      "start_seconds": 5540,
+      "end_seconds": 5755,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "A New Start",
+      "title_canonical": "A New Start",
+      "original_artist": "Nanashi Mumei",
+      "singers": [
+        "Kobo Kanaeru"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_084185edc5",
+      "start_seconds": 6072,
+      "end_seconds": 6345,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "あくあ色ぱれっと",
+      "title_canonical": "あくあ色ぱれっと",
+      "original_artist": "湊あくあ",
+      "singers": [
+        "Kobo Kanaeru"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_e290d796dd",
+      "start_seconds": 6590,
+      "end_seconds": 6885,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Ahoy!! 我ら宝鐘海賊団☆",
+      "title_canonical": "Ahoy!! 我ら宝鐘海賊団☆",
+      "original_artist": "宝鐘マリン",
+      "singers": [
+        "Kobo Kanaeru"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_bcd481d6c0",
+      "start_seconds": 7031,
+      "end_seconds": 7285,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Stellar Stellar",
+      "title_canonical": "Stellar Stellar",
+      "original_artist": "星街すいせい",
+      "singers": [
+        "Kobo Kanaeru"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_66eb8a3d05",
+      "start_seconds": 7525,
+      "end_seconds": 7665,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Here Comes Hope",
+      "title_canonical": "Here Comes Hope",
+      "original_artist": "IRyS",
+      "singers": [
+        "Kobo Kanaeru"
+      ],
+      "version_note": "Restarted at 02:05:25 after first attempt",
+      "clips": []
+    },
+    {
+      "track_index": 17,
+      "song_id": "song_e11e35f75a",
+      "start_seconds": 7933,
+      "end_seconds": 8101,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Mantra Hujan",
+      "title_canonical": "Mantra Hujan",
+      "original_artist": "Kobo Kanaeru",
+      "singers": [
+        "Kobo Kanaeru"
+      ],
+      "version_note": "Acoustic guitar version",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 420,
+      "title_zh_tw": "開場問候與前輩原創曲歌回說明",
+      "summary_zh_tw": "與觀眾打招呼，介紹本次歌回將專注演唱hololive ID、EN及JP前輩們的原創歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 8101,
+      "end_seconds": 8391,
+      "title_zh_tw": "安可原創曲感想與結尾道別",
+      "summary_zh_tw": "在木吉他彈唱完〈Mantra Hujan〉後感謝觀眾收聽，並與大家道別結束直播。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b049",
+  "source_generated_at": "2026-12-14T09:40:00Z"
+}

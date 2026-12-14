@@ -1,0 +1,158 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "7dDwHxNPEU8",
+  "channel_id": "UCQ0UDLQCjY0rmuxCDE38FGg",
+  "channel_name": "Natsuiro Matsuri",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】おうた聴いてくれますか？💞Singing KARAOKE【ホロライブ/夏色まつり】",
+  "published_at": "2024-06-16T10:09:12Z",
+  "duration_seconds": 3890,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "夏色まつり"
+  ],
+  "stream_summary_zh_tw": "夏色まつり的歌回直播，從個人原創曲〈Secret Garden〉開場，接著演唱〈Bling-Bang-Bang-Born〉、〈ドレミファロンド〉、〈君の知らない物語〉、〈小悪魔だってかまわない！〉與〈ワールドイズマイン〉，最後以白上フブキ的〈ブリにゃんモードはピピピのピ♡〉熱鬧收尾，共演唱 7 首歌曲。",
+  "track_count": 7,
+  "playable_track_count": 7,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_87228ccdd4",
+      "start_seconds": 311,
+      "end_seconds": 532,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Secret Garden",
+      "title_canonical": "Secret Garden",
+      "original_artist": "夏色まつり",
+      "singers": [
+        "夏色まつり"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_a60f25e5e5",
+      "start_seconds": 780,
+      "end_seconds": 945,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Bling-Bang-Bang-Born",
+      "title_canonical": "Bling-Bang-Bang-Born",
+      "original_artist": "Creepy Nuts",
+      "singers": [
+        "夏色まつり"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_9aba810e93",
+      "start_seconds": 1112,
+      "end_seconds": 1290,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ドレミファロンド",
+      "title_canonical": "ドレミファロンド",
+      "original_artist": "40mP",
+      "singers": [
+        "夏色まつり"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_48050c149b",
+      "start_seconds": 1595,
+      "end_seconds": 1940,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "君の知らない物語",
+      "title_canonical": "君の知らない物語",
+      "original_artist": "supercell",
+      "singers": [
+        "夏色まつり"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_21f4a4bfd9",
+      "start_seconds": 2151,
+      "end_seconds": 2355,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "小悪魔だってかまわない！",
+      "title_canonical": "小悪魔だってかまわない！",
+      "original_artist": "HoneyWorks",
+      "singers": [
+        "夏色まつり"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_df37147af3",
+      "start_seconds": 2613,
+      "end_seconds": 2866,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ワールドイズマイン",
+      "title_canonical": "ワールドイズマイン",
+      "original_artist": "ryo(supercell) feat. 初音ミク",
+      "singers": [
+        "夏色まつり"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_438d234339",
+      "start_seconds": 3043,
+      "end_seconds": 3262,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ブリにゃんモードはピピピのピ♡",
+      "title_canonical": "ブリにゃんモードはピピピのピ♡",
+      "original_artist": "白上フブキ",
+      "singers": [
+        "夏色まつり"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 311,
+      "title_zh_tw": "開場問候與暖身閒聊",
+      "summary_zh_tw": "夏色まつり向觀眾打招呼並準備開始歌回。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 3262,
+      "end_seconds": 3890,
+      "title_zh_tw": "歌後聊天與結尾",
+      "summary_zh_tw": "演唱結束後與觀眾閒聊並道別。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w3-b016",
+  "source_generated_at": "2026-12-14T05:46:00Z"
+}

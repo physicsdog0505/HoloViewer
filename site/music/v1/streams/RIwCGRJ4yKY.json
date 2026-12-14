@@ -1,0 +1,334 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "RIwCGRJ4yKY",
+  "channel_id": "UCIBY1ollUsauvVi4hW4cumw",
+  "channel_name": "Sakamata Chloe",
+  "group": "JP",
+  "member_status": "affiliate",
+  "title": "【歌枠】初めての縦型配信で歌っちゃうよ〜！！【Vtuber / hololive】",
+  "published_at": "2024-02-09T19:34:11Z",
+  "duration_seconds": 13604,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Sakamata Chloe"
+  ],
+  "stream_summary_zh_tw": "沙花叉克蘿耶首次挑戰直式畫面歌回，開播前由風真伊呂波協助排解設定問題。全場共演唱 18 首曲目，包含〈人マニア〉、〈晩餐歌〉、寶鐘瑪琳與ヨルシカ多首作品以及個人原創曲〈擬態ごっこ〉，展現近半年發聲訓練的成果，後半段進行 SuperChat 感謝與近況雜談。",
+  "track_count": 18,
+  "playable_track_count": 18,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_4d581ff709",
+      "start_seconds": 632,
+      "end_seconds": 843,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ギターと孤独と蒼い惑星",
+      "title_canonical": "ギターと孤独と蒼い惑星",
+      "original_artist": "結束バンド",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_2d4ed9990b",
+      "start_seconds": 1077,
+      "end_seconds": 1245,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "シンデレラ",
+      "title_canonical": "シンデレラ",
+      "original_artist": "DECO*27",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_8147b990c6",
+      "start_seconds": 1337,
+      "end_seconds": 1525,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "晩餐歌",
+      "title_canonical": "晩餐歌",
+      "original_artist": "tuki.",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_fc31afec26",
+      "start_seconds": 1727,
+      "end_seconds": 1832,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "人マニア",
+      "title_canonical": "人マニア",
+      "original_artist": "原口沙輔",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_b484d62b7f",
+      "start_seconds": 1977,
+      "end_seconds": 2195,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "美少女無罪♡パイレーツ",
+      "title_canonical": "美少女無罪♡パイレーツ",
+      "original_artist": "宝鐘マリン",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_30fcce08ce",
+      "start_seconds": 2500,
+      "end_seconds": 2763,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "I'm Your Treasure Box *あなたは マリンせんちょうを たからばこからみつけた。",
+      "title_canonical": "I'm Your Treasure Box *あなたは マリンせんちょうを たからばこからみつけた。",
+      "original_artist": "宝鐘マリン",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_db0143f796",
+      "start_seconds": 2920,
+      "end_seconds": 3010,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "斜陽",
+      "title_canonical": "斜陽",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": "僅演唱第一段（1コーラス）",
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_fbc6af5cbb",
+      "start_seconds": 3121,
+      "end_seconds": 3365,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "花に亡霊",
+      "title_canonical": "花に亡霊",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_7947ed93e2",
+      "start_seconds": 3503,
+      "end_seconds": 3735,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "怪物",
+      "title_canonical": "怪物",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_ec0387cf00",
+      "start_seconds": 3930,
+      "end_seconds": 4155,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "悪魔の子",
+      "title_canonical": "悪魔の子",
+      "original_artist": "ヒグチアイ",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_7c72d765e9",
+      "start_seconds": 4542,
+      "end_seconds": 4775,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "シャルル",
+      "title_canonical": "シャルル",
+      "original_artist": "バルーン",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_797f1e86ee",
+      "start_seconds": 4975,
+      "end_seconds": 5159,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ヴァンパイア",
+      "title_canonical": "ヴァンパイア",
+      "original_artist": "DECO*27",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_bdb775785d",
+      "start_seconds": 5364,
+      "end_seconds": 5555,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "フォニイ",
+      "title_canonical": "フォニイ",
+      "original_artist": "ツミキ",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_b42b5cd9de",
+      "start_seconds": 5823,
+      "end_seconds": 6076,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "群青",
+      "title_canonical": "群青",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_aeabb36ab6",
+      "start_seconds": 6445,
+      "end_seconds": 6675,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "秒針を噛む",
+      "title_canonical": "秒針を噛む",
+      "original_artist": "ずっと真夜中でいいのに。",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_9258de0263",
+      "start_seconds": 7030,
+      "end_seconds": 7195,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "擬態ごっこ",
+      "title_canonical": "擬態ごっこ",
+      "original_artist": "沙花叉クロヱ",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 17,
+      "song_id": "song_1f041d138e",
+      "start_seconds": 7290,
+      "end_seconds": 7554,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "だから僕は音楽を辞めた",
+      "title_canonical": "だから僕は音楽を辞めた",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 18,
+      "song_id": "song_79a78e1b59",
+      "start_seconds": 7606,
+      "end_seconds": 7877,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "左右盲",
+      "title_canonical": "左右盲",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 632,
+      "title_zh_tw": "待機畫面與首次直式直播開場",
+      "summary_zh_tw": "向觀眾說明開播前在風真伊呂波協助下順利設定好直式直播，並分享本日準備了未曾唱過的新曲與嘗試直式歌回的心情。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 7877,
+      "end_seconds": 13603,
+      "title_zh_tw": "直式歌回心得與 SuperChat 感謝",
+      "summary_zh_tw": "回顧本次直式直播與半年來接受發聲訓練的成長，並進行長段 SuperChat 感謝、迷因互動與推薦作品雜談。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b004",
+  "source_generated_at": "2026-12-14T06:00:00Z"
+}

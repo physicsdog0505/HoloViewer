@@ -1,0 +1,342 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "lxQ8BDAsJjQ",
+  "channel_id": "UCvInZx9h3jC2JzsIzoOebWg",
+  "channel_name": "Shiranui Flare",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】週末楽しく歌う！初めて歌う曲も盛りだくさん！【ホロライブ/不知火フレア】",
+  "published_at": "2020-09-13T17:36:20Z",
+  "duration_seconds": 15291,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Shiranui Flare"
+  ],
+  "stream_summary_zh_tw": "不知火芙蕾雅的週末長篇歌回，前半段連續演唱動畫、VOCALOID 與懷舊流行曲，後半段進入長達近三小時的 Super Chat 感謝雜談，期間加碼清唱與安可曲目。",
+  "track_count": 17,
+  "playable_track_count": 17,
+  "talk_chapter_count": 5,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_a9c1f94ca5",
+      "start_seconds": 272,
+      "end_seconds": 431,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "バビル2世",
+      "title_canonical": "バビル2世",
+      "original_artist": "水木一郎",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": "蘿莉聲線演唱",
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_acd0c961df",
+      "start_seconds": 521,
+      "end_seconds": 755,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "桃色片想い",
+      "title_canonical": "桃色片想い",
+      "original_artist": "松浦亜弥",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_b921a4db38",
+      "start_seconds": 805,
+      "end_seconds": 971,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "裏表ラバーズ",
+      "title_canonical": "裏表ラバーズ",
+      "original_artist": "wowaka",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": "中段有短暫重唱",
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_419456e674",
+      "start_seconds": 1046,
+      "end_seconds": 1230,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "キャンディ・キャンディ",
+      "title_canonical": "キャンディ・キャンディ",
+      "original_artist": "堀江美都子",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_e52a409f4a",
+      "start_seconds": 1304,
+      "end_seconds": 1520,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "亜麻色の髪の乙女",
+      "title_canonical": "亜麻色の髪の乙女",
+      "original_artist": "島谷ひとみ",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_bbb7170da7",
+      "start_seconds": 1599,
+      "end_seconds": 1820,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "にんじゃりばんばん",
+      "title_canonical": "にんじゃりばんばん",
+      "original_artist": "きゃりーぱみゅぱみゅ",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_47fdf7ec4a",
+      "start_seconds": 1870,
+      "end_seconds": 2172,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "初音ミクの暴走",
+      "title_canonical": "初音ミクの暴走",
+      "original_artist": "cosMo@暴走P",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_fad7a450de",
+      "start_seconds": 2201,
+      "end_seconds": 2451,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Secret of my heart",
+      "title_canonical": "Secret of my heart",
+      "original_artist": "倉木麻衣",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_78fe6cf20f",
+      "start_seconds": 2501,
+      "end_seconds": 2675,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ごはんはおかず",
+      "title_canonical": "ごはんはおかず",
+      "original_artist": "放課後ティータイム",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_bf9b413c66",
+      "start_seconds": 2725,
+      "end_seconds": 2980,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ホウキ雲",
+      "title_canonical": "ホウキ雲",
+      "original_artist": "RYTHEM",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_8ba2729f1e",
+      "start_seconds": 3053,
+      "end_seconds": 3250,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "星間飛行",
+      "title_canonical": "星間飛行",
+      "original_artist": "ランカ・リー＝中島愛",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_9bddc63cd4",
+      "start_seconds": 3363,
+      "end_seconds": 3620,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "GRIP!",
+      "title_canonical": "GRIP!",
+      "original_artist": "Every Little Thing",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_b7f5d268d8",
+      "start_seconds": 4378,
+      "end_seconds": 4561,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "天ノ弱",
+      "title_canonical": "天ノ弱",
+      "original_artist": "164",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_a34046071b",
+      "start_seconds": 5817,
+      "end_seconds": 5901,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "カルビ2世",
+      "title_canonical": "カルビ2世",
+      "original_artist": "不知火フレア",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": "バビル2世惡搞改詞版",
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_97a077fdaf",
+      "start_seconds": 8869,
+      "end_seconds": 9104,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "七転八起☆至上主義!",
+      "title_canonical": "七転八起☆至上主義!",
+      "original_artist": "KOTOKO",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": "Super Chat 感謝途中安可",
+      "clips": []
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_57001e50a9",
+      "start_seconds": 10520,
+      "end_seconds": 10711,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "歩くような速さで",
+      "title_canonical": "歩くような速さで",
+      "original_artist": "新汰（arata） feat. 初音ミク",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": "清唱一段（省略第二段）",
+      "clips": []
+    },
+    {
+      "track_index": 17,
+      "song_id": "song_a3bffa7d2a",
+      "start_seconds": 14930,
+      "end_seconds": 15195,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "コネクト",
+      "title_canonical": "コネクト",
+      "original_artist": "ClariS",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": "最終安可曲",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 272,
+      "title_zh_tw": "開場問候與週末歌回預告",
+      "summary_zh_tw": "與觀眾打招呼並說明本場會唱許多首次在直播中挑戰的歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 3750,
+      "end_seconds": 4378,
+      "title_zh_tw": "本篇結束與 Super Chat 感謝開場",
+      "summary_zh_tw": "總結本篇歌單後開始唸讀 Super Chat 並回覆觀眾留言。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 9120,
+      "end_seconds": 10520,
+      "title_zh_tw": "燒肉聚餐與漫畫雜談",
+      "summary_zh_tw": "與觀眾聊白上吹雪、角卷綿芽的燒肉邀約、漫畫感想與日常趣事。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 10715,
+      "end_seconds": 14930,
+      "title_zh_tw": "長篇 Super Chat 感謝與音域測試",
+      "summary_zh_tw": "持續唸讀並回覆大量 Super Chat，期間以鍵盤測試音域並聊燒肉偏好。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 15195,
+      "end_seconds": 15291,
+      "title_zh_tw": "最終安可後收尾道別",
+      "summary_zh_tw": "感謝觀眾長時間陪伴，預告隔天與三期生及同期的連動行程後道別。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b105",
+  "source_generated_at": "2026-12-14T11:00:00Z"
+}

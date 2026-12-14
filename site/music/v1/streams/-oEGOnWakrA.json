@@ -1,0 +1,174 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "-oEGOnWakrA",
+  "channel_id": "UCL_qhgtOy0dy1Agp8vkySQg",
+  "channel_name": "Mori Calliope",
+  "group": "EN",
+  "member_status": "active",
+  "title": "【HOLIDAY PARTY】Karaoke, Tree Decorating, Sweater Reviewing, Announcements! Merry Merry!",
+  "published_at": "2021-12-22T18:32:14Z",
+  "duration_seconds": 16428,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Mori Calliope"
+  ],
+  "stream_summary_zh_tw": "森美聲舉辦超過四小時的聖誕節特別派對直播，前半段宣布與古拉的合作單曲《Q》並使用約兩百個 Dead Beat 粉絲自製吊飾裝飾聖誕樹；中後段帶來溫馨的經典聖誕頌歌卡拉 OK，並即興清唱一段音樂劇《Wicked》名曲《Popular》；最後換裝進行毛衣評鑑、活動公告與感性收尾。",
+  "track_count": 8,
+  "playable_track_count": 8,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_d72be2150a",
+      "start_seconds": 12433,
+      "end_seconds": 12635,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Jingle Bells",
+      "title_canonical": "Jingle Bells",
+      "original_artist": "Traditional",
+      "singers": [
+        "Mori Calliope"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_7838c598ca",
+      "start_seconds": 12676,
+      "end_seconds": 12765,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "We Wish You a Merry Christmas",
+      "title_canonical": "We Wish You a Merry Christmas",
+      "original_artist": "Traditional",
+      "singers": [
+        "Mori Calliope"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_25f402b58b",
+      "start_seconds": 12791,
+      "end_seconds": 12990,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Deck the Halls",
+      "title_canonical": "Deck the Halls",
+      "original_artist": "Traditional",
+      "singers": [
+        "Mori Calliope"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_066b285160",
+      "start_seconds": 13080,
+      "end_seconds": 13333,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "O Christmas Tree",
+      "title_canonical": "O Christmas Tree",
+      "original_artist": "Traditional",
+      "singers": [
+        "Mori Calliope"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_2fa608d4fd",
+      "start_seconds": 13391,
+      "end_seconds": 13610,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "The Twelve Days of Christmas",
+      "title_canonical": "The Twelve Days of Christmas",
+      "original_artist": "Traditional",
+      "singers": [
+        "Mori Calliope"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_357b64fb57",
+      "start_seconds": 13640,
+      "end_seconds": 13670,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Popular",
+      "title_canonical": "Popular",
+      "original_artist": "Kristin Chenoweth",
+      "singers": [
+        "Mori Calliope"
+      ],
+      "version_note": "音樂劇《Wicked》清唱短片段",
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_3e16228ed1",
+      "start_seconds": 13691,
+      "end_seconds": 13782,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Joy to the World",
+      "title_canonical": "Joy to the World",
+      "original_artist": "Traditional",
+      "singers": [
+        "Mori Calliope"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_009072483b",
+      "start_seconds": 13852,
+      "end_seconds": 13986,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Silent Night",
+      "title_canonical": "Silent Night",
+      "original_artist": "Traditional",
+      "singers": [
+        "Mori Calliope"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 12340,
+      "title_zh_tw": "《Q》單曲公告與粉絲聖誕樹裝飾",
+      "summary_zh_tw": "公開與古拉的合作單曲《Q》消息，並花費約三個半小時將約兩百個 Dead Beat 粉絲投稿吊飾掛上聖誕樹。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 13986,
+      "end_seconds": 16427,
+      "title_zh_tw": "換裝、毛衣評鑑與感性結尾",
+      "summary_zh_tw": "換上聖誕服飾並評鑑粉絲投稿的聖誕毛衣，分享後續活動公告後感性道別。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b061",
+  "source_generated_at": "2026-12-14T08:15:00Z"
+}

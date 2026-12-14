@@ -1,0 +1,190 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "Ed0pkQSTfDY",
+  "channel_id": "UC6eWCld0KwmyHFbAqK3V-Rw",
+  "channel_name": "Hakui Koyori",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【メンバーシップ解禁】歌うよ！お知らせもあるよ！【博衣こより/ホロライブ】",
+  "published_at": "2021-12-23T16:27:52Z",
+  "duration_seconds": 11633,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Hakui Koyori"
+  ],
+  "stream_summary_zh_tw": "博衣小夜璃慶祝頻道會員資格正式解禁，舉辦歌唱暨重大公告直播。上半場介紹各階段進化的會員徽章與原創貼圖，並獻唱《千本桜》、《KING》、《バラライカ》、《secret base ～君がくれたもの～》等 7 首歌曲，預告 12 月 24 日翻唱首播、聖誕接力與 12 小時耐久企劃；下半場則進行長達近兩小時的 Super Chat 感謝環節。",
+  "track_count": 7,
+  "playable_track_count": 7,
+  "talk_chapter_count": 6,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_caaa1dac7a",
+      "start_seconds": 203,
+      "end_seconds": 395,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "千本桜",
+      "title_canonical": "千本桜",
+      "original_artist": "黒うさP",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_637e72c3eb",
+      "start_seconds": 611,
+      "end_seconds": 745,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "KING",
+      "title_canonical": "KING",
+      "original_artist": "Kanaria",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_b155433617",
+      "start_seconds": 1183,
+      "end_seconds": 1399,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "バラライカ",
+      "title_canonical": "バラライカ",
+      "original_artist": "月島きらり starring 久住小春 (モーニング娘。)",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_61943005f8",
+      "start_seconds": 2091,
+      "end_seconds": 2407,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "secret base ～君がくれたもの～",
+      "title_canonical": "secret base ～君がくれたもの～",
+      "original_artist": "ZONE",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_ba0359d16e",
+      "start_seconds": 2713,
+      "end_seconds": 2910,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ただ君に晴れ",
+      "title_canonical": "ただ君に晴れ",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_c689159005",
+      "start_seconds": 3117,
+      "end_seconds": 3330,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ロキ",
+      "title_canonical": "ロキ",
+      "original_artist": "みきとP",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_0432370895",
+      "start_seconds": 3797,
+      "end_seconds": 4065,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ファンサ",
+      "title_canonical": "ファンサ",
+      "original_artist": "mona (CV：夏川椎菜)",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 161,
+      "title_zh_tw": "會員解禁開場問候",
+      "summary_zh_tw": "慶祝會員功能正式開放，向觀眾表達感謝並說明直播流程。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 745,
+      "end_seconds": 1183,
+      "title_zh_tw": "會員徽章進化階段介紹",
+      "summary_zh_tw": "依序公開從初始骨頭到電競小夜璃等各月數會員徽章設計。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1399,
+      "end_seconds": 2091,
+      "title_zh_tw": "原創會員貼圖展示",
+      "summary_zh_tw": "展示由繪師繪製的多款原創會員表情貼圖與使用情境。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 2407,
+      "end_seconds": 2698,
+      "title_zh_tw": "十年時空膠囊構想雜談",
+      "summary_zh_tw": "由《secret base》聊到十年之約，與觀眾討論未來的時空膠囊企劃。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 3330,
+      "end_seconds": 3797,
+      "title_zh_tw": "翻唱首播與聖誕企劃公告",
+      "summary_zh_tw": "預告 12 月 24 日 19:00 翻唱曲首播、12 月 25 日聖誕歌回接力與 12 月 26 日 12 小時 Jump King 耐久。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 4065,
+      "end_seconds": 11632,
+      "title_zh_tw": "Super Chat 感謝與深夜雜談",
+      "summary_zh_tw": "逐一讀出並感謝大量觀眾的慶祝留言，並暢聊馬力歐賽車練習、翻唱製作幕後與近期活動感想。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b061",
+  "source_generated_at": "2026-12-14T08:15:00Z"
+}

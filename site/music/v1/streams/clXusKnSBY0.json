@@ -1,0 +1,734 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "clXusKnSBY0",
+  "channel_id": "UC5CwaMl1eIgY8h02uZw7u8A",
+  "channel_name": "Hoshimachi Suisei",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】アカペラでたくさんうたう～！🎵【ホロライブ / 星街すいせい】",
+  "published_at": "2020-07-08T15:57:19Z",
+  "duration_seconds": 6253,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "Hoshimachi Suisei"
+  ],
+  "stream_summary_zh_tw": "星街彗星於 2020 年 7 月 8 日舉行的純清唱（アカペラ）歌回，全場幾乎沒有伴奏，連續清唱超過 40 首跨越偶像大師、Love Live!、動畫、VOCALOID 與西洋抒情的曲目，展現極為豐富的曲庫與清唱實力。",
+  "track_count": 43,
+  "playable_track_count": 43,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_08ea119780",
+      "start_seconds": 418,
+      "end_seconds": 533,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "A DECLARATION OF xxx",
+      "title_canonical": "A DECLARATION OF xxx",
+      "original_artist": "RAISE A SUILEN",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": "清唱",
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_d238f41b31",
+      "start_seconds": 640,
+      "end_seconds": 745,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Tryst of Stars",
+      "title_canonical": "Tryst of Stars",
+      "original_artist": "Roselia",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": "清唱",
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_2cc560319e",
+      "start_seconds": 797,
+      "end_seconds": 955,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "トウキョウト・ロック・シティ",
+      "title_canonical": "トウキョウト・ロック・シティ",
+      "original_artist": "えこまる",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": "清唱（含兩次嘗試）",
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_ee9a90a198",
+      "start_seconds": 1039,
+      "end_seconds": 1045,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "「ぴえん」のうた",
+      "title_canonical": "「ぴえん」のうた",
+      "original_artist": "針スピ子",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": "清唱短片段",
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_1104b47fdd",
+      "start_seconds": 1061,
+      "end_seconds": 1148,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "アディショナルメモリー",
+      "title_canonical": "アディショナルメモリー",
+      "original_artist": "じん",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": "清唱",
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_66b014b3fa",
+      "start_seconds": 1189,
+      "end_seconds": 1276,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "夕映えプレゼント",
+      "title_canonical": "夕映えプレゼント",
+      "original_artist": "CINDERELLA PROJECT",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": "清唱",
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_c8d0f1ed36",
+      "start_seconds": 1346,
+      "end_seconds": 1472,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ハーモニクス",
+      "title_canonical": "ハーモニクス",
+      "original_artist": "D/Zeal",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": "清唱（前段短暫試唱後接完整段落）",
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_b76efc9ac6",
+      "start_seconds": 1542,
+      "end_seconds": 1618,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "純・アモーレ・愛",
+      "title_canonical": "純・アモーレ・愛",
+      "original_artist": "小笠原早紀（野々原茜）",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": "清唱",
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_7f34f43870",
+      "start_seconds": 1715,
+      "end_seconds": 1794,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "aLIEz",
+      "title_canonical": "aLIEz",
+      "original_artist": "SawanoHiroyuki[nZk]:mizuki",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": "清唱",
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_ca9320b0d8",
+      "start_seconds": 1849,
+      "end_seconds": 2000,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "花の唄",
+      "title_canonical": "花の唄",
+      "original_artist": "Aimer",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": "清唱",
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_f73ec5947c",
+      "start_seconds": 2050,
+      "end_seconds": 2141,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "鏡面の波",
+      "title_canonical": "鏡面の波",
+      "original_artist": "YURiKA",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": "清唱",
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_ab6fcb555d",
+      "start_seconds": 2183,
+      "end_seconds": 2254,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "FairyTaleじゃいられない",
+      "title_canonical": "FairyTaleじゃいられない",
+      "original_artist": "ミリオンオールスターズ",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": "清唱",
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_6f52deb7f7",
+      "start_seconds": 2339,
+      "end_seconds": 2351,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "言って。",
+      "title_canonical": "言って。",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": "清唱短片段",
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_75cf8f2e45",
+      "start_seconds": 2392,
+      "end_seconds": 2464,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "アスター",
+      "title_canonical": "アスター",
+      "original_artist": "しじま",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": "清唱",
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_739b3323d9",
+      "start_seconds": 2534,
+      "end_seconds": 2667,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "対象a",
+      "title_canonical": "対象a",
+      "original_artist": "anNina",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": "清唱",
+      "clips": []
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_a248d0e703",
+      "start_seconds": 2707,
+      "end_seconds": 2784,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "コンプレックス・イマージュ",
+      "title_canonical": "コンプレックス・イマージュ",
+      "original_artist": "彩音",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": "清唱",
+      "clips": []
+    },
+    {
+      "track_index": 17,
+      "song_id": "song_8e4fcdc01e",
+      "start_seconds": 2797,
+      "end_seconds": 2834,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "吉原ラメント",
+      "title_canonical": "吉原ラメント",
+      "original_artist": "亜沙",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": "清唱（部分）",
+      "clips": []
+    },
+    {
+      "track_index": 18,
+      "song_id": "song_bd9765c775",
+      "start_seconds": 2851,
+      "end_seconds": 2914,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "grilletto",
+      "title_canonical": "grilletto",
+      "original_artist": "GARNiDELiA",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": "清唱",
+      "clips": []
+    },
+    {
+      "track_index": 19,
+      "song_id": "song_b6ba064233",
+      "start_seconds": 3105,
+      "end_seconds": 3185,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ダイヤモンドプリンセスの憂鬱",
+      "title_canonical": "ダイヤモンドプリンセスの憂鬱",
+      "original_artist": "BiBi",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": "清唱",
+      "clips": []
+    },
+    {
+      "track_index": 20,
+      "song_id": "song_53d259ef9f",
+      "start_seconds": 3239,
+      "end_seconds": 3300,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ウミユリ海底譚",
+      "title_canonical": "ウミユリ海底譚",
+      "original_artist": "n-buna",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": "清唱",
+      "clips": []
+    },
+    {
+      "track_index": 21,
+      "song_id": "song_81968a650d",
+      "start_seconds": 3316,
+      "end_seconds": 3360,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "HEAVEN'S RAVE",
+      "title_canonical": "HEAVEN'S RAVE",
+      "original_artist": "AXiS",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": "清唱",
+      "clips": []
+    },
+    {
+      "track_index": 22,
+      "song_id": "song_c55d2b7a27",
+      "start_seconds": 3417,
+      "end_seconds": 3504,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Beat in Angel",
+      "title_canonical": "Beat in Angel",
+      "original_artist": "星空凛・西木野真姫",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": "清唱",
+      "clips": []
+    },
+    {
+      "track_index": 23,
+      "song_id": "song_596d6a6a59",
+      "start_seconds": 3561,
+      "end_seconds": 3628,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Believe again",
+      "title_canonical": "Believe again",
+      "original_artist": "Saint Snow",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": "清唱",
+      "clips": []
+    },
+    {
+      "track_index": 24,
+      "song_id": "song_9fc89ea990",
+      "start_seconds": 3697,
+      "end_seconds": 3869,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "About me",
+      "title_canonical": "About me",
+      "original_artist": "蝶々P",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": "清唱",
+      "clips": []
+    },
+    {
+      "track_index": 25,
+      "song_id": "song_53a07b97ef",
+      "start_seconds": 3894,
+      "end_seconds": 3915,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ハッピー・ジャムジャム",
+      "title_canonical": "ハッピー・ジャムジャム",
+      "original_artist": "しまじろう",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": "清唱短片段",
+      "clips": []
+    },
+    {
+      "track_index": 26,
+      "song_id": "song_c0b5b4cb3b",
+      "start_seconds": 3926,
+      "end_seconds": 3934,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "プナイプナイたいそう",
+      "title_canonical": "プナイプナイたいそう",
+      "original_artist": "立花理香",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": "清唱短片段",
+      "clips": []
+    },
+    {
+      "track_index": 27,
+      "song_id": "song_5ab5a0ed41",
+      "start_seconds": 3966,
+      "end_seconds": 4033,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "world's end, girl's rondo",
+      "title_canonical": "world's end, girl's rondo",
+      "original_artist": "分島花音",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": "清唱",
+      "clips": []
+    },
+    {
+      "track_index": 28,
+      "song_id": "song_bfce735ec8",
+      "start_seconds": 4105,
+      "end_seconds": 4180,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "gate of the abyss",
+      "title_canonical": "gate of the abyss",
+      "original_artist": "TЁЯRA",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": "清唱",
+      "clips": []
+    },
+    {
+      "track_index": 29,
+      "song_id": "song_a95f74ae42",
+      "start_seconds": 4281,
+      "end_seconds": 4353,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Fallen",
+      "title_canonical": "Fallen",
+      "original_artist": "EGOIST",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": "清唱",
+      "clips": []
+    },
+    {
+      "track_index": 30,
+      "song_id": "song_bdf78cfc81",
+      "start_seconds": 4381,
+      "end_seconds": 4410,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "千の夜をこえて",
+      "title_canonical": "千の夜をこえて",
+      "original_artist": "Aqua Timez",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": "清唱（部分）",
+      "clips": []
+    },
+    {
+      "track_index": 31,
+      "song_id": "song_0e44f01ddd",
+      "start_seconds": 4465,
+      "end_seconds": 4542,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "EXPOSE 'Burn out!!!'",
+      "title_canonical": "EXPOSE 'Burn out!!!'",
+      "original_artist": "RAISE A SUILEN",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": "清唱",
+      "clips": []
+    },
+    {
+      "track_index": 32,
+      "song_id": "song_72f22d6ccc",
+      "start_seconds": 4596,
+      "end_seconds": 4616,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "火炎",
+      "title_canonical": "火炎",
+      "original_artist": "女王蜂",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": "清唱短片段",
+      "clips": []
+    },
+    {
+      "track_index": 33,
+      "song_id": "song_a9adaeb579",
+      "start_seconds": 4622,
+      "end_seconds": 4739,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "色彩",
+      "title_canonical": "色彩",
+      "original_artist": "坂本真綾",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": "清唱",
+      "clips": []
+    },
+    {
+      "track_index": 34,
+      "song_id": "song_bc902bd18d",
+      "start_seconds": 4764,
+      "end_seconds": 4864,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "アツクナレ",
+      "title_canonical": "アツクナレ",
+      "original_artist": "angela",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": "清唱",
+      "clips": []
+    },
+    {
+      "track_index": 35,
+      "song_id": "song_ffba2827fd",
+      "start_seconds": 4903,
+      "end_seconds": 4990,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Dance in the Apocalypse",
+      "title_canonical": "Dance in the Apocalypse",
+      "original_artist": "D/Zeal",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": "清唱",
+      "clips": []
+    },
+    {
+      "track_index": 36,
+      "song_id": "song_4a51205450",
+      "start_seconds": 5191,
+      "end_seconds": 5280,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "君の銀の庭",
+      "title_canonical": "君の銀の庭",
+      "original_artist": "Kalafina",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": "清唱",
+      "clips": []
+    },
+    {
+      "track_index": 37,
+      "song_id": "song_332e22b0b3",
+      "start_seconds": 5304,
+      "end_seconds": 5360,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "OK!",
+      "title_canonical": "OK!",
+      "original_artist": "松本梨香",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": "清唱",
+      "clips": []
+    },
+    {
+      "track_index": 38,
+      "song_id": "song_6398a6a11d",
+      "start_seconds": 5441,
+      "end_seconds": 5460,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Follow the Nightingale",
+      "title_canonical": "Follow the Nightingale",
+      "original_artist": "KOKIA",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": "清唱短片段",
+      "clips": []
+    },
+    {
+      "track_index": 39,
+      "song_id": "song_ceb4de3baa",
+      "start_seconds": 5507,
+      "end_seconds": 5574,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "New Day, New Life",
+      "title_canonical": "New Day, New Life",
+      "original_artist": "アイカツスターズ！",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": "清唱",
+      "clips": []
+    },
+    {
+      "track_index": 40,
+      "song_id": "song_a400de8370",
+      "start_seconds": 5627,
+      "end_seconds": 5700,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "OTAHENアンセム",
+      "title_canonical": "OTAHENアンセム",
+      "original_artist": "星輝子(松田颯水)",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": "清唱",
+      "clips": []
+    },
+    {
+      "track_index": 41,
+      "song_id": "song_da9b0ae4af",
+      "start_seconds": 5739,
+      "end_seconds": 5793,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Stay Alive",
+      "title_canonical": "Stay Alive",
+      "original_artist": "エミリア(高橋李依)",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": "清唱",
+      "clips": []
+    },
+    {
+      "track_index": 42,
+      "song_id": "song_fa1c6080e0",
+      "start_seconds": 5861,
+      "end_seconds": 5894,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "無重力シャトル",
+      "title_canonical": "無重力シャトル",
+      "original_artist": "安部菜々・城ヶ崎莉嘉・新田美波・相葉夕美・多田李衣菜",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": "清唱",
+      "clips": []
+    },
+    {
+      "track_index": 43,
+      "song_id": "song_56b937b1b8",
+      "start_seconds": 6075,
+      "end_seconds": 6170,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ダイヤモンド クレバス",
+      "title_canonical": "ダイヤモンド クレバス",
+      "original_artist": "シェリル・ノーム starring May'n",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": "清唱",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 417,
+      "title_zh_tw": "開場問候與清唱企劃說明",
+      "summary_zh_tw": "說明本次為清唱馬拉松，邀請觀眾點歌並調整開唱節奏。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 6171,
+      "end_seconds": 6253,
+      "title_zh_tw": "謝幕與道別",
+      "summary_zh_tw": "完成長達百分鐘的清唱後感謝觀眾收聽並道別。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b109",
+  "source_generated_at": "2026-12-14T11:10:00Z"
+}

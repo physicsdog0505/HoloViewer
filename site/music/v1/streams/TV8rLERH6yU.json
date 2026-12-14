@@ -1,0 +1,169 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "TV8rLERH6yU",
+  "channel_id": "UCqm3BQLlJfvkTsX_hvm0UmA",
+  "channel_name": "Tsunomaki Watame",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【 #角巻わため2周年ライブ 】角巻わため 2nd Anniversary Live Fever!!🌟【ホロライブ４期生】",
+  "published_at": "2021-12-29T13:07:12Z",
+  "duration_seconds": 3702,
+  "category": "music_live",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Tsunomaki Watame",
+    "Shishiro Botan"
+  ],
+  "stream_summary_zh_tw": "角卷綿芽活動兩週年紀念 3D Live 特別節目。開場接連演唱個人原創曲〈mayday,mayday〉、〈Everlasting Soul〉與首次公開新編舞的〈RAINBOW〉；中段特別來賓獅白牡丹登場進行拳擊與猜拳對決後，兩人合唱〈Lioness' Pride〉並首度公開全新雙人原創曲〈ししわたクッキング feat. 獅白ぼたん〉，隨後詳細介紹兩週年紀念周邊與第二張專輯《わためのうた vol.2》，最後以專輯主打歌〈My song〉溫馨作結。",
+  "track_count": 6,
+  "playable_track_count": 6,
+  "talk_chapter_count": 5,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_9bb264d30c",
+      "start_seconds": 230,
+      "end_seconds": 475,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "メーデーメーデー",
+      "title_canonical": "mayday,mayday",
+      "original_artist": "角巻わため",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_cf68e01dc4",
+      "start_seconds": 495,
+      "end_seconds": 732,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Everlasting Soul",
+      "title_canonical": "Everlasting Soul",
+      "original_artist": "角巻わため",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_33756ad818",
+      "start_seconds": 889,
+      "end_seconds": 1102,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "RAINBOW",
+      "title_canonical": "RAINBOW",
+      "original_artist": "角巻わため",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": "首次公開新舞蹈編排",
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_996ad25d5a",
+      "start_seconds": 1882,
+      "end_seconds": 2180,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Lioness' Pride",
+      "title_canonical": "Lioness' Pride",
+      "original_artist": "獅白ぼたん",
+      "singers": [
+        "Tsunomaki Watame",
+        "Shishiro Botan"
+      ],
+      "version_note": "雙人合唱",
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_15a6c4d656",
+      "start_seconds": 2358,
+      "end_seconds": 2625,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ししわたクッキング feat. 獅白ぼたん",
+      "title_canonical": "ししわたクッキング feat. 獅白ぼたん",
+      "original_artist": "角巻わため",
+      "singers": [
+        "Tsunomaki Watame",
+        "Shishiro Botan"
+      ],
+      "version_note": "新曲首度公開（雙人合唱）",
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_a58bd48bc5",
+      "start_seconds": 3095,
+      "end_seconds": 3308,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "My song",
+      "title_canonical": "My song",
+      "original_artist": "角巻わため",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": "第二張專輯主打曲",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 230,
+      "title_zh_tw": "開場待機與 3D 舞台揭幕",
+      "summary_zh_tw": "兩週年紀念 Live 正式開場，準備帶來第一首個人原創曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 732,
+      "end_seconds": 889,
+      "title_zh_tw": "兩週年感言與服裝介紹",
+      "summary_zh_tw": "感謝粉絲支持迎接兩週年，展示新服裝與標籤並預告〈RAINBOW〉新編舞。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1102,
+      "end_seconds": 1882,
+      "title_zh_tw": "特別來賓獅白牡丹登場與小遊戲對決",
+      "summary_zh_tw": "獅白牡丹驚喜現身，兩人進行拳擊機與猜拳對決，最終由綿芽獲勝並提出合唱請求。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 2625,
+      "end_seconds": 3095,
+      "title_zh_tw": "兩週年周邊與第二張專輯情報公開",
+      "summary_zh_tw": "介紹第二張專輯《わためのうた vol.2》、製作秘話小冊子、LED 壓克力立牌與紀念語音等周邊商品。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 3308,
+      "end_seconds": 3701,
+      "title_zh_tw": "結尾商品總整理與兩週年謝幕",
+      "summary_zh_tw": "再次說明周邊開賣與串流上架時間，回顧這一年創作的豐富歌曲並感謝所有觀眾。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b059",
+  "source_generated_at": "2026-12-14T10:20:00Z"
+}

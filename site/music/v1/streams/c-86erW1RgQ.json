@@ -1,0 +1,230 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "c-86erW1RgQ",
+  "channel_id": "UC7fk0CB07ly8oSl0aqKkqFg",
+  "channel_name": "Nakiri Ayame",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】50万人いくまで終われない…！？！？！？久しぶりの歌枠！！！",
+  "published_at": "2020-11-12T15:29:51Z",
+  "duration_seconds": 8094,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Nakiri Ayame"
+  ],
+  "stream_summary_zh_tw": "本場為百鬼綾目挑戰 50 萬訂閱耐久歌回，共演唱 11 首動畫與流行曲目，包含《気まぐれロマンティック》《創聖のアクエリオン》《ただ君に晴れ》《マリーゴールド》，並在最後獻唱《渡月橋 〜君 想ふ〜》慶祝達成目標。",
+  "track_count": 11,
+  "playable_track_count": 11,
+  "talk_chapter_count": 3,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_ab5df6e50f",
+      "start_seconds": 528,
+      "end_seconds": 764,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "気まぐれロマンティック",
+      "title_canonical": "気まぐれロマンティック",
+      "original_artist": "いきものがかり",
+      "singers": [
+        "Nakiri Ayame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_89655055d1",
+      "start_seconds": 966,
+      "end_seconds": 1229,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "創聖のアクエリオン",
+      "title_canonical": "創聖のアクエリオン",
+      "original_artist": "AKINO",
+      "singers": [
+        "Nakiri Ayame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_ba0359d16e",
+      "start_seconds": 1481,
+      "end_seconds": 1705,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ただ君に晴れ",
+      "title_canonical": "ただ君に晴れ",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Nakiri Ayame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_155181613d",
+      "start_seconds": 1921,
+      "end_seconds": 2193,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "変わらないもの",
+      "title_canonical": "変わらないもの",
+      "original_artist": "奥華子",
+      "singers": [
+        "Nakiri Ayame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_923b9dd327",
+      "start_seconds": 2519,
+      "end_seconds": 2616,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "天ノ弱",
+      "title_canonical": "天ノ弱",
+      "original_artist": "164 feat. GUMI",
+      "singers": [
+        "Nakiri Ayame"
+      ],
+      "version_note": "中途暫停 / 短版",
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_bb9518abe2",
+      "start_seconds": 2749,
+      "end_seconds": 3024,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Q&Aリサイタル!",
+      "title_canonical": "Q&Aリサイタル!",
+      "original_artist": "戸松遥",
+      "singers": [
+        "Nakiri Ayame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_25e4e912c5",
+      "start_seconds": 3402,
+      "end_seconds": 3700,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "I LOVE YOU",
+      "title_canonical": "I LOVE YOU",
+      "original_artist": "クリス・ハート",
+      "singers": [
+        "Nakiri Ayame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_48ed48a2ee",
+      "start_seconds": 3921,
+      "end_seconds": 4171,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "君がいない未来",
+      "title_canonical": "君がいない未来",
+      "original_artist": "Do As Infinity",
+      "singers": [
+        "Nakiri Ayame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_99491696af",
+      "start_seconds": 5101,
+      "end_seconds": 5427,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "春風",
+      "title_canonical": "春風",
+      "original_artist": "Rihwa",
+      "singers": [
+        "Nakiri Ayame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_f8b5aa6e41",
+      "start_seconds": 5773,
+      "end_seconds": 6057,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "マリーゴールド",
+      "title_canonical": "マリーゴールド",
+      "original_artist": "あいみょん",
+      "singers": [
+        "Nakiri Ayame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_cc7f64db8d",
+      "start_seconds": 7782,
+      "end_seconds": 8022,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "渡月橋 〜君 想ふ〜",
+      "title_canonical": "渡月橋 〜君 想ふ〜",
+      "original_artist": "倉木麻衣",
+      "singers": [
+        "Nakiri Ayame"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 528,
+      "title_zh_tw": "開場問候與 50 萬訂閱耐久說明",
+      "summary_zh_tw": "向觀眾打招呼並開啟久違的 50 萬訂閱耐久歌回。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 6057,
+      "end_seconds": 7782,
+      "title_zh_tw": "50 萬訂閱達成紀念長談",
+      "summary_zh_tw": "與觀眾分享達成 50 萬訂閱的喜悅並進行長篇感謝雜談。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 8022,
+      "end_seconds": 8094,
+      "title_zh_tw": "謝幕與晚安道別",
+      "summary_zh_tw": "感謝觀眾陪伴並為紀念歌回畫下句點。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b099",
+  "source_generated_at": "2026-12-14T11:15:00Z"
+}

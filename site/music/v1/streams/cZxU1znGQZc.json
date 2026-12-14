@@ -1,0 +1,158 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "cZxU1znGQZc",
+  "channel_id": "UCQ0UDLQCjY0rmuxCDE38FGg",
+  "channel_name": "Natsuiro Matsuri",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【#ホロクリスマス歌枠リレー】クリスマスは冬だけじゃありません！【ホロライブ/夏色まつり】",
+  "published_at": "2021-12-25T11:02:56Z",
+  "duration_seconds": 1236,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Natsuiro Matsuri"
+  ],
+  "stream_summary_zh_tw": "本場為 2021 年 hololive 聖誕歌回接力的夏色祭場次，以「聖誕節不只有冬天」為題，接連帶來春夏秋冬與萬聖節風格的五首動感曲目，並在曲間與觀眾熱情互動，最後將接力棒交給兔田佩克拉。",
+  "track_count": 5,
+  "playable_track_count": 5,
+  "talk_chapter_count": 6,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_f9770cdbc4",
+      "start_seconds": 54,
+      "end_seconds": 259,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Catch You Catch Me",
+      "title_canonical": "Catch You Catch Me",
+      "original_artist": "グミ（日向めぐみ）",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_f3b781ecda",
+      "start_seconds": 276,
+      "end_seconds": 495,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "HOT LIMIT",
+      "title_canonical": "HOT LIMIT",
+      "original_artist": "T.M.Revolution",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_509346329a",
+      "start_seconds": 522,
+      "end_seconds": 739,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "今宵はHalloween Night!",
+      "title_canonical": "今宵はHalloween Night!",
+      "original_artist": "hololive IDOL PROJECT（夜空メル・紫咲シオン・癒月ちょこ・潤羽るしあ）",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_d1bce572dc",
+      "start_seconds": 752,
+      "end_seconds": 989,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Snow halation",
+      "title_canonical": "Snow halation",
+      "original_artist": "μ's",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_843891ecc3",
+      "start_seconds": 999,
+      "end_seconds": 1197,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "神っぽいな",
+      "title_canonical": "神っぽいな",
+      "original_artist": "ピノキオピー feat. 初音ミク",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 53,
+      "title_zh_tw": "開場動畫與聖誕問候",
+      "summary_zh_tw": "播放開場動畫後向觀眾問候，隨即進入第一首歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 260,
+      "end_seconds": 275,
+      "title_zh_tw": "曲間串場與季節主題預告",
+      "summary_zh_tw": "提示下一首與季節轉換相關的選曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 496,
+      "end_seconds": 521,
+      "title_zh_tw": "季節轉換與萬聖節玩笑",
+      "summary_zh_tw": "從夏季切入秋季話題，笑稱今天是萬聖節並戴上鹿角裝飾。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 740,
+      "end_seconds": 751,
+      "title_zh_tw": "冬季聖誕祝福",
+      "summary_zh_tw": "迎接冬天到來並祝觀眾聖誕快樂。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 990,
+      "end_seconds": 998,
+      "title_zh_tw": "接力曲數自豪感言",
+      "summary_zh_tw": "提到自己在接力中挑戰多首曲目並準備最後一首歌。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 1198,
+      "end_seconds": 1235,
+      "title_zh_tw": "結尾感謝與交棒",
+      "summary_zh_tw": "感謝觀眾收看並預告交棒給下一位成員。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b060",
+  "source_generated_at": "2026-12-14T10:15:00Z"
+}

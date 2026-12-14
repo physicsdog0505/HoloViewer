@@ -1,0 +1,206 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "JwZiwNAHRK8",
+  "channel_id": "UCZlDXzGoo7d44bwdNObFacg",
+  "channel_name": "Amane Kanata",
+  "group": "JP",
+  "member_status": "graduated",
+  "title": "【げつよる歌枠】KARAOKE LIVE🎶【天音かなた/ホロライブ】",
+  "published_at": "2020-11-30T16:33:25Z",
+  "duration_seconds": 8060,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Amane Kanata"
+  ],
+  "stream_summary_zh_tw": "天音彼方的週一晚間歌回，開場分享舞蹈課趣事與對戒話題後，帶來9首全新歌單的動畫與經典日語歌曲，並於後半段進行《Outlast》話題與長篇超級留言讀回。",
+  "track_count": 10,
+  "playable_track_count": 10,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_cf140147b4",
+      "start_seconds": 790,
+      "end_seconds": 1078,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "前前前世",
+      "title_canonical": "前前前世",
+      "original_artist": "RADWIMPS",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_49e076ac12",
+      "start_seconds": 1160,
+      "end_seconds": 1405,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "千本桜",
+      "title_canonical": "千本桜",
+      "original_artist": "黒うさP feat. 初音ミク",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_cad69e2d32",
+      "start_seconds": 1499,
+      "end_seconds": 1775,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ライオン",
+      "title_canonical": "ライオン",
+      "original_artist": "May'n / 中島愛",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_7ca830d88f",
+      "start_seconds": 1821,
+      "end_seconds": 2048,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "津軽海峡・冬景色",
+      "title_canonical": "津軽海峡・冬景色",
+      "original_artist": "石川さゆり",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_c4696d2e53",
+      "start_seconds": 2108,
+      "end_seconds": 2396,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "secret base 〜君がくれたもの〜",
+      "title_canonical": "secret base 〜君がくれたもの〜",
+      "original_artist": "ZONE",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_e0c24c4f55",
+      "start_seconds": 2481,
+      "end_seconds": 2735,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "破滅の純情",
+      "title_canonical": "破滅の純情",
+      "original_artist": "ワルキューレ",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_1568f7ff30",
+      "start_seconds": 2799,
+      "end_seconds": 2965,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "やさしいキスをして",
+      "title_canonical": "やさしいキスをして",
+      "original_artist": "DREAMS COME TRUE",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_cc7f64db8d",
+      "start_seconds": 3045,
+      "end_seconds": 3241,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "渡月橋 〜君 想ふ〜",
+      "title_canonical": "渡月橋 〜君 想ふ〜",
+      "original_artist": "倉木麻衣",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_a3bffa7d2a",
+      "start_seconds": 3282,
+      "end_seconds": 3545,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "コネクト",
+      "title_canonical": "コネクト",
+      "original_artist": "ClariS",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_8040faa800",
+      "start_seconds": 6880,
+      "end_seconds": 6904,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Happy Birthday to You",
+      "title_canonical": "Happy Birthday to You",
+      "original_artist": "Traditional",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": "A cappella",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 788,
+      "title_zh_tw": "開場閒聊與近況分享",
+      "summary_zh_tw": "聊到舞蹈課程趣事、桐生可可與對戒話題，並預告本場為全曲目翻新歌單。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 3549,
+      "end_seconds": 8060,
+      "title_zh_tw": "《Outlast》話題與超級留言讀回",
+      "summary_zh_tw": "結束歌唱環節後分享遊戲與手機遊戲近況，並一路唸讀觀眾超級留言至收播。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b098",
+  "source_generated_at": "2026-12-14T10:50:00Z"
+}

@@ -1,0 +1,302 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "IxJMRaT6iuM",
+  "channel_id": "UC1opHUrw8rvnsadT-iGp7Cg",
+  "channel_name": "Minato Aqua",
+  "group": "JP",
+  "member_status": "graduated",
+  "title": "【歌枠】あたらしい機材でテストはいしん！！！！【湊あくあ/ホロライブ】",
+  "published_at": "2023-04-22T18:29:00Z",
+  "duration_seconds": 11625,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Minato Aqua"
+  ],
+  "stream_summary_zh_tw": "湊あくあ更換新音訊介面 GoXLR 後的測試歌回，上半場一邊調整音量與回音，一邊實測電音（ケロケロ）、收音機、手動消音嗶聲及取樣機等趣味音效，並演唱〈あくたんのこと好きすぎ☆ソング〉、〈ハッピーシンセサイザ〉、〈怪獣の花唄〉、〈Mela!〉、〈ベテルギウス〉、〈あいわな〉等 11 首曲目；後半場則邊吃零食、與愛貓ムーちゃん互動，並長時段讀唸 Super Chat 與聊近期動畫、模型話題。",
+  "track_count": 11,
+  "playable_track_count": 11,
+  "talk_chapter_count": 12,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_a027cb9414",
+      "start_seconds": 744,
+      "end_seconds": 1038,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "あくたんのこと好きすぎ☆ソング",
+      "title_canonical": "あくたんのこと好きすぎ☆ソング",
+      "original_artist": "湊あくあ",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_abcd0b86e2",
+      "start_seconds": 1452,
+      "end_seconds": 1685,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ハッピーシンセサイザ",
+      "title_canonical": "ハッピーシンセサイザ",
+      "original_artist": "EasyPop",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": "ケロケロ（電音自動調音）效果測試版",
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_e7e3341925",
+      "start_seconds": 1842,
+      "end_seconds": 2057,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "メランコリック",
+      "title_canonical": "メランコリック",
+      "original_artist": "Junky",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": "ケロケロ（電音自動調音）效果版",
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_40ac90bc0f",
+      "start_seconds": 2418,
+      "end_seconds": 2683,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "夜撫でるメノウ",
+      "title_canonical": "夜撫でるメノウ",
+      "original_artist": "Ayase",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": "前段搭配收音機人聲濾鏡效果",
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_8cb2948357",
+      "start_seconds": 2843,
+      "end_seconds": 3020,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "魔法少女とチョコレゐト",
+      "title_canonical": "魔法少女とチョコレゐト",
+      "original_artist": "ピノキオピー",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": "手動消音（嗶聲）效果測試版",
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_fe830c23c8",
+      "start_seconds": 3535,
+      "end_seconds": 3724,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "drop pop candy",
+      "title_canonical": "drop pop candy",
+      "original_artist": "GigaP / REOL",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": "ケロケロ（電音自動調音）效果版",
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_9d14188033",
+      "start_seconds": 3851,
+      "end_seconds": 4074,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "怪獣の花唄",
+      "title_canonical": "怪獣の花唄",
+      "original_artist": "Vaundy",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": "鋼琴伴奏版",
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_2b9858b2a9",
+      "start_seconds": 4401,
+      "end_seconds": 4645,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Mela!",
+      "title_canonical": "Mela!",
+      "original_artist": "緑黄色社会",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_1605a413e1",
+      "start_seconds": 5207,
+      "end_seconds": 5447,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ベテルギウス",
+      "title_canonical": "ベテルギウス",
+      "original_artist": "優里",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_25c6c49a8c",
+      "start_seconds": 5706,
+      "end_seconds": 5979,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ドライフラワー",
+      "title_canonical": "ドライフラワー",
+      "original_artist": "優里",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_1eb43ca562",
+      "start_seconds": 6329,
+      "end_seconds": 6533,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "あいわな",
+      "title_canonical": "あいわな",
+      "original_artist": "湊あくあ",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 744,
+      "title_zh_tw": "開場音訊測試與新介面 GoXLR 介紹",
+      "summary_zh_tw": "湊あくあ因爆音與悶音問題反覆調整新購入的音訊介面，並測試一鍵回音與 YouTube 禮物功能，準備以常唱曲目測試實際表現。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1039,
+      "end_seconds": 1452,
+      "title_zh_tw": "音量平衡調整與電音效果器展示",
+      "summary_zh_tw": "與觀眾確認人聲和伴奏比例，介紹並示範新器材的「ケロケロ」電音自動調音效果。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1686,
+      "end_seconds": 1842,
+      "title_zh_tw": "電音演唱心得與挑戰下一首曲目",
+      "summary_zh_tw": "笑稱用電音效果唱歌必須保持音高平穩相當困難，決定再挑戰另一首經典 Vocaloid 歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 2058,
+      "end_seconds": 2418,
+      "title_zh_tw": "收音機、機器人音效測試與動畫歌曲話題",
+      "summary_zh_tw": "展示電話音與機器人等變聲特效，聊到想唱《【我推的孩子】》〈アイドル〉但暫無伴奏，最後決定用收音機效果搭配〈夜撫でるメノウ〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 2684,
+      "end_seconds": 2843,
+      "title_zh_tw": "測試手動消音「嗶」聲按鈕",
+      "summary_zh_tw": "展示新介面的消音按鈕功能，預告將邊唱邊即時按下「嗶」聲效果。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 3021,
+      "end_seconds": 3535,
+      "title_zh_tw": "取樣機錄音與《太鼓達人》趣味遊玩",
+      "summary_zh_tw": "用取樣機錄下自己的招呼聲做成節奏音軌，並用按鈕模仿《太鼓達人》遊玩，最後決定再唱一首電音測試曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 3725,
+      "end_seconds": 3851,
+      "title_zh_tw": "電音挑戰感想與紅白熱門曲介紹",
+      "summary_zh_tw": "結束電音單元後改回正常音色，分享近期因觀眾點歌與紅白歌合戰而練習的 Vaundy 名曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 4075,
+      "end_seconds": 4401,
+      "title_zh_tw": "Vaundy 作品與本季動畫話題",
+      "summary_zh_tw": "稱讚〈怪獣の花唄〉很動聽並聊到 Vaundy 演唱的多部動畫歌曲，以及《【我推的孩子】》與其他熱播作品。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 4646,
+      "end_seconds": 5207,
+      "title_zh_tw": "儲存音訊設定檔與點歌閒聊",
+      "summary_zh_tw": "將目前穩定的麥克風設定儲存下來，聊到〈サインはB〉、〈I♡寶箱〉與《進擊的巨人》等曲目後挑選鋼琴抒情歌。",
+      "clips": []
+    },
+    {
+      "chapter_index": 10,
+      "start_seconds": 5448,
+      "end_seconds": 5706,
+      "title_zh_tw": "喝水休息與《寶可夢》交換會話題",
+      "summary_zh_tw": "唱完〈ベテルギウス〉後喝水休息，聊到期間限定活動與《寶可夢》交換會計畫，接著演唱〈ドライフラワー〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 11,
+      "start_seconds": 5980,
+      "end_seconds": 6329,
+      "title_zh_tw": "確認器材型號與結尾原創曲點歌",
+      "summary_zh_tw": "對本次音響設定感到滿意並介紹停產器材 GoXLR，示範低沉聲線後決定以原創曲〈あいわな〉作為最後一首歌。",
+      "clips": []
+    },
+    {
+      "chapter_index": 12,
+      "start_seconds": 6534,
+      "end_seconds": 11624,
+      "title_zh_tw": "點心時間、愛貓互動與 Super Chat 感謝雜談",
+      "summary_zh_tw": "演唱結束後吃じゃがりこ零食並讓愛貓ムーちゃん入鏡撒嬌，隨後長時段讀唸 Super Chat，暢聊 Twitter 使用習慣、本季動畫、鋼普拉、黃金週聯動計畫與護腰座椅推薦。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b022",
+  "source_generated_at": "2026-12-14T10:08:00Z"
+}

@@ -1,0 +1,158 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "c5WBjJC7ALY",
+  "channel_id": "UC1iA6_NT4mtAcIII6ygrvCw",
+  "channel_name": "Todoroki Hajime",
+  "group": "DEV_IS",
+  "member_status": "active",
+  "title": "【初歌枠】轟け【轟はじめ/ReGLOSS】",
+  "published_at": "2023-09-12T14:06:21Z",
+  "duration_seconds": 3713,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "轟はじめ"
+  ],
+  "stream_summary_zh_tw": "ReGLOSS 成員轟はじめ的首次個人歌回直播。每首歌之間都有充分的雜談與緊張心情分享，先後演唱〈トウキョウ・シャンディ・ランデヴ〉、優里〈ピーターパン〉、JUDY AND MARY〈そばかす〉與〈アルカリレットウセイ〉，壓軸清唱 ReGLOSS 出道曲〈瞬間ハートビート〉，展現出從容又有魅力的歌聲。",
+  "track_count": 5,
+  "playable_track_count": 5,
+  "talk_chapter_count": 6,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_409dc868a5",
+      "start_seconds": 270,
+      "end_seconds": 467,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "トウキョウ・シャンディ・ランデヴ",
+      "title_canonical": "トウキョウ・シャンディ・ランデヴ",
+      "original_artist": "MAISONdes feat. 花譜, ツミキ",
+      "singers": [
+        "轟はじめ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_90860abc1f",
+      "start_seconds": 980,
+      "end_seconds": 1187,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ピーターパン",
+      "title_canonical": "ピーターパン",
+      "original_artist": "優里",
+      "singers": [
+        "轟はじめ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_73a1b8439f",
+      "start_seconds": 1794,
+      "end_seconds": 1994,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "そばかす",
+      "title_canonical": "そばかす",
+      "original_artist": "JUDY AND MARY",
+      "singers": [
+        "轟はじめ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_bf8651b9dc",
+      "start_seconds": 2589,
+      "end_seconds": 2800,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "アルカリレットウセイ",
+      "title_canonical": "アルカリレットウセイ",
+      "original_artist": "かいりきベア",
+      "singers": [
+        "轟はじめ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_c34d85feb4",
+      "start_seconds": 3530,
+      "end_seconds": 3616,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "瞬間ハートビート",
+      "title_canonical": "瞬間ハートビート",
+      "original_artist": "ReGLOSS",
+      "singers": [
+        "轟はじめ"
+      ],
+      "version_note": "清唱（無伴奏）",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 270,
+      "title_zh_tw": "初歌回開場與緊張心情",
+      "summary_zh_tw": "轟はじめ向觀眾問候，分享首次舉辦個人歌回的緊張與期待。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 467,
+      "end_seconds": 980,
+      "title_zh_tw": "第一首歌後感想與聊天",
+      "summary_zh_tw": "唱完〈トウキョウ・シャンディ・ランデヴ〉後與聊天室互動，聊聊對〈ピーターパン〉歌詞的喜愛。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1187,
+      "end_seconds": 1794,
+      "title_zh_tw": "雜談與中場休息",
+      "summary_zh_tw": "分享日常話題與音樂喜好，準備進入下一首經典動畫曲〈そばかす〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1994,
+      "end_seconds": 2589,
+      "title_zh_tw": "歌回後半段雜談",
+      "summary_zh_tw": "與觀眾輕鬆聊天並喝水休息，隨後挑戰かいりきベア的〈アルカリレットウセイ〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 2800,
+      "end_seconds": 3530,
+      "title_zh_tw": "長段聊天與安可準備",
+      "summary_zh_tw": "回顧整場初歌回的心得與感謝觀眾支持，最後決定清唱團體出道曲〈瞬間ハートビート〉作為結尾。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 3616,
+      "end_seconds": 3712,
+      "title_zh_tw": "謝幕道別",
+      "summary_zh_tw": "感謝大家陪伴完成第一次歌回直播，與觀眾道別。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b013",
+  "source_generated_at": "2026-12-14T09:00:00Z"
+}

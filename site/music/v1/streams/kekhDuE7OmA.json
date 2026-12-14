@@ -1,0 +1,198 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "kekhDuE7OmA",
+  "channel_id": "UCdn5BQ06XqgXoAxIhbqw5Rg",
+  "channel_name": "Shirakami Fubuki",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【 歌枠 】縦型のんびりーうたわくです。【ホロライブ/白上フブキ】",
+  "published_at": "2024-02-15T12:13:19Z",
+  "duration_seconds": 4053,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "白上フブキ"
+  ],
+  "stream_summary_zh_tw": "白上吹雪久違開啟直式螢幕悠閒歌回，在沒有預先排定歌單的情況下隨性邊聊邊唱，涵蓋《ちゅ、多様性。》、King Gnu、《少女レイ》等曲目，最後更用直笛吹奏《強風オールバック》與多首動畫配樂收尾。",
+  "track_count": 9,
+  "playable_track_count": 9,
+  "talk_chapter_count": 3,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_04df1c3141",
+      "start_seconds": 580,
+      "end_seconds": 760,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ちゅ、多様性。",
+      "title_canonical": "ちゅ、多様性。",
+      "original_artist": "ano",
+      "singers": [
+        "白上フブキ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_2d7d13d3c5",
+      "start_seconds": 1040,
+      "end_seconds": 1120,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "青空のナミダ",
+      "title_canonical": "青空のナミダ",
+      "original_artist": "高橋瞳",
+      "singers": [
+        "白上フブキ"
+      ],
+      "version_note": "清唱第一段",
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_174a9a7812",
+      "start_seconds": 1220,
+      "end_seconds": 1475,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "涙の種、笑顔の花",
+      "title_canonical": "涙の種、笑顔の花",
+      "original_artist": "中川翔子",
+      "singers": [
+        "白上フブキ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_0d0e9f59ee",
+      "start_seconds": 1646,
+      "end_seconds": 1850,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "きゅうくらりん",
+      "title_canonical": "きゅうくらりん",
+      "original_artist": "いよわ",
+      "singers": [
+        "白上フブキ"
+      ],
+      "version_note": "副歌段落憑記憶演唱",
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_57cc502e3b",
+      "start_seconds": 2000,
+      "end_seconds": 2185,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Teenager Forever",
+      "title_canonical": "Teenager Forever",
+      "original_artist": "King Gnu",
+      "singers": [
+        "白上フブキ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_a6603ee2b4",
+      "start_seconds": 2311,
+      "end_seconds": 2501,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "傘",
+      "title_canonical": "傘",
+      "original_artist": "King Gnu",
+      "singers": [
+        "白上フブキ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_bd65b6474c",
+      "start_seconds": 2891,
+      "end_seconds": 3029,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "I'm a mess",
+      "title_canonical": "I'm a mess",
+      "original_artist": "MY FIRST STORY",
+      "singers": [
+        "白上フブキ"
+      ],
+      "version_note": "因音域過低途中中止",
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_b06c9f7e22",
+      "start_seconds": 3221,
+      "end_seconds": 3462,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "少女レイ",
+      "title_canonical": "少女レイ",
+      "original_artist": "みきとP",
+      "singers": [
+        "白上フブキ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_41e150d0d7",
+      "start_seconds": 3511,
+      "end_seconds": 3644,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "強風オールバック",
+      "title_canonical": "強風オールバック",
+      "original_artist": "ゆこぴ",
+      "singers": [
+        "白上フブキ"
+      ],
+      "version_note": "含直笛吹奏",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 227,
+      "end_seconds": 580,
+      "title_zh_tw": "開場雜談與隨性選曲",
+      "summary_zh_tw": "打招呼並笑稱開播前同時開四個視窗看實況，決定一邊與觀眾聊天一邊即興挑歌。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 2501,
+      "end_seconds": 2891,
+      "title_zh_tw": "近期動畫與樂團愛曲閒聊",
+      "summary_zh_tw": "分享色情塗鴉愛曲，並聊到想追完《迷宮飯》、再看瑪利歐電影與《藥師少女的獨語》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 3644,
+      "end_seconds": 4007,
+      "title_zh_tw": "直笛即興演奏與謝幕",
+      "summary_zh_tw": "拿出直笛嘗試吹奏遊戲王、鐵達尼號與《螢之光》等曲調，最後向觀眾道晚安。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w3-b022",
+  "source_generated_at": "2026-12-14T07:23:30Z"
+}

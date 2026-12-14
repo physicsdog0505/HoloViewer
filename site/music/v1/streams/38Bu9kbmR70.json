@@ -1,0 +1,270 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "38Bu9kbmR70",
+  "channel_id": "UC-hM6YJuNYVAmUWxeIr9FeA",
+  "channel_name": "Sakura Miko",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【 歌枠/sing 】深夜に癒される、みこち！？【ホロライブ/さくらみこ】",
+  "published_at": "2021-11-19T17:40:45Z",
+  "duration_seconds": 8725,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "さくらみこ"
+  ],
+  "stream_summary_zh_tw": "櫻巫女在結束忙碌工作週後舉行的深夜療癒歌回。前半段先分享近況與黏土人預購消息，接著除了冬日歌曲與熱門曲目外，還挑戰演唱多位 hololive 成員的原創曲，並嘗試降 Key 重唱《Stellar Stellar》，最後以《サクラカゼ》作結並進行長段超級留言感謝。",
+  "track_count": 14,
+  "playable_track_count": 14,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_bc84495d73",
+      "start_seconds": 937,
+      "end_seconds": 1020,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ハッピー・ジャムジャム",
+      "title_canonical": "ハッピー・ジャムジャム",
+      "original_artist": "しまじろう (M.S.J)",
+      "singers": [
+        "さくらみこ"
+      ],
+      "version_note": "短版片段",
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_d1bce572dc",
+      "start_seconds": 1286,
+      "end_seconds": 1548,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Snow halation",
+      "title_canonical": "Snow halation",
+      "original_artist": "μ's",
+      "singers": [
+        "さくらみこ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_49cac6b054",
+      "start_seconds": 1718,
+      "end_seconds": 1915,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "すてきなホリデイ",
+      "title_canonical": "すてきなホリデイ",
+      "original_artist": "竹内まりや",
+      "singers": [
+        "さくらみこ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_bcd481d6c0",
+      "start_seconds": 2176,
+      "end_seconds": 2484,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Stellar Stellar",
+      "title_canonical": "Stellar Stellar",
+      "original_artist": "星街すいせい",
+      "singers": [
+        "さくらみこ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_ecc8dca950",
+      "start_seconds": 2843,
+      "end_seconds": 3070,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ころねの最凶天災☆わんだふぉー♡わーるど",
+      "title_canonical": "ころねの最凶天災☆わんだふぉー♡わーるど",
+      "original_artist": "戌神ころね",
+      "singers": [
+        "さくらみこ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_e9a547fd68",
+      "start_seconds": 3218,
+      "end_seconds": 3377,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "特者生存ワンダラダー!!",
+      "title_canonical": "特者生存ワンダラダー!!",
+      "original_artist": "天音かなた",
+      "singers": [
+        "さくらみこ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_4da01ec27c",
+      "start_seconds": 3522,
+      "end_seconds": 3727,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ほめのび",
+      "title_canonical": "ほめのび",
+      "original_artist": "白銀ノエル",
+      "singers": [
+        "さくらみこ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_9cefcba806",
+      "start_seconds": 3852,
+      "end_seconds": 4031,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Smile & Go!!",
+      "title_canonical": "Smile & Go!!",
+      "original_artist": "不知火フレア",
+      "singers": [
+        "さくらみこ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_7df22f236a",
+      "start_seconds": 4226,
+      "end_seconds": 4445,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ぺこらんだむぶれいん!",
+      "title_canonical": "ぺこらんだむぶれいん!",
+      "original_artist": "兎田ぺこら",
+      "singers": [
+        "さくらみこ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_797f1e86ee",
+      "start_seconds": 4654,
+      "end_seconds": 4966,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ヴァンパイア",
+      "title_canonical": "ヴァンパイア",
+      "original_artist": "DECO*27",
+      "singers": [
+        "さくらみこ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_2d4ed9990b",
+      "start_seconds": 5059,
+      "end_seconds": 5375,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "シンデレラ",
+      "title_canonical": "シンデレラ",
+      "original_artist": "DECO*27",
+      "singers": [
+        "さくらみこ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_1fa9fdfb78",
+      "start_seconds": 5488,
+      "end_seconds": 5639,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "愛言葉Ⅲ",
+      "title_canonical": "愛言葉Ⅲ",
+      "original_artist": "DECO*27",
+      "singers": [
+        "さくらみこ"
+      ],
+      "version_note": "練習／中斷片段",
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_bcd481d6c0",
+      "start_seconds": 5846,
+      "end_seconds": 6149,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Stellar Stellar",
+      "title_canonical": "Stellar Stellar",
+      "original_artist": "星街すいせい",
+      "singers": [
+        "さくらみこ"
+      ],
+      "version_note": "降 Key (-2) 再挑戰",
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_5889f84d74",
+      "start_seconds": 6279,
+      "end_seconds": 6506,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "サクラカゼ",
+      "title_canonical": "サクラカゼ",
+      "original_artist": "さくらみこ",
+      "singers": [
+        "さくらみこ"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 937,
+      "title_zh_tw": "開場近況與黏土人預購宣傳",
+      "summary_zh_tw": "分享本週外景錄製與工作的忙碌日常，並介紹開放預購的櫻巫女黏土人與嬰兒配件，隨後談到赤井心生日 3D Live 的合唱回憶。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 6510,
+      "end_seconds": 8710,
+      "title_zh_tw": "結尾雜談與超級留言感謝",
+      "summary_zh_tw": "回顧本次歌回與未來直播規劃，聊到《寶可夢 晶燦鑽石／明亮珍珠》與晚餐話題，期間發生麥克風收到肚子叫聲的趣事，最後感謝所有觀眾與超級留言。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b065",
+  "source_generated_at": "2026-12-14T08:45:00Z"
+}

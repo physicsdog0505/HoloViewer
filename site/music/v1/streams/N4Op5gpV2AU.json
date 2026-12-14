@@ -1,0 +1,150 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "N4Op5gpV2AU",
+  "channel_id": "UC5CwaMl1eIgY8h02uZw7u8A",
+  "channel_name": "Hoshimachi Suisei",
+  "group": "JP",
+  "member_status": "active",
+  "title": "ショート歌枠🎶【ホロライブ / 星街すいせい】",
+  "published_at": "2020-06-29T13:42:07Z",
+  "duration_seconds": 2128,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "星街すいせい"
+  ],
+  "stream_summary_zh_tw": "星街彗星約 35 分鐘的短歌回直播。全場帶來 6 首節奏感與唱功兼具的曲目（前三首連續演唱ヨルシカ作品，後半包含ずっと真夜中でいいのに。、SID 與 UNISON SQUARE GARDEN），中間提及喉嚨狀況並宣傳《シャンパーニュ・デイ》翻唱曲，結尾慶祝訂閱突破 30 萬人並宣傳亞綺·羅森塔爾的新 MV。",
+  "track_count": 6,
+  "playable_track_count": 6,
+  "talk_chapter_count": 3,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_68bea94a91",
+      "start_seconds": 159,
+      "end_seconds": 388,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "思想犯",
+      "title_canonical": "思想犯",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "星街すいせい"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_a9fdde0519",
+      "start_seconds": 595,
+      "end_seconds": 797,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "春ひさぎ",
+      "title_canonical": "春ひさぎ",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "星街すいせい"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_2d010c2948",
+      "start_seconds": 824,
+      "end_seconds": 1080,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "雨とカプチーノ",
+      "title_canonical": "雨とカプチーノ",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "星街すいせい"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_aeabb36ab6",
+      "start_seconds": 1186,
+      "end_seconds": 1416,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "秒針を噛む",
+      "title_canonical": "秒針を噛む",
+      "original_artist": "ずっと真夜中でいいのに。",
+      "singers": [
+        "星街すいせい"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_e1a833ff14",
+      "start_seconds": 1441,
+      "end_seconds": 1674,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "乱舞のメロディ",
+      "title_canonical": "乱舞のメロディ",
+      "original_artist": "シド",
+      "singers": [
+        "星街すいせい"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_9400c5666c",
+      "start_seconds": 1745,
+      "end_seconds": 2055,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "オリオンをなぞる",
+      "title_canonical": "オリオンをなぞる",
+      "original_artist": "UNISON SQUARE GARDEN",
+      "singers": [
+        "星街すいせい"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 397,
+      "end_seconds": 590,
+      "title_zh_tw": "問候、喉嚨狀況與翻唱曲宣傳",
+      "summary_zh_tw": "與觀眾打招呼並說明近期喉嚨狀況，同時宣傳《シャンパーニュ・デイ》翻唱作品。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1083,
+      "end_seconds": 1180,
+      "title_zh_tw": "ヨルシカ話題與音訊同步確認",
+      "summary_zh_tw": "聊到連唱三首ヨルシカ歌曲的感想，並向觀眾確認音訊同步狀況。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 2056,
+      "end_seconds": 2125,
+      "title_zh_tw": "30 萬訂閱慶祝與亞綺 MV 宣傳",
+      "summary_zh_tw": "感謝頻道突破 30 萬訂閱，並順道宣傳亞綺·羅森塔爾的新 MV。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b109",
+  "source_generated_at": "2026-12-14T11:10:00Z"
+}

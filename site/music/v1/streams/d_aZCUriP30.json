@@ -1,0 +1,302 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "d_aZCUriP30",
+  "channel_id": "UCp-5t9SrOQwXMU7iIjQfARg",
+  "channel_name": "Ookami Mio",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【突然の】何を歌うかは決めていないけど、歌います！【歌枠】",
+  "published_at": "2025-01-15T10:09:51Z",
+  "duration_seconds": 5500,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "Ookami Mio"
+  ],
+  "stream_summary_zh_tw": "本場為大神澪（Ookami Mio）在海邊伴隨浪聲帶來的突發隨興歌回，未事先排定固定歌單，而是邊看觀眾留言邊挑歌演唱，共呈現 13 首曲目（含 1 首試唱中斷的東京事變曲目）。選曲橫跨菅田將暉、水樹奈奈、東京事變、優里、宇多田光、緑黄色社会、MISIA、Official髭男dism 與中島美嘉等人的作品，中段亦分享近期占卜連動與歌唱發聲成長心得，最後預告晚間連動後溫馨道別。",
+  "track_count": 13,
+  "playable_track_count": 13,
+  "talk_chapter_count": 8,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_7843396677",
+      "start_seconds": 193,
+      "end_seconds": 423,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Machigaisagashi / まちがいさがし",
+      "title_canonical": "まちがいさがし",
+      "original_artist": "菅田将暉",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": "Piano ver.",
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_dcd73d3ac6",
+      "start_seconds": 562,
+      "end_seconds": 798,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "PHANTOM MINDS",
+      "title_canonical": "PHANTOM MINDS",
+      "original_artist": "水樹奈々",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_79635460fd",
+      "start_seconds": 1116,
+      "end_seconds": 1315,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Eien no Fuzai Shoumei / 永遠の不在証明",
+      "title_canonical": "永遠の不在証明",
+      "original_artist": "東京事変",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": "試唱中斷",
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_bbd3a2b5dc",
+      "start_seconds": 1410,
+      "end_seconds": 1643,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Gunjo Biyori / 群青日和",
+      "title_canonical": "群青日和",
+      "original_artist": "東京事変",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_25c6c49a8c",
+      "start_seconds": 1728,
+      "end_seconds": 2023,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Dried Flower / ドライフラワー",
+      "title_canonical": "ドライフラワー",
+      "original_artist": "優里",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": "Piano ver.",
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_8f2194ab2c",
+      "start_seconds": 2100,
+      "end_seconds": 2361,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "First Love",
+      "title_canonical": "First Love",
+      "original_artist": "宇多田ヒカル",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_2b9858b2a9",
+      "start_seconds": 2475,
+      "end_seconds": 2724,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Mela！",
+      "title_canonical": "Mela!",
+      "original_artist": "緑黄色社会",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_efc17e71c8",
+      "start_seconds": 2816,
+      "end_seconds": 3204,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Hatenaku Tsuzuku Story / 果てなく続くストーリー",
+      "title_canonical": "果てなく続くストーリー",
+      "original_artist": "MISIA",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_89655055d1",
+      "start_seconds": 3340,
+      "end_seconds": 3633,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Sosei no Akuarion / 創世のアクエリオン",
+      "title_canonical": "創聖のアクエリオン",
+      "original_artist": "AKINO",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_bef89f8baf",
+      "start_seconds": 3882,
+      "end_seconds": 4211,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Pretender",
+      "title_canonical": "Pretender",
+      "original_artist": "Official髭男dism",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": "Piano ver. (+2 key)",
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_02253d9119",
+      "start_seconds": 4306,
+      "end_seconds": 4664,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Yuki no Hana / 雪の華",
+      "title_canonical": "雪の華",
+      "original_artist": "中島美嘉",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": "Piano ver.",
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_e011d05649",
+      "start_seconds": 4814,
+      "end_seconds": 5081,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Nada Soso / 淚そうそう",
+      "title_canonical": "涙そうそう",
+      "original_artist": "夏川りみ",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_49970a6362",
+      "start_seconds": 5117,
+      "end_seconds": 5410,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Haru Yo, Koi / 春よ、来い",
+      "title_canonical": "春よ、来い",
+      "original_artist": "松任谷由実",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 193,
+      "title_zh_tw": "開場待機與突發歌回說明",
+      "summary_zh_tw": "待機畫面結束後登場問候，說明本場為臨時開播的海邊放鬆歌回，未事先固定歌單，將邊看觀眾留言邊挑歌演唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 424,
+      "end_seconds": 562,
+      "title_zh_tw": "聖誕頭飾趣事與水樹奈奈選曲",
+      "summary_zh_tw": "發現頭髮上還留著聖誕節閃爍裝飾的趣事，並聊到先前在兔田佩克拉演唱會合唱水樹奈奈歌曲的難度，決定挑戰《PHANTOM MINDS》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 800,
+      "end_seconds": 1116,
+      "title_zh_tw": "歌唱成長心得與近期連動閒聊",
+      "summary_zh_tw": "分享唱完高難度歌曲後的發聲心得與長期累積的進步，談到近期受邀參與多位成員占卜連動的忙碌行程，以及前一天與百鬼綾目久違合體的感想。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1316,
+      "end_seconds": 1410,
+      "title_zh_tw": "試唱中斷致歉與改選《群青日和》",
+      "summary_zh_tw": "因《永遠の不在証明》節奏掌握不夠熟練而中途停唱向觀眾道歉，隨即改挑大家熟悉的《群青日和》挽回表現。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 1644,
+      "end_seconds": 1728,
+      "title_zh_tw": "唱後喘息與考生應援",
+      "summary_zh_tw": "笑稱需要讓過度興奮的節奏冷靜下來，並為當天剛結束考試的觀眾加油打氣，決定改唱抒情慢歌。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 3205,
+      "end_seconds": 3340,
+      "title_zh_tw": "結尾小失誤自嘲與挑戰大作金曲",
+      "summary_zh_tw": "自嘲剛才曲末稍微唱錯歌詞，幸好被宏大的編曲氣勢帶過，接著在喉嚨尚可負荷下挑戰高音名曲《創聖のアクエリオン》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 3634,
+      "end_seconds": 3882,
+      "title_zh_tw": "懷舊金曲感想與護嗓調整",
+      "summary_zh_tw": "感嘆自己發聲控制比以前更像樂器般穩定，並因喉嚨稍微出現微啞感而放緩節奏，接著轉為演唱鋼琴版《Pretender》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 5411,
+      "end_seconds": 5500,
+      "title_zh_tw": "歌回總結與晚間連動預告",
+      "summary_zh_tw": "感謝觀眾陪伴這場約一個半小時的突發歌回，預告晚間九點將於角卷綿芽頻道與星街彗星、貓又小粥四人連動遊玩《LUDO》，最後道別收尾。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w2-b030",
+  "source_generated_at": "2026-12-14T04:50:00Z"
+}

@@ -1,0 +1,198 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "4fijX8M6JMs",
+  "channel_id": "UCvInZx9h3jC2JzsIzoOebWg",
+  "channel_name": "Shiranui Flare",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】暑さを歌って吹き飛ばす！Singing♪【不知火フレア/ホロライブ】",
+  "published_at": "2021-06-12T14:07:38Z",
+  "duration_seconds": 3603,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "partial_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Shiranui Flare"
+  ],
+  "stream_summary_zh_tw": "不知火芙蕾雅的一小時夏日主題歌回，接連演唱多首充滿夏季氣息與熱血感的動畫與流行經典曲目，用歌聲替觀眾消暑。",
+  "track_count": 10,
+  "playable_track_count": 10,
+  "talk_chapter_count": 1,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_00d0af8efb",
+      "start_seconds": 426,
+      "end_seconds": 696,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "消せない罪",
+      "title_canonical": "消せない罪",
+      "original_artist": "北出菜奈",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_d6f0ad73df",
+      "start_seconds": 745,
+      "end_seconds": 971,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "全力少年",
+      "title_canonical": "全力少年",
+      "original_artist": "スキマスイッチ",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_e7e489c12e",
+      "start_seconds": 1009,
+      "end_seconds": 1279,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ゴールデンタイムラバー",
+      "title_canonical": "ゴールデンタイムラバー",
+      "original_artist": "スキマスイッチ",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_c4696d2e53",
+      "start_seconds": 1320,
+      "end_seconds": 1593,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "secret base 〜君がくれたもの〜",
+      "title_canonical": "secret base 〜君がくれたもの〜",
+      "original_artist": "ZONE",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_f893fc1fbc",
+      "start_seconds": 1703,
+      "end_seconds": 1942,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "サヨナラバス",
+      "title_canonical": "サヨナラバス",
+      "original_artist": "ゆず",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_702100aa02",
+      "start_seconds": 1974,
+      "end_seconds": 2204,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ココロオドル",
+      "title_canonical": "ココロオドル",
+      "original_artist": "nobodyknows+",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_7a55128030",
+      "start_seconds": 2269,
+      "end_seconds": 2474,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "金曜日のおはよう-another story-",
+      "title_canonical": "金曜日のおはよう-another story-",
+      "original_artist": "HoneyWorks feat. 成海聖奈 (CV: 雨宮天)",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_cf140147b4",
+      "start_seconds": 2519,
+      "end_seconds": 2791,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "前前前世",
+      "title_canonical": "前前前世",
+      "original_artist": "RADWIMPS",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_8e24aa4ebf",
+      "start_seconds": 2851,
+      "end_seconds": 3030,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "キミに100パーセント",
+      "title_canonical": "キミに100パーセント",
+      "original_artist": "きゃりーぱみゅぱみゅ",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_ba0359d16e",
+      "start_seconds": 3096,
+      "end_seconds": 3293,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ただ君に晴れ",
+      "title_canonical": "ただ君に晴れ",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 30,
+      "end_seconds": 426,
+      "title_zh_tw": "開場夏日雜談與暖聲",
+      "summary_zh_tw": "不知火芙蕾雅聊起炎熱的天氣與近況，說明本次以夏日氛圍為主的歌回。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b079",
+  "source_generated_at": "2026-12-14T10:05:00Z"
+}

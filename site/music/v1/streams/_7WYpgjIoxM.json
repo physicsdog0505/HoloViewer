@@ -1,0 +1,214 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "_7WYpgjIoxM",
+  "channel_id": "UC_vMYWcDjmfdpH6r4TTn1MQ",
+  "channel_name": "Kazama Iroha",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】歌初め✨週1歌枠でござる🎤【風真いろは/ホロライブ】",
+  "published_at": "2022-01-01T11:11:57Z",
+  "duration_seconds": 4036,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Kazama Iroha"
+  ],
+  "stream_summary_zh_tw": "風真伊呂波在 2022 年元旦舉辦的新年首次週一歌枠。開場時收到潤羽露西亞在聊天室的連動邀請並約定翌日對談，接著依序演唱七首主歌單曲目，涵蓋《Smile 光之美少女！》、《BLEACH 死神》、《庫洛魔法使》、《我的英雄學院》、《鬼滅之刃》與《新世紀福音戰士》等動畫及 Vocaloid 歌曲，並宣布 2022 年起於每週歌枠追加一首安可曲的新規則，最後獻唱 YUI 的〈HELLO ～Paradise Kiss～〉作為安可曲。",
+  "track_count": 8,
+  "playable_track_count": 8,
+  "talk_chapter_count": 7,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_40ccf18cff",
+      "start_seconds": 793,
+      "end_seconds": 1015,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "イェイ! イェイ! イェイ!",
+      "title_canonical": "イェイ! イェイ! イェイ!",
+      "original_artist": "吉田仁美",
+      "singers": [
+        "Kazama Iroha"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_37504c756c",
+      "start_seconds": 1278,
+      "end_seconds": 1458,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Rolling star",
+      "title_canonical": "Rolling star",
+      "original_artist": "YUI",
+      "singers": [
+        "Kazama Iroha"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_709f2cdbd4",
+      "start_seconds": 1690,
+      "end_seconds": 1948,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "プラチナ",
+      "title_canonical": "プラチナ",
+      "original_artist": "坂本真綾",
+      "singers": [
+        "Kazama Iroha"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_637e72c3eb",
+      "start_seconds": 2174,
+      "end_seconds": 2298,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "KING",
+      "title_canonical": "KING",
+      "original_artist": "Kanaria",
+      "singers": [
+        "Kazama Iroha"
+      ],
+      "version_note": "為祝賀白上吹雪釣到金色鯉魚王而演唱",
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_cffe91abef",
+      "start_seconds": 2338,
+      "end_seconds": 2562,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ピースサイン",
+      "title_canonical": "ピースサイン",
+      "original_artist": "米津玄師",
+      "singers": [
+        "Kazama Iroha"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_f978a508a1",
+      "start_seconds": 2744,
+      "end_seconds": 3008,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "炎",
+      "title_canonical": "炎",
+      "original_artist": "LiSA",
+      "singers": [
+        "Kazama Iroha"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_be9132c6fa",
+      "start_seconds": 3142,
+      "end_seconds": 3399,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "残酷な天使のテーゼ",
+      "title_canonical": "残酷な天使のテーゼ",
+      "original_artist": "高橋洋子",
+      "singers": [
+        "Kazama Iroha"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_d3c5fc08fe",
+      "start_seconds": 3721,
+      "end_seconds": 3940,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "HELLO ～Paradise Kiss～",
+      "title_canonical": "HELLO ～Paradise Kiss～",
+      "original_artist": "YUI",
+      "singers": [
+        "Kazama Iroha"
+      ],
+      "version_note": "安可曲",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 781,
+      "title_zh_tw": "開場問候與連動邀約",
+      "summary_zh_tw": "向觀眾拜年並提到收到潤羽露西亞的連動邀請，現場敲定翌日一對一連動時間。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1015,
+      "end_seconds": 1278,
+      "title_zh_tw": "推特誤轉推插曲與調整設備",
+      "summary_zh_tw": "分享剛才查看露西亞直播時不小心引用轉推到桃鈴音音推文的趣事，並調整麥克風與喝水休息。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1458,
+      "end_seconds": 1690,
+      "title_zh_tw": "與聊天室前輩打招呼",
+      "summary_zh_tw": "向來到聊天室的 Pavolia Reine 與 Hakos Baelz 打招呼互動。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1948,
+      "end_seconds": 2174,
+      "title_zh_tw": "庫洛魔法使回憶與聊天互動",
+      "summary_zh_tw": "聊起《庫洛魔法使》動畫話題，並與聊天室的寶鐘瑪琳前輩等觀眾互動。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 2562,
+      "end_seconds": 2744,
+      "title_zh_tw": "七首規則說明與中場閒聊",
+      "summary_zh_tw": "聊到白上吹雪與米津玄師的話題，說明歌枠七首曲目規則並預告剩餘兩首。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 3399,
+      "end_seconds": 3721,
+      "title_zh_tw": "宣布新年安可曲新規則",
+      "summary_zh_tw": "宣布自 2022 年起每週歌枠將從上週歌單中加唱一首安可曲，並讓觀眾猜測曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 3940,
+      "end_seconds": 4036,
+      "title_zh_tw": "結尾致謝與插畫介紹",
+      "summary_zh_tw": "感謝觀眾收聽、介紹待機與結尾插畫師並道別。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b059",
+  "source_generated_at": "2026-12-14T10:20:00Z"
+}

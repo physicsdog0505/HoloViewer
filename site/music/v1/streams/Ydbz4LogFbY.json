@@ -1,0 +1,189 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "Ydbz4LogFbY",
+  "channel_id": "UCL_qhgtOy0dy1Agp8vkySQg",
+  "channel_name": "Mori Calliope",
+  "group": "EN",
+  "member_status": "active",
+  "title": "【LIVE SHOW】Original Songs and Karaoke!!! BRING IT, FOOLS! #HoloMyth #HololiveEnglish",
+  "published_at": "2020-11-21T04:07:48Z",
+  "duration_seconds": 3762,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "Mori Calliope"
+  ],
+  "stream_summary_zh_tw": "本場為 Mori Calliope 結合原創曲與卡拉 OK 翻唱的 Live Show 直播，共演唱 10 首曲目，包含多次演出的代表作〈Excuse my rudeness but could you please RIP〉、首張 EP 原創曲，以及日文動畫與饒舌翻唱曲。",
+  "track_count": 10,
+  "playable_track_count": 0,
+  "talk_chapter_count": 0,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_c48f3c625c",
+      "start_seconds": 4,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "Excuse my rudeness but could you please RIP - Mori Calliope",
+      "title_canonical": "失礼しますが、RIP♡",
+      "original_artist": "Mori Calliope",
+      "singers": [
+        "Mori Calliope"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_c48f3c625c",
+      "start_seconds": 439,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "Excuse my rudeness but could you please RIP - Mori Calliope",
+      "title_canonical": "失礼しますが、RIP♡",
+      "original_artist": "Mori Calliope",
+      "singers": [
+        "Mori Calliope"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_307dd99563",
+      "start_seconds": 782,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "Cursed Night - Mori Calliope",
+      "title_canonical": "Cursed Night",
+      "original_artist": "Mori Calliope",
+      "singers": [
+        "Mori Calliope"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_43055b72e9",
+      "start_seconds": 1060,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "Dead Beats - Mori Calliope",
+      "title_canonical": "DEAD BEATS",
+      "original_artist": "Mori Calliope",
+      "singers": [
+        "Mori Calliope"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_290cbea138",
+      "start_seconds": 1338,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "Live Again - Mori Calliope",
+      "title_canonical": "Live Again",
+      "original_artist": "Mori Calliope",
+      "singers": [
+        "Mori Calliope"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_f8df3a45a1",
+      "start_seconds": 1859,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "Shiny Smile Story - hololive IDOL PROJECT",
+      "title_canonical": "Shiny Smily Story",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "Mori Calliope"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_be9132c6fa",
+      "start_seconds": 2037,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "Cruel Angel's Thesis - 高橋洋子",
+      "title_canonical": "残酷な天使のテーゼ",
+      "original_artist": "高橋洋子",
+      "singers": [
+        "Mori Calliope"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_eaed25cb71",
+      "start_seconds": 2521,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "Setsuna Yamai (刹那ヤマイ) Encore Version - Tamaonsen (魂音泉)",
+      "title_canonical": "刹那ヤマイ (Encore Version)",
+      "original_artist": "魂音泉",
+      "singers": [
+        "Mori Calliope"
+      ],
+      "version_note": "Encore Version",
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_6be2240785",
+      "start_seconds": 2902,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "Sakura Days - Tamaonsen (魂音泉)",
+      "title_canonical": "Sakura Days",
+      "original_artist": "魂音泉",
+      "singers": [
+        "Mori Calliope"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_c48f3c625c",
+      "start_seconds": 3519,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "Excuse my rudeness but could you please RIP - Mori Calliope",
+      "title_canonical": "失礼しますが、RIP♡",
+      "original_artist": "Mori Calliope",
+      "singers": [
+        "Mori Calliope"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [],
+  "clips": [],
+  "source_batch_id": "r-b098",
+  "source_generated_at": "2026-12-14T10:52:00Z"
+}

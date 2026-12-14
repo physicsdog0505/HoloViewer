@@ -1,0 +1,158 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "xxH2dqlyoM0",
+  "channel_id": "UCQ0UDLQCjY0rmuxCDE38FGg",
+  "channel_name": "Natsuiro Matsuri",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】19日からおやすみもらうます～！【ホロライブ/夏色まつり】",
+  "published_at": "2022-09-17T07:56:02Z",
+  "duration_seconds": 5436,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Natsuiro Matsuri"
+  ],
+  "stream_summary_zh_tw": "夏色祭於休假前夕舉行的歌回兼雜談直播。她明確表示整場僅演唱 5 首歌曲，曲間分享了 9 月 19 日至 30 日休假期間的規劃、獨自前往東京迪士尼海洋的趣事與 100 份會員贈禮，後半段則進行長談並唸讀 Superchat。",
+  "track_count": 5,
+  "playable_track_count": 5,
+  "talk_chapter_count": 6,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_c22fec3ac4",
+      "start_seconds": 442,
+      "end_seconds": 597,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Booo!",
+      "title_canonical": "Booo!",
+      "original_artist": "TOKOTOKO(西沢さんP) feat.音街ウナ",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_61943005f8",
+      "start_seconds": 701,
+      "end_seconds": 979,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "secret base ～君がくれたもの～",
+      "title_canonical": "secret base ～君がくれたもの～",
+      "original_artist": "ZONE",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_fd9f635288",
+      "start_seconds": 1740,
+      "end_seconds": 1905,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ダーリンダンス",
+      "title_canonical": "ダーリンダンス",
+      "original_artist": "かいりきベア",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_416b4c5d9b",
+      "start_seconds": 2521,
+      "end_seconds": 2700,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ミニモニ。ジャンケンぴょん!",
+      "title_canonical": "ミニモニ。ジャンケンぴょん!",
+      "original_artist": "ミニモニ。",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_1fa9fdfb78",
+      "start_seconds": 2925,
+      "end_seconds": 3151,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "愛言葉Ⅲ",
+      "title_canonical": "愛言葉Ⅲ",
+      "original_artist": "DECO*27",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 120,
+      "end_seconds": 442,
+      "title_zh_tw": "開場與休假公告",
+      "summary_zh_tw": "說明 9 月 19 日至 30 日將休假約兩週，並提及參與 CR Cup 等近況。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 601,
+      "end_seconds": 701,
+      "title_zh_tw": "曲間閒聊",
+      "summary_zh_tw": "演唱完第一首歌後與觀眾互動。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1001,
+      "end_seconds": 1740,
+      "title_zh_tw": "迪士尼海洋獨旅與會限贈禮",
+      "summary_zh_tw": "分享獨自前往東京迪士尼海洋的趣事、爆米花與 100 份會員贈禮話題，期間即興清唱一小段。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1921,
+      "end_seconds": 2521,
+      "title_zh_tw": "舞蹈與無伴奏選曲閒聊",
+      "summary_zh_tw": "聊起跳舞與沒有卡拉 OK 伴奏的歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 2700,
+      "end_seconds": 2925,
+      "title_zh_tw": "曲間互動",
+      "summary_zh_tw": "演唱完第四首歌後的簡短談話。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 3151,
+      "end_seconds": 5400,
+      "title_zh_tw": "長談與 Superchat 感謝",
+      "summary_zh_tw": "談及東海オンエア、聯動夢想、航海王單行本第 82 集，並從約 70 分鐘起唸讀 Superchat。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b039",
+  "source_generated_at": "2026-12-14T07:07:00Z"
+}

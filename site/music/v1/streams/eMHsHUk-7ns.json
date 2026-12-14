@@ -1,0 +1,222 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "eMHsHUk-7ns",
+  "channel_id": "UC1opHUrw8rvnsadT-iGp7Cg",
+  "channel_name": "Minato Aqua",
+  "group": "JP",
+  "member_status": "graduated",
+  "title": "【歌枠】ライブお疲れ様でしたいろいろ歌ったり話す【湊あくあ/ホロライブ】",
+  "published_at": "2021-09-10T16:24:04Z",
+  "duration_seconds": 11958,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Minato Aqua"
+  ],
+  "stream_summary_zh_tw": "湊阿庫婭於「あくシオ3Dライブ」結束後的歌回與雜談直播。前半段在談話間演唱了10首歌曲，包含水瀨祈、HoneyWorks、YOASOBI、Ayase等人的作品，其中挑戰《フォニイ》時因尚未練熟而中途喊停；後半段則進行長達約一個半小時的Superchat讀信與近況分享，談及低氣壓頭痛、料理企劃及未來活動安排。",
+  "track_count": 10,
+  "playable_track_count": 10,
+  "talk_chapter_count": 4,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_b44eed1474",
+      "start_seconds": 921,
+      "end_seconds": 1150,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "アイマイモコ",
+      "title_canonical": "アイマイモコ",
+      "original_artist": "水瀬いのり",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_6cb1ca4449",
+      "start_seconds": 1423,
+      "end_seconds": 1658,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "同担☆拒否",
+      "title_canonical": "同担☆拒否",
+      "original_artist": "HoneyWorks feat. かぴ",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_bdb775785d",
+      "start_seconds": 2168,
+      "end_seconds": 2360,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "フォニイ",
+      "title_canonical": "フォニイ",
+      "original_artist": "ツミキ",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": "中途放棄",
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_b733cf24f0",
+      "start_seconds": 3140,
+      "end_seconds": 3423,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "青空のラプソディ",
+      "title_canonical": "青空のラプソディ",
+      "original_artist": "fhána",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_dca8b1c0b2",
+      "start_seconds": 3678,
+      "end_seconds": 3967,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "君色シグナル",
+      "title_canonical": "君色シグナル",
+      "original_artist": "春奈るな",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_b42b5cd9de",
+      "start_seconds": 4123,
+      "end_seconds": 4390,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "群青",
+      "title_canonical": "群青",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_9d5f18c955",
+      "start_seconds": 4443,
+      "end_seconds": 4704,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "あの夢をなぞって",
+      "title_canonical": "あの夢をなぞって",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_40ac90bc0f",
+      "start_seconds": 4964,
+      "end_seconds": 5182,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "夜撫でるメノウ",
+      "title_canonical": "夜撫でるメノウ",
+      "original_artist": "Ayase",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_ecd4b2c830",
+      "start_seconds": 5451,
+      "end_seconds": 5684,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "命に嫌われている。",
+      "title_canonical": "命に嫌われている。",
+      "original_artist": "カンザキイオリ",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_10424efe7d",
+      "start_seconds": 5951,
+      "end_seconds": 6166,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "たぶん",
+      "title_canonical": "たぶん",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 215,
+      "end_seconds": 891,
+      "title_zh_tw": "開場問候與3D Live感想",
+      "summary_zh_tw": "回顧雙人3D Live結束後的感想，並聊到低氣壓引起的頭痛與近期TwitCasting雜談。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1661,
+      "end_seconds": 2168,
+      "title_zh_tw": "翻唱預告與選曲討論",
+      "summary_zh_tw": "預告即將公開的新翻唱作品，並與觀眾討論想挑戰的曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 2362,
+      "end_seconds": 3140,
+      "title_zh_tw": "蛋包飯料理企劃與女僕雜談",
+      "summary_zh_tw": "聊到隔天預定進行的蛋包飯料理直播與完美女僕話題。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 6204,
+      "end_seconds": 11843,
+      "title_zh_tw": "Superchat讀信與近況分享",
+      "summary_zh_tw": "結束歌唱環節後感謝觀眾支持，逐一讀取Superchat並分享生活近況與身體保養。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b071",
+  "source_generated_at": "2026-12-14T01:25:00Z"
+}

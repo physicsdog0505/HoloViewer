@@ -1,0 +1,270 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "TsmMfp8Yblk",
+  "channel_id": "UC1DCedRgGHBdm81E1llLhOQ",
+  "channel_name": "Usada Pekora",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】Singingぺこ！【ホロライブ/兎田ぺこら】",
+  "published_at": "2020-11-28T15:46:13Z",
+  "duration_seconds": 8872,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Usada Pekora"
+  ],
+  "stream_summary_zh_tw": "兔田佩克拉的晚間歌回，從〈白金ディスコ〉、〈夜に駆ける〉到〈Starry Heavens〉共獻唱14首動畫、J-POP與偶像經典曲目，最後進行超級留言讀回。",
+  "track_count": 14,
+  "playable_track_count": 14,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_bc5ab40e97",
+      "start_seconds": 719,
+      "end_seconds": 952,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "白金ディスコ",
+      "title_canonical": "白金ディスコ",
+      "original_artist": "阿良々木月火 (CV: 井口裕香)",
+      "singers": [
+        "Usada Pekora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_92a59ae1eb",
+      "start_seconds": 1193,
+      "end_seconds": 1374,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "マジックナンバー",
+      "title_canonical": "マジックナンバー",
+      "original_artist": "坂本真綾",
+      "singers": [
+        "Usada Pekora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_5a2c63ecbb",
+      "start_seconds": 1572,
+      "end_seconds": 1830,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "夜に駆ける",
+      "title_canonical": "夜に駆ける",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Usada Pekora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_61b141b110",
+      "start_seconds": 2029,
+      "end_seconds": 2250,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ふわふわ時間",
+      "title_canonical": "ふわふわ時間",
+      "original_artist": "放課後ティータイム",
+      "singers": [
+        "Usada Pekora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_cfafc2ad9d",
+      "start_seconds": 2505,
+      "end_seconds": 2772,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "魂のルフラン",
+      "title_canonical": "魂のルフラン",
+      "original_artist": "高橋洋子",
+      "singers": [
+        "Usada Pekora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_008d177b07",
+      "start_seconds": 3098,
+      "end_seconds": 3294,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "DANZEN! ふたりはプリキュア",
+      "title_canonical": "DANZEN! ふたりはプリキュア",
+      "original_artist": "五條真由美",
+      "singers": [
+        "Usada Pekora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_28de26e148",
+      "start_seconds": 3415,
+      "end_seconds": 3487,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "おジャ魔女カーニバル!!",
+      "title_canonical": "おジャ魔女カーニバル!!",
+      "original_artist": "MAHO堂",
+      "singers": [
+        "Usada Pekora"
+      ],
+      "version_note": "Short ver.",
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_0c8b8c720c",
+      "start_seconds": 3707,
+      "end_seconds": 3912,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Northern lights",
+      "title_canonical": "Northern lights",
+      "original_artist": "林原めぐみ",
+      "singers": [
+        "Usada Pekora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_45389628d3",
+      "start_seconds": 4166,
+      "end_seconds": 4466,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "フリージア",
+      "title_canonical": "フリージア",
+      "original_artist": "Uru",
+      "singers": [
+        "Usada Pekora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_ed26a02772",
+      "start_seconds": 4681,
+      "end_seconds": 4885,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "初恋サイダー",
+      "title_canonical": "初恋サイダー",
+      "original_artist": "Buono!",
+      "singers": [
+        "Usada Pekora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_431be08bd6",
+      "start_seconds": 5181,
+      "end_seconds": 5304,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "学園天国",
+      "title_canonical": "学園天国",
+      "original_artist": "フィンガー5",
+      "singers": [
+        "Usada Pekora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_7683859650",
+      "start_seconds": 5546,
+      "end_seconds": 5810,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "いけないボーダーライン",
+      "title_canonical": "いけないボーダーライン",
+      "original_artist": "ワルキューレ",
+      "singers": [
+        "Usada Pekora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_8f13568a4f",
+      "start_seconds": 6123,
+      "end_seconds": 6336,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "秘密の扉から会いにきて",
+      "title_canonical": "秘密の扉から会いにきて",
+      "original_artist": "田村ゆかり",
+      "singers": [
+        "Usada Pekora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_0016f34e66",
+      "start_seconds": 6463,
+      "end_seconds": 6743,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Starry Heavens",
+      "title_canonical": "Starry Heavens",
+      "original_artist": "day after tomorrow",
+      "singers": [
+        "Usada Pekora"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 715,
+      "title_zh_tw": "開場問候與近況閒聊",
+      "summary_zh_tw": "與觀眾打招呼並聊到歌回準備與近期直播話題。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 6745,
+      "end_seconds": 8872,
+      "title_zh_tw": "超級留言讀回與收播道別",
+      "summary_zh_tw": "演唱結束後感謝觀眾支持並唸讀超級留言至直播結束。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b098",
+  "source_generated_at": "2026-12-14T10:50:00Z"
+}

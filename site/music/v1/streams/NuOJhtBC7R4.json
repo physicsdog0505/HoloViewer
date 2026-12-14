@@ -1,0 +1,252 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "NuOJhtBC7R4",
+  "channel_id": "UC1uv2Oq6kNxgATlCiez59hw",
+  "channel_name": "Tokoyami Towa",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【#常闇トワ生誕祭2021】ゲストもいっぱい！楽しんじゃお！✨【3DLIVE】",
+  "published_at": "2021-08-08T12:05:30Z",
+  "duration_seconds": 3494,
+  "category": "3d_live",
+  "type_bucket": "3d_live",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Tokoyami Towa",
+    "Shirakami Fubuki",
+    "Ookami Mio",
+    "Natsuiro Matsuri",
+    "Aki Rosenthal",
+    "Nekomata Okayu",
+    "Hoshimachi Suisei",
+    "Tsunomaki Watame",
+    "Amane Kanata",
+    "Oozora Subaru",
+    "Usada Pekora",
+    "Houshou Marine"
+  ],
+  "stream_summary_zh_tw": "本場為常闇永遠的2021年生日紀念3D LIVE，邀請多位hololive成員同台合唱原創團體曲與動漫經典歌曲，並穿插熱鬧的舞台互動、生日紀念周邊介紹以及對粉絲的感謝致詞。",
+  "track_count": 9,
+  "playable_track_count": 9,
+  "talk_chapter_count": 7,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_a04f560797",
+      "start_seconds": 145,
+      "end_seconds": 435,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "名前のない怪物",
+      "title_canonical": "名前のない怪物",
+      "original_artist": "EGOIST",
+      "singers": [
+        "Tokoyami Towa"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_df6422225b",
+      "start_seconds": 568,
+      "end_seconds": 815,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "unravel",
+      "title_canonical": "unravel",
+      "original_artist": "TK from 凛として時雨",
+      "singers": [
+        "Tokoyami Towa"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_60a2b6fb87",
+      "start_seconds": 846,
+      "end_seconds": 1098,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Suspect",
+      "title_canonical": "Suspect",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "Tokoyami Towa",
+        "Shirakami Fubuki",
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_4dd4080035",
+      "start_seconds": 1250,
+      "end_seconds": 1480,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "百花繚乱花吹雪",
+      "title_canonical": "百花繚乱花吹雪",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "Tokoyami Towa",
+        "Natsuiro Matsuri",
+        "Aki Rosenthal"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_bb6496fb9e",
+      "start_seconds": 1622,
+      "end_seconds": 1838,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "STARDUST SONG",
+      "title_canonical": "STARDUST SONG",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "Tokoyami Towa",
+        "Hoshimachi Suisei",
+        "Nekomata Okayu"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_d795311a70",
+      "start_seconds": 1973,
+      "end_seconds": 2190,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "至上主義アドトラック",
+      "title_canonical": "至上主義アドトラック",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "Tokoyami Towa",
+        "Tsunomaki Watame",
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_2192d7611c",
+      "start_seconds": 2318,
+      "end_seconds": 2575,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "BLUE CLAPPER",
+      "title_canonical": "BLUE CLAPPER",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "Tokoyami Towa",
+        "Houshou Marine",
+        "Usada Pekora",
+        "Oozora Subaru"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_737e930feb",
+      "start_seconds": 2715,
+      "end_seconds": 2940,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ERROR",
+      "title_canonical": "ERROR",
+      "original_artist": "niki",
+      "singers": [
+        "Tokoyami Towa"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_1fa9fdfb78",
+      "start_seconds": 3235,
+      "end_seconds": 3470,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "愛言葉Ⅲ",
+      "title_canonical": "愛言葉Ⅲ",
+      "original_artist": "DECO*27",
+      "singers": [
+        "Tokoyami Towa"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 438,
+      "end_seconds": 565,
+      "title_zh_tw": "開場問候與獨唱感想",
+      "summary_zh_tw": "結束開場曲後向觀眾問候，分享舉辦生日3D LIVE的喜悅並介紹接下來的演出。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1100,
+      "end_seconds": 1248,
+      "title_zh_tw": "與白上吹雪、大神澪的MC互動",
+      "summary_zh_tw": "合唱後與兩位來賓聊聊新服裝與合作感想，並迎接下一組來賓。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1484,
+      "end_seconds": 1620,
+      "title_zh_tw": "與夏色祭、亞綺羅森塔爾的MC互動",
+      "summary_zh_tw": "分享練習與舞台互動趣事，氣氛輕鬆熱鬧。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1840,
+      "end_seconds": 1970,
+      "title_zh_tw": "與星街彗星、貓又小粥的MC互動",
+      "summary_zh_tw": "聊聊三人合唱的默契與各自對選曲的喜愛。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 2190,
+      "end_seconds": 2315,
+      "title_zh_tw": "與角卷綿芽、天音彼方的MC互動",
+      "summary_zh_tw": "四期生夥伴送上生日祝福並分享排練花絮。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 2580,
+      "end_seconds": 2685,
+      "title_zh_tw": "與寶鐘瑪琳、兔田佩克拉、大空昴的MC互動",
+      "summary_zh_tw": "與三期生及二期生前輩進行充滿活力的生日對話與吐槽。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 2941,
+      "end_seconds": 3230,
+      "title_zh_tw": "生日紀念周邊介紹與感謝感言",
+      "summary_zh_tw": "詳細介紹2021年生日紀念周邊商品內容，並向支持自己的粉絲表達感謝。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b073",
+  "source_generated_at": "2026-12-14T09:30:00Z"
+}

@@ -1,0 +1,150 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "BEyS5WFo_AQ",
+  "channel_id": "UC6eWCld0KwmyHFbAqK3V-Rw",
+  "channel_name": "Hakui Koyori",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【新髪型お披露目歌枠】イメージが結構変わる！？初めての #博衣こより新髪型 です♡【博衣こより/ホロライブ】",
+  "published_at": "2022-10-27T12:05:59Z",
+  "duration_seconds": 3588,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Hakui Koyori"
+  ],
+  "stream_summary_zh_tw": "本場為博衣小夜璃的正裝新髮型公開歌回，搭配和服造型演唱 5 首懷舊演歌、昭和流行與動畫歌曲，中段揭曉可愛的三股辮與齊瀏海新髮型細節，最後並預告 10 月 31 日將有重大發表。",
+  "track_count": 5,
+  "playable_track_count": 5,
+  "talk_chapter_count": 5,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_7ca830d88f",
+      "start_seconds": 402,
+      "end_seconds": 582,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "津軽海峡・冬景色",
+      "title_canonical": "津軽海峡・冬景色",
+      "original_artist": "石川さゆり",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_09e1faec1b",
+      "start_seconds": 827,
+      "end_seconds": 1020,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "丸の内サディスティック",
+      "title_canonical": "丸の内サディスティック",
+      "original_artist": "椎名林檎",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_9216843041",
+      "start_seconds": 1200,
+      "end_seconds": 1398,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "赤いスイートピー",
+      "title_canonical": "赤いスイートピー",
+      "original_artist": "松田聖子",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_4dc526b546",
+      "start_seconds": 1560,
+      "end_seconds": 1798,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "紅蓮華",
+      "title_canonical": "紅蓮華",
+      "original_artist": "LiSA",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_9bb5456042",
+      "start_seconds": 3028,
+      "end_seconds": 3181,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "檄!帝国華撃団",
+      "title_canonical": "檄!帝国華撃団",
+      "original_artist": "真宮寺さくら（横山智佐）＆帝国歌劇団",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 158,
+      "end_seconds": 401,
+      "title_zh_tw": "開場問候與正裝新髮型預告",
+      "summary_zh_tw": "向助手君打招呼，說明本次將配合和服正裝以唱歌方式揭曉新髮型。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 582,
+      "end_seconds": 826,
+      "title_zh_tw": "清酒道具展示與成員近況",
+      "summary_zh_tw": "展示可手持燒杯酒杯的配件，並澄清與同期生只是剛好撞期發表新髮型。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1020,
+      "end_seconds": 1199,
+      "title_zh_tw": "新髮型風格提示",
+      "summary_zh_tw": "形容本次新髮型偏可愛路線，決定以經典偶像歌曲呼應氛圍。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1798,
+      "end_seconds": 3027,
+      "title_zh_tw": "新髮型正式揭曉與差分展示",
+      "summary_zh_tw": "從足部一路往上揭曉三股辮雙馬尾與齊瀏海造型，並切換原本瀏海、連帽與病嬌表情讓觀眾截圖。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 3181,
+      "end_seconds": 3588,
+      "title_zh_tw": "電視節目與 10 月 31 日重大告知預告",
+      "summary_zh_tw": "宣傳深夜電視節目出演、隔日麻將配信、晚間恐怖遊戲連動，以及 10 月 31 日實現夢想的重大告知預告。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b036",
+  "source_generated_at": "2026-12-14T06:05:00Z"
+}

@@ -1,0 +1,134 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "gwYDUzHdSU8",
+  "channel_id": "UCYz_5n-uDuChHtLo7My1HnQ",
+  "channel_name": "Kureiji Ollie",
+  "group": "ID",
+  "member_status": "active",
+  "title": "【#ホロサマ歌枠リレー】IT IS SUMMER MY DOODS!!【Hololive Indonesia 2nd Gen】",
+  "published_at": "2023-07-30T02:02:43Z",
+  "duration_seconds": 1184,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Kureiji Ollie"
+  ],
+  "stream_summary_zh_tw": "本場為 Hololive Summer 2023 歌枠接力的一棒，Kureiji Ollie 在 20 分鐘內熱力演唱 4 首日文歌曲，展現與自己和服分身同台的趣味畫面，最後接棒給 Mori Calliope。",
+  "track_count": 4,
+  "playable_track_count": 4,
+  "talk_chapter_count": 5,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_8137ddeec5",
+      "start_seconds": 150,
+      "end_seconds": 339,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Bakunyu Ondo",
+      "title_canonical": "爆乳音頭",
+      "original_artist": "爆乳三国志",
+      "singers": [
+        "Kureiji Ollie"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_33255cfb0a",
+      "start_seconds": 385,
+      "end_seconds": 566,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Otona Blue",
+      "title_canonical": "オトナブルー",
+      "original_artist": "新しい学校のリーダーズ",
+      "singers": [
+        "Kureiji Ollie"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_b24a12352b",
+      "start_seconds": 605,
+      "end_seconds": 846,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Ikenai Taiyou",
+      "title_canonical": "イケナイ太陽",
+      "original_artist": "ORANGE RANGE",
+      "singers": [
+        "Kureiji Ollie"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_ad0f04678a",
+      "start_seconds": 885,
+      "end_seconds": 1128,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Tokyo Summer Session",
+      "title_canonical": "東京サマーセッション",
+      "original_artist": "HoneyWorks",
+      "singers": [
+        "Kureiji Ollie"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 148,
+      "title_zh_tw": "開場問候與畫面位置小插曲",
+      "summary_zh_tw": "迎接從 Ceres Fauna 過來的觀眾，發現人物位置與圖層有些異常但決定直接開唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 341,
+      "end_seconds": 383,
+      "title_zh_tw": "接力串場與預告下一棒",
+      "summary_zh_tw": "自嘲畫面有點混亂，並提醒觀眾下一棒是 Mori Calliope。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 568,
+      "end_seconds": 603,
+      "title_zh_tw": "剩餘時間確認與浴衣造型閒聊",
+      "summary_zh_tw": "確認還剩 10 分鐘，稱讚一旁穿黃色浴衣的分身很可愛。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 848,
+      "end_seconds": 883,
+      "title_zh_tw": "演唱感想與最終曲介紹",
+      "summary_zh_tw": "詢問觀眾感想後，宣布最後一首演唱 HoneyWorks 的〈東京サマーセッション〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 1130,
+      "end_seconds": 1183,
+      "title_zh_tw": "結尾道別與接棒預告",
+      "summary_zh_tw": "感謝大家陪伴這 20 分鐘的接力，並請觀眾準時前往 Mori Calliope 的英文歌回。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b016",
+  "source_generated_at": "2026-12-14T09:06:42Z"
+}

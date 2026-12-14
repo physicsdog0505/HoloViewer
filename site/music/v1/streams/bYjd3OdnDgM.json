@@ -1,0 +1,598 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "bYjd3OdnDgM",
+  "channel_id": "UCAWSyEs_Io8MtpY3m-zqILA",
+  "channel_name": "Momosuzu Nene",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【 歌枠 】曲の雰囲気に合わせてマイクの質が変わる予感【 桃鈴ねね / ホロライブ 】",
+  "published_at": "2023-01-22T18:01:06Z",
+  "duration_seconds": 13046,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "Momosuzu Nene"
+  ],
+  "stream_summary_zh_tw": "本場為桃鈴音音一邊測試新麥克風音色與回音設定的深夜長篇歌回，共演唱 22 首正式曲目與 12 段即興清唱片段。前半帶來《完全感覚Dreamer》、《天使にふれたよ！》、《青春コンプレックス》與多首ヨルシカ作品，中段演唱《TSUNAMI》、《世界に一つだけの花》及《ODDS&ENDS》等人氣名曲，最後一個多小時則與觀眾一邊查詢 BTO 電腦報價、一邊暢聊打造最強秘密基地的預算計畫。",
+  "track_count": 34,
+  "playable_track_count": 34,
+  "talk_chapter_count": 3,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_325773ec3e",
+      "start_seconds": 440,
+      "end_seconds": 694,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "完全感覚(Kanzen Kankaku)Dreamer ／ ONE OK ROCK",
+      "title_canonical": "完全感覚Dreamer",
+      "original_artist": "ONE OK ROCK",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_5d22256b92",
+      "start_seconds": 760,
+      "end_seconds": 985,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ウォーアイニー(Wo Ai Ni) ／ 高橋瞳×BEAT CRUSADERS",
+      "title_canonical": "ウォーアイニー",
+      "original_artist": "高橋瞳×BEAT CRUSADERS",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_8624e9b17b",
+      "start_seconds": 1062,
+      "end_seconds": 1325,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "天使にふれたよ！(Tenshi ni Fureta yo!) ／ 放課後ティータイム",
+      "title_canonical": "天使にふれたよ！",
+      "original_artist": "放課後ティータイム",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_4bf858eeec",
+      "start_seconds": 1411,
+      "end_seconds": 1665,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Don't say \"lazy\" ／ 放課後ティータイム",
+      "title_canonical": "Don't say \"lazy\"",
+      "original_artist": "放課後ティータイム",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_7b7422eb28",
+      "start_seconds": 1721,
+      "end_seconds": 1740,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "🎶 BINGO ／ 英語童謠",
+      "title_canonical": "BINGO",
+      "original_artist": "Traditional",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": "清唱片段",
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_5ecc7c204f",
+      "start_seconds": 1747,
+      "end_seconds": 1765,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "🎶 幸せなら手をたたこう ／ 英語歌詞",
+      "title_canonical": "幸せなら手をたたこう",
+      "original_artist": "Traditional / 坂本九",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": "清唱片段",
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_409dc868a5",
+      "start_seconds": 1780,
+      "end_seconds": 1812,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "🎶 トウキョウ・シャンディ・ランデヴ",
+      "title_canonical": "トウキョウ・シャンディ・ランデヴ",
+      "original_artist": "MAISONdes feat. 花譜, ツミキ",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": "清唱練習片段",
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_d33cd4a556",
+      "start_seconds": 1886,
+      "end_seconds": 2100,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Hitchcock ／ ヨルシカ",
+      "title_canonical": "ヒッチコック",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_aeabb36ab6",
+      "start_seconds": 2194,
+      "end_seconds": 2450,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "秒針を噛む(Byoushin wo Kamu) ／ ずっと真夜中でいいのに。",
+      "title_canonical": "秒針を噛む",
+      "original_artist": "ずっと真夜中でいいのに。",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_a3d8b7f267",
+      "start_seconds": 2484,
+      "end_seconds": 2675,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "青春コンプレックス(Seishun Complex) ／ 結束バンド",
+      "title_canonical": "青春コンプレックス",
+      "original_artist": "結束バンド",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_a3bffa7d2a",
+      "start_seconds": 2781,
+      "end_seconds": 3060,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "コネクト(Connect) ／ ClariS",
+      "title_canonical": "コネクト",
+      "original_artist": "ClariS",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_bf8a36a912",
+      "start_seconds": 3218,
+      "end_seconds": 3475,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "天体観測(Tentai kansoku) ／ BUMP OF CHICKEN",
+      "title_canonical": "天体観測",
+      "original_artist": "BUMP OF CHICKEN",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_6f52deb7f7",
+      "start_seconds": 3639,
+      "end_seconds": 3880,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "言って。(Say it.) ／ ヨルシカ",
+      "title_canonical": "言って。",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_f61e63015c",
+      "start_seconds": 3890,
+      "end_seconds": 4095,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "だいしきゅーだいしゅき(Daisikyu Daisyuki) ／ Femme fatale",
+      "title_canonical": "だいしきゅーだいしゅき",
+      "original_artist": "femme fatale",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_516da7f90d",
+      "start_seconds": 4137,
+      "end_seconds": 4350,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "可愛くてごめん(Kawaikute Gomen) ／ HoneyWorks",
+      "title_canonical": "可愛くてごめん",
+      "original_artist": "HoneyWorks feat. かぴ",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_fbc6af5cbb",
+      "start_seconds": 4396,
+      "end_seconds": 4640,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "花に亡霊(Hana ni Bourei) ／ ヨルシカ",
+      "title_canonical": "花に亡霊",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 17,
+      "song_id": "song_5a2c63ecbb",
+      "start_seconds": 4656,
+      "end_seconds": 4905,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "夜に駆ける(Yoru ni kakeru) ／ YOASOBI",
+      "title_canonical": "夜に駆ける",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 18,
+      "song_id": "song_de012e3af7",
+      "start_seconds": 5035,
+      "end_seconds": 5315,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "妄想感傷代償連盟(Mousou Kanshou Daishou Renmei) ／ DECO*27",
+      "title_canonical": "妄想感傷代償連盟",
+      "original_artist": "DECO*27",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 19,
+      "song_id": "song_04df1c3141",
+      "start_seconds": 5414,
+      "end_seconds": 5430,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "🎶 ちゅ、多様性。",
+      "title_canonical": "ちゅ、多様性。",
+      "original_artist": "ano",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": "清唱片段",
+      "clips": []
+    },
+    {
+      "track_index": 20,
+      "song_id": "song_5a7c81a791",
+      "start_seconds": 5538,
+      "end_seconds": 5590,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "🎶 種のうた（皮克敏 2／ピクミン２）",
+      "title_canonical": "種のうた",
+      "original_artist": "ストロベリー・フラワー",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": "清唱片段",
+      "clips": []
+    },
+    {
+      "track_index": 21,
+      "song_id": "song_6506481d02",
+      "start_seconds": 5608,
+      "end_seconds": 5890,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "愛のうた(Ai no Uta) ／ 倖田來未",
+      "title_canonical": "愛のうた",
+      "original_artist": "倖田來未",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 22,
+      "song_id": "song_9d39b63f89",
+      "start_seconds": 5989,
+      "end_seconds": 6005,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "🎶 シングルベット ／ シャ乱Q",
+      "title_canonical": "シングルベッド",
+      "original_artist": "シャ乱Q",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": "清唱片段",
+      "clips": []
+    },
+    {
+      "track_index": 23,
+      "song_id": "song_2ae7bd5cab",
+      "start_seconds": 6054,
+      "end_seconds": 6075,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "🎶 ロコロ―ション ／ ORANGE RANGE",
+      "title_canonical": "ロコローション",
+      "original_artist": "ORANGE RANGE",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": "清唱片段",
+      "clips": []
+    },
+    {
+      "track_index": 24,
+      "song_id": "song_e035b43f84",
+      "start_seconds": 6164,
+      "end_seconds": 6465,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "TSUNAMI ／ サザンオールスターズ（Southern All Stars）",
+      "title_canonical": "TSUNAMI",
+      "original_artist": "サザンオールスターズ",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 25,
+      "song_id": "song_bcd2d494f4",
+      "start_seconds": 6483,
+      "end_seconds": 6505,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "🎶 どんなときも。 ／ 槇原敬之",
+      "title_canonical": "どんなときも。",
+      "original_artist": "槇原敬之",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": "清唱片段",
+      "clips": []
+    },
+    {
+      "track_index": 26,
+      "song_id": "song_19620eb250",
+      "start_seconds": 6514,
+      "end_seconds": 6545,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "🎶 もう恋なんてしない ／ 槇原敬之",
+      "title_canonical": "もう恋なんてしない",
+      "original_artist": "槇原敬之",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": "清唱片段",
+      "clips": []
+    },
+    {
+      "track_index": 27,
+      "song_id": "song_654e921edc",
+      "start_seconds": 6603,
+      "end_seconds": 6615,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "🎶 シェイク ／ SMAP",
+      "title_canonical": "SHAKE",
+      "original_artist": "SMAP",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": "清唱片段",
+      "clips": []
+    },
+    {
+      "track_index": 28,
+      "song_id": "song_58aa4e28fb",
+      "start_seconds": 6675,
+      "end_seconds": 6950,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "世界に一つだけの花(Sekai ni Hitotsu dakeno Hana) ／ SMAP",
+      "title_canonical": "世界に一つだけの花",
+      "original_artist": "SMAP",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 29,
+      "song_id": "song_57a45edc16",
+      "start_seconds": 7020,
+      "end_seconds": 7035,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "🎶 空も飛べるはず ／ スピッツ",
+      "title_canonical": "空も飛べるはず",
+      "original_artist": "スピッツ",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": "清唱片段",
+      "clips": []
+    },
+    {
+      "track_index": 30,
+      "song_id": "song_fb5f9d8e64",
+      "start_seconds": 7352,
+      "end_seconds": 7365,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "🎶 ラムのラブソング",
+      "title_canonical": "ラムのラブソング",
+      "original_artist": "松谷祐子",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": "清唱片段",
+      "clips": []
+    },
+    {
+      "track_index": 31,
+      "song_id": "song_bb24422d32",
+      "start_seconds": 7464,
+      "end_seconds": 7562,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "帝国少女(Teikoku Shoujo) ／ R Sound Design feat. 初音ミク",
+      "title_canonical": "帝国少女",
+      "original_artist": "R Sound Design feat. 初音ミク",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": "前半段",
+      "clips": []
+    },
+    {
+      "track_index": 32,
+      "song_id": "song_1dce9d0434",
+      "start_seconds": 7624,
+      "end_seconds": 7890,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Sincerely ／ TRUE",
+      "title_canonical": "Sincerely",
+      "original_artist": "TRUE",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 33,
+      "song_id": "song_b6678b0567",
+      "start_seconds": 8111,
+      "end_seconds": 8430,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "My Dearest ／ Supercell",
+      "title_canonical": "My Dearest",
+      "original_artist": "supercell",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 34,
+      "song_id": "song_78efad82d5",
+      "start_seconds": 8545,
+      "end_seconds": 8833,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ODDS&ENDS ／ ryo(supercell) feat. 初音ミク",
+      "title_canonical": "ODDS&ENDS",
+      "original_artist": "ryo (supercell) feat. 初音ミク",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 177,
+      "end_seconds": 439,
+      "title_zh_tw": "開場問候、電腦負載問題與新麥克風切換說明",
+      "summary_zh_tw": "致歉開台延遲並說明新設備造成 CPU 負載過高的排查過程，介紹今天會依曲風切換不同麥克風音色。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 7036,
+      "end_seconds": 7463,
+      "title_zh_tw": "卡拉 OK 排行榜與 OBS BGM 失控插曲",
+      "summary_zh_tw": "邊看卡拉 OK 排行榜挑歌時遇到 BGM 關不掉的小插曲，順利排除後繼續點歌。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 8834,
+      "end_seconds": 12873,
+      "title_zh_tw": "新電腦選購討論與最強秘密基地妄想雜談",
+      "summary_zh_tw": "與觀眾一起逛 BTO 電腦網站挑選透明機殼與頂規配備，計算打造千萬日圓最強秘密基地的存錢與輪班計畫後道別。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b028",
+  "source_generated_at": "2026-12-14T11:30:00Z"
+}

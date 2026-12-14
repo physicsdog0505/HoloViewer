@@ -1,0 +1,118 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "SqdNcDD4UuA",
+  "channel_id": "UCIBY1ollUsauvVi4hW4cumw",
+  "channel_name": "Sakamata Chloe",
+  "group": "JP",
+  "member_status": "affiliate",
+  "title": "【 #沙花叉2周年カウントダウン歌枠 】2年間ありがとうだよ！【沙花叉クロヱ/ホロライブ】",
+  "published_at": "2023-11-28T17:30:31Z",
+  "duration_seconds": 10395,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Sakamata Chloe"
+  ],
+  "stream_summary_zh_tw": "沙花叉克蘿伊 2 週年倒數歌回，為保護隔日 2 週年 3D LIVE 的喉嚨狀態，前半段精選演唱 4 首歌曲，中段公開 3D LIVE 嘉賓剪影讓觀眾競猜，後半段則進行長達兩個多小時的「超輕量」SuperChat 讀留言雜談。",
+  "track_count": 4,
+  "playable_track_count": 4,
+  "talk_chapter_count": 3,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_dde40de9f3",
+      "start_seconds": 392,
+      "end_seconds": 608,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "瞬間センチメンタル",
+      "title_canonical": "瞬間センチメンタル",
+      "original_artist": "SCANDAL",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_409dc868a5",
+      "start_seconds": 710,
+      "end_seconds": 903,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "トウキョウ・シャンディ・ランデヴ",
+      "title_canonical": "トウキョウ・シャンディ・ランデヴ",
+      "original_artist": "MAISONdes feat. 花譜, ツミキ",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_d0fa6d73c7",
+      "start_seconds": 1055,
+      "end_seconds": 1338,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "紅蓮の弓矢",
+      "title_canonical": "紅蓮の弓矢",
+      "original_artist": "Linked Horizon",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_04ca5db4d2",
+      "start_seconds": 1420,
+      "end_seconds": 1755,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "射手座☆午後九時Don't be late",
+      "title_canonical": "射手座☆午後九時Don't be late",
+      "original_artist": "シェリル・ノーム starring May'n",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 391,
+      "title_zh_tw": "開場 BGM 與 2 週年前夕問候",
+      "summary_zh_tw": "分享迎接 2 週年前夕的緊張心情，說明為了隔天 LIVE 將輕鬆唱幾首歌。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1756,
+      "end_seconds": 2100,
+      "title_zh_tw": "2週年感言與 3D LIVE 嘉賓剪影猜謎",
+      "summary_zh_tw": "迎接 2 週年到來並公開隔日 3D LIVE 嘉賓剪影，與觀眾一起猜測演出名單。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 2101,
+      "end_seconds": 10395,
+      "title_zh_tw": "SuperChat 感謝讀留言雜談",
+      "summary_zh_tw": "回顧兩年活動心路歷程，感謝飼育員們的支持並逐一閱讀 SuperChat 留言後道別。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b007",
+  "source_generated_at": "2026-12-14T06:40:00Z"
+}

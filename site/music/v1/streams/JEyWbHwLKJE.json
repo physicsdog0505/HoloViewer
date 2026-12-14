@@ -1,0 +1,209 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "JEyWbHwLKJE",
+  "channel_id": "UCdyqAaZDKHXg4Ahi7VENThQ",
+  "channel_name": "Shirogane Noel",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【3D LIVE】100万人記念🎉いっぱい歌って踊って楽しんじゃお🎶【白銀ノエル/ホロライブ】",
+  "published_at": "2021-06-26T13:10:42Z",
+  "duration_seconds": 3932,
+  "category": "3d_live",
+  "type_bucket": "3d_live",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Shirogane Noel",
+    "Aki Rosenthal",
+    "Yukihana Lamy",
+    "Kiryu Coco",
+    "Shiranui Flare",
+    "Houshou Marine"
+  ],
+  "stream_summary_zh_tw": "白銀諾艾爾的百萬訂閱紀念 3D LIVE，邀請酒友組、桐生可可、不知火芙蕾雅與寶鐘瑪琳等多位來賓輪番合唱共舞，共演出 8 首曲目，並公開三期生合影與百萬紀念周邊情報。",
+  "track_count": 8,
+  "playable_track_count": 8,
+  "talk_chapter_count": 5,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_4015e9e559",
+      "start_seconds": 125,
+      "end_seconds": 364,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "シャカビーチ～Laka Laka La～",
+      "title_canonical": "シャカビーチ～Laka Laka La～",
+      "original_artist": "UVERworld",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_75f4b4ab40",
+      "start_seconds": 613,
+      "end_seconds": 870,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "日本全国酒飲み音頭",
+      "title_canonical": "日本全国酒飲み音頭",
+      "original_artist": "バラクーダ",
+      "singers": [
+        "Shirogane Noel",
+        "Aki Rosenthal",
+        "Yukihana Lamy"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_e27cbdf33a",
+      "start_seconds": 1146,
+      "end_seconds": 1485,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "レッツゴー！陰陽師",
+      "title_canonical": "レッツゴー！陰陽師",
+      "original_artist": "矢部野彦麿",
+      "singers": [
+        "Shirogane Noel",
+        "Kiryu Coco"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_23f1847084",
+      "start_seconds": 1940,
+      "end_seconds": 2065,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ドキッ！こういうのが恋なの？",
+      "title_canonical": "ドキッ！こういうのが恋なの？",
+      "original_artist": "えり～な (キャナァーリ倶楽部)",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_62b9d99249",
+      "start_seconds": 2079,
+      "end_seconds": 2362,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ハロ/ハワユ",
+      "title_canonical": "ハロ/ハワユ",
+      "original_artist": "ナノウ",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_7dbf5c4d72",
+      "start_seconds": 2520,
+      "end_seconds": 2810,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ナイショの話",
+      "title_canonical": "ナイショの話",
+      "original_artist": "ClariS",
+      "singers": [
+        "Shirogane Noel",
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_c20b76eae8",
+      "start_seconds": 2970,
+      "end_seconds": 3260,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "風になる",
+      "title_canonical": "風になる",
+      "original_artist": "つじあやの",
+      "singers": [
+        "Shirogane Noel",
+        "Shiranui Flare",
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_27592c5ab4",
+      "start_seconds": 3650,
+      "end_seconds": 3895,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ファンサ",
+      "title_canonical": "ファンサ",
+      "original_artist": "mona (CV: 夏川椎菜) / HoneyWorks",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 365,
+      "end_seconds": 612,
+      "title_zh_tw": "開場海灘舞台問候與來賓預告",
+      "summary_zh_tw": "在海灘場景問候觀眾，表示個人獨唱有些寂寞，預告接下來會有特別來賓登場。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 871,
+      "end_seconds": 1145,
+      "title_zh_tw": "酒友組乾杯互動與拍照環節",
+      "summary_zh_tw": "與亞綺羅森塔爾、雪花菈米以酒友組身分乾杯閒聊並擺出各種合照姿勢。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1486,
+      "end_seconds": 1939,
+      "title_zh_tw": "與桐生可可同台感想與偶像服裝換裝",
+      "summary_zh_tw": "感謝可可會長前來同台演出並留下珍貴合影，隨後換上偶像服裝重現經典動作。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 2363,
+      "end_seconds": 2519,
+      "title_zh_tw": "不知火芙蕾雅登場互動",
+      "summary_zh_tw": "邀請芙蕾雅上台聊天並準備合唱兩人曾翻唱過的曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 3262,
+      "end_seconds": 3648,
+      "title_zh_tw": "三期生大合照與百萬紀念周邊告知",
+      "summary_zh_tw": "與瑪琳、芙蕾雅及三期生夥伴一同拍攝紀念合照，並公開百萬訂閱紀念周邊商品資訊。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b078",
+  "source_generated_at": "2026-12-14T09:45:00Z"
+}

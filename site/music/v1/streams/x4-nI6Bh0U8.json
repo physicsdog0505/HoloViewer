@@ -1,0 +1,198 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "x4-nI6Bh0U8",
+  "channel_id": "UCQ0UDLQCjY0rmuxCDE38FGg",
+  "channel_name": "Natsuiro Matsuri",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】ねこを飼い始めました🐈/Singing KARAOKE【ホロライブ/夏色まつり】",
+  "published_at": "2022-05-01T05:46:26Z",
+  "duration_seconds": 6085,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Natsuiro Matsuri"
+  ],
+  "stream_summary_zh_tw": "夏色まつり分享剛領養小貓「いのちゃん」的喜訊並進行久違的歌回，前半段細聊VTuber Fes Japan活動感想與養貓趣事，隨後演唱9首涵蓋Vocaloid名曲、動畫歌曲及特攝懷舊金曲的曲目，最後以22點聯動預告及Super Chat感謝讀念結束直播。",
+  "track_count": 9,
+  "playable_track_count": 9,
+  "talk_chapter_count": 3,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_b8d6c9aa0a",
+      "start_seconds": 696,
+      "end_seconds": 906,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "褒めろッ",
+      "title_canonical": "褒めろッ",
+      "original_artist": "沙花叉クロヱ",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_611b8e0241",
+      "start_seconds": 1716,
+      "end_seconds": 1934,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ゴーストルール",
+      "title_canonical": "ゴーストルール",
+      "original_artist": "DECO*27",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_cf05cf2025",
+      "start_seconds": 2107,
+      "end_seconds": 2361,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ワールドイズマイン",
+      "title_canonical": "ワールドイズマイン",
+      "original_artist": "supercell (ryo feat. 初音ミク)",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_29d7966c00",
+      "start_seconds": 2481,
+      "end_seconds": 2735,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "メルト",
+      "title_canonical": "メルト",
+      "original_artist": "supercell (ryo feat. 初音ミク)",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_155181613d",
+      "start_seconds": 2873,
+      "end_seconds": 3144,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "変わらないもの",
+      "title_canonical": "変わらないもの",
+      "original_artist": "奥華子",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_7683859650",
+      "start_seconds": 3267,
+      "end_seconds": 3522,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "いけないボーダーライン",
+      "title_canonical": "いけないボーダーライン",
+      "original_artist": "ワルキューレ",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_beac79ad89",
+      "start_seconds": 3883,
+      "end_seconds": 4086,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "オーレ！オーレンジャー",
+      "title_canonical": "オーレ！オーレンジャー",
+      "original_artist": "速水けんたろう",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_ef6b3c7d2e",
+      "start_seconds": 4127,
+      "end_seconds": 4282,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ガッチャマンの歌",
+      "title_canonical": "ガッチャマンの歌",
+      "original_artist": "子門真人",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_320e23b792",
+      "start_seconds": 4449,
+      "end_seconds": 4526,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "飛んでもNothing 〜どっき☆どき アニマル横町のうたの巻〜",
+      "title_canonical": "飛んでもNothing 〜どっき☆どき アニマル横町のうたの巻〜",
+      "original_artist": "どきどきちゃん",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": "TV size / short version",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 696,
+      "title_zh_tw": "開場與領養小貓「いのちゃん」介紹",
+      "summary_zh_tw": "向觀眾介紹新領養的白色小貓「いのちゃん」，分享小貓的日常模樣與取名由來。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 906,
+      "end_seconds": 1716,
+      "title_zh_tw": "VTuber Fes Japan 感想與小貓近況閒聊",
+      "summary_zh_tw": "回顧在VTuber Fes Japan舞台演出的心得，並與觀眾聊起小貓的生活習慣與照顧趣事。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 4526,
+      "end_seconds": 6084,
+      "title_zh_tw": "結尾問候、22時聯動預告與Super Chat感謝",
+      "summary_zh_tw": "預告稍後晚上22點的聯動直播，並逐一讀念感謝觀眾送上的Super Chat後結束直播。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b049",
+  "source_generated_at": "2026-12-14T09:40:00Z"
+}

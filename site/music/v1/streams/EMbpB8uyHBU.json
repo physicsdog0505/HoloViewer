@@ -1,0 +1,126 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "EMbpB8uyHBU",
+  "channel_id": "UCIBY1ollUsauvVi4hW4cumw",
+  "channel_name": "Sakamata Chloe",
+  "group": "JP",
+  "member_status": "affiliate",
+  "title": "【singing】ミスったら終了！？パーフェクト歌枠！！【沙花叉クロヱ/ホロライブ】",
+  "published_at": "2022-04-14T17:46:39Z",
+  "duration_seconds": 10425,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Sakamata Chloe"
+  ],
+  "stream_summary_zh_tw": "沙花叉克蘿伊挑戰「一旦唱錯就結束」的完美歌回企劃。她接連順利唱完〈踊〉、〈夜に駆ける〉、〈タッチ〉與〈残酷な天使のテーゼ〉四首高人氣曲目，直到第五首〈星間飛行〉因歌詞失誤宣告挑戰結束，隨後轉為兩小時的歌後雜談與超級留言感謝。",
+  "track_count": 5,
+  "playable_track_count": 5,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_79e7f1c82f",
+      "start_seconds": 428,
+      "end_seconds": 714,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "踊",
+      "title_canonical": "踊",
+      "original_artist": "Ado",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_5a2c63ecbb",
+      "start_seconds": 968,
+      "end_seconds": 1241,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "夜に駆ける",
+      "title_canonical": "夜に駆ける",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_dd99a1863e",
+      "start_seconds": 1461,
+      "end_seconds": 1655,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "タッチ",
+      "title_canonical": "タッチ",
+      "original_artist": "岩崎良美",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_be9132c6fa",
+      "start_seconds": 1900,
+      "end_seconds": 2163,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "残酷な天使のテーゼ",
+      "title_canonical": "残酷な天使のテーゼ",
+      "original_artist": "高橋洋子",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_8ba2729f1e",
+      "start_seconds": 2517,
+      "end_seconds": 2645,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "星間飛行",
+      "title_canonical": "星間飛行",
+      "original_artist": "ランカ・リー=中島愛",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": "因唱錯歌詞挑戰失敗中斷",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 14,
+      "end_seconds": 427,
+      "title_zh_tw": "開場說明完美歌回規則",
+      "summary_zh_tw": "向觀眾說明只要在演唱中出現失誤就會立即結束歌回的挑戰規則。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 2646,
+      "end_seconds": 10399,
+      "title_zh_tw": "挑戰失敗感言與超級留言感謝",
+      "summary_zh_tw": "在〈星間飛行〉失誤後結束歌唱挑戰，與觀眾笑談過程並進行長時間的超級留言感謝。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b050",
+  "source_generated_at": "2026-12-14T09:40:00Z"
+}

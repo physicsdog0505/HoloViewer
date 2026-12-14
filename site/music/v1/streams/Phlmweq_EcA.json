@@ -1,0 +1,206 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "Phlmweq_EcA",
+  "channel_id": "UC7fk0CB07ly8oSl0aqKkqFg",
+  "channel_name": "Nakiri Ayame",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】うたう余　※歌のリハビリします",
+  "published_at": "2021-07-31T14:11:17Z",
+  "duration_seconds": 4851,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "Nakiri Ayame"
+  ],
+  "stream_summary_zh_tw": "本場為百鬼綾目的歌唱復健歌回，開場先分享即將於 8 月 28 日與白銀諾艾爾共演的 VR 演唱會《Cinderella switch》消息並進行麥克風測試，隨後演唱 10 首涵蓋動畫主題曲、J-POP 與網路熱門曲的作品，曲風從熱血搖滾到抒情慢歌皆有收錄。",
+  "track_count": 10,
+  "playable_track_count": 10,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_7947ed93e2",
+      "start_seconds": 794,
+      "end_seconds": 995,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Kaibutsu (Monster)",
+      "title_canonical": "怪物",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Nakiri Ayame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_77179301cf",
+      "start_seconds": 1219,
+      "end_seconds": 1527,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ETERNAL BLAZE",
+      "title_canonical": "ETERNAL BLAZE",
+      "original_artist": "水樹奈々",
+      "singers": [
+        "Nakiri Ayame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_9bddc63cd4",
+      "start_seconds": 1644,
+      "end_seconds": 1929,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Grip!",
+      "title_canonical": "Grip!",
+      "original_artist": "Every Little Thing",
+      "singers": [
+        "Nakiri Ayame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_5a2c63ecbb",
+      "start_seconds": 2066,
+      "end_seconds": 2324,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Yoru ni Kakeru",
+      "title_canonical": "夜に駆ける",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Nakiri Ayame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_ba0359d16e",
+      "start_seconds": 2496,
+      "end_seconds": 2700,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Tada Kimi ni Hare",
+      "title_canonical": "ただ君に晴れ",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Nakiri Ayame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_cc7f64db8d",
+      "start_seconds": 2764,
+      "end_seconds": 2985,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Togetsu-kyō (Kimi Omou)",
+      "title_canonical": "渡月橋 〜君 想ふ〜",
+      "original_artist": "倉木麻衣",
+      "singers": [
+        "Nakiri Ayame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_eadcef733e",
+      "start_seconds": 3165,
+      "end_seconds": 3425,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Ring of Fortune",
+      "title_canonical": "Ring of Fortune",
+      "original_artist": "佐々木恵梨",
+      "singers": [
+        "Nakiri Ayame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_de031500d0",
+      "start_seconds": 3655,
+      "end_seconds": 3850,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "S'il Vous President",
+      "title_canonical": "シル・ヴ・プレジデント",
+      "original_artist": "P丸様。",
+      "singers": [
+        "Nakiri Ayame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_4db6d11103",
+      "start_seconds": 3951,
+      "end_seconds": 4198,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Doutankyohi",
+      "title_canonical": "同担☆拒否",
+      "original_artist": "HoneyWorks feat. ちゅーたん",
+      "singers": [
+        "Nakiri Ayame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_25c6c49a8c",
+      "start_seconds": 4400,
+      "end_seconds": 4685,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Dry Flower",
+      "title_canonical": "ドライフラワー",
+      "original_artist": "優里",
+      "singers": [
+        "Nakiri Ayame"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 149,
+      "end_seconds": 790,
+      "title_zh_tw": "開場問候、VR 演唱會告知與試音",
+      "summary_zh_tw": "宣布與白銀諾艾爾共演的《Cinderella switch》活動並進行麥克風與混響調整。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 4685,
+      "end_seconds": 4772,
+      "title_zh_tw": "安可話題與結尾道別",
+      "summary_zh_tw": "分享久違開唱的心得並向觀眾道別結束直播。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b074",
+  "source_generated_at": "2026-12-14T09:30:00Z"
+}

@@ -1,0 +1,174 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "-EExvIYzrjo",
+  "channel_id": "UCdyqAaZDKHXg4Ahi7VENThQ",
+  "channel_name": "Shirogane Noel",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】普段よりも地獄🔥初めて歌う曲多めの配信！【白銀ノエル/ホロライブ】",
+  "published_at": "2020-07-15T11:14:07Z",
+  "duration_seconds": 3780,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Shirogane Noel"
+  ],
+  "stream_summary_zh_tw": "白銀諾艾爾以「比平常更地獄、初次嘗試的曲目居多」為主題舉辦的夏日歌回直播。全場選曲以盛夏與海灘氛圍為主軸，勇敢挑戰了〈シャカビーチ〜Laka Laka La〜〉、〈夏色〉、〈睡蓮花〉、〈HOT LIMIT〉、〈上海ハニー〉、〈楽園ベイベー〉、〈天体観測〉與〈打上花火〉共 8 首節奏輕快且難度頗高的歌曲。",
+  "track_count": 8,
+  "playable_track_count": 8,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_d541b66577",
+      "start_seconds": 517,
+      "end_seconds": 747,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "シャカビーチ〜Laka Laka La〜",
+      "title_canonical": "シャカビーチ〜Laka Laka La〜",
+      "original_artist": "UVERworld",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_620bb8dc83",
+      "start_seconds": 838,
+      "end_seconds": 1023,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "夏色",
+      "title_canonical": "夏色",
+      "original_artist": "ゆず",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_19e017c076",
+      "start_seconds": 1183,
+      "end_seconds": 1550,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "睡蓮花",
+      "title_canonical": "睡蓮花",
+      "original_artist": "湘南乃風",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_f3b781ecda",
+      "start_seconds": 1785,
+      "end_seconds": 1992,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "HOT LIMIT",
+      "title_canonical": "HOT LIMIT",
+      "original_artist": "T.M.Revolution",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_5282b40b20",
+      "start_seconds": 2287,
+      "end_seconds": 2432,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "上海ハニー",
+      "title_canonical": "上海ハニー",
+      "original_artist": "ORANGE RANGE",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_566fa35376",
+      "start_seconds": 2579,
+      "end_seconds": 2805,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "楽園ベイベー",
+      "title_canonical": "楽園ベイベー",
+      "original_artist": "RIP SLYME",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_bf8a36a912",
+      "start_seconds": 2971,
+      "end_seconds": 3180,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "天体観測",
+      "title_canonical": "天体観測",
+      "original_artist": "BUMP OF CHICKEN",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_4f577b5395",
+      "start_seconds": 3364,
+      "end_seconds": 3572,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "打上花火",
+      "title_canonical": "打上花火",
+      "original_artist": "DAOKO × 米津玄師",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 516,
+      "title_zh_tw": "開場問候與曲目主題說明",
+      "summary_zh_tw": "預告本次歌回將挑戰多首初次演唱的夏日歌曲並與觀眾閒聊。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 3573,
+      "end_seconds": 3780,
+      "title_zh_tw": "結尾感想與道別",
+      "summary_zh_tw": "回顧整場挑戰多首新曲的心得，感謝觀眾陪伴後結束直播。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b108",
+  "source_generated_at": "2026-12-14T11:10:00Z"
+}

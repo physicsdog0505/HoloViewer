@@ -1,0 +1,252 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "CXLL4W4w4I8",
+  "channel_id": "UCQ0UDLQCjY0rmuxCDE38FGg",
+  "channel_name": "Natsuiro Matsuri",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【3DLIVE】#まちゅまちゅ動画 ～インターネット老人会～【ホロライブ/夏色まつり】",
+  "published_at": "2023-11-01T12:04:52Z",
+  "duration_seconds": 3541,
+  "category": "3d_live",
+  "type_bucket": "3d_live",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Natsuiro Matsuri",
+    "Murasaki Shion",
+    "Sakura Miko",
+    "Amane Kanata"
+  ],
+  "stream_summary_zh_tw": "夏色祭補辦的五週年紀念3D Live，與niconico動畫合作打造懷舊彈幕舞台，全程演唱《千本桜》、《みくみくにしてあげる♪》、《God knows...》等經典Vocaloid與ACG名曲，並邀請紫咲詩音、櫻巫女、天音彼方擔任嘉賓同台合唱。",
+  "track_count": 11,
+  "playable_track_count": 11,
+  "talk_chapter_count": 5,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_49e076ac12",
+      "start_seconds": 88,
+      "end_seconds": 302,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "千本桜",
+      "title_canonical": "千本桜",
+      "original_artist": "黒うさP feat. 初音ミク",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_b472cd4c0f",
+      "start_seconds": 322,
+      "end_seconds": 564,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ルカルカ★ナイトフィーバー",
+      "title_canonical": "ルカルカ★ナイトフィーバー",
+      "original_artist": "samfree feat. 巡音ルカ",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_26d0fad637",
+      "start_seconds": 740,
+      "end_seconds": 935,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "嗚呼、素晴らしきニャン生",
+      "title_canonical": "嗚呼、素晴らしきニャン生",
+      "original_artist": "Nem feat. GUMI・鏡音レン",
+      "singers": [
+        "Natsuiro Matsuri",
+        "Murasaki Shion"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_7e9f36429f",
+      "start_seconds": 955,
+      "end_seconds": 1240,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Blessing",
+      "title_canonical": "Blessing",
+      "original_artist": "halyosy feat. VOCALOID",
+      "singers": [
+        "Natsuiro Matsuri",
+        "Sakura Miko",
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_cc9cf66502",
+      "start_seconds": 1272,
+      "end_seconds": 1556,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "みくみくにしてあげる♪【してやんよ】",
+      "title_canonical": "みくみくにしてあげる♪【してやんよ】",
+      "original_artist": "ika feat. 初音ミク",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_0a8ee526e7",
+      "start_seconds": 1559,
+      "end_seconds": 1840,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ハロ／ハワユ",
+      "title_canonical": "ハロ／ハワユ",
+      "original_artist": "ナノウ feat. 初音ミク",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_df37147af3",
+      "start_seconds": 1880,
+      "end_seconds": 2135,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ワールドイズマイン",
+      "title_canonical": "ワールドイズマイン",
+      "original_artist": "ryo (supercell) feat. 初音ミク",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_dec522bfb3",
+      "start_seconds": 2146,
+      "end_seconds": 2418,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "右肩の蝶",
+      "title_canonical": "右肩の蝶",
+      "original_artist": "のりぴー feat. 鏡音レン",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": "Len ver.",
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_c33e2163e1",
+      "start_seconds": 2542,
+      "end_seconds": 2742,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "六兆年と一夜物語",
+      "title_canonical": "六兆年と一夜物語",
+      "original_artist": "kemu feat. IA",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_a0bdcb3e9a",
+      "start_seconds": 2934,
+      "end_seconds": 3205,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "God knows...",
+      "title_canonical": "God knows...",
+      "original_artist": "涼宮ハルヒ (平野綾)",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_4b5fa7bbec",
+      "start_seconds": 3226,
+      "end_seconds": 3475,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "初音ミクの消失",
+      "title_canonical": "初音ミクの消失",
+      "original_artist": "cosMo@暴走P feat. 初音ミク",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 88,
+      "title_zh_tw": "開場報時與應援準備",
+      "summary_zh_tw": "以經典niconico報時風格開場，提醒觀眾準備好螢光棒迎接演唱會。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 564,
+      "end_seconds": 740,
+      "title_zh_tw": "五週年紀念說明與舞台介紹",
+      "summary_zh_tw": "說明本場為6月1日五週年的補辦紀念Live，展示獲Dwango授權的niconico動畫風舞台與電視君。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 2418,
+      "end_seconds": 2542,
+      "title_zh_tw": "蝴蝶耳機造型與演唱感想",
+      "summary_zh_tw": "展示專為《右肩の蝶》準備的蝴蝶造型耳機，分享首次完整演唱該曲的心情。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 2742,
+      "end_seconds": 2934,
+      "title_zh_tw": "五週年感言與會員限定後半場預告",
+      "summary_zh_tw": "感謝營運與Dwango協助，展示粉紅浴衣造型並預告結束後還有會員限定Live。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 3475,
+      "end_seconds": 3541,
+      "title_zh_tw": "影片刪除彩蛋與閉幕",
+      "summary_zh_tw": "以niconico經典「投稿者已刪除本影片」的惡搞演出趣味收尾。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b009",
+  "source_generated_at": "2026-12-14T06:40:00Z"
+}

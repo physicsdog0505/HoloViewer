@@ -1,0 +1,126 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "-LTfdOjVRMM",
+  "channel_id": "UC_vMYWcDjmfdpH6r4TTn1MQ",
+  "channel_name": "Kazama Iroha",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】緊張！初歌枠でござる！🎵【風真いろは/ホロライブ6期生】",
+  "published_at": "2021-12-02T15:24:29Z",
+  "duration_seconds": 3545,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "Kazama Iroha"
+  ],
+  "stream_summary_zh_tw": "風真いろは於 2021 年 12 月 2 日舉行的初次回歸歌回，也是她出道後首次個人歌唱直播。她在緊張的氣氛中演唱了《千本桜》、《おじゃま虫》、《夜に駆ける》、《ロキ》與《ファンサ》等 5 首人氣曲目，期間曾因音訊延遲與調性問題重新調整，並在尾聲感謝觀眾支持及預告週末行程。",
+  "track_count": 5,
+  "playable_track_count": 5,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_49e076ac12",
+      "start_seconds": 540,
+      "end_seconds": 760,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "千本桜",
+      "title_canonical": "千本桜",
+      "original_artist": "黒うさP feat. 初音ミク",
+      "singers": [
+        "Kazama Iroha"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_1758bcf664",
+      "start_seconds": 1129,
+      "end_seconds": 1338,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "おじゃま虫",
+      "title_canonical": "おじゃま虫",
+      "original_artist": "DECO*27 feat. 初音ミク",
+      "singers": [
+        "Kazama Iroha"
+      ],
+      "version_note": "前方曾先試唱調整音訊後正式重唱",
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_5a2c63ecbb",
+      "start_seconds": 1832,
+      "end_seconds": 2093,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "夜に駆ける",
+      "title_canonical": "夜に駆ける",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Kazama Iroha"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_1cc4bc5b2d",
+      "start_seconds": 2323,
+      "end_seconds": 2531,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ロキ",
+      "title_canonical": "ロキ",
+      "original_artist": "みきとP feat. 鏡音リン",
+      "singers": [
+        "Kazama Iroha"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_0432370895",
+      "start_seconds": 2865,
+      "end_seconds": 3115,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ファンサ",
+      "title_canonical": "ファンサ",
+      "original_artist": "mona (CV: 夏川椎菜)",
+      "singers": [
+        "Kazama Iroha"
+      ],
+      "version_note": "初次開唱因原調過低而重新調整後演唱",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 540,
+      "title_zh_tw": "開場問候與音訊調整",
+      "summary_zh_tw": "風真いろは進行首次個人歌回的開場問候，提到因緊張與音訊設定問題花時間調整，並感謝星街彗星前輩借出伴奏音源。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 3115,
+      "end_seconds": 3545,
+      "title_zh_tw": "安可感想與週末行程預告",
+      "summary_zh_tw": "唱完最後一首歌後向觀眾表達感謝，分享對初次歌回的感動，並預告週末將持續挑戰 Jump King 直到 FF14 搶先體驗。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b064",
+  "source_generated_at": "2026-12-14T08:31:11Z"
+}

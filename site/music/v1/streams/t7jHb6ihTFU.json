@@ -1,0 +1,182 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "t7jHb6ihTFU",
+  "channel_id": "UCp6993wxpyDPHUpavwDFqgg",
+  "channel_name": "Tokino Sora",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【#ホロサマ歌枠リレー】朝だよ！夏に水着で歌ってこう！！【ときのそら/Tokinosora/ホロライブ 】",
+  "published_at": "2023-07-30T01:03:18Z",
+  "duration_seconds": 1867,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Tokino Sora"
+  ],
+  "stream_summary_zh_tw": "本場為ときのそら於早晨時段參與「ホロサマ歌枠リレー」的泳裝歌回，接連獻唱〈HOT LIMIT〉、原創夏曲〈エレクトリカル・サーフィン〉、〈スターマイン〉、〈GO GO サマー！〉、〈ヘビーローテーション〉與〈夏祭り〉共 6 首充滿夏日氣息的嗨歌。",
+  "track_count": 6,
+  "playable_track_count": 6,
+  "talk_chapter_count": 7,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_f3b781ecda",
+      "start_seconds": 118,
+      "end_seconds": 327,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "HOT LIMIT",
+      "title_canonical": "HOT LIMIT",
+      "original_artist": "T.M.Revolution",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_d636880729",
+      "start_seconds": 380,
+      "end_seconds": 540,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "エレクトリカル・サーフィン",
+      "title_canonical": "エレクトリカル・サーフィン",
+      "original_artist": "ときのそら",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_c05b0e47f6",
+      "start_seconds": 660,
+      "end_seconds": 890,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "スターマイン",
+      "title_canonical": "スターマイン",
+      "original_artist": "Da-iCE",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_5da32942a7",
+      "start_seconds": 982,
+      "end_seconds": 1178,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "GO GO サマー！",
+      "title_canonical": "GO GO サマー！",
+      "original_artist": "KARA",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_877d710797",
+      "start_seconds": 1232,
+      "end_seconds": 1512,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ヘビーローテーション",
+      "title_canonical": "ヘビーローテーション",
+      "original_artist": "AKB48",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_fe6510e93b",
+      "start_seconds": 1563,
+      "end_seconds": 1785,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "夏祭り",
+      "title_canonical": "夏祭り",
+      "original_artist": "Whiteberry",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 115,
+      "title_zh_tw": "早安問候與夏日泳裝接力開場",
+      "summary_zh_tw": "片頭動畫後向觀眾道早安，表示自己挑了許多氣氛熱烈的夏日曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 328,
+      "end_seconds": 378,
+      "title_zh_tw": "緊張爆音插曲與介紹原創夏曲",
+      "summary_zh_tw": "笑說開場太緊張調音時有點爆音，接著介紹夏色まつり很喜歡的〈エレクトリカル・サーフィン〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 541,
+      "end_seconds": 658,
+      "title_zh_tw": "海邊煙火特效與挑戰饒舌",
+      "summary_zh_tw": "加上煙火畫面特效營造祭典氣氛，並預告挑戰帶有饒舌段落的〈スターマイン〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 891,
+      "end_seconds": 980,
+      "title_zh_tw": "時間充裕加碼偶像系夏曲",
+      "summary_zh_tw": "發現唱得比預期快、還有餘裕，決定接連演唱偶像風格的夏日歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 1179,
+      "end_seconds": 1230,
+      "title_zh_tw": "延續熱度接唱〈ヘビーローテーション〉",
+      "summary_zh_tw": "確認剩餘時間後，隨即宣布進入下一首〈ヘビーローテーション〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 1513,
+      "end_seconds": 1560,
+      "title_zh_tw": "預告下一棒與壓軸〈夏祭り〉",
+      "summary_zh_tw": "預告 10 時下一棒為白銀ノエル，並以經典的〈夏祭り〉作為結尾。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 1786,
+      "end_seconds": 1867,
+      "title_zh_tw": "訂閱呼籲與接力道別",
+      "summary_zh_tw": "感謝大家早晨收聽，呼籲訂閱頻道並前往白銀ノエル的接力直播。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b016",
+  "source_generated_at": "2026-12-14T09:10:00Z"
+}

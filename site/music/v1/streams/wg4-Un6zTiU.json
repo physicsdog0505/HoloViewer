@@ -1,0 +1,282 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "wg4-Un6zTiU",
+  "channel_id": "UC6eWCld0KwmyHFbAqK3V-Rw",
+  "channel_name": "Hakui Koyori",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【 #博衣こより2周年ライブ 】想い出をライブで届けるMemories & Future!! ＜ゲスト多数！感謝✨＞【3D LIVE】",
+  "published_at": "2023-11-28T13:05:50Z",
+  "duration_seconds": 3783,
+  "category": "3d_live",
+  "type_bucket": "3d_live",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Hakui Koyori",
+    "Aki Rosenthal",
+    "Murasaki Shion",
+    "Momosuzu Nene",
+    "IRyS",
+    "Ceres Fauna",
+    "Moona Hoshinova",
+    "AZKi",
+    "Ookami Mio",
+    "Nekomata Okayu",
+    "Usada Pekora"
+  ],
+  "stream_summary_zh_tw": "博衣小夜璃 2 週年紀念 3D LIVE《Memories & Future!!》，邀請 10 位跨分部 hololive 成員擔任嘉賓回顧兩年來的連動回憶，全場共演出 12 首曲目並首次公開兩首全新原創曲《アンバランス》與《Tear-Gazer》。",
+  "track_count": 12,
+  "playable_track_count": 12,
+  "talk_chapter_count": 4,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_561cfeab3f",
+      "start_seconds": 235,
+      "end_seconds": 450,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "アイドル",
+      "title_canonical": "アイドル",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_6a45f209e8",
+      "start_seconds": 546,
+      "end_seconds": 750,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "サインはB",
+      "title_canonical": "サインはB",
+      "original_artist": "B小町",
+      "singers": [
+        "Hakui Koyori",
+        "Aki Rosenthal",
+        "Murasaki Shion"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_04df1c3141",
+      "start_seconds": 788,
+      "end_seconds": 965,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ちゅ、多様性。",
+      "title_canonical": "ちゅ、多様性。",
+      "original_artist": "ano",
+      "singers": [
+        "Hakui Koyori",
+        "Momosuzu Nene",
+        "IRyS",
+        "Ceres Fauna"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_409dc868a5",
+      "start_seconds": 994,
+      "end_seconds": 1170,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "トウキョウ・シャンディ・ランデヴ",
+      "title_canonical": "トウキョウ・シャンディ・ランデヴ",
+      "original_artist": "MAISONdes feat. 花譜, ツミキ",
+      "singers": [
+        "Hakui Koyori",
+        "Moona Hoshinova"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_2b5dc0c225",
+      "start_seconds": 1181,
+      "end_seconds": 1376,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "アンバランス",
+      "title_canonical": "アンバランス",
+      "original_artist": "博衣こより",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": "新原創曲初披露",
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_d2fce07df7",
+      "start_seconds": 1511,
+      "end_seconds": 1738,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Alchemy",
+      "title_canonical": "Alchemy",
+      "original_artist": "Girls Dead Monster",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_5dc1d6a038",
+      "start_seconds": 1785,
+      "end_seconds": 2098,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ダイアモンド クレバス",
+      "title_canonical": "ダイアモンド クレバス",
+      "original_artist": "シェリル・ノーム starring May'n",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_0bcca684ac",
+      "start_seconds": 2135,
+      "end_seconds": 2397,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "いのち",
+      "title_canonical": "いのち",
+      "original_artist": "AZKi",
+      "singers": [
+        "Hakui Koyori",
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_71f74e578d",
+      "start_seconds": 2449,
+      "end_seconds": 2638,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "サウスポー",
+      "title_canonical": "サウスポー",
+      "original_artist": "ピンク・レディー",
+      "singers": [
+        "Hakui Koyori",
+        "Ookami Mio",
+        "Nekomata Okayu"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_6939ebc36b",
+      "start_seconds": 2660,
+      "end_seconds": 2876,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "INTERNET OVERDOSE",
+      "title_canonical": "INTERNET OVERDOSE",
+      "original_artist": "Aiobahn feat. KOTOKO",
+      "singers": [
+        "Hakui Koyori",
+        "Usada Pekora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_3d1cd09400",
+      "start_seconds": 2905,
+      "end_seconds": 3075,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "青春アーカイブ",
+      "title_canonical": "青春アーカイブ",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "Hakui Koyori",
+        "AZKi",
+        "Ookami Mio",
+        "Nekomata Okayu",
+        "Aki Rosenthal",
+        "Momosuzu Nene",
+        "Moona Hoshinova",
+        "IRyS",
+        "Ceres Fauna"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_63256a965f",
+      "start_seconds": 3119,
+      "end_seconds": 3385,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Tear-Gazer",
+      "title_canonical": "Tear-Gazer",
+      "original_artist": "博衣こより",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": "新原創曲初披露",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 7,
+      "end_seconds": 234,
+      "title_zh_tw": "開場互動與 AI 小夜璃串場",
+      "summary_zh_tw": "開場 call & response 並由 AI 小夜璃進行暖場主持。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 451,
+      "end_seconds": 545,
+      "title_zh_tw": "2週年主題介紹與嘉賓環節開場",
+      "summary_zh_tw": "說明本次「Memories & Future!!」主題與企劃動畫回憶橋段。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1377,
+      "end_seconds": 1510,
+      "title_zh_tw": "新曲《アンバランス》介紹",
+      "summary_zh_tw": "感謝嘉賓參與並介紹首支新原創曲《アンバランス》的創作背景與 MV 首播時間。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 3386,
+      "end_seconds": 3783,
+      "title_zh_tw": "2週年周邊告知與嘉賓訪談",
+      "summary_zh_tw": "介紹兩首新曲發行日與 2 週年紀念周邊，最後播放與全體嘉賓的迷你訪談片尾。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b007",
+  "source_generated_at": "2026-12-14T06:40:00Z"
+}

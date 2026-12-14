@@ -1,0 +1,318 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "Myhh_Ao1_ak",
+  "channel_id": "UCENwRMx5Yh42zWpzURebzTw",
+  "channel_name": "La+ Darknesss",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】久しぶりだ！吾輩の歌聴いてくれる奴いるううう！？！？【ラプラス・ダークネス/ホロライブ】",
+  "published_at": "2022-03-03T14:36:28Z",
+  "duration_seconds": 4462,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "partial_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "La+ Darknesss"
+  ],
+  "stream_summary_zh_tw": "拉普拉斯・達克尼斯久違的錄音室歌回，一邊對抗嚴重花粉症與鼻音，一邊帶來 LINDBERG、VOCALOID 熱門曲、〈only my railgun〉、〈Snow halation〉與〈GLAMOROUS SKY〉等共 17 首歌曲（含兩首清唱短版）。",
+  "track_count": 17,
+  "playable_track_count": 17,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_fa69262bf7",
+      "start_seconds": 207,
+      "end_seconds": 418,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "今すぐKiss Me",
+      "title_canonical": "今すぐKiss Me",
+      "original_artist": "LINDBERG",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_de031500d0",
+      "start_seconds": 540,
+      "end_seconds": 735,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "シル・ヴ・プレジデント",
+      "title_canonical": "シル・ヴ・プレジデント",
+      "original_artist": "P丸様。",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_6c01255c9d",
+      "start_seconds": 810,
+      "end_seconds": 1020,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "乙女解剖",
+      "title_canonical": "乙女解剖",
+      "original_artist": "DECO*27",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_aeffa094cf",
+      "start_seconds": 1104,
+      "end_seconds": 1135,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "アンドロイドガール",
+      "title_canonical": "アンドロイドガール",
+      "original_artist": "DECO*27",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": "清唱短版",
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_483f2df354",
+      "start_seconds": 1175,
+      "end_seconds": 1208,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "地球最後の告白を",
+      "title_canonical": "地球最後の告白を",
+      "original_artist": "kemu",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": "清唱短版",
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_2315e34563",
+      "start_seconds": 1281,
+      "end_seconds": 1465,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ベノム",
+      "title_canonical": "ベノム",
+      "original_artist": "かいりきベア",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_c37adc40c8",
+      "start_seconds": 1575,
+      "end_seconds": 1725,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ラブカ？",
+      "title_canonical": "ラブカ？",
+      "original_artist": "柊キライ",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_592be4893c",
+      "start_seconds": 1812,
+      "end_seconds": 1954,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "不明曲目（30:12–32:34）",
+      "title_canonical": "不明曲目（30:12–32:34）",
+      "original_artist": null,
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": "因伴奏意外出現和聲而中斷，曲名尚待核對",
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_bdb775785d",
+      "start_seconds": 2001,
+      "end_seconds": 2155,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "フォニイ",
+      "title_canonical": "フォニイ",
+      "original_artist": "ツミキ",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_27ab710ee7",
+      "start_seconds": 2266,
+      "end_seconds": 2430,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "独りんぼエンヴィー",
+      "title_canonical": "独りんぼエンヴィー",
+      "original_artist": "koyori (電ポルP)",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_01fa37e5d4",
+      "start_seconds": 2530,
+      "end_seconds": 2740,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "only my railgun",
+      "title_canonical": "only my railgun",
+      "original_artist": "fripSide",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_e011d05649",
+      "start_seconds": 2941,
+      "end_seconds": 3160,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "涙そうそう",
+      "title_canonical": "涙そうそう",
+      "original_artist": "夏川りみ",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_b06c9f7e22",
+      "start_seconds": 3202,
+      "end_seconds": 3415,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "少女レイ",
+      "title_canonical": "少女レイ",
+      "original_artist": "みきとP",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_d1bce572dc",
+      "start_seconds": 3480,
+      "end_seconds": 3695,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Snow halation",
+      "title_canonical": "Snow halation",
+      "original_artist": "μ's",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_b7f5d268d8",
+      "start_seconds": 3736,
+      "end_seconds": 3915,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "天ノ弱",
+      "title_canonical": "天ノ弱",
+      "original_artist": "164",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_3220631da0",
+      "start_seconds": 3952,
+      "end_seconds": 4215,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "GLAMOROUS SKY",
+      "title_canonical": "GLAMOROUS SKY",
+      "original_artist": "NANA starring MIKA NAKASHIMA",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 17,
+      "song_id": "song_797f1e86ee",
+      "start_seconds": 4260,
+      "end_seconds": 4438,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ヴァンパイア",
+      "title_canonical": "ヴァンパイア",
+      "original_artist": "DECO*27",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": "安可曲",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 113,
+      "end_seconds": 200,
+      "title_zh_tw": "開場問候與花粉症災情報告",
+      "summary_zh_tw": "說明因網路環境問題改由錄音室開播，並抱怨嚴重花粉症與鼻塞狀況。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 2745,
+      "end_seconds": 2935,
+      "title_zh_tw": "中場雜談與音響調整",
+      "summary_zh_tw": "與觀眾閒聊花粉症與蜘蛛人話題，同時檢查錄音室麥克風音量與降噪設定。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b054",
+  "source_generated_at": "2026-12-14T09:50:00Z"
+}

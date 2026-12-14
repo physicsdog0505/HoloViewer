@@ -1,0 +1,222 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "LUpV_XWms8s",
+  "channel_id": "UCdXAk5MpyLD8594lm_OvtGQ",
+  "channel_name": "Juufuutei Raden",
+  "group": "DEV_IS",
+  "member_status": "active",
+  "title": "【#ReGLOSS歌枠リレー】歌います【儒烏風亭らでん】#hololiveDEV_IS #ReGLOSS】",
+  "published_at": "2023-12-05T11:03:45Z",
+  "duration_seconds": 3572,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Juufuutei Raden"
+  ],
+  "stream_summary_zh_tw": "儒烏風亭螺鈿擔任 ReGLOSS 歌回接力的第三棒，雖然笑稱自己緊張又不太擅長唱歌，仍帶來十首橫跨動畫歌曲、SMAP 與昭和懷舊金曲的豐富歌單，其中還包含清唱平澤進創作的〈地球ネコ〉，最後以團體出道曲〈瞬間ハートビート〉順利交棒給轟一。",
+  "track_count": 10,
+  "playable_track_count": 10,
+  "talk_chapter_count": 4,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_89655055d1",
+      "start_seconds": 285,
+      "end_seconds": 582,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "創聖のアクエリオン",
+      "title_canonical": "創聖のアクエリオン",
+      "original_artist": "AKINO",
+      "singers": [
+        "Juufuutei Raden"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_d929350aba",
+      "start_seconds": 599,
+      "end_seconds": 814,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Joy!!",
+      "title_canonical": "Joy!!",
+      "original_artist": "SMAP",
+      "singers": [
+        "Juufuutei Raden"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_170aae5c03",
+      "start_seconds": 1103,
+      "end_seconds": 1382,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "1・2・3",
+      "title_canonical": "1・2・3",
+      "original_artist": "After the Rain",
+      "singers": [
+        "Juufuutei Raden"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_5c5d050f7e",
+      "start_seconds": 1406,
+      "end_seconds": 1586,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "はなまるぴっぴはよいこだけ",
+      "title_canonical": "はなまるぴっぴはよいこだけ",
+      "original_artist": "A応P",
+      "singers": [
+        "Juufuutei Raden"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_b69cf43a5f",
+      "start_seconds": 1616,
+      "end_seconds": 1806,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "未来のミュージアム",
+      "title_canonical": "未来のミュージアム",
+      "original_artist": "Perfume",
+      "singers": [
+        "Juufuutei Raden"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_8755bb3dfd",
+      "start_seconds": 2085,
+      "end_seconds": 2230,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "地球ネコ",
+      "title_canonical": "地球ネコ",
+      "original_artist": "平沢進",
+      "singers": [
+        "Juufuutei Raden"
+      ],
+      "version_note": "清唱",
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_12ce405509",
+      "start_seconds": 2272,
+      "end_seconds": 2460,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "すみれ September Love",
+      "title_canonical": "すみれ September Love",
+      "original_artist": "一風堂",
+      "singers": [
+        "Juufuutei Raden"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_d3db32ccf5",
+      "start_seconds": 2502,
+      "end_seconds": 2692,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "UFO",
+      "title_canonical": "UFO",
+      "original_artist": "ピンク・レディー",
+      "singers": [
+        "Juufuutei Raden"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_422039025a",
+      "start_seconds": 2964,
+      "end_seconds": 3146,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "咲かせや咲かせ",
+      "title_canonical": "咲かせや咲かせ",
+      "original_artist": "EGOIST",
+      "singers": [
+        "Juufuutei Raden"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_c34d85feb4",
+      "start_seconds": 3174,
+      "end_seconds": 3375,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "瞬間ハートビート",
+      "title_canonical": "瞬間ハートビート",
+      "original_artist": "ReGLOSS",
+      "singers": [
+        "Juufuutei Raden"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 815,
+      "end_seconds": 1102,
+      "title_zh_tw": "自我介紹與寶可夢話題",
+      "summary_zh_tw": "正式介紹自己作為 ReGLOSS 歌回接力第三棒登場，並分享最喜歡的寶可夢銅鏡怪與東京國立博物館前的寶可夢人孔蓋。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1807,
+      "end_seconds": 2084,
+      "title_zh_tw": "動畫歌組曲感言與清唱準備",
+      "summary_zh_tw": "回顧剛剛連唱的三首動畫歌曲，並介紹接下來要清唱的平澤進提供曲〈地球ネコ〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 2693,
+      "end_seconds": 2963,
+      "title_zh_tw": "懷舊名曲感想與年齡梗互動",
+      "summary_zh_tw": "聊到〈地球ネコ〉帶給兒童的微妙恐怖感，宣傳自己的〈すみれ September Love〉翻唱 MV，並吐槽被觀眾問年齡的留言。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 3376,
+      "end_seconds": 3572,
+      "title_zh_tw": "謝幕感想與交棒預告",
+      "summary_zh_tw": "自嘲唱〈咲かせや咲かせ〉時因緊張忘詞，接著預告後續的轟一與壓軸火威青，以及自己深夜的《Coffee Talk》直播。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b007",
+  "source_generated_at": "2026-12-14T06:40:00Z"
+}

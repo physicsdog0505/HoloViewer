@@ -1,0 +1,142 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "OtQIemx_Fqs",
+  "channel_id": "UCs9_O1tRPMQTHQ-N_L6FU2g",
+  "channel_name": "Takane Lui",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【お知らせあり歌枠‼】みんなお待たせ！あれが遂に…。／ KARAOKE＆NEW HAIR #鷹嶺ルイ新髪型【鷹嶺ルイ/ホロライブ】",
+  "published_at": "2022-10-19T11:51:28Z",
+  "duration_seconds": 3717,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "鷹嶺ルイ"
+  ],
+  "stream_summary_zh_tw": "鷹嶺露依的新髮型披露兼重大告知歌回直播。身穿和服造型演唱《吉原ラメント》、《創聖のアクエリオン》、《夜撫でるメノウ》、《First Love》與寶鐘瑪琳的《I'm Your Treasure Box》（マリ箱），並依序公開兩款和服新髮型、1 週年紀念演唱會 Call 募集企劃，以及「ホストクラブ・ルイーズ」牛郎店企劃情報。",
+  "track_count": 5,
+  "playable_track_count": 5,
+  "talk_chapter_count": 4,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_8e4fcdc01e",
+      "start_seconds": 442,
+      "end_seconds": 645,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "吉原ラメント",
+      "title_canonical": "吉原ラメント",
+      "original_artist": "亜沙",
+      "singers": [
+        "鷹嶺ルイ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_89655055d1",
+      "start_seconds": 1001,
+      "end_seconds": 1260,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "創聖のアクエリオン",
+      "title_canonical": "創聖のアクエリオン",
+      "original_artist": "AKINO",
+      "singers": [
+        "鷹嶺ルイ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_40ac90bc0f",
+      "start_seconds": 1485,
+      "end_seconds": 1725,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "夜撫でるメノウ",
+      "title_canonical": "夜撫でるメノウ",
+      "original_artist": "Ayase",
+      "singers": [
+        "鷹嶺ルイ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_8f2194ab2c",
+      "start_seconds": 1861,
+      "end_seconds": 2090,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "First Love",
+      "title_canonical": "First Love",
+      "original_artist": "宇多田ヒカル",
+      "singers": [
+        "鷹嶺ルイ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_30fcce08ce",
+      "start_seconds": 3122,
+      "end_seconds": 3355,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "マリ箱",
+      "title_canonical": "I'm Your Treasure Box ＊あなたは マリンせんちょうを たからばこからみつけた。",
+      "original_artist": "宝鐘マリン",
+      "singers": [
+        "鷹嶺ルイ"
+      ],
+      "version_note": "搭配由寶鐘瑪琳協助挑選的新髮飾演唱",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 441,
+      "title_zh_tw": "開場問候與新髮型披露預告",
+      "summary_zh_tw": "說明本次急遽開台披露與和服搭配的兩款新髮型及兩項重大告知。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 750,
+      "end_seconds": 1000,
+      "title_zh_tw": "《ガリベンガーV》出演告知",
+      "summary_zh_tw": "宣布將出演地上波電視節目《ガリベンガーV》並分享錄影緊張趣事。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 2091,
+      "end_seconds": 3121,
+      "title_zh_tw": "和服長髮新髮型披露與 1 週年 Call 募集告知",
+      "summary_zh_tw": "逐步揭曉長髮新髮型，並宣布舉辦 1 週年紀念演唱會，公開募集觀眾錄製的開場曲應援 Call。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 3356,
+      "end_seconds": 3716,
+      "title_zh_tw": "第二項告知「牛郎店企劃」與結尾",
+      "summary_zh_tw": "公開 5 位牛郎角色立繪與尾丸波爾卡擔任黑服的牛郎店企劃，隨後向觀眾道別。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b036",
+  "source_generated_at": "2026-12-14T06:05:00Z"
+}

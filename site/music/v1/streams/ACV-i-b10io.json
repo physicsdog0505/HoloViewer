@@ -1,0 +1,206 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "ACV-i-b10io",
+  "channel_id": "UCMwGHR0BTZuLsmjY_NT5Pwg",
+  "channel_name": "Ninomae Ina’nis",
+  "group": "EN",
+  "member_status": "active",
+  "title": "【KARAOKE】 Tako Sings",
+  "published_at": "2021-02-27T00:10:03Z",
+  "duration_seconds": 3455,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Ninomae Ina'nis"
+  ],
+  "stream_summary_zh_tw": "一伊那爾棲的40萬／80萬訂閱里程碑不留檔歌回，雖然事前部分曲目未獲授權而臨時調整歌單，仍誠意獻唱〈ただ君に晴れ〉、〈God knows...〉、〈メランコリック〉、〈I beg you〉、〈ひまわりの約束〉與〈マトリョシカ〉，並在觀眾點歌安可重唱〈I beg you〉後，加碼清唱〈乙女解剖〉第一段。",
+  "track_count": 8,
+  "playable_track_count": 8,
+  "talk_chapter_count": 6,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_ba0359d16e",
+      "start_seconds": 391,
+      "end_seconds": 585,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ただ君に晴れ",
+      "title_canonical": "ただ君に晴れ",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Ninomae Ina'nis"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_a0bdcb3e9a",
+      "start_seconds": 756,
+      "end_seconds": 1012,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "God knows...",
+      "title_canonical": "God knows...",
+      "original_artist": "涼宮ハルヒ（平野綾）",
+      "singers": [
+        "Ninomae Ina'nis"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_24d684e0bc",
+      "start_seconds": 1151,
+      "end_seconds": 1370,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "メランコリック",
+      "title_canonical": "メランコリック",
+      "original_artist": "Junky feat. 鏡音リン",
+      "singers": [
+        "Ninomae Ina'nis"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_c09abe256a",
+      "start_seconds": 1552,
+      "end_seconds": 1820,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "I beg you",
+      "title_canonical": "I beg you",
+      "original_artist": "Aimer",
+      "singers": [
+        "Ninomae Ina'nis"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_fa2f74e440",
+      "start_seconds": 2068,
+      "end_seconds": 2345,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ひまわりの約束",
+      "title_canonical": "ひまわりの約束",
+      "original_artist": "秦基博",
+      "singers": [
+        "Ninomae Ina'nis"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_631bfeae28",
+      "start_seconds": 2522,
+      "end_seconds": 2705,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "マトリョシカ",
+      "title_canonical": "マトリョシカ",
+      "original_artist": "ハチ feat. 初音ミク・GUMI",
+      "singers": [
+        "Ninomae Ina'nis"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_c09abe256a",
+      "start_seconds": 2856,
+      "end_seconds": 3128,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "I beg you",
+      "title_canonical": "I beg you",
+      "original_artist": "Aimer",
+      "singers": [
+        "Ninomae Ina'nis"
+      ],
+      "version_note": "安可重唱 / Encore",
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_7c3411ad96",
+      "start_seconds": 3255,
+      "end_seconds": 3337,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "乙女解剖",
+      "title_canonical": "乙女解剖",
+      "original_artist": "DECO*27 feat. 初音ミク",
+      "singers": [
+        "Ninomae Ina'nis"
+      ],
+      "version_note": "僅唱第一段 / First verse only",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 388,
+      "title_zh_tw": "開場說明歌單異動與暖嗓",
+      "summary_zh_tw": "向Takodachi打招呼，說明部分曲目因授權問題臨時更換。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1372,
+      "end_seconds": 1550,
+      "title_zh_tw": "Vocaloid懷舊話題與喝水時間",
+      "summary_zh_tw": "聊起以前整天聽Vocaloid、喜歡初音未來與鏡音雙子的回憶。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1822,
+      "end_seconds": 2065,
+      "title_zh_tw": "演唱練習心得與浴室練歌趣事",
+      "summary_zh_tw": "分享昨天在浴室練歌的心得並預告低音域抒情曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 2708,
+      "end_seconds": 2854,
+      "title_zh_tw": "安可選曲投票",
+      "summary_zh_tw": "請聊天室投票決定安可曲目，最終選出〈I beg you〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 3130,
+      "end_seconds": 3252,
+      "title_zh_tw": "訂閱感謝與加碼清唱預告",
+      "summary_zh_tw": "感謝觀眾支持訂閱里程碑，宣布加碼演唱〈乙女解剖〉第一段。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 3340,
+      "end_seconds": 3455,
+      "title_zh_tw": "預告稍後突襲實況與道別",
+      "summary_zh_tw": "預告今晚稍後會有空洞騎士突襲實況並向大家道別。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b088",
+  "source_generated_at": "2026-12-14T10:50:00Z"
+}

@@ -1,0 +1,254 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "wO5NmEJYKzg",
+  "channel_id": "UCp-5t9SrOQwXMU7iIjQfARg",
+  "channel_name": "Ookami Mio",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】歌のモチベが高まっている【 ホロライブ / 大神ミオ 】",
+  "published_at": "2021-08-17T11:29:57Z",
+  "duration_seconds": 4584,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Ookami Mio"
+  ],
+  "stream_summary_zh_tw": "大神澪的個人歌回直播，雖然當天聲音略帶沙啞，仍因歌唱興致高昂而獻唱 9 首日語經典與動畫歌曲，包含《怪物》、《感電》、《Pretender》鋼琴版與《炎》等，並於中段預告 8 月 20 日生日紀念 Live 將公開兩首原創曲。",
+  "track_count": 9,
+  "playable_track_count": 9,
+  "talk_chapter_count": 10,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_fa2f74e440",
+      "start_seconds": 402,
+      "end_seconds": 713,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ひまわりの約束",
+      "title_canonical": "ひまわりの約束",
+      "original_artist": "秦基博",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_7947ed93e2",
+      "start_seconds": 892,
+      "end_seconds": 1101,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "怪物",
+      "title_canonical": "怪物",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_3355df1049",
+      "start_seconds": 1321,
+      "end_seconds": 1586,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "感電",
+      "title_canonical": "感電",
+      "original_artist": "米津玄師",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_37aaa935f1",
+      "start_seconds": 1787,
+      "end_seconds": 2056,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "月のワルツ",
+      "title_canonical": "月のワルツ",
+      "original_artist": "諫山実生",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_bef89f8baf",
+      "start_seconds": 2244,
+      "end_seconds": 2576,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Pretender (Piano ver.)",
+      "title_canonical": "Pretender",
+      "original_artist": "Official髭男dism",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": "Piano ver.",
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_4f577b5395",
+      "start_seconds": 2788,
+      "end_seconds": 3095,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "打上花火",
+      "title_canonical": "打上花火",
+      "original_artist": "DAOKO × 米津玄師",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_f978a508a1",
+      "start_seconds": 3278,
+      "end_seconds": 3552,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "炎 (Piano ver.)",
+      "title_canonical": "炎",
+      "original_artist": "LiSA",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": "Piano ver.",
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_a21b1560ef",
+      "start_seconds": 3734,
+      "end_seconds": 3925,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ひこうき雲",
+      "title_canonical": "ひこうき雲",
+      "original_artist": "松任谷由実",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_b4bd49aa02",
+      "start_seconds": 4160,
+      "end_seconds": 4460,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "月光",
+      "title_canonical": "月光",
+      "original_artist": "鬼束ちひろ",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 401,
+      "title_zh_tw": "開場問候與嗓音狀況說明",
+      "summary_zh_tw": "向觀眾打招呼並調整麥克風與 BGM 音量，說明近期體調與挑歌方向。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 714,
+      "end_seconds": 891,
+      "title_zh_tw": "喝水潤喉與《怪物》練習心得",
+      "summary_zh_tw": "補充水分與蜂蜜，分享開播前練習三次《怪物》以雪前恥。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1102,
+      "end_seconds": 1320,
+      "title_zh_tw": "初披露曲目《感電》介紹",
+      "summary_zh_tw": "回顧《怪物》表現後，介紹首次在直播挑戰的米津玄師日劇主題曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1587,
+      "end_seconds": 1786,
+      "title_zh_tw": "《感電》難度感想與下首預告",
+      "summary_zh_tw": "笑稱《感電》歌詞節奏極難，接著預告爵士風格的《月のワルツ》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 2057,
+      "end_seconds": 2243,
+      "title_zh_tw": "聲音狀態與生日紀念 Live 預告",
+      "summary_zh_tw": "聊到沙啞嗓音與選曲調整，並預告 8 月 20 日生日 Live 將發表兩首原創曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 2577,
+      "end_seconds": 2787,
+      "title_zh_tw": "近期練唱與夏日選曲",
+      "summary_zh_tw": "談及近期發聲練習暫停與高昂的歌唱動力，決定挑戰《打上花火》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 3096,
+      "end_seconds": 3277,
+      "title_zh_tw": "發聲調整與《炎》挑戰",
+      "summary_zh_tw": "分析當天較難唱氣音而適合用力發聲，改以鋼琴伴奏演唱《炎》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 3553,
+      "end_seconds": 3733,
+      "title_zh_tw": "吉卜力電影配樂分享",
+      "summary_zh_tw": "確認高音狀態後挑選低音域曲目，介紹動畫電影《風起》主題曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 3926,
+      "end_seconds": 4159,
+      "title_zh_tw": "《風起》感想與壓軸曲介紹",
+      "summary_zh_tw": "分享對《風起》劇情的感動，並宣布最後一首演唱鬼束千尋的《月光》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 10,
+      "start_seconds": 4461,
+      "end_seconds": 4583,
+      "title_zh_tw": "結尾致謝與活動提醒",
+      "summary_zh_tw": "感謝觀眾陪伴沙啞版歌回，再次宣傳 8 月 20 日晚間的生日紀念直播。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b072",
+  "source_generated_at": "2026-12-14T09:15:00Z"
+}

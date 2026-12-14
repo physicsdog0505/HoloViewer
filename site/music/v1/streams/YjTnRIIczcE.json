@@ -1,0 +1,232 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "YjTnRIIczcE",
+  "channel_id": "UC1suqwovbL1kzsoaZgFZLKg",
+  "channel_name": "Yuzuki Choco",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【#ブラちょこ】Black choco Christmas！5周年３DLIVE！【ホロライブ/癒月ちょこ】",
+  "published_at": "2023-12-02T10:53:01Z",
+  "duration_seconds": 2993,
+  "category": "3d_live",
+  "type_bucket": "3d_live",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Yuzuki Choco",
+    "Yozora Mel",
+    "Shiranui Flare",
+    "Omaru Polka",
+    "Mori Calliope",
+    "Takanashi Kiara",
+    "Kureiji Ollie",
+    "Takane Lui",
+    "Shishiro Botan",
+    "Tokoyami Towa",
+    "Oozora Subaru",
+    "Himemori Luna",
+    "Laplus Darknesss"
+  ],
+  "stream_summary_zh_tw": "本場為癒月ちょこ延期舉辦的 5 週年紀念 3D LIVE「Black choco Christmas！」，以萬聖節與黑色聖誕節結合的暗黑奇幻主題呈現。全場邀請 12 位 Hololive 成員擔任豪華嘉賓輪番合唱〈ブラッククリスマス〉、〈Happy Halloween〉、〈HAPPY SCARY HALLOWEEN〉等 9 首曲目，中段穿插大空スバル與姫森ルーナ的「てぇてぇ親吻獎勵」橋段與五週年紀念周邊及紅毯 Super Chat 環節，最後首次公開並演唱全新原創曲〈のーばでぃーくりすます！〉。",
+  "track_count": 9,
+  "playable_track_count": 9,
+  "talk_chapter_count": 4,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_4373d7e270",
+      "start_seconds": 135,
+      "end_seconds": 298,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Sickbay Mistake",
+      "title_canonical": "Sickbay Mistake",
+      "original_artist": "Yuzuki Choco",
+      "singers": [
+        "Yuzuki Choco"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_8ed4c285e8",
+      "start_seconds": 420,
+      "end_seconds": 660,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ブラッククリスマス",
+      "title_canonical": "ブラッククリスマス",
+      "original_artist": "After the Rain",
+      "singers": [
+        "Yuzuki Choco",
+        "Yozora Mel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_63b2a1b248",
+      "start_seconds": 705,
+      "end_seconds": 930,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Happy Halloween",
+      "title_canonical": "Happy Halloween",
+      "original_artist": "Junky feat. 鏡音リン",
+      "singers": [
+        "Yuzuki Choco",
+        "Shiranui Flare",
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_36bf200510",
+      "start_seconds": 960,
+      "end_seconds": 1105,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "HAPPY SCARY HALLOWEEN",
+      "title_canonical": "HAPPY SCARY HALLOWEEN",
+      "original_artist": "48foureight",
+      "singers": [
+        "Yuzuki Choco",
+        "Mori Calliope",
+        "Takanashi Kiara",
+        "Kureiji Ollie"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_40d712b167",
+      "start_seconds": 1135,
+      "end_seconds": 1376,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ハロウィンナイトパーティ",
+      "title_canonical": "ハロウィンナイトパーティ",
+      "original_artist": "HoneyWorks feat. Hanon×Kotoha",
+      "singers": [
+        "Yuzuki Choco",
+        "Takane Lui"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_c40e9ada84",
+      "start_seconds": 1395,
+      "end_seconds": 1645,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Mrs. Pumpkinの滑稽な夢",
+      "title_canonical": "Mrs. Pumpkinの滑稽な夢",
+      "original_artist": "ハチ",
+      "singers": [
+        "Yuzuki Choco",
+        "Shishiro Botan",
+        "Tokoyami Towa"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_e2d00789b8",
+      "start_seconds": 1880,
+      "end_seconds": 2092,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Crazy Party Night ～ぱんぷきんの逆襲～",
+      "title_canonical": "Crazy Party Night ～ぱんぷきんの逆襲～",
+      "original_artist": "きゃりーぱみゅぱみゅ",
+      "singers": [
+        "Yuzuki Choco",
+        "Oozora Subaru",
+        "Himemori Luna"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_751b09528f",
+      "start_seconds": 2125,
+      "end_seconds": 2395,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ハロウィン・ナイト",
+      "title_canonical": "ハロウィン・ナイト",
+      "original_artist": "AKB48",
+      "singers": [
+        "Yuzuki Choco",
+        "Oozora Subaru",
+        "Himemori Luna",
+        "Laplus Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_62f796a810",
+      "start_seconds": 2768,
+      "end_seconds": 2991,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "のーばでぃーくりすます！",
+      "title_canonical": "のーばでぃーくりすます！",
+      "original_artist": "Yuzuki Choco",
+      "singers": [
+        "Yuzuki Choco"
+      ],
+      "version_note": "新曲初披露",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 135,
+      "title_zh_tw": "5 週年 3D LIVE 開場動畫",
+      "summary_zh_tw": "播放黑色聖誕節主題開場動畫，為 5 週年紀念 3D 演唱會揭開序幕。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 298,
+      "end_seconds": 420,
+      "title_zh_tw": "主題介紹與第一份禮物宣告",
+      "summary_zh_tw": "感謝觀眾到場支持，介紹本次結合萬聖節與黑色聖誕節的主題及標籤 #ブラちょこ，並預告送給大家禮物。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1645,
+      "end_seconds": 1880,
+      "title_zh_tw": "スバル與ルーナ登場的「てぇてぇ親吻獎勵」",
+      "summary_zh_tw": "邀請大空スバル與姫森ルーナ上台給予 5 週年獎勵，在一番搞笑誤會與吐槽後兩人一起親吻ちょこ臉頰。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 2395,
+      "end_seconds": 2768,
+      "title_zh_tw": "5 週年紀念周邊介紹與紅毯 Super Chat",
+      "summary_zh_tw": "介紹活動 5 週年紀念掛畫、玻璃杯、項鍊與 ASMR 語音等周邊商品，並進行每年慣例的紅毯 Super Chat 感謝儀式後獻上新曲。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b007",
+  "source_generated_at": "2026-12-14T06:40:00Z"
+}

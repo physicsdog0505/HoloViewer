@@ -1,0 +1,150 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "-SW43V-xlX8",
+  "channel_id": "UCQ0UDLQCjY0rmuxCDE38FGg",
+  "channel_name": "Natsuiro Matsuri",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【 mocopi 】おうち全身3Dで歌ったり踊ったり！？【ホロライブ/夏色まつり】",
+  "published_at": "2023-02-20T15:20:49Z",
+  "duration_seconds": 4101,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Natsuiro Matsuri"
+  ],
+  "stream_summary_zh_tw": "夏色祭使用 mocopi 居家全身動態捕捉設備進行 3D 歌舞實況，全程一邊跳舞、做深蹲、切換泳裝造型一邊演唱六首輕快且充滿活力的曲目，包含動畫片尾曲、健身神曲《お願いマッスル》、星街彗星《Stellar Stellar》、《HOT LIMIT》與童謠《アブラハムの子》。",
+  "track_count": 6,
+  "playable_track_count": 6,
+  "talk_chapter_count": 3,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_40ccf18cff",
+      "start_seconds": 371,
+      "end_seconds": 578,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "イェイ!イェイ!イェイ!",
+      "title_canonical": "イェイ!イェイ!イェイ!",
+      "original_artist": "吉田仁美",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": "搭配全身 3D 舞蹈演出",
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_7e667d9d69",
+      "start_seconds": 1100,
+      "end_seconds": 1320,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "お願いマッスル",
+      "title_canonical": "お願いマッスル",
+      "original_artist": "紗倉ひびき・街雄鳴造",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": "邊做深蹲動作邊演唱",
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_bcd481d6c0",
+      "start_seconds": 1523,
+      "end_seconds": 1810,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Stellar Stellar",
+      "title_canonical": "Stellar Stellar",
+      "original_artist": "星街すいせい",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_bac5100873",
+      "start_seconds": 2050,
+      "end_seconds": 2245,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ミックスナッツ",
+      "title_canonical": "ミックスナッツ",
+      "original_artist": "Official髭男dism",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_f3b781ecda",
+      "start_seconds": 2598,
+      "end_seconds": 2805,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "HOT LIMIT",
+      "title_canonical": "HOT LIMIT",
+      "original_artist": "T.M.Revolution",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": "換上泳裝造型熱舞演唱",
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_b7d8da8b34",
+      "start_seconds": 2930,
+      "end_seconds": 3120,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "アブラハムの子",
+      "title_canonical": "アブラハムの子",
+      "original_artist": "童謡",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": "搭配經典手腳律動舞蹈",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 371,
+      "title_zh_tw": "mocopi 居家全身 3D 測試開場",
+      "summary_zh_tw": "展示居家全身動態捕捉設備的活動範圍與追蹤效果，準備開始歌舞表演。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 2245,
+      "end_seconds": 2598,
+      "title_zh_tw": "《涼宮》短舞段與泳裝換裝",
+      "summary_zh_tw": "中場即興清唱並跳一小段《ハレ晴レユカイ》，接著更換泳裝準備演唱《HOT LIMIT》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 3120,
+      "end_seconds": 4101,
+      "title_zh_tw": "全身 3D 展示收尾與感想雜談",
+      "summary_zh_tw": "結束歌唱後繼續透過 3D 動作與觀眾互動，分享 mocopi 使用心得並道別。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b026",
+  "source_generated_at": "2026-12-14T10:50:00Z"
+}

@@ -1,0 +1,182 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "6ODUfcUnklE",
+  "channel_id": "UCQ0UDLQCjY0rmuxCDE38FGg",
+  "channel_name": "Natsuiro Matsuri",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】お歌の時間だコラァ！/Singing KARAOKE【ホロライブ/夏色まつり】",
+  "published_at": "2022-10-11T13:20:38Z",
+  "duration_seconds": 7380,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Natsuiro Matsuri"
+  ],
+  "stream_summary_zh_tw": "夏色祭的深夜卡拉OK歌回直播，演唱《ミックスナッツ》、《廻る空うさぎ》、《マフィア》、《アイのシナリオ》、《ロキ》、《愛言葉Ⅲ》及鋼琴版《ワールドイズマイン》等 7 首歌曲。直播後半段並進行了長達一小時的 SuperChat 感謝與各類生活問答。",
+  "track_count": 7,
+  "playable_track_count": 7,
+  "talk_chapter_count": 5,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_bac5100873",
+      "start_seconds": 272,
+      "end_seconds": 466,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ミックスナッツ",
+      "title_canonical": "ミックスナッツ",
+      "original_artist": "Official髭男dism",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_8ad11b9004",
+      "start_seconds": 1053,
+      "end_seconds": 1215,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "廻る空うさぎ",
+      "title_canonical": "廻る空うさぎ",
+      "original_artist": "Orangestar",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_83f3b2edc7",
+      "start_seconds": 1372,
+      "end_seconds": 1543,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "マフィア",
+      "title_canonical": "マフィア",
+      "original_artist": "wotaku",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_a2e42bf831",
+      "start_seconds": 1750,
+      "end_seconds": 2001,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "アイのシナリオ",
+      "title_canonical": "アイのシナリオ",
+      "original_artist": "CHiCO with HoneyWorks",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_c689159005",
+      "start_seconds": 2260,
+      "end_seconds": 2470,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ロキ",
+      "title_canonical": "ロキ",
+      "original_artist": "みきとP",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_1fa9fdfb78",
+      "start_seconds": 2682,
+      "end_seconds": 2905,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "愛言葉Ⅲ",
+      "title_canonical": "愛言葉Ⅲ",
+      "original_artist": "DECO*27",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_633c0860f6",
+      "start_seconds": 3407,
+      "end_seconds": 3657,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ワールドイズマイン",
+      "title_canonical": "ワールドイズマイン",
+      "original_artist": "ryo (supercell)",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": "Piano ver.",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 272,
+      "title_zh_tw": "開場問候",
+      "summary_zh_tw": "帶著些許睡意開場與觀眾打招呼並準備進入歌回。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 471,
+      "end_seconds": 1045,
+      "title_zh_tw": "出遊與觀看偶像演出趣事",
+      "summary_zh_tw": "分享出門聚會與觀賞地下偶像演出的心得及拍立得趣聞。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 2001,
+      "end_seconds": 2245,
+      "title_zh_tw": "官方影片與化妝話題",
+      "summary_zh_tw": "聊到 hololive 官方頻道影片及日常化妝小話題。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 2905,
+      "end_seconds": 3395,
+      "title_zh_tw": "社群話題與聊天室互動",
+      "summary_zh_tw": "澄清近期誤會、聊到 AI 繪圖推文並與出現在聊天室的 Axel Syrios 互動。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 3660,
+      "end_seconds": 7344,
+      "title_zh_tw": "結尾與長篇讀取 SuperChat",
+      "summary_zh_tw": "進行長達一小時的讀取 SuperChat 時間，回答問題並分享弟弟彈鋼琴與個人演唱會的想法。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b037",
+  "source_generated_at": "2026-12-14T07:07:00Z"
+}

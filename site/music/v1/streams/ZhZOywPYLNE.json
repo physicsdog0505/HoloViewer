@@ -1,0 +1,266 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "ZhZOywPYLNE",
+  "channel_id": "UC8rcEBzJSleTkf_-agPM20g",
+  "channel_name": "IRyS",
+  "group": "EN",
+  "member_status": "active",
+  "title": "【KARAOKE COLLAB】IRyS x Calliope Mori!!",
+  "published_at": "2021-10-19T13:54:11Z",
+  "duration_seconds": 6303,
+  "category": "collab_karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "IRyS",
+    "Mori Calliope"
+  ],
+  "stream_summary_zh_tw": "IRyS 與 Mori Calliope 的雙人線上合作歌回，曲目涵蓋動畫主題曲、日語流行金曲與雙方原創代表作，最後更以 Calliope 的清唱安可收尾，展現絕佳默契。",
+  "track_count": 12,
+  "playable_track_count": 12,
+  "talk_chapter_count": 4,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_2fbbf3336f",
+      "start_seconds": 621,
+      "end_seconds": 868,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "深い森",
+      "title_canonical": "深い森",
+      "original_artist": "Do As Infinity",
+      "singers": [
+        "IRyS",
+        "Mori Calliope"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_5a2c63ecbb",
+      "start_seconds": 1189,
+      "end_seconds": 1429,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "夜に駆ける",
+      "title_canonical": "夜に駆ける",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "IRyS",
+        "Mori Calliope"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_4f577b5395",
+      "start_seconds": 1596,
+      "end_seconds": 1877,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "打上花火",
+      "title_canonical": "打上花火",
+      "original_artist": "DAOKO × 米津玄師",
+      "singers": [
+        "IRyS",
+        "Mori Calliope"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_14e7af9e93",
+      "start_seconds": 2160,
+      "end_seconds": 2380,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Red",
+      "title_canonical": "Red",
+      "original_artist": "Mori Calliope",
+      "singers": [
+        "IRyS",
+        "Mori Calliope"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_a591f15f8d",
+      "start_seconds": 2618,
+      "end_seconds": 2881,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Diorama",
+      "title_canonical": "Diorama",
+      "original_artist": "IRyS",
+      "singers": [
+        "IRyS",
+        "Mori Calliope"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_df6422225b",
+      "start_seconds": 3233,
+      "end_seconds": 3472,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "unravel",
+      "title_canonical": "unravel",
+      "original_artist": "TK from 凛として時雨",
+      "singers": [
+        "IRyS",
+        "Mori Calliope"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_e290d796dd",
+      "start_seconds": 3612,
+      "end_seconds": 3918,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Ahoy!! 我ら宝鐘海賊団☆",
+      "title_canonical": "Ahoy!! 我ら宝鐘海賊団☆",
+      "original_artist": "宝鐘マリン",
+      "singers": [
+        "IRyS",
+        "Mori Calliope"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_66eb8a3d05",
+      "start_seconds": 4130,
+      "end_seconds": 4301,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "HERE COMES HOPE",
+      "title_canonical": "HERE COMES HOPE",
+      "original_artist": "IRyS",
+      "singers": [
+        "IRyS",
+        "Mori Calliope"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_fa1b3be9ae",
+      "start_seconds": 4480,
+      "end_seconds": 4741,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "いじめっ子Bully",
+      "title_canonical": "いじめっ子Bully",
+      "original_artist": "Mori Calliope",
+      "singers": [
+        "IRyS",
+        "Mori Calliope"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_19eceb1ad4",
+      "start_seconds": 5021,
+      "end_seconds": 5306,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "GHOST",
+      "title_canonical": "GHOST",
+      "original_artist": "星街すいせい",
+      "singers": [
+        "IRyS",
+        "Mori Calliope"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_ff9563559e",
+      "start_seconds": 5640,
+      "end_seconds": 5898,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "One Last Kiss",
+      "title_canonical": "One Last Kiss",
+      "original_artist": "宇多田ヒカル",
+      "singers": [
+        "IRyS",
+        "Mori Calliope"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_c48f3c625c",
+      "start_seconds": 6000,
+      "end_seconds": 6062,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "失礼しますが、RIP♡",
+      "title_canonical": "失礼しますが、RIP♡",
+      "original_artist": "Mori Calliope",
+      "singers": [
+        "Mori Calliope"
+      ],
+      "version_note": "encore acapella",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 621,
+      "title_zh_tw": "開場問候與雙人寒暄",
+      "summary_zh_tw": "IRyS 與 Calliope 開場打招呼並預告本次合唱歌單。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 2881,
+      "end_seconds": 3233,
+      "title_zh_tw": "中場雜談",
+      "summary_zh_tw": "聊到原創曲演唱感想並與觀眾互動。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 5306,
+      "end_seconds": 5640,
+      "title_zh_tw": "曲間雜談",
+      "summary_zh_tw": "分享合作心情並準備最後的合唱曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 6062,
+      "end_seconds": 6302,
+      "title_zh_tw": "結尾感言與謝幕",
+      "summary_zh_tw": "安可清唱後向觀眾道謝並結束直播。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b067",
+  "source_generated_at": "2026-12-14T09:10:00Z"
+}

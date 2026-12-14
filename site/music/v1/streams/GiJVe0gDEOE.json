@@ -1,0 +1,174 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "GiJVe0gDEOE",
+  "channel_id": "UCIBY1ollUsauvVi4hW4cumw",
+  "channel_name": "Sakamata Chloe",
+  "group": "JP",
+  "member_status": "affiliate",
+  "title": "【歌枠】沙花叉クロヱデビュー1周年カウントダウン！本当にありがとう【沙花叉クロヱ/ホロライブ】",
+  "published_at": "2022-11-28T15:28:04Z",
+  "duration_seconds": 4861,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Sakamata Chloe"
+  ],
+  "stream_summary_zh_tw": "本場為沙花叉克蘿耶出道 1 週年倒數歌回，前半段回顧初配信、3D 披露與這一年歷經休止再出發的心路歷程，共演唱 8 首歌曲，後段驚喜收到經紀人來信並真情流露地分享支持她走過低潮的點滴。",
+  "track_count": 8,
+  "playable_track_count": 8,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_75e8049e3f",
+      "start_seconds": 1165,
+      "end_seconds": 1272,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "マジLOVE1000%",
+      "title_canonical": "マジLOVE1000%",
+      "original_artist": "ST☆RISH",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_4bdd38ed74",
+      "start_seconds": 1344,
+      "end_seconds": 1610,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "恋愛サーキュレーション",
+      "title_canonical": "恋愛サーキュレーション",
+      "original_artist": "千石撫子 (花澤香菜)",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_ec60bc1d84",
+      "start_seconds": 1732,
+      "end_seconds": 1965,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Believe",
+      "title_canonical": "Believe",
+      "original_artist": "Folder5",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_5815ac902d",
+      "start_seconds": 2127,
+      "end_seconds": 2355,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Cry Baby",
+      "title_canonical": "Cry Baby",
+      "original_artist": "Official髭男dism",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_79a78e1b59",
+      "start_seconds": 2425,
+      "end_seconds": 2690,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "左右盲",
+      "title_canonical": "左右盲",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_fb5f9d8e64",
+      "start_seconds": 2749,
+      "end_seconds": 2905,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ラムのラブソング",
+      "title_canonical": "ラムのラブソング",
+      "original_artist": "松谷祐子",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_cea364447a",
+      "start_seconds": 2986,
+      "end_seconds": 3060,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "白金ディスコ",
+      "title_canonical": "白金ディスコ",
+      "original_artist": "阿良々木月火 (井口裕香)",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": "短版 / 副歌段落",
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_091e2f2e67",
+      "start_seconds": 3296,
+      "end_seconds": 3505,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "楓",
+      "title_canonical": "楓",
+      "original_artist": "スピッツ",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 252,
+      "end_seconds": 1165,
+      "title_zh_tw": "一週年回顧與明日紀念 Live 預告",
+      "summary_zh_tw": "回顧初配信失誤、生誕祭與 3D 披露等一年歷程，並預告隔日 1 週年 Live 與會限安可。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 3510,
+      "end_seconds": 4800,
+      "title_zh_tw": "感謝致詞、經紀人來信與低潮期故事分享",
+      "summary_zh_tw": "演唱完《楓》後感性落淚致謝，並閱讀經紀人來信與分享曾受困靈異現象及除靈趣事。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b034",
+  "source_generated_at": "2026-12-14T06:05:00Z"
+}

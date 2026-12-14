@@ -1,0 +1,62 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "U5tpGf2mPDU",
+  "channel_id": "UCqm3BQLlJfvkTsX_hvm0UmA",
+  "channel_name": "Tsunomaki Watame",
+  "group": "JP",
+  "member_status": "active",
+  "title": "第１００回！わためぇ Night Fever!!のすーぱーちゃお礼動画🐏",
+  "published_at": "2023-02-25T10:00:07Z",
+  "duration_seconds": 360,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Tsunomaki Watame"
+  ],
+  "stream_summary_zh_tw": "角巻わため第 100 回「わためぇ Night Fever!!」歌回的 Superchat 感謝精華影片，剪輯了直播中的感動談話與新舞台畫面，並穿插原創曲〈愛昧ショコラーテ〉的演唱片段。",
+  "track_count": 1,
+  "playable_track_count": 1,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_7521039a58",
+      "start_seconds": 210,
+      "end_seconds": 275,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "愛昧ショコラーテ",
+      "title_canonical": "愛昧ショコラーテ",
+      "original_artist": "角巻わため",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": "第100回 WNF 感謝精華影片中的演唱片段",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 209,
+      "title_zh_tw": "第 100 回感言與新舞台介紹",
+      "summary_zh_tw": "感謝觀眾一路支持讓「わためぇ Night Fever!!」邁入第 100 回，並展示華麗的新舞台。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 276,
+      "end_seconds": 360,
+      "title_zh_tw": "片尾致謝",
+      "summary_zh_tw": "再次感謝粉絲與團隊的支持，表示能加入 hololive 真是太好了，未來也會繼續努力。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b026",
+  "source_generated_at": "2026-12-14T10:38:35Z"
+}

@@ -1,0 +1,278 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "b59kreP24ac",
+  "channel_id": "UC1opHUrw8rvnsadT-iGp7Cg",
+  "channel_name": "Minato Aqua",
+  "group": "JP",
+  "member_status": "graduated",
+  "title": "【歌枠】おひるのおうた！！KARAOKE Singing♪【湊あくあ/ホロライブ】",
+  "published_at": "2022-05-29T06:39:36Z",
+  "duration_seconds": 8351,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Minato Aqua"
+  ],
+  "stream_summary_zh_tw": "湊阿庫婭的午間歌回，全場長達 139 分鐘，共演唱 14 首曲目，包含個人原創曲〈あいわな〉、〈きらきら〉、〈あくあ色ぱれっと〉，以及多首人氣流行、Vocaloid 與動畫歌曲。",
+  "track_count": 14,
+  "playable_track_count": 14,
+  "talk_chapter_count": 3,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_1eb43ca562",
+      "start_seconds": 571,
+      "end_seconds": 785,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "湊あくあ - あいわな",
+      "title_canonical": "あいわな",
+      "original_artist": "湊あくあ",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_bdabb7c3b6",
+      "start_seconds": 1322,
+      "end_seconds": 1490,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "湊あくあ - きらきら",
+      "title_canonical": "きらきら",
+      "original_artist": "湊あくあ",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_bac5100873",
+      "start_seconds": 1751,
+      "end_seconds": 1828,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Official髭男dism - ミックスナッツ",
+      "title_canonical": "ミックスナッツ",
+      "original_artist": "Official髭男dism",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": "僅唱第一段",
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_781b6c0566",
+      "start_seconds": 2290,
+      "end_seconds": 2510,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ユナ (神田沙也加) - Ubiquitous dB",
+      "title_canonical": "Ubiquitous dB",
+      "original_artist": "ユナ (神田沙也加)",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_b24a12352b",
+      "start_seconds": 3212,
+      "end_seconds": 3290,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ORANGE RANGE - イケナイ太陽",
+      "title_canonical": "イケナイ太陽",
+      "original_artist": "ORANGE RANGE",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": "中途停止",
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_b5671cabd9",
+      "start_seconds": 3480,
+      "end_seconds": 3665,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "sasakure.UK - トンデモワンダーズ",
+      "title_canonical": "トンデモワンダーズ",
+      "original_artist": "sasakure.UK",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_1605a413e1",
+      "start_seconds": 4020,
+      "end_seconds": 4255,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "優里 - ベテルギウス",
+      "title_canonical": "ベテルギウス",
+      "original_artist": "優里",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_5835c7b703",
+      "start_seconds": 4453,
+      "end_seconds": 4685,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "優里 - シャッター",
+      "title_canonical": "シャッター",
+      "original_artist": "優里",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_b42b5cd9de",
+      "start_seconds": 4921,
+      "end_seconds": 5165,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "YOASOBI - 群青",
+      "title_canonical": "群青",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_fbc6af5cbb",
+      "start_seconds": 5468,
+      "end_seconds": 5710,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ヨルシカ - 花に亡霊",
+      "title_canonical": "花に亡霊",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_8805ffdee9",
+      "start_seconds": 6181,
+      "end_seconds": 6400,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "back number - 水平線",
+      "title_canonical": "水平線",
+      "original_artist": "back number",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_b08df1c761",
+      "start_seconds": 7067,
+      "end_seconds": 7125,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "すりぃ - テレキャスタービーボーイ",
+      "title_canonical": "テレキャスタービーボーイ",
+      "original_artist": "すりぃ",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": "僅唱第一段",
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_e9f0e49b58",
+      "start_seconds": 7381,
+      "end_seconds": 7675,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "EGOIST - The Everlasting Guilty Crown",
+      "title_canonical": "The Everlasting Guilty Crown",
+      "original_artist": "EGOIST",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_084185edc5",
+      "start_seconds": 7993,
+      "end_seconds": 8260,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "湊あくあ - あくあ色ぱれっと",
+      "title_canonical": "あくあ色ぱれっと",
+      "original_artist": "湊あくあ",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 570,
+      "title_zh_tw": "午間開場問候與閒聊",
+      "summary_zh_tw": "向午間收看的觀眾打招呼並閒聊近況後開始歌唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 2511,
+      "end_seconds": 3211,
+      "title_zh_tw": "中段雜談休息",
+      "summary_zh_tw": "在演唱完 4 首歌曲後進行約 11 分鐘的休息與觀眾互動。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 8261,
+      "end_seconds": 8351,
+      "title_zh_tw": "結尾道別",
+      "summary_zh_tw": "唱完壓軸曲〈あくあ色ぱれっと〉後向觀眾道謝並結束直播。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b046",
+  "source_generated_at": "2026-12-14T09:26:00Z"
+}

@@ -1,0 +1,182 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "k_PwQRxMMXM",
+  "channel_id": "UCIBY1ollUsauvVi4hW4cumw",
+  "channel_name": "Sakamata Chloe",
+  "group": "JP",
+  "member_status": "affiliate",
+  "title": "【singing】オリ曲公開まで歌枠！【沙花叉クロヱ/ホロライブ】",
+  "published_at": "2022-04-30T14:16:17Z",
+  "duration_seconds": 16673,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Sakamata Chloe"
+  ],
+  "stream_summary_zh_tw": "沙花叉クロヱ在第三首原創曲《Hurt you》公開前的倒數歌回，前半小時連續演唱8首曲目（包含宇多田ヒカル兩首福音戰士主題曲及紀念從短尺原創曲畢業的〈旅立ちの日に〉），19點整於頻道首播新曲MV後，後半段進行長達三個半小時的感想分享與Super Chat感謝讀念。",
+  "track_count": 8,
+  "playable_track_count": 8,
+  "talk_chapter_count": 3,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_28fec16a69",
+      "start_seconds": 465,
+      "end_seconds": 675,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "第六感",
+      "title_canonical": "第六感",
+      "original_artist": "Reol",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_9c40a38c38",
+      "start_seconds": 776,
+      "end_seconds": 1018,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "心に穴が空いた",
+      "title_canonical": "心に穴が空いた",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_923b9dd327",
+      "start_seconds": 1257,
+      "end_seconds": 1510,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "天ノ弱",
+      "title_canonical": "天ノ弱",
+      "original_artist": "164 feat. GUMI",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_611b8e0241",
+      "start_seconds": 1713,
+      "end_seconds": 1915,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ゴーストルール",
+      "title_canonical": "ゴーストルール",
+      "original_artist": "DECO*27",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_ff9563559e",
+      "start_seconds": 1996,
+      "end_seconds": 2288,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "One Last Kiss",
+      "title_canonical": "One Last Kiss",
+      "original_artist": "宇多田ヒカル",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_be35b72e44",
+      "start_seconds": 2311,
+      "end_seconds": 2620,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Beautiful World",
+      "title_canonical": "Beautiful World",
+      "original_artist": "宇多田ヒカル",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_9fd3dc8825",
+      "start_seconds": 2795,
+      "end_seconds": 2922,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "エンヴィーベイビー",
+      "title_canonical": "エンヴィーベイビー",
+      "original_artist": "Kanaria",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_69795bb98e",
+      "start_seconds": 3071,
+      "end_seconds": 3320,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "旅立ちの日に",
+      "title_canonical": "旅立ちの日に",
+      "original_artist": "坂本浩美・小嶋登",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": "Dedicated to graduating from short-length original songs",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 465,
+      "title_zh_tw": "開場談話與新原創曲公開倒數",
+      "summary_zh_tw": "與觀眾打招呼，預告19點即將公開自己作詞作曲的第三首原創曲《Hurt you》，並開始歌回暖身。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 3320,
+      "end_seconds": 4080,
+      "title_zh_tw": "原創曲《Hurt you》首播與會員限定日文版公開",
+      "summary_zh_tw": "19點準時引導觀眾前往首播新原創曲《Hurt you》，隨後同步公開會員限定日文版本並分享創作幕後。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 4080,
+      "end_seconds": 16672,
+      "title_zh_tw": "Super Chat 感謝讀念與五月活動預告",
+      "summary_zh_tw": "長時段讀念並感謝觀眾的Super Chat留言，暢談出道五個月感想、未來全動畫MV夢想與五月預定企劃。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b049",
+  "source_generated_at": "2026-12-14T09:40:00Z"
+}

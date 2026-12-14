@@ -1,0 +1,248 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "qndV7ZjG16Y",
+  "channel_id": "UCIBY1ollUsauvVi4hW4cumw",
+  "channel_name": "Sakamata Chloe",
+  "group": "JP",
+  "member_status": "affiliate",
+  "title": "【 コラボ歌枠 】フワモコちゃんと告知あり歌枠しちゃうよ！Let's singing with FUWAMOCO!!! #FUWAMOCOCHLOE【ホロライブ/沙花叉クロヱ】",
+  "published_at": "2024-02-13T15:05:04Z",
+  "duration_seconds": 3551,
+  "category": "collab_karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "Sakamata Chloe",
+    "Fuwawa Abyssgard",
+    "Mococo Abyssgard"
+  ],
+  "stream_summary_zh_tw": "本場為沙花叉クロヱ與 FUWAMOCO 的三人聯動歌回，為慶祝當晚 24 點首播的三人合唱翻唱 MV《ギミチョコ！》而舉辦。全場精選八首經典動畫歌曲與沙花叉原創曲，包含《ハム太郎とっとこうた》、《ムーンライト伝説》、《残酷な天使のテーゼ》、《コネクト》與《恋愛サーキュレーション》等，中間穿插瑪利歐冷知識問答、EVA 與 JOJO 動畫閒聊及魔法少女契約玩笑，氣氛歡樂且充滿默契。",
+  "track_count": 8,
+  "playable_track_count": 8,
+  "talk_chapter_count": 9,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_a55f43588d",
+      "start_seconds": 470,
+      "end_seconds": 554,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ハム太郎とっとこうた / ハムちゃんず",
+      "title_canonical": "ハム太郎とっとこうた",
+      "original_artist": "ハムちゃんず",
+      "singers": [
+        "Sakamata Chloe",
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_c9a04e32da",
+      "start_seconds": 764,
+      "end_seconds": 938,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ムーンライト伝説 / DALI",
+      "title_canonical": "ムーンライト伝説",
+      "original_artist": "DALI",
+      "singers": [
+        "Sakamata Chloe",
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_be9132c6fa",
+      "start_seconds": 1152,
+      "end_seconds": 1406,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "残酷な天使のテーゼ / 高橋洋子",
+      "title_canonical": "残酷な天使のテーゼ",
+      "original_artist": "高橋洋子",
+      "singers": [
+        "Sakamata Chloe",
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_be2691cfb3",
+      "start_seconds": 1620,
+      "end_seconds": 1887,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ジョジョ～その血の運命～ / 富永TOMMY弘明",
+      "title_canonical": "ジョジョ ～その血の運命～",
+      "original_artist": "富永TOMMY弘明",
+      "singers": [
+        "Sakamata Chloe",
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_89655055d1",
+      "start_seconds": 2036,
+      "end_seconds": 2308,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "創聖のアクエリオン / AKINO",
+      "title_canonical": "創聖のアクエリオン",
+      "original_artist": "AKINO",
+      "singers": [
+        "Sakamata Chloe",
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_a3bffa7d2a",
+      "start_seconds": 2459,
+      "end_seconds": 2727,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "コネクト / Claris",
+      "title_canonical": "コネクト",
+      "original_artist": "ClariS",
+      "singers": [
+        "Sakamata Chloe",
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_b9464786db",
+      "start_seconds": 2872,
+      "end_seconds": 3133,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "恋愛サーキュレーション / 花澤香菜",
+      "title_canonical": "恋愛サーキュレーション",
+      "original_artist": "花澤香菜",
+      "singers": [
+        "Sakamata Chloe",
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_6b2cc2ea95",
+      "start_seconds": 3222,
+      "end_seconds": 3256,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "人生リセットボタンぽちーw / 沙花叉クロヱ",
+      "title_canonical": "人生リセットボタンぽちーw",
+      "original_artist": "沙花叉クロヱ",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard",
+        "Sakamata Chloe"
+      ],
+      "version_note": "FUWAMOCO 主唱、沙花叉クロヱ合聲",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 469,
+      "title_zh_tw": "待機與開場問候、聯動契機與翻唱曲預告",
+      "summary_zh_tw": "播放待機畫面後正式開場，三人進行自我介紹並喊出招牌問候。沙花叉クロヱ分享邀請 FUWAMOCO 聯動合作的契機，預告當晚 24 點將首播三人合唱的《ギミチョコ！》翻唱 MV，並進行首曲音量測試。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 555,
+      "end_seconds": 763,
+      "title_zh_tw": "《哈姆太郎》回憶分享與「へけっ」互動",
+      "summary_zh_tw": "唱完後聊起英語配音版與日語原版《哈姆太郎》的差異，FUWAMOCO 請沙花叉前輩示範經典台詞「へけっ」，隨後調整下一首動畫歌的伴奏音量。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 939,
+      "end_seconds": 1151,
+      "title_zh_tw": "《美少女戰士》話題與瑪利歐小測驗",
+      "summary_zh_tw": "回味分段合唱《ムーンライト伝説》的樂趣並聊起童年看《美少女戰士》的記憶，接著 FUWAMOCO 突然出題考沙花叉《超級瑪利歐兄弟》是哪個國家製作的遊戲，引起一番緊張又搞笑的問答。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1407,
+      "end_seconds": 1619,
+      "title_zh_tw": "《新世紀福音戰士》角色派別討論",
+      "summary_zh_tw": "三人熱烈討論《新世紀福音戰士》中最喜歡的角色派別，沙花叉偏愛美里，FUWAMOCO 則在凌波零與明日香之間各自表態，隨後為高難度的下一首調整麥克風與伴奏音量。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 1888,
+      "end_seconds": 2035,
+      "title_zh_tw": "《JOJO 的奇妙冒險》觀看進度與替身／波紋話題",
+      "summary_zh_tw": "感嘆熱血合唱後聊起《JOJO 的奇妙冒險》的觀看進度，沙花叉與 FUWAMOCO 分享對波紋與替身能力的印象，接著切換為感性抒情風格並測試音量。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 2309,
+      "end_seconds": 2458,
+      "title_zh_tw": "合唱分部考量與《創聖》英文版話題",
+      "summary_zh_tw": "沙花叉談到原本想讓雙子兩人獨自合唱營造世界觀，最後決定三人一起呈現；FUWAMOCO 也分享曾聽過英文合唱版本的《創聖のアクエリオン》，並準備進入下一首三人同步合唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 2728,
+      "end_seconds": 2871,
+      "title_zh_tw": "魔法少女契約玩笑與情人節選曲",
+      "summary_zh_tw": "唱完《コネクト》後開玩笑說想看 FUWAMOCO 變成魔法少女並簽下契約，FUWAMOCO 聊起吉祥物 Pero 與蒼樹梅老師繪製的周邊插畫並禮貌婉拒契約，接著迎接應景的情人節可愛曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 3134,
+      "end_seconds": 3221,
+      "title_zh_tw": "最終曲預告與主唱分配",
+      "summary_zh_tw": "回顧三人合唱《恋愛サーキュレーション》的可愛合聲後，沙花叉預告最後一首將由 FUWAMOCO 擔任主唱、自己負責合聲，並進行最後的音量確認。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 3257,
+      "end_seconds": 3550,
+      "title_zh_tw": "散步合唱趣事、雙方告知與結尾道別",
+      "summary_zh_tw": "FUWAMOCO 分享平時散步常唱《人生リセットボタンぽちーw》，隨後再次預告 24 點首播的《ギミチョコ！》翻唱 MV 並相約未來線下聯動；FUWAMOCO 也預告 15 日的原創美少女遊戲企劃直播，最後三人一同喊出「BAU BAU」道別並跳轉至首播頁面。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b001",
+  "source_generated_at": "2026-12-14T04:55:00Z"
+}

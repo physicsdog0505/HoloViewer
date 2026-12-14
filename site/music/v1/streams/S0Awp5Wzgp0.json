@@ -1,0 +1,278 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "S0Awp5Wzgp0",
+  "channel_id": "UCS9uQI-jC3DE0L4IpXyvr6w",
+  "channel_name": "Kiryu Coco",
+  "group": "JP",
+  "member_status": "graduated",
+  "title": "伸びしろを感じるッ！歌枠ッ！#桐生ココ",
+  "published_at": "2020-07-04T12:52:42Z",
+  "duration_seconds": 5985,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "桐生ココ"
+  ],
+  "stream_summary_zh_tw": "桐生可可的歌回直播，開場先介紹並測試新購入的 35,000 日圓麥克風。全場演唱 14 首橫跨英文經典、日語抒情與熱門動畫歌曲的曲目（含兩首副歌清唱片段），中場分享天音彼方家人與迷你龍的趣事，尾聲預告晚間 22:00 的《侏羅紀公園》電影同時視聽。",
+  "track_count": 14,
+  "playable_track_count": 14,
+  "talk_chapter_count": 3,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_f6c56c84f1",
+      "start_seconds": 424,
+      "end_seconds": 634,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Dancing Queen",
+      "title_canonical": "Dancing Queen",
+      "original_artist": "ABBA",
+      "singers": [
+        "桐生ココ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_c34816750a",
+      "start_seconds": 801,
+      "end_seconds": 1138,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Jupiter",
+      "title_canonical": "Jupiter",
+      "original_artist": "平原綾香",
+      "singers": [
+        "桐生ココ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_700c8b664c",
+      "start_seconds": 1258,
+      "end_seconds": 1566,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "手紙 ～拝啓 十五の君へ～",
+      "title_canonical": "手紙 ～拝啓 十五の君へ～",
+      "original_artist": "アンジェラ・アキ",
+      "singers": [
+        "桐生ココ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_02253d9119",
+      "start_seconds": 1770,
+      "end_seconds": 2100,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "雪の華",
+      "title_canonical": "雪の華",
+      "original_artist": "中島美嘉",
+      "singers": [
+        "桐生ココ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_b88df777d3",
+      "start_seconds": 2345,
+      "end_seconds": 2395,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ロマンスの神様",
+      "title_canonical": "ロマンスの神様",
+      "original_artist": "広瀬香美",
+      "singers": [
+        "桐生ココ"
+      ],
+      "version_note": "Brief chorus",
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_de68a8cdbd",
+      "start_seconds": 2460,
+      "end_seconds": 2672,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "The Rose",
+      "title_canonical": "The Rose",
+      "original_artist": "Bette Midler",
+      "singers": [
+        "桐生ココ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_96714bb3ec",
+      "start_seconds": 2827,
+      "end_seconds": 3118,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "明日への扉",
+      "title_canonical": "明日への扉",
+      "original_artist": "I WiSH",
+      "singers": [
+        "桐生ココ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_2fa33209d9",
+      "start_seconds": 3242,
+      "end_seconds": 3462,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "糸",
+      "title_canonical": "糸",
+      "original_artist": "中島みゆき",
+      "singers": [
+        "桐生ココ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_d6c012abcd",
+      "start_seconds": 3674,
+      "end_seconds": 3932,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "My Heart Will Go On",
+      "title_canonical": "My Heart Will Go On",
+      "original_artist": "Celine Dion",
+      "singers": [
+        "桐生ココ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_56d3657c02",
+      "start_seconds": 4165,
+      "end_seconds": 4460,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "MOTHER",
+      "title_canonical": "MOTHER",
+      "original_artist": "平沢進",
+      "singers": [
+        "桐生ココ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_a400f0d541",
+      "start_seconds": 4630,
+      "end_seconds": 5042,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Everything",
+      "title_canonical": "Everything",
+      "original_artist": "MISIA",
+      "singers": [
+        "桐生ココ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_be9132c6fa",
+      "start_seconds": 5136,
+      "end_seconds": 5397,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "残酷な天使のテーゼ",
+      "title_canonical": "残酷な天使のテーゼ",
+      "original_artist": "高橋洋子",
+      "singers": [
+        "桐生ココ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_cfafc2ad9d",
+      "start_seconds": 5462,
+      "end_seconds": 5520,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "魂のルフラン",
+      "title_canonical": "魂のルフラン",
+      "original_artist": "高橋洋子",
+      "singers": [
+        "桐生ココ"
+      ],
+      "version_note": "Brief chorus",
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_4dc526b546",
+      "start_seconds": 5657,
+      "end_seconds": 5752,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "紅蓮華",
+      "title_canonical": "紅蓮華",
+      "original_artist": "LiSA",
+      "singers": [
+        "桐生ココ"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 175,
+      "end_seconds": 420,
+      "title_zh_tw": "開場與新麥克風測試",
+      "summary_zh_tw": "介紹新購入的 35,000 日圓麥克風並進行音訊測試與開場閒聊。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 2100,
+      "end_seconds": 2345,
+      "title_zh_tw": "天音彼方與小龍故事",
+      "summary_zh_tw": "分享天音彼方家人與迷你龍的有趣小故事。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 5753,
+      "end_seconds": 5930,
+      "title_zh_tw": "《侏羅紀公園》同時視聽預告",
+      "summary_zh_tw": "結尾向觀眾道別並預告晚間 22:00 的電影《侏羅紀公園》同時視聽直播。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b109",
+  "source_generated_at": "2026-12-14T11:10:00Z"
+}

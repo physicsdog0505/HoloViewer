@@ -1,0 +1,286 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "EVor4M4gbSQ",
+  "channel_id": "UCCzUftO8KOVkV4wQG1vkUvg",
+  "channel_name": "Houshou Marine",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】カリスマ性を感じない歌枠【ホロライブ/宝鐘マリン】",
+  "published_at": "2023-12-14T13:44:31Z",
+  "duration_seconds": 9208,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "宝鐘マリン"
+  ],
+  "stream_summary_zh_tw": "寶鐘瑪琳的無伴奏感十足日常歌回，共演唱 15 首曲目。前半場接連帶來〈UFO〉、〈サインはB〉、〈オトナブルー〉、〈ジョジョ ～その血の運命～〉、〈ダンバイン とぶ〉、〈アイドル〉與自身原創曲〈美少女無罪♡パイレーツ〉、〈I'm Your Treasure Box〉等高能曲目，中後段轉為抒情曲〈ドライフラワー〉、〈もう恋なんてしない〉與〈小さきもの〉，後半則進行長達約一小時的棉花糖與 Super Chat 雜談，聊及 FNS 歌謠祭感想、ペコマリ企劃與胃腸健康檢查近況，最後清唱一小段安可曲收尾。",
+  "track_count": 15,
+  "playable_track_count": 15,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_d3db32ccf5",
+      "start_seconds": 108,
+      "end_seconds": 276,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "UFO",
+      "title_canonical": "UFO",
+      "original_artist": "ピンク・レディー",
+      "singers": [
+        "宝鐘マリン"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_6a45f209e8",
+      "start_seconds": 578,
+      "end_seconds": 662,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "サインはB",
+      "title_canonical": "サインはB",
+      "original_artist": "B小町",
+      "singers": [
+        "宝鐘マリン"
+      ],
+      "version_note": "1番のみ",
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_33255cfb0a",
+      "start_seconds": 923,
+      "end_seconds": 1081,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "オトナブルー",
+      "title_canonical": "オトナブルー",
+      "original_artist": "新しい学校のリーダーズ",
+      "singers": [
+        "宝鐘マリン"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_be2691cfb3",
+      "start_seconds": 1225,
+      "end_seconds": 1553,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ジョジョ ～その血の運命～",
+      "title_canonical": "ジョジョ ～その血の運命～",
+      "original_artist": "富永TOMMY弘明",
+      "singers": [
+        "宝鐘マリン"
+      ],
+      "version_note": "前兩次起音重來後完整演唱",
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_f44f7d0a58",
+      "start_seconds": 1620,
+      "end_seconds": 1855,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ダンバイン とぶ",
+      "title_canonical": "ダンバイン とぶ",
+      "original_artist": "MIQ",
+      "singers": [
+        "宝鐘マリン"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_561cfeab3f",
+      "start_seconds": 1949,
+      "end_seconds": 2155,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "アイドル",
+      "title_canonical": "アイドル",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "宝鐘マリン"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_258e58247d",
+      "start_seconds": 2308,
+      "end_seconds": 2501,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "め組のひと",
+      "title_canonical": "め組のひと",
+      "original_artist": "ラッツ&スター",
+      "singers": [
+        "宝鐘マリン"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_b484d62b7f",
+      "start_seconds": 2655,
+      "end_seconds": 2868,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "美少女無罪♡パイレーツ",
+      "title_canonical": "美少女無罪♡パイレーツ",
+      "original_artist": "宝鐘マリン",
+      "singers": [
+        "宝鐘マリン"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_30fcce08ce",
+      "start_seconds": 2969,
+      "end_seconds": 3214,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "I'm Your Treasure Box ＊あなたは マリンせんちょうを たからばこからみつけた。",
+      "title_canonical": "I'm Your Treasure Box ＊あなたは マリンせんちょうを たからばこからみつけた。",
+      "original_artist": "宝鐘マリン",
+      "singers": [
+        "宝鐘マリン"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_25c6c49a8c",
+      "start_seconds": 3452,
+      "end_seconds": 3700,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ドライフラワー",
+      "title_canonical": "ドライフラワー",
+      "original_artist": "優里",
+      "singers": [
+        "宝鐘マリン"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_19620eb250",
+      "start_seconds": 3773,
+      "end_seconds": 4017,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "もう恋なんてしない",
+      "title_canonical": "もう恋なんてしない",
+      "original_artist": "槇原敬之",
+      "singers": [
+        "宝鐘マリン"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_4667a0bc86",
+      "start_seconds": 4301,
+      "end_seconds": 4505,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "可愛くてごめん",
+      "title_canonical": "可愛くてごめん",
+      "original_artist": "HoneyWorks feat. ちゅーたん",
+      "singers": [
+        "宝鐘マリン"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_46ed5a8beb",
+      "start_seconds": 4800,
+      "end_seconds": 5005,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "さくらんぼ",
+      "title_canonical": "さくらんぼ",
+      "original_artist": "大塚愛",
+      "singers": [
+        "宝鐘マリン"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_5c14a3e069",
+      "start_seconds": 5200,
+      "end_seconds": 5495,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "小さきもの",
+      "title_canonical": "小さきもの",
+      "original_artist": "林明日香",
+      "singers": [
+        "宝鐘マリン"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_b484d62b7f",
+      "start_seconds": 9124,
+      "end_seconds": 9202,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "美少女無罪♡パイレーツ",
+      "title_canonical": "美少女無罪♡パイレーツ",
+      "original_artist": "宝鐘マリン",
+      "singers": [
+        "宝鐘マリン"
+      ],
+      "version_note": "結尾清唱一小段安可",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 107,
+      "title_zh_tw": "開場閒聊與歌回說明",
+      "summary_zh_tw": "瑪琳開場向觀眾打招呼，說明本次是沒有特別華麗氣氛的日常歌回，隨後準備進入第一首歌。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 5496,
+      "end_seconds": 9123,
+      "title_zh_tw": "長時間 Super Chat 讀信與近況雜談",
+      "summary_zh_tw": "結束主要演唱段落後進入 Super Chat 讀信時間，談到隔日的ペコマリ連動與新曲、FNS 歌謠祭出演感想、突破 300 萬訂閱的構想，以及逆流性食道炎與健康檢查近況。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b006",
+  "source_generated_at": "2026-12-14T06:00:00Z"
+}

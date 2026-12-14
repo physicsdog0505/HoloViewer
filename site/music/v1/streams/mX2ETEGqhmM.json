@@ -1,0 +1,74 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "mX2ETEGqhmM",
+  "channel_id": "UCHsx4Hqa-1ORjQTh9TYDhww",
+  "channel_name": "Takanashi Kiara",
+  "group": "EN",
+  "member_status": "active",
+  "title": "【WAWA BIRTHDAY】KARAOKE WITH GUESTS (and merch !!) #KiaraBDay2024",
+  "published_at": "2024-07-07T13:09:41Z",
+  "duration_seconds": 10658,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "partial_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Takanashi Kiara",
+    "Nanashi Mumei",
+    "Kobo Kanaeru"
+  ],
+  "stream_summary_zh_tw": "Takanashi Kiara 的 2024 年生日紀念歌回直播「KARAOKE WITH GUESTS」，邀請多位 hololive 成員輪番合唱，其中可明確辨識 Nanashi Mumei 合唱的〈Love & Roll〉以及 Kobo Kanaeru 合唱的〈ヘビーローテーション〉；其餘多首來賓合唱曲目因伴奏與語音辨識限制無法完整確認歌名，已標記為部分歌單。",
+  "track_count": 2,
+  "playable_track_count": 2,
+  "talk_chapter_count": 1,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_86196d5551",
+      "start_seconds": 8929,
+      "end_seconds": 9180,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Love & Roll",
+      "title_canonical": "Love & Roll",
+      "original_artist": "supercell",
+      "singers": [
+        "Takanashi Kiara",
+        "Nanashi Mumei"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_877d710797",
+      "start_seconds": 9751,
+      "end_seconds": 10020,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ヘビーローテーション",
+      "title_canonical": "ヘビーローテーション",
+      "original_artist": "AKB48",
+      "singers": [
+        "Takanashi Kiara",
+        "Kobo Kanaeru"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 600,
+      "title_zh_tw": "開場問候與生日週邊商品介紹",
+      "summary_zh_tw": "Takanashi Kiara 向觀眾問好並介紹 2024 年生日紀念週邊。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w3-b014",
+  "source_generated_at": "2026-12-14T05:35:00Z"
+}

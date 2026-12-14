@@ -1,0 +1,206 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "475ryoXOIFk",
+  "channel_id": "UC7fk0CB07ly8oSl0aqKkqFg",
+  "channel_name": "Nakiri Ayame",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】ライブまでもう少し！！歌練習すっぞおおおお！",
+  "published_at": "2020-12-12T08:32:35Z",
+  "duration_seconds": 7947,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Nakiri Ayame"
+  ],
+  "stream_summary_zh_tw": "本場為百鬼綾目在演唱會前的歌練習直播，演唱 10 首經典動畫歌、偶像曲與冬季抒情歌，曲間分享練習心得與近況。",
+  "track_count": 10,
+  "playable_track_count": 10,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_9ba42209ed",
+      "start_seconds": 851,
+      "end_seconds": 1109,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "I am",
+      "title_canonical": "I am",
+      "original_artist": "hitomi",
+      "singers": [
+        "Nakiri Ayame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_9bddc63cd4",
+      "start_seconds": 1444,
+      "end_seconds": 1692,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Grip!",
+      "title_canonical": "Grip!",
+      "original_artist": "Every Little Thing",
+      "singers": [
+        "Nakiri Ayame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_d1bce572dc",
+      "start_seconds": 2090,
+      "end_seconds": 2354,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Snow halation",
+      "title_canonical": "Snow halation",
+      "original_artist": "μ's",
+      "singers": [
+        "Nakiri Ayame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_d081b08393",
+      "start_seconds": 2580,
+      "end_seconds": 2840,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Lemon",
+      "title_canonical": "Lemon",
+      "original_artist": "米津玄師",
+      "singers": [
+        "Nakiri Ayame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_b155433617",
+      "start_seconds": 2988,
+      "end_seconds": 3181,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "バラライカ",
+      "title_canonical": "バラライカ",
+      "original_artist": "月島きらり starring 久住小春 (モーニング娘。)",
+      "singers": [
+        "Nakiri Ayame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_40ccf18cff",
+      "start_seconds": 3460,
+      "end_seconds": 3683,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "イェイ! イェイ! イェイ!",
+      "title_canonical": "イェイ! イェイ! イェイ!",
+      "original_artist": "吉田仁美",
+      "singers": [
+        "Nakiri Ayame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_99d70ae68b",
+      "start_seconds": 4184,
+      "end_seconds": 4461,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "クリスマスソング",
+      "title_canonical": "クリスマスソング",
+      "original_artist": "back number",
+      "singers": [
+        "Nakiri Ayame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_1fe7d7c334",
+      "start_seconds": 4601,
+      "end_seconds": 4895,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ハッピーエンド",
+      "title_canonical": "ハッピーエンド",
+      "original_artist": "back number",
+      "singers": [
+        "Nakiri Ayame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_25e4e912c5",
+      "start_seconds": 5034,
+      "end_seconds": 5332,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "I LOVE YOU",
+      "title_canonical": "I LOVE YOU",
+      "original_artist": "クリス・ハート",
+      "singers": [
+        "Nakiri Ayame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_e130e5713e",
+      "start_seconds": 5516,
+      "end_seconds": 5746,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "渡月橋 ～君 想ふ～",
+      "title_canonical": "渡月橋 ～君 想ふ～",
+      "original_artist": "倉木麻衣",
+      "singers": [
+        "Nakiri Ayame"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 850,
+      "title_zh_tw": "開場問候與演唱會前準備閒聊",
+      "summary_zh_tw": "與觀眾打招呼並談論即將到來的演唱會練唱準備。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 5747,
+      "end_seconds": 7946,
+      "title_zh_tw": "演唱後雜談與結尾道別",
+      "summary_zh_tw": "練唱結束後與觀眾聊天互動並道別。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b097",
+  "source_generated_at": "2026-12-14T10:50:00Z"
+}

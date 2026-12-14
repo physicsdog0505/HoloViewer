@@ -1,0 +1,254 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "c1cYfAw915A",
+  "channel_id": "UC7fk0CB07ly8oSl0aqKkqFg",
+  "channel_name": "Nakiri Ayame",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】ボイトレの成果はいかに・・・？",
+  "published_at": "2021-03-27T18:24:41Z",
+  "duration_seconds": 12587,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "百鬼あやめ"
+  ],
+  "stream_summary_zh_tw": "百鬼綾目久違舉辦歌回，分享近期接受發聲訓練（ボイトレ）的成果與心得，並聊聊《新世紀福音戰士》劇場版與日常近況。全場共演唱 13 首動畫與人氣 J-POP 歌曲，後半段則進行長達一個多小時的超級留言感謝與雜談。",
+  "track_count": 13,
+  "playable_track_count": 13,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_be9132c6fa",
+      "start_seconds": 814,
+      "end_seconds": 1058,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "残酷な天使のテーゼ",
+      "title_canonical": "残酷な天使のテーゼ",
+      "original_artist": "高橋洋子",
+      "singers": [
+        "百鬼あやめ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_77179301cf",
+      "start_seconds": 1264,
+      "end_seconds": 1590,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ETERNAL BLAZE",
+      "title_canonical": "ETERNAL BLAZE",
+      "original_artist": "水樹奈々",
+      "singers": [
+        "百鬼あやめ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_fd78391795",
+      "start_seconds": 1812,
+      "end_seconds": 1825,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "春泥棒",
+      "title_canonical": "春泥棒",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "百鬼あやめ"
+      ],
+      "version_note": "途中中止 / 短版試唱",
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_b42b5cd9de",
+      "start_seconds": 2010,
+      "end_seconds": 2265,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "群青",
+      "title_canonical": "群青",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "百鬼あやめ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_beb751b545",
+      "start_seconds": 2472,
+      "end_seconds": 2700,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "熱情のスペクトラム",
+      "title_canonical": "熱情のスペクトラム",
+      "original_artist": "いきものがかり",
+      "singers": [
+        "百鬼あやめ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_9ed4c2ec11",
+      "start_seconds": 2953,
+      "end_seconds": 3152,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "廻廻奇譚",
+      "title_canonical": "廻廻奇譚",
+      "original_artist": "Eve",
+      "singers": [
+        "百鬼あやめ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_b03d95f58f",
+      "start_seconds": 3700,
+      "end_seconds": 3975,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ANIMA",
+      "title_canonical": "ANIMA",
+      "original_artist": "ReoNa",
+      "singers": [
+        "百鬼あやめ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_e8890b3991",
+      "start_seconds": 4250,
+      "end_seconds": 4465,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "LEVEL5-judgelight-",
+      "title_canonical": "LEVEL5-judgelight-",
+      "original_artist": "fripSide",
+      "singers": [
+        "百鬼あやめ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_a2e42bf831",
+      "start_seconds": 4692,
+      "end_seconds": 4952,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "アイのシナリオ",
+      "title_canonical": "アイのシナリオ",
+      "original_artist": "CHiCO with HoneyWorks",
+      "singers": [
+        "百鬼あやめ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_83bd76c961",
+      "start_seconds": 5142,
+      "end_seconds": 5375,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "marshmallow justice",
+      "title_canonical": "marshmallow justice",
+      "original_artist": "阿良々木火憐（喜多村英梨）",
+      "singers": [
+        "百鬼あやめ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_0c2d67c648",
+      "start_seconds": 5699,
+      "end_seconds": 5925,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "帰り道",
+      "title_canonical": "帰り道",
+      "original_artist": "八九寺真宵（加藤英美里）",
+      "singers": [
+        "百鬼あやめ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_a3bffa7d2a",
+      "start_seconds": 6320,
+      "end_seconds": 6589,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "コネクト",
+      "title_canonical": "コネクト",
+      "original_artist": "ClariS",
+      "singers": [
+        "百鬼あやめ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_48050c149b",
+      "start_seconds": 6734,
+      "end_seconds": 7071,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "君の知らない物語",
+      "title_canonical": "君の知らない物語",
+      "original_artist": "supercell",
+      "singers": [
+        "百鬼あやめ"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 164,
+      "end_seconds": 814,
+      "title_zh_tw": "開場問候與發聲訓練心得",
+      "summary_zh_tw": "與觀眾打招呼，分享發聲訓練的心得與《新世紀福音戰士》劇場版感想。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 7170,
+      "end_seconds": 12490,
+      "title_zh_tw": "超級留言感謝與雜談",
+      "summary_zh_tw": "演唱完 13 首歌曲後，進行長時間的超級留言感謝與日常近況分享。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b087",
+  "source_generated_at": "2026-12-14T10:48:34Z"
+}

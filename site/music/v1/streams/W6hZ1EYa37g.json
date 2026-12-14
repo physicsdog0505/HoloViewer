@@ -1,0 +1,246 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "W6hZ1EYa37g",
+  "channel_id": "UCqm3BQLlJfvkTsX_hvm0UmA",
+  "channel_name": "Tsunomaki Watame",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【3DLIVE】Amazing Swing / 3D新衣装お披露目＆重大告知あり！【 #角巻わため4周年 】",
+  "published_at": "2023-12-29T13:04:26Z",
+  "duration_seconds": 3666,
+  "category": "3d_live",
+  "type_bucket": "3d_live",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Tsunomaki Watame",
+    "Shirakami Fubuki",
+    "Shiranui Flare",
+    "Omaru Polka",
+    "Shishiro Botan",
+    "Ceres Fauna",
+    "Robocosan",
+    "Houshou Marine",
+    "Oozora Subaru"
+  ],
+  "stream_summary_zh_tw": "角卷綿芽四週年紀念3D Live，邀請八位Hololive成員擔任嘉賓合唱，並首度公開兩首全新原創曲《WataMeister》與《Now on step》，同時揭曉100萬訂閱紀念3D新衣裝與多項重大告知。",
+  "track_count": 10,
+  "playable_track_count": 10,
+  "talk_chapter_count": 5,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_0967a4b163",
+      "start_seconds": 208,
+      "end_seconds": 388,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "What an amazing swing",
+      "title_canonical": "What an amazing swing",
+      "original_artist": "角巻わため",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_03b3b90b60",
+      "start_seconds": 540,
+      "end_seconds": 765,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "shake it!",
+      "title_canonical": "shake it!",
+      "original_artist": "emon(Tes.) feat. 初音ミク・鏡音リン・鏡音レン",
+      "singers": [
+        "Tsunomaki Watame",
+        "Shirakami Fubuki",
+        "Shiranui Flare",
+        "Omaru Polka"
+      ],
+      "version_note": "バカタレサーカス",
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_24d684e0bc",
+      "start_seconds": 777,
+      "end_seconds": 988,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "メランコリック",
+      "title_canonical": "メランコリック",
+      "original_artist": "Junky feat. 鏡音リン",
+      "singers": [
+        "Tsunomaki Watame",
+        "Shishiro Botan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_3a41d0ed0e",
+      "start_seconds": 1002,
+      "end_seconds": 1230,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Summertime",
+      "title_canonical": "Summertime",
+      "original_artist": "cinnamons × evening cinema",
+      "singers": [
+        "Tsunomaki Watame",
+        "Ceres Fauna"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_3702a94df5",
+      "start_seconds": 1353,
+      "end_seconds": 1528,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "リルビ",
+      "title_canonical": "リルビ",
+      "original_artist": "ロボ子さん",
+      "singers": [
+        "Tsunomaki Watame",
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_30fcce08ce",
+      "start_seconds": 1546,
+      "end_seconds": 1798,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "I'm Your Treasure Box ＊あなたは マリンせんちょうを たからばこからみつけた。",
+      "title_canonical": "I'm Your Treasure Box ＊あなたは マリンせんちょうを たからばこからみつけた。",
+      "original_artist": "宝鐘マリン",
+      "singers": [
+        "Tsunomaki Watame",
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_55e5456aba",
+      "start_seconds": 1815,
+      "end_seconds": 2010,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "キラメキライダー☆",
+      "title_canonical": "キラメキライダー☆",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "Tsunomaki Watame",
+        "Oozora Subaru"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_fe1ae75711",
+      "start_seconds": 2213,
+      "end_seconds": 2400,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "レインボー",
+      "title_canonical": "レインボー",
+      "original_artist": "角巻わため",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_4b60ea53fa",
+      "start_seconds": 2403,
+      "end_seconds": 2638,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "WataMeister",
+      "title_canonical": "WataMeister",
+      "original_artist": "角巻わため",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": "初披露",
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_779217756b",
+      "start_seconds": 2916,
+      "end_seconds": 3145,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Now on step",
+      "title_canonical": "Now on step",
+      "original_artist": "角巻わため",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": "初披露",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 393,
+      "end_seconds": 540,
+      "title_zh_tw": "四週年開場與舞台介紹",
+      "summary_zh_tw": "感謝觀眾支持迎來四週年，並介紹重現MV的華麗3D舞台。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1258,
+      "end_seconds": 1348,
+      "title_zh_tw": "前半場嘉賓回顧",
+      "summary_zh_tw": "分享與笨蛋馬戲團、獅白牡丹以及Ceres Fauna合唱的幕後感想。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 2020,
+      "end_seconds": 2200,
+      "title_zh_tw": "後半場嘉賓回顧與新衣裝預告",
+      "summary_zh_tw": "感謝蘿蔔子、寶鐘瑪琳與大空昴的演出，並預告接下來的全新衣裝。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 2658,
+      "end_seconds": 2910,
+      "title_zh_tw": "100萬訂閱3D新衣裝披露",
+      "summary_zh_tw": "介紹新曲《WataMeister》後，正式展示運動風100萬訂閱紀念3D新衣裝。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 3148,
+      "end_seconds": 3665,
+      "title_zh_tw": "四週年感言與重大告知",
+      "summary_zh_tw": "發表新曲《Now on step》MV與音源配信、2nd Live、日本全國書店合作及四週年紀念周邊。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b004",
+  "source_generated_at": "2026-12-14T06:00:00Z"
+}

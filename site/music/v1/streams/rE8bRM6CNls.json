@@ -1,0 +1,158 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "rE8bRM6CNls",
+  "channel_id": "UCXTpFs_3PqI41qX2d9tL2Rw",
+  "channel_name": "Murasaki Shion",
+  "group": "JP",
+  "member_status": "graduated",
+  "title": "【重大発表】重大発表アリ！！そして歌う～～～！！KARAOKE！【ホロライブ/紫咲シオン】",
+  "published_at": "2021-12-02T17:11:11Z",
+  "duration_seconds": 6740,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Murasaki Shion"
+  ],
+  "stream_summary_zh_tw": "紫咲シオン的重大發表暨歌回直播。前半段演唱了〈God knows...〉、〈おじゃま虫〉、〈ふわふわ時間〉、Ado〈踊〉、〈シル・ヴ・プレジデント〉、back number〈水平線〉與〈KING〉共 7 首曲目；演唱結束後於直播中正式揭曉將於 12 月 4 日 21:00 (JST) 公開新衣裝的重大消息，隨後進行 Superchat 感謝與雜談。",
+  "track_count": 7,
+  "playable_track_count": 7,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_a0bdcb3e9a",
+      "start_seconds": 960,
+      "end_seconds": 1216,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "God knows...",
+      "title_canonical": "God knows...",
+      "original_artist": "涼宮ハルヒ (平野綾)",
+      "singers": [
+        "Murasaki Shion"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_1758bcf664",
+      "start_seconds": 1540,
+      "end_seconds": 1740,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "おじゃま虫",
+      "title_canonical": "おじゃま虫",
+      "original_artist": "DECO*27 feat. 初音ミク",
+      "singers": [
+        "Murasaki Shion"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_61b141b110",
+      "start_seconds": 1775,
+      "end_seconds": 1975,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ふわふわ時間",
+      "title_canonical": "ふわふわ時間",
+      "original_artist": "放課後ティータイム",
+      "singers": [
+        "Murasaki Shion"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_79e7f1c82f",
+      "start_seconds": 2063,
+      "end_seconds": 2317,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "踊",
+      "title_canonical": "踊",
+      "original_artist": "Ado",
+      "singers": [
+        "Murasaki Shion"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_de031500d0",
+      "start_seconds": 2505,
+      "end_seconds": 2701,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "シル・ヴ・プレジデント",
+      "title_canonical": "シル・ヴ・プレジデント",
+      "original_artist": "P丸様。",
+      "singers": [
+        "Murasaki Shion"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_8805ffdee9",
+      "start_seconds": 2962,
+      "end_seconds": 3185,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "水平線",
+      "title_canonical": "水平線",
+      "original_artist": "back number",
+      "singers": [
+        "Murasaki Shion"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_1d1bbcfcdf",
+      "start_seconds": 3441,
+      "end_seconds": 3560,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "KING",
+      "title_canonical": "KING",
+      "original_artist": "Kanaria feat. GUMI",
+      "singers": [
+        "Murasaki Shion"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 960,
+      "title_zh_tw": "開場雜談與重大發表預告",
+      "summary_zh_tw": "與觀眾打招呼並預告稍後將有重大發表，先從歌回暖身開始。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 3560,
+      "end_seconds": 6650,
+      "title_zh_tw": "新衣裝重大發表與 Superchat 感謝",
+      "summary_zh_tw": "歌唱環節結束後正式宣布將於 12 月 4 日公開新衣裝，隨後念讀 Superchat 並雜談至關台。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b064",
+  "source_generated_at": "2026-12-14T08:40:00Z"
+}

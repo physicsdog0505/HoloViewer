@@ -1,0 +1,254 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "htuIBZydOHM",
+  "channel_id": "UCqm3BQLlJfvkTsX_hvm0UmA",
+  "channel_name": "Tsunomaki Watame",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】第１１１回！わためぇ Night Fever!!【角巻わため/ホロライブ４期生】",
+  "published_at": "2023-10-21T18:00:03Z",
+  "duration_seconds": 16665,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Tsunomaki Watame"
+  ],
+  "stream_summary_zh_tw": "角卷綿芽第 111 回「わためぇ Night Fever!!」歌回，前半段與安可共熱唱 12 首動畫、Vocaloid、J-POP 與原創歌曲，中後段與觀眾閒聊《航海王》、《潛龍諜影》等話題並進行長時間的 Super Chat 感謝。",
+  "track_count": 12,
+  "playable_track_count": 12,
+  "talk_chapter_count": 4,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_be9132c6fa",
+      "start_seconds": 708,
+      "end_seconds": 956,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "残酷な天使のテーゼ",
+      "title_canonical": "残酷な天使のテーゼ",
+      "original_artist": "高橋洋子",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_431be08bd6",
+      "start_seconds": 1070,
+      "end_seconds": 1258,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "学園天国",
+      "title_canonical": "学園天国",
+      "original_artist": "フィンガー5",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_7ad6384a43",
+      "start_seconds": 1485,
+      "end_seconds": 1710,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "バラライカ",
+      "title_canonical": "バラライカ",
+      "original_artist": "月島きらり starring 久住小春",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_311efe26c7",
+      "start_seconds": 1920,
+      "end_seconds": 2148,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "パンダヒーロー",
+      "title_canonical": "パンダヒーロー",
+      "original_artist": "ハチ feat. GUMI",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_33255cfb0a",
+      "start_seconds": 2230,
+      "end_seconds": 2432,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "オトナブルー",
+      "title_canonical": "オトナブルー",
+      "original_artist": "新しい学校のリーダーズ",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_78f1a18a54",
+      "start_seconds": 2570,
+      "end_seconds": 2810,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "だってアタシのヒーロー。",
+      "title_canonical": "だってアタシのヒーロー。",
+      "original_artist": "LiSA",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_e2d00789b8",
+      "start_seconds": 3010,
+      "end_seconds": 3268,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Crazy Party Night ～ぱんぷきんの逆襲～",
+      "title_canonical": "Crazy Party Night ～ぱんぷきんの逆襲～",
+      "original_artist": "きゃりーぱみゅぱみゅ",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_c48bcd82c8",
+      "start_seconds": 3465,
+      "end_seconds": 3806,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "嘆きのロザリオ",
+      "title_canonical": "嘆きのロザリオ",
+      "original_artist": "JAM Project",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_646b7a3d51",
+      "start_seconds": 4158,
+      "end_seconds": 4455,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "サボテン",
+      "title_canonical": "サボテン",
+      "original_artist": "ポルノグラフィティ",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_133ed9c3e1",
+      "start_seconds": 5450,
+      "end_seconds": 5638,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "廻る空うさぎ",
+      "title_canonical": "廻る空うさぎ",
+      "original_artist": "Orangestar feat. 初音ミク",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": "Encore",
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_9bb264d30c",
+      "start_seconds": 5752,
+      "end_seconds": 6022,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Mayday, Mayday",
+      "title_canonical": "Mayday, Mayday",
+      "original_artist": "角巻わため",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": "Encore",
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_3fafcbbf7d",
+      "start_seconds": 6323,
+      "end_seconds": 6595,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "オドループ",
+      "title_canonical": "オドループ",
+      "original_artist": "フレデリック",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": "Encore",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 240,
+      "end_seconds": 708,
+      "title_zh_tw": "第 111 回開場與近況問候",
+      "summary_zh_tw": "確認網路與延遲設定，並驚喜發現 FUWAMOCO 在聊天室留言互動。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 4455,
+      "end_seconds": 5450,
+      "title_zh_tw": "換裝與安可點歌時間",
+      "summary_zh_tw": "換上黑色服裝與手持麥克風，與觀眾投票選出 3 首安可曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 6595,
+      "end_seconds": 7285,
+      "title_zh_tw": "截圖時間與 11 月告知預告",
+      "summary_zh_tw": "換裝讓觀眾拍紀念截圖，並預告 11 月與 12 月將有許多好消息。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 7285,
+      "end_seconds": 16664,
+      "title_zh_tw": "雜談與 Super Chat 感謝",
+      "summary_zh_tw": "分享《航海王》推進城篇心得與對《潛龍諜影》的興趣，並朗讀大量 Super Chat。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b010",
+  "source_generated_at": "2026-12-14T08:00:00Z"
+}

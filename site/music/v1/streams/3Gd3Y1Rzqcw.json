@@ -1,0 +1,270 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "3Gd3Y1Rzqcw",
+  "channel_id": "UCIBY1ollUsauvVi4hW4cumw",
+  "channel_name": "Sakamata Chloe",
+  "group": "JP",
+  "member_status": "affiliate",
+  "title": "【 歌枠 】 バーチャル路上ライブ【ホロライブ/沙花叉クロヱ】",
+  "published_at": "2024-08-01T20:16:08Z",
+  "duration_seconds": 13831,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "沙花叉クロヱ"
+  ],
+  "stream_summary_zh_tw": "沙花叉克蘿耶的歌回兼雜談直播，前半段演唱 14 首日語流行與動漫搖滾曲目（包含兩小段清唱嘗試），後半段進行長達約兩小時的超級留言感謝與雜談。",
+  "track_count": 14,
+  "playable_track_count": 0,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_79a78e1b59",
+      "start_seconds": 641,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "左右盲",
+      "title_canonical": "左右盲",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "沙花叉クロヱ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_9071892fbf",
+      "start_seconds": 1153,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "いつも何度でも",
+      "title_canonical": "いつも何度でも",
+      "original_artist": "木村弓",
+      "singers": [
+        "沙花叉クロヱ"
+      ],
+      "version_note": "清唱片段",
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_10424efe7d",
+      "start_seconds": 1333,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "たぶん",
+      "title_canonical": "たぶん",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "沙花叉クロヱ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_be35b72e44",
+      "start_seconds": 2046,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "Beautiful World",
+      "title_canonical": "Beautiful World",
+      "original_artist": "宇多田ヒカル",
+      "singers": [
+        "沙花叉クロヱ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_5f667ea418",
+      "start_seconds": 2602,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "Good-bye days",
+      "title_canonical": "Good-bye days",
+      "original_artist": "YUI",
+      "singers": [
+        "沙花叉クロヱ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_74ae06fd12",
+      "start_seconds": 3300,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "罪と罰",
+      "title_canonical": "罪と罰",
+      "original_artist": "椎名林檎",
+      "singers": [
+        "沙花叉クロヱ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_6fdcbfad64",
+      "start_seconds": 3825,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "モノクロのキス",
+      "title_canonical": "モノクロのキス",
+      "original_artist": "シド",
+      "singers": [
+        "沙花叉クロヱ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_f978a508a1",
+      "start_seconds": 4423,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "炎",
+      "title_canonical": "炎",
+      "original_artist": "LiSA",
+      "singers": [
+        "沙花叉クロヱ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_cd5b64744e",
+      "start_seconds": 5175,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "This Is Love",
+      "title_canonical": "This Is Love",
+      "original_artist": "宇多田ヒカル",
+      "singers": [
+        "沙花叉クロヱ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_89d0a4f32b",
+      "start_seconds": 5791,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "ラブレター",
+      "title_canonical": "ラブレター",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "沙花叉クロヱ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_797f1e86ee",
+      "start_seconds": 6101,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "ヴァンパイア",
+      "title_canonical": "ヴァンパイア",
+      "original_artist": "DECO*27",
+      "singers": [
+        "沙花叉クロヱ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_2439e95f32",
+      "start_seconds": 6490,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "嘘",
+      "title_canonical": "嘘",
+      "original_artist": "シド",
+      "singers": [
+        "沙花叉クロヱ"
+      ],
+      "version_note": "清唱片段",
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_dde40de9f3",
+      "start_seconds": 6737,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "瞬間センチメンタル",
+      "title_canonical": "瞬間センチメンタル",
+      "original_artist": "SCANDAL",
+      "singers": [
+        "沙花叉クロヱ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_8147b990c6",
+      "start_seconds": 7114,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "晩餐歌",
+      "title_canonical": "晩餐歌",
+      "original_artist": "tuki.",
+      "singers": [
+        "沙花叉クロヱ"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 641,
+      "title_zh_tw": "開場問候與歌回暖身",
+      "summary_zh_tw": "沙花叉克蘿耶向觀眾打招呼並調整歌回設備。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 7530,
+      "end_seconds": 13830,
+      "title_zh_tw": "超級留言感謝與雜談",
+      "summary_zh_tw": "結束歌唱環節後，唸讀超級留言並與觀眾聊天至直播結束。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w3-b017",
+  "source_generated_at": "2026-12-14T06:40:00Z"
+}

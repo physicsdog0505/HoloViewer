@@ -1,0 +1,142 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "HKVF62sTh4g",
+  "channel_id": "UCQ0UDLQCjY0rmuxCDE38FGg",
+  "channel_name": "Natsuiro Matsuri",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】ライブ前日！楽しむ準備はできてるか！【ホロライブ/夏色まつり】",
+  "published_at": "2021-02-16T15:09:35Z",
+  "duration_seconds": 3608,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Natsuiro Matsuri"
+  ],
+  "stream_summary_zh_tw": "夏色祭於 hololive 首次全偶像演唱會「Bloom,」前夕舉辦的暖身歌回，心情興奮地演唱六首輕快活潑的動畫與流行曲目，並與觀眾聊聊隔天演唱會的準備心情。",
+  "track_count": 6,
+  "playable_track_count": 6,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_36a8ff32ae",
+      "start_seconds": 438,
+      "end_seconds": 545,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "かくしん的☆めたまるふぉ〜ぜっ!",
+      "title_canonical": "かくしん的☆めたまるふぉ〜ぜっ!",
+      "original_artist": "土間うまる (CV: 田中あいみ)",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_46ed5a8beb",
+      "start_seconds": 854,
+      "end_seconds": 1104,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "さくらんぼ",
+      "title_canonical": "さくらんぼ",
+      "original_artist": "大塚愛",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_5f5e3595c0",
+      "start_seconds": 1378,
+      "end_seconds": 1631,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "チェリボム",
+      "title_canonical": "チェリボム",
+      "original_artist": "SILENT SIREN",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_ead3c1adae",
+      "start_seconds": 2032,
+      "end_seconds": 2231,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "おねがいダーリン",
+      "title_canonical": "おねがいダーリン",
+      "original_artist": "ナナホシ管弦楽団",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_b733cf24f0",
+      "start_seconds": 2420,
+      "end_seconds": 2701,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "青空のラプソディ",
+      "title_canonical": "青空のラプソディ",
+      "original_artist": "fhána",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_ab5df6e50f",
+      "start_seconds": 3008,
+      "end_seconds": 3251,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "気まぐれロマンティック",
+      "title_canonical": "気まぐれロマンティック",
+      "original_artist": "いきものがかり",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 430,
+      "title_zh_tw": "演唱會前夜問候與雜談",
+      "summary_zh_tw": "與觀眾打招呼並分享演唱會前夕的緊張與期待。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 3255,
+      "end_seconds": 3607,
+      "title_zh_tw": "收尾感謝與明日預告",
+      "summary_zh_tw": "唱完最後一首後感謝大家支持並提醒隔日演唱會時間。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b089",
+  "source_generated_at": "2026-12-14T10:50:00Z"
+}

@@ -1,0 +1,270 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "D0xGke91z6U",
+  "channel_id": "UCAWSyEs_Io8MtpY3m-zqILA",
+  "channel_name": "Momosuzu Nene",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【KARAOKE】🍑くじけずに歌う！🍑【桃鈴ねね/ホロライブ】",
+  "published_at": "2021-08-03T15:50:59Z",
+  "duration_seconds": 5698,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "桃鈴ねね"
+  ],
+  "stream_summary_zh_tw": "桃鈴音音（桃鈴ねね）的元氣歌回直播，一共演唱 14 首曲目。歌單涵蓋經典動畫歌曲（〈ハレ晴レユカイ〉、〈もってけ！セーラーふく〉、〈ムーンライト伝説〉、〈only my railgun〉、〈君の知らない物語〉）、Vocaloid 與流行金曲，以及 NEGI☆U 小分隊原創曲〈つまりはいつもくじけない！〉（演唱兩次）與〈めいくあっぷとぅるー！〉；尾聲也向觀眾說明即將因搬家與週年準備而暫時休息的近況。",
+  "track_count": 14,
+  "playable_track_count": 14,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_1a8b0c051b",
+      "start_seconds": 386,
+      "end_seconds": 580,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ハレ晴レユカイ",
+      "title_canonical": "ハレ晴レユカイ",
+      "original_artist": "平野綾、茅原実里、後藤邑子",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_7d2b2221df",
+      "start_seconds": 703,
+      "end_seconds": 954,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "もってけ！セーラーふく",
+      "title_canonical": "もってけ！セーラーふく",
+      "original_artist": "泉こなた(平野綾)、柊かがみ(加藤英美里)、柊つかさ(福原香織)、高良みゆき(遠藤綾)",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_eedac00594",
+      "start_seconds": 1063,
+      "end_seconds": 1305,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "シーソーゲーム ～勇敢な恋の歌～",
+      "title_canonical": "シーソーゲーム ～勇敢な恋の歌～",
+      "original_artist": "Mr.Children",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_7947ed93e2",
+      "start_seconds": 1355,
+      "end_seconds": 1545,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "怪物",
+      "title_canonical": "怪物",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_c9a04e32da",
+      "start_seconds": 1599,
+      "end_seconds": 1757,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ムーンライト伝説",
+      "title_canonical": "ムーンライト伝説",
+      "original_artist": "DALI",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_01fa37e5d4",
+      "start_seconds": 1823,
+      "end_seconds": 2094,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "only my railgun",
+      "title_canonical": "only my railgun",
+      "original_artist": "fripSide",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_92645d5cb6",
+      "start_seconds": 2224,
+      "end_seconds": 2393,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Best Friend",
+      "title_canonical": "Best Friend",
+      "original_artist": "Kiroro",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_a054e19ef0",
+      "start_seconds": 2560,
+      "end_seconds": 2764,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "つまりはいつもくじけない！",
+      "title_canonical": "つまりはいつもくじけない！",
+      "original_artist": "NEGI☆U",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_85d49612a5",
+      "start_seconds": 2937,
+      "end_seconds": 3208,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "白い雪のプリンセスは",
+      "title_canonical": "白い雪のプリンセスは",
+      "original_artist": "のぼる↑ feat. 初音ミク",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_6f52deb7f7",
+      "start_seconds": 3430,
+      "end_seconds": 3700,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "言って。",
+      "title_canonical": "言って。",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_eae3d78462",
+      "start_seconds": 3783,
+      "end_seconds": 3972,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "めいくあっぷとぅるー！",
+      "title_canonical": "めいくあっぷとぅるー！",
+      "original_artist": "NEGI☆U",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_a054e19ef0",
+      "start_seconds": 4000,
+      "end_seconds": 4185,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "つまりはいつもくじけない！",
+      "title_canonical": "つまりはいつもくじけない！",
+      "original_artist": "NEGI☆U",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": "encore / reprise",
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_49e076ac12",
+      "start_seconds": 4435,
+      "end_seconds": 4641,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "千本桜",
+      "title_canonical": "千本桜",
+      "original_artist": "黒うさP feat. 初音ミク",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_48050c149b",
+      "start_seconds": 5047,
+      "end_seconds": 5382,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "君の知らない物語",
+      "title_canonical": "君の知らない物語",
+      "original_artist": "supercell",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 385,
+      "title_zh_tw": "開場問候與暖身",
+      "summary_zh_tw": "桃鈴音音與觀眾打招呼，說明本次歌回主題並準備開唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 5390,
+      "end_seconds": 5680,
+      "title_zh_tw": "搬家與週年休止預告",
+      "summary_zh_tw": "向觀眾說明接下來將因搬家與週年籌備而短暫休息，感謝大家的支持。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b074",
+  "source_generated_at": "2026-12-14T09:35:00Z"
+}

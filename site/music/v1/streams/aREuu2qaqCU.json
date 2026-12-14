@@ -1,0 +1,190 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "aREuu2qaqCU",
+  "channel_id": "UCvaTdHTWBGv3MKj3KVqJVCw",
+  "channel_name": "Nekomata Okayu",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】いろいろ歌うもんね～～～！🎶【猫又おかゆ/ホロライブ】",
+  "published_at": "2021-11-18T11:16:23Z",
+  "duration_seconds": 4224,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "猫又おかゆ"
+  ],
+  "stream_summary_zh_tw": "貓又小粥的多曲風歌回，演唱從 Vocaloid、J-POP、動畫插曲到個人原創曲《もぐもぐYUMMY!》共 9 首歌曲，曲目切換流暢且氣氛輕鬆，直播尾聲也陪觀眾一同倒數觀看原創曲《セツナプラス》首播。",
+  "track_count": 9,
+  "playable_track_count": 9,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_40ac90bc0f",
+      "start_seconds": 310,
+      "end_seconds": 585,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "夜撫でるメノウ",
+      "title_canonical": "夜撫でるメノウ",
+      "original_artist": "Ayase",
+      "singers": [
+        "猫又おかゆ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_7683859650",
+      "start_seconds": 710,
+      "end_seconds": 990,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "いけないボーダーライン",
+      "title_canonical": "いけないボーダーライン",
+      "original_artist": "ワルキューレ",
+      "singers": [
+        "猫又おかゆ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_79e7f1c82f",
+      "start_seconds": 1151,
+      "end_seconds": 1290,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "踊",
+      "title_canonical": "踊",
+      "original_artist": "Ado",
+      "singers": [
+        "猫又おかゆ"
+      ],
+      "version_note": "僅演唱第一段",
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_108b1e7a88",
+      "start_seconds": 1460,
+      "end_seconds": 1662,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ヴィラン",
+      "title_canonical": "ヴィラン",
+      "original_artist": "てにをは",
+      "singers": [
+        "猫又おかゆ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_f67f364e7e",
+      "start_seconds": 1820,
+      "end_seconds": 2015,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ヨワネハキ",
+      "title_canonical": "ヨワネハキ",
+      "original_artist": "MAISONdes (feat. 和ぬか, asmi)",
+      "singers": [
+        "猫又おかゆ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_de031500d0",
+      "start_seconds": 2160,
+      "end_seconds": 2345,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "シル・ヴ・プレジデント",
+      "title_canonical": "シル・ヴ・プレジデント",
+      "original_artist": "P丸様。",
+      "singers": [
+        "猫又おかゆ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_c6d7e2430b",
+      "start_seconds": 2600,
+      "end_seconds": 2862,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "わたがし",
+      "title_canonical": "わたがし",
+      "original_artist": "back number",
+      "singers": [
+        "猫又おかゆ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_2f137ab807",
+      "start_seconds": 2960,
+      "end_seconds": 3144,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ルージュの伝言",
+      "title_canonical": "ルージュの伝言",
+      "original_artist": "荒井由実",
+      "singers": [
+        "猫又おかゆ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_134c15b010",
+      "start_seconds": 3211,
+      "end_seconds": 3415,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "もぐもぐYUMMY!",
+      "title_canonical": "もぐもぐYUMMY!",
+      "original_artist": "猫又おかゆ",
+      "singers": [
+        "猫又おかゆ"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 310,
+      "title_zh_tw": "開場問候與選曲閒聊",
+      "summary_zh_tw": "貓又小粥向觀眾打招呼並說明本次隨興選曲的歌回主題。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 3420,
+      "end_seconds": 4200,
+      "title_zh_tw": "結尾雜談與新曲首播等待",
+      "summary_zh_tw": "演唱結束後進行雜談，並與觀眾一同等待及觀看原創曲《セツナプラス》的 YouTube 首播。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b065",
+  "source_generated_at": "2026-12-14T08:45:00Z"
+}

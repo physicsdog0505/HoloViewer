@@ -1,0 +1,374 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "tzW9OgiO96M",
+  "channel_id": "UCAoy6rzhSf4ydcYjJw3WoVg",
+  "channel_name": "Airani Iofifteen",
+  "group": "ID",
+  "member_status": "active",
+  "title": "I am Home! Smoll Karaoke Session",
+  "published_at": "2023-07-22T14:34:56Z",
+  "duration_seconds": 7307,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Airani Iofifteen"
+  ],
+  "stream_summary_zh_tw": "本場為 Airani Iofifteen 結束日本行程返回印尼後的居家歌回，前半段分享攜帶大型魔物獵人模型搭機、生日直播後台裝飾與和 hololive 成員去卡拉OK的趣事，隨後演唱多首優里抒情曲、動畫歌曲、英語流行曲與 holoID 同伴原創曲，尾聲感謝觀眾並閱讀超級留言。",
+  "track_count": 19,
+  "playable_track_count": 19,
+  "talk_chapter_count": 5,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_daf3580987",
+      "start_seconds": 1021,
+      "end_seconds": 1195,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ミズキリ",
+      "title_canonical": "ミズキリ",
+      "original_artist": "優里",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_c548d1e780",
+      "start_seconds": 1333,
+      "end_seconds": 1580,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ビリミリオン",
+      "title_canonical": "ビリミリオン",
+      "original_artist": "優里",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_2fb29c63c1",
+      "start_seconds": 1698,
+      "end_seconds": 1740,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Cupid",
+      "title_canonical": "Cupid",
+      "original_artist": "FIFTY FIFTY",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": "清唱片段",
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_1aa47a8f60",
+      "start_seconds": 1987,
+      "end_seconds": 2245,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Our Bright Parade",
+      "title_canonical": "Our Bright Parade",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_3dcc0893c4",
+      "start_seconds": 2325,
+      "end_seconds": 2620,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "青春アーカイブ",
+      "title_canonical": "青春アーカイブ",
+      "original_artist": "ブルアカ",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": "中段有重新起唱",
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_a1e4062cd3",
+      "start_seconds": 2781,
+      "end_seconds": 3060,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "One more time, One more chance",
+      "title_canonical": "One more time, One more chance",
+      "original_artist": "山崎まさよし",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_8f2194ab2c",
+      "start_seconds": 3120,
+      "end_seconds": 3325,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "First Love",
+      "title_canonical": "First Love",
+      "original_artist": "宇多田ヒカル",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_25c6c49a8c",
+      "start_seconds": 3361,
+      "end_seconds": 3605,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ドライフラワー",
+      "title_canonical": "ドライフラワー",
+      "original_artist": "優里",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_6baf15ea75",
+      "start_seconds": 3647,
+      "end_seconds": 3860,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "メリーゴーランド",
+      "title_canonical": "メリーゴーランド",
+      "original_artist": "優里",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_2c355278dd",
+      "start_seconds": 3961,
+      "end_seconds": 4116,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "glow",
+      "title_canonical": "glow",
+      "original_artist": "keeno",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_3926a4a847",
+      "start_seconds": 4136,
+      "end_seconds": 4375,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Re:pray",
+      "title_canonical": "Re:pray",
+      "original_artist": "Aimer",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_b6892c3374",
+      "start_seconds": 4380,
+      "end_seconds": 4520,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Enchanted",
+      "title_canonical": "Enchanted",
+      "original_artist": "Taylor Swift",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_a0a2d2078c",
+      "start_seconds": 4538,
+      "end_seconds": 4730,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "いのちの名前",
+      "title_canonical": "いのちの名前",
+      "original_artist": "木村弓",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_c4696d2e53",
+      "start_seconds": 4779,
+      "end_seconds": 5030,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "secret base 〜君がくれたもの〜",
+      "title_canonical": "secret base 〜君がくれたもの〜",
+      "original_artist": "ZONE",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_a8f0290705",
+      "start_seconds": 5065,
+      "end_seconds": 5350,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "One day",
+      "title_canonical": "One day",
+      "original_artist": "The ROOTLESS",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_12d7f12fac",
+      "start_seconds": 5612,
+      "end_seconds": 5820,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "メフィスト",
+      "title_canonical": "メフィスト",
+      "original_artist": "女王蜂",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 17,
+      "song_id": "song_4587c9ea55",
+      "start_seconds": 5940,
+      "end_seconds": 6300,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ALiCE&u",
+      "title_canonical": "ALiCE&u",
+      "original_artist": "Ayunda Risu",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 18,
+      "song_id": "song_de96f7a1fb",
+      "start_seconds": 6395,
+      "end_seconds": 6535,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "High Tide",
+      "title_canonical": "High Tide",
+      "original_artist": "Moona Hoshinova",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 19,
+      "song_id": "song_a55f43588d",
+      "start_seconds": 6540,
+      "end_seconds": 6720,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ハム太郎とっとこうた",
+      "title_canonical": "ハム太郎とっとこうた",
+      "original_artist": "ハムちゃんず",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 1020,
+      "title_zh_tw": "返家問候與日本行程、生日幕後分享",
+      "summary_zh_tw": "向觀眾報平安並展示新介面，分享攜帶大型炎王龍模型搭機、生日錄音室佈置與同僚去卡拉OK的回憶。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1200,
+      "end_seconds": 1332,
+      "title_zh_tw": "刮痧體驗與草藥飲品閒聊",
+      "summary_zh_tw": "聊到人生第一次體驗印尼傳統刮痧與飲用 Tolak Angin 的趣事。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1740,
+      "end_seconds": 1986,
+      "title_zh_tw": "選曲討論與苦瓜汁話題",
+      "summary_zh_tw": "在歌單討論中聊到苦瓜汁的滋味與即將演唱的曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 5384,
+      "end_seconds": 5611,
+      "title_zh_tw": "安可前閒聊與哈姆太郎玩笑",
+      "summary_zh_tw": "哼唱旋律並與聊天室互動，討論最後的曲目安排。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 6720,
+      "end_seconds": 7307,
+      "title_zh_tw": "超級留言感謝與晚安道別",
+      "summary_zh_tw": "念讀觀眾的超級留言與會員加入感謝，並預告隔天的直播後結束配信。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b018",
+  "source_generated_at": "2026-12-14T09:30:00Z"
+}

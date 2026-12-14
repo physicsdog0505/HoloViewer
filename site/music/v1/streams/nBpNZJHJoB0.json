@@ -1,0 +1,222 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "nBpNZJHJoB0",
+  "channel_id": "UCp-5t9SrOQwXMU7iIjQfARg",
+  "channel_name": "Ookami Mio",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】あたたかな春の夜に春の歌を歌う🌸【ホロライブ/大神ミオ】",
+  "published_at": "2022-03-15T13:25:20Z",
+  "duration_seconds": 4474,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Ookami Mio"
+  ],
+  "stream_summary_zh_tw": "大神澪以「春天的歌曲」為主題舉辦的個人歌回，於夜晚溫暖獻唱十一首包含櫻花與春意意象的經典日語名曲與抒情作品。",
+  "track_count": 11,
+  "playable_track_count": 11,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_49970a6362",
+      "start_seconds": 282,
+      "end_seconds": 540,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "春よ、来い",
+      "title_canonical": "春よ、来い",
+      "original_artist": "松任谷由実",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_cf86a6b257",
+      "start_seconds": 634,
+      "end_seconds": 874,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "春の歌",
+      "title_canonical": "春の歌",
+      "original_artist": "スピッツ",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_c43c81e2d5",
+      "start_seconds": 1087,
+      "end_seconds": 1345,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "桜流し",
+      "title_canonical": "桜流し",
+      "original_artist": "宇多田ヒカル",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_96714bb3ec",
+      "start_seconds": 1470,
+      "end_seconds": 1743,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "明日への扉",
+      "title_canonical": "明日への扉",
+      "original_artist": "I WiSH",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_ab32d8a0fb",
+      "start_seconds": 1832,
+      "end_seconds": 2096,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "3月9日",
+      "title_canonical": "3月9日",
+      "original_artist": "レミオロメン",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": "ピアノ伴奏",
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_d1a024e0c7",
+      "start_seconds": 2203,
+      "end_seconds": 2486,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "桜坂",
+      "title_canonical": "桜坂",
+      "original_artist": "福山雅治",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": "女性キー (+6)",
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_8e496aefe5",
+      "start_seconds": 2556,
+      "end_seconds": 2854,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "春を愛する人",
+      "title_canonical": "春を愛する人",
+      "original_artist": "GLAY",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_8cd481fefe",
+      "start_seconds": 2940,
+      "end_seconds": 3226,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "桜色舞う頃",
+      "title_canonical": "桜色舞う頃",
+      "original_artist": "中島美嘉",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_c20b76eae8",
+      "start_seconds": 3339,
+      "end_seconds": 3593,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "風になる",
+      "title_canonical": "風になる",
+      "original_artist": "つじあやの",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_64e49b3e71",
+      "start_seconds": 3660,
+      "end_seconds": 3965,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Pale Blue",
+      "title_canonical": "Pale Blue",
+      "original_artist": "米津玄師",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": "ピアノバージョン (+3)",
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_d54fa71842",
+      "start_seconds": 4106,
+      "end_seconds": 4384,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "花束を君に",
+      "title_canonical": "花束を君に",
+      "original_artist": "宇多田ヒカル",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 281,
+      "title_zh_tw": "待機畫面與開場問候",
+      "summary_zh_tw": "開場打招呼並預告本場將以春天的歌曲為主軸進行演唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 4385,
+      "end_seconds": 4474,
+      "title_zh_tw": "謝幕道別",
+      "summary_zh_tw": "感謝觀眾收聽春季歌回並預告隔日直播。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b053",
+  "source_generated_at": "2026-12-14T09:50:00Z"
+}

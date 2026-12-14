@@ -1,0 +1,382 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "mXYIY1N8HHY",
+  "channel_id": "UCAoy6rzhSf4ydcYjJw3WoVg",
+  "channel_name": "Airani Iofifteen",
+  "group": "ID",
+  "member_status": "active",
+  "title": "【 KARAOKE 】July Karaoke~! SSR KARAOKE STREAM【 iofi / ホロライブ 】",
+  "published_at": "2022-07-07T16:18:41Z",
+  "duration_seconds": 7669,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Airani Iofifteen"
+  ],
+  "stream_summary_zh_tw": "Airani Iofifteen（Iofi）於七夕舉辦的七月歌回，以印尼語、英語與日語三語親切互動。全場共演唱 21 首曲目與清唱組曲，選曲包含《君の知らない物語》、《ベテルギウス》、《orion》、《アイネクライネ》、《secret base》、AKB48 清唱組曲與《風は吹いている》、《炎》及《ライオン》等日語動漫與流行金曲。",
+  "track_count": 21,
+  "playable_track_count": 21,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_48050c149b",
+      "start_seconds": 333,
+      "end_seconds": 670,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "君の知らない物語",
+      "title_canonical": "君の知らない物語",
+      "original_artist": "supercell",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_1605a413e1",
+      "start_seconds": 742,
+      "end_seconds": 1018,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ベテルギウス",
+      "title_canonical": "ベテルギウス",
+      "original_artist": "優里",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_3a1aa90be9",
+      "start_seconds": 1064,
+      "end_seconds": 1285,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Brave Shine",
+      "title_canonical": "Brave Shine",
+      "original_artist": "Aimer",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_66e89bbc15",
+      "start_seconds": 1432,
+      "end_seconds": 1665,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Every Heart -ミンナノキモチ-",
+      "title_canonical": "Every Heart -ミンナノキモチ-",
+      "original_artist": "BoA",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_2fbbf3336f",
+      "start_seconds": 1732,
+      "end_seconds": 1950,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "深い森",
+      "title_canonical": "深い森",
+      "original_artist": "Do As Infinity",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_c4696d2e53",
+      "start_seconds": 1975,
+      "end_seconds": 2295,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "secret base 〜君がくれたもの〜",
+      "title_canonical": "secret base 〜君がくれたもの〜",
+      "original_artist": "ZONE",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_5835c7b703",
+      "start_seconds": 2327,
+      "end_seconds": 2595,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "シャッター",
+      "title_canonical": "シャッター",
+      "original_artist": "優里",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_fb2acccbb3",
+      "start_seconds": 2615,
+      "end_seconds": 2915,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "orion",
+      "title_canonical": "orion",
+      "original_artist": "米津玄師",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_68269379c2",
+      "start_seconds": 3000,
+      "end_seconds": 3270,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "アイネクライネ",
+      "title_canonical": "アイネクライネ",
+      "original_artist": "米津玄師",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_58c54991fa",
+      "start_seconds": 3327,
+      "end_seconds": 3355,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "レオ",
+      "title_canonical": "レオ",
+      "original_artist": "優里",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": "アカペラ・ワンフレーズ",
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_a1e4062cd3",
+      "start_seconds": 3411,
+      "end_seconds": 3695,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "One more time, One more chance",
+      "title_canonical": "One more time, One more chance",
+      "original_artist": "山崎まさよし",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_e7e3341925",
+      "start_seconds": 3832,
+      "end_seconds": 4085,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "メランコリック",
+      "title_canonical": "メランコリック",
+      "original_artist": "Junky",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_c97455c07e",
+      "start_seconds": 4151,
+      "end_seconds": 4438,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "手紙 〜拝啓 十五の君へ〜",
+      "title_canonical": "手紙 〜拝啓 十五の君へ〜",
+      "original_artist": "アンジェラ・アキ",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_5f667ea418",
+      "start_seconds": 4549,
+      "end_seconds": 4838,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Good-bye days",
+      "title_canonical": "Good-bye days",
+      "original_artist": "YUI",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_cf699af3fd",
+      "start_seconds": 4932,
+      "end_seconds": 5010,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "AKB48 アカペラメドレー",
+      "title_canonical": "AKB48 アカペラメドレー",
+      "original_artist": "AKB48",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": "アカペラ・メドレー（大声ダイヤモンド / 会いたかった / 初日）",
+      "clips": []
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_d471fad5b0",
+      "start_seconds": 5071,
+      "end_seconds": 5315,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "風は吹いている",
+      "title_canonical": "風は吹いている",
+      "original_artist": "AKB48",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 17,
+      "song_id": "song_37504c756c",
+      "start_seconds": 5400,
+      "end_seconds": 5640,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Rolling star",
+      "title_canonical": "Rolling star",
+      "original_artist": "YUI",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 18,
+      "song_id": "song_f978a508a1",
+      "start_seconds": 5715,
+      "end_seconds": 5960,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "炎",
+      "title_canonical": "炎",
+      "original_artist": "LiSA",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 19,
+      "song_id": "song_e46eb0f196",
+      "start_seconds": 6041,
+      "end_seconds": 6238,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ハッピーバースデー",
+      "title_canonical": "ハッピーバースデー",
+      "original_artist": "back number",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 20,
+      "song_id": "song_20e2fe7f10",
+      "start_seconds": 6378,
+      "end_seconds": 6510,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ブルーバード",
+      "title_canonical": "ブルーバード",
+      "original_artist": "いきものがかり",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": "ワンコーラス",
+      "clips": []
+    },
+    {
+      "track_index": 21,
+      "song_id": "song_cad69e2d32",
+      "start_seconds": 6729,
+      "end_seconds": 6975,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ライオン",
+      "title_canonical": "ライオン",
+      "original_artist": "May'n / 中島愛",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 332,
+      "title_zh_tw": "待機畫面、三語問候與七夕話題",
+      "summary_zh_tw": "待機 BGM 結束後以印尼語、英語、日語問候，聊到七夕願望並進行音效測試。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 6979,
+      "end_seconds": 7669,
+      "title_zh_tw": "超級留言感謝與結尾道別",
+      "summary_zh_tw": "感謝來自世界各地觀眾的超級留言，並以標誌性的結尾口號道別。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b043",
+  "source_generated_at": "2026-12-14T09:06:00Z"
+}

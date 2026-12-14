@@ -1,0 +1,222 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "RzgBF2XsT8k",
+  "channel_id": "UC3n5uGu18FoCy23ggWWp8tA",
+  "channel_name": "Nanashi Mumei",
+  "group": "EN",
+  "member_status": "graduated",
+  "title": "【歌枠 SINGING + 告知！】Weird Karaoke + ANNOUNCEMENT! :D",
+  "published_at": "2023-05-30T02:40:31Z",
+  "duration_seconds": 5393,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Nanashi Mumei"
+  ],
+  "stream_summary_zh_tw": "本場為 Nanashi Mumei 的特別歌回與重大告知直播，因近期咳嗽傷及聲帶，改以預錄歌聲搭配即時聊天方式呈現，演唱多首日文 Vocaloid、動畫歌曲與原創曲，並於中段公開 77.4 萬訂閱紀念周邊以及即將休養兩週的消息。",
+  "track_count": 9,
+  "playable_track_count": 9,
+  "talk_chapter_count": 6,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_8c4e2a2bff",
+      "start_seconds": 540,
+      "end_seconds": 754,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "TORINOKO CITY",
+      "title_canonical": "トリノコシティ",
+      "original_artist": "40mP",
+      "singers": [
+        "Nanashi Mumei"
+      ],
+      "version_note": "預錄歌聲",
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_065e4a0b09",
+      "start_seconds": 942,
+      "end_seconds": 1225,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "NAMONONEDARI",
+      "title_canonical": "ないものねだり",
+      "original_artist": "KANA-BOON",
+      "singers": [
+        "Nanashi Mumei"
+      ],
+      "version_note": "預錄歌聲",
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_637e72c3eb",
+      "start_seconds": 1320,
+      "end_seconds": 1476,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "KING",
+      "title_canonical": "KING",
+      "original_artist": "Kanaria",
+      "singers": [
+        "Nanashi Mumei"
+      ],
+      "version_note": "預錄歌聲",
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_0029f1c9e8",
+      "start_seconds": 1670,
+      "end_seconds": 1882,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "KICKBACK",
+      "title_canonical": "KICK BACK",
+      "original_artist": "米津玄師",
+      "singers": [
+        "Nanashi Mumei"
+      ],
+      "version_note": "預錄歌聲；低沉嗓音演繹",
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_46645a5161",
+      "start_seconds": 2040,
+      "end_seconds": 2265,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "LOVE TRIAL :)",
+      "title_canonical": "恋愛裁判",
+      "original_artist": "40mP",
+      "singers": [
+        "Nanashi Mumei"
+      ],
+      "version_note": "預錄歌聲",
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_3a1aa90be9",
+      "start_seconds": 2370,
+      "end_seconds": 2607,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "BRAVE SHINE",
+      "title_canonical": "Brave Shine",
+      "original_artist": "Aimer",
+      "singers": [
+        "Nanashi Mumei"
+      ],
+      "version_note": "預錄歌聲",
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_aed0a9284c",
+      "start_seconds": 2810,
+      "end_seconds": 3079,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "おきにめすまま",
+      "title_canonical": "お気に召すまま",
+      "original_artist": "Eve",
+      "singers": [
+        "Nanashi Mumei"
+      ],
+      "version_note": "預錄歌聲",
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_561cfeab3f",
+      "start_seconds": 3830,
+      "end_seconds": 4075,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "IDOL",
+      "title_canonical": "アイドル",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Nanashi Mumei"
+      ],
+      "version_note": "預錄歌聲",
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_85e8ae1201",
+      "start_seconds": 4170,
+      "end_seconds": 4457,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "A New Start",
+      "title_canonical": "A New Start",
+      "original_artist": "Nanashi Mumei",
+      "singers": [
+        "Nanashi Mumei"
+      ],
+      "version_note": "預錄歌聲",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 540,
+      "title_zh_tw": "開場問候與喉嚨狀況說明",
+      "summary_zh_tw": "向觀眾說明這次歌回採用預錄歌聲搭配即時聊天的原因，並宣布接下來將進行兩週的完全禁聲休養與就醫檢查。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 755,
+      "end_seconds": 942,
+      "title_zh_tw": "歌單展示與預錄趣事",
+      "summary_zh_tw": "一邊整理畫面上的歌單文字，一邊分享預錄歌聲與即時互動的奇妙體驗。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1477,
+      "end_seconds": 1670,
+      "title_zh_tw": "歌詞練習心得與會議趣事",
+      "summary_zh_tw": "提到終於把 KING 歌詞練熟，並分享在會議中咳嗽卻被同事說「保重（Bless you）」的有趣小故事。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 2608,
+      "end_seconds": 2810,
+      "title_zh_tw": "冰淇淋與護嗓話題",
+      "summary_zh_tw": "聊到買冰淇淋被尺寸落差驚訝的趣事，以及唱歌前不宜攝取乳製品的合唱團經驗。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 3080,
+      "end_seconds": 3830,
+      "title_zh_tw": "77.4 萬訂閱紀念周邊重大告知",
+      "summary_zh_tw": "揭曉結合姓名諧音（774 / ななし）的 77.4 萬訂閱紀念周邊，包含牙刷漱口杯、憤怒表情擦手巾與套組特典貼紙。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 4458,
+      "end_seconds": 5393,
+      "title_zh_tw": "航空迷話題、電影雜談與休養告別",
+      "summary_zh_tw": "分享因影集入坑飛機與太空梭起降影片的過程，聊到近期重溫迪士尼經典動畫的感想，最後再次向觀眾道別並相約兩週後見。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b021",
+  "source_generated_at": "2026-12-14T09:45:00Z"
+}

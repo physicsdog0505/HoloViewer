@@ -1,0 +1,198 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "-WZ0r7QsC14",
+  "channel_id": "UC-hM6YJuNYVAmUWxeIr9FeA",
+  "channel_name": "Sakura Miko",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【 歌枠 】ハニワ曲＆ホロ曲縛りで歌枠するにぇ～～～～‼#ホロハニ 【ホロライブ/さくらみこ】",
+  "published_at": "2024-03-14T12:57:09Z",
+  "duration_seconds": 6445,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Sakura Miko"
+  ],
+  "stream_summary_zh_tw": "櫻巫女舉辦的「#ホロハニ」主題歌回，限定演唱 HoneyWorks 相關作品與 hololive 成員原創曲，共帶來 9 首歌曲。歌唱部分結束後接著與觀眾一同觀看新曲《motto☆いちごオレ》MV 首播，最後進行近 45 分鐘的雜談與超級留言感謝。",
+  "track_count": 9,
+  "playable_track_count": 9,
+  "talk_chapter_count": 3,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_2ac9a9794d",
+      "start_seconds": 512,
+      "end_seconds": 809,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "今好きになる。",
+      "title_canonical": "今好きになる。",
+      "original_artist": "HoneyWorks",
+      "singers": [
+        "Sakura Miko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_5d718581c0",
+      "start_seconds": 932,
+      "end_seconds": 1169,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ファンサ",
+      "title_canonical": "ファンサ",
+      "original_artist": "mona (HoneyWorks)",
+      "singers": [
+        "Sakura Miko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_b484d62b7f",
+      "start_seconds": 1258,
+      "end_seconds": 1465,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "美少女無罪♡パイレーツ",
+      "title_canonical": "美少女無罪♡パイレーツ",
+      "original_artist": "宝鐘マリン",
+      "singers": [
+        "Sakura Miko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_daa7d8b1d2",
+      "start_seconds": 1588,
+      "end_seconds": 1811,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ギラギラファンミーティング",
+      "title_canonical": "ギラギラファンミーティング",
+      "original_artist": "桃鈴ねね",
+      "singers": [
+        "Sakura Miko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_4da01ec27c",
+      "start_seconds": 1935,
+      "end_seconds": 2122,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ほめのび",
+      "title_canonical": "ほめのび",
+      "original_artist": "白銀ノエル",
+      "singers": [
+        "Sakura Miko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_3f98dcbe60",
+      "start_seconds": 2252,
+      "end_seconds": 2460,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ソワレ",
+      "title_canonical": "ソワレ",
+      "original_artist": "星街すいせい",
+      "singers": [
+        "Sakura Miko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_8793696e75",
+      "start_seconds": 2555,
+      "end_seconds": 2850,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "世界は恋に落ちている",
+      "title_canonical": "世界は恋に落ちている",
+      "original_artist": "CHiCO with HoneyWorks",
+      "singers": [
+        "Sakura Miko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_3d1cd09400",
+      "start_seconds": 2923,
+      "end_seconds": 3090,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "青春アーカイブ",
+      "title_canonical": "青春アーカイブ",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "Sakura Miko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_0c5b82a6a9",
+      "start_seconds": 3190,
+      "end_seconds": 3416,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "教室に青",
+      "title_canonical": "教室に青",
+      "original_artist": "星街すいせい",
+      "singers": [
+        "Sakura Miko"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 512,
+      "title_zh_tw": "開場問候與歌回主題說明",
+      "summary_zh_tw": "播放開場曲後與 35P 打招呼，說明本次限定演唱 HoneyWorks 與 hololive 歌曲的企劃。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 3515,
+      "end_seconds": 3740,
+      "title_zh_tw": "《motto☆いちごオレ》MV 同時視聽",
+      "summary_zh_tw": "陪伴觀眾一起觀看《motto☆いちごオレ》音樂錄影帶首播，分享製作感想。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 3740,
+      "end_seconds": 6445,
+      "title_zh_tw": "歌回心得與超級留言感謝雜談",
+      "summary_zh_tw": "暢談演唱感想與近期活動趣事，並逐一感謝觀眾的超級留言。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w3-b021",
+  "source_generated_at": "2026-12-14T07:25:30Z"
+}

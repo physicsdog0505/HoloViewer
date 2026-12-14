@@ -1,0 +1,342 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "IVdJIk8HB1U",
+  "channel_id": "UCvInZx9h3jC2JzsIzoOebWg",
+  "channel_name": "Shiranui Flare",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】楽しい歌🎤 singing stream【不知火フレア/ホロライブ】",
+  "published_at": "2023-02-21T15:02:14Z",
+  "duration_seconds": 5608,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Shiranui Flare"
+  ],
+  "stream_summary_zh_tw": "不知火フレア的輕鬆歌回，因近期乾咳與喉嚨狀況挑選較好發揮的懷舊經典、動畫歌與早期 Vocaloid 曲目，共演唱 18 首歌，包含〈紅蓮華〉、〈地上の星〉、〈世界唯一僅有的花〉與〈Double Lariat〉等，最後因網路連線不穩在演唱〈スパークル〉時提前收播。",
+  "track_count": 18,
+  "playable_track_count": 18,
+  "talk_chapter_count": 3,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_4dc526b546",
+      "start_seconds": 503,
+      "end_seconds": 725,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "紅蓮華",
+      "title_canonical": "紅蓮華",
+      "original_artist": "LiSA",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_5220fb5704",
+      "start_seconds": 772,
+      "end_seconds": 930,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "アンパンマンのマーチ",
+      "title_canonical": "アンパンマンのマーチ",
+      "original_artist": "ドリーミング",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_a716d2f5ca",
+      "start_seconds": 1002,
+      "end_seconds": 1187,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "負けないで",
+      "title_canonical": "負けないで",
+      "original_artist": "ZARD",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_440fc2dfc9",
+      "start_seconds": 1253,
+      "end_seconds": 1485,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "地上の星",
+      "title_canonical": "地上の星",
+      "original_artist": "中島みゆき",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_dd99a1863e",
+      "start_seconds": 1577,
+      "end_seconds": 1752,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "タッチ",
+      "title_canonical": "タッチ",
+      "original_artist": "岩崎良美",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_77850f5abf",
+      "start_seconds": 1805,
+      "end_seconds": 2025,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "恋しさと せつなさと 心強さと",
+      "title_canonical": "恋しさと せつなさと 心強さと",
+      "original_artist": "篠原涼子 with t.komuro",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_5ffca808cb",
+      "start_seconds": 2175,
+      "end_seconds": 2385,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ロビンソン",
+      "title_canonical": "ロビンソン",
+      "original_artist": "スピッツ",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_9d0cb8b328",
+      "start_seconds": 2444,
+      "end_seconds": 2615,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "おどるポンポコリン",
+      "title_canonical": "おどるポンポコリン",
+      "original_artist": "B.B.クィーンズ",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_7e616def9b",
+      "start_seconds": 2652,
+      "end_seconds": 2905,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "アゲハ蝶",
+      "title_canonical": "アゲハ蝶",
+      "original_artist": "ポルノグラフィティ",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_454b27a34f",
+      "start_seconds": 2956,
+      "end_seconds": 3065,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "宇宙戦艦ヤマト",
+      "title_canonical": "宇宙戦艦ヤマト",
+      "original_artist": "ささきいさお",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_ae1f72c3e0",
+      "start_seconds": 3097,
+      "end_seconds": 3275,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ルパン三世 愛のテーマ",
+      "title_canonical": "ルパン三世 愛のテーマ",
+      "original_artist": "水木一郎",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_58aa4e28fb",
+      "start_seconds": 3331,
+      "end_seconds": 3555,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "世界に一つだけの花",
+      "title_canonical": "世界に一つだけの花",
+      "original_artist": "SMAP",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_0b4a543e52",
+      "start_seconds": 3693,
+      "end_seconds": 3945,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Just Be Friends",
+      "title_canonical": "Just Be Friends",
+      "original_artist": "Dixie Flatline feat. 巡音ルカ",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_916867f079",
+      "start_seconds": 4008,
+      "end_seconds": 4205,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ダブルラリアット",
+      "title_canonical": "ダブルラリアット",
+      "original_artist": "アゴアニキ feat. 巡音ルカ",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_1e7821a915",
+      "start_seconds": 4295,
+      "end_seconds": 4560,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "未来へ",
+      "title_canonical": "未来へ",
+      "original_artist": "Kiroro",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_fb5f9d8e64",
+      "start_seconds": 4625,
+      "end_seconds": 4780,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ラムのラブソング",
+      "title_canonical": "ラムのラブソング",
+      "original_artist": "松谷祐子",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 17,
+      "song_id": "song_155181613d",
+      "start_seconds": 4961,
+      "end_seconds": 5210,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "変わらないもの",
+      "title_canonical": "変わらないもの",
+      "original_artist": "奥華子",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 18,
+      "song_id": "song_acdcf15790",
+      "start_seconds": 5275,
+      "end_seconds": 5375,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "スパークル",
+      "title_canonical": "スパークル",
+      "original_artist": "RADWIMPS",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": "因網路不穩中途結束",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 500,
+      "title_zh_tw": "開場問候與和服造型",
+      "summary_zh_tw": "播放開場影片後說明前幾天乾咳的狀況，特地換上和服並挑選較柔和懷舊的歌單。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 3560,
+      "end_seconds": 3690,
+      "title_zh_tw": "觀眾留言笑場插曲",
+      "summary_zh_tw": "原本想唱〈旅立ちの日に〉卻因聊天室留言太好笑而唱不下去，決定先改唱〈Just Be Friends〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 5380,
+      "end_seconds": 5608,
+      "title_zh_tw": "網路轉圈與提前收播",
+      "summary_zh_tw": "因直播連線不穩開始轉圈，決定取消原本想唸的 Superchat 並向觀眾道別，改天再開雜談補唸。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b026",
+  "source_generated_at": "2026-12-14T10:38:35Z"
+}

@@ -1,0 +1,208 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "5KxtIkVujI8",
+  "channel_id": "UC5CwaMl1eIgY8h02uZw7u8A",
+  "channel_name": "Hoshimachi Suisei",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【最後に重大告知…!?】3Dのねねすいでカラオケに来てみた！！ / NENE&SUISEI KARAOKE🎤【#ねねすいしんぎんぐ】",
+  "published_at": "2021-06-25T13:07:04Z",
+  "duration_seconds": 3548,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Hoshimachi Suisei",
+    "Momosuzu Nene"
+  ],
+  "stream_summary_zh_tw": "星街彗星與桃鈴音音的 3D 卡拉 OK 聯動歌回，兩人接連獻唱《BLEACH 死神》、《鋼之鍊金術師》、《刀劍神域》、《超時空要塞》與 Hololive 團體曲等共 9 首歌曲，尾聲公布〈Bluerose〉MV 首播與連續四個月數位單曲發行消息。",
+  "track_count": 9,
+  "playable_track_count": 9,
+  "talk_chapter_count": 3,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_c7f954c903",
+      "start_seconds": 183,
+      "end_seconds": 380,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "少女S",
+      "title_canonical": "少女S",
+      "original_artist": "SCANDAL",
+      "singers": [
+        "Hoshimachi Suisei",
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_37504c756c",
+      "start_seconds": 437,
+      "end_seconds": 634,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Rolling star",
+      "title_canonical": "Rolling star",
+      "original_artist": "YUI",
+      "singers": [
+        "Hoshimachi Suisei",
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_ae30dac9cf",
+      "start_seconds": 715,
+      "end_seconds": 975,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "again",
+      "title_canonical": "again",
+      "original_artist": "YUI",
+      "singers": [
+        "Hoshimachi Suisei",
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_c6ec72b55a",
+      "start_seconds": 1084,
+      "end_seconds": 1365,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Catch the Moment",
+      "title_canonical": "Catch the Moment",
+      "original_artist": "LiSA",
+      "singers": [
+        "Hoshimachi Suisei",
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_cad69e2d32",
+      "start_seconds": 1485,
+      "end_seconds": 1755,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ライオン",
+      "title_canonical": "ライオン",
+      "original_artist": "May'n / 中島愛",
+      "singers": [
+        "Hoshimachi Suisei",
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_7683859650",
+      "start_seconds": 1995,
+      "end_seconds": 2260,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "いけないボーダーライン",
+      "title_canonical": "いけないボーダーライン",
+      "original_artist": "ワルキューレ",
+      "singers": [
+        "Hoshimachi Suisei",
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_55e5456aba",
+      "start_seconds": 2285,
+      "end_seconds": 2580,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "キラメキライダー☆",
+      "title_canonical": "キラメキライダー☆",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "Hoshimachi Suisei",
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_2192d7611c",
+      "start_seconds": 2615,
+      "end_seconds": 2865,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "BLUE CLAPPER",
+      "title_canonical": "BLUE CLAPPER",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "Hoshimachi Suisei",
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_8d46281a7f",
+      "start_seconds": 2965,
+      "end_seconds": 3194,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Bluerose",
+      "title_canonical": "Bluerose",
+      "original_artist": "星街すいせい",
+      "singers": [
+        "Hoshimachi Suisei",
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 182,
+      "title_zh_tw": "3D 卡拉 OK 包廂開場與選曲閒聊",
+      "summary_zh_tw": "兩人以 3D 姿態在卡拉 OK 包廂登場，聊到近期一起遊玩《BLEACH》遊戲而決定連唱相關動畫歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1756,
+      "end_seconds": 1994,
+      "title_zh_tw": "中場休息與卡拉 OK 氣氛閒聊",
+      "summary_zh_tw": "在熱血動畫曲後稍作喝水休息，討論接下來的選曲方向。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 3195,
+      "end_seconds": 3530,
+      "title_zh_tw": "重大告知：〈Bluerose〉MV 首播與連續數位單曲計畫",
+      "summary_zh_tw": "公布〈Bluerose〉MV 首播消息，以及連續四個月發行數位單曲與專輯企劃的重大告知。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b078",
+  "source_generated_at": "2026-12-14T09:45:00Z"
+}

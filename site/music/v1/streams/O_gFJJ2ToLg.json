@@ -1,0 +1,439 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "O_gFJJ2ToLg",
+  "channel_id": "UCt9H_RpQzhxzlyBxFqrdHqA",
+  "channel_name": "Fuwawa Abyssgard / Mococo Abyssgard",
+  "group": "EN",
+  "member_status": "active",
+  "title": "【FUWAMOCO ROCK N' RAWR PARTY】1st karaoke with you ♪",
+  "published_at": "2023-08-06T02:51:46Z",
+  "duration_seconds": 6488,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Fuwawa Abyssgard",
+    "Mococo Abyssgard"
+  ],
+  "stream_summary_zh_tw": "FUWAMOCO 出道後的首次歌回「FUWAMOCO ROCK N' RAWR PARTY」，雙子帶來橫跨 1960 年代至令和的 16 首多元曲目，涵蓋吉卜力動畫、光之美少女、昭和演歌、Pink Lady、The Peanuts、BiSH 與 Niconico 經典迷因曲，最後以 Advent 原創曲〈Rebellion〉作為安可收尾，並預告隔日直播與收益化接力。",
+  "track_count": 16,
+  "playable_track_count": 16,
+  "talk_chapter_count": 17,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_a761a6f6fe",
+      "start_seconds": 440,
+      "end_seconds": 596,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "さんぽ",
+      "title_canonical": "さんぽ",
+      "original_artist": "井上あずみ",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": "獻給最先迎接她們的前輩 IRyS 與 Hakos Baelz",
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_61b141b110",
+      "start_seconds": 830,
+      "end_seconds": 1075,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ふわふわ時間",
+      "title_canonical": "ふわふわ時間",
+      "original_artist": "放課後ティータイム",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_008d177b07",
+      "start_seconds": 1160,
+      "end_seconds": 1380,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "DANZEN! ふたりはプリキュア",
+      "title_canonical": "DANZEN! ふたりはプリキュア",
+      "original_artist": "五條真由美",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_7ca830d88f",
+      "start_seconds": 1484,
+      "end_seconds": 1696,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "津軽海峡・冬景色",
+      "title_canonical": "津軽海峡・冬景色",
+      "original_artist": "石川さゆり",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_b72ed5a5f6",
+      "start_seconds": 1780,
+      "end_seconds": 2066,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "走れ！",
+      "title_canonical": "走れ！",
+      "original_artist": "ももいろクローバーZ",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_a3bffa7d2a",
+      "start_seconds": 2160,
+      "end_seconds": 2442,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "コネクト",
+      "title_canonical": "コネクト",
+      "original_artist": "ClariS",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_2d29d563c8",
+      "start_seconds": 2540,
+      "end_seconds": 2846,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "プラスティック・ラブ",
+      "title_canonical": "プラスティック・ラブ",
+      "original_artist": "竹内まりや",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_454a6a6bb1",
+      "start_seconds": 2970,
+      "end_seconds": 3258,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "輪舞-revolution",
+      "title_canonical": "輪舞-revolution",
+      "original_artist": "奥井雅美",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_05ea8b36fe",
+      "start_seconds": 3360,
+      "end_seconds": 3532,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "渚のシンドバッド",
+      "title_canonical": "渚のシンドバッド",
+      "original_artist": "ピンク・レディー",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_354c130cbc",
+      "start_seconds": 3622,
+      "end_seconds": 3971,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "オーケストラ",
+      "title_canonical": "オーケストラ",
+      "original_artist": "BiSH",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_c31476664c",
+      "start_seconds": 4061,
+      "end_seconds": 4322,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "うしろゆびさされ組",
+      "title_canonical": "うしろゆびさされ組",
+      "original_artist": "うしろゆびさされ組",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_c4696d2e53",
+      "start_seconds": 4402,
+      "end_seconds": 4710,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "secret base 〜君がくれたもの〜",
+      "title_canonical": "secret base 〜君がくれたもの〜",
+      "original_artist": "ZONE",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_dd0acb7e32",
+      "start_seconds": 4800,
+      "end_seconds": 4969,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "恋のバカンス",
+      "title_canonical": "恋のバカンス",
+      "original_artist": "ザ・ピーナッツ",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_9bb5456042",
+      "start_seconds": 5053,
+      "end_seconds": 5234,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "檄!帝国華撃団",
+      "title_canonical": "檄!帝国華撃団",
+      "original_artist": "真宮寺さくら（横山智佐）＆帝国歌劇団",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_4791275b9f",
+      "start_seconds": 5361,
+      "end_seconds": 5690,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "レッツゴー!陰陽師",
+      "title_canonical": "レッツゴー!陰陽師",
+      "original_artist": "矢部野彦麿＆琴姫 With 坊主ダンサーズ",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_37e2eacd09",
+      "start_seconds": 5841,
+      "end_seconds": 6075,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Rebellion",
+      "title_canonical": "Rebellion",
+      "original_artist": "hololive English -Advent-",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": "安可曲",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 439,
+      "title_zh_tw": "開場待機與雙子初歌回問候",
+      "summary_zh_tw": "FUWAMOCO 以招牌口號開場，表示這是首次舉辦歌回並將第一首歌獻給最先迎接她們的前輩。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 597,
+      "end_seconds": 829,
+      "title_zh_tw": "歌單顯示調整與搖滾可愛曲預告",
+      "summary_zh_tw": "處理畫面歌單消失的小插曲，隨後預告接下來要唱一首輕快可愛的動畫經典。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1076,
+      "end_seconds": 1159,
+      "title_zh_tw": "魔法少女雙人組話題",
+      "summary_zh_tw": "討論說到雙人動畫歌就會想到魔法少女，笑稱魔犬雙子也想試著變身。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1381,
+      "end_seconds": 1483,
+      "title_zh_tw": "現場演唱感言與演歌轉換",
+      "summary_zh_tw": "分享直播演唱充滿未知與樂趣的心情，接著預告氣氛轉為悲傷曲風的演歌。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 1697,
+      "end_seconds": 1779,
+      "title_zh_tw": "演歌驚喜討論與偶像之旅感言",
+      "summary_zh_tw": "笑問觀眾有沒有料到會唱演歌，接著以剛展開偶像旅程的心情介紹下一首快節奏歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 2067,
+      "end_seconds": 2159,
+      "title_zh_tw": "歌詞理念分享與再度挑戰魔法少女曲",
+      "summary_zh_tw": "強調選曲歌詞對 FUWAMOCO 非常重要，並順應聊天室呼聲再唱一首魔法少女名曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 2443,
+      "end_seconds": 2539,
+      "title_zh_tw": "80 年代偶像與 City Pop 閒聊",
+      "summary_zh_tw": "回顧出道時談及喜歡 80 年代偶像，並聊到與 Nerissa 討論 City Pop 與偶像曲差異。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 2847,
+      "end_seconds": 2969,
+      "title_zh_tw": "最佳動畫歌曲討論",
+      "summary_zh_tw": "與觀眾討論心中最佳動畫歌曲（提到鳥之詩），並介紹充滿革命意志歌詞的下一首歌。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 3259,
+      "end_seconds": 3359,
+      "title_zh_tw": "70 年代雙人偶像 Pink Lady 介紹",
+      "summary_zh_tw": "笑稱喜歡 80 年代外其實也愛 70 年代，介紹傳奇雙人組 Pink Lady 的代表作。",
+      "clips": []
+    },
+    {
+      "chapter_index": 10,
+      "start_seconds": 3533,
+      "end_seconds": 3621,
+      "title_zh_tw": "搖滾偶像團曲目介紹",
+      "summary_zh_tw": "預告接下來是一首帶有搖滾能量且情感豐沛的偶像團體歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 11,
+      "start_seconds": 3972,
+      "end_seconds": 4060,
+      "title_zh_tw": "懷舊動畫偶像曲閒聊",
+      "summary_zh_tw": "提到下一首是結合偶像與動畫的懷舊名曲，年輕觀眾可能較陌生但日語圈觀眾會很熟悉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 12,
+      "start_seconds": 4323,
+      "end_seconds": 4401,
+      "title_zh_tw": "平成經典夏日曲預告",
+      "summary_zh_tw": "在聊天室看見觀眾點歌後，準備演唱令人微酸催淚的平成夏日代表作。",
+      "clips": []
+    },
+    {
+      "chapter_index": 13,
+      "start_seconds": 4711,
+      "end_seconds": 4799,
+      "title_zh_tw": "致敬傳奇雙胞胎歌手 The Peanuts",
+      "summary_zh_tw": "表示這首歌由她們非常敬仰的傳奇雙胞胎組合演唱，希望能將她們的精神延續下去。",
+      "clips": []
+    },
+    {
+      "chapter_index": 14,
+      "start_seconds": 4970,
+      "end_seconds": 5052,
+      "title_zh_tw": "橫跨年代歌單閒聊",
+      "summary_zh_tw": "笑稱今晚已經唱了 60、70、80 年代甚至平成歌曲，接著興奮介紹經典遊戲主題曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 15,
+      "start_seconds": 5235,
+      "end_seconds": 5360,
+      "title_zh_tw": "SM9 迷因問答與壓軸預告",
+      "summary_zh_tw": "詢問觀眾聽到「SM9」會聯想到什麼，隨後揭曉今晚壓軸的 Niconico 經典迷因神曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 16,
+      "start_seconds": 5691,
+      "end_seconds": 5840,
+      "title_zh_tw": "安可呼聲與 Advent 出道曲介紹",
+      "summary_zh_tw": "回應觀眾安可，感性分享〈Rebellion〉是五人錄製的第一首歌，象徵逃獄與自由的起點。",
+      "clips": []
+    },
+    {
+      "chapter_index": 17,
+      "start_seconds": 6076,
+      "end_seconds": 6487,
+      "title_zh_tw": "首次歌回感言與後續直播預告",
+      "summary_zh_tw": "感謝 Ruffians 陪伴首次派對，預告隔天將遊玩《超級咚奇剛》及 Advent 收益化接力壓軸時段。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b015",
+  "source_generated_at": "2026-12-14T08:52:00Z"
+}

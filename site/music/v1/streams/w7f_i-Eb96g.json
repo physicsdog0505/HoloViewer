@@ -1,0 +1,278 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "w7f_i-Eb96g",
+  "channel_id": "UCqm3BQLlJfvkTsX_hvm0UmA",
+  "channel_name": "Tsunomaki Watame",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】第３５回！わためぇ Night Fever!!【角巻わため/ホロライブ４期生】",
+  "published_at": "2020-11-24T15:19:30Z",
+  "duration_seconds": 7027,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Tsunomaki Watame"
+  ],
+  "stream_summary_zh_tw": "本場為角卷綿芽第 35 回《わためぇ Night Fever!!》歌回，前半段以昭和懷舊金曲與演歌為主，中段宣傳克蘇魯神話 TRPG《奇妙な共闘》企劃並介紹角色設定，後半段切換至搖滾與動畫快歌並帶來多首高張力演唱。",
+  "track_count": 14,
+  "playable_track_count": 14,
+  "talk_chapter_count": 3,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_8040faa800",
+      "start_seconds": 353,
+      "end_seconds": 425,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Happy Birthday to You",
+      "title_canonical": "Happy Birthday to You",
+      "original_artist": "Traditional",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": "清唱慶生（白銀諾艾爾／觀眾）",
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_75aeef4a79",
+      "start_seconds": 739,
+      "end_seconds": 946,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "プレイバックPart2 - 山口百恵",
+      "title_canonical": "プレイバックPart2",
+      "original_artist": "山口百恵",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_70c27e6703",
+      "start_seconds": 1173,
+      "end_seconds": 1421,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "待つわ - あみん",
+      "title_canonical": "待つわ",
+      "original_artist": "あみん",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_15a56b094b",
+      "start_seconds": 1599,
+      "end_seconds": 1836,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "飾りじゃないのよ涙は - 中森明菜",
+      "title_canonical": "飾りじゃないのよ涙は",
+      "original_artist": "中森明菜",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_5d94df6300",
+      "start_seconds": 1971,
+      "end_seconds": 2224,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ラヴ・イズ・オーヴァー - 欧陽菲菲",
+      "title_canonical": "ラヴ・イズ・オーヴァー",
+      "original_artist": "欧陽菲菲",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_07bacfdee4",
+      "start_seconds": 2371,
+      "end_seconds": 2625,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "フレンズ - レベッカ",
+      "title_canonical": "フレンズ",
+      "original_artist": "レベッカ",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_dd99a1863e",
+      "start_seconds": 2770,
+      "end_seconds": 2958,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "タッチ - 岩崎良美",
+      "title_canonical": "タッチ",
+      "original_artist": "岩崎良美",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_dde9ed51f5",
+      "start_seconds": 3095,
+      "end_seconds": 3240,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "キューティーハニー - 前川陽子",
+      "title_canonical": "キューティーハニー",
+      "original_artist": "前川陽子",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_7ca830d88f",
+      "start_seconds": 3635,
+      "end_seconds": 3838,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "津軽海峡・冬景色 - 石川さゆり",
+      "title_canonical": "津軽海峡・冬景色",
+      "original_artist": "石川さゆり",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_0c049642ac",
+      "start_seconds": 3994,
+      "end_seconds": 4193,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "きよしのズンドコ節 - 氷川きよし",
+      "title_canonical": "きよしのズンドコ節",
+      "original_artist": "氷川きよし",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_b3b866fb1b",
+      "start_seconds": 4974,
+      "end_seconds": 5205,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "狂乱 Hey Kids!! - THE ORAL CIGARETTES",
+      "title_canonical": "狂乱 Hey Kids!!",
+      "original_artist": "THE ORAL CIGARETTES",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_e52a8ac2f0",
+      "start_seconds": 5479,
+      "end_seconds": 5722,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "JINGO JUNGLE - MYTH & ROID",
+      "title_canonical": "JINGO JUNGLE",
+      "original_artist": "MYTH & ROID",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": "自錄合聲伴奏獨唱",
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_d6d4f4429c",
+      "start_seconds": 5981,
+      "end_seconds": 6160,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "スシ食いねェ! - シブがき隊",
+      "title_canonical": "スシ食いねェ!",
+      "original_artist": "シブがき隊",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_d541b66577",
+      "start_seconds": 6289,
+      "end_seconds": 6523,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "シャカビーチ〜Laka Laka La〜 - UVERworld",
+      "title_canonical": "シャカビーチ〜Laka Laka La〜",
+      "original_artist": "UVERworld",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 350,
+      "title_zh_tw": "開場問候與近況閒聊",
+      "summary_zh_tw": "向觀眾打招呼並為當日壽星白銀諾艾爾與生日觀眾暖身。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 4260,
+      "end_seconds": 4635,
+      "title_zh_tw": "CoC TRPG《奇妙な共闘》企劃告知",
+      "summary_zh_tw": "宣傳與蘿蔔子、常闇永遠合作的克蘇魯神話 TRPG 企劃，並介紹各自的角色設定。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 6530,
+      "end_seconds": 7026,
+      "title_zh_tw": "結尾感想與道別",
+      "summary_zh_tw": "回顧本次歌回選曲、感謝觀眾支持並預告後續活動。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b098",
+  "source_generated_at": "2026-12-14T10:50:00Z"
+}

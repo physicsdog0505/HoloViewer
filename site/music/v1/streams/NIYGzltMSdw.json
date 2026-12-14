@@ -1,0 +1,206 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "NIYGzltMSdw",
+  "channel_id": "UCWQtYtq9EOB4-I5P-3fh8lA",
+  "channel_name": "Otonose Kanade",
+  "group": "DEV_IS",
+  "member_status": "active",
+  "title": "【歌枠 / Singing】おしとやかな歌枠【音乃瀬奏】",
+  "published_at": "2023-09-20T12:28:37Z",
+  "duration_seconds": 4869,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Otonose Kanade"
+  ],
+  "stream_summary_zh_tw": "音乃瀬奏的「端莊歌回」，精選 9 首以失戀與抒情氛圍為主的日語歌曲與 Vocaloid 曲目，途中穿插音量調整、中學廣播社面試黑歷史與對觀眾的趣味互動，展現清新又帶點反差的歌唱魅力。",
+  "track_count": 9,
+  "playable_track_count": 9,
+  "talk_chapter_count": 4,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_25c6c49a8c",
+      "start_seconds": 239,
+      "end_seconds": 495,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ドライフラワー",
+      "title_canonical": "ドライフラワー",
+      "original_artist": "優里",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_8a5e43cc63",
+      "start_seconds": 777,
+      "end_seconds": 1039,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "カタオモイ",
+      "title_canonical": "カタオモイ",
+      "original_artist": "Aimer",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_39c63b810c",
+      "start_seconds": 1185,
+      "end_seconds": 1475,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "別の人の彼女になったよ",
+      "title_canonical": "別の人の彼女になったよ",
+      "original_artist": "wacci",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_ddbaa9f034",
+      "start_seconds": 1717,
+      "end_seconds": 1915,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "真赤",
+      "title_canonical": "真赤",
+      "original_artist": "My Hair is Bad",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_0816a8ddda",
+      "start_seconds": 2178,
+      "end_seconds": 2500,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "瞬き",
+      "title_canonical": "瞬き",
+      "original_artist": "back number",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_ce1ecf530b",
+      "start_seconds": 2672,
+      "end_seconds": 2905,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ニア",
+      "title_canonical": "ニア",
+      "original_artist": "夏代孝明",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_68269379c2",
+      "start_seconds": 3415,
+      "end_seconds": 3756,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "アイネクライネ",
+      "title_canonical": "アイネクライネ",
+      "original_artist": "米津玄師",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_2d010c2948",
+      "start_seconds": 4102,
+      "end_seconds": 4345,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "雨とカプチーノ",
+      "title_canonical": "雨とカプチーノ",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_1f041d138e",
+      "start_seconds": 4449,
+      "end_seconds": 4714,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "だから僕は音楽を辞めた",
+      "title_canonical": "だから僕は音楽を辞めた",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 235,
+      "title_zh_tw": "開場音訊檢查與端莊主題說明",
+      "summary_zh_tw": "修復聲音迴圈問題並笑稱準備的端莊歌曲結果幾乎都是失戀曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1480,
+      "end_seconds": 1710,
+      "title_zh_tw": "練歌心得與唱歌吃螺絲小抱怨",
+      "summary_zh_tw": "分享為了歌回特地背新歌的過程，坦言自己平時較少去卡拉 OK。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 2995,
+      "end_seconds": 3405,
+      "title_zh_tw": "宅宅話題與粉絲信件寄送處介紹",
+      "summary_zh_tw": "與觀眾打趣聊到平常都在家練歌，並介紹說明欄新增的粉絲信件寄送資訊。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 3760,
+      "end_seconds": 4095,
+      "title_zh_tw": "中學廣播社面試演唱黒歷史",
+      "summary_zh_tw": "回憶在海外學校參加廣播社面試時清唱〈アイネクライネ〉卻落選的趣事。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b012",
+  "source_generated_at": "2026-12-14T08:00:00Z"
+}

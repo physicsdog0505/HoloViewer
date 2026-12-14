@@ -1,0 +1,422 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "ApHlNKj70Mo",
+  "channel_id": "UCZlDXzGoo7d44bwdNObFacg",
+  "channel_name": "Amane Kanata",
+  "group": "JP",
+  "member_status": "graduated",
+  "title": "【睡眠導入？】ピアノオケで歌おう🎹Get drowsy? KARAOKE【天音かなた/ホロライブ】",
+  "published_at": "2021-07-20T17:49:45Z",
+  "duration_seconds": 9312,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Amane Kanata"
+  ],
+  "stream_summary_zh_tw": "天音彼方的深夜鋼琴伴奏「助眠（？）」歌回，全場使用鋼琴伴奏並調弱壓縮器，原想讓觀眾伴著歌聲入眠，卻依然熱情獻唱〈夜に駆ける〉、〈怪物〉、〈廻廻奇譚〉、〈アウトサイダー〉、〈Pretender〉與〈ドラマツルギー〉等共 22 首高難度熱門曲，最後以安可曲〈シャルル〉與 Super Chat 讀信結束。",
+  "track_count": 22,
+  "playable_track_count": 22,
+  "talk_chapter_count": 5,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_276c6f640f",
+      "start_seconds": 440,
+      "end_seconds": 680,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "三日月",
+      "title_canonical": "三日月",
+      "original_artist": "絢香",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_8f2194ab2c",
+      "start_seconds": 869,
+      "end_seconds": 1076,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "First Love",
+      "title_canonical": "First Love",
+      "original_artist": "宇多田ヒカル",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_5f667ea418",
+      "start_seconds": 1147,
+      "end_seconds": 1346,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Good-bye days",
+      "title_canonical": "Good-bye days",
+      "original_artist": "YUI",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_43b1b0d862",
+      "start_seconds": 1428,
+      "end_seconds": 1633,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ENDLESS STORY",
+      "title_canonical": "ENDLESS STORY",
+      "original_artist": "REIRA starring YUNA ITO",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_5a2c63ecbb",
+      "start_seconds": 1707,
+      "end_seconds": 1969,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "夜に駆ける",
+      "title_canonical": "夜に駆ける",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_7947ed93e2",
+      "start_seconds": 2031,
+      "end_seconds": 2238,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "怪物",
+      "title_canonical": "怪物",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_68269379c2",
+      "start_seconds": 2323,
+      "end_seconds": 2611,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "アイネクライネ",
+      "title_canonical": "アイネクライネ",
+      "original_artist": "米津玄師",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_9ed4c2ec11",
+      "start_seconds": 2722,
+      "end_seconds": 2904,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "廻廻奇譚",
+      "title_canonical": "廻廻奇譚",
+      "original_artist": "Eve",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_15b0982f8a",
+      "start_seconds": 2993,
+      "end_seconds": 3180,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Flamingo",
+      "title_canonical": "Flamingo",
+      "original_artist": "米津玄師",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_b1f75a964c",
+      "start_seconds": 3282,
+      "end_seconds": 3500,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "カムパネルラ",
+      "title_canonical": "カムパネルラ",
+      "original_artist": "米津玄師",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_63331c0df0",
+      "start_seconds": 3572,
+      "end_seconds": 3776,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "アウトサイダー",
+      "title_canonical": "アウトサイダー",
+      "original_artist": "Eve",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_ac21b1032c",
+      "start_seconds": 3897,
+      "end_seconds": 4176,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "夜明けと蛍",
+      "title_canonical": "夜明けと蛍",
+      "original_artist": "n-buna",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_271faf6bac",
+      "start_seconds": 4245,
+      "end_seconds": 4490,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ツギハギスタッカート",
+      "title_canonical": "ツギハギスタッカート",
+      "original_artist": "とあ",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_4d0831fd79",
+      "start_seconds": 4593,
+      "end_seconds": 4900,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Connecting",
+      "title_canonical": "Connecting",
+      "original_artist": "halyosy",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_09aabae76c",
+      "start_seconds": 5048,
+      "end_seconds": 5282,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "LOSER",
+      "title_canonical": "LOSER",
+      "original_artist": "米津玄師",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": "+5 Key",
+      "clips": []
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_bef89f8baf",
+      "start_seconds": 5428,
+      "end_seconds": 5721,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Pretender",
+      "title_canonical": "Pretender",
+      "original_artist": "Official髭男dism",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 17,
+      "song_id": "song_04345dd2a7",
+      "start_seconds": 5810,
+      "end_seconds": 6089,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "奏（かなで）",
+      "title_canonical": "奏（かなで）",
+      "original_artist": "スキマスイッチ",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 18,
+      "song_id": "song_dcd75eaa6b",
+      "start_seconds": 6230,
+      "end_seconds": 6549,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Rain Stops, Good-bye",
+      "title_canonical": "Rain Stops, Good-bye",
+      "original_artist": "におP",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 19,
+      "song_id": "song_a63fc8764b",
+      "start_seconds": 6648,
+      "end_seconds": 6822,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "いかないで",
+      "title_canonical": "いかないで",
+      "original_artist": "想太",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 20,
+      "song_id": "song_3371252129",
+      "start_seconds": 6940,
+      "end_seconds": 7197,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Just Be Friends",
+      "title_canonical": "Just Be Friends",
+      "original_artist": "Dixie Flatline",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 21,
+      "song_id": "song_716bc97f63",
+      "start_seconds": 7321,
+      "end_seconds": 7536,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ドラマツルギー",
+      "title_canonical": "ドラマツルギー",
+      "original_artist": "Eve",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 22,
+      "song_id": "song_7c72d765e9",
+      "start_seconds": 7761,
+      "end_seconds": 7991,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "シャルル",
+      "title_canonical": "シャルル",
+      "original_artist": "バルーン",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": "安可曲",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 213,
+      "end_seconds": 435,
+      "title_zh_tw": "開場與鋼琴伴奏助眠歌回說明",
+      "summary_zh_tw": "聊聊自己最近作息大亂，說明這次將以鋼琴伴奏演唱久違的助眠歌回，並強調自己只是唱歌、沒有親自彈鋼琴。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 680,
+      "end_seconds": 869,
+      "title_zh_tw": "調整壓縮器與向海外觀眾澄清",
+      "summary_zh_tw": "詢問歌聲會不會太大聲把大家吵醒，並用簡單英文向海外觀眾強調自己真的沒有在彈鋼琴。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 4927,
+      "end_seconds": 4990,
+      "title_zh_tw": "回憶三期生演唱會與〈LOSER〉升調",
+      "summary_zh_tw": "聊到聽見〈LOSER〉就想起三期生演唱會與瑪琳百萬紀念 Live，並將音調調高 5 個半音。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 7540,
+      "end_seconds": 7760,
+      "title_zh_tw": "謝幕與安可投票",
+      "summary_zh_tw": "本篇結束後應觀眾安可，在〈シャルル〉、〈Lemon〉與〈打上花火〉之中選出〈シャルル〉作為安可曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 8122,
+      "end_seconds": 9305,
+      "title_zh_tw": "Super Chat 讀信與壓縮器檢討",
+      "summary_zh_tw": "因時間已晚僅唸出打賞觀眾名稱致謝，笑談「天使的祝福／氣息」雙關與今天的壓縮器音量設定，最後向大家道晚安。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b075",
+  "source_generated_at": "2026-12-14T09:25:00Z"
+}

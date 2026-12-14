@@ -1,0 +1,214 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "a73QamT190M",
+  "channel_id": "UCdn5BQ06XqgXoAxIhbqw5Rg",
+  "channel_name": "Shirakami Fubuki",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】今年最後の歌枠もやはりのんびり歌っていきます。【ホロライブ/白上フブキ】",
+  "published_at": "2022-12-30T13:26:24Z",
+  "duration_seconds": 4526,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Shirakami Fubuki"
+  ],
+  "stream_summary_zh_tw": "白上フブキ 2022 年歲末最後一場個人歌回，身穿久違的新年和服登場，悠閒演唱「可愛くてごめん」「だいしきゅーだいしゅき」「KICK BACK」「夜空ノムコウ」及「いろはにほへっと あやふぶみ」組合原創曲等 10 首歌曲，尾聲展示單眼遮蓋髮型與圓眼鏡配件並預告跨年行程。",
+  "track_count": 10,
+  "playable_track_count": 10,
+  "talk_chapter_count": 3,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_e10ff894cb",
+      "start_seconds": 462,
+      "end_seconds": 668,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "可愛くてごめん",
+      "title_canonical": "可愛くてごめん",
+      "original_artist": "HoneyWorks",
+      "singers": [
+        "Shirakami Fubuki"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_f61e63015c",
+      "start_seconds": 957,
+      "end_seconds": 1035,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "だいしきゅーだいしゅき",
+      "title_canonical": "だいしきゅーだいしゅき",
+      "original_artist": "femme fatale",
+      "singers": [
+        "Shirakami Fubuki"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_20d6a25e73",
+      "start_seconds": 1167,
+      "end_seconds": 1345,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ヴィーナスとジーザス",
+      "title_canonical": "ヴィーナスとジーザス",
+      "original_artist": "やくしまるえつこ",
+      "singers": [
+        "Shirakami Fubuki"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_88e46e15b4",
+      "start_seconds": 1490,
+      "end_seconds": 1735,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "砕月 (We Are Japanese Goblin)",
+      "title_canonical": "砕月 (We Are Japanese Goblin)",
+      "original_artist": "ビートまりお / COOL&CREATE",
+      "singers": [
+        "Shirakami Fubuki"
+      ],
+      "version_note": "無伴奏清唱",
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_483f2df354",
+      "start_seconds": 1881,
+      "end_seconds": 2005,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "地球最後の告白を",
+      "title_canonical": "地球最後の告白を",
+      "original_artist": "kemu",
+      "singers": [
+        "Shirakami Fubuki"
+      ],
+      "version_note": "僅演唱第一段",
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_0029f1c9e8",
+      "start_seconds": 2108,
+      "end_seconds": 2265,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "KICK BACK",
+      "title_canonical": "KICK BACK",
+      "original_artist": "米津玄師",
+      "singers": [
+        "Shirakami Fubuki"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_f1e955ed2b",
+      "start_seconds": 2384,
+      "end_seconds": 2670,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "夜空ノムコウ",
+      "title_canonical": "夜空ノムコウ",
+      "original_artist": "SMAP",
+      "singers": [
+        "Shirakami Fubuki"
+      ],
+      "version_note": "+3 key",
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_61c2a8e314",
+      "start_seconds": 2840,
+      "end_seconds": 2990,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "チューリングラブ",
+      "title_canonical": "チューリングラブ",
+      "original_artist": "ナナヲアカリ feat. Sou",
+      "singers": [
+        "Shirakami Fubuki"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_ab2daf0b3a",
+      "start_seconds": 3168,
+      "end_seconds": 3420,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "鬼灯日和",
+      "title_canonical": "鬼灯日和",
+      "original_artist": "いろはにほへっと あやふぶみ",
+      "singers": [
+        "Shirakami Fubuki"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_fc7a217228",
+      "start_seconds": 3600,
+      "end_seconds": 3825,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "恋情詩",
+      "title_canonical": "恋情詩",
+      "original_artist": "いろはにほへっと あやふぶみ",
+      "singers": [
+        "Shirakami Fubuki"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 458,
+      "title_zh_tw": "開場問候、和服登場與選曲測試",
+      "summary_zh_tw": "以和服造型登場向すこん部打招呼，提到聖誕歌枠リレー時間不夠唱「可愛くてごめん」，測試伴奏音量後正式開唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 672,
+      "end_seconds": 952,
+      "title_zh_tw": "回音關閉設定與曲後感想",
+      "summary_zh_tw": "說明今日不開回音以免伴奏產生澡堂／KTV 包廂感，笑稱用ホワイトブリニャン聲線唱起來會更做作。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 3900,
+      "end_seconds": 4526,
+      "title_zh_tw": "新年和服造型展示、眼鏡配件與歲末道別",
+      "summary_zh_tw": "睽違許久在直播中詳細展示和服衣裝、單眼遮蓋髮型與文學少女風圓眼鏡配件，最後說明隔日將參與年末特別節目與成員跨年，向大家送上歲末祝福。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b030",
+  "source_generated_at": "2026-12-14T11:25:00Z"
+}

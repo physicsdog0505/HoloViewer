@@ -1,0 +1,166 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "0BBfB9N_VFs",
+  "channel_id": "UC1uv2Oq6kNxgATlCiez59hw",
+  "channel_name": "Tokoyami Towa",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】KARAOKE～好きな曲を歌う！🎤【常闇トワ】",
+  "published_at": "2021-10-14T13:50:11Z",
+  "duration_seconds": 5947,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Tokoyami Towa"
+  ],
+  "stream_summary_zh_tw": "此場為常闇永遠（Tokoyami Towa）於 2021 年 10 月 14 日舉辦的自由選曲歌回直播。全場演唱 7 首曲目，包含 Vocaloid 經典、動畫名曲、星街彗星的〈GHOST〉、與天音彼方合唱的原創曲〈マドロミ〉，壓軸更清唱了個人原創曲〈Hearts〉，曲間與觀眾進行熱絡雜談及機器問題排除。",
+  "track_count": 7,
+  "playable_track_count": 7,
+  "talk_chapter_count": 3,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_7c72d765e9",
+      "start_seconds": 560,
+      "end_seconds": 814,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "シャルル",
+      "title_canonical": "シャルル",
+      "original_artist": "バルーン",
+      "singers": [
+        "Tokoyami Towa"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_7683859650",
+      "start_seconds": 1082,
+      "end_seconds": 1420,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "いけないボーダーライン",
+      "title_canonical": "いけないボーダーライン",
+      "original_artist": "ワルキューレ",
+      "singers": [
+        "Tokoyami Towa"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_d081b08393",
+      "start_seconds": 1833,
+      "end_seconds": 2091,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Lemon",
+      "title_canonical": "Lemon",
+      "original_artist": "米津玄師",
+      "singers": [
+        "Tokoyami Towa"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_19eceb1ad4",
+      "start_seconds": 2158,
+      "end_seconds": 2284,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "GHOST",
+      "title_canonical": "GHOST",
+      "original_artist": "星街すいせい",
+      "singers": [
+        "Tokoyami Towa"
+      ],
+      "version_note": "僅演唱第一段主歌與副歌（1 Chorus）",
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_737e930feb",
+      "start_seconds": 2660,
+      "end_seconds": 2948,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "-ERROR",
+      "title_canonical": "-ERROR",
+      "original_artist": "niki",
+      "singers": [
+        "Tokoyami Towa"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_80024bb1b0",
+      "start_seconds": 3184,
+      "end_seconds": 3482,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "マドロミ",
+      "title_canonical": "マドロミ",
+      "original_artist": "天音かなた & 常闇トワ",
+      "singers": [
+        "Tokoyami Towa"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_04132086af",
+      "start_seconds": 3960,
+      "end_seconds": 4169,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Hearts",
+      "title_canonical": "Hearts",
+      "original_artist": "常闇トワ",
+      "singers": [
+        "Tokoyami Towa"
+      ],
+      "version_note": "因伴奏音檔異常改為無伴奏清唱",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 560,
+      "title_zh_tw": "開場問候與雜談",
+      "summary_zh_tw": "與觀眾打招呼並分享近況，隨後準備進入演唱環節。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 3657,
+      "end_seconds": 3960,
+      "title_zh_tw": "介紹原創曲〈Hearts〉與伴奏除錯",
+      "summary_zh_tw": "宣傳原創曲〈Hearts〉播放量，發現伴奏檔案異常後決定改以清唱呈現。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 4169,
+      "end_seconds": 5946,
+      "title_zh_tw": "結尾致謝與會後雜談",
+      "summary_zh_tw": "感謝觀眾收聽歌回並進行長時間的雜談與 Super Chat 回應。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b068",
+  "source_generated_at": "2026-12-14T09:10:00Z"
+}

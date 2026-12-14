@@ -1,0 +1,486 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "B1zXu2Cc_fc",
+  "channel_id": "UCCzUftO8KOVkV4wQG1vkUvg",
+  "channel_name": "Houshou Marine",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【重大告知があります！】若いマリンの歌枠【ホロライブ/宝鐘マリン】",
+  "published_at": "2023-03-25T13:29:03Z",
+  "duration_seconds": 10340,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "Houshou Marine"
+  ],
+  "stream_summary_zh_tw": "本場為寶鐘瑪琳附帶重大告知的歌回，以「年輕瑪琳」為主題挑戰多首高音動畫歌、流行曲、hololive 成員原創曲與自身代表作共 23 首，中段公布 3 月 31 日新衣裝「社長」發表與 200 萬訂閱紀念周邊，後半則進行長達近一小時的讀 Super Chat 與《櫻花大戰》清唱雜談。",
+  "track_count": 23,
+  "playable_track_count": 23,
+  "talk_chapter_count": 11,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_25c6c49a8c",
+      "start_seconds": 325,
+      "end_seconds": 582,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ドライフラワー / Dried Flowers",
+      "title_canonical": "ドライフラワー",
+      "original_artist": "優里",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_03b286c580",
+      "start_seconds": 635,
+      "end_seconds": 870,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "めざせポケモンマスター / Mezase Pokemon Master",
+      "title_canonical": "めざせポケモンマスター",
+      "original_artist": "松本梨香",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_678b1d4702",
+      "start_seconds": 1079,
+      "end_seconds": 1338,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "RIDE ON TIME",
+      "title_canonical": "RIDE ON TIME",
+      "original_artist": "山下達郎",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_c53c74a0c6",
+      "start_seconds": 1421,
+      "end_seconds": 1531,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "LOVEマシーン / LOVE Machine",
+      "title_canonical": "LOVEマシーン",
+      "original_artist": "モーニング娘。",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": "半途放棄",
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_409dc868a5",
+      "start_seconds": 1610,
+      "end_seconds": 1791,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "トウキョウ・シャンディ・ランデヴ / Tokyo Shandy Rendezvous",
+      "title_canonical": "トウキョウ・シャンディ・ランデヴ",
+      "original_artist": "MAISONdes feat. 花譜, ツミキ",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_7c72d765e9",
+      "start_seconds": 1927,
+      "end_seconds": 2161,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "シャルル / Charles",
+      "title_canonical": "シャルル",
+      "original_artist": "バルーン",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_48050c149b",
+      "start_seconds": 2306,
+      "end_seconds": 2648,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "君の知らない物語 / Kimi no Shiranai Monogatari",
+      "title_canonical": "君の知らない物語",
+      "original_artist": "supercell",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_30fcce08ce",
+      "start_seconds": 2700,
+      "end_seconds": 2949,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "I’m Your Treasure Box ＊あなたは マリンせんちょうを たからばこからみつけた。",
+      "title_canonical": "I’m Your Treasure Box ＊あなたは マリンせんちょうを たからばこからみつけた。",
+      "original_artist": "宝鐘マリン",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_0432370895",
+      "start_seconds": 3007,
+      "end_seconds": 3265,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ファンサ / Fansa",
+      "title_canonical": "ファンサ",
+      "original_artist": "mona (CV: 夏川椎菜)",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_084185edc5",
+      "start_seconds": 3677,
+      "end_seconds": 3790,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "あくあ色ぱれっと / Aqua iro Pallet",
+      "title_canonical": "あくあ色ぱれっと",
+      "original_artist": "湊あくあ",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": "半途放棄",
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_04df1c3141",
+      "start_seconds": 3902,
+      "end_seconds": 4087,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ちゅ、多様性。 / Chu,Tayousei.",
+      "title_canonical": "ちゅ、多様性。",
+      "original_artist": "ano",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_0029f1c9e8",
+      "start_seconds": 4133,
+      "end_seconds": 4326,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "KICKBACK",
+      "title_canonical": "KICK BACK",
+      "original_artist": "米津玄師",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_e290d796dd",
+      "start_seconds": 4406,
+      "end_seconds": 4700,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Ahoy!!我ら宝鐘海賊団☆ / Ahoy!!Warera Houshou Kaizokudan☆",
+      "title_canonical": "Ahoy!! 我ら宝鐘海賊団☆",
+      "original_artist": "宝鐘マリン",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_bd92482deb",
+      "start_seconds": 4802,
+      "end_seconds": 4860,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "酔いどれ知らず / Yoidore shirazu",
+      "title_canonical": "酔いどれ知らず",
+      "original_artist": "Kanaria",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": "試唱短版",
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_bef89f8baf",
+      "start_seconds": 4978,
+      "end_seconds": 5281,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Pretender",
+      "title_canonical": "Pretender",
+      "original_artist": "Official髭男dism",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_d4af4f4c6e",
+      "start_seconds": 5387,
+      "end_seconds": 5650,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "マリン出航！！ / Marine Shukko!!",
+      "title_canonical": "マリン出航！！",
+      "original_artist": "宝鐘マリン",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 17,
+      "song_id": "song_3e1b9310ae",
+      "start_seconds": 5770,
+      "end_seconds": 5840,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Overdose",
+      "title_canonical": "Overdose",
+      "original_artist": "なとり",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": "短版",
+      "clips": []
+    },
+    {
+      "track_index": 18,
+      "song_id": "song_38ee8f317d",
+      "start_seconds": 5858,
+      "end_seconds": 5932,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "オーバード / Overd",
+      "title_canonical": "オーバード",
+      "original_artist": "鷹嶺ルイ",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": "僅唱副歌與第一段",
+      "clips": []
+    },
+    {
+      "track_index": 19,
+      "song_id": "song_9642e59552",
+      "start_seconds": 5995,
+      "end_seconds": 6099,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "別世界 / Betsusekai",
+      "title_canonical": "別世界",
+      "original_artist": "天音かなた",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": "半途放棄",
+      "clips": []
+    },
+    {
+      "track_index": 20,
+      "song_id": "song_c9d2bc49d4",
+      "start_seconds": 6266,
+      "end_seconds": 6498,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "童話迷宮 / Douwa Meikyu",
+      "title_canonical": "童話迷宮",
+      "original_artist": "田村ゆかり",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 21,
+      "song_id": "song_8b07dbca37",
+      "start_seconds": 6601,
+      "end_seconds": 6822,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "スクランブル / Scramble",
+      "title_canonical": "スクランブル",
+      "original_artist": "堀江由衣 with UNSCANDAL",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 22,
+      "song_id": "song_77179301cf",
+      "start_seconds": 6879,
+      "end_seconds": 7191,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ETERNAL BLAZE",
+      "title_canonical": "ETERNAL BLAZE",
+      "original_artist": "水樹奈々",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 23,
+      "song_id": "song_f928182ff9",
+      "start_seconds": 7593,
+      "end_seconds": 7675,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ギャラクシー☆ばばんがBang!",
+      "title_canonical": "ギャラクシー☆ばばんがBang!",
+      "original_artist": "エンジェル隊",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": "アカペラ",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 141,
+      "title_zh_tw": "開場待機",
+      "summary_zh_tw": "直播開始前的片頭動畫待機時間。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 141,
+      "end_seconds": 325,
+      "title_zh_tw": "開場問候與廁所乾燥花長蟲趣事",
+      "summary_zh_tw": "調整麥克風角度後，分享最近廁所裡竟然從乾燥花裡冒出小蟲以及以前桐木衣櫃被蛀洞的驚悚趣事，並順勢唱起〈ドライフラワー〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 870,
+      "end_seconds": 1079,
+      "title_zh_tw": "《寶可夢》懷舊與小學黑歷史漫畫",
+      "summary_zh_tw": "大聊《寶可夢》小霞的腳踏車與超世代配對，還翻出小學三四年級時畫的寶可夢漫畫分享。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1338,
+      "end_seconds": 1421,
+      "title_zh_tw": "City Pop 與平成懷舊翻唱企劃閒聊",
+      "summary_zh_tw": "談到想和波爾卡一起出懷舊翻唱專輯，並提起曾與鷹嶺露依合唱過〈LOVEマシーン〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 1791,
+      "end_seconds": 1927,
+      "title_zh_tw": "帝京平成大學梗與星街 5 週年心得",
+      "summary_zh_tw": "被聊天室玩帝京平成大學梗搞到破防，隨後大讚星街彗星週年 LIVE 原唱水準極高，並準備挑戰久違的 Vocaloid 曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 2648,
+      "end_seconds": 2700,
+      "title_zh_tw": "高音缺氧與自家代表曲切換",
+      "summary_zh_tw": "唱完〈君の知らない物語〉後大喊缺氧發誓不再唱，隨即切換拿手的原創曲〈マリ箱〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 3265,
+      "end_seconds": 3677,
+      "title_zh_tw": "重大告知：新衣裝「社長」與 200 萬訂閱周邊",
+      "summary_zh_tw": "宣布 3 月 31 日 21 時公開新衣裝「社長」並同步推出 200 萬訂閱紀念周邊（含親繪明信片），並與聊天室大開「寶鐘海賊公司」無薪員工玩笑。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 4860,
+      "end_seconds": 4978,
+      "title_zh_tw": "試唱〈酔いどれ知らず〉意外成功",
+      "summary_zh_tw": "原本以為只記得 TikTok 副歌片段，沒想到順利唱出開頭而驚訝不已。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 5650,
+      "end_seconds": 5770,
+      "title_zh_tw": "挑戰〈Overdose〉與〈オーバード〉接力",
+      "summary_zh_tw": "先稱讚田中公平作曲的〈マリン出航！！〉難度極高，接著誤入極低音域玩起〈Overdose〉與〈オーバード〉雙關。",
+      "clips": []
+    },
+    {
+      "chapter_index": 10,
+      "start_seconds": 7191,
+      "end_seconds": 7593,
+      "title_zh_tw": "上廁所休息與麥克風降噪測試",
+      "summary_zh_tw": "唱完高難度〈ETERNAL BLAZE〉後去洗手間，回來後測試麥克風是否能過濾救護車與鍵盤打字聲，隨即進入 Super Chat 感謝環節。",
+      "clips": []
+    },
+    {
+      "chapter_index": 11,
+      "start_seconds": 7675,
+      "end_seconds": 10340,
+      "title_zh_tw": "Super Chat 感謝與《櫻花大戰》清唱雜談",
+      "summary_zh_tw": "一邊閱讀 Super Chat、發新衣裝預告推文與分享 LINE 貼圖計畫，一邊應觀眾要求清唱〈Eternal Love〉、〈Unison〉及大量《櫻花大戰》系列曲目直到結尾。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b024",
+  "source_generated_at": "2026-12-14T10:30:00Z"
+}

@@ -1,0 +1,270 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "7995orE5Enc",
+  "channel_id": "UCdn5BQ06XqgXoAxIhbqw5Rg",
+  "channel_name": "Shirakami Fubuki",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【3D LIVE】一番星の推し[あなた]へ届ける⇒ 『LETTER☆彡』【#白上フブキ生誕祭2023】",
+  "published_at": "2023-10-05T13:11:06Z",
+  "duration_seconds": 4159,
+  "category": "3d_live",
+  "type_bucket": "3d_live",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Shirakami Fubuki"
+  ],
+  "stream_summary_zh_tw": "白上フブキ2023年生誕祭3D個人演唱會，驚喜公開全新3D模型與新3D泳裝造型，接連演唱多首個人原創曲與充滿感謝心意的翻唱曲，中段由ホワイトブリニャン介紹生日紀念周邊，最後以新原創曲〈LETTER☆彡〉為演出劃下溫暖句點。",
+  "track_count": 12,
+  "playable_track_count": 12,
+  "talk_chapter_count": 6,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_f3b21bf874",
+      "start_seconds": 345,
+      "end_seconds": 558,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "KINGWORLD",
+      "title_canonical": "KINGWORLD",
+      "original_artist": "白上フブキ",
+      "singers": [
+        "Shirakami Fubuki"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_95f2e65f7d",
+      "start_seconds": 565,
+      "end_seconds": 812,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "INTERNET YAMERO",
+      "title_canonical": "INTERNET YAMERO",
+      "original_artist": "Aiobahn feat. KOTOKO",
+      "singers": [
+        "Shirakami Fubuki"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_6cfa8d1709",
+      "start_seconds": 920,
+      "end_seconds": 1218,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Hi Fine FOX!!",
+      "title_canonical": "Hi Fine FOX!!",
+      "original_artist": "白上フブキ",
+      "singers": [
+        "Shirakami Fubuki"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_29b04f13b4",
+      "start_seconds": 1410,
+      "end_seconds": 1570,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "KONKON Beats",
+      "title_canonical": "KONKON Beats",
+      "original_artist": "白上フブキ",
+      "singers": [
+        "Shirakami Fubuki"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_8ef4fa6eed",
+      "start_seconds": 1585,
+      "end_seconds": 1750,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "スクランブル交際",
+      "title_canonical": "スクランブル交際",
+      "original_artist": "DECO*27",
+      "singers": [
+        "Shirakami Fubuki"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_5f5e3595c0",
+      "start_seconds": 1760,
+      "end_seconds": 2000,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "チェリボム",
+      "title_canonical": "チェリボム",
+      "original_artist": "SILENT SIREN",
+      "singers": [
+        "Shirakami Fubuki"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_f6257f950c",
+      "start_seconds": 2135,
+      "end_seconds": 2407,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "青と夏",
+      "title_canonical": "青と夏",
+      "original_artist": "Mrs. GREEN APPLE",
+      "singers": [
+        "Shirakami Fubuki"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_44d3a7143d",
+      "start_seconds": 2505,
+      "end_seconds": 2755,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "希望の唄",
+      "title_canonical": "希望の唄",
+      "original_artist": "FUNKY MONKEY BABYS",
+      "singers": [
+        "Shirakami Fubuki"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_bfcaf70e27",
+      "start_seconds": 2764,
+      "end_seconds": 3075,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ありがとう",
+      "title_canonical": "ありがとう",
+      "original_artist": "SUPER BEAVER",
+      "singers": [
+        "Shirakami Fubuki"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_a2370fa298",
+      "start_seconds": 3275,
+      "end_seconds": 3510,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "星座になれたら",
+      "title_canonical": "星座になれたら",
+      "original_artist": "結束バンド",
+      "singers": [
+        "Shirakami Fubuki"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_583eda9e4d",
+      "start_seconds": 3535,
+      "end_seconds": 3715,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "泡沫",
+      "title_canonical": "泡沫",
+      "original_artist": "Blue Journey",
+      "singers": [
+        "Shirakami Fubuki"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_85697c196c",
+      "start_seconds": 3830,
+      "end_seconds": 4090,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "LETTER☆彡",
+      "title_canonical": "LETTER☆彡",
+      "original_artist": "白上フブキ",
+      "singers": [
+        "Shirakami Fubuki"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 812,
+      "end_seconds": 920,
+      "title_zh_tw": "開場MC與生誕祭問候",
+      "summary_zh_tw": "向觀眾打招呼，感謝大家來到2023生誕祭個人3D演唱會，並引導下一首需要Call的歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1218,
+      "end_seconds": 1410,
+      "title_zh_tw": "新3D模型驚喜公開與三連曲預告",
+      "summary_zh_tw": "展示全新升級的3D模型與更蓬鬆的尾巴耳朵，並預告接下來的三首連唱曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 2000,
+      "end_seconds": 2135,
+      "title_zh_tw": "新3D泳裝造型換裝",
+      "summary_zh_tw": "分享演奏吉他的心得後換裝登場，首次公開新3D模型的泳裝造型。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 2407,
+      "end_seconds": 2505,
+      "title_zh_tw": "移動至中央舞台與選曲分享",
+      "summary_zh_tw": "換場至中央舞台，談及一直想在舞台上演唱最喜歡的FUNKY MONKEY BABYS歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 3089,
+      "end_seconds": 3261,
+      "title_zh_tw": "2023生日紀念周邊介紹",
+      "summary_zh_tw": "由ホワイトブリニャン登場介紹壓克力立牌、後台通行證卡套、橡膠鑰匙圈、居家運動服等生日周邊。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 3715,
+      "end_seconds": 3830,
+      "title_zh_tw": "Blue Journey回顧與壓軸新曲介紹",
+      "summary_zh_tw": "聊到《泡沫》與Blue Journey的演出感受，並介紹壓軸的新原創曲《LETTER☆彡》。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b011",
+  "source_generated_at": "2026-12-14T08:00:00Z"
+}

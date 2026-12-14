@@ -1,0 +1,318 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "jPribVolmYA",
+  "channel_id": "UCqm3BQLlJfvkTsX_hvm0UmA",
+  "channel_name": "Tsunomaki Watame",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】100万人目指して歌う！Singing till reach 1 million!!!【角巻わため/ホロライブ４期生】",
+  "published_at": "2021-07-17T16:20:20Z",
+  "duration_seconds": 10121,
+  "category": "endurance_karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "角巻わため"
+  ],
+  "stream_summary_zh_tw": "角巻わため挑戰 100 萬訂閱的耐久歌回。曲目從〈ロキ〉、〈残酷な天使のテーゼ〉、〈うっせぇわ〉、昭和懷舊金曲〈UFO〉與〈真っ赤な太陽〉，到〈射手座☆午後九時Don't be late〉、桐生ココ致敬曲〈Weather Hackers☆〉與演歌〈天城越え〉，展現極廣的曲風與唱功，最終以〈キセキ〉畫下感動句點。",
+  "track_count": 17,
+  "playable_track_count": 17,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_c689159005",
+      "start_seconds": 491,
+      "end_seconds": 675,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ロキ",
+      "title_canonical": "ロキ",
+      "original_artist": "みきとP",
+      "singers": [
+        "角巻わため"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_be9132c6fa",
+      "start_seconds": 835,
+      "end_seconds": 1070,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "残酷な天使のテーゼ",
+      "title_canonical": "残酷な天使のテーゼ",
+      "original_artist": "高橋洋子",
+      "singers": [
+        "角巻わため"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_bffb8e58f7",
+      "start_seconds": 1416,
+      "end_seconds": 1628,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "星間飛行",
+      "title_canonical": "星間飛行",
+      "original_artist": "ランカ・リー (中島愛)",
+      "singers": [
+        "角巻わため"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_d3db32ccf5",
+      "start_seconds": 1821,
+      "end_seconds": 2010,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "UFO",
+      "title_canonical": "UFO",
+      "original_artist": "ピンク・レディー",
+      "singers": [
+        "角巻わため"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_fce9b155e4",
+      "start_seconds": 2135,
+      "end_seconds": 2271,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "真っ赤な太陽",
+      "title_canonical": "真っ赤な太陽",
+      "original_artist": "美空ひばり",
+      "singers": [
+        "角巻わため"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_b4ca1417a3",
+      "start_seconds": 2556,
+      "end_seconds": 2760,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "うっせぇわ",
+      "title_canonical": "うっせぇわ",
+      "original_artist": "Ado",
+      "singers": [
+        "角巻わため"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_6a3e4b47b1",
+      "start_seconds": 3107,
+      "end_seconds": 3332,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ミュージック・アワー",
+      "title_canonical": "ミュージック・アワー",
+      "original_artist": "ポルノグラフィティ",
+      "singers": [
+        "角巻わため"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_ee48ed88ac",
+      "start_seconds": 3792,
+      "end_seconds": 4009,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "real Emotion",
+      "title_canonical": "real Emotion",
+      "original_artist": "倖田來未",
+      "singers": [
+        "角巻わため"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_a65af6c04e",
+      "start_seconds": 4176,
+      "end_seconds": 4416,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "青春アミーゴ",
+      "title_canonical": "青春アミーゴ",
+      "original_artist": "修二と彰",
+      "singers": [
+        "角巻わため"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_297fedf4ca",
+      "start_seconds": 4700,
+      "end_seconds": 4840,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ignited -イグナイテッド-",
+      "title_canonical": "ignited -イグナイテッド-",
+      "original_artist": "T.M.Revolution",
+      "singers": [
+        "角巻わため"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_9400c5666c",
+      "start_seconds": 5119,
+      "end_seconds": 5350,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "オリオンをなぞる",
+      "title_canonical": "オリオンをなぞる",
+      "original_artist": "UNISON SQUARE GARDEN",
+      "singers": [
+        "角巻わため"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_9262b36ed8",
+      "start_seconds": 5649,
+      "end_seconds": 5924,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ネトゲ廃人シュプレヒコール",
+      "title_canonical": "ネトゲ廃人シュプレヒコール",
+      "original_artist": "さつき が てんこもり",
+      "singers": [
+        "角巻わため"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_2bdf194a60",
+      "start_seconds": 6071,
+      "end_seconds": 6244,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "回る空うさぎ",
+      "title_canonical": "回る空うさぎ",
+      "original_artist": "Orangestar",
+      "singers": [
+        "角巻わため"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_04ca5db4d2",
+      "start_seconds": 6519,
+      "end_seconds": 6780,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "射手座☆午後九時Don't be late",
+      "title_canonical": "射手座☆午後九時Don't be late",
+      "original_artist": "シェリル・ノーム starring May'n",
+      "singers": [
+        "角巻わため"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_7e748cc294",
+      "start_seconds": 7253,
+      "end_seconds": 7550,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Weather Hackers☆",
+      "title_canonical": "Weather Hackers☆",
+      "original_artist": "桐生ココ",
+      "singers": [
+        "角巻わため"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_ca7bdbbcdd",
+      "start_seconds": 8130,
+      "end_seconds": 8367,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "天城越え",
+      "title_canonical": "天城越え",
+      "original_artist": "石川さゆり",
+      "singers": [
+        "角巻わため"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 17,
+      "song_id": "song_f686f5e847",
+      "start_seconds": 8776,
+      "end_seconds": 9021,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "キセキ",
+      "title_canonical": "キセキ",
+      "original_artist": "GReeeeN",
+      "singers": [
+        "角巻わため"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 491,
+      "title_zh_tw": "百萬訂閱耐久歌回開場",
+      "summary_zh_tw": "角巻わため向觀眾宣告挑戰 100 萬訂閱的耐久歌回正式開始。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 9021,
+      "end_seconds": 10120,
+      "title_zh_tw": "達成感言與結尾感謝",
+      "summary_zh_tw": "演唱完〈キセキ〉後向一路支持的觀眾表達感謝並作結尾談話。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b075",
+  "source_generated_at": "2026-12-14T09:30:00Z"
+}

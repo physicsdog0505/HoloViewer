@@ -1,0 +1,286 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "7ctl5X2quLg",
+  "channel_id": "UC0TXe_LYZ4scaW2XMyi5_kw",
+  "channel_name": "AZKi",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】春爛漫！春らしい曲を歌う！Singing Stream【ホロライブ / AZKi】",
+  "published_at": "2023-03-28T14:42:57Z",
+  "duration_seconds": 4716,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "AZKi"
+  ],
+  "stream_summary_zh_tw": "本場為 AZKi 以「春爛漫」為主題的春季歌回，開場因攝影機故障改以招牌姿勢照片代打，隨後依序獻唱 10 首充滿相遇、離別與畢業氣息的春季及動畫歌曲，並於安可時演唱個人原創曲〈フェリシア〉。",
+  "track_count": 10,
+  "playable_track_count": 10,
+  "talk_chapter_count": 12,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_9ae5704bd2",
+      "start_seconds": 547,
+      "end_seconds": 805,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "SHINY DAYS / 亜咲花",
+      "title_canonical": "SHINY DAYS",
+      "original_artist": "亜咲花",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_934479e83e",
+      "start_seconds": 867,
+      "end_seconds": 1102,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "はじまりのセツナ / 福元幹",
+      "title_canonical": "はじまりのセツナ",
+      "original_artist": "蠟梅学園中等部1年3組 (福元幹)",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_709f2cdbd4",
+      "start_seconds": 1181,
+      "end_seconds": 1428,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "プラチナ / 坂本真綾",
+      "title_canonical": "プラチナ",
+      "original_artist": "坂本真綾",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_fd78391795",
+      "start_seconds": 1517,
+      "end_seconds": 1803,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "春泥棒 / ヨルシカ",
+      "title_canonical": "春泥棒",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_a94c5a9e37",
+      "start_seconds": 1881,
+      "end_seconds": 2149,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "春擬き / やなぎなぎ",
+      "title_canonical": "春擬き",
+      "original_artist": "やなぎなぎ",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_05395fce0e",
+      "start_seconds": 2241,
+      "end_seconds": 2609,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "さよならメモリーズ / supercell",
+      "title_canonical": "さよならメモリーズ",
+      "original_artist": "supercell",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_96714bb3ec",
+      "start_seconds": 2742,
+      "end_seconds": 3036,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "明日への扉 / I WiSH",
+      "title_canonical": "明日への扉",
+      "original_artist": "I WiSH",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_82cd2a31a3",
+      "start_seconds": 3187,
+      "end_seconds": 3464,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "旅立ちの日に / (坂本浩美)",
+      "title_canonical": "旅立ちの日に",
+      "original_artist": "坂本浩美",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_49970a6362",
+      "start_seconds": 3591,
+      "end_seconds": 3878,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "春よ、来い / 松任谷由実",
+      "title_canonical": "春よ、来い",
+      "original_artist": "松任谷由実",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_b1dd184f26",
+      "start_seconds": 4231,
+      "end_seconds": 4527,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "フェリシア / AZKi",
+      "title_canonical": "フェリシア",
+      "original_artist": "AZKi",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": "アンコール",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 306,
+      "title_zh_tw": "開場待機",
+      "summary_zh_tw": "直播開始前的待機畫面。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 306,
+      "end_seconds": 547,
+      "title_zh_tw": "開場致歉與春季歌回說明",
+      "summary_zh_tw": "說明因攝影機故障改以招牌姿勢照片開台，並介紹本次精選的春季主題歌單。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 805,
+      "end_seconds": 867,
+      "title_zh_tw": "《搖曳露營△》選曲感想與下首預告",
+      "summary_zh_tw": "分享對〈SHINY DAYS〉的喜愛，並介紹下一首《明日同學的水手服》片頭曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1102,
+      "end_seconds": 1181,
+      "title_zh_tw": "酸甜青春感與水手服話題",
+      "summary_zh_tw": "感嘆歌詞充滿青春酸甜氛圍，接著進入春天必聽的〈プラチナ〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 1428,
+      "end_seconds": 1517,
+      "title_zh_tw": "櫻花季與「春」字開頭曲目猜謎",
+      "summary_zh_tw": "應景櫻花季邀請聊天室猜測接下來兩首以「春」字開頭的曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 1803,
+      "end_seconds": 1881,
+      "title_zh_tw": "〈春泥棒〉心得與〈春擬き〉緣由",
+      "summary_zh_tw": "稱讚〈春泥棒〉的優美旋律，並提及因先前桃鈴音音生日唱了〈ユキトキ〉而想唱〈春擬き〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 2149,
+      "end_seconds": 2241,
+      "title_zh_tw": "相遇與離別的春季選曲",
+      "summary_zh_tw": "表示春天說到就想到〈春擬き〉，隨後笑稱呼應攝影機別離而帶來〈さよならメモリーズ〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 2609,
+      "end_seconds": 2742,
+      "title_zh_tw": "補水休息與懷舊畢業曲預告",
+      "summary_zh_tw": "喝水回顧前半場六首春曲，並預告最後三首為 3 月底應景的懷舊畢業歌。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 3036,
+      "end_seconds": 3187,
+      "title_zh_tw": "設備狀況與虛擬畢業典禮",
+      "summary_zh_tw": "笑談今天設備與 YouTube 狀態微卡，接著宣布舉辦虛擬畢業典禮合唱經典畢業歌。",
+      "clips": []
+    },
+    {
+      "chapter_index": 10,
+      "start_seconds": 3464,
+      "end_seconds": 3591,
+      "title_zh_tw": "首次獨唱合唱曲心得與壓軸曲",
+      "summary_zh_tw": "分享人生首次獨自唱完〈旅立ちの日に〉的感動，並以在《Minecraft》討論出的經典春曲作結。",
+      "clips": []
+    },
+    {
+      "chapter_index": 11,
+      "start_seconds": 3878,
+      "end_seconds": 4231,
+      "title_zh_tw": "安可點歌討論",
+      "summary_zh_tw": "感謝觀眾收聽 9 首春曲，與聊天室討論安可曲目後決定獻唱個人原創曲〈フェリシア〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 12,
+      "start_seconds": 4527,
+      "end_seconds": 4716,
+      "title_zh_tw": "結尾道別與近期直播預告",
+      "summary_zh_tw": "滿意地結束春季歌回，期待即將到來的四月新年度與《Minecraft》、GeoGuessr 直播，最後道別收播。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b024",
+  "source_generated_at": "2026-12-14T10:30:00Z"
+}

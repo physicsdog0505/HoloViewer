@@ -1,0 +1,206 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "7db8VvBKgp8",
+  "channel_id": "UCIBY1ollUsauvVi4hW4cumw",
+  "channel_name": "Sakamata Chloe",
+  "group": "JP",
+  "member_status": "affiliate",
+  "title": "【singing】デビュー2カ月目にしてプチ告知！歌枠【沙花叉クロヱ/ホロライブ】",
+  "published_at": "2022-01-29T13:26:51Z",
+  "duration_seconds": 4589,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Sakamata Chloe"
+  ],
+  "stream_summary_zh_tw": "沙花叉克羅伊出道滿兩個月紀念歌回，共演唱 9 首歌曲，並於後半段正式宣布個人首支翻唱曲與原創曲的公開消息。",
+  "track_count": 9,
+  "playable_track_count": 9,
+  "talk_chapter_count": 4,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_e61f4b548b",
+      "start_seconds": 110,
+      "end_seconds": 215,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "AKINO from bless4 - 海色",
+      "title_canonical": "海色",
+      "original_artist": "AKINO from bless4",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_38800e3495",
+      "start_seconds": 698,
+      "end_seconds": 965,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ALI PROJECT - 勇侠青春謳",
+      "title_canonical": "勇侠青春謳",
+      "original_artist": "ALI PROJECT",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_2bdf194a60",
+      "start_seconds": 1180,
+      "end_seconds": 1365,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Orangestar - 回る空うさぎ",
+      "title_canonical": "回る空うさぎ",
+      "original_artist": "Orangestar",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_155181613d",
+      "start_seconds": 1635,
+      "end_seconds": 1915,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "奥華子 - 変わらないもの",
+      "title_canonical": "変わらないもの",
+      "original_artist": "奥華子",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_30fbf9a732",
+      "start_seconds": 2270,
+      "end_seconds": 2532,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "家入レオ - Silly",
+      "title_canonical": "Silly",
+      "original_artist": "家入レオ",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_2830951973",
+      "start_seconds": 2695,
+      "end_seconds": 2930,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "東京事変 - キラーチューン",
+      "title_canonical": "キラーチューン",
+      "original_artist": "東京事変",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_8a5e43cc63",
+      "start_seconds": 3098,
+      "end_seconds": 3325,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Aimer - カタオモイ",
+      "title_canonical": "カタオモイ",
+      "original_artist": "Aimer",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_a9848e1bac",
+      "start_seconds": 3838,
+      "end_seconds": 4128,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "YOASOBI - アンコール",
+      "title_canonical": "アンコール",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_d54fa71842",
+      "start_seconds": 4258,
+      "end_seconds": 4510,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "宇多田ヒカル - 花束を君に",
+      "title_canonical": "花束を君に",
+      "original_artist": "宇多田ヒカル",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 109,
+      "title_zh_tw": "開場白與熱身",
+      "summary_zh_tw": "以招牌小魚歌開場並準備第一首歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 216,
+      "end_seconds": 697,
+      "title_zh_tw": "出道滿兩個月感想與閒聊",
+      "summary_zh_tw": "感謝觀眾兩個月來的陪伴與支持，預告稍後有小告知。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 3326,
+      "end_seconds": 3837,
+      "title_zh_tw": "重大告知：首支翻唱曲與原創曲",
+      "summary_zh_tw": "宣布將於 2 月 2 日公開首支翻唱曲「アニマル」及 2 月內推出原創曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 4511,
+      "end_seconds": 4588,
+      "title_zh_tw": "結尾感言與道別",
+      "summary_zh_tw": "感謝大家前來聽歌並溫馨道別。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b057",
+  "source_generated_at": "2026-12-14T10:05:00Z"
+}

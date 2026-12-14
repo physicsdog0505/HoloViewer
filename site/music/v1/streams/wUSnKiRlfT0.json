@@ -1,0 +1,430 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "wUSnKiRlfT0",
+  "channel_id": "UCqm3BQLlJfvkTsX_hvm0UmA",
+  "channel_name": "Tsunomaki Watame",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】告知あり！第１２２回！わためぇ Night Fever!! Singing Stream🎤【角巻わため/ホロライブ４期生】",
+  "published_at": "2025-03-17T21:27:53Z",
+  "duration_seconds": 28258,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "Tsunomaki Watame"
+  ],
+  "stream_summary_zh_tw": "角卷綿芽第 122 回「わためぇ Night Fever!!」歌回，前半段包含多首熱血搖滾與動漫名曲並穿插「雪恥重唱」環節，共演唱十六首曲目（含安可三首）；中段正式公布 3 月 20 日新衣裝發表會消息，安可段落換裝連唱〈Gamble Rumble〉、〈My song〉與〈WataAme Pop〉炒熱全場，後半段則進行長達數小時的 Super Chat 感謝與 Fes 幕後雜談。",
+  "track_count": 16,
+  "playable_track_count": 16,
+  "talk_chapter_count": 18,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_09fdc8b367",
+      "start_seconds": 853,
+      "end_seconds": 1046,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "カサブタ [Kasabuta] / 千綿ヒデノリ",
+      "title_canonical": "カサブタ",
+      "original_artist": "千綿ヒデノリ",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": "+5キー (Take 2)",
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_4d581ff709",
+      "start_seconds": 1250,
+      "end_seconds": 1477,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ギターと孤独と蒼い惑星 [Guitar to Kodoku to Aoi Hoshi] / 結束バンド",
+      "title_canonical": "ギターと孤独と蒼い惑星",
+      "original_artist": "結束バンド",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_d9bf79d588",
+      "start_seconds": 1714,
+      "end_seconds": 1875,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "はいよろこんで [Hai Yorokonde] / こっちのけんと",
+      "title_canonical": "はいよろこんで",
+      "original_artist": "こっちのけんと",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_520894f842",
+      "start_seconds": 2055,
+      "end_seconds": 2247,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "フォニイ [Phony] / ツミキ feat. 可不(KAFU)",
+      "title_canonical": "フォニイ",
+      "original_artist": "ツミキ feat. 可不",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_7f8211f16d",
+      "start_seconds": 2418,
+      "end_seconds": 2698,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "鯨 [Kujira] / Buzy",
+      "title_canonical": "鯨",
+      "original_artist": "Buzy",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_09fdc8b367",
+      "start_seconds": 3314,
+      "end_seconds": 3506,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "カサブタ [Kasabuta] / 千綿ヒデノリ",
+      "title_canonical": "カサブタ",
+      "original_artist": "千綿ヒデノリ",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": "リベンジ (+5キー)",
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_156138a963",
+      "start_seconds": 3858,
+      "end_seconds": 4152,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "オー!リバル [Oh! Rival] / ポルノグラフィティ",
+      "title_canonical": "オー！リバル",
+      "original_artist": "ポルノグラフィティ",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_4d581ff709",
+      "start_seconds": 4321,
+      "end_seconds": 4548,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ギターと孤独と蒼い惑星 [Guitar to Kodoku to Aoi Hoshi] / 結束バンド",
+      "title_canonical": "ギターと孤独と蒼い惑星",
+      "original_artist": "結束バンド",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": "リベンジ",
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_ec0387cf00",
+      "start_seconds": 4823,
+      "end_seconds": 5050,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "悪魔の子 [Akuma no Ko] / ヒグチアイ",
+      "title_canonical": "悪魔の子",
+      "original_artist": "ヒグチアイ",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_d9bf79d588",
+      "start_seconds": 5239,
+      "end_seconds": 5402,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "はいよろこんで [Hai Yorokonde] / こっちのけんと",
+      "title_canonical": "はいよろこんで",
+      "original_artist": "こっちのけんと",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": "リベンジ",
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_cb3797bef2",
+      "start_seconds": 5840,
+      "end_seconds": 6099,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "メルト [Melt] / ryo(supercell) feat. 初音ミク",
+      "title_canonical": "メルト",
+      "original_artist": "ryo (supercell) feat. 初音ミク",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_be07d42908",
+      "start_seconds": 6414,
+      "end_seconds": 6626,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "L.L.L. / MYTH & ROID",
+      "title_canonical": "L.L.L.",
+      "original_artist": "MYTH & ROID",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_4ce25898cc",
+      "start_seconds": 6863,
+      "end_seconds": 7077,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Los! Los! Los! / ターニャ・デグレチャフ(悠木碧)",
+      "title_canonical": "Los! Los! Los!",
+      "original_artist": "ターニャ・デグレチャフ (CV: 悠木碧)",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_b5bcf78150",
+      "start_seconds": 7724,
+      "end_seconds": 7990,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Gamble Rumble / m.o.v.e",
+      "title_canonical": "Gamble Rumble",
+      "original_artist": "m.o.v.e",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": "アンコール / DJ Polka Remix ver.",
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_a58bd48bc5",
+      "start_seconds": 8103,
+      "end_seconds": 8305,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "My song / 角巻わため",
+      "title_canonical": "My song",
+      "original_artist": "角巻わため",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": "アンコール / オリジナル曲",
+      "clips": []
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_ef21f47edc",
+      "start_seconds": 8510,
+      "end_seconds": 8701,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "WataAme Pop / 角巻わため",
+      "title_canonical": "WataAme Pop",
+      "original_artist": "角巻わため",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": "アンコール / オリジナル曲",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 852,
+      "title_zh_tw": "開場問候、《魔物獵人》通關心得與 Japan Expo 參演告知",
+      "summary_zh_tw": "播放開場動畫後向觀眾打招呼，分享剛通關《魔物獵人》的感想與暫停 OneDrive 同步測試音訊延遲的狀況，同時預告將參演 Japan Expo 並預熱開嗓準備演唱〈カサブタ〉（初次試唱因 Key 未調妥而重來）。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1047,
+      "end_seconds": 1249,
+      "title_zh_tw": "談論〈カサブタ〉重唱計畫與喉嚨暖機",
+      "summary_zh_tw": "懊惱剛才練習過卻有點吃螺絲，預告稍後會再挑戰一次〈カサブタ〉雪恥，接著暖嗓準備演唱《孤獨搖滾！》曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1478,
+      "end_seconds": 1713,
+      "title_zh_tw": "嘴瓢自嘲與決定當晚慢熱節奏",
+      "summary_zh_tw": "笑稱今天嘴唇不太聽使喚、自己是個慢熱型歌者，並決定暫時不照固定歌單順序，挑選〈はいよろこんで〉來帶動氣氛。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1876,
+      "end_seconds": 2054,
+      "title_zh_tw": "苦笑副歌沒唱穩與預約全場大重唱",
+      "summary_zh_tw": "坦言〈はいよろこんで〉後面幾句快嘴差點唱不出來，開玩笑說今天稍後乾脆把前面幾首全部重唱一遍，接著換唱〈フォニイ〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 2248,
+      "end_seconds": 2417,
+      "title_zh_tw": "確認直播串流穩定度與選唱〈鯨〉",
+      "summary_zh_tw": "確認剛才演唱時畫面是否仍有轉圈卡頓，並熱情歡迎新加入的會員後，決定接著演唱 Buzy 的〈鯨〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 2699,
+      "end_seconds": 3313,
+      "title_zh_tw": "重大告知：3 月 20 日新衣裝發表預告與剪影猜想",
+      "summary_zh_tw": "正式宣布將於 2025 年 3 月 20 日晚間 8 點舉辦新衣裝發表會，公開剪影與徵集觀眾造型預測，並聊到自己不好意思單獨開告知回才安排在歌回中發表，隨後開啟本場「雪恥祭」重唱〈カサブタ〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 3507,
+      "end_seconds": 3857,
+      "title_zh_tw": "〈カサブタ〉雪恥成功與試唱〈オー!リバル〉",
+      "summary_zh_tw": "歡呼〈カサブタ〉雪恥成功且聲音終於打開，接著挑選 Porno Graffitti 的〈オー!リバル〉並先試聽抓一下節奏。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 4153,
+      "end_seconds": 4320,
+      "title_zh_tw": "回憶音準條與準備重唱〈ギターと孤独と蒼い惑星〉",
+      "summary_zh_tw": "笑稱有音準條輔助還是稍微唱偏，接著決定趁手感正好再次挑戰《孤獨搖滾！》的〈ギターと孤独と蒼い惑星〉一雪前恥。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 4549,
+      "end_seconds": 4822,
+      "title_zh_tw": "激昂落淚、談博衣可佑莉 3D 舞台與〈悪魔の子〉",
+      "summary_zh_tw": "表示重唱《孤獨搖滾！》曲目時情緒湧上差點落淚，也聊到欣賞博衣可佑莉 3D 演唱會舞台設計的感想，接著準備演唱〈悪魔の子〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 10,
+      "start_seconds": 5051,
+      "end_seconds": 5238,
+      "title_zh_tw": "從〈悪魔の子〉切換情緒再戰〈はいよろこんで〉",
+      "summary_zh_tw": "分享演唱〈悪魔の子〉時完全投入情感的感受，並笑稱要克服從沉重氛圍瞬間切換到〈はいよろこんで〉的溫差，再度挑戰雪恥。",
+      "clips": []
+    },
+    {
+      "chapter_index": 11,
+      "start_seconds": 5403,
+      "end_seconds": 5839,
+      "title_zh_tw": "洗手間中場休息與挑戰高音〈メルト〉",
+      "summary_zh_tw": "將〈はいよろこんで〉列入下次繼續練習的清單後去洗手間短暫休息，回來後回應觀眾點歌與測試久違的高音曲目〈メルト〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 12,
+      "start_seconds": 6100,
+      "end_seconds": 6413,
+      "title_zh_tw": "假音練習心得與選唱《OVERLORD》片尾曲〈L.L.L.〉",
+      "summary_zh_tw": "坦言持續用高音假音演唱對自己是一大練習，接著應觀眾許願挑選《OVERLORD》的〈L.L.L.〉，並先調整伴奏音量準備全力開唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 13,
+      "start_seconds": 6627,
+      "end_seconds": 6862,
+      "title_zh_tw": "英語歌詞自嘲、談論高音特色與預告安可前最後一首",
+      "summary_zh_tw": "笑稱〈L.L.L.〉英文歌詞唱得軟綿綿但比以前更容易唱上高音，感謝新觀眾稱讚自己反差帥氣的歌聲，並預告以在 Fes 表演過的〈Los! Los! Los!〉作為安可前最後一曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 14,
+      "start_seconds": 7078,
+      "end_seconds": 7723,
+      "title_zh_tw": "感言致謝、更換服裝與安可選曲",
+      "summary_zh_tw": "唱完〈Los! Los! Los!〉後感謝大家支持並期待未來舉辦 3rd 個人演唱會與製作連帽毛巾周邊，隨後在安可聲中快速換裝，決定在安可段落連唱三首與 Fes 相關的曲目並先以〈Gamble Rumble〉炒熱氣氛。",
+      "clips": []
+    },
+    {
+      "chapter_index": 15,
+      "start_seconds": 7991,
+      "end_seconds": 8102,
+      "title_zh_tw": "談論尾丸波爾卡 DJ 混音與介紹〈My song〉",
+      "summary_zh_tw": "大讚尾丸波爾卡幫忙製作的 DJ 混音版〈Gamble Rumble〉超嗨，接著轉換情緒介紹描寫自己加入 hololive 前後心境的重要原創曲〈My song〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 16,
+      "start_seconds": 8306,
+      "end_seconds": 8509,
+      "title_zh_tw": "武道館夢想喊話與邀請全場一起跳〈WataAme Pop〉",
+      "summary_zh_tw": "感動表示想把〈My song〉帶上武道館舞台並感謝羊友們一直以來的支持，最後邀請大家一起打 Call 與跳舞，帶來壓軸原創曲〈WataAme Pop〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 17,
+      "start_seconds": 8702,
+      "end_seconds": 9316,
+      "title_zh_tw": "壓軸曲後感言、截圖時間與準備進入 Super Chat 感謝環節",
+      "summary_zh_tw": "分享現場演唱〈WataAme Pop〉與大家互動打 Call 的快樂，進行「わため富士」等可愛與帥氣姿勢的截圖時間，最後預告將先播放片尾動畫再回來讀 Super Chat。",
+      "clips": []
+    },
+    {
+      "chapter_index": 18,
+      "start_seconds": 9316,
+      "end_seconds": 28258,
+      "title_zh_tw": "Super Chat 感謝朗讀、Fes 幕後趣事與尾聲道別",
+      "summary_zh_tw": "短暫休息回來後展開長達數小時的 Super Chat 感謝環節，分享 6th Fes 演出感想、後台吃香蕉草莓與滿滿豬肉湯的趣聞、健康與適度休息的重要性、對自身歌唱成長的回顧以及對 3rd 演唱會的期待，最後預告接下來想開《Minecraft》直播挖掘獄髓後向大家道晚安。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w2-b030",
+  "source_generated_at": "2026-12-14T04:41:28Z"
+}

@@ -1,0 +1,309 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "Ajwv4ANSSg0",
+  "channel_id": "UC5CwaMl1eIgY8h02uZw7u8A",
+  "channel_name": "Hoshimachi Suisei",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【3DLIVE】SPACE for Virtual GHOST【#星街すいせい3周年LIVE】",
+  "published_at": "2021-04-13T13:26:37Z",
+  "duration_seconds": 4587,
+  "category": "3d_live",
+  "type_bucket": "3d_live",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "星街すいせい",
+    "戌亥とこ",
+    "アキ・ローゼンタール",
+    "夏色まつり",
+    "常闇トワ",
+    "尾丸ポルカ"
+  ],
+  "stream_summary_zh_tw": "星街すいせい於 2021 年 4 月 13 日舉辦的三週年紀念 3D 演唱會「SPACE for Virtual GHOST」。節目邀請戌亥とこ擔任對唱嘉賓，並集結アキ・ローゼンタール、夏色まつり、常闇トワ與尾丸ポルカ組成樂團合作演出多首搖滾曲目，壓軸則以原創曲組曲接力演唱全新曲目〈GHOST〉，並於會後公開 MV 首播。",
+  "track_count": 14,
+  "playable_track_count": 14,
+  "talk_chapter_count": 5,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_249f76f39c",
+      "start_seconds": 31,
+      "end_seconds": 287,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "light prayer",
+      "title_canonical": "light prayer",
+      "original_artist": "school food punishment",
+      "singers": [
+        "星街すいせい"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_f9b2e69fee",
+      "start_seconds": 320,
+      "end_seconds": 666,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "LOVE! THUNDER GLOW",
+      "title_canonical": "LOVE! THUNDER GLOW",
+      "original_artist": "fripSide",
+      "singers": [
+        "星街すいせい"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_2ef228212a",
+      "start_seconds": 777,
+      "end_seconds": 1010,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "In the Morning",
+      "title_canonical": "In the Morning",
+      "original_artist": "Mrs. GREEN APPLE",
+      "singers": [
+        "星街すいせい",
+        "戌亥とこ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_f03f54f8dd",
+      "start_seconds": 1088,
+      "end_seconds": 1335,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "盗作",
+      "title_canonical": "盗作",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "星街すいせい",
+        "戌亥とこ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_09aadc4b18",
+      "start_seconds": 1364,
+      "end_seconds": 1655,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ビエラ",
+      "title_canonical": "ビエラ",
+      "original_artist": "はるまきごはん",
+      "singers": [
+        "星街すいせい"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_656b85dc0e",
+      "start_seconds": 1781,
+      "end_seconds": 2015,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "DRIVE US CRAZY",
+      "title_canonical": "DRIVE US CRAZY",
+      "original_artist": "RAISE A SUILEN",
+      "singers": [
+        "星街すいせい",
+        "アキ・ローゼンタール",
+        "夏色まつり",
+        "常闇トワ",
+        "尾丸ポルカ"
+      ],
+      "version_note": "Holoband collaboration",
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_0e44f01ddd",
+      "start_seconds": 2071,
+      "end_seconds": 2355,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "EXPOSE 'Burn out!!!'",
+      "title_canonical": "EXPOSE 'Burn out!!!'",
+      "original_artist": "RAISE A SUILEN",
+      "singers": [
+        "星街すいせい",
+        "アキ・ローゼンタール",
+        "夏色まつり",
+        "常闇トワ",
+        "尾丸ポルカ"
+      ],
+      "version_note": "Holoband collaboration",
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_5aadfe3b0d",
+      "start_seconds": 2784,
+      "end_seconds": 3096,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Dancing in the Moonlight",
+      "title_canonical": "Dancing in the Moonlight",
+      "original_artist": "ワルキューレ",
+      "singers": [
+        "星街すいせい"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_3c744a7adf",
+      "start_seconds": 3143,
+      "end_seconds": 3370,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "少年ブレイヴ",
+      "title_canonical": "少年ブレイヴ",
+      "original_artist": "じん",
+      "singers": [
+        "星街すいせい"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_2825a79780",
+      "start_seconds": 3420,
+      "end_seconds": 3660,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "プロミスザスター",
+      "title_canonical": "プロミスザスター",
+      "original_artist": "BiSH",
+      "singers": [
+        "星街すいせい"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_f322fb335e",
+      "start_seconds": 3761,
+      "end_seconds": 3930,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "comet",
+      "title_canonical": "comet",
+      "original_artist": "星街すいせい",
+      "singers": [
+        "星街すいせい"
+      ],
+      "version_note": "3rd Anniversary Medley",
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_0533712e27",
+      "start_seconds": 3986,
+      "end_seconds": 4150,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "天球、彗星は夜を跨いで",
+      "title_canonical": "天球、彗星は夜を跨いで",
+      "original_artist": "星街すいせい",
+      "singers": [
+        "星街すいせい"
+      ],
+      "version_note": "3rd Anniversary Medley",
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_207a714c65",
+      "start_seconds": 4159,
+      "end_seconds": 4290,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "NEXT COLOR PLANET",
+      "title_canonical": "NEXT COLOR PLANET",
+      "original_artist": "星街すいせい",
+      "singers": [
+        "星街すいせい"
+      ],
+      "version_note": "3rd Anniversary Medley",
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_19eceb1ad4",
+      "start_seconds": 4322,
+      "end_seconds": 4380,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "GHOST",
+      "title_canonical": "GHOST",
+      "original_artist": "星街すいせい",
+      "singers": [
+        "星街すいせい"
+      ],
+      "version_note": "3rd Anniversary Medley / Live Debut",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 669,
+      "end_seconds": 745,
+      "title_zh_tw": "開場 MC 與三週年感言",
+      "summary_zh_tw": "唱完前兩首後向觀眾問候，慶祝 3 月 22 日三週年紀念並介紹第一位嘉賓登場。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1013,
+      "end_seconds": 1088,
+      "title_zh_tw": "與戌亥とこ的嘉賓對話",
+      "summary_zh_tw": "與嘉賓戌亥とこ寒暄互動，並準備接續演唱雙人合唱曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 2031,
+      "end_seconds": 2071,
+      "title_zh_tw": "Holoband 樂團成員介紹",
+      "summary_zh_tw": "介紹アキ・ローゼンタール、夏色まつり、常闇トワ與尾丸ポルカ組成的樂團陣容。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 3678,
+      "end_seconds": 3738,
+      "title_zh_tw": "終場 MC 與限定組曲預告",
+      "summary_zh_tw": "分享設備狀況與舞台設計心得，並預告壓軸將獻上本次演唱會限定的特別組曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 4412,
+      "end_seconds": 4447,
+      "title_zh_tw": "新曲〈GHOST〉MV 與三週年周邊預告",
+      "summary_zh_tw": "宣布新原創曲〈GHOST〉的音樂錄影帶即將於會後公開首播，並介紹三週年紀念周邊。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b084",
+  "source_generated_at": "2026-12-14T10:25:00Z"
+}

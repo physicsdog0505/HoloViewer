@@ -1,0 +1,190 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "9GMtBsMSUw4",
+  "channel_id": "UC8rcEBzJSleTkf_-agPM20g",
+  "channel_name": "IRyS",
+  "group": "EN",
+  "member_status": "active",
+  "title": "【Singing】Some more songs!",
+  "published_at": "2021-07-31T15:20:26Z",
+  "duration_seconds": 7125,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "IRyS"
+  ],
+  "stream_summary_zh_tw": "本場為 IRyS 出道初期的英語／日語歌回，接連挑戰多首人氣日文搖滾、動畫歌曲與 Vocaloid 風格作品，包含 YOASOBI、ヨルシカ、米津玄師、Ado 與 SPYAIR 等曲目，後半段則進行長達近 40 分鐘的 Super Chat 感謝讀念。",
+  "track_count": 9,
+  "playable_track_count": 9,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_7947ed93e2",
+      "start_seconds": 319,
+      "end_seconds": 545,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Monster (怪物/Kaibutsu)",
+      "title_canonical": "怪物",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_a9fdde0519",
+      "start_seconds": 743,
+      "end_seconds": 1000,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Prostitution (春ひさぎ/Haru Hisagi)",
+      "title_canonical": "春ひさぎ",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_967f23efed",
+      "start_seconds": 1176,
+      "end_seconds": 1434,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Metronome (メトロノーム)",
+      "title_canonical": "メトロノーム",
+      "original_artist": "米津玄師",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_065e4a0b09",
+      "start_seconds": 1710,
+      "end_seconds": 1988,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Naimononedari (ないものねだり)",
+      "title_canonical": "ないものねだり",
+      "original_artist": "KANA-BOON",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_79e7f1c82f",
+      "start_seconds": 2254,
+      "end_seconds": 2490,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Odo (踊)",
+      "title_canonical": "踊",
+      "original_artist": "Ado",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_8a5e43cc63",
+      "start_seconds": 2763,
+      "end_seconds": 2982,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Kataomoi (カタオモイ)",
+      "title_canonical": "カタオモイ",
+      "original_artist": "Aimer",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_7e616def9b",
+      "start_seconds": 3293,
+      "end_seconds": 3580,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Agehachou (アゲハ蝶)",
+      "title_canonical": "アゲハ蝶",
+      "original_artist": "ポルノグラフィティ",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_2367c6bf2b",
+      "start_seconds": 3762,
+      "end_seconds": 3972,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Samurai Heart/Some Like It Hot!! (サムライハート)",
+      "title_canonical": "サムライハート (Some Like It Hot!!)",
+      "original_artist": "SPYAIR",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_aaa2cb58a6",
+      "start_seconds": 4169,
+      "end_seconds": 4430,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Sorairo Days (空色デイズ)",
+      "title_canonical": "空色デイズ",
+      "original_artist": "中川翔子",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 165,
+      "end_seconds": 315,
+      "title_zh_tw": "開場問候與試音準備",
+      "summary_zh_tw": "向觀眾打招呼並調整麥克風音量與開唱前準備。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 4782,
+      "end_seconds": 7124,
+      "title_zh_tw": "Super Chat 讀念與結尾雜談",
+      "summary_zh_tw": "演唱結束後感謝觀眾支持並逐一唸讀 Super Chat 留言至直播結束。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b074",
+  "source_generated_at": "2026-12-14T09:30:00Z"
+}

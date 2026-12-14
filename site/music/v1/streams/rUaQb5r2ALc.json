@@ -1,0 +1,222 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "rUaQb5r2ALc",
+  "channel_id": "UCK9V2B22uJYu3N7eR_BT9QA",
+  "channel_name": "Omaru Polka",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】1h🎤UTA STREAM🎶SUYASUYA YO【尾丸ポルカ/ホロライブ】",
+  "published_at": "2021-11-28T15:09:10Z",
+  "duration_seconds": 3661,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "partial_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Omaru Polka"
+  ],
+  "stream_summary_zh_tw": "尾丸ポルカ於 2021 年 11 月 28 日深夜舉行的 1 小時歌回。全場共演唱 11 首曲目，包含《シュガーソングとビターステップ》、aiko 的《キラキラ》與《milk》、《Beautiful World》、吉卜力名曲《風になる》與《ルージュの伝言》、KICK THE CAN CREW 的《マルシェ》，以及《ブリキノダンス》、《ボッカデラベリタ》與《ロキ》，另有 1 首曾用於廣告的曲目因字幕辨識不清無法確認曲名。",
+  "track_count": 11,
+  "playable_track_count": 11,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_a969969e10",
+      "start_seconds": 294,
+      "end_seconds": 523,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "シュガーソングとビターステップ",
+      "title_canonical": "シュガーソングとビターステップ",
+      "original_artist": "UNISON SQUARE GARDEN",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_3ed71ce614",
+      "start_seconds": 606,
+      "end_seconds": 840,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "[未確認曲目 - 廣告曲]",
+      "title_canonical": "[未確認曲目]",
+      "original_artist": null,
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": "字幕辨識不清，曲後提及曾是廣告歌曲",
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_ce5ba02439",
+      "start_seconds": 903,
+      "end_seconds": 1177,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "キラキラ",
+      "title_canonical": "キラキラ",
+      "original_artist": "aiko",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_c1420ef062",
+      "start_seconds": 1221,
+      "end_seconds": 1458,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "milk",
+      "title_canonical": "milk",
+      "original_artist": "aiko",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_be35b72e44",
+      "start_seconds": 1485,
+      "end_seconds": 1785,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Beautiful World",
+      "title_canonical": "Beautiful World",
+      "original_artist": "宇多田ヒカル",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_c20b76eae8",
+      "start_seconds": 1817,
+      "end_seconds": 2066,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "風になる",
+      "title_canonical": "風になる",
+      "original_artist": "つじあやの",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_2f137ab807",
+      "start_seconds": 2146,
+      "end_seconds": 2295,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ルージュの伝言",
+      "title_canonical": "ルージュの伝言",
+      "original_artist": "荒井由実",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_75f09d5db3",
+      "start_seconds": 2494,
+      "end_seconds": 2662,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "マルシェ",
+      "title_canonical": "マルシェ",
+      "original_artist": "KICK THE CAN CREW",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_fbb69f85a0",
+      "start_seconds": 2732,
+      "end_seconds": 2905,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ブリキノダンス",
+      "title_canonical": "ブリキノダンス",
+      "original_artist": "日向電工",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_ee9fc4a3e4",
+      "start_seconds": 2953,
+      "end_seconds": 3130,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ボッカデラベリタ",
+      "title_canonical": "ボッカデラベリタ",
+      "original_artist": "柊キライ",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_c689159005",
+      "start_seconds": 3276,
+      "end_seconds": 3481,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ロキ",
+      "title_canonical": "ロキ",
+      "original_artist": "みきとP",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 294,
+      "title_zh_tw": "睡前 1 小時歌回開場",
+      "summary_zh_tw": "尾丸ポルカ於深夜開場問候，說明預計進行約一小時的輕鬆歌回。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 3481,
+      "end_seconds": 3661,
+      "title_zh_tw": "結尾感謝與道晚安",
+      "summary_zh_tw": "唱完壓軸曲《ロキ》後向觀眾致謝並道晚安。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b064",
+  "source_generated_at": "2026-12-14T08:31:11Z"
+}

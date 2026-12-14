@@ -1,0 +1,318 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "Qpc4rmMASFc",
+  "channel_id": "UChgTyjG-pdNvxxhdsXfHQ5Q",
+  "channel_name": "Pavolia Reine",
+  "group": "ID",
+  "member_status": "active",
+  "title": "【KARAOKE歌枠】PART ONE | Happy 3 Years of Royaltea! Everyone Invited【Pavolia Reine/hololiveID 2nd gen】",
+  "published_at": "2024-03-08T15:48:24Z",
+  "duration_seconds": 5442,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Pavolia Reine"
+  ],
+  "stream_summary_zh_tw": "Pavolia Reine 為慶祝會員頻道「Royaltea」三週年所舉辦的公開第一部歌回，接連演唱了 15 首人氣 J-POP、Vocaloid 與動畫歌曲，並穿插介紹全新會員徽章與預告緊接在後的會員限定第二部派對。",
+  "track_count": 15,
+  "playable_track_count": 15,
+  "talk_chapter_count": 6,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_3e1b9310ae",
+      "start_seconds": 268,
+      "end_seconds": 436,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Overdose",
+      "title_canonical": "Overdose",
+      "original_artist": "なとり",
+      "singers": [
+        "Pavolia Reine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_f8b5aa6e41",
+      "start_seconds": 508,
+      "end_seconds": 801,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Marigold",
+      "title_canonical": "マリーゴールド",
+      "original_artist": "あいみょん",
+      "singers": [
+        "Pavolia Reine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_429cf1e55e",
+      "start_seconds": 902,
+      "end_seconds": 1112,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Ghost City Tokyo",
+      "title_canonical": "幽霊東京",
+      "original_artist": "Ayase",
+      "singers": [
+        "Pavolia Reine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_00833baa79",
+      "start_seconds": 1160,
+      "end_seconds": 1422,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Gossip",
+      "title_canonical": "ゴシップ",
+      "original_artist": "OSTER project feat. ウサコ",
+      "singers": [
+        "Pavolia Reine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_c689159005",
+      "start_seconds": 1466,
+      "end_seconds": 1685,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ROKI",
+      "title_canonical": "ロキ",
+      "original_artist": "みきとP",
+      "singers": [
+        "Pavolia Reine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_e7e3341925",
+      "start_seconds": 1766,
+      "end_seconds": 1980,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Melancholic",
+      "title_canonical": "メランコリック",
+      "original_artist": "Junky",
+      "singers": [
+        "Pavolia Reine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_4dc526b546",
+      "start_seconds": 2095,
+      "end_seconds": 2316,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Gurenge",
+      "title_canonical": "紅蓮華",
+      "original_artist": "LiSA",
+      "singers": [
+        "Pavolia Reine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_b4ca1417a3",
+      "start_seconds": 2420,
+      "end_seconds": 2614,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Usseewa",
+      "title_canonical": "うっせぇわ",
+      "original_artist": "Ado",
+      "singers": [
+        "Pavolia Reine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_bac5100873",
+      "start_seconds": 2695,
+      "end_seconds": 2909,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Mixed Nuts",
+      "title_canonical": "ミックスナッツ",
+      "original_artist": "Official髭男dism",
+      "singers": [
+        "Pavolia Reine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_8cb3de8624",
+      "start_seconds": 2974,
+      "end_seconds": 3201,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "nagaku mijikai matsuri",
+      "title_canonical": "長く短い祭",
+      "original_artist": "椎名林檎",
+      "singers": [
+        "Pavolia Reine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_a969969e10",
+      "start_seconds": 3361,
+      "end_seconds": 3610,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Sugarsong & bitter step",
+      "title_canonical": "シュガーソングとビターステップ",
+      "original_artist": "UNISON SQUARE GARDEN",
+      "singers": [
+        "Pavolia Reine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_a0bdcb3e9a",
+      "start_seconds": 3743,
+      "end_seconds": 4002,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "God knows...",
+      "title_canonical": "God knows...",
+      "original_artist": "涼宮ハルヒ (平野綾)",
+      "singers": [
+        "Pavolia Reine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_bef89f8baf",
+      "start_seconds": 4103,
+      "end_seconds": 4444,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Pretender",
+      "title_canonical": "Pretender",
+      "original_artist": "Official髭男dism",
+      "singers": [
+        "Pavolia Reine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_3035e1f51e",
+      "start_seconds": 4553,
+      "end_seconds": 4796,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Fuwafuwa Time",
+      "title_canonical": "ふわふわ時間",
+      "original_artist": "桜高軽音部",
+      "singers": [
+        "Pavolia Reine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_79e7f1c82f",
+      "start_seconds": 4941,
+      "end_seconds": 5150,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Odo",
+      "title_canonical": "踊",
+      "original_artist": "Ado",
+      "singers": [
+        "Pavolia Reine"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 436,
+      "end_seconds": 508,
+      "title_zh_tw": "三週年紀念說明",
+      "summary_zh_tw": "歡迎觀眾參加 Royaltea 三週年公開場歌回，並預告後續還有約一個半小時後的會員限定第二部。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 801,
+      "end_seconds": 902,
+      "title_zh_tw": "週年日與會員徽章介紹",
+      "summary_zh_tw": "展示全新的三年會員徽章，並解釋為何將原訂週二的紀念活動延至週末舉辦，好讓更多人能一起領取徽章。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1980,
+      "end_seconds": 2095,
+      "title_zh_tw": "會員福利與贈禮感謝",
+      "summary_zh_tw": "提醒這場為公開第一部，感謝觀眾贈送會員資格給幸運粉絲一起參加第二部。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 2614,
+      "end_seconds": 2695,
+      "title_zh_tw": "卡拉 OK 飲料與點心閒聊",
+      "summary_zh_tw": "與聊天室討論去卡拉 OK 時會點什麼飲料和輕食，並順勢帶入下一首《Mixed Nuts》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 3610,
+      "end_seconds": 3743,
+      "title_zh_tw": "學生時期玩樂團的想像",
+      "summary_zh_tw": "詢問觀眾是否曾組過樂團，坦言自己從未加入過樂團，猜想平行宇宙的自己或許是個樂團女孩。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 5150,
+      "end_seconds": 5441,
+      "title_zh_tw": "第一部結束與會員宣傳廣告",
+      "summary_zh_tw": "感謝繪師製作徽章，提醒觀眾將自動跳轉至第二部待機室，並播放趣味的 Royaltea 會員招募廣告結束公開場。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w3-b021",
+  "source_generated_at": "2026-12-14T07:23:30Z"
+}

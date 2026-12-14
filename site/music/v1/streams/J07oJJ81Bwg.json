@@ -1,0 +1,254 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "J07oJJ81Bwg",
+  "channel_id": "UCIBY1ollUsauvVi4hW4cumw",
+  "channel_name": "Sakamata Chloe",
+  "group": "JP",
+  "member_status": "affiliate",
+  "title": "【歌枠】祝！引っ越し！新環境でJPOP、アニソンボカロ歌うよ！【沙花叉クロヱ/ホロライブ】",
+  "published_at": "2023-01-25T12:56:15Z",
+  "duration_seconds": 9746,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "Sakamata Chloe"
+  ],
+  "stream_summary_zh_tw": "本場為沙花叉克蘿伊搬家後在新環境舉行的首次歌回，共演唱 12 首曲目（含兩段《ヴァンパイア》試唱與中斷版《コネクト》）。前半先以新麥克風試唱原創曲《擬態ごっこ》，接著帶來《トリプルセブン》、《I beg you》、《フォニイ》與《すずめ》等 J-POP、動畫及 Vocaloid 曲目並以《群青》收尾，後半則長談搬家過程、靜電體質趣事並逐一感謝超級留言。",
+  "track_count": 12,
+  "playable_track_count": 12,
+  "talk_chapter_count": 4,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_9258de0263",
+      "start_seconds": 712,
+      "end_seconds": 862,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "擬態ごっこ / 沙花叉クロヱ",
+      "title_canonical": "擬態ごっこ",
+      "original_artist": "沙花叉クロヱ",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_4309576fe4",
+      "start_seconds": 1063,
+      "end_seconds": 1320,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "トリプルセブン / チームしゃちほこ",
+      "title_canonical": "トリプルセブン",
+      "original_artist": "チームしゃちほこ",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_409dc868a5",
+      "start_seconds": 1421,
+      "end_seconds": 1610,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "トウキョウ・シャンディ・ランデヴ / MAISONdes",
+      "title_canonical": "トウキョウ・シャンディ・ランデヴ",
+      "original_artist": "MAISONdes feat. 花譜, ツミキ",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_a3bffa7d2a",
+      "start_seconds": 1717,
+      "end_seconds": 1812,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "コネクト / ClariS",
+      "title_canonical": "コネクト",
+      "original_artist": "ClariS",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": "途中停止",
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_797f1e86ee",
+      "start_seconds": 1926,
+      "end_seconds": 1948,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ヴァンパイア / DECO*27 (ダメです)",
+      "title_canonical": "ヴァンパイア",
+      "original_artist": "DECO*27",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": "試唱中斷",
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_797f1e86ee",
+      "start_seconds": 1957,
+      "end_seconds": 1982,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ヴァンパイアリベンジ",
+      "title_canonical": "ヴァンパイア",
+      "original_artist": "DECO*27",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": "リベンジ／試唱",
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_c09abe256a",
+      "start_seconds": 2023,
+      "end_seconds": 2300,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "I beg you / Aimer",
+      "title_canonical": "I beg you",
+      "original_artist": "Aimer",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_bdb775785d",
+      "start_seconds": 2414,
+      "end_seconds": 2610,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "フォニイ / ツミキ",
+      "title_canonical": "フォニイ",
+      "original_artist": "ツミキ",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_30fcce08ce",
+      "start_seconds": 2929,
+      "end_seconds": 3182,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "I’m Your Treasure Box *あなたは マリンせんちょうを たからばこからみつけた / 宝鐘マリン",
+      "title_canonical": "I'm Your Treasure Box ＊あなたは マリンせんちょうを たからばこからみつけた。",
+      "original_artist": "宝鐘マリン",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_f61e63015c",
+      "start_seconds": 3307,
+      "end_seconds": 3516,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "だいしきゅーだいしゅき / Femme fatale",
+      "title_canonical": "だいしきゅーだいしゅき",
+      "original_artist": "femme fatale",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_dd3d40c3e0",
+      "start_seconds": 3660,
+      "end_seconds": 3900,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "すずめ feat.十明 / RADWIMPS",
+      "title_canonical": "すずめ",
+      "original_artist": "RADWIMPS feat. 十明",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_b42b5cd9de",
+      "start_seconds": 4134,
+      "end_seconds": 4385,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "群青 / YOASOBI",
+      "title_canonical": "群青",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 154,
+      "end_seconds": 711,
+      "title_zh_tw": "開場問候、搬家完成報告與新環境試音",
+      "summary_zh_tw": "向觀眾報告搬家順利完成，測試新家的收音與麥克風音質並接受第一首點歌。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 863,
+      "end_seconds": 1062,
+      "title_zh_tw": "歌聲變化感想與 98 萬訂閱感謝",
+      "summary_zh_tw": "分享睽違許久演唱原創曲的感想，感謝頻道突破 98 萬訂閱並挑選下一首曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 4386,
+      "end_seconds": 5050,
+      "title_zh_tw": "新居設備、家電與靜電體質閒聊",
+      "summary_zh_tw": "分享新家防潮箱、掃地機器人與過去設備容易故障的經驗，並聊起自己容易累積靜電的體質。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 5051,
+      "end_seconds": 9711,
+      "title_zh_tw": "超級留言感謝、ASMR 預告與收尾道別",
+      "summary_zh_tw": "逐一念讀並感謝觀眾的超級留言，預告二月將解禁 ASMR 直播以及稍後與天音彼方的 Minecraft 聯動。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b028",
+  "source_generated_at": "2026-12-14T11:15:00Z"
+}

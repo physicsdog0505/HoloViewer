@@ -1,0 +1,174 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "d95pYGLpgXE",
+  "channel_id": "UC5CwaMl1eIgY8h02uZw7u8A",
+  "channel_name": "Hoshimachi Suisei",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠/告知】ソロライブの続報⁉ラストの告知まで歌います / SINGING STREAM【ホロライブ / 星街すいせい】",
+  "published_at": "2021-09-10T12:35:52Z",
+  "duration_seconds": 3272,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Hoshimachi Suisei"
+  ],
+  "stream_summary_zh_tw": "星街彗星在個人首場 Sololive「STELLAR into the GALAXY」續報發表前舉辦的歌回直播，依序演唱了〈リライト〉、〈アフターダーク〉、〈ゴールデンタイムラバー〉、〈雫〉、〈ホログラム〉、〈永遠の不在証明〉、〈春を告げる〉與〈馬と鹿〉共 8 首歌曲，並於最後正式公開演唱會嘉賓為 AZKi 與戌亥とこ。",
+  "track_count": 8,
+  "playable_track_count": 8,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_1026e774d4",
+      "start_seconds": 119,
+      "end_seconds": 330,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "リライト",
+      "title_canonical": "リライト",
+      "original_artist": "ASIAN KUNG-FU GENERATION",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_bb417b7f59",
+      "start_seconds": 362,
+      "end_seconds": 528,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "アフターダーク",
+      "title_canonical": "アフターダーク",
+      "original_artist": "ASIAN KUNG-FU GENERATION",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_e7e489c12e",
+      "start_seconds": 756,
+      "end_seconds": 1083,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ゴールデンタイムラバー",
+      "title_canonical": "ゴールデンタイムラバー",
+      "original_artist": "スキマスイッチ",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_dc2d937585",
+      "start_seconds": 1100,
+      "end_seconds": 1300,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "雫",
+      "title_canonical": "雫",
+      "original_artist": "スキマスイッチ",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_ec65a0bb13",
+      "start_seconds": 1470,
+      "end_seconds": 1722,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ホログラム",
+      "title_canonical": "ホログラム",
+      "original_artist": "NICO Touches the Walls",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_79635460fd",
+      "start_seconds": 1756,
+      "end_seconds": 2025,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "永遠の不在証明",
+      "title_canonical": "永遠の不在証明",
+      "original_artist": "東京事変",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_6afab1dd8d",
+      "start_seconds": 2100,
+      "end_seconds": 2305,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "春を告げる",
+      "title_canonical": "春を告げる",
+      "original_artist": "yama",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_262b368b7d",
+      "start_seconds": 2381,
+      "end_seconds": 2660,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "馬と鹿",
+      "title_canonical": "馬と鹿",
+      "original_artist": "米津玄師",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 119,
+      "title_zh_tw": "開場與歌回說明",
+      "summary_zh_tw": "星街彗星與觀眾打招呼，預告直播最後將有 Sololive 的重大續報告知。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 2705,
+      "end_seconds": 3272,
+      "title_zh_tw": "Sololive「STELLAR into the GALAXY」嘉賓告知",
+      "summary_zh_tw": "正式公開個人演唱會「STELLAR into the GALAXY」的兩位嘉賓為 AZKi 與戌亥とこ，並介紹後續活動行程。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b070",
+  "source_generated_at": "2026-12-14T09:30:00Z"
+}

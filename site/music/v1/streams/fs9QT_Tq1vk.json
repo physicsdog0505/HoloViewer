@@ -1,0 +1,118 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "fs9QT_Tq1vk",
+  "channel_id": "UCp6993wxpyDPHUpavwDFqgg",
+  "channel_name": "Tokino Sora",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【#ホロクリスマス歌枠リレー 】クリスマス楽しんでいこう！【ホロライブ/ときのそら/tokinosora】",
+  "published_at": "2023-12-25T06:22:40Z",
+  "duration_seconds": 1284,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Tokino Sora"
+  ],
+  "stream_summary_zh_tw": "本場為時乃空參與「holo聖誕歌回接力」的21分鐘歌回。全場演唱4首曲目，包含hololive團體曲〈青春アーカイブ〉、〈キラメキライダー☆〉，以及個人歌曲〈エレクトリカル・サーフィン〉與冬季經典〈メリクリ〉，節奏輕快溫馨。",
+  "track_count": 4,
+  "playable_track_count": 4,
+  "talk_chapter_count": 3,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_3d1cd09400",
+      "start_seconds": 135,
+      "end_seconds": 318,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "青春アーカイブ",
+      "title_canonical": "青春アーカイブ",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_d636880729",
+      "start_seconds": 415,
+      "end_seconds": 570,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "エレクトリカル・サーフィン",
+      "title_canonical": "エレクトリカル・サーフィン",
+      "original_artist": "ときのそら",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_898bb5f6e7",
+      "start_seconds": 628,
+      "end_seconds": 948,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "メリクリ",
+      "title_canonical": "メリクリ",
+      "original_artist": "BoA",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_55e5456aba",
+      "start_seconds": 970,
+      "end_seconds": 1248,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "キラメキライダー☆",
+      "title_canonical": "キラメキライダー☆",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 135,
+      "title_zh_tw": "開場問候與聖誕歌回接力開場",
+      "summary_zh_tw": "向觀眾送上聖誕祝福並介紹本次聖誕歌回接力的演出。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 318,
+      "end_seconds": 415,
+      "title_zh_tw": "選曲主題閒聊與下一首介紹",
+      "summary_zh_tw": "分享本次的選曲概念並介紹接下來的個人歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1248,
+      "end_seconds": 1284,
+      "title_zh_tw": "結尾道別與接棒預告",
+      "summary_zh_tw": "感謝觀眾收看並向大家道別，將歌回接力交棒給下一位成員。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b005",
+  "source_generated_at": "2026-12-14T06:00:00Z"
+}

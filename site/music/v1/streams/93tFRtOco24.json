@@ -1,0 +1,142 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "93tFRtOco24",
+  "channel_id": "UCYz_5n-uDuChHtLo7My1HnQ",
+  "channel_name": "Kureiji Ollie",
+  "group": "ID",
+  "member_status": "active",
+  "title": "【DONATION READING + KARAOKE】TDs ARE THE WORST BUT ANYWAYS CONTINUING!!【Hololive ID 2nd Generation】",
+  "published_at": "2022-06-12T11:14:01Z",
+  "duration_seconds": 3610,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Kureiji Ollie"
+  ],
+  "stream_summary_zh_tw": "Kureiji Ollie 在排除技術中斷問題後重開的歌回與斗內感謝直播，上半場演唱〈踊〉、〈ゴーストルール〉、〈打上花火〉、〈寄り酔い〉、原創曲〈JOLLIE JOLLIE〉與〈おじゃま虫〉共 6 首歌曲，下半場則專注補讀並感謝所有累積斗內。",
+  "track_count": 6,
+  "playable_track_count": 6,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_79e7f1c82f",
+      "start_seconds": 261,
+      "end_seconds": 480,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "踊",
+      "title_canonical": "踊",
+      "original_artist": "Ado",
+      "singers": [
+        "Kureiji Ollie"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_611b8e0241",
+      "start_seconds": 582,
+      "end_seconds": 772,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ゴーストルール",
+      "title_canonical": "ゴーストルール",
+      "original_artist": "DECO*27",
+      "singers": [
+        "Kureiji Ollie"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_4f577b5395",
+      "start_seconds": 910,
+      "end_seconds": 1165,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "打上花火",
+      "title_canonical": "打上花火",
+      "original_artist": "DAOKO × 米津玄師",
+      "singers": [
+        "Kureiji Ollie"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_ff0d23820d",
+      "start_seconds": 1230,
+      "end_seconds": 1440,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "寄り酔い",
+      "title_canonical": "寄り酔い",
+      "original_artist": "和ぬか",
+      "singers": [
+        "Kureiji Ollie"
+      ],
+      "version_note": "帥氣男聲線演唱",
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_f10792f0db",
+      "start_seconds": 1518,
+      "end_seconds": 1735,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "JOLLIE JOLLIE",
+      "title_canonical": "JOLLIE JOLLIE",
+      "original_artist": "Kureiji Ollie",
+      "singers": [
+        "Kureiji Ollie"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_1759cb807d",
+      "start_seconds": 1871,
+      "end_seconds": 2085,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "おじゃま虫",
+      "title_canonical": "おじゃま虫",
+      "original_artist": "DECO*27",
+      "singers": [
+        "Kureiji Ollie"
+      ],
+      "version_note": "帥氣聲線嘗試演唱",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 12,
+      "end_seconds": 261,
+      "title_zh_tw": "重開直播說明與歌單討論",
+      "summary_zh_tw": "Ollie 說明剛才遭遇技術狀況並表示已完成修復，與觀眾討論歌唱曲目與版權授權限制。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 2100,
+      "end_seconds": 3562,
+      "title_zh_tw": "斗內感謝雜談與謝幕",
+      "summary_zh_tw": "依序朗讀 Streamlabs、Super Chat 與 SociaBuzz 留言，暢聊 Hololive 成員數、數學與鼓勵話題，最後預告會員 ASMR 直播並道別。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b045",
+  "source_generated_at": "2026-12-14T09:06:00Z"
+}

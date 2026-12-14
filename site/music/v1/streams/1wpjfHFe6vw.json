@@ -1,0 +1,278 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "1wpjfHFe6vw",
+  "channel_id": "UCqm3BQLlJfvkTsX_hvm0UmA",
+  "channel_name": "Tsunomaki Watame",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】第９８回！わためぇ Night Fever!!【角巻わため/ホロライブ４期生】",
+  "published_at": "2022-12-04T21:11:39Z",
+  "duration_seconds": 27060,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "角巻わため"
+  ],
+  "stream_summary_zh_tw": "角卷綿芽第 98 回「Watame Night Fever!!」歌回，前半段包含安可共演唱 13 首歌曲（含首次挑戰《ロストワンの号哭》與安可重唱《チノカテ》等），並於 2 小時 15 分起展開長篇 Super Chat 感謝雜談。",
+  "track_count": 13,
+  "playable_track_count": 13,
+  "talk_chapter_count": 5,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_be9132c6fa",
+      "start_seconds": 898,
+      "end_seconds": 1122,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "残酷な天使のテーゼ",
+      "title_canonical": "残酷な天使のテーゼ",
+      "original_artist": "高橋洋子",
+      "singers": [
+        "角巻わため"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_66fc56722b",
+      "start_seconds": 1315,
+      "end_seconds": 1541,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "チノカテ",
+      "title_canonical": "チノカテ",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "角巻わため"
+      ],
+      "version_note": "首次演唱（後於安可重唱）",
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_822dbd200a",
+      "start_seconds": 1680,
+      "end_seconds": 1885,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "何度でも",
+      "title_canonical": "何度でも",
+      "original_artist": "DREAMS COME TRUE",
+      "singers": [
+        "角巻わため"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_065e4a0b09",
+      "start_seconds": 2398,
+      "end_seconds": 2595,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ないものねだり",
+      "title_canonical": "ないものねだり",
+      "original_artist": "KANA-BOON",
+      "singers": [
+        "角巻わため"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_d951b7d43b",
+      "start_seconds": 2926,
+      "end_seconds": 3089,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "堕天",
+      "title_canonical": "堕天",
+      "original_artist": "Creepy Nuts",
+      "singers": [
+        "角巻わため"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_106453ebf8",
+      "start_seconds": 3355,
+      "end_seconds": 3516,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ロストワンの号哭",
+      "title_canonical": "ロストワンの号哭",
+      "original_artist": "Neru",
+      "singers": [
+        "角巻わため"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_42bf255051",
+      "start_seconds": 3682,
+      "end_seconds": 3881,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "恋は戦争",
+      "title_canonical": "恋は戦争",
+      "original_artist": "supercell",
+      "singers": [
+        "角巻わため"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_4ea726343a",
+      "start_seconds": 4052,
+      "end_seconds": 4260,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ワールドイズマイン",
+      "title_canonical": "ワールドイズマイン",
+      "original_artist": "supercell",
+      "singers": [
+        "角巻わため"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_9d7f4e01bf",
+      "start_seconds": 4913,
+      "end_seconds": 5155,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "アポロ",
+      "title_canonical": "アポロ",
+      "original_artist": "ポルノグラフィティ",
+      "singers": [
+        "角巻わため"
+      ],
+      "version_note": "觀眾投票選出（本日的ポルノ環節）",
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_40d9c6c3aa",
+      "start_seconds": 5604,
+      "end_seconds": 5835,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Rising Hope",
+      "title_canonical": "Rising Hope",
+      "original_artist": "LiSA",
+      "singers": [
+        "角巻わため"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_66fc56722b",
+      "start_seconds": 6455,
+      "end_seconds": 6685,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "チノカテ",
+      "title_canonical": "チノカテ",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "角巻わため"
+      ],
+      "version_note": "安可第 1 首（復仇重唱版）",
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_67bb1af2e9",
+      "start_seconds": 6841,
+      "end_seconds": 7063,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "タイミング",
+      "title_canonical": "Timing ～タイミング～",
+      "original_artist": "BLACK BISCUITS",
+      "singers": [
+        "角巻わため"
+      ],
+      "version_note": "安可第 2 首",
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_a58bd48bc5",
+      "start_seconds": 7400,
+      "end_seconds": 7584,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "My song",
+      "title_canonical": "My song",
+      "original_artist": "角巻わため",
+      "singers": [
+        "角巻わため"
+      ],
+      "version_note": "安可第 3 首（最終曲）",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 897,
+      "title_zh_tw": "開場片頭與睡了 14 小時雜談",
+      "summary_zh_tw": "播放開場曲後打招呼，笑稱昨天與貓又小粥合作後睡了 14 小時，並聊到快到第 100 回的特別企劃構想。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 4380,
+      "end_seconds": 4912,
+      "title_zh_tw": "本日的色情塗鴉投票環節",
+      "summary_zh_tw": "與觀眾開投票決定接下來要唱的色情塗鴉曲目，最終由《アポロ》高票勝出。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 5871,
+      "end_seconds": 6454,
+      "title_zh_tw": "假裝結束茶番與安可呼喊",
+      "summary_zh_tw": "進行慣例的假裝收播橋段並響應觀眾安可，決定加唱 3 首安可曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 7585,
+      "end_seconds": 8147,
+      "title_zh_tw": "歌回總結、截圖時間與片尾回歸",
+      "summary_zh_tw": "回顧今日挑戰曲目並開放觀眾截圖，播放片尾後再次回到直播準備讀 Super Chat。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 8148,
+      "end_seconds": 27059,
+      "title_zh_tw": "Super Chat 感謝時間",
+      "summary_zh_tw": "依章節進行長時間的 Super Chat 讀信與感謝雜談直到直播結束。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b033",
+  "source_generated_at": "2026-12-14T05:38:00Z"
+}

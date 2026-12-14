@@ -1,0 +1,254 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "4774gd3zEqE",
+  "channel_id": "UC3n5uGu18FoCy23ggWWp8tA",
+  "channel_name": "Nanashi Mumei",
+  "group": "EN",
+  "member_status": "graduated",
+  "title": "【KARAOKE 歌枠】Moom Sing !!! + Announcement ?!?!",
+  "published_at": "2024-01-10T06:01:49Z",
+  "duration_seconds": 6789,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "Nanashi Mumei"
+  ],
+  "stream_summary_zh_tw": "本場為 Nanashi Mumei 結合冬季周邊發表的留檔歌回直播，依序演唱多首日語流行、VOCALOID 與動畫歌曲（含〈オトナブルー〉重唱共 12 個曲目段落）；前半段分享拆包裹割傷大拇指參加馬力歐賽車的趣事，中段正式公開 Cozy Winter 暖冬周邊並說明近期休息規劃。",
+  "track_count": 12,
+  "playable_track_count": 12,
+  "talk_chapter_count": 4,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_33255cfb0a",
+      "start_seconds": 644,
+      "end_seconds": 689,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "オトナブルー (Otona blue)",
+      "title_canonical": "オトナブルー",
+      "original_artist": "新しい学校のリーダーズ",
+      "singers": [
+        "Nanashi Mumei"
+      ],
+      "version_note": "Take 1（中斷重唱）",
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_33255cfb0a",
+      "start_seconds": 748,
+      "end_seconds": 935,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "(Take 2 )オトナブルー (Otona blue)",
+      "title_canonical": "オトナブルー",
+      "original_artist": "新しい学校のリーダーズ",
+      "singers": [
+        "Nanashi Mumei"
+      ],
+      "version_note": "Take 2",
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_b7f5d268d8",
+      "start_seconds": 1304,
+      "end_seconds": 1482,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "天ノ弱 (Amanojaku)",
+      "title_canonical": "天ノ弱",
+      "original_artist": "164",
+      "singers": [
+        "Nanashi Mumei"
+      ],
+      "version_note": "中途停唱（副歌前）",
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_8c4e2a2bff",
+      "start_seconds": 1783,
+      "end_seconds": 1985,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "トリノコシティ (Torinoko City)",
+      "title_canonical": "トリノコシティ",
+      "original_artist": "40mP",
+      "singers": [
+        "Nanashi Mumei"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_065e4a0b09",
+      "start_seconds": 2182,
+      "end_seconds": 2440,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ないものねだり (Naimononedari)",
+      "title_canonical": "ないものねだり",
+      "original_artist": "KANA-BOON",
+      "singers": [
+        "Nanashi Mumei"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_583b6a569c",
+      "start_seconds": 3615,
+      "end_seconds": 3850,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Mighty Long Fall",
+      "title_canonical": "Mighty Long Fall",
+      "original_artist": "ONE OK ROCK",
+      "singers": [
+        "Nanashi Mumei"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_46c590aba7",
+      "start_seconds": 3987,
+      "end_seconds": 4272,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Wherever You Are",
+      "title_canonical": "Wherever you are",
+      "original_artist": "ONE OK ROCK",
+      "singers": [
+        "Nanashi Mumei"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_8c199ca2c2",
+      "start_seconds": 4336,
+      "end_seconds": 4544,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "シルエット (Silhouette)",
+      "title_canonical": "シルエット",
+      "original_artist": "KANA-BOON",
+      "singers": [
+        "Nanashi Mumei"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_c4696d2e53",
+      "start_seconds": 4610,
+      "end_seconds": 4890,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Secret base~君がくれたもの~ (Secret base ~Kimi ga kureta mono~)",
+      "title_canonical": "secret base 〜君がくれたもの〜",
+      "original_artist": "ZONE",
+      "singers": [
+        "Nanashi Mumei"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_98e97da964",
+      "start_seconds": 5234,
+      "end_seconds": 5492,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "W/X/Y",
+      "title_canonical": "W/X/Y",
+      "original_artist": "Tani Yuuki",
+      "singers": [
+        "Nanashi Mumei"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_8793696e75",
+      "start_seconds": 5648,
+      "end_seconds": 5952,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "世界は恋に落ちている (Sekai wa Koi ni Ochite Iru)",
+      "title_canonical": "世界は恋に落ちている",
+      "original_artist": "CHiCO with HoneyWorks",
+      "singers": [
+        "Nanashi Mumei"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_53ab4eecda",
+      "start_seconds": 6093,
+      "end_seconds": 6365,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "奈落の花 (Naraku no Hana)",
+      "title_canonical": "奈落の花",
+      "original_artist": "島みやえい子",
+      "singers": [
+        "Nanashi Mumei"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 643,
+      "title_zh_tw": "開場問候、慣用語討論與今日直播規劃",
+      "summary_zh_tw": "向觀眾打招呼並聊到剛邁入 2024 年的感想，接著針對英文成語「come out of left field」的棒球由來展開趣味思考，最後預告今天有發表會且為留檔歌回。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 936,
+      "end_seconds": 1303,
+      "title_zh_tw": "拆包裹割傷大拇指與馬力歐賽車大賽幕後",
+      "summary_zh_tw": "分享兩天前拆包裹時美工刀滑落割傷左手大拇指的驚險經過，以及因此帶著傷勢參加 hololive 馬力歐賽車大賽的幕後趣事。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 2441,
+      "end_seconds": 3614,
+      "title_zh_tw": "重大發表：Cozy Winter 暖冬周邊公開與短暫離席",
+      "summary_zh_tw": "正式公開「Cozy Winter」暖冬主題周邊，包含暖桌壓克力立牌、隨機橡膠吊飾與幸運 Hooman 公仔，介紹完整套組特典與合併下單省運費建議；期間因偶像會議短暫離席，回來後說明目前仍處於休息調整狀態尚未恢復常態開台。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 6366,
+      "end_seconds": 6788,
+      "title_zh_tw": "《暮蟬悲鳴時》音樂談、近況交代與結尾道別",
+      "summary_zh_tw": "聊到最喜歡的〈dear you〉版本並嘗試尋找〈trust〉歌詞未果，最後感謝觀眾陪伴她完成這場留檔日語歌回，說明近期仍會休息一陣子並向大家道別。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b003",
+  "source_generated_at": "2026-12-14T05:05:00Z"
+}

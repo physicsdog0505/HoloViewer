@@ -1,0 +1,278 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "CvwR3tdjs8s",
+  "channel_id": "UCQ0UDLQCjY0rmuxCDE38FGg",
+  "channel_name": "Natsuiro Matsuri",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】初めての縦型配信🥰【ホロライブ/夏色まつり】",
+  "published_at": "2023-12-19T07:08:57Z",
+  "duration_seconds": 4162,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Natsuiro Matsuri"
+  ],
+  "stream_summary_zh_tw": "本場為夏色まつり首次嘗試 YouTube 縱向（Shorts）規格的歌回直播，測試近距離畫面呈現並開放已訂閱觀眾點歌，共演唱 13 首涵蓋動畫、Vocaloid、J-POP 與 hololive 原創曲的歌曲，直播期間訂閱人數明顯成長，最後以讀 Super Chat 收尾。",
+  "track_count": 13,
+  "playable_track_count": 13,
+  "talk_chapter_count": 5,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_48050c149b",
+      "start_seconds": 88,
+      "end_seconds": 422,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "君の知らない物語",
+      "title_canonical": "君の知らない物語",
+      "original_artist": "supercell",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_af691d0e40",
+      "start_seconds": 501,
+      "end_seconds": 696,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "フォニー",
+      "title_canonical": "フォニー",
+      "original_artist": "ツミキ feat. 可不",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_04df1c3141",
+      "start_seconds": 717,
+      "end_seconds": 895,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ちゅ、多様性。",
+      "title_canonical": "ちゅ、多様性。",
+      "original_artist": "ano",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_b9ab9388d2",
+      "start_seconds": 961,
+      "end_seconds": 1135,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "グッバイ宣言",
+      "title_canonical": "グッバイ宣言",
+      "original_artist": "Chinozo feat. flower",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_ab193f3fd4",
+      "start_seconds": 1180,
+      "end_seconds": 1381,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ヒバナ",
+      "title_canonical": "ヒバナ",
+      "original_artist": "DECO*27 feat. 初音ミク",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_30fcce08ce",
+      "start_seconds": 1515,
+      "end_seconds": 1772,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "I'm Your Treasure Box ＊あなたは マリンせんちょうを たからばこからみつけた。",
+      "title_canonical": "I'm Your Treasure Box ＊あなたは マリンせんちょうを たからばこからみつけた。",
+      "original_artist": "宝鐘マリン",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_5252986c24",
+      "start_seconds": 1852,
+      "end_seconds": 1977,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "人マニア",
+      "title_canonical": "人マニア",
+      "original_artist": "原口沙輔 feat. 重音テト",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_9d14188033",
+      "start_seconds": 2000,
+      "end_seconds": 2212,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "怪獣の花唄",
+      "title_canonical": "怪獣の花唄",
+      "original_artist": "Vaundy",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_f6257f950c",
+      "start_seconds": 2245,
+      "end_seconds": 2496,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "青と夏",
+      "title_canonical": "青と夏",
+      "original_artist": "Mrs. GREEN APPLE",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_6160a317fd",
+      "start_seconds": 2570,
+      "end_seconds": 2749,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "裏表ラバーズ",
+      "title_canonical": "裏表ラバーズ",
+      "original_artist": "wowaka feat. 初音ミク",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_79e7f1c82f",
+      "start_seconds": 2882,
+      "end_seconds": 3098,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "踊",
+      "title_canonical": "踊",
+      "original_artist": "Ado",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_cc85c1b03d",
+      "start_seconds": 3175,
+      "end_seconds": 3443,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "アンパンマンたいそう",
+      "title_canonical": "アンパンマンたいそう",
+      "original_artist": "ドリーミング",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_ac3f38b032",
+      "start_seconds": 3668,
+      "end_seconds": 3868,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "お願いダーリン",
+      "title_canonical": "お願いダーリン",
+      "original_artist": "ナナホシ管弦楽団 feat. ONE",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 88,
+      "title_zh_tw": "縱向直播測試與開場問候",
+      "summary_zh_tw": "夏色まつり確認首次縱向直播的畫面與聲音狀態後，直接開始演唱第一首歌。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 422,
+      "end_seconds": 501,
+      "title_zh_tw": "詢問觀眾縱向畫面感想",
+      "summary_zh_tw": "與觀眾討論手機端觀看縱向直播的視覺效果。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1381,
+      "end_seconds": 1515,
+      "title_zh_tw": "驚訝訂閱數成長與開放點歌",
+      "summary_zh_tw": "發現縱向直播短時間內增加數百名訂閱，決定開放已訂閱者留言點歌。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 3443,
+      "end_seconds": 3668,
+      "title_zh_tw": "縱向直播演算法閒聊與最終曲點歌",
+      "summary_zh_tw": "統計單場增加超過 600 名訂閱的成果，談到目標 150 萬訂閱，並從留言選出〈お願いダーリン〉作為最後一首歌。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 3868,
+      "end_seconds": 4162,
+      "title_zh_tw": "驗證成果發表與 Super Chat 感謝",
+      "summary_zh_tw": "結算本場縱向直播增加約 700 名訂閱，隨後唸讀並感謝觀眾的 Super Chat 後道別。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b006",
+  "source_generated_at": "2026-12-14T06:00:00Z"
+}

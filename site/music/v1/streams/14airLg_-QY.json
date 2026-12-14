@@ -1,0 +1,206 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "14airLg_-QY",
+  "channel_id": "UCs9_O1tRPMQTHQ-N_L6FU2g",
+  "channel_name": "Takane Lui",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【singing】久々の歌枠～！いっぱい歌うぞ～！／KARAOKE【鷹嶺ルイ/ホロライブ】",
+  "published_at": "2022-02-04T14:57:47Z",
+  "duration_seconds": 5204,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Takane Lui"
+  ],
+  "stream_summary_zh_tw": "鷹嶺琉依在喉嚨狀態好轉後舉辦的久違歌回直播，依序演唱 10 首涵蓋 VOCALOID、J-POP、演歌與動畫歌曲的曲目，並在尾聲感謝 Superchat 與預告隔日連動。",
+  "track_count": 10,
+  "playable_track_count": 10,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_9fd3dc8825",
+      "start_seconds": 404,
+      "end_seconds": 545,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Kanaria - エンヴィーベイビー",
+      "title_canonical": "エンヴィーベイビー",
+      "original_artist": "Kanaria",
+      "singers": [
+        "Takane Lui"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_7e616def9b",
+      "start_seconds": 753,
+      "end_seconds": 1030,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ポルノグラフィティ - アゲハ蝶",
+      "title_canonical": "アゲハ蝶",
+      "original_artist": "ポルノグラフィティ",
+      "singers": [
+        "Takane Lui"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_8793696e75",
+      "start_seconds": 1481,
+      "end_seconds": 1810,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "CHiCO with HoneyWorks - 世界は恋に落ちている",
+      "title_canonical": "世界は恋に落ちている",
+      "original_artist": "CHiCO with HoneyWorks",
+      "singers": [
+        "Takane Lui"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_7ca830d88f",
+      "start_seconds": 1978,
+      "end_seconds": 2161,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "石川さゆり - 津軽海峡・冬景色",
+      "title_canonical": "津軽海峡・冬景色",
+      "original_artist": "石川さゆり",
+      "singers": [
+        "Takane Lui"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_b42b5cd9de",
+      "start_seconds": 2413,
+      "end_seconds": 2664,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "YOASOBI - 群青",
+      "title_canonical": "群青",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Takane Lui"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_34d6add741",
+      "start_seconds": 3066,
+      "end_seconds": 3375,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "AAA - さよならの前に",
+      "title_canonical": "さよならの前に",
+      "original_artist": "AAA",
+      "singers": [
+        "Takane Lui"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_7f01637687",
+      "start_seconds": 3695,
+      "end_seconds": 3900,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "YUI (スピッツ) - チェリー",
+      "title_canonical": "チェリー",
+      "original_artist": "スピッツ (YUI cover ver.)",
+      "singers": [
+        "Takane Lui"
+      ],
+      "version_note": "YUI cover ver.",
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_020b08e5e1",
+      "start_seconds": 4013,
+      "end_seconds": 4232,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "浜崎あゆみ - SEASONS",
+      "title_canonical": "SEASONS",
+      "original_artist": "浜崎あゆみ",
+      "singers": [
+        "Takane Lui"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_2ee003a8ae",
+      "start_seconds": 4385,
+      "end_seconds": 4605,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "40mP - からくりピエロ",
+      "title_canonical": "からくりピエロ",
+      "original_artist": "40mP",
+      "singers": [
+        "Takane Lui"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_ba92129e12",
+      "start_seconds": 4835,
+      "end_seconds": 5075,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "バルーン - シャルル",
+      "title_canonical": "シャルル",
+      "original_artist": "バルーン (須田景凪)",
+      "singers": [
+        "Takane Lui"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 125,
+      "end_seconds": 395,
+      "title_zh_tw": "開場問候與近況分享",
+      "summary_zh_tw": "向觀眾打招呼並分享喉嚨恢復情形與久違開歌回的心情。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 5075,
+      "end_seconds": 5188,
+      "title_zh_tw": "收尾感謝與連動預告",
+      "summary_zh_tw": "感謝觀眾收看與贈送 Superchat，說明之後將手寫致謝，並預告隔日晚上 9 點的連動直播。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b056",
+  "source_generated_at": "2026-12-14T10:00:00Z"
+}

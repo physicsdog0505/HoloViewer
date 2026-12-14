@@ -1,0 +1,190 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "aiI7N_joavQ",
+  "channel_id": "UC1uv2Oq6kNxgATlCiez59hw",
+  "channel_name": "Tokoyami Towa",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】KARAOKE【ホロライブ / 常闇トワ】",
+  "published_at": "2021-05-12T10:02:23Z",
+  "duration_seconds": 5032,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "常闇トワ"
+  ],
+  "stream_summary_zh_tw": "常闇永遠的卡拉OK歌回直播，共演唱 9 首歌曲（含 2 首中途停止的挑戰曲），曲目涵蓋動畫主題曲〈オリオンをなぞる〉、〈ライオン〉、〈炎〉以及〈たばこ〉與鋼琴伴奏版〈ギラギラ〉。",
+  "track_count": 9,
+  "playable_track_count": 9,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_9400c5666c",
+      "start_seconds": 337,
+      "end_seconds": 561,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "オリオンをなぞる",
+      "title_canonical": "オリオンをなぞる",
+      "original_artist": "UNISON SQUARE GARDEN",
+      "singers": [
+        "常闇トワ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_d14920b2d1",
+      "start_seconds": 732,
+      "end_seconds": 890,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "1925",
+      "title_canonical": "1925",
+      "original_artist": "冨田悠斗",
+      "singers": [
+        "常闇トワ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_df6422225b",
+      "start_seconds": 978,
+      "end_seconds": 1075,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "unravel",
+      "title_canonical": "unravel",
+      "original_artist": "TK from 凛として時雨",
+      "singers": [
+        "常闇トワ"
+      ],
+      "version_note": "中途停止",
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_cad69e2d32",
+      "start_seconds": 1330,
+      "end_seconds": 1575,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ライオン",
+      "title_canonical": "ライオン",
+      "original_artist": "May'n / 中島愛",
+      "singers": [
+        "常闇トワ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_f978a508a1",
+      "start_seconds": 1731,
+      "end_seconds": 1957,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "炎",
+      "title_canonical": "炎",
+      "original_artist": "LiSA",
+      "singers": [
+        "常闇トワ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_9f68d52f1d",
+      "start_seconds": 2130,
+      "end_seconds": 2431,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "たばこ",
+      "title_canonical": "たばこ",
+      "original_artist": "コレサワ",
+      "singers": [
+        "常闇トワ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_ae30dac9cf",
+      "start_seconds": 2738,
+      "end_seconds": 3002,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "again",
+      "title_canonical": "again",
+      "original_artist": "YUI",
+      "singers": [
+        "常闇トワ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_3cc5118b9f",
+      "start_seconds": 3138,
+      "end_seconds": 3226,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "十面相",
+      "title_canonical": "十面相",
+      "original_artist": "YM",
+      "singers": [
+        "常闇トワ"
+      ],
+      "version_note": "中途停止",
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_8d17bf61db",
+      "start_seconds": 3437,
+      "end_seconds": 3693,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ギラギラ",
+      "title_canonical": "ギラギラ",
+      "original_artist": "Ado",
+      "singers": [
+        "常闇トワ"
+      ],
+      "version_note": "鋼琴伴奏版",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 337,
+      "title_zh_tw": "開場問候與選曲準備",
+      "summary_zh_tw": "常闇永遠與觀眾打招呼並調整歌單與設備。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 3693,
+      "end_seconds": 5031,
+      "title_zh_tw": "超級留言讀回與結尾聊天",
+      "summary_zh_tw": "演唱結束後進行超級留言讀回並與觀眾聊天道別。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b081",
+  "source_generated_at": "2026-12-14T10:15:00Z"
+}

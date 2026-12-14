@@ -1,0 +1,206 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "Nfm0GiiS1DU",
+  "channel_id": "UCs9_O1tRPMQTHQ-N_L6FU2g",
+  "channel_name": "Takane Lui",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【singing】低音ボイス縛り✨がなり多め！？／KARAOKE（Low Voice）【鷹嶺ルイ/ホロライブ】",
+  "published_at": "2022-07-10T11:08:01Z",
+  "duration_seconds": 3723,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Takane Lui"
+  ],
+  "stream_summary_zh_tw": "鷹嶺露依以「低音嗓音限定」為主題的歌回，展現充滿力道與顆粒感（がなり）的低沉唱腔。全場約一小時演唱 10 首歌曲，包含シド的《モノクロのキス》、Kanaria 的《KING》、《アイデンティティ》、《MIRA》，以及すりぃ、Ayase、Tani Yuuki、DISH// 等人的熱門曲目，充分發揮個人低音魅力。",
+  "track_count": 10,
+  "playable_track_count": 10,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_6fdcbfad64",
+      "start_seconds": 241,
+      "end_seconds": 479,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "モノクロのキス",
+      "title_canonical": "モノクロのキス",
+      "original_artist": "シド",
+      "singers": [
+        "Takane Lui"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_637e72c3eb",
+      "start_seconds": 570,
+      "end_seconds": 705,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "KING",
+      "title_canonical": "KING",
+      "original_artist": "Kanaria",
+      "singers": [
+        "Takane Lui"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_b08df1c761",
+      "start_seconds": 818,
+      "end_seconds": 976,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "テレキャスタービーボーイ",
+      "title_canonical": "テレキャスタービーボーイ",
+      "original_artist": "すりぃ",
+      "singers": [
+        "Takane Lui"
+      ],
+      "version_note": "long ver.",
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_f0a3535960",
+      "start_seconds": 1073,
+      "end_seconds": 1306,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "青いベンチ",
+      "title_canonical": "青いベンチ",
+      "original_artist": "サスケ",
+      "singers": [
+        "Takane Lui"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_40ac90bc0f",
+      "start_seconds": 1487,
+      "end_seconds": 1758,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "夜撫でるメノウ",
+      "title_canonical": "夜撫でるメノウ",
+      "original_artist": "Ayase",
+      "singers": [
+        "Takane Lui"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_98e97da964",
+      "start_seconds": 1862,
+      "end_seconds": 2133,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "W/X/Y",
+      "title_canonical": "W/X/Y",
+      "original_artist": "Tani Yuuki",
+      "singers": [
+        "Takane Lui"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_1e86625ef0",
+      "start_seconds": 2321,
+      "end_seconds": 2595,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "猫",
+      "title_canonical": "猫",
+      "original_artist": "DISH//",
+      "singers": [
+        "Takane Lui"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_1e20ec7d36",
+      "start_seconds": 2755,
+      "end_seconds": 2909,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "アイデンティティ",
+      "title_canonical": "アイデンティティ",
+      "original_artist": "Kanaria",
+      "singers": [
+        "Takane Lui"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_539baad8e3",
+      "start_seconds": 3097,
+      "end_seconds": 3227,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "MIRA",
+      "title_canonical": "MIRA",
+      "original_artist": "Kanaria",
+      "singers": [
+        "Takane Lui"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_fd301a404c",
+      "start_seconds": 3420,
+      "end_seconds": 3588,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "エゴロック",
+      "title_canonical": "エゴロック",
+      "original_artist": "すりぃ",
+      "singers": [
+        "Takane Lui"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 240,
+      "title_zh_tw": "待機畫面與低音歌回開場",
+      "summary_zh_tw": "待機畫面結束後登場，說明本次「低音嗓音限定」主題與唱腔特色。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 3591,
+      "end_seconds": 3722,
+      "title_zh_tw": "結尾感謝與道別",
+      "summary_zh_tw": "感謝觀眾收聽這次的低音歌回，並預告後續活動後道別結束。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b043",
+  "source_generated_at": "2026-12-14T09:06:00Z"
+}

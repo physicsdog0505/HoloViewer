@@ -1,0 +1,198 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "_XRVwwVM9-g",
+  "channel_id": "UCIBY1ollUsauvVi4hW4cumw",
+  "channel_name": "Sakamata Chloe",
+  "group": "JP",
+  "member_status": "affiliate",
+  "title": "【singing】オリ曲公開カウントダウンしながら歌枠！【沙花叉クロヱ/ホロライブ】",
+  "published_at": "2022-03-26T14:03:53Z",
+  "duration_seconds": 15810,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Sakamata Chloe"
+  ],
+  "stream_summary_zh_tw": "本場為沙花叉クロヱ迎接第二首原創曲《耀かし》首播的倒數歌回。前半段頂著花粉症鼻塞演唱九首 VOCALOID 與日語流行歌曲，倒數一起觀看新曲首播後，後半段進行長達兩小時半以上的超級留言感謝。",
+  "track_count": 9,
+  "playable_track_count": 9,
+  "talk_chapter_count": 3,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_48e3c2d53c",
+      "start_seconds": 1000,
+      "end_seconds": 1195,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "1925",
+      "title_canonical": "1925",
+      "original_artist": "T-POCKET",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_8c4e2a2bff",
+      "start_seconds": 1534,
+      "end_seconds": 1745,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "トリノコシティ",
+      "title_canonical": "トリノコシティ",
+      "original_artist": "40mP",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_d5e60fe20f",
+      "start_seconds": 1996,
+      "end_seconds": 2242,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "エラー",
+      "title_canonical": "エラー",
+      "original_artist": "niki",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_8d19df701c",
+      "start_seconds": 2530,
+      "end_seconds": 2705,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "何やってもうまくいかない",
+      "title_canonical": "何やってもうまくいかない",
+      "original_artist": "meiyo",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_711688ee7e",
+      "start_seconds": 2843,
+      "end_seconds": 3168,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "プラネタリウム",
+      "title_canonical": "プラネタリウム",
+      "original_artist": "大塚愛",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_71fb1ece5d",
+      "start_seconds": 3420,
+      "end_seconds": 3652,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ロウワー",
+      "title_canonical": "ロウワー",
+      "original_artist": "ぬゆり",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_611b8e0241",
+      "start_seconds": 4170,
+      "end_seconds": 4396,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ゴーストルール",
+      "title_canonical": "ゴーストルール",
+      "original_artist": "DECO*27",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_eeedef304a",
+      "start_seconds": 4555,
+      "end_seconds": 4806,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ヒバナ",
+      "title_canonical": "ヒバナ",
+      "original_artist": "DECO*27",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_50c24bf7bb",
+      "start_seconds": 5000,
+      "end_seconds": 5315,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "蝶々結び",
+      "title_canonical": "蝶々結び",
+      "original_artist": "Aimer",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 1000,
+      "title_zh_tw": "開場閒聊與 ID 三期生話題",
+      "summary_zh_tw": "聊到剛出道的 hololive ID 三期生後輩、日常洗澡梗與本場原創曲倒數企劃。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 5315,
+      "end_seconds": 5780,
+      "title_zh_tw": "新曲首播倒數與感言分享",
+      "summary_zh_tw": "與觀眾一同倒數迎接第二首原創曲公開，並介紹詞曲與製作團隊心得。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 5780,
+      "end_seconds": 15810,
+      "title_zh_tw": "超級留言感謝與創作談話",
+      "summary_zh_tw": "逐一感謝觀眾的超級留言支持，並分享後續原創曲挑戰計畫。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b052",
+  "source_generated_at": "2026-12-14T09:44:02Z"
+}

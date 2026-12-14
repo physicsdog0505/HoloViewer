@@ -1,0 +1,230 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "eO8jBP1FhKA",
+  "channel_id": "UCAWSyEs_Io8MtpY3m-zqILA",
+  "channel_name": "Momosuzu Nene",
+  "group": "JP",
+  "member_status": "active",
+  "title": "歌枠！ハニワさん縛りでいっぱい歌うぞ☆【桃鈴ねね / hololive】#ホロハニ",
+  "published_at": "2024-02-19T12:49:45Z",
+  "duration_seconds": 6247,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "桃鈴ねね"
+  ],
+  "stream_summary_zh_tw": "桃鈴音音配合 hololive × HoneyWorks 合作企劃及個人翻唱 MV《同担☆拒否》首播，舉辦全場 HoneyWorks 曲目限定歌回，一口氣獻唱 11 首充滿青春戀愛與偶像宅共鳴的歌曲，並在首播後同時視聽 MV 與進行深度雜談。",
+  "track_count": 11,
+  "playable_track_count": 11,
+  "talk_chapter_count": 3,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_516da7f90d",
+      "start_seconds": 243,
+      "end_seconds": 449,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "可愛くてごめん",
+      "title_canonical": "可愛くてごめん",
+      "original_artist": "HoneyWorks feat. かぴ",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_a2e42bf831",
+      "start_seconds": 511,
+      "end_seconds": 762,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "アイのシナリオ",
+      "title_canonical": "アイのシナリオ",
+      "original_artist": "CHiCO with HoneyWorks",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": "初次起音失誤後重唱",
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_b06a6a3682",
+      "start_seconds": 880,
+      "end_seconds": 1109,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ホーリーフラッグ",
+      "title_canonical": "ホーリーフラッグ",
+      "original_artist": "CHiCO with HoneyWorks",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_ef6069fade",
+      "start_seconds": 1176,
+      "end_seconds": 1344,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "初恋の絵本",
+      "title_canonical": "初恋の絵本",
+      "original_artist": "HoneyWorks",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_30827707b4",
+      "start_seconds": 1412,
+      "end_seconds": 1625,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ヒロイン育成計画",
+      "title_canonical": "ヒロイン育成計画",
+      "original_artist": "HoneyWorks feat. 涼海ひより（CV：水瀬いのり）",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_2ac9a9794d",
+      "start_seconds": 1762,
+      "end_seconds": 1984,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "今好きになる。",
+      "title_canonical": "今好きになる。",
+      "original_artist": "HoneyWorks",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_d0f165f6c1",
+      "start_seconds": 2111,
+      "end_seconds": 2315,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ヤキモチの答え（Another Story）",
+      "title_canonical": "ヤキモチの答え",
+      "original_artist": "HoneyWorks",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": "Another Story 女生視角版本",
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_5bb8f429ce",
+      "start_seconds": 2418,
+      "end_seconds": 2648,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "病名恋ワズライ",
+      "title_canonical": "病名恋ワズライ",
+      "original_artist": "HoneyWorks",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_a19081a0d1",
+      "start_seconds": 2722,
+      "end_seconds": 2967,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "恋色に咲け",
+      "title_canonical": "恋色に咲け",
+      "original_artist": "CHiCO with HoneyWorks",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_21d250c75c",
+      "start_seconds": 3006,
+      "end_seconds": 3297,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "日曜日の秘密",
+      "title_canonical": "日曜日の秘密",
+      "original_artist": "HoneyWorks",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_3d8c5f026a",
+      "start_seconds": 3368,
+      "end_seconds": 3605,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "月曜日の憂鬱",
+      "title_canonical": "月曜日の憂鬱",
+      "original_artist": "HoneyWorks",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 50,
+      "end_seconds": 243,
+      "title_zh_tw": "開場說明與企劃預告",
+      "summary_zh_tw": "宣布將進行 HoneyWorks 限定歌回，倒數迎接晚間《同担☆拒否》MV 公開。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 3605,
+      "end_seconds": 3978,
+      "title_zh_tw": "《同担☆拒否》MV 同時視聽",
+      "summary_zh_tw": "與觀眾同步觀看《同担☆拒否》MV 首播並即時吐槽與分享感想。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 3978,
+      "end_seconds": 6240,
+      "title_zh_tw": "專輯宣傳與偶像宅／心境雜談",
+      "summary_zh_tw": "宣傳《ほろはにヶ丘高校》數位發行資訊，隨後展開偶像粉絲心理、現場經驗、個人瓶頸與黑暗面吐露及會員桌布更新。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w3-b022",
+  "source_generated_at": "2026-12-14T07:22:00Z"
+}

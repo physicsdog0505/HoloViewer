@@ -1,0 +1,286 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "2vNcjO77_No",
+  "channel_id": "UCp6993wxpyDPHUpavwDFqgg",
+  "channel_name": "Tokino Sora",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【Song/歌枠】昼間に歌うのだ！！【#ときのそら生放送 】",
+  "published_at": "2023-05-28T05:55:22Z",
+  "duration_seconds": 6502,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Tokino Sora"
+  ],
+  "stream_summary_zh_tw": "本場為時乃空（Tokino Sora）在週末午間開啟的悠閒歌回，使用自備伴奏音源演唱多首自己喜愛的偶像歌曲、KARA 作品、動畫歌以及 Aki Rosenthal 原創曲〈シャルイース〉的精靈語練習版，最後以〈サヨナラの意味〉收尾。",
+  "track_count": 14,
+  "playable_track_count": 14,
+  "talk_chapter_count": 4,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_3988f2361b",
+      "start_seconds": 333,
+      "end_seconds": 579,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "God knows",
+      "title_canonical": "God knows...",
+      "original_artist": "涼宮ハルヒ (CV. 平野綾)",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_cb21a8376d",
+      "start_seconds": 842,
+      "end_seconds": 1053,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ジェットコースターラブ",
+      "title_canonical": "ジェットコースターラブ",
+      "original_artist": "KARA",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_bba1022f42",
+      "start_seconds": 1342,
+      "end_seconds": 1570,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "フライングゲット",
+      "title_canonical": "フライングゲット",
+      "original_artist": "AKB48",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_57329bcc9f",
+      "start_seconds": 1741,
+      "end_seconds": 1906,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ジャンピン",
+      "title_canonical": "ジャンピン",
+      "original_artist": "KARA",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_7947ed93e2",
+      "start_seconds": 2090,
+      "end_seconds": 2301,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "怪物",
+      "title_canonical": "怪物",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_0c8b8c720c",
+      "start_seconds": 2491,
+      "end_seconds": 2700,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Northern lights",
+      "title_canonical": "Northern lights",
+      "original_artist": "林原めぐみ",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_b01522012a",
+      "start_seconds": 3003,
+      "end_seconds": 3301,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "さくらびと",
+      "title_canonical": "さくらびと",
+      "original_artist": "SunSet Swish",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_c05b0e47f6",
+      "start_seconds": 3515,
+      "end_seconds": 3742,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "スターマイン",
+      "title_canonical": "スターマイン",
+      "original_artist": "Da-iCE",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_9bddc63cd4",
+      "start_seconds": 3924,
+      "end_seconds": 4171,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Grip!",
+      "title_canonical": "Grip!",
+      "original_artist": "Every Little Thing",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_f3b781ecda",
+      "start_seconds": 4340,
+      "end_seconds": 4561,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "HOT LIMIT",
+      "title_canonical": "HOT LIMIT",
+      "original_artist": "T.M.Revolution",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_1aa47a8f60",
+      "start_seconds": 4637,
+      "end_seconds": 4897,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Our Bright Parade",
+      "title_canonical": "Our Bright Parade",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_003fb8d7c3",
+      "start_seconds": 5061,
+      "end_seconds": 5330,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "シャルイース",
+      "title_canonical": "シャルイース",
+      "original_artist": "アキ・ローゼンタール",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": "練習演唱",
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_2a5c867c50",
+      "start_seconds": 5702,
+      "end_seconds": 5975,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "会いたくて 会いたくて",
+      "title_canonical": "会いたくて 会いたくて",
+      "original_artist": "西野カナ",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_91f4116a5e",
+      "start_seconds": 6110,
+      "end_seconds": 6375,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "サヨナラの意味",
+      "title_canonical": "サヨナラの意味",
+      "original_artist": "乃木坂46",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 330,
+      "title_zh_tw": "午安問候、午餐分享與音訊調整",
+      "summary_zh_tw": "聊到中午吃了咖哩炒飯，說明本次採用自備伴奏音源進行歌回，並修正 OBS 輸出設定小狀況。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 2701,
+      "end_seconds": 3000,
+      "title_zh_tw": "選曲風格與《さくらびと》翻唱近況",
+      "summary_zh_tw": "聊到自己平時容易偏愛可愛或偶像曲風，並感謝大家支持〈さくらびと〉翻唱突破近 15 萬播放。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 5331,
+      "end_seconds": 5701,
+      "title_zh_tw": "〈シャルイース〉精靈語歌詞練習心得",
+      "summary_zh_tw": "笑稱找不到原本標好注音假名的歌詞檔，只好憑記憶與直覺唸出精靈語副歌。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 6376,
+      "end_seconds": 6502,
+      "title_zh_tw": "收尾感謝與 ASMR 預告",
+      "summary_zh_tw": "感謝觀眾陪伴度過午間時光，並預告近日將在會員限定與 Fan Club 進行 ASMR 直播。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b021",
+  "source_generated_at": "2026-12-14T09:45:00Z"
+}

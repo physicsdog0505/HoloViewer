@@ -1,0 +1,278 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "QAVvOAnHnhY",
+  "channel_id": "UCvInZx9h3jC2JzsIzoOebWg",
+  "channel_name": "Shiranui Flare",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】歌いたい気分！-karaoke-【不知火フレア/ホロライブ】",
+  "published_at": "2022-03-14T16:44:54Z",
+  "duration_seconds": 8527,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Shiranui Flare"
+  ],
+  "stream_summary_zh_tw": "不知火芙蕾雅隨興想唱就開唱的個人歌回，於前段一小時內緊湊獻唱十三首涵蓋日本流行、搖滾與動畫主題曲的作品，並在感謝讀信環節中回應觀眾請求加碼演唱安可曲。",
+  "track_count": 14,
+  "playable_track_count": 14,
+  "talk_chapter_count": 3,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_2fa33209d9",
+      "start_seconds": 449,
+      "end_seconds": 659,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "糸",
+      "title_canonical": "糸",
+      "original_artist": "中島みゆき",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_78fe6cf20f",
+      "start_seconds": 706,
+      "end_seconds": 898,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ごはんはおかず",
+      "title_canonical": "ごはんはおかず",
+      "original_artist": "放課後ティータイム",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_77340b24d5",
+      "start_seconds": 911,
+      "end_seconds": 1134,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "藍二乗",
+      "title_canonical": "藍二乗",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_d47307ef94",
+      "start_seconds": 1211,
+      "end_seconds": 1431,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "RUN! RUN! RUN!",
+      "title_canonical": "RUN! RUN! RUN!",
+      "original_artist": "大槻真希",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_bdb775785d",
+      "start_seconds": 1470,
+      "end_seconds": 1664,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "フォニイ",
+      "title_canonical": "フォニイ",
+      "original_artist": "ツミキ",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_ba0359d16e",
+      "start_seconds": 1701,
+      "end_seconds": 1903,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ただ君に晴れ",
+      "title_canonical": "ただ君に晴れ",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_fb5f9d8e64",
+      "start_seconds": 1929,
+      "end_seconds": 2087,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ラムのラブソング",
+      "title_canonical": "ラムのラブソング",
+      "original_artist": "松谷祐子",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_9e940dbb96",
+      "start_seconds": 2126,
+      "end_seconds": 2389,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "三原色",
+      "title_canonical": "三原色",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_7b23b2cb51",
+      "start_seconds": 2441,
+      "end_seconds": 2685,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "トリセツ",
+      "title_canonical": "トリセツ",
+      "original_artist": "西野カナ",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_eb681a81c3",
+      "start_seconds": 2701,
+      "end_seconds": 2953,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Love Destiny",
+      "title_canonical": "Love Destiny",
+      "original_artist": "堀江由衣",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_f0249e67bb",
+      "start_seconds": 2996,
+      "end_seconds": 3198,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ドーナツホール",
+      "title_canonical": "ドーナツホール",
+      "original_artist": "ハチ",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_48050c149b",
+      "start_seconds": 3213,
+      "end_seconds": 3538,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "君の知らない物語",
+      "title_canonical": "君の知らない物語",
+      "original_artist": "supercell",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_8e24aa4ebf",
+      "start_seconds": 3578,
+      "end_seconds": 3752,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "キミに100パーセント",
+      "title_canonical": "キミに100パーセント",
+      "original_artist": "きゃりーぱみゅぱみゅ",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": "アンコール",
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_27119029de",
+      "start_seconds": 4817,
+      "end_seconds": 5099,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "恋におちたら",
+      "title_canonical": "恋におちたら",
+      "original_artist": "Crystal Kay",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": "スパチャ読み中アンコール",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 448,
+      "title_zh_tw": "開場問候與歌回說明",
+      "summary_zh_tw": "向觀眾打招呼並聊到隔日白色情人節與今日歌回安排。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 3755,
+      "end_seconds": 4816,
+      "title_zh_tw": "切換麥克風與感謝互動",
+      "summary_zh_tw": "結束主要歌唱時段後更換雜談用麥克風，與觀眾聊天並讀信感謝支持。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 5100,
+      "end_seconds": 8526,
+      "title_zh_tw": "安可曲後繼續感謝互動",
+      "summary_zh_tw": "唱完安可曲後繼續讀信與觀眾互動至直播結束。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b053",
+  "source_generated_at": "2026-12-14T09:50:00Z"
+}

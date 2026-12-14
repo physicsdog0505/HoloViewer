@@ -1,0 +1,142 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "cDZqjHtBh7U",
+  "channel_id": "UCIBY1ollUsauvVi4hW4cumw",
+  "channel_name": "Sakamata Chloe",
+  "group": "JP",
+  "member_status": "affiliate",
+  "title": "【 カウントダウン 】ドキドキしながら一緒にお誕生日迎えたいな♡ 歌枠要素もあり！ #沙花叉クロヱ生誕カウントダウン 【ホロライブ/沙花叉クロヱ】",
+  "published_at": "2024-05-17T18:09:19Z",
+  "duration_seconds": 12403,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "Sakamata Chloe"
+  ],
+  "stream_summary_zh_tw": "本場為沙花叉クロヱ的生日倒數直播，前半段先演唱四首對自己與觀眾深具回憶的曲目，包含〈トリプルセブン〉、〈GLAMOROUS SKY〉、〈ポジティブ・パレード〉以及個人原創曲〈擬態ごっこ〉；跨日迎接生日後，則分享了隔天生誕 Live 的彩排心情與練習成長，並以長達近三小時的 Superchat 感謝與深夜雜談畫下句點。",
+  "track_count": 4,
+  "playable_track_count": 4,
+  "talk_chapter_count": 6,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_4309576fe4",
+      "start_seconds": 443,
+      "end_seconds": 700,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "トリプルセブン / チームしゃちほこ",
+      "title_canonical": "トリプルセブン",
+      "original_artist": "チームしゃちほこ",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_3220631da0",
+      "start_seconds": 787,
+      "end_seconds": 1050,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "GLAMOROUS SKY / NANA starring MIKA NAKASHIMA",
+      "title_canonical": "GLAMOROUS SKY",
+      "original_artist": "NANA starring MIKA NAKASHIMA",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_9792184bdd",
+      "start_seconds": 1119,
+      "end_seconds": 1303,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ポジティブ･パレード / DECO*27",
+      "title_canonical": "ポジティブ・パレード",
+      "original_artist": "DECO*27",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_9258de0263",
+      "start_seconds": 1397,
+      "end_seconds": 1545,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "擬態ごっこ / 沙花叉クロヱ",
+      "title_canonical": "擬態ごっこ",
+      "original_artist": "沙花叉クロヱ",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 442,
+      "title_zh_tw": "待機畫面與開場問候",
+      "summary_zh_tw": "播放開場待機音樂後正式登場，表示距離生日只剩約二十分鐘仍感到相當緊張，並說明本場先以過去曾唱過的回憶曲目陪大家倒數。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 701,
+      "end_seconds": 786,
+      "title_zh_tw": "首曲感想與練舞肌力訓練閒聊",
+      "summary_zh_tw": "回顧以前在 Live 演唱〈トリプルセブン〉時舞蹈動作極度吃重、宛如肌力訓練，笑稱非常懷念。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1051,
+      "end_seconds": 1118,
+      "title_zh_tw": "談 Live 現場緊張發抖與音準反省",
+      "summary_zh_tw": "分享過去在 Live 現場清唱時緊張到全身發抖的趣事，也坦言今天剛唱完還是有點緊張，並預告下一首將首次以獨唱形式挑戰〈ポジティブ・パレード〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1304,
+      "end_seconds": 1396,
+      "title_zh_tw": "獨唱版感想與最後一首歌預告",
+      "summary_zh_tw": "詢問觀眾獨唱版與 Live 團體合唱版的差異，提到距離生日僅剩約五分鐘，準備演唱當晚最後一首原創曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 1546,
+      "end_seconds": 2103,
+      "title_zh_tw": "生日倒數、慶生與生誕祭彩排心得",
+      "summary_zh_tw": "倒數迎接五月十八日生日到來並感謝觀眾長年陪伴，接著聊起隔天三週年生誕 Live 的排練過程，分享自己從過去極度緊張到如今逐漸適應舞台與練舞的成長。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 2103,
+      "end_seconds": 12402,
+      "title_zh_tw": "Superchat 感謝與深夜雜談",
+      "summary_zh_tw": "逐一朗讀並感謝觀眾的生日祝福與 Superchat，為同月生日的觀眾唱生日快樂歌，並分享近況、發聲練習與混聲技巧的進步、自炊想法及對隔天生誕 Live 的決心，最後向大家道別。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b001",
+  "source_generated_at": "2026-12-14T04:53:00Z"
+}

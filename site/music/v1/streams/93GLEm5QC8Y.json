@@ -1,0 +1,182 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "93GLEm5QC8Y",
+  "channel_id": "UC0TXe_LYZ4scaW2XMyi5_kw",
+  "channel_name": "AZKi",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】水着&浴衣お披露目！AZKi SUMMER Singing Stream【ホロライブ / AZKi】",
+  "published_at": "2022-08-25T14:14:07Z",
+  "duration_seconds": 3985,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "AZKi"
+  ],
+  "stream_summary_zh_tw": "本場為 AZKi 的一小時歌回直播，共演唱 8 首歌曲，前半段帶來〈打上花火〉、〈プラネタリウム〉、〈夜行〉與〈君の知らない物語〉等夏季感十足的抒情名曲，後半段接連獻唱〈アドレナリン!!!〉、〈ファンサ〉、〈キラメキライダー☆〉與〈Shiny Smily Story〉炒熱氣氛。",
+  "track_count": 8,
+  "playable_track_count": 8,
+  "talk_chapter_count": 3,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_4f577b5395",
+      "start_seconds": 493,
+      "end_seconds": 760,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "打上花火",
+      "title_canonical": "打上花火",
+      "original_artist": "DAOKO × 米津玄師",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_711688ee7e",
+      "start_seconds": 933,
+      "end_seconds": 1213,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "プラネタリウム",
+      "title_canonical": "プラネタリウム",
+      "original_artist": "大塚愛",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_8f0c79ec9b",
+      "start_seconds": 1297,
+      "end_seconds": 1492,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "夜行",
+      "title_canonical": "夜行",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_48050c149b",
+      "start_seconds": 1590,
+      "end_seconds": 1921,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "君の知らない物語",
+      "title_canonical": "君の知らない物語",
+      "original_artist": "supercell",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_45b1c96ff2",
+      "start_seconds": 2460,
+      "end_seconds": 2705,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "アドレナリン!!!",
+      "title_canonical": "アドレナリン!!!",
+      "original_artist": "TrySail",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_5d718581c0",
+      "start_seconds": 2810,
+      "end_seconds": 3055,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ファンサ",
+      "title_canonical": "ファンサ",
+      "original_artist": "mona（HoneyWorks）",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_55e5456aba",
+      "start_seconds": 3250,
+      "end_seconds": 3537,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "キラメキライダー☆",
+      "title_canonical": "キラメキライダー☆",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_f8df3a45a1",
+      "start_seconds": 3564,
+      "end_seconds": 3804,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Shiny Smily Story",
+      "title_canonical": "Shiny Smily Story",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 493,
+      "title_zh_tw": "開場問候與近況雜談",
+      "summary_zh_tw": "向開拓者們打招呼並簡單聊聊近況後準備開唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1921,
+      "end_seconds": 2460,
+      "title_zh_tw": "中場休息與聊天室互動",
+      "summary_zh_tw": "在中場與觀眾輕鬆聊天並介紹接下來的快節奏曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 3804,
+      "end_seconds": 3984,
+      "title_zh_tw": "結尾感謝與道別",
+      "summary_zh_tw": "唱完〈Shiny Smily Story〉後感謝觀眾收聽並道別。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b040",
+  "source_generated_at": "2026-12-14T08:07:00Z"
+}

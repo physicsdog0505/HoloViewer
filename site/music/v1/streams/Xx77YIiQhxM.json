@@ -1,0 +1,318 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "Xx77YIiQhxM",
+  "channel_id": "UCAoy6rzhSf4ydcYjJw3WoVg",
+  "channel_name": "Airani Iofifteen",
+  "group": "ID",
+  "member_status": "active",
+  "title": "#YOUDIDAGOODJOBIOFI Otsukare Karaoke【 iofi / ホロライブ 】",
+  "published_at": "2023-03-20T16:47:47Z",
+  "duration_seconds": 8553,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "Airani Iofifteen"
+  ],
+  "stream_summary_zh_tw": "Airani Iofifteen 於《hololive 4th fes.》後舉辦的慰勞歌回，先分享登台演出〈TONDEMO-WONDERZ〉與閱讀粉絲應援訊息的感動，接著演唱一連串 90 年代至 2000 年代經典懷舊動畫主題曲，並於尾聲感性致謝與清唱懶人版〈id:entity voices〉。",
+  "track_count": 15,
+  "playable_track_count": 3,
+  "talk_chapter_count": 6,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_7207baf0f3",
+      "start_seconds": 958,
+      "end_seconds": 1205,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "OST Rurouni Kenshin ~ 1/2 ♪",
+      "title_canonical": "1/2",
+      "original_artist": "川本真琴",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_945faa6249",
+      "start_seconds": 1490,
+      "end_seconds": 1696,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "OST Detective Conan ~ Kimi ga Ireba ♪",
+      "title_canonical": "キミがいれば",
+      "original_artist": "伊織",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_00d0af8efb",
+      "start_seconds": 1743,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "OST Full Metal Alchemists ~ Kasenai Tsumi ♪",
+      "title_canonical": "消せない罪",
+      "original_artist": "北出菜奈",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_22f5f4f105",
+      "start_seconds": 2046,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "OST Cardcaptor Sakura ~ Catch You Catch Me ♪",
+      "title_canonical": "Catch You Catch Me",
+      "original_artist": "グミ",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_9d0cb8b328",
+      "start_seconds": 2298,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "OST Chibi Maruko-chan ~ Odoru Ponpokorin ♪",
+      "title_canonical": "おどるポンポコリン",
+      "original_artist": "B.B.クィーンズ",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_8eda1ea79a",
+      "start_seconds": 2555,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "OST Naruto ~ Harmonia ♪",
+      "title_canonical": "ハルモニア",
+      "original_artist": "RYTHEM",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_aa2313e0c9",
+      "start_seconds": 2923,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "OST Law of Ueki ~ Falco ♪",
+      "title_canonical": "Falco-ファルコ-",
+      "original_artist": "島谷ひとみ",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_2fbbf3336f",
+      "start_seconds": 3507,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "OST Inuyasha ~ Fukai Mori ♪",
+      "title_canonical": "深い森",
+      "original_artist": "Do As Infinity",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_a55f43588d",
+      "start_seconds": 3929,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "OST Hamtaro ~ Hamtaro Totoko ♪ (2x)",
+      "title_canonical": "ハム太郎とっとこうた",
+      "original_artist": "ハムちゃんず",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": "連續演唱兩次（2x）",
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_55f399c86e",
+      "start_seconds": 4161,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "OST One Piece ~ Bink's no Sake ♪",
+      "title_canonical": "ビンクスの酒",
+      "original_artist": "麦わら海賊団",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_84c8ca661a",
+      "start_seconds": 4451,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "Vocaloid ~ Luka Luka Night Fever ♪",
+      "title_canonical": "ルカルカ★ナイトフィーバー",
+      "original_artist": "samfree",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_3bcef11745",
+      "start_seconds": 4783,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "OST Katekyo Hitman Reborn ~ ♪",
+      "title_canonical": "OST Katekyo Hitman Reborn",
+      "original_artist": null,
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_96183376cf",
+      "start_seconds": 5255,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "Bump Of Chicken ~ Chronostasis ♪",
+      "title_canonical": "クロノスタシス",
+      "original_artist": "BUMP OF CHICKEN",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_6813dc55c2",
+      "start_seconds": 5828,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "Airani Iofifteen ~ Q&A=E | Kyawaii ♪",
+      "title_canonical": "Q&A=E | Kyawaii",
+      "original_artist": "Airani Iofifteen",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_f8d541bb75",
+      "start_seconds": 8212,
+      "end_seconds": 8445,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "hololive Indonesia ~ id:entity voices...♪ (tapi yg donasi/SC req nyanyi mager version)",
+      "title_canonical": "id:entity voices",
+      "original_artist": "hololive Indonesia",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": "慵懶版（mager version）",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 696,
+      "title_zh_tw": "開場與《hololive 4th fes.》登台心得",
+      "summary_zh_tw": "分享首次不再以嘉賓身分而是正式登上《hololive 4th fes.》舞台的感想，並閱讀工作人員轉交的粉絲加油訊息。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 696,
+      "end_seconds": 958,
+      "title_zh_tw": "〈TONDEMO-WONDERZ〉演出幕後花絮",
+      "summary_zh_tw": "聊到團體組別安排與得知擔任第一組出場時的緊張心情，甚至在後台緊張到肚子痛。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1311,
+      "end_seconds": 1490,
+      "title_zh_tw": "懷舊動漫歌回點歌互動",
+      "summary_zh_tw": "笑稱聊天室點了許多懷舊老歌，決定來一場年代感滿滿的懷舊歌回。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 6103,
+      "end_seconds": 6341,
+      "title_zh_tw": "感性回顧 holoID 一年來的成長與展望",
+      "summary_zh_tw": "感謝支持讓自己覺得在舞台上成為主角而非 NPC，並期待 Area15 與 holoID 未來的更多企劃。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 6341,
+      "end_seconds": 8212,
+      "title_zh_tw": "讀贊助訊息、遊戲規劃與設計系大學趣談",
+      "summary_zh_tw": "進行贊助致謝與讀信，聊到想繼續玩《Final Fantasy》與《魔物獵人》，並分享過去就讀視覺傳達設計系的爆笑經歷。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 8445,
+      "end_seconds": 8553,
+      "title_zh_tw": "晚安道別",
+      "summary_zh_tw": "感謝觀眾的溫暖留言並準備休息道別。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b024",
+  "source_generated_at": "2026-12-14T10:25:00Z"
+}

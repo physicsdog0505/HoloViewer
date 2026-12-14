@@ -1,0 +1,430 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "f1lhm77EbnU",
+  "channel_id": "UCvInZx9h3jC2JzsIzoOebWg",
+  "channel_name": "Shiranui Flare",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】おはよー！朝歌の時間だよ！🐤【ホロライブ/不知火フレア】",
+  "published_at": "2020-08-04T03:35:03Z",
+  "duration_seconds": 7592,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Shiranui Flare"
+  ],
+  "stream_summary_zh_tw": "不知火フレア的早晨元氣歌回，兩小時內連唱多達 24 首歌曲，橫跨吉卜力、熱血少年動畫主題曲、Vocaloid、90 年代經典與《涼宮春日》〈God knows...〉、《化物語》〈君の知らない物語〉等名曲，展現充沛體力與廣泛曲庫。",
+  "track_count": 24,
+  "playable_track_count": 24,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_c20b76eae8",
+      "start_seconds": 398,
+      "end_seconds": 642,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "風になる",
+      "title_canonical": "風になる",
+      "original_artist": "つじあやの",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_fd10e0d02b",
+      "start_seconds": 683,
+      "end_seconds": 915,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "勇気100%",
+      "title_canonical": "勇気100%",
+      "original_artist": "光GENJI",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_57a45edc16",
+      "start_seconds": 978,
+      "end_seconds": 1219,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "空も飛べるはず",
+      "title_canonical": "空も飛べるはず",
+      "original_artist": "スピッツ",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": "+3 key",
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_20e2fe7f10",
+      "start_seconds": 1256,
+      "end_seconds": 1465,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ブルーバード",
+      "title_canonical": "ブルーバード",
+      "original_artist": "いきものがかり",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_a31b9fb639",
+      "start_seconds": 1523,
+      "end_seconds": 1750,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "YUME日和",
+      "title_canonical": "YUME日和",
+      "original_artist": "島谷ひとみ",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_1026e774d4",
+      "start_seconds": 1822,
+      "end_seconds": 2016,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "リライト",
+      "title_canonical": "リライト",
+      "original_artist": "ASIAN KUNG-FU GENERATION",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_1ff691e142",
+      "start_seconds": 2057,
+      "end_seconds": 2264,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "グロウアップ",
+      "title_canonical": "グロウアップ",
+      "original_artist": "Hysteric Blue",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_d6aaa34c2f",
+      "start_seconds": 2332,
+      "end_seconds": 2565,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "青春ライン",
+      "title_canonical": "青春ライン",
+      "original_artist": "いきものがかり",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_89655055d1",
+      "start_seconds": 2615,
+      "end_seconds": 2890,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "創聖のアクエリオン",
+      "title_canonical": "創聖のアクエリオン",
+      "original_artist": "AKINO",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_be9132c6fa",
+      "start_seconds": 2935,
+      "end_seconds": 3180,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "残酷な天使のテーゼ",
+      "title_canonical": "残酷な天使のテーゼ",
+      "original_artist": "高橋洋子",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_73a1b8439f",
+      "start_seconds": 3255,
+      "end_seconds": 3498,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "そばかす",
+      "title_canonical": "そばかす",
+      "original_artist": "JUDY AND MARY",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_f8b5aa6e41",
+      "start_seconds": 3538,
+      "end_seconds": 3821,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "マリーゴールド",
+      "title_canonical": "マリーゴールド",
+      "original_artist": "あいみょん",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_90e86b4610",
+      "start_seconds": 3879,
+      "end_seconds": 4121,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "息もできない",
+      "title_canonical": "息もできない",
+      "original_artist": "ZARD",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_4919174ba4",
+      "start_seconds": 4168,
+      "end_seconds": 4375,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "風待ちジェット",
+      "title_canonical": "風待ちジェット",
+      "original_artist": "坂本真綾",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_49e076ac12",
+      "start_seconds": 4431,
+      "end_seconds": 4640,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "千本桜",
+      "title_canonical": "千本桜",
+      "original_artist": "黒うさP feat. 初音ミク",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_533fcb5aff",
+      "start_seconds": 4673,
+      "end_seconds": 4881,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "テレキャスタービーボーイ",
+      "title_canonical": "テレキャスタービーボーイ",
+      "original_artist": "すりぃ feat. 鏡音レン",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 17,
+      "song_id": "song_01fa37e5d4",
+      "start_seconds": 4925,
+      "end_seconds": 5158,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "only my railgun",
+      "title_canonical": "only my railgun",
+      "original_artist": "fripSide",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 18,
+      "song_id": "song_3988f2361b",
+      "start_seconds": 5234,
+      "end_seconds": 5472,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "God knows...",
+      "title_canonical": "God knows...",
+      "original_artist": "涼宮ハルヒ(CV.平野綾)",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 19,
+      "song_id": "song_7c72d765e9",
+      "start_seconds": 5534,
+      "end_seconds": 5744,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "シャルル",
+      "title_canonical": "シャルル",
+      "original_artist": "バルーン",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 20,
+      "song_id": "song_d081b08393",
+      "start_seconds": 5759,
+      "end_seconds": 6005,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Lemon",
+      "title_canonical": "Lemon",
+      "original_artist": "米津玄師",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 21,
+      "song_id": "song_de6c49a00a",
+      "start_seconds": 6148,
+      "end_seconds": 6373,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "革命デュアリズム",
+      "title_canonical": "革命デュアリズム",
+      "original_artist": "水樹奈々×T.M.Revolution",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 22,
+      "song_id": "song_42b7e0a3a6",
+      "start_seconds": 6421,
+      "end_seconds": 6656,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "恋",
+      "title_canonical": "恋",
+      "original_artist": "星野源",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 23,
+      "song_id": "song_9400c5666c",
+      "start_seconds": 6780,
+      "end_seconds": 7038,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "オリオンをなぞる",
+      "title_canonical": "オリオンをなぞる",
+      "original_artist": "UNISON SQUARE GARDEN",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 24,
+      "song_id": "song_48050c149b",
+      "start_seconds": 7069,
+      "end_seconds": 7405,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "君の知らない物語",
+      "title_canonical": "君の知らない物語",
+      "original_artist": "supercell",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 390,
+      "title_zh_tw": "早安問候與晨間歌回開場",
+      "summary_zh_tw": "向早起的觀眾道早安，閒聊後隨即進入早晨歌唱馬拉松。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 7410,
+      "end_seconds": 7592,
+      "title_zh_tw": "結尾道謝與道別",
+      "summary_zh_tw": "唱完 24 首曲目後感謝觀眾陪伴，活力滿滿地道別結束直播。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b107",
+  "source_generated_at": "2026-12-14T11:00:00Z"
+}

@@ -1,0 +1,182 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "GCgUBlDEXpk",
+  "channel_id": "UC1uv2Oq6kNxgATlCiez59hw",
+  "channel_name": "Tokoyami Towa",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】お久しぶりのKARAOKE　TIME　切ない曲メイン【ホロライブ / 常闇トワ】",
+  "published_at": "2021-07-20T09:32:00Z",
+  "duration_seconds": 5013,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "partial_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Tokoyami Towa"
+  ],
+  "stream_summary_zh_tw": "常闇永遠久違的歌回，以「哀傷抒情曲」為主軸，演唱〈変わらないもの〉、〈バレリーコ〉、〈スパークル〉、〈なんでもないや〉、〈アイネクライネ〉與〈灰色と青〉等歌曲，期間還在直播中達成 73 萬訂閱並於後半段進行 Super Chat 感謝與繞口令互動。",
+  "track_count": 8,
+  "playable_track_count": 8,
+  "talk_chapter_count": 3,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_155181613d",
+      "start_seconds": 264,
+      "end_seconds": 539,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "変わらないもの",
+      "title_canonical": "変わらないもの",
+      "original_artist": "奥華子",
+      "singers": [
+        "Tokoyami Towa"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_4f577b5395",
+      "start_seconds": 770,
+      "end_seconds": 855,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "打上花火",
+      "title_canonical": "打上花火",
+      "original_artist": "DAOKO × 米津玄師",
+      "singers": [
+        "Tokoyami Towa"
+      ],
+      "version_note": "單人挑戰・唱至中段結束",
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_a3545c93b6",
+      "start_seconds": 923,
+      "end_seconds": 1272,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "不明曲（煙火相關曲）",
+      "title_canonical": "Unknown",
+      "original_artist": "Unknown",
+      "singers": [
+        "Tokoyami Towa"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_7581f258f9",
+      "start_seconds": 1397,
+      "end_seconds": 1535,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "バレリーコ",
+      "title_canonical": "バレリーコ",
+      "original_artist": "みきとP",
+      "singers": [
+        "Tokoyami Towa"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_acdcf15790",
+      "start_seconds": 1645,
+      "end_seconds": 2085,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "スパークル",
+      "title_canonical": "スパークル",
+      "original_artist": "RADWIMPS",
+      "singers": [
+        "Tokoyami Towa"
+      ],
+      "version_note": "中段重唱一次",
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_fa117a487d",
+      "start_seconds": 2167,
+      "end_seconds": 2500,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "なんでもないや",
+      "title_canonical": "なんでもないや",
+      "original_artist": "RADWIMPS",
+      "singers": [
+        "Tokoyami Towa"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_68269379c2",
+      "start_seconds": 2597,
+      "end_seconds": 2889,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "アイネクライネ",
+      "title_canonical": "アイネクライネ",
+      "original_artist": "米津玄師",
+      "singers": [
+        "Tokoyami Towa"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_cf2989023b",
+      "start_seconds": 3150,
+      "end_seconds": 3478,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "灰色と青",
+      "title_canonical": "灰色と青",
+      "original_artist": "米津玄師 + 菅田将暉",
+      "singers": [
+        "Tokoyami Towa"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 126,
+      "end_seconds": 263,
+      "title_zh_tw": "開場問候與選曲方向",
+      "summary_zh_tw": "向常闇眷屬打招呼，聊到最近很忙碌沒時間午睡，今天預計以抒情與哀傷曲風為主。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 2893,
+      "end_seconds": 3145,
+      "title_zh_tw": "吃金平糖／蛋酥點心休息",
+      "summary_zh_tw": "喝水並補充甜食（金平糖與蛋酥），預告最後一首歌將演唱〈灰色と青〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 3479,
+      "end_seconds": 4980,
+      "title_zh_tw": "慶祝 73 萬訂閱與 Super Chat 感謝",
+      "summary_zh_tw": "迎來 73 萬訂閱里程碑，邊吃點心邊逐一感謝 Super Chat，解答「やっぴー」問候語由來並挑戰繞口令，最後道別結束直播。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b075",
+  "source_generated_at": "2026-12-14T09:25:00Z"
+}

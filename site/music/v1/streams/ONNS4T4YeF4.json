@@ -1,0 +1,206 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "ONNS4T4YeF4",
+  "channel_id": "UCIBY1ollUsauvVi4hW4cumw",
+  "channel_name": "Sakamata Chloe",
+  "group": "JP",
+  "member_status": "affiliate",
+  "title": "【カウントダウン歌枠】お誕生日の瞬間を歌枠しながら迎えたい！【沙花叉クロヱ/ホロライブ】",
+  "published_at": "2023-05-17T15:40:40Z",
+  "duration_seconds": 3817,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "Sakamata Chloe"
+  ],
+  "stream_summary_zh_tw": "沙花叉クロヱ於生日跨夜前夕舉辦的倒數歌回，全程共演唱 7 首歌曲，包含發聲訓練成果的展現、在生日瞬間與觀眾共同慶祝、公開全新會員貼圖，並於尾聲宣傳隔晚的生誕祭 3D 演唱會。",
+  "track_count": 7,
+  "playable_track_count": 7,
+  "talk_chapter_count": 8,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_41e150d0d7",
+      "start_seconds": 638,
+      "end_seconds": 764,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "強風オールバック / ゆこぴ（Kyofu All Back / Yukopi）",
+      "title_canonical": "強風オールバック",
+      "original_artist": "ゆこぴ",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_9674ea8078",
+      "start_seconds": 871,
+      "end_seconds": 1078,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ディスコミュ星人 / ナナヲアカリ（Discommunication Alien / Nanawo Akari）",
+      "title_canonical": "ディスコミュ星人",
+      "original_artist": "ナナヲアカリ",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_8a5e43cc63",
+      "start_seconds": 1174,
+      "end_seconds": 1382,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "カタオモイ / Aimer（Kataomoi / Aimer）",
+      "title_canonical": "カタオモイ",
+      "original_artist": "Aimer",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_e7655736fb",
+      "start_seconds": 1566,
+      "end_seconds": 1868,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "あなたがいることで / Uru（Anata ga iru koto de / Uru）",
+      "title_canonical": "あなたがいることで",
+      "original_artist": "Uru",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_561cfeab3f",
+      "start_seconds": 2028,
+      "end_seconds": 2238,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "アイドル / YOASOBI（Idol / YOASOBI）",
+      "title_canonical": "アイドル",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_8f2194ab2c",
+      "start_seconds": 2573,
+      "end_seconds": 2822,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "First Love / 宇多田ヒカル（First Love / Hikaru Utada）",
+      "title_canonical": "First Love",
+      "original_artist": "宇多田ヒカル",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_1f041d138e",
+      "start_seconds": 2975,
+      "end_seconds": 3220,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "だから僕は音楽を辞めた / ヨルシカ（That's Why I Gave Up on Music / Yorushika）",
+      "title_canonical": "だから僕は音楽を辞めた",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 638,
+      "title_zh_tw": "開場緊張感與新翻唱曲分享",
+      "summary_zh_tw": "提到距離生日還有不到 25 分鐘而感到緊張，並宣傳前一天首播、將在生誕祭演唱的《Perfect Crime》翻唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 764,
+      "end_seconds": 871,
+      "title_zh_tw": "作息調整與歌回準備",
+      "summary_zh_tw": "笑說自己原本是超級夜型人，為了隔天的重要活動硬是撐著調整作息。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1078,
+      "end_seconds": 1174,
+      "title_zh_tw": "粉絲投稿點歌與成長測試",
+      "summary_zh_tw": "說明剛才的曲目是應電台投稿請求而唱，接著想透過重唱過去唱過的歌來檢視自己的進步。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1382,
+      "end_seconds": 1566,
+      "title_zh_tw": "發聲練習成果與倒數準備",
+      "summary_zh_tw": "對發聲訓練的效果感到開心，準備在跨入生日的倒數階段演唱 3D 披露時曾唱過的歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 1868,
+      "end_seconds": 2028,
+      "title_zh_tw": "迎接生日與感謝觀眾",
+      "summary_zh_tw": "與觀眾一同迎來生日瞬間，真心感謝飼育員們一直以來的支持與陪伴。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 2238,
+      "end_seconds": 2573,
+      "title_zh_tw": "會員新貼圖公開與互動",
+      "summary_zh_tw": "正式公開新增的會員專屬貼圖，並與聊天室一起測試各種貼圖組合。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 2822,
+      "end_seconds": 2975,
+      "title_zh_tw": "歌唱練習心路歷程",
+      "summary_zh_tw": "分享自己原本並不擅長唱歌，靠著持續上課累積才走到現在，並準備演唱最後一首曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 3220,
+      "end_seconds": 3816,
+      "title_zh_tw": "生誕祭 3D 演唱會公告與道別",
+      "summary_zh_tw": "預告隔晚 21:00 的生誕祭 3D Live、首次邀請嘉賓的消息與會後安可規劃，最後催促大家早點休息。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b021",
+  "source_generated_at": "2026-12-14T09:55:00Z"
+}

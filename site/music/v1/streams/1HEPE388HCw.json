@@ -1,0 +1,174 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "1HEPE388HCw",
+  "channel_id": "UCXTpFs_3PqI41qX2d9tL2Rw",
+  "channel_name": "Murasaki Shion",
+  "group": "JP",
+  "member_status": "graduated",
+  "title": "【歌枠】耳の調子が悪いけど歌います！！！雑談多め！【ホロライブ/紫咲シオン】",
+  "published_at": "2022-12-20T16:42:51Z",
+  "duration_seconds": 8567,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Murasaki Shion"
+  ],
+  "stream_summary_zh_tw": "本場為紫咲詩音的雜談向歌回，因左耳狀況不佳且剛換新電腦來不及製作新縮圖而以較多雜談搭配演唱。全場演唱七首歌曲，涵蓋《可愛くてごめん》、《God knows...》、《ヒッチコック》、《秒針を噛む》及寶鐘瑪琳原創曲第一段等，後半段則讀完大量 Super Chat。",
+  "track_count": 7,
+  "playable_track_count": 7,
+  "talk_chapter_count": 4,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_e10ff894cb",
+      "start_seconds": 1640,
+      "end_seconds": 1845,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "可愛くてごめん",
+      "title_canonical": "可愛くてごめん",
+      "original_artist": "HoneyWorks",
+      "singers": [
+        "Murasaki Shion"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_3988f2361b",
+      "start_seconds": 2142,
+      "end_seconds": 2394,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "God knows...",
+      "title_canonical": "God knows...",
+      "original_artist": "涼宮ハルヒ (CV:平野綾)",
+      "singers": [
+        "Murasaki Shion"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_d33cd4a556",
+      "start_seconds": 2548,
+      "end_seconds": 2765,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ヒッチコック",
+      "title_canonical": "ヒッチコック",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Murasaki Shion"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_aeabb36ab6",
+      "start_seconds": 2957,
+      "end_seconds": 3175,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "秒針を噛む",
+      "title_canonical": "秒針を噛む",
+      "original_artist": "ずっと真夜中でいいのに。",
+      "singers": [
+        "Murasaki Shion"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_30fcce08ce",
+      "start_seconds": 3385,
+      "end_seconds": 3495,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "I'm Your Treasure Box *あなたは マリンせんちょうを たからばこからみつけた。",
+      "title_canonical": "I'm Your Treasure Box *あなたは マリンせんちょうを たからばこからみつけた。",
+      "original_artist": "宝鐘マリン",
+      "singers": [
+        "Murasaki Shion"
+      ],
+      "version_note": "1st chorus only",
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_8d72aeb081",
+      "start_seconds": 3700,
+      "end_seconds": 3895,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "チャイナアドバイス",
+      "title_canonical": "チャイナアドバイス",
+      "original_artist": "相対性理論",
+      "singers": [
+        "Murasaki Shion"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_bd4bbad62e",
+      "start_seconds": 4680,
+      "end_seconds": 4940,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "あったかいんだからぁ♪",
+      "title_canonical": "あったかいんだからぁ♪",
+      "original_artist": "クマムシ",
+      "singers": [
+        "Murasaki Shion"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 1639,
+      "title_zh_tw": "開場雜談：新電腦、螢幕支架與《リップシンク》花絮",
+      "summary_zh_tw": "分享剛換載有 RTX 4090 與 Ryzen 9 的新主機、安裝螢幕支架的驚險過程，以及與 La+ 合作曲《リップシンク》的錄音趣事，並說明左耳微恙。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1846,
+      "end_seconds": 2141,
+      "title_zh_tw": "《鈴芽之旅》觀後感與寶可夢奇蹟交換",
+      "summary_zh_tw": "聊《鈴芽之旅》電影院落淚心得、寶可夢連動及小智引退消息。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 3896,
+      "end_seconds": 4679,
+      "title_zh_tw": "環球影城侏羅紀公園濕身記與寒冬話題",
+      "summary_zh_tw": "大聊與夏色祭同遊 USJ 搭侏羅紀公園沒穿雨衣坐第一排全身濕透的爆笑回憶，以及各地低溫話題。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 4941,
+      "end_seconds": 8566,
+      "title_zh_tw": "周邊樣品開箱與長篇 Super Chat 讀信",
+      "summary_zh_tw": "分享生日紀念 35 公分超大壓克力立牌樣品、發現單聲道設定異常，並逐一朗讀與回應大量 Super Chat。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b032",
+  "source_generated_at": "2026-12-14T05:38:00Z"
+}

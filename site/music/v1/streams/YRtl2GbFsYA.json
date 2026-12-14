@@ -1,0 +1,566 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "YRtl2GbFsYA",
+  "channel_id": "UCZlDXzGoo7d44bwdNObFacg",
+  "channel_name": "Amane Kanata",
+  "group": "JP",
+  "member_status": "graduated",
+  "title": "【耐久歌枠】登録者50万人、ありがとう……ん？？？【天音かなた/ホロライブ】",
+  "published_at": "2020-11-24T04:13:35Z",
+  "duration_seconds": 10842,
+  "category": "endurance_karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Amane Kanata"
+  ],
+  "stream_summary_zh_tw": "本場為天音彼方挑戰突破 50 萬訂閱的耐久歌回直播，歷時約三小時、共計演唱 32 首曲目（含 1 首短版清唱），曲風橫跨 J-POP、動畫歌曲、Vocaloid 與早安家族偶像金曲，並於後段順利達成 50 萬訂閱里程碑。",
+  "track_count": 32,
+  "playable_track_count": 32,
+  "talk_chapter_count": 3,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_d081b08393",
+      "start_seconds": 415,
+      "end_seconds": 670,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Lemon - 米津玄師",
+      "title_canonical": "Lemon",
+      "original_artist": "米津玄師",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_aed98194d8",
+      "start_seconds": 734,
+      "end_seconds": 1020,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "白日 - King Gnu",
+      "title_canonical": "白日",
+      "original_artist": "King Gnu",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_be9132c6fa",
+      "start_seconds": 1093,
+      "end_seconds": 1318,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "残酷な天使のテーゼ - 高橋洋子",
+      "title_canonical": "残酷な天使のテーゼ",
+      "original_artist": "高橋洋子",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_e0c24c4f55",
+      "start_seconds": 1427,
+      "end_seconds": 1682,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "破滅の純情 - ワルキューレ",
+      "title_canonical": "破滅の純情",
+      "original_artist": "ワルキューレ",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_027731bd3b",
+      "start_seconds": 1773,
+      "end_seconds": 2027,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "oath sign - LiSA",
+      "title_canonical": "oath sign",
+      "original_artist": "LiSA",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_207a714c65",
+      "start_seconds": 2204,
+      "end_seconds": 2436,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "NEXT COLOR PLANET - 星街すいせい",
+      "title_canonical": "NEXT COLOR PLANET",
+      "original_artist": "星街すいせい",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_0533712e27",
+      "start_seconds": 2561,
+      "end_seconds": 2786,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "天球、彗星は夜を跨いで - 星街すいせい",
+      "title_canonical": "天球、彗星は夜を跨いで",
+      "original_artist": "星街すいせい",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_9400c5666c",
+      "start_seconds": 2944,
+      "end_seconds": 3026,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "オリオンをなぞる - UNISON SQUARE GARDEN",
+      "title_canonical": "オリオンをなぞる",
+      "original_artist": "UNISON SQUARE GARDEN",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": "僅唱第一段",
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_0e898effdd",
+      "start_seconds": 3074,
+      "end_seconds": 3370,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "オベリスク - シェリル・ノーム starring May'n",
+      "title_canonical": "オベリスク",
+      "original_artist": "シェリル・ノーム starring May'n",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_9db7a93aba",
+      "start_seconds": 3470,
+      "end_seconds": 3504,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ECHO - Crusher-P",
+      "title_canonical": "ECHO",
+      "original_artist": "Crusher-P",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": "清唱片段",
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_8f2194ab2c",
+      "start_seconds": 3591,
+      "end_seconds": 3827,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "First Love - 宇多田ヒカル",
+      "title_canonical": "First Love",
+      "original_artist": "宇多田ヒカル",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_4dc526b546",
+      "start_seconds": 3911,
+      "end_seconds": 4144,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "紅蓮華 - LiSA",
+      "title_canonical": "紅蓮華",
+      "original_artist": "LiSA",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_02253d9119",
+      "start_seconds": 4316,
+      "end_seconds": 4610,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "雪の華 - 中島美嘉",
+      "title_canonical": "雪の華",
+      "original_artist": "中島美嘉",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_8f6fe91bac",
+      "start_seconds": 4750,
+      "end_seconds": 4961,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "曇天 - DOES",
+      "title_canonical": "曇天",
+      "original_artist": "DOES",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_ac859d6201",
+      "start_seconds": 5048,
+      "end_seconds": 5300,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ジョジョ〜その血の運命〜 - 富永TOMMY弘明",
+      "title_canonical": "ジョジョ〜その血の運命〜",
+      "original_artist": "富永TOMMY弘明",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_a858095488",
+      "start_seconds": 5438,
+      "end_seconds": 5612,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "夜咄ディセイブ - じん",
+      "title_canonical": "夜咄ディセイブ",
+      "original_artist": "じん",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 17,
+      "song_id": "song_ac21b1032c",
+      "start_seconds": 5728,
+      "end_seconds": 6000,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "夜明けと蛍 - n-buna",
+      "title_canonical": "夜明けと蛍",
+      "original_artist": "n-buna",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 18,
+      "song_id": "song_6c01255c9d",
+      "start_seconds": 6110,
+      "end_seconds": 6306,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "乙女解剖 - DECO*27",
+      "title_canonical": "乙女解剖",
+      "original_artist": "DECO*27",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 19,
+      "song_id": "song_a94c5a9e37",
+      "start_seconds": 6406,
+      "end_seconds": 6652,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "春擬き - やなぎなぎ",
+      "title_canonical": "春擬き",
+      "original_artist": "やなぎなぎ",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 20,
+      "song_id": "song_271faf6bac",
+      "start_seconds": 6739,
+      "end_seconds": 6985,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ツギハギスタッカート - とあ",
+      "title_canonical": "ツギハギスタッカート",
+      "original_artist": "とあ",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 21,
+      "song_id": "song_1104b47fdd",
+      "start_seconds": 7101,
+      "end_seconds": 7300,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "アディショナルメモリー - じん",
+      "title_canonical": "アディショナルメモリー",
+      "original_artist": "じん",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 22,
+      "song_id": "song_2436564cc4",
+      "start_seconds": 7431,
+      "end_seconds": 7653,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ロマンティック 浮かれモード - 藤本美貴",
+      "title_canonical": "ロマンティック 浮かれモード",
+      "original_artist": "藤本美貴",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 23,
+      "song_id": "song_ad2b1f00f9",
+      "start_seconds": 7750,
+      "end_seconds": 7933,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Yeah! めっちゃホリディ - 松浦亜弥",
+      "title_canonical": "Yeah! めっちゃホリディ",
+      "original_artist": "松浦亜弥",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 24,
+      "song_id": "song_1e15180c98",
+      "start_seconds": 8012,
+      "end_seconds": 8249,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "LOVE涙色 - 松浦亜弥",
+      "title_canonical": "LOVE涙色",
+      "original_artist": "松浦亜弥",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 25,
+      "song_id": "song_809bffb82a",
+      "start_seconds": 8384,
+      "end_seconds": 8636,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "わがまま 気のまま 愛のジョーク - モーニング娘。",
+      "title_canonical": "わがまま 気のまま 愛のジョーク",
+      "original_artist": "モーニング娘。",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 26,
+      "song_id": "song_24d792452d",
+      "start_seconds": 8713,
+      "end_seconds": 8860,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "What is LOVE? - モーニング娘。'14",
+      "title_canonical": "What is LOVE?",
+      "original_artist": "モーニング娘。'14",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 27,
+      "song_id": "song_acd0c961df",
+      "start_seconds": 8985,
+      "end_seconds": 9210,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "桃色片想い - 松浦亜弥",
+      "title_canonical": "桃色片想い",
+      "original_artist": "松浦亜弥",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 28,
+      "song_id": "song_d915ed7d19",
+      "start_seconds": 9255,
+      "end_seconds": 9485,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "シャボン玉 - モーニング娘。",
+      "title_canonical": "シャボン玉",
+      "original_artist": "モーニング娘。",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 29,
+      "song_id": "song_cb3035b059",
+      "start_seconds": 9573,
+      "end_seconds": 9765,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "東京テディベア - Neru",
+      "title_canonical": "東京テディベア",
+      "original_artist": "Neru",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 30,
+      "song_id": "song_89655055d1",
+      "start_seconds": 9858,
+      "end_seconds": 10138,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "創聖のアクエリオン - AKINO",
+      "title_canonical": "創聖のアクエリオン",
+      "original_artist": "AKINO",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 31,
+      "song_id": "song_5a2c63ecbb",
+      "start_seconds": 10276,
+      "end_seconds": 10550,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "夜に駆ける - YOASOBI",
+      "title_canonical": "夜に駆ける",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 32,
+      "song_id": "song_637e72c3eb",
+      "start_seconds": 10645,
+      "end_seconds": 10761,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "KING - Kanaria",
+      "title_canonical": "KING",
+      "original_artist": "Kanaria",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 410,
+      "title_zh_tw": "開場問候與 50 萬訂閱耐久說明",
+      "summary_zh_tw": "說明 50 萬訂閱耐久歌回企劃與準備歌單。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 10140,
+      "end_seconds": 10275,
+      "title_zh_tw": "達成 50 萬訂閱感言",
+      "summary_zh_tw": "回顧出道近一年經歷與休養期間，感謝前輩、同期、後輩與觀眾的支持。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 10762,
+      "end_seconds": 10842,
+      "title_zh_tw": "結尾感謝與道別",
+      "summary_zh_tw": "感謝大家的高評價與留言支持，相約下次見。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b098",
+  "source_generated_at": "2026-12-14T10:50:00Z"
+}

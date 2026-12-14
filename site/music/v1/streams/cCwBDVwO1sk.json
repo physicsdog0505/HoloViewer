@@ -1,0 +1,254 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "cCwBDVwO1sk",
+  "channel_id": "UCAWSyEs_Io8MtpY3m-zqILA",
+  "channel_name": "Momosuzu Nene",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠/お披露目】1000本目記念の新しいねねち・・・！？【 桃鈴ねね / hololive 】",
+  "published_at": "2024-05-10T12:40:45Z",
+  "duration_seconds": 12346,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "Momosuzu Nene"
+  ],
+  "stream_summary_zh_tw": "本場為桃鈴音音頻道第 1000 部影片紀念歌回暨新造型發表直播。前半段展示啦啦隊服裝的多種搭配與全新「太睏了（眠すぎ）」連帽衣、亂翹睡醒髮型，並連續獻唱 12 首涵蓋動畫主題曲、VOCALOID 與 NePoLaBo 團體原創曲的歌單；後半段則進行讀 SC 感謝與長篇雜談，分享健康檢查趣事、五期生夥伴互動以及自家貓狗與各式犬種的話題。",
+  "track_count": 12,
+  "playable_track_count": 12,
+  "talk_chapter_count": 4,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_4d581ff709",
+      "start_seconds": 1645,
+      "end_seconds": 1880,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ギターと孤独と蒼い惑星 (Guitar to Kodoku to Aoi Wakusei) - 結束バンド",
+      "title_canonical": "ギターと孤独と蒼い惑星",
+      "original_artist": "結束バンド",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_8707621b8d",
+      "start_seconds": 1962,
+      "end_seconds": 2160,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Os-宇宙人 (Os-uchujin) - エリオをかまってちゃん",
+      "title_canonical": "Os-宇宙人",
+      "original_artist": "エリオをかまってちゃん",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_09aabae76c",
+      "start_seconds": 2198,
+      "end_seconds": 2444,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "LOSER - 米津玄師",
+      "title_canonical": "LOSER",
+      "original_artist": "米津玄師",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_84c8ca661a",
+      "start_seconds": 2456,
+      "end_seconds": 2703,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ルカルカ★ナイトフィーバー (Luka Luka★Night Fever) - samfree",
+      "title_canonical": "ルカルカ★ナイトフィーバー",
+      "original_artist": "samfree",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_63799ee32e",
+      "start_seconds": 2781,
+      "end_seconds": 3062,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "花の塔 (Hana no Tou) - さユり",
+      "title_canonical": "花の塔",
+      "original_artist": "さユり",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_8305303429",
+      "start_seconds": 3131,
+      "end_seconds": 3328,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "チュルリラ・チュルリラ・ダッダッダ！ (Chururira Chururira Daddadda!) - くらげP",
+      "title_canonical": "チュルリラ・チュルリラ・ダッダッダ！",
+      "original_artist": "くらげP",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_1297ee293c",
+      "start_seconds": 3380,
+      "end_seconds": 3605,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Hyper Jumpin' - ねぽらぼ",
+      "title_canonical": "Hyper Jumpin'",
+      "original_artist": "ねぽらぼ",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_d11b967f08",
+      "start_seconds": 3680,
+      "end_seconds": 3895,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Cosmic Wonderful Tour! - ねぽらぼ",
+      "title_canonical": "Cosmic Wonderful Tour!",
+      "original_artist": "ねぽらぼ",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_00e835022b",
+      "start_seconds": 3965,
+      "end_seconds": 4196,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Candy-Go-Round - hololive IDOL PROJECT",
+      "title_canonical": "Candy-Go-Round",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_20e2fe7f10",
+      "start_seconds": 4320,
+      "end_seconds": 4543,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Blue Bird - いきものがかり",
+      "title_canonical": "ブルーバード",
+      "original_artist": "いきものがかり",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_e290d796dd",
+      "start_seconds": 4635,
+      "end_seconds": 4974,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Ahoy!! 我ら宝鐘海賊団☆ (Ahoy!! Warera Houshou Kaizokudan) - 宝鐘マリン",
+      "title_canonical": "Ahoy!! 我ら宝鐘海賊団☆",
+      "original_artist": "宝鐘マリン",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_8031123137",
+      "start_seconds": 5223,
+      "end_seconds": 5424,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "阿修羅ちゃん (Ashura chan) - Ado",
+      "title_canonical": "阿修羅ちゃん",
+      "original_artist": "Ado",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 1644,
+      "title_zh_tw": "開場問候、1000 部影片紀念與新造型發表",
+      "summary_zh_tw": "慶祝頻道影片累積達 1000 部，展示啦啦隊服裝的各種配件組合、平子鮑伯頭與病嬌表情，並驚喜揭曉全新「眠すぎ」連帽衛衣與蓬鬆睡醒髮型。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 5425,
+      "end_seconds": 7909,
+      "title_zh_tw": "離席小憩、讀 SC 感謝與健康檢查閒聊",
+      "summary_zh_tw": "短暫去洗手間後回歸開始念 Super Chat，同時調整畫面星形裝飾與臉紅開關，並與觀眾聊起健康檢查費用、鋇劑與胃鏡體驗以及驗尿紙杯過小的困擾。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 7910,
+      "end_seconds": 9534,
+      "title_zh_tw": "「音音界線」與 NePoLaBo 五期生趣事",
+      "summary_zh_tw": "回應精華區對自己常講黃腔的評論，說明學生時期受《銀魂》等作品影響而形成的尺度標準，並分享拉米、獅白與波爾卡等人尺度逐漸放寬的有趣互動。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 9535,
+      "end_seconds": 12345,
+      "title_zh_tw": "寵物貓狗話題、犬種介紹與結尾道別",
+      "summary_zh_tw": "模仿自家貓狗叫聲並熱烈介紹各式大型犬與筑波汪汪樂園的見聞，討論自家愛犬護食訓練與散步訣竅，最後預告 5 月會員桌布為警察造型、拍完 X 紀念照後圓滿結束直播。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b001",
+  "source_generated_at": "2026-12-14T04:55:00Z"
+}

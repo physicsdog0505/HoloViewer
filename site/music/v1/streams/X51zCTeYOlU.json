@@ -1,0 +1,646 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "X51zCTeYOlU",
+  "channel_id": "UCvInZx9h3jC2JzsIzoOebWg",
+  "channel_name": "Shiranui Flare",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【耐久歌枠】80万人目指して歌う🎤 singing stream【不知火フレア/ホロライブ】",
+  "published_at": "2021-11-11T16:41:27Z",
+  "duration_seconds": 12223,
+  "category": "endurance_karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "partial_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Shiranui Flare"
+  ],
+  "stream_summary_zh_tw": "不知火芙蕾雅以達成 80 萬訂閱為目標的耐久歌回直播。全場超過 3 小時共演唱 36 首（含中途高音過高放棄的 1 首），曲目橫跨經典動畫歌、J-POP、Vocaloid 與 Hololive 原創曲（如〈あすいろClearSky〉、〈海想列車〉）。後半段預告隔日將發布〈シンデレラ〉翻唱 MV，最後以〈共に〉作結並在安可演唱〈真っ赤な誓い〉熱血收尾。",
+  "track_count": 36,
+  "playable_track_count": 36,
+  "talk_chapter_count": 5,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_ee755f9da2",
+      "start_seconds": 490,
+      "end_seconds": 722,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Get Wild",
+      "title_canonical": "Get Wild",
+      "original_artist": "TM NETWORK",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_26cb310c5d",
+      "start_seconds": 755,
+      "end_seconds": 953,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "かさぶた",
+      "title_canonical": "かさぶた",
+      "original_artist": "千綿ヒデノリ",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_a3545c93b6",
+      "start_seconds": 995,
+      "end_seconds": 1310,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "[Unknown]",
+      "title_canonical": "[Unknown]",
+      "original_artist": "Unknown",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": "日文自動字幕辨識零碎，無法確認確切曲名",
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_3987574b30",
+      "start_seconds": 1413,
+      "end_seconds": 1664,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "心絵",
+      "title_canonical": "心絵",
+      "original_artist": "ロードオブメジャー",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_5a3efa7267",
+      "start_seconds": 1688,
+      "end_seconds": 1946,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "恋愛サーキュレーション",
+      "title_canonical": "恋愛サーキュレーション",
+      "original_artist": "千石撫子（CV：花澤香菜）",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_d63bcaa5e9",
+      "start_seconds": 1977,
+      "end_seconds": 2168,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "さぁ",
+      "title_canonical": "さぁ",
+      "original_artist": "SURFACE",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_a3545c93b6",
+      "start_seconds": 2182,
+      "end_seconds": 2479,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "[Unknown]",
+      "title_canonical": "[Unknown]",
+      "original_artist": "Unknown",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": "日文自動字幕辨識零碎，無法確認確切曲名",
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_9ae5704bd2",
+      "start_seconds": 2612,
+      "end_seconds": 2839,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "SHINY DAYS",
+      "title_canonical": "SHINY DAYS",
+      "original_artist": "亜咲花",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_a3545c93b6",
+      "start_seconds": 2895,
+      "end_seconds": 3100,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "[Unknown]",
+      "title_canonical": "[Unknown]",
+      "original_artist": "Unknown",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": "日文自動字幕辨識零碎，無法確認確切曲名",
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_27119029de",
+      "start_seconds": 3120,
+      "end_seconds": 3383,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "恋におちたら",
+      "title_canonical": "恋におちたら",
+      "original_artist": "Crystal Kay",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_a3545c93b6",
+      "start_seconds": 3440,
+      "end_seconds": 3690,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "[Unknown]",
+      "title_canonical": "[Unknown]",
+      "original_artist": "Unknown",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": "日文自動字幕辨識零碎，無法確認確切曲名",
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_8b056096b9",
+      "start_seconds": 3723,
+      "end_seconds": 4033,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "愛しい人へ",
+      "title_canonical": "愛しい人へ",
+      "original_artist": "タイナカサチ",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_7624d8e204",
+      "start_seconds": 4114,
+      "end_seconds": 4350,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "晴れてハレルヤ",
+      "title_canonical": "晴れてハレルヤ",
+      "original_artist": "奥井亜紀",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_7944a7f2bd",
+      "start_seconds": 4410,
+      "end_seconds": 4629,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "それでも明日はやってくる",
+      "title_canonical": "それでも明日はやってくる",
+      "original_artist": "鈴木結女",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_a3545c93b6",
+      "start_seconds": 4689,
+      "end_seconds": 4913,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "[Unknown]",
+      "title_canonical": "[Unknown]",
+      "original_artist": "Unknown",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": "日文自動字幕辨識零碎，無法確認確切曲名",
+      "clips": []
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_11c20381c8",
+      "start_seconds": 4994,
+      "end_seconds": 5289,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ひぐらしのなく頃に",
+      "title_canonical": "ひぐらしのなく頃に",
+      "original_artist": "島みやえい子",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 17,
+      "song_id": "song_155181613d",
+      "start_seconds": 5358,
+      "end_seconds": 5643,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "変わらないもの",
+      "title_canonical": "変わらないもの",
+      "original_artist": "奥華子",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 18,
+      "song_id": "song_d33cd4a556",
+      "start_seconds": 5668,
+      "end_seconds": 5893,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ヒッチコック",
+      "title_canonical": "ヒッチコック",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 19,
+      "song_id": "song_45b1c96ff2",
+      "start_seconds": 6036,
+      "end_seconds": 6303,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "アドレナリン!!!",
+      "title_canonical": "アドレナリン!!!",
+      "original_artist": "TrySail",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 20,
+      "song_id": "song_de6c49a00a",
+      "start_seconds": 6443,
+      "end_seconds": 6678,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "革命デュアリズム",
+      "title_canonical": "革命デュアリズム",
+      "original_artist": "水樹奈々×T.M.Revolution",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 21,
+      "song_id": "song_02f7792a40",
+      "start_seconds": 7029,
+      "end_seconds": 7297,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "明日色クリアスカイ",
+      "title_canonical": "あすいろClearSky",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 22,
+      "song_id": "song_40d9c6c3aa",
+      "start_seconds": 7347,
+      "end_seconds": 7593,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Rising Hope",
+      "title_canonical": "Rising Hope",
+      "original_artist": "LiSA",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 23,
+      "song_id": "song_c689159005",
+      "start_seconds": 7632,
+      "end_seconds": 7874,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ロキ",
+      "title_canonical": "ロキ",
+      "original_artist": "みきとP",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 24,
+      "song_id": "song_82343fec47",
+      "start_seconds": 7955,
+      "end_seconds": 8239,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "エンヴィーベイビー / KING",
+      "title_canonical": "エンヴィーベイビー / KING",
+      "original_artist": "Kanaria",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": "先唱〈エンヴィーベイビー〉後直接銜接演唱〈KING〉",
+      "clips": []
+    },
+    {
+      "track_index": 25,
+      "song_id": "song_ef178c4249",
+      "start_seconds": 8253,
+      "end_seconds": 8427,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "グッバイ宣言",
+      "title_canonical": "グッバイ宣言",
+      "original_artist": "Chinozo",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 26,
+      "song_id": "song_de031500d0",
+      "start_seconds": 8451,
+      "end_seconds": 8640,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "シル・ヴ・プレジデント",
+      "title_canonical": "シル・ヴ・プレジデント",
+      "original_artist": "P丸様。",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 27,
+      "song_id": "song_a3545c93b6",
+      "start_seconds": 8646,
+      "end_seconds": 8868,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "[Unknown]",
+      "title_canonical": "[Unknown]",
+      "original_artist": "Unknown",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": "唱到一半因音域過高而中止",
+      "clips": []
+    },
+    {
+      "track_index": 28,
+      "song_id": "song_d17633559d",
+      "start_seconds": 8912,
+      "end_seconds": 9177,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ロード",
+      "title_canonical": "ロード",
+      "original_artist": "THE 虎舞竜",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 29,
+      "song_id": "song_a3545c93b6",
+      "start_seconds": 9256,
+      "end_seconds": 9509,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "[Unknown]",
+      "title_canonical": "[Unknown]",
+      "original_artist": "Unknown",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": "日文自動字幕辨識零碎，無法確認確切曲名",
+      "clips": []
+    },
+    {
+      "track_index": 30,
+      "song_id": "song_854593a7eb",
+      "start_seconds": 9517,
+      "end_seconds": 9821,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "[Unknown]",
+      "title_canonical": "[Unknown]",
+      "original_artist": "奥華子",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": "曲畢提及原唱為奥華子，但字幕未明確辨識出曲名",
+      "clips": []
+    },
+    {
+      "track_index": 31,
+      "song_id": "song_a3545c93b6",
+      "start_seconds": 9930,
+      "end_seconds": 10132,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "[Unknown]",
+      "title_canonical": "[Unknown]",
+      "original_artist": "Unknown",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": "日文自動字幕辨識零碎，無法確認確切曲名",
+      "clips": []
+    },
+    {
+      "track_index": 32,
+      "song_id": "song_323b29adff",
+      "start_seconds": 10211,
+      "end_seconds": 10413,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "海想列車",
+      "title_canonical": "海想列車",
+      "original_artist": "湊あくあ",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 33,
+      "song_id": "song_a3545c93b6",
+      "start_seconds": 10463,
+      "end_seconds": 10753,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "[Unknown]",
+      "title_canonical": "[Unknown]",
+      "original_artist": "Unknown",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": "曲畢自動字幕顯示類似「君がいるなら」字樣，但無法完全確認確切曲名",
+      "clips": []
+    },
+    {
+      "track_index": 34,
+      "song_id": "song_e02ad43cd5",
+      "start_seconds": 10880,
+      "end_seconds": 11089,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "教室モノクローム",
+      "title_canonical": "教室モノクローム",
+      "original_artist": "雪音クリス（CV：高垣彩陽）",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 35,
+      "song_id": "song_9fd573839f",
+      "start_seconds": 11485,
+      "end_seconds": 11685,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "共に",
+      "title_canonical": "共に",
+      "original_artist": "WANIMA",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": "本篇最後一曲",
+      "clips": []
+    },
+    {
+      "track_index": 36,
+      "song_id": "song_f15faca05b",
+      "start_seconds": 11760,
+      "end_seconds": 11992,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "真っ赤な誓い",
+      "title_canonical": "真っ赤な誓い",
+      "original_artist": "福山芳樹",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": "安可曲，邀請觀眾在副歌處一起喊「真っ赤な誓い」",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 490,
+      "title_zh_tw": "開場問候與 80 萬耐久說明",
+      "summary_zh_tw": "說明久違開啟 80 萬訂閱耐久歌回，調整聲音並準備開唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 6730,
+      "end_seconds": 6988,
+      "title_zh_tw": "中場休息",
+      "summary_zh_tw": "暫時離開去洗手間並播放背景音樂。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 11090,
+      "end_seconds": 11485,
+      "title_zh_tw": "隔日翻唱 MV 發布預告（〈シンデレラ〉）",
+      "summary_zh_tw": "聊完《戰姬絕唱》角色歌後，正式公布隔天 19:00 將公開〈シンデレラ〉翻唱動畫，並分享錄音與表現細節。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 11685,
+      "end_seconds": 11760,
+      "title_zh_tw": "安可預告與感謝會員",
+      "summary_zh_tw": "感謝新加入會員與觀眾支持，預告安可曲將唱〈真っ赤な誓い〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 11992,
+      "end_seconds": 12189,
+      "title_zh_tw": "結尾致謝與道別",
+      "summary_zh_tw": "感謝大家長時間陪伴聆聽，表示自己還很有精神，約定下次再見。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b066",
+  "source_generated_at": "2026-12-14T08:35:00Z"
+}

@@ -1,0 +1,182 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "RRnNWQENN5M",
+  "channel_id": "UC1CfXB_kRs3C-zaeTG3oGyg",
+  "channel_name": "Akai Haato",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【 火夜歌枠 】色気たっぷりな和風曲はいかが？👘#6【ホロライブ/赤井はあと】",
+  "published_at": "2022-12-06T11:14:33Z",
+  "duration_seconds": 4056,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "description",
+  "participants": [
+    "赤井はあと"
+  ],
+  "stream_summary_zh_tw": "赤井心以和服新髮型登場的週二夜間歌回第 6 回，主題挑戰兼具可愛與成熟色氣的曲風，依說明欄歌單實際演唱了 8 首歌曲（說明欄原列的《赤いスイートピー》因大神澪紀念直播開播而未及演唱）。",
+  "track_count": 8,
+  "playable_track_count": 8,
+  "talk_chapter_count": 3,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_4dc526b546",
+      "start_seconds": 403,
+      "end_seconds": 637,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "紅蓮華",
+      "title_canonical": "紅蓮華",
+      "original_artist": "LiSA",
+      "singers": [
+        "赤井はあと"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_f978a508a1",
+      "start_seconds": 885,
+      "end_seconds": 1140,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "炎",
+      "title_canonical": "炎",
+      "original_artist": "LiSA",
+      "singers": [
+        "赤井はあと"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_dd16b2fbf8",
+      "start_seconds": 1294,
+      "end_seconds": 1471,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "残響散歌",
+      "title_canonical": "残響散歌",
+      "original_artist": "Aimer",
+      "singers": [
+        "赤井はあと"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_be9132c6fa",
+      "start_seconds": 1677,
+      "end_seconds": 1922,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "残酷な天使のテーゼ",
+      "title_canonical": "残酷な天使のテーゼ",
+      "original_artist": "高橋洋子",
+      "singers": [
+        "赤井はあと"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_5a2c63ecbb",
+      "start_seconds": 2240,
+      "end_seconds": 2508,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "夜に駆ける",
+      "title_canonical": "夜に駆ける",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "赤井はあと"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_20b5348ce1",
+      "start_seconds": 2840,
+      "end_seconds": 3122,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "裸の心",
+      "title_canonical": "裸の心",
+      "original_artist": "あいみょん",
+      "singers": [
+        "赤井はあと"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_bdc4419b49",
+      "start_seconds": 3281,
+      "end_seconds": 3584,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "逢いたくていま",
+      "title_canonical": "逢いたくていま",
+      "original_artist": "MISIA",
+      "singers": [
+        "赤井はあと"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_02253d9119",
+      "start_seconds": 3656,
+      "end_seconds": 3938,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "雪の華",
+      "title_canonical": "雪の華",
+      "original_artist": "中島美嘉",
+      "singers": [
+        "赤井はあと"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 402,
+      "title_zh_tw": "開場待機與和服新髮型雜談",
+      "summary_zh_tw": "開場待機後向觀眾展示新髮型與和服造型，分享開播前兩小時練唱的心得。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 2509,
+      "end_seconds": 2839,
+      "title_zh_tw": "色氣與可愛哲學雜談",
+      "summary_zh_tw": "與聊天室互動討論色氣表現，最後悟出「可愛即是正義」並準備挑戰《裸の心》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 3939,
+      "end_seconds": 4056,
+      "title_zh_tw": "結尾道別",
+      "summary_zh_tw": "因大神澪紀念直播已經開始而提前結束本場歌回，與觀眾道別。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b033",
+  "source_generated_at": "2026-12-14T05:38:00Z"
+}

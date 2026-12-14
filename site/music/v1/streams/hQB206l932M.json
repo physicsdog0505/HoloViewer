@@ -1,0 +1,245 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "hQB206l932M",
+  "channel_id": "UCdn5BQ06XqgXoAxIhbqw5Rg",
+  "channel_name": "Shirakami Fubuki",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【#バカタレ２周年記念LIVE】音楽ライブ♬　BAKATARATION PARTY【ホロライブ/白上フブキ/不知火フレア/角巻わため】",
+  "published_at": "2022-02-24T12:05:47Z",
+  "duration_seconds": 3627,
+  "category": "music_live",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Shirakami Fubuki",
+    "Shiranui Flare",
+    "Tsunomaki Watame"
+  ],
+  "stream_summary_zh_tw": "白上吹雪、不知火芙蕾雅與角卷綿芽組成的「バカタレ共」兩週年紀念 3D 音樂直播，三人帶來原創團體曲、特攝主題曲以及多首獨唱與合唱翻唱，共演唱 10 首歌曲並穿插趣味互動 MC。",
+  "track_count": 10,
+  "playable_track_count": 10,
+  "talk_chapter_count": 5,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_a257e3e157",
+      "start_seconds": 89,
+      "end_seconds": 260,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "進め↑BAKATARATION",
+      "title_canonical": "進め↑BAKATARATION",
+      "original_artist": "バカタレ共",
+      "singers": [
+        "Shirakami Fubuki",
+        "Shiranui Flare",
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_ec9156ce4e",
+      "start_seconds": 292,
+      "end_seconds": 500,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "星獣戦隊ギンガマン",
+      "title_canonical": "星獣戦隊ギンガマン",
+      "original_artist": "希崎浩司",
+      "singers": [
+        "Shirakami Fubuki",
+        "Shiranui Flare",
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_dbd21185bb",
+      "start_seconds": 693,
+      "end_seconds": 922,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ポジティブ☆ダンスタイム",
+      "title_canonical": "ポジティブ☆ダンスタイム",
+      "original_artist": "キノシタ",
+      "singers": [
+        "Shirakami Fubuki",
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_5815ac902d",
+      "start_seconds": 930,
+      "end_seconds": 1164,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Cry Baby",
+      "title_canonical": "Cry Baby",
+      "original_artist": "Official髭男dism",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_92101875d0",
+      "start_seconds": 1347,
+      "end_seconds": 1587,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "追想のディスペア",
+      "title_canonical": "追想のディスペア",
+      "original_artist": "いとうかなこ",
+      "singers": [
+        "Shiranui Flare",
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_90c23c1d14",
+      "start_seconds": 1616,
+      "end_seconds": 1908,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Yellow Yellow Happy",
+      "title_canonical": "Yellow Yellow Happy",
+      "original_artist": "ポケットビスケッツ",
+      "singers": [
+        "Shirakami Fubuki",
+        "Shiranui Flare",
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_6665af961a",
+      "start_seconds": 2081,
+      "end_seconds": 2357,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ROLL",
+      "title_canonical": "ROLL",
+      "original_artist": "ポルノグラフィティ",
+      "singers": [
+        "Shirakami Fubuki",
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_308a4b766f",
+      "start_seconds": 2382,
+      "end_seconds": 2746,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "約束の星",
+      "title_canonical": "約束の星",
+      "original_artist": "rino",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_a932f5c394",
+      "start_seconds": 2926,
+      "end_seconds": 3120,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "英雄",
+      "title_canonical": "英雄",
+      "original_artist": "doa",
+      "singers": [
+        "Shirakami Fubuki",
+        "Shiranui Flare",
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_1c50a40b99",
+      "start_seconds": 3357,
+      "end_seconds": 3595,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Climax Jump",
+      "title_canonical": "Climax Jump",
+      "original_artist": "AAA",
+      "singers": [
+        "Shirakami Fubuki",
+        "Shiranui Flare",
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 505,
+      "end_seconds": 690,
+      "title_zh_tw": "開場問候與騎馬登場花絮",
+      "summary_zh_tw": "三人慶祝兩週年並吐槽開場騎馬與換位的小插曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1190,
+      "end_seconds": 1340,
+      "title_zh_tw": "中段 MC 互動",
+      "summary_zh_tw": "回顧雙人組曲舞台並閒聊接下來的選曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1915,
+      "end_seconds": 2075,
+      "title_zh_tw": "選曲感想與接棒介紹",
+      "summary_zh_tw": "分享演唱懷舊名曲的心情並準備下一段雙人與獨唱演出。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 2747,
+      "end_seconds": 2920,
+      "title_zh_tw": "獨唱舞台感想與空氣樂團互動",
+      "summary_zh_tw": "互相稱讚獨唱表現並以空氣樂團姿勢炒熱氣氛。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 3123,
+      "end_seconds": 3350,
+      "title_zh_tw": "兩週年感言與壓軸介紹",
+      "summary_zh_tw": "三人輪流分享兩週年感想並期待三週年再聚，隨後進入最後一首曲目。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b055",
+  "source_generated_at": "2026-12-14T10:05:00Z"
+}

@@ -1,0 +1,270 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "se257gE8M9M",
+  "channel_id": "UCQ0UDLQCjY0rmuxCDE38FGg",
+  "channel_name": "Natsuiro Matsuri",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】ねれない人のためのまったり歌枠【ホロライブ/夏色まつり】",
+  "published_at": "2021-10-06T18:07:21Z",
+  "duration_seconds": 6956,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "夏色まつり"
+  ],
+  "stream_summary_zh_tw": "夏色祭為睡不著的觀眾準備的深夜療癒歌回。演唱了十二首涵蓋 Vocaloid、hololive 原創與團體曲、JPOP 及偶像大師系列的作品，期間也與觀眾聊起最喜歡的 hololive 歌曲、第二劑疫苗反應、Apex CR Cup 與懷舊 Niconico 組曲等話題。",
+  "track_count": 12,
+  "playable_track_count": 12,
+  "talk_chapter_count": 6,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_2d4ed9990b",
+      "start_seconds": 355,
+      "end_seconds": 513,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "シンデレラ",
+      "title_canonical": "シンデレラ",
+      "original_artist": "DECO*27",
+      "singers": [
+        "夏色まつり"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_058fef3a1d",
+      "start_seconds": 661,
+      "end_seconds": 884,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "比べられっ子",
+      "title_canonical": "比べられっ子",
+      "original_artist": "ツユ",
+      "singers": [
+        "夏色まつり"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_ef178c4249",
+      "start_seconds": 995,
+      "end_seconds": 1161,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "グッバイ宣言",
+      "title_canonical": "グッバイ宣言",
+      "original_artist": "Chinozo",
+      "singers": [
+        "夏色まつり"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_a3c3f3d2f1",
+      "start_seconds": 1253,
+      "end_seconds": 1448,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ヒロインオーディション",
+      "title_canonical": "ヒロインオーディション",
+      "original_artist": "アキ・ローゼンタール",
+      "singers": [
+        "夏色まつり"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_83db3a27c8",
+      "start_seconds": 1747,
+      "end_seconds": 1948,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "今宵はHalloween Night!",
+      "title_canonical": "今宵はHalloween Night!",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "夏色まつり"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_4dd4080035",
+      "start_seconds": 2121,
+      "end_seconds": 2364,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "百花繚乱花吹雪",
+      "title_canonical": "百花繚乱花吹雪",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "夏色まつり"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_68269379c2",
+      "start_seconds": 2809,
+      "end_seconds": 3104,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "アイネクライネ",
+      "title_canonical": "アイネクライネ",
+      "original_artist": "米津玄師",
+      "singers": [
+        "夏色まつり"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_2315e34563",
+      "start_seconds": 3388,
+      "end_seconds": 3457,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ベノム",
+      "title_canonical": "ベノム",
+      "original_artist": "かいりきベア",
+      "singers": [
+        "夏色まつり"
+      ],
+      "version_note": "只唱第一段",
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_b07c72ba80",
+      "start_seconds": 3682,
+      "end_seconds": 3905,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "妄想税",
+      "title_canonical": "妄想税",
+      "original_artist": "DECO*27",
+      "singers": [
+        "夏色まつり"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_00cf9b29ee",
+      "start_seconds": 4211,
+      "end_seconds": 4453,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "私がモテないのはどう考えてもお前らが悪い",
+      "title_canonical": "私がモテないのはどう考えてもお前らが悪い",
+      "original_artist": "鈴木このみ n' キバオブアキバ",
+      "singers": [
+        "夏色まつり"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_b9570e0729",
+      "start_seconds": 4892,
+      "end_seconds": 5135,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "あんずのうた",
+      "title_canonical": "あんずのうた",
+      "original_artist": "双葉杏 (CV: 五十嵐裕美)",
+      "singers": [
+        "夏色まつり"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_9967e3d147",
+      "start_seconds": 5243,
+      "end_seconds": 5516,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "メルヘンデビュー!",
+      "title_canonical": "メルヘンデビュー!",
+      "original_artist": "安部菜々 (CV: 三宅麻理恵)",
+      "singers": [
+        "夏色まつり"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 355,
+      "title_zh_tw": "深夜開場問候",
+      "summary_zh_tw": "向深夜未眠的觀眾打招呼，準備開始輕鬆的歌回。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1448,
+      "end_seconds": 1745,
+      "title_zh_tw": "最喜歡的 hololive 原創曲分享",
+      "summary_zh_tw": "聊到自己最喜歡的 hololive 成員原創曲與團體企劃歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 2364,
+      "end_seconds": 2808,
+      "title_zh_tw": "CR Cup 與抒情歌點歌雜談",
+      "summary_zh_tw": "談論 Apex CR Cup 練習與聊天室觀眾點的抒情歌。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 3104,
+      "end_seconds": 3385,
+      "title_zh_tw": "疫苗第二劑與選曲閒聊",
+      "summary_zh_tw": "分享施打第二劑疫苗後的身體狀況。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 4453,
+      "end_seconds": 4890,
+      "title_zh_tw": "懷舊動畫與 Niconico 組曲回憶",
+      "summary_zh_tw": "聊起《愛殺寶貝》、《撲殺天使》等經典動畫與 Niconico 組曲年代的回憶。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 5516,
+      "end_seconds": 6956,
+      "title_zh_tw": "會後雜談與超級留言感謝",
+      "summary_zh_tw": "演唱結束後唸讀超級留言並與觀眾道晚安。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b068",
+  "source_generated_at": "2026-12-14T09:15:00Z"
+}

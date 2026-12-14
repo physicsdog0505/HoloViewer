@@ -1,0 +1,222 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "x_IsMtqWGaU",
+  "channel_id": "UCDqI2jOz0weumE8s7paEk6g",
+  "channel_name": "Robocosan",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【Song】眠れない君の前に扉が現れた▼開けてみる？【ホロライブ/ ロボ子さん】",
+  "published_at": "2022-09-03T17:05:12Z",
+  "duration_seconds": 6980,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Robocosan"
+  ],
+  "stream_summary_zh_tw": "本場為蘿蔔子（Robocosan）於高音質錄音室進行的歌回雜談直播，曲目以《航海王劇場版：紅髮歌姬》（Ado / Uta）多首人氣歌曲為主軸，並演唱〈変わらないもの〉與〈Butter-Fly〉等經典動畫金曲，後半段加入清唱與長篇航海王、VALORANT 雜談及結尾輕聲耳語橋段。",
+  "track_count": 9,
+  "playable_track_count": 9,
+  "talk_chapter_count": 6,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_e79d902d44",
+      "start_seconds": 475,
+      "end_seconds": 695,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "新時代",
+      "title_canonical": "新時代",
+      "original_artist": "Ado",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_ce8c149d20",
+      "start_seconds": 827,
+      "end_seconds": 1011,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Tot Musica",
+      "title_canonical": "Tot Musica",
+      "original_artist": "Ado",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_b4a3c90590",
+      "start_seconds": 1647,
+      "end_seconds": 1825,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ウタカタララバイ",
+      "title_canonical": "ウタカタララバイ",
+      "original_artist": "Ado",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_a3dd6f93de",
+      "start_seconds": 2181,
+      "end_seconds": 2410,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ウィーアー!",
+      "title_canonical": "ウィーアー!",
+      "original_artist": "きただにひろし",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_48f30c3f45",
+      "start_seconds": 2580,
+      "end_seconds": 2825,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "私は最強",
+      "title_canonical": "私は最強",
+      "original_artist": "Ado",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_155181613d",
+      "start_seconds": 3415,
+      "end_seconds": 3665,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "変わらないもの",
+      "title_canonical": "変わらないもの",
+      "original_artist": "奥華子",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_b8d1bac5b9",
+      "start_seconds": 3941,
+      "end_seconds": 4178,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Butter-Fly",
+      "title_canonical": "Butter-Fly",
+      "original_artist": "和田光司",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": "重唱一段副歌",
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_91069af4bb",
+      "start_seconds": 5041,
+      "end_seconds": 5100,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "森の小さなレストラン",
+      "title_canonical": "森の小さなレストラン",
+      "original_artist": "手嶌葵",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": "清唱",
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_7f9a7384b7",
+      "start_seconds": 5129,
+      "end_seconds": 5160,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ビンクスの酒",
+      "title_canonical": "ビンクスの酒",
+      "original_artist": "チョー（ブルック）",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": "清唱",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 475,
+      "title_zh_tw": "開場問候與錄音室介紹",
+      "summary_zh_tw": "開場打招呼，分享本次於高音質錄音室開唱的環境與《航海王》主題規劃。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1011,
+      "end_seconds": 1647,
+      "title_zh_tw": "LILBIT MV 與房間整理雜談",
+      "summary_zh_tw": "聊聊近況與〈LILBIT〉MV 話題，並自嘲房間凌亂的日常。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1825,
+      "end_seconds": 2181,
+      "title_zh_tw": "航海王水之七島篇雜談",
+      "summary_zh_tw": "分享對《航海王》水之七島篇劇情的感想與喜愛角色。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 2825,
+      "end_seconds": 3415,
+      "title_zh_tw": "VALORANT 賽事與遊戲話題",
+      "summary_zh_tw": "聊到 VALORANT Champions 賽事觀戰心得與近期遊玩近況。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 4178,
+      "end_seconds": 5041,
+      "title_zh_tw": "讀 SC、貓咪與日常雜談",
+      "summary_zh_tw": "感謝觀眾 SC 斗內，分享去卡拉OK包廂的趣事、家中貓咪互動並偶爾輕聲哼唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 5160,
+      "end_seconds": 6979,
+      "title_zh_tw": "惡魔果實排行雜談與結尾耳語",
+      "summary_zh_tw": "熱烈討論想吃的《航海王》惡魔果實排行，最後以 ASMR 風格的輕聲耳語向觀眾道別。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b040",
+  "source_generated_at": "2026-12-14T08:07:00Z"
+}

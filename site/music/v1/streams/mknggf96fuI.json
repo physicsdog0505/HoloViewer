@@ -1,0 +1,288 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "mknggf96fuI",
+  "channel_id": "UCFTLzh12_nrtzqBPsTCqenA",
+  "channel_name": "Aki Rosenthal",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【#アキロゼ4周年LIVE】全編歌ライブ！みんなと歌って踊って3D LIVE 「ROSE of the LAMP」【アキ・ローゼンタール/ホロライブ】",
+  "published_at": "2022-06-01T13:09:00Z",
+  "duration_seconds": 3865,
+  "category": "music_live",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Aki Rosenthal",
+    "Inugami Korone",
+    "Nekomata Okayu",
+    "Shiranui Flare",
+    "Yukihana Lamy",
+    "Tsunomaki Watame",
+    "Omaru Polka",
+    "Yozora Mel",
+    "Shirakami Fubuki",
+    "Natsuiro Matsuri",
+    "Akai Haato",
+    "Ookami Mio",
+    "AZKi"
+  ],
+  "stream_summary_zh_tw": "亞綺・羅森塔爾 4 週年紀念 3D 演唱會「ROSE of the LAMP」，邀請 12 位 hololive 成員共同演出，全場共 13 首曲目並首度公開第 3 首個人原創曲〈ROSE of the LAMP〉。",
+  "track_count": 13,
+  "playable_track_count": 13,
+  "talk_chapter_count": 3,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_2f2d03c6a5",
+      "start_seconds": 223,
+      "end_seconds": 465,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "JUNNA - Here",
+      "title_canonical": "Here",
+      "original_artist": "JUNNA",
+      "singers": [
+        "Aki Rosenthal"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_2a91eca54d",
+      "start_seconds": 528,
+      "end_seconds": 725,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "うたたP - 幸せになれる隠しコマンドがあるらしい",
+      "title_canonical": "幸せになれる隠しコマンドがあるらしい",
+      "original_artist": "うたたP",
+      "singers": [
+        "Aki Rosenthal",
+        "Inugami Korone"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_c09abe256a",
+      "start_seconds": 753,
+      "end_seconds": 1018,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Aimer - I beg you",
+      "title_canonical": "I beg you",
+      "original_artist": "Aimer",
+      "singers": [
+        "Aki Rosenthal"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_bdb775785d",
+      "start_seconds": 1037,
+      "end_seconds": 1225,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ツミキ - フォニイ",
+      "title_canonical": "フォニイ",
+      "original_artist": "ツミキ",
+      "singers": [
+        "Aki Rosenthal",
+        "Nekomata Okayu"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_3d87e835d0",
+      "start_seconds": 1260,
+      "end_seconds": 1515,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "EGO-WRAPPIN' - 色彩のブルース",
+      "title_canonical": "色彩のブルース",
+      "original_artist": "EGO-WRAPPIN'",
+      "singers": [
+        "Aki Rosenthal"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_f3c2c4aff6",
+      "start_seconds": 1575,
+      "end_seconds": 1740,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Perfume - レーザービーム",
+      "title_canonical": "レーザービーム",
+      "original_artist": "Perfume",
+      "singers": [
+        "Aki Rosenthal",
+        "Shiranui Flare",
+        "Yukihana Lamy"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_70bae613d5",
+      "start_seconds": 1800,
+      "end_seconds": 1990,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "アキ・ローゼンタール - ROSE of the LAMP",
+      "title_canonical": "ROSE of the LAMP",
+      "original_artist": "アキ・ローゼンタール",
+      "singers": [
+        "Aki Rosenthal"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_0b174650e4",
+      "start_seconds": 2050,
+      "end_seconds": 2265,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ももいろクローバーZ - MOON PRIDE",
+      "title_canonical": "MOON PRIDE",
+      "original_artist": "ももいろクローバーZ",
+      "singers": [
+        "Aki Rosenthal",
+        "Tsunomaki Watame",
+        "Yozora Mel",
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_1414bdfc09",
+      "start_seconds": 2310,
+      "end_seconds": 2540,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ホロライブ1期生 - Plasmagic Seasons!",
+      "title_canonical": "Plasmagic Seasons!",
+      "original_artist": "ホロライブ1期生",
+      "singers": [
+        "Aki Rosenthal",
+        "Yozora Mel",
+        "Akai Haato",
+        "Shirakami Fubuki",
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_0f93c53653",
+      "start_seconds": 2666,
+      "end_seconds": 2895,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "LiSA × Uru - 再会 (produced by Ayase)",
+      "title_canonical": "再会 (produced by Ayase)",
+      "original_artist": "LiSA × Uru",
+      "singers": [
+        "Aki Rosenthal",
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_67fc0e8e5b",
+      "start_seconds": 3011,
+      "end_seconds": 3140,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Belle - 歌よ",
+      "title_canonical": "歌よ",
+      "original_artist": "Belle (中村佳穂)",
+      "singers": [
+        "Aki Rosenthal"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_ee242a411f",
+      "start_seconds": 3167,
+      "end_seconds": 3400,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Belle - 心のそばに",
+      "title_canonical": "心のそばに",
+      "original_artist": "Belle (中村佳穂)",
+      "singers": [
+        "Aki Rosenthal"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_4a51205450",
+      "start_seconds": 3477,
+      "end_seconds": 3735,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Kalafina - 君の銀の庭",
+      "title_canonical": "君の銀の庭",
+      "original_artist": "Kalafina",
+      "singers": [
+        "Aki Rosenthal",
+        "Ookami Mio",
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 222,
+      "title_zh_tw": "開場演出與舞台序幕",
+      "summary_zh_tw": "以神秘舞群與舞台光影揭開 4 週年 3D 演唱會序幕。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 2541,
+      "end_seconds": 2665,
+      "title_zh_tw": "一期生合體後 MC 互動",
+      "summary_zh_tw": "一期生共同演唱〈Plasmagic Seasons!〉後與夏色祭進行短暫串場談話。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 3736,
+      "end_seconds": 3865,
+      "title_zh_tw": "謝幕致詞與感謝",
+      "summary_zh_tw": "演唱會結束後向觀眾與來賓表達感謝並預告後續會員限定安可。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b046",
+  "source_generated_at": "2026-12-14T09:26:00Z"
+}

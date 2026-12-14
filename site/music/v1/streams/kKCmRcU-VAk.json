@@ -1,0 +1,414 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "kKCmRcU-VAk",
+  "channel_id": "UCvInZx9h3jC2JzsIzoOebWg",
+  "channel_name": "Shiranui Flare",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠 】歌いたい時が歌う時っ！🎤 karaoke【ホロライブ/不知火フレア】",
+  "published_at": "2021-03-13T12:12:59Z",
+  "duration_seconds": 7254,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Shiranui Flare"
+  ],
+  "stream_summary_zh_tw": "不知火フレア的自由歌枠直播，全場一口氣連唱 23 首經典動畫歌曲與 J-POP 名曲，包含《空色デイズ》、《君の知らない物語》、《コネクト》、《紅蓮華》、《only my railgun》、《明日への扉》與《secret base ～君がくれたもの～》等。",
+  "track_count": 23,
+  "playable_track_count": 23,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_6fdcbfad64",
+      "start_seconds": 392,
+      "end_seconds": 627,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "モノクロのキス",
+      "title_canonical": "モノクロのキス",
+      "original_artist": "シド",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_aaa2cb58a6",
+      "start_seconds": 675,
+      "end_seconds": 916,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "空色デイズ",
+      "title_canonical": "空色デイズ",
+      "original_artist": "中川翔子",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_8f6fe91bac",
+      "start_seconds": 1023,
+      "end_seconds": 1291,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "曇天",
+      "title_canonical": "曇天",
+      "original_artist": "DOES",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_62ecc1c1dd",
+      "start_seconds": 1351,
+      "end_seconds": 1581,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "GO! GO! MANIAC",
+      "title_canonical": "GO! GO! MANIAC",
+      "original_artist": "放課後ティータイム",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_5a2c63ecbb",
+      "start_seconds": 1646,
+      "end_seconds": 1905,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "夜に駆ける",
+      "title_canonical": "夜に駆ける",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_e8890b3991",
+      "start_seconds": 2018,
+      "end_seconds": 2254,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "LEVEL5 -judgelight-",
+      "title_canonical": "LEVEL5 -judgelight-",
+      "original_artist": "fripSide",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_89655055d1",
+      "start_seconds": 2312,
+      "end_seconds": 2573,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "創聖のアクエリオン",
+      "title_canonical": "創聖のアクエリオン",
+      "original_artist": "AKINO",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_2d7d13d3c5",
+      "start_seconds": 2659,
+      "end_seconds": 2889,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "青空のナミダ",
+      "title_canonical": "青空のナミダ",
+      "original_artist": "高橋瞳",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_48050c149b",
+      "start_seconds": 2977,
+      "end_seconds": 3319,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "君の知らない物語",
+      "title_canonical": "君の知らない物語",
+      "original_artist": "supercell",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_0d54213670",
+      "start_seconds": 3350,
+      "end_seconds": 3600,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ルミナス",
+      "title_canonical": "ルミナス",
+      "original_artist": "ClariS",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_a3bffa7d2a",
+      "start_seconds": 3604,
+      "end_seconds": 3857,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "コネクト",
+      "title_canonical": "コネクト",
+      "original_artist": "ClariS",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_14e232de7b",
+      "start_seconds": 3911,
+      "end_seconds": 4189,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "カラフル",
+      "title_canonical": "カラフル",
+      "original_artist": "ClariS",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_4dc526b546",
+      "start_seconds": 4203,
+      "end_seconds": 4395,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "紅蓮華",
+      "title_canonical": "紅蓮華",
+      "original_artist": "LiSA",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_de6c49a00a",
+      "start_seconds": 4434,
+      "end_seconds": 4656,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "革命デュアリズム",
+      "title_canonical": "革命デュアリズム",
+      "original_artist": "水樹奈々×T.M.Revolution",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_01fa37e5d4",
+      "start_seconds": 4687,
+      "end_seconds": 4920,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "only my railgun",
+      "title_canonical": "only my railgun",
+      "original_artist": "fripSide",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_cad69e2d32",
+      "start_seconds": 4935,
+      "end_seconds": 5227,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ライオン",
+      "title_canonical": "ライオン",
+      "original_artist": "May'n/中島愛",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 17,
+      "song_id": "song_8ba2729f1e",
+      "start_seconds": 5236,
+      "end_seconds": 5467,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "星間飛行",
+      "title_canonical": "星間飛行",
+      "original_artist": "ランカ・リー＝中島愛",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 18,
+      "song_id": "song_3035e1f51e",
+      "start_seconds": 5491,
+      "end_seconds": 5716,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ふわふわ時間",
+      "title_canonical": "ふわふわ時間",
+      "original_artist": "桜高軽音部",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 19,
+      "song_id": "song_78fe6cf20f",
+      "start_seconds": 5750,
+      "end_seconds": 5919,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ごはんはおかず",
+      "title_canonical": "ごはんはおかず",
+      "original_artist": "放課後ティータイム",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 20,
+      "song_id": "song_96714bb3ec",
+      "start_seconds": 5955,
+      "end_seconds": 6220,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "明日への扉",
+      "title_canonical": "明日への扉",
+      "original_artist": "I WiSH",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 21,
+      "song_id": "song_711688ee7e",
+      "start_seconds": 6259,
+      "end_seconds": 6541,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "プラネタリウム",
+      "title_canonical": "プラネタリウム",
+      "original_artist": "大塚愛",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 22,
+      "song_id": "song_73bb275bf7",
+      "start_seconds": 6553,
+      "end_seconds": 6776,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "黒毛和牛上塩タン焼680円",
+      "title_canonical": "黒毛和牛上塩タン焼680円",
+      "original_artist": "大塚愛",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 23,
+      "song_id": "song_61943005f8",
+      "start_seconds": 6884,
+      "end_seconds": 7158,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "secret base ～君がくれたもの～",
+      "title_canonical": "secret base ～君がくれたもの～",
+      "original_artist": "ZONE",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 392,
+      "title_zh_tw": "開場問候與歌枠閒聊",
+      "summary_zh_tw": "不知火フレア開場向觀眾打招呼，聊起想唱歌的心情並準備進入第一首歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 7158,
+      "end_seconds": 7253,
+      "title_zh_tw": "安可後致謝與結束直播",
+      "summary_zh_tw": "唱完最後一首《secret base ～君がくれたもの～》後感謝觀眾收聽，向大家道別收播。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b087",
+  "source_generated_at": "2026-12-14T10:48:39Z"
+}

@@ -1,0 +1,230 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "cHSwCzzid6Y",
+  "channel_id": "UCQ0UDLQCjY0rmuxCDE38FGg",
+  "channel_name": "Natsuiro Matsuri",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】久々の歌枠！/Singing KARAOKE【ホロライブ/夏色まつり】",
+  "published_at": "2022-07-25T14:45:03Z",
+  "duration_seconds": 5475,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Natsuiro Matsuri"
+  ],
+  "stream_summary_zh_tw": "夏色まつり睽違兩週舉辦的歌回直播。全場共演唱 9 首曲目，涵蓋〈夜もすがら君想ふ〉、〈マリーゴールド〉、〈如月アテンション〉、〈同担☆拒否〉、〈ダダダダ天使〉、〈心做し〉與ゆず〈夏色〉等，並演唱白銀ノエル原創曲〈ほめのび〉以及 Bossa Nova／爵士改編伴奏版〈キラメキライダー☆〉。曲間聊起購買 Calliope CD、Apex 咖啡廳趣事、《Rust》掛機慘案與護髮日常，最後讀完 SuperChat 留言溫馨收尾。",
+  "track_count": 9,
+  "playable_track_count": 9,
+  "talk_chapter_count": 7,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_52ac0762c3",
+      "start_seconds": 340,
+      "end_seconds": 564,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "夜もすがら君想ふ",
+      "title_canonical": "夜もすがら君想ふ",
+      "original_artist": "TOKOTOKO（西沢さんP） feat. GUMI",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_f8b5aa6e41",
+      "start_seconds": 790,
+      "end_seconds": 1068,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "マリーゴールド",
+      "title_canonical": "マリーゴールド",
+      "original_artist": "あいみょん",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_e1103deae7",
+      "start_seconds": 1192,
+      "end_seconds": 1420,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "如月アテンション",
+      "title_canonical": "如月アテンション",
+      "original_artist": "じん（自然の敵P） feat. IA",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_6cb1ca4449",
+      "start_seconds": 1650,
+      "end_seconds": 1882,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "同担☆拒否",
+      "title_canonical": "同担☆拒否",
+      "original_artist": "HoneyWorks feat. かぴ",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_6fec76bca4",
+      "start_seconds": 2028,
+      "end_seconds": 2235,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ダダダダ天使",
+      "title_canonical": "ダダダダ天使",
+      "original_artist": "ナナヲアカリ",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_4da01ec27c",
+      "start_seconds": 2405,
+      "end_seconds": 2603,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ほめのび",
+      "title_canonical": "ほめのび",
+      "original_artist": "白銀ノエル",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_2f46b84ebb",
+      "start_seconds": 2780,
+      "end_seconds": 3051,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "心做し",
+      "title_canonical": "心做し",
+      "original_artist": "蝶々P feat. GUMI",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_620bb8dc83",
+      "start_seconds": 3200,
+      "end_seconds": 3375,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "夏色",
+      "title_canonical": "夏色",
+      "original_artist": "ゆず",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_55e5456aba",
+      "start_seconds": 3605,
+      "end_seconds": 4010,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "キラメキライダー☆",
+      "title_canonical": "キラメキライダー☆",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": "ボサノバ&ジャズアレンジBGM版伴奏",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 340,
+      "title_zh_tw": "開場問候與近況說明",
+      "summary_zh_tw": "與久違的觀眾打招呼，簡短說明睽違兩週開歌回的心情與先前的 Twitter 發言。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 564,
+      "end_seconds": 790,
+      "title_zh_tw": "購買 Calliope CD 與 Apex 咖啡廳趣事",
+      "summary_zh_tw": "分享購買 Mori Calliope 專輯 CD 以及偷跑去逛 Apex 主題咖啡廳的趣事。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1420,
+      "end_seconds": 1650,
+      "title_zh_tw": "《Rust》掛機全滅慘案與觀眾禮儀",
+      "summary_zh_tw": "分享遊玩《Rust》時掛機遭遇全滅的慘痛經歷，並與觀眾聊起直播間禮儀。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1882,
+      "end_seconds": 2028,
+      "title_zh_tw": "Twitter 回覆與嫉妒心理閒聊",
+      "summary_zh_tw": "延續〈同担☆拒否〉話題，笑聊 Twitter 互動與粉絲的小小吃醋心理。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 2603,
+      "end_seconds": 2780,
+      "title_zh_tw": "魔法少女相關曲目與選曲討論",
+      "summary_zh_tw": "與觀眾聊起魔法少女動畫歌曲，思考接下來要唱的抒情曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 3375,
+      "end_seconds": 3605,
+      "title_zh_tw": "尋找〈キラメキライダー☆〉伴奏",
+      "summary_zh_tw": "在電腦中尋找適合的〈キラメキライダー☆〉伴奏，最後選用 Bossa Nova 與爵士改編版本。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 4010,
+      "end_seconds": 5474,
+      "title_zh_tw": "感言、護髮日常與 SuperChat 讀留言",
+      "summary_zh_tw": "發表結束前感言，分享美髮護髮心得並以韓語、印尼語問候海外粉絲，隨後讀完 SuperChat 留言收尾。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b042",
+  "source_generated_at": "2026-12-14T08:07:00Z"
+}

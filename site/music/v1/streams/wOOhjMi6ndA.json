@@ -1,0 +1,438 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "wOOhjMi6ndA",
+  "channel_id": "UCCzUftO8KOVkV4wQG1vkUvg",
+  "channel_name": "Houshou Marine",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌ってみた】アニソンとか歌う歌う歌うsinging anime songs!!!【ホロライブ/宝鐘マリン】",
+  "published_at": "2021-05-28T16:54:31Z",
+  "duration_seconds": 12619,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "Houshou Marine"
+  ],
+  "stream_summary_zh_tw": "寶鐘瑪琳的深夜動畫歌曲與遊戲音樂歌回，連續演唱 24 首橫跨經典動畫、東方 Project 同人與原創曲的作品，安可段落還獻唱多首《櫻花大戰》與個人代表作，氣氛熱烈。",
+  "track_count": 24,
+  "playable_track_count": 24,
+  "talk_chapter_count": 3,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_42b7e0a3a6",
+      "start_seconds": 285,
+      "end_seconds": 505,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "星野源 - 恋",
+      "title_canonical": "恋",
+      "original_artist": "星野源",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_0016f34e66",
+      "start_seconds": 578,
+      "end_seconds": 855,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "day after tomorrow - Starry Heavens",
+      "title_canonical": "Starry Heavens",
+      "original_artist": "day after tomorrow",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_cfb1db384b",
+      "start_seconds": 885,
+      "end_seconds": 1106,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "OxT - UNION",
+      "title_canonical": "UNION",
+      "original_artist": "OxT",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_c20b76eae8",
+      "start_seconds": 1180,
+      "end_seconds": 1415,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "つじあやの - 風になる",
+      "title_canonical": "風になる",
+      "original_artist": "つじあやの",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_a3bffa7d2a",
+      "start_seconds": 1466,
+      "end_seconds": 1735,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ClariS - コネクト",
+      "title_canonical": "コネクト",
+      "original_artist": "ClariS",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_7c72d765e9",
+      "start_seconds": 1800,
+      "end_seconds": 2033,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "バルーン - シャルル",
+      "title_canonical": "シャルル",
+      "original_artist": "バルーン",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_29902556f1",
+      "start_seconds": 2067,
+      "end_seconds": 2314,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "涼宮ハルヒ (平野綾) - God knows...",
+      "title_canonical": "God knows...",
+      "original_artist": "平野綾",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_b9464786db",
+      "start_seconds": 2454,
+      "end_seconds": 2723,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "千石撫子 (花澤香菜) - 恋愛サーキュレーション",
+      "title_canonical": "恋愛サーキュレーション",
+      "original_artist": "花澤香菜",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_fc4b5c0e22",
+      "start_seconds": 2790,
+      "end_seconds": 3051,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "JO☆STARS - ジョジョ その血の記憶～end of THE WORLD～",
+      "title_canonical": "ジョジョ その血の記憶～end of THE WORLD～",
+      "original_artist": "JO☆STARS",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_7ad6384a43",
+      "start_seconds": 3124,
+      "end_seconds": 3348,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "月島きらり starring 久住小春 - バラライカ",
+      "title_canonical": "バラライカ",
+      "original_artist": "月島きらり starring 久住小春",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_cfafc2ad9d",
+      "start_seconds": 3409,
+      "end_seconds": 3703,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "高橋洋子 - 魂のルフラン",
+      "title_canonical": "魂のルフラン",
+      "original_artist": "高橋洋子",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_a969969e10",
+      "start_seconds": 3877,
+      "end_seconds": 4126,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "UNISON SQUARE GARDEN - シュガーソングとビターステップ",
+      "title_canonical": "シュガーソングとビターステップ",
+      "original_artist": "UNISON SQUARE GARDEN",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_aaa2cb58a6",
+      "start_seconds": 4220,
+      "end_seconds": 4470,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "中川翔子 - 空色デイズ",
+      "title_canonical": "空色デイズ",
+      "original_artist": "中川翔子",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_4dc526b546",
+      "start_seconds": 4540,
+      "end_seconds": 4775,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "LiSA - 紅蓮華",
+      "title_canonical": "紅蓮華",
+      "original_artist": "LiSA",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": "β版（2番から歌唱）",
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_709f2cdbd4",
+      "start_seconds": 4876,
+      "end_seconds": 5116,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "坂本真綾 - プラチナ",
+      "title_canonical": "プラチナ",
+      "original_artist": "坂本真綾",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_ba296c0e35",
+      "start_seconds": 5227,
+      "end_seconds": 5505,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ALI PROJECT - 聖少女領域",
+      "title_canonical": "聖少女領域",
+      "original_artist": "ALI PROJECT",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 17,
+      "song_id": "song_20e2fe7f10",
+      "start_seconds": 5561,
+      "end_seconds": 5772,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "いきものがかり - ブルーバード",
+      "title_canonical": "ブルーバード",
+      "original_artist": "いきものがかり",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 18,
+      "song_id": "song_95328c6986",
+      "start_seconds": 5857,
+      "end_seconds": 6030,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "荒井由実 - やさしさに包まれたなら",
+      "title_canonical": "やさしさに包まれたなら",
+      "original_artist": "荒井由実",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 19,
+      "song_id": "song_89092a853c",
+      "start_seconds": 6067,
+      "end_seconds": 6318,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "倍賞千恵子 - 世界の約束",
+      "title_canonical": "世界の約束",
+      "original_artist": "倍賞千恵子",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 20,
+      "song_id": "song_e290d796dd",
+      "start_seconds": 6374,
+      "end_seconds": 6680,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "宝鐘マリン - Ahoy!! 我ら宝鐘海賊団☆",
+      "title_canonical": "Ahoy!! 我ら宝鐘海賊団☆",
+      "original_artist": "宝鐘マリン",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 21,
+      "song_id": "song_e5505a0720",
+      "start_seconds": 6755,
+      "end_seconds": 6985,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "大谷育江 - 猫のキモチ",
+      "title_canonical": "猫のキモチ",
+      "original_artist": "大谷育江",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 22,
+      "song_id": "song_1ca706f3a8",
+      "start_seconds": 7122,
+      "end_seconds": 7383,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "宝鐘マリン - イヤホンロマンス",
+      "title_canonical": "イヤホンロマンス",
+      "original_artist": "宝鐘マリン",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 23,
+      "song_id": "song_f185cba9aa",
+      "start_seconds": 7493,
+      "end_seconds": 7742,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "エリカ・フォンティーヌ (日髙のり子) - 涙よ、Au revoir",
+      "title_canonical": "涙よ、Au revoir",
+      "original_artist": "日髙のり子",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 24,
+      "song_id": "song_ffbb7a5497",
+      "start_seconds": 11807,
+      "end_seconds": 11920,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ALI PROJECT - 薔薇獄乙女",
+      "title_canonical": "薔薇獄乙女",
+      "original_artist": "ALI PROJECT",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 280,
+      "title_zh_tw": "開場問候與歌回暖身",
+      "summary_zh_tw": "向觀眾打招呼並準備動畫歌曲歌回歌單。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 7385,
+      "end_seconds": 7490,
+      "title_zh_tw": "超級留言讀感謝與休息",
+      "summary_zh_tw": "安可結束後感謝觀眾並進行短暫休息，隨後進入讀超級留言與《櫻花大戰》回憶話題。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 7745,
+      "end_seconds": 11800,
+      "title_zh_tw": "超級留言讀感謝與長篇雜談",
+      "summary_zh_tw": "逐一唸讀觀眾的超級留言並暢聊近況、遊戲與動畫作品感想。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b081",
+  "source_generated_at": "2026-12-14T10:15:00Z"
+}

@@ -1,0 +1,326 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "CWbIUrlDwF4",
+  "channel_id": "UCCzUftO8KOVkV4wQG1vkUvg",
+  "channel_name": "Houshou Marine",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】結論といたしましては歌います【ホロライブ/宝鐘マリン】",
+  "published_at": "2023-05-28T13:49:58Z",
+  "duration_seconds": 9483,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Houshou Marine"
+  ],
+  "stream_summary_zh_tw": "本場為寶鐘瑪琳（Houshou Marine）的深夜歌回，以「新曲練習與拿手老歌交替」為主題，演唱〈星座になれたら〉、〈Overdose〉、〈アイドル〉等當時新挑戰曲目，並穿插〈空色デイズ〉、〈secret base〉與〈小さきもの〉等經典懷舊曲，後半段進行長達近一小時的 Super Chat 感謝雜談，最後以兩首原創曲作結。",
+  "track_count": 15,
+  "playable_track_count": 15,
+  "talk_chapter_count": 7,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_ee0ae4b2a4",
+      "start_seconds": 491,
+      "end_seconds": 745,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Ride on Time",
+      "title_canonical": "Ride on Time",
+      "original_artist": "MAX",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_3e1b9310ae",
+      "start_seconds": 821,
+      "end_seconds": 980,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Overdose",
+      "title_canonical": "Overdose",
+      "original_artist": "なとり",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": "Beta 版／練習中",
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_2f137ab807",
+      "start_seconds": 1050,
+      "end_seconds": 1220,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ルージュの伝言",
+      "title_canonical": "ルージュの伝言",
+      "original_artist": "荒井由実",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_a2370fa298",
+      "start_seconds": 1320,
+      "end_seconds": 1550,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "星座になれたら",
+      "title_canonical": "星座になれたら",
+      "original_artist": "結束バンド",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": "初次演唱",
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_09fdc8b367",
+      "start_seconds": 1724,
+      "end_seconds": 1900,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "カサブタ",
+      "title_canonical": "カサブタ",
+      "original_artist": "千綿ヒデノリ",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_561cfeab3f",
+      "start_seconds": 2131,
+      "end_seconds": 2320,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "アイドル",
+      "title_canonical": "アイドル",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": "Beta 版／練習中",
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_aaa2cb58a6",
+      "start_seconds": 2523,
+      "end_seconds": 2765,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "空色デイズ",
+      "title_canonical": "空色デイズ",
+      "original_artist": "中川翔子",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_bd92482deb",
+      "start_seconds": 2805,
+      "end_seconds": 2925,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "酔いどれ知らず",
+      "title_canonical": "酔いどれ知らず",
+      "original_artist": "Kanaria",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_bef89f8baf",
+      "start_seconds": 3085,
+      "end_seconds": 3345,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Pretender",
+      "title_canonical": "Pretender",
+      "original_artist": "Official髭男dism",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_134c15b010",
+      "start_seconds": 3711,
+      "end_seconds": 3895,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "もぐもぐYUMMY!",
+      "title_canonical": "もぐもぐYUMMY!",
+      "original_artist": "猫又おかゆ",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_8624e9b17b",
+      "start_seconds": 4200,
+      "end_seconds": 4457,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "天使にふれたよ!",
+      "title_canonical": "天使にふれたよ!",
+      "original_artist": "放課後ティータイム",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_c4696d2e53",
+      "start_seconds": 4975,
+      "end_seconds": 5246,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "secret base 〜君がくれたもの〜",
+      "title_canonical": "secret base 〜君がくれたもの〜",
+      "original_artist": "ZONE",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_5c14a3e069",
+      "start_seconds": 5532,
+      "end_seconds": 5837,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "小さきもの",
+      "title_canonical": "小さきもの",
+      "original_artist": "林明日香",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_d4af4f4c6e",
+      "start_seconds": 9095,
+      "end_seconds": 9355,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "マリン出航!!",
+      "title_canonical": "マリン出航!!",
+      "original_artist": "宝鐘マリン",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_30fcce08ce",
+      "start_seconds": 9374,
+      "end_seconds": 9475,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "I'm Your Treasure Box ＊あなたは マリンせんちょうを たからばこからみつけた。",
+      "title_canonical": "I'm Your Treasure Box ＊あなたは マリンせんちょうを たからばこからみつけた。",
+      "original_artist": "宝鐘マリン",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 490,
+      "title_zh_tw": "開場問候、繪圖截稿與保濕護嗓話題",
+      "summary_zh_tw": "分享五月插畫截稿與 LINE 貼圖進度，聊到房間濕度飆到 72% 與天音彼方的護嗓建議，以及近期練習新歌的近況。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1551,
+      "end_seconds": 1724,
+      "title_zh_tw": "《孤獨搖滾！》感想與母性話題",
+      "summary_zh_tw": "談論觀看青春題材動畫時產生像母親般守護的心情，並打趣提到阿夸獨立成長的話題。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1901,
+      "end_seconds": 2130,
+      "title_zh_tw": "縮圖誤判插曲與《アイドル》挑戰前奏",
+      "summary_zh_tw": "發現 YouTube 後台縮圖被替換成臨時縮圖而緊張不已，笑稱若受罰要拿白銀諾艾爾當盾牌，隨後準備挑戰 Beta 版〈アイドル〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 2926,
+      "end_seconds": 3085,
+      "title_zh_tw": "誤關後台小插曲與失戀互動",
+      "summary_zh_tw": "不小心關掉直播管理頁面後迅速復原，並順勢與聊天室玩起「短暫分手」的互動哏。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 3346,
+      "end_seconds": 3710,
+      "title_zh_tw": "選曲閒聊與零碎哼唱",
+      "summary_zh_tw": "邊喝水邊與觀眾討論下一首動畫歌與 Holo 成員原創曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 4458,
+      "end_seconds": 4975,
+      "title_zh_tw": "懷舊動畫回憶與選曲猶豫",
+      "summary_zh_tw": "聊到《K-ON!》文化祭回、折笠愛配音的《羅密歐的藍天》與《亂馬1/2》等懷舊話題。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 5838,
+      "end_seconds": 9095,
+      "title_zh_tw": "Super Chat 感謝與長時間雜談",
+      "summary_zh_tw": "感謝觀眾的支持與斗內，分享發聲訓練老師的指導細節、200 萬訂閱親筆簽名與周邊進度，以及《【我推的孩子】》漫畫感想。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b021",
+  "source_generated_at": "2026-12-14T09:45:00Z"
+}

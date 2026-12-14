@@ -1,0 +1,254 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "vbdNswcqdL8",
+  "channel_id": "UCDqI2jOz0weumE8s7paEk6g",
+  "channel_name": "Robocosan",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌】それは突然に【ホロライブ/ #ロボ子生放送】",
+  "published_at": "2022-03-21T03:42:04Z",
+  "duration_seconds": 5270,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Robocosan"
+  ],
+  "stream_summary_zh_tw": "ロボ子さん在早晨為提神醒腦而突發開啟的歌回，一邊對抗睡意一邊回應觀眾點歌，演唱包含〈水平線〉、〈阿修羅ちゃん〉、〈第六感〉、〈脱法ロック〉、〈完全感覚Dreamer〉與〈ふたりごと〉等共 13 首日系搖滾、動畫與 Vocaloid 曲目。",
+  "track_count": 13,
+  "playable_track_count": 13,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_8805ffdee9",
+      "start_seconds": 435,
+      "end_seconds": 665,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "水平線",
+      "title_canonical": "水平線",
+      "original_artist": "back number",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_2367c6bf2b",
+      "start_seconds": 865,
+      "end_seconds": 1055,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "サムライハート (Some Like It Hot!!)",
+      "title_canonical": "サムライハート (Some Like It Hot!!)",
+      "original_artist": "SPYAIR",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_8031123137",
+      "start_seconds": 1185,
+      "end_seconds": 1325,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "阿修羅ちゃん",
+      "title_canonical": "阿修羅ちゃん",
+      "original_artist": "Ado",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": "中途重唱一次",
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_b2e26227eb",
+      "start_seconds": 1498,
+      "end_seconds": 1692,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ちきゅう大爆発",
+      "title_canonical": "ちきゅう大爆発",
+      "original_artist": "P丸様。",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_28fec16a69",
+      "start_seconds": 1990,
+      "end_seconds": 2192,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "第六感",
+      "title_canonical": "第六感",
+      "original_artist": "Reol",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_aaa0982e54",
+      "start_seconds": 2350,
+      "end_seconds": 2535,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "脱法ロック",
+      "title_canonical": "脱法ロック",
+      "original_artist": "Neru",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_ead3c1adae",
+      "start_seconds": 2648,
+      "end_seconds": 2825,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "おねがいダーリン",
+      "title_canonical": "おねがいダーリン",
+      "original_artist": "ナナホシ管弦楽団",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_53090f4548",
+      "start_seconds": 3320,
+      "end_seconds": 3545,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ライバル！",
+      "title_canonical": "ライバル！",
+      "original_artist": "松本梨香",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_0716d2b1d4",
+      "start_seconds": 3608,
+      "end_seconds": 3913,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "OVER THE TOP",
+      "title_canonical": "OVER THE TOP",
+      "original_artist": "きただにひろし",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_095a39f28d",
+      "start_seconds": 3958,
+      "end_seconds": 4040,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "READY STEADY",
+      "title_canonical": "READY STEADY",
+      "original_artist": "Giga",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": "部分演唱",
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_325773ec3e",
+      "start_seconds": 4194,
+      "end_seconds": 4422,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "完全感覚Dreamer",
+      "title_canonical": "完全感覚Dreamer",
+      "original_artist": "ONE OK ROCK",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_2478afe2e0",
+      "start_seconds": 4510,
+      "end_seconds": 4755,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Prince",
+      "title_canonical": "Prince",
+      "original_artist": "さなり",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_92f9f2d202",
+      "start_seconds": 4860,
+      "end_seconds": 5116,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ふたりごと",
+      "title_canonical": "ふたりごと",
+      "original_artist": "RADWIMPS",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 435,
+      "title_zh_tw": "早安問候與醒腦突發歌回開場",
+      "summary_zh_tw": "早上起床後因睡意濃厚決定開突發歌回提神，簡單聊到前一天演唱會感想與音訊設定。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 5116,
+      "end_seconds": 5269,
+      "title_zh_tw": "結尾道謝與下播",
+      "summary_zh_tw": "感謝觀眾陪自己醒腦開唱，最後進行道別並結束直播。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b052",
+  "source_generated_at": "2026-12-14T09:50:00Z"
+}

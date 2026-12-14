@@ -1,0 +1,279 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "apSX-TDQ9XA",
+  "channel_id": "UC-hM6YJuNYVAmUWxeIr9FeA",
+  "channel_name": "Sakura Miko",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【 歌枠 】カラオケアプリで歌枠してみるにぇ！【ホロライブ/さくらみこ】",
+  "published_at": "2023-05-30T15:12:42Z",
+  "duration_seconds": 10273,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "Sakura Miko",
+    "Shigure Ui"
+  ],
+  "stream_summary_zh_tw": "櫻巫女使用新版卡拉 OK 應用程式舉辦的歌回，從話題曲〈強風オールバック〉、〈怪獣の花唄〉、〈アイドル〉與〈メフィスト〉唱到〈恋愛サーキュレーション〉、〈プラネタリウム〉、〈花に亡霊〉及〈REDHEART〉、〈Say!ファンファーレ!〉等 hololive 成員曲，全場共演唱 14 首歌曲，後半段則接受時雨羽衣的逆凸通話並進行一對一企劃命名討論與 Super Chat 讀信。",
+  "track_count": 14,
+  "playable_track_count": 14,
+  "talk_chapter_count": 3,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_41e150d0d7",
+      "start_seconds": 556,
+      "end_seconds": 692,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "強風オールバック (Kyoufuu All Back) / ゆこぴ",
+      "title_canonical": "強風オールバック",
+      "original_artist": "ゆこぴ",
+      "singers": [
+        "Sakura Miko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_9d14188033",
+      "start_seconds": 842,
+      "end_seconds": 1060,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "怪獣の花唄 (Kaijuu no Hanauta) / Vaundy",
+      "title_canonical": "怪獣の花唄",
+      "original_artist": "Vaundy",
+      "singers": [
+        "Sakura Miko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_bd92482deb",
+      "start_seconds": 1181,
+      "end_seconds": 1312,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "酔いどれ知らず (Yoidore Shirazu) / Kanaria",
+      "title_canonical": "酔いどれ知らず",
+      "original_artist": "Kanaria",
+      "singers": [
+        "Sakura Miko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_561cfeab3f",
+      "start_seconds": 1393,
+      "end_seconds": 1593,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "アイドル (Idol) / YOASOBI",
+      "title_canonical": "アイドル",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Sakura Miko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_12d7f12fac",
+      "start_seconds": 1661,
+      "end_seconds": 1888,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "メフィスト (Mephisto) / 女王蜂",
+      "title_canonical": "メフィスト",
+      "original_artist": "女王蜂",
+      "singers": [
+        "Sakura Miko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_33255cfb0a",
+      "start_seconds": 1946,
+      "end_seconds": 2121,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "オトナブルー (OTONABLUE) / ATARASHII GAKKO!",
+      "title_canonical": "オトナブルー",
+      "original_artist": "新しい学校のリーダーズ",
+      "singers": [
+        "Sakura Miko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_b9464786db",
+      "start_seconds": 2223,
+      "end_seconds": 2491,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "恋愛サーキュレーション (Renai Circulation) / 花澤香菜",
+      "title_canonical": "恋愛サーキュレーション",
+      "original_artist": "花澤香菜",
+      "singers": [
+        "Sakura Miko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_711688ee7e",
+      "start_seconds": 2584,
+      "end_seconds": 2873,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "プラネタリウム (Planetarium) / 大塚 愛",
+      "title_canonical": "プラネタリウム",
+      "original_artist": "大塚愛",
+      "singers": [
+        "Sakura Miko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_fbc6af5cbb",
+      "start_seconds": 2954,
+      "end_seconds": 3202,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "花に亡霊 (Hana ni Bourei) / ヨルシカ",
+      "title_canonical": "花に亡霊",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Sakura Miko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_06a5479bcd",
+      "start_seconds": 3332,
+      "end_seconds": 3547,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "REDHEART / 赤井はあと",
+      "title_canonical": "REDHEART",
+      "original_artist": "赤井はあと",
+      "singers": [
+        "Sakura Miko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_a874be47a3",
+      "start_seconds": 3737,
+      "end_seconds": 3995,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Say!ファンファーレ! / 白上フブキ",
+      "title_canonical": "Say!ファンファーレ!",
+      "original_artist": "白上フブキ",
+      "singers": [
+        "Sakura Miko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_99a4b526f1",
+      "start_seconds": 4170,
+      "end_seconds": 4378,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "上をむいて歩こう (Ue o Muite Arukou) / 坂本 九",
+      "title_canonical": "上を向いて歩こう",
+      "original_artist": "坂本九",
+      "singers": [
+        "Sakura Miko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_62b9d99249",
+      "start_seconds": 4443,
+      "end_seconds": 4734,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ハロ／ハワユ (Hello／How Are You) / Nanou",
+      "title_canonical": "ハロ／ハワユ",
+      "original_artist": "ナノウ",
+      "singers": [
+        "Sakura Miko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_0432370895",
+      "start_seconds": 4976,
+      "end_seconds": 5234,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ファンサ (Fansa) / mona",
+      "title_canonical": "ファンサ",
+      "original_artist": "mona（CV：夏川椎菜）",
+      "singers": [
+        "Sakura Miko"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 555,
+      "title_zh_tw": "開場問候與卡拉 OK 系統介紹",
+      "summary_zh_tw": "發現忘記開麥後向觀眾問好，介紹新版卡拉 OK 應用程式的字幕顯示功能。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 5235,
+      "end_seconds": 8632,
+      "title_zh_tw": "時雨羽衣逆凸通話與一對一企劃命名討論",
+      "summary_zh_tw": "在等候與接收時雨羽衣的逆凸通話期間，現繪禮物並互動對談，隨後與觀眾腦力激盪新的一對一連動企劃名稱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 8633,
+      "end_seconds": 10272,
+      "title_zh_tw": "Super Chat 讀信與結尾道別",
+      "summary_zh_tw": "感謝觀眾的 Super Chat 與近期 ASMR 回饋，談及頻道觀眾年齡層與未來企劃構想後道別。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b020",
+  "source_generated_at": "2026-12-14T09:50:00Z"
+}

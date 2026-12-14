@@ -1,0 +1,206 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "--NV_wO-f8U",
+  "channel_id": "UCqm3BQLlJfvkTsX_hvm0UmA",
+  "channel_name": "Tsunomaki Watame",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】第４６回！わためぇ Night Fever!!【角巻わため/ホロライブ４期生】",
+  "published_at": "2021-03-07T18:48:36Z",
+  "duration_seconds": 19882,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Tsunomaki Watame"
+  ],
+  "stream_summary_zh_tw": "角卷綿芽第四十六回「わためぇ Night Fever!!」歌回，因喉嚨剛恢復而縮短歌唱時段，演唱九首從兒歌到經典日搖與動畫歌的曲目，後半段進入長達約四小時的 Super Chat 感謝雜談（含一段生日清唱）。",
+  "track_count": 10,
+  "playable_track_count": 10,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_d9f46ee7d6",
+      "start_seconds": 515,
+      "end_seconds": 631,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "だんご3兄弟",
+      "title_canonical": "だんご3兄弟",
+      "original_artist": "速水けんたろう・茂森あゆみ",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_20be61c11e",
+      "start_seconds": 728,
+      "end_seconds": 810,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "アルゴリズムたいそう",
+      "title_canonical": "アルゴリズムたいそう",
+      "original_artist": "いつもここから",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_02f142d936",
+      "start_seconds": 928,
+      "end_seconds": 1125,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "おしりかじり虫",
+      "title_canonical": "おしりかじり虫",
+      "original_artist": "おしりかじり虫",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_8aa0ec33d1",
+      "start_seconds": 1317,
+      "end_seconds": 1594,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "フェイク",
+      "title_canonical": "フェイク",
+      "original_artist": "Mr.Children",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_00d0af8efb",
+      "start_seconds": 1737,
+      "end_seconds": 1976,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "消せない罪",
+      "title_canonical": "消せない罪",
+      "original_artist": "北出菜奈",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_87c53e60c6",
+      "start_seconds": 2330,
+      "end_seconds": 2591,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "花火",
+      "title_canonical": "花火",
+      "original_artist": "aiko",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_b6c55a719a",
+      "start_seconds": 2860,
+      "end_seconds": 3150,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "黄昏ロマンス",
+      "title_canonical": "黄昏ロマンス",
+      "original_artist": "ポルノグラフィティ",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_bcb844bacb",
+      "start_seconds": 3830,
+      "end_seconds": 4228,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "純恋歌",
+      "title_canonical": "純恋歌",
+      "original_artist": "湘南乃風",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_8129398b94",
+      "start_seconds": 4510,
+      "end_seconds": 4767,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ミツバチ",
+      "title_canonical": "ミツバチ",
+      "original_artist": "遊助",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_8040faa800",
+      "start_seconds": 9046,
+      "end_seconds": 9110,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Happy Birthday to You",
+      "title_canonical": "Happy Birthday to You",
+      "original_artist": "Traditional",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": "Super Chat 感謝環節清唱祝賀",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 510,
+      "title_zh_tw": "開場問候與喉嚨狀況說明",
+      "summary_zh_tw": "開場與觀眾打招呼並說明因喉嚨恢復期將先唱約一小時。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 5110,
+      "end_seconds": 19882,
+      "title_zh_tw": "Super Chat 感謝雜談",
+      "summary_zh_tw": "播放過場片尾後返回進行長時間 Super Chat 感謝讀經與雜談。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b089",
+  "source_generated_at": "2026-12-14T10:50:00Z"
+}

@@ -1,0 +1,398 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "y33kGxxQ-_k",
+  "channel_id": "UCK9V2B22uJYu3N7eR_BT9QA",
+  "channel_name": "Omaru Polka",
+  "group": "JP",
+  "member_status": "active",
+  "title": "POLKA▼JULY▼LIVE▼2021 #ぽるうた【ホロライブ/尾丸ポルカ】",
+  "published_at": "2021-07-30T12:03:11Z",
+  "duration_seconds": 6595,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "Omaru Polka"
+  ],
+  "stream_summary_zh_tw": "本場為尾丸波爾卡於 2021 年 7 月底舉辦的《POLKA▼JULY▼LIVE▼2021》大型歌回，一口氣連唱 22 首曲目，橫跨懷舊動畫、寶可夢系列、Vocaloid 經典、桃色幸運草Z、椎名林檎以及 hololive 原創曲《Suspect》，最後以《君の知らない物語》作為安可曲畫下完美句點。",
+  "track_count": 22,
+  "playable_track_count": 22,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_ec60bc1d84",
+      "start_seconds": 243,
+      "end_seconds": 450,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Believe",
+      "title_canonical": "Believe",
+      "original_artist": "Folder5",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_aaa2cb58a6",
+      "start_seconds": 470,
+      "end_seconds": 720,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Sorairo Days / 空色デイズ",
+      "title_canonical": "空色デイズ",
+      "original_artist": "中川翔子",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_74635e21ad",
+      "start_seconds": 814,
+      "end_seconds": 1056,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Pika Pika Massaichu / ピカピカまっさいチュウ",
+      "title_canonical": "ピカピカまっさいチュウ",
+      "original_artist": "ポケモンキッズ",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_2027142349",
+      "start_seconds": 1066,
+      "end_seconds": 1265,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Pokémon Hara Hara Relay / ポケモンはらはらリレー",
+      "title_canonical": "ポケモンはらはらリレー",
+      "original_artist": "愛河里花子",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_f7ba675332",
+      "start_seconds": 1268,
+      "end_seconds": 1495,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Onegai Muscle / お願いマッスル",
+      "title_canonical": "お願いマッスル",
+      "original_artist": "紗倉ひびき & 街雄鳴造",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_00d0af8efb",
+      "start_seconds": 1508,
+      "end_seconds": 1762,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Kesenai Tsumi / 消せない罪",
+      "title_canonical": "消せない罪",
+      "original_artist": "北出菜奈",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_40d9c6c3aa",
+      "start_seconds": 1893,
+      "end_seconds": 2130,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Rising Hope",
+      "title_canonical": "Rising Hope",
+      "original_artist": "LiSA",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_6c92a9db3e",
+      "start_seconds": 2148,
+      "end_seconds": 2395,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ROCK-mode",
+      "title_canonical": "ROCK-mode",
+      "original_artist": "LiSA",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_ba6025460f",
+      "start_seconds": 2404,
+      "end_seconds": 2644,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Moratorium Dance Floor / モラトリアムダンスフロア",
+      "title_canonical": "モラトリアムダンスフロア",
+      "original_artist": "内田真礼",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_53aee4a75d",
+      "start_seconds": 2706,
+      "end_seconds": 2910,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Yoshiwara Lament / 吉原ラメント",
+      "title_canonical": "吉原ラメント",
+      "original_artist": "亜沙 feat. 重音テト",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_3d02460469",
+      "start_seconds": 2932,
+      "end_seconds": 3120,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Vampire / ヴァンパイア",
+      "title_canonical": "ヴァンパイア",
+      "original_artist": "DECO*27 feat. 初音ミク",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_ac3d4ac5d5",
+      "start_seconds": 3128,
+      "end_seconds": 3320,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Romio to Shinderera / ロミオとシンデレラ",
+      "title_canonical": "ロミオとシンデレラ",
+      "original_artist": "doriko feat. 初音ミク",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_7166bd6550",
+      "start_seconds": 3414,
+      "end_seconds": 3650,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Melancholinista / メランコリニスタ",
+      "title_canonical": "メランコリニスタ",
+      "original_artist": "YUKI",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_1162085d69",
+      "start_seconds": 3674,
+      "end_seconds": 3936,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Dramatic / ドラマチック",
+      "title_canonical": "ドラマチック",
+      "original_artist": "YUKI",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_dacd7437fe",
+      "start_seconds": 3997,
+      "end_seconds": 4225,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Pinky Jones",
+      "title_canonical": "ピンキージョーンズ",
+      "original_artist": "ももいろクローバーZ",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_3c71f8ba50",
+      "start_seconds": 4254,
+      "end_seconds": 4490,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "CONTRADICTION",
+      "title_canonical": "CONTRADICTION",
+      "original_artist": "ももいろクローバーZ",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 17,
+      "song_id": "song_09e1faec1b",
+      "start_seconds": 4508,
+      "end_seconds": 4710,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Marunouchi Sadistic / 丸の内サディスティック",
+      "title_canonical": "丸の内サディスティック",
+      "original_artist": "椎名林檎",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 18,
+      "song_id": "song_7373eedc4f",
+      "start_seconds": 4735,
+      "end_seconds": 5015,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Gips / ギブス",
+      "title_canonical": "ギブス",
+      "original_artist": "椎名林檎",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 19,
+      "song_id": "song_60a2b6fb87",
+      "start_seconds": 5059,
+      "end_seconds": 5324,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Suspect",
+      "title_canonical": "Suspect",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 20,
+      "song_id": "song_006aac56ba",
+      "start_seconds": 5375,
+      "end_seconds": 5624,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Sirius / シリウス",
+      "title_canonical": "シリウス",
+      "original_artist": "藍井エイル",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 21,
+      "song_id": "song_9bb5456042",
+      "start_seconds": 5722,
+      "end_seconds": 5901,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Geki! Teikoku Kagekidan / 檄！帝国華撃団",
+      "title_canonical": "檄！帝国華撃団",
+      "original_artist": "真宮寺さくら（横山智佐）& 帝国歌劇団",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": "Encore",
+      "clips": []
+    },
+    {
+      "track_index": 22,
+      "song_id": "song_48050c149b",
+      "start_seconds": 6000,
+      "end_seconds": 6345,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Kimi no Shiranai Monogatari / 君の知らない物語",
+      "title_canonical": "君の知らない物語",
+      "original_artist": "supercell",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": "Encore",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 240,
+      "title_zh_tw": "開場倒數與開演問候",
+      "summary_zh_tw": "開場準備並向觀眾打招呼，揭開七月歌回序幕。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 6345,
+      "end_seconds": 6594,
+      "title_zh_tw": "安可謝幕與結尾道別",
+      "summary_zh_tw": "感謝觀眾收看並預告後續活動後結束直播。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b074",
+  "source_generated_at": "2026-12-14T09:30:00Z"
+}

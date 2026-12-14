@@ -1,0 +1,206 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "aLVEKmbV4Ao",
+  "channel_id": "UCvaTdHTWBGv3MKj3KVqJVCw",
+  "channel_name": "Nekomata Okayu",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】ボカロとアニソン中心かもかも【猫又おかゆ/ホロライブ】",
+  "published_at": "2021-05-24T14:48:59Z",
+  "duration_seconds": 3575,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Nekomata Okayu"
+  ],
+  "stream_summary_zh_tw": "本場為貓又小粥的 1 小時精選歌回，共演唱 10 首歌曲，包含初次練習挑戰的新曲與人氣 Vocaloid、J-Pop 及動畫歌曲，從 Ado、Kanaria、YOASOBI 到米津玄師與 T.M.Revolution 曲目皆有收錄，曲間穿插輕鬆的歌唱心得與雜談。",
+  "track_count": 10,
+  "playable_track_count": 10,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_b4ca1417a3",
+      "start_seconds": 334,
+      "end_seconds": 544,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "うっせぇわ",
+      "title_canonical": "うっせぇわ",
+      "original_artist": "Ado",
+      "singers": [
+        "Nekomata Okayu"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_9fd3dc8825",
+      "start_seconds": 639,
+      "end_seconds": 780,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "エンヴィーベイビー",
+      "title_canonical": "エンヴィーベイビー",
+      "original_artist": "Kanaria",
+      "singers": [
+        "Nekomata Okayu"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_ee9fc4a3e4",
+      "start_seconds": 891,
+      "end_seconds": 1097,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ボッカデラベリタ",
+      "title_canonical": "ボッカデラベリタ",
+      "original_artist": "柊キライ",
+      "singers": [
+        "Nekomata Okayu"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_68269379c2",
+      "start_seconds": 1288,
+      "end_seconds": 1577,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "アイネクライネ",
+      "title_canonical": "アイネクライネ",
+      "original_artist": "米津玄師",
+      "singers": [
+        "Nekomata Okayu"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_ddda4dbac2",
+      "start_seconds": 1721,
+      "end_seconds": 1903,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ハルジオン",
+      "title_canonical": "ハルジオン",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Nekomata Okayu"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_8d17bf61db",
+      "start_seconds": 2025,
+      "end_seconds": 2275,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ギラギラ",
+      "title_canonical": "ギラギラ",
+      "original_artist": "Ado",
+      "singers": [
+        "Nekomata Okayu"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_42db4a204b",
+      "start_seconds": 2349,
+      "end_seconds": 2555,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "シャングリラ",
+      "title_canonical": "シャングリラ",
+      "original_artist": "チャットモンチー",
+      "singers": [
+        "Nekomata Okayu"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_5c5d050f7e",
+      "start_seconds": 2650,
+      "end_seconds": 2833,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "はなまるぴっぴはよいこだけ",
+      "title_canonical": "はなまるぴっぴはよいこだけ",
+      "original_artist": "A応P",
+      "singers": [
+        "Nekomata Okayu"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_fce045cef3",
+      "start_seconds": 2931,
+      "end_seconds": 3145,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "カゲロウデイズ",
+      "title_canonical": "カゲロウデイズ",
+      "original_artist": "じん",
+      "singers": [
+        "Nekomata Okayu"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_f3b781ecda",
+      "start_seconds": 3307,
+      "end_seconds": 3513,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "HOT LIMIT",
+      "title_canonical": "HOT LIMIT",
+      "original_artist": "T.M.Revolution",
+      "singers": [
+        "Nekomata Okayu"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 330,
+      "title_zh_tw": "開場問候與練習曲目預告",
+      "summary_zh_tw": "與觀眾打招呼，表示今天會挑戰幾首第一次唱的曲子。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 3514,
+      "end_seconds": 3574,
+      "title_zh_tw": "結尾感想與道別",
+      "summary_zh_tw": "感謝觀眾收聽這次的歌回並親切道別。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b080",
+  "source_generated_at": "2026-12-14T10:15:00Z"
+}

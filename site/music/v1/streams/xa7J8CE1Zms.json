@@ -1,0 +1,264 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "xa7J8CE1Zms",
+  "channel_id": "UCdyqAaZDKHXg4Ahi7VENThQ",
+  "channel_name": "Shirogane Noel",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【#白銀ノエル2周年記念live】3Dライブ！いつもありがとう🍀全力でアイドルしまっする💪✨(重大告知あり...？！)【白銀ノエル/ホロライブ】",
+  "published_at": "2021-09-26T13:06:34Z",
+  "duration_seconds": 3697,
+  "category": "3d_live",
+  "type_bucket": "3d_live",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Shirogane Noel",
+    "Inugami Korone",
+    "Nekomata Okayu",
+    "Nakiri Ayame",
+    "Amane Kanata",
+    "Yukihana Lamy"
+  ],
+  "stream_summary_zh_tw": "白銀諾艾爾的兩週年紀念 3D 演唱會，共演出 9 首曲目，邀請戌神沁音、貓又小粥、百鬼綾目、天音彼方與雪花菈米擔任來賓合唱。開場以甜美偶像曲《ラブミーギミー》揭開序幕，隨後與來賓接連帶來《ゲッターロボ!》、《惑星ループ》、《コネクト》、《ルミナス》與《Zzz》等動畫及 VOCALOID 曲目，安可時段更首度公開並演唱個人原創曲《ほめのび》，氣氛溫馨感人。",
+  "track_count": 9,
+  "playable_track_count": 9,
+  "talk_chapter_count": 10,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_5048e48840",
+      "start_seconds": 102,
+      "end_seconds": 350,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ラブミーギミー",
+      "title_canonical": "ラブミーギミー",
+      "original_artist": "Tia",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_f8cde698ad",
+      "start_seconds": 476,
+      "end_seconds": 645,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ゲッターロボ!",
+      "title_canonical": "ゲッターロボ!",
+      "original_artist": "ささきいさお",
+      "singers": [
+        "Shirogane Noel",
+        "Inugami Korone"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_84654e59e1",
+      "start_seconds": 861,
+      "end_seconds": 1055,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "惑星ループ",
+      "title_canonical": "惑星ループ",
+      "original_artist": "ナユタン星人 / Eve",
+      "singers": [
+        "Shirogane Noel",
+        "Nekomata Okayu"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_0f3e33a48c",
+      "start_seconds": 1288,
+      "end_seconds": 1445,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Booo!",
+      "title_canonical": "Booo!",
+      "original_artist": "TOKOTOKO（西沢さんP）/ るぅと",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_a3bffa7d2a",
+      "start_seconds": 1647,
+      "end_seconds": 1900,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "コネクト",
+      "title_canonical": "コネクト",
+      "original_artist": "ClariS",
+      "singers": [
+        "Shirogane Noel",
+        "Nakiri Ayame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_0d54213670",
+      "start_seconds": 2145,
+      "end_seconds": 2375,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ルミナス",
+      "title_canonical": "ルミナス",
+      "original_artist": "ClariS",
+      "singers": [
+        "Shirogane Noel",
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_4da657219c",
+      "start_seconds": 2571,
+      "end_seconds": 2795,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Zzz",
+      "title_canonical": "Zzz",
+      "original_artist": "佐咲紗花",
+      "singers": [
+        "Shirogane Noel",
+        "Yukihana Lamy"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_e32f266b32",
+      "start_seconds": 3045,
+      "end_seconds": 3300,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "マイペース",
+      "title_canonical": "マイペース",
+      "original_artist": "SunSet Swish",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_4da01ec27c",
+      "start_seconds": 3472,
+      "end_seconds": 3660,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ほめのび",
+      "title_canonical": "ほめのび",
+      "original_artist": "白銀ノエル",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": "首張個人原創曲初公開演唱",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 102,
+      "title_zh_tw": "兩週年 3D 演唱會開場",
+      "summary_zh_tw": "白銀諾艾爾以充滿活力的開場白迎接兩週年紀念舞台。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 350,
+      "end_seconds": 476,
+      "title_zh_tw": "第一位來賓登場：戌神沁音",
+      "summary_zh_tw": "感謝觀眾後介紹戌神沁音登場，兩人閒聊並準備熱血合唱曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 645,
+      "end_seconds": 861,
+      "title_zh_tw": "送別戌神沁音與迎接貓又小粥",
+      "summary_zh_tw": "與戌神沁音道別後介紹貓又小粥登台，兩人互動並準備合唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1055,
+      "end_seconds": 1288,
+      "title_zh_tw": "送別貓又小粥與中場感言",
+      "summary_zh_tw": "感謝貓又小粥後分享兩週年心情，並預告下一首個人獨唱曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 1445,
+      "end_seconds": 1647,
+      "title_zh_tw": "第三位來賓登場：百鬼綾目",
+      "summary_zh_tw": "介紹百鬼綾目登場，兩人愉快聊天並準備演唱經典動畫曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 1900,
+      "end_seconds": 2145,
+      "title_zh_tw": "送別百鬼綾目與迎接天音彼方",
+      "summary_zh_tw": "與百鬼綾目道別後邀請天音彼方登台，聊起音樂話題並延續同一系列曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 2375,
+      "end_seconds": 2571,
+      "title_zh_tw": "送別天音彼方與迎接雪花菈米",
+      "summary_zh_tw": "感謝天音彼方後介紹雪花菈米登場，兩人互動後準備抒情合唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 2795,
+      "end_seconds": 3045,
+      "title_zh_tw": "送別雪花菈米與給團員的感言",
+      "summary_zh_tw": "送別雪花菈米後進入演唱會後半段，向團員們表達感謝並演唱《マイペース》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 3300,
+      "end_seconds": 3472,
+      "title_zh_tw": "安可前感言與原創曲發表",
+      "summary_zh_tw": "感謝所有來賓與工作人員，正式發表首張個人原創曲《ほめのび》並進入安可演出。",
+      "clips": []
+    },
+    {
+      "chapter_index": 10,
+      "start_seconds": 3660,
+      "end_seconds": 3696,
+      "title_zh_tw": "演唱會謝幕與告知",
+      "summary_zh_tw": "介紹周邊商品與音源上架資訊，向所有觀眾道謝並圓滿落幕。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b069",
+  "source_generated_at": "2026-12-14T09:10:00Z"
+}

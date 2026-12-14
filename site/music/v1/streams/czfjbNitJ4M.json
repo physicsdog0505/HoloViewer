@@ -1,0 +1,202 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "czfjbNitJ4M",
+  "channel_id": "UCAWSyEs_Io8MtpY3m-zqILA",
+  "channel_name": "Momosuzu Nene",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【 3DLIVE 】ねねが主役！！！！！ #桃鈴ねね誕生日2022【 桃鈴ねね / ホロライブ 】",
+  "published_at": "2022-03-02T13:05:34Z",
+  "duration_seconds": 3445,
+  "category": "3d_live",
+  "type_bucket": "3d_live",
+  "verification_status": "partial_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Momosuzu Nene",
+    "Yozora Mel",
+    "Hoshimachi Suisei",
+    "Tokoyami Towa",
+    "Minato Aqua",
+    "Oozora Subaru",
+    "Omaru Polka",
+    "Yukihana Lamy",
+    "Shishiro Botan"
+  ],
+  "stream_summary_zh_tw": "桃鈴音音 2022 年生日 3D 紀念演唱會「ねねが主役！！！！！」，邀請夜空梅露、NEGI☆U（湊阿庫婭、大空昴）、五期生 NePoLaBo（尾丸波爾卡、雪花菈米、獅白牡丹）以及星街彗星、常闇永遠等來賓共演，呈現多首動畫歌曲與個人獨唱曲目。",
+  "track_count": 8,
+  "playable_track_count": 8,
+  "talk_chapter_count": 4,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_b38bb9f979",
+      "start_seconds": 257,
+      "end_seconds": 450,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "めてお☆いんぱくと（星くず☆うぃっちメルル）",
+      "title_canonical": "めてお☆いんぱくと",
+      "original_artist": "メルル (CV: 田村ゆかり)",
+      "singers": [
+        "Momosuzu Nene",
+        "Yozora Mel"
+      ],
+      "version_note": "與夜空梅露雙人共演",
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_a04f560797",
+      "start_seconds": 505,
+      "end_seconds": 770,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "名前のない怪物",
+      "title_canonical": "名前のない怪物",
+      "original_artist": "EGOIST",
+      "singers": [],
+      "version_note": "三人共演曲目（推測為桃鈴音音、星街彗星、常闇永遠，語音轉錄未直接點名故留空）",
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_a054e19ef0",
+      "start_seconds": 952,
+      "end_seconds": 1135,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "つまりはいつもくじけない!",
+      "title_canonical": "つまりはいつもくじけない!",
+      "original_artist": "NEGI☆U",
+      "singers": [
+        "Momosuzu Nene",
+        "Minato Aqua",
+        "Oozora Subaru"
+      ],
+      "version_note": "NEGI☆U 組合演出",
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_2192d7611c",
+      "start_seconds": 1183,
+      "end_seconds": 1400,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "BLUE CLAPPER",
+      "title_canonical": "BLUE CLAPPER",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "Momosuzu Nene",
+        "Omaru Polka",
+        "Yukihana Lamy",
+        "Shishiro Botan"
+      ],
+      "version_note": "hololive 五期生（NePoLaBo）四人共演",
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_8826e3f0af",
+      "start_seconds": 1650,
+      "end_seconds": 1815,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "チチをもげ!",
+      "title_canonical": "チチをもげ!",
+      "original_artist": "パルコ・フォルゴレ (CV: 高橋広樹)",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_211c5eb971",
+      "start_seconds": 1982,
+      "end_seconds": 2270,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Precious",
+      "title_canonical": "Precious",
+      "original_artist": "伊藤由奈",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_d9180dc024",
+      "start_seconds": 2428,
+      "end_seconds": 2659,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Break Beat Bark!",
+      "title_canonical": "Break Beat Bark!",
+      "original_artist": "ユナ (CV: 神田沙也加)",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_3e0ef0df93",
+      "start_seconds": 2749,
+      "end_seconds": 2990,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ユキトキ",
+      "title_canonical": "ユキトキ",
+      "original_artist": "やなぎなぎ",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": "壓軸曲",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 250,
+      "title_zh_tw": "開場問候與生日 3D 演唱會揭幕",
+      "summary_zh_tw": "以生日主角身分向觀眾問候並介紹本次事前錄製的來賓共演舞台。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 810,
+      "end_seconds": 945,
+      "title_zh_tw": "來賓三人互動 MC",
+      "summary_zh_tw": "與〈名前のない怪物〉共演來賓聊起練舞過程與挑戰高難度舞步的趣事。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1410,
+      "end_seconds": 1645,
+      "title_zh_tw": "五期生 NePoLaBo 舞台互動",
+      "summary_zh_tw": "五期生四人同台慶祝生日並進行熱鬧互動。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 3000,
+      "end_seconds": 3444,
+      "title_zh_tw": "誕生日紀念週邊介紹與結尾致謝",
+      "summary_zh_tw": "介紹 2022 誕生日紀念週邊與親筆簽名特典，感謝觀眾與來賓支持並結束演出。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b054",
+  "source_generated_at": "2026-12-14T09:50:00Z"
+}

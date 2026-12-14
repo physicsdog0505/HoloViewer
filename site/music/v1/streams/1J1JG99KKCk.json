@@ -1,0 +1,194 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "1J1JG99KKCk",
+  "channel_id": "UC1DCedRgGHBdm81E1llLhOQ",
+  "channel_name": "Usada Pekora",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【#ぺこーら24SpecialLive】3D LIVE!!!! 最後は歌って踊って盛り上がるぺこ！【ホロライブ/兎田ぺこら】",
+  "published_at": "2023-07-17T13:01:17Z",
+  "duration_seconds": 2620,
+  "category": "3d_live",
+  "type_bucket": "3d_live",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Usada Pekora",
+    "Amane Kanata",
+    "AZKi",
+    "Nekomata Okayu",
+    "Minato Aqua"
+  ],
+  "stream_summary_zh_tw": "本場為兔田佩克拉 24 小時直播企劃壓軸的 3D 特別 Live，開場先獨唱《恋愛脳》與《アイドル》，隨後邀請天音彼方、AZKi、貓又小粥、湊阿庫婭輪流登台合唱雙人曲與五人合唱《Happiness》，中後段介紹四週年紀念周邊，最後以個人原創曲四連發組曲為 24 小時企劃劃下完美句點。",
+  "track_count": 8,
+  "playable_track_count": 8,
+  "talk_chapter_count": 3,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_c641aef234",
+      "start_seconds": 154,
+      "end_seconds": 330,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "恋愛脳",
+      "title_canonical": "恋愛脳",
+      "original_artist": "ナナヲアカリ",
+      "singers": [
+        "Usada Pekora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_561cfeab3f",
+      "start_seconds": 345,
+      "end_seconds": 545,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "アイドル",
+      "title_canonical": "アイドル",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Usada Pekora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_409dc868a5",
+      "start_seconds": 615,
+      "end_seconds": 815,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "トウキョウ・シャンディ・ランデヴ",
+      "title_canonical": "トウキョウ・シャンディ・ランデヴ",
+      "original_artist": "MAISONdes feat. 花譜, ツミキ",
+      "singers": [
+        "Usada Pekora",
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_71fb1ece5d",
+      "start_seconds": 834,
+      "end_seconds": 1020,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ロウワー",
+      "title_canonical": "ロウワー",
+      "original_artist": "ぬゆり",
+      "singers": [
+        "Usada Pekora",
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_ec43eb6c5f",
+      "start_seconds": 1062,
+      "end_seconds": 1300,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "サンドリヨン",
+      "title_canonical": "サンドリヨン",
+      "original_artist": "Dios/シグナルP",
+      "singers": [
+        "Usada Pekora",
+        "Nekomata Okayu"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_f61e63015c",
+      "start_seconds": 1348,
+      "end_seconds": 1535,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "だいしきゅーだいしゅき",
+      "title_canonical": "だいしきゅーだいしゅき",
+      "original_artist": "femme fatale",
+      "singers": [
+        "Usada Pekora",
+        "Minato Aqua"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_3e9b563f3b",
+      "start_seconds": 1560,
+      "end_seconds": 1805,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Happiness",
+      "title_canonical": "Happiness",
+      "original_artist": "嵐",
+      "singers": [
+        "Usada Pekora",
+        "Nekomata Okayu",
+        "AZKi",
+        "Minato Aqua",
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_67caf14e4a",
+      "start_seconds": 2140,
+      "end_seconds": 2565,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "兎田ぺこらオリジナル曲メドレー",
+      "title_canonical": "兎田ぺこらオリジナル曲メドレー",
+      "original_artist": "兎田ぺこら",
+      "singers": [
+        "Usada Pekora"
+      ],
+      "version_note": "組曲：ぺこらんだむぶれいん! / いいわけバニー / ララララビット!! / 全人類兎化計画！",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 153,
+      "title_zh_tw": "24小時企劃達成感言與開場",
+      "summary_zh_tw": "慶祝順利完成 24 小時連續直播，感謝觀眾支持並預告接下來的特別 Live 與嘉賓演出。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 560,
+      "end_seconds": 614,
+      "title_zh_tw": "嘉賓環節預告",
+      "summary_zh_tw": "詢問觀眾對獨唱兩曲的感想並引出接下來的嘉賓合唱段落。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1824,
+      "end_seconds": 2139,
+      "title_zh_tw": "四週年紀念周邊介紹",
+      "summary_zh_tw": "介紹活動四週年紀念周邊（桌墊、新 3D 服裝壓克力立牌、隨行杯、布偶及親筆簽名套組特典語音），並預告壓軸原創曲組曲。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b018",
+  "source_generated_at": "2026-12-14T09:30:00Z"
+}

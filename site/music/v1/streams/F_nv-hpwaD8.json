@@ -1,0 +1,118 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "F_nv-hpwaD8",
+  "channel_id": "UCL_qhgtOy0dy1Agp8vkySQg",
+  "channel_name": "Mori Calliope",
+  "group": "EN",
+  "member_status": "active",
+  "title": "【I'M BACK】Mori Returns! Let's Chat and Enjoy Chill Singing! #holoMyth #hololiveEnglish",
+  "published_at": "2021-06-03T16:30:32Z",
+  "duration_seconds": 7799,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Mori Calliope"
+  ],
+  "stream_summary_zh_tw": "本場為 Mori Calliope 返家後的回歸長談兼輕鬆歌回，前半段進行約一個半小時的近況分享與旅遊見聞雜談，後半段則演唱四首個人代表原創曲。",
+  "track_count": 4,
+  "playable_track_count": 4,
+  "talk_chapter_count": 3,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_c48f3c625c",
+      "start_seconds": 5690,
+      "end_seconds": 5902,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "失礼しますが、RIP♡",
+      "title_canonical": "失礼しますが、RIP♡",
+      "original_artist": "Mori Calliope",
+      "singers": [
+        "Mori Calliope"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_14e7af9e93",
+      "start_seconds": 6170,
+      "end_seconds": 6372,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Red",
+      "title_canonical": "Red",
+      "original_artist": "Mori Calliope",
+      "singers": [
+        "Mori Calliope"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_f1598a7694",
+      "start_seconds": 6440,
+      "end_seconds": 6620,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "GUH",
+      "title_canonical": "GUH",
+      "original_artist": "Mori Calliope",
+      "singers": [
+        "Mori Calliope"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_b072a81cb3",
+      "start_seconds": 6895,
+      "end_seconds": 7242,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Empress",
+      "title_canonical": "Empress",
+      "original_artist": "Mori Calliope",
+      "singers": [
+        "Mori Calliope"
+      ],
+      "version_note": "途中やり直しあり",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 5530,
+      "title_zh_tw": "回歸近況雜談與心得分享",
+      "summary_zh_tw": "向觀眾問候回歸，分享近期行程、生活見聞與對未來的規劃。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 5530,
+      "end_seconds": 5690,
+      "title_zh_tw": "音訊節奏測試與開唱準備",
+      "summary_zh_tw": "正式開唱前先進行節拍同步與伴奏測試。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 7242,
+      "end_seconds": 7798,
+      "title_zh_tw": "結束致謝與雜談收尾",
+      "summary_zh_tw": "演唱完四首原創曲後與觀眾道別並結束直播。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b079",
+  "source_generated_at": "2026-12-14T10:15:00Z"
+}

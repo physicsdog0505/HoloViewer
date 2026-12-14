@@ -1,0 +1,182 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "L11GBYktuoc",
+  "channel_id": "UCIBY1ollUsauvVi4hW4cumw",
+  "channel_name": "Sakamata Chloe",
+  "group": "JP",
+  "member_status": "affiliate",
+  "title": "【達成で告知あり】96.8万人耐久歌枠！！【沙花叉クロヱ/ホロライブ】",
+  "published_at": "2022-12-31T20:21:24Z",
+  "duration_seconds": 16894,
+  "category": "endurance_karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Sakamata Chloe"
+  ],
+  "stream_summary_zh_tw": "沙花叉クロヱ於跨年夜晚舉辦的 96.8 萬訂閱耐久歌回，前半段雖嗓音略微沙啞仍接連熱唱「踊」「KING」「群青」等 5 首曲目並迅速達成 96.8 萬訂閱，隨即公布 1 月 7 日發行首支完整原創單曲的重大消息並獻唱 3 首安可曲，後半段則進行長達近 4 小時的跨年與達成感謝 SC 唸讀雜談。",
+  "track_count": 8,
+  "playable_track_count": 8,
+  "talk_chapter_count": 3,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_79e7f1c82f",
+      "start_seconds": 266,
+      "end_seconds": 470,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "踊",
+      "title_canonical": "踊",
+      "original_artist": "Ado",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_637e72c3eb",
+      "start_seconds": 558,
+      "end_seconds": 675,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "KING",
+      "title_canonical": "KING",
+      "original_artist": "Kanaria",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_797f1e86ee",
+      "start_seconds": 742,
+      "end_seconds": 860,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ヴァンパイア",
+      "title_canonical": "ヴァンパイア",
+      "original_artist": "DECO*27",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_1f041d138e",
+      "start_seconds": 977,
+      "end_seconds": 1218,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "だから僕は音楽を辞めた",
+      "title_canonical": "だから僕は音楽を辞めた",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_b42b5cd9de",
+      "start_seconds": 1293,
+      "end_seconds": 1536,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "群青",
+      "title_canonical": "群青",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_3220631da0",
+      "start_seconds": 1905,
+      "end_seconds": 2163,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "GLAMOROUS SKY",
+      "title_canonical": "GLAMOROUS SKY",
+      "original_artist": "NANA starring MIKA NAKASHIMA",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_cb308f40f9",
+      "start_seconds": 2304,
+      "end_seconds": 2580,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Prisoner Of Love",
+      "title_canonical": "Prisoner Of Love",
+      "original_artist": "宇多田ヒカル",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_50c24bf7bb",
+      "start_seconds": 2687,
+      "end_seconds": 2945,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "蝶々結び",
+      "title_canonical": "蝶々結び",
+      "original_artist": "Aimer",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 264,
+      "title_zh_tw": "開場問候與 96.8 萬訂閱耐久宣言",
+      "summary_zh_tw": "向飼育員打招呼並說明目標達成 96.8 萬訂閱（「クロヱ元年」）後將發布重大告知。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1538,
+      "end_seconds": 1900,
+      "title_zh_tw": "達成 96.8 萬訂閱慶祝與首支完整原創曲告知",
+      "summary_zh_tw": "演唱「群青」期間順利突破 96.8 萬訂閱，感謝飼育員支持並正式宣布將於 1 月 7 日公開首支完整原創單曲及高規格 MV，現場搶先曝光一張畫面。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 2950,
+      "end_seconds": 16894,
+      "title_zh_tw": "1 周年周邊宣傳與跨年長時間 SC 感謝雜談",
+      "summary_zh_tw": "宣傳 1 周年紀念周邊、預告元旦寫書法與和風間いろは做御節料理的行程，隨後展開長達近 4 小時的 SC 唸讀、花粉症閒聊與 2023 新年感謝雜談。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b030",
+  "source_generated_at": "2026-12-14T11:25:00Z"
+}

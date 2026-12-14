@@ -1,0 +1,286 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "Tm7Bf7xcT-k",
+  "channel_id": "UCp-5t9SrOQwXMU7iIjQfARg",
+  "channel_name": "Ookami Mio",
+  "group": "JP",
+  "member_status": "active",
+  "title": "寝る前のバラード歌枠  ～たまにウクレレもあるかも～",
+  "published_at": "2021-09-10T15:36:37Z",
+  "duration_seconds": 6586,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Ookami Mio"
+  ],
+  "stream_summary_zh_tw": "大神澪的睡前抒情歌回，主要以鋼琴伴奏演唱了〈打上花火〉、〈奏〉、〈糸〉、〈Everything〉、〈桜流し〉、〈スパークル〉、〈orion〉等 14 首溫柔抒情曲，並在最後一首特別改以烏克麗麗自彈自唱〈雪の華〉陪伴觀眾入眠。",
+  "track_count": 15,
+  "playable_track_count": 15,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_4f577b5395",
+      "start_seconds": 292,
+      "end_seconds": 564,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "打上花火",
+      "title_canonical": "打上花火",
+      "original_artist": "DAOKO × 米津玄師",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": "Piano ver.",
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_04345dd2a7",
+      "start_seconds": 709,
+      "end_seconds": 1003,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "奏 (かなで)",
+      "title_canonical": "奏 (かなで)",
+      "original_artist": "スキマスイッチ",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": "Piano ver.",
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_2fa33209d9",
+      "start_seconds": 1147,
+      "end_seconds": 1352,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "糸",
+      "title_canonical": "糸",
+      "original_artist": "中島みゆき",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": "Piano ver.",
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_a400f0d541",
+      "start_seconds": 1492,
+      "end_seconds": 1885,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Everything",
+      "title_canonical": "Everything",
+      "original_artist": "MISIA",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_c43c81e2d5",
+      "start_seconds": 2064,
+      "end_seconds": 2325,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "桜流し",
+      "title_canonical": "桜流し",
+      "original_artist": "宇多田ヒカル",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_3e3fb13def",
+      "start_seconds": 2546,
+      "end_seconds": 2825,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "眩暈",
+      "title_canonical": "眩暈",
+      "original_artist": "鬼束ちひろ",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_57a45edc16",
+      "start_seconds": 2953,
+      "end_seconds": 3208,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "空も飛べるはず",
+      "title_canonical": "空も飛べるはず",
+      "original_artist": "スピッツ",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": "+4 key, piano ver.",
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_3a913b9f87",
+      "start_seconds": 3313,
+      "end_seconds": 3538,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "やさしい彗星",
+      "title_canonical": "やさしい彗星",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_acdcf15790",
+      "start_seconds": 3651,
+      "end_seconds": 4040,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "スパークル",
+      "title_canonical": "スパークル",
+      "original_artist": "RADWIMPS",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": "+5 key, piano ver.",
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_64e35c3efc",
+      "start_seconds": 4179,
+      "end_seconds": 4420,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "卒業写真",
+      "title_canonical": "卒業写真",
+      "original_artist": "荒井由実",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_d32b2a79f0",
+      "start_seconds": 4559,
+      "end_seconds": 4815,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "M",
+      "title_canonical": "M",
+      "original_artist": "PRINCESS PRINCESS",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_fb2acccbb3",
+      "start_seconds": 4952,
+      "end_seconds": 5238,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "orion",
+      "title_canonical": "orion",
+      "original_artist": "米津玄師",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": "+4 key, piano ver.",
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_2d992346d8",
+      "start_seconds": 5382,
+      "end_seconds": 5593,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "おとなの掟",
+      "title_canonical": "おとなの掟",
+      "original_artist": "Doughnuts Hole",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_7843396677",
+      "start_seconds": 5687,
+      "end_seconds": 5909,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "まちがいさがし",
+      "title_canonical": "まちがいさがし",
+      "original_artist": "菅田将暉",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": "Piano ver.",
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_02253d9119",
+      "start_seconds": 6150,
+      "end_seconds": 6348,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "雪の華",
+      "title_canonical": "雪の華",
+      "original_artist": "中島美嘉",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": "Ukulele ver.",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 292,
+      "title_zh_tw": "開場與睡前歌回說明",
+      "summary_zh_tw": "大神澪與觀眾打招呼，表示今天想舉辦一場放鬆的睡前抒情歌回，最後還會準備烏克麗麗自彈自唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 6348,
+      "end_seconds": 6585,
+      "title_zh_tw": "烏克麗麗演奏後雜談與晚安道別",
+      "summary_zh_tw": "以烏克麗麗唱完〈雪の華〉後，與觀眾分享近況並道晚安結束直播。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b070",
+  "source_generated_at": "2026-12-14T09:30:00Z"
+}

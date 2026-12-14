@@ -1,0 +1,142 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "njGJGwx_eVM",
+  "channel_id": "UC5CwaMl1eIgY8h02uZw7u8A",
+  "channel_name": "Hoshimachi Suisei",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【ショート歌枠】歌＋告知＋お知らせの三本です【ホロライブ / 星街すいせい 】",
+  "published_at": "2022-05-09T12:09:18Z",
+  "duration_seconds": 3501,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "星街すいせい"
+  ],
+  "stream_summary_zh_tw": "星街すいせい「短歌回＋告知＋通知」三合一主題直播。前半場演唱《Fallen Angel》、《ヴェノム》、《Ready Steady》、《いかないで》，以及《SPY×FAMILY》主題曲《ミックスナッツ》與《喜劇》共 6 首歌曲；後半場正式公布首張個人演唱會藍光碟發售日、為養護喉嚨休養一個月的公告與會員桌布等消息。",
+  "track_count": 6,
+  "playable_track_count": 6,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_875743b14d",
+      "start_seconds": 300,
+      "end_seconds": 490,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Fallen Angel",
+      "title_canonical": "Fallen Angel",
+      "original_artist": "Mitsunori Ikeda feat. Aimee B",
+      "singers": [
+        "星街すいせい"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_a532a4a12e",
+      "start_seconds": 673,
+      "end_seconds": 862,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ヴェノム",
+      "title_canonical": "ヴェノム",
+      "original_artist": "かいりきベア",
+      "singers": [
+        "星街すいせい"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_095a39f28d",
+      "start_seconds": 976,
+      "end_seconds": 1130,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Ready Steady",
+      "title_canonical": "Ready Steady",
+      "original_artist": "Giga",
+      "singers": [
+        "星街すいせい"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_a63fc8764b",
+      "start_seconds": 1222,
+      "end_seconds": 1400,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "いかないで",
+      "title_canonical": "いかないで",
+      "original_artist": "想太",
+      "singers": [
+        "星街すいせい"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_bac5100873",
+      "start_seconds": 1548,
+      "end_seconds": 1752,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ミックスナッツ",
+      "title_canonical": "ミックスナッツ",
+      "original_artist": "Official髭男dism",
+      "singers": [
+        "星街すいせい"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_c1b65b5587",
+      "start_seconds": 1941,
+      "end_seconds": 2175,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "喜劇",
+      "title_canonical": "喜劇",
+      "original_artist": "星野源",
+      "singers": [
+        "星街すいせい"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 298,
+      "title_zh_tw": "開場問候與直播流程說明",
+      "summary_zh_tw": "說明本次直播包含短歌回、重要告知與通知三部分。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 2230,
+      "end_seconds": 3500,
+      "title_zh_tw": "藍光碟告知與喉嚨休養公告",
+      "summary_zh_tw": "宣布個人演唱會藍光碟將於 7 月 27 日發售，並說明為進行喉嚨休養將休息約一個月，同時預告休養期間的實況精華與會員桌布資訊。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b048",
+  "source_generated_at": "2026-12-14T09:25:00Z"
+}

@@ -1,0 +1,262 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "8wXikGGprMA",
+  "channel_id": "UC1DCedRgGHBdm81E1llLhOQ",
+  "channel_name": "Usada Pekora",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】アニソン歌っちゃう！Singing Anime songsぺこ！【ホロライブ/兎田ぺこら】",
+  "published_at": "2021-04-16T15:03:08Z",
+  "duration_seconds": 9538,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Usada Pekora"
+  ],
+  "stream_summary_zh_tw": "本場為兔田佩克拉的動畫歌曲主題歌回，全程共演唱 13 首經典動畫主題曲與插曲，涵蓋《化物語》、《魔法少女小圓》、《超時空要塞 Frontier》、《TIGER×DRAGON！》、《Love Live!》、《庫洛魔法使》與《靈異教師神眉》等作品，中後段並有與觀眾聊早安少女組、惡靈古堡試玩與新遊戲情報的雜談。",
+  "track_count": 13,
+  "playable_track_count": 13,
+  "talk_chapter_count": 3,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_4bdd38ed74",
+      "start_seconds": 810,
+      "end_seconds": 1063,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "千石撫子 (花澤香菜) - 恋愛サーキュレーション",
+      "title_canonical": "恋愛サーキュレーション",
+      "original_artist": "千石撫子 (花澤香菜)",
+      "singers": [
+        "Usada Pekora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_a3bffa7d2a",
+      "start_seconds": 1680,
+      "end_seconds": 1951,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ClariS - コネクト",
+      "title_canonical": "コネクト",
+      "original_artist": "ClariS",
+      "singers": [
+        "Usada Pekora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_b19ae28aab",
+      "start_seconds": 2472,
+      "end_seconds": 2720,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ルイズ (釘宮理恵) - スキ? キライ!? スキ!!!",
+      "title_canonical": "スキ? キライ!? スキ!!!",
+      "original_artist": "ルイズ (釘宮理恵)",
+      "singers": [
+        "Usada Pekora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_5dc1d6a038",
+      "start_seconds": 3077,
+      "end_seconds": 3402,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "シェリル・ノーム starring May'n - ダイアモンド クレバス",
+      "title_canonical": "ダイアモンド クレバス",
+      "original_artist": "シェリル・ノーム starring May'n",
+      "singers": [
+        "Usada Pekora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_046a9b8bdf",
+      "start_seconds": 3712,
+      "end_seconds": 3955,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "逢坂大河・櫛枝実乃梨・川嶋亜美 - オレンジ",
+      "title_canonical": "オレンジ",
+      "original_artist": "逢坂大河・櫛枝実乃梨・川嶋亜美",
+      "singers": [
+        "Usada Pekora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_8c199ca2c2",
+      "start_seconds": 4462,
+      "end_seconds": 4717,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "KANA-BOON - シルエット",
+      "title_canonical": "シルエット",
+      "original_artist": "KANA-BOON",
+      "singers": [
+        "Usada Pekora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_a3dd6f93de",
+      "start_seconds": 5074,
+      "end_seconds": 5313,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "きただにひろし - ウィーアー!",
+      "title_canonical": "ウィーアー!",
+      "original_artist": "きただにひろし",
+      "singers": [
+        "Usada Pekora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_d1bce572dc",
+      "start_seconds": 5630,
+      "end_seconds": 5870,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "μ's - Snow halation",
+      "title_canonical": "Snow halation",
+      "original_artist": "μ's",
+      "singers": [
+        "Usada Pekora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_3cbb2fc499",
+      "start_seconds": 6147,
+      "end_seconds": 6389,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Suara - 夢想歌",
+      "title_canonical": "夢想歌",
+      "original_artist": "Suara",
+      "singers": [
+        "Usada Pekora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_709f2cdbd4",
+      "start_seconds": 6802,
+      "end_seconds": 7087,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "坂本真綾 - プラチナ",
+      "title_canonical": "プラチナ",
+      "original_artist": "坂本真綾",
+      "singers": [
+        "Usada Pekora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_768d714692",
+      "start_seconds": 7732,
+      "end_seconds": 7820,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "JAM Project - STORM (アカペラ)",
+      "title_canonical": "STORM",
+      "original_artist": "JAM Project",
+      "singers": [
+        "Usada Pekora"
+      ],
+      "version_note": "a cappella / short",
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_622df95698",
+      "start_seconds": 8593,
+      "end_seconds": 8754,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Funta - Wake up Angel 〜ねがいましては∞(無限)なり〜",
+      "title_canonical": "Wake up Angel 〜ねがいましては∞(無限)なり〜",
+      "original_artist": "Funta",
+      "singers": [
+        "Usada Pekora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_acd4696399",
+      "start_seconds": 8933,
+      "end_seconds": 9232,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "FEEL SO BAD - バリバリ最強NO.1",
+      "title_canonical": "バリバリ最強NO.1",
+      "original_artist": "FEEL SO BAD",
+      "singers": [
+        "Usada Pekora"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 809,
+      "title_zh_tw": "開場問候與動畫歌回介紹",
+      "summary_zh_tw": "向觀眾打招呼並預告本次將以懷舊與經典動畫歌曲為主軸。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 7088,
+      "end_seconds": 8592,
+      "title_zh_tw": "Hello! Project 與遊戲情報雜談",
+      "summary_zh_tw": "聊聊喜愛的早安家族與 Berryz 工房、清唱幾段副歌，並分享《惡靈古堡 村莊》試玩與《黎明死線》聯動消息。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 9233,
+      "end_seconds": 9538,
+      "title_zh_tw": "收尾感謝與道別",
+      "summary_zh_tw": "感謝觀眾收聽今日動畫歌回並道別下播。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b084",
+  "source_generated_at": "2026-12-14T10:22:00Z"
+}

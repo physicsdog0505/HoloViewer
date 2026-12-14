@@ -1,0 +1,190 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "hnTIzhfLkII",
+  "channel_id": "UCXTpFs_3PqI41qX2d9tL2Rw",
+  "channel_name": "Murasaki Shion",
+  "group": "JP",
+  "member_status": "graduated",
+  "title": "【歌枠】まったり深夜の歌！！KARAOKE！！【ホロライブ/紫咲シオン】",
+  "published_at": "2021-09-06T18:17:48Z",
+  "duration_seconds": 9374,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Murasaki Shion"
+  ],
+  "stream_summary_zh_tw": "紫咲詩音的深夜悠閒歌回直播。開場先分享與湊阿庫婭雙人3D Live的幕後花絮與去阿庫婭家吃螃蟹的趣事，隨後演唱8首風格多樣的歌曲，涵蓋優里、HoneyWorks、MAISONdes、Ado、てにをは、Official髭男dism、RADWIMPS及自身原創曲，後半段則進行長篇Superchat讀信與雜談。",
+  "track_count": 8,
+  "playable_track_count": 8,
+  "talk_chapter_count": 4,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_25c6c49a8c",
+      "start_seconds": 1290,
+      "end_seconds": 1566,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ドライフラワー",
+      "title_canonical": "ドライフラワー",
+      "original_artist": "優里",
+      "singers": [
+        "Murasaki Shion"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_6cb1ca4449",
+      "start_seconds": 1970,
+      "end_seconds": 2211,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "同担☆拒否",
+      "title_canonical": "同担☆拒否",
+      "original_artist": "HoneyWorks feat. かぴ",
+      "singers": [
+        "Murasaki Shion"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_f67f364e7e",
+      "start_seconds": 2427,
+      "end_seconds": 2595,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ヨワネハキ",
+      "title_canonical": "ヨワネハキ",
+      "original_artist": "MAISONdes feat. 和ぬか, asmi",
+      "singers": [
+        "Murasaki Shion"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_8d17bf61db",
+      "start_seconds": 2895,
+      "end_seconds": 3153,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ギラギラ",
+      "title_canonical": "ギラギラ",
+      "original_artist": "Ado",
+      "singers": [
+        "Murasaki Shion"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_108b1e7a88",
+      "start_seconds": 3533,
+      "end_seconds": 3736,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ヴィラン",
+      "title_canonical": "ヴィラン",
+      "original_artist": "てにをは",
+      "singers": [
+        "Murasaki Shion"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_5815ac902d",
+      "start_seconds": 3935,
+      "end_seconds": 4174,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Cry Baby",
+      "title_canonical": "Cry Baby",
+      "original_artist": "Official髭男dism",
+      "singers": [
+        "Murasaki Shion"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_acdcf15790",
+      "start_seconds": 4441,
+      "end_seconds": 4827,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "スパークル",
+      "title_canonical": "スパークル",
+      "original_artist": "RADWIMPS",
+      "singers": [
+        "Murasaki Shion"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_d2afba61d5",
+      "start_seconds": 5197,
+      "end_seconds": 5368,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "メイジ・オブ・ヴァイオレット",
+      "title_canonical": "メイジ・オブ・ヴァイオレット",
+      "original_artist": "紫咲シオン",
+      "singers": [
+        "Murasaki Shion"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 244,
+      "end_seconds": 1284,
+      "title_zh_tw": "3D Live幕後與吃螃蟹趣事",
+      "summary_zh_tw": "分享雙人3D Live的幕後花絮，以及到湊阿庫婭家吃螃蟹的趣事。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1569,
+      "end_seconds": 1954,
+      "title_zh_tw": "麥克雞塊沾醬話題",
+      "summary_zh_tw": "與觀眾熱烈討論麥克雞塊要沾糖醋醬還是黃芥末醬。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 2598,
+      "end_seconds": 2895,
+      "title_zh_tw": "pH唸法與皮丘梗雜談",
+      "summary_zh_tw": "聊到貓又小粥與pH值發音，並和留言區只打皮丘的觀眾互動。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 5370,
+      "end_seconds": 9285,
+      "title_zh_tw": "Superchat讀信與深夜閒聊",
+      "summary_zh_tw": "逐一感謝觀眾Superchat，並聊到食物定義、時差與日常趣聞。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b071",
+  "source_generated_at": "2026-12-14T01:25:00Z"
+}

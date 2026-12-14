@@ -1,0 +1,214 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "0s4OnlQ3roE",
+  "channel_id": "UCXTpFs_3PqI41qX2d9tL2Rw",
+  "channel_name": "Murasaki Shion",
+  "group": "JP",
+  "member_status": "graduated",
+  "title": "【歌枠】おうたを歌います！！深夜のKARAOKE♪【ホロライブ/紫咲シオン】",
+  "published_at": "2022-06-25T17:13:43Z",
+  "duration_seconds": 7247,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Murasaki Shion"
+  ],
+  "stream_summary_zh_tw": "紫咲詩音的深夜歌回直播，開場聊到吉卜力與《魔女宅急便》後以〈ルージュの伝言〉揭開序幕。全場共演唱 10 首曲目，涵蓋〈しわ〉、〈プライド革命〉、〈Beautiful World〉、〈回る空うさぎ〉、〈オトメロディー〉、〈キャットラビング〉與〈Shiny Smily Story〉等，中段也有茶飲偏好與迴轉壽司話題，最後查看 Twitter 趨勢並進行超級留言感謝雜談。",
+  "track_count": 10,
+  "playable_track_count": 10,
+  "talk_chapter_count": 3,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_2f137ab807",
+      "start_seconds": 851,
+      "end_seconds": 990,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ルージュの伝言",
+      "title_canonical": "ルージュの伝言",
+      "original_artist": "荒井由実",
+      "singers": [
+        "Murasaki Shion"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_f2fe40fca3",
+      "start_seconds": 1294,
+      "end_seconds": 1510,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "しわ",
+      "title_canonical": "しわ",
+      "original_artist": "buzzG",
+      "singers": [
+        "Murasaki Shion"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_64d6b5450b",
+      "start_seconds": 2185,
+      "end_seconds": 2415,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "プライド革命",
+      "title_canonical": "プライド革命",
+      "original_artist": "CHiCO with HoneyWorks",
+      "singers": [
+        "Murasaki Shion"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_be35b72e44",
+      "start_seconds": 2512,
+      "end_seconds": 2801,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Beautiful World",
+      "title_canonical": "Beautiful World",
+      "original_artist": "宇多田ヒカル",
+      "singers": [
+        "Murasaki Shion"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_2bdf194a60",
+      "start_seconds": 2983,
+      "end_seconds": 3140,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "回る空うさぎ",
+      "title_canonical": "回る空うさぎ",
+      "original_artist": "Orangestar",
+      "singers": [
+        "Murasaki Shion"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_de012e3af7",
+      "start_seconds": 3360,
+      "end_seconds": 3452,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "妄想感傷代償連盟",
+      "title_canonical": "妄想感傷代償連盟",
+      "original_artist": "DECO*27",
+      "singers": [
+        "Murasaki Shion"
+      ],
+      "version_note": "途中終了",
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_ffc0b9fb59",
+      "start_seconds": 3589,
+      "end_seconds": 3838,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "オトメロディー",
+      "title_canonical": "オトメロディー",
+      "original_artist": "高橋美佳子",
+      "singers": [
+        "Murasaki Shion"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_b0062b0143",
+      "start_seconds": 3993,
+      "end_seconds": 4060,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "小悪魔だってかまわない！",
+      "title_canonical": "小悪魔だってかまわない！",
+      "original_artist": "めいちゃん",
+      "singers": [
+        "Murasaki Shion"
+      ],
+      "version_note": "アカペラ・1番のみ",
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_041b016685",
+      "start_seconds": 4260,
+      "end_seconds": 4372,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "キャットラビング",
+      "title_canonical": "キャットラビング",
+      "original_artist": "香椎モイミ",
+      "singers": [
+        "Murasaki Shion"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_f8df3a45a1",
+      "start_seconds": 4511,
+      "end_seconds": 4760,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Shiny Smily Story",
+      "title_canonical": "Shiny Smily Story",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "Murasaki Shion"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 851,
+      "title_zh_tw": "開場雜談與吉卜力話題",
+      "summary_zh_tw": "開場向觀眾打招呼，聊到吉卜力動畫與《魔女宅急便》並準備開始演唱第一首歌。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1620,
+      "end_seconds": 2185,
+      "title_zh_tw": "茶飲偏好與迴轉壽司雜談",
+      "summary_zh_tw": "與聊天室討論喜歡的茶飲口味以及去迴轉壽司店點餐的趣事。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 4800,
+      "end_seconds": 7247,
+      "title_zh_tw": "Twitter 趨勢與超級留言感謝",
+      "summary_zh_tw": "查看 Twitter 趨勢話題並進行超級留言感謝，期間還即興清唱了幾句生日快樂歌與米菲兔歌曲。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b044",
+  "source_generated_at": "2026-12-14T09:06:00Z"
+}

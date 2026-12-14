@@ -1,0 +1,222 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "I_Ta19b-fwU",
+  "channel_id": "UCXTpFs_3PqI41qX2d9tL2Rw",
+  "channel_name": "Murasaki Shion",
+  "group": "JP",
+  "member_status": "graduated",
+  "title": "【歌枠】９０万人目指して！！KARAOKE！！【ホロライブ/紫咲シオン】",
+  "published_at": "2021-11-01T17:19:06Z",
+  "duration_seconds": 9720,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "紫咲シオン"
+  ],
+  "stream_summary_zh_tw": "紫咲詩音挑戰達成 90 萬訂閱的萬聖節歌回直播。全場演唱了《シル・ヴ・プレジデント》、《Mrs.Pumpkinの滑稽な夢》、原創曲《メイジ・オブ・ヴァイオレット》與《プラチナディスコ》等 11 首歌曲，並在直播中段順利突破 90 萬訂閱，後半段則進行了長篇慶祝與 Super Chat 感謝雜談。",
+  "track_count": 11,
+  "playable_track_count": 11,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_de031500d0",
+      "start_seconds": 1125,
+      "end_seconds": 1333,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "シル・ヴ・プレジデント",
+      "title_canonical": "シル・ヴ・プレジデント",
+      "original_artist": "P丸様。",
+      "singers": [
+        "紫咲シオン"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_c40e9ada84",
+      "start_seconds": 1580,
+      "end_seconds": 1836,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Mrs.Pumpkinの滑稽な夢",
+      "title_canonical": "Mrs.Pumpkinの滑稽な夢",
+      "original_artist": "ハチ",
+      "singers": [
+        "紫咲シオン"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_bdb775785d",
+      "start_seconds": 2058,
+      "end_seconds": 2300,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "フォニイ",
+      "title_canonical": "フォニイ",
+      "original_artist": "ツミキ",
+      "singers": [
+        "紫咲シオン"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_797f1e86ee",
+      "start_seconds": 2424,
+      "end_seconds": 2640,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ヴァンパイア",
+      "title_canonical": "ヴァンパイア",
+      "original_artist": "DECO*27",
+      "singers": [
+        "紫咲シオン"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_f4cea56c69",
+      "start_seconds": 2956,
+      "end_seconds": 3252,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ユメヲカケル！",
+      "title_canonical": "ユメヲカケル！",
+      "original_artist": "スピカ",
+      "singers": [
+        "紫咲シオン"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_9fd3dc8825",
+      "start_seconds": 3531,
+      "end_seconds": 3658,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "エンヴィーベイビー",
+      "title_canonical": "エンヴィーベイビー",
+      "original_artist": "Kanaria",
+      "singers": [
+        "紫咲シオン"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_637e72c3eb",
+      "start_seconds": 3811,
+      "end_seconds": 3950,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "KING",
+      "title_canonical": "KING",
+      "original_artist": "Kanaria",
+      "singers": [
+        "紫咲シオン"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_a55f43588d",
+      "start_seconds": 4113,
+      "end_seconds": 4182,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ハム太郎とっとこうた",
+      "title_canonical": "ハム太郎とっとこうた",
+      "original_artist": "ハムちゃんず",
+      "singers": [
+        "紫咲シオン"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_d2afba61d5",
+      "start_seconds": 4233,
+      "end_seconds": 4440,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "メイジ・オブ・ヴァイオレット",
+      "title_canonical": "メイジ・オブ・ヴァイオレット",
+      "original_artist": "紫咲シオン",
+      "singers": [
+        "紫咲シオン"
+      ],
+      "version_note": "原創曲",
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_e290d796dd",
+      "start_seconds": 4742,
+      "end_seconds": 5045,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Ahoy!! 我ら宝鐘海賊団☆",
+      "title_canonical": "Ahoy!! 我ら宝鐘海賊団☆",
+      "original_artist": "宝鐘マリン",
+      "singers": [
+        "紫咲シオン"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_c80976f0e6",
+      "start_seconds": 5298,
+      "end_seconds": 5574,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "プラチナディスコ",
+      "title_canonical": "プラチナディスコ",
+      "original_artist": "阿良々木月火 (井口裕香)",
+      "singers": [
+        "紫咲シオン"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 251,
+      "end_seconds": 1125,
+      "title_zh_tw": "開場萬聖節雜談與前情提要",
+      "summary_zh_tw": "以「Trick or Treat」開場白與觀眾互動，並聊到與雪花菈米的聯動回顧、Among Us 體驗與觀看寶鐘瑪琳歌回的趣事。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 5594,
+      "end_seconds": 8513,
+      "title_zh_tw": "90 萬訂閱慶祝與 Super Chat 感謝雜談",
+      "summary_zh_tw": "慶祝頻道突破 90 萬訂閱，分享下一個目標 100 萬訂閱的心情，並邊吃芋けんぴ邊唸讀觀眾的 Super Chat 留言至直播尾聲。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b066",
+  "source_generated_at": "2026-12-14T08:36:27Z"
+}

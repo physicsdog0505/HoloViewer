@@ -1,0 +1,254 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "fjGFjs_7dTg",
+  "channel_id": "UCAWSyEs_Io8MtpY3m-zqILA",
+  "channel_name": "Momosuzu Nene",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】うれしいお知らせのお知らせがあります！【 桃鈴ねね / hololive 】",
+  "published_at": "2024-06-26T10:48:23Z",
+  "duration_seconds": 5952,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "桃鈴ねね"
+  ],
+  "stream_summary_zh_tw": "桃鈴音音的歌回直播，從練習新歌〈混沌ブギ〉、〈Bling-Bang-Bang-Born〉與〈ビビデバ〉開始，接連演唱〈晩餐歌〉、〈妄想感傷代償連盟〉、〈ヒバナ〉、〈境界の彼方〉、〈阿修羅ちゃん〉等多首人氣曲目，並穿插輕鬆的粉絲互動與挑戰。",
+  "track_count": 12,
+  "playable_track_count": 12,
+  "talk_chapter_count": 4,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_da28c64a19",
+      "start_seconds": 435,
+      "end_seconds": 560,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "混沌ブギ",
+      "title_canonical": "混沌ブギ",
+      "original_artist": "jon-YAKITORY feat. Ado",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": "部分清唱/練習片段",
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_a60f25e5e5",
+      "start_seconds": 618,
+      "end_seconds": 715,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Bling-Bang-Bang-Born",
+      "title_canonical": "Bling-Bang-Bang-Born",
+      "original_artist": "Creepy Nuts",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": "部分演唱",
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_8147b990c6",
+      "start_seconds": 750,
+      "end_seconds": 951,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "晩餐歌",
+      "title_canonical": "晩餐歌",
+      "original_artist": "tuki.",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_b2ece06bbe",
+      "start_seconds": 1085,
+      "end_seconds": 1331,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "妄想感傷代償連盟",
+      "title_canonical": "妄想感傷代償連盟",
+      "original_artist": "DECO*27 feat. 初音ミク",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_ab193f3fd4",
+      "start_seconds": 1368,
+      "end_seconds": 1552,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ヒバナ",
+      "title_canonical": "ヒバナ",
+      "original_artist": "DECO*27 feat. 初音ミク",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_d169be9722",
+      "start_seconds": 1970,
+      "end_seconds": 2275,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "境界の彼方",
+      "title_canonical": "境界の彼方",
+      "original_artist": "茅原実里",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_98f1806a29",
+      "start_seconds": 3020,
+      "end_seconds": 3170,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ビビデバ",
+      "title_canonical": "ビビデバ",
+      "original_artist": "星街すいせい",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": "第 1 次挑戰嘗試",
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_98f1806a29",
+      "start_seconds": 3195,
+      "end_seconds": 3470,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ビビデバ",
+      "title_canonical": "ビビデバ",
+      "original_artist": "星街すいせい",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": "第 2、3 次嘗試",
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_98f1806a29",
+      "start_seconds": 3823,
+      "end_seconds": 3980,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ビビデバ",
+      "title_canonical": "ビビデバ",
+      "original_artist": "星街すいせい",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": "第 4 次挑戰",
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_8031123137",
+      "start_seconds": 4053,
+      "end_seconds": 4231,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "阿修羅ちゃん",
+      "title_canonical": "阿修羅ちゃん",
+      "original_artist": "Ado",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_b586542568",
+      "start_seconds": 4291,
+      "end_seconds": 4444,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "おら東京さ行くだ",
+      "title_canonical": "俺ら東京さ行ぐだ",
+      "original_artist": "吉幾三",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_cede1f686f",
+      "start_seconds": 4496,
+      "end_seconds": 4722,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "誇り高きアイドル",
+      "title_canonical": "誇り高きアイドル",
+      "original_artist": "HoneyWorks feat. mona",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 435,
+      "title_zh_tw": "開場問候與試音準備",
+      "summary_zh_tw": "向觀眾打招呼並調整歌回設備與伴奏。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1552,
+      "end_seconds": 1970,
+      "title_zh_tw": "中場雜談互動",
+      "summary_zh_tw": "演唱後與觀眾聊天並挑選接下來的曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 2275,
+      "end_seconds": 3020,
+      "title_zh_tw": "休息聊天與練習前準備",
+      "summary_zh_tw": "與觀眾互動並準備挑戰高難度曲目〈ビビデバ〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 4722,
+      "end_seconds": 5952,
+      "title_zh_tw": "歌回後雜談與收尾",
+      "summary_zh_tw": "演唱結束後進行長時間雜談並向觀眾道別。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w3-b015",
+  "source_generated_at": "2026-12-14T05:36:00Z"
+}

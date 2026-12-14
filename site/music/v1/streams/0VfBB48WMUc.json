@@ -1,0 +1,150 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "0VfBB48WMUc",
+  "channel_id": "UCXTpFs_3PqI41qX2d9tL2Rw",
+  "channel_name": "Murasaki Shion",
+  "group": "JP",
+  "member_status": "graduated",
+  "title": "【復帰】ただいま！！！！歌います！！！【ホロライブ/紫咲シオン】",
+  "published_at": "2021-07-31T15:11:36Z",
+  "duration_seconds": 9752,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "Murasaki Shion"
+  ],
+  "stream_summary_zh_tw": "本場為紫咲詩音的回歸紀念歌回，開場先向久違的觀眾報告搬家、舞蹈課程與換新電腦等近況，隨後演唱 6 首歌曲，並於台灣時間晚間 9 點同步與觀眾一同見證《踊》翻唱 MV 首播，後半段則進行長達一個半小時的 Super Chat 感謝雜談。",
+  "track_count": 6,
+  "playable_track_count": 6,
+  "talk_chapter_count": 3,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_de031500d0",
+      "start_seconds": 888,
+      "end_seconds": 1075,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "シル・ヴ・プレジデント / S'il Vous President",
+      "title_canonical": "シル・ヴ・プレジデント",
+      "original_artist": "P丸様。",
+      "singers": [
+        "Murasaki Shion"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_4db6d11103",
+      "start_seconds": 1215,
+      "end_seconds": 1473,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "同担☆拒否 / Doutan☆Kyohi",
+      "title_canonical": "同担☆拒否",
+      "original_artist": "HoneyWorks feat. ちゅーたん",
+      "singers": [
+        "Murasaki Shion"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_ba0359d16e",
+      "start_seconds": 1816,
+      "end_seconds": 2024,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ただ君に晴れ / Just a Sunny Day for You",
+      "title_canonical": "ただ君に晴れ",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Murasaki Shion"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_2bdf194a60",
+      "start_seconds": 2214,
+      "end_seconds": 2406,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "回る空うさぎ / Spinning Sky Rabbit",
+      "title_canonical": "回る空うさぎ",
+      "original_artist": "Orangestar",
+      "singers": [
+        "Murasaki Shion"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_374a5525d2",
+      "start_seconds": 2493,
+      "end_seconds": 2756,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "うまぴょい伝説 / Umapyoi Densetsu",
+      "title_canonical": "うまぴょい伝説",
+      "original_artist": "ウマ娘 プリティーダービー",
+      "singers": [
+        "Murasaki Shion"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_25572c5d37",
+      "start_seconds": 3158,
+      "end_seconds": 3413,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "フロントメモリー / Front Memory",
+      "title_canonical": "フロントメモリー",
+      "original_artist": "神聖かまってちゃん",
+      "singers": [
+        "Murasaki Shion"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 265,
+      "end_seconds": 885,
+      "title_zh_tw": "回歸問候與近況報告",
+      "summary_zh_tw": "分享休養期間搬家、練舞與添購新電腦的近況。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 3660,
+      "end_seconds": 3855,
+      "title_zh_tw": "《踊》翻唱 MV 首播同步觀賞",
+      "summary_zh_tw": "帶領觀眾前往觀看新公開的《踊》翻唱 MV 並即時分享感想。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 4050,
+      "end_seconds": 9740,
+      "title_zh_tw": "Super Chat 感謝雜談",
+      "summary_zh_tw": "唸讀大量回歸祝賀 Super Chat 並與觀眾輕鬆聊到最後。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b074",
+  "source_generated_at": "2026-12-14T09:30:00Z"
+}

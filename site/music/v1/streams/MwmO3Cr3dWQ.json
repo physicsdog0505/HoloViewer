@@ -1,0 +1,174 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "MwmO3Cr3dWQ",
+  "channel_id": "UCdyqAaZDKHXg4Ahi7VENThQ",
+  "channel_name": "Shirogane Noel",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】テントから楽しく歌っちゃお🎶Singing for you💓【白銀ノエル/ホロライブ】",
+  "published_at": "2020-11-12T11:25:45Z",
+  "duration_seconds": 8108,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Shirogane Noel"
+  ],
+  "stream_summary_zh_tw": "本場為白銀諾艾爾以露營帳篷為舞台背景的歌回，前半段共演唱 8 首曲目（含《香水》《夜に駆ける》《アゲハ蝶》《Lemon》《イエスタデイ》《紅蓮華》等），後半段則為長時間的 Superchat 感謝與雜談。",
+  "track_count": 8,
+  "playable_track_count": 8,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_a4876d4897",
+      "start_seconds": 472,
+      "end_seconds": 710,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "香水",
+      "title_canonical": "香水",
+      "original_artist": "瑛人",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_5a2c63ecbb",
+      "start_seconds": 953,
+      "end_seconds": 1220,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "夜に駆ける",
+      "title_canonical": "夜に駆ける",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_7e616def9b",
+      "start_seconds": 1352,
+      "end_seconds": 1620,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "アゲハ蝶",
+      "title_canonical": "アゲハ蝶",
+      "original_artist": "ポルノグラフィティ",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_d081b08393",
+      "start_seconds": 1842,
+      "end_seconds": 2095,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Lemon",
+      "title_canonical": "Lemon",
+      "original_artist": "米津玄師",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_285e8438b1",
+      "start_seconds": 2252,
+      "end_seconds": 2355,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "宿命",
+      "title_canonical": "宿命",
+      "original_artist": "Official髭男dism",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": "短版 / 副歌試唱",
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_3da1b4ffa6",
+      "start_seconds": 2355,
+      "end_seconds": 2664,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "イエスタデイ",
+      "title_canonical": "イエスタデイ",
+      "original_artist": "Official髭男dism",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_03dc0ba09e",
+      "start_seconds": 2786,
+      "end_seconds": 3056,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "スリル",
+      "title_canonical": "スリル",
+      "original_artist": "布袋寅泰",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_4dc526b546",
+      "start_seconds": 3312,
+      "end_seconds": 3546,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "紅蓮華",
+      "title_canonical": "紅蓮華",
+      "original_artist": "LiSA",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 472,
+      "title_zh_tw": "露營帳篷主題開場問候",
+      "summary_zh_tw": "向觀眾打招呼並介紹帳篷背景與本次歌回。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 3546,
+      "end_seconds": 8108,
+      "title_zh_tw": "Superchat 感謝與長篇雜談",
+      "summary_zh_tw": "歌唱結束後逐一感謝 Superchat 並與觀眾輕鬆聊天。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b099",
+  "source_generated_at": "2026-12-14T11:15:00Z"
+}

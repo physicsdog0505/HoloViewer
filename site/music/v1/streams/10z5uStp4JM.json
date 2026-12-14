@@ -1,0 +1,294 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "10z5uStp4JM",
+  "channel_id": "UCCzUftO8KOVkV4wQG1vkUvg",
+  "channel_name": "Houshou Marine",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】急に歌うよ！【ホロライブ/宝鐘マリン】",
+  "published_at": "2024-02-13T13:59:26Z",
+  "duration_seconds": 9740,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Houshou Marine"
+  ],
+  "stream_summary_zh_tw": "寶鐘瑪琳的突發歌回與長篇雜談直播，因接近情人節選唱了多首戀愛主題曲、動畫歌、VOCALOID 流行曲以及自身原創曲，共計 14 首。中後段包含超過一小時的 Superchat 讀信與雜談，話題涵蓋近期咳嗽狀況、繪畫心得、與火威青的趣味互動以及 hololive 5th fes 預告，最後以《美少女無罪♡パイレーツ》作為安可壓軸。",
+  "track_count": 14,
+  "playable_track_count": 14,
+  "talk_chapter_count": 5,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_4173f9e87a",
+      "start_seconds": 478,
+      "end_seconds": 696,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "小さな恋のうた",
+      "title_canonical": "小さな恋のうた",
+      "original_artist": "MONGOL800",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_06f468dace",
+      "start_seconds": 825,
+      "end_seconds": 900,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "バレンタイン・キッス",
+      "title_canonical": "バレンタイン・キッス",
+      "original_artist": "国生さゆり with おニャン子クラブ",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": "途中停止（音調過高）",
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_5a3efa7267",
+      "start_seconds": 1110,
+      "end_seconds": 1370,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "恋愛サーキュレーション",
+      "title_canonical": "恋愛サーキュレーション",
+      "original_artist": "千石撫子 (CV. 花澤香菜)",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_be8a0957eb",
+      "start_seconds": 1544,
+      "end_seconds": 1733,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "青のすみか",
+      "title_canonical": "青のすみか",
+      "original_artist": "キタニタツヤ",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_19620eb250",
+      "start_seconds": 2081,
+      "end_seconds": 2306,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "もう恋なんてしない",
+      "title_canonical": "もう恋なんてしない",
+      "original_artist": "槇原敬之",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_3e1b9310ae",
+      "start_seconds": 2490,
+      "end_seconds": 2782,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "オーバードーズ",
+      "title_canonical": "OVERDOSE",
+      "original_artist": "なとり",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": "途中調整音階後重唱",
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_7947ed93e2",
+      "start_seconds": 2933,
+      "end_seconds": 3133,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "怪物",
+      "title_canonical": "怪物",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_42b7e0a3a6",
+      "start_seconds": 3302,
+      "end_seconds": 3513,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "恋",
+      "title_canonical": "恋",
+      "original_artist": "星野源",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_bf7154fe89",
+      "start_seconds": 4022,
+      "end_seconds": 4224,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "私がオバさんになっても",
+      "title_canonical": "私がオバさんになっても",
+      "original_artist": "森高千里",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_de031500d0",
+      "start_seconds": 4523,
+      "end_seconds": 4701,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "シル・ヴ・プレジデント",
+      "title_canonical": "シル・ヴ・プレジデント",
+      "original_artist": "P丸様。",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_a55f43588d",
+      "start_seconds": 4770,
+      "end_seconds": 4845,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ハム太郎とっとこうた",
+      "title_canonical": "ハム太郎とっとこうた",
+      "original_artist": "ハムちゃんず",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": "僅唱第一段",
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_716bc97f63",
+      "start_seconds": 4950,
+      "end_seconds": 5161,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ドラマツルギー",
+      "title_canonical": "ドラマツルギー",
+      "original_artist": "Eve",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_30fcce08ce",
+      "start_seconds": 5570,
+      "end_seconds": 5818,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "I'm Your Treasure Box ＊あなたは マリンせんちょうを たからばこからみつけた。",
+      "title_canonical": "I'm Your Treasure Box ＊あなたは マリンせんちょうを たからばこからみつけた。",
+      "original_artist": "宝鐘マリン",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_b484d62b7f",
+      "start_seconds": 9642,
+      "end_seconds": 9737,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "美少女無罪♡パイレーツ",
+      "title_canonical": "美少女無罪♡パイレーツ",
+      "original_artist": "宝鐘マリン",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": "安可壓軸曲",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 477,
+      "title_zh_tw": "開場問候、近況閒聊與音調確認",
+      "summary_zh_tw": "向觀眾打招呼並聊到睡過頭、工作人員發巧克力及預告推文被標記敏感內容等趣事，接著回顧去年生誕祭並調整《小さな恋のうた》的音調。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1734,
+      "end_seconds": 2080,
+      "title_zh_tw": "聊火威青的訊息與戀愛攻防吐槽",
+      "summary_zh_tw": "分享火威青最近常傳訊息並表示最喜歡船長，船長笑稱對方其實對大家都這樣說、絕對不會上當。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 3514,
+      "end_seconds": 4021,
+      "title_zh_tw": "回應觀眾與火威青的「初戀」玩笑",
+      "summary_zh_tw": "繼續吐槽火威青的告白攻勢，並以「不相信人的愛」與眼角細紋自嘲，隨後接唱下一首歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 4225,
+      "end_seconds": 4522,
+      "title_zh_tw": "AEON Mall 與 AEON Town 差異討論",
+      "summary_zh_tw": "由歌詞中的 JUSCO 聊到現代的 AEON 購物中心，和觀眾一起查證 AEON Mall 與 AEON Town 到底哪裡有附設電影院。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 5821,
+      "end_seconds": 9641,
+      "title_zh_tw": "Superchat 讀信與長篇雜談",
+      "summary_zh_tw": "結束主力歌回後進入一小時的 Superchat 感謝時段，預告隔天與櫻巫女的聯動及計畫、說明咳嗽與看診預約、分享繪畫縮頭技巧與 hololive 5th fes 期待心情，最後準備唱安可曲。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b001",
+  "source_generated_at": "2026-12-14T04:58:00Z"
+}

@@ -1,0 +1,166 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "hAo6NGQlkOA",
+  "channel_id": "UC7fk0CB07ly8oSl0aqKkqFg",
+  "channel_name": "Nakiri Ayame",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【 歌枠 】久しぶりに歌ってやるんだ～～～～～～！！！」",
+  "published_at": "2020-09-15T16:30:41Z",
+  "duration_seconds": 7068,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Nakiri Ayame"
+  ],
+  "stream_summary_zh_tw": "百鬼綾目睽違約兩週的歌回直播，依序演唱《空色デイズ》、《残酷な天使のテーゼ》、《I LOVE YOU》、《青と夏》、《紅蓮華》、《夜に駆ける》與《花に亡霊》共 7 首歌曲，演唱結束後還有將近一小時的斗內感謝與過敏、繞口令、Bilibili 活動預告等雜談。",
+  "track_count": 7,
+  "playable_track_count": 7,
+  "talk_chapter_count": 3,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_aaa2cb58a6",
+      "start_seconds": 594,
+      "end_seconds": 830,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "空色デイズ",
+      "title_canonical": "空色デイズ",
+      "original_artist": "中川翔子",
+      "singers": [
+        "Nakiri Ayame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_be9132c6fa",
+      "start_seconds": 1142,
+      "end_seconds": 1387,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "残酷な天使のテーゼ",
+      "title_canonical": "残酷な天使のテーゼ",
+      "original_artist": "高橋洋子",
+      "singers": [
+        "Nakiri Ayame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_25e4e912c5",
+      "start_seconds": 1633,
+      "end_seconds": 1927,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "I LOVE YOU",
+      "title_canonical": "I LOVE YOU",
+      "original_artist": "クリス・ハート",
+      "singers": [
+        "Nakiri Ayame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_f6257f950c",
+      "start_seconds": 2114,
+      "end_seconds": 2373,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "青と夏",
+      "title_canonical": "青と夏",
+      "original_artist": "Mrs. GREEN APPLE",
+      "singers": [
+        "Nakiri Ayame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_4dc526b546",
+      "start_seconds": 2704,
+      "end_seconds": 3093,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "紅蓮華",
+      "title_canonical": "紅蓮華",
+      "original_artist": "LiSA",
+      "singers": [
+        "Nakiri Ayame"
+      ],
+      "version_note": "前半誤播短版音源後重唱完整版",
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_5a2c63ecbb",
+      "start_seconds": 3187,
+      "end_seconds": 3446,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "夜に駆ける",
+      "title_canonical": "夜に駆ける",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Nakiri Ayame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_fbc6af5cbb",
+      "start_seconds": 3605,
+      "end_seconds": 3850,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "花に亡霊",
+      "title_canonical": "花に亡霊",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Nakiri Ayame"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 593,
+      "title_zh_tw": "開場音訊測試與歌回說明",
+      "summary_zh_tw": "測試麥克風與音源平衡，提到睽違兩週開歌回並準備了 7 首曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 2374,
+      "end_seconds": 2703,
+      "title_zh_tw": "動畫作品雜談",
+      "summary_zh_tw": "與聊天室分享近期喜歡的動畫作品，包含《紫羅蘭永恆花園》、《Re:Zero》與《排球少年！！》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 3851,
+      "end_seconds": 7068,
+      "title_zh_tw": "斗內感謝與長時間雜談",
+      "summary_zh_tw": "演唱結束後逐一朗讀斗內留言，聊過敏症狀、繞口令挑戰與 Bilibili 直播預告後收尾。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b105",
+  "source_generated_at": "2026-12-14T11:00:00Z"
+}

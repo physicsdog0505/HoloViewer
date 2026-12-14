@@ -1,0 +1,446 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "D247igMedDE",
+  "channel_id": "UCIBY1ollUsauvVi4hW4cumw",
+  "channel_name": "Sakamata Chloe",
+  "group": "JP",
+  "member_status": "affiliate",
+  "title": "【歌枠】ゆるっと歌うkaraoke！アカペラも！【ホロライブ/沙花叉クロヱ】",
+  "published_at": "2023-07-24T11:35:42Z",
+  "duration_seconds": 15530,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Sakamata Chloe"
+  ],
+  "stream_summary_zh_tw": "沙花叉克蘿耶因記錯美髮院預約日期而臨時開台的突發隨興歌回。前半段近兩小時接連獻唱 17 首歌曲，包含無迴音清唱〈オトナブルー〉、清唱〈ブレーメン〉、蘿蔔子前輩原創曲〈リルビ〉以及多首 Vocaloid 與流行金曲；後半段則進行超過兩小時的紅SC讀賣與生活雜談，分享吃扇貝食物中毒、右肩關節與鼻部手術計畫等趣事。",
+  "track_count": 17,
+  "playable_track_count": 17,
+  "talk_chapter_count": 18,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_33255cfb0a",
+      "start_seconds": 785,
+      "end_seconds": 959,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "オトナブルー / 新しい学校のリーダーズ (エコーなしアカペラ)",
+      "title_canonical": "オトナブルー",
+      "original_artist": "新しい学校のリーダーズ",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": "Acapella (no echo)",
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_0d0e9f59ee",
+      "start_seconds": 1085,
+      "end_seconds": 1280,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "きゅうくらりん / いよわ",
+      "title_canonical": "きゅうくらりん",
+      "original_artist": "いよわ",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_41e150d0d7",
+      "start_seconds": 1453,
+      "end_seconds": 1590,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "強風オールバック / ゆこぴ",
+      "title_canonical": "強風オールバック",
+      "original_artist": "ゆこぴ",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_3e1b9310ae",
+      "start_seconds": 1695,
+      "end_seconds": 1890,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Overdose / なとり",
+      "title_canonical": "Overdose",
+      "original_artist": "なとり",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_71fb1ece5d",
+      "start_seconds": 2000,
+      "end_seconds": 2235,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ロウワー / ぬゆり",
+      "title_canonical": "ロウワー",
+      "original_artist": "ぬゆり",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_b06c9f7e22",
+      "start_seconds": 2425,
+      "end_seconds": 2694,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "少女レイ / みきとP",
+      "title_canonical": "少女レイ",
+      "original_artist": "みきとP",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_de012e3af7",
+      "start_seconds": 2925,
+      "end_seconds": 3181,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "妄想感傷代償連盟 / DECO*27",
+      "title_canonical": "妄想感傷代償連盟",
+      "original_artist": "DECO*27",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_ae893f2439",
+      "start_seconds": 3307,
+      "end_seconds": 3531,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ブレーメン / ヨルシカ (アカペラ)",
+      "title_canonical": "ブレーメン",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": "Acapella",
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_f61e63015c",
+      "start_seconds": 3642,
+      "end_seconds": 3861,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "だいしきゅーだいしゅき / femme fatale",
+      "title_canonical": "だいしきゅーだいしゅき",
+      "original_artist": "femme fatale",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_3702a94df5",
+      "start_seconds": 3970,
+      "end_seconds": 4190,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "リルビ / ロボ子さん",
+      "title_canonical": "リルビ",
+      "original_artist": "ロボ子さん",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_eeedef304a",
+      "start_seconds": 4430,
+      "end_seconds": 4660,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ヒバナ / DECO*27",
+      "title_canonical": "ヒバナ",
+      "original_artist": "DECO*27",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_a532a4a12e",
+      "start_seconds": 4785,
+      "end_seconds": 4983,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ヴェノム / かいりきベア",
+      "title_canonical": "ヴェノム",
+      "original_artist": "かいりきベア",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_79e7f1c82f",
+      "start_seconds": 5085,
+      "end_seconds": 5301,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "踊 / Ado",
+      "title_canonical": "踊",
+      "original_artist": "Ado",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_e245b62183",
+      "start_seconds": 5583,
+      "end_seconds": 5880,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "melt bitter / さとうもか",
+      "title_canonical": "melt bitter",
+      "original_artist": "さとうもか",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_3988f2361b",
+      "start_seconds": 6055,
+      "end_seconds": 6310,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "God knows... / 涼宮ハルヒ (CV:平野綾)",
+      "title_canonical": "God knows...",
+      "original_artist": "涼宮ハルヒ (CV:平野綾)",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_8f459278fe",
+      "start_seconds": 6535,
+      "end_seconds": 6735,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "フォニー / ツミキ",
+      "title_canonical": "フォニー",
+      "original_artist": "ツミキ",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 17,
+      "song_id": "song_561cfeab3f",
+      "start_seconds": 6865,
+      "end_seconds": 7081,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "アイドル / YOASOBI",
+      "title_canonical": "アイドル",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 785,
+      "title_zh_tw": "開場閒聊與跑錯美髮院預約趣事",
+      "summary_zh_tw": "分享今天自信滿滿去美髮院才發現預約其實是明天的爆笑烏龍，趁著多出的空檔開台，測試音效時意外發現迴音消失。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 959,
+      "end_seconds": 1085,
+      "title_zh_tw": "無迴音清唱感想與聊百鬼前輩",
+      "summary_zh_tw": "感嘆沒有迴音的清唱很考驗實力，接著應觀眾點歌決定挑戰不太熟的〈きゅうくらりん〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1280,
+      "end_seconds": 1453,
+      "title_zh_tw": "聊近期流行曲與準備〈強風オールバック〉",
+      "summary_zh_tw": "笑說今天的歌單偏向近期 TikTok 熱門曲風，並挑選〈強風オールバック〉繼續演唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1590,
+      "end_seconds": 1695,
+      "title_zh_tw": "吐槽歌單排版與嘗試〈Overdose〉",
+      "summary_zh_tw": "笑談螢幕上的歌單字體越擠越小，接著抱著矇混過關的心態挑戰不太熟的〈Overdose〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 1890,
+      "end_seconds": 2000,
+      "title_zh_tw": "自嘲歌詞不熟與準備〈ロウワー〉",
+      "summary_zh_tw": "承認〈Overdose〉幾乎完全靠感覺唱，決定改唱比較有把握的〈ロウワー〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 2235,
+      "end_seconds": 2425,
+      "title_zh_tw": "分享發聲練習成果與夏日點歌",
+      "summary_zh_tw": "唱完〈ロウワー〉後開心發現最近去上發聲課真的有變強，隨後回應觀眾點歌挑選夏日曲〈少女レイ〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 2694,
+      "end_seconds": 2925,
+      "title_zh_tw": "聊陽炎計畫與挑選〈妄想感傷代償連盟〉",
+      "summary_zh_tw": "聊到陽炎計畫已是十多年前的作品而感嘆歲月，並挑選 DECO*27 的〈妄想感傷代償連盟〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 3181,
+      "end_seconds": 3307,
+      "title_zh_tw": "漢字輸入趣事與清唱ヨルシカ",
+      "summary_zh_tw": "打歌名時對漢字轉換感到苦惱，因找不到伴奏決定直接清唱ヨルシカ的〈ブレーメン〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 3531,
+      "end_seconds": 3642,
+      "title_zh_tw": "驚覺外掛設定與準備可愛偶像曲",
+      "summary_zh_tw": "唱完後才發現清唱時其實能開外掛迴音，接著應觀眾要求挑戰〈だいしきゅーだいしゅき〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 10,
+      "start_seconds": 3861,
+      "end_seconds": 3970,
+      "title_zh_tw": "準備挑戰蘿蔔子前輩原創曲",
+      "summary_zh_tw": "回應觀眾點歌，決定挑戰自己很喜歡的蘿蔔子前輩原創曲〈リルビ〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 11,
+      "start_seconds": 4190,
+      "end_seconds": 4430,
+      "title_zh_tw": "聊聲線音域與選唱〈ヒバナ〉",
+      "summary_zh_tw": "分析自己真假音轉換區的音域特質，接著選擇符合夏日氛圍的〈ヒバナ〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 12,
+      "start_seconds": 4660,
+      "end_seconds": 4785,
+      "title_zh_tw": "忘詞插曲與聊女王蜂低音",
+      "summary_zh_tw": "笑說〈ヒバナ〉唱到最後突然腦袋空白，聊到喜歡女王蜂但低音太低唱不上去，改唱〈ヴェノム〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 13,
+      "start_seconds": 4983,
+      "end_seconds": 5085,
+      "title_zh_tw": "歌單爆框與重溫早期愛曲〈踊〉",
+      "summary_zh_tw": "宣告螢幕歌單已經完全寫不下了，並挑選自己從出道初期就很常唱的〈踊〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 14,
+      "start_seconds": 5301,
+      "end_seconds": 5583,
+      "title_zh_tw": "「兩秒廁所」與挑戰〈melt bitter〉",
+      "summary_zh_tw": "看到寶鐘瑪琳前輩唱過〈melt bitter〉想跟著學唱，中途去了一趟「兩秒廁所」回來後開唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 15,
+      "start_seconds": 5880,
+      "end_seconds": 6055,
+      "title_zh_tw": "發誓復仇與挑戰〈God knows...〉",
+      "summary_zh_tw": "表示以後練熟〈melt bitter〉要再來雪恥，接著挑戰以前覺得很難唱的〈God knows...〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 16,
+      "start_seconds": 6310,
+      "end_seconds": 6535,
+      "title_zh_tw": "分享發聲課觀念顛覆",
+      "summary_zh_tw": "發現〈God knows...〉比以前好唱很多，並分享專業老師指導發聲與腹肌迷思的觀念，隨後準備最後兩首。",
+      "clips": []
+    },
+    {
+      "chapter_index": 17,
+      "start_seconds": 6735,
+      "end_seconds": 6865,
+      "title_zh_tw": "介紹〈アイドル〉與天音彼方趣事",
+      "summary_zh_tw": "唱完〈フォニー〉後順便宣傳自己的〈アイドル〉翻唱 MV，並笑談天音彼方前輩之前在群組發自唱片段卻沒人理的趣事。",
+      "clips": []
+    },
+    {
+      "chapter_index": 18,
+      "start_seconds": 7081,
+      "end_seconds": 15530,
+      "title_zh_tw": "長篇紅 SC 讀賣與生活雜談",
+      "summary_zh_tw": "結束主歌單後進入長達兩小時多的紅 SC 讀賣，暢聊吞嚥容易嗆到、舌頭長度、右肩舊傷、鼻部手術計畫、海邊吃扇貝食物中毒、拉麵口味投票與寵物話題後道別。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b017",
+  "source_generated_at": "2026-12-14T09:35:00Z"
+}

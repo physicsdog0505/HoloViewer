@@ -1,0 +1,350 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "jd8nzt4l3is",
+  "channel_id": "UC1DCedRgGHBdm81E1llLhOQ",
+  "channel_name": "Usada Pekora",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】３億年ぶりに歌うぺこ～！！！！！！！ぺこ！【ホロライブ/兎田ぺこら】",
+  "published_at": "2023-03-03T14:51:31Z",
+  "duration_seconds": 8660,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Usada Pekora"
+  ],
+  "stream_summary_zh_tw": "兔田佩克拉為履行與夏色祭的約定，時隔約三個月再次舉辦的個人歌回直播。以「治癒舒緩」為主題，獻唱 17 首包含〈横顔〉、〈変わらないもの〉、〈さよならエレジー〉、〈すずめ feat. 十明〉、〈大不正解〉、〈カタオモイ〉、〈トドカナイカラ〉、〈青いベンチ〉、〈春を告げる〉、〈初めての恋が終わるとき〉、〈花に亡霊〉與〈ハナミズキ〉等抒情金曲（含試唱中斷的〈高嶺の花子さん〉與〈I'm Your Treasure Box〉一段），歌回結束後並進行約 25 分鐘的即興清唱點歌與雜談。",
+  "track_count": 17,
+  "playable_track_count": 17,
+  "talk_chapter_count": 6,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_fb793e95fc",
+      "start_seconds": 660,
+      "end_seconds": 922,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "横顔",
+      "title_canonical": "横顔",
+      "original_artist": "牧野由依",
+      "singers": [
+        "Usada Pekora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_155181613d",
+      "start_seconds": 1120,
+      "end_seconds": 1405,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "変わらないもの",
+      "title_canonical": "変わらないもの",
+      "original_artist": "奥華子",
+      "singers": [
+        "Usada Pekora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_30fcce08ce",
+      "start_seconds": 1532,
+      "end_seconds": 1640,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "I'm Your Treasure Box ＊あなたは マリンせんちょうを たからばこからみつけた。",
+      "title_canonical": "I'm Your Treasure Box ＊あなたは マリンせんちょうを たからばこからみつけた。",
+      "original_artist": "宝鐘マリン",
+      "singers": [
+        "Usada Pekora"
+      ],
+      "version_note": "1番のみ",
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_ad1241f66d",
+      "start_seconds": 1790,
+      "end_seconds": 2013,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "さよならエレジー",
+      "title_canonical": "さよならエレジー",
+      "original_artist": "菅田将暉",
+      "singers": [
+        "Usada Pekora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_6481faae7f",
+      "start_seconds": 2135,
+      "end_seconds": 2345,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "すずめ feat. 十明",
+      "title_canonical": "すずめ feat. 十明",
+      "original_artist": "RADWIMPS",
+      "singers": [
+        "Usada Pekora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_cae72a6117",
+      "start_seconds": 2562,
+      "end_seconds": 2758,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "大不正解",
+      "title_canonical": "大不正解",
+      "original_artist": "back number",
+      "singers": [
+        "Usada Pekora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_8a5e43cc63",
+      "start_seconds": 2848,
+      "end_seconds": 3054,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "カタオモイ",
+      "title_canonical": "カタオモイ",
+      "original_artist": "Aimer",
+      "singers": [
+        "Usada Pekora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_c38678b34b",
+      "start_seconds": 3152,
+      "end_seconds": 3387,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "トドカナイカラ",
+      "title_canonical": "トドカナイカラ",
+      "original_artist": "平井堅",
+      "singers": [
+        "Usada Pekora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_f0a3535960",
+      "start_seconds": 3485,
+      "end_seconds": 3705,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "青いベンチ",
+      "title_canonical": "青いベンチ",
+      "original_artist": "サスケ",
+      "singers": [
+        "Usada Pekora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_05c4144b0d",
+      "start_seconds": 3900,
+      "end_seconds": 4142,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ねぇ",
+      "title_canonical": "ねぇ",
+      "original_artist": "藤田麻衣子",
+      "singers": [
+        "Usada Pekora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_6afab1dd8d",
+      "start_seconds": 4300,
+      "end_seconds": 4485,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "春を告げる",
+      "title_canonical": "春を告げる",
+      "original_artist": "yama",
+      "singers": [
+        "Usada Pekora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_e73b1d107f",
+      "start_seconds": 4742,
+      "end_seconds": 5060,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "初めての恋が終わる時",
+      "title_canonical": "初めての恋が終わる時",
+      "original_artist": "supercell",
+      "singers": [
+        "Usada Pekora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_b7d6adb840",
+      "start_seconds": 5240,
+      "end_seconds": 5547,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "シンフォニー",
+      "title_canonical": "シンフォニー",
+      "original_artist": "牧野由依",
+      "singers": [
+        "Usada Pekora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_fbc6af5cbb",
+      "start_seconds": 5780,
+      "end_seconds": 6020,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "花に亡霊",
+      "title_canonical": "花に亡霊",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Usada Pekora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_e84c920498",
+      "start_seconds": 6250,
+      "end_seconds": 6305,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "高嶺の花子さん",
+      "title_canonical": "高嶺の花子さん",
+      "original_artist": "back number",
+      "singers": [
+        "Usada Pekora"
+      ],
+      "version_note": "試唱中斷（確認無導唱音軌）",
+      "clips": []
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_e84c920498",
+      "start_seconds": 6354,
+      "end_seconds": 6592,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "高嶺の花子さん",
+      "title_canonical": "高嶺の花子さん",
+      "original_artist": "back number",
+      "singers": [
+        "Usada Pekora"
+      ],
+      "version_note": "完整重唱",
+      "clips": []
+    },
+    {
+      "track_index": 17,
+      "song_id": "song_fd89b41a7c",
+      "start_seconds": 6725,
+      "end_seconds": 7014,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ハナミズキ",
+      "title_canonical": "ハナミズキ",
+      "original_artist": "一青窈",
+      "singers": [
+        "Usada Pekora"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 310,
+      "end_seconds": 660,
+      "title_zh_tw": "開場問候與歌回契機說明",
+      "summary_zh_tw": "說明距離上次聖誕接力已三個月沒開歌回，本次是為了履行與夏色祭的約定，將以療癒舒緩的抒情曲為主軸。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 922,
+      "end_seconds": 1120,
+      "title_zh_tw": "客廳烤飯糰香味插曲",
+      "summary_zh_tw": "笑稱聞到媽媽在客廳做烤飯糰的香味讓自己唱到快餓了，接著準備演唱第二首歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1405,
+      "end_seconds": 1532,
+      "title_zh_tw": "感謝夏色祭與挑戰〈マリ箱〉緩和緊張",
+      "summary_zh_tw": "再次感謝夏色祭促成這場歌回，並決定唱一段〈I'm Your Treasure Box〉來打破緊張感。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 2345,
+      "end_seconds": 2562,
+      "title_zh_tw": "《鈴芽之旅》感想與電影主題曲接力",
+      "summary_zh_tw": "談論尚未進戲院看《鈴芽之旅》但先愛上主題曲，隨後改接有看過的《銀魂》電影主題曲〈大不正解〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 4485,
+      "end_seconds": 4742,
+      "title_zh_tw": "晴空塔賞櫻／賞梅趣事",
+      "summary_zh_tw": "分享稍早下班經過晴空塔附近看到粉紅花樹，跟著路人拍照卻搞不清是櫻花還是梅花的趣事。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 7014,
+      "end_seconds": 8660,
+      "title_zh_tw": "歌回結束後雜談與即興清唱點歌",
+      "summary_zh_tw": "正式曲目結束後與觀眾聊天並即興清唱多首鋼彈與懷舊動漫歌片段，隨後分享稍早參加古拉 3D 披露的感想並道謝晚安。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b025",
+  "source_generated_at": "2026-12-14T10:45:00Z"
+}

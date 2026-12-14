@@ -1,0 +1,454 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "XOZJ2Vv3pfY",
+  "channel_id": "UCK9V2B22uJYu3N7eR_BT9QA",
+  "channel_name": "Omaru Polka",
+  "group": "JP",
+  "member_status": "active",
+  "title": "POLKA＋February＋LIVE＋2021 #ぽるうた【尾丸ポルカ/ホロライブ】",
+  "published_at": "2021-02-28T10:00:18Z",
+  "duration_seconds": 6902,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Omaru Polka"
+  ],
+  "stream_summary_zh_tw": "尾丸波爾卡2021年2月預錄形式線上歌回「POLKA＋February＋LIVE＋2021」，全場連唱25首曲目，涵蓋《hololive》原創曲、DECO*27與八爺（ハチ）Vocaloid經典、《超時空要塞F》六連發組曲，以及《奈亞子》、《天才麻將少女》、《化物語》等人氣動畫歌，最後以個人原創曲〈HOLOGRAM CIRCUS〉盛大謝幕。",
+  "track_count": 24,
+  "playable_track_count": 24,
+  "talk_chapter_count": 5,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_2192d7611c",
+      "start_seconds": 218,
+      "end_seconds": 446,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "BLUE CLAPPER",
+      "title_canonical": "BLUE CLAPPER",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_f7c4cf9481",
+      "start_seconds": 477,
+      "end_seconds": 678,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "エゴママ",
+      "title_canonical": "エゴママ",
+      "original_artist": "DECO*27 feat. 初音ミク",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_ab193f3fd4",
+      "start_seconds": 691,
+      "end_seconds": 915,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ヒバナ",
+      "title_canonical": "ヒバナ",
+      "original_artist": "DECO*27 feat. 初音ミク",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_76d506052e",
+      "start_seconds": 1075,
+      "end_seconds": 1325,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "トライアングラー",
+      "title_canonical": "トライアングラー",
+      "original_artist": "坂本真綾",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_8ba2729f1e",
+      "start_seconds": 1358,
+      "end_seconds": 1560,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "星間飛行",
+      "title_canonical": "星間飛行",
+      "original_artist": "ランカ・リー＝中島愛",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_04ca5db4d2",
+      "start_seconds": 1601,
+      "end_seconds": 1875,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "射手座☆午後九時Don't be late",
+      "title_canonical": "射手座☆午後九時Don't be late",
+      "original_artist": "シェリル・ノーム starring May'n",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_0a7e8aee66",
+      "start_seconds": 1915,
+      "end_seconds": 2160,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ノーザンクロス",
+      "title_canonical": "ノーザンクロス",
+      "original_artist": "シェリル・ノーム starring May'n",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_56b937b1b8",
+      "start_seconds": 2237,
+      "end_seconds": 2525,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ダイヤモンド クレバス",
+      "title_canonical": "ダイヤモンド クレバス",
+      "original_artist": "シェリル・ノーム starring May'n",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_cad69e2d32",
+      "start_seconds": 2613,
+      "end_seconds": 2845,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ライオン",
+      "title_canonical": "ライオン",
+      "original_artist": "May'n / 中島愛",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_77e474681f",
+      "start_seconds": 2957,
+      "end_seconds": 3155,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "さよこ",
+      "title_canonical": "さよこ",
+      "original_artist": "みきとP feat. 初音ミク",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_4a7600738b",
+      "start_seconds": 3208,
+      "end_seconds": 3425,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ドーナツホール",
+      "title_canonical": "ドーナツホール",
+      "original_artist": "ハチ feat. GUMI",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_7da4420156",
+      "start_seconds": 3469,
+      "end_seconds": 3670,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "砂の惑星",
+      "title_canonical": "砂の惑星",
+      "original_artist": "ハチ feat. 初音ミク",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_d7a644b34d",
+      "start_seconds": 3715,
+      "end_seconds": 3940,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "シャングリラ",
+      "title_canonical": "シャングリラ",
+      "original_artist": "angela",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_a3bffa7d2a",
+      "start_seconds": 3991,
+      "end_seconds": 4224,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "コネクト",
+      "title_canonical": "コネクト",
+      "original_artist": "ClariS",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_49ace2ed22",
+      "start_seconds": 4502,
+      "end_seconds": 4795,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "明日地球が粉々になっても",
+      "title_canonical": "明日地球が粉々になっても",
+      "original_artist": "でんぱ組.inc",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_ba62f029a8",
+      "start_seconds": 4830,
+      "end_seconds": 4909,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ギミー!レボリューション",
+      "title_canonical": "ギミー!レボリューション",
+      "original_artist": "内田真礼",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": "途中中斷",
+      "clips": []
+    },
+    {
+      "track_index": 17,
+      "song_id": "song_006aac56ba",
+      "start_seconds": 4993,
+      "end_seconds": 5060,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "シリウス",
+      "title_canonical": "シリウス",
+      "original_artist": "藍井エイル",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": "短版",
+      "clips": []
+    },
+    {
+      "track_index": 18,
+      "song_id": "song_8707621b8d",
+      "start_seconds": 5080,
+      "end_seconds": 5255,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Os-宇宙人",
+      "title_canonical": "Os-宇宙人",
+      "original_artist": "エリオをかまってちゃん",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 19,
+      "song_id": "song_dec6354186",
+      "start_seconds": 5280,
+      "end_seconds": 5511,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "恋は渾沌の隷也",
+      "title_canonical": "恋は渾沌の隷也",
+      "original_artist": "後ろから這いより隊G",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 20,
+      "song_id": "song_cd9a1c9607",
+      "start_seconds": 5521,
+      "end_seconds": 5610,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ハッピーニューにゃー",
+      "title_canonical": "ハッピーニューにゃー",
+      "original_artist": "芹沢文乃・梅ノ森千世・霧谷希",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": "短版／僅唱前半",
+      "clips": []
+    },
+    {
+      "track_index": 21,
+      "song_id": "song_f54c5f3a90",
+      "start_seconds": 5635,
+      "end_seconds": 5870,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "熱烈歓迎わんだーらんど",
+      "title_canonical": "熱烈歓迎わんだーらんど",
+      "original_artist": "宮永咲・原村和・片岡優希・染谷まこ・竹井久",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 22,
+      "song_id": "song_77e5519fa3",
+      "start_seconds": 5882,
+      "end_seconds": 6115,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Bloooomin'",
+      "title_canonical": "Bloooomin'",
+      "original_artist": "Little Non",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 23,
+      "song_id": "song_4bdd38ed74",
+      "start_seconds": 6137,
+      "end_seconds": 6380,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "恋愛サーキュレーション",
+      "title_canonical": "恋愛サーキュレーション",
+      "original_artist": "千石撫子（花澤香菜）",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 24,
+      "song_id": "song_c4129d52c3",
+      "start_seconds": 6545,
+      "end_seconds": 6785,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "HOLOGRAM CIRCUS",
+      "title_canonical": "HOLOGRAM CIRCUS",
+      "original_artist": "尾丸ポルカ",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 215,
+      "title_zh_tw": "預錄公演開場公告",
+      "summary_zh_tw": "以廣播口吻歡迎觀眾來到2月預錄LIVE，說明電腦更換小插曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 918,
+      "end_seconds": 1072,
+      "title_zh_tw": "換電腦趣事與花粉症閒聊",
+      "summary_zh_tw": "分享回收業者誤拿現役電腦的驚險故事並關心花粉症觀眾。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 4226,
+      "end_seconds": 4500,
+      "title_zh_tw": "中場感想與閣樓改造近況",
+      "summary_zh_tw": "談論最近在改造閣樓與錄影環境，預告3月希望辦更多生放送歌回。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 6382,
+      "end_seconds": 6542,
+      "title_zh_tw": "最終曲前感言",
+      "summary_zh_tw": "回顧2021年初至今的活動並宣布本場無安可，準備進入最後一首原創曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 6788,
+      "end_seconds": 6901,
+      "title_zh_tw": "謝幕與退場廣播",
+      "summary_zh_tw": "感謝觀眾支持並以公演結束廣播為2月LIVE畫下句點。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b088",
+  "source_generated_at": "2026-12-14T10:50:00Z"
+}

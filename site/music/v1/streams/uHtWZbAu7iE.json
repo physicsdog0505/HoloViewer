@@ -1,0 +1,244 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "uHtWZbAu7iE",
+  "channel_id": "UC1suqwovbL1kzsoaZgFZLKg",
+  "channel_name": "Yuzuki Choco",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【＃癒月ちょこ誕生日LIVE】重大告知あり？！3Dお誕生日ライブ！【ホロライブ/癒月ちょこ】",
+  "published_at": "2022-02-14T12:15:23Z",
+  "duration_seconds": 3534,
+  "category": "music_live",
+  "type_bucket": "karaoke",
+  "verification_status": "partial_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "癒月ちょこ",
+    "ロボ子さん",
+    "大空スバル",
+    "姫森ルーナ",
+    "獅白ぼたん",
+    "宝鐘マリン",
+    "白銀ノエル",
+    "夜空メル"
+  ],
+  "stream_summary_zh_tw": "癒月巧可的3D生日紀念演唱會，邀請蘿蔔子、大空昴、姬森璐娜、獅白牡丹、寶鐘瑪琳、白銀諾艾爾與夜空梅露等多位hololive成員擔任嘉賓合唱，最後公布生日周邊與原創曲《Secret Class》數位發行及MV公開情報。",
+  "track_count": 8,
+  "playable_track_count": 8,
+  "talk_chapter_count": 9,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_9e8449f798",
+      "start_seconds": 460,
+      "end_seconds": 727,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Black Cherry",
+      "title_canonical": "Black Cherry",
+      "original_artist": "Acid Black Cherry",
+      "singers": [
+        "癒月ちょこ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_198d86873a",
+      "start_seconds": 737,
+      "end_seconds": 967,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ヒトリゴト",
+      "title_canonical": "ヒトリゴト",
+      "original_artist": "ClariS",
+      "singers": [
+        "癒月ちょこ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_fa7c0823ec",
+      "start_seconds": 1265,
+      "end_seconds": 1509,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "チェリチェリボム",
+      "title_canonical": "チェリチェリボム",
+      "original_artist": "Unknown",
+      "singers": [
+        "癒月ちょこ",
+        "ロボ子さん"
+      ],
+      "version_note": "與ロボ子さん合唱",
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_53a07b97ef",
+      "start_seconds": 1634,
+      "end_seconds": 1797,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ハッピー・ジャムジャム",
+      "title_canonical": "ハッピー・ジャムジャム",
+      "original_artist": "しまじろう",
+      "singers": [
+        "癒月ちょこ",
+        "大空スバル",
+        "姫森ルーナ",
+        "獅白ぼたん"
+      ],
+      "version_note": "四人合唱",
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_8137ddeec5",
+      "start_seconds": 1882,
+      "end_seconds": 2111,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "爆乳音頭",
+      "title_canonical": "爆乳音頭",
+      "original_artist": "爆乳三国志",
+      "singers": [
+        "癒月ちょこ",
+        "宝鐘マリン",
+        "白銀ノエル"
+      ],
+      "version_note": "三人合唱",
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_9667da8fef",
+      "start_seconds": 2246,
+      "end_seconds": 2508,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ChocoMelty",
+      "title_canonical": "ChocoMelty",
+      "original_artist": "Meltykiss (癒月ちょこ & 夜空メル)",
+      "singers": [
+        "癒月ちょこ",
+        "夜空メル"
+      ],
+      "version_note": "原創組合曲合唱",
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_da0456d25b",
+      "start_seconds": 2614,
+      "end_seconds": 2917,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ツキミソウ",
+      "title_canonical": "ツキミソウ",
+      "original_artist": "Novelbright",
+      "singers": [
+        "癒月ちょこ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_1494fa396d",
+      "start_seconds": 3163,
+      "end_seconds": 3439,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Secret Class",
+      "title_canonical": "Secret Class",
+      "original_artist": "癒月ちょこ",
+      "singers": [
+        "癒月ちょこ"
+      ],
+      "version_note": "生日紀念原創曲",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 363,
+      "title_zh_tw": "開場待機畫面",
+      "summary_zh_tw": "3D生日演唱會開場前待機畫面與背景音樂。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 363,
+      "end_seconds": 460,
+      "title_zh_tw": "開場問候",
+      "summary_zh_tw": "癒月巧可登場向觀眾問候並介紹生日演唱會。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 972,
+      "end_seconds": 1265,
+      "title_zh_tw": "與蘿蔔子的嘉賓對談",
+      "summary_zh_tw": "迎接第一位嘉賓蘿蔔子登場並進行互動雜談。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1512,
+      "end_seconds": 1634,
+      "title_zh_tw": "與昴、璐娜、牡丹的互動",
+      "summary_zh_tw": "迎接大空昴、姬森璐娜與獅白牡丹登場聊天。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 1804,
+      "end_seconds": 1880,
+      "title_zh_tw": "四人合體道別",
+      "summary_zh_tw": "結束合唱後與嘉賓道別並準備下一組演出。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 2114,
+      "end_seconds": 2243,
+      "title_zh_tw": "與瑪琳、諾艾爾的對談",
+      "summary_zh_tw": "與寶鐘瑪琳、白銀諾艾爾在合唱後進行趣味互動。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 2515,
+      "end_seconds": 2612,
+      "title_zh_tw": "與夜空梅露的對談",
+      "summary_zh_tw": "與夜空梅露回顧Meltykiss組合並送上生日祝福。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 2928,
+      "end_seconds": 3162,
+      "title_zh_tw": "生日周邊與原創曲前導",
+      "summary_zh_tw": "公開生日紀念周邊於21點開賣的消息，並介紹接下來的壓軸曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 3446,
+      "end_seconds": 3534,
+      "title_zh_tw": "MV與數位發行告知及謝幕",
+      "summary_zh_tw": "宣布原創曲《Secret Class》MV與數位音源於21點同步上架，向觀眾道別。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b056",
+  "source_generated_at": "2026-12-14T10:05:00Z"
+}

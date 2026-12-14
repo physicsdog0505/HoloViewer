@@ -1,0 +1,1183 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "Npo_VnOjfMY",
+  "channel_id": "UC6eWCld0KwmyHFbAqK3V-Rw",
+  "channel_name": "Hakui Koyori",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌耐久】Ch登録777,777の瞬間を一緒に見たい！歌枠耐久です！！【博衣こより/ホロライブ】",
+  "published_at": "2022-12-13T18:16:43Z",
+  "duration_seconds": 30333,
+  "category": "endurance_karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Hakui Koyori",
+    "Amane Kanata",
+    "Hoshimachi Suisei"
+  ],
+  "stream_summary_zh_tw": "博衣こより挑戰頻道訂閱數 777,777 達成的超過 8 小時歌回耐久直播，前半段獨唱多達 49 首動畫、VOCALOID、演歌與 hololive 歌曲，後半段依序邀請天音かなた與星街すいせい擔任嘉賓合唱，最終順利達成目標並以《Shiny Smily Story》作結。",
+  "track_count": 69,
+  "playable_track_count": 67,
+  "talk_chapter_count": 4,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_b8d1bac5b9",
+      "start_seconds": 441,
+      "end_seconds": 676,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Butter-Fly",
+      "title_canonical": "Butter-Fly",
+      "original_artist": "和田光司",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_c4696d2e53",
+      "start_seconds": 807,
+      "end_seconds": 1106,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "secret base 〜君がくれたもの〜",
+      "title_canonical": "secret base 〜君がくれたもの〜",
+      "original_artist": "ZONE",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_de031500d0",
+      "start_seconds": 1344,
+      "end_seconds": 1536,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "シル・ヴ・プレジデント",
+      "title_canonical": "シル・ヴ・プレジデント",
+      "original_artist": "P丸様。",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_8f2194ab2c",
+      "start_seconds": 1598,
+      "end_seconds": 1835,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "First Love",
+      "title_canonical": "First Love",
+      "original_artist": "宇多田ヒカル",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_e448825ea9",
+      "start_seconds": 1946,
+      "end_seconds": 2136,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "エジソン",
+      "title_canonical": "エジソン",
+      "original_artist": "水曜日のカンパネラ",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_637e72c3eb",
+      "start_seconds": 2281,
+      "end_seconds": 2401,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "KING",
+      "title_canonical": "KING",
+      "original_artist": "Kanaria",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_0f813ae7f0",
+      "start_seconds": 2563,
+      "end_seconds": 2760,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Palette",
+      "title_canonical": "Palette",
+      "original_artist": "常闇トワ",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_fbc6af5cbb",
+      "start_seconds": 2854,
+      "end_seconds": 3095,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "花に亡霊",
+      "title_canonical": "花に亡霊",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_411a6deb26",
+      "start_seconds": 3172,
+      "end_seconds": 3390,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "お願いマッスル",
+      "title_canonical": "お願いマッスル",
+      "original_artist": "紗倉ひびき(CV:ファイルーズあい) & 街雄鳴造(CV:石川界人)",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_1a8b0c051b",
+      "start_seconds": 3485,
+      "end_seconds": 3684,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ハレ晴レユカイ",
+      "title_canonical": "ハレ晴レユカイ",
+      "original_artist": "平野綾、茅原実里、後藤邑子",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_77179301cf",
+      "start_seconds": 3841,
+      "end_seconds": 4119,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ETERNAL BLAZE",
+      "title_canonical": "ETERNAL BLAZE",
+      "original_artist": "水樹奈々",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_a55f43588d",
+      "start_seconds": 4200,
+      "end_seconds": 4260,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ハム太郎とっとこうた",
+      "title_canonical": "ハム太郎とっとこうた",
+      "original_artist": "ハムちゃんず",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_48050c149b",
+      "start_seconds": 4342,
+      "end_seconds": 4680,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "君の知らない物語",
+      "title_canonical": "君の知らない物語",
+      "original_artist": "supercell",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_b88df777d3",
+      "start_seconds": 4909,
+      "end_seconds": 5115,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ロマンスの神様",
+      "title_canonical": "ロマンスの神様",
+      "original_artist": "広瀬香美",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_7df22f236a",
+      "start_seconds": 5241,
+      "end_seconds": 5483,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ぺこらんだむぶれいん!",
+      "title_canonical": "ぺこらんだむぶれいん!",
+      "original_artist": "兎田ぺこら",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_c20b76eae8",
+      "start_seconds": 5681,
+      "end_seconds": 5933,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "風になる",
+      "title_canonical": "風になる",
+      "original_artist": "つじあやの",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 17,
+      "song_id": "song_73a1b8439f",
+      "start_seconds": 6040,
+      "end_seconds": 6284,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "そばかす",
+      "title_canonical": "そばかす",
+      "original_artist": "JUDY AND MARY",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 18,
+      "song_id": "song_173f6cf2c1",
+      "start_seconds": 6420,
+      "end_seconds": 6660,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Over Drive",
+      "title_canonical": "Over Drive",
+      "original_artist": "JUDY AND MARY",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 19,
+      "song_id": "song_08ce1ef5d3",
+      "start_seconds": 6944,
+      "end_seconds": 7176,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "JOY",
+      "title_canonical": "JOY",
+      "original_artist": "YUKI",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 20,
+      "song_id": "song_5815ac902d",
+      "start_seconds": 7321,
+      "end_seconds": 7558,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Cry Baby",
+      "title_canonical": "Cry Baby",
+      "original_artist": "Official髭男dism",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 21,
+      "song_id": "song_dd16b2fbf8",
+      "start_seconds": 7714,
+      "end_seconds": 7916,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "残響散歌",
+      "title_canonical": "残響散歌",
+      "original_artist": "Aimer",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 22,
+      "song_id": "song_8793696e75",
+      "start_seconds": 7993,
+      "end_seconds": 8302,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "世界は恋に落ちている",
+      "title_canonical": "世界は恋に落ちている",
+      "original_artist": "CHiCO with HoneyWorks",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 23,
+      "song_id": "song_516da7f90d",
+      "start_seconds": 8461,
+      "end_seconds": 8671,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "可愛くてごめん",
+      "title_canonical": "可愛くてごめん",
+      "original_artist": "HoneyWorks feat. かぴ",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 24,
+      "song_id": "song_9400c5666c",
+      "start_seconds": 8815,
+      "end_seconds": 9052,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "オリオンをなぞる",
+      "title_canonical": "オリオンをなぞる",
+      "original_artist": "UNISON SQUARE GARDEN",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 25,
+      "song_id": "song_ca7bdbbcdd",
+      "start_seconds": 9512,
+      "end_seconds": 9760,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "天城越え",
+      "title_canonical": "天城越え",
+      "original_artist": "石川さゆり",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 26,
+      "song_id": "song_7ca830d88f",
+      "start_seconds": 9915,
+      "end_seconds": 10112,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "津軽海峡・冬景色",
+      "title_canonical": "津軽海峡・冬景色",
+      "original_artist": "石川さゆり",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 27,
+      "song_id": "song_0c8026d045",
+      "start_seconds": 10189,
+      "end_seconds": 10441,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "明け星",
+      "title_canonical": "明け星",
+      "original_artist": "LiSA",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 28,
+      "song_id": "song_5889f84d74",
+      "start_seconds": 10678,
+      "end_seconds": 11070,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "サクラカゼ",
+      "title_canonical": "サクラカゼ",
+      "original_artist": "さくらみこ",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": "包含開頭重唱",
+      "clips": []
+    },
+    {
+      "track_index": 29,
+      "song_id": "song_2d4ed9990b",
+      "start_seconds": 11277,
+      "end_seconds": 11433,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "シンデレラ",
+      "title_canonical": "シンデレラ",
+      "original_artist": "DECO*27",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 30,
+      "song_id": "song_7eb194c325",
+      "start_seconds": 11502,
+      "end_seconds": 11752,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ヘミソフィア",
+      "title_canonical": "ヘミソフィア",
+      "original_artist": "坂本真綾",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 31,
+      "song_id": "song_70cdcb5ef7",
+      "start_seconds": 11913,
+      "end_seconds": 12070,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "バグ",
+      "title_canonical": "バグ",
+      "original_artist": "かいりきベア",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 32,
+      "song_id": "song_f3b781ecda",
+      "start_seconds": 12173,
+      "end_seconds": 12375,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "HOT LIMIT",
+      "title_canonical": "HOT LIMIT",
+      "original_artist": "T.M.Revolution",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 33,
+      "song_id": "song_d081b08393",
+      "start_seconds": 12405,
+      "end_seconds": 12660,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Lemon",
+      "title_canonical": "Lemon",
+      "original_artist": "米津玄師",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 34,
+      "song_id": "song_4da01ec27c",
+      "start_seconds": 12780,
+      "end_seconds": 12971,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ほめのび",
+      "title_canonical": "ほめのび",
+      "original_artist": "白銀ノエル",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 35,
+      "song_id": "song_e290d796dd",
+      "start_seconds": 13162,
+      "end_seconds": 13462,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Ahoy!! 我ら宝鐘海賊団☆",
+      "title_canonical": "Ahoy!! 我ら宝鐘海賊団☆",
+      "original_artist": "宝鐘マリン",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 36,
+      "song_id": "song_9cefcba806",
+      "start_seconds": 13641,
+      "end_seconds": 13901,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Smile & Go!!",
+      "title_canonical": "Smile & Go!!",
+      "original_artist": "不知火フレア",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 37,
+      "song_id": "song_b86fcc93c1",
+      "start_seconds": 14056,
+      "end_seconds": 14301,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "シリョクケンサ",
+      "title_canonical": "シリョクケンサ",
+      "original_artist": "40mP",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 38,
+      "song_id": "song_a55f43588d",
+      "start_seconds": 14460,
+      "end_seconds": 14535,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ハム太郎とっとこうた",
+      "title_canonical": "ハム太郎とっとこうた",
+      "original_artist": "ハムちゃんず",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": "こうしくん ver.",
+      "clips": []
+    },
+    {
+      "track_index": 39,
+      "song_id": "song_1e3f4529cc",
+      "start_seconds": 14624,
+      "end_seconds": 14864,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ゆずれない願い",
+      "title_canonical": "ゆずれない願い",
+      "original_artist": "田村直美",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 40,
+      "song_id": "song_20e2fe7f10",
+      "start_seconds": 14953,
+      "end_seconds": 15168,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ブルーバード",
+      "title_canonical": "ブルーバード",
+      "original_artist": "いきものがかり",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 41,
+      "song_id": "song_5dc1d6a038",
+      "start_seconds": 15419,
+      "end_seconds": 15744,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ダイアモンド クレバス",
+      "title_canonical": "ダイアモンド クレバス",
+      "original_artist": "シェリル・ノーム starring May'n",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 42,
+      "song_id": "song_fd89b41a7c",
+      "start_seconds": 15948,
+      "end_seconds": 16235,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ハナミズキ",
+      "title_canonical": "ハナミズキ",
+      "original_artist": "一青窈",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 43,
+      "song_id": "song_02253d9119",
+      "start_seconds": 16349,
+      "end_seconds": 16653,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "雪の華",
+      "title_canonical": "雪の華",
+      "original_artist": "中島美嘉",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 44,
+      "song_id": "song_5ce20b371e",
+      "start_seconds": 16780,
+      "end_seconds": 17001,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "M",
+      "title_canonical": "M",
+      "original_artist": "浜崎あゆみ",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 45,
+      "song_id": "song_e9a547fd68",
+      "start_seconds": 17353,
+      "end_seconds": 17594,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "特者生存ワンダラダー!!",
+      "title_canonical": "特者生存ワンダラダー!!",
+      "original_artist": "天音かなた",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 46,
+      "song_id": "song_9bb5456042",
+      "start_seconds": 17793,
+      "end_seconds": 17952,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "檄!帝国華撃団",
+      "title_canonical": "檄!帝国華撃団",
+      "original_artist": "真宮寺さくら(横山智佐) & 帝国歌劇団",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 47,
+      "song_id": "song_fd445bbcae",
+      "start_seconds": 18055,
+      "end_seconds": 18332,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "愛をこめて花束を",
+      "title_canonical": "愛をこめて花束を",
+      "original_artist": "Superfly",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 48,
+      "song_id": "song_5a2c63ecbb",
+      "start_seconds": 18494,
+      "end_seconds": 18753,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "夜に駆ける",
+      "title_canonical": "夜に駆ける",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 49,
+      "song_id": "song_a3e958e630",
+      "start_seconds": 18996,
+      "end_seconds": 19237,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Lost my music",
+      "title_canonical": "Lost my music",
+      "original_artist": "涼宮ハルヒ (CV. 平野綾)",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 50,
+      "song_id": "song_d795311a70",
+      "start_seconds": 19786,
+      "end_seconds": 20007,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "至上主義アドトラック",
+      "title_canonical": "至上主義アドトラック",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 51,
+      "song_id": "song_709f2cdbd4",
+      "start_seconds": 20180,
+      "end_seconds": 20414,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "プラチナ",
+      "title_canonical": "プラチナ",
+      "original_artist": "坂本真綾",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 52,
+      "song_id": "song_a3bffa7d2a",
+      "start_seconds": 20541,
+      "end_seconds": 20805,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "コネクト",
+      "title_canonical": "コネクト",
+      "original_artist": "ClariS",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 53,
+      "song_id": "song_30fcce08ce",
+      "start_seconds": 20951,
+      "end_seconds": 21214,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "I'm Your Treasure Box *あなたは マリンせんちょうを たからばこからみつけた。",
+      "title_canonical": "I'm Your Treasure Box *あなたは マリンせんちょうを たからばこからみつけた。",
+      "original_artist": "宝鐘マリン",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 54,
+      "song_id": "song_611b8e0241",
+      "start_seconds": 22076,
+      "end_seconds": 22280,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ゴーストルール",
+      "title_canonical": "ゴーストルール",
+      "original_artist": "DECO*27",
+      "singers": [
+        "Hakui Koyori",
+        "Amane Kanata"
+      ],
+      "version_note": "與天音かなた合唱",
+      "clips": []
+    },
+    {
+      "track_index": 55,
+      "song_id": "song_61c2a8e314",
+      "start_seconds": 22794,
+      "end_seconds": 23000,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "チューリングラブ",
+      "title_canonical": "チューリングラブ",
+      "original_artist": "ナナヲアカリ feat. Sou",
+      "singers": [
+        "Hakui Koyori",
+        "Amane Kanata"
+      ],
+      "version_note": "與天音かなた合唱",
+      "clips": []
+    },
+    {
+      "track_index": 56,
+      "song_id": "song_c689159005",
+      "start_seconds": 23174,
+      "end_seconds": 23386,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ロキ",
+      "title_canonical": "ロキ",
+      "original_artist": "みきとP",
+      "singers": [
+        "Hakui Koyori",
+        "Amane Kanata"
+      ],
+      "version_note": "與天音かなた合唱",
+      "clips": []
+    },
+    {
+      "track_index": 57,
+      "song_id": "song_cad69e2d32",
+      "start_seconds": 23693,
+      "end_seconds": 23943,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ライオン",
+      "title_canonical": "ライオン",
+      "original_artist": "May'n / 中島愛",
+      "singers": [
+        "Hakui Koyori",
+        "Amane Kanata"
+      ],
+      "version_note": "與天音かなた合唱",
+      "clips": []
+    },
+    {
+      "track_index": 58,
+      "song_id": "song_0fc94ee702",
+      "start_seconds": 24380,
+      "end_seconds": 24664,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "飛んでK！ホロライブサマー",
+      "title_canonical": "飛んでK！ホロライブサマー",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "Hakui Koyori",
+        "Amane Kanata"
+      ],
+      "version_note": "與天音かなた合唱",
+      "clips": []
+    },
+    {
+      "track_index": 59,
+      "song_id": "song_843891ecc3",
+      "start_seconds": 24860,
+      "end_seconds": 25033,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "神っぽいな",
+      "title_canonical": "神っぽいな",
+      "original_artist": "ピノキオピー feat. 初音ミク",
+      "singers": [
+        "Hakui Koyori",
+        "Amane Kanata"
+      ],
+      "version_note": "與天音かなた合唱",
+      "clips": []
+    },
+    {
+      "track_index": 60,
+      "song_id": "song_bcd481d6c0",
+      "start_seconds": 25420,
+      "end_seconds": 25721,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Stellar Stellar",
+      "title_canonical": "Stellar Stellar",
+      "original_artist": "星街すいせい",
+      "singers": [
+        "Hakui Koyori",
+        "Amane Kanata"
+      ],
+      "version_note": "與天音かなた合唱",
+      "clips": []
+    },
+    {
+      "track_index": 61,
+      "song_id": "song_7947ed93e2",
+      "start_seconds": 25967,
+      "end_seconds": 26171,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "怪物",
+      "title_canonical": "怪物",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Hakui Koyori",
+        "Amane Kanata"
+      ],
+      "version_note": "與天音かなた合唱",
+      "clips": []
+    },
+    {
+      "track_index": 62,
+      "song_id": "song_3988f2361b",
+      "start_seconds": 26400,
+      "end_seconds": 26624,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "God knows...",
+      "title_canonical": "God knows...",
+      "original_artist": "涼宮ハルヒ (CV. 平野綾)",
+      "singers": [
+        "Hakui Koyori",
+        "Amane Kanata"
+      ],
+      "version_note": "與天音かなた合唱",
+      "clips": []
+    },
+    {
+      "track_index": 63,
+      "song_id": "song_374a5525d2",
+      "start_seconds": 27460,
+      "end_seconds": 27731,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "うまぴょい伝説",
+      "title_canonical": "うまぴょい伝説",
+      "original_artist": "ウマ娘 プリティーダービー",
+      "singers": [
+        "Hakui Koyori",
+        "Hoshimachi Suisei"
+      ],
+      "version_note": "與星街すいせい合唱",
+      "clips": []
+    },
+    {
+      "track_index": 64,
+      "song_id": "song_a969969e10",
+      "start_seconds": 27901,
+      "end_seconds": 28130,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "シュガーソングとビターステップ",
+      "title_canonical": "シュガーソングとビターステップ",
+      "original_artist": "UNISON SQUARE GARDEN",
+      "singers": [
+        "Hakui Koyori",
+        "Hoshimachi Suisei"
+      ],
+      "version_note": "與星街すいせい合唱",
+      "clips": []
+    },
+    {
+      "track_index": 65,
+      "song_id": "song_c9d2bc49d4",
+      "start_seconds": 28290,
+      "end_seconds": 28504,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "童話迷宮",
+      "title_canonical": "童話迷宮",
+      "original_artist": "田村ゆかり",
+      "singers": [
+        "Hakui Koyori",
+        "Hoshimachi Suisei"
+      ],
+      "version_note": "與星街すいせい合唱",
+      "clips": []
+    },
+    {
+      "track_index": 66,
+      "song_id": "song_9be1e8b37d",
+      "start_seconds": 28683,
+      "end_seconds": 28940,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "トライアングラー (fight on stage)",
+      "title_canonical": "トライアングラー (fight on stage)",
+      "original_artist": "ランカ・リー=中島愛 / シェリル・ノーム starring May'n",
+      "singers": [
+        "Hakui Koyori",
+        "Hoshimachi Suisei"
+      ],
+      "version_note": "與星街すいせい合唱",
+      "clips": []
+    },
+    {
+      "track_index": 67,
+      "song_id": "song_19eceb1ad4",
+      "start_seconds": 29211,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "GHOST",
+      "title_canonical": "GHOST",
+      "original_artist": "星街すいせい",
+      "singers": [
+        "Hakui Koyori",
+        "Hoshimachi Suisei"
+      ],
+      "version_note": "與星街すいせい合唱",
+      "clips": []
+    },
+    {
+      "track_index": 68,
+      "song_id": "song_0a65581d56",
+      "start_seconds": 29450,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "乙女よ求めよQ.E.D.",
+      "title_canonical": "乙女よ求めよQ.E.D.",
+      "original_artist": "博衣こより",
+      "singers": [
+        "Hakui Koyori",
+        "Hoshimachi Suisei"
+      ],
+      "version_note": "與星街すいせい合唱",
+      "clips": []
+    },
+    {
+      "track_index": 69,
+      "song_id": "song_f8df3a45a1",
+      "start_seconds": 29960,
+      "end_seconds": 30213,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Shiny Smily Story",
+      "title_canonical": "Shiny Smily Story",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 440,
+      "title_zh_tw": "開場與 777,777 訂閱耐久說明",
+      "summary_zh_tw": "博衣こより向觀眾問候並說明挑戰頻道訂閱數 777,777 人的耐久歌回規則。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 21215,
+      "end_seconds": 22075,
+      "title_zh_tw": "嘉賓天音かなた登場與對談",
+      "summary_zh_tw": "第一階段獨唱告一段落，迎接天音かなた加入直播並進行合唱前閒聊。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 26625,
+      "end_seconds": 27459,
+      "title_zh_tw": "天音かなた離席與星街すいせい登場",
+      "summary_zh_tw": "歡送天音かなた後迎接星街すいせい加入接力合唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 30214,
+      "end_seconds": 30333,
+      "title_zh_tw": "達成紀念謝幕",
+      "summary_zh_tw": "慶祝訂閱目標順利達成並向觀眾道謝。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b032",
+  "source_generated_at": "2026-12-14T05:38:00Z"
+}

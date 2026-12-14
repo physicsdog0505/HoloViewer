@@ -1,0 +1,270 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "PqW5nUnVkDM",
+  "channel_id": "UCqm3BQLlJfvkTsX_hvm0UmA",
+  "channel_name": "Tsunomaki Watame",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】第２２回！わためぇ Night Fever!!【角巻わため/ホロライブ４期生】",
+  "published_at": "2020-08-12T18:10:44Z",
+  "duration_seconds": 16812,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Tsunomaki Watame"
+  ],
+  "stream_summary_zh_tw": "角卷綿芽於 2020 年 8 月 12 日舉辦的第 22 回《わためぇ Night Fever!!》歌回。前半段演唱多首偶像、動畫與 Vocaloid 曲目並穿插輕鬆雜談，後段接續演歌、熱血動畫歌與經典國民曲共 14 首歌，最後進行長時間的 Super Chat 感謝讀信與清唱生日快樂歌。",
+  "track_count": 14,
+  "playable_track_count": 14,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_97193d2abd",
+      "start_seconds": 909,
+      "end_seconds": 1198,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "黒い羊",
+      "title_canonical": "黒い羊",
+      "original_artist": "欅坂46",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_03b286c580",
+      "start_seconds": 1612,
+      "end_seconds": 1845,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "めざせポケモンマスター",
+      "title_canonical": "めざせポケモンマスター",
+      "original_artist": "松本梨香",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_f4c5373759",
+      "start_seconds": 2010,
+      "end_seconds": 2246,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "明日があるさ",
+      "title_canonical": "明日があるさ",
+      "original_artist": "坂本九 / ウルフルズ",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_b8d1bac5b9",
+      "start_seconds": 2426,
+      "end_seconds": 2665,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Butter-Fly",
+      "title_canonical": "Butter-Fly",
+      "original_artist": "和田光司",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_6a3e4b47b1",
+      "start_seconds": 3001,
+      "end_seconds": 3261,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ミュージック・アワー",
+      "title_canonical": "ミュージック・アワー",
+      "original_artist": "ポルノグラフィティ",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_19afbd3f44",
+      "start_seconds": 3512,
+      "end_seconds": 3753,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "リンネ",
+      "title_canonical": "リンネ",
+      "original_artist": "ハチ feat. 初音ミク",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_b2ece06bbe",
+      "start_seconds": 4031,
+      "end_seconds": 4300,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "妄想感傷代償連盟",
+      "title_canonical": "妄想感傷代償連盟",
+      "original_artist": "DECO*27 feat. 初音ミク",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_c4696d2e53",
+      "start_seconds": 4553,
+      "end_seconds": 4825,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "secret base 〜君がくれたもの〜",
+      "title_canonical": "secret base 〜君がくれたもの〜",
+      "original_artist": "ZONE",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_8ca26acd60",
+      "start_seconds": 4973,
+      "end_seconds": 5275,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "カブトムシ",
+      "title_canonical": "カブトムシ",
+      "original_artist": "aiko",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_4213352b67",
+      "start_seconds": 5520,
+      "end_seconds": 5783,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ハッピーシンセサイザ",
+      "title_canonical": "ハッピーシンセサイザ",
+      "original_artist": "EasyPop feat. 巡音ルカ・GUMI",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": "鋼琴伴奏版",
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_d6d4f4429c",
+      "start_seconds": 6052,
+      "end_seconds": 6234,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "スシ食いねェ!",
+      "title_canonical": "スシ食いねェ!",
+      "original_artist": "シブがき隊",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_0c049642ac",
+      "start_seconds": 6620,
+      "end_seconds": 6842,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "きよしのズンドコ節",
+      "title_canonical": "きよしのズンドコ節",
+      "original_artist": "氷川きよし",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_6d28e4bbae",
+      "start_seconds": 7191,
+      "end_seconds": 7460,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "SKILL",
+      "title_canonical": "SKILL",
+      "original_artist": "JAM Project",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_9d0cb8b328",
+      "start_seconds": 7610,
+      "end_seconds": 7812,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "おどるポンポコリン",
+      "title_canonical": "おどるポンポコリン",
+      "original_artist": "B.B.クィーンズ",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 908,
+      "title_zh_tw": "OP 與開場雜談",
+      "summary_zh_tw": "開場稱讚五期生雪花菈米出道表現，並分享近期遊玩 ARK 與錄音工作等生活近況。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 7813,
+      "end_seconds": 16811,
+      "title_zh_tw": "收尾雜談與 Super Chat 感謝",
+      "summary_zh_tw": "慶祝頻道突破 37.3 萬訂閱、清唱生日快樂歌祝福壽星，並於 ED 後進行長時間的 Super Chat 讀信感謝。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b108",
+  "source_generated_at": "2026-12-14T11:10:00Z"
+}

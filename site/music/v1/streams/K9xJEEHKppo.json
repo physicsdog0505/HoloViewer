@@ -1,0 +1,270 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "K9xJEEHKppo",
+  "channel_id": "UCqm3BQLlJfvkTsX_hvm0UmA",
+  "channel_name": "Tsunomaki Watame",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】第２３回！わためぇ Night Fever!!【角巻わため/ホロライブ４期生】",
+  "published_at": "2020-08-16T19:15:40Z",
+  "duration_seconds": 12404,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Tsunomaki Watame"
+  ],
+  "stream_summary_zh_tw": "角巻わため第 23 回「わためぇ Night Fever!!」歌回，前半段熱唱 11 首從流行舞曲、搖滾到熱血動畫歌的曲目，安可時段加碼演唱〈キセキ〉、〈創聖のアクエリオン〉與原創〈わためラップ〉；後半段為截圖時間與 Super Chat 感謝雜談。",
+  "track_count": 14,
+  "playable_track_count": 14,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_4917d6d1f5",
+      "start_seconds": 766,
+      "end_seconds": 1057,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "WON'T BE LONG",
+      "title_canonical": "WON'T BE LONG",
+      "original_artist": "バブルガム・ブラザーズ",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": "EXILE×倖田來未 ver.",
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_6506481d02",
+      "start_seconds": 1190,
+      "end_seconds": 1475,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "愛のうた",
+      "title_canonical": "愛のうた",
+      "original_artist": "倖田來未",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_aed98194d8",
+      "start_seconds": 1631,
+      "end_seconds": 1906,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "白日",
+      "title_canonical": "白日",
+      "original_artist": "King Gnu",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_24d684e0bc",
+      "start_seconds": 2073,
+      "end_seconds": 2318,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "メランコリック",
+      "title_canonical": "メランコリック",
+      "original_artist": "Junky feat. 鏡音リン",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": "piano ver.",
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_edf3e7d918",
+      "start_seconds": 2518,
+      "end_seconds": 2726,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ギリギリchop",
+      "title_canonical": "ギリギリchop",
+      "original_artist": "B'z",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_f21fab6cec",
+      "start_seconds": 3079,
+      "end_seconds": 3333,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ライン",
+      "title_canonical": "ライン",
+      "original_artist": "ポルノグラフィティ",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_be9132c6fa",
+      "start_seconds": 3538,
+      "end_seconds": 3760,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "残酷な天使のテーゼ",
+      "title_canonical": "残酷な天使のテーゼ",
+      "original_artist": "高橋洋子",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_c6ec72b55a",
+      "start_seconds": 4012,
+      "end_seconds": 4268,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Catch the Moment",
+      "title_canonical": "Catch the Moment",
+      "original_artist": "LiSA",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_4dc526b546",
+      "start_seconds": 4474,
+      "end_seconds": 4710,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "紅蓮華",
+      "title_canonical": "紅蓮華",
+      "original_artist": "LiSA",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_77179301cf",
+      "start_seconds": 4807,
+      "end_seconds": 5113,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ETERNAL BLAZE",
+      "title_canonical": "ETERNAL BLAZE",
+      "original_artist": "水樹奈々",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_fd89b41a7c",
+      "start_seconds": 5336,
+      "end_seconds": 5644,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ハナミズキ",
+      "title_canonical": "ハナミズキ",
+      "original_artist": "一青窈",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_f686f5e847",
+      "start_seconds": 6547,
+      "end_seconds": 6806,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "キセキ",
+      "title_canonical": "キセキ",
+      "original_artist": "GReeeeN",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": "アンコール",
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_89655055d1",
+      "start_seconds": 6894,
+      "end_seconds": 7171,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "創聖のアクエリオン",
+      "title_canonical": "創聖のアクエリオン",
+      "original_artist": "AKINO",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": "アンコール",
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_e8440002d5",
+      "start_seconds": 7275,
+      "end_seconds": 7325,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "わためラップ",
+      "title_canonical": "わためラップ",
+      "original_artist": "角巻わため",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": "アンコール",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 760,
+      "title_zh_tw": "開場問候與第 23 回 Night Fever 序幕",
+      "summary_zh_tw": "與觀眾打招呼、確認音響狀態並揭開本次夜唱序幕。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 7340,
+      "end_seconds": 12403,
+      "title_zh_tw": "截圖紀念與 Super Chat 感謝雜談",
+      "summary_zh_tw": "安可結束後開放觀眾截圖、聊到同人創作帽子等話題，並逐一唸讀 Super Chat 道謝。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b107",
+  "source_generated_at": "2026-12-14T11:00:00Z"
+}

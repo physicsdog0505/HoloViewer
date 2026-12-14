@@ -1,0 +1,238 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "3GRLAYiyrwI",
+  "channel_id": "UCCzUftO8KOVkV4wQG1vkUvg",
+  "channel_name": "Houshou Marine",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【浴衣３Dお披露目】老人会歌枠【ホロライブ/宝鐘マリン】",
+  "published_at": "2022-08-19T12:42:00Z",
+  "duration_seconds": 5491,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Houshou Marine"
+  ],
+  "stream_summary_zh_tw": "宝鐘マリン的浴衣 3D 披露暨「老人會」歌回，先讓觀眾票選最相襯的浴衣花色並手持蘋果糖麥克風，接著獻唱多首昭和經典名曲與 Pink Lady 組曲，穿插練習中的令和新曲與原創曲〈I'm Your Treasure Box〉，後半段閱讀 Super Chat 並戴上面具與觀眾模擬夏日祭典約會。",
+  "track_count": 12,
+  "playable_track_count": 12,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_bac5100873",
+      "start_seconds": 671,
+      "end_seconds": 752,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ミックスナッツ",
+      "title_canonical": "ミックスナッツ",
+      "original_artist": "Official髭男dism",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": "練習中 Beta 短版",
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_d3db32ccf5",
+      "start_seconds": 840,
+      "end_seconds": 1020,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "UFO",
+      "title_canonical": "UFO",
+      "original_artist": "ピンク・レディー",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_1a08771616",
+      "start_seconds": 1089,
+      "end_seconds": 1341,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "DESIRE -情熱-",
+      "title_canonical": "DESIRE -情熱-",
+      "original_artist": "中森明菜",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_45b3dabea8",
+      "start_seconds": 1491,
+      "end_seconds": 1680,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "異邦人",
+      "title_canonical": "異邦人",
+      "original_artist": "久保田早紀",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_25c6c49a8c",
+      "start_seconds": 1754,
+      "end_seconds": 1834,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ドライフラワー",
+      "title_canonical": "ドライフラワー",
+      "original_artist": "優里",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": "1 番短版",
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_351d277bfb",
+      "start_seconds": 2018,
+      "end_seconds": 2160,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ルージュの伝言",
+      "title_canonical": "ルージュの伝言",
+      "original_artist": "荒井由実 (松任谷由実)",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_561babb084",
+      "start_seconds": 2221,
+      "end_seconds": 2394,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "キューティーハニー",
+      "title_canonical": "キューティーハニー",
+      "original_artist": "倖田來未 (原唱：前川陽子)",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": "倖田來未翻唱版",
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_30fcce08ce",
+      "start_seconds": 2520,
+      "end_seconds": 2761,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "I'm Your Treasure Box ＊あなたは マリンせんちょうを たからばこからみつけた。",
+      "title_canonical": "I'm Your Treasure Box ＊あなたは マリンせんちょうを たからばこからみつけた。",
+      "original_artist": "宝鐘マリン",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_2baf9b2d71",
+      "start_seconds": 2880,
+      "end_seconds": 3060,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ペッパー警部",
+      "title_canonical": "ペッパー警部",
+      "original_artist": "ピンク・レディー",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_e8477230c1",
+      "start_seconds": 3096,
+      "end_seconds": 3300,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ウォンテッド（指名手配）",
+      "title_canonical": "ウォンテッド（指名手配）",
+      "original_artist": "ピンク・レディー",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_05ea8b36fe",
+      "start_seconds": 3429,
+      "end_seconds": 3491,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "渚のシンドバッド",
+      "title_canonical": "渚のシンドバッド",
+      "original_artist": "ピンク・レディー",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": "短版",
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_30fcce08ce",
+      "start_seconds": 5384,
+      "end_seconds": 5481,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "I'm Your Treasure Box ＊あなたは マリンせんちょうを たからばこからみつけた。",
+      "title_canonical": "I'm Your Treasure Box ＊あなたは マリンせんちょうを たからばこからみつけた。",
+      "original_artist": "宝鐘マリン",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": "片尾重播音源",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 670,
+      "title_zh_tw": "開場影片與浴衣花色票選展示",
+      "summary_zh_tw": "展示多種配色的 3D 浴衣，與觀眾投票選出最相襯的白底紅線浴衣並換上蘋果糖麥克風。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 3492,
+      "end_seconds": 5383,
+      "title_zh_tw": "Super Chat 感謝與夏日祭典約會角色扮演",
+      "summary_zh_tw": "提及稍後白銀ノエル的新衣裝披露，並閱讀 Super Chat 感謝訂閱突破 210 萬人，期間戴上狐狸面具與觀眾模擬逛祭典與看煙火約會。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b040",
+  "source_generated_at": "2026-12-14T08:07:00Z"
+}

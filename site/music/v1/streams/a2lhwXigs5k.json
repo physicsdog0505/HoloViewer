@@ -1,0 +1,278 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "a2lhwXigs5k",
+  "channel_id": "UCAWSyEs_Io8MtpY3m-zqILA",
+  "channel_name": "Momosuzu Nene",
+  "group": "JP",
+  "member_status": "active",
+  "title": "歌うぞ！３周年のカウントダウン！そして告知と雑談【歌枠だと思う】",
+  "published_at": "2023-08-12T16:49:20Z",
+  "duration_seconds": 7664,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Momosuzu Nene"
+  ],
+  "stream_summary_zh_tw": "桃鈴ねね的出道三週年倒數歌回與告知雜談，前半段熱唱四首歌後與觀眾一同倒數迎接三週年並預告隔日慶祝企劃與四年目目標，後半段續唱十首動畫、Vocaloid 及五期生歌曲共 14 首。",
+  "track_count": 14,
+  "playable_track_count": 14,
+  "talk_chapter_count": 3,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_3e0ef0df93",
+      "start_seconds": 360,
+      "end_seconds": 614,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ユキトキ",
+      "title_canonical": "ユキトキ",
+      "original_artist": "やなぎなぎ",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_711688ee7e",
+      "start_seconds": 694,
+      "end_seconds": 908,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "プラネタリウム",
+      "title_canonical": "プラネタリウム",
+      "original_artist": "大塚愛",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_58301ca5a1",
+      "start_seconds": 948,
+      "end_seconds": 1245,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ブラック★ロックシューター",
+      "title_canonical": "ブラック★ロックシューター",
+      "original_artist": "supercell feat. 初音ミク",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_27592c5ab4",
+      "start_seconds": 1303,
+      "end_seconds": 1561,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ファンサ",
+      "title_canonical": "ファンサ",
+      "original_artist": "mona (CV: 夏川椎菜) / HoneyWorks",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_a0bdcb3e9a",
+      "start_seconds": 2871,
+      "end_seconds": 3124,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "God knows...",
+      "title_canonical": "God knows...",
+      "original_artist": "涼宮ハルヒ (平野綾)",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_c6ec72b55a",
+      "start_seconds": 3161,
+      "end_seconds": 3420,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Catch the Moment",
+      "title_canonical": "Catch the Moment",
+      "original_artist": "LiSA",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_fd5289b67a",
+      "start_seconds": 3483,
+      "end_seconds": 3720,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "生きてこそ",
+      "title_canonical": "生きてこそ",
+      "original_artist": "Kiroro",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_0b407a6c74",
+      "start_seconds": 3815,
+      "end_seconds": 4080,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ワールドイズマイン",
+      "title_canonical": "ワールドイズマイン",
+      "original_artist": "supercell feat. 初音ミク",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_acdcf15790",
+      "start_seconds": 4113,
+      "end_seconds": 4460,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "スパークル",
+      "title_canonical": "スパークル",
+      "original_artist": "RADWIMPS",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_718f90d394",
+      "start_seconds": 4569,
+      "end_seconds": 4707,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "強風オールバック",
+      "title_canonical": "強風オールバック",
+      "original_artist": "ゆこぴ feat. 歌愛ユキ",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_0e391faba4",
+      "start_seconds": 4830,
+      "end_seconds": 5044,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ハイパージャンピン",
+      "title_canonical": "ハイパージャンピン",
+      "original_artist": "ねぽらぼ (hololive 5期生)",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_482a728833",
+      "start_seconds": 5090,
+      "end_seconds": 5275,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "明日への境界線",
+      "title_canonical": "明日への境界線",
+      "original_artist": "雪花ラミィ",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_b78131e434",
+      "start_seconds": 5342,
+      "end_seconds": 5624,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ペルソナ",
+      "title_canonical": "ペルソナ",
+      "original_artist": "尾丸ポルカ",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_240310908a",
+      "start_seconds": 5701,
+      "end_seconds": 5895,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "コズミックワンダフルーツ",
+      "title_canonical": "コズミックワンダフルーツ",
+      "original_artist": "ねぽらぼ (hololive 5期生)",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 115,
+      "end_seconds": 355,
+      "title_zh_tw": "開場問候與秋葉原應援廣告感想",
+      "summary_zh_tw": "提到在秋葉原看到粉絲製作的週年紀念廣告，以及耳部不適康復後久違開唱的心情。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1565,
+      "end_seconds": 2865,
+      "title_zh_tw": "三週年倒數、隔日預告與四年目目標",
+      "summary_zh_tw": "與觀眾倒數迎接出道三週年，介紹甲蟲王者與時尚魔女收藏展示企劃、3D Live 檔期預告，並立下想嘗試自製香腸與精進歌喉的四年目目標。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 5900,
+      "end_seconds": 7657,
+      "title_zh_tw": "歌回後雜談與日常分享",
+      "summary_zh_tw": "感謝全球粉絲在新宿與網站的應援企劃，並聊到包包大小、手機掛繩與穿搭習慣等生活話題。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b015",
+  "source_generated_at": "2026-12-14T08:53:00Z"
+}

@@ -1,0 +1,190 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "5gE4VLNSN1E",
+  "channel_id": "UCAWSyEs_Io8MtpY3m-zqILA",
+  "channel_name": "Momosuzu Nene",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【 #Nene1stAnniversary】✨桃鈴ねね1周年✨【3DLIVE】",
+  "published_at": "2021-08-13T13:07:38Z",
+  "duration_seconds": 3759,
+  "category": "3d_live",
+  "type_bucket": "3d_live",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Momosuzu Nene"
+  ],
+  "stream_summary_zh_tw": "桃鈴音音一週年紀念 3D LIVE，配合歌曲不斷變換遊戲中心、湖畔、夜晚森林等舞台場景，演唱〈Lunch with me〉、〈Sincerely〉、〈シル・ヴ・プレジデント〉，並首次公開第三首原創曲〈モモノネ〉與一週年紀念周邊。",
+  "track_count": 8,
+  "playable_track_count": 8,
+  "talk_chapter_count": 4,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_2d3d4389ab",
+      "start_seconds": 145,
+      "end_seconds": 360,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Lunch with me",
+      "title_canonical": "Lunch with me",
+      "original_artist": "桃鈴ねね",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_36a8ff32ae",
+      "start_seconds": 553,
+      "end_seconds": 748,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "かくしん的☆めたまるふぉ〜ぜっ！",
+      "title_canonical": "かくしん的☆めたまるふぉ〜ぜっ！",
+      "original_artist": "土間うまる(CV.田中あいみ)",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_1dce9d0434",
+      "start_seconds": 923,
+      "end_seconds": 1197,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Sincerely",
+      "title_canonical": "Sincerely",
+      "original_artist": "TRUE",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_de031500d0",
+      "start_seconds": 1335,
+      "end_seconds": 1534,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "シル・ヴ・プレジデント",
+      "title_canonical": "シル・ヴ・プレジデント",
+      "original_artist": "P丸様。",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": "Original choreography",
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_1e7821a915",
+      "start_seconds": 1902,
+      "end_seconds": 2165,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "未来へ",
+      "title_canonical": "未来へ",
+      "original_artist": "Kiroro",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_af35c79cf6",
+      "start_seconds": 2230,
+      "end_seconds": 2485,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "No.1",
+      "title_canonical": "No.1",
+      "original_artist": "HoneyWorks feat. mona (CV: 夏川椎菜)",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_e755340b38",
+      "start_seconds": 2661,
+      "end_seconds": 2893,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "モモノネ",
+      "title_canonical": "モモノネ",
+      "original_artist": "桃鈴ねね",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": "Live premiere (初披露)",
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_d06f133b54",
+      "start_seconds": 3470,
+      "end_seconds": 3723,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ねねねねねねねね！大爆走",
+      "title_canonical": "ねねねねねねねね！大爆走",
+      "original_artist": "桃鈴ねね",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": "Encore",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 379,
+      "end_seconds": 552,
+      "title_zh_tw": "開場問候與遊戲中心舞台移動",
+      "summary_zh_tw": "慶祝進入出道第二年，介紹一週年專屬標籤並移動至遊戲中心風格的新舞台。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 755,
+      "end_seconds": 922,
+      "title_zh_tw": "麥克風調整與雪民湖畔舞台",
+      "summary_zh_tw": "請工作人員確認耳機音訊，移動到雪花菈米的湖畔舞台分享感想。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1535,
+      "end_seconds": 1901,
+      "title_zh_tw": "ねっこ登場與一週年回顧",
+      "summary_zh_tw": "邀請代表粉絲的「ねっこ」玩偶登上舞台互動，回顧一年來的夢想與成長。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 2894,
+      "end_seconds": 3469,
+      "title_zh_tw": "新曲情報與一週年紀念周邊發表",
+      "summary_zh_tw": "宣布第三首原創曲〈モモノネ〉數位上架與 MV 首播，並介紹抱枕套、玩偶與親繪明信片等一週年周邊。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b073",
+  "source_generated_at": "2026-12-14T09:40:00Z"
+}

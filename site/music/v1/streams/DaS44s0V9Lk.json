@@ -1,0 +1,245 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "DaS44s0V9Lk",
+  "channel_id": "UCp6993wxpyDPHUpavwDFqgg",
+  "channel_name": "Tokino Sora",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【Minecraft】初！？・・・マイクラしながらアカペラ歌枠！！【#SorAZ/#ときのそら生放送】",
+  "published_at": "2021-05-04T14:53:32Z",
+  "duration_seconds": 5381,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "partial_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Tokino Sora",
+    "AZKi"
+  ],
+  "stream_summary_zh_tw": "時乃空與AZKi（SorAZ）一邊遊玩《Minecraft》建造、一邊進行的特別清唱歌回，輪流及合唱了《紅藍クロニクル》、《いのち》、《君は僕に似ている》、《暁の車》等12首歌曲。",
+  "track_count": 12,
+  "playable_track_count": 12,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_82c032dba3",
+      "start_seconds": 281,
+      "end_seconds": 359,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Wonderland",
+      "title_canonical": "Wonderland",
+      "original_artist": "ときのそら",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": "Acapella",
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_0bcca684ac",
+      "start_seconds": 525,
+      "end_seconds": 620,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "いのち",
+      "title_canonical": "いのち",
+      "original_artist": "AZKi",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": "Acapella",
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_0cb0ba2c33",
+      "start_seconds": 848,
+      "end_seconds": 1273,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "君は僕に似ている",
+      "title_canonical": "君は僕に似ている",
+      "original_artist": "See-Saw",
+      "singers": [
+        "Tokino Sora",
+        "AZKi"
+      ],
+      "version_note": "Acapella duet while building in Minecraft",
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_df7bf2d777",
+      "start_seconds": 1671,
+      "end_seconds": 2025,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "紅藍クロニクル",
+      "title_canonical": "紅藍クロニクル",
+      "original_artist": "SorAZ",
+      "singers": [
+        "Tokino Sora",
+        "AZKi"
+      ],
+      "version_note": "Acapella",
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_7287dcbd49",
+      "start_seconds": 2402,
+      "end_seconds": 2514,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "不明（アカペラ歌唱）",
+      "title_canonical": "Unknown (Acapella)",
+      "original_artist": "Unknown",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": "Short acapella excerpt while playing Minecraft; title unverified from ASR",
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_9e1f4ea5bc",
+      "start_seconds": 2713,
+      "end_seconds": 2847,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "そらちゃんちの猫ならばいける",
+      "title_canonical": "猫ならばいける",
+      "original_artist": "AZKi",
+      "singers": [
+        "Tokino Sora",
+        "AZKi"
+      ],
+      "version_note": "Parody acapella about Sora's cats in Minecraft",
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_893b58250c",
+      "start_seconds": 2950,
+      "end_seconds": 3054,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "おかえり",
+      "title_canonical": "おかえり",
+      "original_artist": "ときのそら",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": "Acapella",
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_f8df3a45a1",
+      "start_seconds": 3162,
+      "end_seconds": 3463,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Shiny Smily Story",
+      "title_canonical": "Shiny Smily Story",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "Tokino Sora",
+        "AZKi"
+      ],
+      "version_note": "Acapella",
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_b3adcfdaba",
+      "start_seconds": 3834,
+      "end_seconds": 4137,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "暁の車",
+      "title_canonical": "暁の車",
+      "original_artist": "FictionJunction YUUKA",
+      "singers": [
+        "Tokino Sora",
+        "AZKi"
+      ],
+      "version_note": "Acapella",
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_a36337c7fd",
+      "start_seconds": 4590,
+      "end_seconds": 4672,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "存在証明",
+      "title_canonical": "存在証明",
+      "original_artist": "AZKi",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": "Acapella ballad ver.",
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_1463625ff8",
+      "start_seconds": 4767,
+      "end_seconds": 4935,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "好き、泣いちゃいそうだ",
+      "title_canonical": "好き、泣いちゃいそうだ",
+      "original_artist": "ときのそら",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": "Acapella",
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_55e5456aba",
+      "start_seconds": 5136,
+      "end_seconds": 5267,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "キラメキライダー☆",
+      "title_canonical": "キラメキライダー☆",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "Tokino Sora",
+        "AZKi"
+      ],
+      "version_note": "Acapella",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 281,
+      "title_zh_tw": "開場會合與延遲測試",
+      "summary_zh_tw": "時乃空與AZKi在Minecraft中會合，測試語音延遲後決定改採輪流或無伴奏清唱進行。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 5267,
+      "end_seconds": 5380,
+      "title_zh_tw": "建築成果展示與收尾",
+      "summary_zh_tw": "完成《キラメキライダー☆》合唱後，兩人回顧建築進度並向觀眾道別。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b082",
+  "source_generated_at": "2026-12-14T10:30:00Z"
+}

@@ -1,0 +1,270 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "XlOdjjsV80I",
+  "channel_id": "UC8rcEBzJSleTkf_-agPM20g",
+  "channel_name": "IRyS",
+  "group": "EN",
+  "member_status": "active",
+  "title": "【Singing】Let's Karaokeeeeyyyy",
+  "published_at": "2022-08-30T07:07:50Z",
+  "duration_seconds": 7203,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "IRyS"
+  ],
+  "stream_summary_zh_tw": "本場為 IRyS 兩小時日文歌回直播，共演唱 14 首歌曲，橫跨 Vocaloid、吉卜力《神隱少女》主題曲〈いのちの名前〉、昭和與平成經典 J-POP，以及 YOASOBI、King Gnu、LiSA 與 Aimer 等人氣名曲，最後以自身原創曲〈Quarter Bravery〉作結。",
+  "track_count": 14,
+  "playable_track_count": 14,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_b06c9f7e22",
+      "start_seconds": 550,
+      "end_seconds": 770,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "少女レイ",
+      "title_canonical": "少女レイ",
+      "original_artist": "みきとP",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_dd99a1863e",
+      "start_seconds": 1078,
+      "end_seconds": 1260,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "タッチ",
+      "title_canonical": "タッチ",
+      "original_artist": "岩崎良美",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_baaff3fbae",
+      "start_seconds": 1460,
+      "end_seconds": 1652,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "君はロックを聴かない",
+      "title_canonical": "君はロックを聴かない",
+      "original_artist": "あいみょん",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_a0a2d2078c",
+      "start_seconds": 1833,
+      "end_seconds": 2060,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "いのちの名前",
+      "title_canonical": "いのちの名前",
+      "original_artist": "木村弓",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_9d5f18c955",
+      "start_seconds": 2281,
+      "end_seconds": 2544,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "あの夢をなぞって",
+      "title_canonical": "あの夢をなぞって",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_a6603ee2b4",
+      "start_seconds": 2805,
+      "end_seconds": 2995,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "傘",
+      "title_canonical": "傘",
+      "original_artist": "King Gnu",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_fbc6af5cbb",
+      "start_seconds": 3327,
+      "end_seconds": 3574,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "花に亡霊",
+      "title_canonical": "花に亡霊",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_7e616def9b",
+      "start_seconds": 3917,
+      "end_seconds": 4183,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "アゲハ蝶",
+      "title_canonical": "アゲハ蝶",
+      "original_artist": "ポルノグラフィティ",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_bf7154fe89",
+      "start_seconds": 4342,
+      "end_seconds": 4550,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "私がオバさんになっても",
+      "title_canonical": "私がオバさんになっても",
+      "original_artist": "森高千里",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_f978a508a1",
+      "start_seconds": 4803,
+      "end_seconds": 5060,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "炎",
+      "title_canonical": "炎",
+      "original_artist": "LiSA",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_25c6c49a8c",
+      "start_seconds": 5426,
+      "end_seconds": 5699,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ドライフラワー",
+      "title_canonical": "ドライフラワー",
+      "original_artist": "優里",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_dd16b2fbf8",
+      "start_seconds": 6180,
+      "end_seconds": 6357,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "残響散歌",
+      "title_canonical": "残響散歌",
+      "original_artist": "Aimer",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_3fafcbbf7d",
+      "start_seconds": 6603,
+      "end_seconds": 6841,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "オドループ",
+      "title_canonical": "オドループ",
+      "original_artist": "フレデリック",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_5acdf9173b",
+      "start_seconds": 6984,
+      "end_seconds": 7103,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Quarter Bravery",
+      "title_canonical": "Quarter Bravery",
+      "original_artist": "IRyS",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 550,
+      "title_zh_tw": "開場問候與英日雙語雜談",
+      "summary_zh_tw": "以英語與日語向觀眾問好，預告本次將帶來多首日文歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 7103,
+      "end_seconds": 7202,
+      "title_zh_tw": "結尾道別與預告",
+      "summary_zh_tw": "演唱完〈Quarter Bravery〉後向觀眾致謝並預告下次直播時間。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b040",
+  "source_generated_at": "2026-12-14T08:07:00Z"
+}

@@ -1,0 +1,206 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "HJ5Zwzd6h18",
+  "channel_id": "UCMwGHR0BTZuLsmjY_NT5Pwg",
+  "channel_name": "Ninomae Ina’nis",
+  "group": "EN",
+  "member_status": "active",
+  "title": "【Karaoke】 Ina Sing Sing Ina Ina Sing Sing",
+  "published_at": "2022-03-10T23:12:34Z",
+  "duration_seconds": 3939,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Ninomae Ina'nis"
+  ],
+  "stream_summary_zh_tw": "本場為 Ninomae Ina'nis 的歌回，演唱包含日文、韓文共 10 首歌曲，包含《龍與雀斑公主》插曲、Younha 的〈혜성〉及兩首 YOASOBI 安可曲，結尾分享喉嚨與氣喘近況並宣傳活動。",
+  "track_count": 10,
+  "playable_track_count": 10,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_b03d95f58f",
+      "start_seconds": 370,
+      "end_seconds": 665,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ANIMA",
+      "title_canonical": "ANIMA",
+      "original_artist": "ReoNa",
+      "singers": [
+        "Ninomae Ina'nis"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_25c6c49a8c",
+      "start_seconds": 770,
+      "end_seconds": 1055,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ドライフラワー",
+      "title_canonical": "ドライフラワー",
+      "original_artist": "優里",
+      "singers": [
+        "Ninomae Ina'nis"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_01b0613fb9",
+      "start_seconds": 1172,
+      "end_seconds": 1415,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "魔法",
+      "title_canonical": "魔法",
+      "original_artist": "Myuk",
+      "singers": [
+        "Ninomae Ina'nis"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_53587d945e",
+      "start_seconds": 1520,
+      "end_seconds": 1768,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "U",
+      "title_canonical": "U",
+      "original_artist": "millennium parade × Belle",
+      "singers": [
+        "Ninomae Ina'nis"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_ee242a411f",
+      "start_seconds": 1821,
+      "end_seconds": 2130,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "心のそばに",
+      "title_canonical": "心のそばに",
+      "original_artist": "Belle / 中村佳穂",
+      "singers": [
+        "Ninomae Ina'nis"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_0d547a2a67",
+      "start_seconds": 2213,
+      "end_seconds": 2412,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "モザイクロール",
+      "title_canonical": "モザイクロール",
+      "original_artist": "DECO*27",
+      "singers": [
+        "Ninomae Ina'nis"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_1490e15541",
+      "start_seconds": 2520,
+      "end_seconds": 2825,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "unlasting",
+      "title_canonical": "unlasting",
+      "original_artist": "LiSA",
+      "singers": [
+        "Ninomae Ina'nis"
+      ],
+      "version_note": "提前結束",
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_243077c3e1",
+      "start_seconds": 2926,
+      "end_seconds": 3135,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "혜성 (ほうき星)",
+      "title_canonical": "혜성",
+      "original_artist": "Younha",
+      "singers": [
+        "Ninomae Ina'nis"
+      ],
+      "version_note": "韓文版",
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_5a2c63ecbb",
+      "start_seconds": 3190,
+      "end_seconds": 3475,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "夜に駆ける",
+      "title_canonical": "夜に駆ける",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Ninomae Ina'nis"
+      ],
+      "version_note": "安可曲",
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_b42b5cd9de",
+      "start_seconds": 3490,
+      "end_seconds": 3750,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "群青",
+      "title_canonical": "群青",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Ninomae Ina'nis"
+      ],
+      "version_note": "安可曲",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 370,
+      "title_zh_tw": "開場與 OBS 重裝、喉嚨狀況說明",
+      "summary_zh_tw": "向觀眾打招呼，聊到重裝 OBS 設定與當天的喉嚨狀態。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 3750,
+      "end_seconds": 3939,
+      "title_zh_tw": "健康近況更新與 hololive Fes 宣傳",
+      "summary_zh_tw": "分享就醫與氣喘控制近況，並宣傳即將登場的 hololive Fes 活動。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b053",
+  "source_generated_at": "2026-12-14T09:42:00Z"
+}

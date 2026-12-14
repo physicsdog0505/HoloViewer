@@ -1,0 +1,302 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "GG4LeW-q27w",
+  "channel_id": "UCL_qhgtOy0dy1Agp8vkySQg",
+  "channel_name": "Mori Calliope",
+  "group": "EN",
+  "member_status": "active",
+  "title": "【歌枠】日本語で歌う！！KARAOKE TIME!",
+  "published_at": "2023-04-21T13:18:27Z",
+  "duration_seconds": 7691,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Mori Calliope"
+  ],
+  "stream_summary_zh_tw": "本場為 Mori Calliope 的全日語歌回挑戰，規定在 MC 雜談時只要說出英文就必須喝鬼殺し作為懲罰。全場共演唱十四首日語歌曲（含一次因音訊不同步而重唱的《怪物》），涵蓋動畫經典、流行金曲與 City Pop，結尾並讀完觀眾的 Super Chat。",
+  "track_count": 14,
+  "playable_track_count": 14,
+  "talk_chapter_count": 6,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_be9132c6fa",
+      "start_seconds": 850,
+      "end_seconds": 1095,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "残酷な天使のテーゼ",
+      "title_canonical": "残酷な天使のテーゼ",
+      "original_artist": "高橋洋子",
+      "singers": [
+        "Mori Calliope"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_293f877244",
+      "start_seconds": 1215,
+      "end_seconds": 1452,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Departures ～あなたにおくるアイの歌～",
+      "title_canonical": "Departures ～あなたにおくるアイの歌～",
+      "original_artist": "EGOIST",
+      "singers": [
+        "Mori Calliope"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_516da7f90d",
+      "start_seconds": 1700,
+      "end_seconds": 1932,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "可愛くてごめん",
+      "title_canonical": "可愛くてごめん",
+      "original_artist": "HoneyWorks feat. かぴ",
+      "singers": [
+        "Mori Calliope"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_7947ed93e2",
+      "start_seconds": 2084,
+      "end_seconds": 2312,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "怪物",
+      "title_canonical": "怪物",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Mori Calliope"
+      ],
+      "version_note": "音ズレのため途中でやり直し",
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_7947ed93e2",
+      "start_seconds": 2405,
+      "end_seconds": 2607,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "怪物",
+      "title_canonical": "怪物",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Mori Calliope"
+      ],
+      "version_note": "やり直しテイク",
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_fcfaed33e2",
+      "start_seconds": 2710,
+      "end_seconds": 3025,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Moment of my life",
+      "title_canonical": "Moment of my life",
+      "original_artist": "IRyS",
+      "singers": [
+        "Mori Calliope"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_bb9518abe2",
+      "start_seconds": 3171,
+      "end_seconds": 3415,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Q&A リサイタル!",
+      "title_canonical": "Q&A リサイタル!",
+      "original_artist": "戸松遥",
+      "singers": [
+        "Mori Calliope"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_3cbb2fc499",
+      "start_seconds": 3681,
+      "end_seconds": 3918,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "夢想歌",
+      "title_canonical": "夢想歌",
+      "original_artist": "Suara",
+      "singers": [
+        "Mori Calliope"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_2fbbf3336f",
+      "start_seconds": 4095,
+      "end_seconds": 4321,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "深い森",
+      "title_canonical": "深い森",
+      "original_artist": "Do As Infinity",
+      "singers": [
+        "Mori Calliope"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_bef89f8baf",
+      "start_seconds": 4455,
+      "end_seconds": 4735,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Pretender",
+      "title_canonical": "Pretender",
+      "original_artist": "Official髭男dism",
+      "singers": [
+        "Mori Calliope"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_a3bffa7d2a",
+      "start_seconds": 4895,
+      "end_seconds": 5172,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "コネクト",
+      "title_canonical": "コネクト",
+      "original_artist": "ClariS",
+      "singers": [
+        "Mori Calliope"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_027731bd3b",
+      "start_seconds": 5320,
+      "end_seconds": 5690,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "oath sign",
+      "title_canonical": "oath sign",
+      "original_artist": "LiSA",
+      "singers": [
+        "Mori Calliope"
+      ],
+      "version_note": "途中で一度やり直し",
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_aaa2cb58a6",
+      "start_seconds": 5868,
+      "end_seconds": 6092,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "空色デイズ",
+      "title_canonical": "空色デイズ",
+      "original_artist": "中川翔子",
+      "singers": [
+        "Mori Calliope"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_fe9382a87d",
+      "start_seconds": 6436,
+      "end_seconds": 6692,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "真夜中のドア〜stay with me",
+      "title_canonical": "真夜中のドア〜stay with me",
+      "original_artist": "松原みき",
+      "singers": [
+        "Mori Calliope"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 849,
+      "title_zh_tw": "開場問候、新髮型與日語懲罰規則說明",
+      "summary_zh_tw": "向觀眾展示不同髮型並宣傳首場個人演唱會藍光，同時宣布 MC 講英文就喝鬼殺し的規則。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1453,
+      "end_seconds": 1699,
+      "title_zh_tw": "誤觸靜音道歉與挑選下首曲目",
+      "summary_zh_tw": "因不小心按到靜音鍵向觀眾道歉，並預告下一首將嘗試用可愛聲線演唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 3416,
+      "end_seconds": 3680,
+      "title_zh_tw": "英語發音懲罰與選曲閒聊",
+      "summary_zh_tw": "因發音被判定說英文而接受懲罰，並介紹接下來要唱的經典動畫歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 5173,
+      "end_seconds": 5319,
+      "title_zh_tw": "喝水休息與與 Kobo 的互動話題",
+      "summary_zh_tw": "聊到與 Kobo 的合作話題時不小心說出英文而受罰，隨後準備演唱高難度曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 6093,
+      "end_seconds": 6435,
+      "title_zh_tw": "感謝日本觀眾與安可前最終曲預告",
+      "summary_zh_tw": "表達對日本與海外粉絲的感謝，並預告最後一首將演唱經典 City Pop 曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 6693,
+      "end_seconds": 7691,
+      "title_zh_tw": "結尾致謝與 Super Chat 唸讀",
+      "summary_zh_tw": "感謝觀眾收看並再次宣傳個人藍光，隨後逐一唸讀並感謝觀眾的 Super Chat 與贈送會員。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b023",
+  "source_generated_at": "2026-12-14T10:10:00Z"
+}

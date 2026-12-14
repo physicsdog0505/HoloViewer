@@ -1,0 +1,294 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "FD7ry1YdyvM",
+  "channel_id": "UCAWSyEs_Io8MtpY3m-zqILA",
+  "channel_name": "Momosuzu Nene",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【 歌枠 】98万人ありがとうだぁあああ！！久々歌！【 桃鈴ねね / ホロライブ 】",
+  "published_at": "2022-10-04T13:42:27Z",
+  "duration_seconds": 5364,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Momosuzu Nene"
+  ],
+  "stream_summary_zh_tw": "桃鈴音音慶祝頻道突破 98 萬訂閱的久違熱鬧歌回，前半以〈慎吾ママのおはロック〉、〈ジャンケンぴょん！〉、〈バラライカ〉等懷舊童年金曲炒熱氣氛，後半轉為抒情與熱血動畫歌，期間電腦工作列突然當機凍結仍堅持唱完安可曲〈Catch the Moment〉。",
+  "track_count": 14,
+  "playable_track_count": 14,
+  "talk_chapter_count": 5,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_c39c706df4",
+      "start_seconds": 221,
+      "end_seconds": 394,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ヒロイックリトル",
+      "title_canonical": "ヒロイックリトル",
+      "original_artist": "TOKOTOKO（西沢さんP） feat. GUMI",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_34b746767d",
+      "start_seconds": 496,
+      "end_seconds": 656,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Booo!",
+      "title_canonical": "Booo!",
+      "original_artist": "TOKOTOKO（西沢さんP） feat. 初音ミク",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_395684cc42",
+      "start_seconds": 780,
+      "end_seconds": 1018,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "adrenaline!!!",
+      "title_canonical": "adrenaline!!!",
+      "original_artist": "TrySail",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_89c588b694",
+      "start_seconds": 1080,
+      "end_seconds": 1255,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "慎吾ママのおはロック",
+      "title_canonical": "慎吾ママのおはロック",
+      "original_artist": "慎吾ママ",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_9ef24fb6bb",
+      "start_seconds": 1337,
+      "end_seconds": 1510,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ジャンケンぴょん！",
+      "title_canonical": "ジャンケンぴょん！",
+      "original_artist": "ミニモニ。",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_b155433617",
+      "start_seconds": 1770,
+      "end_seconds": 1965,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "バラライカ",
+      "title_canonical": "バラライカ",
+      "original_artist": "月島きらり starring 久住小春 (モーニング娘。)",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_d82126480e",
+      "start_seconds": 2100,
+      "end_seconds": 2275,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "アナタボシ",
+      "title_canonical": "アナタボシ",
+      "original_artist": "MilkyWay",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_ebc23ffd65",
+      "start_seconds": 2411,
+      "end_seconds": 2635,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "羞恥心",
+      "title_canonical": "羞恥心",
+      "original_artist": "羞恥心",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_e096039e81",
+      "start_seconds": 2731,
+      "end_seconds": 3040,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "初めての恋が終わる時",
+      "title_canonical": "初めての恋が終わる時",
+      "original_artist": "supercell feat. 初音ミク",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_9cc40c4ace",
+      "start_seconds": 3150,
+      "end_seconds": 3356,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ハッピークレセント",
+      "title_canonical": "ハッピークレセント",
+      "original_artist": "中川かのん starring 東山奈央",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_40d9c6c3aa",
+      "start_seconds": 3421,
+      "end_seconds": 3635,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Rising Hope",
+      "title_canonical": "Rising Hope",
+      "original_artist": "LiSA",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_d1aa3957d0",
+      "start_seconds": 3735,
+      "end_seconds": 3995,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "シルシ",
+      "title_canonical": "シルシ",
+      "original_artist": "LiSA",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_1dce9d0434",
+      "start_seconds": 4276,
+      "end_seconds": 4546,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Sincerely",
+      "title_canonical": "Sincerely",
+      "original_artist": "TRUE",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_c6ec72b55a",
+      "start_seconds": 4903,
+      "end_seconds": 5156,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Catch the Moment",
+      "title_canonical": "Catch the Moment",
+      "original_artist": "LiSA",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": "安可曲",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 137,
+      "end_seconds": 220,
+      "title_zh_tw": "開場慶祝 98 萬訂閱",
+      "summary_zh_tw": "感謝觀眾讓頻道達成 98 萬訂閱，預告今天要久違地多唱幾首歌。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1515,
+      "end_seconds": 1765,
+      "title_zh_tw": "懷舊金曲點歌試行",
+      "summary_zh_tw": "與觀眾互動懷舊曲目，嘗試〈LOVEマシーン〉與〈女々しくて〉後改唱〈バラライカ〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 4000,
+      "end_seconds": 4270,
+      "title_zh_tw": "電腦工作列凍結危機",
+      "summary_zh_tw": "準備唱壓軸曲時電腦工作列與檔案總管突然當機，祈禱電腦撐到唱完。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 4550,
+      "end_seconds": 4900,
+      "title_zh_tw": "安可曲投票",
+      "summary_zh_tw": "雖電腦仍半凍結，仍舉辦安可曲氣氛投票並選出嗨歌〈Catch the Moment〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 5160,
+      "end_seconds": 5300,
+      "title_zh_tw": "結尾道別",
+      "summary_zh_tw": "感謝大家祝福 98 萬訂閱並道晚安結束直播。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b037",
+  "source_generated_at": "2026-12-14T07:07:00Z"
+}

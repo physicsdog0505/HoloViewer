@@ -1,0 +1,286 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "2ozLVMjz_Kg",
+  "channel_id": "UCQ0UDLQCjY0rmuxCDE38FGg",
+  "channel_name": "Natsuiro Matsuri",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】突然始まるよ！【ホロライブ/夏色まつり】",
+  "published_at": "2021-03-06T23:47:23Z",
+  "duration_seconds": 10389,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Natsuiro Matsuri"
+  ],
+  "stream_summary_zh_tw": "夏色祭於清晨突襲開台的歌回兼雜談直播，演唱〈香水〉〈風になる〉〈うっせぇわ〉及多首 hololive 成員原創曲，中後段穿插繪圖閒聊、hololive 聲線模仿單元與深夜（清晨）雜談。",
+  "track_count": 14,
+  "playable_track_count": 14,
+  "talk_chapter_count": 4,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_a4876d4897",
+      "start_seconds": 323,
+      "end_seconds": 575,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "香水",
+      "title_canonical": "香水",
+      "original_artist": "瑛人",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_c20b76eae8",
+      "start_seconds": 788,
+      "end_seconds": 1042,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "風になる",
+      "title_canonical": "風になる",
+      "original_artist": "つじあやの",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_91eaf64c05",
+      "start_seconds": 1184,
+      "end_seconds": 1385,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "パンダヒーロー",
+      "title_canonical": "パンダヒーロー",
+      "original_artist": "ハチ",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_a969969e10",
+      "start_seconds": 1519,
+      "end_seconds": 1772,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "シュガーソングとビターステップ",
+      "title_canonical": "シュガーソングとビターステップ",
+      "original_artist": "UNISON SQUARE GARDEN",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_b4ca1417a3",
+      "start_seconds": 1941,
+      "end_seconds": 2148,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "うっせぇわ",
+      "title_canonical": "うっせぇわ",
+      "original_artist": "Ado",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": "夏色祭風格改編版",
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_aeabb36ab6",
+      "start_seconds": 2300,
+      "end_seconds": 2352,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "秒針を噛む",
+      "title_canonical": "秒針を噛む",
+      "original_artist": "ずっと真夜中でいいのに。",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": "副歌清唱/短版",
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_c260eb88bc",
+      "start_seconds": 2713,
+      "end_seconds": 2845,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ドレミの歌",
+      "title_canonical": "ドレミの歌",
+      "original_artist": "ペギー葉山",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_c41100a12b",
+      "start_seconds": 3568,
+      "end_seconds": 3747,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "君色に染まる",
+      "title_canonical": "君色に染まる",
+      "original_artist": "TOKOTOKO (西沢さんP)",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_e290d796dd",
+      "start_seconds": 3909,
+      "end_seconds": 4202,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Ahoy!! 我ら宝鐘海賊団☆",
+      "title_canonical": "Ahoy!! 我ら宝鐘海賊団☆",
+      "original_artist": "宝鐘マリン",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_7df22f236a",
+      "start_seconds": 4547,
+      "end_seconds": 4815,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ぺこらんだむぶれいん!",
+      "title_canonical": "ぺこらんだむぶれいん!",
+      "original_artist": "兎田ぺこら",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_e00cf07107",
+      "start_seconds": 4887,
+      "end_seconds": 4936,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "どっち〜どっち〜の歌",
+      "title_canonical": "どっち〜どっち〜の歌",
+      "original_artist": "角巻わため",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": "短版/清唱",
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_a874be47a3",
+      "start_seconds": 5307,
+      "end_seconds": 5539,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Say!ファンファーレ!",
+      "title_canonical": "Say!ファンファーレ!",
+      "original_artist": "白上フブキ",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_9645eff9d4",
+      "start_seconds": 5940,
+      "end_seconds": 6166,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "およげ!たいやきくん",
+      "title_canonical": "およげ!たいやきくん",
+      "original_artist": "子門真人",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_e290d796dd",
+      "start_seconds": 8046,
+      "end_seconds": 8343,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Ahoy!! 我ら宝鐘海賊団☆",
+      "title_canonical": "Ahoy!! 我ら宝鐘海賊団☆",
+      "original_artist": "宝鐘マリン",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": "夏色祭改編再唱版",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 59,
+      "end_seconds": 317,
+      "title_zh_tw": "清晨突襲開場",
+      "summary_zh_tw": "日本時間清晨 5 點 45 分突襲開台，與早起及未睡的觀眾打招呼。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 2910,
+      "end_seconds": 3180,
+      "title_zh_tw": "繪圖與雜談插曲",
+      "summary_zh_tw": "聊到繪製角色插圖並與聊天室輕鬆互動。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 6217,
+      "end_seconds": 8036,
+      "title_zh_tw": "hololive 與動畫聲線模仿單元",
+      "summary_zh_tw": "進行多段 hololive 成員與動畫角色的聲音模仿挑戰。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 8346,
+      "end_seconds": 10385,
+      "title_zh_tw": "觀眾互動、壽司話題與結尾",
+      "summary_zh_tw": "聊到耳環、迴轉壽司喜好、會員互動與 Super Chat 感謝後道別。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b088",
+  "source_generated_at": "2026-12-14T10:50:00Z"
+}

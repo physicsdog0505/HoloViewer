@@ -1,0 +1,1102 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "k_GC79zwuT4",
+  "channel_id": "UC0TXe_LYZ4scaW2XMyi5_kw",
+  "channel_name": "AZKi",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【100曲耐久歌枠】#AZKi100万人 負けない！！！！！！！！！！1M SUBS ENDURANCE SINGING STREAM【ホロライブ / AZKi】",
+  "published_at": "2024-04-27T14:39:14Z",
+  "duration_seconds": 25125,
+  "category": "endurance_karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "AZKi"
+  ],
+  "stream_summary_zh_tw": "本場為 AZKi 挑戰百萬訂閱的 100 曲耐久歌回後半段（第 37 至 100 曲），因前半場中場休息播放 MV 發生意外中斷而重開本場直播。全場橫跨 Vocaloid、網路懷舊動畫曲、昭和懷舊老歌、抒情歌、動畫歌、Hololive 原創曲與 AZKi 原創曲等七大區塊共 64 首曲目，並於演唱《猫ならばいける》時達成 100 萬訂閱里程碑，尾聲宣布《いのち》2024 年版與外景節目第二彈情報。",
+  "track_count": 64,
+  "playable_track_count": 36,
+  "talk_chapter_count": 6,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_b06c9f7e22",
+      "start_seconds": 653,
+      "end_seconds": 933,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "少女レイ",
+      "title_canonical": "少女レイ",
+      "original_artist": "みきとP",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_483f2df354",
+      "start_seconds": 1016,
+      "end_seconds": 1283,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "地球最後の告白を",
+      "title_canonical": "地球最後の告白を",
+      "original_artist": "kemu",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_89e6dacf29",
+      "start_seconds": 1316,
+      "end_seconds": 1530,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "六兆年と一夜物語",
+      "title_canonical": "六兆年と一夜物語",
+      "original_artist": "kemu",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_ecd4b2c830",
+      "start_seconds": 1600,
+      "end_seconds": 1871,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "命に嫌われている。",
+      "title_canonical": "命に嫌われている。",
+      "original_artist": "カンザキイオリ",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_802eca5f35",
+      "start_seconds": 1937,
+      "end_seconds": 2074,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ド屑",
+      "title_canonical": "ド屑",
+      "original_artist": "なきそ",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_de012e3af7",
+      "start_seconds": 2143,
+      "end_seconds": 2410,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "妄想感傷代償連盟",
+      "title_canonical": "妄想感傷代償連盟",
+      "original_artist": "DECO*27",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_1fa9fdfb78",
+      "start_seconds": 2438,
+      "end_seconds": 2681,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "愛言葉III",
+      "title_canonical": "愛言葉III",
+      "original_artist": "DECO*27",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_caaa1dac7a",
+      "start_seconds": 2723,
+      "end_seconds": 2960,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "千本桜",
+      "title_canonical": "千本桜",
+      "original_artist": "黒うさP",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_9e1f4ea5bc",
+      "start_seconds": 3052,
+      "end_seconds": 3292,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "猫ならばいける",
+      "title_canonical": "猫ならばいける",
+      "original_artist": "AZKi",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_05a2835af0",
+      "start_seconds": 4067,
+      "end_seconds": 4326,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "メルト",
+      "title_canonical": "メルト",
+      "original_artist": "supercell",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_4791275b9f",
+      "start_seconds": 4481,
+      "end_seconds": 4800,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "レッツゴー！陰陽師",
+      "title_canonical": "レッツゴー！陰陽師",
+      "original_artist": "矢部野彦麿＆琴姫 With 坊主ダンサーズ",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_89655055d1",
+      "start_seconds": 4832,
+      "end_seconds": 5110,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "創聖のアクエリオン",
+      "title_canonical": "創聖のアクエリオン",
+      "original_artist": "AKINO",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_7941933d8b",
+      "start_seconds": 5174,
+      "end_seconds": 5405,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ガチャガチャきゅ～と・ふぃぎゅ＠メイト",
+      "title_canonical": "ガチャガチャきゅ〜と・ふぃぎゅ@メイト",
+      "original_artist": "MOSAIC.WAV",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_06101ce471",
+      "start_seconds": 5450,
+      "end_seconds": 5655,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ラブリー☆えんじぇる！！",
+      "title_canonical": "ラブリー☆えんじぇる！！",
+      "original_artist": "ave;new feat.あべにゅうぷろじぇくと",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_c874113f7a",
+      "start_seconds": 5725,
+      "end_seconds": 5985,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "もってけ！セーラーふく",
+      "title_canonical": "もってけ！セーラーふく",
+      "original_artist": "泉こなた・柊かがみ・柊つかさ・高良みゆき",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_1a8b0c051b",
+      "start_seconds": 6054,
+      "end_seconds": 6265,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ハレ晴レユカイ",
+      "title_canonical": "ハレ晴レユカイ",
+      "original_artist": "平野綾・茅原実里・後藤邑子",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 17,
+      "song_id": "song_b2a080e030",
+      "start_seconds": 6354,
+      "end_seconds": 6618,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "雪、無音、窓辺にて。",
+      "title_canonical": "雪、無音、窓辺にて。",
+      "original_artist": "長門有希 (CV.茅原実里)",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 18,
+      "song_id": "song_086c815fb6",
+      "start_seconds": 6678,
+      "end_seconds": 6953,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Shangri-La",
+      "title_canonical": "Shangri-La",
+      "original_artist": "angela",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 19,
+      "song_id": "song_a55f43588d",
+      "start_seconds": 7018,
+      "end_seconds": 7105,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ハム太郎とっとこうた",
+      "title_canonical": "ハム太郎とっとこうた",
+      "original_artist": "ハムちゃんず",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 20,
+      "song_id": "song_7ca830d88f",
+      "start_seconds": 8550,
+      "end_seconds": 8755,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "津軽海峡・冬景色",
+      "title_canonical": "津軽海峡・冬景色",
+      "original_artist": "石川さゆり",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 21,
+      "song_id": "song_e66b46ca73",
+      "start_seconds": 8971,
+      "end_seconds": 9227,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "いい日旅立ち",
+      "title_canonical": "いい日旅立ち",
+      "original_artist": "山口百恵",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 22,
+      "song_id": "song_45b3dabea8",
+      "start_seconds": 9255,
+      "end_seconds": 9476,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "異邦人",
+      "title_canonical": "異邦人",
+      "original_artist": "久保田早紀",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 23,
+      "song_id": "song_49970a6362",
+      "start_seconds": 9521,
+      "end_seconds": 9808,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "春よ、来い",
+      "title_canonical": "春よ、来い",
+      "original_artist": "松任谷由実",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 24,
+      "song_id": "song_fb5f9d8e64",
+      "start_seconds": 9909,
+      "end_seconds": 10070,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ラムのラブソング",
+      "title_canonical": "ラムのラブソング",
+      "original_artist": "松谷祐子",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 25,
+      "song_id": "song_95328c6986",
+      "start_seconds": 10140,
+      "end_seconds": 10376,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "やさしさに包まれたなら",
+      "title_canonical": "やさしさに包まれたなら",
+      "original_artist": "荒井由実",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 26,
+      "song_id": "song_356633fbed",
+      "start_seconds": 10405,
+      "end_seconds": 10596,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "君をのせて",
+      "title_canonical": "君をのせて",
+      "original_artist": "井上あずみ",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 27,
+      "song_id": "song_440fc2dfc9",
+      "start_seconds": 10654,
+      "end_seconds": 10962,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "地上の星",
+      "title_canonical": "地上の星",
+      "original_artist": "中島みゆき",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 28,
+      "song_id": "song_9e5110aa49",
+      "start_seconds": 11019,
+      "end_seconds": 11314,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ヘッドライト・テールライト",
+      "title_canonical": "ヘッドライト・テールライト",
+      "original_artist": "中島みゆき",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 29,
+      "song_id": "song_b4bd49aa02",
+      "start_seconds": 11406,
+      "end_seconds": 11704,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "月光",
+      "title_canonical": "月光",
+      "original_artist": "鬼束ちひろ",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 30,
+      "song_id": "song_524c0a1cbd",
+      "start_seconds": 11736,
+      "end_seconds": 12020,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "月のしずく",
+      "title_canonical": "月のしずく",
+      "original_artist": "RUI",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 31,
+      "song_id": "song_37aaa935f1",
+      "start_seconds": 12050,
+      "end_seconds": 12331,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "月のワルツ",
+      "title_canonical": "月のワルツ",
+      "original_artist": "諫山実生",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 32,
+      "song_id": "song_a0a2d2078c",
+      "start_seconds": 12385,
+      "end_seconds": 12610,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "いのちの名前",
+      "title_canonical": "いのちの名前",
+      "original_artist": "木村弓",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 33,
+      "song_id": "song_5f667ea418",
+      "start_seconds": 12745,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "Good-bye days",
+      "title_canonical": "Good-bye days",
+      "original_artist": "YUI",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 34,
+      "song_id": "song_acdcf15790",
+      "start_seconds": 13152,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "スパークル",
+      "title_canonical": "スパークル",
+      "original_artist": "RADWIMPS",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 35,
+      "song_id": "song_1dce9d0434",
+      "start_seconds": 13627,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "Sincerely",
+      "title_canonical": "Sincerely",
+      "original_artist": "TRUE",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 36,
+      "song_id": "song_bdce431cb9",
+      "start_seconds": 13963,
+      "end_seconds": 14196,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "海の幽霊",
+      "title_canonical": "海の幽霊",
+      "original_artist": "米津玄師",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 37,
+      "song_id": "song_9ffdeb475d",
+      "start_seconds": 14265,
+      "end_seconds": 14562,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Subtitle",
+      "title_canonical": "Subtitle",
+      "original_artist": "Official髭男dism",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 38,
+      "song_id": "song_5dc1d6a038",
+      "start_seconds": 15263,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "ダイアモンドクレバス",
+      "title_canonical": "ダイアモンド クレバス",
+      "original_artist": "シェリル・ノーム starring May'n",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 39,
+      "song_id": "song_1b51587152",
+      "start_seconds": 15664,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "うたかた花火",
+      "title_canonical": "うたかた花火",
+      "original_artist": "supercell",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 40,
+      "song_id": "song_fbc6af5cbb",
+      "start_seconds": 16077,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "花に亡霊",
+      "title_canonical": "花に亡霊",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 41,
+      "song_id": "song_dd16b2fbf8",
+      "start_seconds": 16430,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "残響散歌",
+      "title_canonical": "残響散歌",
+      "original_artist": "Aimer",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 42,
+      "song_id": "song_be9132c6fa",
+      "start_seconds": 16655,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "残酷な天使のテーゼ",
+      "title_canonical": "残酷な天使のテーゼ",
+      "original_artist": "高橋洋子",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 43,
+      "song_id": "song_cfafc2ad9d",
+      "start_seconds": 16947,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "魂のルフラン",
+      "title_canonical": "魂のルフラン",
+      "original_artist": "高橋洋子",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 44,
+      "song_id": "song_01fa37e5d4",
+      "start_seconds": 17294,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "only my railgun",
+      "title_canonical": "only my railgun",
+      "original_artist": "fripSide",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 45,
+      "song_id": "song_b733cf24f0",
+      "start_seconds": 17646,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "青空のラプソディ",
+      "title_canonical": "青空のラプソディ",
+      "original_artist": "fhána",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 46,
+      "song_id": "song_395684cc42",
+      "start_seconds": 17994,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "adrenaline!!",
+      "title_canonical": "adrenaline!!",
+      "original_artist": "TrySail",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 47,
+      "song_id": "song_f8df3a45a1",
+      "start_seconds": 18486,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "Shiny Smily Story",
+      "title_canonical": "Shiny Smily Story",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 48,
+      "song_id": "song_c34d85feb4",
+      "start_seconds": 18759,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "瞬間ハートビート",
+      "title_canonical": "瞬間ハートビート",
+      "original_artist": "ReGLOSS",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 49,
+      "song_id": "song_7d6bf9742c",
+      "start_seconds": 19020,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "WAO!!",
+      "title_canonical": "WAO!!",
+      "original_artist": "博衣こより",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 50,
+      "song_id": "song_7567f6ed44",
+      "start_seconds": 19273,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "LETTER☆彡",
+      "title_canonical": "LETTER☆彡",
+      "original_artist": "宝鐘マリン",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 51,
+      "song_id": "song_0f813ae7f0",
+      "start_seconds": 19614,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "Palette",
+      "title_canonical": "Palette",
+      "original_artist": "常闇トワ",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 52,
+      "song_id": "song_a58bd48bc5",
+      "start_seconds": 19889,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "My song",
+      "title_canonical": "My song",
+      "original_artist": "角巻わため",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 53,
+      "song_id": "song_d531973236",
+      "start_seconds": 20176,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "夜光通信",
+      "title_canonical": "夜光通信",
+      "original_artist": "星街すいせい",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 54,
+      "song_id": "song_3f98dcbe60",
+      "start_seconds": 20479,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "ソワレ",
+      "title_canonical": "ソワレ",
+      "original_artist": "星街すいせい",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 55,
+      "song_id": "song_1aa47a8f60",
+      "start_seconds": 20814,
+      "end_seconds": 21080,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Our Bright Parade",
+      "title_canonical": "Our Bright Parade",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 56,
+      "song_id": "song_66697064d3",
+      "start_seconds": 21710,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "Creating world",
+      "title_canonical": "Creating world",
+      "original_artist": "AZKi",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 57,
+      "song_id": "song_5a467285fa",
+      "start_seconds": 22022,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "藍深く",
+      "title_canonical": "藍深く",
+      "original_artist": "AZKi",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 58,
+      "song_id": "song_418d538702",
+      "start_seconds": 22265,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "Existlog",
+      "title_canonical": "Existlog",
+      "original_artist": "AZKi",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 59,
+      "song_id": "song_b1dd184f26",
+      "start_seconds": 22655,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "フェリシア",
+      "title_canonical": "フェリシア",
+      "original_artist": "AZKi",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 60,
+      "song_id": "song_664c54a183",
+      "start_seconds": 23025,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "afterglow",
+      "title_canonical": "afterglow",
+      "original_artist": "AZKi",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 61,
+      "song_id": "song_4ced59f250",
+      "start_seconds": 23385,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "ω猫",
+      "title_canonical": "ω猫",
+      "original_artist": "AZKi",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 62,
+      "song_id": "song_82a73a330e",
+      "start_seconds": 23622,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "画面の中の君が好き",
+      "title_canonical": "画面の中の君が好き",
+      "original_artist": "AZKi",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 63,
+      "song_id": "song_7a850a6f50",
+      "start_seconds": 23933,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "エンドロールは終わらない",
+      "title_canonical": "エンドロールは終わらない",
+      "original_artist": "AZKi",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 64,
+      "song_id": "song_0bcca684ac",
+      "start_seconds": 24289,
+      "end_seconds": 24560,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "いのち",
+      "title_canonical": "いのち",
+      "original_artist": "AZKi",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": "2024 ver.",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 653,
+      "title_zh_tw": "開場說明前段插曲與歌單編排",
+      "summary_zh_tw": "說明因前段中場休息播放原創曲 MV 觸發系統異常導致重開直播，重新問候觀眾並介紹接下來的 100 曲耐久分區歌單。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 3292,
+      "end_seconds": 4067,
+      "title_zh_tw": "達成百萬訂閱感言與互動",
+      "summary_zh_tw": "演唱《猫ならばいける》期間達成 YouTube 頻道 100 萬訂閱，AZKi 感動落淚回顧近六年活動歷程並向開拓者致謝。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 7105,
+      "end_seconds": 8550,
+      "title_zh_tw": "晚餐休息與換裝再開",
+      "summary_zh_tw": "完成網路懷舊動畫曲區塊後進入約 17 分鐘的用餐休息時間，期間播放原創曲純音檔，隨後換上禮服造型開啟懷舊老歌時段。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 14562,
+      "end_seconds": 15263,
+      "title_zh_tw": "中場小憩與動畫歌區塊準備",
+      "summary_zh_tw": "結束抒情歌區塊後進行約 5 分鐘的短暫休息與喝水補充體力，接著回到舞台準備進入動畫歌曲區塊。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 21080,
+      "end_seconds": 21710,
+      "title_zh_tw": "最終原創曲區塊前小憩",
+      "summary_zh_tw": "完成 Hololive 原創曲區塊後短暫休息 5 分鐘，整理心情並準備演唱最後 9 首由開拓者票選的 AZKi 原創曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 24560,
+      "end_seconds": 25124,
+      "title_zh_tw": "兩大情報告知與百曲達成謝幕",
+      "summary_zh_tw": "圓滿唱完第 100 曲《いのち》後宣布《いのち (2024 ver.)》數位發行與 MV 公開、以及邀請兔田佩克拉擔任來賓的節目第二彈情報，最後向觀眾道別。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b002",
+  "source_generated_at": "2026-12-14T05:00:00Z"
+}

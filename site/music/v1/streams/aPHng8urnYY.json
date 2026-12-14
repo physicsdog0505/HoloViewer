@@ -1,0 +1,188 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "aPHng8urnYY",
+  "channel_id": "UCZlDXzGoo7d44bwdNObFacg",
+  "channel_name": "Amane Kanata",
+  "group": "JP",
+  "member_status": "graduated",
+  "title": "【#かなたん爆誕】🎉🎉お誕生日 3D LIVE🎉🎉【天音かなた/ホロライブ】",
+  "published_at": "2021-04-22T13:13:45Z",
+  "duration_seconds": 2777,
+  "category": "3d_live",
+  "type_bucket": "3d_live",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "天音かなた",
+    "夜空メル",
+    "赤井はあと",
+    "百鬼あやめ",
+    "白銀ノエル",
+    "宝鐘マリン",
+    "常闇トワ",
+    "桃鈴ねね",
+    "AZKi"
+  ],
+  "stream_summary_zh_tw": "天音彼方的生日 3D 紀念演唱會，邀請赤井心、常闇永遠、桃鈴音音、AZKi、寶鐘瑪琳、百鬼綾目等豪華嘉賓合唱，並在後半段公開生日紀念周邊與四期生、原創曲相關告知。",
+  "track_count": 8,
+  "playable_track_count": 8,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_b9464786db",
+      "start_seconds": 127,
+      "end_seconds": 380,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "恋愛サーキュレーション",
+      "title_canonical": "恋愛サーキュレーション",
+      "original_artist": "花澤香菜",
+      "singers": [
+        "天音かなた"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_3d5280a8fe",
+      "start_seconds": 401,
+      "end_seconds": 583,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "スイートマジック",
+      "title_canonical": "スイートマジック",
+      "original_artist": "Junky",
+      "singers": [
+        "天音かなた",
+        "赤井はあと"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_b4ca1417a3",
+      "start_seconds": 633,
+      "end_seconds": 825,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "うっせぇわ",
+      "title_canonical": "うっせぇわ",
+      "original_artist": "Ado",
+      "singers": [
+        "天音かなた",
+        "常闇トワ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_09aabae76c",
+      "start_seconds": 881,
+      "end_seconds": 1098,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "LOSER",
+      "title_canonical": "LOSER",
+      "original_artist": "米津玄師",
+      "singers": [
+        "天音かなた",
+        "桃鈴ねね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_a7b01a6689",
+      "start_seconds": 1279,
+      "end_seconds": 1485,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "世界5分前仮説",
+      "title_canonical": "世界5分前仮説",
+      "original_artist": "AZKi",
+      "singers": [
+        "天音かなた",
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_4f577b5395",
+      "start_seconds": 1586,
+      "end_seconds": 1801,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "打上花火",
+      "title_canonical": "打上花火",
+      "original_artist": "DAOKO × 米津玄師",
+      "singers": [
+        "天音かなた",
+        "宝鐘マリン"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_709f2cdbd4",
+      "start_seconds": 1868,
+      "end_seconds": 2100,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "プラチナ",
+      "title_canonical": "プラチナ",
+      "original_artist": "坂本真綾",
+      "singers": [
+        "天音かなた",
+        "百鬼あやめ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_eeedef304a",
+      "start_seconds": 2545,
+      "end_seconds": 2715,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ヒバナ",
+      "title_canonical": "ヒバナ",
+      "original_artist": "DECO*27",
+      "singers": [
+        "天音かなた"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 37,
+      "end_seconds": 126,
+      "title_zh_tw": "開場致詞",
+      "summary_zh_tw": "天音彼方感謝粉絲支持，宣布生日 3D 演唱會正式開始。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 2135,
+      "end_seconds": 2530,
+      "title_zh_tw": "生日紀念周邊與重大告知",
+      "summary_zh_tw": "介紹生日紀念商品，並宣布四期生聯動、原創曲等多項活動消息。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b083",
+  "source_generated_at": "2026-12-14T10:20:00Z"
+}

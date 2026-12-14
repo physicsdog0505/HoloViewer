@@ -1,0 +1,190 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "0bn-xd_T8tE",
+  "channel_id": "UCAWSyEs_Io8MtpY3m-zqILA",
+  "channel_name": "Momosuzu Nene",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】🍑2か月ぶりの歌枠に怯えるねね🍑 【ホロライブ/桃鈴ねね/ #ねねいろらいぶ】",
+  "published_at": "2021-11-09T13:13:33Z",
+  "duration_seconds": 3592,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Momosuzu Nene"
+  ],
+  "stream_summary_zh_tw": "桃鈴音音睽違兩個月再次舉辦的歌回直播，總長約 1 小時，全場共演唱 8 首歌曲。開場先連唱三首炒熱氣氛，中場雜談提到 22:15 將首播〈ねね大爆走〉MV，也分享這兩個月休息調整睡眠與身體狀況的心得。後半段演唱《你的名字。》插曲〈スパークル〉與〈なんでもないや〉、HoneyWorks 系列偶像曲，最後以原創曲〈モモノネ〉收尾。",
+  "track_count": 8,
+  "playable_track_count": 8,
+  "talk_chapter_count": 4,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_483f2df354",
+      "start_seconds": 174,
+      "end_seconds": 443,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "地球最後の告白を",
+      "title_canonical": "地球最後の告白を",
+      "original_artist": "kemu",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_b08df1c761",
+      "start_seconds": 530,
+      "end_seconds": 715,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "テレキャスタービーボーイ",
+      "title_canonical": "テレキャスタービーボーイ",
+      "original_artist": "すりぃ",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_bb9518abe2",
+      "start_seconds": 753,
+      "end_seconds": 1034,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Q&A リサイタル！",
+      "title_canonical": "Q&A リサイタル！",
+      "original_artist": "戸松遥",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_acdcf15790",
+      "start_seconds": 1458,
+      "end_seconds": 1833,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "スパークル",
+      "title_canonical": "スパークル",
+      "original_artist": "RADWIMPS",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_62ea008023",
+      "start_seconds": 1859,
+      "end_seconds": 2097,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "同担☆拒否",
+      "title_canonical": "同担☆拒否",
+      "original_artist": "HoneyWorks",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_fa117a487d",
+      "start_seconds": 2500,
+      "end_seconds": 2823,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "なんでもないや",
+      "title_canonical": "なんでもないや",
+      "original_artist": "RADWIMPS",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_0b494a8f87",
+      "start_seconds": 2846,
+      "end_seconds": 3081,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "誇り高きアイドル",
+      "title_canonical": "誇り高きアイドル",
+      "original_artist": "HoneyWorks",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_e755340b38",
+      "start_seconds": 3290,
+      "end_seconds": 3515,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "モモノネ",
+      "title_canonical": "モモノネ",
+      "original_artist": "桃鈴ねね",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 174,
+      "title_zh_tw": "開場問候",
+      "summary_zh_tw": "睽違兩個月開歌回，緊張地向觀眾打招呼後直接開唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1049,
+      "end_seconds": 1450,
+      "title_zh_tw": "〈ねね大爆走〉MV 預告與近況雜談",
+      "summary_zh_tw": "預告 22:15 將公開〈ねね大爆走〉MV，並分享近兩個月休息、調整睡眠與健康的近況。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 2121,
+      "end_seconds": 2500,
+      "title_zh_tw": "中場閒聊",
+      "summary_zh_tw": "喝水休息並與觀眾輕鬆聊天，準備進入後半段歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 3095,
+      "end_seconds": 3290,
+      "title_zh_tw": "結尾前雜談與最後一曲預告",
+      "summary_zh_tw": "感謝觀眾陪伴，預告最後演唱原創曲〈モモノネ〉。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b066",
+  "source_generated_at": "2026-12-14T08:38:00Z"
+}

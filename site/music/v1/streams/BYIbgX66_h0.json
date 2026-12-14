@@ -1,0 +1,198 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "BYIbgX66_h0",
+  "channel_id": "UC1DCedRgGHBdm81E1llLhOQ",
+  "channel_name": "Usada Pekora",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】目指せ150万人！ Singing until 1.5M subs♪ぺこ！【ホロライブ/兎田ぺこら】",
+  "published_at": "2021-06-02T13:57:50Z",
+  "duration_seconds": 5361,
+  "category": "endurance_karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Usada Pekora"
+  ],
+  "stream_summary_zh_tw": "兎田ぺこら以訂閱數突破 150 萬為目標的耐久歌回，公開全新演唱會舞台並演唱多首動畫與偶像經典歌曲，中段順利達成 150 萬訂閱後與觀眾一同慶祝並暢談近期遊戲與夏日祭典規劃。",
+  "track_count": 9,
+  "playable_track_count": 9,
+  "talk_chapter_count": 3,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_7d75f4c4f4",
+      "start_seconds": 723,
+      "end_seconds": 978,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "恋愛サーキュレーション",
+      "title_canonical": "恋愛サーキュレーション",
+      "original_artist": "花澤香菜 (千石撫子)",
+      "singers": [
+        "Usada Pekora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_9b3286e9dd",
+      "start_seconds": 1156,
+      "end_seconds": 1460,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "スイートマジック",
+      "title_canonical": "スイートマジック",
+      "original_artist": "Junky feat. 鏡音リン",
+      "singers": [
+        "Usada Pekora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_f8df3a45a1",
+      "start_seconds": 1579,
+      "end_seconds": 1835,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Shiny Smily Story",
+      "title_canonical": "Shiny Smily Story",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "Usada Pekora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_ba4d6d9abd",
+      "start_seconds": 2206,
+      "end_seconds": 2520,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "素敵だね",
+      "title_canonical": "素敵だね",
+      "original_artist": "RIKKI",
+      "singers": [
+        "Usada Pekora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_3f3ca05e4c",
+      "start_seconds": 2717,
+      "end_seconds": 2909,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "青春バスガイド",
+      "title_canonical": "青春バスガイド",
+      "original_artist": "Berryz工房",
+      "singers": [
+        "Usada Pekora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_ed26a02772",
+      "start_seconds": 3160,
+      "end_seconds": 3366,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "初恋サイダー",
+      "title_canonical": "初恋サイダー",
+      "original_artist": "Buono!",
+      "singers": [
+        "Usada Pekora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_5c14a3e069",
+      "start_seconds": 3471,
+      "end_seconds": 3504,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "小さきもの",
+      "title_canonical": "小さきもの",
+      "original_artist": "林明日香",
+      "singers": [
+        "Usada Pekora"
+      ],
+      "version_note": "清唱・短版",
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_1dce9d0434",
+      "start_seconds": 3560,
+      "end_seconds": 3837,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Sincerely",
+      "title_canonical": "Sincerely",
+      "original_artist": "TRUE",
+      "singers": [
+        "Usada Pekora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_155181613d",
+      "start_seconds": 4024,
+      "end_seconds": 4308,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "変わらないもの",
+      "title_canonical": "変わらないもの",
+      "original_artist": "奥華子",
+      "singers": [
+        "Usada Pekora"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 722,
+      "title_zh_tw": "開場寒暄與新舞台介紹",
+      "summary_zh_tw": "開啟 150 萬訂閱耐久歌回，展示新Live舞台與即時訂閱計數器。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1836,
+      "end_seconds": 2205,
+      "title_zh_tw": "達成 150 萬訂閱感言",
+      "summary_zh_tw": "在演唱完〈Shiny Smily Story〉後突破 150 萬訂閱，感謝觀眾支持並立下年內 200 萬目標。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 4357,
+      "end_seconds": 5355,
+      "title_zh_tw": "慶祝雜談與近期計畫分享",
+      "summary_zh_tw": "回顧達成 150 萬訂閱的心情，聊到遊戲實況、Minecraft 夏日祭典籌備與二週年預告後結束直播。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b080",
+  "source_generated_at": "2026-12-14T10:05:00Z"
+}

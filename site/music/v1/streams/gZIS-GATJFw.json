@@ -1,0 +1,238 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "gZIS-GATJFw",
+  "channel_id": "UCWQtYtq9EOB4-I5P-3fh8lA",
+  "channel_name": "Otonose Kanade",
+  "group": "DEV_IS",
+  "member_status": "active",
+  "title": "【収益化/歌枠】おまえらありがとうございます🙇‍♀️😢【音乃瀬奏】#hololiveDEV_IS #ReGLOSS",
+  "published_at": "2023-09-28T11:17:00Z",
+  "duration_seconds": 4366,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Otonose Kanade"
+  ],
+  "stream_summary_zh_tw": "音乃瀬奏的收益化紀念歌回，開場真摯感謝觀眾支持讓她實現從小以來的夢想，接著連續演唱〈瞬間ハートビート〉、〈ワールドイズマイン〉、〈コネクト〉、〈光るなら〉等十首充滿情感與活力的歌曲，並以〈キラメキライダー☆〉作結。",
+  "track_count": 10,
+  "playable_track_count": 10,
+  "talk_chapter_count": 6,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_c34d85feb4",
+      "start_seconds": 724,
+      "end_seconds": 904,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "瞬間ハートビート",
+      "title_canonical": "瞬間ハートビート",
+      "original_artist": "ReGLOSS",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_0b407a6c74",
+      "start_seconds": 1030,
+      "end_seconds": 1282,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ワールドイズマイン",
+      "title_canonical": "ワールドイズマイン",
+      "original_artist": "supercell feat. 初音ミク",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_923b9dd327",
+      "start_seconds": 1352,
+      "end_seconds": 1620,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "天ノ弱",
+      "title_canonical": "天ノ弱",
+      "original_artist": "164 feat. GUMI",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": "開頭因未切換背景重唱一次",
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_a3bffa7d2a",
+      "start_seconds": 1700,
+      "end_seconds": 2014,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "コネクト",
+      "title_canonical": "コネクト",
+      "original_artist": "ClariS",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": "開頭重唱一次",
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_709f2cdbd4",
+      "start_seconds": 2070,
+      "end_seconds": 2318,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "プラチナ",
+      "title_canonical": "プラチナ",
+      "original_artist": "坂本真綾",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_e373330edc",
+      "start_seconds": 2426,
+      "end_seconds": 2728,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "鱗(うろこ)",
+      "title_canonical": "鱗(うろこ)",
+      "original_artist": "秦基博",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_eeeea3a975",
+      "start_seconds": 2872,
+      "end_seconds": 3087,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "daze",
+      "title_canonical": "daze",
+      "original_artist": "じん feat. MARiA from GARNiDELiA",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_4d581ff709",
+      "start_seconds": 3156,
+      "end_seconds": 3369,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ギターと孤独と蒼い惑星",
+      "title_canonical": "ギターと孤独と蒼い惑星",
+      "original_artist": "結束バンド",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_c52fc6757c",
+      "start_seconds": 3426,
+      "end_seconds": 3688,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "光るなら",
+      "title_canonical": "光るなら",
+      "original_artist": "Goose house",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_55e5456aba",
+      "start_seconds": 3805,
+      "end_seconds": 4094,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "キラメキライダー☆",
+      "title_canonical": "キラメキライダー☆",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "Otonose Kanade"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 723,
+      "title_zh_tw": "收益化感言與超級留言說明",
+      "summary_zh_tw": "感謝觀眾與前輩們的支持讓頻道順利開啟收益化，分享童年夢想與後續唸 SC 直播安排。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 905,
+      "end_seconds": 1029,
+      "title_zh_tw": "曲間互動與換景",
+      "summary_zh_tw": "回顧出道曲演唱心情並切換城堡背景準備下一首。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1283,
+      "end_seconds": 1351,
+      "title_zh_tw": "曲間問候與準備",
+      "summary_zh_tw": "感謝超級留言並準備接下來的快節奏曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 2729,
+      "end_seconds": 2871,
+      "title_zh_tw": "音量調整與背景切換",
+      "summary_zh_tw": "確認伴奏音量並調整為較有氣氛的背景。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 3689,
+      "end_seconds": 3804,
+      "title_zh_tw": "最終曲前感言",
+      "summary_zh_tw": "分享對最後一首歌〈キラメキライダー☆〉歌詞的深厚情感與練習故事。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 4095,
+      "end_seconds": 4365,
+      "title_zh_tw": "結尾宣傳與預告",
+      "summary_zh_tw": "預告稍後的超級留言感謝台，並宣傳首支翻唱曲〈名前のない怪物〉。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b012",
+  "source_generated_at": "2026-12-14T08:00:00Z"
+}

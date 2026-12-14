@@ -1,0 +1,350 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "s0wDhP4MP_I",
+  "channel_id": "UCKMWFR6lAstLa7Vbf5dH7ig",
+  "channel_name": "Rindo Chihaya",
+  "group": "DEV_IS",
+  "member_status": "active",
+  "title": "【歌枠/KARAOKE】デビューして2か月が経ったらしいよ！！！！【 #輪堂千速 / #hololivedev_is  #FLOWGLOW 】",
+  "published_at": "2025-01-17T11:49:32Z",
+  "duration_seconds": 5561,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Rindo Chihaya"
+  ],
+  "stream_summary_zh_tw": "本場為輪堂千速慶祝出道滿兩個月的紀念歌回，全場共演唱 13 首曲目。她以 YUI 的《CHE.R.RY》與《Rolling star》揭開序幕，中段接連挑戰《ファタール》、《激動》以及米津玄師三連發（《Lemon》、《LOSER》、《KICK BACK》），後半段則帶來《深い森》、《GLAMOROUS SKY》、《正しくなれない》、《青のすみか》、《第六感》與壓軸曲《Calc.》。影片現存版本曾於後段進行剪輯，故依實際字幕與時間軸重建完整曲目紀錄。",
+  "track_count": 13,
+  "playable_track_count": 13,
+  "talk_chapter_count": 14,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_796b330dd6",
+      "start_seconds": 312,
+      "end_seconds": 518,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "CHE.R.RY / YUI",
+      "title_canonical": "CHE.R.RY",
+      "original_artist": "YUI",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_37504c756c",
+      "start_seconds": 623,
+      "end_seconds": 821,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Rolling star / YUI",
+      "title_canonical": "Rolling star",
+      "original_artist": "YUI",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_3d9a5b1a02",
+      "start_seconds": 942,
+      "end_seconds": 1177,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ファタール / GEMN",
+      "title_canonical": "ファタール",
+      "original_artist": "GEMN",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_7a34672179",
+      "start_seconds": 1476,
+      "end_seconds": 1781,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "激動 / UVERworld",
+      "title_canonical": "激動",
+      "original_artist": "UVERworld",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_d081b08393",
+      "start_seconds": 1980,
+      "end_seconds": 2238,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Lemon / 米津玄師",
+      "title_canonical": "Lemon",
+      "original_artist": "米津玄師",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_09aabae76c",
+      "start_seconds": 2361,
+      "end_seconds": 2583,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "LOSER / 米津玄師",
+      "title_canonical": "LOSER",
+      "original_artist": "米津玄師",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_0029f1c9e8",
+      "start_seconds": 2733,
+      "end_seconds": 2931,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "KICK BACK / 米津玄師",
+      "title_canonical": "KICK BACK",
+      "original_artist": "米津玄師",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_2fbbf3336f",
+      "start_seconds": 3092,
+      "end_seconds": 3334,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "深い森 / Do As Infinity",
+      "title_canonical": "深い森",
+      "original_artist": "Do As Infinity",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_14f2a5079d",
+      "start_seconds": 3540,
+      "end_seconds": 3808,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "GLAMOROUS SKY / 中島美嘉",
+      "title_canonical": "GLAMOROUS SKY",
+      "original_artist": "中島美嘉",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_4dccc3f851",
+      "start_seconds": 3955,
+      "end_seconds": 4205,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "正しくなれない / ずっと真夜中でいいのに。",
+      "title_canonical": "正しくなれない",
+      "original_artist": "ずっと真夜中でいいのに。",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_be8a0957eb",
+      "start_seconds": 4320,
+      "end_seconds": 4510,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "青のすみか / キタニタツヤ",
+      "title_canonical": "青のすみか",
+      "original_artist": "キタニタツヤ",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_28fec16a69",
+      "start_seconds": 4793,
+      "end_seconds": 5000,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "第六感 / Reol",
+      "title_canonical": "第六感",
+      "original_artist": "Reol",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_f182dcbaa1",
+      "start_seconds": 5156,
+      "end_seconds": 5369,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Calc. / ジミーサムP",
+      "title_canonical": "Calc.",
+      "original_artist": "ジミーサムP",
+      "singers": [
+        "Rindo Chihaya"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 311,
+      "title_zh_tw": "開場設備調整與身體近況問候",
+      "summary_zh_tw": "因電腦重開與貼錯連結稍微延誤開播，向觀眾問好並提到感冒流鼻水已服藥，接著挑選第一首曲目開唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 518,
+      "end_seconds": 622,
+      "title_zh_tw": "起身拿水與 YUI 曲目連唱",
+      "summary_zh_tw": "唱完《CHE.R.RY》後起身去拿水喝，笑稱今天可能會常有離開座位的畫面，隨後決定再唱一首 YUI 的歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 821,
+      "end_seconds": 941,
+      "title_zh_tw": "切換情緒與練習曲《ファタール》預告",
+      "summary_zh_tw": "笑說剛剛還在鬧笑虎現在得趕緊切換心情，一邊找歌詞一邊預告將挑戰練習中的《ファタール》，並宣傳最近發布的 Shorts。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1177,
+      "end_seconds": 1475,
+      "title_zh_tw": "出道兩個月感言與健康叮嚀",
+      "summary_zh_tw": "反思剛才被和聲帶偏並約定安可會再練習，接著慶祝出道滿兩個月、叮嚀觀眾切勿熬夜傷身，最後準備挑戰一直沒唱成的《激動》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 1781,
+      "end_seconds": 1979,
+      "title_zh_tw": "歌詞跟丟自嘲與米津玄師選曲",
+      "summary_zh_tw": "自嘲唱《激動》時把歌詞看丟、立志以後要練到不看詞也能唱，翻找歌單後決定來一首低音域的米津玄師歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 2238,
+      "end_seconds": 2360,
+      "title_zh_tw": "感謝會員支持與加碼米津玄師",
+      "summary_zh_tw": "感謝觀眾贈送會員禮物與訂閱，發現自己以前好像還沒在歌回唱過幾首米津玄師的歌，決定趁勢再唱一首《LOSER》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 2583,
+      "end_seconds": 2732,
+      "title_zh_tw": "笑虎 25 勝耐久戰趣事分享",
+      "summary_zh_tw": "聊到開播前與樞在《世界遊戲大全51》擊敗了正在挑戰 25 勝的笑虎，得知她後來順利達標便開心稱讚她是很努力的人，接著準備演唱《KICK BACK》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 2931,
+      "end_seconds": 3091,
+      "title_zh_tw": "開播滿一小時與切換抒情曲風",
+      "summary_zh_tw": "驚覺時間過得飛快已經唱了一個小時，表示吃藥後鼻水暫時止住了，決定從高能曲目切換成慢板抒情歌《深い森》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 3334,
+      "end_seconds": 3539,
+      "title_zh_tw": "《犬夜叉》話題與找歌小烏龍",
+      "summary_zh_tw": "聊到《深い森》出自《犬夜叉》並稱讚殺生丸的外型；接著搜尋《GLAMOROUS SKY》伴奏時因拼錯字差點找不到，找到後緊張開唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 10,
+      "start_seconds": 3808,
+      "end_seconds": 3954,
+      "title_zh_tw": "歌回百首里程碑與點歌整理",
+      "summary_zh_tw": "感嘆《GLAMOROUS SKY》音域很高並查看觀眾點歌，順帶提到看到粉絲統計自己在歌回唱過的曲數已經突破 100 首。",
+      "clips": []
+    },
+    {
+      "chapter_index": 11,
+      "start_seconds": 4205,
+      "end_seconds": 4319,
+      "title_zh_tw": "視窗迷路與喉嚨調整選曲",
+      "summary_zh_tw": "稱讚ずっと真夜中でいいのに。的歌曲很動聽但音高頗具挑戰，笑稱自己開太多視窗像小雞一樣忘東忘西，決定唱《青のすみか》調整一下喉嚨。",
+      "clips": []
+    },
+    {
+      "chapter_index": 12,
+      "start_seconds": 4510,
+      "end_seconds": 4792,
+      "title_zh_tw": "找伴奏空檔與後續開台預告",
+      "summary_zh_tw": "為找歌與打字空檔向觀眾致歉，預告晚上 9 點還有會員限定直播、深夜也可能開遊戲台，隨後準備再度挑戰上次沒唱好的《第六感》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 13,
+      "start_seconds": 5000,
+      "end_seconds": 5155,
+      "title_zh_tw": "感謝 Superchat 與壓軸曲準備",
+      "summary_zh_tw": "感謝觀眾的 Superchat 與會員支持並預告即將進入本場一般歌回的最後一首歌，克服大小寫搜尋判定後準備演唱《Calc.》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 14,
+      "start_seconds": 5369,
+      "end_seconds": 5560,
+      "title_zh_tw": "結尾宣傳、防劇透呼籲與火速道別",
+      "summary_zh_tw": "玩起 YouTube 影片結尾求訂閱的梗並說明晚間會員台可能延至 9 點半，呼籲大家去看鋼彈電影千萬別踩雷，最後因急著去洗手間而火速道別。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w2-b030",
+  "source_generated_at": "2026-12-14T04:45:29Z"
+}

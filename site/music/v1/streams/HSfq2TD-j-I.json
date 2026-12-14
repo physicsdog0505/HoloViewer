@@ -1,0 +1,206 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "HSfq2TD-j-I",
+  "channel_id": "UCIBY1ollUsauvVi4hW4cumw",
+  "channel_name": "Sakamata Chloe",
+  "group": "JP",
+  "member_status": "affiliate",
+  "title": "【 歌枠 】夜に聴きたいセトリを持ってきました！singing【ホロライブ/沙花叉クロヱ】",
+  "published_at": "2023-11-10T18:27:48Z",
+  "duration_seconds": 15245,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Sakamata Chloe"
+  ],
+  "stream_summary_zh_tw": "本場為沙花叉クロヱ以「適合夜晚聆聽的歌單」為主題的歌回，前半段約 80 分鐘接連演唱〈唱〉、〈悪魔の子〉、〈SPECIALZ〉、〈夜に駆ける〉、〈I beg you〉等歌曲並穿插清唱〈あなたの夜が明けるまで〉，後半段（約 1 小時 22 分後至結束）則進行長時間的 Super Chat 感謝讀信與近況雜談。",
+  "track_count": 10,
+  "playable_track_count": 10,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_b67a09ef97",
+      "start_seconds": 1020,
+      "end_seconds": 1225,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "唱",
+      "title_canonical": "唱",
+      "original_artist": "Ado",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_ec0387cf00",
+      "start_seconds": 1382,
+      "end_seconds": 1618,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "悪魔の子",
+      "title_canonical": "悪魔の子",
+      "original_artist": "ヒグチアイ",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_0285a43720",
+      "start_seconds": 1796,
+      "end_seconds": 2026,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "SPECIALZ",
+      "title_canonical": "SPECIALZ",
+      "original_artist": "King Gnu",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_5a2c63ecbb",
+      "start_seconds": 2130,
+      "end_seconds": 2405,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "夜に駆ける",
+      "title_canonical": "夜に駆ける",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_22dec4ef65",
+      "start_seconds": 2519,
+      "end_seconds": 2795,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "あなたの夜が明けるまで",
+      "title_canonical": "あなたの夜が明けるまで",
+      "original_artist": "傘村トータ",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": "清唱 (A cappella)",
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_ac21b1032c",
+      "start_seconds": 2934,
+      "end_seconds": 3235,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "夜明けと蛍",
+      "title_canonical": "夜明けと蛍",
+      "original_artist": "n-buna",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_c09abe256a",
+      "start_seconds": 3553,
+      "end_seconds": 3838,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "I beg you",
+      "title_canonical": "I beg you",
+      "original_artist": "Aimer",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_a55f43588d",
+      "start_seconds": 3913,
+      "end_seconds": 3995,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ハム太郎とっとこうた",
+      "title_canonical": "ハム太郎とっとこうた",
+      "original_artist": "ハムちゃんず",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_73a1b8439f",
+      "start_seconds": 4094,
+      "end_seconds": 4345,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "そばかす",
+      "title_canonical": "そばかす",
+      "original_artist": "JUDY AND MARY",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_73a06c893d",
+      "start_seconds": 4580,
+      "end_seconds": 4842,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "贖罪",
+      "title_canonical": "贖罪",
+      "original_artist": "傘村トータ",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": "74:41 因音軌加速中斷，76:20 改用含導唱音軌重唱",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 925,
+      "title_zh_tw": "開場問候、服裝小插曲與發聲練習心得",
+      "summary_zh_tw": "說明因系統狀況無法換上縮圖新衣裝的經過，並分享上歌唱課時發現自己舌頭偏長影響發聲方式的趣事。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 4850,
+      "end_seconds": 15244,
+      "title_zh_tw": "歌回結束後 Super Chat 感謝讀信與長時間雜談",
+      "summary_zh_tw": "結束歌唱環節後，閱讀觀眾的 Super Chat 並聊到近期行程、動畫追番進度、與成員玩抽鬼牌的趣事及日常話題，直到直播結束。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b009",
+  "source_generated_at": "2026-12-14T06:40:00Z"
+}

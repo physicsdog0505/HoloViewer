@@ -1,0 +1,150 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "g2n--VmFUhA",
+  "channel_id": "UCs9_O1tRPMQTHQ-N_L6FU2g",
+  "channel_name": "Takane Lui",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【重大告知あり！】これが成長した歌。私の歌。／KARAOKE（have BIG announcement）【鷹嶺ルイ/ホロライブ】",
+  "published_at": "2022-06-14T12:09:59Z",
+  "duration_seconds": 3684,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Takane Lui"
+  ],
+  "stream_summary_zh_tw": "鷹嶺ルイ於 2022 年 6 月 14 日舉辦的含重大告知歌回，透過選曲與提示讓觀眾猜測告知內容，演唱〈恋愛写真〉、〈ピースサイン〉、〈メリクリ〉、〈エゴロック〉、〈CITRUS〉等 6 首曲目，並正式宣布將於 6 月 21 日舉辦 3D 初配信。",
+  "track_count": 6,
+  "playable_track_count": 6,
+  "talk_chapter_count": 3,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_9e95d90140",
+      "start_seconds": 325,
+      "end_seconds": 615,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "恋愛写真",
+      "title_canonical": "恋愛写真",
+      "original_artist": "大塚愛",
+      "singers": [
+        "Takane Lui"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_cffe91abef",
+      "start_seconds": 763,
+      "end_seconds": 985,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ピースサイン",
+      "title_canonical": "ピースサイン",
+      "original_artist": "米津玄師",
+      "singers": [
+        "Takane Lui"
+      ],
+      "version_note": "初披露",
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_898bb5f6e7",
+      "start_seconds": 1126,
+      "end_seconds": 1435,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "メリクリ",
+      "title_canonical": "メリクリ",
+      "original_artist": "BoA",
+      "singers": [
+        "Takane Lui"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_fd301a404c",
+      "start_seconds": 1736,
+      "end_seconds": 1895,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "エゴロック",
+      "title_canonical": "エゴロック",
+      "original_artist": "すりぃ",
+      "singers": [
+        "Takane Lui"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_f18e6c19b6",
+      "start_seconds": 2073,
+      "end_seconds": 2305,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "CITRUS",
+      "title_canonical": "CITRUS",
+      "original_artist": "Da-iCE",
+      "singers": [
+        "Takane Lui"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_40ac90bc0f",
+      "start_seconds": 3034,
+      "end_seconds": 3285,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "夜撫でるメノウ",
+      "title_canonical": "夜撫でるメノウ",
+      "original_artist": "Ayase",
+      "singers": [
+        "Takane Lui"
+      ],
+      "version_note": "含和聲伴奏版",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 154,
+      "end_seconds": 325,
+      "title_zh_tw": "開場問候與歌單提示說明",
+      "summary_zh_tw": "鷹嶺ルイ開場向觀眾問候，說明本次歌回會在曲目與藝人資訊中藏有重大告知提示。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 2450,
+      "end_seconds": 3034,
+      "title_zh_tw": "生日周邊、會員貼圖與 3D 初配信重大告知",
+      "summary_zh_tw": "介紹生日紀念周邊與會員新貼圖，揭曉歌單提示並正式宣布將於 6 月 21 日舉辦 3D 初配信。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 3300,
+      "end_seconds": 3621,
+      "title_zh_tw": "3D 初配信補充與謝幕",
+      "summary_zh_tw": "補充 3D 初配信主題「成長の軌跡」與準備心得，感謝觀眾收看並道別。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b045",
+  "source_generated_at": "2026-12-14T09:06:00Z"
+}

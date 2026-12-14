@@ -1,0 +1,206 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "HT8wovI6WsE",
+  "channel_id": "UC1DCedRgGHBdm81E1llLhOQ",
+  "channel_name": "Usada Pekora",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】90万人いきたい！singing♪【ホロライブ/兎田ぺこら】",
+  "published_at": "2020-11-12T12:45:22Z",
+  "duration_seconds": 7409,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Usada Pekora"
+  ],
+  "stream_summary_zh_tw": "本場為兔田佩克拉朝 90 萬訂閱邁進的歌回，共演唱 10 首動畫與流行曲目，包含《oath sign》《ディスコミュ星人》《花に亡霊》《悲しみをやさしさに》《Snow halation》《点描の唄》與《カタオモイ》等。",
+  "track_count": 10,
+  "playable_track_count": 10,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_027731bd3b",
+      "start_seconds": 680,
+      "end_seconds": 941,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "oath sign",
+      "title_canonical": "oath sign",
+      "original_artist": "LiSA",
+      "singers": [
+        "Usada Pekora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_9674ea8078",
+      "start_seconds": 1276,
+      "end_seconds": 1370,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ディスコミュ星人",
+      "title_canonical": "ディスコミュ星人",
+      "original_artist": "ナナヲアカリ",
+      "singers": [
+        "Usada Pekora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_fbc6af5cbb",
+      "start_seconds": 1540,
+      "end_seconds": 1783,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "花に亡霊",
+      "title_canonical": "花に亡霊",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Usada Pekora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_3aeaad36b5",
+      "start_seconds": 2103,
+      "end_seconds": 2344,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "悲しみをやさしさに",
+      "title_canonical": "悲しみをやさしさに",
+      "original_artist": "little by little",
+      "singers": [
+        "Usada Pekora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_a3dd6f93de",
+      "start_seconds": 2669,
+      "end_seconds": 2880,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ウィーアー!",
+      "title_canonical": "ウィーアー!",
+      "original_artist": "きただにひろし",
+      "singers": [
+        "Usada Pekora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_d1bce572dc",
+      "start_seconds": 3131,
+      "end_seconds": 3363,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Snow halation",
+      "title_canonical": "Snow halation",
+      "original_artist": "μ's",
+      "singers": [
+        "Usada Pekora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_1c339b100b",
+      "start_seconds": 3610,
+      "end_seconds": 3913,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "はなびら",
+      "title_canonical": "はなびら",
+      "original_artist": "奥華子",
+      "singers": [
+        "Usada Pekora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_89655055d1",
+      "start_seconds": 4130,
+      "end_seconds": 4405,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "創聖のアクエリオン",
+      "title_canonical": "創聖のアクエリオン",
+      "original_artist": "AKINO",
+      "singers": [
+        "Usada Pekora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_6ee2d8030e",
+      "start_seconds": 4577,
+      "end_seconds": 4850,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "点描の唄 (feat. 井上苑子)",
+      "title_canonical": "点描の唄",
+      "original_artist": "Mrs. GREEN APPLE",
+      "singers": [
+        "Usada Pekora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_8a5e43cc63",
+      "start_seconds": 5054,
+      "end_seconds": 5257,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "カタオモイ",
+      "title_canonical": "カタオモイ",
+      "original_artist": "Aimer",
+      "singers": [
+        "Usada Pekora"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 680,
+      "title_zh_tw": "開場問候與 90 萬訂閱宣言",
+      "summary_zh_tw": "向野兔們打招呼並分享朝 90 萬訂閱邁進的心情。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 5257,
+      "end_seconds": 7408,
+      "title_zh_tw": "演唱後感想與結尾雜談",
+      "summary_zh_tw": "結束歌唱段落後與觀眾聊天感謝並收尾。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b099",
+  "source_generated_at": "2026-12-14T11:15:00Z"
+}

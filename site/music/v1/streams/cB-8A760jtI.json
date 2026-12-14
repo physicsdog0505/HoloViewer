@@ -1,0 +1,250 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "cB-8A760jtI",
+  "channel_id": "UCQ0UDLQCjY0rmuxCDE38FGg",
+  "channel_name": "Natsuiro Matsuri",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【3DLIVE】夏色まつり Birthday Live🎂🎉 #今夜はdancethenight【ホロライブ/夏色まつり】",
+  "published_at": "2023-08-31T12:59:05Z",
+  "duration_seconds": 3303,
+  "category": "3d_live",
+  "type_bucket": "3d_live",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Natsuiro Matsuri",
+    "Momosuzu Nene",
+    "Aki Rosenthal",
+    "Tokoyami Towa",
+    "Takane Lui",
+    "Kazama Iroha",
+    "Amanohoshi Chiroru"
+  ],
+  "stream_summary_zh_tw": "夏色祭 2023 年生日紀念 3D Live「#今夜はdancethenight」，以個人原創曲〈ゼッタイ王政カーニバル!〉揭開序幕，並邀請亞綺·羅森塔爾、桃鈴音音、常闇永遠、鷹嶺露依、風真伊羅哈與天星ちろる等多位嘉賓同台演出〈ハッピーライフカーニバル〉、〈Girls〉、〈アユミ☆マジカルショータイム〉與〈きょうもハレバレ〉，最後以新原創曲〈ばーちゃらぶ〉壓軸登場並帶來生日紀念周邊等告知。",
+  "track_count": 10,
+  "playable_track_count": 10,
+  "talk_chapter_count": 6,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_11b7461134",
+      "start_seconds": 74,
+      "end_seconds": 280,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ゼッタイ王政カーニバル!",
+      "title_canonical": "ゼッタイ王政カーニバル!",
+      "original_artist": "夏色まつり",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_409dc868a5",
+      "start_seconds": 294,
+      "end_seconds": 465,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "トウキョウ・シャンディ・ランデヴ",
+      "title_canonical": "トウキョウ・シャンディ・ランデヴ",
+      "original_artist": "MAISONdes feat. 花譜, ツミキ",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_f5da89f50f",
+      "start_seconds": 578,
+      "end_seconds": 801,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ハッピーライフカーニバル",
+      "title_canonical": "ハッピーライフカーニバル",
+      "original_artist": "dezzy(一億円P)",
+      "singers": [
+        "Natsuiro Matsuri",
+        "Aki Rosenthal",
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_4dc6a7a296",
+      "start_seconds": 960,
+      "end_seconds": 1180,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Girls",
+      "title_canonical": "Girls",
+      "original_artist": "EasyPop / MARiA",
+      "singers": [
+        "Natsuiro Matsuri",
+        "Tokoyami Towa",
+        "Takane Lui"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_9944a4d46d",
+      "start_seconds": 1312,
+      "end_seconds": 1530,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "アユミ☆マジカルショータイム",
+      "title_canonical": "アユミ☆マジカルショータイム",
+      "original_artist": "キノシタ feat. 音街ウナ",
+      "singers": [
+        "Natsuiro Matsuri",
+        "Kazama Iroha"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_4471c9467b",
+      "start_seconds": 1669,
+      "end_seconds": 1886,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "きょうもハレバレ",
+      "title_canonical": "きょうもハレバレ",
+      "original_artist": "ふわりP feat. GUMI",
+      "singers": [
+        "Natsuiro Matsuri",
+        "Amanohoshi Chiroru"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_37bc86eebb",
+      "start_seconds": 2060,
+      "end_seconds": 2240,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "#超絶かわいい",
+      "title_canonical": "#超絶かわいい",
+      "original_artist": "mona(夏川椎菜) feat. HoneyWorks",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_abcd0b86e2",
+      "start_seconds": 2320,
+      "end_seconds": 2545,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ハッピーシンセサイザ",
+      "title_canonical": "ハッピーシンセサイザ",
+      "original_artist": "EasyPop",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_76324b7365",
+      "start_seconds": 2566,
+      "end_seconds": 2776,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "lllトゥルティンアンテナlll",
+      "title_canonical": "lllトゥルティンアンテナlll",
+      "original_artist": "レタスP",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_45d2fcf406",
+      "start_seconds": 3070,
+      "end_seconds": 3280,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ばーちゃらぶ",
+      "title_canonical": "ばーちゃらぶ",
+      "original_artist": "夏色まつり",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": "生日Live首演新原創曲",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 465,
+      "end_seconds": 578,
+      "title_zh_tw": "開場問候與嘉賓介紹",
+      "summary_zh_tw": "夏色祭在兩首獨唱開場後向觀眾祝賀生日，介紹本次 3D Live 的舞者與首組嘉賓。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 801,
+      "end_seconds": 960,
+      "title_zh_tw": "MC：與亞綺、音音的舞台互動",
+      "summary_zh_tw": "與亞綺·羅森塔爾和桃鈴音音一同回顧合作舞台並向觀眾致謝。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1180,
+      "end_seconds": 1312,
+      "title_zh_tw": "MC：與永遠、露依聊〈Girls〉演出",
+      "summary_zh_tw": "與常闇永遠和鷹嶺露依分享帥氣舞曲〈Girls〉的演出心得。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1530,
+      "end_seconds": 1669,
+      "title_zh_tw": "MC：與風真伊羅哈的雙人互動",
+      "summary_zh_tw": "與風真伊羅哈輕鬆互動並介紹下一位特別來賓。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 1886,
+      "end_seconds": 2060,
+      "title_zh_tw": "MC：與天星ちろる的感言交流",
+      "summary_zh_tw": "與嘉賓天星ちろる對話並進入後半段個人舞台。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 2776,
+      "end_seconds": 3070,
+      "title_zh_tw": "生日紀念告知與最後一曲介紹",
+      "summary_zh_tw": "公開 2023 生日紀念周邊與活動資訊，隨後宣布演唱壓軸新原創曲〈ばーちゃらぶ〉。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b014",
+  "source_generated_at": "2026-12-14T08:50:00Z"
+}

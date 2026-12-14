@@ -1,0 +1,294 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "wGZpFk84Al0",
+  "channel_id": "UCENwRMx5Yh42zWpzURebzTw",
+  "channel_name": "La+ Darknesss",
+  "group": "JP",
+  "member_status": "active",
+  "title": "🛸【誕生日】カウントダウン歌枠🎤♡  ̖́-SINGING! 吾輩の誕生を祝え！よろこべ！【ラプラス・ダークネス/ホロライブ】💜",
+  "published_at": "2024-05-24T16:46:26Z",
+  "duration_seconds": 7621,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "ラプラス・ダークネス"
+  ],
+  "stream_summary_zh_tw": "ラプラス・ダークネ斯的生日倒數歌回直播，於 00:29:25 迎來生日倒數，全場共演唱 15 首包含 VOCALOID 與日語流行曲目（含數首 1 番演唱），歌回後並進行了約 53 分鐘的超級留言感謝與雜談。",
+  "track_count": 15,
+  "playable_track_count": 0,
+  "talk_chapter_count": 3,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_b88df777d3",
+      "start_seconds": 390,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "ロマンスの神様",
+      "title_canonical": "ロマンスの神様",
+      "original_artist": "広瀬香美",
+      "singers": [
+        "ラプラス・ダークネス"
+      ],
+      "version_note": "途中中断",
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_70a48e9bc6",
+      "start_seconds": 556,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "鬼ノ宴",
+      "title_canonical": "鬼ノ宴",
+      "original_artist": "友成空",
+      "singers": [
+        "ラプラス・ダークネス"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_2b1f01810d",
+      "start_seconds": 816,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "宴",
+      "title_canonical": "宴",
+      "original_artist": "john",
+      "singers": [
+        "ラプラス・ダークネス"
+      ],
+      "version_note": "1コーラス",
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_46645a5161",
+      "start_seconds": 1051,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "恋愛裁判",
+      "title_canonical": "恋愛裁判",
+      "original_artist": "40mP",
+      "singers": [
+        "ラプラス・ダークネス"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_ed26a02772",
+      "start_seconds": 1386,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "初恋サイダー",
+      "title_canonical": "初恋サイダー",
+      "original_artist": "Buono!",
+      "singers": [
+        "ラプラス・ダークネス"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_ab5df6e50f",
+      "start_seconds": 1680,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "気まぐれロマンティック",
+      "title_canonical": "気まぐれロマンティック",
+      "original_artist": "いきものがかり",
+      "singers": [
+        "ラプラス・ダークネス"
+      ],
+      "version_note": "1番のみ",
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_796b330dd6",
+      "start_seconds": 2030,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "CHE.R.RY",
+      "title_canonical": "CHE.R.RY",
+      "original_artist": "YUI",
+      "singers": [
+        "ラプラス・ダークネス"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_8e7e41450a",
+      "start_seconds": 2330,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "アンデッドアリス",
+      "title_canonical": "アンデッドアリス",
+      "original_artist": "DECO*27",
+      "singers": [
+        "ラプラス・ダークネス"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_61c2a8e314",
+      "start_seconds": 2621,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "チューリングラブ",
+      "title_canonical": "チューリングラブ",
+      "original_artist": "ナナヲアカリ feat.Sou",
+      "singers": [
+        "ラプラス・ダークネス"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_4510d546ce",
+      "start_seconds": 2875,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "トウキョウ・シャンディ・ランデヴ",
+      "title_canonical": "トウキョウ・シャンディ・ランデヴ",
+      "original_artist": "MAISONdes",
+      "singers": [
+        "ラプラス・ダークネス"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_98f1806a29",
+      "start_seconds": 3120,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "ビビデバ",
+      "title_canonical": "ビビデバ",
+      "original_artist": "星街すいせい",
+      "singers": [
+        "ラプラス・ダークネス"
+      ],
+      "version_note": "1番のみ",
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_bdb775785d",
+      "start_seconds": 3325,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "フォニイ",
+      "title_canonical": "フォニイ",
+      "original_artist": "ツミキ",
+      "singers": [
+        "ラプラス・ダークネス"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_efcc1e2661",
+      "start_seconds": 3609,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "I LOVE...",
+      "title_canonical": "I LOVE...",
+      "original_artist": "Official髭男dism",
+      "singers": [
+        "ラプラス・ダークネス"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_91eaf64c05",
+      "start_seconds": 3921,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "パンダヒーロー",
+      "title_canonical": "パンダヒーロー",
+      "original_artist": "ハチ",
+      "singers": [
+        "ラプラス・ダークネス"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_79e7f1c82f",
+      "start_seconds": 4164,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "踊",
+      "title_canonical": "踊",
+      "original_artist": "Ado",
+      "singers": [
+        "ラプラス・ダークネス"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 390,
+      "title_zh_tw": "開場問候",
+      "summary_zh_tw": "與觀眾打招呼並說明生日倒數歌回企劃。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1765,
+      "end_seconds": 2030,
+      "title_zh_tw": "生日倒數慶祝",
+      "summary_zh_tw": "跨日迎來生日並與觀眾一起慶祝。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 4440,
+      "end_seconds": 7621,
+      "title_zh_tw": "超級留言感謝與雜談",
+      "summary_zh_tw": "歌回結束後進行超級留言感謝與生日雜談。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w3-b017",
+  "source_generated_at": "2026-12-14T06:44:00Z"
+}

@@ -1,0 +1,126 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "BVqKMasKq5M",
+  "channel_id": "UCdyqAaZDKHXg4Ahi7VENThQ",
+  "channel_name": "Shirogane Noel",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【#ホロクリスマス歌枠リレー】今年の朗読納め🎄【白銀ノエル/ホロライブ】",
+  "published_at": "2022-12-25T08:02:29Z",
+  "duration_seconds": 1196,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Shirogane Noel"
+  ],
+  "stream_summary_zh_tw": "Shirogane Noel 參與 2022 年 hololive 聖誕歌回接力（16:40 JST 時段），開場遭遇電腦熱當與音效問題但仍順利排除，以經典朗誦風格演唱 4 首歌曲（含《こぶたぬきつねこ》、《アイウエ》、《粉雪》與《ココロオドル》），並將觀眾導向下一棒白上フブキ的直播間。",
+  "track_count": 4,
+  "playable_track_count": 4,
+  "talk_chapter_count": 4,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_cd5b7a8bc4",
+      "start_seconds": 102,
+      "end_seconds": 254,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "こぶたぬきつねこ",
+      "title_canonical": "こぶたぬきつねこ",
+      "original_artist": "童謡",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": "開場試音兼搞笑演出",
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_218a1d82fa",
+      "start_seconds": 385,
+      "end_seconds": 605,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "アイウエ",
+      "title_canonical": "アイウエ",
+      "original_artist": "MAISONdes feat. 美波, SAKURAmoti",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_6f50273864",
+      "start_seconds": 748,
+      "end_seconds": 1031,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "粉雪",
+      "title_canonical": "粉雪",
+      "original_artist": "レミオロメン",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_702100aa02",
+      "start_seconds": 1061,
+      "end_seconds": 1148,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ココロオドル",
+      "title_canonical": "ココロオドル",
+      "original_artist": "nobodyknows+",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": "僅演唱第一段（ワンコーラス）",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 254,
+      "end_seconds": 385,
+      "title_zh_tw": "電腦故障排除與音訊調整",
+      "summary_zh_tw": "說明電腦熱當導致音效異常並緊急調整設定，預告下一首將演唱《福星小子》2022 年動畫主題曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 605,
+      "end_seconds": 748,
+      "title_zh_tw": "聖誕蛋糕話題與選曲",
+      "summary_zh_tw": "聊到聖誕節常見的「ノエルケーキ（樹幹蛋糕）」到了 26 日就會半價促銷的趣事，隨後預告演唱冬季經典《粉雪》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1031,
+      "end_seconds": 1061,
+      "title_zh_tw": "壓軸曲預告",
+      "summary_zh_tw": "確認剩餘時間後，決定在交棒給白上フブキ前演唱第一段的《ココロオドル》炒熱氣氛。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1148,
+      "end_seconds": 1195,
+      "title_zh_tw": "謝幕與跳轉引導",
+      "summary_zh_tw": "說明已設定好自動跳轉至下一棒白上フブキ的直播間，並向觀眾祝賀聖誕快樂後道別。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b031",
+  "source_generated_at": "2026-12-14T05:38:00Z"
+}

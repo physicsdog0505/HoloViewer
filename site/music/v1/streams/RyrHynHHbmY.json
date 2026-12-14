@@ -1,0 +1,254 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "RyrHynHHbmY",
+  "channel_id": "UC0TXe_LYZ4scaW2XMyi5_kw",
+  "channel_name": "AZKi",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【3D LIVE】#AZKi超生誕祭2021 ゲスト：角巻わため／桃鈴ねね",
+  "published_at": "2021-07-03T11:24:37Z",
+  "duration_seconds": 4537,
+  "category": "3d_live",
+  "type_bucket": "3d_live",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "AZKi",
+    "角巻わため",
+    "桃鈴ねね"
+  ],
+  "stream_summary_zh_tw": "AZKi 2021 年 3D 生日紀念 Live，邀請角巻わため與桃鈴ねね擔任嘉賓。開場由三人合唱〈Shiny Smily Story〉揭開序幕，接著包含ねね與わため的個人獨唱、分別與 AZKi 的合唱曲，以及 AZKi 換上第二套新服裝並發表生日周邊與單獨演唱會消息，最後三人再度合體演唱〈キラメキライダー☆〉溫馨謝幕。",
+  "track_count": 10,
+  "playable_track_count": 10,
+  "talk_chapter_count": 7,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_f8df3a45a1",
+      "start_seconds": 608,
+      "end_seconds": 860,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Shiny Smily Story",
+      "title_canonical": "Shiny Smily Story",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "AZKi",
+        "角巻わため",
+        "桃鈴ねね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_2d3d4389ab",
+      "start_seconds": 1055,
+      "end_seconds": 1270,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Lunch with me",
+      "title_canonical": "Lunch with me",
+      "original_artist": "桃鈴ねね",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_d06f133b54",
+      "start_seconds": 1295,
+      "end_seconds": 1544,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ねねねねねねねね！大爆走",
+      "title_canonical": "ねねねねねねねね！大爆走",
+      "original_artist": "桃鈴ねね",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_9e1f4ea5bc",
+      "start_seconds": 1636,
+      "end_seconds": 1885,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "猫ならばいける",
+      "title_canonical": "猫ならばいける",
+      "original_artist": "AZKi",
+      "singers": [
+        "AZKi",
+        "桃鈴ねね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_7947ed93e2",
+      "start_seconds": 1975,
+      "end_seconds": 2175,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "怪物",
+      "title_canonical": "怪物",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "角巻わため"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_80a1a6d42a",
+      "start_seconds": 2184,
+      "end_seconds": 2465,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "愛昧ショコラ",
+      "title_canonical": "愛昧ショコラ",
+      "original_artist": "角巻わため",
+      "singers": [
+        "角巻わため"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_0bcca684ac",
+      "start_seconds": 2600,
+      "end_seconds": 2874,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "いのち",
+      "title_canonical": "いのち",
+      "original_artist": "AZKi",
+      "singers": [
+        "AZKi",
+        "角巻わため"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_7a2dc9458a",
+      "start_seconds": 2984,
+      "end_seconds": 3218,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "リアルメランコリー",
+      "title_canonical": "リアルメランコリー",
+      "original_artist": "AZKi",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_fdf8a283b0",
+      "start_seconds": 3222,
+      "end_seconds": 3506,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "in this world",
+      "title_canonical": "in this world",
+      "original_artist": "AZKi",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_55e5456aba",
+      "start_seconds": 3925,
+      "end_seconds": 4225,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "キラメキライダー☆",
+      "title_canonical": "キラメキライダー☆",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "AZKi",
+        "角巻わため",
+        "桃鈴ねね"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 329,
+      "end_seconds": 396,
+      "title_zh_tw": "開演前場內廣播",
+      "summary_zh_tw": "由 Q 版 AZKi 進行開演前注意事項廣播與暖場。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 864,
+      "end_seconds": 1036,
+      "title_zh_tw": "開場問候與嘉賓介紹",
+      "summary_zh_tw": "AZKi 與角巻わため、桃鈴ねね在開場曲後向觀眾打招呼，並交棒給ねね進行個人舞台。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1544,
+      "end_seconds": 1636,
+      "title_zh_tw": "AZKi 與ねね的對談",
+      "summary_zh_tw": "兩人分享共演感想，並為接下來的合唱曲〈猫ならばいける〉暖身。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1898,
+      "end_seconds": 1975,
+      "title_zh_tw": "わため登場與獨唱前談話",
+      "summary_zh_tw": "歡迎角巻わため登場，準備帶來兩首個人演唱曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 2469,
+      "end_seconds": 2597,
+      "title_zh_tw": "AZKi 與わため的對談",
+      "summary_zh_tw": "兩人聊起音樂與歌曲故事，並預告合唱〈いのち〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 3514,
+      "end_seconds": 3925,
+      "title_zh_tw": "新服裝公開與重大告知",
+      "summary_zh_tw": "AZKi 換上第二套造型登場，公布 2021 生日紀念周邊以及延期舉辦的單獨演唱會資訊。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 4236,
+      "end_seconds": 4416,
+      "title_zh_tw": "謝幕與結尾感言",
+      "summary_zh_tw": "AZKi 與兩位嘉賓向開拓者與觀眾道謝，結束生日 Live。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b077",
+  "source_generated_at": "2026-12-14T09:50:00Z"
+}

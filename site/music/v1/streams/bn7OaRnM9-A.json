@@ -1,0 +1,249 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "bn7OaRnM9-A",
+  "channel_id": "UC7fk0CB07ly8oSl0aqKkqFg",
+  "channel_name": "Nakiri Ayame",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【生誕祭】百鬼あやめ 4th Birth Dayライブ!!!!!!!!!!! 　＃百鬼あやめ4th生誕祭",
+  "published_at": "2021-12-13T12:08:28Z",
+  "duration_seconds": 3699,
+  "category": "music_live",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Nakiri Ayame",
+    "Shirakami Fubuki",
+    "Ookami Mio",
+    "Tokoyami Towa",
+    "Hoshimachi Suisei",
+    "Amane Kanata"
+  ],
+  "stream_summary_zh_tw": "本場為百鬼綾目（Nakiri Ayame）4 週年誕生祭 3D 紀念演唱會，邀請白上吹雪、大神澪、常闇永遠、星街彗星與天音彼方擔任來賓合唱〈あすいろClearSky〉、〈STARDUST SONG〉、〈夢見る空へ〉、〈clever〉及〈優しさの理由〉等曲目，並於安可壓軸公開原創單曲〈夢花火〉。",
+  "track_count": 10,
+  "playable_track_count": 10,
+  "talk_chapter_count": 6,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_deb257826d",
+      "start_seconds": 120,
+      "end_seconds": 345,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "誇り高きアイドル",
+      "title_canonical": "誇り高きアイドル",
+      "original_artist": "HoneyWorks feat. Kotoha",
+      "singers": [
+        "Nakiri Ayame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_7ecf5ca572",
+      "start_seconds": 353,
+      "end_seconds": 570,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Baby Sweet Berry Love",
+      "title_canonical": "Baby Sweet Berry Love",
+      "original_artist": "小倉唯",
+      "singers": [
+        "Nakiri Ayame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_0d54213670",
+      "start_seconds": 614,
+      "end_seconds": 830,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ルミナス",
+      "title_canonical": "ルミナス",
+      "original_artist": "ClariS",
+      "singers": [
+        "Nakiri Ayame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_02f7792a40",
+      "start_seconds": 861,
+      "end_seconds": 1140,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "あすいろClearSky",
+      "title_canonical": "あすいろClearSky",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "Nakiri Ayame",
+        "Shirakami Fubuki",
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_bb6496fb9e",
+      "start_seconds": 1311,
+      "end_seconds": 1515,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "STARDUST SONG",
+      "title_canonical": "STARDUST SONG",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "Nakiri Ayame",
+        "Tokoyami Towa",
+        "Hoshimachi Suisei"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_adf6792a9e",
+      "start_seconds": 1719,
+      "end_seconds": 1958,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "夢見る空へ",
+      "title_canonical": "夢見る空へ",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "Nakiri Ayame",
+        "Tokoyami Towa",
+        "Hoshimachi Suisei"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_395684cc42",
+      "start_seconds": 2075,
+      "end_seconds": 2345,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "adrenaline!!",
+      "title_canonical": "adrenaline!!",
+      "original_artist": "TrySail",
+      "singers": [],
+      "version_note": "三人合唱版",
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_bdc24a29e6",
+      "start_seconds": 2492,
+      "end_seconds": 2715,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "clever",
+      "title_canonical": "clever",
+      "original_artist": "ClariS×GARNiDELiA",
+      "singers": [
+        "Nakiri Ayame",
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_018206f55e",
+      "start_seconds": 2893,
+      "end_seconds": 3145,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "優しさの理由",
+      "title_canonical": "優しさの理由",
+      "original_artist": "ChouCho",
+      "singers": [
+        "Nakiri Ayame",
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_f52af8e206",
+      "start_seconds": 3448,
+      "end_seconds": 3699,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "夢花火",
+      "title_canonical": "夢花火",
+      "original_artist": "百鬼あやめ",
+      "singers": [
+        "Nakiri Ayame"
+      ],
+      "version_note": "原創曲初公開",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 1141,
+      "end_seconds": 1310,
+      "title_zh_tw": "百花繚亂成員登場談話",
+      "summary_zh_tw": "白上吹雪與大神澪登場祝賀，聊起百花繚亂花吹雪組合與三人合唱選曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1516,
+      "end_seconds": 1718,
+      "title_zh_tw": "與常闇永遠、星街彗星聊天",
+      "summary_zh_tw": "常闇永遠與星街彗星登場，分享合作排練與舞台互動趣事。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1959,
+      "end_seconds": 2074,
+      "title_zh_tw": "感謝永遠與彗星並聊生日禮物",
+      "summary_zh_tw": "向兩位來賓道謝並聊起誕生日禮物與聖誕老人話題。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 2346,
+      "end_seconds": 2491,
+      "title_zh_tw": "與兩位合唱來賓道別互動",
+      "summary_zh_tw": "完成〈adrenaline!!〉唱跳後與來賓道別，並預告下一位嘉賓登場。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 2716,
+      "end_seconds": 2892,
+      "title_zh_tw": "與天音彼方聊出道前啟發往事",
+      "summary_zh_tw": "天音彼方登場互動，分享出道前受到百鬼綾目啟發的回憶。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 3146,
+      "end_seconds": 3447,
+      "title_zh_tw": "誕生日周邊介紹與新原創曲預告",
+      "summary_zh_tw": "介紹誕生日紀念掛軸、滑鼠墊、水族館約會音聲與明信片等周邊，並預告壓軸公開全新原創曲。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b062",
+  "source_generated_at": "2026-12-14T08:20:00Z"
+}

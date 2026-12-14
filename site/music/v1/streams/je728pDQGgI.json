@@ -1,0 +1,142 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "je728pDQGgI",
+  "channel_id": "UC5CwaMl1eIgY8h02uZw7u8A",
+  "channel_name": "Hoshimachi Suisei",
+  "group": "JP",
+  "member_status": "active",
+  "title": "ショート歌枠🎶KARAOKE STREAM【ホロライブ / 星街すいせい】",
+  "published_at": "2021-03-08T11:47:19Z",
+  "duration_seconds": 2442,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Hoshimachi Suisei"
+  ],
+  "stream_summary_zh_tw": "星街すいせい約 40 分鐘的精簡短歌枠，選唱了 5 首《鋼之鍊金術師》系列經典主題曲（《メリッサ》、《消せない罪》、《扉の向こうへ》、《again》、《ゴールデンタイムラバー》），最後以ツユ的《くらべられっ子》作結。",
+  "track_count": 6,
+  "playable_track_count": 6,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_d1886bcc4c",
+      "start_seconds": 115,
+      "end_seconds": 354,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "メリッサ",
+      "title_canonical": "メリッサ",
+      "original_artist": "ポルノグラフィティ",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_00d0af8efb",
+      "start_seconds": 388,
+      "end_seconds": 654,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "消せない罪",
+      "title_canonical": "消せない罪",
+      "original_artist": "北出菜奈",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_bced51085e",
+      "start_seconds": 798,
+      "end_seconds": 1092,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "扉の向こうへ",
+      "title_canonical": "扉の向こうへ",
+      "original_artist": "YeLLOW Generation",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_ae30dac9cf",
+      "start_seconds": 1209,
+      "end_seconds": 1465,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "again",
+      "title_canonical": "again",
+      "original_artist": "YUI",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_e7e489c12e",
+      "start_seconds": 1610,
+      "end_seconds": 1951,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ゴールデンタイムラバー",
+      "title_canonical": "ゴールデンタイムラバー",
+      "original_artist": "スキマスイッチ",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_e4ebf83632",
+      "start_seconds": 2114,
+      "end_seconds": 2344,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "くらべられっ子",
+      "title_canonical": "くらべられっ子",
+      "original_artist": "ツユ",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 115,
+      "title_zh_tw": "短歌枠開場問候",
+      "summary_zh_tw": "星街すいせい簡短開場問候觀眾，隨即開始演唱第一首歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 2344,
+      "end_seconds": 2442,
+      "title_zh_tw": "結尾感謝與道別",
+      "summary_zh_tw": "演唱完《くらべられっ子》後感謝觀眾收聽這場短歌枠並道別。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b087",
+  "source_generated_at": "2026-12-14T10:48:39Z"
+}

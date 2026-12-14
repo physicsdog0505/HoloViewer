@@ -1,0 +1,126 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "BgdaCabUidY",
+  "channel_id": "UCvInZx9h3jC2JzsIzoOebWg",
+  "channel_name": "Shiranui Flare",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【#ホロサマ歌枠リレー】水着衣装お披露目と夏歌【不知火フレア/ホロライブ】",
+  "published_at": "2023-07-29T16:41:45Z",
+  "duration_seconds": 1215,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "Shiranui Flare"
+  ],
+  "stream_summary_zh_tw": "不知火芙蕾雅趕上 Hololive Summer 歌回接力開播，快速展示泳裝造型後，以偏哀愁抒情的夏日歌單為主題，接連演唱《ただ君に晴れ》、《少女レイ》、《変わらないもの》與《スパークル》四首歌曲，最後交棒給沙花叉克蘿耶。",
+  "track_count": 4,
+  "playable_track_count": 4,
+  "talk_chapter_count": 4,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_ba0359d16e",
+      "start_seconds": 116,
+      "end_seconds": 315,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ただ君に晴れ - ヨルシカ (2018) // Tada kimi ni hare - Yorushika",
+      "title_canonical": "ただ君に晴れ",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_73218bc4f3",
+      "start_seconds": 334,
+      "end_seconds": 574,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "少女レイ - みきとP feat. 初音ミク (2018) // Shojo rei - mikitoP feat. Miku Hatsune",
+      "title_canonical": "少女レイ",
+      "original_artist": "みきとP feat. 初音ミク",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_155181613d",
+      "start_seconds": 594,
+      "end_seconds": 852,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "変わらないもの - 奥華子 (2006) // Kawaranaimono - Hanako Oku",
+      "title_canonical": "変わらないもの",
+      "original_artist": "奥華子",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_acdcf15790",
+      "start_seconds": 873,
+      "end_seconds": 1205,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "スパークル - RADWIMPS (2016) // Sparkle - RADWIMPS",
+      "title_canonical": "スパークル",
+      "original_artist": "RADWIMPS",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 116,
+      "title_zh_tw": "趕場開場與泳裝造型感想",
+      "summary_zh_tw": "慶幸順利趕上二十分鐘短歌回開播，笑稱雖然喜歡唱歌但不太擅長泳裝，迅速向觀眾展示後便切入夏日選曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 315,
+      "end_seconds": 334,
+      "title_zh_tw": "選曲風格說明",
+      "summary_zh_tw": "因時間有限略過間奏與閒聊，預告今天將以哀愁感的夏日歌曲為主軸並挑戰臨時學會的新曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 574,
+      "end_seconds": 594,
+      "title_zh_tw": "曲間談話與接棒預告",
+      "summary_zh_tw": "持續帶來抒情曲目，並表示因後面有沙花叉克蘿耶負責炒熱氣氛，自己得以安心選擇較感性的歌單。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 852,
+      "end_seconds": 873,
+      "title_zh_tw": "壓軸曲簡短預告",
+      "summary_zh_tw": "帶著上一首的餘韻直接進入最後一首曲目，並預告時間關係可能來不及唱到最尾段。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b017",
+  "source_generated_at": "2026-12-14T09:15:00Z"
+}

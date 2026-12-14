@@ -1,0 +1,366 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "tEBLqNN2e4M",
+  "channel_id": "UCK9V2B22uJYu3N7eR_BT9QA",
+  "channel_name": "Omaru Polka",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】SINGおうた歌枠ぽるうたSINGうたうたうた【尾丸ポルカ/ホロライブ】",
+  "published_at": "2022-02-17T03:29:57Z",
+  "duration_seconds": 8247,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "尾丸ポルカ"
+  ],
+  "stream_summary_zh_tw": "尾丸波爾卡（尾丸ポルカ）的長時間歌回直播，曲風橫跨中川翔子、色情塗鴉、米津玄師（Hachi 時期名曲）、桃色幸運草Z、電波組.inc 與水樹奈奈等熱血與懷舊名曲，包含〈空色デイズ〉、〈你不知道的故事〉、〈感電〉、〈砂之行星〉、〈俄羅斯套娃〉、〈徒花ネクロマンシー〉及〈ETERNAL BLAZE〉等共 20 首曲目。",
+  "track_count": 20,
+  "playable_track_count": 20,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_aaa2cb58a6",
+      "start_seconds": 423,
+      "end_seconds": 658,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "空色デイズ",
+      "title_canonical": "空色デイズ",
+      "original_artist": "中川翔子",
+      "singers": [
+        "尾丸ポルカ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_d80e49ba74",
+      "start_seconds": 842,
+      "end_seconds": 1077,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "続く世界",
+      "title_canonical": "続く世界",
+      "original_artist": "中川翔子",
+      "singers": [
+        "尾丸ポルカ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_48050c149b",
+      "start_seconds": 1280,
+      "end_seconds": 1631,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "君の知らない物語",
+      "title_canonical": "君の知らない物語",
+      "original_artist": "supercell",
+      "singers": [
+        "尾丸ポルカ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_701172b95d",
+      "start_seconds": 1703,
+      "end_seconds": 1925,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "DISCOTHEQUE",
+      "title_canonical": "DISCOTHEQUE",
+      "original_artist": "水樹奈々",
+      "singers": [
+        "尾丸ポルカ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_27592c5ab4",
+      "start_seconds": 2140,
+      "end_seconds": 2393,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ファンサ",
+      "title_canonical": "ファンサ",
+      "original_artist": "mona (CV: 夏川椎菜) / HoneyWorks",
+      "singers": [
+        "尾丸ポルカ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_3ffbfcee22",
+      "start_seconds": 2480,
+      "end_seconds": 2713,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "MUGEN",
+      "title_canonical": "MUGEN",
+      "original_artist": "ポルノグラフィティ",
+      "singers": [
+        "尾丸ポルカ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_d62dc0e6b4",
+      "start_seconds": 2750,
+      "end_seconds": 2940,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ジョバイロ",
+      "title_canonical": "ジョバイロ",
+      "original_artist": "ポルノグラフィティ",
+      "singers": [
+        "尾丸ポルカ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_857b43f983",
+      "start_seconds": 3143,
+      "end_seconds": 3391,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ハネウマライダー",
+      "title_canonical": "ハネウマライダー",
+      "original_artist": "ポルノグラフィティ",
+      "singers": [
+        "尾丸ポルカ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_3f38543cd1",
+      "start_seconds": 3437,
+      "end_seconds": 3467,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Driver's High",
+      "title_canonical": "Driver's High",
+      "original_artist": "L'Arc〜en〜Ciel",
+      "singers": [
+        "尾丸ポルカ"
+      ],
+      "version_note": "short / a cappella",
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_ab5df6e50f",
+      "start_seconds": 3580,
+      "end_seconds": 3795,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "気まぐれロマンティック",
+      "title_canonical": "気まぐれロマンティック",
+      "original_artist": "いきものがかり",
+      "singers": [
+        "尾丸ポルカ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_3355df1049",
+      "start_seconds": 4081,
+      "end_seconds": 4323,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "感電",
+      "title_canonical": "感電",
+      "original_artist": "米津玄師",
+      "singers": [
+        "尾丸ポルカ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_7da4420156",
+      "start_seconds": 4552,
+      "end_seconds": 4765,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "砂の惑星",
+      "title_canonical": "砂の惑星",
+      "original_artist": "ハチ feat. 初音ミク",
+      "singers": [
+        "尾丸ポルカ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_631bfeae28",
+      "start_seconds": 4803,
+      "end_seconds": 4996,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "マトリョシカ",
+      "title_canonical": "マトリョシカ",
+      "original_artist": "ハチ feat. 初音ミク・GUMI",
+      "singers": [
+        "尾丸ポルカ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_311efe26c7",
+      "start_seconds": 5043,
+      "end_seconds": 5271,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "パンダヒーロー",
+      "title_canonical": "パンダヒーロー",
+      "original_artist": "ハチ feat. GUMI",
+      "singers": [
+        "尾丸ポルカ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_5383eaeaf8",
+      "start_seconds": 5600,
+      "end_seconds": 5886,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Chai Maxx",
+      "title_canonical": "Chai Maxx",
+      "original_artist": "ももいろクローバーZ",
+      "singers": [
+        "尾丸ポルカ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_ec1d7d1a4c",
+      "start_seconds": 6166,
+      "end_seconds": 6401,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "徒花ネクロマンシー",
+      "title_canonical": "徒花ネクロマンシー",
+      "original_artist": "フランシュシュ",
+      "singers": [
+        "尾丸ポルカ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 17,
+      "song_id": "song_357d512492",
+      "start_seconds": 6621,
+      "end_seconds": 6885,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Future Diver",
+      "title_canonical": "Future Diver",
+      "original_artist": "でんぱ組.inc",
+      "singers": [
+        "尾丸ポルカ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 18,
+      "song_id": "song_b8a9da38ef",
+      "start_seconds": 6976,
+      "end_seconds": 7207,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "サクラあっぱれーしょん",
+      "title_canonical": "サクラあっぱれーしょん",
+      "original_artist": "でんぱ組.inc",
+      "singers": [
+        "尾丸ポルカ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 19,
+      "song_id": "song_d5eacace1c",
+      "start_seconds": 7336,
+      "end_seconds": 7595,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "深愛",
+      "title_canonical": "深愛",
+      "original_artist": "水樹奈々",
+      "singers": [
+        "尾丸ポルカ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 20,
+      "song_id": "song_77179301cf",
+      "start_seconds": 7610,
+      "end_seconds": 7924,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ETERNAL BLAZE",
+      "title_canonical": "ETERNAL BLAZE",
+      "original_artist": "水樹奈々",
+      "singers": [
+        "尾丸ポルカ"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 422,
+      "title_zh_tw": "開場問候與音響測試",
+      "summary_zh_tw": "尾丸波爾卡向觀眾打招呼，閒聊近況並測試麥克風與伴奏設定。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 7925,
+      "end_seconds": 8246,
+      "title_zh_tw": "演唱後雜談與收尾致謝",
+      "summary_zh_tw": "以高燃水樹奈奈組曲結束演唱後，感謝觀眾陪伴與應援並道別。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b055",
+  "source_generated_at": "2026-12-14T10:05:00Z"
+}

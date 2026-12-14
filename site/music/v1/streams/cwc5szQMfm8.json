@@ -1,0 +1,214 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "cwc5szQMfm8",
+  "channel_id": "UCdn5BQ06XqgXoAxIhbqw5Rg",
+  "channel_name": "Shirakami Fubuki",
+  "group": "JP",
+  "member_status": "active",
+  "title": "9/6　HAPPY BIRTHDAY/黒ちゃんの歌枠！！！",
+  "published_at": "2020-09-06T16:42:37Z",
+  "duration_seconds": 4108,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "description",
+  "participants": [
+    "Shirakami Fubuki"
+  ],
+  "stream_summary_zh_tw": "白上吹雪於 2020 年 9 月 6 日（9/6 黑之日）由「黑上吹雪」擔綱演出的生日慶祝歌回。說明欄附有完整歌單，經字幕核對實際演唱順序並補齊時間軸，共演唱《シャルル》、《バビロン》、《ネオメロドラマティック》、《ジョバイロ》、《リライト》、《GO!!!》及《Shiny Smily Story》等 11 首歌曲。",
+  "track_count": 11,
+  "playable_track_count": 11,
+  "talk_chapter_count": 1,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_7c72d765e9",
+      "start_seconds": 428,
+      "end_seconds": 668,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "シャルル",
+      "title_canonical": "シャルル",
+      "original_artist": "バルーン",
+      "singers": [
+        "Shirakami Fubuki"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_d3cdd657ee",
+      "start_seconds": 791,
+      "end_seconds": 970,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "バビロン",
+      "title_canonical": "バビロン",
+      "original_artist": "トーマ feat. 初音ミク",
+      "singers": [
+        "Shirakami Fubuki"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_fcc6a0726c",
+      "start_seconds": 1125,
+      "end_seconds": 1357,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ネオメロドラマティック",
+      "title_canonical": "ネオメロドラマティック",
+      "original_artist": "ポルノグラフィティ",
+      "singers": [
+        "Shirakami Fubuki"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_d62dc0e6b4",
+      "start_seconds": 1421,
+      "end_seconds": 1673,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ジョバイロ",
+      "title_canonical": "ジョバイロ",
+      "original_artist": "ポルノグラフィティ",
+      "singers": [
+        "Shirakami Fubuki"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_ee48ed88ac",
+      "start_seconds": 1775,
+      "end_seconds": 2000,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "real Emotion",
+      "title_canonical": "real Emotion",
+      "original_artist": "倖田來未",
+      "singers": [
+        "Shirakami Fubuki"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_98080317de",
+      "start_seconds": 2066,
+      "end_seconds": 2197,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "宙船～そらふね～",
+      "title_canonical": "宙船（そらふね）",
+      "original_artist": "TOKIO",
+      "singers": [
+        "Shirakami Fubuki"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_1026e774d4",
+      "start_seconds": 2347,
+      "end_seconds": 2678,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "リライト",
+      "title_canonical": "リライト",
+      "original_artist": "ASIAN KUNG-FU GENERATION",
+      "singers": [
+        "Shirakami Fubuki"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_e4ecae1025",
+      "start_seconds": 2767,
+      "end_seconds": 3003,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "GO!!!",
+      "title_canonical": "GO!!!",
+      "original_artist": "FLOW",
+      "singers": [
+        "Shirakami Fubuki"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_40bad712e4",
+      "start_seconds": 3150,
+      "end_seconds": 3400,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "儚くも永久のカナシ",
+      "title_canonical": "儚くも永久のカナシ",
+      "original_artist": "UVERworld",
+      "singers": [
+        "Shirakami Fubuki"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_35e132fca6",
+      "start_seconds": 3436,
+      "end_seconds": 3670,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "魔法って言っていいかな？",
+      "title_canonical": "魔法って言っていいかな？",
+      "original_artist": "平井堅",
+      "singers": [
+        "Shirakami Fubuki"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_f8df3a45a1",
+      "start_seconds": 3789,
+      "end_seconds": 4007,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Shiny Smily Story",
+      "title_canonical": "Shiny Smily Story",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "Shirakami Fubuki"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 428,
+      "title_zh_tw": "黑上吹雪開場問候與生日歌回介紹",
+      "summary_zh_tw": "於 9/6 黑之日以黑上吹雪身分登場慶祝生日，與觀眾互動並展開特別歌回。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b106",
+  "source_generated_at": "2026-12-14T11:00:00Z"
+}

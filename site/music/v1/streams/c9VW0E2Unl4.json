@@ -1,0 +1,292 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "c9VW0E2Unl4",
+  "channel_id": "UC1opHUrw8rvnsadT-iGp7Cg",
+  "channel_name": "Minato Aqua",
+  "group": "JP",
+  "member_status": "graduated",
+  "title": "【#⁠湊あくあ5周年LIVE】Dreamy day 【湊あくあ/ホロライブ】",
+  "published_at": "2023-08-15T12:06:19Z",
+  "duration_seconds": 3757,
+  "category": "music_live",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "description",
+  "participants": [
+    "Minato Aqua",
+    "Shirakami Fubuki",
+    "Nekomata Okayu",
+    "Murasaki Shion",
+    "Nakiri Ayame",
+    "Yuzuki Choco",
+    "Oozora Subaru",
+    "Hoshimachi Suisei",
+    "Tokoyami Towa",
+    "Ookami Mio",
+    "Houshou Marine",
+    "Usada Pekora"
+  ],
+  "stream_summary_zh_tw": "本場為湊あくあ五週年紀念 3D 演唱會《Dreamy day》。以獨自一人的女僕遇見夥伴並成為銀河第一偶像的故事為主軸，接連演唱原創曲〈きらきら〉、〈あいわな〉、〈あくあ色ぱれっと〉，並邀請白上フブキ、猫又おかゆ、二期生全員、Startend、AKUKIN 建設與兎田ぺこら等豪華來賓接力合唱〈動く、動く〉、〈ちゅ、多様性。〉、〈五等分の気持ち〉、〈No title〉、〈一番の宝物〉與〈カラフル〉；最後收錄友人 A 與 YAGOO 的祝賀影片、五週年周邊與會員限定安可場告知，並壓軸首唱〈君の最推しにしてよ！〉。",
+  "track_count": 10,
+  "playable_track_count": 10,
+  "talk_chapter_count": 10,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_bdabb7c3b6",
+      "start_seconds": 249,
+      "end_seconds": 433,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "♪きらきら / Kira Kira",
+      "title_canonical": "きらきら",
+      "original_artist": "湊あくあ",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_1eb43ca562",
+      "start_seconds": 434,
+      "end_seconds": 665,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "♪あいわな / I wanna",
+      "title_canonical": "あいわな",
+      "original_artist": "湊あくあ",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_8e10c573d6",
+      "start_seconds": 720,
+      "end_seconds": 1012,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "♪動く、動く",
+      "title_canonical": "動く、動く",
+      "original_artist": "チト(CV.水瀬いのり)、ユーリ(CV.久保ユリカ)",
+      "singers": [
+        "Minato Aqua",
+        "Shirakami Fubuki"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_04df1c3141",
+      "start_seconds": 1060,
+      "end_seconds": 1259,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "♪ちゅ、多様性。",
+      "title_canonical": "ちゅ、多様性。",
+      "original_artist": "ano",
+      "singers": [
+        "Minato Aqua",
+        "Nekomata Okayu"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_35e5736f31",
+      "start_seconds": 1291,
+      "end_seconds": 1516,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "♪五等分の気持ち",
+      "title_canonical": "五等分の気持ち",
+      "original_artist": "中野家の五つ子",
+      "singers": [
+        "Minato Aqua",
+        "Murasaki Shion",
+        "Nakiri Ayame",
+        "Yuzuki Choco",
+        "Oozora Subaru"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_ed98b25c29",
+      "start_seconds": 1544,
+      "end_seconds": 1798,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "♪No title(with Startend)",
+      "title_canonical": "No title",
+      "original_artist": "REOL",
+      "singers": [
+        "Minato Aqua",
+        "Hoshimachi Suisei",
+        "Tokoyami Towa"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_f41ce3f82e",
+      "start_seconds": 1826,
+      "end_seconds": 2197,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "♪一番の宝物 Yui final ver.",
+      "title_canonical": "一番の宝物 (Yui final ver.)",
+      "original_artist": "Girls Dead Monster (LiSA)",
+      "singers": [
+        "Minato Aqua",
+        "Ookami Mio",
+        "Houshou Marine"
+      ],
+      "version_note": "Yui final ver.",
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_14e232de7b",
+      "start_seconds": 2224,
+      "end_seconds": 2504,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "♪カラフル / colorful(with Pekora)",
+      "title_canonical": "カラフル",
+      "original_artist": "ClariS",
+      "singers": [
+        "Minato Aqua",
+        "Usada Pekora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_084185edc5",
+      "start_seconds": 2555,
+      "end_seconds": 2833,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "♪あくぱれ / Aqua Iro Palette",
+      "title_canonical": "あくあ色ぱれっと",
+      "original_artist": "湊あくあ",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_d8fb4b10fe",
+      "start_seconds": 3385,
+      "end_seconds": 3662,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "君の最推しにしてよ！",
+      "title_canonical": "君の最推しにしてよ！",
+      "original_artist": "湊あくあ",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": "第 9 首原創曲 LIVE 初披露",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 249,
+      "title_zh_tw": "開場倒數與故事序幕「出会い / encounter」",
+      "summary_zh_tw": "播放五週年紀念開場動畫，並以旁白講述孤單女僕遇見夥伴、朝銀河第一偶像邁進的故事序章。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 666,
+      "end_seconds": 720,
+      "title_zh_tw": "過場短劇：登台前的緊張與白上フブキ登場",
+      "summary_zh_tw": "湊あくあ獨白五週年登台的緊張心情後，白上フブキ登場共同帶來下一首合唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1013,
+      "end_seconds": 1060,
+      "title_zh_tw": "過場短劇：猫又おかゆ登場",
+      "summary_zh_tw": "湊あくあ與猫又おかゆ輕鬆鬥嘴互動後進入合唱環節。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1260,
+      "end_seconds": 1291,
+      "title_zh_tw": "過場短劇：二期生全員集合",
+      "summary_zh_tw": "hololive 二期生全員齊聚一堂喊口號加油，準備合唱五人曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 1517,
+      "end_seconds": 1544,
+      "title_zh_tw": "過場短劇：Startend 集結",
+      "summary_zh_tw": "星街すいせい與常闇トワ登場，三人以一貫輕鬆的氣氛開始演唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 1799,
+      "end_seconds": 1826,
+      "title_zh_tw": "過場短劇：AKUKIN 建設會合",
+      "summary_zh_tw": "大神ミオ與宝鐘マリン登場與湊あくあ互動，展開 AKUKIN 建設三人組的合唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 2198,
+      "end_seconds": 2224,
+      "title_zh_tw": "過場短劇：兎田ぺこら登場",
+      "summary_zh_tw": "兎田ぺこら現身祝賀並與湊あくあ展開雙人合唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 2505,
+      "end_seconds": 2555,
+      "title_zh_tw": "過場獨白：不再是一個人",
+      "summary_zh_tw": "湊あくあ感謝夥伴與粉絲一路陪伴，帶領全場進入經典代表曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 2834,
+      "end_seconds": 3385,
+      "title_zh_tw": "MC、友人 A 與 YAGOO 祝賀影片及告知環節",
+      "summary_zh_tw": "感謝觀眾讓標籤登上趨勢第一，依序播放友人 A 與 YAGOO 的五週年祝賀影片，隨後介紹五週年紀念周邊、會員限定安可場與新原創曲 MV 首播預告。",
+      "clips": []
+    },
+    {
+      "chapter_index": 10,
+      "start_seconds": 3663,
+      "end_seconds": 3757,
+      "title_zh_tw": "謝幕與製作名單",
+      "summary_zh_tw": "演唱會圓滿落幕並播放片尾製作人員名單。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b015",
+  "source_generated_at": "2026-12-14T08:50:00Z"
+}

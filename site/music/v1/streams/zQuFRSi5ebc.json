@@ -1,0 +1,329 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "zQuFRSi5ebc",
+  "channel_id": "UCJFZiqLMntJufDCHc6bQixg",
+  "channel_name": "hololive ホロライブ - VTuber Group",
+  "group": "Official",
+  "member_status": "official_group",
+  "title": "【#皆で観ようホロサマライブ / 3DLIVE】水着と浴衣で夏の最後を！Climax Story Live【ホロライブJP35名】",
+  "published_at": "2022-08-31T13:16:20Z",
+  "duration_seconds": 4481,
+  "category": "3d_live",
+  "type_bucket": "3d_live",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Tokino Sora",
+    "Robocosan",
+    "Sakura Miko",
+    "Hoshimachi Suisei",
+    "AZKi",
+    "Yozora Mel",
+    "Aki Rosenthal",
+    "Akai Haato",
+    "Shirakami Fubuki",
+    "Natsuiro Matsuri",
+    "Minato Aqua",
+    "Murasaki Shion",
+    "Nakiri Ayame",
+    "Yuzuki Choco",
+    "Oozora Subaru",
+    "Ookami Mio",
+    "Nekomata Okayu",
+    "Inugami Korone",
+    "Usada Pekora",
+    "Shiranui Flare",
+    "Shirogane Noel",
+    "Houshou Marine",
+    "Amane Kanata",
+    "Tsunomaki Watame",
+    "Tokoyami Towa",
+    "Himemori Luna",
+    "Yukihana Lamy",
+    "Momosuzu Nene",
+    "Shishiro Botan",
+    "Omaru Polka",
+    "La+ Darknesss",
+    "Takane Lui",
+    "Hakui Koyori",
+    "Sakamata Chloe",
+    "Kazama Iroha",
+    "Ninomae Ina'nis",
+    "Gawr Gura"
+  ],
+  "stream_summary_zh_tw": "本場為「hololive Summer 2022」壓軸免費線上 3D 演唱會《Climax Story Live》，由 hololive 眾多成員輪番登台演出 12 首官方團體曲與夏日主題曲，從〈飛んでK！ホロライブサマー〉揭開序幕，穿插多段成員 MC 與泳裝舞台演出，最後以〈Shiny Smily Story (2022 ver.)〉特別片尾影像圓滿落幕。",
+  "track_count": 12,
+  "playable_track_count": 12,
+  "talk_chapter_count": 5,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_0fc94ee702",
+      "start_seconds": 383,
+      "end_seconds": 655,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "飛んでK！ホロライブサマー",
+      "title_canonical": "飛んでK！ホロライブサマー",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "Tokino Sora",
+        "Houshou Marine",
+        "Tsunomaki Watame",
+        "Yukihana Lamy",
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_55e5456aba",
+      "start_seconds": 679,
+      "end_seconds": 945,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "キラメキライダー☆",
+      "title_canonical": "キラメキライダー☆",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "Robocosan",
+        "Nekomata Okayu",
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_ba83b58b19",
+      "start_seconds": 1200,
+      "end_seconds": 1415,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Dreaming Days",
+      "title_canonical": "Dreaming Days",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "Murasaki Shion",
+        "Yuzuki Choco",
+        "Amane Kanata",
+        "Himemori Luna"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_2192d7611c",
+      "start_seconds": 1440,
+      "end_seconds": 1675,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "BLUE CLAPPER",
+      "title_canonical": "BLUE CLAPPER",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "Yukihana Lamy",
+        "Momosuzu Nene",
+        "Shishiro Botan",
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_adf6792a9e",
+      "start_seconds": 2037,
+      "end_seconds": 2255,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "夢見る空へ",
+      "title_canonical": "夢見る空へ",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "Yozora Mel",
+        "Aki Rosenthal",
+        "Akai Haato",
+        "Shirakami Fubuki",
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_02f7792a40",
+      "start_seconds": 2280,
+      "end_seconds": 2545,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "あすいろClearSky",
+      "title_canonical": "あすいろClearSky",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "Sakura Miko",
+        "Shiranui Flare",
+        "Takane Lui"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_06c7a009aa",
+      "start_seconds": 2562,
+      "end_seconds": 2655,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "浸食!! 地球全域全おーしゃん",
+      "title_canonical": "浸食!! 地球全域全おーしゃん",
+      "original_artist": "UMISEA",
+      "singers": [
+        "Minato Aqua",
+        "Houshou Marine",
+        "Ninomae Ina'nis",
+        "Gawr Gura"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_6cca8b7b16",
+      "start_seconds": 2655,
+      "end_seconds": 2770,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "りゅーーっときてきゅーーっ!!!",
+      "title_canonical": "りゅーーっときてきゅーーっ!!!",
+      "original_artist": "UMISEA",
+      "singers": [
+        "Minato Aqua",
+        "Houshou Marine",
+        "Sakamata Chloe",
+        "Ninomae Ina'nis",
+        "Gawr Gura"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_d3a6501110",
+      "start_seconds": 3063,
+      "end_seconds": 3305,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Prism Melody",
+      "title_canonical": "Prism Melody",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "AZKi",
+        "Usada Pekora",
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_438a34488d",
+      "start_seconds": 3349,
+      "end_seconds": 3580,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ホロメン音頭",
+      "title_canonical": "ホロメン音頭",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "Oozora Subaru",
+        "Inugami Korone",
+        "Tokoyami Towa",
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_de35b6ac17",
+      "start_seconds": 3797,
+      "end_seconds": 4065,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Sparklers",
+      "title_canonical": "Sparklers",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "Hoshimachi Suisei",
+        "Nakiri Ayame",
+        "Ookami Mio",
+        "Kazama Iroha"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_85292cd194",
+      "start_seconds": 4129,
+      "end_seconds": 4248,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Shiny Smily Story (2022 ver.)",
+      "title_canonical": "Shiny Smily Story (2022 ver.)",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [],
+      "version_note": "特別片尾影像（2022 ver.）",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 383,
+      "title_zh_tw": "開場倒數與演唱會序幕",
+      "summary_zh_tw": "線上演唱會開場導覽與夏夜祭典舞台揭幕。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 945,
+      "end_seconds": 1200,
+      "title_zh_tw": "第一段 MC 互動",
+      "summary_zh_tw": "登台成員回顧前半段夏日主題演出並與線上觀眾互動。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1675,
+      "end_seconds": 2037,
+      "title_zh_tw": "中場 MC 與泳裝造型介紹",
+      "summary_zh_tw": "成員們分享各自夏日泳裝與浴衣造型的亮點。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 2770,
+      "end_seconds": 3063,
+      "title_zh_tw": "UMISEA 舞台後 MC",
+      "summary_zh_tw": "UMISEA 成員登台介紹合作曲並帶動現場氣氛。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 4248,
+      "end_seconds": 4480,
+      "title_zh_tw": "片尾謝幕與結語",
+      "summary_zh_tw": "特別片尾影像結束後感謝所有觀眾支持 hololive Summer 2022。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b040",
+  "source_generated_at": "2026-12-14T08:07:00Z"
+}

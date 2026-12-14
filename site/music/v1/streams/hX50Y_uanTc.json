@@ -1,0 +1,230 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "hX50Y_uanTc",
+  "channel_id": "UCqm3BQLlJfvkTsX_hvm0UmA",
+  "channel_name": "Tsunomaki Watame",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】第８６回！わためぇ Night Fever!!【角巻わため/ホロライブ４期生】",
+  "published_at": "2022-06-18T17:31:59Z",
+  "duration_seconds": 14141,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "角巻わため"
+  ],
+  "stream_summary_zh_tw": "角卷綿芽的第 86 回「わためぇ Night Fever!!」歌回。涵蓋昭和經典名曲〈プレイバックPart2〉、BoA、UVERworld、ポルノグラフィティ、SEKAI NO OWARI 與〈星間飛行〉等 9 首本篇曲目，並在安可時段加唱〈ししわたクッキング〉與〈踊るープ〉共 11 首歌，後半段則是截圖時間與超長的 Super Chat 讀信感謝。",
+  "track_count": 11,
+  "playable_track_count": 11,
+  "talk_chapter_count": 3,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_75aeef4a79",
+      "start_seconds": 798,
+      "end_seconds": 985,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "プレイバックPart2",
+      "title_canonical": "プレイバックPart2",
+      "original_artist": "山口百恵",
+      "singers": [
+        "角巻わため"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_31772e279e",
+      "start_seconds": 1265,
+      "end_seconds": 1500,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "VALENTI",
+      "title_canonical": "VALENTI",
+      "original_artist": "BoA",
+      "singers": [
+        "角巻わため"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_f12b4374bb",
+      "start_seconds": 1653,
+      "end_seconds": 1866,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "優しい気持ち",
+      "title_canonical": "優しい気持ち",
+      "original_artist": "Chara",
+      "singers": [
+        "角巻わため"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_d541b66577",
+      "start_seconds": 1996,
+      "end_seconds": 2221,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "シャカビーチ〜Laka Laka La〜",
+      "title_canonical": "シャカビーチ〜Laka Laka La〜",
+      "original_artist": "UVERworld",
+      "singers": [
+        "角巻わため"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_7e0b416681",
+      "start_seconds": 2433,
+      "end_seconds": 2630,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "A Perfect Sky",
+      "title_canonical": "A Perfect Sky",
+      "original_artist": "BONNIE PINK",
+      "singers": [
+        "角巻わため"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_d1886bcc4c",
+      "start_seconds": 2701,
+      "end_seconds": 2960,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "メリッサ",
+      "title_canonical": "メリッサ",
+      "original_artist": "ポルノグラフィティ",
+      "singers": [
+        "角巻わため"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_ee9fc4a3e4",
+      "start_seconds": 3155,
+      "end_seconds": 3354,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ボッカデラベリタ",
+      "title_canonical": "ボッカデラベリタ",
+      "original_artist": "柊キライ",
+      "singers": [
+        "角巻わため"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_ff7834a6e5",
+      "start_seconds": 3698,
+      "end_seconds": 3941,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Habit",
+      "title_canonical": "Habit",
+      "original_artist": "SEKAI NO OWARI",
+      "singers": [
+        "角巻わため"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_8ba2729f1e",
+      "start_seconds": 4600,
+      "end_seconds": 4818,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "星間飛行",
+      "title_canonical": "星間飛行",
+      "original_artist": "ランカ・リー=中島愛",
+      "singers": [
+        "角巻わため"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_3e01e22a31",
+      "start_seconds": 5293,
+      "end_seconds": 5555,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ししわたクッキング",
+      "title_canonical": "ししわたクッキング",
+      "original_artist": "獅白ぼたん & 角巻わため",
+      "singers": [
+        "角巻わため"
+      ],
+      "version_note": "安可曲 1",
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_3fafcbbf7d",
+      "start_seconds": 5875,
+      "end_seconds": 6101,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "踊るープ",
+      "title_canonical": "オドループ",
+      "original_artist": "フレデリック",
+      "singers": [
+        "角巻わため"
+      ],
+      "version_note": "安可曲 2",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 798,
+      "title_zh_tw": "開場影片與問候",
+      "summary_zh_tw": "播放〈My song〉開場影片後向觀眾打招呼並暖場聊天。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 6101,
+      "end_seconds": 7626,
+      "title_zh_tw": "結尾感言與截圖時間",
+      "summary_zh_tw": "安可結束後與觀眾聊天、進行截圖時間與告知。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 7626,
+      "end_seconds": 14131,
+      "title_zh_tw": "Super Chat 讀信感謝",
+      "summary_zh_tw": "讀取觀眾的 Super Chat 留言並互動致謝。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b045",
+  "source_generated_at": "2026-12-14T09:06:00Z"
+}

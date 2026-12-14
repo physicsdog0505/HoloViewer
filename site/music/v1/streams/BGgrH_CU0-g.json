@@ -1,0 +1,190 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "BGgrH_CU0-g",
+  "channel_id": "UCp6993wxpyDPHUpavwDFqgg",
+  "channel_name": "Tokino Sora",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【オリ曲歌枠】イラスト描いたから褒める～その他告知も～SingingStream【ホロライブ/ときのそら】",
+  "published_at": "2024-01-25T12:09:49Z",
+  "duration_seconds": 5692,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "Tokino Sora"
+  ],
+  "stream_summary_zh_tw": "本場為時乃空舉辦的原創曲歌回兼迷你專輯情報公開直播。前半場主要為即將登場的 SorAZ 演唱會暖身，演唱多首 SorAZ 與個人原創曲目並帶領觀眾練習〈ハジメノイッポ〉的應援 Call；中段正式公開 3 月發行迷你專輯的封面造型、六週年紀念折疊傘與親繪插畫特典小卡，後半場則接續演唱多首經典原創曲並分享和聲錄音秘辛。",
+  "track_count": 8,
+  "playable_track_count": 8,
+  "talk_chapter_count": 4,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_4b223bba3b",
+      "start_seconds": 369,
+      "end_seconds": 604,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "テレパシー",
+      "title_canonical": "テレパシー",
+      "original_artist": "SorAZ",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_5740345161",
+      "start_seconds": 1220,
+      "end_seconds": 1409,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ハジメノイッポ",
+      "title_canonical": "ハジメノイッポ",
+      "original_artist": "SorAZ",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_01e0a0f739",
+      "start_seconds": 1577,
+      "end_seconds": 1831,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Step and Go!!",
+      "title_canonical": "Step and Go!!",
+      "original_artist": "ときのそら",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_10bb522d28",
+      "start_seconds": 3199,
+      "end_seconds": 3400,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "メアリースイート",
+      "title_canonical": "メアリースイート",
+      "original_artist": "ときのそら",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_baf6a06be2",
+      "start_seconds": 3509,
+      "end_seconds": 3785,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ユメゾラ☆ファンファーレ",
+      "title_canonical": "ユメゾラ☆ファンファーレ",
+      "original_artist": "ときのそら",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_c6157cb78f",
+      "start_seconds": 3911,
+      "end_seconds": 4130,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ポラリスソラリス",
+      "title_canonical": "ポラリスソラリス",
+      "original_artist": "ときのそら",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_8c60de79c3",
+      "start_seconds": 4287,
+      "end_seconds": 4505,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ふたりDestiny",
+      "title_canonical": "ふたりDestiny",
+      "original_artist": "SorAZ",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_b9824720da",
+      "start_seconds": 4650,
+      "end_seconds": 4864,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "恋愛コスモロジー",
+      "title_canonical": "恋愛コスモロジー",
+      "original_artist": "SorAZ",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 369,
+      "title_zh_tw": "開場問候與演唱會前暖身",
+      "summary_zh_tw": "待機與開場問候後，聊到即將登場的 SorAZ 演唱會近況與海外觀眾來日話題，並預告晚間八點將有重要消息公布，隨後準備演唱第一首 SorAZ 曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 604,
+      "end_seconds": 1220,
+      "title_zh_tw": "〈ハジメノイッポ〉Call 應援教學與練習",
+      "summary_zh_tw": "為了即將到來的演唱會，播放帶有合聲的音源帶領觀眾逐段練習〈ハジメノイッポ〉的高速 Call 與互動口號，並貼心提醒留言區跟不上時只需打「はいはい」或「イエイ」即可同樂。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1831,
+      "end_seconds": 3199,
+      "title_zh_tw": "迷你專輯封面、傘具與親繪特典公開",
+      "summary_zh_tw": "晚間八點整公開 3 月 6 日發售迷你專輯的通常盤與初回限定盤封面、六週年紀念折疊傘周邊設計理念，以及時乃空親自繪製的早期預約特典小卡插畫，細數麥克風、恐龍等角色的繪製趣事。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 4864,
+      "end_seconds": 5692,
+      "title_zh_tw": "和聲錄音秘辛、周邊補充與結尾道別",
+      "summary_zh_tw": "分享錄製合唱曲時主動加錄大量高音與低音和聲的幕後故事，再次提醒迷你專輯早期預約特典的截止日期與演唱會現場周邊，並聊到近期想嘗試遊玩《幻獸帕魯》的計畫，最後感謝觀眾並道別結束直播。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b002",
+  "source_generated_at": "2026-12-14T05:02:00Z"
+}

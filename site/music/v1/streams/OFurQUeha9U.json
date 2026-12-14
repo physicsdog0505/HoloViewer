@@ -1,0 +1,286 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "OFurQUeha9U",
+  "channel_id": "UC-hM6YJuNYVAmUWxeIr9FeA",
+  "channel_name": "Sakura Miko",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【 歌枠/sing】定休日前におやすみ歌枠 singing stream【ホロライブ/さくらみこ】",
+  "published_at": "2022-02-07T17:45:22Z",
+  "duration_seconds": 8777,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Sakura Miko"
+  ],
+  "stream_summary_zh_tw": "櫻巫女於休息日前夕舉辦的深夜睡前歌回，共演唱 15 首動畫歌曲、VOCALOID 與 hololive 成員原創曲，並於尾聲進行 Superchat 感謝與近期動畫觀後感雜談。",
+  "track_count": 15,
+  "playable_track_count": 15,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_48050c149b",
+      "start_seconds": 458,
+      "end_seconds": 800,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "supercell - 君の知らない物語",
+      "title_canonical": "君の知らない物語",
+      "original_artist": "supercell",
+      "singers": [
+        "Sakura Miko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_6f52deb7f7",
+      "start_seconds": 842,
+      "end_seconds": 1105,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ヨルシカ - 言って。",
+      "title_canonical": "言って。",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Sakura Miko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_5e0da97141",
+      "start_seconds": 1206,
+      "end_seconds": 1420,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ピノキオピー - 神っぽいな",
+      "title_canonical": "神っぽいな",
+      "original_artist": "ピノキオピー",
+      "singers": [
+        "Sakura Miko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_bcd481d6c0",
+      "start_seconds": 1505,
+      "end_seconds": 1785,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "星街すいせい - Stellar Stellar",
+      "title_canonical": "Stellar Stellar",
+      "original_artist": "星街すいせい",
+      "singers": [
+        "Sakura Miko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_084185edc5",
+      "start_seconds": 1922,
+      "end_seconds": 2206,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "湊あくあ - あくあ色ぱれっと",
+      "title_canonical": "あくあ色ぱれっと",
+      "original_artist": "湊あくあ",
+      "singers": [
+        "Sakura Miko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_8eab0684ee",
+      "start_seconds": 2320,
+      "end_seconds": 2574,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "田村ゆかり - W:Wonder tale",
+      "title_canonical": "W:Wonder tale",
+      "original_artist": "田村ゆかり",
+      "singers": [
+        "Sakura Miko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_5424c4d50a",
+      "start_seconds": 2688,
+      "end_seconds": 2856,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "P丸様。 - メンタルチェンソー",
+      "title_canonical": "メンタルチェンソー",
+      "original_artist": "P丸様。",
+      "singers": [
+        "Sakura Miko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_709f2cdbd4",
+      "start_seconds": 3050,
+      "end_seconds": 3215,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "坂本真綾 - プラチナ",
+      "title_canonical": "プラチナ",
+      "original_artist": "坂本真綾",
+      "singers": [
+        "Sakura Miko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_06f468dace",
+      "start_seconds": 3315,
+      "end_seconds": 3543,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "国生さゆり with おニャン子クラブ - バレンタイン・キッス",
+      "title_canonical": "バレンタイン・キッス",
+      "original_artist": "国生さゆり with おニャン子クラブ",
+      "singers": [
+        "Sakura Miko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_805c2f88e1",
+      "start_seconds": 3700,
+      "end_seconds": 3949,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "逢坂大河・櫛枝実乃梨・川嶋亜美 - オレンジ",
+      "title_canonical": "オレンジ",
+      "original_artist": "逢坂大河・櫛枝実乃梨・川嶋亜美 (釘宮理恵・堀江由衣・喜多村英梨)",
+      "singers": [
+        "Sakura Miko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_a94c5a9e37",
+      "start_seconds": 4127,
+      "end_seconds": 4406,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "やなぎなぎ - 春擬き",
+      "title_canonical": "春擬き",
+      "original_artist": "やなぎなぎ",
+      "singers": [
+        "Sakura Miko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_c52fc6757c",
+      "start_seconds": 4620,
+      "end_seconds": 4850,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Goose house - 光るなら",
+      "title_canonical": "光るなら",
+      "original_artist": "Goose house",
+      "singers": [
+        "Sakura Miko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_b6678b0567",
+      "start_seconds": 5030,
+      "end_seconds": 5335,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "supercell - My Dearest",
+      "title_canonical": "My Dearest",
+      "original_artist": "supercell",
+      "singers": [
+        "Sakura Miko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_dd16b2fbf8",
+      "start_seconds": 5626,
+      "end_seconds": 5805,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Aimer - 残響散歌",
+      "title_canonical": "残響散歌",
+      "original_artist": "Aimer",
+      "singers": [
+        "Sakura Miko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_1dce9d0434",
+      "start_seconds": 6073,
+      "end_seconds": 6353,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "TRUE - Sincerely",
+      "title_canonical": "Sincerely",
+      "original_artist": "TRUE",
+      "singers": [
+        "Sakura Miko"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 220,
+      "end_seconds": 455,
+      "title_zh_tw": "開場問候與音效測試",
+      "summary_zh_tw": "測試麥克風與空間迴音效果，並向觀眾說明休息日前的歌回安排。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 6353,
+      "end_seconds": 8727,
+      "title_zh_tw": "Superchat 感謝與動畫雑談",
+      "summary_zh_tw": "演唱結束後進行 Superchat 感謝、分享近期追番心得與日常雜談，最後向觀眾道晚安。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b056",
+  "source_generated_at": "2026-12-14T10:00:00Z"
+}

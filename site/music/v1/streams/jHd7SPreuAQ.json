@@ -1,0 +1,254 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "jHd7SPreuAQ",
+  "channel_id": "UC7fk0CB07ly8oSl0aqKkqFg",
+  "channel_name": "Nakiri Ayame",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】鼻がずびずびな気がするけれど歌うッッッ！！",
+  "published_at": "2021-01-29T16:12:31Z",
+  "duration_seconds": 10021,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "百鬼あやめ"
+  ],
+  "stream_summary_zh_tw": "百鬼あやめ歌回直播，挑戰多首新練習曲目，包含〈ボッカデラベリタ〉、〈嘘〉、〈モノクロのキス〉、〈たぶん〉、〈うっせぇわ〉以及組合曲〈百花繚乱花吹雪〉與〈Suspect〉共 13 首，後半段進行超級留言感謝。",
+  "track_count": 13,
+  "playable_track_count": 13,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_aaa2cb58a6",
+      "start_seconds": 695,
+      "end_seconds": 934,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "空色デイズ",
+      "title_canonical": "空色デイズ",
+      "original_artist": "中川翔子",
+      "singers": [
+        "百鬼あやめ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_ee9fc4a3e4",
+      "start_seconds": 1095,
+      "end_seconds": 1230,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ボッカデラベリタ",
+      "title_canonical": "ボッカデラベリタ",
+      "original_artist": "柊キライ",
+      "singers": [
+        "百鬼あやめ"
+      ],
+      "version_note": "Short / partial cover",
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_2439e95f32",
+      "start_seconds": 1338,
+      "end_seconds": 1555,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "嘘",
+      "title_canonical": "嘘",
+      "original_artist": "シド",
+      "singers": [
+        "百鬼あやめ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_6fdcbfad64",
+      "start_seconds": 1700,
+      "end_seconds": 1930,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "モノクロのキス",
+      "title_canonical": "モノクロのキス",
+      "original_artist": "シド",
+      "singers": [
+        "百鬼あやめ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_10424efe7d",
+      "start_seconds": 2185,
+      "end_seconds": 2442,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "たぶん",
+      "title_canonical": "たぶん",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "百鬼あやめ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_ddda4dbac2",
+      "start_seconds": 2638,
+      "end_seconds": 2825,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ハルジオン",
+      "title_canonical": "ハルジオン",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "百鬼あやめ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_6afab1dd8d",
+      "start_seconds": 3345,
+      "end_seconds": 3432,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "春を告げる",
+      "title_canonical": "春を告げる",
+      "original_artist": "yama",
+      "singers": [
+        "百鬼あやめ"
+      ],
+      "version_note": "Short / partial cover",
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_b4ca1417a3",
+      "start_seconds": 3600,
+      "end_seconds": 3804,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "うっせぇわ",
+      "title_canonical": "うっせぇわ",
+      "original_artist": "Ado",
+      "singers": [
+        "百鬼あやめ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_637e72c3eb",
+      "start_seconds": 3885,
+      "end_seconds": 4007,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "KING",
+      "title_canonical": "KING",
+      "original_artist": "Kanaria",
+      "singers": [
+        "百鬼あやめ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_743c8e877b",
+      "start_seconds": 4108,
+      "end_seconds": 4180,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ガーネット",
+      "title_canonical": "ガーネット",
+      "original_artist": "奥華子",
+      "singers": [
+        "百鬼あやめ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_fd445bbcae",
+      "start_seconds": 4294,
+      "end_seconds": 4487,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "愛をこめて花束を",
+      "title_canonical": "愛をこめて花束を",
+      "original_artist": "Superfly",
+      "singers": [
+        "百鬼あやめ"
+      ],
+      "version_note": "Stopped partway",
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_4dd4080035",
+      "start_seconds": 4721,
+      "end_seconds": 4940,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "百花繚乱花吹雪",
+      "title_canonical": "百花繚乱花吹雪",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "百鬼あやめ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_60a2b6fb87",
+      "start_seconds": 5140,
+      "end_seconds": 5383,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Suspect",
+      "title_canonical": "Suspect",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "百鬼あやめ"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 695,
+      "title_zh_tw": "開場雜談與嗓音測試",
+      "summary_zh_tw": "分享發聲練習近況並測試音量。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 5383,
+      "end_seconds": 10021,
+      "title_zh_tw": "超級留言感謝雜談",
+      "summary_zh_tw": "朗讀觀眾超級留言並互動聊天至結束。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b091",
+  "source_generated_at": "2026-12-14T11:45:00Z"
+}

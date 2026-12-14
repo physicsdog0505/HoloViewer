@@ -1,0 +1,190 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "pPAtCj67SqM",
+  "channel_id": "UCdyqAaZDKHXg4Ahi7VENThQ",
+  "channel_name": "Shirogane Noel",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】月曜日から元気に！！！歌う！！！🎤🎶【白銀ノエル/ホロライブ】",
+  "published_at": "2022-12-05T15:21:53Z",
+  "duration_seconds": 7868,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "白銀ノエル"
+  ],
+  "stream_summary_zh_tw": "白銀諾艾爾的週一晨間元氣歌回兼雜談，前半小時演唱《JOJO》《KICK BACK》《オーバードーズ》等 8 首曲目（含個人原創曲《リリカルMonster》及因喉嚨狀態中斷的《ours》片段），後半段轉至房間場景進行一小時以上的近況分享與 Super Chat 感謝。",
+  "track_count": 8,
+  "playable_track_count": 8,
+  "talk_chapter_count": 4,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_be2691cfb3",
+      "start_seconds": 495,
+      "end_seconds": 730,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ジョジョ ～その血の運命～",
+      "title_canonical": "ジョジョ ～その血の運命～",
+      "original_artist": "富永TOMMY弘明",
+      "singers": [
+        "白銀ノエル"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_0029f1c9e8",
+      "start_seconds": 928,
+      "end_seconds": 1122,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "KICK BACK",
+      "title_canonical": "KICK BACK",
+      "original_artist": "米津玄師",
+      "singers": [
+        "白銀ノエル"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_ccecaf7852",
+      "start_seconds": 1278,
+      "end_seconds": 1480,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "オーバードーズ",
+      "title_canonical": "オーバードーズ",
+      "original_artist": "なとり",
+      "singers": [
+        "白銀ノエル"
+      ],
+      "version_note": "初挑戰，途中暫停後重接唱完",
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_fd301a404c",
+      "start_seconds": 1591,
+      "end_seconds": 1763,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "エゴロック",
+      "title_canonical": "エゴロック",
+      "original_artist": "すりぃ",
+      "singers": [
+        "白銀ノエル"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_f49d992d9d",
+      "start_seconds": 2181,
+      "end_seconds": 2432,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "いいんですか?",
+      "title_canonical": "いいんですか?",
+      "original_artist": "RADWIMPS",
+      "singers": [
+        "白銀ノエル"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_bf8a36a912",
+      "start_seconds": 2532,
+      "end_seconds": 2737,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "天体観測",
+      "title_canonical": "天体観測",
+      "original_artist": "BUMP OF CHICKEN",
+      "singers": [
+        "白銀ノエル"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_fda0dcd5e8",
+      "start_seconds": 3032,
+      "end_seconds": 3280,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "リリカルMonster",
+      "title_canonical": "リリカルMonster",
+      "original_artist": "白銀ノエル",
+      "singers": [
+        "白銀ノエル"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_92c726e285",
+      "start_seconds": 3360,
+      "end_seconds": 3413,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ours",
+      "title_canonical": "ours",
+      "original_artist": "白銀ノエル",
+      "singers": [
+        "白銀ノエル"
+      ],
+      "version_note": "因喉嚨沙啞唱至一半中止",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 494,
+      "title_zh_tw": "開場片頭與起床開嗓",
+      "summary_zh_tw": "播放開場曲後向觀眾道早安，表示剛睡醒聲音還有些沙啞。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1764,
+      "end_seconds": 2180,
+      "title_zh_tw": "中場雜談：柔軟精與球類運動",
+      "summary_zh_tw": "分享與雪花菈米、寶鐘瑪琳見面獲贈柔軟精的故事，並聊到自己不擅長球類運動。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 3414,
+      "end_seconds": 3840,
+      "title_zh_tw": "原創曲幕後花絮與歌回結束",
+      "summary_zh_tw": "分享原創曲製作契機與邀歌趣事，宣布歌回段落結束並預告切換至房間場景。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 3841,
+      "end_seconds": 7867,
+      "title_zh_tw": "換裝雜談與 Super Chat 感謝",
+      "summary_zh_tw": "換上開襟衫與眼鏡造型，試聽聖誕語音樣本、分享韓國 AGF 活動感想與倉鼠近況，並逐一感謝觀眾 Super Chat 至足球開賽前收播。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b033",
+  "source_generated_at": "2026-12-14T05:38:00Z"
+}

@@ -1,0 +1,302 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "8mbi4YGw7LY",
+  "channel_id": "UCK9V2B22uJYu3N7eR_BT9QA",
+  "channel_name": "Omaru Polka",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠/Singing】いけポルカ！！！！Guerrillaだ！！！！！【尾丸ポルカ/ホロライブ】",
+  "published_at": "2023-01-24T01:48:51Z",
+  "duration_seconds": 5890,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "Omaru Polka"
+  ],
+  "stream_summary_zh_tw": "本場為尾丸波爾卡的晨間突擊歌回，全程共演唱 15 首以經典與熱門動畫歌曲為主的曲目。上半場帶來《コネクト》、《God knows...》、《KICK BACK》與《ミックスナッツ》，後半場接連演唱《残酷な天使のテーゼ》、林原惠多首《秀逗魔導士》與《通靈王》名曲，最後以 fripSide 雙曲《only my railgun》和《LEVEL5-judgelight-》收尾。",
+  "track_count": 15,
+  "playable_track_count": 15,
+  "talk_chapter_count": 4,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_a3bffa7d2a",
+      "start_seconds": 326,
+      "end_seconds": 580,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "コネクト (Connect) / ClariS",
+      "title_canonical": "コネクト",
+      "original_artist": "ClariS",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_3988f2361b",
+      "start_seconds": 723,
+      "end_seconds": 1000,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "God knows / 涼宮ハルヒ",
+      "title_canonical": "God knows...",
+      "original_artist": "涼宮ハルヒ (CV. 平野綾)",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_0029f1c9e8",
+      "start_seconds": 1036,
+      "end_seconds": 1225,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "KICK BACK / 米津玄師",
+      "title_canonical": "KICK BACK",
+      "original_artist": "米津玄師",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_bac5100873",
+      "start_seconds": 1254,
+      "end_seconds": 1465,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ミックスナッツ (Mixed Nuts) / Official髭男dism",
+      "title_canonical": "ミックスナッツ",
+      "original_artist": "Official髭男dism",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_0d54213670",
+      "start_seconds": 1610,
+      "end_seconds": 1865,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ルミナス (Luminous) / ClariS",
+      "title_canonical": "ルミナス",
+      "original_artist": "ClariS",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_afa3934220",
+      "start_seconds": 1960,
+      "end_seconds": 2150,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "トンデモワンダーズ (Tondemo Wonders) / sasakure.UK feat. 初音ミク",
+      "title_canonical": "トンデモワンダーズ",
+      "original_artist": "sasakure.UK feat. 初音ミク",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_9ed4c2ec11",
+      "start_seconds": 2225,
+      "end_seconds": 2445,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "廻廻奇譚 (Kaikai kitan) / Eve",
+      "title_canonical": "廻廻奇譚",
+      "original_artist": "Eve",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_ff2caa065f",
+      "start_seconds": 2709,
+      "end_seconds": 2948,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ファンサ (Fansa) / Honeyworks",
+      "title_canonical": "ファンサ",
+      "original_artist": "HoneyWorks (mona / CV. 夏川椎菜)",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_be9132c6fa",
+      "start_seconds": 3139,
+      "end_seconds": 3395,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "残酷な天使のテーゼ (A Cruel Angel's Thesis) / Yoko Takahashi（高橋洋子）",
+      "title_canonical": "残酷な天使のテーゼ",
+      "original_artist": "高橋洋子",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_73d03ad281",
+      "start_seconds": 3531,
+      "end_seconds": 3775,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Get along / 林原めぐみ・奥井雅美",
+      "title_canonical": "Get along",
+      "original_artist": "林原めぐみ・奥井雅美",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_cb59bc4ebf",
+      "start_seconds": 3853,
+      "end_seconds": 4110,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Give a reason / 林原めぐみ",
+      "title_canonical": "Give a reason",
+      "original_artist": "林原めぐみ",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_f6923c6f1a",
+      "start_seconds": 4183,
+      "end_seconds": 4405,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "OverSoul / 林原めぐみ",
+      "title_canonical": "Over Soul",
+      "original_artist": "林原めぐみ",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_0c8b8c720c",
+      "start_seconds": 4431,
+      "end_seconds": 4655,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Northern Lights / 林原めぐみ",
+      "title_canonical": "Northern lights",
+      "original_artist": "林原めぐみ",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_01fa37e5d4",
+      "start_seconds": 5021,
+      "end_seconds": 5275,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Only my railgun / fripSide",
+      "title_canonical": "only my railgun",
+      "original_artist": "fripSide",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_e8890b3991",
+      "start_seconds": 5286,
+      "end_seconds": 5545,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "LEVEL5 -judgelight- / fripSide",
+      "title_canonical": "LEVEL5-judgelight-",
+      "original_artist": "fripSide",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 162,
+      "end_seconds": 325,
+      "title_zh_tw": "早安問候與設備音訊調整",
+      "summary_zh_tw": "向早起的觀眾問候早安，聊起前一天節目共演與早晨起床趣事，並調整歌回 BGM 與音量。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 2446,
+      "end_seconds": 2708,
+      "title_zh_tw": "早晨上班上學應援與選曲互動",
+      "summary_zh_tw": "替準備上班、上學或鏟雪的觀眾打氣，並聊到自己《魔法少女小圓》歌單曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 4656,
+      "end_seconds": 5020,
+      "title_zh_tw": "hololive 歌回常見曲目閒聊",
+      "summary_zh_tw": "與觀眾討論在 hololive 成員歌回中常聽到並因此記住的經典歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 5546,
+      "end_seconds": 5865,
+      "title_zh_tw": "生日預告、新曲目標與收尾道別",
+      "summary_zh_tw": "分享想學新歌與挑戰 City Pop 的想法，預告生日前後行程後向觀眾道別。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b028",
+  "source_generated_at": "2026-12-14T11:18:00Z"
+}

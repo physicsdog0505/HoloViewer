@@ -1,0 +1,262 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "tg1jR0PfNeM",
+  "channel_id": "UCS9uQI-jC3DE0L4IpXyvr6w",
+  "channel_name": "Kiryu Coco",
+  "group": "JP",
+  "member_status": "graduated",
+  "title": "【歌枠】伸びしろしかないッ！！桐生ココと楽しく一緒に歌おう！",
+  "published_at": "2020-06-24T15:19:24Z",
+  "duration_seconds": 6869,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "桐生ココ"
+  ],
+  "stream_summary_zh_tw": "桐生可可的首次歌回直播。開場喝著知覽茶聊起初次舉辦歌回的心情，接著演唱 11 首橫跨歐美流行、爵士經典與日語抒情名曲的正式曲目，後半段經歷不小心靜音的小插曲與大量 Super Chat 唸讀，期間也清唱了兩首短曲，最後帶隊前往夜空梅露的回歸直播。",
+  "track_count": 13,
+  "playable_track_count": 13,
+  "talk_chapter_count": 3,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_31990d6e37",
+      "start_seconds": 311,
+      "end_seconds": 515,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Firework",
+      "title_canonical": "Firework",
+      "original_artist": "Katy Perry",
+      "singers": [
+        "桐生ココ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_8f2194ab2c",
+      "start_seconds": 695,
+      "end_seconds": 930,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "First Love",
+      "title_canonical": "First Love",
+      "original_artist": "宇多田ヒカル",
+      "singers": [
+        "桐生ココ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_700c8b664c",
+      "start_seconds": 1120,
+      "end_seconds": 1425,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "手紙 ～拝啓 十五の君へ～",
+      "title_canonical": "手紙 ～拝啓 十五の君へ～",
+      "original_artist": "アンジェラ・アキ",
+      "singers": [
+        "桐生ココ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_b4bd49aa02",
+      "start_seconds": 1713,
+      "end_seconds": 1997,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "月光",
+      "title_canonical": "月光",
+      "original_artist": "鬼束ちひろ",
+      "singers": [
+        "桐生ココ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_df1c70c8c2",
+      "start_seconds": 2196,
+      "end_seconds": 2422,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Shape of You",
+      "title_canonical": "Shape of You",
+      "original_artist": "Ed Sheeran",
+      "singers": [
+        "桐生ココ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_524c0a1cbd",
+      "start_seconds": 2745,
+      "end_seconds": 3015,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "月のしずく",
+      "title_canonical": "月のしずく",
+      "original_artist": "RUI",
+      "singers": [
+        "桐生ココ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_fd89b41a7c",
+      "start_seconds": 3253,
+      "end_seconds": 3552,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ハナミズキ",
+      "title_canonical": "ハナミズキ",
+      "original_artist": "一青窈",
+      "singers": [
+        "桐生ココ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_af02abb0fb",
+      "start_seconds": 3720,
+      "end_seconds": 3955,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Fly Me to the Moon",
+      "title_canonical": "Fly Me to the Moon",
+      "original_artist": "Bart Howard",
+      "singers": [
+        "桐生ココ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_e011d05649",
+      "start_seconds": 4066,
+      "end_seconds": 4272,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "涙そうそう",
+      "title_canonical": "涙そうそう",
+      "original_artist": "夏川りみ",
+      "singers": [
+        "桐生ココ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_fad7a450de",
+      "start_seconds": 4441,
+      "end_seconds": 4582,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Secret of My Heart",
+      "title_canonical": "Secret of My Heart",
+      "original_artist": "倉木麻衣",
+      "singers": [
+        "桐生ココ"
+      ],
+      "version_note": "1st verse + chorus",
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_96714bb3ec",
+      "start_seconds": 4759,
+      "end_seconds": 5025,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "明日への扉",
+      "title_canonical": "明日への扉",
+      "original_artist": "I WiSH",
+      "singers": [
+        "桐生ココ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_1322c2631c",
+      "start_seconds": 6041,
+      "end_seconds": 6060,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Take Me Home, Country Roads",
+      "title_canonical": "Take Me Home, Country Roads",
+      "original_artist": "John Denver",
+      "singers": [
+        "桐生ココ"
+      ],
+      "version_note": "Brief a cappella",
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_08ce1ef5d3",
+      "start_seconds": 6142,
+      "end_seconds": 6173,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "JOY",
+      "title_canonical": "JOY",
+      "original_artist": "YUKI",
+      "singers": [
+        "桐生ココ"
+      ],
+      "version_note": "Brief a cappella",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 93,
+      "end_seconds": 295,
+      "title_zh_tw": "開場白與知覽茶話題",
+      "summary_zh_tw": "喝著知覽茶開場，與觀眾分享首次舉辦個人歌回的心情。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 5026,
+      "end_seconds": 5280,
+      "title_zh_tw": "結束環節與誤關麥克風插曲",
+      "summary_zh_tw": "演唱完主要曲目進入結尾談話時，發生不小心將麥克風靜音的可愛插曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 5280,
+      "end_seconds": 6865,
+      "title_zh_tw": "Super Chat 唸讀與梅露回歸直播導流",
+      "summary_zh_tw": "長時間唸讀並感謝觀眾的 Super Chat，最後帶領大家前往夜空梅露的回歸直播。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b109",
+  "source_generated_at": "2026-12-14T11:10:00Z"
+}

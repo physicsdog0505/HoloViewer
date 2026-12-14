@@ -1,0 +1,118 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "9tuA_AZdKWE",
+  "channel_id": "UCp6993wxpyDPHUpavwDFqgg",
+  "channel_name": "Tokino Sora",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【Pianosinging】夜のピアノ弾き語り枠～コール練習もあるよ～【#ときのそら生放送】",
+  "published_at": "2020-11-22T14:14:53Z",
+  "duration_seconds": 5889,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "partial_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Tokino Sora"
+  ],
+  "stream_summary_zh_tw": "本場為時乃空的夜間鋼琴自彈自唱兼演唱會 Call-and-Response 應援練習直播，演奏並練習了〈Chu-Chu-Lu〉、〈Step and Go!!〉、〈冴えない自分にラブソングを〉與〈サヨナラブロッサム〉等原創曲，並於中後段介紹 2nd Live 英文購票資訊與新專輯 PV 首播預告。",
+  "track_count": 4,
+  "playable_track_count": 4,
+  "talk_chapter_count": 3,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_70e3e5a075",
+      "start_seconds": 487,
+      "end_seconds": 785,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Chu-Chu-Lu - ときのそら",
+      "title_canonical": "Chu-Chu-Lu",
+      "original_artist": "ときのそら",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": "鋼琴自彈自唱／哼唱練習",
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_01e0a0f739",
+      "start_seconds": 2576,
+      "end_seconds": 2850,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Step and Go!! - ときのそら",
+      "title_canonical": "Step and Go!!",
+      "original_artist": "ときのそら",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": "鋼琴自彈自唱",
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_366f44bfbe",
+      "start_seconds": 3008,
+      "end_seconds": 3415,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "冴えない自分にラブソングを - ときのそら",
+      "title_canonical": "冴えない自分にラブソングを",
+      "original_artist": "ときのそら",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": "2nd Live Call-and-Response 應援練習",
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_ad21241158",
+      "start_seconds": 3514,
+      "end_seconds": 3826,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "サヨナラブロッサム - ときのそら",
+      "title_canonical": "サヨナラブロッサム",
+      "original_artist": "ときのそら",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": "鋼琴自彈自唱",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 147,
+      "end_seconds": 485,
+      "title_zh_tw": "開場試音與鋼琴設定",
+      "summary_zh_tw": "確認舞台鋼琴音色與回音效果，說明本次直播將進行彈唱與應援練習。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 3830,
+      "end_seconds": 4760,
+      "title_zh_tw": "2nd Live 英文購票教學與國際交流感謝",
+      "summary_zh_tw": "朗讀英文說明頁面協助海外粉絲了解演唱會門票購買方式，並感謝各國觀眾支持。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 5460,
+      "end_seconds": 5889,
+      "title_zh_tw": "新專輯 PV 預告與結尾道別",
+      "summary_zh_tw": "預告隔日 21 點將公開專輯曲 PV，感謝觀眾陪伴後結束直播。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b098",
+  "source_generated_at": "2026-12-14T10:52:00Z"
+}

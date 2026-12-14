@@ -1,0 +1,398 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "FK4CvOMW5G4",
+  "channel_id": "UCCzUftO8KOVkV4wQG1vkUvg",
+  "channel_name": "Houshou Marine",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌ってみた】有名アニメソング歌枠！/Singing Anime Songs【ホロライブ/宝鐘マリン】",
+  "published_at": "2020-11-10T14:45:24Z",
+  "duration_seconds": 11490,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "宝鐘マリン"
+  ],
+  "stream_summary_zh_tw": "宝鐘マリン的經典動畫歌曲歌回，將近兩小時內演唱了二十二首跨世代知名動畫主題曲（含部分短版或試唱片段），涵蓋《紅蓮華》、《JUST COMMUNICATION》、《創聖のアクエリオン》、《魂のルフラン》與《オリオンをなぞる》等，隨後進行超級留言感謝。",
+  "track_count": 22,
+  "playable_track_count": 22,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_4dc526b546",
+      "start_seconds": 428,
+      "end_seconds": 520,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "紅蓮華",
+      "title_canonical": "紅蓮華",
+      "original_artist": "LiSA",
+      "singers": [
+        "宝鐘マリン"
+      ],
+      "version_note": "僅演唱第一段",
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_0251bba7d0",
+      "start_seconds": 634,
+      "end_seconds": 888,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "JUST COMMUNICATION",
+      "title_canonical": "JUST COMMUNICATION",
+      "original_artist": "TWO-MIX",
+      "singers": [
+        "宝鐘マリン"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_f42aea4ace",
+      "start_seconds": 969,
+      "end_seconds": 1178,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "COLORS",
+      "title_canonical": "COLORS",
+      "original_artist": "FLOW",
+      "singers": [
+        "宝鐘マリン"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_38800e3495",
+      "start_seconds": 1220,
+      "end_seconds": 1312,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "勇侠青春謳",
+      "title_canonical": "勇侠青春謳",
+      "original_artist": "ALI PROJECT",
+      "singers": [
+        "宝鐘マリン"
+      ],
+      "version_note": "部分演唱／中途停止",
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_384b2c507a",
+      "start_seconds": 1392,
+      "end_seconds": 1574,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "やさしさに包まれたなら",
+      "title_canonical": "やさしさに包まれたなら",
+      "original_artist": "荒井由実 (松任谷由実)",
+      "singers": [
+        "宝鐘マリン"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_a0a2d2078c",
+      "start_seconds": 1638,
+      "end_seconds": 1859,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "いのちの名前",
+      "title_canonical": "いのちの名前",
+      "original_artist": "木村弓",
+      "singers": [
+        "宝鐘マリン"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_c85ef5780a",
+      "start_seconds": 1955,
+      "end_seconds": 2185,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "微笑みの爆弾",
+      "title_canonical": "微笑みの爆弾",
+      "original_artist": "馬渡松子",
+      "singers": [
+        "宝鐘マリン"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_aaa2cb58a6",
+      "start_seconds": 2250,
+      "end_seconds": 2490,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "空色デイズ",
+      "title_canonical": "空色デイズ",
+      "original_artist": "中川翔子",
+      "singers": [
+        "宝鐘マリン"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_dd99a1863e",
+      "start_seconds": 2548,
+      "end_seconds": 2735,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "タッチ",
+      "title_canonical": "タッチ",
+      "original_artist": "岩崎良美",
+      "singers": [
+        "宝鐘マリン"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_ad5df18023",
+      "start_seconds": 2787,
+      "end_seconds": 2859,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Listen!!",
+      "title_canonical": "Listen!!",
+      "original_artist": "放課後ティータイム",
+      "singers": [
+        "宝鐘マリン"
+      ],
+      "version_note": "部分演唱／中途停止",
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_c9d2bc49d4",
+      "start_seconds": 2934,
+      "end_seconds": 3157,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "童話迷宮",
+      "title_canonical": "童話迷宮",
+      "original_artist": "田村ゆかり",
+      "singers": [
+        "宝鐘マリン"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_b8d1bac5b9",
+      "start_seconds": 3220,
+      "end_seconds": 3461,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Butter-Fly",
+      "title_canonical": "Butter-Fly",
+      "original_artist": "和田光司",
+      "singers": [
+        "宝鐘マリン"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_9bb5456042",
+      "start_seconds": 3548,
+      "end_seconds": 3747,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "檄！帝国華撃団",
+      "title_canonical": "檄！帝国華撃団",
+      "original_artist": "真宮寺さくら（横山智佐）＆帝国歌劇団",
+      "singers": [
+        "宝鐘マリン"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_7bf5bd9680",
+      "start_seconds": 3861,
+      "end_seconds": 3917,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "君に届け",
+      "title_canonical": "君に届け",
+      "original_artist": "flumpool",
+      "singers": [
+        "宝鐘マリン"
+      ],
+      "version_note": "僅演唱第一段",
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_1a8b0c051b",
+      "start_seconds": 3963,
+      "end_seconds": 4163,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ハレ晴レユカイ",
+      "title_canonical": "ハレ晴レユカイ",
+      "original_artist": "平野綾・茅原実里・後藤邑子",
+      "singers": [
+        "宝鐘マリン"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_a969969e10",
+      "start_seconds": 4255,
+      "end_seconds": 4486,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "シュガーソングとビターステップ",
+      "title_canonical": "シュガーソングとビターステップ",
+      "original_artist": "UNISON SQUARE GARDEN",
+      "singers": [
+        "宝鐘マリン"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 17,
+      "song_id": "song_6d80b3b488",
+      "start_seconds": 4643,
+      "end_seconds": 4772,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "JOINT",
+      "title_canonical": "JOINT",
+      "original_artist": "川田まみ",
+      "singers": [
+        "宝鐘マリン"
+      ],
+      "version_note": "部分演唱／中途停止",
+      "clips": []
+    },
+    {
+      "track_index": 18,
+      "song_id": "song_457d5ebd00",
+      "start_seconds": 4919,
+      "end_seconds": 5092,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "はじめてのチュウ",
+      "title_canonical": "はじめてのチュウ",
+      "original_artist": "あんしんパパ",
+      "singers": [
+        "宝鐘マリン"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 19,
+      "song_id": "song_89655055d1",
+      "start_seconds": 5276,
+      "end_seconds": 5545,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "創聖のアクエリオン",
+      "title_canonical": "創聖のアクエリオン",
+      "original_artist": "AKINO",
+      "singers": [
+        "宝鐘マリン"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 20,
+      "song_id": "song_cfafc2ad9d",
+      "start_seconds": 5735,
+      "end_seconds": 6049,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "魂のルフラン",
+      "title_canonical": "魂のルフラン",
+      "original_artist": "高橋洋子",
+      "singers": [
+        "宝鐘マリン"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 21,
+      "song_id": "song_d1886bcc4c",
+      "start_seconds": 6157,
+      "end_seconds": 6429,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "メリッサ",
+      "title_canonical": "メリッサ",
+      "original_artist": "ポルノグラフィティ",
+      "singers": [
+        "宝鐘マリン"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 22,
+      "song_id": "song_9400c5666c",
+      "start_seconds": 6526,
+      "end_seconds": 6769,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "オリオンをなぞる",
+      "title_canonical": "オリオンをなぞる",
+      "original_artist": "UNISON SQUARE GARDEN",
+      "singers": [
+        "宝鐘マリン"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 428,
+      "title_zh_tw": "開場致意與動畫歌枠說明",
+      "summary_zh_tw": "宝鐘マリン與船員們打招呼，介紹本次聚焦於知名動畫歌曲的歌單企劃。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 6769,
+      "end_seconds": 11488,
+      "title_zh_tw": "演唱結束後雜談與超級留言感謝",
+      "summary_zh_tw": "唱完二十二首動畫歌曲後，進行後半段的雜談與超級留言致謝時間。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b100",
+  "source_generated_at": "2026-12-14T11:15:00Z"
+}

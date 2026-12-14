@@ -1,0 +1,176 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "2ls4yrZRYlQ",
+  "channel_id": "UC1opHUrw8rvnsadT-iGp7Cg",
+  "channel_name": "Minato Aqua",
+  "group": "JP",
+  "member_status": "graduated",
+  "title": "【歌枠】かわいくうたうよ！KARAOKE LIVE！(⋈◍＞◡＜◍)。✧♡【湊あくあ/ホロライブ】",
+  "published_at": "2022-12-08T15:53:05Z",
+  "duration_seconds": 9671,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Minato Aqua",
+    "Kagura Mea"
+  ],
+  "stream_summary_zh_tw": "湊あくあ舉辦的可愛風格歌回，期間驚喜與神楽めあ合唱《ナイショの話》，共演唱 8 首動畫經典與原創代表曲，後半段則進行長時間雜談與感謝。",
+  "track_count": 8,
+  "playable_track_count": 8,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_b733cf24f0",
+      "start_seconds": 951,
+      "end_seconds": 1213,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "青空のラプソディ",
+      "title_canonical": "青空のラプソディ",
+      "original_artist": "fhána",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_395684cc42",
+      "start_seconds": 1514,
+      "end_seconds": 1765,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "adrenaline!!!",
+      "title_canonical": "adrenaline!!!",
+      "original_artist": "TrySail",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_7dbf5c4d72",
+      "start_seconds": 2160,
+      "end_seconds": 2405,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ナイショの話",
+      "title_canonical": "ナイショの話",
+      "original_artist": "ClariS",
+      "singers": [
+        "Minato Aqua",
+        "Kagura Mea"
+      ],
+      "version_note": "與神楽めあ合唱",
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_831179fd0c",
+      "start_seconds": 2711,
+      "end_seconds": 2918,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "秘密のドアから会いにきて",
+      "title_canonical": "秘密のドアから会いにきて",
+      "original_artist": "田村ゆかり",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_a3e958e630",
+      "start_seconds": 3224,
+      "end_seconds": 3465,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Lost my music",
+      "title_canonical": "Lost my music",
+      "original_artist": "涼宮ハルヒ (CV. 平野綾)",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_3988f2361b",
+      "start_seconds": 3620,
+      "end_seconds": 3871,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "God knows...",
+      "title_canonical": "God knows...",
+      "original_artist": "涼宮ハルヒ (CV. 平野綾)",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_63799ee32e",
+      "start_seconds": 4080,
+      "end_seconds": 4161,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "花の塔",
+      "title_canonical": "花の塔",
+      "original_artist": "さユり",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_d8fb4b10fe",
+      "start_seconds": 4593,
+      "end_seconds": 4860,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "君の最推しにしてよ！",
+      "title_canonical": "君の最推しにしてよ！",
+      "original_artist": "湊あくあ",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 950,
+      "title_zh_tw": "開場問候與歌回準備",
+      "summary_zh_tw": "湊あくあ向觀眾問候並介紹本次歌回的主題與心情。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 4861,
+      "end_seconds": 9670,
+      "title_zh_tw": "演唱後長時間雜談與感謝",
+      "summary_zh_tw": "唱完壓軸原創曲後與觀眾進行長時間閒聊並致謝。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b032",
+  "source_generated_at": "2026-12-14T05:38:00Z"
+}

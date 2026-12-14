@@ -1,0 +1,206 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "CMSq8MOAUK8",
+  "channel_id": "UCdn5BQ06XqgXoAxIhbqw5Rg",
+  "channel_name": "Shirakami Fubuki",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】SONG!SONG!SONG!【ホロライブ/白上フブキ】",
+  "published_at": "2021-02-05T10:28:19Z",
+  "duration_seconds": 4506,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Shirakami Fubuki"
+  ],
+  "stream_summary_zh_tw": "白上吹雪（Shirakami Fubuki）的歌回直播，演唱了 10 首動畫與日語流行歌曲，包含《バタフライ・キス》、《ignited -イグナイテッド-》、《廻廻奇譚》、《モノクロのキス》、《嘘》與《ワールズエンド・ダンスホール》等。",
+  "track_count": 10,
+  "playable_track_count": 10,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_88118fbce5",
+      "start_seconds": 519,
+      "end_seconds": 726,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "バタフライ・キス",
+      "title_canonical": "バタフライ・キス",
+      "original_artist": "米倉千尋",
+      "singers": [
+        "Shirakami Fubuki"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_297fedf4ca",
+      "start_seconds": 791,
+      "end_seconds": 905,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ignited -イグナイテッド-",
+      "title_canonical": "ignited -イグナイテッド-",
+      "original_artist": "T.M.Revolution",
+      "singers": [
+        "Shirakami Fubuki"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_9ed4c2ec11",
+      "start_seconds": 961,
+      "end_seconds": 1195,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "廻廻奇譚",
+      "title_canonical": "廻廻奇譚",
+      "original_artist": "Eve",
+      "singers": [
+        "Shirakami Fubuki"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_41c996683a",
+      "start_seconds": 1317,
+      "end_seconds": 1542,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "帰り道",
+      "title_canonical": "帰り道",
+      "original_artist": "八九寺真宵(CV.加藤英美里)",
+      "singers": [
+        "Shirakami Fubuki"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_aa2313e0c9",
+      "start_seconds": 1829,
+      "end_seconds": 1923,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Falco -ファルコ-",
+      "title_canonical": "Falco -ファルコ-",
+      "original_artist": "島谷ひとみ",
+      "singers": [
+        "Shirakami Fubuki"
+      ],
+      "version_note": "清唱片段",
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_6fdcbfad64",
+      "start_seconds": 2195,
+      "end_seconds": 2424,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "モノクロのキス",
+      "title_canonical": "モノクロのキス",
+      "original_artist": "シド",
+      "singers": [
+        "Shirakami Fubuki"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_2439e95f32",
+      "start_seconds": 2541,
+      "end_seconds": 2780,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "嘘",
+      "title_canonical": "嘘",
+      "original_artist": "シド",
+      "singers": [
+        "Shirakami Fubuki"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_2d992346d8",
+      "start_seconds": 2980,
+      "end_seconds": 3195,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "おとなの掟",
+      "title_canonical": "おとなの掟",
+      "original_artist": "Doughnuts Hole",
+      "singers": [
+        "Shirakami Fubuki"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_8a9b3a1de0",
+      "start_seconds": 3298,
+      "end_seconds": 3526,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "栞",
+      "title_canonical": "栞",
+      "original_artist": "クリープハイプ",
+      "singers": [
+        "Shirakami Fubuki"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_33c49799c1",
+      "start_seconds": 4085,
+      "end_seconds": 4262,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ワールズエンド・ダンスホール",
+      "title_canonical": "ワールズエンド・ダンスホール",
+      "original_artist": "wowaka",
+      "singers": [
+        "Shirakami Fubuki"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 519,
+      "title_zh_tw": "開場問候與選曲",
+      "summary_zh_tw": "白上吹雪開場打招呼並回顧會限歌回曲目以挑選歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 4262,
+      "end_seconds": 4506,
+      "title_zh_tw": "結尾預告",
+      "summary_zh_tw": "感謝觀眾並預告稍後的 Apex 直播。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b090",
+  "source_generated_at": "2026-12-14T11:35:00Z"
+}

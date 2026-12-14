@@ -1,0 +1,286 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "3mNexcimAEY",
+  "channel_id": "UCAoy6rzhSf4ydcYjJw3WoVg",
+  "channel_name": "Airani Iofifteen",
+  "group": "ID",
+  "member_status": "active",
+  "title": "【 KARAOKE 】The Universe Said So【 iofi / ホロライブ 】",
+  "published_at": "2022-09-29T14:48:33Z",
+  "duration_seconds": 5477,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Airani Iofifteen"
+  ],
+  "stream_summary_zh_tw": "Airani Iofifteen 舉辦的個人歌回，開場說明因吃了辣食導致喉嚨略為沙啞，仍接連演唱《奏(かなで)》（含印尼語清唱版與日語版）、《ガーネット》、《月光》、《眩暈》、《深い森》及 NO NAME 系列等共 15 首曲目與片段。",
+  "track_count": 15,
+  "playable_track_count": 15,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_04345dd2a7",
+      "start_seconds": 392,
+      "end_seconds": 510,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "奏(かなで) (Indonesian ver.)",
+      "title_canonical": "奏(かなで)",
+      "original_artist": "スキマスイッチ",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": "印尼語清唱短版",
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_04345dd2a7",
+      "start_seconds": 559,
+      "end_seconds": 791,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "奏(かなで)",
+      "title_canonical": "奏(かなで)",
+      "original_artist": "スキマスイッチ",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_743c8e877b",
+      "start_seconds": 860,
+      "end_seconds": 1140,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ガーネット",
+      "title_canonical": "ガーネット",
+      "original_artist": "奥華子",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_efb70d86a2",
+      "start_seconds": 1200,
+      "end_seconds": 1620,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "月光",
+      "title_canonical": "月光",
+      "original_artist": "キタニタツヤ・はるまきごはん",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_3e3fb13def",
+      "start_seconds": 1674,
+      "end_seconds": 1910,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "眩暈",
+      "title_canonical": "眩暈",
+      "original_artist": "鬼束ちひろ",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_e79d902d44",
+      "start_seconds": 2146,
+      "end_seconds": 2230,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "新時代",
+      "title_canonical": "新時代",
+      "original_artist": "Ado",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": "短版試唱",
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_63c8d9371f",
+      "start_seconds": 2262,
+      "end_seconds": 2415,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "アニマル",
+      "title_canonical": "アニマル",
+      "original_artist": "DECO*27",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_2fbbf3336f",
+      "start_seconds": 2451,
+      "end_seconds": 2645,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "深い森",
+      "title_canonical": "深い森",
+      "original_artist": "Do As Infinity",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_6792f634d5",
+      "start_seconds": 2774,
+      "end_seconds": 2980,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ごめんなさいのKissing You",
+      "title_canonical": "ごめんなさいのKissing You",
+      "original_artist": "E-girls",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_c64bcf994f",
+      "start_seconds": 3060,
+      "end_seconds": 3355,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Dear…",
+      "title_canonical": "Dear…",
+      "original_artist": "西野カナ",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_7683859650",
+      "start_seconds": 3810,
+      "end_seconds": 3840,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "いけないボーダーライン",
+      "title_canonical": "いけないボーダーライン",
+      "original_artist": "ワルキューレ",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": "清唱片段",
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_0641136fb7",
+      "start_seconds": 3881,
+      "end_seconds": 4135,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "希望について",
+      "title_canonical": "希望について",
+      "original_artist": "NO NAME",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_e95642be1a",
+      "start_seconds": 4185,
+      "end_seconds": 4400,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "夢は何度も生まれ変わる",
+      "title_canonical": "夢は何度も生まれ変わる",
+      "original_artist": "NO NAME",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_d081b08393",
+      "start_seconds": 4505,
+      "end_seconds": 4525,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Lemon",
+      "title_canonical": "Lemon",
+      "original_artist": "米津玄師",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": "清唱片段",
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_98fd1cdff2",
+      "start_seconds": 5051,
+      "end_seconds": 5285,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ライオン",
+      "title_canonical": "ライオン",
+      "original_artist": "May'n & 中島愛",
+      "singers": [
+        "Airani Iofifteen"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 391,
+      "title_zh_tw": "開場問候與喉嚨狀況說明",
+      "summary_zh_tw": "向觀眾打招呼並說明因吃辣導致喉嚨略感不適，仍決定輕鬆開唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 5286,
+      "end_seconds": 5465,
+      "title_zh_tw": "謝幕感言與道別",
+      "summary_zh_tw": "唱完壓軸曲《ライオン》後感謝觀眾陪伴，提醒大家多喝水並道別。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b038",
+  "source_generated_at": "2026-12-14T07:07:00Z"
+}

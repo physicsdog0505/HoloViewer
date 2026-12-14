@@ -1,0 +1,134 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "xes7HPV6KeI",
+  "channel_id": "UCs9_O1tRPMQTHQ-N_L6FU2g",
+  "channel_name": "Takane Lui",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【#ホロクリスマス歌枠リレー】新しいマイクで歌うぞ！！【鷹嶺ルイ/ホロライブ】",
+  "published_at": "2022-12-25T09:22:59Z",
+  "duration_seconds": 1195,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Takane Lui"
+  ],
+  "stream_summary_zh_tw": "鷹嶺ルイ參與 2022 年 hololive 聖誕歌枠接力的 20 分鐘場次，也是她搬家後首次以全新麥克風與錄音環境開唱，從ロボ子さん接棒後接連獻唱「Starry Heavens」「W/X/Y」「夜撫でるメノウ」與「KICK BACK」共 4 首曲目，最後將接力棒交給アキ・ローゼンタール。",
+  "track_count": 4,
+  "playable_track_count": 4,
+  "talk_chapter_count": 5,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_0016f34e66",
+      "start_seconds": 78,
+      "end_seconds": 354,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Starry Heavens",
+      "title_canonical": "Starry Heavens",
+      "original_artist": "day after tomorrow",
+      "singers": [
+        "Takane Lui"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_98e97da964",
+      "start_seconds": 410,
+      "end_seconds": 682,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "W/X/Y",
+      "title_canonical": "W/X/Y",
+      "original_artist": "Tani Yuuki",
+      "singers": [
+        "Takane Lui"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_40ac90bc0f",
+      "start_seconds": 723,
+      "end_seconds": 988,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "夜撫でるメノウ",
+      "title_canonical": "夜撫でるメノウ",
+      "original_artist": "Ayase",
+      "singers": [
+        "Takane Lui"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_0029f1c9e8",
+      "start_seconds": 998,
+      "end_seconds": 1174,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "KICK BACK",
+      "title_canonical": "KICK BACK",
+      "original_artist": "米津玄師",
+      "singers": [
+        "Takane Lui"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 77,
+      "title_zh_tw": "待機畫面與聖誕音樂盒 BGM",
+      "summary_zh_tw": "播放聖誕風格音樂盒待機背景音樂。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 355,
+      "end_seconds": 409,
+      "title_zh_tw": "新環境介紹與接力時段說明",
+      "summary_zh_tw": "迎接從ロボ子さん直播間過來的觀眾，說明負責 18:00 至 18:20 時段並將直接跳轉至アキ・ローゼンタール的場次，也提到首次在新環境開唱相當緊張。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 683,
+      "end_seconds": 722,
+      "title_zh_tw": "時間提醒與翻唱投稿曲預告",
+      "summary_zh_tw": "確認僅剩 9 分鐘後，預告下一首將演唱自己曾投稿翻唱且深受觀眾點播喜愛的歌曲「夜撫でるメノウ」。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 989,
+      "end_seconds": 997,
+      "title_zh_tw": "壓軸曲目宣告",
+      "summary_zh_tw": "預告最後將演唱「KICK BACK」來銜接下一棒。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 1175,
+      "end_seconds": 1195,
+      "title_zh_tw": "謝幕道別與接力交棒",
+      "summary_zh_tw": "邀請觀眾訂閱頻道並引導大家前往アキ・ローゼンタール的下一棒直播。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b030",
+  "source_generated_at": "2026-12-14T11:35:00Z"
+}

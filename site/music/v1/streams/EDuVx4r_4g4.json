@@ -1,0 +1,246 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "EDuVx4r_4g4",
+  "channel_id": "UCHsx4Hqa-1ORjQTh9TYDhww",
+  "channel_name": "Takanashi Kiara",
+  "group": "EN",
+  "member_status": "active",
+  "title": "【KARAOKE】till 500k subs!!!! #kfp #キアライブ【耐久カラオケ】",
+  "published_at": "2020-11-23T10:34:42Z",
+  "duration_seconds": 11379,
+  "category": "endurance_karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "partial_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Takanashi Kiara"
+  ],
+  "stream_summary_zh_tw": "小鳥遊琪亞拉衝刺 YouTube 訂閱數 50 萬人的耐久歌回。前半段約 84 分鐘內演唱了 12 首動畫與偶像歌曲（開唱不久即順利達成 50 萬訂閱），後半段則進行長時間的 Super Chat 感謝與雜談，期間並播放了粉絲創作應援曲作為背景音樂。",
+  "track_count": 12,
+  "playable_track_count": 12,
+  "talk_chapter_count": 3,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_5cad512265",
+      "start_seconds": 225,
+      "end_seconds": 415,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "キャンパスライフ〜生まれて来てよかった〜",
+      "title_canonical": "キャンパスライフ〜生まれて来てよかった〜",
+      "original_artist": "℃-ute",
+      "singers": [
+        "Takanashi Kiara"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_3ed71ce614",
+      "start_seconds": 560,
+      "end_seconds": 755,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "未確認曲目",
+      "title_canonical": "未確認曲目",
+      "original_artist": null,
+      "singers": [
+        "Takanashi Kiara"
+      ],
+      "version_note": "英文字幕無法辨識原曲名",
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_f8df3a45a1",
+      "start_seconds": 1125,
+      "end_seconds": 1368,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Shiny Smily Story",
+      "title_canonical": "Shiny Smily Story",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "Takanashi Kiara"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_be9132c6fa",
+      "start_seconds": 1470,
+      "end_seconds": 1705,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "残酷な天使のテーゼ",
+      "title_canonical": "残酷な天使のテーゼ",
+      "original_artist": "高橋洋子",
+      "singers": [
+        "Takanashi Kiara"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_caaa1dac7a",
+      "start_seconds": 1785,
+      "end_seconds": 2015,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "千本桜",
+      "title_canonical": "千本桜",
+      "original_artist": "黒うさP",
+      "singers": [
+        "Takanashi Kiara"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_61943005f8",
+      "start_seconds": 2175,
+      "end_seconds": 2462,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "secret base ～君がくれたもの～",
+      "title_canonical": "secret base ～君がくれたもの～",
+      "original_artist": "ZONE",
+      "singers": [
+        "Takanashi Kiara"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_a0bdcb3e9a",
+      "start_seconds": 2555,
+      "end_seconds": 2822,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "God knows...",
+      "title_canonical": "God knows...",
+      "original_artist": "涼宮ハルヒ（平野綾）",
+      "singers": [
+        "Takanashi Kiara"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_aaa2cb58a6",
+      "start_seconds": 2910,
+      "end_seconds": 3145,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "空色デイズ",
+      "title_canonical": "空色デイズ",
+      "original_artist": "中川翔子",
+      "singers": [
+        "Takanashi Kiara"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_01fa37e5d4",
+      "start_seconds": 3285,
+      "end_seconds": 3530,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "only my railgun",
+      "title_canonical": "only my railgun",
+      "original_artist": "fripSide",
+      "singers": [
+        "Takanashi Kiara"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_1585c9a858",
+      "start_seconds": 3975,
+      "end_seconds": 4324,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "SAKURA",
+      "title_canonical": "SAKURA",
+      "original_artist": "いきものがかり",
+      "singers": [
+        "Takanashi Kiara"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_20e2fe7f10",
+      "start_seconds": 4445,
+      "end_seconds": 4658,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ブルーバード",
+      "title_canonical": "ブルーバード",
+      "original_artist": "いきものがかり",
+      "singers": [
+        "Takanashi Kiara"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_cad69e2d32",
+      "start_seconds": 4725,
+      "end_seconds": 5020,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ライオン",
+      "title_canonical": "ライオン",
+      "original_artist": "May'n・中島愛",
+      "singers": [
+        "Takanashi Kiara"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 225,
+      "title_zh_tw": "開場問候與 50 萬訂閱倒數",
+      "summary_zh_tw": "小鳥遊琪亞拉向 KFP 觀眾打招呼，準備展開衝刺 50 萬訂閱的歌回直播。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 755,
+      "end_seconds": 1125,
+      "title_zh_tw": "慶祝突破 50 萬訂閱",
+      "summary_zh_tw": "唱完第二首歌後訂閱數隨即突破 50 萬人，琪亞拉興奮地向觀眾道謝。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 5020,
+      "end_seconds": 11378,
+      "title_zh_tw": "Super Chat 感謝與雜談",
+      "summary_zh_tw": "結束全部 12 首伴奏曲目後，進行長時間的 Super Chat 閱讀與感謝，並分享粉絲創作歌曲。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b099",
+  "source_generated_at": "2026-12-14T11:18:00Z"
+}

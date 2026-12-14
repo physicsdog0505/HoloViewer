@@ -1,0 +1,190 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "lEgSGAlTx6w",
+  "channel_id": "UCs9_O1tRPMQTHQ-N_L6FU2g",
+  "channel_name": "Takane Lui",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【Sing】想いを込めて歌うよ！！／KARAOKE【鷹嶺ルイ/ホロライブ】",
+  "published_at": "2022-06-10T10:04:37Z",
+  "duration_seconds": 3628,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Takane Lui"
+  ],
+  "stream_summary_zh_tw": "鷹嶺ルイ於生日倒數前夕舉辦的 1 小時開嗓歌回，分享歌唱訓練的成長與夢想，接連演唱〈EYE〉、〈嘘〉、〈テレキャスタービーボーイ〉、〈アイデンティティ〉、〈W/X/Y〉、〈SHAMROCK〉、〈プレイバック Part2〉、〈プラネタリウム〉與〈夜撫でるメノウ〉共 9 首歌曲。",
+  "track_count": 9,
+  "playable_track_count": 9,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_8a8860c2f3",
+      "start_seconds": 240,
+      "end_seconds": 363,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "EYE",
+      "title_canonical": "EYE",
+      "original_artist": "Kanaria",
+      "singers": [
+        "Takane Lui"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_2439e95f32",
+      "start_seconds": 512,
+      "end_seconds": 725,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "嘘",
+      "title_canonical": "嘘",
+      "original_artist": "シド",
+      "singers": [
+        "Takane Lui"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_b08df1c761",
+      "start_seconds": 954,
+      "end_seconds": 1113,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "テレキャスタービーボーイ",
+      "title_canonical": "テレキャスタービーボーイ",
+      "original_artist": "すりぃ",
+      "singers": [
+        "Takane Lui"
+      ],
+      "version_note": "long ver.",
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_1e20ec7d36",
+      "start_seconds": 1214,
+      "end_seconds": 1361,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "アイデンティティ",
+      "title_canonical": "アイデンティティ",
+      "original_artist": "Kanaria",
+      "singers": [
+        "Takane Lui"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_98e97da964",
+      "start_seconds": 1465,
+      "end_seconds": 1729,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "W/X/Y",
+      "title_canonical": "W/X/Y",
+      "original_artist": "Tani Yuuki",
+      "singers": [
+        "Takane Lui"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_825bf661a1",
+      "start_seconds": 1920,
+      "end_seconds": 2153,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "SHAMROCK",
+      "title_canonical": "SHAMROCK",
+      "original_artist": "UVERworld",
+      "singers": [
+        "Takane Lui"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_75aeef4a79",
+      "start_seconds": 2361,
+      "end_seconds": 2556,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "プレイバック Part2",
+      "title_canonical": "プレイバック Part2",
+      "original_artist": "山口百恵",
+      "singers": [
+        "Takane Lui"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_711688ee7e",
+      "start_seconds": 2776,
+      "end_seconds": 3056,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "プラネタリウム",
+      "title_canonical": "プラネタリウム",
+      "original_artist": "大塚愛",
+      "singers": [
+        "Takane Lui"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_40ac90bc0f",
+      "start_seconds": 3232,
+      "end_seconds": 3500,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "夜撫でるメノウ",
+      "title_canonical": "夜撫でるメノウ",
+      "original_artist": "Ayase",
+      "singers": [
+        "Takane Lui"
+      ],
+      "version_note": "無和聲伴奏版",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 136,
+      "end_seconds": 240,
+      "title_zh_tw": "開場問候與開嗓說明",
+      "summary_zh_tw": "鷹嶺ルイ開場向觀眾問候，說明為了 23:30 的生日倒數直播先開 1 小時歌回暖嗓，並宣傳稍後的同期與前輩直播。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 3503,
+      "end_seconds": 3571,
+      "title_zh_tw": "謝幕與後續直播宣傳",
+      "summary_zh_tw": "宣傳 19:00 ロボ子さん、20:00 博衣こより重大告知與自身 23:30 生日倒數直播，以「おつるいるい」道別。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b045",
+  "source_generated_at": "2026-12-14T09:06:00Z"
+}

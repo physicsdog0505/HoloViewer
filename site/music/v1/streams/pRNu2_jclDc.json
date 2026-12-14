@@ -1,0 +1,238 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "pRNu2_jclDc",
+  "channel_id": "UC1opHUrw8rvnsadT-iGp7Cg",
+  "channel_name": "Minato Aqua",
+  "group": "JP",
+  "member_status": "graduated",
+  "title": "【歌枠】ライブおつかれさまでした！KARAOKE LIVE♪【湊あくあ/ホロライブ】",
+  "published_at": "2022-03-21T17:45:26Z",
+  "duration_seconds": 15653,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Minato Aqua"
+  ],
+  "stream_summary_zh_tw": "湊阿庫婭在大型演唱會結束後舉辦的個人歌回，分享演出幕後花絮與近況，並演唱多首個人原創曲、動畫歌曲及高難度 Vocaloid 挑戰曲。",
+  "track_count": 12,
+  "playable_track_count": 12,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_a027cb9414",
+      "start_seconds": 1103,
+      "end_seconds": 1395,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "あくたんのこと好きすぎ☆ソング",
+      "title_canonical": "あくたんのこと好きすぎ☆ソング",
+      "original_artist": "湊あくあ",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_30fe454b73",
+      "start_seconds": 1853,
+      "end_seconds": 2104,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "どうぶつ占い",
+      "title_canonical": "どうぶつ占い",
+      "original_artist": "すこっぷ",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_1eb43ca562",
+      "start_seconds": 2321,
+      "end_seconds": 2539,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "あいわな",
+      "title_canonical": "あいわな",
+      "original_artist": "湊あくあ",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_3f32c1f2be",
+      "start_seconds": 2936,
+      "end_seconds": 3143,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ADAMAS",
+      "title_canonical": "ADAMAS",
+      "original_artist": "LiSA",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_4bdd38ed74",
+      "start_seconds": 3250,
+      "end_seconds": 3515,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "恋愛サーキュレーション",
+      "title_canonical": "恋愛サーキュレーション",
+      "original_artist": "千石撫子(花澤香菜)",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_82e49ef578",
+      "start_seconds": 3830,
+      "end_seconds": 3925,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "五等分のカタチ",
+      "title_canonical": "五等分のカタチ",
+      "original_artist": "中野家の五つ子",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": "1番のみ",
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_323b29adff",
+      "start_seconds": 4414,
+      "end_seconds": 4658,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "海想列車",
+      "title_canonical": "海想列車",
+      "original_artist": "湊あくあ",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_b5671cabd9",
+      "start_seconds": 5320,
+      "end_seconds": 5514,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "トンデモワンダーズ",
+      "title_canonical": "トンデモワンダーズ",
+      "original_artist": "sasakure.UK",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": "チャレンジ企画・途中終了",
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_041b016685",
+      "start_seconds": 5610,
+      "end_seconds": 5694,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "キャットラビング",
+      "title_canonical": "キャットラビング",
+      "original_artist": "香椎モイミ",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": "チャレンジ企画・途中終了",
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_7aa6f1ab3d",
+      "start_seconds": 5922,
+      "end_seconds": 6123,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "キリトリセン",
+      "title_canonical": "キリトリセン",
+      "original_artist": "40mP",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_2d4ed9990b",
+      "start_seconds": 6522,
+      "end_seconds": 6667,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "シンデレラ",
+      "title_canonical": "シンデレラ",
+      "original_artist": "DECO*27",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_084185edc5",
+      "start_seconds": 7050,
+      "end_seconds": 7328,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "あくあ色ぱれっと",
+      "title_canonical": "あくあ色ぱれっと",
+      "original_artist": "湊あくあ",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 1102,
+      "title_zh_tw": "演唱會感想與開場閒聊",
+      "summary_zh_tw": "回顧大型演唱會演出心得與現場氣氛。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 7331,
+      "end_seconds": 15652,
+      "title_zh_tw": "謝幕感謝與觀眾互動",
+      "summary_zh_tw": "唱完安可曲後向觀眾道謝並進行長時間的互動讀信環節。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b053",
+  "source_generated_at": "2026-12-14T09:50:00Z"
+}

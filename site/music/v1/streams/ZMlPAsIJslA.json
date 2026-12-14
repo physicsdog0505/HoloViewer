@@ -1,0 +1,226 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "ZMlPAsIJslA",
+  "channel_id": "UCvInZx9h3jC2JzsIzoOebWg",
+  "channel_name": "Shiranui Flare",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【＃不知火フレア2周年記念ライブ】３D LIVE！みんなで沢山盛り上がろう！【不知火フレア/ホロライブ】",
+  "published_at": "2021-08-07T18:31:10Z",
+  "duration_seconds": 4017,
+  "category": "3d_live",
+  "type_bucket": "3d_live",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Shiranui Flare",
+    "Suou Patra",
+    "Shirakami Fubuki",
+    "Houshou Marine",
+    "Shirogane Noel",
+    "Tsunomaki Watame",
+    "Omaru Polka"
+  ],
+  "stream_summary_zh_tw": "本場為不知火芙蕾雅出道兩週年紀念3D LIVE，邀請周防帕特拉、白上吹雪、寶鐘瑪琳、白銀諾艾爾、角卷綿芽與尾丸波爾卡擔任來賓，帶來多首個人獨唱與團體合唱演出，並於中後段公開新服裝或紀念消息。",
+  "track_count": 8,
+  "playable_track_count": 8,
+  "talk_chapter_count": 7,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_3b99d5f311",
+      "start_seconds": 130,
+      "end_seconds": 345,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "StaRt",
+      "title_canonical": "StaRt",
+      "original_artist": "Mrs. GREEN APPLE",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_9cefcba806",
+      "start_seconds": 458,
+      "end_seconds": 735,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Smile & Go!!",
+      "title_canonical": "Smile & Go!!",
+      "original_artist": "不知火フレア",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_063b44b9ff",
+      "start_seconds": 836,
+      "end_seconds": 1030,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "かわE",
+      "title_canonical": "かわE",
+      "original_artist": "ヤバイTシャツ屋さん",
+      "singers": [
+        "Shiranui Flare",
+        "Suou Patra"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_395684cc42",
+      "start_seconds": 1310,
+      "end_seconds": 1595,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "adrenaline!!!",
+      "title_canonical": "adrenaline!!!",
+      "original_artist": "TrySail",
+      "singers": [
+        "Shiranui Flare",
+        "Shirakami Fubuki",
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_c73ad77a92",
+      "start_seconds": 1925,
+      "end_seconds": 2180,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "炎と森のカーニバル",
+      "title_canonical": "炎と森のカーニバル",
+      "original_artist": "SEKAI NO OWARI",
+      "singers": [
+        "Shiranui Flare",
+        "Shirogane Noel",
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_686677633d",
+      "start_seconds": 2465,
+      "end_seconds": 2760,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "不死鳥のフランメ",
+      "title_canonical": "不死鳥のフランメ",
+      "original_artist": "マリア×風鳴翼",
+      "singers": [
+        "Shiranui Flare",
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_daad2947ea",
+      "start_seconds": 3075,
+      "end_seconds": 3335,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "つよがり",
+      "title_canonical": "つよがり",
+      "original_artist": "喜多村英梨",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_d115e70d12",
+      "start_seconds": 3700,
+      "end_seconds": 3985,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "BOYS BE BRAVE ～少年よ勇気を持て～",
+      "title_canonical": "BOYS BE BRAVE ～少年よ勇気を持て～",
+      "original_artist": "奥井亜紀",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 346,
+      "end_seconds": 457,
+      "title_zh_tw": "開場致詞與兩週年感言",
+      "summary_zh_tw": "感謝觀眾一路以來的支持，分享迎接兩週年的心情。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 736,
+      "end_seconds": 835,
+      "title_zh_tw": "首位來賓周防帕特拉登場",
+      "summary_zh_tw": "迎接特別來賓周防帕特拉並介紹合作曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1031,
+      "end_seconds": 1309,
+      "title_zh_tw": "與周防帕特拉的紀念合照與MC",
+      "summary_zh_tw": "兩人合照留念並預告慶祝帕特拉生日的話題，隨後迎接白上吹雪與寶鐘瑪琳。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1596,
+      "end_seconds": 1924,
+      "title_zh_tw": "與白上吹雪、寶鐘瑪琳的MC互動",
+      "summary_zh_tw": "三人熱鬧聊天並迎接白銀諾艾爾與角卷綿芽登場。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 2181,
+      "end_seconds": 2464,
+      "title_zh_tw": "與白銀諾艾爾、角卷綿芽的MC互動",
+      "summary_zh_tw": "聊聊合作舞台的歡樂氣氛，並介紹下一位來賓尾丸波爾卡。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 2761,
+      "end_seconds": 3074,
+      "title_zh_tw": "與尾丸波爾卡的MC互動",
+      "summary_zh_tw": "回顧雙人熱血對唱並進入後半段個人演出。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 3336,
+      "end_seconds": 3699,
+      "title_zh_tw": "兩週年紀念周邊與感謝致詞",
+      "summary_zh_tw": "介紹兩週年紀念商品並發表感謝感言，準備獻唱壓軸曲。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b073",
+  "source_generated_at": "2026-12-14T09:30:00Z"
+}

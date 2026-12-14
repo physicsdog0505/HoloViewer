@@ -1,0 +1,123 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "YPPf9jVrj-I",
+  "channel_id": "UCCzUftO8KOVkV4wQG1vkUvg",
+  "channel_name": "Houshou Marine",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【#みこマリお泊りオフ】お歌うたったり…にぇ！【ホロライブ/宝鐘マリン・さくらみこ】",
+  "published_at": "2021-03-27T13:30:05Z",
+  "duration_seconds": 2861,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Houshou Marine",
+    "Sakura Miko"
+  ],
+  "stream_summary_zh_tw": "寶鐘瑪琳與櫻巫女的過夜線下聯動歌回，兩人在輕鬆聊天與玩鬧之間共合唱了 4 首動畫與懷舊歌曲。",
+  "track_count": 4,
+  "playable_track_count": 4,
+  "talk_chapter_count": 3,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_ac859d6201",
+      "start_seconds": 562,
+      "end_seconds": 835,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ジョジョ 〜その血の運命〜",
+      "title_canonical": "ジョジョ 〜その血の運命〜",
+      "original_artist": "富永TOMMY弘明",
+      "singers": [
+        "Houshou Marine",
+        "Sakura Miko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_b9464786db",
+      "start_seconds": 1002,
+      "end_seconds": 1215,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "恋愛サーキュレーション",
+      "title_canonical": "恋愛サーキュレーション",
+      "original_artist": "花澤香菜",
+      "singers": [
+        "Houshou Marine",
+        "Sakura Miko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_be9132c6fa",
+      "start_seconds": 1481,
+      "end_seconds": 1712,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "残酷な天使のテーゼ",
+      "title_canonical": "残酷な天使のテーゼ",
+      "original_artist": "高橋洋子",
+      "singers": [
+        "Houshou Marine",
+        "Sakura Miko"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_c439abcef1",
+      "start_seconds": 2438,
+      "end_seconds": 2664,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "てをつなごう",
+      "title_canonical": "てをつなごう",
+      "original_artist": "ハムちゃんず",
+      "singers": [
+        "Houshou Marine",
+        "Sakura Miko"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 560,
+      "title_zh_tw": "線下過夜開場雜談",
+      "summary_zh_tw": "兩人分享過夜線下聚會的近況與輕鬆閒聊，準備進入歌唱環節。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1733,
+      "end_seconds": 2436,
+      "title_zh_tw": "中場聊天互動",
+      "summary_zh_tw": "演唱三首動畫歌曲後稍作休息，繼續與觀眾互動聊天。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 2671,
+      "end_seconds": 2857,
+      "title_zh_tw": "結尾道別",
+      "summary_zh_tw": "演唱完《てをつなごう》後向觀眾道別並結束本次線下歌回。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b086",
+  "source_generated_at": "2026-12-14T10:35:00Z"
+}

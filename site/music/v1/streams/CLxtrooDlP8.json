@@ -1,0 +1,158 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "CLxtrooDlP8",
+  "channel_id": "UCmbs8T6MWqUHP1tIQvSgKrg",
+  "channel_name": "Ouro Kronii",
+  "group": "EN",
+  "member_status": "active",
+  "title": "【3D Birthday Live】I'll Be Your Angle Or Yuor Devil #HELLoHALO",
+  "published_at": "2024-03-14T02:46:01Z",
+  "duration_seconds": 2725,
+  "category": "music_live",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Ouro Kronii"
+  ],
+  "stream_summary_zh_tw": "Ouro Kronii 以「天使與惡魔」為主題的 2024 年 3D 生日演唱會。演出結合天使 Kronii 與惡魔 Kronii 的劇情短劇、第二首原創曲《蒼天に燃ゆ》首次公開、生日紀念周邊介紹，以及與迷你版 Beeg Smol Kronii 同台共舞《ぽっぴっぽー》的壓軸橋段。",
+  "track_count": 6,
+  "playable_track_count": 6,
+  "talk_chapter_count": 4,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_846b6dee84",
+      "start_seconds": 576,
+      "end_seconds": 809,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "sweets parade",
+      "title_canonical": "sweets parade",
+      "original_artist": "髏々宮カルタ (CV: 花澤香菜)",
+      "singers": [
+        "Ouro Kronii"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_a3bffa7d2a",
+      "start_seconds": 835,
+      "end_seconds": 1097,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "コネクト",
+      "title_canonical": "コネクト",
+      "original_artist": "ClariS",
+      "singers": [
+        "Ouro Kronii"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_797f1e86ee",
+      "start_seconds": 1316,
+      "end_seconds": 1500,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ヴァンパイア",
+      "title_canonical": "ヴァンパイア",
+      "original_artist": "DECO*27",
+      "singers": [
+        "Ouro Kronii"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_9fd3dc8825",
+      "start_seconds": 1500,
+      "end_seconds": 1856,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "エンヴィーベイビー",
+      "title_canonical": "エンヴィーベイビー",
+      "original_artist": "Kanaria",
+      "singers": [
+        "Ouro Kronii"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_78459f7eb5",
+      "start_seconds": 1940,
+      "end_seconds": 2126,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "蒼天に燃ゆ",
+      "title_canonical": "蒼天に燃ゆ",
+      "original_artist": "Ouro Kronii",
+      "singers": [
+        "Ouro Kronii"
+      ],
+      "version_note": "第二首原創曲現場演唱",
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_6f2e17fddc",
+      "start_seconds": 2416,
+      "end_seconds": 2606,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ぽっぴっぽー",
+      "title_canonical": "ぽっぴっぽー",
+      "original_artist": "ラマーズP",
+      "singers": [
+        "Ouro Kronii"
+      ],
+      "version_note": "English ver.",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 444,
+      "end_seconds": 576,
+      "title_zh_tw": "天使 Kronii 登場與開場短劇",
+      "summary_zh_tw": "化身天使造型的 Kronii 登場，向觀眾致意並展開演唱會序幕。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1099,
+      "end_seconds": 1316,
+      "title_zh_tw": "天使與惡魔對峙短劇",
+      "summary_zh_tw": "惡魔 Kronii 登場與天使 Kronii 展開搞笑鬥嘴，隨即接管舞台進入下半場黑暗風格演出。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1861,
+      "end_seconds": 1940,
+      "title_zh_tw": "第二首原創曲預告",
+      "summary_zh_tw": "向觀眾感性致謝並預告第二首個人原創曲即將推出。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 2180,
+      "end_seconds": 2416,
+      "title_zh_tw": "生日紀念周邊介紹",
+      "summary_zh_tw": "詳細展示 2024 年生日紀念套組的各項周邊商品與設計特色，之後由 Beeg Smol Kronii 接棒壓軸登場。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w3-b021",
+  "source_generated_at": "2026-12-14T07:25:30Z"
+}

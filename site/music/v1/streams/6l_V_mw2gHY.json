@@ -1,0 +1,198 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "6l_V_mw2gHY",
+  "channel_id": "UCdyqAaZDKHXg4Ahi7VENThQ",
+  "channel_name": "Shirogane Noel",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】月曜を吹っ飛ばせ～！へなちょこエンジョイ歌！【白銀ノエル/ホロライブ】",
+  "published_at": "2022-11-07T16:38:34Z",
+  "duration_seconds": 8591,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Shirogane Noel"
+  ],
+  "stream_summary_zh_tw": "白銀諾艾爾（Shirogane Noel）為了驅散週一憂鬱舉辦的歌回。前半段約 70 分鐘演唱 9 首動畫歌與流行曲，後半段超過 70 分鐘進行 Super Chat 感謝雜談，分享 hololive 運動會、3D 收錄近況、牛角聯名活動與倉鼠生活點滴。",
+  "track_count": 9,
+  "playable_track_count": 9,
+  "talk_chapter_count": 3,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_431be08bd6",
+      "start_seconds": 680,
+      "end_seconds": 811,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "学園天国",
+      "title_canonical": "学園天国",
+      "original_artist": "フィンガー5",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_7d2b2221df",
+      "start_seconds": 1015,
+      "end_seconds": 1260,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "もってけ!セーラーふく",
+      "title_canonical": "もってけ!セーラーふく",
+      "original_artist": "泉こなた(平野綾), 柊かがみ(加藤英美里), 柊つかさ(福原香織), 高良みゆき(遠藤綾)",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_cf741be4b5",
+      "start_seconds": 1620,
+      "end_seconds": 1705,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "セーラー服を脱がさないで",
+      "title_canonical": "セーラー服を脱がさないで",
+      "original_artist": "おニャン子クラブ",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": "僅演唱第一段（1番だけ）",
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_cffe91abef",
+      "start_seconds": 2061,
+      "end_seconds": 2279,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ピースサイン",
+      "title_canonical": "ピースサイン",
+      "original_artist": "米津玄師",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_a969969e10",
+      "start_seconds": 2371,
+      "end_seconds": 2592,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "シュガーソングとビターステップ",
+      "title_canonical": "シュガーソングとビターステップ",
+      "original_artist": "UNISON SQUARE GARDEN",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_b1870df76b",
+      "start_seconds": 2641,
+      "end_seconds": 2870,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "のびしろ",
+      "title_canonical": "のびしろ",
+      "original_artist": "Creepy Nuts",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_9400c5666c",
+      "start_seconds": 3030,
+      "end_seconds": 3265,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "オリオンをなぞる",
+      "title_canonical": "オリオンをなぞる",
+      "original_artist": "UNISON SQUARE GARDEN",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_a3bffa7d2a",
+      "start_seconds": 3480,
+      "end_seconds": 3747,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "コネクト",
+      "title_canonical": "コネクト",
+      "original_artist": "ClariS",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_7f8211f16d",
+      "start_seconds": 3925,
+      "end_seconds": 4181,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "クジラ",
+      "title_canonical": "鯨",
+      "original_artist": "Buzy",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 680,
+      "title_zh_tw": "開場雜談與音量調整",
+      "summary_zh_tw": "分享剛結束 3D 長時間收錄的近況與 hololive 運動會擊劍比賽的感想，並排除網路與麥克風音量問題。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 4181,
+      "end_seconds": 4950,
+      "title_zh_tw": "歌回結束與牛角聯名宣傳",
+      "summary_zh_tw": "結束歌唱環節，宣傳牛角聯名活動、討論皆既月食以及即將舉辦線下聯動前必須整理房間的危機。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 4950,
+      "end_seconds": 8590,
+      "title_zh_tw": "Super Chat 感謝長談",
+      "summary_zh_tw": "逐一感謝 Super Chat 並聊及特攝作品、OBS 與硬碟空間爆滿、iPhone 14 Pro Max 購機、倉鼠健康狀況與生日預告，最後道別。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b035",
+  "source_generated_at": "2026-12-14T06:05:00Z"
+}

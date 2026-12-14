@@ -1,0 +1,238 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "ij9XQH-0Hl0",
+  "channel_id": "UC8rcEBzJSleTkf_-agPM20g",
+  "channel_name": "IRyS",
+  "group": "EN",
+  "member_status": "active",
+  "title": "【KARAOKE PARTY】100 Day Celebration Karaoke!!",
+  "published_at": "2021-10-21T07:55:07Z",
+  "duration_seconds": 15849,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "partial_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "IRyS"
+  ],
+  "stream_summary_zh_tw": "此場為 IRyS 於 2021 年 10 月 21 日舉辦的「出道百日紀念歌回」直播（全長逾 4 小時 24 分）。前半段約兩小時共演唱 11 首曲目，包含《犬夜叉》主題曲〈My Will〉、Every Little Thing〈fragile〉、涼宮春日系列〈Super Driver〉與〈God knows...〉、Aimer〈I beg you〉、〈Cry Baby〉鋼琴版、〈ガーネット〉、〈Sincerely〉、〈愛言葉Ⅲ〉及〈ハム太郎とっとこうた〉等，其中第 7 首為 Aimer 抒情曲但因英文字幕音譯難以單獨確認確切曲名；後半段超過兩小時則回顧與森美聲的合作歌回並逐一唸出大量 Super Chat。",
+  "track_count": 12,
+  "playable_track_count": 12,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_474af72894",
+      "start_seconds": 770,
+      "end_seconds": 1115,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "My Will",
+      "title_canonical": "My Will",
+      "original_artist": "dream",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_e9f3439bf6",
+      "start_seconds": 1610,
+      "end_seconds": 1925,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "fragile",
+      "title_canonical": "fragile",
+      "original_artist": "Every Little Thing",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_0130f54b96",
+      "start_seconds": 2380,
+      "end_seconds": 2670,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Super Driver",
+      "title_canonical": "Super Driver",
+      "original_artist": "平野綾",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_25c6c49a8c",
+      "start_seconds": 2895,
+      "end_seconds": 2930,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ドライフラワー",
+      "title_canonical": "ドライフラワー",
+      "original_artist": "優里",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": "短版試唱（未唱完整首）",
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_c09abe256a",
+      "start_seconds": 2990,
+      "end_seconds": 3305,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "I beg you",
+      "title_canonical": "I beg you",
+      "original_artist": "Aimer",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_5815ac902d",
+      "start_seconds": 3644,
+      "end_seconds": 3911,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Cry Baby",
+      "title_canonical": "Cry Baby",
+      "original_artist": "Official髭男dism",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": "鋼琴伴奏版",
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_743c8e877b",
+      "start_seconds": 4438,
+      "end_seconds": 4735,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ガーネット",
+      "title_canonical": "ガーネット",
+      "original_artist": "奥華子",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_1dce9d0434",
+      "start_seconds": 5133,
+      "end_seconds": 5436,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Sincerely",
+      "title_canonical": "Sincerely",
+      "original_artist": "TRUE",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_10a4d91af1",
+      "start_seconds": 5790,
+      "end_seconds": 6095,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "未確認曲（Aimer 抒情曲）",
+      "title_canonical": "未確認曲（Aimer 抒情曲）",
+      "original_artist": "Aimer",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": "英文字幕僅辨識出尾奏前有長段靜默，確切曲名待確認",
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_a0bdcb3e9a",
+      "start_seconds": 6528,
+      "end_seconds": 6821,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "God knows...",
+      "title_canonical": "God knows...",
+      "original_artist": "涼宮ハルヒ（平野綾）",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_1fa9fdfb78",
+      "start_seconds": 7070,
+      "end_seconds": 7320,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "愛言葉Ⅲ",
+      "title_canonical": "愛言葉Ⅲ",
+      "original_artist": "DECO*27",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": "安可曲",
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_a55f43588d",
+      "start_seconds": 7630,
+      "end_seconds": 7785,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ハム太郎とっとこうた",
+      "title_canonical": "ハム太郎とっとこうた",
+      "original_artist": "ハムちゃんず",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": "安可曲",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 770,
+      "title_zh_tw": "百日紀念開場與近況問候",
+      "summary_zh_tw": "慶祝出道百日（實際約 102 天），分享與森美聲連動歌回的幕後花絮。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 7785,
+      "end_seconds": 15848,
+      "title_zh_tw": "百日感言與 Super Chat 感謝雜談",
+      "summary_zh_tw": "結束演唱後進行長達兩小時以上的 Super Chat 回應，暢聊壽司偏好、睡眠習慣、未來企劃與粉絲互動。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b068",
+  "source_generated_at": "2026-12-14T09:12:00Z"
+}

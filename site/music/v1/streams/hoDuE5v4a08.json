@@ -1,0 +1,244 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "hoDuE5v4a08",
+  "channel_id": "UCUKD-uaobj9jiqB-VXt71mA",
+  "channel_name": "Shishiro Botan",
+  "group": "JP",
+  "member_status": "active",
+  "title": "今日はアイドル💓3D LIVE！ースペシャルゲスト&告知あり！【#獅白ぼたん一周年】",
+  "published_at": "2021-08-14T12:08:27Z",
+  "duration_seconds": 3470,
+  "category": "3d_live",
+  "type_bucket": "3d_live",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Shishiro Botan",
+    "Inugami Korone",
+    "Tsunomaki Watame",
+    "Nekomata Okayu"
+  ],
+  "stream_summary_zh_tw": "獅白牡丹的一週年紀念 3D Live，以「今天是偶像」為主題，共演唱 9 首歌曲，並邀請戌神沁音、角卷綿芽與貓又小粥擔任特別來賓合唱及進行 3D 拍照互動；後半段公開一週年紀念周邊與首支原創曲《Lioness' Pride》MV 首播資訊。",
+  "track_count": 9,
+  "playable_track_count": 9,
+  "talk_chapter_count": 8,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_abcd0b86e2",
+      "start_seconds": 66,
+      "end_seconds": 292,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ハッピーシンセサイザ",
+      "title_canonical": "ハッピーシンセサイザ",
+      "original_artist": "EasyPop",
+      "singers": [
+        "Shishiro Botan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_7e43ee162f",
+      "start_seconds": 430,
+      "end_seconds": 654,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "DANZEN! ふたりはプリキュア (Ver. Max Heart)",
+      "title_canonical": "DANZEN! ふたりはプリキュア (Ver. Max Heart)",
+      "original_artist": "五條真由美",
+      "singers": [
+        "Shishiro Botan",
+        "Inugami Korone"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_5272bf0c2f",
+      "start_seconds": 865,
+      "end_seconds": 1140,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "私、アイドル宣言",
+      "title_canonical": "私、アイドル宣言",
+      "original_artist": "mona (CV: 夏川椎菜) / HoneyWorks",
+      "singers": [
+        "Shishiro Botan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_61c2a8e314",
+      "start_seconds": 1265,
+      "end_seconds": 1500,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "チューリングラブ",
+      "title_canonical": "チューリングラブ",
+      "original_artist": "ナナヲアカリ feat. Sou",
+      "singers": [
+        "Shishiro Botan",
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_4c127d17d7",
+      "start_seconds": 1740,
+      "end_seconds": 2007,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "帝国少女",
+      "title_canonical": "帝国少女",
+      "original_artist": "R Sound Design",
+      "singers": [
+        "Shishiro Botan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_09aabae76c",
+      "start_seconds": 2145,
+      "end_seconds": 2415,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "LOSER",
+      "title_canonical": "LOSER",
+      "original_artist": "米津玄師",
+      "singers": [
+        "Shishiro Botan",
+        "Nekomata Okayu"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_59ad0aa33f",
+      "start_seconds": 2525,
+      "end_seconds": 2718,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ルーマー",
+      "title_canonical": "ルーマー",
+      "original_artist": "ポリスピカデリー",
+      "singers": [
+        "Shishiro Botan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_bdce431cb9",
+      "start_seconds": 2725,
+      "end_seconds": 2980,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "海の幽霊",
+      "title_canonical": "海の幽霊",
+      "original_artist": "米津玄師",
+      "singers": [
+        "Shishiro Botan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_429cf1e55e",
+      "start_seconds": 3221,
+      "end_seconds": 3441,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "幽霊東京",
+      "title_canonical": "幽霊東京",
+      "original_artist": "Ayase",
+      "singers": [
+        "Shishiro Botan"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 293,
+      "end_seconds": 429,
+      "title_zh_tw": "一週年開場與首位來賓戌神沁音登場",
+      "summary_zh_tw": "說明本次一週年「偶像主題」企劃，並邀請第一位來賓戌神沁音登場準備合唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 655,
+      "end_seconds": 864,
+      "title_zh_tw": "與戌神沁音 3D 拍照互動",
+      "summary_zh_tw": "兩人首次在 3D 舞台同框，擺出戰鬥與跳躍姿勢讓觀眾截圖，隨後送別來賓並預告《私、アイドル宣言》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1141,
+      "end_seconds": 1264,
+      "title_zh_tw": "第二位來賓角卷綿芽登場",
+      "summary_zh_tw": "笑稱聞到美味食物香味迎接角卷綿芽登場，準備合唱理科主題歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1501,
+      "end_seconds": 1739,
+      "title_zh_tw": "與角卷綿芽拍照互動與下首介紹",
+      "summary_zh_tw": "兩人比出愛心與帥氣背對背姿勢合影，送走綿芽後介紹喜愛已久的 Vocaloid 曲《帝国少女》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 2008,
+      "end_seconds": 2144,
+      "title_zh_tw": "第三位來賓貓又小粥登場",
+      "summary_zh_tw": "貓又小粥帥氣登場與牡丹即興演一段前後輩短劇，隨後合唱《LOSER》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 2416,
+      "end_seconds": 2524,
+      "title_zh_tw": "送別貓又小粥與個人曲段開場",
+      "summary_zh_tw": "與小粥道別並感謝三位來賓助陣，接著進入個人抒情與喜愛曲目連唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 2981,
+      "end_seconds": 3220,
+      "title_zh_tw": "一週年紀念周邊與原創曲告知",
+      "summary_zh_tw": "介紹壓克力立牌、應援毛巾與鑰匙圈等周邊，並預告首支原創曲《Lioness' Pride》MV 首播及五期生週年直播。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 3442,
+      "end_seconds": 3470,
+      "title_zh_tw": "結尾致謝",
+      "summary_zh_tw": "感謝觀眾收看並提醒稍後前往欣賞原創曲 MV 首播。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b072",
+  "source_generated_at": "2026-12-14T09:15:00Z"
+}

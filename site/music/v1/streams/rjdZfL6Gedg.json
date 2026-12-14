@@ -1,0 +1,158 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "rjdZfL6Gedg",
+  "channel_id": "UCs9_O1tRPMQTHQ-N_L6FU2g",
+  "channel_name": "Takane Lui",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【 Live2Dver.3.0お披露目歌枠 】目が・・・目がぁぁぁぁぁぁぁぁぁぁぁぁぁぁ！！！【鷹嶺ルイ/ホロライブ】#NEW鷹嶺お披露目",
+  "published_at": "2023-07-27T11:04:41Z",
+  "duration_seconds": 3570,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Takane Lui"
+  ],
+  "stream_summary_zh_tw": "鷹嶺露依的 Live2D ver.3.0 發表兼歌回直播。前半段接連獻唱〈メフィスト〉、〈W/X/Y〉、〈NIGHT DANCER〉與〈SHAMROCK〉四首歌曲並分享發聲練習成果，中段詳細展示眼神、愛心眼、吐舌與流淚等全新表情功能，最後以シド的〈嘘〉溫柔作結。",
+  "track_count": 5,
+  "playable_track_count": 5,
+  "talk_chapter_count": 6,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_12d7f12fac",
+      "start_seconds": 355,
+      "end_seconds": 561,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "メフィスト / 女王蜂",
+      "title_canonical": "メフィスト",
+      "original_artist": "女王蜂",
+      "singers": [
+        "Takane Lui"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_98e97da964",
+      "start_seconds": 816,
+      "end_seconds": 1093,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "W/X/Y / Tani Yuuki",
+      "title_canonical": "W/X/Y",
+      "original_artist": "Tani Yuuki",
+      "singers": [
+        "Takane Lui"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_22edf5ea14",
+      "start_seconds": 1294,
+      "end_seconds": 1520,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "NIGHT DANCER / imase",
+      "title_canonical": "NIGHT DANCER",
+      "original_artist": "imase",
+      "singers": [
+        "Takane Lui"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_825bf661a1",
+      "start_seconds": 1640,
+      "end_seconds": 1876,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "SHAMROCK / UVERworld",
+      "title_canonical": "SHAMROCK",
+      "original_artist": "UVERworld",
+      "singers": [
+        "Takane Lui"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_2439e95f32",
+      "start_seconds": 3194,
+      "end_seconds": 3405,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "嘘 / シド",
+      "title_canonical": "嘘",
+      "original_artist": "シド",
+      "singers": [
+        "Takane Lui"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 355,
+      "title_zh_tw": "開場問候與預告 3.0 發表會",
+      "summary_zh_tw": "向觀眾打招呼並測試麥克風音量，預告半小時後將揭曉 Live2D ver.3.0，先獻唱為今天特別練習的歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 561,
+      "end_seconds": 816,
+      "title_zh_tw": "聊〈メフィスト〉難度與設定烏龍",
+      "summary_zh_tw": "感嘆〈メフィスト〉高低音落差極具挑戰性並推薦原唱影片，同時發現忘記開啟超低延遲導致聊天室慢半拍。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1093,
+      "end_seconds": 1294,
+      "title_zh_tw": "分享發聲訓練成果與準備下一首",
+      "summary_zh_tw": "表示每週上發聲課練習〈W/X/Y〉後穩定度提升許多，希望大家能感受到進步。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1520,
+      "end_seconds": 1640,
+      "title_zh_tw": "討論〈NIGHT DANCER〉與加碼夏日曲",
+      "summary_zh_tw": "稱讚〈NIGHT DANCER〉是一首四季皆宜的時尚歌曲，見距離 3.0 發表還有三分鐘決定先再唱一首夏日歌。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 1876,
+      "end_seconds": 3194,
+      "title_zh_tw": "Live2D ver.3.0 正式發表與表情展示",
+      "summary_zh_tw": "依序展示新版的翅膀可動幅度、雙眼放大與變焦、愛心眼、閃亮眼、關高光、流淚、吐舌與白眼等多種豐富表情。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 3405,
+      "end_seconds": 3570,
+      "title_zh_tw": "發表會結語與晚間連動預告",
+      "summary_zh_tw": "感謝觀眾參與 3.0 發表會並募集新混響音場回饋，預告 22 點將與貓又小粥連動玩《Minecraft》後道別。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b017",
+  "source_generated_at": "2026-12-14T09:28:00Z"
+}

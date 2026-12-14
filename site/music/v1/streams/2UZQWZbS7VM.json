@@ -1,0 +1,254 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "2UZQWZbS7VM",
+  "channel_id": "UCDqI2jOz0weumE8s7paEk6g",
+  "channel_name": "Robocosan",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【 歌】喉の調子が良ければはじまる歌枠～～～～【ロボ子さん /ホロライブ】",
+  "published_at": "2023-11-12T04:37:53Z",
+  "duration_seconds": 5157,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Robocosan"
+  ],
+  "stream_summary_zh_tw": "蘿蔔子視喉嚨狀況開唱的隨興歌回，從〈リルビ-little bit-〉開場後，接連挑戰多首短影音流行曲與 Vocaloid 曲目（包含單段副歌練習與完整演唱），中間穿插新衣裝與〈アザミナ〉MV 預告、把貓砂誤認成小冰箱的宅配烏龍、以及將 Ado 的〈唱〉誤讀成「勝つ」的爆笑故事，最後以〈小夜子〉溫暖作結。",
+  "track_count": 12,
+  "playable_track_count": 12,
+  "talk_chapter_count": 4,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_69904a9764",
+      "start_seconds": 10,
+      "end_seconds": 127,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "リルビ-little bit-",
+      "title_canonical": "リルビ-little bit-",
+      "original_artist": "ロボ子さん",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_5398df2ad6",
+      "start_seconds": 532,
+      "end_seconds": 615,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "フェイクフェイス・ダンスミュージック",
+      "title_canonical": "フェイクフェイス・ダンスミュージック",
+      "original_artist": "音田雅則",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": "1番",
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_5252986c24",
+      "start_seconds": 865,
+      "end_seconds": 962,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "人マニア",
+      "title_canonical": "人マニア",
+      "original_artist": "原口沙輔 feat. 重音テト",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_9fde72cc6b",
+      "start_seconds": 1194,
+      "end_seconds": 1326,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ダーリン",
+      "title_canonical": "ダーリン",
+      "original_artist": "須田景凪",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_34e28402db",
+      "start_seconds": 1664,
+      "end_seconds": 1860,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "きゅうくらりん",
+      "title_canonical": "きゅうくらりん",
+      "original_artist": "いよわ feat. 可不",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_b67a09ef97",
+      "start_seconds": 2455,
+      "end_seconds": 2538,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "唱",
+      "title_canonical": "唱",
+      "original_artist": "Ado",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": "ワンコーラス",
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_133e0ae234",
+      "start_seconds": 2632,
+      "end_seconds": 2645,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "粛聖!! ロリ神レクイエム☆",
+      "title_canonical": "粛聖!! ロリ神レクイエム☆",
+      "original_artist": "しぐれうい",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": "冒頭短唱",
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_b484d62b7f",
+      "start_seconds": 2798,
+      "end_seconds": 2885,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "美少女無罪♡パイレーツ",
+      "title_canonical": "美少女無罪♡パイレーツ",
+      "original_artist": "宝鐘マリン",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": "ワンコーラス",
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_d91e0f48b5",
+      "start_seconds": 3092,
+      "end_seconds": 3300,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "いろは唄",
+      "title_canonical": "いろは唄",
+      "original_artist": "銀サク feat. 鏡音リン",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_bd92482deb",
+      "start_seconds": 3635,
+      "end_seconds": 3695,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "酔いどれ知らず",
+      "title_canonical": "酔いどれ知らず",
+      "original_artist": "Kanaria",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": "ワンコーラス",
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_ec0387cf00",
+      "start_seconds": 4090,
+      "end_seconds": 4186,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "悪魔の子",
+      "title_canonical": "悪魔の子",
+      "original_artist": "ヒグチアイ",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_faed8017f8",
+      "start_seconds": 4520,
+      "end_seconds": 4762,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "小夜子",
+      "title_canonical": "小夜子",
+      "original_artist": "みきとP feat. 初音ミク",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 140,
+      "end_seconds": 530,
+      "title_zh_tw": "開場問候與傍晚 MV・新發表預告",
+      "summary_zh_tw": "聊起外頭下雨變冷的天氣，預告傍晚 17:00〈アザミナ〉MV 首播與 18:00 感想暨新公開企劃，並說明今天視喉嚨狀況會唱不少單段副歌。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1860,
+      "end_seconds": 2450,
+      "title_zh_tw": "網購大紙箱驚魂與〈唱〉誤讀成「勝つ」趣事",
+      "summary_zh_tw": "分享以為自己誤訂兩台小冰箱結果其實是貓砂與貓廁所的烏龍，以及把 Ado 的〈唱〉看成「勝つ」還推薦給朋友的爆笑經歷。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 3695,
+      "end_seconds": 4089,
+      "title_zh_tw": "禁酒護嗓與浴室烘衣機新發現",
+      "summary_zh_tw": "提到最近為護嗓戒酒戒辣，並分享昨天才發現浴室乾燥機需要先開電源總開關才會加熱的生活趣聞，隨後開放觀眾點歌。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 4762,
+      "end_seconds": 5155,
+      "title_zh_tw": "謝幕與超級留言・會員贈禮感謝",
+      "summary_zh_tw": "演唱完最後一首後朗讀超級留言與贈禮名單，再次提醒傍晚 17:00 與 18:00 的首播活動，最後以撒嬌語音道別收尾。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b009",
+  "source_generated_at": "2026-12-14T06:40:00Z"
+}

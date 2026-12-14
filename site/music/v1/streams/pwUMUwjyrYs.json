@@ -1,0 +1,310 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "pwUMUwjyrYs",
+  "channel_id": "UCt9H_RpQzhxzlyBxFqrdHqA",
+  "channel_name": "Fuwawa Abyssgard / Mococo Abyssgard",
+  "group": "EN",
+  "member_status": "active",
+  "title": "【FUWAMOCO ROCK N' RAWR PARTY】nonstop hololive ♪",
+  "published_at": "2023-08-13T03:52:12Z",
+  "duration_seconds": 9788,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Fuwawa Abyssgard",
+    "Mococo Abyssgard"
+  ],
+  "stream_summary_zh_tw": "FUWAMOCO 舉辦的全曲目 hololive 歌曲歌回派對，雙胞胎合唱從前輩經典原創曲到自己的團體曲共 15 首歌曲，並在歌回後公開新週行程表與讀取 Super Chat。",
+  "track_count": 15,
+  "playable_track_count": 15,
+  "talk_chapter_count": 3,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_f8df3a45a1",
+      "start_seconds": 540,
+      "end_seconds": 835,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Shiny Smily Story",
+      "title_canonical": "Shiny Smily Story",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_fa1b3be9ae",
+      "start_seconds": 990,
+      "end_seconds": 1235,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Ijimekko Bully",
+      "title_canonical": "いじめっ子Bully",
+      "original_artist": "Mori Calliope",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_5ffafea208",
+      "start_seconds": 1360,
+      "end_seconds": 1600,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Howling",
+      "title_canonical": "Howling",
+      "original_artist": "大神ミオ",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_084185edc5",
+      "start_seconds": 1755,
+      "end_seconds": 2035,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "aqua iro palette",
+      "title_canonical": "あくあ色ぱれっと",
+      "original_artist": "湊あくあ",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": "English ver.",
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_51ddd6ea16",
+      "start_seconds": 2180,
+      "end_seconds": 2345,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Q",
+      "title_canonical": "Q",
+      "original_artist": "Mori Calliope & Gawr Gura",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_30fcce08ce",
+      "start_seconds": 2521,
+      "end_seconds": 2805,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "I'm Your Treasure Box",
+      "title_canonical": "I'm Your Treasure Box *あなたは マリンせんちょうを たからばこからみつけた。",
+      "original_artist": "宝鐘マリン",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_f92fa1be4f",
+      "start_seconds": 2950,
+      "end_seconds": 3160,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Daily Diary",
+      "title_canonical": "Daily Diary",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_0bcca684ac",
+      "start_seconds": 3260,
+      "end_seconds": 3545,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "inochi",
+      "title_canonical": "いのち",
+      "original_artist": "AZKi",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_91b56f3550",
+      "start_seconds": 3693,
+      "end_seconds": 3948,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "REFLECT",
+      "title_canonical": "REFLECT",
+      "original_artist": "Gawr Gura",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_44da0314cc",
+      "start_seconds": 4090,
+      "end_seconds": 4278,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Po",
+      "title_canonical": "ぽ",
+      "original_artist": "尾丸ポルカ",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_931c86b77d",
+      "start_seconds": 4420,
+      "end_seconds": 4670,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "HINOTORI",
+      "title_canonical": "HINOTORI",
+      "original_artist": "Takanashi Kiara",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_19eceb1ad4",
+      "start_seconds": 4770,
+      "end_seconds": 5060,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "GHOST",
+      "title_canonical": "GHOST",
+      "original_artist": "星街すいせい",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_c4909f7705",
+      "start_seconds": 5191,
+      "end_seconds": 5315,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Lifetime Showtime",
+      "title_canonical": "Lifetime Showtime",
+      "original_artist": "FUWAMOCO",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_635c4a10c3",
+      "start_seconds": 5440,
+      "end_seconds": 5675,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Connect the World",
+      "title_canonical": "Connect the World",
+      "original_artist": "hololive English",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_55e5456aba",
+      "start_seconds": 5801,
+      "end_seconds": 6098,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "EN. Kirameki Rider",
+      "title_canonical": "キラメキライダー☆",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": "encore",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 336,
+      "end_seconds": 535,
+      "title_zh_tw": "開場互動與全 hololive 歌回說明",
+      "summary_zh_tw": "兩人以默契對話開場，說明本次歌回全部只唱 hololive 相關曲目，並以守護 Ruffians 的笑容為目標。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 6160,
+      "end_seconds": 6700,
+      "title_zh_tw": "下週行程表公開",
+      "summary_zh_tw": "公開接下來一週的直播排程，包含收益化紀念、聯動與經典遊戲實況預告。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 6700,
+      "end_seconds": 9748,
+      "title_zh_tw": "感謝 Super Chat 與結尾互動",
+      "summary_zh_tw": "逐一唸讀觀眾的 Super Chat 並致謝，分享對 Advent 夥伴的感謝與期待。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b015",
+  "source_generated_at": "2026-12-14T08:53:00Z"
+}

@@ -1,0 +1,174 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "2evIbNyzzg4",
+  "channel_id": "UC0TXe_LYZ4scaW2XMyi5_kw",
+  "channel_name": "AZKi",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】ホロライブ楽曲縛り / SINGING HOLOLIVE SONG!!!【ホロライブ / AZKi】",
+  "published_at": "2022-12-18T14:12:54Z",
+  "duration_seconds": 3882,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "AZKi"
+  ],
+  "stream_summary_zh_tw": "AZKi 舉辦的 hololive 樂曲限定歌回直播，依循五十音首字接龍／猜歌形式演唱 8 首來自多位成員與團體的原創曲，並於結尾分享會員徽章、聖誕語音與 4 週年周邊等工商告知。",
+  "track_count": 8,
+  "playable_track_count": 8,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_66eb8a3d05",
+      "start_seconds": 289,
+      "end_seconds": 461,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Here Comes Hope",
+      "title_canonical": "Here Comes Hope",
+      "original_artist": "IRyS",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_cf68e01dc4",
+      "start_seconds": 634,
+      "end_seconds": 862,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Everlasting Soul",
+      "title_canonical": "Everlasting Soul",
+      "original_artist": "角巻わため",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_92c726e285",
+      "start_seconds": 1079,
+      "end_seconds": 1357,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ours",
+      "title_canonical": "ours",
+      "original_artist": "白銀ノエル",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": "使用含白銀ノエル合聲的伴奏音源",
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_996ad25d5a",
+      "start_seconds": 1654,
+      "end_seconds": 1939,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Lioness' Pride",
+      "title_canonical": "Lioness' Pride",
+      "original_artist": "獅白ぼたん",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": "使用含獅白ぼたん合聲的伴奏音源",
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_bcd481d6c0",
+      "start_seconds": 2206,
+      "end_seconds": 2504,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Stellar Stellar",
+      "title_canonical": "Stellar Stellar",
+      "original_artist": "星街すいせい",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_c138ed53f1",
+      "start_seconds": 2749,
+      "end_seconds": 2925,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ベイビーダンス",
+      "title_canonical": "ベイビーダンス",
+      "original_artist": "さくらみこ",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_2192d7611c",
+      "start_seconds": 3016,
+      "end_seconds": 3266,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "BLUE CLAPPER",
+      "title_canonical": "BLUE CLAPPER",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_f8df3a45a1",
+      "start_seconds": 3351,
+      "end_seconds": 3611,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Shiny Smily Story",
+      "title_canonical": "Shiny Smily Story",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": "2022 ver.",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 288,
+      "title_zh_tw": "開場與首字猜歌說明",
+      "summary_zh_tw": "AZKi 向觀眾問候並介紹本次 hololive 樂曲限定歌回與首字猜歌的進行規則。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 3612,
+      "end_seconds": 3882,
+      "title_zh_tw": "謝幕與工商告知",
+      "summary_zh_tw": "演唱結束後感謝觀眾收聽，並宣傳會員徽章、聖誕語音、全家便利商店合作、漫才語音及 4 週年紀念周邊。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b032",
+  "source_generated_at": "2026-12-14T05:38:00Z"
+}

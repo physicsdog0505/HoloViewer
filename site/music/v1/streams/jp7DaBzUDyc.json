@@ -1,0 +1,190 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "jp7DaBzUDyc",
+  "channel_id": "UCXTpFs_3PqI41qX2d9tL2Rw",
+  "channel_name": "Murasaki Shion",
+  "group": "JP",
+  "member_status": "graduated",
+  "title": "【歌枠】ライブお疲れ様！！真夜中コンサート【ホロライブ/紫咲シオン】",
+  "published_at": "2021-02-20T20:14:13Z",
+  "duration_seconds": 11299,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "紫咲シオン"
+  ],
+  "stream_summary_zh_tw": "紫咲シオン的深夜雜談與歌回，先進行開場聊天後演唱 9 首歌曲，包含〈ANIMA〉、〈イエスタデイ〉、〈Ahoy!! 我ら宝鐘海賊団☆〉與〈ドライフラワー〉等，最後再度進行長段雜談。",
+  "track_count": 9,
+  "playable_track_count": 9,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_b03d95f58f",
+      "start_seconds": 1827,
+      "end_seconds": 2100,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ANIMA",
+      "title_canonical": "ANIMA",
+      "original_artist": "ReoNa",
+      "singers": [
+        "紫咲シオン"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_3da1b4ffa6",
+      "start_seconds": 2765,
+      "end_seconds": 3070,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "イエスタデイ",
+      "title_canonical": "イエスタデイ",
+      "original_artist": "Official髭男dism",
+      "singers": [
+        "紫咲シオン"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_447a497826",
+      "start_seconds": 3425,
+      "end_seconds": 3757,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "タバコ",
+      "title_canonical": "タバコ",
+      "original_artist": "コレサワ",
+      "singers": [
+        "紫咲シオン"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_1dc85b7fb5",
+      "start_seconds": 4356,
+      "end_seconds": 4557,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ノーダウト",
+      "title_canonical": "ノーダウト",
+      "original_artist": "Official髭男dism",
+      "singers": [
+        "紫咲シオン"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_e290d796dd",
+      "start_seconds": 4715,
+      "end_seconds": 5045,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Ahoy!! 我ら宝鐘海賊団☆",
+      "title_canonical": "Ahoy!! 我ら宝鐘海賊団☆",
+      "original_artist": "宝鐘マリン",
+      "singers": [
+        "紫咲シオン"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_25c6c49a8c",
+      "start_seconds": 5362,
+      "end_seconds": 5641,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ドライフラワー",
+      "title_canonical": "ドライフラワー",
+      "original_artist": "優里",
+      "singers": [
+        "紫咲シオン"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_cad69e2d32",
+      "start_seconds": 6451,
+      "end_seconds": 6703,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ライオン",
+      "title_canonical": "ライオン",
+      "original_artist": "May'n/中島愛",
+      "singers": [
+        "紫咲シオン"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_a873a3d8d5",
+      "start_seconds": 7417,
+      "end_seconds": 7602,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "魔法の絨毯",
+      "title_canonical": "魔法の絨毯",
+      "original_artist": "川崎鷹也",
+      "singers": [
+        "紫咲シオン"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_61c2a8e314",
+      "start_seconds": 7862,
+      "end_seconds": 8133,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "チューリングラブ",
+      "title_canonical": "チューリングラブ",
+      "original_artist": "ナナヲアカリ feat. Sou",
+      "singers": [
+        "紫咲シオン"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 1827,
+      "title_zh_tw": "開場長時間雜談",
+      "summary_zh_tw": "與觀眾聊天分享近況並決定歌單。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 8133,
+      "end_seconds": 11299,
+      "title_zh_tw": "唱後雜談與收尾",
+      "summary_zh_tw": "唱歌結束後繼續與觀眾聊天至直播結束。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b090",
+  "source_generated_at": "2026-12-14T11:40:00Z"
+}

@@ -1,0 +1,254 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "tDYOcP7AVTQ",
+  "channel_id": "UCCzUftO8KOVkV4wQG1vkUvg",
+  "channel_name": "Houshou Marine",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】LOVE LOVE LOVE ♡ キミたちへ送るバレンタイン ♡ / KARAOKE singing【ホロライブ/宝鐘マリン】",
+  "published_at": "2022-02-14T15:20:19Z",
+  "duration_seconds": 7688,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "宝鐘マリン"
+  ],
+  "stream_summary_zh_tw": "寶鐘瑪琳的情人節戀愛歌曲主題歌回，前半場以昭和偶像曲、經典J-POP與動畫情歌為主，演唱了《Pretender》、《戀》及《粉絲薩》等曲目；後半場進入將近一小時的SuperChat感謝與雜談，並應觀眾點歌清唱了兩首短曲。",
+  "track_count": 12,
+  "playable_track_count": 12,
+  "talk_chapter_count": 4,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_9c3ce2f990",
+      "start_seconds": 460,
+      "end_seconds": 662,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "年下の男の子",
+      "title_canonical": "年下の男の子",
+      "original_artist": "キャンディーズ",
+      "singers": [
+        "宝鐘マリン"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_bef89f8baf",
+      "start_seconds": 983,
+      "end_seconds": 1286,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Pretender",
+      "title_canonical": "Pretender",
+      "original_artist": "Official髭男dism",
+      "singers": [
+        "宝鐘マリン"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_2f137ab807",
+      "start_seconds": 1425,
+      "end_seconds": 1575,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ルージュの伝言",
+      "title_canonical": "ルージュの伝言",
+      "original_artist": "荒井由実",
+      "singers": [
+        "宝鐘マリン"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_b9464786db",
+      "start_seconds": 1924,
+      "end_seconds": 2177,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "恋愛サーキュレーション",
+      "title_canonical": "恋愛サーキュレーション",
+      "original_artist": "花澤香菜",
+      "singers": [
+        "宝鐘マリン"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_0b73fbbf8d",
+      "start_seconds": 2281,
+      "end_seconds": 2505,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "恋愛レボリューション21",
+      "title_canonical": "恋愛レボリューション21",
+      "original_artist": "モーニング娘。",
+      "singers": [
+        "宝鐘マリン"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_2baf9b2d71",
+      "start_seconds": 2559,
+      "end_seconds": 2633,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ペッパー警部",
+      "title_canonical": "ペッパー警部",
+      "original_artist": "ピンク・レディー",
+      "singers": [
+        "宝鐘マリン"
+      ],
+      "version_note": "演唱中途喊卡",
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_99e6bcb08a",
+      "start_seconds": 2686,
+      "end_seconds": 2820,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "恋をしたのは",
+      "title_canonical": "恋をしたのは",
+      "original_artist": "aiko",
+      "singers": [
+        "宝鐘マリン"
+      ],
+      "version_note": "短版／中途停止",
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_42b7e0a3a6",
+      "start_seconds": 2900,
+      "end_seconds": 3103,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "恋",
+      "title_canonical": "恋",
+      "original_artist": "星野源",
+      "singers": [
+        "宝鐘マリン"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_5d718581c0",
+      "start_seconds": 3655,
+      "end_seconds": 3900,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ファンサ",
+      "title_canonical": "ファンサ",
+      "original_artist": "mona (HoneyWorks)",
+      "singers": [
+        "宝鐘マリン"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_fb5f9d8e64",
+      "start_seconds": 3973,
+      "end_seconds": 4134,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ラムのラブソング",
+      "title_canonical": "ラムのラブソング",
+      "original_artist": "松谷祐子",
+      "singers": [
+        "宝鐘マリン"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_acd4696399",
+      "start_seconds": 6491,
+      "end_seconds": 6561,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "バリバリ最強No.1",
+      "title_canonical": "バリバリ最強No.1",
+      "original_artist": "FEEL SO BAD",
+      "singers": [
+        "宝鐘マリン"
+      ],
+      "version_note": "SC點歌清唱短版",
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_8788200939",
+      "start_seconds": 6769,
+      "end_seconds": 6931,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "愛昧ショコラテ",
+      "title_canonical": "愛昧ショコラテ",
+      "original_artist": "角巻わため",
+      "singers": [
+        "宝鐘マリン"
+      ],
+      "version_note": "SC點歌清唱第一段",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 148,
+      "title_zh_tw": "開場待機音樂",
+      "summary_zh_tw": "待機畫面與背景音樂。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 148,
+      "end_seconds": 460,
+      "title_zh_tw": "開場與純愛遊戲雜談",
+      "summary_zh_tw": "分享《純愛手札 Girl's Side 4》遊玩趣事並展開情人節歌回。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 4134,
+      "end_seconds": 6485,
+      "title_zh_tw": "SuperChat感謝與雜談",
+      "summary_zh_tw": "演唱完主歌單後朗讀觀眾的SuperChat並聊天互動。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 6931,
+      "end_seconds": 7680,
+      "title_zh_tw": "尾聲SuperChat與道別",
+      "summary_zh_tw": "繼續朗讀剩餘的SuperChat並以片尾BGM結束直播。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b056",
+  "source_generated_at": "2026-12-14T10:05:00Z"
+}

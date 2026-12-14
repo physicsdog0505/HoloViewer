@@ -1,0 +1,294 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "jrUa3JpsNt4",
+  "channel_id": "UC_vMYWcDjmfdpH6r4TTn1MQ",
+  "channel_name": "Kazama Iroha",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【3DLIVE】#風真いろは2周年LIVE かざまの物語を最初から。感謝の気持ちを込めて💌重大告知アリ💡【風真いろは/ホロライブ】",
+  "published_at": "2023-11-30T12:07:52Z",
+  "duration_seconds": 3885,
+  "category": "3d_live",
+  "type_bucket": "3d_live",
+  "verification_status": "verified_setlist",
+  "setlist_source": "description",
+  "participants": [
+    "Kazama Iroha",
+    "La+ Darknesss",
+    "Takane Lui",
+    "Hakui Koyori",
+    "Sakamata Chloe"
+  ],
+  "stream_summary_zh_tw": "風真伊呂波活動2週年紀念 3D LIVE，以「從流浪武士成為 holoX 用心棒」的劇場故事串聯全場，並邀請 holoX 全體成員擔任嘉賓合唱，最後驚喜發表 2 週年紀念周邊、首支原創曲 MV 公開，以及第二首新原創曲《風を仰ぎし麗容な》初披露。",
+  "track_count": 11,
+  "playable_track_count": 11,
+  "talk_chapter_count": 10,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_d5d2dd3300",
+      "start_seconds": 226,
+      "end_seconds": 451,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "①ワールドワイドワンダー",
+      "title_canonical": "ワールドワイドワンダー",
+      "original_artist": "TOKOTOKO（西沢さんP）",
+      "singers": [
+        "Kazama Iroha"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_4cf7616e4d",
+      "start_seconds": 596,
+      "end_seconds": 831,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "②だれかの心臓になれたら",
+      "title_canonical": "だれかの心臓になれたら",
+      "original_artist": "ユリイ・カノン",
+      "singers": [
+        "Kazama Iroha"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_623a4a98c4",
+      "start_seconds": 959,
+      "end_seconds": 1125,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "③絶対敵対メチャキライヤー/with ラプラスダークネス",
+      "title_canonical": "絶対敵対メチャキライヤー",
+      "original_artist": "メドミア",
+      "singers": [
+        "Kazama Iroha",
+        "La+ Darknesss"
+      ],
+      "version_note": "with La+ Darknesss",
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_9538514b14",
+      "start_seconds": 1164,
+      "end_seconds": 1432,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "④右肩の蝶/with 鷹嶺ルイ",
+      "title_canonical": "右肩の蝶",
+      "original_artist": "のりぴー",
+      "singers": [
+        "Kazama Iroha",
+        "Takane Lui"
+      ],
+      "version_note": "with Takane Lui",
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_d5b4e2182c",
+      "start_seconds": 1474,
+      "end_seconds": 1686,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "⑤ホッピンキャンディ☆フィーバー！/with 博衣こより",
+      "title_canonical": "ポッピンキャンディ☆フィーバー！",
+      "original_artist": "キノシタ",
+      "singers": [
+        "Kazama Iroha",
+        "Hakui Koyori"
+      ],
+      "version_note": "with Hakui Koyori",
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_0c37ac8df9",
+      "start_seconds": 1727,
+      "end_seconds": 1979,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "⑥ジェヘナ/with 沙花叉クロヱ",
+      "title_canonical": "ジェヘナ",
+      "original_artist": "wotaku",
+      "singers": [
+        "Kazama Iroha",
+        "Sakamata Chloe"
+      ],
+      "version_note": "with Sakamata Chloe",
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_12f1ae7192",
+      "start_seconds": 2000,
+      "end_seconds": 2261,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "⑦セカイ",
+      "title_canonical": "セカイ",
+      "original_artist": "DECO*27 × 堀江晶太(kemu)",
+      "singers": [
+        "Kazama Iroha"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_30827707b4",
+      "start_seconds": 2411,
+      "end_seconds": 2632,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "⑧ヒロイン育成計画",
+      "title_canonical": "ヒロイン育成計画",
+      "original_artist": "HoneyWorks feat. 涼海ひより(CV:水瀬いのり)",
+      "singers": [
+        "Kazama Iroha"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_a9294c41eb",
+      "start_seconds": 2633,
+      "end_seconds": 2854,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "⑨39",
+      "title_canonical": "39",
+      "original_artist": "sasakure.UK × DECO*27",
+      "singers": [
+        "Kazama Iroha"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_c295e66a39",
+      "start_seconds": 3308,
+      "end_seconds": 3538,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "⑩風を仰ぎし麗容な(新オリ曲)",
+      "title_canonical": "風を仰ぎし麗容な",
+      "original_artist": "風真いろは",
+      "singers": [
+        "Kazama Iroha"
+      ],
+      "version_note": "新原創曲初披露",
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_af35c79cf6",
+      "start_seconds": 3539,
+      "end_seconds": 3831,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "⑪No1",
+      "title_canonical": "No.1",
+      "original_artist": "HoneyWorks feat. mona(CV:夏川椎菜)",
+      "singers": [
+        "Kazama Iroha"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 225,
+      "title_zh_tw": "開場待機與會場廣播",
+      "summary_zh_tw": "開演前試音與觀眾注意事項廣播。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 452,
+      "end_seconds": 595,
+      "title_zh_tw": "小劇場第一幕（MC）",
+      "summary_zh_tw": "以流浪武士伊呂波的旅途故事作為串場短劇，尋找走失的 Pokobe 並思考自己的道路。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 832,
+      "end_seconds": 958,
+      "title_zh_tw": "小劇場第二幕與給 La+ 的訊息",
+      "summary_zh_tw": "與 Pokobe 重逢後決定踏上尋找夥伴的旅程，並向 La+ Darknesss 獻上感謝信。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1126,
+      "end_seconds": 1163,
+      "title_zh_tw": "給鷹嶺露依的訊息",
+      "summary_zh_tw": "感謝鷹嶺露依平時的照顧與陪伴。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 1433,
+      "end_seconds": 1473,
+      "title_zh_tw": "給博衣小夜璃的訊息",
+      "summary_zh_tw": "感謝博衣小夜璃平時的鼓勵與信賴。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 1687,
+      "end_seconds": 1726,
+      "title_zh_tw": "給沙花叉克蘿伊的訊息",
+      "summary_zh_tw": "感謝沙花叉克蘿伊在低潮時主動關心與陪伴。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 1980,
+      "end_seconds": 1999,
+      "title_zh_tw": "小劇場第三幕（MC）",
+      "summary_zh_tw": "從流浪武士正式加入 holoX 成為用心棒。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 2262,
+      "end_seconds": 2410,
+      "title_zh_tw": "舞台故事回顧與換裝休息",
+      "summary_zh_tw": "感謝觀眾讓標籤登上趨勢第一，分享 holoX 合唱四曲 MV 製作中消息並稍作喝水休息。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 2855,
+      "end_seconds": 3307,
+      "title_zh_tw": "2週年紀念周邊與原創曲告知",
+      "summary_zh_tw": "詳細介紹 2 週年紀念周邊、紀念音聲、首支原創曲《いろはすてっぷ！》MV 公開時間，以及第二首原創曲《風を仰ぎし麗容な》情報。",
+      "clips": []
+    },
+    {
+      "chapter_index": 10,
+      "start_seconds": 3832,
+      "end_seconds": 3885,
+      "title_zh_tw": "結尾旁白與謝幕",
+      "summary_zh_tw": "感謝觀眾收看 2 週年紀念 LIVE 並提醒接下來的首播。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b007",
+  "source_generated_at": "2026-12-14T06:40:00Z"
+}

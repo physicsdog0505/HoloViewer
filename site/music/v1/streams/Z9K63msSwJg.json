@@ -1,0 +1,686 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "Z9K63msSwJg",
+  "channel_id": "UCtyWhCj3AqKh2dXctLkDtng",
+  "channel_name": "Ichijou Ririka",
+  "group": "DEV_IS",
+  "member_status": "active",
+  "title": "【50万人耐久】24時間で奇跡を起こしたい…！！ part2 歌枠！！！【一条莉々華/hololive DEV_IS　ReGLOSS】",
+  "published_at": "2024-08-30T13:39:47Z",
+  "duration_seconds": 13429,
+  "category": "endurance_karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "一条莉々華"
+  ],
+  "stream_summary_zh_tw": "一条莉々華為達成 YouTube 頻道 50 萬訂閱所舉辦的 24 小時耐久企劃第二部歌回，接續前一場持續獻唱。開播不久便順利突破 50 萬訂閱目標，隨後為補齊先前短影音企劃累積的 39 首歌曲目標，馬不停蹄地一口氣連唱 ReGLOSS 原創曲、Vocaloid、ヨルシカ、UNISON SQUARE GARDEN、アニソン與 J-POP 經典曲目共 39 首，歷時近 3 小時 44 分鐘圓滿完成。",
+  "track_count": 39,
+  "playable_track_count": 39,
+  "talk_chapter_count": 4,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_155181613d",
+      "start_seconds": 363,
+      "end_seconds": 630,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "変わらないもの",
+      "title_canonical": "変わらないもの",
+      "original_artist": "奥華子",
+      "singers": [
+        "一条莉々華"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_270e14610e",
+      "start_seconds": 755,
+      "end_seconds": 905,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "泡沫メイビー",
+      "title_canonical": "泡沫メイビー",
+      "original_artist": "ReGLOSS",
+      "singers": [
+        "一条莉々華"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_c34d85feb4",
+      "start_seconds": 960,
+      "end_seconds": 1162,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "瞬間ハートビート",
+      "title_canonical": "瞬間ハートビート",
+      "original_artist": "ReGLOSS",
+      "singers": [
+        "一条莉々華"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_52ab38a98e",
+      "start_seconds": 1200,
+      "end_seconds": 1400,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "シンメトリー",
+      "title_canonical": "シンメトリー",
+      "original_artist": "ReGLOSS",
+      "singers": [
+        "一条莉々華"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_54c755d0de",
+      "start_seconds": 2036,
+      "end_seconds": 2205,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ローリンガール",
+      "title_canonical": "ローリンガール",
+      "original_artist": "wowaka",
+      "singers": [
+        "一条莉々華"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_b8d1bac5b9",
+      "start_seconds": 2254,
+      "end_seconds": 2505,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Butter-Fly",
+      "title_canonical": "Butter-Fly",
+      "original_artist": "和田光司",
+      "singers": [
+        "一条莉々華"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_6f50273864",
+      "start_seconds": 2575,
+      "end_seconds": 2868,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "粉雪",
+      "title_canonical": "粉雪",
+      "original_artist": "レミオロメン",
+      "singers": [
+        "一条莉々華"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_b03d95f58f",
+      "start_seconds": 2924,
+      "end_seconds": 3195,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ANIMA",
+      "title_canonical": "ANIMA",
+      "original_artist": "ReoNa",
+      "singers": [
+        "一条莉々華"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_4dc526b546",
+      "start_seconds": 3280,
+      "end_seconds": 3512,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "紅蓮華",
+      "title_canonical": "紅蓮華",
+      "original_artist": "LiSA",
+      "singers": [
+        "一条莉々華"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_8ba2729f1e",
+      "start_seconds": 3578,
+      "end_seconds": 3785,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "星間飛行",
+      "title_canonical": "星間飛行",
+      "original_artist": "ランカ・リー＝中島愛",
+      "singers": [
+        "一条莉々華"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_f49d992d9d",
+      "start_seconds": 3841,
+      "end_seconds": 4095,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "いいんですか?",
+      "title_canonical": "いいんですか?",
+      "original_artist": "RADWIMPS",
+      "singers": [
+        "一条莉々華"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_6f52deb7f7",
+      "start_seconds": 4179,
+      "end_seconds": 4391,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "言って。",
+      "title_canonical": "言って。",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "一条莉々華"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_d33cd4a556",
+      "start_seconds": 4452,
+      "end_seconds": 4664,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ヒッチコック",
+      "title_canonical": "ヒッチコック",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "一条莉々華"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_2d010c2948",
+      "start_seconds": 4730,
+      "end_seconds": 4985,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "雨とカプチーノ",
+      "title_canonical": "雨とカプチーノ",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "一条莉々華"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_0029f1c9e8",
+      "start_seconds": 5033,
+      "end_seconds": 5210,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "KICK BACK",
+      "title_canonical": "KICK BACK",
+      "original_artist": "米津玄師",
+      "singers": [
+        "一条莉々華"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_b42b5cd9de",
+      "start_seconds": 5378,
+      "end_seconds": 5625,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "群青",
+      "title_canonical": "群青",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "一条莉々華"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 17,
+      "song_id": "song_a969969e10",
+      "start_seconds": 5748,
+      "end_seconds": 5980,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "シュガーソングとビターステップ",
+      "title_canonical": "シュガーソングとビターステップ",
+      "original_artist": "UNISON SQUARE GARDEN",
+      "singers": [
+        "一条莉々華"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 18,
+      "song_id": "song_9400c5666c",
+      "start_seconds": 6030,
+      "end_seconds": 6285,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "オリオンをなぞる",
+      "title_canonical": "オリオンをなぞる",
+      "original_artist": "UNISON SQUARE GARDEN",
+      "singers": [
+        "一条莉々華"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 19,
+      "song_id": "song_25c6c49a8c",
+      "start_seconds": 6350,
+      "end_seconds": 6620,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ドライフラワー",
+      "title_canonical": "ドライフラワー",
+      "original_artist": "優里",
+      "singers": [
+        "一条莉々華"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 20,
+      "song_id": "song_796b330dd6",
+      "start_seconds": 6690,
+      "end_seconds": 6890,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "CHE.R.RY",
+      "title_canonical": "CHE.R.RY",
+      "original_artist": "YUI",
+      "singers": [
+        "一条莉々華"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 21,
+      "song_id": "song_34151fd1a2",
+      "start_seconds": 6951,
+      "end_seconds": 7195,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "チェリー",
+      "title_canonical": "チェリー",
+      "original_artist": "スピッツ",
+      "singers": [
+        "一条莉々華"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 22,
+      "song_id": "song_758643ceea",
+      "start_seconds": 7250,
+      "end_seconds": 7444,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "本当はね、",
+      "title_canonical": "本当はね、",
+      "original_artist": "ヤングスキニー",
+      "singers": [
+        "一条莉々華"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 23,
+      "song_id": "song_4173f9e87a",
+      "start_seconds": 7517,
+      "end_seconds": 7742,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "小さな恋のうた",
+      "title_canonical": "小さな恋のうた",
+      "original_artist": "MONGOL800",
+      "singers": [
+        "一条莉々華"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 24,
+      "song_id": "song_b36eea6275",
+      "start_seconds": 7790,
+      "end_seconds": 8030,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "さくら (独唱)",
+      "title_canonical": "さくら (独唱)",
+      "original_artist": "森山直太朗",
+      "singers": [
+        "一条莉々華"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 25,
+      "song_id": "song_7941933d8b",
+      "start_seconds": 8124,
+      "end_seconds": 8362,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ガチャガチャきゅ〜と・ふぃぎゅ@メイト",
+      "title_canonical": "ガチャガチャきゅ〜と・ふぃぎゅ@メイト",
+      "original_artist": "MOSAIC.WAV",
+      "singers": [
+        "一条莉々華"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 26,
+      "song_id": "song_77179301cf",
+      "start_seconds": 8451,
+      "end_seconds": 8765,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ETERNAL BLAZE",
+      "title_canonical": "ETERNAL BLAZE",
+      "original_artist": "水樹奈々",
+      "singers": [
+        "一条莉々華"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 27,
+      "song_id": "song_c85ef5780a",
+      "start_seconds": 8833,
+      "end_seconds": 9070,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "微笑みの爆弾",
+      "title_canonical": "微笑みの爆弾",
+      "original_artist": "馬渡松子",
+      "singers": [
+        "一条莉々華"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 28,
+      "song_id": "song_a19f4f0f34",
+      "start_seconds": 9303,
+      "end_seconds": 9565,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "アムリタ",
+      "title_canonical": "アムリタ",
+      "original_artist": "牧野由依",
+      "singers": [
+        "一条莉々華"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 29,
+      "song_id": "song_56971f5c81",
+      "start_seconds": 9631,
+      "end_seconds": 9860,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ヒトリノ夜",
+      "title_canonical": "ヒトリノ夜",
+      "original_artist": "ポルノグラフィティ",
+      "singers": [
+        "一条莉々華"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 30,
+      "song_id": "song_f42aea4ace",
+      "start_seconds": 9924,
+      "end_seconds": 10132,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "COLORS",
+      "title_canonical": "COLORS",
+      "original_artist": "FLOW",
+      "singers": [
+        "一条莉々華"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 31,
+      "song_id": "song_19f0257913",
+      "start_seconds": 10180,
+      "end_seconds": 10435,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "冒険でしょでしょ?",
+      "title_canonical": "冒険でしょでしょ?",
+      "original_artist": "平野綾",
+      "singers": [
+        "一条莉々華"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 32,
+      "song_id": "song_1a8b0c051b",
+      "start_seconds": 10487,
+      "end_seconds": 10695,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ハレ晴レユカイ",
+      "title_canonical": "ハレ晴レユカイ",
+      "original_artist": "平野綾・茅原実里・後藤邑子",
+      "singers": [
+        "一条莉々華"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 33,
+      "song_id": "song_8805ffdee9",
+      "start_seconds": 10778,
+      "end_seconds": 11000,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "水平線",
+      "title_canonical": "水平線",
+      "original_artist": "back number",
+      "singers": [
+        "一条莉々華"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 34,
+      "song_id": "song_fa2f74e440",
+      "start_seconds": 11056,
+      "end_seconds": 11352,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ひまわりの約束",
+      "title_canonical": "ひまわりの約束",
+      "original_artist": "秦基博",
+      "singers": [
+        "一条莉々華"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 35,
+      "song_id": "song_04ca5db4d2",
+      "start_seconds": 11490,
+      "end_seconds": 11803,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "射手座☆午後九時Don't be late",
+      "title_canonical": "射手座☆午後九時Don't be late",
+      "original_artist": "シェリル・ノーム starring May'n",
+      "singers": [
+        "一条莉々華"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 36,
+      "song_id": "song_a3bffa7d2a",
+      "start_seconds": 11846,
+      "end_seconds": 12115,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "コネクト",
+      "title_canonical": "コネクト",
+      "original_artist": "ClariS",
+      "singers": [
+        "一条莉々華"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 37,
+      "song_id": "song_bef89f8baf",
+      "start_seconds": 12181,
+      "end_seconds": 12475,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Pretender",
+      "title_canonical": "Pretender",
+      "original_artist": "Official髭男dism",
+      "singers": [
+        "一条莉々華"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 38,
+      "song_id": "song_8ca26acd60",
+      "start_seconds": 12543,
+      "end_seconds": 12835,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "カブトムシ",
+      "title_canonical": "カブトムシ",
+      "original_artist": "aiko",
+      "singers": [
+        "一条莉々華"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 39,
+      "song_id": "song_fbc6af5cbb",
+      "start_seconds": 12884,
+      "end_seconds": 13135,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "花に亡霊",
+      "title_canonical": "花に亡霊",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "一条莉々華"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 363,
+      "title_zh_tw": "開場與音訊延遲測試",
+      "summary_zh_tw": "一条莉々華從前一場耐久配信休息後回到直播間，檢查聲音與畫面延遲狀況，準備開始歌唱挑戰。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1400,
+      "end_seconds": 2036,
+      "title_zh_tw": "突破 50 萬訂閱感謝談話",
+      "summary_zh_tw": "正式突破 50 萬訂閱里程碑，回顧為了夏季達成目標而努力拍短影音與準備 24 小時耐久的心情，並說明本場預計演唱 39 首歌補齊進度。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 9070,
+      "end_seconds": 9303,
+      "title_zh_tw": "中場休息",
+      "summary_zh_tw": "補充水分並短暫離席休息後回到直播繼續演唱剩餘曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 13135,
+      "end_seconds": 13429,
+      "title_zh_tw": "39 曲達成與謝幕感言",
+      "summary_zh_tw": "順利唱完第 39 首歌曲後再次感謝觀眾長達十數小時的陪伴，並預告隔日行程與後續計畫。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w3-b015",
+  "source_generated_at": "2026-12-14T05:45:00Z"
+}

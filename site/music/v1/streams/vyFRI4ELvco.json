@@ -1,0 +1,143 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "vyFRI4ELvco",
+  "channel_id": "UCFTLzh12_nrtzqBPsTCqenA",
+  "channel_name": "Aki Rosenthal",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【スペシャル歌枠！】Acoustic Session Live 7th【ホロライブ/アキ・ローゼンタール】",
+  "published_at": "2022-07-06T13:15:05Z",
+  "duration_seconds": 3853,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Aki Rosenthal",
+    "ASHINO"
+  ],
+  "stream_summary_zh_tw": "アキ・ローゼンタール邀請吉他手アシノ（ASHINO）擔任伴奏嘉賓，睽違約一年復活的第 7 回遠端不插電現場演唱配信。本次隱藏主題為食物與果實，兩人現場合作演出六首歌曲，包含動畫主題曲、經典流行歌以及兩人過去合作的原創曲。",
+  "track_count": 6,
+  "playable_track_count": 6,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_961199ab86",
+      "start_seconds": 687,
+      "end_seconds": 905,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "セロリ",
+      "title_canonical": "セロリ",
+      "original_artist": "山崎まさよし",
+      "singers": [
+        "Aki Rosenthal"
+      ],
+      "version_note": "Acoustic ver.",
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_bac5100873",
+      "start_seconds": 1198,
+      "end_seconds": 1425,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ミックスナッツ",
+      "title_canonical": "ミックスナッツ",
+      "original_artist": "Official髭男dism",
+      "singers": [
+        "Aki Rosenthal"
+      ],
+      "version_note": "Acoustic ver.",
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_c1b65b5587",
+      "start_seconds": 1788,
+      "end_seconds": 2021,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "喜劇",
+      "title_canonical": "喜劇",
+      "original_artist": "星野源",
+      "singers": [
+        "Aki Rosenthal"
+      ],
+      "version_note": "Acoustic ver.",
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_796b330dd6",
+      "start_seconds": 2378,
+      "end_seconds": 2560,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "CHE.R.RY",
+      "title_canonical": "CHE.R.RY",
+      "original_artist": "YUI",
+      "singers": [
+        "Aki Rosenthal"
+      ],
+      "version_note": "Acoustic ver.",
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_f03c23a7db",
+      "start_seconds": 2969,
+      "end_seconds": 3262,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "廻る世界と罪の果実",
+      "title_canonical": "廻る世界と罪の果実",
+      "original_artist": "トマト組 feat. アキ・ローゼンタール",
+      "singers": [
+        "Aki Rosenthal"
+      ],
+      "version_note": "Acoustic ver.",
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_ee23852b47",
+      "start_seconds": 3420,
+      "end_seconds": 3621,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "パプリカ",
+      "title_canonical": "パプリカ",
+      "original_artist": "Foorin",
+      "singers": [
+        "Aki Rosenthal"
+      ],
+      "version_note": "Acoustic ver.",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 687,
+      "title_zh_tw": "開場乾杯與音量測試",
+      "summary_zh_tw": "介紹吉他嘉賓アシノ並一起乾杯，調整遠端同步演奏的音訊平衡。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 3621,
+      "end_seconds": 3852,
+      "title_zh_tw": "結尾宣傳與謝幕",
+      "summary_zh_tw": "揭曉食物主題並感謝觀眾收看，協助アシノ宣傳製作中的 VTuber 企劃後結束直播。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b044",
+  "source_generated_at": "2026-12-14T09:06:00Z"
+}

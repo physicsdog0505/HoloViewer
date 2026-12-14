@@ -1,0 +1,190 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "W7fIQ3mJ6xk",
+  "channel_id": "UCFTLzh12_nrtzqBPsTCqenA",
+  "channel_name": "Aki Rosenthal",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】Let's SINGING ！！！！！！【ホロライブ/アキロゼ】",
+  "published_at": "2021-05-10T17:33:58Z",
+  "duration_seconds": 11719,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Aki Rosenthal"
+  ],
+  "stream_summary_zh_tw": "亞綺·羅森塔爾的深夜歌回直播，演唱了《カタオモイ》、《怪物》、《うっせぇわ》等8首歌曲（含清唱與重唱橋段），並播放個人原創曲宣傳片段後與觀眾進行長時間超級留言感謝。",
+  "track_count": 9,
+  "playable_track_count": 9,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_8a5e43cc63",
+      "start_seconds": 884,
+      "end_seconds": 1093,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "カタオモイ",
+      "title_canonical": "カタオモイ",
+      "original_artist": "Aimer",
+      "singers": [
+        "Aki Rosenthal"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_9116b3d7bd",
+      "start_seconds": 1577,
+      "end_seconds": 1660,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "いとおしい人のために",
+      "title_canonical": "いとおしい人のために",
+      "original_artist": "佐藤朱美",
+      "singers": [
+        "Aki Rosenthal"
+      ],
+      "version_note": "1 chorus acapella",
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_7947ed93e2",
+      "start_seconds": 1997,
+      "end_seconds": 2201,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "怪物",
+      "title_canonical": "怪物",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Aki Rosenthal"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_b4ca1417a3",
+      "start_seconds": 2664,
+      "end_seconds": 2745,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "うっせぇわ",
+      "title_canonical": "うっせぇわ",
+      "original_artist": "Ado",
+      "singers": [
+        "Aki Rosenthal"
+      ],
+      "version_note": "Aborted acapella take before restart",
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_b4ca1417a3",
+      "start_seconds": 2950,
+      "end_seconds": 3153,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "うっせぇわ",
+      "title_canonical": "うっせぇわ",
+      "original_artist": "Ado",
+      "singers": [
+        "Aki Rosenthal"
+      ],
+      "version_note": "Full take",
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_ab5df6e50f",
+      "start_seconds": 3455,
+      "end_seconds": 3681,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "気まぐれロマンティック",
+      "title_canonical": "気まぐれロマンティック",
+      "original_artist": "いきものがかり",
+      "singers": [
+        "Aki Rosenthal"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_276c6f640f",
+      "start_seconds": 4267,
+      "end_seconds": 4527,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "三日月",
+      "title_canonical": "三日月",
+      "original_artist": "絢香",
+      "singers": [
+        "Aki Rosenthal"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_37aaa935f1",
+      "start_seconds": 4920,
+      "end_seconds": 5162,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "月のワルツ",
+      "title_canonical": "月のワルツ",
+      "original_artist": "諫山実生",
+      "singers": [
+        "Aki Rosenthal"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_709f2cdbd4",
+      "start_seconds": 5555,
+      "end_seconds": 5788,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "プラチナ",
+      "title_canonical": "プラチナ",
+      "original_artist": "坂本真綾",
+      "singers": [
+        "Aki Rosenthal"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 884,
+      "title_zh_tw": "開場雜談與近況分享",
+      "summary_zh_tw": "亞綺與觀眾打招呼，聊到近況並準備進入歌回環節。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 5957,
+      "end_seconds": 11719,
+      "title_zh_tw": "宣傳與超級留言感謝",
+      "summary_zh_tw": "播放原創曲宣傳片段後，進入讀SC環節與觀眾互動聊天直到結尾。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b082",
+  "source_generated_at": "2026-12-14T10:30:00Z"
+}

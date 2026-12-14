@@ -1,0 +1,86 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "2MFKt0aOSEI",
+  "channel_id": "UCp-5t9SrOQwXMU7iIjQfARg",
+  "channel_name": "Ookami Mio",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【 #ホロクリスマス歌枠リレー 】トップバッター！歌枠リレーはっじまっるよー！【大神ミオ / ホロライブ】",
+  "published_at": "2021-12-25T06:24:00Z",
+  "duration_seconds": 1214,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Ookami Mio"
+  ],
+  "stream_summary_zh_tw": "大神澪作為聖誕歌回接力的主辦人兼第一棒，詳細介紹本次 27 位成員接力的規則、代打機制與待機室導流方式（避免重演去年推特帳號被凍結的插曲）。曲目方面她獻唱竹內瑪莉亞的《すてきなホリデイ》與 DREAMS COME TRUE 的《雪のクリスマス》，最後準時在 20 分鐘交棒給常闇永遠。",
+  "track_count": 2,
+  "playable_track_count": 2,
+  "talk_chapter_count": 3,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_49cac6b054",
+      "start_seconds": 377,
+      "end_seconds": 642,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "すてきなホリデイ",
+      "title_canonical": "すてきなホリデイ",
+      "original_artist": "竹内まりや",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_9c73f4a68b",
+      "start_seconds": 870,
+      "end_seconds": 1159,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "雪のクリスマス",
+      "title_canonical": "雪のクリスマス",
+      "original_artist": "DREAMS COME TRUE",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 377,
+      "title_zh_tw": "開場企劃說明與待機規則介紹",
+      "summary_zh_tw": "播放待機音樂後登場，作為第一棒說明本次 27 位成員每人 20 分鐘的聖誕歌回接力流程與預約時間表仕様。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 642,
+      "end_seconds": 870,
+      "title_zh_tw": "推特凍結往事與代打機制說明",
+      "summary_zh_tw": "分享去年因連續發推宣傳接力而被推特停權的插曲，今年改用待機室與播放清單導流；說明成員若遲到超過五分鐘將由自己開窗代打，並感謝ハム製作的聖誕編曲背景音。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1159,
+      "end_seconds": 1214,
+      "title_zh_tw": "結尾感想與交棒常闇永遠",
+      "summary_zh_tw": "剛好滿 20 分鐘收尾，自嘲剛吃完午餐喉嚨狀態不算最佳日後想再雪恥，並交棒給下一棒常闇永遠。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b061",
+  "source_generated_at": "2026-12-14T08:25:00Z"
+}

@@ -1,0 +1,222 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "iDuOmcJvQRY",
+  "channel_id": "UCDqI2jOz0weumE8s7paEk6g",
+  "channel_name": "Robocosan",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【縦型歌枠】ゲリラカラオケしにき～たよ❤【ロボ子さん / ホロライブ】",
+  "published_at": "2024-01-11T08:24:12Z",
+  "duration_seconds": 4630,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "Robocosan"
+  ],
+  "stream_summary_zh_tw": "本場為蘿蔔子在等待與赤井心連動前的空檔舉辦的直式突襲歌回。全場共演唱 10 首風格多樣的日文歌曲，從抒情、洗腦流行曲到低音魅力曲風皆有涉獵，並在後半段大玩〈Overdose〉不同聲線挑戰與趣味聲音模仿秀，氣氛輕鬆愉快。",
+  "track_count": 10,
+  "playable_track_count": 10,
+  "talk_chapter_count": 4,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_fbc6af5cbb",
+      "start_seconds": 269,
+      "end_seconds": 511,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "花に亡霊 (Ghost in the flowers)",
+      "title_canonical": "花に亡霊",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_c1f478f964",
+      "start_seconds": 741,
+      "end_seconds": 828,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "鼓動 (Heatbeat)",
+      "title_canonical": "鼓動",
+      "original_artist": "femme fatale",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": "1 chorus",
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_04df1c3141",
+      "start_seconds": 991,
+      "end_seconds": 1174,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ちゅ、多様性。(Chu, tayousei)",
+      "title_canonical": "ちゅ、多様性。",
+      "original_artist": "ano",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_04ee965946",
+      "start_seconds": 1700,
+      "end_seconds": 1883,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "死ぬのがいいわ (Shinunoga ii wa)",
+      "title_canonical": "死ぬのがいいわ",
+      "original_artist": "藤井風",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_a3d63dc241",
+      "start_seconds": 2004,
+      "end_seconds": 2226,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "忘れじの言の葉(Forgotten Words)",
+      "title_canonical": "忘れじの言の葉",
+      "original_artist": "未来古代楽団",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_9fde72cc6b",
+      "start_seconds": 2407,
+      "end_seconds": 2549,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ダーリン (Darling)",
+      "title_canonical": "ダーリン",
+      "original_artist": "須田景凪",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_c816ca5491",
+      "start_seconds": 2767,
+      "end_seconds": 3108,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "季節は次々死んでいく (Season Dies One After)",
+      "title_canonical": "季節は次々死んでいく",
+      "original_artist": "amazarashi",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_b777af8913",
+      "start_seconds": 3209,
+      "end_seconds": 3474,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "恋だろ (It's love)",
+      "title_canonical": "恋だろ",
+      "original_artist": "wacci",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_3e1b9310ae",
+      "start_seconds": 3621,
+      "end_seconds": 3800,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "overdose",
+      "title_canonical": "Overdose",
+      "original_artist": "なとり",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": "女 key",
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_a4876d4897",
+      "start_seconds": 4468,
+      "end_seconds": 4560,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "香水 (Perfume)",
+      "title_canonical": "香水",
+      "original_artist": "瑛人",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": "1 chorus",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 269,
+      "title_zh_tw": "待機與開場問候、髮型分享",
+      "summary_zh_tw": "待機音樂結束後向觀眾打招呼，說明在等待赤井心到來前的空檔臨時開了直式突襲歌回，並開心展示今天搭配大蝴蝶結的新髮型。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1174,
+      "end_seconds": 1700,
+      "title_zh_tw": "洗手間中場插曲與房間整理閒聊",
+      "summary_zh_tw": "唱完〈ちゅ、多様性。〉後急忙去上洗手間，回來後與觀眾互動並聊到房間空寶特瓶與紙袋的收納趣事，同時感嘆自己腦內的卡拉 OK 新歌庫尚未更新。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 3800,
+      "end_seconds": 4468,
+      "title_zh_tw": "〈Overdose〉聲線實驗與聲優模仿秀",
+      "summary_zh_tw": "唱完女 key 版〈Overdose〉後嘗試用各種不同聲線演唱並打算拍成短影音，接著應觀眾要求展開聲優與成員的趣味聲音模仿。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 4560,
+      "end_seconds": 4629,
+      "title_zh_tw": "結尾預告與道別",
+      "summary_zh_tw": "唱完〈香水〉副歌後決定結束本次突襲歌回，預告接下來晚間六點將與赤井心一起連動並去迎接對方，隨後向觀眾道別。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b003",
+  "source_generated_at": "2026-12-14T05:05:00Z"
+}

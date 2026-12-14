@@ -1,0 +1,126 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "7NBLkTqH904",
+  "channel_id": "UC5CwaMl1eIgY8h02uZw7u8A",
+  "channel_name": "Hoshimachi Suisei",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【#ホロクリスマス歌枠リレー】【ホロライブ / 星街すいせい】",
+  "published_at": "2022-12-25T11:22:05Z",
+  "duration_seconds": 1178,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Hoshimachi Suisei"
+  ],
+  "stream_summary_zh_tw": "Hoshimachi Suisei 參與 2022 年 hololive 聖誕歌回接力（20:00 JST 時段），開場播放即將於當晚 0 時發行的《ソワレ》作為待機背景音樂後，接連演唱《Overdose》、《JUICY》、《ブレーメン》與《ノーダウト》共 4 首近期熱門及個人喜愛的曲目，最後宣傳第二張專輯《Specter》與第二次個人演唱會並交棒給風真いろは。",
+  "track_count": 4,
+  "playable_track_count": 4,
+  "talk_chapter_count": 4,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_3e1b9310ae",
+      "start_seconds": 133,
+      "end_seconds": 305,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "オーバードーズ",
+      "title_canonical": "Overdose",
+      "original_artist": "なとり",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_41fab9341a",
+      "start_seconds": 360,
+      "end_seconds": 555,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "JUICY",
+      "title_canonical": "JUICY",
+      "original_artist": "Snow Man",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_ae893f2439",
+      "start_seconds": 613,
+      "end_seconds": 852,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ブレーメン",
+      "title_canonical": "ブレーメン",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_1dc85b7fb5",
+      "start_seconds": 911,
+      "end_seconds": 1092,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ノーダウト",
+      "title_canonical": "ノーダウト",
+      "original_artist": "Official髭男dism",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 305,
+      "end_seconds": 360,
+      "title_zh_tw": "自我介紹與選曲方針",
+      "summary_zh_tw": "以招牌問候開場，坦言今天歌單與聖誕節完全無關，而是選了近期流行及自己喜歡的 4 首歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 555,
+      "end_seconds": 613,
+      "title_zh_tw": "喝水休息與宣傳提示",
+      "summary_zh_tw": "感謝 Super Chat 與新加入會員，喝水休息並提醒大家留意畫面右下角的活動宣傳。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 852,
+      "end_seconds": 911,
+      "title_zh_tw": "最後一首預告",
+      "summary_zh_tw": "表示自己習慣把間奏放完，確認剩餘時間後準備進入壓軸曲目，並提醒下一棒為風真いろは。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1092,
+      "end_seconds": 1177,
+      "title_zh_tw": "專輯與演唱會宣傳及交棒",
+      "summary_zh_tw": "宣傳即將於 1 月發行的第二張專輯《Specter》與個人演唱會，最後引導觀眾自動跳轉至風真いろは的直播間。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b031",
+  "source_generated_at": "2026-12-14T05:38:00Z"
+}

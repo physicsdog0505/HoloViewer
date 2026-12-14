@@ -1,0 +1,134 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "_wroO3JR0BE",
+  "channel_id": "UC1DCedRgGHBdm81E1llLhOQ",
+  "channel_name": "Usada Pekora",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【 #ホロクリスマス歌枠リレー 】クリスマスだし歌っちゃう！！！！！！！ぺこ！【ホロライブ/兎田ぺこら】",
+  "published_at": "2021-12-25T11:24:11Z",
+  "duration_seconds": 1234,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Usada Pekora"
+  ],
+  "stream_summary_zh_tw": "本場為 2021 年 hololive 聖誕歌回接力的兔田佩克拉場次，開場朗誦聖誕詩詞並接連演唱四首動畫與偶像歌曲，中途雖遇麥克風介面短暫斷線仍順利完唱，最後交棒給博衣小夜璃。",
+  "track_count": 4,
+  "playable_track_count": 4,
+  "talk_chapter_count": 5,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_d1bce572dc",
+      "start_seconds": 210,
+      "end_seconds": 461,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Snow halation",
+      "title_canonical": "Snow halation",
+      "original_artist": "μ's",
+      "singers": [
+        "Usada Pekora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_92a59ae1eb",
+      "start_seconds": 500,
+      "end_seconds": 695,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "マジックナンバー",
+      "title_canonical": "マジックナンバー",
+      "original_artist": "坂本真綾",
+      "singers": [
+        "Usada Pekora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_d4d5fc7ade",
+      "start_seconds": 745,
+      "end_seconds": 1007,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Agape",
+      "title_canonical": "Agape",
+      "original_artist": "メロキュア",
+      "singers": [
+        "Usada Pekora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_c9a04e32da",
+      "start_seconds": 1042,
+      "end_seconds": 1200,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ムーンライト伝説",
+      "title_canonical": "ムーンライト伝説",
+      "original_artist": "DALI",
+      "singers": [
+        "Usada Pekora"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 209,
+      "title_zh_tw": "開場近況與聖誕詩詞",
+      "summary_zh_tw": "向觀眾說明近期耳部休養狀況並唸出準備好的聖誕詩詞，接著提及與上一棒撞歌的小插曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 462,
+      "end_seconds": 499,
+      "title_zh_tw": "演唱感想與第二首預告",
+      "summary_zh_tw": "坦言現場相當緊張並挑選自己喜愛的動畫歌曲作為第二首。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 696,
+      "end_seconds": 744,
+      "title_zh_tw": "時間分配閒聊",
+      "summary_zh_tw": "發現時間比預期充裕，決定多唱幾首短版與經典歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1008,
+      "end_seconds": 1041,
+      "title_zh_tw": "設備斷線插曲說明",
+      "summary_zh_tw": "說明方才 USB 音訊介面突然斷線的小意外並準備最後一首歌。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 1201,
+      "end_seconds": 1233,
+      "title_zh_tw": "結尾道別與交棒",
+      "summary_zh_tw": "祝福大家聖誕快樂並交棒給下一位成員博衣小夜璃。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b060",
+  "source_generated_at": "2026-12-14T10:15:00Z"
+}

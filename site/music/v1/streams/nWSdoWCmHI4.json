@@ -1,0 +1,278 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "nWSdoWCmHI4",
+  "channel_id": "UCL_qhgtOy0dy1Agp8vkySQg",
+  "channel_name": "Mori Calliope",
+  "group": "EN",
+  "member_status": "active",
+  "title": "【KARAOKE】LAST SPUR Before Live Show! Exciting Updates! Singing My Heart Out!",
+  "published_at": "2022-07-18T06:14:29Z",
+  "duration_seconds": 7637,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Mori Calliope"
+  ],
+  "stream_summary_zh_tw": "森美聲於 2022 年 7 月 18 日在首次個人演唱會前夕舉辦的練唱兼預熱歌回。除了熱唱個人原創曲〈Empress〉、〈Ouroboros〉、Lo-Fi 版〈Red〉、〈Scuffed Up Age〉與安可曲〈end of a life〉外，也特別選唱了火雞、Kobo、Sana、Baelz 與星街彗星等 hololive 夥伴的歌曲並向即將畢業的 Sana 溫情致意，後半段則宣傳演唱會周邊補貨及分享 HoloTEMPUS 相關心得。",
+  "track_count": 10,
+  "playable_track_count": 10,
+  "talk_chapter_count": 11,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_b072a81cb3",
+      "start_seconds": 975,
+      "end_seconds": 1285,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Empress",
+      "title_canonical": "Empress",
+      "original_artist": "Mori Calliope",
+      "singers": [
+        "Mori Calliope"
+      ],
+      "version_note": "900 秒處曾短暫重開伴奏，975 秒正式演唱",
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_d4c3a261b0",
+      "start_seconds": 1351,
+      "end_seconds": 1550,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Fever Night",
+      "title_canonical": "Fever Night",
+      "original_artist": "Takanashi Kiara",
+      "singers": [
+        "Mori Calliope"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_e11e35f75a",
+      "start_seconds": 1661,
+      "end_seconds": 1805,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Mantra Hujan",
+      "title_canonical": "Mantra Hujan",
+      "original_artist": "Kobo Kanaeru",
+      "singers": [
+        "Mori Calliope"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_c134e026bc",
+      "start_seconds": 1889,
+      "end_seconds": 2053,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Astrogirl",
+      "title_canonical": "Astrogirl",
+      "original_artist": "Tsukumo Sana",
+      "singers": [
+        "Mori Calliope"
+      ],
+      "version_note": "獻給九十九佐命的致意演唱",
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_e575d7567b",
+      "start_seconds": 2247,
+      "end_seconds": 2475,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Ouroboros",
+      "title_canonical": "Ouroboros",
+      "original_artist": "Mori Calliope",
+      "singers": [
+        "Mori Calliope"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_2bfd93d751",
+      "start_seconds": 2692,
+      "end_seconds": 2915,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "PLAY DICE!",
+      "title_canonical": "PLAY DICE!",
+      "original_artist": "Hakos Baelz",
+      "singers": [
+        "Mori Calliope"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_19eceb1ad4",
+      "start_seconds": 3030,
+      "end_seconds": 3279,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "GHOST",
+      "title_canonical": "GHOST",
+      "original_artist": "星街すいせい",
+      "singers": [
+        "Mori Calliope"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_14e7af9e93",
+      "start_seconds": 3660,
+      "end_seconds": 3914,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Red",
+      "title_canonical": "Red",
+      "original_artist": "Mori Calliope",
+      "singers": [
+        "Mori Calliope"
+      ],
+      "version_note": "Lo-Fi ver.",
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_b26d496d70",
+      "start_seconds": 3982,
+      "end_seconds": 4260,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Scuffed Up Age",
+      "title_canonical": "Scuffed Up Age",
+      "original_artist": "Mori Calliope",
+      "singers": [
+        "Mori Calliope"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_4ccee8b926",
+      "start_seconds": 4371,
+      "end_seconds": 4668,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "end of a life",
+      "title_canonical": "end of a life",
+      "original_artist": "Mori Calliope",
+      "singers": [
+        "Mori Calliope"
+      ],
+      "version_note": "安可曲",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 344,
+      "end_seconds": 974,
+      "title_zh_tw": "開場問候與個人演唱會前 6 首免費直播公告",
+      "summary_zh_tw": "向觀眾問候並分享個人演唱會籌備近況，驚喜宣布演唱會前 6 首曲目將開放免費直播。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1293,
+      "end_seconds": 1350,
+      "title_zh_tw": "曲間感言",
+      "summary_zh_tw": "唱完〈Empress〉後的簡短喘息與感言。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1550,
+      "end_seconds": 1660,
+      "title_zh_tw": "〈Fever Night〉心得與印尼語曲預告",
+      "summary_zh_tw": "分享演唱 Kiara 歌曲的心得，並預告下一首挑戰 Kobo 的印尼語原創曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1807,
+      "end_seconds": 1888,
+      "title_zh_tw": "對 Sana 的致意",
+      "summary_zh_tw": "介紹即將演唱的〈Astrogirl〉，表達對九十九佐命的喜愛與祝福。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 2053,
+      "end_seconds": 2246,
+      "title_zh_tw": "懷念 Sana 與調整伴奏",
+      "summary_zh_tw": "唱完〈Astrogirl〉後談及對 Sana 的回憶，並調整下一首歌曲的伴奏音軌。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 2475,
+      "end_seconds": 2691,
+      "title_zh_tw": "《來自深淵》話題、清唱互動與下首預告",
+      "summary_zh_tw": "與聊天室聊到動畫《來自深淵》、短暫清唱逗趣片段，並預告接下來演唱 Baelz 的〈PLAY DICE!〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 2915,
+      "end_seconds": 3029,
+      "title_zh_tw": "〈GHOST〉演唱準備",
+      "summary_zh_tw": "感謝觀眾支持並準備演唱星街彗星的代表作〈GHOST〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 3281,
+      "end_seconds": 3659,
+      "title_zh_tw": "演唱會周邊補貨與回放期限公告",
+      "summary_zh_tw": "詳細說明個人演唱會周邊商品補貨消息以及付費直播回放的觀看期限。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 3914,
+      "end_seconds": 3981,
+      "title_zh_tw": "Lo-Fi 版〈Red〉感想",
+      "summary_zh_tw": "分享演唱 Lo-Fi 編曲版〈Red〉的感受並切換下一首曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 10,
+      "start_seconds": 4260,
+      "end_seconds": 4370,
+      "title_zh_tw": "安可呼聲與壓軸準備",
+      "summary_zh_tw": "回應聊天室的安可請求，準備帶來最後一首原創曲〈end of a life〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 11,
+      "start_seconds": 4668,
+      "end_seconds": 7480,
+      "title_zh_tw": "安可後感言、Super Chat 感謝與 HoloTEMPUS 分享",
+      "summary_zh_tw": "演唱結束後再度宣傳 EP 與演唱會資訊，唸讀感謝 Super Chat 並分享對 HoloTEMPUS 出道及相關話題的心得。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b043",
+  "source_generated_at": "2026-12-14T09:06:00Z"
+}

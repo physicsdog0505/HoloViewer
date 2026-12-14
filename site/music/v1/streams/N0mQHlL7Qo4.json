@@ -1,0 +1,226 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "N0mQHlL7Qo4",
+  "channel_id": "UC7fk0CB07ly8oSl0aqKkqFg",
+  "channel_name": "Nakiri Ayame",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【３周年記念】祝３周年記念ライブ！！！宵の余、良い！！！！！！！🌸🌙　#百鬼あやめ３周年",
+  "published_at": "2021-10-02T12:09:06Z",
+  "duration_seconds": 3810,
+  "category": "music_live",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "百鬼あやめ",
+    "猫又おかゆ",
+    "戌神ころね",
+    "白銀ノエル",
+    "大空スバル",
+    "白上フブキ",
+    "大神ミオ"
+  ],
+  "stream_summary_zh_tw": "百鬼綾目出道三週年紀念 3D 演唱會，邀請貓又小粥、戌神沁音、白銀諾艾爾、大空昴、白上吹雪與大神澪擔任嘉賓，全場共演出 10 首歌曲，並於壓軸首次完整唱跳個人首支原創曲《宵の余、良い！》。",
+  "track_count": 10,
+  "playable_track_count": 10,
+  "talk_chapter_count": 3,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_27592c5ab4",
+      "start_seconds": 207,
+      "end_seconds": 488,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ファンサ",
+      "title_canonical": "ファンサ",
+      "original_artist": "mona (CV: 夏川椎菜) / HoneyWorks",
+      "singers": [
+        "百鬼あやめ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_e2034b0c5b",
+      "start_seconds": 510,
+      "end_seconds": 756,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ハイタッチ☆メモリー",
+      "title_canonical": "ハイタッチ☆メモリー",
+      "original_artist": "小倉唯",
+      "singers": [
+        "百鬼あやめ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_6f52deb7f7",
+      "start_seconds": 898,
+      "end_seconds": 1148,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "言って。",
+      "title_canonical": "言って。",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "百鬼あやめ",
+        "猫又おかゆ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_b472cd4c0f",
+      "start_seconds": 1284,
+      "end_seconds": 1536,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ルカルカ★ナイトフィーバー",
+      "title_canonical": "ルカルカ★ナイトフィーバー",
+      "original_artist": "samfree feat. 巡音ルカ",
+      "singers": [
+        "百鬼あやめ",
+        "戌神ころね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_abc95445ee",
+      "start_seconds": 1677,
+      "end_seconds": 1893,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ebb and flow",
+      "title_canonical": "ebb and flow",
+      "original_artist": "Ray",
+      "singers": [
+        "百鬼あやめ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_1e2b91348e",
+      "start_seconds": 1916,
+      "end_seconds": 2172,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "アリシア",
+      "title_canonical": "アリシア",
+      "original_artist": "ClariS",
+      "singers": [
+        "百鬼あやめ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_d4e2fdf272",
+      "start_seconds": 2259,
+      "end_seconds": 2395,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ドキッ!こういうのが恋なの?",
+      "title_canonical": "ドキッ!こういうのが恋なの?",
+      "original_artist": "えり〜な (キャナァーリ倶楽部)",
+      "singers": [
+        "百鬼あやめ",
+        "白銀ノエル"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_13373ff881",
+      "start_seconds": 2571,
+      "end_seconds": 2838,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "U&I",
+      "title_canonical": "U&I",
+      "original_artist": "放課後ティータイム",
+      "singers": [
+        "百鬼あやめ",
+        "大空スバル"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_ed4a1e0ad6",
+      "start_seconds": 2984,
+      "end_seconds": 3208,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "百花繚乱花吹雪",
+      "title_canonical": "百花繚乱花吹雪",
+      "original_artist": "白上フブキ, 百鬼あやめ, 大神ミオ",
+      "singers": [
+        "百鬼あやめ",
+        "白上フブキ",
+        "大神ミオ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_f21dd775ed",
+      "start_seconds": 3450,
+      "end_seconds": 3747,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "宵の余、良い！",
+      "title_canonical": "宵の余、良い！",
+      "original_artist": "百鬼あやめ",
+      "singers": [
+        "百鬼あやめ"
+      ],
+      "version_note": "首支個人原創曲完整披露",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 207,
+      "title_zh_tw": "三週年演唱會開場與待機",
+      "summary_zh_tw": "三週年 3D 紀念演唱會待機畫面與開場準備。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 756,
+      "end_seconds": 898,
+      "title_zh_tw": "開場 MC 與第一位嘉賓登場",
+      "summary_zh_tw": "百鬼綾目打招呼並介紹第一位來賓貓又小粥登場。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 3208,
+      "end_seconds": 3450,
+      "title_zh_tw": "重大發表與壓軸曲目介紹",
+      "summary_zh_tw": "感謝所有來賓與觀眾後，宣布首支原創曲《宵の余、良い！》相關消息並準備壓軸演出。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b069",
+  "source_generated_at": "2026-12-14T09:15:00Z"
+}

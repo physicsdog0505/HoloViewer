@@ -1,0 +1,230 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "pFwb-U3BwjA",
+  "channel_id": "UC1opHUrw8rvnsadT-iGp7Cg",
+  "channel_name": "Minato Aqua",
+  "group": "JP",
+  "member_status": "graduated",
+  "title": "【歌枠】うたうよ。/ Singing for you 🎵【湊あくあ】",
+  "published_at": "2020-09-13T17:33:12Z",
+  "duration_seconds": 11640,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Minato Aqua"
+  ],
+  "stream_summary_zh_tw": "湊阿庫婭的深夜歌回與長篇雜談直播，前段共演唱 11 首流行、搖滾與 Vocaloid 曲目，包含《夜に駆ける》、《アイマイモコ》、《モザイクロール》、《風になる》、《猫》、《カブトムシ》、《粉雪》與《夜明けとホタル》等；後段約一個半小時則進行斗內感謝，並暢聊 Minecraft 建築計畫、DC 超級英雄電影與碧藍航線等話題。",
+  "track_count": 11,
+  "playable_track_count": 11,
+  "talk_chapter_count": 3,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_5a2c63ecbb",
+      "start_seconds": 1065,
+      "end_seconds": 1326,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "夜に駆ける",
+      "title_canonical": "夜に駆ける",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_b44eed1474",
+      "start_seconds": 1653,
+      "end_seconds": 1890,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "アイマイモコ",
+      "title_canonical": "アイマイモコ",
+      "original_artist": "水瀬いのり",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_0d547a2a67",
+      "start_seconds": 2135,
+      "end_seconds": 2290,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "モザイクロール",
+      "title_canonical": "モザイクロール",
+      "original_artist": "DECO*27",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_c20b76eae8",
+      "start_seconds": 2448,
+      "end_seconds": 2711,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "風になる",
+      "title_canonical": "風になる",
+      "original_artist": "つじあやの",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_1e86625ef0",
+      "start_seconds": 2863,
+      "end_seconds": 3130,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "猫",
+      "title_canonical": "猫",
+      "original_artist": "DISH//",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_8ca26acd60",
+      "start_seconds": 3234,
+      "end_seconds": 3548,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "カブトムシ",
+      "title_canonical": "カブトムシ",
+      "original_artist": "aiko",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_fbc6af5cbb",
+      "start_seconds": 3713,
+      "end_seconds": 3952,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "花に亡霊",
+      "title_canonical": "花に亡霊",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_d1aa3957d0",
+      "start_seconds": 4316,
+      "end_seconds": 4576,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "シルシ",
+      "title_canonical": "シルシ",
+      "original_artist": "LiSA",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_6f50273864",
+      "start_seconds": 4758,
+      "end_seconds": 5035,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "粉雪",
+      "title_canonical": "粉雪",
+      "original_artist": "レミオロメン",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_62b9d99249",
+      "start_seconds": 5464,
+      "end_seconds": 5752,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ハロ/ハワユ",
+      "title_canonical": "ハロ/ハワユ",
+      "original_artist": "ナノウ",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_5c47520b47",
+      "start_seconds": 6099,
+      "end_seconds": 6462,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "夜明けとホタル",
+      "title_canonical": "夜明けとホタル",
+      "original_artist": "n-buna",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 1064,
+      "title_zh_tw": "開場近況分享與遠行錄音趣事",
+      "summary_zh_tw": "分享東京錄音行程、Minecraft 伺服器話題與四人連動預告。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 5036,
+      "end_seconds": 5463,
+      "title_zh_tw": "更新畫面歌單與選曲調整",
+      "summary_zh_tw": "邊更新直播畫面的歌單文字邊決定接下來演唱《ハロ/ハワユ》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 6463,
+      "end_seconds": 11640,
+      "title_zh_tw": "斗內朗讀與長篇深夜雜談",
+      "summary_zh_tw": "演唱結束後朗讀斗內，聊 Minecraft 海賊船設計、蝙蝠俠與 DC 美漫電影、碧藍航線開發進度及鋼琴編曲規劃。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b105",
+  "source_generated_at": "2026-12-14T11:00:00Z"
+}

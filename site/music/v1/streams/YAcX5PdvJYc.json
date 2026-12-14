@@ -1,0 +1,276 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "YAcX5PdvJYc",
+  "channel_id": "UC3n5uGu18FoCy23ggWWp8tA",
+  "channel_name": "Nanashi Mumei",
+  "group": "EN",
+  "member_status": "graduated",
+  "title": "【MUMEI'S BIRTHDAY】Karaoke with GUESTS !! + Announcements and MORE !! #itsMeiBday",
+  "published_at": "2023-08-05T06:08:32Z",
+  "duration_seconds": 9729,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Nanashi Mumei",
+    "Hakos Baelz",
+    "Anya Melfissa",
+    "Ouro Kronii",
+    "Shirogane Noel",
+    "Yozora Mel",
+    "Momosuzu Nene",
+    "Vestia Zeta",
+    "Takane Lui",
+    "Gawr Gura",
+    "Hakui Koyori",
+    "IRyS",
+    "Ceres Fauna"
+  ],
+  "stream_summary_zh_tw": "Nanashi Mumei 的 2023 年生日慶祝直播，前半段因感冒鼻塞及行程緊湊，以預錄方式與 10 位 hololive 成員（Hakos Baelz、Anya Melfissa、Ouro Kronii、白銀ノエル、夜空メル、桃鈴ねね、Vestia Zeta、鷹嶺ルイ、Gawr Gura、博衣こより）合唱日文曲，並介紹 2023 生日周邊；後半段則與 CouncilRyS 成員（IRyS、Ceres Fauna、Hakos Baelz、語音連線的 Ouro Kronii）及線下驚喜來賓白銀ノエル一同慶生、品嚐蛋糕並公布〈Stellar Stellar〉翻唱與原創曲動畫 MV 預告。",
+  "track_count": 10,
+  "playable_track_count": 10,
+  "talk_chapter_count": 8,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_8c199ca2c2",
+      "start_seconds": 473,
+      "end_seconds": 660,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "シルエット",
+      "title_canonical": "シルエット",
+      "original_artist": "KANA-BOON",
+      "singers": [
+        "Nanashi Mumei",
+        "Hakos Baelz"
+      ],
+      "version_note": "預錄合唱",
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_1e20ec7d36",
+      "start_seconds": 946,
+      "end_seconds": 1093,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "アイデンティティ",
+      "title_canonical": "アイデンティティ",
+      "original_artist": "Kanaria",
+      "singers": [
+        "Nanashi Mumei",
+        "Anya Melfissa"
+      ],
+      "version_note": "預錄合唱",
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_a63fc8764b",
+      "start_seconds": 1250,
+      "end_seconds": 1410,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "いかないで",
+      "title_canonical": "いかないで",
+      "original_artist": "想太",
+      "singers": [
+        "Nanashi Mumei",
+        "Ouro Kronii"
+      ],
+      "version_note": "預錄合唱",
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_3aeaad36b5",
+      "start_seconds": 1519,
+      "end_seconds": 1761,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "悲しみをやさしさに",
+      "title_canonical": "悲しみをやさしさに",
+      "original_artist": "little by little",
+      "singers": [
+        "Nanashi Mumei",
+        "Shirogane Noel"
+      ],
+      "version_note": "預錄合唱",
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_faf2d24702",
+      "start_seconds": 1860,
+      "end_seconds": 2095,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "sweets parade",
+      "title_canonical": "sweets parade",
+      "original_artist": "髏々宮カルタ（花澤香菜）",
+      "singers": [
+        "Nanashi Mumei",
+        "Yozora Mel"
+      ],
+      "version_note": "預錄合唱",
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_abcd0b86e2",
+      "start_seconds": 2281,
+      "end_seconds": 2515,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ハッピーシンセサイザ",
+      "title_canonical": "ハッピーシンセサイザ",
+      "original_artist": "EasyPop",
+      "singers": [
+        "Nanashi Mumei",
+        "Momosuzu Nene"
+      ],
+      "version_note": "預錄合唱",
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_4bdd38ed74",
+      "start_seconds": 2652,
+      "end_seconds": 2878,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "恋愛サーキュレーション",
+      "title_canonical": "恋愛サーキュレーション",
+      "original_artist": "千石撫子（花澤香菜）",
+      "singers": [
+        "Nanashi Mumei",
+        "Vestia Zeta"
+      ],
+      "version_note": "預錄合唱",
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_2439e95f32",
+      "start_seconds": 2980,
+      "end_seconds": 3180,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "嘘",
+      "title_canonical": "嘘",
+      "original_artist": "シド",
+      "singers": [
+        "Nanashi Mumei",
+        "Takane Lui"
+      ],
+      "version_note": "預錄合唱",
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_193371652d",
+      "start_seconds": 3286,
+      "end_seconds": 3495,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Tell Your World",
+      "title_canonical": "Tell Your World",
+      "original_artist": "livetune feat. 初音ミク",
+      "singers": [
+        "Nanashi Mumei",
+        "Gawr Gura"
+      ],
+      "version_note": "預錄合唱",
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_fbc6af5cbb",
+      "start_seconds": 4387,
+      "end_seconds": 4625,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "花に亡霊",
+      "title_canonical": "花に亡霊",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Nanashi Mumei",
+        "Hakui Koyori"
+      ],
+      "version_note": "預錄合唱",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 472,
+      "title_zh_tw": "開場問候、重感冒近況與預錄歌回說明",
+      "summary_zh_tw": "解釋因硬體臨時重設延遲開播 20 分鐘，且因重感冒鼻塞將預錄合唱歌單拆為上下兩部進行。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 661,
+      "end_seconds": 945,
+      "title_zh_tw": "與 Bae 合唱感想與 Anya 生日祝賀",
+      "summary_zh_tw": "感謝 Bae 的演唱並播放 Anya Melfissa 錄製的生日祝福訊息。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1094,
+      "end_seconds": 1518,
+      "title_zh_tw": "感冒狀態自嘲、Kronii 與諾艾爾前輩串場",
+      "summary_zh_tw": "預告康復後想重錄第二部，播放與 Kronii 合唱時忘記關 BGM 的小插曲，接著進入白銀ノエル合唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1762,
+      "end_seconds": 2280,
+      "title_zh_tw": "梅露前輩合唱、Bijou 音軌遺失插曲",
+      "summary_zh_tw": "與夜空メル合唱後，原本要播放與 Koseki Bijou 的合唱卻找不到伴奏音軌而改留待第二部，改播桃鈴ねね合唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 2516,
+      "end_seconds": 3285,
+      "title_zh_tw": "Zeta、鷹嶺露依與 Gura 合唱串場",
+      "summary_zh_tw": "感謝各嘉賓參與，播放鷹嶺露依邀請去迪士尼樂園的生日訊息及與 Gura 的高難度合唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 3496,
+      "end_seconds": 4386,
+      "title_zh_tw": "2023 生日周邊介紹與博衣小夜璃祝福",
+      "summary_zh_tw": "介紹隨行杯、托盤、Friend 托特包等生日周邊與簽名特典，並播放博衣こより的英文祝福訊息。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 4626,
+      "end_seconds": 5080,
+      "title_zh_tw": "歌回結束與線下聯動準備待機",
+      "summary_zh_tw": "感謝所有預錄合唱嘉賓，並切換待機畫面準備迎接線下生日派對嘉賓。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 5081,
+      "end_seconds": 9729,
+      "title_zh_tw": "線下生日派對與重大告知",
+      "summary_zh_tw": "IRyS、Ceres Fauna、Hakos Baelz 與語音連線的 Ouro Kronii 獻唱生日快樂歌，驚喜嘉賓白銀ノエル帶來 CAPCOM 周邊與甜點禮物；最後公布 8 月會員桌布、原創曲動畫 MV 單格預告及〈Stellar Stellar〉翻唱即將首播。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b015",
+  "source_generated_at": "2026-12-14T08:52:00Z"
+}

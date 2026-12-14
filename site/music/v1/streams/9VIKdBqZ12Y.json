@@ -1,0 +1,198 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "9VIKdBqZ12Y",
+  "channel_id": "UC_vMYWcDjmfdpH6r4TTn1MQ",
+  "channel_name": "Kazama Iroha",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】すこし落ち着いてきたので久々に歌枠でござる🎤【風真いろは/ホロライブ】",
+  "published_at": "2023-06-01T11:16:10Z",
+  "duration_seconds": 4157,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "Kazama Iroha"
+  ],
+  "stream_summary_zh_tw": "風真伊呂波在五月忙碌告一段落後舉辦的久違個人歌回，試用大幅擴充曲庫的新版卡拉 OK 系統，選曲以懷舊動畫與早期 VOCALOID 經典為主軸，依序演唱〈CHE.R.RY〉、〈からくりピエロ〉、〈ヒロイン育成計画〉、〈乙女解剖〉、〈バラライカ〉、〈白金ディスコ〉、〈いーあるふぁんくらぶ〉、〈東京サマーセッション〉與〈少女レイ〉共 9 首歌曲。",
+  "track_count": 9,
+  "playable_track_count": 9,
+  "talk_chapter_count": 3,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_796b330dd6",
+      "start_seconds": 353,
+      "end_seconds": 563,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "CHE.R.RY / YUI",
+      "title_canonical": "CHE.R.RY",
+      "original_artist": "YUI",
+      "singers": [
+        "Kazama Iroha"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_825b6a2219",
+      "start_seconds": 768,
+      "end_seconds": 1022,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "からくりピエロ / 40mP feat. 初音ミク",
+      "title_canonical": "からくりピエロ",
+      "original_artist": "40mP feat. 初音ミク",
+      "singers": [
+        "Kazama Iroha"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_f6d270bb05",
+      "start_seconds": 1288,
+      "end_seconds": 1510,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ヒロイン育成計画 / HoneyWorks",
+      "title_canonical": "ヒロイン育成計画",
+      "original_artist": "HoneyWorks",
+      "singers": [
+        "Kazama Iroha"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_7c3411ad96",
+      "start_seconds": 1629,
+      "end_seconds": 1856,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "乙女解剖 / DECO*27 feat. 初音ミク",
+      "title_canonical": "乙女解剖",
+      "original_artist": "DECO*27 feat. 初音ミク",
+      "singers": [
+        "Kazama Iroha"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_b3dd4eae3e",
+      "start_seconds": 2022,
+      "end_seconds": 2237,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "バラライカ / 月島きらり(久住小春)",
+      "title_canonical": "バラライカ",
+      "original_artist": "月島きらり(久住小春)",
+      "singers": [
+        "Kazama Iroha"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_cea364447a",
+      "start_seconds": 2702,
+      "end_seconds": 2962,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "白金ディスコ / 阿良々木月火(井口裕香)",
+      "title_canonical": "白金ディスコ",
+      "original_artist": "阿良々木月火(井口裕香)",
+      "singers": [
+        "Kazama Iroha"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_c41f37fb32",
+      "start_seconds": 3137,
+      "end_seconds": 3370,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "いーあるふぁんくらぶ / みきとP feat.GUMI、鏡音リン",
+      "title_canonical": "いーあるふぁんくらぶ",
+      "original_artist": "みきとP feat. GUMI・鏡音リン",
+      "singers": [
+        "Kazama Iroha"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_ad0f04678a",
+      "start_seconds": 3496,
+      "end_seconds": 3741,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "東京サマーセッション / HoneyWorks",
+      "title_canonical": "東京サマーセッション",
+      "original_artist": "HoneyWorks",
+      "singers": [
+        "Kazama Iroha"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_73218bc4f3",
+      "start_seconds": 3848,
+      "end_seconds": 4080,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "少女レイ / みきとP feat. 初音ミク",
+      "title_canonical": "少女レイ",
+      "original_artist": "みきとP feat. 初音ミク",
+      "singers": [
+        "Kazama Iroha"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 352,
+      "title_zh_tw": "開場問候與音效調整",
+      "summary_zh_tw": "久違開台向觀眾打招呼，聊到五月忙碌生活逐漸穩定，並測試卡拉 OK 伴奏與麥克風回音。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 2238,
+      "end_seconds": 2701,
+      "title_zh_tw": "童年動畫回憶與選曲操作",
+      "summary_zh_tw": "聊起暑假在家看《偶像宣言》的回憶，讚嘆新版卡拉 OK 曲庫擴充，並重啟程式準備下一首曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 4081,
+      "end_seconds": 4156,
+      "title_zh_tw": "收尾感謝與明日連動預告",
+      "summary_zh_tw": "感謝觀眾收聽與會員禮物、Super Chat 支持，預告隔天預計有連動配信後道別。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b020",
+  "source_generated_at": "2026-12-14T09:49:00Z"
+}

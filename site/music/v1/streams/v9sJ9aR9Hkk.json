@@ -1,0 +1,190 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "v9sJ9aR9Hkk",
+  "channel_id": "UChgTyjG-pdNvxxhdsXfHQ5Q",
+  "channel_name": "Pavolia Reine",
+  "group": "ID",
+  "member_status": "active",
+  "title": "【KARAOKE】WELCOMING AUGUST WITH YOU【Pavolia Reine/hololiveID 2nd gen】",
+  "published_at": "2021-08-01T15:49:09Z",
+  "duration_seconds": 5771,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "partial_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Pavolia Reine"
+  ],
+  "stream_summary_zh_tw": "Pavolia Reine 迎接八月的歌回直播，主打經典動畫歌曲與部分較近期的人氣曲目，並在安可時段加碼鋼琴伴奏曲與拿手曲目。本次直播已確認演唱〈Butter-Fly〉（開場與結尾各一次）、〈プラチナ〉、〈Pretender〉、〈ギラギラ〉、〈Blurry Eyes〉、〈残酷な天使のテーゼ〉、〈God knows...〉與〈COLORS〉等 9 首歌曲，另有 5 首曲目因英文自動字幕未能轉錄日語歌詞而無法確認曲名。",
+  "track_count": 9,
+  "playable_track_count": 9,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_b8d1bac5b9",
+      "start_seconds": 84,
+      "end_seconds": 340,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Butter-Fly",
+      "title_canonical": "Butter-Fly",
+      "original_artist": "和田光司",
+      "singers": [
+        "Pavolia Reine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_709f2cdbd4",
+      "start_seconds": 583,
+      "end_seconds": 861,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "プラチナ",
+      "title_canonical": "プラチナ",
+      "original_artist": "坂本真綾",
+      "singers": [
+        "Pavolia Reine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_bef89f8baf",
+      "start_seconds": 1900,
+      "end_seconds": 2294,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Pretender",
+      "title_canonical": "Pretender",
+      "original_artist": "Official髭男dism",
+      "singers": [
+        "Pavolia Reine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_8d17bf61db",
+      "start_seconds": 2408,
+      "end_seconds": 2643,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ギラギラ",
+      "title_canonical": "ギラギラ",
+      "original_artist": "Ado",
+      "singers": [
+        "Pavolia Reine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_52237c9e63",
+      "start_seconds": 3108,
+      "end_seconds": 3360,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Blurry Eyes",
+      "title_canonical": "Blurry Eyes",
+      "original_artist": "L'Arc-en-Ciel",
+      "singers": [
+        "Pavolia Reine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_be9132c6fa",
+      "start_seconds": 3521,
+      "end_seconds": 3774,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "残酷な天使のテーゼ",
+      "title_canonical": "残酷な天使のテーゼ",
+      "original_artist": "高橋洋子",
+      "singers": [
+        "Pavolia Reine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_3988f2361b",
+      "start_seconds": 3948,
+      "end_seconds": 4222,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "God knows...",
+      "title_canonical": "God knows...",
+      "original_artist": "涼宮ハルヒ (CV. 平野綾)",
+      "singers": [
+        "Pavolia Reine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_f42aea4ace",
+      "start_seconds": 4700,
+      "end_seconds": 4921,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "COLORS",
+      "title_canonical": "COLORS",
+      "original_artist": "FLOW",
+      "singers": [
+        "Pavolia Reine"
+      ],
+      "version_note": "encore",
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_b8d1bac5b9",
+      "start_seconds": 5362,
+      "end_seconds": 5623,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Butter-Fly",
+      "title_canonical": "Butter-Fly",
+      "original_artist": "和田光司",
+      "singers": [
+        "Pavolia Reine"
+      ],
+      "version_note": "encore / reprise",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 83,
+      "title_zh_tw": "開場問候與八月歌回說明",
+      "summary_zh_tw": "Pavolia Reine 向觀眾問候，預告八月將舉辦兩場歌回並介紹本次以經典歌曲為主的歌單方向。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1210,
+      "end_seconds": 1413,
+      "title_zh_tw": "《K-ON!》樂器話題與中場休息",
+      "summary_zh_tw": "聊到因《K-ON!》而開始學樂器的風潮，暫離調整室溫後回來繼續演唱。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b074",
+  "source_generated_at": "2026-12-14T09:35:00Z"
+}

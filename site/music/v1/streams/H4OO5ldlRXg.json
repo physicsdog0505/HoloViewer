@@ -1,0 +1,230 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "H4OO5ldlRXg",
+  "channel_id": "UCYz_5n-uDuChHtLo7My1HnQ",
+  "channel_name": "Kureiji Ollie",
+  "group": "ID",
+  "member_status": "active",
+  "title": "【KARAOKE】ATTEMPTING TO SING MORE HOLOSONGS!!【Hololive ID 2nd Generation】",
+  "published_at": "2022-09-02T10:35:44Z",
+  "duration_seconds": 5899,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Kureiji Ollie"
+  ],
+  "stream_summary_zh_tw": "本場為 Kureiji Ollie 主題歌回直播，全場聚焦於 HOLOSTARS、hololive ID 與 hololive EN 成員的原創歌曲，包含〈Just Follow Stars〉、〈High Tide〉、〈Mantra Hujan〉、〈id:entity voices〉、〈Journey Like a Thousand Years〉與〈SPARKS〉等，並以自身原創曲〈JOLLIE JOLLIE〉壓軸收尾。",
+  "track_count": 11,
+  "playable_track_count": 11,
+  "talk_chapter_count": 3,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_8b0fa4010e",
+      "start_seconds": 530,
+      "end_seconds": 780,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Just Follow Stars",
+      "title_canonical": "Just Follow Stars",
+      "original_artist": "HOLOSTARS",
+      "singers": [
+        "Kureiji Ollie"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_de96f7a1fb",
+      "start_seconds": 1380,
+      "end_seconds": 1565,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "High Tide",
+      "title_canonical": "High Tide",
+      "original_artist": "Moona Hoshinova",
+      "singers": [
+        "Kureiji Ollie"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_e11e35f75a",
+      "start_seconds": 1775,
+      "end_seconds": 1865,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Mantra Hujan",
+      "title_canonical": "Mantra Hujan",
+      "original_artist": "Kobo Kanaeru",
+      "singers": [
+        "Kureiji Ollie"
+      ],
+      "version_note": "簡短版",
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_f8d541bb75",
+      "start_seconds": 2170,
+      "end_seconds": 2392,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "id:entity voices",
+      "title_canonical": "id:entity voices",
+      "original_artist": "hololive Indonesia",
+      "singers": [
+        "Kureiji Ollie"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_961ff24b84",
+      "start_seconds": 2663,
+      "end_seconds": 2876,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Journey Like a Thousand Years",
+      "title_canonical": "Journey Like a Thousand Years",
+      "original_artist": "hololive English -Myth-",
+      "singers": [
+        "Kureiji Ollie"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_d697d4e779",
+      "start_seconds": 3143,
+      "end_seconds": 3315,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "あの青空のせいだ",
+      "title_canonical": "あの青空のせいだ",
+      "original_artist": "Pavolia Reine",
+      "singers": [
+        "Kureiji Ollie"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_3e9e8f7099",
+      "start_seconds": 3587,
+      "end_seconds": 3855,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "愛の小さな歌",
+      "title_canonical": "愛の小さな歌",
+      "original_artist": "Moona Hoshinova",
+      "singers": [
+        "Kureiji Ollie"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_38fc7f725a",
+      "start_seconds": 4111,
+      "end_seconds": 4300,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "SPARKS",
+      "title_canonical": "SPARKS",
+      "original_artist": "Takanashi Kiara",
+      "singers": [
+        "Kureiji Ollie"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_de458ac8dd",
+      "start_seconds": 4704,
+      "end_seconds": 4958,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "W.I.M.",
+      "title_canonical": "W.I.M.",
+      "original_artist": "Arurandeisu",
+      "singers": [
+        "Kureiji Ollie"
+      ],
+      "version_note": "中途重唱",
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_edb0ebcfc0",
+      "start_seconds": 5280,
+      "end_seconds": 5495,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Re:Hello world",
+      "title_canonical": "Re:Hello world",
+      "original_artist": "Rikka",
+      "singers": [
+        "Kureiji Ollie"
+      ],
+      "version_note": "英文版",
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_f10792f0db",
+      "start_seconds": 5595,
+      "end_seconds": 5817,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "JOLLIE JOLLIE",
+      "title_canonical": "JOLLIE JOLLIE",
+      "original_artist": "Kureiji Ollie",
+      "singers": [
+        "Kureiji Ollie"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 530,
+      "title_zh_tw": "開場問候與主題介紹",
+      "summary_zh_tw": "與觀眾打招呼，說明本次要獻唱 HOLOSTARS 與 hololive ID/EN 原創曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 780,
+      "end_seconds": 1380,
+      "title_zh_tw": "中場雜談與歌曲感想",
+      "summary_zh_tw": "分享對〈Just Follow Stars〉的熱愛並與聊天室互動。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 5817,
+      "end_seconds": 5898,
+      "title_zh_tw": "結尾感謝與道別",
+      "summary_zh_tw": "演唱完〈JOLLIE JOLLIE〉後感謝觀眾陪伴並結束直播。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b040",
+  "source_generated_at": "2026-12-14T08:07:00Z"
+}

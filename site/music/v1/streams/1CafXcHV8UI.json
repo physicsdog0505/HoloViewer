@@ -1,0 +1,238 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "1CafXcHV8UI",
+  "channel_id": "UCXTpFs_3PqI41qX2d9tL2Rw",
+  "channel_name": "Murasaki Shion",
+  "group": "JP",
+  "member_status": "graduated",
+  "title": "【歌枠＆雑談】いろいろお疲れ様でした！！【ホロライブ/紫咲シオン】",
+  "published_at": "2022-03-26T17:42:19Z",
+  "duration_seconds": 10884,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Murasaki Shion"
+  ],
+  "stream_summary_zh_tw": "本場為紫咲シオン的歌回兼雜談直播。前半場自由選唱十二首包含動畫歌曲、VOCALOID 與抒情流行曲的曲目，偶爾重唱或清唱互動；後半場則預告隔日翻唱曲首播，並進行長達約一小時的超級留言感謝。",
+  "track_count": 12,
+  "playable_track_count": 12,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_61b141b110",
+      "start_seconds": 1517,
+      "end_seconds": 1752,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ふわふわ時間",
+      "title_canonical": "ふわふわ時間",
+      "original_artist": "放課後ティータイム",
+      "singers": [
+        "Murasaki Shion"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_041b016685",
+      "start_seconds": 2218,
+      "end_seconds": 2636,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "キャットラビング",
+      "title_canonical": "キャットラビング",
+      "original_artist": "香椎モイミ",
+      "singers": [
+        "Murasaki Shion"
+      ],
+      "version_note": "多次重唱後唱完尾段 (Restarted multiple times)",
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_de031500d0",
+      "start_seconds": 3024,
+      "end_seconds": 3165,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "シル・ヴ・プレジデント",
+      "title_canonical": "シル・ヴ・プレジデント",
+      "original_artist": "P丸様。",
+      "singers": [
+        "Murasaki Shion"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_5835c7b703",
+      "start_seconds": 3485,
+      "end_seconds": 3790,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "シャッター",
+      "title_canonical": "シャッター",
+      "original_artist": "優里",
+      "singers": [
+        "Murasaki Shion"
+      ],
+      "version_note": "開頭短暫重唱 (Brief restart at start)",
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_b06c9f7e22",
+      "start_seconds": 4088,
+      "end_seconds": 4322,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "少女レイ",
+      "title_canonical": "少女レイ",
+      "original_artist": "みきとP",
+      "singers": [
+        "Murasaki Shion"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_6f52deb7f7",
+      "start_seconds": 4868,
+      "end_seconds": 5118,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "言って。",
+      "title_canonical": "言って。",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Murasaki Shion"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_6c213073fa",
+      "start_seconds": 5334,
+      "end_seconds": 5395,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "マーシャル・マキシマイザー",
+      "title_canonical": "マーシャル・マキシマイザー",
+      "original_artist": "柊マグネタイト",
+      "singers": [
+        "Murasaki Shion"
+      ],
+      "version_note": "僅唱第一段 (1st verse only)",
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_53a07b97ef",
+      "start_seconds": 5732,
+      "end_seconds": 5812,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ハッピー・ジャムジャム",
+      "title_canonical": "ハッピー・ジャムジャム",
+      "original_artist": "しまじろう",
+      "singers": [
+        "Murasaki Shion"
+      ],
+      "version_note": "清唱片段 (Brief a cappella)",
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_8805ffdee9",
+      "start_seconds": 6166,
+      "end_seconds": 6420,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "水平線",
+      "title_canonical": "水平線",
+      "original_artist": "back number",
+      "singers": [
+        "Murasaki Shion"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_39b595a066",
+      "start_seconds": 6525,
+      "end_seconds": 6827,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "10月無口な君を忘れる",
+      "title_canonical": "10月無口な君を忘れる",
+      "original_artist": "あたらよ",
+      "singers": [
+        "Murasaki Shion"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_7ad6384a43",
+      "start_seconds": 6972,
+      "end_seconds": 7165,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "バラライカ",
+      "title_canonical": "バラライカ",
+      "original_artist": "月島きらり starring 久住小春",
+      "singers": [
+        "Murasaki Shion"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_40ccf18cff",
+      "start_seconds": 7322,
+      "end_seconds": 7540,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "イェイ! イェイ! イェイ!",
+      "title_canonical": "イェイ! イェイ! イェイ!",
+      "original_artist": "吉田仁美",
+      "singers": [
+        "Murasaki Shion"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 1517,
+      "title_zh_tw": "開場問候與近況閒聊",
+      "summary_zh_tw": "與觀眾閒聊日常近況並準備進入歌回環節。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 7540,
+      "end_seconds": 10883,
+      "title_zh_tw": "新翻唱曲預告與超級留言感謝",
+      "summary_zh_tw": "預告隔日晚上八點的翻唱曲首播，並讀完觀眾的超級留言與閒聊《妖怪手錶》、觀眾男女比例等話題。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b052",
+  "source_generated_at": "2026-12-14T09:44:02Z"
+}

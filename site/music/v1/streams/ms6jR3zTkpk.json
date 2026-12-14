@@ -1,0 +1,126 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "ms6jR3zTkpk",
+  "channel_id": "UCa9Y57gfeY0Zro_noHRVrnw",
+  "channel_name": "Himemori Luna",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【 歌枠 】夏は嬉しいこといっぱい～？！歌うのら！🎤✨【#姫森ルーナ/ホロライブ】",
+  "published_at": "2021-07-12T16:04:38Z",
+  "duration_seconds": 6588,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Himemori Luna"
+  ],
+  "stream_summary_zh_tw": "姬森璐娜的夏日雜談歌回，前段與觀眾長時間互動聊天，中後段演唱 5 首氣氛熱鬧的流行與動畫、Vocaloid 歌曲，並在結尾唸讀感謝 Super Chat。",
+  "track_count": 5,
+  "playable_track_count": 5,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_e008481a27",
+      "start_seconds": 1740,
+      "end_seconds": 1870,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "PPAP (Pen-Pineapple-Apple-Pen)",
+      "title_canonical": "PPAP (Pen-Pineapple-Apple-Pen)",
+      "original_artist": "ピコ太郎",
+      "singers": [
+        "Himemori Luna"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_750a79265d",
+      "start_seconds": 2745,
+      "end_seconds": 2951,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "DAN DAN 心魅かれてく",
+      "title_canonical": "DAN DAN 心魅かれてく",
+      "original_artist": "FIELD OF VIEW",
+      "singers": [
+        "Himemori Luna"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_f3b781ecda",
+      "start_seconds": 3332,
+      "end_seconds": 3516,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "HOT LIMIT",
+      "title_canonical": "HOT LIMIT",
+      "original_artist": "T.M.Revolution",
+      "singers": [
+        "Himemori Luna"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_a4876d4897",
+      "start_seconds": 4189,
+      "end_seconds": 4419,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "香水",
+      "title_canonical": "香水",
+      "original_artist": "瑛人",
+      "singers": [
+        "Himemori Luna"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_b472cd4c0f",
+      "start_seconds": 4540,
+      "end_seconds": 4779,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ルカルカ★ナイトフィーバー",
+      "title_canonical": "ルカルカ★ナイトフィーバー",
+      "original_artist": "samfree feat. 巡音ルカ",
+      "singers": [
+        "Himemori Luna"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 1735,
+      "title_zh_tw": "開場雜談與夏日近況分享",
+      "summary_zh_tw": "與觀眾輕鬆聊天並分享夏日近況後準備開始唱歌。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 4780,
+      "end_seconds": 6588,
+      "title_zh_tw": "歌後雜談與 Super Chat 感謝",
+      "summary_zh_tw": "演唱結束後與觀眾聊天互動並唸讀感謝 Super Chat。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b076",
+  "source_generated_at": "2026-12-14T09:50:00Z"
+}

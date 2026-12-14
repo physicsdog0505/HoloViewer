@@ -1,0 +1,158 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "lcN5fo0gQb8",
+  "channel_id": "UCFTLzh12_nrtzqBPsTCqenA",
+  "channel_name": "Aki Rosenthal",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】胸キュン歌枠！Heartful Song【ホロライブ/アキロゼ】",
+  "published_at": "2021-05-19T13:12:41Z",
+  "duration_seconds": 6274,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Aki Rosenthal"
+  ],
+  "stream_summary_zh_tw": "亞綺·羅森塔爾以「心動（Heartful Song）」為主題的歌回直播，從開場祝賀星野源與新垣結衣結婚乾杯聊起，接連演唱《恋》、《コネクト》與原創曲《ヒロインオーディション》等 7 首溫暖曲目，後半段進行超級留言讀感謝。",
+  "track_count": 7,
+  "playable_track_count": 7,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_42b7e0a3a6",
+      "start_seconds": 593,
+      "end_seconds": 832,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "星野源 - 恋",
+      "title_canonical": "恋",
+      "original_artist": "星野源",
+      "singers": [
+        "Aki Rosenthal"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_b44eed1474",
+      "start_seconds": 1111,
+      "end_seconds": 1345,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "水瀬いのり - アイマイモコ",
+      "title_canonical": "アイマイモコ",
+      "original_artist": "水瀬いのり",
+      "singers": [
+        "Aki Rosenthal"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_a3bffa7d2a",
+      "start_seconds": 1539,
+      "end_seconds": 1804,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ClariS - コネクト",
+      "title_canonical": "コネクト",
+      "original_artist": "ClariS",
+      "singers": [
+        "Aki Rosenthal"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_61943005f8",
+      "start_seconds": 1998,
+      "end_seconds": 2282,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ZONE - secret base ～君がくれたもの～",
+      "title_canonical": "secret base ～君がくれたもの～",
+      "original_artist": "ZONE",
+      "singers": [
+        "Aki Rosenthal"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_27fc9d0e19",
+      "start_seconds": 2500,
+      "end_seconds": 2762,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "平井堅 - 大きな古時計",
+      "title_canonical": "大きな古時計",
+      "original_artist": "平井堅",
+      "singers": [
+        "Aki Rosenthal"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_4ae686eb78",
+      "start_seconds": 3046,
+      "end_seconds": 3276,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "GARNiDELiA - アイコトバ",
+      "title_canonical": "アイコトバ",
+      "original_artist": "GARNiDELiA",
+      "singers": [
+        "Aki Rosenthal"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_a3c3f3d2f1",
+      "start_seconds": 3662,
+      "end_seconds": 3855,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "アキ・ローゼンタール - ヒロインオーディション",
+      "title_canonical": "ヒロインオーディション",
+      "original_artist": "アキ・ローゼンタール",
+      "singers": [
+        "Aki Rosenthal"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 156,
+      "end_seconds": 590,
+      "title_zh_tw": "開場乾杯與星野源結婚新聞閒聊",
+      "summary_zh_tw": "向觀眾乾杯並分享看到星野源與新垣結衣結婚消息的心情。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 3915,
+      "end_seconds": 6205,
+      "title_zh_tw": "超級留言讀感謝與一期生演唱會宣傳",
+      "summary_zh_tw": "唸讀觀眾超級留言並宣傳 hololive 一期生三週年紀念演唱會。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b081",
+  "source_generated_at": "2026-12-14T10:15:00Z"
+}

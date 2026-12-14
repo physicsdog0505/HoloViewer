@@ -1,0 +1,270 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "Nuy3XE8vjgc",
+  "channel_id": "UCCzUftO8KOVkV4wQG1vkUvg",
+  "channel_name": "Houshou Marine",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【昭和歌謡祭】宝鐘マリン4周年記念LIVE【ホロライブ/宝鐘マリン】",
+  "published_at": "2023-11-12T13:04:48Z",
+  "duration_seconds": 3747,
+  "category": "music_live",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Houshou Marine",
+    "Shirakami Fubuki",
+    "Ookami Mio",
+    "Murasaki Shion",
+    "AZKi",
+    "Amane Kanata",
+    "Hakos Baelz",
+    "Minato Aqua",
+    "Kobo Kanaeru",
+    "Usada Pekora",
+    "Shiranui Flare",
+    "Shirogane Noel",
+    "Gawr Gura"
+  ],
+  "stream_summary_zh_tw": "寶鐘瑪琳四週年紀念「昭和歌謠祭」3D 演唱會，由白上吹雪與大神澪擔任主持，邀集多位 hololive 成員跨海內外同台對唱昭和與平成經典名曲，並首度演出與 Gawr Gura 合唱的全新原創曲〈SHINKIRO〉（融合〈真夜中のドア〜stay with me〉編排），尾聲公開四週年紀念周邊與活動情報。",
+  "track_count": 10,
+  "playable_track_count": 10,
+  "talk_chapter_count": 7,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_05095c67c3",
+      "start_seconds": 115,
+      "end_seconds": 295,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "愛人",
+      "title_canonical": "愛人",
+      "original_artist": "テレサ・テン",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_2d29d563c8",
+      "start_seconds": 455,
+      "end_seconds": 717,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "プラスティック・ラブ",
+      "title_canonical": "プラスティック・ラブ",
+      "original_artist": "竹内まりや",
+      "singers": [
+        "Murasaki Shion",
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_45b3dabea8",
+      "start_seconds": 748,
+      "end_seconds": 925,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "異邦人",
+      "title_canonical": "異邦人",
+      "original_artist": "久保田早紀",
+      "singers": [
+        "AZKi",
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_ca7bdbbcdd",
+      "start_seconds": 1052,
+      "end_seconds": 1290,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "天城越え",
+      "title_canonical": "天城越え",
+      "original_artist": "石川さゆり",
+      "singers": [
+        "Amane Kanata",
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_ee755f9da2",
+      "start_seconds": 1345,
+      "end_seconds": 1556,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Get Wild",
+      "title_canonical": "Get Wild",
+      "original_artist": "TM NETWORK",
+      "singers": [
+        "Hakos Baelz",
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_0054dff777",
+      "start_seconds": 1635,
+      "end_seconds": 1825,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "青い珊瑚礁",
+      "title_canonical": "青い珊瑚礁",
+      "original_artist": "松田聖子",
+      "singers": [
+        "Minato Aqua",
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_07bacfdee4",
+      "start_seconds": 1870,
+      "end_seconds": 2100,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "フレンズ",
+      "title_canonical": "フレンズ",
+      "original_artist": "レベッカ",
+      "singers": [
+        "Kobo Kanaeru",
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_227c96b430",
+      "start_seconds": 2190,
+      "end_seconds": 2395,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ロマンティックあげるよ",
+      "title_canonical": "ロマンティックあげるよ",
+      "original_artist": "橋本潮",
+      "singers": [
+        "Usada Pekora",
+        "Shiranui Flare",
+        "Shirogane Noel",
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_447f96f512",
+      "start_seconds": 2509,
+      "end_seconds": 3145,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "SHINKIRO ～ 真夜中のドア〜stay with me",
+      "title_canonical": "SHINKIRO / 真夜中のドア〜stay with me",
+      "original_artist": "GuraMarine / 松原みき",
+      "singers": [
+        "Gawr Gura",
+        "Houshou Marine"
+      ],
+      "version_note": "無縫串燒組曲",
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_2781814fc9",
+      "start_seconds": 3275,
+      "end_seconds": 3535,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "微笑がえし",
+      "title_canonical": "微笑がえし",
+      "original_artist": "キャンディーズ",
+      "singers": [
+        "Houshou Marine",
+        "Shirakami Fubuki",
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 322,
+      "end_seconds": 432,
+      "title_zh_tw": "開場主持：白上吹雪與大神澪",
+      "summary_zh_tw": "主持人白上吹雪與大神澪登場，針對開場曲〈愛人〉展開幽默對談並介紹節目正式揭幕。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 955,
+      "end_seconds": 1030,
+      "title_zh_tw": "幕間講評：紫咲詩音、AZKi 合作舞台",
+      "summary_zh_tw": "主持人回顧〈Plastic Love〉與〈異邦人〉兩場雙人舞台，並預告下一組嘉賓登場。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1568,
+      "end_seconds": 1625,
+      "title_zh_tw": "幕間講評：天音彼方、Hakos Baelz 合作舞台",
+      "summary_zh_tw": "主持人分享〈天城越え〉的熱情演歌演出與〈Get Wild〉的帥氣合唱感想。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 2120,
+      "end_seconds": 2183,
+      "title_zh_tw": "幕間講評：湊阿庫婭、Kobo Kanaeru 合作舞台",
+      "summary_zh_tw": "主持人回顧海邊主題的〈青い珊瑚礁〉與 Kobo 合唱的〈フレンズ〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 2414,
+      "end_seconds": 2488,
+      "title_zh_tw": "幕間講評：三期生合唱與新曲預告",
+      "summary_zh_tw": "主持人談論 hololive Fantasy 三期生齊聚的〈ロマンティックあげるよ〉，並預告昭和風新曲即將公開。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 3150,
+      "end_seconds": 3270,
+      "title_zh_tw": "新曲〈SHINKIRO〉感想與即興詩集橋段",
+      "summary_zh_tw": "主持人介紹 GuraMarine 新曲 MV 即將首播，並與突然進入「詩人模式」的瑪琳互動。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 3540,
+      "end_seconds": 3744,
+      "title_zh_tw": "四週年紀念周邊、X-CON 出演與新曲告知",
+      "summary_zh_tw": "寶鐘瑪琳詳細介紹〈SHINKIRO〉MV 首播與串流上線、YouTube 合作、幕張 Messe X-CON 音樂節出演及四週年紀念周邊。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b009",
+  "source_generated_at": "2026-12-14T06:40:00Z"
+}

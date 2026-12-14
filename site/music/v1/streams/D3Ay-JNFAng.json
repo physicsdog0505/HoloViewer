@@ -1,0 +1,318 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "D3Ay-JNFAng",
+  "channel_id": "UCp-5t9SrOQwXMU7iIjQfARg",
+  "channel_name": "Ookami Mio",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】深夜に突然歌う【ホロライブ/大神ミオ】",
+  "published_at": "2023-09-28T15:16:56Z",
+  "duration_seconds": 7633,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Ookami Mio"
+  ],
+  "stream_summary_zh_tw": "大神ミオ的深夜突發歌回，前半段以抒情與懷舊曲為主，包含〈前前前世〉、〈丸の内サディスティック〉、〈めまい〉、〈春よ、来い〉與〈Jupiter〉等，後半段切換為〈あいつら全員同窓会〉、〈踊〉、〈アイドル〉炒熱氣氛，最後演唱原創曲〈さよならは、まだ〉並宣傳首張個人專輯《Night walk》。",
+  "track_count": 15,
+  "playable_track_count": 15,
+  "talk_chapter_count": 6,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_cf140147b4",
+      "start_seconds": 340,
+      "end_seconds": 585,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "前前前世",
+      "title_canonical": "前前前世",
+      "original_artist": "RADWIMPS",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": "Piano ver. (+5 key)",
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_09e1faec1b",
+      "start_seconds": 809,
+      "end_seconds": 1027,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "丸の内サディスティック",
+      "title_canonical": "丸の内サディスティック",
+      "original_artist": "椎名林檎",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_edacb0ada3",
+      "start_seconds": 1351,
+      "end_seconds": 1628,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "めまい",
+      "title_canonical": "めまい",
+      "original_artist": "鬼束ちひろ",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_04ca5db4d2",
+      "start_seconds": 1844,
+      "end_seconds": 2158,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "射手座☆午後九時Don't be late",
+      "title_canonical": "射手座☆午後九時Don't be late",
+      "original_artist": "シェリル・ノーム starring May'n",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_b1a1c60f3d",
+      "start_seconds": 2325,
+      "end_seconds": 2522,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "水たまり",
+      "title_canonical": "水たまり",
+      "original_artist": "Blue Journey",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_49970a6362",
+      "start_seconds": 2679,
+      "end_seconds": 2941,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "春よ、来い",
+      "title_canonical": "春よ、来い",
+      "original_artist": "松任谷由実",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_7947ed93e2",
+      "start_seconds": 3361,
+      "end_seconds": 3567,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "怪物",
+      "title_canonical": "怪物",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_7843396677",
+      "start_seconds": 3801,
+      "end_seconds": 4048,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "まちがいさがし",
+      "title_canonical": "まちがいさがし",
+      "original_artist": "菅田将暉",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": "+6 key，開頭重唱一次",
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_efc17e71c8",
+      "start_seconds": 4263,
+      "end_seconds": 4630,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "果てなく続くストーリー",
+      "title_canonical": "果てなく続くストーリー",
+      "original_artist": "MISIA",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_cbcaabf4d5",
+      "start_seconds": 4851,
+      "end_seconds": 5117,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Jewelry day",
+      "title_canonical": "Jewelry day",
+      "original_artist": "絢香",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_c34816750a",
+      "start_seconds": 5330,
+      "end_seconds": 5638,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Jupiter",
+      "title_canonical": "Jupiter",
+      "original_artist": "平原綾香",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_9ab27a8c9b",
+      "start_seconds": 5814,
+      "end_seconds": 6058,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "あいつら全員同窓会",
+      "title_canonical": "あいつら全員同窓会",
+      "original_artist": "ずっと真夜中でいいのに。",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_79e7f1c82f",
+      "start_seconds": 6246,
+      "end_seconds": 6455,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "踊",
+      "title_canonical": "踊",
+      "original_artist": "Ado",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_561cfeab3f",
+      "start_seconds": 6586,
+      "end_seconds": 6782,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "アイドル",
+      "title_canonical": "アイドル",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_294062e613",
+      "start_seconds": 7111,
+      "end_seconds": 7348,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "さよならは、まだ",
+      "title_canonical": "さよならは、まだ",
+      "original_artist": "大神ミオ",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": "舊版伴奏 (アップデート前)",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 339,
+      "title_zh_tw": "待機畫面與開場問候",
+      "summary_zh_tw": "與觀眾打招呼、提到喉嚨略微沙啞，並預告稍後會介紹專輯特典。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1028,
+      "end_seconds": 1350,
+      "title_zh_tw": "專輯先行預約特典介紹",
+      "summary_zh_tw": "介紹《Night walk》由泉彩繪製的集換式小卡特典，並提醒預約期限。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 2942,
+      "end_seconds": 3360,
+      "title_zh_tw": "隨興歌單風格與選曲談話",
+      "summary_zh_tw": "聊到與 AZKi 合作時對方嚴謹編排歌單的風格，對比自己即興點歌的習慣。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 3568,
+      "end_seconds": 3800,
+      "title_zh_tw": "第二項專輯特典宣傳",
+      "summary_zh_tw": "介紹附有複製親筆訊息的特典卡片。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 5639,
+      "end_seconds": 5813,
+      "title_zh_tw": "西瓜遊戲熱潮與喚醒觀眾",
+      "summary_zh_tw": "聊到 Hololive 成員們最近都在玩西瓜遊戲，並準備用快節奏歌曲喚醒快睡著的觀眾。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 7349,
+      "end_seconds": 7632,
+      "title_zh_tw": "結尾感想與明日企劃預告",
+      "summary_zh_tw": "解釋剛才誤用了舊版伴奏的趣事，再次提醒專輯預約截止日，並預告隔天的泥棒建設企劃。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b012",
+  "source_generated_at": "2026-12-14T08:00:00Z"
+}

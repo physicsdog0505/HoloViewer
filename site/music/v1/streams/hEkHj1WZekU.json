@@ -1,0 +1,189 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "hEkHj1WZekU",
+  "channel_id": "UCFKOVgVbGmX65RxO3EtH3iw",
+  "channel_name": "Yukihana Lamy",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【#雪花ラミィ生誕ライブ】ゲストいっぱい！誕生日LIVE【雪花ラミィ/ホロライブ】",
+  "published_at": "2021-11-15T12:13:14Z",
+  "duration_seconds": 3205,
+  "category": "music_live",
+  "type_bucket": "karaoke",
+  "verification_status": "partial_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "雪花ラミィ",
+    "猫又おかゆ",
+    "戌神ころね",
+    "獅白ぼたん",
+    "常闇トワ",
+    "天音かなた",
+    "尾丸ポルカ",
+    "桃鈴ねね"
+  ],
+  "stream_summary_zh_tw": "雪花菈米 2021 年生日 3D 紀念 Live，邀請貓又小粥、戌神沁音、獅白牡丹、常闇永遠、天音彼方、尾丸波爾卡與桃鈴鈴音等眾多 hololive 成員擔任來賓合唱，壓軸以全動畫 MV 形式首次披露原創曲《明日への境界線》。原直播中與寶鐘瑪琳合唱的《青春アミーゴ》於存檔影片中已遭剪輯刪除。",
+  "track_count": 7,
+  "playable_track_count": 7,
+  "talk_chapter_count": 4,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_ef1530af20",
+      "start_seconds": 154,
+      "end_seconds": 375,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "START:DASH!!",
+      "title_canonical": "START:DASH!!",
+      "original_artist": "μ's",
+      "singers": [
+        "雪花ラミィ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_20e2fe7f10",
+      "start_seconds": 394,
+      "end_seconds": 605,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ブルーバード",
+      "title_canonical": "ブルーバード",
+      "original_artist": "いきものがかり",
+      "singers": [
+        "雪花ラミィ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_b6f6dbf16e",
+      "start_seconds": 720,
+      "end_seconds": 912,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "じょいふる",
+      "title_canonical": "じょいふる",
+      "original_artist": "いきものがかり",
+      "singers": [
+        "雪花ラミィ",
+        "猫又おかゆ",
+        "戌神ころね",
+        "獅白ぼたん"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_7683859650",
+      "start_seconds": 1100,
+      "end_seconds": 1341,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "いけないボーダーライン",
+      "title_canonical": "いけないボーダーライン",
+      "original_artist": "ワルキューレ",
+      "singers": [
+        "雪花ラミィ",
+        "常闇トワ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_14e232de7b",
+      "start_seconds": 1560,
+      "end_seconds": 1790,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "カラフル",
+      "title_canonical": "カラフル",
+      "original_artist": "ClariS",
+      "singers": [
+        "雪花ラミィ",
+        "天音かなた"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_61943005f8",
+      "start_seconds": 2190,
+      "end_seconds": 2480,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "secret base ～君がくれたもの～",
+      "title_canonical": "secret base ～君がくれたもの～",
+      "original_artist": "ZONE",
+      "singers": [
+        "雪花ラミィ",
+        "尾丸ポルカ",
+        "桃鈴ねね",
+        "獅白ぼたん"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_482a728833",
+      "start_seconds": 2798,
+      "end_seconds": 3010,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "明日への境界線",
+      "title_canonical": "明日への境界線",
+      "original_artist": "雪花ラミィ",
+      "singers": [
+        "雪花ラミィ"
+      ],
+      "version_note": "原創曲初披露",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 915,
+      "end_seconds": 1095,
+      "title_zh_tw": "與貓又小粥、戌神沁音、獅白牡丹的 MC 互動",
+      "summary_zh_tw": "合唱《じょいふる》後與來賓們進行生日祝賀與輕鬆互動。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1345,
+      "end_seconds": 1555,
+      "title_zh_tw": "與常闇永遠的 MC 互動",
+      "summary_zh_tw": "合唱後聊聊兩人的交情與摔角師徒話題。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1795,
+      "end_seconds": 2185,
+      "title_zh_tw": "與天音彼方及五期生的 MC 串場",
+      "summary_zh_tw": "與天音彼方談運動會後的友誼，接著與五期生全員聚首聊天並準備合唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 3015,
+      "end_seconds": 3200,
+      "title_zh_tw": "生日紀念周邊介紹與結尾致謝",
+      "summary_zh_tw": "介紹 2021 年生日紀念套組、大福玩偶與隨行杯等周邊商品並感謝觀眾收看。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b065",
+  "source_generated_at": "2026-12-14T08:50:00Z"
+}

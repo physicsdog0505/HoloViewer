@@ -1,0 +1,174 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "v-bCLl7zR00",
+  "channel_id": "UC_vMYWcDjmfdpH6r4TTn1MQ",
+  "channel_name": "Kazama Iroha",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】良いお知らせ✨週1歌枠🎤【風真いろは/ホロライブ】",
+  "published_at": "2022-01-21T13:56:37Z",
+  "duration_seconds": 4442,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Kazama Iroha"
+  ],
+  "stream_summary_zh_tw": "風真伊呂波每週一次的例行歌回，開場帶來由すずみしろ老師繪製的會員徽章與貼圖好消息，隨後接連演唱 8 首涵蓋 YOASOBI、40mP、米津玄師、fripSide 與 King Gnu 的熱門歌曲。",
+  "track_count": 8,
+  "playable_track_count": 8,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_b42b5cd9de",
+      "start_seconds": 861,
+      "end_seconds": 1110,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "群青",
+      "title_canonical": "群青",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Kazama Iroha"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_2ee003a8ae",
+      "start_seconds": 1402,
+      "end_seconds": 1632,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "からくりピエロ",
+      "title_canonical": "からくりピエロ",
+      "original_artist": "40mP",
+      "singers": [
+        "Kazama Iroha"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_cffe91abef",
+      "start_seconds": 1847,
+      "end_seconds": 2068,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ピースサイン",
+      "title_canonical": "ピースサイン",
+      "original_artist": "米津玄師",
+      "singers": [
+        "Kazama Iroha"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_df6422225b",
+      "start_seconds": 2174,
+      "end_seconds": 2417,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "unravel",
+      "title_canonical": "unravel",
+      "original_artist": "TK from 凛として時雨",
+      "singers": [
+        "Kazama Iroha"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_637e72c3eb",
+      "start_seconds": 2711,
+      "end_seconds": 2835,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "KING",
+      "title_canonical": "KING",
+      "original_artist": "Kanaria",
+      "singers": [
+        "Kazama Iroha"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_f59aff16ae",
+      "start_seconds": 2960,
+      "end_seconds": 3215,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "PONPONPON",
+      "title_canonical": "PONPONPON",
+      "original_artist": "きゃりーぱみゅぱみゅ",
+      "singers": [
+        "Kazama Iroha"
+      ],
+      "version_note": "誤將原本想點的《にんじゃりばんばん》點成此曲",
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_01fa37e5d4",
+      "start_seconds": 3540,
+      "end_seconds": 3785,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "only my railgun",
+      "title_canonical": "only my railgun",
+      "original_artist": "fripSide",
+      "singers": [
+        "Kazama Iroha"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_aed98194d8",
+      "start_seconds": 3991,
+      "end_seconds": 4263,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "白日",
+      "title_canonical": "白日",
+      "original_artist": "King Gnu",
+      "singers": [
+        "Kazama Iroha"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 114,
+      "end_seconds": 861,
+      "title_zh_tw": "會員徽章與貼圖繪製好消息發表",
+      "summary_zh_tw": "開場向觀眾宣布由すずみしろ老師負責繪製頻道會員徽章與貼圖的好消息。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 4263,
+      "end_seconds": 4440,
+      "title_zh_tw": "結尾道別",
+      "summary_zh_tw": "演唱完《白日》後向觀眾致謝並結束每週例行歌回。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b057",
+  "source_generated_at": "2026-12-14T10:15:00Z"
+}

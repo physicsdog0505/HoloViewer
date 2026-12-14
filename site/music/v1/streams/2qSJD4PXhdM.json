@@ -1,0 +1,286 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "2qSJD4PXhdM",
+  "channel_id": "UCp6993wxpyDPHUpavwDFqgg",
+  "channel_name": "Tokino Sora",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【オリ曲歌枠】original SONG Sing a song～猫の話も～【＃ときのそら生放送】",
+  "published_at": "2021-10-06T13:59:18Z",
+  "duration_seconds": 5275,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "ときのそら"
+  ],
+  "stream_summary_zh_tw": "時乃空為紀念首場個人演唱會《Dream!》舉辦週年而開的原創曲歌回直播。全場十四首曲目皆為個人原創作品，前段依照首場個人演唱會與首張專輯的曲順演唱，後半段再加碼演唱〈Step and Go!!〉、〈サヨナラブロッサム〉等安可曲，期間也分享了當天剛領養貓咪的新生活近況。",
+  "track_count": 14,
+  "playable_track_count": 14,
+  "talk_chapter_count": 4,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_9f325ba4c5",
+      "start_seconds": 103,
+      "end_seconds": 348,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ヒロイック・ヒロイン",
+      "title_canonical": "ヒロイック・ヒロイン",
+      "original_artist": "ときのそら",
+      "singers": [
+        "ときのそら"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_5f849e04fc",
+      "start_seconds": 564,
+      "end_seconds": 808,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ブレンドキャラバン",
+      "title_canonical": "ブレンドキャラバン",
+      "original_artist": "ときのそら",
+      "singers": [
+        "ときのそら"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_bcc480a19c",
+      "start_seconds": 943,
+      "end_seconds": 1154,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "そんな雨の日には",
+      "title_canonical": "そんな雨の日には",
+      "original_artist": "ときのそら",
+      "singers": [
+        "ときのそら"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_37ca8b0868",
+      "start_seconds": 1307,
+      "end_seconds": 1506,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "メトロナイト",
+      "title_canonical": "メトロナイト",
+      "original_artist": "ときのそら",
+      "singers": [
+        "ときのそら"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_eb7d12b5b6",
+      "start_seconds": 1655,
+      "end_seconds": 1878,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "未練レコード",
+      "title_canonical": "未練レコード",
+      "original_artist": "ときのそら",
+      "singers": [
+        "ときのそら"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_366f44bfbe",
+      "start_seconds": 2104,
+      "end_seconds": 2307,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "冴えない自分にラブソングを",
+      "title_canonical": "冴えない自分にラブソングを",
+      "original_artist": "ときのそら",
+      "singers": [
+        "ときのそら"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_22ba890206",
+      "start_seconds": 2497,
+      "end_seconds": 2763,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "コトバカゼ",
+      "title_canonical": "コトバカゼ",
+      "original_artist": "ときのそら",
+      "singers": [
+        "ときのそら"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_1463625ff8",
+      "start_seconds": 2880,
+      "end_seconds": 3114,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "好き、泣いちゃいそうだ",
+      "title_canonical": "好き、泣いちゃいそうだ",
+      "original_artist": "ときのそら",
+      "singers": [
+        "ときのそら"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_01f8d7da0b",
+      "start_seconds": 3249,
+      "end_seconds": 3522,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "IMAGE source",
+      "title_canonical": "IMAGE source",
+      "original_artist": "ときのそら",
+      "singers": [
+        "ときのそら"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_6904bead94",
+      "start_seconds": 3580,
+      "end_seconds": 3849,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Dream☆Story",
+      "title_canonical": "Dream☆Story",
+      "original_artist": "ときのそら",
+      "singers": [
+        "ときのそら"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_01e0a0f739",
+      "start_seconds": 3978,
+      "end_seconds": 4223,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Step and Go!!",
+      "title_canonical": "Step and Go!!",
+      "original_artist": "ときのそら",
+      "singers": [
+        "ときのそら"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_ad21241158",
+      "start_seconds": 4372,
+      "end_seconds": 4635,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "サヨナラブロッサム",
+      "title_canonical": "サヨナラブロッサム",
+      "original_artist": "ときのそら",
+      "singers": [
+        "ときのそら"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_099fff514c",
+      "start_seconds": 4706,
+      "end_seconds": 4927,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "フレーフレーLOVE",
+      "title_canonical": "フレーフレーLOVE",
+      "original_artist": "ときのそら",
+      "singers": [
+        "ときのそら"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_119448d372",
+      "start_seconds": 5007,
+      "end_seconds": 5243,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ゆっくり走れば風は吹く",
+      "title_canonical": "ゆっくり走れば風は吹く",
+      "original_artist": "ときのそら",
+      "singers": [
+        "ときのそら"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 348,
+      "end_seconds": 556,
+      "title_zh_tw": "首場個人演唱會週年與領養貓咪報告",
+      "summary_zh_tw": "回顧首場個人演唱會週年紀念，並分享當天剛迎接新貓咪回家的喜訊。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1878,
+      "end_seconds": 2104,
+      "title_zh_tw": "新貓咪適應客廳的日常趣事",
+      "summary_zh_tw": "聊到剛帶回家的貓咪在客廳慢慢適應環境的可愛反應。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 3114,
+      "end_seconds": 3249,
+      "title_zh_tw": "安可曲選曲預告",
+      "summary_zh_tw": "結束主線歌單後，決定連續演唱安可曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 4223,
+      "end_seconds": 4372,
+      "title_zh_tw": "串流播放排行與抒情曲介紹",
+      "summary_zh_tw": "聊到《ON STAGE!》專輯曲目的串流播放排行，並介紹適合畢業季聆聽的抒情曲。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b068",
+  "source_generated_at": "2026-12-14T09:15:00Z"
+}

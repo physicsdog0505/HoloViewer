@@ -1,0 +1,206 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "1xiOyucbRZo",
+  "channel_id": "UCp-5t9SrOQwXMU7iIjQfARg",
+  "channel_name": "Ookami Mio",
+  "group": "JP",
+  "member_status": "active",
+  "title": "だいすきな懐メロを歌いまくる！！！！【大神ミオ】",
+  "published_at": "2020-12-02T15:52:57Z",
+  "duration_seconds": 4113,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "大神ミオ"
+  ],
+  "stream_summary_zh_tw": "大神ミオ舉辦的個人懷舊金曲深夜獨唱會。她不顧流行趨勢、盡情選唱自己最喜愛的懷舊J-POP，包含《ひこうき雲》、宇多田ヒカル的《Automatic》與《traveling》、《クリスマス・イブ》、《負けないで》及《あなたに逢いたくて〜Missing You〜》等10首經典名曲。",
+  "track_count": 10,
+  "playable_track_count": 10,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_7b655039b9",
+      "start_seconds": 295,
+      "end_seconds": 481,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ひこうき雲",
+      "title_canonical": "ひこうき雲",
+      "original_artist": "荒井由実 (松任谷由実)",
+      "singers": [
+        "大神ミオ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_64a5c3ba16",
+      "start_seconds": 660,
+      "end_seconds": 947,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Automatic",
+      "title_canonical": "Automatic",
+      "original_artist": "宇多田ヒカル",
+      "singers": [
+        "大神ミオ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_020b08e5e1",
+      "start_seconds": 1179,
+      "end_seconds": 1381,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "SEASONS",
+      "title_canonical": "SEASONS",
+      "original_artist": "浜崎あゆみ",
+      "singers": [
+        "大神ミオ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_768e704ac7",
+      "start_seconds": 1503,
+      "end_seconds": 1728,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "元気を出して",
+      "title_canonical": "元気を出して",
+      "original_artist": "竹内まりや",
+      "singers": [
+        "大神ミオ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_3f51625011",
+      "start_seconds": 1874,
+      "end_seconds": 2044,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "クリスマス・イブ",
+      "title_canonical": "クリスマス・イブ",
+      "original_artist": "山下達郎",
+      "singers": [
+        "大神ミオ"
+      ],
+      "version_note": "+3 key 女聲調",
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_7131610baa",
+      "start_seconds": 2202,
+      "end_seconds": 2434,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "さよなら大好きな人",
+      "title_canonical": "さよなら大好きな人",
+      "original_artist": "花*花",
+      "singers": [
+        "大神ミオ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_274cd27e9a",
+      "start_seconds": 2517,
+      "end_seconds": 2779,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "traveling",
+      "title_canonical": "traveling",
+      "original_artist": "宇多田ヒカル",
+      "singers": [
+        "大神ミオ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_a716d2f5ca",
+      "start_seconds": 2915,
+      "end_seconds": 3113,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "負けないで",
+      "title_canonical": "負けないで",
+      "original_artist": "ZARD",
+      "singers": [
+        "大神ミオ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_78dc7fbda0",
+      "start_seconds": 3229,
+      "end_seconds": 3539,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "未来予想図II",
+      "title_canonical": "未来予想図II",
+      "original_artist": "DREAMS COME TRUE",
+      "singers": [
+        "大神ミオ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_311ab49337",
+      "start_seconds": 3731,
+      "end_seconds": 4024,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "あなたに逢いたくて〜Missing You〜",
+      "title_canonical": "あなたに逢いたくて〜Missing You〜",
+      "original_artist": "松田聖子",
+      "singers": [
+        "大神ミオ"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 72,
+      "end_seconds": 294,
+      "title_zh_tw": "開場問候與懷舊金曲獨唱會說明",
+      "summary_zh_tw": "ミオ向觀眾打招呼，宣布今晚是隨心所欲唱自己最喜歡的懷舊J-POP獨唱會。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 4025,
+      "end_seconds": 4113,
+      "title_zh_tw": "結尾致謝與晚安道別",
+      "summary_zh_tw": "感謝觀眾收聽與Super Chat支持，最後以おつみお與觀眾道晚安。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b097",
+  "source_generated_at": "2026-12-14T10:52:00Z"
+}

@@ -1,0 +1,142 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "Re16uMCfYb4",
+  "channel_id": "UCs9_O1tRPMQTHQ-N_L6FU2g",
+  "channel_name": "Takane Lui",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【お知らせ＆お披露目あり】お休み前に歌う！！！そしてかっこいいアレのお披露目も♡／ KARAOKE【鷹嶺ルイ/ホロライブ】",
+  "published_at": "2022-12-05T15:06:47Z",
+  "duration_seconds": 10470,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "鷹嶺ルイ"
+  ],
+  "stream_summary_zh_tw": "鷹嶺露依休假（搬家與陪家人）前的特別歌回與雙重揭曉直播，共演唱 5 首冬季抒情與經典歌曲，並正式公開全新動畫開場片頭與新裝潢房間背景，後半段進行長篇搬家雜談與 Super Chat 感謝。",
+  "track_count": 5,
+  "playable_track_count": 5,
+  "talk_chapter_count": 4,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_02253d9119",
+      "start_seconds": 431,
+      "end_seconds": 702,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "雪の華",
+      "title_canonical": "雪の華",
+      "original_artist": "中島美嘉",
+      "singers": [
+        "鷹嶺ルイ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_898bb5f6e7",
+      "start_seconds": 1005,
+      "end_seconds": 1284,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "メリクリ",
+      "title_canonical": "メリクリ",
+      "original_artist": "BoA",
+      "singers": [
+        "鷹嶺ルイ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_a400f0d541",
+      "start_seconds": 1825,
+      "end_seconds": 2204,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Everything",
+      "title_canonical": "Everything",
+      "original_artist": "MISIA",
+      "singers": [
+        "鷹嶺ルイ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_6041449ac6",
+      "start_seconds": 2789,
+      "end_seconds": 3021,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Story",
+      "title_canonical": "Story",
+      "original_artist": "AI",
+      "singers": [
+        "鷹嶺ルイ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_2ee003a8ae",
+      "start_seconds": 3901,
+      "end_seconds": 4080,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "からくりピエロ",
+      "title_canonical": "からくりピエロ",
+      "original_artist": "40mP",
+      "singers": [
+        "鷹嶺ルイ"
+      ],
+      "version_note": "降 5 Key",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 430,
+      "title_zh_tw": "開場問候與休假預告",
+      "summary_zh_tw": "開場宣布將因搬家與陪伴家人休假一週，並預告今日有兩項全新公開內容。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 2280,
+      "end_seconds": 2788,
+      "title_zh_tw": "第一項揭曉：全新開場片頭動畫",
+      "summary_zh_tw": "公開帶有 holoX 剪影與讀取畫面的全新原創開場動畫，並說明對虛擬感演出的堅持。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 3120,
+      "end_seconds": 3900,
+      "title_zh_tw": "第二項揭曉：新房間背景與一週年周邊宣傳",
+      "summary_zh_tw": "切換至全新製作的精緻房間場景，展示壽司、紅酒杯、雪花球等擺設與一週年紀念周邊。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 4081,
+      "end_seconds": 10470,
+      "title_zh_tw": "搬家近況雜談與 Super Chat 感謝",
+      "summary_zh_tw": "聊到與獅白牡丹的可愛互動、新居廚房 ASMR 計畫、廁所清潔心得，並逐一感謝大量 Super Chat 至結束。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b033",
+  "source_generated_at": "2026-12-14T05:38:00Z"
+}

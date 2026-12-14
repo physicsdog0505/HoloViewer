@@ -1,0 +1,310 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "6KldgpmSoGE",
+  "channel_id": "UCK9V2B22uJYu3N7eR_BT9QA",
+  "channel_name": "Omaru Polka",
+  "group": "JP",
+  "member_status": "active",
+  "title": "POLKA♡April♡LIVE♡2021 #ぽるうた 【ホロライブ/尾丸ポルカ】",
+  "published_at": "2021-04-28T13:41:54Z",
+  "duration_seconds": 5154,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "Omaru Polka"
+  ],
+  "stream_summary_zh_tw": "本場為尾丸波爾卡的 4 月主題歌回，前段以抒情曲開場，中段連續快節奏熱唱多首 VOCALOID、動畫與 Porno Graffitti 名曲，後段則獻唱桃鈴音音、白上吹雪與 Hololive 原創曲並以〈Shiny Smily Story〉收尾。",
+  "track_count": 16,
+  "playable_track_count": 16,
+  "talk_chapter_count": 3,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_5dc1d6a038",
+      "start_seconds": 379,
+      "end_seconds": 716,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ダイアモンド クレバス / シェリル・ノーム starring May'n",
+      "title_canonical": "ダイアモンド クレバス",
+      "original_artist": "シェリル・ノーム starring May'n",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_6eb5c7069d",
+      "start_seconds": 732,
+      "end_seconds": 982,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "シスター / ポルノグラフィティ",
+      "title_canonical": "シスター",
+      "original_artist": "ポルノグラフィティ",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_155181613d",
+      "start_seconds": 984,
+      "end_seconds": 1265,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "変わらないもの / 奥華子",
+      "title_canonical": "変わらないもの",
+      "original_artist": "奥華子",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_5139b3d681",
+      "start_seconds": 1362,
+      "end_seconds": 1560,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "脳漿炸裂ガール / れるりり feat. 初音ミク & GUMI",
+      "title_canonical": "脳漿炸裂ガール",
+      "original_artist": "れるりり feat. 初音ミク & GUMI",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_5bd73203eb",
+      "start_seconds": 1563,
+      "end_seconds": 1820,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "最強パレパレード / 平野綾、茅原実里、後藤邑子",
+      "title_canonical": "最強パレパレード",
+      "original_artist": "平野綾、茅原実里、後藤邑子",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_ab5df6e50f",
+      "start_seconds": 1831,
+      "end_seconds": 2075,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "気まぐれロマンティック / いきものがかり",
+      "title_canonical": "気まぐれロマンティック",
+      "original_artist": "いきものがかり",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_b733cf24f0",
+      "start_seconds": 2084,
+      "end_seconds": 2357,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "青空のラプソディ / fhána",
+      "title_canonical": "青空のラプソディ",
+      "original_artist": "fhána",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_6a3e4b47b1",
+      "start_seconds": 2370,
+      "end_seconds": 2620,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ミュージック・アワー / ポルノグラフィティ",
+      "title_canonical": "ミュージック・アワー",
+      "original_artist": "ポルノグラフィティ",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_7307ebc9ba",
+      "start_seconds": 2632,
+      "end_seconds": 2900,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "幸せについて本気出して考えてみた / ポルノグラフィティ",
+      "title_canonical": "幸せについて本気出して考えてみた",
+      "original_artist": "ポルノグラフィティ",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_e8f8e54e2b",
+      "start_seconds": 2926,
+      "end_seconds": 3154,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ラフ・メイカー / BUMP OF CHICKEN",
+      "title_canonical": "ラフ・メイカー",
+      "original_artist": "BUMP OF CHICKEN",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_c5bef2a1ac",
+      "start_seconds": 3169,
+      "end_seconds": 3418,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "アルエ / BUMP OF CHICKEN",
+      "title_canonical": "アルエ",
+      "original_artist": "BUMP OF CHICKEN",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_d06f133b54",
+      "start_seconds": 3491,
+      "end_seconds": 3605,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ねねねねねねねね!大爆走 / 桃鈴ねね",
+      "title_canonical": "ねねねねねねねね!大爆走",
+      "original_artist": "桃鈴ねね",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": "1st take",
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_d06f133b54",
+      "start_seconds": 3636,
+      "end_seconds": 3889,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ねねねねねねねね!大爆走 / 桃鈴ねね",
+      "title_canonical": "ねねねねねねねね!大爆走",
+      "original_artist": "桃鈴ねね",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": "2nd take / 重唱",
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_a874be47a3",
+      "start_seconds": 3926,
+      "end_seconds": 4174,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Say!ファンファーレ! / 白上フブキ",
+      "title_canonical": "Say!ファンファーレ!",
+      "original_artist": "白上フブキ",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_1879b6df53",
+      "start_seconds": 4302,
+      "end_seconds": 4532,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "BLUE CLAPPER / ホロライブ5期生",
+      "title_canonical": "BLUE CLAPPER",
+      "original_artist": "ホロライブ5期生",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_f8df3a45a1",
+      "start_seconds": 4709,
+      "end_seconds": 4965,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Shiny Smily Story / hololive IDOL PROJECT",
+      "title_canonical": "Shiny Smily Story",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 378,
+      "title_zh_tw": "開場問候",
+      "summary_zh_tw": "向觀眾打招呼並預告本場歌回將從抒情曲揭開序幕。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1266,
+      "end_seconds": 1361,
+      "title_zh_tw": "換季近況與快節奏組曲預告",
+      "summary_zh_tw": "聊到換季氣候與身體保養，並預告接下來將一口氣加快節奏連唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 4966,
+      "end_seconds": 5153,
+      "title_zh_tw": "結尾感謝與五月展望",
+      "summary_zh_tw": "感謝觀眾陪伴度過四月歌回並預告接下來的活動安排。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b082",
+  "source_generated_at": "2026-12-14T10:30:00Z"
+}

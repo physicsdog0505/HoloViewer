@@ -1,0 +1,224 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "yT2ety9RfIo",
+  "channel_id": "UCMwGHR0BTZuLsmjY_NT5Pwg",
+  "channel_name": "Ninomae Ina’nis",
+  "group": "EN",
+  "member_status": "active",
+  "title": "【3D LIVE】『Neverland Paradox』 Ninomae Ina'nis Birthday Live 2023 #INAinaNeverland",
+  "published_at": "2023-12-10T01:57:25Z",
+  "duration_seconds": 3176,
+  "category": "3d_live",
+  "type_bucket": "3d_live",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Ninomae Ina'nis",
+    "Gawr Gura",
+    "Shiori Novella",
+    "Ouro Kronii",
+    "Takanashi Kiara",
+    "Fuwawa Abyssgard",
+    "Mococo Abyssgard",
+    "Koseki Bijou",
+    "Nerissa Ravencroft",
+    "Nanashi Mumei",
+    "Ceres Fauna",
+    "Hakos Baelz",
+    "Mori Calliope",
+    "IRyS"
+  ],
+  "stream_summary_zh_tw": "Ninomae Ina'nis 的 2023 年生日 3D Live《Neverland Paradox》，共演出 9 首曲目。演出以「從單調黑白走向繽紛色彩」為視覺主軸，前半段在黑白舞台演唱〈wonderland〉、〈delete〉、〈ダミーダミー〉、〈こちら、幸福安心委員会です。〉與〈名前のない怪物〉，隨後透過〈Shall We Dance?〉與〈VIOLET〉讓紫色與色彩逐漸重現，並首度公開第二首原創曲〈MECONOPSIS〉，最後壓軸曲〈群青〉迎來 hololive English 成員接力合唱並以彩蛋溫馨落幕。",
+  "track_count": 9,
+  "playable_track_count": 9,
+  "talk_chapter_count": 3,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_676c6b88cb",
+      "start_seconds": 224,
+      "end_seconds": 495,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "wonderland",
+      "title_canonical": "wonderland",
+      "original_artist": "Aimer",
+      "singers": [
+        "Ninomae Ina'nis"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_8e2c08be19",
+      "start_seconds": 508,
+      "end_seconds": 810,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "delete",
+      "title_canonical": "delete",
+      "original_artist": "神田沙也加 (ユナ)",
+      "singers": [
+        "Ninomae Ina'nis"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_42eac85929",
+      "start_seconds": 1047,
+      "end_seconds": 1195,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ダミーダミー",
+      "title_canonical": "ダミーダミー",
+      "original_artist": "DECO*27",
+      "singers": [
+        "Ninomae Ina'nis"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_61b6a15517",
+      "start_seconds": 1257,
+      "end_seconds": 1490,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "こちら、幸福安心委員会です。",
+      "title_canonical": "こちら、幸福安心委員会です。",
+      "original_artist": "うたたP",
+      "singers": [
+        "Ninomae Ina'nis"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_a04f560797",
+      "start_seconds": 1520,
+      "end_seconds": 1785,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "名前のない怪物",
+      "title_canonical": "名前のない怪物",
+      "original_artist": "EGOIST",
+      "singers": [
+        "Ninomae Ina'nis"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_59be9331e3",
+      "start_seconds": 1830,
+      "end_seconds": 2115,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Shall We Dance?",
+      "title_canonical": "Shall We Dance?",
+      "original_artist": "ReoNa",
+      "singers": [
+        "Ninomae Ina'nis"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_e6d13da20b",
+      "start_seconds": 2180,
+      "end_seconds": 2375,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "VIOLET",
+      "title_canonical": "VIOLET",
+      "original_artist": "Ninomae Ina'nis",
+      "singers": [
+        "Ninomae Ina'nis"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_279c1b5095",
+      "start_seconds": 2589,
+      "end_seconds": 2800,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "MECONOPSIS",
+      "title_canonical": "MECONOPSIS",
+      "original_artist": "Ninomae Ina'nis",
+      "singers": [
+        "Ninomae Ina'nis"
+      ],
+      "version_note": "3D Live 首度公開演唱",
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_b42b5cd9de",
+      "start_seconds": 2814,
+      "end_seconds": 3065,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "群青",
+      "title_canonical": "群青",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Ninomae Ina'nis",
+        "Gawr Gura",
+        "Shiori Novella",
+        "Ouro Kronii",
+        "Takanashi Kiara",
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard",
+        "Koseki Bijou",
+        "Nerissa Ravencroft",
+        "Nanashi Mumei",
+        "Ceres Fauna",
+        "Hakos Baelz",
+        "Mori Calliope",
+        "IRyS"
+      ],
+      "version_note": "後半段 hololive English 成員接力合唱",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 815,
+      "end_seconds": 1045,
+      "title_zh_tw": "MC1：黑白世界與 Live 主題分享",
+      "summary_zh_tw": "Ina 分享選擇〈wonderland〉與〈delete〉的緣由，談到加入 hololive 前的世界宛如黑白，而夥伴與工作人員為她帶來了色彩，並解釋演唱會標題《Neverland Paradox》的含義。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 2377,
+      "end_seconds": 2585,
+      "title_zh_tw": "MC2：回顧中段組曲與新曲介紹",
+      "summary_zh_tw": "唱完〈VIOLET〉後回顧剛才的連唱組曲與舞台色彩回歸的演出，感謝觀眾一路支持，並介紹即將首度公開的原創曲〈MECONOPSIS〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 3066,
+      "end_seconds": 3176,
+      "title_zh_tw": "安可謝幕與 Takodachi 結尾彩蛋",
+      "summary_zh_tw": "〈群青〉大合唱結束後感謝所有觀眾與成員參與，最後以與 Takodachi 的溫馨互動短片作為結尾。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b006",
+  "source_generated_at": "2026-12-14T06:00:00Z"
+}

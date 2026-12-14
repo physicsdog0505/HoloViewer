@@ -1,0 +1,254 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "WEp4Ig5bwCA",
+  "channel_id": "UCQ0UDLQCjY0rmuxCDE38FGg",
+  "channel_name": "Natsuiro Matsuri",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】テンション上がる神曲歌枠！/Singing KARAOKE【ホロライブ/夏色まつり】",
+  "published_at": "2025-01-20T13:17:28Z",
+  "duration_seconds": 4397,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Natsuiro Matsuri"
+  ],
+  "stream_summary_zh_tw": "夏色まつり於 2025 年 1 月 20 日晚間舉辦「情緒高漲的神曲歌回」直播，與觀眾一起點播並回味多首經典動畫歌曲、Vocaloid 名曲以及 hololive 代表作，全場共演唱 9 首曲目（含 1 首未列入正式歌單的即興挑戰試唱），最後並以讀念 Super Chat 感謝環節溫馨收尾。",
+  "track_count": 9,
+  "playable_track_count": 9,
+  "talk_chapter_count": 10,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_aaa2cb58a6",
+      "start_seconds": 378,
+      "end_seconds": 622,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "空色デイズ",
+      "title_canonical": "空色デイズ",
+      "original_artist": "中川翔子",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_d6fff760ff",
+      "start_seconds": 822,
+      "end_seconds": 1063,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "誇り高きアイドル",
+      "title_canonical": "誇り高きアイドル",
+      "original_artist": "HoneyWorks feat. mona (CV: 夏川椎菜)",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_89655055d1",
+      "start_seconds": 1150,
+      "end_seconds": 1415,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "創聖のアクエリオン",
+      "title_canonical": "創聖のアクエリオン",
+      "original_artist": "AKINO",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_1a8b0c051b",
+      "start_seconds": 1505,
+      "end_seconds": 1711,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ハレ晴レユカイ",
+      "title_canonical": "ハレ晴レユカイ",
+      "original_artist": "平野綾・茅原実里・後藤邑子",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_561cfeab3f",
+      "start_seconds": 1810,
+      "end_seconds": 2030,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "アイドル",
+      "title_canonical": "アイドル",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_f89114bec0",
+      "start_seconds": 2192,
+      "end_seconds": 2375,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "みむかゥわナイストライ",
+      "title_canonical": "みむかゥわナイストライ",
+      "original_artist": "ぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬ (feat. 初音ミク)",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": "即興挑戰試唱（未列入正式歌單）",
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_36a8ff32ae",
+      "start_seconds": 2495,
+      "end_seconds": 2751,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "かくしん的☆めたまるふぉ〜ぜっ!",
+      "title_canonical": "かくしん的☆めたまるふぉ〜ぜっ!",
+      "original_artist": "土間うまる (CV: 田中あいみ)",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_7c72d765e9",
+      "start_seconds": 3011,
+      "end_seconds": 3236,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "シャルル",
+      "title_canonical": "シャルル",
+      "original_artist": "バルーン",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_084185edc5",
+      "start_seconds": 3332,
+      "end_seconds": 3610,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "あくあ色ぱれっと",
+      "title_canonical": "あくあ色ぱれっと",
+      "original_artist": "湊あくあ",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 378,
+      "title_zh_tw": "開場問候、睡眠與美甲近況",
+      "summary_zh_tw": "向觀眾打招呼並坦言開播前才小睡 10 分鐘醒來，分享近期睡眠狀況與做了三小時漸層美甲的經過，隨後募集神曲並以〈空色デイズ〉開嗓。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 622,
+      "end_seconds": 822,
+      "title_zh_tw": "音量平衡討論與清唱話題",
+      "summary_zh_tw": "討論人聲與伴奏的音量偏好，婉拒純清唱挑戰並提到已提交近期演出的歌單，接著選定 HoneyWorks 的〈誇り高きアイドル〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1063,
+      "end_seconds": 1150,
+      "title_zh_tw": "偶像神曲共鳴與 Niconico 經典回顧",
+      "summary_zh_tw": "稱讚 HoneyWorks 作品神曲率極高，並分享自己心中的神曲多半是在 Niconico 時期流行的經典作品，隨即選出〈創聖のアクエリオン〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1415,
+      "end_seconds": 1505,
+      "title_zh_tw": "補水休息與《涼宮春日的憂鬱》選曲",
+      "summary_zh_tw": "喝水潤喉後在兩首涼宮名曲間抉擇，笑稱要演唱國中生文化祭鼓起勇氣登台的經典舞曲〈ハレ晴レユカイ〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 1711,
+      "end_seconds": 1810,
+      "title_zh_tw": "平成動畫歌氛圍與挑戰〈アイドル〉",
+      "summary_zh_tw": "聊到〈ハレ晴レユカイ〉必須俐落跳完的使命感與偏平成的歌單感，應觀眾要求挑選近期高難度代表作〈アイドル〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 2030,
+      "end_seconds": 2192,
+      "title_zh_tw": "高難度快嘴曲討論與即興試唱",
+      "summary_zh_tw": "感嘆〈アイドル〉的高難度，與觀眾聊起其他快嘴曲後，決定不列入正式歌單、即興試唱一小段近期熱門 Vocaloid 作品。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 2375,
+      "end_seconds": 2495,
+      "title_zh_tw": "試唱心得與《我家有個魚乾妹》選曲",
+      "summary_zh_tw": "笑稱這類快嘴曲果然比較適合分次錄音翻唱而非現場歌回，接著從動畫神曲清單選出《我家有個魚乾妹》片頭曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 2751,
+      "end_seconds": 3011,
+      "title_zh_tw": "動畫角色喜好、入坑契機與 Vocaloid 選曲",
+      "summary_zh_tw": "分享最喜歡《我家有個魚乾妹》的希爾芬及第一部認真追的深夜動畫《只有神知道的世界》，隨後聊起過去 VTuber 圈翻唱熱潮並演唱〈シャルル〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 3236,
+      "end_seconds": 3332,
+      "title_zh_tw": "壓軸 hololive 代表曲選曲",
+      "summary_zh_tw": "預告進入最後一首曲目，從多首 hololive 代表作之中挑選〈あくあ色ぱれっと〉作為壓軸。",
+      "clips": []
+    },
+    {
+      "chapter_index": 10,
+      "start_seconds": 3610,
+      "end_seconds": 4397,
+      "title_zh_tw": "歌回結尾與 Super Chat 感謝讀念",
+      "summary_zh_tw": "完成壓軸演唱並以招牌口號收尾後，短暫離席再回來逐一感謝本日的 Super Chat，期間與觀眾互動取綽號並聊到會員限定桌布話題，最後道別收播。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w2-b030",
+  "source_generated_at": "2026-12-14T04:46:30Z"
+}

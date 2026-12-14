@@ -1,0 +1,414 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "WxAxQCOCfls",
+  "channel_id": "UC1opHUrw8rvnsadT-iGp7Cg",
+  "channel_name": "Minato Aqua",
+  "group": "JP",
+  "member_status": "graduated",
+  "title": "【歌枠】るんるんでうたうよ～～～！KARAOKE LIVE♡【湊あくあ/ホロライブ】",
+  "published_at": "2024-01-27T12:33:14Z",
+  "duration_seconds": 8665,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "Minato Aqua"
+  ],
+  "stream_summary_zh_tw": "本場為湊あくあ於 2024 年 1 月 27 日舉行的歌回直播，因近期沉迷《幻獸帕魯》而特別安排提前開唱換換口味，全場共演唱 16 首曲目（含多首挑戰曲與即興片段）。曲目涵蓋 YOASOBI、緑黄色社会、《咒術迴戰》多首片頭片尾曲組曲，以及多首個人與 Holo 成員原創曲，並驚喜重現降二 Key 版本的〈あくあ色ぱれっと〉；後半段則進行長篇 Super Chat 讀信與生活雜談，預告深夜 Twitch 作業台並分享拉麵與獨自看電影趣事。",
+  "track_count": 16,
+  "playable_track_count": 16,
+  "talk_chapter_count": 16,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_2b9858b2a9",
+      "start_seconds": 684,
+      "end_seconds": 929,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Mela!",
+      "title_canonical": "Mela!",
+      "original_artist": "緑黄色社会",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_122a0dc0be",
+      "start_seconds": 983,
+      "end_seconds": 1072,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "花になって / Hana ni Natte",
+      "title_canonical": "花になって",
+      "original_artist": "緑黄色社会",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": "ショート・チャレンジ",
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_12006cec48",
+      "start_seconds": 1125,
+      "end_seconds": 1327,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "勇者 / Yuusha",
+      "title_canonical": "勇者",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_998b376a92",
+      "start_seconds": 1430,
+      "end_seconds": 1670,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "愛唄 / Ai Uta",
+      "title_canonical": "愛唄",
+      "original_artist": "GReeeeN",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_0d0e9f59ee",
+      "start_seconds": 1760,
+      "end_seconds": 1977,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "きゅうくらりん / Kyuukurarin",
+      "title_canonical": "きゅうくらりん",
+      "original_artist": "いよわ",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_84e8be40b6",
+      "start_seconds": 1990,
+      "end_seconds": 2020,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "化石になっちまうよ / become a fossil",
+      "title_canonical": "化石になっちまうよ",
+      "original_artist": "湊あくあ",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": "即興清唱",
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_9e940dbb96",
+      "start_seconds": 2083,
+      "end_seconds": 2300,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "三原色 / RGB",
+      "title_canonical": "三原色",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_561cfeab3f",
+      "start_seconds": 2485,
+      "end_seconds": 2712,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "アイドル / Idol",
+      "title_canonical": "アイドル",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_0285a43720",
+      "start_seconds": 2810,
+      "end_seconds": 2917,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "SPECIALZ",
+      "title_canonical": "SPECIALZ",
+      "original_artist": "King Gnu",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": "ショート",
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_d01d62fc8d",
+      "start_seconds": 3020,
+      "end_seconds": 3295,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "More than words",
+      "title_canonical": "more than words",
+      "original_artist": "羊文学",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_3c41fedfa6",
+      "start_seconds": 3525,
+      "end_seconds": 3770,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "燈 / Akari",
+      "title_canonical": "燈",
+      "original_artist": "崎山蒼志",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_be8a0957eb",
+      "start_seconds": 3870,
+      "end_seconds": 4122,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "青のすみか / Ao no Sumika",
+      "title_canonical": "青のすみか",
+      "original_artist": "キタニタツヤ",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_8147b990c6",
+      "start_seconds": 4263,
+      "end_seconds": 4480,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "晩餐歌 / Bansanka",
+      "title_canonical": "晩餐歌",
+      "original_artist": "tuki.",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_3f98dcbe60",
+      "start_seconds": 4563,
+      "end_seconds": 4645,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ソワレ / Soiree",
+      "title_canonical": "ソワレ",
+      "original_artist": "星街すいせい",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": "1コーラス",
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_084185edc5",
+      "start_seconds": 4814,
+      "end_seconds": 5005,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "なんとか色ぱれっと / Aqua iro palette",
+      "title_canonical": "あくあ色ぱれっと",
+      "original_artist": "湊あくあ",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": "1コーラス",
+      "clips": []
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_084185edc5",
+      "start_seconds": 5154,
+      "end_seconds": 5432,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "あくぱれ-2 / Aqua iro palette-2",
+      "title_canonical": "あくあ色ぱれっと",
+      "original_artist": "湊あくあ",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": "-2キー",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 683,
+      "title_zh_tw": "開場片頭、吃麥當勞小插曲與歌回緣起",
+      "summary_zh_tw": "播放開場動畫與片頭曲後向觀眾問候，邊吃未吃完的麥當勞邊聊到最近沉迷《幻獸帕魯》，因此決定開一場歌回換換口味，並預告晚上十一點將在 Twitch 進行作業台直播。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 930,
+      "end_seconds": 982,
+      "title_zh_tw": "首曲感想與挑戰曲預告",
+      "summary_zh_tw": "調整回音與音量設定，預告下一首將挑戰自己不太確定能否唱好的熱門動畫歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1073,
+      "end_seconds": 1124,
+      "title_zh_tw": "挑戰曲感想與下一首曲目切換",
+      "summary_zh_tw": "笑稱剛才挑戰失敗簡直像在盲唱，決定改唱原本真正想唱的《葬送的芙莉蓮》動畫主題曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1328,
+      "end_seconds": 1429,
+      "title_zh_tw": "愛貓搗亂插曲與點歌回應",
+      "summary_zh_tw": "聊到愛貓在演唱途中跑來玩耳機線造成雜音的小插曲，並因找不到〈GIFT〉卡拉OK伴奏而改唱另一首情歌。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 1671,
+      "end_seconds": 1759,
+      "title_zh_tw": "Rap 段落趣談與新曲選曲",
+      "summary_zh_tw": "笑談方才歌曲後半段突然出現 Rap 讓人措手不及，接著挑選星街彗星剛發布翻唱、呼聲也很高的曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 2021,
+      "end_seconds": 2082,
+      "title_zh_tw": "即興哼唱與下一首曲目介紹",
+      "summary_zh_tw": "延續方才的副歌梗即興哼唱後，順勢帶出下一首 YOASOBI 曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 2301,
+      "end_seconds": 2484,
+      "title_zh_tw": "三原色冷知識與熱門排行選曲",
+      "summary_zh_tw": "與觀眾討論光的三原色與色料三原色差異，並提到參考音樂排行榜後決定演唱人氣不減的〈アイドル〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 2713,
+      "end_seconds": 2809,
+      "title_zh_tw": "偶像曲感想與高難度動畫曲挑戰",
+      "summary_zh_tw": "聊到剛才順利唱完並期待他人翻唱，隨後預告挑戰一首平時因難度高而避開的《咒術迴戰》片頭曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 2918,
+      "end_seconds": 3019,
+      "title_zh_tw": "挑戰曲搞笑自評與深夜愛曲介紹",
+      "summary_zh_tw": "笑稱自己的版本像在搞笑翻唱，接著介紹自己非常喜歡、常在夜晚聆聽的《咒術迴戰》片尾曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 10,
+      "start_seconds": 3296,
+      "end_seconds": 3524,
+      "title_zh_tw": "英語歌詞苦戰與《咒術迴戰》片尾曲連發",
+      "summary_zh_tw": "分享靠聽力硬唱英語段落的心得，表示《咒術迴戰》每首片尾曲都很棒，決定接著再唱另一首片尾曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 11,
+      "start_seconds": 3771,
+      "end_seconds": 3869,
+      "title_zh_tw": "自信回復與《咒術迴戰》組曲補完",
+      "summary_zh_tw": "發現比預期中唱得更好而信心大增，決定把〈青のすみか〉也一起唱完，意外湊成《咒術迴戰》組曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 12,
+      "start_seconds": 4123,
+      "end_seconds": 4262,
+      "title_zh_tw": "《幻獸帕魯》聯想與排行榜話題曲介紹",
+      "summary_zh_tw": "從歌詞聯想到《幻獸帕魯》的帕魯名稱，隨後介紹最近在音樂榜上升溫的話題新曲〈晩餐歌〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 13,
+      "start_seconds": 4481,
+      "end_seconds": 4562,
+      "title_zh_tw": "收尾預告與 Holo 原創曲盲唱挑戰",
+      "summary_zh_tw": "表示還想再唱一點再結束，應觀眾要求挑戰僅憑記憶演唱星街彗星原創曲〈ソワレ〉的第一段。",
+      "clips": []
+    },
+    {
+      "chapter_index": 14,
+      "start_seconds": 4646,
+      "end_seconds": 4813,
+      "title_zh_tw": "Holo 成員原創曲接力與忘記自己出道曲歌名",
+      "summary_zh_tw": "暢想未來想辦 Holo 成員原創曲歌回，提到大家的代表曲時卻一時忘記自己首張原創曲叫什麼名字，直到前奏響起才想起來。",
+      "clips": []
+    },
+    {
+      "chapter_index": 15,
+      "start_seconds": 5006,
+      "end_seconds": 5153,
+      "title_zh_tw": "降二 Key 重唱發想與 YouTube 斷線插曲",
+      "summary_zh_tw": "唱完第一段後靈機一動想重現當初降二 Key 的版本，途中遇到直播短暫斷線後迅速重啟演唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 16,
+      "start_seconds": 5433,
+      "end_seconds": 8664,
+      "title_zh_tw": "歌回結尾感言、Twitch 作業台預告與 Super Chat 讀信時間",
+      "summary_zh_tw": "唱完降二 Key 版後感嘆相當懷舊動人，隨後進入長篇聊天與讀 SC 環節：說明深夜十一點在 Twitch 開《幻獸帕魯》蓋第三據點與會限規範原因、回覆粉絲關於一蘭拉麵半份替玉與麵條軟硬度的吃法、聊到最近沒時間追《葬送的芙莉蓮》與《機動戰士鋼彈 SEED FREEDOM》電影、分享一個人去電影院看電影卻不敢點奶油爆米花的困擾，最後聊聊身心調適並向觀眾道別結束直播。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b002",
+  "source_generated_at": "2026-12-14T04:58:29Z"
+}

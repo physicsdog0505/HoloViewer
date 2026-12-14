@@ -1,0 +1,286 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "CiU1eqAXUMU",
+  "channel_id": "UChgTyjG-pdNvxxhdsXfHQ5Q",
+  "channel_name": "Pavolia Reine",
+  "group": "ID",
+  "member_status": "active",
+  "title": "【KARAOKE】Sweet Songs for a Sweet Day with You【hololiveID 2nd generation】",
+  "published_at": "2021-02-14T16:09:23Z",
+  "duration_seconds": 7444,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Pavolia Reine"
+  ],
+  "stream_summary_zh_tw": "Pavolia Reine 於 2 月 14 日舉辦的溫馨情人節可留檔歌回。測試新麥克風與調整 BGM 音量後，配合日期「14 日」挑戰演唱正好 14 首歌曲，曲目涵蓋《君の知らない物語》、《魂のルフラン》、《高嶺の花子さん》、《One more time, One more chance》、《恋》、《バレンタイン・キッス》、《夜に駆ける》等輕快與苦甜交織的經典作品，最後以《言えない言葉》電影《言葉之庭》主題曲《Rain》溫柔作結。",
+  "track_count": 14,
+  "playable_track_count": 14,
+  "talk_chapter_count": 4,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_48050c149b",
+      "start_seconds": 400,
+      "end_seconds": 741,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "君の知らない物語",
+      "title_canonical": "君の知らない物語",
+      "original_artist": "supercell",
+      "singers": [
+        "Pavolia Reine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_cfafc2ad9d",
+      "start_seconds": 998,
+      "end_seconds": 1296,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "魂のルフラン",
+      "title_canonical": "魂のルフラン",
+      "original_artist": "高橋洋子",
+      "singers": [
+        "Pavolia Reine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_e84c920498",
+      "start_seconds": 1587,
+      "end_seconds": 1839,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "高嶺の花子さん",
+      "title_canonical": "高嶺の花子さん",
+      "original_artist": "back number",
+      "singers": [
+        "Pavolia Reine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_a1e4062cd3",
+      "start_seconds": 2087,
+      "end_seconds": 2393,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "One more time, One more chance",
+      "title_canonical": "One more time, One more chance",
+      "original_artist": "山崎まさよし",
+      "singers": [
+        "Pavolia Reine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_42b7e0a3a6",
+      "start_seconds": 2614,
+      "end_seconds": 2836,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "恋",
+      "title_canonical": "恋",
+      "original_artist": "星野源",
+      "singers": [
+        "Pavolia Reine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_ab5df6e50f",
+      "start_seconds": 2992,
+      "end_seconds": 3220,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "気まぐれロマンティック",
+      "title_canonical": "気まぐれロマンティック",
+      "original_artist": "いきものがかり",
+      "singers": [
+        "Pavolia Reine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_06f468dace",
+      "start_seconds": 3432,
+      "end_seconds": 3641,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "バレンタイン・キッス",
+      "title_canonical": "バレンタイン・キッス",
+      "original_artist": "国生さゆり with おニャン子クラブ",
+      "singers": [
+        "Pavolia Reine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_8cb3de8624",
+      "start_seconds": 3963,
+      "end_seconds": 4298,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "長く短い祭",
+      "title_canonical": "長く短い祭",
+      "original_artist": "椎名林檎",
+      "singers": [
+        "Pavolia Reine"
+      ],
+      "version_note": "途中やり直しあり（67:40からTake 2）",
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_a969969e10",
+      "start_seconds": 4676,
+      "end_seconds": 4904,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "シュガーソングとビターステップ",
+      "title_canonical": "シュガーソングとビターステップ",
+      "original_artist": "UNISON SQUARE GARDEN",
+      "singers": [
+        "Pavolia Reine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_5a2c63ecbb",
+      "start_seconds": 5071,
+      "end_seconds": 5318,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "夜に駆ける",
+      "title_canonical": "夜に駆ける",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Pavolia Reine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_73a1b8439f",
+      "start_seconds": 5502,
+      "end_seconds": 5740,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "そばかす",
+      "title_canonical": "そばかす",
+      "original_artist": "JUDY AND MARY",
+      "singers": [
+        "Pavolia Reine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_be9132c6fa",
+      "start_seconds": 5993,
+      "end_seconds": 6234,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "残酷な天使のテーゼ",
+      "title_canonical": "残酷な天使のテーゼ",
+      "original_artist": "高橋洋子",
+      "singers": [
+        "Pavolia Reine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_ad03dec962",
+      "start_seconds": 6440,
+      "end_seconds": 6641,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ようこそジャパリパークへ",
+      "title_canonical": "ようこそジャパリパークへ",
+      "original_artist": "どうぶつビスケッツ×PPP",
+      "singers": [
+        "Pavolia Reine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_d3199e6d69",
+      "start_seconds": 6960,
+      "end_seconds": 7221,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Rain",
+      "title_canonical": "Rain",
+      "original_artist": "秦基博",
+      "singers": [
+        "Pavolia Reine"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 152,
+      "end_seconds": 399,
+      "title_zh_tw": "開場與新麥克風測試",
+      "summary_zh_tw": "介紹新舞台背景與可留檔歌回安排，並測試麥克風與 BGM 音量。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 742,
+      "end_seconds": 997,
+      "title_zh_tw": "歌單討論與音訊調整",
+      "summary_zh_tw": "感謝觀眾反饋聲音與伴奏平衡，並分享想早日開放會員螢光棒表情符號的心情。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 3642,
+      "end_seconds": 3962,
+      "title_zh_tw": "半程雜談與自創曲話題",
+      "summary_zh_tw": "達成一半進度 7 首歌，與聊天室聊到白色情人節與自創曲趣事。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 7222,
+      "end_seconds": 7443,
+      "title_zh_tw": "歌回總結與下週預告",
+      "summary_zh_tw": "順利達成 14 日演唱 14 首歌的目標，宣布超級留言將於另開直播唸讀並向觀眾道別。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b089",
+  "source_generated_at": "2026-12-14T10:55:00Z"
+}

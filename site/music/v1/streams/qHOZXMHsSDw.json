@@ -1,0 +1,262 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "qHOZXMHsSDw",
+  "channel_id": "UC9LSiN9hXI55svYEBrrK-tw",
+  "channel_name": "Isaki Riona",
+  "group": "DEV_IS",
+  "member_status": "active",
+  "title": "【15万人耐久】たくさん大好きな歌を歌うよ♡【ホロライブ DEV_IS 響咲リオナ】",
+  "published_at": "2025-01-21T15:32:20Z",
+  "duration_seconds": 9431,
+  "category": "endurance_karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "Isaki Riona"
+  ],
+  "stream_summary_zh_tw": "本場為響咲リオナ挑戰頻道 15 萬訂閱的耐久歌回，約一小時即在演唱〈FG ROADSTER〉時順利達成目標。全場共演唱 10 首曲目，涵蓋多首ちゃんみな高能量饒舌作品、流行歌與最後的大合唱，中段雖經歷音量調整插曲仍展現十足爆發力與真摯的舞台理念，後半段則花費大量時間唸讀超級留言並分享健康檢查近況與後續連動預告。",
+  "track_count": 10,
+  "playable_track_count": 10,
+  "talk_chapter_count": 9,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_a142ef2163",
+      "start_seconds": 64,
+      "end_seconds": 243,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "FG ROADSTER / FLOW GLOW",
+      "title_canonical": "FG ROADSTER",
+      "original_artist": "FLOW GLOW",
+      "singers": [
+        "Isaki Riona"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_b61580d686",
+      "start_seconds": 395,
+      "end_seconds": 588,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "B級 / ちゃんみな",
+      "title_canonical": "B級",
+      "original_artist": "ちゃんみな",
+      "singers": [
+        "Isaki Riona"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_1c2d50d5c5",
+      "start_seconds": 681,
+      "end_seconds": 892,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Gimme ✕ Gimme / 八王子P × Giga",
+      "title_canonical": "Gimme×Gimme",
+      "original_artist": "八王子P × Giga",
+      "singers": [
+        "Isaki Riona"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_122a0dc0be",
+      "start_seconds": 1501,
+      "end_seconds": 1700,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "花になって / 緑黄色社会",
+      "title_canonical": "花になって",
+      "original_artist": "緑黄色社会",
+      "singers": [
+        "Isaki Riona"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_e38ba21503",
+      "start_seconds": 1871,
+      "end_seconds": 2050,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "NG / ちゃんみな",
+      "title_canonical": "NG",
+      "original_artist": "ちゃんみな",
+      "singers": [
+        "Isaki Riona"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_b0270bd660",
+      "start_seconds": 2067,
+      "end_seconds": 2235,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "美人 / ちゃんみな",
+      "title_canonical": "美人",
+      "original_artist": "ちゃんみな",
+      "singers": [
+        "Isaki Riona"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_8147b990c6",
+      "start_seconds": 2597,
+      "end_seconds": 2810,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "晩餐歌 / tuki.",
+      "title_canonical": "晩餐歌",
+      "original_artist": "tuki.",
+      "singers": [
+        "Isaki Riona"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_a287104422",
+      "start_seconds": 2891,
+      "end_seconds": 3029,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "CH4NGE / Giga feat. 可不",
+      "title_canonical": "CH4NGE",
+      "original_artist": "Giga feat. 可不",
+      "singers": [
+        "Isaki Riona"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_a142ef2163",
+      "start_seconds": 3054,
+      "end_seconds": 3236,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "FG ROADSTER / FLOW GLOW",
+      "title_canonical": "FG ROADSTER",
+      "original_artist": "FLOW GLOW",
+      "singers": [
+        "Isaki Riona"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_0cca048893",
+      "start_seconds": 3630,
+      "end_seconds": 3895,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "翼をください / 合唱",
+      "title_canonical": "翼をください",
+      "original_artist": "赤い鳥",
+      "singers": [
+        "Isaki Riona"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 64,
+      "title_zh_tw": "開場準備與耐久宣言",
+      "summary_zh_tw": "播放待機開場並向觀眾打招呼，宣告挑戰頻道 15 萬訂閱歌回耐久，隨即以〈FG ROADSTER〉揭開序幕。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 243,
+      "end_seconds": 395,
+      "title_zh_tw": "開場問候與選曲說明",
+      "summary_zh_tw": "正式自我介紹並坦承今天特別緊張，說明本場採公開歌單形式且站著演唱，也提到與森カリオペ前輩合作的翻唱曲〈B級〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 588,
+      "end_seconds": 681,
+      "title_zh_tw": "緊張心情與下首翻唱介紹",
+      "summary_zh_tw": "笑稱今天有點裝酷反而害羞起來，表示要把緊張化為歌聲，並預告下一首是與笑虎合作的〈Gimme×Gimme〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 892,
+      "end_seconds": 1501,
+      "title_zh_tw": "音訊與伴奏音量反覆調整",
+      "summary_zh_tw": "結束後因誤播音檔慌張道歉，接著聽從觀眾建議調整桌面音訊與壓縮器設定，過程中幾度爆音並以「忘記光束」帶過，終於調好音量準備開唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 1700,
+      "end_seconds": 1871,
+      "title_zh_tw": "給觀眾的心意與饒舌曲風預告",
+      "summary_zh_tw": "感性表示希望透過歌聲帶給大家力量，並預告接下來將連續演唱兩首與平常風格不同、自己非常喜愛的ちゃんみな饒舌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 2235,
+      "end_seconds": 2597,
+      "title_zh_tw": "表演理念分享與抒情曲轉換",
+      "summary_zh_tw": "回應觀眾留言並真誠分享自己對「用歌聲與舞蹈全力表達情感」的堅持與夢想，感謝笑虎傳訊鼓勵後，關掉感性背景音樂準備演唱〈晩餐歌〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 2810,
+      "end_seconds": 2891,
+      "title_zh_tw": "初挑戰心得與 Shorts 曲搶先唱",
+      "summary_zh_tw": "分享首次挑戰〈晩餐歌〉時覺得換氣點很難的心得，並預告搶先演唱即將發在 Shorts 的〈CH4NGE〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 3236,
+      "end_seconds": 3630,
+      "title_zh_tw": "15 萬訂閱達成瞬間與感性致謝",
+      "summary_zh_tw": "演唱〈FG ROADSTER〉期間順利突破 15 萬訂閱，開心地咬起螢幕上的「15 萬」字樣並感謝前輩與 FLOW GLOW 同期祝賀，準備最後一首與大家大合唱的畢業曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 3895,
+      "end_seconds": 9430,
+      "title_zh_tw": "15 萬訂閱感言、唸 SC 與身心放鬆收尾",
+      "summary_zh_tw": "宣告從「15 萬中學」畢業升入「15 萬高中」，隨後逐一唸讀大量祝賀超級留言，途中分享健康檢查與過敏檢測趣事、預告本週與戌神ころね線下連動及睡眠導入實況計畫，最後以招牌「正念放鬆」橋段結束直播。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w2-b030",
+  "source_generated_at": "2026-12-14T04:46:00Z"
+}

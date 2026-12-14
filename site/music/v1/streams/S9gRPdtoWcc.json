@@ -1,0 +1,222 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "S9gRPdtoWcc",
+  "channel_id": "UC6eWCld0KwmyHFbAqK3V-Rw",
+  "channel_name": "Hakui Koyori",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】 #独り紅白歌合戦 今年もやります！紅白合同曲あり⁉MV公開×2もあるよ！【博衣こより/ホロライブ】",
+  "published_at": "2022-12-30T12:19:54Z",
+  "duration_seconds": 7610,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Hakui Koyori"
+  ],
+  "stream_summary_zh_tw": "博衣こより舉辦年末特別企劃「2022 獨自紅白歌合戰」，一人分飾紅組「こより」與白組「こよとくん」進行四輪對決，並演唱預錄男聲合唱的紅白合同曲《チューリングラブ》與投票期間曲目《WAO!!》，共演唱 10 首歌曲；賽後公布紅組以 51% 險勝白組，並進行原創曲《乙女よ求めよQ.E.D.》3D MV 與沙花叉クロヱ合唱《アイデンティティ》MV 同時視聽。",
+  "track_count": 10,
+  "playable_track_count": 10,
+  "talk_chapter_count": 4,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_b8d1bac5b9",
+      "start_seconds": 317,
+      "end_seconds": 558,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Butter-Fly",
+      "title_canonical": "Butter-Fly",
+      "original_artist": "和田光司",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": "白組第1首",
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_73a1b8439f",
+      "start_seconds": 630,
+      "end_seconds": 865,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "そばかす",
+      "title_canonical": "そばかす",
+      "original_artist": "JUDY AND MARY",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": "紅組第1首",
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_9400c5666c",
+      "start_seconds": 950,
+      "end_seconds": 1205,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "オリオンをなぞる",
+      "title_canonical": "オリオンをなぞる",
+      "original_artist": "UNISON SQUARE GARDEN",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": "白組第2首",
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_ca7bdbbcdd",
+      "start_seconds": 1256,
+      "end_seconds": 1515,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "天城越え",
+      "title_canonical": "天城越え",
+      "original_artist": "石川さゆり",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": "紅組第2首",
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_61c2a8e314",
+      "start_seconds": 1660,
+      "end_seconds": 1860,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "チューリングラブ",
+      "title_canonical": "チューリングラブ",
+      "original_artist": "ナナヲアカリ feat. Sou",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": "紅白合同曲（與預錄男聲「こよとくん」合唱）",
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_70cdcb5ef7",
+      "start_seconds": 1990,
+      "end_seconds": 2175,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "バグ",
+      "title_canonical": "バグ",
+      "original_artist": "かいりきベア",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": "紅組第3首",
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_0029f1c9e8",
+      "start_seconds": 2240,
+      "end_seconds": 2442,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "KICK BACK",
+      "title_canonical": "KICK BACK",
+      "original_artist": "米津玄師",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": "白組第3首",
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_dd16b2fbf8",
+      "start_seconds": 2520,
+      "end_seconds": 2720,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "残響散歌",
+      "title_canonical": "残響散歌",
+      "original_artist": "Aimer",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": "紅組第4首",
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_bac5100873",
+      "start_seconds": 2820,
+      "end_seconds": 3030,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ミックスナッツ",
+      "title_canonical": "ミックスナッツ",
+      "original_artist": "Official髭男dism",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": "白組第4首",
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_7d6bf9742c",
+      "start_seconds": 3261,
+      "end_seconds": 3430,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "WAO!!",
+      "title_canonical": "WAO!!",
+      "original_artist": "博衣こより",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": "投票統計時間演唱",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 317,
+      "title_zh_tw": "開場司儀問候與企劃說明",
+      "summary_zh_tw": "介紹「2022 獨自紅白歌合戰」企劃規則，由紅組こより對戰白組こよとくん，並預告稍後公開兩支 MV。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 3430,
+      "end_seconds": 3672,
+      "title_zh_tw": "投票結果公布與賽後感言",
+      "summary_zh_tw": "揭曉觀眾投票結果，紅組以 51% 比 48% 險勝白組並分享兩組演唱心得。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 3672,
+      "end_seconds": 4910,
+      "title_zh_tw": "兩支 MV 公開同時視聽與幕後分享",
+      "summary_zh_tw": "與觀眾同步觀看原創曲《乙女よ求めよQ.E.D.》3D MV 重新公開版，以及與沙花叉クロヱ合唱翻唱《アイデンティティ》首播 MV 並分享製作幕後。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 4910,
+      "end_seconds": 7610,
+      "title_zh_tw": "歌單回顧、週邊宣傳與 Superchat 感謝",
+      "summary_zh_tw": "回顧整場歌單感想、宣傳相關週邊商品、念讀 Superchat 感謝留言並預告跨年連動行程。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b030",
+  "source_generated_at": "2026-12-14T11:30:39Z"
+}

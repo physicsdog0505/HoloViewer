@@ -1,0 +1,222 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "eRVWPp15ctg",
+  "channel_id": "UCp-5t9SrOQwXMU7iIjQfARg",
+  "channel_name": "Ookami Mio",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】懐かしい曲限定！有名曲をうたいまくる【ホロライブ/大神ミオ】",
+  "published_at": "2022-02-06T10:37:46Z",
+  "duration_seconds": 5271,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Ookami Mio"
+  ],
+  "stream_summary_zh_tw": "大神澪以「懷舊金曲限定」為主題的歌回直播，一連獻唱 11 首 1980 至 2000 年代的經典日本流行名曲，涵蓋 REBECCA、globe、早安少女組。、宇多田光與濱崎步等代表作。",
+  "track_count": 11,
+  "playable_track_count": 11,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_2bfd009a8d",
+      "start_seconds": 278,
+      "end_seconds": 534,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "REBECCA - フレンズ",
+      "title_canonical": "フレンズ",
+      "original_artist": "REBECCA",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_89055a38ba",
+      "start_seconds": 740,
+      "end_seconds": 1105,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "今井美樹 - PRIDE",
+      "title_canonical": "PRIDE",
+      "original_artist": "今井美樹",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_b4bd49aa02",
+      "start_seconds": 1196,
+      "end_seconds": 1500,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "鬼束ちひろ - 月光",
+      "title_canonical": "月光",
+      "original_artist": "鬼束ちひろ",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_44daf04f06",
+      "start_seconds": 1649,
+      "end_seconds": 1955,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "globe - DEPARTURES",
+      "title_canonical": "DEPARTURES",
+      "original_artist": "globe",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_c53c74a0c6",
+      "start_seconds": 2068,
+      "end_seconds": 2375,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "モーニング娘。 - LOVEマシーン",
+      "title_canonical": "LOVEマシーン",
+      "original_artist": "モーニング娘。",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_ffceb53497",
+      "start_seconds": 2565,
+      "end_seconds": 2868,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "サザンオールスターズ - いとしのエリー (+3 Key)",
+      "title_canonical": "いとしのエリー",
+      "original_artist": "サザンオールスターズ",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": "+3キー",
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_a9042baf52",
+      "start_seconds": 2995,
+      "end_seconds": 3303,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "華原朋美 - I'm proud",
+      "title_canonical": "I'm proud",
+      "original_artist": "華原朋美",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_d65144b183",
+      "start_seconds": 3527,
+      "end_seconds": 3840,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "宇多田ヒカル - 光",
+      "title_canonical": "光",
+      "original_artist": "宇多田ヒカル",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_e8f52cfe33",
+      "start_seconds": 3951,
+      "end_seconds": 4255,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Every Little Thing - Time goes by",
+      "title_canonical": "Time goes by",
+      "original_artist": "Every Little Thing",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_50b96748ed",
+      "start_seconds": 4368,
+      "end_seconds": 4725,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "m-flo - come again",
+      "title_canonical": "come again",
+      "original_artist": "m-flo",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_5ce20b371e",
+      "start_seconds": 4831,
+      "end_seconds": 5108,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "浜崎あゆみ - M",
+      "title_canonical": "M",
+      "original_artist": "浜崎あゆみ",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 133,
+      "end_seconds": 265,
+      "title_zh_tw": "開場問候與懷舊歌回企劃介紹",
+      "summary_zh_tw": "向觀眾打招呼，說明本次限定演唱經典懷舊名曲的選曲主題。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 5111,
+      "end_seconds": 5236,
+      "title_zh_tw": "收尾致謝與道別",
+      "summary_zh_tw": "感謝觀眾一路收聽懷舊歌回，並相約下次直播再見。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b056",
+  "source_generated_at": "2026-12-14T10:00:00Z"
+}

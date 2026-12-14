@@ -1,0 +1,94 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "YxxCEvwrCcM",
+  "channel_id": "UCAWSyEs_Io8MtpY3m-zqILA",
+  "channel_name": "Momosuzu Nene",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌練】🍑LESSON SINGING TIME🍑【ホロライブ/桃鈴ねね】",
+  "published_at": "2021-04-23T06:10:36Z",
+  "duration_seconds": 10397,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "桃鈴ねね"
+  ],
+  "stream_summary_zh_tw": "桃鈴音音的練唱與雜談直播。前半段針對米津玄師與 YOASOBI 的曲目進行反覆發聲與段落練習，後半段則進行繪圖、日常分享與讀 SC 互動。",
+  "track_count": 3,
+  "playable_track_count": 3,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_09aabae76c",
+      "start_seconds": 686,
+      "end_seconds": 905,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "LOSER",
+      "title_canonical": "LOSER",
+      "original_artist": "米津玄師",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": "歌唱練習 (vocal practice)",
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_7947ed93e2",
+      "start_seconds": 939,
+      "end_seconds": 3330,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "怪物",
+      "title_canonical": "怪物",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": "歌唱練習・反覆練習 (repeated vocal practice)",
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_b42b5cd9de",
+      "start_seconds": 3612,
+      "end_seconds": 3860,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "群青",
+      "title_canonical": "群青",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": "歌唱練習 (vocal practice)",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 685,
+      "title_zh_tw": "開場雜談與選曲",
+      "summary_zh_tw": "開場向觀眾打招呼、提醒會員貼圖禮儀，並討論接下來要練習的歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 3860,
+      "end_seconds": 10379,
+      "title_zh_tw": "練唱後雜談與讀 SC",
+      "summary_zh_tw": "結束練唱後進行繪圖、與觀眾聊天並感謝超級留言，最後因下午會議準備結束直播。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b083",
+  "source_generated_at": "2026-12-14T10:20:00Z"
+}

@@ -1,0 +1,182 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "sBZHQ7XT-i8",
+  "channel_id": "UCAWSyEs_Io8MtpY3m-zqILA",
+  "channel_name": "Momosuzu Nene",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【 歌枠 】あ～！今週末は空けといて！！重大発表します！【 桃鈴ねね / ホロライブ 】",
+  "published_at": "2022-10-17T13:22:01Z",
+  "duration_seconds": 10941,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Momosuzu Nene"
+  ],
+  "stream_summary_zh_tw": "桃鈴音音的重大發表歌回直播，前半段演唱《気まぐれロマンティック》、《Mela!》、《カブトムシ》、《Blessing》、《Connecting》與《星が瞬くこんな夜に》等 8 首歌曲，中段宣布將於 10 月 22 日舉辦 2 週年紀念 3D Live 並公開來賓陣容，後半段則進行了近兩小時的雜談與讀取 SuperChat。",
+  "track_count": 8,
+  "playable_track_count": 8,
+  "talk_chapter_count": 3,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_ab5df6e50f",
+      "start_seconds": 301,
+      "end_seconds": 530,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "気まぐれロマンティック",
+      "title_canonical": "気まぐれロマンティック",
+      "original_artist": "いきものがかり",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_2b9858b2a9",
+      "start_seconds": 661,
+      "end_seconds": 900,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Mela!",
+      "title_canonical": "Mela!",
+      "original_artist": "緑黄色社会",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_65f08e372f",
+      "start_seconds": 991,
+      "end_seconds": 1173,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ケロッ!とマーチ",
+      "title_canonical": "ケロッ!とマーチ",
+      "original_artist": "角田信朗 & いはたじゅり",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_8ca26acd60",
+      "start_seconds": 1434,
+      "end_seconds": 1716,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "カブトムシ",
+      "title_canonical": "カブトムシ",
+      "original_artist": "aiko",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_98bc06922b",
+      "start_seconds": 1872,
+      "end_seconds": 2160,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Blessing",
+      "title_canonical": "Blessing",
+      "original_artist": "halyosy",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": "重唱開始",
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_4d0831fd79",
+      "start_seconds": 2302,
+      "end_seconds": 2600,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Connecting",
+      "title_canonical": "Connecting",
+      "original_artist": "halyosy",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_958d7993ce",
+      "start_seconds": 2748,
+      "end_seconds": 3047,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ヒーロー",
+      "title_canonical": "ヒーロー",
+      "original_artist": "supercell",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_7dd0f0cdff",
+      "start_seconds": 3510,
+      "end_seconds": 3744,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "星が瞬くこんな夜に",
+      "title_canonical": "星が瞬くこんな夜に",
+      "original_artist": "supercell",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 301,
+      "title_zh_tw": "開場待機與問候",
+      "summary_zh_tw": "開場與觀眾打招呼並預告稍後將有重要消息發表。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 3092,
+      "end_seconds": 3475,
+      "title_zh_tw": "重大發表：二週年紀念 3D Live 預告",
+      "summary_zh_tw": "正式宣布將於 10 月 22 日舉辦二週年紀念 3D Live，並公布赤井心、大空昴、夏色祭、櫻巫女、星街彗星、AZKi、常闇永遠等來賓。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 3744,
+      "end_seconds": 10933,
+      "title_zh_tw": "超長篇雜談、動畫話題與讀取 SuperChat",
+      "summary_zh_tw": "分享學生時期趣事、BLEACH 千年血戰篇動畫感想與鋼普拉話題，並逐一感謝大量 SuperChat 至直播結束。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b037",
+  "source_generated_at": "2026-12-14T07:07:00Z"
+}

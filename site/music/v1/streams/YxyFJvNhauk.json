@@ -1,0 +1,190 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "YxyFJvNhauk",
+  "channel_id": "UCDqI2jOz0weumE8s7paEk6g",
+  "channel_name": "Robocosan",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌】アカペラで歌いたいときもありゅ～～【 #ロボ子生放送 /ホロライブ】",
+  "published_at": "2023-01-29T11:17:41Z",
+  "duration_seconds": 3611,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "Robocosan"
+  ],
+  "stream_summary_zh_tw": "本場為ロボ子（Robocosan）的突擊純清唱（アカペラ）歌回，因近期剛學了幾首新歌且嗓音狀況不錯，決定以無伴奏清唱方式挑戰 8 首曲目，包含〈水平線〉、〈トウキョウ・シャンディ・ランデヴ〉、〈だいしきゅーだいしゅき〉與多首偶像大師歌曲，曲間穿插大量關於椅子、飲水與近況的輕鬆雜談。",
+  "track_count": 8,
+  "playable_track_count": 8,
+  "talk_chapter_count": 4,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_8805ffdee9",
+      "start_seconds": 602,
+      "end_seconds": 775,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "水平線 (Parallel line)",
+      "title_canonical": "水平線",
+      "original_artist": "back number",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": "アカペラ",
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_409dc868a5",
+      "start_seconds": 1037,
+      "end_seconds": 1145,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "トウキョウ・シャンデイ・ランデヴ（Tokyo Shandy Rendez-vous）",
+      "title_canonical": "トウキョウ・シャンディ・ランデヴ",
+      "original_artist": "MAISONdes feat. 花譜, ツミキ",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": "アカペラ",
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_f61e63015c",
+      "start_seconds": 1260,
+      "end_seconds": 1380,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "だいしきゅーだいしゅき (Daishikyu- Daishuki)",
+      "title_canonical": "だいしきゅーだいしゅき",
+      "original_artist": "femme fatale",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": "アカペラ",
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_c1f478f964",
+      "start_seconds": 1620,
+      "end_seconds": 1730,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "鼓動 (Beat)",
+      "title_canonical": "鼓動",
+      "original_artist": "femme fatale",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": "アカペラ",
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_429cf1e55e",
+      "start_seconds": 2049,
+      "end_seconds": 2182,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "幽霊東京 (Ghost City Tokyo)",
+      "title_canonical": "幽霊東京",
+      "original_artist": "Ayase",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": "アカペラ",
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_9ac4dbee0e",
+      "start_seconds": 2826,
+      "end_seconds": 2930,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "SOS",
+      "title_canonical": "SOS",
+      "original_artist": "黛冬優子 (CV. 幸村恵理)",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": "アカペラ",
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_c99965a992",
+      "start_seconds": 3115,
+      "end_seconds": 3190,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "アタシポンコツアンドロイド (Atashi Ponkotsu Android)",
+      "title_canonical": "アタシポンコツアンドロイド",
+      "original_artist": "THE IDOLM@STER CINDERELLA GIRLS",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": "アカペラ",
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_82e26b0410",
+      "start_seconds": 3300,
+      "end_seconds": 3342,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "フェスタ・イルミネーション (Festa Illumination)",
+      "title_canonical": "フェスタ・イルミネーション",
+      "original_artist": "徳川まつり (CV. 諏訪彩花)",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": "アカペラ",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 200,
+      "end_seconds": 600,
+      "title_zh_tw": "開場問候與清唱企劃說明",
+      "summary_zh_tw": "跟觀眾打招呼並表示因剛學了幾首新歌且嗓音狀況不錯，決定舉辦突擊無伴奏清唱歌回。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1735,
+      "end_seconds": 2045,
+      "title_zh_tw": "愛貓互動與飲水機日常雜談",
+      "summary_zh_tw": "分享家中飲水機喝水頻率暴增的近況，以及愛貓在旁伸懶腰的可愛互動。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 2235,
+      "end_seconds": 2820,
+      "title_zh_tw": "離席休息與蜂蜜試吃雜談",
+      "summary_zh_tw": "暫時離席補水後回來試吃蜂蜜，並從觀眾留言挑選接下來想挑戰的清唱曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 3345,
+      "end_seconds": 3610,
+      "title_zh_tw": "嗓音極限收尾與晚安道別",
+      "summary_zh_tw": "表示高音已達極限準備收播就寢，並向觀眾道別與撒嬌說晚安。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b028",
+  "source_generated_at": "2026-12-14T11:00:00Z"
+}

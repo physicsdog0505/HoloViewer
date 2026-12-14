@@ -1,0 +1,214 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "g0azqbwJWks",
+  "channel_id": "UCZlDXzGoo7d44bwdNObFacg",
+  "channel_name": "Amane Kanata",
+  "group": "JP",
+  "member_status": "graduated",
+  "title": "【歌枠】歌い方変えてみた/New? singing♪【天音かなた/ホロライブ】",
+  "published_at": "2022-01-23T14:43:08Z",
+  "duration_seconds": 8811,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Amane Kanata"
+  ],
+  "stream_summary_zh_tw": "天音彼方在休養一週後嘗試調整唱腔的歌回，參考貓又小粥「減法唱法」的建議練習放鬆演唱，前半段演唱 10 首歌曲，後半段則公布搬家消息與進行長篇雜談。",
+  "track_count": 10,
+  "playable_track_count": 10,
+  "talk_chapter_count": 3,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_8031123137",
+      "start_seconds": 582,
+      "end_seconds": 780,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "阿修羅ちゃん",
+      "title_canonical": "阿修羅ちゃん",
+      "original_artist": "Ado",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_5e0da97141",
+      "start_seconds": 832,
+      "end_seconds": 1030,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "神っぽいな",
+      "title_canonical": "神っぽいな",
+      "original_artist": "ピノキオピー",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_0951f38e83",
+      "start_seconds": 1126,
+      "end_seconds": 1420,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "炉心融解",
+      "title_canonical": "炉心融解",
+      "original_artist": "iroha(sasaki)",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_ef178c4249",
+      "start_seconds": 1496,
+      "end_seconds": 1663,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "グッバイ宣言",
+      "title_canonical": "グッバイ宣言",
+      "original_artist": "Chinozo",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_44ec08cee1",
+      "start_seconds": 1848,
+      "end_seconds": 2076,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "マツケンサンバII",
+      "title_canonical": "マツケンサンバII",
+      "original_artist": "松平健",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_6eb89a7fc8",
+      "start_seconds": 2164,
+      "end_seconds": 2377,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "メリュー",
+      "title_canonical": "メリュー",
+      "original_artist": "n-buna",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_8f459278fe",
+      "start_seconds": 2515,
+      "end_seconds": 2706,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "フォニー",
+      "title_canonical": "フォニー",
+      "original_artist": "ツミキ",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_9fd3dc8825",
+      "start_seconds": 2833,
+      "end_seconds": 2966,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "エンヴィーベイビー",
+      "title_canonical": "エンヴィーベイビー",
+      "original_artist": "Kanaria",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_933c7ff4e0",
+      "start_seconds": 3099,
+      "end_seconds": 3335,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "命ばっかり",
+      "title_canonical": "命ばっかり",
+      "original_artist": "ぬゆり",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_bff1f8483e",
+      "start_seconds": 3600,
+      "end_seconds": 3870,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "カガリビト",
+      "title_canonical": "カガリビト",
+      "original_artist": "millstones",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 132,
+      "end_seconds": 582,
+      "title_zh_tw": "開場近況與新唱法心得",
+      "summary_zh_tw": "分享休息一週打掃房間的近況，並談及參考貓又小粥建議練習放鬆、做減法的歌唱方式。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 3355,
+      "end_seconds": 3600,
+      "title_zh_tw": "與櫻巫女遊玩 ARK 的小插曲",
+      "summary_zh_tw": "於最後一首歌前聊到與櫻巫女一起玩 ARK 的趣事。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 3884,
+      "end_seconds": 8810,
+      "title_zh_tw": "搬家消息公布與長篇雜談",
+      "summary_zh_tw": "歌唱結束後宣布將與朋友同住搬家，並聊料理咖哩、粉絲信、《賽馬娘》動畫第二季、食物與穿搭話題至結束。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b057",
+  "source_generated_at": "2026-12-14T10:15:00Z"
+}

@@ -1,0 +1,206 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "H6P7K0QkxD4",
+  "channel_id": "UCtyWhCj3AqKh2dXctLkDtng",
+  "channel_name": "Ichijou Ririka",
+  "group": "DEV_IS",
+  "member_status": "active",
+  "title": "【歌枠/Singing】アニソン歌うぞ～！！！ anime song karaoke stream!!【#一条莉々華/#hololiveDEV_IS #ReGLOSS 】",
+  "published_at": "2024-02-23T06:23:29Z",
+  "duration_seconds": 7676,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Ichijou Ririka"
+  ],
+  "stream_summary_zh_tw": "一条莉莉華以經典動畫歌曲為主題的歌回直播，前半段一口氣演唱 10 首人氣動畫主題曲，後半段則進行約一小時的 Super Chat 感謝與觀眾互動雜談。",
+  "track_count": 10,
+  "playable_track_count": 10,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_b8d1bac5b9",
+      "start_seconds": 342,
+      "end_seconds": 578,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Butter-Fly",
+      "title_canonical": "Butter-Fly",
+      "original_artist": "和田光司",
+      "singers": [
+        "Ichijou Ririka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_0029f1c9e8",
+      "start_seconds": 675,
+      "end_seconds": 856,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "KICK BACK",
+      "title_canonical": "KICK BACK",
+      "original_artist": "米津玄師",
+      "singers": [
+        "Ichijou Ririka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_bac5100873",
+      "start_seconds": 970,
+      "end_seconds": 1163,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ミックスナッツ",
+      "title_canonical": "ミックスナッツ",
+      "original_artist": "Official髭男dism",
+      "singers": [
+        "Ichijou Ririka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_7947ed93e2",
+      "start_seconds": 1293,
+      "end_seconds": 1491,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "怪物",
+      "title_canonical": "怪物",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Ichijou Ririka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_a969969e10",
+      "start_seconds": 1610,
+      "end_seconds": 1826,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "シュガーソングとビターステップ",
+      "title_canonical": "シュガーソングとビターステップ",
+      "original_artist": "UNISON SQUARE GARDEN",
+      "singers": [
+        "Ichijou Ririka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_823fea2c63",
+      "start_seconds": 1960,
+      "end_seconds": 2211,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Pray",
+      "title_canonical": "Pray",
+      "original_artist": "Tommy heavenly6",
+      "singers": [
+        "Ichijou Ririka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_8f6fe91bac",
+      "start_seconds": 2410,
+      "end_seconds": 2560,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "曇天",
+      "title_canonical": "曇天",
+      "original_artist": "DOES",
+      "singers": [
+        "Ichijou Ririka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_bfdaf98ac9",
+      "start_seconds": 2732,
+      "end_seconds": 2965,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Lost my music",
+      "title_canonical": "Lost my music",
+      "original_artist": "涼宮ハルヒ（平野綾）",
+      "singers": [
+        "Ichijou Ririka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_a3bffa7d2a",
+      "start_seconds": 3101,
+      "end_seconds": 3354,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "コネクト",
+      "title_canonical": "コネクト",
+      "original_artist": "ClariS",
+      "singers": [
+        "Ichijou Ririka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_be9132c6fa",
+      "start_seconds": 3493,
+      "end_seconds": 3730,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "残酷な天使のテーゼ",
+      "title_canonical": "残酷な天使のテーゼ",
+      "original_artist": "高橋洋子",
+      "singers": [
+        "Ichijou Ririka"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 332,
+      "title_zh_tw": "開場問候與動畫歌回介紹",
+      "summary_zh_tw": "一条莉莉華開場向觀眾問候並介紹本次動畫歌曲主題歌回。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 3740,
+      "end_seconds": 7674,
+      "title_zh_tw": "Super Chat 感謝與歌回後雜談",
+      "summary_zh_tw": "結束 10 首動畫歌演唱後，進行約一小時的 Super Chat 感謝與日常互動雜談。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w3-b022",
+  "source_generated_at": "2026-12-14T07:28:00Z"
+}

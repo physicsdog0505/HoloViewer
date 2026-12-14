@@ -1,0 +1,214 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "MkUBPs6xCTQ",
+  "channel_id": "UCQ0UDLQCjY0rmuxCDE38FGg",
+  "channel_name": "Natsuiro Matsuri",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】バラード【ホロライブ/夏色まつり】",
+  "published_at": "2023-01-26T15:35:48Z",
+  "duration_seconds": 4996,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "Natsuiro Matsuri"
+  ],
+  "stream_summary_zh_tw": "本場為夏色祭（Natsuiro Matsuri）以抒情慢歌為主題的歌回，依觀眾點歌陸續演唱〈カブトムシ〉、〈カタオモイ〉、〈夜明けと蛍〉、〈風になる〉、〈ドライフラワー〉、〈心做し〉與〈だから僕は音楽をやめた〉等 10 首抒情曲目，後半則進行約 17 分鐘的 Super Chat 感謝讀信與幫觀眾取暱稱互動。",
+  "track_count": 10,
+  "playable_track_count": 10,
+  "talk_chapter_count": 3,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_8ca26acd60",
+      "start_seconds": 141,
+      "end_seconds": 445,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "カブトムシ / aiko",
+      "title_canonical": "カブトムシ",
+      "original_artist": "aiko",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_8a5e43cc63",
+      "start_seconds": 509,
+      "end_seconds": 711,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "カタオモイ / Aimer",
+      "title_canonical": "カタオモイ",
+      "original_artist": "Aimer",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_fd445bbcae",
+      "start_seconds": 970,
+      "end_seconds": 1245,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "愛をこめて花束を / Superfly",
+      "title_canonical": "愛をこめて花束を",
+      "original_artist": "Superfly",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_ac21b1032c",
+      "start_seconds": 1330,
+      "end_seconds": 1652,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "夜明けと蛍 / ナブナ",
+      "title_canonical": "夜明けと蛍",
+      "original_artist": "n-buna",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_c20b76eae8",
+      "start_seconds": 1788,
+      "end_seconds": 2044,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "風になる / つじあやの",
+      "title_canonical": "風になる",
+      "original_artist": "つじあやの",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_25c6c49a8c",
+      "start_seconds": 2148,
+      "end_seconds": 2425,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ドライフラワー / 優里",
+      "title_canonical": "ドライフラワー",
+      "original_artist": "優里",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_a0a2d2078c",
+      "start_seconds": 2504,
+      "end_seconds": 2728,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "いのちの名前 / 木村 弓",
+      "title_canonical": "いのちの名前",
+      "original_artist": "木村弓",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_aa8fe322a0",
+      "start_seconds": 2866,
+      "end_seconds": 3158,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "テルーの唄 / 手嶌葵",
+      "title_canonical": "テルーの唄",
+      "original_artist": "手嶌葵",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_fd0aa23a8a",
+      "start_seconds": 3256,
+      "end_seconds": 3530,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "心做し / majiko",
+      "title_canonical": "心做し",
+      "original_artist": "蝶々P (covered by majiko)",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": "ピアノバージョン",
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_99ac0578a5",
+      "start_seconds": 3612,
+      "end_seconds": 3852,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "だから僕は音楽をやめた / ヨルシカ",
+      "title_canonical": "だから僕は音楽をやめた",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 39,
+      "end_seconds": 140,
+      "title_zh_tw": "開場問候與抒情點歌說明",
+      "summary_zh_tw": "向觀眾打招呼並宣布本場以抒情慢歌為主軸，開放聊天室即時點歌。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 722,
+      "end_seconds": 968,
+      "title_zh_tw": "生日點歌回應與〈Blessing〉試唱調整",
+      "summary_zh_tw": "回應壽星觀眾點歌並嘗試演唱〈Blessing〉，因音域起伏過大而改唱〈愛をこめて花束を〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 3855,
+      "end_seconds": 4995,
+      "title_zh_tw": "歌回結語與 Super Chat 讀信互動",
+      "summary_zh_tw": "總結本場 10 首抒情曲目後進入片尾讀信，為觀眾慶生、取網路暱稱並預告翌日直播計畫。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b028",
+  "source_generated_at": "2026-12-14T11:00:00Z"
+}

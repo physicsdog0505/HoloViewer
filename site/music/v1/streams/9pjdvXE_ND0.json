@@ -1,0 +1,246 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "9pjdvXE_ND0",
+  "channel_id": "UCENwRMx5Yh42zWpzURebzTw",
+  "channel_name": "La+ Darknesss",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】バブ【ラプラス・ダークネス/ホロライブ】",
+  "published_at": "2021-12-21T15:34:12Z",
+  "duration_seconds": 3660,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "La+ Darknesss"
+  ],
+  "stream_summary_zh_tw": "ラプラス・ダークネス以「含著奶嘴的寶寶主題」為賣點的趣味歌回，前半場以寶寶腔調搞笑挑戰〈初音ミクの消失〉、〈新宝島〉、〈俺ら東京さ行ぐだ〉、〈キューティーハニー〉、〈粉雪〉、〈神っぽいな〉與〈ピースサイン〉，中場公開頻道會員貼圖與開放時間後切換為「大人模式」，接連認真獻唱〈Diamonds〉、〈CHE.R.RY〉、〈ロマンスの神様〉、〈フリージア〉與〈愛して愛して愛して〉共 12 首曲目。",
+  "track_count": 12,
+  "playable_track_count": 12,
+  "talk_chapter_count": 3,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_fee1c2a9e1",
+      "start_seconds": 158,
+      "end_seconds": 503,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "初音ミクの消失",
+      "title_canonical": "初音ミクの消失",
+      "original_artist": "cosMo@暴走P",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": "全程以含著奶嘴的寶寶腔調演唱",
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_35c931c845",
+      "start_seconds": 598,
+      "end_seconds": 800,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "新宝島",
+      "title_canonical": "新宝島",
+      "original_artist": "サカナクション",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": "以寶寶腔調演唱",
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_b586542568",
+      "start_seconds": 913,
+      "end_seconds": 1070,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "俺ら東京さ行ぐだ",
+      "title_canonical": "俺ら東京さ行ぐだ",
+      "original_artist": "吉幾三",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": "以寶寶腔調演唱",
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_dde9ed51f5",
+      "start_seconds": 1138,
+      "end_seconds": 1300,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "キューティーハニー",
+      "title_canonical": "キューティーハニー",
+      "original_artist": "前川陽子",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": "以寶寶腔調演唱",
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_6f50273864",
+      "start_seconds": 1505,
+      "end_seconds": 1622,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "粉雪",
+      "title_canonical": "粉雪",
+      "original_artist": "レミオロメン",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": "以寶寶腔調演唱（短版）",
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_5e0da97141",
+      "start_seconds": 1693,
+      "end_seconds": 1895,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "神っぽいな",
+      "title_canonical": "神っぽいな",
+      "original_artist": "ピノキオピー",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": "以寶寶腔調演唱",
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_cffe91abef",
+      "start_seconds": 2005,
+      "end_seconds": 2148,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ピースサイン",
+      "title_canonical": "ピースサイン",
+      "original_artist": "米津玄師",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": "以寶寶腔調演唱",
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_bc3195b912",
+      "start_seconds": 2320,
+      "end_seconds": 2565,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Diamonds",
+      "title_canonical": "Diamonds",
+      "original_artist": "PRINCESS PRINCESS",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": "切換為正常嗓音（大人模式）演唱",
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_796b330dd6",
+      "start_seconds": 2652,
+      "end_seconds": 2828,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "CHE.R.RY",
+      "title_canonical": "CHE.R.RY",
+      "original_artist": "YUI",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_b88df777d3",
+      "start_seconds": 2901,
+      "end_seconds": 3123,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ロマンスの神様",
+      "title_canonical": "ロマンスの神様",
+      "original_artist": "広瀬香美",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_45389628d3",
+      "start_seconds": 3261,
+      "end_seconds": 3378,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "フリージア",
+      "title_canonical": "フリージア",
+      "original_artist": "Uru",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": "僅演唱第一段（1番）",
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_ea82fe7be6",
+      "start_seconds": 3420,
+      "end_seconds": 3648,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "愛して愛して愛して",
+      "title_canonical": "愛して愛して愛して",
+      "original_artist": "きくお",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 504,
+      "end_seconds": 597,
+      "title_zh_tw": "寶寶人設吐槽與下一首預告",
+      "summary_zh_tw": "吐槽觀眾的寶寶稱呼，強調自己只是含著奶嘴唱歌的成熟女性，並預告下一首歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 2160,
+      "end_seconds": 2319,
+      "title_zh_tw": "頻道會員開放公告與貼圖展示",
+      "summary_zh_tw": "宣布將於當晚 19:00 正式開放頻道會員，展示由繪師繪製的會員徽章與貼圖並說明授權細節，隨後預告切換為認真唱歌模式。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 3130,
+      "end_seconds": 3260,
+      "title_zh_tw": "觀眾點歌互動與〈フリージア〉練習分享",
+      "summary_zh_tw": "回應觀眾熱烈點歌，坦言〈フリージア〉目前只練熟第一段並向觀眾確認原唱者。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b062",
+  "source_generated_at": "2026-12-14T08:20:00Z"
+}

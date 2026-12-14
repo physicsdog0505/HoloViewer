@@ -1,0 +1,254 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "z_jRGSbooPQ",
+  "channel_id": "UC8rcEBzJSleTkf_-agPM20g",
+  "channel_name": "IRyS",
+  "group": "EN",
+  "member_status": "active",
+  "title": "【NEW COVER RELEASED】AFTERPARTY KARAOKE!",
+  "published_at": "2022-05-31T05:18:40Z",
+  "duration_seconds": 7667,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "IRyS"
+  ],
+  "stream_summary_zh_tw": "IRyS 在新翻唱曲發布後舉辦的慶祝歌回，共演唱 13 首曲目，包含優里、ヨルシカ、Aimer 等日語流行與動畫歌曲，以及個人原創曲〈Till the End of Me〉與〈HERE COMES HOPE〉。",
+  "track_count": 13,
+  "playable_track_count": 13,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_1605a413e1",
+      "start_seconds": 731,
+      "end_seconds": 990,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "優里 - ベテルギウス",
+      "title_canonical": "ベテルギウス",
+      "original_artist": "優里",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_fbc6af5cbb",
+      "start_seconds": 1406,
+      "end_seconds": 1655,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ヨルシカ - 花に亡霊",
+      "title_canonical": "花に亡霊",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_f3b781ecda",
+      "start_seconds": 2038,
+      "end_seconds": 2230,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "T.M.Revolution - HOT LIMIT",
+      "title_canonical": "HOT LIMIT",
+      "original_artist": "T.M.Revolution",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_8a5e43cc63",
+      "start_seconds": 2489,
+      "end_seconds": 2700,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Aimer - カタオモイ",
+      "title_canonical": "カタオモイ",
+      "original_artist": "Aimer",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_50c24bf7bb",
+      "start_seconds": 3276,
+      "end_seconds": 3520,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Aimer - 蝶々結び",
+      "title_canonical": "蝶々結び",
+      "original_artist": "Aimer",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_dd16b2fbf8",
+      "start_seconds": 3738,
+      "end_seconds": 3905,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Aimer - 残響散歌",
+      "title_canonical": "残響散歌",
+      "original_artist": "Aimer",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_0e98e9c8f1",
+      "start_seconds": 4260,
+      "end_seconds": 4520,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "IRyS - Till the End of Me",
+      "title_canonical": "Till the End of Me",
+      "original_artist": "IRyS",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": "開頭重唱",
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_4743f79db4",
+      "start_seconds": 4844,
+      "end_seconds": 5120,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "蝶々P - 心做し",
+      "title_canonical": "心做し",
+      "original_artist": "蝶々P",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_284d693ba2",
+      "start_seconds": 5500,
+      "end_seconds": 5698,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Official髭男dism - Fire Ground",
+      "title_canonical": "Fire Ground",
+      "original_artist": "Official髭男dism",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_b7d484a7fb",
+      "start_seconds": 6020,
+      "end_seconds": 6305,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "飯島真理 - 愛・おぼえていますか",
+      "title_canonical": "愛・おぼえていますか",
+      "original_artist": "飯島真理",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_fa78ded69f",
+      "start_seconds": 6581,
+      "end_seconds": 6800,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "倉木麻衣 - Time after time〜花舞う街で〜",
+      "title_canonical": "Time after time〜花舞う街で〜",
+      "original_artist": "倉木麻衣",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_7ad6384a43",
+      "start_seconds": 7130,
+      "end_seconds": 7338,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "月島きらり starring 久住小春 - バラライカ",
+      "title_canonical": "バラライカ",
+      "original_artist": "月島きらり starring 久住小春",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_66eb8a3d05",
+      "start_seconds": 7497,
+      "end_seconds": 7580,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "IRyS - HERE COMES HOPE",
+      "title_canonical": "HERE COMES HOPE",
+      "original_artist": "IRyS",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": "清唱片段",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 730,
+      "title_zh_tw": "新翻唱曲發布後慶祝開場",
+      "summary_zh_tw": "分享剛公開的新翻唱曲製作心得，並準備開始歌唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 7581,
+      "end_seconds": 7667,
+      "title_zh_tw": "慶祝歌回結尾道別",
+      "summary_zh_tw": "清唱結尾後感謝觀眾參與並結束直播。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b046",
+  "source_generated_at": "2026-12-14T09:26:00Z"
+}

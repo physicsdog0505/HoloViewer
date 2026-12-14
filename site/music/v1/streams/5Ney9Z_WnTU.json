@@ -1,0 +1,283 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "5Ney9Z_WnTU",
+  "channel_id": "UCAWSyEs_Io8MtpY3m-zqILA",
+  "channel_name": "Momosuzu Nene",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【 3DLIVE 】ねね～ちらい～ぶ４年目もよろしくね！ゲストいっぱいでお祝い！【 #桃鈴ねねの４年目 】",
+  "published_at": "2023-11-11T13:15:52Z",
+  "duration_seconds": 4418,
+  "category": "3d_live",
+  "type_bucket": "3d_live",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Momosuzu Nene",
+    "Usada Pekora",
+    "Hakui Koyori",
+    "Shirogane Noel",
+    "Amane Kanata",
+    "Tokoyami Towa",
+    "Omaru Polka",
+    "Yukihana Lamy",
+    "Shishiro Botan",
+    "Ceres Fauna"
+  ],
+  "stream_summary_zh_tw": "桃鈴音音邁入第四年紀念 3D 演唱會，首度公開全新「ねねち舞台」並邀集兔田佩克拉、博衣小夜璃、白銀諾艾爾、天音彼方、常闇永遠與五期生 NePoLaBo 等豪華嘉賓輪番合唱，後半段帶來五期生合唱〈Hyper Jumpin'〉與〈マツケンサンバII〉、介紹四週年紀念周邊，並現場首唱新曲〈ねねちのギラギラファンミーティング〉。",
+  "track_count": 12,
+  "playable_track_count": 12,
+  "talk_chapter_count": 5,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_e755340b38",
+      "start_seconds": 540,
+      "end_seconds": 755,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "モモノネ",
+      "title_canonical": "モモノネ",
+      "original_artist": "桃鈴ねね",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": "冒頭曾因技術狀況重唱一次",
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_63799ee32e",
+      "start_seconds": 803,
+      "end_seconds": 1055,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "花の塔",
+      "title_canonical": "花の塔",
+      "original_artist": "さユり",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_064d43260f",
+      "start_seconds": 1191,
+      "end_seconds": 1445,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ひろがるスカイ！プリキュア 〜Hero Girls〜",
+      "title_canonical": "ひろがるスカイ！プリキュア 〜Hero Girls〜",
+      "original_artist": "石井あみ",
+      "singers": [
+        "Momosuzu Nene",
+        "Usada Pekora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_80cfb6b917",
+      "start_seconds": 1461,
+      "end_seconds": 1695,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "太陽曰く燃えよカオス",
+      "title_canonical": "太陽曰く燃えよカオス",
+      "original_artist": "後ろから這いより隊G",
+      "singers": [
+        "Momosuzu Nene",
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_33255cfb0a",
+      "start_seconds": 1716,
+      "end_seconds": 1890,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "オトナブルー",
+      "title_canonical": "オトナブルー",
+      "original_artist": "新しい学校のリーダーズ",
+      "singers": [
+        "Momosuzu Nene",
+        "Shirogane Noel",
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_6e8e12ca12",
+      "start_seconds": 1902,
+      "end_seconds": 2160,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "カワキヲアメク",
+      "title_canonical": "カワキヲアメク",
+      "original_artist": "美波",
+      "singers": [
+        "Momosuzu Nene",
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_b03d95f58f",
+      "start_seconds": 2172,
+      "end_seconds": 2430,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ANIMA",
+      "title_canonical": "ANIMA",
+      "original_artist": "ReoNa",
+      "singers": [
+        "Momosuzu Nene",
+        "Tokoyami Towa"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_562ec4974a",
+      "start_seconds": 2450,
+      "end_seconds": 2705,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ICHIDAIJI",
+      "title_canonical": "ICHIDAIJI",
+      "original_artist": "ポルカドットスティングレイ",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": "吉他彈唱",
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_3c681f6345",
+      "start_seconds": 2808,
+      "end_seconds": 3055,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Hyper Jumpin'",
+      "title_canonical": "Hyper Jumpin'",
+      "original_artist": "hololive 5th Generation (ねぽらぼ)",
+      "singers": [
+        "Momosuzu Nene",
+        "Omaru Polka",
+        "Yukihana Lamy",
+        "Shishiro Botan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_44ec08cee1",
+      "start_seconds": 3330,
+      "end_seconds": 3555,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "マツケンサンバII",
+      "title_canonical": "マツケンサンバII",
+      "original_artist": "松平健",
+      "singers": [
+        "Momosuzu Nene",
+        "Omaru Polka",
+        "Yukihana Lamy",
+        "Shishiro Botan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_11b47541b2",
+      "start_seconds": 3853,
+      "end_seconds": 4095,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ねねちのギラギラファンミーティング",
+      "title_canonical": "ねねちのギラギラファンミーティング",
+      "original_artist": "桃鈴ねね",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_bbf9505afb",
+      "start_seconds": 4123,
+      "end_seconds": 4225,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ぽっぴっぽー",
+      "title_canonical": "ぽっぴっぽー",
+      "original_artist": "ラマーズP feat. 初音ミク",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": "片尾特別影像",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 338,
+      "end_seconds": 539,
+      "title_zh_tw": "開場重錄小插曲",
+      "summary_zh_tw": "〈モモノネ〉開場時因狀況喊停重新來過，幽默請觀眾當作沒看到。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1068,
+      "end_seconds": 1185,
+      "title_zh_tw": "新 3D 舞台公開與簽名球砲介紹",
+      "summary_zh_tw": "展示全新專屬 3D 舞台與氣球裝飾，分享剛才的簽名球大砲橋段，並宣布進入嘉賓合唱單元。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 2716,
+      "end_seconds": 2800,
+      "title_zh_tw": "吉他演出感想與五期生登場預告",
+      "summary_zh_tw": "自豪展示專屬電吉他演出，回顧嘉賓合唱曲目後邀請五期生 NePoLaBo 登場。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 3064,
+      "end_seconds": 3325,
+      "title_zh_tw": "五期生 NePoLaBo 自我介紹與鬧場互動",
+      "summary_zh_tw": "與尾丸波爾卡、雪花菈米、獅白牡丹熱鬧自我介紹與吐槽，並準備換裝接唱下一首。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 3560,
+      "end_seconds": 3850,
+      "title_zh_tw": "邁入第四年紀念周邊與新曲 MV 告知",
+      "summary_zh_tw": "與五期生一同介紹 2023 年版ねっこ布偶、應援法被、親筆簽名拍立得風明信片與語音周邊，並預告 22:15 公開〈ねねちのギラギラファンミーティング〉MV。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b009",
+  "source_generated_at": "2026-12-14T06:40:00Z"
+}

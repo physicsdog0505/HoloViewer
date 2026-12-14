@@ -1,0 +1,334 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "8a_5WYejN30",
+  "channel_id": "UCENwRMx5Yh42zWpzURebzTw",
+  "channel_name": "La+ Darknesss",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠│SINGING】睡眠導入(？)うまくうたえたらアーカイブ！♪とにかく歌えるの歌う！！！【ラプラス・ダークネス/ホロライブ】",
+  "published_at": "2023-04-05T16:35:49Z",
+  "duration_seconds": 5114,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "La+ Darknesss"
+  ],
+  "stream_summary_zh_tw": "拉普拉斯·達克妮絲的深夜歌回，主題為「若唱得好就留存檔」，挑戰多首高難度 Vocaloid 曲、熱門網路歌曲與動畫主題曲。過程中不時因換氣或音域過低而中途重來或僅唱一段，最後以溫柔的〈忘れじの言の葉〉作為哄睡結尾。",
+  "track_count": 18,
+  "playable_track_count": 18,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_409dc868a5",
+      "start_seconds": 290,
+      "end_seconds": 470,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "トウキョウ・シャンディ・ランデヴ",
+      "title_canonical": "トウキョウ・シャンディ・ランデヴ",
+      "original_artist": "MAISONdes feat. 花譜, ツミキ",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_fb5f9d8e64",
+      "start_seconds": 583,
+      "end_seconds": 748,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ラムのラブソング",
+      "title_canonical": "ラムのラブソング",
+      "original_artist": "松谷祐子",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_802eca5f35",
+      "start_seconds": 820,
+      "end_seconds": 944,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ド屑",
+      "title_canonical": "ド屑",
+      "original_artist": "なきそ",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_3ff45b49dc",
+      "start_seconds": 1009,
+      "end_seconds": 1235,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "シニカルナイトプラン",
+      "title_canonical": "シニカルナイトプラン",
+      "original_artist": "Ayase",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": "後半部分忘詞",
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_93761a0809",
+      "start_seconds": 1301,
+      "end_seconds": 1515,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ビバハピ",
+      "title_canonical": "ビバハピ",
+      "original_artist": "Mitchie M",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_6c213073fa",
+      "start_seconds": 1593,
+      "end_seconds": 1798,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "マーシャル・マキシマイザー",
+      "title_canonical": "マーシャル・マキシマイザー",
+      "original_artist": "柊マグネタイト",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": "含重試片段，後段因節奏過快中止",
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_f61e63015c",
+      "start_seconds": 1878,
+      "end_seconds": 2075,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "だいしきゅーだいしゅき",
+      "title_canonical": "だいしきゅーだいしゅき",
+      "original_artist": "femme fatale",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_b26fa13a4c",
+      "start_seconds": 2206,
+      "end_seconds": 2245,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ビターチョコデコレーション",
+      "title_canonical": "ビターチョコデコレーション",
+      "original_artist": "syudou",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": "僅唱一小段即中止",
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_6c01255c9d",
+      "start_seconds": 2320,
+      "end_seconds": 2570,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "乙女解剖",
+      "title_canonical": "乙女解剖",
+      "original_artist": "DECO*27",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": "中途降調重唱",
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_1605a413e1",
+      "start_seconds": 2641,
+      "end_seconds": 2760,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ベテルギウス",
+      "title_canonical": "ベテルギウス",
+      "original_artist": "優里",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": "含清唱練習與降調嘗試",
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_bdb775785d",
+      "start_seconds": 2840,
+      "end_seconds": 3025,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "フォニイ",
+      "title_canonical": "フォニイ",
+      "original_artist": "ツミキ",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_3e1b9310ae",
+      "start_seconds": 3052,
+      "end_seconds": 3195,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Overdose",
+      "title_canonical": "Overdose",
+      "original_artist": "なとり",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": "只唱第一段",
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_ac21b1032c",
+      "start_seconds": 3246,
+      "end_seconds": 3545,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "夜明けと蛍",
+      "title_canonical": "夜明けと蛍",
+      "original_artist": "n-buna",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_a969969e10",
+      "start_seconds": 3599,
+      "end_seconds": 3832,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "シュガーソングとビターステップ",
+      "title_canonical": "シュガーソングとビターステップ",
+      "original_artist": "UNISON SQUARE GARDEN",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": "僅唱第一段與副歌",
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_30fcce08ce",
+      "start_seconds": 3918,
+      "end_seconds": 4165,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "I’m Your Treasure Box ＊あなたは マリンせんちょうを たからばこからみつけた。",
+      "title_canonical": "I’m Your Treasure Box ＊あなたは マリンせんちょうを たからばこからみつけた。",
+      "original_artist": "宝鐘マリン",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_6fec76bca4",
+      "start_seconds": 4271,
+      "end_seconds": 4465,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ダダダダ天使",
+      "title_canonical": "ダダダダ天使",
+      "original_artist": "ナナヲアカリ",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 17,
+      "song_id": "song_df6422225b",
+      "start_seconds": 4577,
+      "end_seconds": 4808,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "unravel",
+      "title_canonical": "unravel",
+      "original_artist": "TK from 凛として時雨",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 18,
+      "song_id": "song_e82636cda7",
+      "start_seconds": 4884,
+      "end_seconds": 5085,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "忘れじの言の葉",
+      "title_canonical": "忘れじの言の葉",
+      "original_artist": "未来古代楽団 feat. 安次嶺希和子",
+      "singers": [
+        "La+ Darknesss"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 289,
+      "title_zh_tw": "開場問候與留檔挑戰說明",
+      "summary_zh_tw": "深夜向觀眾問候，提到上次歌回表現不佳未留存檔，這次會努力唱好以保留存檔。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 5086,
+      "end_seconds": 5113,
+      "title_zh_tw": "結尾道別與明日行程預告",
+      "summary_zh_tw": "感謝觀眾收聽，預告隔天沒有個人直播但深夜 24 點將前往博衣可佑理家吃漢堡排。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b023",
+  "source_generated_at": "2026-12-14T10:18:00Z"
+}

@@ -1,0 +1,150 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "8wl1la0IOtk",
+  "channel_id": "UCdyqAaZDKHXg4Ahi7VENThQ",
+  "channel_name": "Shirogane Noel",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【#ホロサマ歌枠リレー】水着お披露目＆夏にピッタリ！ノリノリでいくぞ～～～！【白銀ノエル/ホロライブ】",
+  "published_at": "2023-07-30T01:22:44Z",
+  "duration_seconds": 1193,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Shirogane Noel"
+  ],
+  "stream_summary_zh_tw": "本場為白銀ノエル參與 hololive Summer 2023 歌回接力的泳裝披露歌回，在 20 分鐘內熱鬧演唱了 5 首充滿夏日與派對氣氛的曲目，包含最後的《HOT LIMIT》副歌短版。",
+  "track_count": 5,
+  "playable_track_count": 5,
+  "talk_chapter_count": 5,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_566fa35376",
+      "start_seconds": 21,
+      "end_seconds": 246,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "楽園ベイベー",
+      "title_canonical": "楽園ベイベー",
+      "original_artist": "RIP SLYME",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_d4c2afb180",
+      "start_seconds": 305,
+      "end_seconds": 562,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "韻波句徒",
+      "title_canonical": "韻波句徒",
+      "original_artist": "CHEHON",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_fbc6af5cbb",
+      "start_seconds": 590,
+      "end_seconds": 835,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "花に亡霊",
+      "title_canonical": "花に亡霊",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_d541b66577",
+      "start_seconds": 869,
+      "end_seconds": 1090,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "シャカビーチ〜Laka Laka La〜",
+      "title_canonical": "シャカビーチ〜Laka Laka La〜",
+      "original_artist": "UVERworld",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_f3b781ecda",
+      "start_seconds": 1131,
+      "end_seconds": 1174,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "HOT LIMIT",
+      "title_canonical": "HOT LIMIT",
+      "original_artist": "T.M.Revolution",
+      "singers": [
+        "Shirogane Noel"
+      ],
+      "version_note": "副歌短版（サビのみ）",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 248,
+      "end_seconds": 302,
+      "title_zh_tw": "開場問候與音響確認",
+      "summary_zh_tw": "向觀眾問候並請聊天室幫忙確認音量平衡，隨即介紹最近剛學會的歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 565,
+      "end_seconds": 588,
+      "title_zh_tw": "曲風切換預告",
+      "summary_zh_tw": "笑說留言太快來不及看音量調整，決定換換氣氛演唱抒情曲《花に亡霊》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 838,
+      "end_seconds": 866,
+      "title_zh_tw": "歌後小聊",
+      "summary_zh_tw": "感謝觀眾支持並準備進入適合夏天的熱鬧歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1092,
+      "end_seconds": 1128,
+      "title_zh_tw": "剩餘時間加唱與接棒預告",
+      "summary_zh_tw": "看到還剩約一分半，決定加唱副歌片段，並預告下一棒為 Ceres Fauna。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 1175,
+      "end_seconds": 1193,
+      "title_zh_tw": "結尾道別",
+      "summary_zh_tw": "向觀眾道別並結束本場接力直播。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b016",
+  "source_generated_at": "2026-12-14T09:10:00Z"
+}

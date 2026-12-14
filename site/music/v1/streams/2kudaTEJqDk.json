@@ -1,0 +1,118 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "2kudaTEJqDk",
+  "channel_id": "UC1DCedRgGHBdm81E1llLhOQ",
+  "channel_name": "Usada Pekora",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【#ホロクリスマス歌枠リレー】ぺこらサンタが歌っちゃうぞ～！！！！！！！！ぺこ！【ホロライブ/兎田ぺこら】",
+  "published_at": "2023-12-25T09:42:19Z",
+  "duration_seconds": 1201,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Usada Pekora"
+  ],
+  "stream_summary_zh_tw": "本場為 2023 年 Hololive 聖誕歌回接力的一棒，兎田ぺこら儘管喉嚨狀態略顯吃力，仍帶來清唱〈ジングルベル〉、首次挑戰翻唱宝鐘マリン的〈美少女無罪♡パイレーツ〉、〈恋愛サーキュレーション〉，並以〈キラメキライダー☆〉作結後交棒給大空スバル。",
+  "track_count": 4,
+  "playable_track_count": 4,
+  "talk_chapter_count": 3,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_0126fea9d9",
+      "start_seconds": 63,
+      "end_seconds": 156,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ジングルベル",
+      "title_canonical": "Jingle Bells",
+      "original_artist": "James Lord Pierpont",
+      "singers": [
+        "Usada Pekora"
+      ],
+      "version_note": "清唱，含中途重唱",
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_b484d62b7f",
+      "start_seconds": 355,
+      "end_seconds": 574,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "美少女無罪♡パイレーツ",
+      "title_canonical": "美少女無罪♡パイレーツ",
+      "original_artist": "宝鐘マリン",
+      "singers": [
+        "Usada Pekora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_5a3efa7267",
+      "start_seconds": 608,
+      "end_seconds": 880,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "恋愛サーキュレーション",
+      "title_canonical": "恋愛サーキュレーション",
+      "original_artist": "千石撫子 (CV: 花澤香菜)",
+      "singers": [
+        "Usada Pekora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_55e5456aba",
+      "start_seconds": 891,
+      "end_seconds": 1183,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "キラメキライダー☆",
+      "title_canonical": "キラメキライダー☆",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "Usada Pekora"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 63,
+      "title_zh_tw": "開場自我介紹 Rap",
+      "summary_zh_tw": "跟著開場定番自我介紹 Rap 暖身並迎接觀眾。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 156,
+      "end_seconds": 355,
+      "title_zh_tw": "喉嚨狀況閒聊與選曲討論",
+      "summary_zh_tw": "坦言剛才唱完高音發現喉嚨有點緊，與觀眾聊到年末賽馬與有馬紀念話題，隨後準備首次演唱宝鐘マリン的〈美少女無罪♡パイレーツ〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1183,
+      "end_seconds": 1200,
+      "title_zh_tw": "結尾道別與交棒",
+      "summary_zh_tw": "感謝觀眾收聽並宣布下一棒交給大空スバル。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b006",
+  "source_generated_at": "2026-12-14T06:00:00Z"
+}

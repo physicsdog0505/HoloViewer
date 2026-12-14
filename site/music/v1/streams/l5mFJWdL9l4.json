@@ -1,0 +1,77 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "l5mFJWdL9l4",
+  "channel_id": "UCZlDXzGoo7d44bwdNObFacg",
+  "channel_name": "Amane Kanata",
+  "group": "JP",
+  "member_status": "graduated",
+  "title": "【#ホロクリスマス歌枠リレー】めりくり🎄かなたそ歌上手になったかな？？【天音かなた/ホロライブ】",
+  "published_at": "2021-12-25T10:22:43Z",
+  "duration_seconds": 1023,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "Amane Kanata"
+  ],
+  "stream_summary_zh_tw": "本場為 2021 年 hololive 聖誕歌回接力的天音彼方場次，她在短短十餘分鐘內接連演唱星街彗星的〈Stellar Stellar〉、桑田佳祐的經典冬曲〈白い恋人達〉與ナナヲアカリ的〈チューリングラブ〉，最後依序交棒給下一位成員沙花叉クロヱ。",
+  "track_count": 3,
+  "playable_track_count": 0,
+  "talk_chapter_count": 0,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_bcd481d6c0",
+      "start_seconds": 45,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "Stellar Stellar",
+      "title_canonical": "Stellar Stellar",
+      "original_artist": "星街すいせい",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_bec33f6808",
+      "start_seconds": 383,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "白い恋人達",
+      "title_canonical": "白い恋人達",
+      "original_artist": "桑田佳祐",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_2556f34b00",
+      "start_seconds": 732,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "チューリングラブ",
+      "title_canonical": "チューリングラブ",
+      "original_artist": "ナナヲアカリ",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [],
+  "clips": [],
+  "source_batch_id": "r-b060",
+  "source_generated_at": "2026-12-14T10:22:00Z"
+}

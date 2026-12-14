@@ -1,0 +1,222 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "rhLstSJCWlg",
+  "channel_id": "UC0TXe_LYZ4scaW2XMyi5_kw",
+  "channel_name": "AZKi",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】秋の夜長にしっとりピアノ＆告知あり Singing Stream【ホロライブ / AZKi】",
+  "published_at": "2022-10-29T11:06:34Z",
+  "duration_seconds": 3664,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "AZKi"
+  ],
+  "stream_summary_zh_tw": "本場為 AZKi 的秋夜鋼琴伴奏抒情歌回，選唱 9 首以鋼琴伴奏為主的經典日語流行與動畫歌曲，中後段分享 10 月多場連動回顧，並於尾聲告知新單曲首播與萬聖節連動派對消息。",
+  "track_count": 9,
+  "playable_track_count": 9,
+  "talk_chapter_count": 6,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_5a2c63ecbb",
+      "start_seconds": 256,
+      "end_seconds": 514,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "夜に駆ける",
+      "title_canonical": "夜に駆ける",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": "ピアノ伴奏",
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_25c6c49a8c",
+      "start_seconds": 623,
+      "end_seconds": 900,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ドライフラワー",
+      "title_canonical": "ドライフラワー",
+      "original_artist": "優里",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": "ピアノ伴奏",
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_d081b08393",
+      "start_seconds": 975,
+      "end_seconds": 1235,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Lemon",
+      "title_canonical": "Lemon",
+      "original_artist": "米津玄師",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": "ピアノ伴奏",
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_fa117a487d",
+      "start_seconds": 1337,
+      "end_seconds": 1645,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "なんでもないや",
+      "title_canonical": "なんでもないや",
+      "original_artist": "RADWIMPS",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": "movie ver. / ピアノ伴奏",
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_ba0359d16e",
+      "start_seconds": 1763,
+      "end_seconds": 1955,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ただ君に晴れ",
+      "title_canonical": "ただ君に晴れ",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": "ピアノ伴奏",
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_f978a508a1",
+      "start_seconds": 2127,
+      "end_seconds": 2380,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "炎",
+      "title_canonical": "炎",
+      "original_artist": "LiSA",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": "ピアノ伴奏",
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_4dc526b546",
+      "start_seconds": 2491,
+      "end_seconds": 2724,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "紅蓮華",
+      "title_canonical": "紅蓮華",
+      "original_artist": "LiSA",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": "ピアノ伴奏",
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_caaa1dac7a",
+      "start_seconds": 2932,
+      "end_seconds": 3125,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "千本桜",
+      "title_canonical": "千本桜",
+      "original_artist": "黒うさP",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": "ピアノ伴奏",
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_37aaa935f1",
+      "start_seconds": 3374,
+      "end_seconds": 3592,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "月のワルツ",
+      "title_canonical": "月のワルツ",
+      "original_artist": "諫山実生",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": "ピアノ伴奏",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 255,
+      "title_zh_tw": "開場問候與秋夜閒聊",
+      "summary_zh_tw": "向開拓者打招呼，聊起十月底轉涼的天氣與今晚的鋼琴歌回主題。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 514,
+      "end_seconds": 622,
+      "title_zh_tw": "鋼琴伴奏感想",
+      "summary_zh_tw": "分享只有鋼琴與人聲搭配時格外緊張的心情，並準備喝水迎接下一首。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1645,
+      "end_seconds": 1762,
+      "title_zh_tw": "中場進度與預告提醒",
+      "summary_zh_tw": "提醒觀眾稍晚 20 點將有新曲首播，邀請大家一同留到最後。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1955,
+      "end_seconds": 2126,
+      "title_zh_tw": "配信畫面小插曲",
+      "summary_zh_tw": "聊到畫面空白處擺放的貼圖效果，與觀眾輕鬆互動。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 2724,
+      "end_seconds": 2931,
+      "title_zh_tw": "十月活動與連動回顧",
+      "summary_zh_tw": "回顧十月密集參與的多場連動與活動，感謝大家支持。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 3125,
+      "end_seconds": 3373,
+      "title_zh_tw": "新單曲與萬聖節連動告知",
+      "summary_zh_tw": "宣傳第四彈數位單曲首播與數位上架資訊，以及隔日的萬聖節特別節目。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b036",
+  "source_generated_at": "2026-12-14T06:05:00Z"
+}

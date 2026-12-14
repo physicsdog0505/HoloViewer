@@ -1,0 +1,182 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "xveq3vI9CqM",
+  "channel_id": "UCMGfV7TVTmHhEErVJg1oHBQ",
+  "channel_name": "Hiodoshi Ao",
+  "group": "DEV_IS",
+  "member_status": "graduated",
+  "title": "【歌枠/ singing stream】 僕とカラオケデートしよう【火威青 】#hololiveDEV_IS #ReGLOSS",
+  "published_at": "2023-10-01T11:10:04Z",
+  "duration_seconds": 3857,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Hiodoshi Ao"
+  ],
+  "stream_summary_zh_tw": "火威青的首次個人歌回，以「卡拉OK約會」為主題，演唱〈KING〉、〈可愛くてごめん〉、〈Butter-Fly〉、〈I LOVE YOU〉與〈失礼しますが、RIP♡〉等曲目，穿插緊張又逗趣的雜談與音訊設備趣事，最後應觀眾安可再度獻唱〈可愛くてごめん〉。",
+  "track_count": 6,
+  "playable_track_count": 6,
+  "talk_chapter_count": 7,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_637e72c3eb",
+      "start_seconds": 161,
+      "end_seconds": 317,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "KING",
+      "title_canonical": "KING",
+      "original_artist": "Kanaria",
+      "singers": [
+        "Hiodoshi Ao"
+      ],
+      "version_note": "開頭調整升2key後重唱",
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_516da7f90d",
+      "start_seconds": 867,
+      "end_seconds": 1120,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "可愛くてごめん",
+      "title_canonical": "可愛くてごめん",
+      "original_artist": "HoneyWorks feat. かぴ",
+      "singers": [
+        "Hiodoshi Ao"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_b8d1bac5b9",
+      "start_seconds": 1693,
+      "end_seconds": 1954,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Butter-Fly",
+      "title_canonical": "Butter-Fly",
+      "original_artist": "和田光司",
+      "singers": [
+        "Hiodoshi Ao"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_80e7558aac",
+      "start_seconds": 2010,
+      "end_seconds": 2256,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "I LOVE YOU",
+      "title_canonical": "I LOVE YOU",
+      "original_artist": "尾崎豊",
+      "singers": [
+        "Hiodoshi Ao"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_c48f3c625c",
+      "start_seconds": 3102,
+      "end_seconds": 3311,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "失礼しますが、RIP♡",
+      "title_canonical": "失礼しますが、RIP♡",
+      "original_artist": "Mori Calliope",
+      "singers": [
+        "Hiodoshi Ao"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_516da7f90d",
+      "start_seconds": 3606,
+      "end_seconds": 3811,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "可愛くてごめん",
+      "title_canonical": "可愛くてごめん",
+      "original_artist": "HoneyWorks feat. かぴ",
+      "singers": [
+        "Hiodoshi Ao"
+      ],
+      "version_note": "安可重唱",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 160,
+      "title_zh_tw": "開場設備確認",
+      "summary_zh_tw": "確認麥克風與背景音設定，準備開始首次個人歌回。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 318,
+      "end_seconds": 866,
+      "title_zh_tw": "自我介紹與首次個人歌回感言",
+      "summary_zh_tw": "分享首次單人歌回的緊張心情、選曲方向以及與觀眾的幽默互動。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1121,
+      "end_seconds": 1692,
+      "title_zh_tw": "曲間雜談與 ReGLOSS 成員趣事",
+      "summary_zh_tw": "談到與經紀人討論歌單的幕後故事、與轟はじめ的對話，並尋找下一首伴奏。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1955,
+      "end_seconds": 2009,
+      "title_zh_tw": "換曲準備",
+      "summary_zh_tw": "簡短預告下一首歌曲並調整伴奏。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 2257,
+      "end_seconds": 3101,
+      "title_zh_tw": "錄音介面雜音插曲與選曲故事",
+      "summary_zh_tw": "因錄音介面發出「蟬鳴」般雜音與觀眾笑成一片，並分享〈Butter-Fly〉與〈I LOVE YOU〉背後的回憶與聲樂課趣事。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 3312,
+      "end_seconds": 3605,
+      "title_zh_tw": "翻唱前輩曲目的心情與安可準備",
+      "summary_zh_tw": "分享獲得 Mori Calliope 許可並用片假名苦練英文歌詞的心得，準備進行最後安可。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 3812,
+      "end_seconds": 3856,
+      "title_zh_tw": "結尾道別",
+      "summary_zh_tw": "感謝觀眾收看並預告一小時後的 ReGLOSS 聯動。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b012",
+  "source_generated_at": "2026-12-14T08:00:00Z"
+}

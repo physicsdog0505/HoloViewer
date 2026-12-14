@@ -1,0 +1,190 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "-ryG_yoUFno",
+  "channel_id": "UC5CwaMl1eIgY8h02uZw7u8A",
+  "channel_name": "Hoshimachi Suisei",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】singing stream【ホロライブ / 星街すいせい】",
+  "published_at": "2021-07-01T14:09:20Z",
+  "duration_seconds": 2863,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Hoshimachi Suisei"
+  ],
+  "stream_summary_zh_tw": "星街彗星於 2021 年 7 月 1 日舉辦的深夜歌回直播，全場共演唱 8 首歌曲。以原創曲〈GHOST〉揭開序幕，接連帶來ヨルシカ、米津玄師、Official髭男dism 與 BUMP OF CHICKEN 等人的作品；後半段在談及桐生可可畢業心情時，特別獻唱 Do As Infinity 的〈TAO〉表達「這並非真正的告別、隨時還能一起去吃燒肉」的心意，最後以嵐的〈Happiness〉及充滿呼聲的〈特攻DANCE ～DAWN OF THE BAD～〉在熱鬧氣氛中畫下句點。",
+  "track_count": 8,
+  "playable_track_count": 8,
+  "talk_chapter_count": 4,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_19eceb1ad4",
+      "start_seconds": 167,
+      "end_seconds": 422,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "GHOST",
+      "title_canonical": "GHOST",
+      "original_artist": "星街すいせい",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_fbc6af5cbb",
+      "start_seconds": 429,
+      "end_seconds": 682,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "花に亡霊",
+      "title_canonical": "花に亡霊",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_64e49b3e71",
+      "start_seconds": 809,
+      "end_seconds": 1115,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Pale Blue",
+      "title_canonical": "Pale Blue",
+      "original_artist": "米津玄師",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_285e8438b1",
+      "start_seconds": 1166,
+      "end_seconds": 1435,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "宿命",
+      "title_canonical": "宿命",
+      "original_artist": "Official髭男dism",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_74f415ce6f",
+      "start_seconds": 1473,
+      "end_seconds": 1708,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "アカシア",
+      "title_canonical": "アカシア",
+      "original_artist": "BUMP OF CHICKEN",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_1daa988db5",
+      "start_seconds": 1757,
+      "end_seconds": 2017,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "TAO",
+      "title_canonical": "TAO",
+      "original_artist": "Do As Infinity",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_3e9b563f3b",
+      "start_seconds": 2124,
+      "end_seconds": 2359,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Happiness",
+      "title_canonical": "Happiness",
+      "original_artist": "嵐",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_3402b8c631",
+      "start_seconds": 2436,
+      "end_seconds": 2686,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "特攻DANCE ～DAWN OF THE BAD～",
+      "title_canonical": "特攻DANCE ～DAWN OF THE BAD～",
+      "original_artist": "フランシュシュ",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 167,
+      "title_zh_tw": "開場與音質確認",
+      "summary_zh_tw": "開場向觀眾打招呼並進行麥克風與伴奏音量測試，準備開始歌唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 682,
+      "end_seconds": 809,
+      "title_zh_tw": "問候、面紙盒與會員感謝",
+      "summary_zh_tw": "補上正式招呼語，聊到直播前剛哭過導致面前擺著高級面紙盒，並感謝近期加入會員與送出超級留言的觀眾。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 2017,
+      "end_seconds": 2124,
+      "title_zh_tw": "談論桐生可可的畢業與笑顏",
+      "summary_zh_tw": "唱完〈TAO〉後表示這並不是真正的離別，之後隨時還能相約去吃燒肉，希望大家能帶著笑容送行。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 2686,
+      "end_seconds": 2862,
+      "title_zh_tw": "結尾談話與晚安",
+      "summary_zh_tw": "感謝觀眾一起完成最後一首歌的呼聲，期盼未來有機會再合唱〈Shiny Smily Story〉或〈キラメキライダー☆〉，並向大家道晚安。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b077",
+  "source_generated_at": "2026-12-14T09:50:00Z"
+}

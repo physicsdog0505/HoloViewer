@@ -1,0 +1,126 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "04Gsa4oWoWE",
+  "channel_id": "UCQ0UDLQCjY0rmuxCDE38FGg",
+  "channel_name": "Natsuiro Matsuri",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】元気っ子が癒し担当になっちゃうぞッ！/relax song【ホロライブ/夏色まつり】",
+  "published_at": "2021-03-02T15:19:46Z",
+  "duration_seconds": 4481,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Natsuiro Matsuri"
+  ],
+  "stream_summary_zh_tw": "夏色祭罕見走療癒抒情路線的木吉他／不插電編曲歌回，戴上眼鏡溫柔獻唱〈となりのトトロ〉〈ホシアイ〉〈カブトムシ〉〈からくりピエロ〉與〈ハロ／ハワユ〉共 5 首歌曲，並於後半段分享抒情歌回心得與讀取 Super Chat。",
+  "track_count": 5,
+  "playable_track_count": 5,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_043dd82d5b",
+      "start_seconds": 369,
+      "end_seconds": 535,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "となりのトトロ",
+      "title_canonical": "となりのトトロ",
+      "original_artist": "井上あずみ",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": "療癒抒情風編曲",
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_ecf4eb0eab",
+      "start_seconds": 888,
+      "end_seconds": 1171,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ホシアイ",
+      "title_canonical": "ホシアイ",
+      "original_artist": "レフティーモンスターP feat. GUMI",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": "木吉他抒情編曲",
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_8ca26acd60",
+      "start_seconds": 1763,
+      "end_seconds": 2076,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "カブトムシ",
+      "title_canonical": "カブトムシ",
+      "original_artist": "aiko",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": "木吉他抒情編曲",
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_2ee003a8ae",
+      "start_seconds": 2579,
+      "end_seconds": 2831,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "からくりピエロ",
+      "title_canonical": "からくりピエロ",
+      "original_artist": "40mP",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": "不插電抒情編曲",
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_62b9d99249",
+      "start_seconds": 3252,
+      "end_seconds": 3532,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ハロ／ハワユ",
+      "title_canonical": "ハロ／ハワユ",
+      "original_artist": "ナノウ",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": "療癒抒情編曲",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 117,
+      "end_seconds": 365,
+      "title_zh_tw": "戴眼鏡療癒歌回開場",
+      "summary_zh_tw": "換上眼鏡造型並說明本次主打舒緩療癒的木吉他伴奏歌回。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 3536,
+      "end_seconds": 4476,
+      "title_zh_tw": "抒情歌回感想與 Super Chat 感謝",
+      "summary_zh_tw": "回顧本次療癒路線演唱體驗並感謝觀眾斗內。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b088",
+  "source_generated_at": "2026-12-14T10:50:00Z"
+}

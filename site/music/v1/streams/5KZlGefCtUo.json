@@ -1,0 +1,238 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "5KZlGefCtUo",
+  "channel_id": "UC1opHUrw8rvnsadT-iGp7Cg",
+  "channel_name": "Minato Aqua",
+  "group": "JP",
+  "member_status": "graduated",
+  "title": "【歌枠】五億年ぶりにうたうよおおおおお！！！！！！！【湊あくあ/ホロライブ】",
+  "published_at": "2022-09-10T13:54:02Z",
+  "duration_seconds": 8569,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Minato Aqua"
+  ],
+  "stream_summary_zh_tw": "湊阿庫婭久違舉行的歌回直播。整場穩定獻唱 12 首曲目，涵蓋 VOCALOID 經典、熱門 J-POP、星街彗星〈Stellar Stellar〉，以及自身原創曲〈未だ、青い〉、〈あくあ色ぱれっと〉，演唱後並進行長篇聊天。",
+  "track_count": 12,
+  "playable_track_count": 12,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_6fec76bca4",
+      "start_seconds": 745,
+      "end_seconds": 950,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ダダダダ天使",
+      "title_canonical": "ダダダダ天使",
+      "original_artist": "ナナヲアカリ",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_a732602a1c",
+      "start_seconds": 1213,
+      "end_seconds": 1432,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "新時代",
+      "title_canonical": "新時代",
+      "original_artist": "Ado (ウタ)",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_ac3d4ac5d5",
+      "start_seconds": 1772,
+      "end_seconds": 2054,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ロミオとシンデレラ",
+      "title_canonical": "ロミオとシンデレラ",
+      "original_artist": "doriko feat. 初音ミク",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_fd9f635288",
+      "start_seconds": 2374,
+      "end_seconds": 2607,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ダーリンダンス",
+      "title_canonical": "ダーリンダンス",
+      "original_artist": "かいりきベア",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": "key adjusted at 40:12",
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_6939ebc36b",
+      "start_seconds": 3041,
+      "end_seconds": 3268,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "INTERNET OVERDOSE",
+      "title_canonical": "INTERNET OVERDOSE",
+      "original_artist": "Aiobahn feat. KOTOKO",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_8cb2948357",
+      "start_seconds": 3413,
+      "end_seconds": 3585,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "魔法少女とチョコレゐト",
+      "title_canonical": "魔法少女とチョコレゐト",
+      "original_artist": "ピノキオピー",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_bcd481d6c0",
+      "start_seconds": 4020,
+      "end_seconds": 4302,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Stellar Stellar",
+      "title_canonical": "Stellar Stellar",
+      "original_artist": "星街すいせい",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_af8abbaced",
+      "start_seconds": 4611,
+      "end_seconds": 4853,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "八月の夜",
+      "title_canonical": "八月の夜",
+      "original_artist": "SILENT SIREN",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_2bdf194a60",
+      "start_seconds": 5025,
+      "end_seconds": 5209,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "回る空うさぎ",
+      "title_canonical": "回る空うさぎ",
+      "original_artist": "Orangestar",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_6c157ea140",
+      "start_seconds": 5417,
+      "end_seconds": 5602,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "未だ、青い",
+      "title_canonical": "未だ、青い",
+      "original_artist": "湊あくあ",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_b06c9f7e22",
+      "start_seconds": 6060,
+      "end_seconds": 6348,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "少女レイ",
+      "title_canonical": "少女レイ",
+      "original_artist": "みきとP",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": "piano ver.",
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_084185edc5",
+      "start_seconds": 6821,
+      "end_seconds": 7091,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "あくあ色ぱれっと",
+      "title_canonical": "あくあ色ぱれっと",
+      "original_artist": "湊あくあ",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 745,
+      "title_zh_tw": "久違歌回開場",
+      "summary_zh_tw": "久違開台唱歌的開場寒暄與熱身。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 7091,
+      "end_seconds": 8568,
+      "title_zh_tw": "安可後雜談與結尾道別",
+      "summary_zh_tw": "唱完〈あくあ色ぱれっと〉後的長談與收尾道別。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b039",
+  "source_generated_at": "2026-12-14T07:07:00Z"
+}

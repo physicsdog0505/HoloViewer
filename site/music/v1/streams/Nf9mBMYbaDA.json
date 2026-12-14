@@ -1,0 +1,222 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "Nf9mBMYbaDA",
+  "channel_id": "UCFTLzh12_nrtzqBPsTCqenA",
+  "channel_name": "Aki Rosenthal",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】深夜にまったり歌でも歌おう【アキロゼ(Akirose)/ホロライブ】",
+  "published_at": "2022-07-13T17:34:40Z",
+  "duration_seconds": 8495,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Aki Rosenthal"
+  ],
+  "stream_summary_zh_tw": "亞綺·羅森塔爾（Akirose）的深夜輕鬆歌回，開場先展示 Live2D 3.0 表情與語音效果器並與觀眾乾杯，同時宣傳生日周邊與三麗鷗聯名活動。演唱曲目橫跨現代流行金曲（《夜に駆ける》、《ミックスナッツ》、《喜劇》、《Habit》）與昭和歌謠經典（《異邦人》、《いい日旅立ち》、《飛んでイスタンブール》、《魅せられて》），最後以《月のワルツ》溫柔收尾。",
+  "track_count": 11,
+  "playable_track_count": 11,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_5a2c63ecbb",
+      "start_seconds": 1200,
+      "end_seconds": 1432,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "夜に駆ける",
+      "title_canonical": "夜に駆ける",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Aki Rosenthal"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_bac5100873",
+      "start_seconds": 2040,
+      "end_seconds": 2245,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ミックスナッツ",
+      "title_canonical": "ミックスナッツ",
+      "original_artist": "Official髭男dism",
+      "singers": [
+        "Aki Rosenthal"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_c1b65b5587",
+      "start_seconds": 2683,
+      "end_seconds": 2930,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "喜劇",
+      "title_canonical": "喜劇",
+      "original_artist": "星野源",
+      "singers": [
+        "Aki Rosenthal"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_ff7834a6e5",
+      "start_seconds": 4035,
+      "end_seconds": 4280,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Habit",
+      "title_canonical": "Habit",
+      "original_artist": "SEKAI NO OWARI",
+      "singers": [
+        "Aki Rosenthal"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_f3b781ecda",
+      "start_seconds": 4680,
+      "end_seconds": 4932,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "HOT LIMIT",
+      "title_canonical": "HOT LIMIT",
+      "original_artist": "T.M.Revolution",
+      "singers": [
+        "Aki Rosenthal"
+      ],
+      "version_note": "サビ中心",
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_45b3dabea8",
+      "start_seconds": 5280,
+      "end_seconds": 5480,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "異邦人",
+      "title_canonical": "異邦人",
+      "original_artist": "久保田早紀",
+      "singers": [
+        "Aki Rosenthal"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_e66b46ca73",
+      "start_seconds": 5701,
+      "end_seconds": 5930,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "いい日旅立ち",
+      "title_canonical": "いい日旅立ち",
+      "original_artist": "山口百恵",
+      "singers": [
+        "Aki Rosenthal"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_a136e1128a",
+      "start_seconds": 6360,
+      "end_seconds": 6540,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "飛んでイスタンブール",
+      "title_canonical": "飛んでイスタンブール",
+      "original_artist": "庄野真代",
+      "singers": [
+        "Aki Rosenthal"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_e2ad07383c",
+      "start_seconds": 6840,
+      "end_seconds": 7010,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "魅せられて",
+      "title_canonical": "魅せられて",
+      "original_artist": "ジュディ・オング",
+      "singers": [
+        "Aki Rosenthal"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_c4696d2e53",
+      "start_seconds": 7435,
+      "end_seconds": 7738,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "secret base 〜君がくれたもの〜",
+      "title_canonical": "secret base 〜君がくれたもの〜",
+      "original_artist": "ZONE",
+      "singers": [
+        "Aki Rosenthal"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_37aaa935f1",
+      "start_seconds": 8048,
+      "end_seconds": 8295,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "月のワルツ",
+      "title_canonical": "月のワルツ",
+      "original_artist": "諫山実生",
+      "singers": [
+        "Aki Rosenthal"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 1199,
+      "title_zh_tw": "待機與 Live2D 3.0 展示、乾杯雜談",
+      "summary_zh_tw": "待機畫面結束後與觀眾乾杯，展示 3.0 表情與人聲效果器，並宣傳生日周邊與三麗鷗合作。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 8306,
+      "end_seconds": 8495,
+      "title_zh_tw": "結尾告知與道別",
+      "summary_zh_tw": "再次提醒三麗鷗聯名周邊資訊並向深夜收聽的觀眾道別。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b043",
+  "source_generated_at": "2026-12-14T09:06:00Z"
+}

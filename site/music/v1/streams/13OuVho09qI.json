@@ -1,0 +1,150 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "13OuVho09qI",
+  "channel_id": "UCdXAk5MpyLD8594lm_OvtGQ",
+  "channel_name": "Juufuutei Raden",
+  "group": "DEV_IS",
+  "member_status": "active",
+  "title": "【#ReGLOSS歌枠リレー】 トップバッターらでん！盛り上げていこー！【儒烏風亭らでん】#hololiveDEV_IS #ReGLOSS",
+  "published_at": "2023-09-17T08:02:10Z",
+  "duration_seconds": 3516,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Juufuutei Raden"
+  ],
+  "stream_summary_zh_tw": "儒烏風亭らでん擔任 ReGLOSS 歌枠接力第一棒的首次歌回，連續演唱《ニッポン笑顔百景》與《SHAKE》炒熱氣氛，接著帶來配合傍晚時段的《オレンジ》、無伴奏清唱的平沢進名曲《バンディリア旅行団》，以及壓軸的《Shiny Smily Story》，並分享對落語、平沢進音樂與童年音樂課的趣事。",
+  "track_count": 5,
+  "playable_track_count": 5,
+  "talk_chapter_count": 5,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_ef7b6830f0",
+      "start_seconds": 131,
+      "end_seconds": 358,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ニッポン笑顔百景",
+      "title_canonical": "ニッポン笑顔百景",
+      "original_artist": "桃黒亭一門 (ももいろクローバーZ)",
+      "singers": [
+        "Juufuutei Raden"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_654e921edc",
+      "start_seconds": 360,
+      "end_seconds": 605,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "SHAKE",
+      "title_canonical": "SHAKE",
+      "original_artist": "SMAP",
+      "singers": [
+        "Juufuutei Raden"
+      ],
+      "version_note": "Key -2",
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_1a055527f1",
+      "start_seconds": 1422,
+      "end_seconds": 1715,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "オレンジ",
+      "title_canonical": "オレンジ",
+      "original_artist": "SMAP",
+      "singers": [
+        "Juufuutei Raden"
+      ],
+      "version_note": "Key -2",
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_e052a3ad34",
+      "start_seconds": 2149,
+      "end_seconds": 2448,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "バンディリア旅行団",
+      "title_canonical": "バンディリア旅行団",
+      "original_artist": "平沢進",
+      "singers": [
+        "Juufuutei Raden"
+      ],
+      "version_note": "アカペラ",
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_f8df3a45a1",
+      "start_seconds": 2976,
+      "end_seconds": 3240,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Shiny Smily Story",
+      "title_canonical": "Shiny Smily Story",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "Juufuutei Raden"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 130,
+      "title_zh_tw": "開場待機",
+      "summary_zh_tw": "開場待機畫面，準備以第一棒身分展開 ReGLOSS 歌枠接力。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 605,
+      "end_seconds": 1420,
+      "title_zh_tw": "自我介紹、18 萬訂閱感謝與開播前驚魂",
+      "summary_zh_tw": "正式問候並慶祝頻道突破 18 萬訂閱，說明 5 首歌接力規則，聊到練習《ニッポン笑顔百景》落語詞的辛苦以及開播前一小時麥克風故障的驚險經過。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1715,
+      "end_seconds": 2148,
+      "title_zh_tw": "黃昏選曲心情與清唱預告",
+      "summary_zh_tw": "分享為了傍晚四點半時段特別挑選《オレンジ》，並預告下一首因找不到伴奏音源將全曲清唱，請觀眾自備鈴鼓或拍手打節拍。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 2448,
+      "end_seconds": 2975,
+      "title_zh_tw": "平沢進選曲幕後與音樂課回憶",
+      "summary_zh_tw": "說明原本提報《Big Brother》與《白虎野の娘》但因伴奏無法降調而改唱《バンディリア旅行団》，並分享小時候音樂課抓不到音準與節奏的黑歷史。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 3240,
+      "end_seconds": 3516,
+      "title_zh_tw": "感謝結尾與介紹下一棒轟はじめ",
+      "summary_zh_tw": "感性分享對《Shiny Smily Story》的感受，大力稱讚下一棒轟はじめ講話與唱歌的反差魅力與清澈嗓音，並向觀眾道別。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b013",
+  "source_generated_at": "2026-12-14T08:50:00Z"
+}

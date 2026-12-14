@@ -1,0 +1,174 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "AlWYpVLw3Q8",
+  "channel_id": "UC0TXe_LYZ4scaW2XMyi5_kw",
+  "channel_name": "AZKi",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】Vtuber楽曲縛り 生演奏&生歌ライブ / LIVE MUSIC STREAM【#あずきんち】",
+  "published_at": "2022-03-25T13:09:13Z",
+  "duration_seconds": 3686,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "description",
+  "participants": [
+    "AZKi"
+  ],
+  "stream_summary_zh_tw": "本場為 AZKi 邀請鋼琴手イトイさん現場伴奏的 VTuber 樂曲限定不插電歌回。她深情演繹八首包含自身原創曲以及常闇トワ、星街すいせい、花譜、HACHI 等 VTuber 的代表歌曲，展現細膩純淨的現場唱功。",
+  "track_count": 8,
+  "playable_track_count": 8,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_534520493c",
+      "start_seconds": 360,
+      "end_seconds": 670,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "恋の宅配便 / AZKi",
+      "title_canonical": "恋の宅配便",
+      "original_artist": "AZKi",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_0f813ae7f0",
+      "start_seconds": 752,
+      "end_seconds": 977,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Palette / 常闇トワ",
+      "title_canonical": "Palette",
+      "original_artist": "常闇トワ",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_bcd481d6c0",
+      "start_seconds": 1073,
+      "end_seconds": 1398,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Stellar Stellar / 星街すいせい",
+      "title_canonical": "Stellar Stellar",
+      "original_artist": "星街すいせい",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_88a0e0f365",
+      "start_seconds": 1536,
+      "end_seconds": 1798,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "心臓と絡繰 / 花譜",
+      "title_canonical": "心臓と絡繰",
+      "original_artist": "花譜",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_2c3b191db4",
+      "start_seconds": 1800,
+      "end_seconds": 2036,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "過去を喰らう / 花譜",
+      "title_canonical": "過去を喰らう",
+      "original_artist": "花譜",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": "與前一首無縫接續演唱 (Seamless transition from track 4)",
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_1049014469",
+      "start_seconds": 2280,
+      "end_seconds": 2615,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "光の向こうへ / HACHI",
+      "title_canonical": "光の向こうへ",
+      "original_artist": "HACHI",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_1d2a2717f5",
+      "start_seconds": 2746,
+      "end_seconds": 2985,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ローテート・リピーテッド / AZKi",
+      "title_canonical": "ローテート・リピーテッド",
+      "original_artist": "AZKi",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_0bcca684ac",
+      "start_seconds": 3221,
+      "end_seconds": 3512,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "いのち / AZKi",
+      "title_canonical": "いのち",
+      "original_artist": "AZKi",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 360,
+      "title_zh_tw": "開場介紹與伴奏鋼琴手致意",
+      "summary_zh_tw": "向開拓者打招呼並介紹本次現場鋼琴伴奏的イトイさん與 VTuber 歌曲限定主題。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 3512,
+      "end_seconds": 3685,
+      "title_zh_tw": "結尾感言與活動宣傳",
+      "summary_zh_tw": "感謝伴奏與觀眾陪伴，並預告接下來的音樂活動消息。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b052",
+  "source_generated_at": "2026-12-14T09:44:02Z"
+}

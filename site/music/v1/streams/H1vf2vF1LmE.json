@@ -1,0 +1,284 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "H1vf2vF1LmE",
+  "channel_id": "UCvInZx9h3jC2JzsIzoOebWg",
+  "channel_name": "Shiranui Flare",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【#不知火フレア生誕祭LIVE】遅れてやってきた私の誕生日LIVE！【不知火フレア/ホロライブ】",
+  "published_at": "2022-06-19T13:07:13Z",
+  "duration_seconds": 3832,
+  "category": "music_live",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Shiranui Flare",
+    "Momosuzu Nene",
+    "Tsunomaki Watame",
+    "Amane Kanata",
+    "Usada Pekora",
+    "Nakiri Ayame",
+    "Yukihana Lamy",
+    "Hoshimachi Suisei"
+  ],
+  "stream_summary_zh_tw": "本場為不知火芙蕾雅於2022年6月19日舉辦的補辦3D生日紀念演唱會（全編事前收錄），邀請桃鈴音音、角卷綿芽、天音彼方、兔田佩克拉、百鬼綾目、雪花菈米與星街彗星等7位嘉賓輪番合唱，並於壓軸首次演唱第二首個人原創曲〈全力ジャンピング！〉。",
+  "track_count": 10,
+  "playable_track_count": 10,
+  "talk_chapter_count": 10,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_6d80b3b488",
+      "start_seconds": 121,
+      "end_seconds": 335,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "JOINT",
+      "title_canonical": "JOINT",
+      "original_artist": "川田まみ",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_1d45430b9d",
+      "start_seconds": 451,
+      "end_seconds": 735,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "神様はエレキ守銭奴",
+      "title_canonical": "神様はエレキ守銭奴",
+      "original_artist": "家の裏でマンボウが死んでるP",
+      "singers": [
+        "Shiranui Flare",
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_9dead76e74",
+      "start_seconds": 922,
+      "end_seconds": 1148,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "劣等上等",
+      "title_canonical": "劣等上等",
+      "original_artist": "Giga feat. 鏡音リン・レン",
+      "singers": [
+        "Shiranui Flare",
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_221a9337b0",
+      "start_seconds": 1320,
+      "end_seconds": 1505,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "鬼KYOKAN",
+      "title_canonical": "鬼KYOKAN",
+      "original_artist": "じーざす (ワンダフル☆オポチュニティ！)",
+      "singers": [
+        "Shiranui Flare",
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_fb0bae09af",
+      "start_seconds": 1656,
+      "end_seconds": 1950,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "マイ フレンド",
+      "title_canonical": "マイ フレンド",
+      "original_artist": "ZARD",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_2a85b5e415",
+      "start_seconds": 1966,
+      "end_seconds": 2200,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "PUPPY LOVE!!",
+      "title_canonical": "PUPPY LOVE!!",
+      "original_artist": "ゆいかおり",
+      "singers": [
+        "Shiranui Flare",
+        "Usada Pekora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_f1700fbb9f",
+      "start_seconds": 2340,
+      "end_seconds": 2565,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "かかわり",
+      "title_canonical": "かかわり",
+      "original_artist": "TrySail",
+      "singers": [
+        "Shiranui Flare",
+        "Nakiri Ayame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_2be5d68906",
+      "start_seconds": 2744,
+      "end_seconds": 3030,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "いつもこの場所で",
+      "title_canonical": "いつもこの場所で",
+      "original_artist": "彩音",
+      "singers": [
+        "Shiranui Flare",
+        "Yukihana Lamy"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_c68b8d3f72",
+      "start_seconds": 3172,
+      "end_seconds": 3350,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ハウトゥー世界征服",
+      "title_canonical": "ハウトゥー世界征服",
+      "original_artist": "Neru feat. 鏡音リン・レン",
+      "singers": [
+        "Shiranui Flare",
+        "Hoshimachi Suisei"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_56937ef06f",
+      "start_seconds": 3507,
+      "end_seconds": 3705,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "全力ジャンピング！",
+      "title_canonical": "全力ジャンピング！",
+      "original_artist": "不知火フレア",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": "新原創曲初披露",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 121,
+      "title_zh_tw": "片頭倒數與開場動畫",
+      "summary_zh_tw": "生誕祭片頭動畫與生日倒數。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 335,
+      "end_seconds": 451,
+      "title_zh_tw": "開場問候與Elfriend互動",
+      "summary_zh_tw": "說明4月生日延至6月舉辦的緣由，並與舞台上的立體Elfriend互動。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 751,
+      "end_seconds": 922,
+      "title_zh_tw": "與桃鈴音音的MC時間",
+      "summary_zh_tw": "聊到兩人私下常聚餐及首次雙人合作演唱高音曲的感想並合影留念。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1150,
+      "end_seconds": 1320,
+      "title_zh_tw": "與角卷綿芽的MC時間",
+      "summary_zh_tw": "猜拳互動並回顧過去雙人Live，談及選唱〈劣等上等〉的契機。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 1507,
+      "end_seconds": 1656,
+      "title_zh_tw": "與天音彼方的MC時間",
+      "summary_zh_tw": "分享近期加深交流的趣事、稱讚彼此唱功並約定下次組「Kanarea」及去吃燒肉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 2206,
+      "end_seconds": 2340,
+      "title_zh_tw": "與兔田佩克拉的MC時間",
+      "summary_zh_tw": "討論兩人的藍白配色服裝與首次正式雙人合唱的感想。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 2592,
+      "end_seconds": 2744,
+      "title_zh_tw": "與百鬼綾目的MC時間",
+      "summary_zh_tw": "欣賞櫻花飄落舞台特效並回憶年初在彼方別墅相識的往事。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 3049,
+      "end_seconds": 3172,
+      "title_zh_tw": "與雪花菈米的MC時間",
+      "summary_zh_tw": "快速換裝並聊到兩人玩ARK與選唱雪花菈米喜愛作品歌曲的緣由。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 3360,
+      "end_seconds": 3507,
+      "title_zh_tw": "與星街彗星的MC時間",
+      "summary_zh_tw": "分享首次雙人合唱的高低音和聲搭配以及排練時的趣事。",
+      "clips": []
+    },
+    {
+      "chapter_index": 10,
+      "start_seconds": 3709,
+      "end_seconds": 3832,
+      "title_zh_tw": "生日紀念周邊與新曲發行告知",
+      "summary_zh_tw": "介紹2022生日紀念周邊、LINE貼圖以及第二首原創曲〈全力ジャンピング！〉數位發行資訊。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b044",
+  "source_generated_at": "2026-12-14T09:06:00Z"
+}

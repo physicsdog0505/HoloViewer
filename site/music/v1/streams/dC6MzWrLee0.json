@@ -1,0 +1,238 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "dC6MzWrLee0",
+  "channel_id": "UC5CwaMl1eIgY8h02uZw7u8A",
+  "channel_name": "Hoshimachi Suisei",
+  "group": "JP",
+  "member_status": "active",
+  "title": "歌枠 / SINGING STREAM【ホロライブ / 星街すいせい】",
+  "published_at": "2022-03-08T14:26:59Z",
+  "duration_seconds": 4497,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Hoshimachi Suisei"
+  ],
+  "stream_summary_zh_tw": "本場為星街すいせい的歌回，以湊あくあ的原創曲開場並於安可再次挑戰復仇，中間演唱 Vocaloid、Creepy Nuts、宇多田ヒカル、緑黄色社会與 Love Live! 虹咲學園等多元風格共 12 首曲目。",
+  "track_count": 12,
+  "playable_track_count": 12,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_a027cb9414",
+      "start_seconds": 181,
+      "end_seconds": 450,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "あくたんのこと好きすぎ☆ソング",
+      "title_canonical": "あくたんのこと好きすぎ☆ソング",
+      "original_artist": "湊あくあ",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_652ba57e65",
+      "start_seconds": 673,
+      "end_seconds": 945,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "FAKE TOWN BABY",
+      "title_canonical": "FAKE TOWN BABY",
+      "original_artist": "UNISON SQUARE GARDEN",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_d3cdd657ee",
+      "start_seconds": 1042,
+      "end_seconds": 1225,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "バビロン",
+      "title_canonical": "バビロン",
+      "original_artist": "トーマ feat. 初音ミク",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_778b7787e9",
+      "start_seconds": 1309,
+      "end_seconds": 1508,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "夜のピエロ",
+      "title_canonical": "夜のピエロ",
+      "original_artist": "Ado",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_7a4ba89ac2",
+      "start_seconds": 1586,
+      "end_seconds": 1795,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "かつて天才だった俺たちへ",
+      "title_canonical": "かつて天才だった俺たちへ",
+      "original_artist": "Creepy Nuts",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_c928998f62",
+      "start_seconds": 1887,
+      "end_seconds": 2145,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "タイム・リミット",
+      "title_canonical": "タイム・リミット",
+      "original_artist": "宇多田ヒカル",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_8a8860c2f3",
+      "start_seconds": 2220,
+      "end_seconds": 2345,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "EYE",
+      "title_canonical": "EYE",
+      "original_artist": "Kanaria",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_737e930feb",
+      "start_seconds": 2598,
+      "end_seconds": 2815,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ERROR",
+      "title_canonical": "ERROR",
+      "original_artist": "niki",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_2b9858b2a9",
+      "start_seconds": 2893,
+      "end_seconds": 3155,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Mela!",
+      "title_canonical": "Mela!",
+      "original_artist": "緑黄色社会",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_05395fce0e",
+      "start_seconds": 3385,
+      "end_seconds": 3760,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "さよならメモリーズ",
+      "title_canonical": "さよならメモリーズ",
+      "original_artist": "supercell",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_b0d7d2c7f5",
+      "start_seconds": 3801,
+      "end_seconds": 4055,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "CHASE!",
+      "title_canonical": "CHASE!",
+      "original_artist": "優木せつ菜（楠木ともり）",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_a027cb9414",
+      "start_seconds": 4145,
+      "end_seconds": 4445,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "あくたんのこと好きすぎ☆ソング",
+      "title_canonical": "あくたんのこと好きすぎ☆ソング",
+      "original_artist": "湊あくあ",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": "安可復仇重唱版",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 181,
+      "title_zh_tw": "待機開場與問候",
+      "summary_zh_tw": "開台等待觀眾進場並打招呼，準備進入第一首歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 4445,
+      "end_seconds": 4496,
+      "title_zh_tw": "結尾致謝與道別",
+      "summary_zh_tw": "完成安可復仇演唱後向觀眾道謝並結束直播。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b053",
+  "source_generated_at": "2026-12-14T09:42:00Z"
+}

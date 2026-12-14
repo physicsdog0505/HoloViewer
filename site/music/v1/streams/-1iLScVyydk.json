@@ -1,0 +1,228 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "-1iLScVyydk",
+  "channel_id": "UCqm3BQLlJfvkTsX_hvm0UmA",
+  "channel_name": "Tsunomaki Watame",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【#かなわたライブ】1st 3D LIVE！サイリウムの準備はいいか？？【天音かなた＆角巻わため/ホロライブ４期生】",
+  "published_at": "2020-09-05T12:06:25Z",
+  "duration_seconds": 3485,
+  "category": "3d_live",
+  "type_bucket": "3d_live",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Tsunomaki Watame",
+    "Amane Kanata"
+  ],
+  "stream_summary_zh_tw": "天音彼方與角卷綿芽於 2020 年 9 月 5 日舉辦的首次雙人 3D 紀念演唱會「#かなわたライブ」。兩人以《トライアングラー》、《ライオン》、《星間飛行》等超時空要塞組曲開場，穿插各自獨唱《UFO》、《空色デイズ》、《夜に駆ける》與《紅蓮華》，最後以《ロキ》及安可曲《SKILL》熱血收尾，並於終場預告當晚 21:15 的翻唱首播。",
+  "track_count": 9,
+  "playable_track_count": 9,
+  "talk_chapter_count": 6,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_76d506052e",
+      "start_seconds": 60,
+      "end_seconds": 352,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "トライアングラー",
+      "title_canonical": "トライアングラー",
+      "original_artist": "坂本真綾",
+      "singers": [
+        "Amane Kanata",
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_cad69e2d32",
+      "start_seconds": 424,
+      "end_seconds": 692,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ライオン",
+      "title_canonical": "ライオン",
+      "original_artist": "May'n・中島愛",
+      "singers": [
+        "Amane Kanata",
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_8ba2729f1e",
+      "start_seconds": 730,
+      "end_seconds": 933,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "星間飛行",
+      "title_canonical": "星間飛行",
+      "original_artist": "ランカ・リー＝中島愛",
+      "singers": [
+        "Amane Kanata",
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_d3db32ccf5",
+      "start_seconds": 1133,
+      "end_seconds": 1322,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "UFO",
+      "title_canonical": "UFO",
+      "original_artist": "ピンク・レディー",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_aaa2cb58a6",
+      "start_seconds": 1460,
+      "end_seconds": 1726,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "空色デイズ",
+      "title_canonical": "空色デイズ",
+      "original_artist": "中川翔子",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_5a2c63ecbb",
+      "start_seconds": 1872,
+      "end_seconds": 2142,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "夜に駆ける",
+      "title_canonical": "夜に駆ける",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_4dc526b546",
+      "start_seconds": 2301,
+      "end_seconds": 2543,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "紅蓮華",
+      "title_canonical": "紅蓮華",
+      "original_artist": "LiSA",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_c689159005",
+      "start_seconds": 2563,
+      "end_seconds": 2774,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ロキ",
+      "title_canonical": "ロキ",
+      "original_artist": "みきとP",
+      "singers": [
+        "Amane Kanata",
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_6d28e4bbae",
+      "start_seconds": 3124,
+      "end_seconds": 3399,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "SKILL",
+      "title_canonical": "SKILL",
+      "original_artist": "JAM Project",
+      "singers": [
+        "Amane Kanata",
+        "Tsunomaki Watame"
+      ],
+      "version_note": "アンコール",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 352,
+      "end_seconds": 424,
+      "title_zh_tw": "開場問候與首次雙人 3D 演唱會介紹",
+      "summary_zh_tw": "兩人於開場曲結束後向觀眾打招呼，介紹本次首次合作的雙人 3D 演唱會。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 968,
+      "end_seconds": 1133,
+      "title_zh_tw": "留言互動與後續流程",
+      "summary_zh_tw": "讀取觀眾留言並說明接下來的個人獨唱與換場安排。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1322,
+      "end_seconds": 1460,
+      "title_zh_tw": "UFO 舞蹈幕後花絮",
+      "summary_zh_tw": "天音彼方於《UFO》獨唱後分享練舞與舞台動作的幕後花絮。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1726,
+      "end_seconds": 1872,
+      "title_zh_tw": "空色デイズ感言與換場",
+      "summary_zh_tw": "角卷綿芽分享演唱《空色デイズ》的心得，並銜接下一段換場。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 2142,
+      "end_seconds": 2301,
+      "title_zh_tw": "夜に駆ける感言與換裝等待",
+      "summary_zh_tw": "天音彼方分享《夜に駆ける》演唱感想並進行換裝準備。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 2774,
+      "end_seconds": 3124,
+      "title_zh_tw": "演唱會感想與 21:15 翻唱首播告知",
+      "summary_zh_tw": "回顧整場演唱會的準備過程與感想，並告知當晚 21:15 將首播兩人合作的翻唱作品。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b106",
+  "source_generated_at": "2026-12-14T11:00:00Z"
+}

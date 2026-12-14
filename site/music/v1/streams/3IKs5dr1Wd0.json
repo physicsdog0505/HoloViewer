@@ -1,0 +1,134 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "3IKs5dr1Wd0",
+  "channel_id": "UCQ0UDLQCjY0rmuxCDE38FGg",
+  "channel_name": "Natsuiro Matsuri",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】バレンタイン！君に歌のプレゼント♡【ホロライブ/夏色まつり】",
+  "published_at": "2021-02-14T15:43:51Z",
+  "duration_seconds": 5421,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "夏色まつり"
+  ],
+  "stream_summary_zh_tw": "夏色祭於情人節晚間舉辦的歌回與長篇雜談直播。期間演唱了《メランコリック》、《バレンタイン・キッス》、《気まぐれメルシィ》與《世界は恋に落ちている》4 首可愛戀愛曲目；歌與歌之間及後半段與觀眾進行大量幽默互動，包含巧克力拍賣玩笑、記不住人臉與名字的趣事、繞口令挑戰、隔日清純派 Among Us 聯動預告以及長篇超級留言感謝。",
+  "track_count": 4,
+  "playable_track_count": 4,
+  "talk_chapter_count": 5,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_24d684e0bc",
+      "start_seconds": 300,
+      "end_seconds": 524,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "メランコリック",
+      "title_canonical": "メランコリック",
+      "original_artist": "Junky feat. 鏡音リン",
+      "singers": [
+        "夏色まつり"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_06f468dace",
+      "start_seconds": 1190,
+      "end_seconds": 1426,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "バレンタイン・キッス",
+      "title_canonical": "バレンタイン・キッス",
+      "original_artist": "国生さゆり with おニャン子クラブ",
+      "singers": [
+        "夏色まつり"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_de72d62a02",
+      "start_seconds": 1890,
+      "end_seconds": 2092,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "気まぐれメルシィ",
+      "title_canonical": "気まぐれメルシィ",
+      "original_artist": "八王子P feat. 初音ミク",
+      "singers": [
+        "夏色まつり"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_8793696e75",
+      "start_seconds": 2441,
+      "end_seconds": 2761,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "世界は恋に落ちている",
+      "title_canonical": "世界は恋に落ちている",
+      "original_artist": "CHiCO with HoneyWorks",
+      "singers": [
+        "夏色まつり"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 299,
+      "title_zh_tw": "開場與情人節話題",
+      "summary_zh_tw": "與觀眾寒暄並介紹今日預計演唱可愛風格的戀愛歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 525,
+      "end_seconds": 1189,
+      "title_zh_tw": "巧克力與前一日地震慰問",
+      "summary_zh_tw": "聊到情人節高級巧克力品牌、Hologra 與前一日地震的關心提醒。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1427,
+      "end_seconds": 1889,
+      "title_zh_tw": "記人臉趣事與維基百科玩笑",
+      "summary_zh_tw": "分享自己不擅長記住人臉與名字的小故事，並開玩笑提起 Wiki 傳說。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 2093,
+      "end_seconds": 2440,
+      "title_zh_tw": "舞蹈與巧克力拍賣玩笑",
+      "summary_zh_tw": "聊到 3D 舞蹈的想法並與聊天室玩起吃一半巧克力的拍賣梗。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 2762,
+      "end_seconds": 5420,
+      "title_zh_tw": "聯動預告、繞口令與超級留言感謝",
+      "summary_zh_tw": "預告隔日的清純派 Among Us 聯動，挑戰多段繞口令並唸讀大量超級留言。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b089",
+  "source_generated_at": "2026-12-14T10:55:00Z"
+}

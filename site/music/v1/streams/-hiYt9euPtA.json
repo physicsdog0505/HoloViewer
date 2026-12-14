@@ -1,0 +1,270 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "-hiYt9euPtA",
+  "channel_id": "UCZlDXzGoo7d44bwdNObFacg",
+  "channel_name": "Amane Kanata",
+  "group": "JP",
+  "member_status": "graduated",
+  "title": "【KARAOKE】PC Good bye【天音かなた/ホロライブ】",
+  "published_at": "2020-12-15T18:09:00Z",
+  "duration_seconds": 7233,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Amane Kanata"
+  ],
+  "stream_summary_zh_tw": "天音彼方告別舊電腦的紀念歌回，全長約兩小時，開場先與陪伴多年的舊電腦話別並討論歌單方向，隨後接連演唱 14 首搖滾、動畫與抒情歌曲，最後於片尾曲陪伴下向觀眾道別。",
+  "track_count": 14,
+  "playable_track_count": 14,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_50ac8a698b",
+      "start_seconds": 1075,
+      "end_seconds": 1314,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "慟哭ノ雨",
+      "title_canonical": "慟哭ノ雨",
+      "original_artist": "GRANRODEO",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_6d28e4bbae",
+      "start_seconds": 1355,
+      "end_seconds": 1705,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "SKILL",
+      "title_canonical": "SKILL",
+      "original_artist": "JAM Project",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_de6c49a00a",
+      "start_seconds": 1893,
+      "end_seconds": 2132,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "革命デュアリズム",
+      "title_canonical": "革命デュアリズム",
+      "original_artist": "水樹奈々×T.M.Revolution",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_df6422225b",
+      "start_seconds": 2250,
+      "end_seconds": 2494,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "unravel",
+      "title_canonical": "unravel",
+      "original_artist": "TK from 凛として時雨",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_6f50273864",
+      "start_seconds": 2600,
+      "end_seconds": 2928,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "粉雪",
+      "title_canonical": "粉雪",
+      "original_artist": "レミオロメン",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_dd8a425560",
+      "start_seconds": 3017,
+      "end_seconds": 3210,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ultra soul",
+      "title_canonical": "ultra soul",
+      "original_artist": "B'z",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_9ba3300095",
+      "start_seconds": 3302,
+      "end_seconds": 3540,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "恋はスリル、ショック、サスペンス",
+      "title_canonical": "恋はスリル、ショック、サスペンス",
+      "original_artist": "愛内里菜",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_0a7e8aee66",
+      "start_seconds": 3798,
+      "end_seconds": 4142,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ノーザンクロス",
+      "title_canonical": "ノーザンクロス",
+      "original_artist": "シェリル・ノーム starring May'n",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_09e1faec1b",
+      "start_seconds": 4510,
+      "end_seconds": 4750,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "丸の内サディスティック",
+      "title_canonical": "丸の内サディスティック",
+      "original_artist": "椎名林檎",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_f1e955ed2b",
+      "start_seconds": 4821,
+      "end_seconds": 5100,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "夜空ノムコウ",
+      "title_canonical": "夜空ノムコウ",
+      "original_artist": "SMAP",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_ac21b1032c",
+      "start_seconds": 5205,
+      "end_seconds": 5585,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "夜明けと蛍",
+      "title_canonical": "夜明けと蛍",
+      "original_artist": "n-buna",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_70ec3bba4c",
+      "start_seconds": 5675,
+      "end_seconds": 5918,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "佐賀事変",
+      "title_canonical": "佐賀事変",
+      "original_artist": "フランシュシュ",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_5a2c63ecbb",
+      "start_seconds": 6200,
+      "end_seconds": 6485,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "夜に駆ける",
+      "title_canonical": "夜に駆ける",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_3355df1049",
+      "start_seconds": 6590,
+      "end_seconds": 6858,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "感電",
+      "title_canonical": "感電",
+      "original_artist": "米津玄師",
+      "singers": [
+        "Amane Kanata"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 1075,
+      "title_zh_tw": "開場與告別舊電腦雜談",
+      "summary_zh_tw": "聊及舊電腦即將退役、回顧過往直播與設備升級計畫，並決定今晚先熱血搖滾後抒情助眠的選曲路線。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 6858,
+      "end_seconds": 7226,
+      "title_zh_tw": "告別感言與片尾收播",
+      "summary_zh_tw": "感謝觀眾陪伴舊電腦的最後一場歌回，播放片尾曲並向大家道晚安。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b096",
+  "source_generated_at": "2026-12-14T10:50:00Z"
+}

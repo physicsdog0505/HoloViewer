@@ -1,0 +1,182 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "ipaeNgbhQ54",
+  "channel_id": "UCtyWhCj3AqKh2dXctLkDtng",
+  "channel_name": "Ichijou Ririka",
+  "group": "DEV_IS",
+  "member_status": "active",
+  "title": "【歌枠/Singing】30万人記念で楽しく歌う～🎵 karaoke stream!!【#一条莉々華/#hololiveDEV_IS #ReGLOSS 】",
+  "published_at": "2024-02-15T11:17:14Z",
+  "duration_seconds": 3930,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "一条莉々華"
+  ],
+  "stream_summary_zh_tw": "一条莉莉華慶祝 YouTube 頻道突破 30 萬訂閱的紀念歌回，手持牙膏空盒當作卡拉OK麥克風營造與朋友同樂的氛圍，獻唱 7 首喜愛與充滿回憶的曲目，並在後半段真情流露感謝粉絲讓曾害怕唱歌的她重拾自信。",
+  "track_count": 7,
+  "playable_track_count": 7,
+  "talk_chapter_count": 5,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_3988f2361b",
+      "start_seconds": 490,
+      "end_seconds": 739,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "God knows...",
+      "title_canonical": "God knows...",
+      "original_artist": "涼宮ハルヒ（CV：平野綾）",
+      "singers": [
+        "一条莉々華"
+      ],
+      "version_note": "開唱前先進行音量調整測試",
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_e07289cd20",
+      "start_seconds": 977,
+      "end_seconds": 1233,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "おはよう。",
+      "title_canonical": "おはよう。",
+      "original_artist": "Keno",
+      "singers": [
+        "一条莉々華"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_c1420ef062",
+      "start_seconds": 1433,
+      "end_seconds": 1656,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "milk",
+      "title_canonical": "milk",
+      "original_artist": "aiko",
+      "singers": [
+        "一条莉々華"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_275a00d7a8",
+      "start_seconds": 1927,
+      "end_seconds": 2181,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ぎゅっと。",
+      "title_canonical": "ぎゅっと。",
+      "original_artist": "もさを。",
+      "singers": [
+        "一条莉々華"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_48050c149b",
+      "start_seconds": 2376,
+      "end_seconds": 2718,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "君の知らない物語",
+      "title_canonical": "君の知らない物語",
+      "original_artist": "supercell",
+      "singers": [
+        "一条莉々華"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_0432370895",
+      "start_seconds": 3156,
+      "end_seconds": 3401,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ファンサ",
+      "title_canonical": "ファンサ",
+      "original_artist": "mona（CV：夏川椎菜）",
+      "singers": [
+        "一条莉々華"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_1a8b0c051b",
+      "start_seconds": 3586,
+      "end_seconds": 3782,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ハレ晴レユカイ",
+      "title_canonical": "ハレ晴レユカイ",
+      "original_artist": "平野綾・茅原実里・後藤邑子",
+      "singers": [
+        "一条莉々華"
+      ],
+      "version_note": "安可曲",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 151,
+      "end_seconds": 490,
+      "title_zh_tw": "開場問候與 30 萬訂閱紀念說明",
+      "summary_zh_tw": "慶祝頻道突破 30 萬訂閱並介紹第一首愛曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 739,
+      "end_seconds": 977,
+      "title_zh_tw": "牙膏盒麥克風趣事與感謝粉絲",
+      "summary_zh_tw": "揭曉手裡拿著牙膏空盒當麥克風營造卡拉OK氛圍，並感謝大家一路陪伴。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1656,
+      "end_seconds": 1927,
+      "title_zh_tw": "活動五個月回顧與新手機測試",
+      "summary_zh_tw": "聊到出道即將滿五個月的成長以及公司配發新 iPhone 導致畫面偶爾卡頓的狀況。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 2836,
+      "end_seconds": 3156,
+      "title_zh_tw": "真情告白與感謝",
+      "summary_zh_tw": "坦言過去曾因被批評而害怕在人前唱歌，是粉絲的喜歡讓她重新愛上並努力練習歌唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 3782,
+      "end_seconds": 3890,
+      "title_zh_tw": "結尾預告與謝幕",
+      "summary_zh_tw": "預告當晚 Super Chat 唸讀台、寶可夢卡牌開箱及與時乃空前輩的合作直播。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w3-b022",
+  "source_generated_at": "2026-12-14T07:23:30Z"
+}

@@ -1,0 +1,222 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "cGyPdVUaPdI",
+  "channel_id": "UC5CwaMl1eIgY8h02uZw7u8A",
+  "channel_name": "Hoshimachi Suisei",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】【ホロライブ / 星街すいせい】",
+  "published_at": "2020-07-21T14:01:46Z",
+  "duration_seconds": 3218,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Hoshimachi Suisei"
+  ],
+  "stream_summary_zh_tw": "星街彗星的深夜歌回直播，整場節奏明快且曲風充滿力量感。開場直接帶來 King Gnu〈飛行艇〉與 LiSA〈紅蓮華〉，中段接連挑戰〈名前のない怪物〉、〈狂乱 Hey Kids!!〉、〈Paradisus-Paradoxum〉與〈asphyxia〉等高難度動畫及搖滾曲目，並穿插 Bilibili Macro Link 活動宣傳，最後以綠黃色社會的〈Mela!〉熱鬧作結。",
+  "track_count": 10,
+  "playable_track_count": 10,
+  "talk_chapter_count": 4,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_80772c0854",
+      "start_seconds": 177,
+      "end_seconds": 415,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "飛行艇",
+      "title_canonical": "飛行艇",
+      "original_artist": "King Gnu",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_4dc526b546",
+      "start_seconds": 424,
+      "end_seconds": 658,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "紅蓮華",
+      "title_canonical": "紅蓮華",
+      "original_artist": "LiSA",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_a04f560797",
+      "start_seconds": 818,
+      "end_seconds": 1120,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "名前のない怪物",
+      "title_canonical": "名前のない怪物",
+      "original_artist": "EGOIST",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_b3b866fb1b",
+      "start_seconds": 1136,
+      "end_seconds": 1387,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "狂乱 Hey Kids!!",
+      "title_canonical": "狂乱 Hey Kids!!",
+      "original_artist": "THE ORAL CIGARETTES",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_ced54015e7",
+      "start_seconds": 1449,
+      "end_seconds": 1677,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Paradisus-Paradoxum",
+      "title_canonical": "Paradisus-Paradoxum",
+      "original_artist": "MYTH & ROID",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_cab05754f3",
+      "start_seconds": 1680,
+      "end_seconds": 1870,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "asphyxia",
+      "title_canonical": "asphyxia",
+      "original_artist": "Cö shu Nie",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_ecd4b2c830",
+      "start_seconds": 1896,
+      "end_seconds": 2183,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "命に嫌われている。",
+      "title_canonical": "命に嫌われている。",
+      "original_artist": "カンザキイオリ",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_1f31f3303b",
+      "start_seconds": 2327,
+      "end_seconds": 2535,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "灰色の水曜日",
+      "title_canonical": "灰色の水曜日",
+      "original_artist": "トリプルH",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_68bea94a91",
+      "start_seconds": 2623,
+      "end_seconds": 2840,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "思想犯",
+      "title_canonical": "思想犯",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_2b9858b2a9",
+      "start_seconds": 2843,
+      "end_seconds": 3092,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Mela!",
+      "title_canonical": "Mela!",
+      "original_artist": "緑黄色社会",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 176,
+      "title_zh_tw": "開場準備與簡短問候",
+      "summary_zh_tw": "開場調整音響狀態後隨即進入演唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 665,
+      "end_seconds": 811,
+      "title_zh_tw": "問候觀眾與活動宣傳",
+      "summary_zh_tw": "正式向觀眾打招呼，並宣傳即將參與的 Bilibili Macro Link 演出資訊。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 2186,
+      "end_seconds": 2323,
+      "title_zh_tw": "中場休息與聊天互動",
+      "summary_zh_tw": "稍作休息喝水並與聊天室討論接下來要演唱的曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 3093,
+      "end_seconds": 3217,
+      "title_zh_tw": "結尾致謝與道別",
+      "summary_zh_tw": "感謝觀眾收聽並預告後續行程後結束直播。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b108",
+  "source_generated_at": "2026-12-14T11:10:00Z"
+}

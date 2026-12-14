@@ -1,0 +1,134 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "_mog2sSopcQ",
+  "channel_id": "UC6eWCld0KwmyHFbAqK3V-Rw",
+  "channel_name": "Hakui Koyori",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【 #ホロクリスマス歌枠リレー 】メリクリ！こよの歌をきけ～～～！🎄✨【博衣こより/ホロライブ】",
+  "published_at": "2022-12-25T10:03:35Z",
+  "duration_seconds": 1276,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Hakui Koyori"
+  ],
+  "stream_summary_zh_tw": "博衣小夜璃於 2022 年聖誕歌枠接力中的演出，接續亞綺·羅森塔爾的棒次，依序演唱四首充滿偶像熱忱與動漫經典的曲目，並以個人原創曲挑戰背誦圓周率作結。",
+  "track_count": 4,
+  "playable_track_count": 4,
+  "talk_chapter_count": 5,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_3988f2361b",
+      "start_seconds": 142,
+      "end_seconds": 360,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "God knows...",
+      "title_canonical": "God knows...",
+      "original_artist": "涼宮ハルヒ (CV. 平野綾)",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_d6fff760ff",
+      "start_seconds": 441,
+      "end_seconds": 660,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "誇り高きアイドル",
+      "title_canonical": "誇り高きアイドル",
+      "original_artist": "HoneyWorks feat. mona (CV. 夏川椎菜)",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_5dc1d6a038",
+      "start_seconds": 720,
+      "end_seconds": 1020,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ダイアモンド クレバス",
+      "title_canonical": "ダイアモンド クレバス",
+      "original_artist": "シェリル・ノーム starring May'n",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_0a65581d56",
+      "start_seconds": 1080,
+      "end_seconds": 1265,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "乙女よ求めよQ.E.D.",
+      "title_canonical": "乙女よ求めよQ.E.D.",
+      "original_artist": "博衣こより",
+      "singers": [
+        "Hakui Koyori"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 133,
+      "title_zh_tw": "開場問候與活動說明",
+      "summary_zh_tw": "感謝主辦人並接下亞綺的棒次，預告在 20 分鐘內演唱四首歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 360,
+      "end_seconds": 421,
+      "title_zh_tw": "聖誕直播話題與下首介紹",
+      "summary_zh_tw": "聊到近期因聖誕節開台頻率高成為話題，藉此心境介紹下一首偶像主題曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 660,
+      "end_seconds": 714,
+      "title_zh_tw": "介紹第三首冬日氛圍名曲",
+      "summary_zh_tw": "感謝觀眾支持並呼籲訂閱頻道，接著獻唱自己非常喜愛的抒情名曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1020,
+      "end_seconds": 1072,
+      "title_zh_tw": "週年原創曲宣傳與圓周率挑戰",
+      "summary_zh_tw": "宣傳一週年原創曲及即將重新公開的 3D MV，並挑戰在曲中背誦圓周率。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 1265,
+      "end_seconds": 1276,
+      "title_zh_tw": "交棒與結尾道別",
+      "summary_zh_tw": "引導觀眾前往下一棒寶鐘瑪琳的頻道。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b031",
+  "source_generated_at": "2026-12-14T05:38:00Z"
+}

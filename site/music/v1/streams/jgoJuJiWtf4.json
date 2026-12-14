@@ -1,0 +1,266 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "jgoJuJiWtf4",
+  "channel_id": "UC1DCedRgGHBdm81E1llLhOQ",
+  "channel_name": "Usada Pekora",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【3D LIVE】3D新衣装お披露目!! 兎田ぺこら生誕祭ライブ♪【ホロライブ/兎田ぺこら】",
+  "published_at": "2023-01-12T13:09:10Z",
+  "duration_seconds": 3654,
+  "category": "3d_live",
+  "type_bucket": "3d_live",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Usada Pekora",
+    "Inugami Korone",
+    "Moona Hoshinova",
+    "Shirakami Fubuki",
+    "Nakiri Ayame",
+    "Yukihana Lamy",
+    "Sakamata Chloe",
+    "Oozora Subaru",
+    "Tokoyami Towa",
+    "Omaru Polka",
+    "Gawr Gura",
+    "AZKi",
+    "Shiranui Flare",
+    "Shirogane Noel",
+    "Houshou Marine"
+  ],
+  "stream_summary_zh_tw": "本場為 Usada Pekora 的 2023 年生日紀念 3D 演唱會，不僅揭曉全新 3D 禮服造型，更邀請 14 位 Hololive 成員輪番同台合唱，帶來 11 首涵蓋偶像、動畫與 Vocaloid 名曲的精彩舞台，包含與三期生合唱〈シュガーソングとビターステップ〉、與 Gawr Gura 合唱〈ワールドイズマイン〉、以及獨唱〈I beg you〉與壓軸〈Synchrogazer〉，最後公布生日紀念周邊並預告會員限定安可。",
+  "track_count": 11,
+  "playable_track_count": 11,
+  "talk_chapter_count": 4,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_34227a76ed",
+      "start_seconds": 350,
+      "end_seconds": 605,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "スターラブレイション",
+      "title_canonical": "スターラブレイション",
+      "original_artist": "ケラケラ",
+      "singers": [
+        "Usada Pekora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_e10ff894cb",
+      "start_seconds": 635,
+      "end_seconds": 835,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "可愛くてごめん",
+      "title_canonical": "可愛くてごめん",
+      "original_artist": "HoneyWorks",
+      "singers": [
+        "Usada Pekora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_dbd21185bb",
+      "start_seconds": 905,
+      "end_seconds": 1125,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ポジティブ☆ダンスタイム",
+      "title_canonical": "ポジティブ☆ダンスタイム",
+      "original_artist": "キノシタ",
+      "singers": [
+        "Usada Pekora",
+        "Inugami Korone"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_61c2a8e314",
+      "start_seconds": 1150,
+      "end_seconds": 1380,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "チューリングラブ",
+      "title_canonical": "チューリングラブ",
+      "original_artist": "ナナヲアカリ feat. Sou",
+      "singers": [
+        "Usada Pekora",
+        "Moona Hoshinova"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_7f5a848399",
+      "start_seconds": 1390,
+      "end_seconds": 1668,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "すきっ！〜超ver〜",
+      "title_canonical": "すきっ！〜超ver〜",
+      "original_artist": "超ときめき♡宣伝部",
+      "singers": [
+        "Usada Pekora",
+        "Shirakami Fubuki",
+        "Yukihana Lamy",
+        "Nakiri Ayame",
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_2cefcae55c",
+      "start_seconds": 1745,
+      "end_seconds": 1975,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "サラバ、愛しき悲しみたちよ",
+      "title_canonical": "サラバ、愛しき悲しみたちよ",
+      "original_artist": "ももいろクローバーZ",
+      "singers": [
+        "Usada Pekora",
+        "Oozora Subaru",
+        "Tokoyami Towa",
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_c09abe256a",
+      "start_seconds": 1998,
+      "end_seconds": 2265,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "I beg you",
+      "title_canonical": "I beg you",
+      "original_artist": "Aimer",
+      "singers": [
+        "Usada Pekora"
+      ],
+      "version_note": "3D新衣裝獨唱",
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_633c0860f6",
+      "start_seconds": 2283,
+      "end_seconds": 2518,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ワールドイズマイン",
+      "title_canonical": "ワールドイズマイン",
+      "original_artist": "ryo (supercell)",
+      "singers": [
+        "Usada Pekora",
+        "Gawr Gura"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_483f2df354",
+      "start_seconds": 2548,
+      "end_seconds": 2788,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "地球最後の告白を",
+      "title_canonical": "地球最後の告白を",
+      "original_artist": "kemu",
+      "singers": [
+        "Usada Pekora",
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_a969969e10",
+      "start_seconds": 2855,
+      "end_seconds": 3065,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "シュガーソングとビターステップ",
+      "title_canonical": "シュガーソングとビターステップ",
+      "original_artist": "UNISON SQUARE GARDEN",
+      "singers": [
+        "Usada Pekora",
+        "Shiranui Flare",
+        "Houshou Marine",
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_84db1003f6",
+      "start_seconds": 3254,
+      "end_seconds": 3485,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Synchrogazer",
+      "title_canonical": "Synchrogazer",
+      "original_artist": "水樹奈々",
+      "singers": [
+        "Usada Pekora"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 350,
+      "title_zh_tw": "開場動畫與演唱會序幕",
+      "summary_zh_tw": "播放專屬誕生日 3D 演唱會開場動畫與舞台轉場。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 845,
+      "end_seconds": 900,
+      "title_zh_tw": "開場兩首曲目回顧與嘉賓單元預告",
+      "summary_zh_tw": "回顧開場兩首獨唱曲目，並預告接下來將進入豪華嘉賓合唱單元。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 3180,
+      "end_seconds": 3250,
+      "title_zh_tw": "新衣裝展示與壓軸曲前談話",
+      "summary_zh_tw": "近距離展示全新 3D 新衣裝細節，並預告最後的壓軸演出與後續告知。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 3500,
+      "end_seconds": 3653,
+      "title_zh_tw": "誕生日紀念周邊告知與安可預告",
+      "summary_zh_tw": "介紹 2023 年誕生日紀念等身大掛軸、繪馬、幸運御守與兔兔衛生紙套等周邊，並預告緊接著登場的會員限定安可演出。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b029",
+  "source_generated_at": "2026-12-14T11:28:00Z"
+}

@@ -1,0 +1,278 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "vmTRPtV7YtU",
+  "channel_id": "UCQ0UDLQCjY0rmuxCDE38FGg",
+  "channel_name": "Natsuiro Matsuri",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】なんでも歌うからリクエストしてみな！ / singing anime songs KARAOKE【ホロライブ/夏色まつり】",
+  "published_at": "2021-12-17T14:56:35Z",
+  "duration_seconds": 8420,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Natsuiro Matsuri"
+  ],
+  "stream_summary_zh_tw": "夏色まつり的觀眾點歌動畫與流行歌曲歌回，一口氣演唱〈マリーゴールド〉、〈めざせポケモンマスター〉、〈未練レコード〉、〈神っぽいな〉、〈なんでもないや〉、〈OTAHEN アンセム〉、〈恋のミクル伝説〉、兩首《K-ON!》插曲以及〈グッバイ宣言〉等 14 首曲目，後半段則進行長達近一小時的 Super Chat 唸讀與感謝互動。",
+  "track_count": 14,
+  "playable_track_count": 14,
+  "talk_chapter_count": 3,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_f8b5aa6e41",
+      "start_seconds": 255,
+      "end_seconds": 535,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "マリーゴールド",
+      "title_canonical": "マリーゴールド",
+      "original_artist": "あいみょん",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_03b286c580",
+      "start_seconds": 648,
+      "end_seconds": 897,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "めざせポケモンマスター",
+      "title_canonical": "めざせポケモンマスター",
+      "original_artist": "松本梨香",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_5cc31e9821",
+      "start_seconds": 985,
+      "end_seconds": 1178,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "未練レコード",
+      "title_canonical": "未練レコード",
+      "original_artist": "ときのそら × 40mP",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_5e0da97141",
+      "start_seconds": 1264,
+      "end_seconds": 1465,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "神っぽいな",
+      "title_canonical": "神っぽいな",
+      "original_artist": "ピノキオピー",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_fa117a487d",
+      "start_seconds": 1552,
+      "end_seconds": 1865,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "なんでもないや",
+      "title_canonical": "なんでもないや",
+      "original_artist": "RADWIMPS",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_6cb1ca4449",
+      "start_seconds": 2224,
+      "end_seconds": 2465,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "同担☆拒否",
+      "title_canonical": "同担☆拒否",
+      "original_artist": "HoneyWorks feat. かぴ",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_dd799410e1",
+      "start_seconds": 2792,
+      "end_seconds": 2934,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "OTAHEN アンセム",
+      "title_canonical": "OTAHEN アンセム",
+      "original_artist": "夢見りあむ (CV: 星希成奏)",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_7650540da3",
+      "start_seconds": 3071,
+      "end_seconds": 3287,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "恋のミクル伝説",
+      "title_canonical": "恋のミクル伝説",
+      "original_artist": "朝比奈みくる (CV: 後藤邑子)",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_5c4ccc7679",
+      "start_seconds": 3430,
+      "end_seconds": 3663,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "残念系隣人部★★☆ (星二つ半)",
+      "title_canonical": "残念系隣人部★★☆ (星二つ半)",
+      "original_artist": "友達つくり隊",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_78fe6cf20f",
+      "start_seconds": 3755,
+      "end_seconds": 3924,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ごはんはおかず",
+      "title_canonical": "ごはんはおかず",
+      "original_artist": "放課後ティータイム",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_13373ff881",
+      "start_seconds": 4011,
+      "end_seconds": 4284,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "U&I",
+      "title_canonical": "U&I",
+      "original_artist": "放課後ティータイム",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_797f1e86ee",
+      "start_seconds": 4642,
+      "end_seconds": 4700,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ヴァンパイア",
+      "title_canonical": "ヴァンパイア",
+      "original_artist": "DECO*27",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": "僅演唱第一段（1番）",
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_de031500d0",
+      "start_seconds": 5040,
+      "end_seconds": 5236,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "シル・ヴ・プレジデント",
+      "title_canonical": "シル・ヴ・プレジデント",
+      "original_artist": "P丸様。",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_ef178c4249",
+      "start_seconds": 5720,
+      "end_seconds": 5844,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "グッバイ宣言",
+      "title_canonical": "グッバイ宣言",
+      "original_artist": "Chinozo",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 254,
+      "title_zh_tw": "開場問候與點歌募集",
+      "summary_zh_tw": "與觀眾打招呼並開放留言點歌，準備以熱門流行曲揭開歌回序幕。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1866,
+      "end_seconds": 2223,
+      "title_zh_tw": "中場雜談與點歌挑選",
+      "summary_zh_tw": "邊喝水休息邊挑選聊天室的動畫與偶像曲點歌，分享對歌曲的感想。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 5845,
+      "end_seconds": 8415,
+      "title_zh_tw": "終場 Super Chat 唸讀與生日祝福",
+      "summary_zh_tw": "逐一唸讀並感謝觀眾的 Super Chat，期間也應觀眾請求清唱一小段生日快樂歌送上祝福，最後向大家道別。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b062",
+  "source_generated_at": "2026-12-14T08:16:00Z"
+}

@@ -1,0 +1,342 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "t5xlmbpB8hA",
+  "channel_id": "UC1opHUrw8rvnsadT-iGp7Cg",
+  "channel_name": "Minato Aqua",
+  "group": "JP",
+  "member_status": "graduated",
+  "title": "【歌枠】うたうよ！みらくる！！KARAOKE~~~♪【湊あくあ/ホロライブ】",
+  "published_at": "2021-09-01T16:47:30Z",
+  "duration_seconds": 12214,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Minato Aqua"
+  ],
+  "stream_summary_zh_tw": "湊阿庫婭的不間斷連唱深夜歌回直播。前一個半小時幾乎無間斷連續演唱19首歌曲，涵蓋《Rising Hope》、《うまぴょい伝説》、《ダダダダ天使》、《ANIMA》、《言って。》、《Butter-Fly》、《少女レイ》以及自身原創曲《For The Win》、《海想列車》、《#あくあ色ぱれっと》；後半段則進行將近兩小時的Superchat讀信與雜談。",
+  "track_count": 19,
+  "playable_track_count": 19,
+  "talk_chapter_count": 1,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_e7e3341925",
+      "start_seconds": 387,
+      "end_seconds": 597,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "メランコリック",
+      "title_canonical": "メランコリック",
+      "original_artist": "Junky",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_40d9c6c3aa",
+      "start_seconds": 623,
+      "end_seconds": 847,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Rising Hope",
+      "title_canonical": "Rising Hope",
+      "original_artist": "LiSA",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_374a5525d2",
+      "start_seconds": 913,
+      "end_seconds": 1147,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "うまぴょい伝説",
+      "title_canonical": "うまぴょい伝説",
+      "original_artist": "ウマ娘 プリティーダービー",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_4f426e4094",
+      "start_seconds": 1201,
+      "end_seconds": 1430,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "かいしんのいちげき！",
+      "title_canonical": "かいしんのいちげき！",
+      "original_artist": "天月-あまつき-",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_9a5b1754a7",
+      "start_seconds": 1448,
+      "end_seconds": 1643,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ヒロイン育成計画",
+      "title_canonical": "ヒロイン育成計画",
+      "original_artist": "HoneyWorks feat. 涼海ひより",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_e26ecc3785",
+      "start_seconds": 1708,
+      "end_seconds": 1927,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "For The Win",
+      "title_canonical": "For The Win",
+      "original_artist": "湊あくあ",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_6fec76bca4",
+      "start_seconds": 1966,
+      "end_seconds": 2210,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ダダダダ天使",
+      "title_canonical": "ダダダダ天使",
+      "original_artist": "ナナヲアカリ",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_b03d95f58f",
+      "start_seconds": 2252,
+      "end_seconds": 2517,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ANIMA",
+      "title_canonical": "ANIMA",
+      "original_artist": "ReoNa",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_b7f5d268d8",
+      "start_seconds": 2535,
+      "end_seconds": 2728,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "天ノ弱",
+      "title_canonical": "天ノ弱",
+      "original_artist": "164",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_6f52deb7f7",
+      "start_seconds": 2784,
+      "end_seconds": 3000,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "言って。",
+      "title_canonical": "言って。",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_323b29adff",
+      "start_seconds": 3020,
+      "end_seconds": 3271,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "海想列車",
+      "title_canonical": "海想列車",
+      "original_artist": "湊あくあ",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": "鋼琴伴奏版",
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_f8b5aa6e41",
+      "start_seconds": 3359,
+      "end_seconds": 3658,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "マリーゴールド",
+      "title_canonical": "マリーゴールド",
+      "original_artist": "あいみょん",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": "鋼琴伴奏版",
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_7947ed93e2",
+      "start_seconds": 3675,
+      "end_seconds": 3884,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "怪物",
+      "title_canonical": "怪物",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_b8d1bac5b9",
+      "start_seconds": 3912,
+      "end_seconds": 4161,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Butter-Fly",
+      "title_canonical": "Butter-Fly",
+      "original_artist": "和田光司",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": "鋼琴伴奏版",
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_b06c9f7e22",
+      "start_seconds": 4197,
+      "end_seconds": 4475,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "少女レイ",
+      "title_canonical": "少女レイ",
+      "original_artist": "みきとP",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_72bbc024fe",
+      "start_seconds": 4520,
+      "end_seconds": 4760,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "アイロニ",
+      "title_canonical": "アイロニ",
+      "original_artist": "すこっぷ",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 17,
+      "song_id": "song_ddda4dbac2",
+      "start_seconds": 4830,
+      "end_seconds": 5046,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ハルジオン",
+      "title_canonical": "ハルジオン",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 18,
+      "song_id": "song_dcd75eaa6b",
+      "start_seconds": 5063,
+      "end_seconds": 5390,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "rain stops, good-bye",
+      "title_canonical": "rain stops, good-bye",
+      "original_artist": "におP",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": "吉他伴奏版",
+      "clips": []
+    },
+    {
+      "track_index": 19,
+      "song_id": "song_a0412ab671",
+      "start_seconds": 5471,
+      "end_seconds": 5751,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "#あくあ色ぱれっと",
+      "title_canonical": "#あくあ色ぱれっと",
+      "original_artist": "湊あくあ",
+      "singers": [
+        "Minato Aqua"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 5760,
+      "end_seconds": 12104,
+      "title_zh_tw": "Superchat讀信與原創曲・日常雜談",
+      "summary_zh_tw": "結束19首連唱後感謝觀眾支持，逐一讀取Superchat，並聊到《海想列車》與《#あくあ色ぱれっと》的創作細節、寵物消臭與寶可夢重製版等日常話題。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b071",
+  "source_generated_at": "2026-12-14T01:25:00Z"
+}

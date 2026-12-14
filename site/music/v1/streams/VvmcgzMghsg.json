@@ -1,0 +1,774 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "VvmcgzMghsg",
+  "channel_id": "UCDqI2jOz0weumE8s7paEk6g",
+  "channel_name": "Robocosan",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【８０万人耐久】 ８０万人見届けたいっ✨耐久歌枠だよ～～❤【ホロライブ/ロボ子さん】",
+  "published_at": "2022-01-09T08:11:27Z",
+  "duration_seconds": 22543,
+  "category": "endurance_karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "Robocosan"
+  ],
+  "stream_summary_zh_tw": "蘿蔔子的 80 萬訂閱耐久歌回，歷時超過六小時連唱 46 首曲目，包含《ルル》（四度演唱）、《フィクション》與《コトノハ》等個人原創曲，以及大量 Vocaloid、動畫歌曲與 J-POP 經典，最終順利見證突破 80 萬訂閱里程碑。",
+  "track_count": 46,
+  "playable_track_count": 0,
+  "talk_chapter_count": 1,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_e1fb74b010",
+      "start_seconds": 517,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "ルル (Lulu)",
+      "title_canonical": "ルル",
+      "original_artist": "やくしまるえつこ",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_369ea78115",
+      "start_seconds": 940,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "バーモント・キッス (Vermont Kiss)",
+      "title_canonical": "バーモント・キッス",
+      "original_artist": "相対性理論",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_c38678b34b",
+      "start_seconds": 1524,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "トドカナイカラ (Cannot be Reached)",
+      "title_canonical": "トドカナイカラ",
+      "original_artist": "平井堅",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_1e86625ef0",
+      "start_seconds": 2081,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "猫 (Cat)",
+      "title_canonical": "猫",
+      "original_artist": "DISH//",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_fa8ef4fd30",
+      "start_seconds": 2703,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "木綿のハンカチーフ (Cutton Handkerchief)",
+      "title_canonical": "木綿のハンカチーフ",
+      "original_artist": "太田裕美",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_dc2d937585",
+      "start_seconds": 3203,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "雫 (Droplet)",
+      "title_canonical": "雫",
+      "original_artist": "スキマスイッチ",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_fb5f9d8e64",
+      "start_seconds": 3592,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "ラムのラブソング (Lam's Love Song)",
+      "title_canonical": "ラムのラブソング",
+      "original_artist": "松谷祐子",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_5e0da97141",
+      "start_seconds": 4104,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "神っぽいな (God-ish)",
+      "title_canonical": "神っぽいな",
+      "original_artist": "ピノキオピー",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_9b0c3aa17b",
+      "start_seconds": 4479,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "んっあっあっ。 (Nh Uh Uh)",
+      "title_canonical": "んっあっあっ。",
+      "original_artist": "SLAVE.V-V-R",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_bef89f8baf",
+      "start_seconds": 4939,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "Pretender",
+      "title_canonical": "Pretender",
+      "original_artist": "Official髭男dism",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_92f9f2d202",
+      "start_seconds": 5394,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "ふたりごと (About two of us)",
+      "title_canonical": "ふたりごと",
+      "original_artist": "RADWIMPS",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_9cc40c4ace",
+      "start_seconds": 5888,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "ハッピークレセント (Happy Crescent)",
+      "title_canonical": "ハッピークレセント",
+      "original_artist": "中川かのん starring 東山奈央",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_bfcb7a16ef",
+      "start_seconds": 6364,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "おねだりShall we～？(Onedari Shall We～？)",
+      "title_canonical": "おねだり Shall We〜？",
+      "original_artist": "前川みく (CV: 高森奈津美)",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_d0fa6d73c7",
+      "start_seconds": 6798,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "紅蓮の弓矢 (Guren no yumiya)",
+      "title_canonical": "紅蓮の弓矢",
+      "original_artist": "Linked Horizon",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_b26dec639a",
+      "start_seconds": 7372,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "はなびら (Flower Petals)",
+      "title_canonical": "はなびら",
+      "original_artist": "back number",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_a1d2f06ac3",
+      "start_seconds": 7920,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "フラレガイガール (Furaregai Girl)",
+      "title_canonical": "フラレガイガール",
+      "original_artist": "さユり",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 17,
+      "song_id": "song_9f68d52f1d",
+      "start_seconds": 8417,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "たばこ (Cigarette)",
+      "title_canonical": "たばこ",
+      "original_artist": "コレサワ",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 18,
+      "song_id": "song_3354335a8c",
+      "start_seconds": 8910,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "恋人失格 (Failure as Lover)",
+      "title_canonical": "恋人失格",
+      "original_artist": "コレサワ",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 19,
+      "song_id": "song_e1fb74b010",
+      "start_seconds": 9381,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "ルル (Lulu)",
+      "title_canonical": "ルル",
+      "original_artist": "やくしまるえつこ",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": "2回目",
+      "clips": []
+    },
+    {
+      "track_index": 20,
+      "song_id": "song_8a5e43cc63",
+      "start_seconds": 10036,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "カタオモイ (One sided love)",
+      "title_canonical": "カタオモイ",
+      "original_artist": "Aimer",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 21,
+      "song_id": "song_fd89b41a7c",
+      "start_seconds": 10427,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "ハナミズキ (Dogwood)",
+      "title_canonical": "ハナミズキ",
+      "original_artist": "一青窈",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 22,
+      "song_id": "song_abcd0b86e2",
+      "start_seconds": 11692,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "ハッピーシンセサイザ (Happy Synthesizer)",
+      "title_canonical": "ハッピーシンセサイザ",
+      "original_artist": "EasyPop",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 23,
+      "song_id": "song_b8505bad8d",
+      "start_seconds": 12115,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "ドラゲナイ (Dragon Night)",
+      "title_canonical": "Dragon Night",
+      "original_artist": "SEKAI NO OWARI",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 24,
+      "song_id": "song_abfbbc3b20",
+      "start_seconds": 12454,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "フィクション (Fiction)",
+      "title_canonical": "FICTION",
+      "original_artist": "ロボ子さん",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 25,
+      "song_id": "song_155181613d",
+      "start_seconds": 12772,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "変わらないもの (Thing That Will Never Change)",
+      "title_canonical": "変わらないもの",
+      "original_artist": "奥華子",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 26,
+      "song_id": "song_5a0b4e5f14",
+      "start_seconds": 13238,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "Together",
+      "title_canonical": "Together",
+      "original_artist": "あきよしふみえ",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 27,
+      "song_id": "song_c20b76eae8",
+      "start_seconds": 13767,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "風になる (Become Wind)",
+      "title_canonical": "風になる",
+      "original_artist": "つじあやの",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 28,
+      "song_id": "song_e1fb74b010",
+      "start_seconds": 14155,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "ルル (Lulu)",
+      "title_canonical": "ルル",
+      "original_artist": "やくしまるえつこ",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": "3回目",
+      "clips": []
+    },
+    {
+      "track_index": 29,
+      "song_id": "song_a761a6f6fe",
+      "start_seconds": 14655,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "さんぽ (Sanpo)",
+      "title_canonical": "さんぽ",
+      "original_artist": "井上あずみ",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 30,
+      "song_id": "song_371ee7add2",
+      "start_seconds": 15172,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "コトノハ (Kotonoha)",
+      "title_canonical": "コトノハ",
+      "original_artist": "ロボ子さん",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 31,
+      "song_id": "song_c7aee74abd",
+      "start_seconds": 15710,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "恋空予報 (Koisora Forecast)",
+      "title_canonical": "恋空予報",
+      "original_artist": "koyori (電ポルP)",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 32,
+      "song_id": "song_25c6c49a8c",
+      "start_seconds": 16085,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "ドライフラワー (Dry Flower)",
+      "title_canonical": "ドライフラワー",
+      "original_artist": "優里",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 33,
+      "song_id": "song_5a3efa7267",
+      "start_seconds": 16527,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "恋愛サーキュレーション (Love Circulation)",
+      "title_canonical": "恋愛サーキュレーション",
+      "original_artist": "千石撫子 (CV: 花澤香菜)",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 34,
+      "song_id": "song_cdededeb1e",
+      "start_seconds": 17313,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "その未来へ (To The Future)",
+      "title_canonical": "その未来へ",
+      "original_artist": "RIRIKO",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 35,
+      "song_id": "song_e1fb74b010",
+      "start_seconds": 17682,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "ルル (Lulu)",
+      "title_canonical": "ルル",
+      "original_artist": "やくしまるえつこ",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": "4回目",
+      "clips": []
+    },
+    {
+      "track_index": 36,
+      "song_id": "song_d8e6c2bd9c",
+      "start_seconds": 18113,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "回る空うさぎ (Spinning Sky Rabbit)",
+      "title_canonical": "回る空うさぎ",
+      "original_artist": "Orangestar feat. 初音ミク",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 37,
+      "song_id": "song_08ce1ef5d3",
+      "start_seconds": 18431,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "JOY",
+      "title_canonical": "JOY",
+      "original_artist": "YUKI",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 38,
+      "song_id": "song_9d9656e6f0",
+      "start_seconds": 18891,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "点描の唄 (Song Of Sketches)",
+      "title_canonical": "点描の唄",
+      "original_artist": "Mrs. GREEN APPLE feat. 井上苑子",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 39,
+      "song_id": "song_aaef0cf578",
+      "start_seconds": 19278,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "ベイビー・アイラブユー （Baby I love you)",
+      "title_canonical": "ベイビー・アイラブユー",
+      "original_artist": "TEE",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 40,
+      "song_id": "song_4921416432",
+      "start_seconds": 19926,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "prince",
+      "title_canonical": "Prince",
+      "original_artist": "すとぷり",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 41,
+      "song_id": "song_f18cdd750f",
+      "start_seconds": 20260,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "RPG",
+      "title_canonical": "RPG",
+      "original_artist": "SEKAI NO OWARI",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 42,
+      "song_id": "song_28537f6515",
+      "start_seconds": 20741,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "インドア系ならトラックメイカー (Indoor Types Are Trackmakers)",
+      "title_canonical": "インドア系ならトラックメイカー",
+      "original_artist": "Yunomi & nicamoq",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 43,
+      "song_id": "song_c7f954c903",
+      "start_seconds": 21018,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "少女S (Shoujo S)",
+      "title_canonical": "少女S",
+      "original_artist": "SCANDAL",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 44,
+      "song_id": "song_94e5f668d8",
+      "start_seconds": 21340,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "chAngE",
+      "title_canonical": "chAngE",
+      "original_artist": "miwa",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 45,
+      "song_id": "song_89655055d1",
+      "start_seconds": 21639,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "創生のアクエリオン (Genesis of Aquarion)",
+      "title_canonical": "創聖のアクエリオン",
+      "original_artist": "AKINO",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 46,
+      "song_id": "song_47603d9e1d",
+      "start_seconds": 22049,
+      "end_seconds": null,
+      "end_confidence": "unknown",
+      "auto_skip_eligible": false,
+      "title_raw": "＊～アスタリスク～ (Asterisk)",
+      "title_canonical": "＊〜アスタリスク〜",
+      "original_artist": "ORANGE RANGE",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 517,
+      "title_zh_tw": "80 萬訂閱耐久歌回開場",
+      "summary_zh_tw": "向觀眾打招呼並開啟長達數小時的 80 萬訂閱耐久歌回。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b058",
+  "source_generated_at": "2026-12-14T10:15:00Z"
+}

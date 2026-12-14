@@ -1,0 +1,214 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "F5G4AcdL8kE",
+  "channel_id": "UCUKD-uaobj9jiqB-VXt71mA",
+  "channel_name": "Shishiro Botan",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【70万人耐久】みんなも耐久！70万人まで頑張りたい歌枠 / 700K singing【獅白ぼたん/ホロライブ】",
+  "published_at": "2021-03-03T15:55:45Z",
+  "duration_seconds": 9463,
+  "category": "endurance_karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Shishiro Botan"
+  ],
+  "stream_summary_zh_tw": "獅白牡丹的 70 萬訂閱耐久歌回，從約 69.8 萬訂閱起唱，精選 90 至 2000 年代懷舊動畫與樂團名曲，在二度挑戰〈約束はいらない〉後成功突破 70 萬訂閱，並以〈キミガタメ〉獻給觀眾作結，後段則宣布搬家暫停開台通知與讀取 Super Chat。",
+  "track_count": 10,
+  "playable_track_count": 10,
+  "talk_chapter_count": 3,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_1e3f4529cc",
+      "start_seconds": 335,
+      "end_seconds": 570,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ゆずれない願い",
+      "title_canonical": "ゆずれない願い",
+      "original_artist": "田村直美",
+      "singers": [
+        "Shishiro Botan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_fb89cacff5",
+      "start_seconds": 707,
+      "end_seconds": 905,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "約束はいらない",
+      "title_canonical": "約束はいらない",
+      "original_artist": "坂本真綾",
+      "singers": [
+        "Shishiro Botan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_b9fbc5c912",
+      "start_seconds": 1073,
+      "end_seconds": 1321,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "闇に降る雨",
+      "title_canonical": "闇に降る雨",
+      "original_artist": "椎名林檎",
+      "singers": [
+        "Shishiro Botan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_f1c0377ec6",
+      "start_seconds": 1482,
+      "end_seconds": 1685,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "なぜ…",
+      "title_canonical": "なぜ…",
+      "original_artist": "Hysteric Blue",
+      "singers": [
+        "Shishiro Botan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_b3adcfdaba",
+      "start_seconds": 1879,
+      "end_seconds": 2167,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "暁の車",
+      "title_canonical": "暁の車",
+      "original_artist": "FictionJunction YUUKA",
+      "singers": [
+        "Shishiro Botan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_795366c4b3",
+      "start_seconds": 2329,
+      "end_seconds": 2592,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Swallowtail Butterfly 〜あいのうた〜",
+      "title_canonical": "Swallowtail Butterfly 〜あいのうた〜",
+      "original_artist": "YEN TOWN BAND",
+      "singers": [
+        "Shishiro Botan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_5ffca808cb",
+      "start_seconds": 2782,
+      "end_seconds": 3001,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ロビンソン",
+      "title_canonical": "ロビンソン",
+      "original_artist": "スピッツ",
+      "singers": [
+        "Shishiro Botan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_7eb194c325",
+      "start_seconds": 3128,
+      "end_seconds": 3380,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ヘミソフィア",
+      "title_canonical": "ヘミソフィア",
+      "original_artist": "坂本真綾",
+      "singers": [
+        "Shishiro Botan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_fb89cacff5",
+      "start_seconds": 3554,
+      "end_seconds": 3753,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "約束はいらない",
+      "title_canonical": "約束はいらない",
+      "original_artist": "坂本真綾",
+      "singers": [
+        "Shishiro Botan"
+      ],
+      "version_note": "雪恥重唱版",
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_36dd5f8e63",
+      "start_seconds": 4189,
+      "end_seconds": 4586,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "キミガタメ",
+      "title_canonical": "キミガタメ",
+      "original_artist": "Suara",
+      "singers": [
+        "Shishiro Botan"
+      ],
+      "version_note": "70萬訂閱達成紀念壓軸曲",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 330,
+      "title_zh_tw": "開場與 70 萬訂閱倒數",
+      "summary_zh_tw": "確認當前訂閱數並開啟耐久歌回。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 3806,
+      "end_seconds": 4185,
+      "title_zh_tw": "突破 70 萬訂閱感言",
+      "summary_zh_tw": "達成 70 萬訂閱後感性向觀眾致謝並準備最後一曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 4594,
+      "end_seconds": 9382,
+      "title_zh_tw": "搬家公告與 Super Chat 感謝",
+      "summary_zh_tw": "宣布 3 月 8 日起因搬家將休息約一週，並細讀感謝觀眾的斗內留言。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b088",
+  "source_generated_at": "2026-12-14T10:50:00Z"
+}

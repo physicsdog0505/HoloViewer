@@ -1,0 +1,438 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "mC3p_4JkRLM",
+  "channel_id": "UChAnqc_AY5_I3Px5dig3X1Q",
+  "channel_name": "Inugami Korone",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】ただいまのうた",
+  "published_at": "2021-04-24T17:20:42Z",
+  "duration_seconds": 13244,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "partial_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Inugami Korone"
+  ],
+  "stream_summary_zh_tw": "本場為戌神沁音出院回歸後的首場「我回來了」歌回，前半段連續演唱 23 首歌曲，涵蓋大塚愛、ClariS、吉幾三、動畫歌曲與兔田佩克拉原創曲；後半段則分享膝傷住院期間的近況、讀念大量超級留言，並加碼練習個人原創曲〈ころねの最凶天災☆わんだふぉー♡わーるど〉。",
+  "track_count": 24,
+  "playable_track_count": 24,
+  "talk_chapter_count": 3,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_75e82572b3",
+      "start_seconds": 375,
+      "end_seconds": 520,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "不明 (1曲目)",
+      "title_canonical": "不明",
+      "original_artist": "不明",
+      "singers": [
+        "Inugami Korone"
+      ],
+      "version_note": "unidentified",
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_75e82572b3",
+      "start_seconds": 679,
+      "end_seconds": 844,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "不明 (2曲目)",
+      "title_canonical": "不明",
+      "original_artist": "不明",
+      "singers": [
+        "Inugami Korone"
+      ],
+      "version_note": "unidentified",
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_75e82572b3",
+      "start_seconds": 903,
+      "end_seconds": 1146,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "不明 (3曲目)",
+      "title_canonical": "不明",
+      "original_artist": "不明",
+      "singers": [
+        "Inugami Korone"
+      ],
+      "version_note": "unidentified",
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_75e82572b3",
+      "start_seconds": 1235,
+      "end_seconds": 1357,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "不明 (4曲目)",
+      "title_canonical": "不明",
+      "original_artist": "不明",
+      "singers": [
+        "Inugami Korone"
+      ],
+      "version_note": "unidentified",
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_46ed5a8beb",
+      "start_seconds": 1396,
+      "end_seconds": 1628,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "大塚愛 - さくらんぼ",
+      "title_canonical": "さくらんぼ",
+      "original_artist": "大塚愛",
+      "singers": [
+        "Inugami Korone"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_a3bffa7d2a",
+      "start_seconds": 1686,
+      "end_seconds": 1956,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ClariS - コネクト",
+      "title_canonical": "コネクト",
+      "original_artist": "ClariS",
+      "singers": [
+        "Inugami Korone"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_b586542568",
+      "start_seconds": 2034,
+      "end_seconds": 2194,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "吉幾三 - 俺ら東京さ行ぐだ",
+      "title_canonical": "俺ら東京さ行ぐだ",
+      "original_artist": "吉幾三",
+      "singers": [
+        "Inugami Korone"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_f101c54030",
+      "start_seconds": 2240,
+      "end_seconds": 2465,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "桃黒亭一門 - ニッポン笑顔百景",
+      "title_canonical": "ニッポン笑顔百景",
+      "original_artist": "桃黒亭一門",
+      "singers": [
+        "Inugami Korone"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_75e82572b3",
+      "start_seconds": 2510,
+      "end_seconds": 2743,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "不明 (9曲目)",
+      "title_canonical": "不明",
+      "original_artist": "不明",
+      "singers": [
+        "Inugami Korone"
+      ],
+      "version_note": "unidentified",
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_039adb5c5d",
+      "start_seconds": 2790,
+      "end_seconds": 3019,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "サイキックラバー - 特捜戦隊デカレンジャー",
+      "title_canonical": "特捜戦隊デカレンジャー",
+      "original_artist": "サイキックラバー",
+      "singers": [
+        "Inugami Korone"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_73bb275bf7",
+      "start_seconds": 3175,
+      "end_seconds": 3401,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "大塚愛 - 黒毛和牛上塩タン焼680円",
+      "title_canonical": "黒毛和牛上塩タン焼680円",
+      "original_artist": "大塚愛",
+      "singers": [
+        "Inugami Korone"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_53a07b97ef",
+      "start_seconds": 3535,
+      "end_seconds": 3720,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "しまじろう - ハッピー・ジャムジャム",
+      "title_canonical": "ハッピー・ジャムジャム",
+      "original_artist": "しまじろう",
+      "singers": [
+        "Inugami Korone"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_a4e7ec40ba",
+      "start_seconds": 3755,
+      "end_seconds": 4014,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "大塚愛 - 金魚花火",
+      "title_canonical": "金魚花火",
+      "original_artist": "大塚愛",
+      "singers": [
+        "Inugami Korone"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_7df22f236a",
+      "start_seconds": 4123,
+      "end_seconds": 4361,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "兎田ぺこら - ぺこらんだむぶれいん!",
+      "title_canonical": "ぺこらんだむぶれいん!",
+      "original_artist": "兎田ぺこら",
+      "singers": [
+        "Inugami Korone"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_bffb8e58f7",
+      "start_seconds": 4546,
+      "end_seconds": 4759,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ランカ・リー (中島愛) - 星間飛行",
+      "title_canonical": "星間飛行",
+      "original_artist": "ランカ・リー (中島愛)",
+      "singers": [
+        "Inugami Korone"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_736446eedb",
+      "start_seconds": 4917,
+      "end_seconds": 5143,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ドクロちゃん (千葉紗子) - 撲殺天使ドクロちゃん",
+      "title_canonical": "撲殺天使ドクロちゃん",
+      "original_artist": "ドクロちゃん (千葉紗子)",
+      "singers": [
+        "Inugami Korone"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 17,
+      "song_id": "song_468cbbdfc5",
+      "start_seconds": 5180,
+      "end_seconds": 5408,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Oranges & Lemons - 空耳ケーキ",
+      "title_canonical": "空耳ケーキ",
+      "original_artist": "Oranges & Lemons",
+      "singers": [
+        "Inugami Korone"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 18,
+      "song_id": "song_6eef94781c",
+      "start_seconds": 5533,
+      "end_seconds": 5759,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "きゃりーぱみゅぱみゅ - きらきらキラー",
+      "title_canonical": "きらきらキラー",
+      "original_artist": "きゃりーぱみゅぱみゅ",
+      "singers": [
+        "Inugami Korone"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 19,
+      "song_id": "song_75e82572b3",
+      "start_seconds": 5860,
+      "end_seconds": 6087,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "不明 (19曲目)",
+      "title_canonical": "不明",
+      "original_artist": "不明",
+      "singers": [
+        "Inugami Korone"
+      ],
+      "version_note": "unidentified",
+      "clips": []
+    },
+    {
+      "track_index": 20,
+      "song_id": "song_a3dd6f93de",
+      "start_seconds": 6174,
+      "end_seconds": 6460,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "きただにひろし - ウィーアー!",
+      "title_canonical": "ウィーアー!",
+      "original_artist": "きただにひろし",
+      "singers": [
+        "Inugami Korone"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 21,
+      "song_id": "song_ec60bc1d84",
+      "start_seconds": 6488,
+      "end_seconds": 6701,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Folder5 - Believe",
+      "title_canonical": "Believe",
+      "original_artist": "Folder5",
+      "singers": [
+        "Inugami Korone"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 22,
+      "song_id": "song_b4ca1417a3",
+      "start_seconds": 6770,
+      "end_seconds": 6954,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Ado - うっせぇわ",
+      "title_canonical": "うっせぇわ",
+      "original_artist": "Ado",
+      "singers": [
+        "Inugami Korone"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 23,
+      "song_id": "song_75e82572b3",
+      "start_seconds": 7033,
+      "end_seconds": 7279,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "不明 (23曲目)",
+      "title_canonical": "不明",
+      "original_artist": "不明",
+      "singers": [
+        "Inugami Korone"
+      ],
+      "version_note": "unidentified",
+      "clips": []
+    },
+    {
+      "track_index": 24,
+      "song_id": "song_ecc8dca950",
+      "start_seconds": 10975,
+      "end_seconds": 11221,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "戌神ころね - ころねの最凶天災☆わんだふぉー♡わーるど (練習)",
+      "title_canonical": "ころねの最凶天災☆わんだふぉー♡わーるど",
+      "original_artist": "戌神ころね",
+      "singers": [
+        "Inugami Korone"
+      ],
+      "version_note": "practice",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 374,
+      "title_zh_tw": "回歸開場問候",
+      "summary_zh_tw": "出院後首度開播向觀眾問候，準備以連續歌回宣告回歸。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 7280,
+      "end_seconds": 10974,
+      "title_zh_tw": "住院近況分享與超級留言讀念",
+      "summary_zh_tw": "分享膝傷住院三天的經過與休養狀況，並讀念大量觀眾超級留言與新貼圖話題。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 11222,
+      "end_seconds": 13243,
+      "title_zh_tw": "超級留言讀念與下播道別",
+      "summary_zh_tw": "繼續讀念超級留言、聊聊後續《復活邪神：邪神領域》實況規劃，並以英語和日語向觀眾道別。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b084",
+  "source_generated_at": "2026-12-14T10:25:00Z"
+}

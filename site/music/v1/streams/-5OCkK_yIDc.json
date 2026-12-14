@@ -1,0 +1,326 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "-5OCkK_yIDc",
+  "channel_id": "UCCzUftO8KOVkV4wQG1vkUvg",
+  "channel_name": "Houshou Marine",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】カラオケアプリで歌っちゃうマリンでした【ホロライブ/宝鐘マリン】",
+  "published_at": "2023-04-29T11:44:46Z",
+  "duration_seconds": 7938,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Houshou Marine"
+  ],
+  "stream_summary_zh_tw": "本場為宝鐘マリン使用升級後的 Hololive 卡拉OK應用程式進行的歌回，活用升降 Key 與導唱合聲功能演唱 17 首動畫歌、J-POP、VOCALOID 與原創曲；中後段分享與湊あくあ外出逛街收到母親節禮物的趣事，並邊讀 Superchat 邊加碼獻唱。",
+  "track_count": 17,
+  "playable_track_count": 17,
+  "talk_chapter_count": 3,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_a3dd6f93de",
+      "start_seconds": 720,
+      "end_seconds": 927,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ウィーアー! / きただにひろし",
+      "title_canonical": "ウィーアー!",
+      "original_artist": "きただにひろし",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": "升 Key 調整後演唱",
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_b8d1bac5b9",
+      "start_seconds": 1040,
+      "end_seconds": 1279,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Butter-Fly / 和田光司",
+      "title_canonical": "Butter-Fly",
+      "original_artist": "和田光司",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_bac5100873",
+      "start_seconds": 1358,
+      "end_seconds": 1563,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ミックスナッツ / Official髭男dism",
+      "title_canonical": "ミックスナッツ",
+      "original_artist": "Official髭男dism",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": "搭配應用程式內建厚實合聲",
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_409dc868a5",
+      "start_seconds": 1710,
+      "end_seconds": 1882,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "トウキョウ・シャンディ・ランデヴ / MAISONdes feat. 花譜, ツミキ",
+      "title_canonical": "トウキョウ・シャンディ・ランデヴ",
+      "original_artist": "MAISONdes feat. 花譜, ツミキ",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": "降 Key 演唱",
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_283012b50d",
+      "start_seconds": 1970,
+      "end_seconds": 2193,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "サウダージ / ポルノグラフィティ",
+      "title_canonical": "サウダージ",
+      "original_artist": "ポルノグラフィティ",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": "+2 key",
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_cc4fbdab92",
+      "start_seconds": 2281,
+      "end_seconds": 2461,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "カルマ / BUMP OF CHICKEN",
+      "title_canonical": "カルマ",
+      "original_artist": "BUMP OF CHICKEN",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_f42aea4ace",
+      "start_seconds": 2514,
+      "end_seconds": 2715,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "COLORS / FLOW",
+      "title_canonical": "COLORS",
+      "original_artist": "FLOW",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_bd92482deb",
+      "start_seconds": 2760,
+      "end_seconds": 2875,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "酔いどれ知らず / Kanaria",
+      "title_canonical": "酔いどれ知らず",
+      "original_artist": "Kanaria",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_516da7f90d",
+      "start_seconds": 3003,
+      "end_seconds": 3205,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "可愛くてごめん / HoneyWorks feat. かぴ",
+      "title_canonical": "可愛くてごめん",
+      "original_artist": "HoneyWorks feat. かぴ",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_c20b76eae8",
+      "start_seconds": 3290,
+      "end_seconds": 3500,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "風になる / つじあやの",
+      "title_canonical": "風になる",
+      "original_artist": "つじあやの",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_a969969e10",
+      "start_seconds": 3595,
+      "end_seconds": 3813,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "シュガーソングとビターステップ / UNISON SQUARE GARDEN",
+      "title_canonical": "シュガーソングとビターステップ",
+      "original_artist": "UNISON SQUARE GARDEN",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_15b0982f8a",
+      "start_seconds": 3931,
+      "end_seconds": 4115,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Flamingo / 米津玄師",
+      "title_canonical": "Flamingo",
+      "original_artist": "米津玄師",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": "升 Key 演唱",
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_c9e3bcfd69",
+      "start_seconds": 4248,
+      "end_seconds": 4425,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "タイプ：ワイルド / 松本梨香",
+      "title_canonical": "タイプ：ワイルド",
+      "original_artist": "松本梨香",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_2c4da3a778",
+      "start_seconds": 4510,
+      "end_seconds": 4755,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Don't say \"lazy\" / 桜高軽音部",
+      "title_canonical": "Don't say \"lazy\"",
+      "original_artist": "桜高軽音部",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_30fcce08ce",
+      "start_seconds": 4838,
+      "end_seconds": 5082,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "I'm Your Treasure Box ＊あなたは マリンせんちょうを たからばこからみつけた。 / 宝鐘マリン",
+      "title_canonical": "I'm Your Treasure Box ＊あなたは マリンせんちょうを たからばこからみつけた。",
+      "original_artist": "宝鐘マリン",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": "俗稱〈マリ箱〉",
+      "clips": []
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_be9132c6fa",
+      "start_seconds": 5243,
+      "end_seconds": 5480,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "残酷な天使のテーゼ / 高橋洋子",
+      "title_canonical": "残酷な天使のテーゼ",
+      "original_artist": "高橋洋子",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 17,
+      "song_id": "song_74f415ce6f",
+      "start_seconds": 6950,
+      "end_seconds": 7170,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "アカシア / BUMP OF CHICKEN",
+      "title_canonical": "アカシア",
+      "original_artist": "BUMP OF CHICKEN",
+      "singers": [
+        "Houshou Marine"
+      ],
+      "version_note": "讀 Superchat 期間應觀眾請求以 +3 Key 風格測試演唱",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 150,
+      "end_seconds": 719,
+      "title_zh_tw": "開場問候、與湊あくあ外出趣事與近期企劃",
+      "summary_zh_tw": "介紹可升降 Key 的卡拉OK應用程式更新，分享與湊あくあ逛街時收到康乃馨與沐浴禮盒作為母親節禮物的故事，並聊到對大型競技連動企劃的緊張心情。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 5558,
+      "end_seconds": 6949,
+      "title_zh_tw": "中場休息與 Superchat 閱讀（含周邊與韓國咖啡廳介紹）",
+      "summary_zh_tw": "短暫離席後回顧卡拉OK應用程式優點，介紹 200 萬訂閱紀念項鍊與證件套周邊、韓國三期生連動咖啡廳，並邊回應留言邊清唱〈檄!帝国華撃団〉片段。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 7171,
+      "end_seconds": 7937,
+      "title_zh_tw": "後半段 Superchat 閱讀與收尾預告",
+      "summary_zh_tw": "繼續閱讀來自各地粉絲的生日與生活留言，最後預告隔日首播影片與後續規劃並道別。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b022",
+  "source_generated_at": "2026-12-14T10:04:00Z"
+}

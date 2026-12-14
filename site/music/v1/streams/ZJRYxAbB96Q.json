@@ -1,0 +1,406 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "ZJRYxAbB96Q",
+  "channel_id": "UCK9V2B22uJYu3N7eR_BT9QA",
+  "channel_name": "Omaru Polka",
+  "group": "JP",
+  "member_status": "active",
+  "title": "POLKA◆October◆LIVE◆2020 #ぽるうた 【ホロライブ/尾丸ポルカ】",
+  "published_at": "2020-10-30T11:12:41Z",
+  "duration_seconds": 7303,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Omaru Polka"
+  ],
+  "stream_summary_zh_tw": "本場為尾丸波爾卡十月最後一場「#ぽるうた」個人歌回直播，曲風多元且節奏緊湊，涵蓋經典動漫歌曲、J-POP 樂團名曲、偶像歌謠與 Vocaloid 高難度曲目，全場共演唱 22 首曲目。",
+  "track_count": 22,
+  "playable_track_count": 22,
+  "talk_chapter_count": 3,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_a55f43588d",
+      "start_seconds": 557,
+      "end_seconds": 627,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ハム太郎とっとこうた",
+      "title_canonical": "ハム太郎とっとこうた",
+      "original_artist": "ハムちゃんず",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_80bad4b86f",
+      "start_seconds": 633,
+      "end_seconds": 913,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "POP STAR",
+      "title_canonical": "POP STAR",
+      "original_artist": "平井堅",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_78ac3a827f",
+      "start_seconds": 1079,
+      "end_seconds": 1255,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "気分上々↑↑",
+      "title_canonical": "気分上々↑↑",
+      "original_artist": "mihimaru GT",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_9cb609174d",
+      "start_seconds": 1256,
+      "end_seconds": 1472,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "マスターピース",
+      "title_canonical": "マスターピース",
+      "original_artist": "mihimaru GT",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_56971f5c81",
+      "start_seconds": 1576,
+      "end_seconds": 1807,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ヒトリノ夜",
+      "title_canonical": "ヒトリノ夜",
+      "original_artist": "ポルノグラフィティ",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_9400c5666c",
+      "start_seconds": 1837,
+      "end_seconds": 2079,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "オリオンをなぞる",
+      "title_canonical": "オリオンをなぞる",
+      "original_artist": "UNISON SQUARE GARDEN",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_14840146df",
+      "start_seconds": 2092,
+      "end_seconds": 2330,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "アンドロメダ",
+      "title_canonical": "アンドロメダ",
+      "original_artist": "aiko",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_b921a4db38",
+      "start_seconds": 2363,
+      "end_seconds": 2536,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "裏表ラバーズ",
+      "title_canonical": "裏表ラバーズ",
+      "original_artist": "wowaka",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_ec60bc1d84",
+      "start_seconds": 2664,
+      "end_seconds": 2835,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Believe",
+      "title_canonical": "Believe",
+      "original_artist": "Folder5",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_3ee7f4fe56",
+      "start_seconds": 2853,
+      "end_seconds": 3069,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "TRAIN-TRAIN",
+      "title_canonical": "TRAIN-TRAIN",
+      "original_artist": "THE BLUE HEARTS",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_3aeaad36b5",
+      "start_seconds": 3100,
+      "end_seconds": 3529,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "悲しみをやさしさに",
+      "title_canonical": "悲しみをやさしさに",
+      "original_artist": "little by little",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_5d15ae9f9b",
+      "start_seconds": 3577,
+      "end_seconds": 3697,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ラヴァーズ",
+      "title_canonical": "ラヴァーズ",
+      "original_artist": "7!!",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_fee1c2a9e1",
+      "start_seconds": 3700,
+      "end_seconds": 3811,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "初音ミクの消失",
+      "title_canonical": "初音ミクの消失",
+      "original_artist": "cosMo@暴走P",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_7ad6384a43",
+      "start_seconds": 3878,
+      "end_seconds": 4096,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "バラライカ",
+      "title_canonical": "バラライカ",
+      "original_artist": "月島きらり starring 久住小春",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_f98b711aa4",
+      "start_seconds": 4100,
+      "end_seconds": 4310,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "パパンケーキ",
+      "title_canonical": "パパンケーキ",
+      "original_artist": "月島きらり starring 久住小春",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_e8f8e54e2b",
+      "start_seconds": 4438,
+      "end_seconds": 4670,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ラフ・メイカー",
+      "title_canonical": "ラフ・メイカー",
+      "original_artist": "BUMP OF CHICKEN",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 17,
+      "song_id": "song_4173f9e87a",
+      "start_seconds": 4674,
+      "end_seconds": 4880,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "小さな恋のうた",
+      "title_canonical": "小さな恋のうた",
+      "original_artist": "MONGOL800",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 18,
+      "song_id": "song_3988f2361b",
+      "start_seconds": 4923,
+      "end_seconds": 5140,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "God knows...",
+      "title_canonical": "God knows...",
+      "original_artist": "涼宮ハルヒ (CV.平野綾)",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 19,
+      "song_id": "song_0c8b8c720c",
+      "start_seconds": 5179,
+      "end_seconds": 5355,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Northern lights",
+      "title_canonical": "Northern lights",
+      "original_artist": "林原めぐみ",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 20,
+      "song_id": "song_f6923c6f1a",
+      "start_seconds": 5367,
+      "end_seconds": 5600,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Over Soul",
+      "title_canonical": "Over Soul",
+      "original_artist": "林原めぐみ",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 21,
+      "song_id": "song_13373ff881",
+      "start_seconds": 5617,
+      "end_seconds": 5650,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "U&I",
+      "title_canonical": "U&I",
+      "original_artist": "放課後ティータイム",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": "清唱短片段",
+      "clips": []
+    },
+    {
+      "track_index": 22,
+      "song_id": "song_a3bffa7d2a",
+      "start_seconds": 6601,
+      "end_seconds": 6872,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "コネクト",
+      "title_canonical": "コネクト",
+      "original_artist": "ClariS",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 556,
+      "title_zh_tw": "開場問候與十月歌回準備",
+      "summary_zh_tw": "向觀眾打招呼並調整麥克風與伴奏狀態。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 5651,
+      "end_seconds": 6600,
+      "title_zh_tw": "中後段雜談與選曲互動",
+      "summary_zh_tw": "與聊天室觀眾互動聊天並回顧演唱曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 6873,
+      "end_seconds": 7303,
+      "title_zh_tw": "謝幕與超級留言感謝",
+      "summary_zh_tw": "感謝觀眾支持並讀出部分留言後結束直播。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b101",
+  "source_generated_at": "2026-12-14T11:10:00Z"
+}

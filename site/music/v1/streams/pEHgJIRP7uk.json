@@ -1,0 +1,230 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "pEHgJIRP7uk",
+  "channel_id": "UCp6993wxpyDPHUpavwDFqgg",
+  "channel_name": "Tokino Sora",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【Blu-ray発売】お祝い歌枠！！【＃ときのそら生放送】",
+  "published_at": "2021-03-24T13:36:50Z",
+  "duration_seconds": 5393,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Tokino Sora"
+  ],
+  "stream_summary_zh_tw": "ときのそら為慶祝 2nd LIVE《Parallel Time》Blu-ray 發行所舉辦的紀念歌回，演唱了多首個人原創曲與《聖少女領域》、《気まぐれロマンティック》等翻唱曲目，並挑戰以英文歌詞練習及完整演唱《Every Heart -ミンナノキモチ-》。",
+  "track_count": 11,
+  "playable_track_count": 11,
+  "talk_chapter_count": 3,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_6904bead94",
+      "start_seconds": 375,
+      "end_seconds": 625,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Dream☆Story",
+      "title_canonical": "Dream☆Story",
+      "original_artist": "ときのそら",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_ba296c0e35",
+      "start_seconds": 830,
+      "end_seconds": 1090,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "聖少女領域",
+      "title_canonical": "聖少女領域",
+      "original_artist": "ALI PROJECT",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_ad21241158",
+      "start_seconds": 1295,
+      "end_seconds": 1555,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "サヨナラブロッサム",
+      "title_canonical": "サヨナラブロッサム",
+      "original_artist": "ときのそら",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_66e89bbc15",
+      "start_seconds": 1755,
+      "end_seconds": 1875,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Every Heart -ミンナノキモチ-",
+      "title_canonical": "Every Heart -ミンナノキモチ-",
+      "original_artist": "BoA",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": "English ver. (1 chorus practice)",
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_01e0a0f739",
+      "start_seconds": 2035,
+      "end_seconds": 2275,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Step and Go!!",
+      "title_canonical": "Step and Go!!",
+      "original_artist": "ときのそら",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_70e3e5a075",
+      "start_seconds": 2465,
+      "end_seconds": 2725,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Chu-Chu-Lu",
+      "title_canonical": "Chu-Chu-Lu",
+      "original_artist": "ときのそら",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_14e2455062",
+      "start_seconds": 3018,
+      "end_seconds": 3230,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ぐるぐる・ラブストーリー",
+      "title_canonical": "ぐるぐる・ラブストーリー",
+      "original_artist": "ときのそら",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_ab5df6e50f",
+      "start_seconds": 3430,
+      "end_seconds": 3658,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "気まぐれロマンティック",
+      "title_canonical": "気まぐれロマンティック",
+      "original_artist": "いきものがかり",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_1463625ff8",
+      "start_seconds": 3981,
+      "end_seconds": 4215,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "好き、泣いちゃいそうだ",
+      "title_canonical": "好き、泣いちゃいそうだ",
+      "original_artist": "ときのそら",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": "Acoustic ver.",
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_66e89bbc15",
+      "start_seconds": 4425,
+      "end_seconds": 4690,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Every Heart -ミンナノキモチ-",
+      "title_canonical": "Every Heart -ミンナノキモチ-",
+      "original_artist": "BoA",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": "English ver.",
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_099fff514c",
+      "start_seconds": 4955,
+      "end_seconds": 5150,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "フレーフレーLOVE",
+      "title_canonical": "フレーフレーLOVE",
+      "original_artist": "ときのそら",
+      "singers": [
+        "Tokino Sora"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 375,
+      "title_zh_tw": "開場問候與 Blu-ray 發售感言",
+      "summary_zh_tw": "ときのそら向觀眾打招呼，分享 2nd LIVE《Parallel Time》Blu-ray 正式發售的喜悅與直播感想。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 2725,
+      "end_seconds": 3018,
+      "title_zh_tw": "中場雜談與觀眾互動",
+      "summary_zh_tw": "回顧演唱會製作幕後花絮，並與聊天室討論選曲與英語歌詞練習。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 5150,
+      "end_seconds": 5393,
+      "title_zh_tw": "結尾致謝與道別",
+      "summary_zh_tw": "感謝粉絲支持與購買 Blu-ray，預告後續活動並溫暖道別。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b086",
+  "source_generated_at": "2026-12-14T10:35:00Z"
+}

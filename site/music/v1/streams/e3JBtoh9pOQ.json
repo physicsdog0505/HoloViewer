@@ -1,0 +1,217 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "e3JBtoh9pOQ",
+  "channel_id": "UC0TXe_LYZ4scaW2XMyi5_kw",
+  "channel_name": "AZKi",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【3D LIVE】AZKi 5th Birthday Live \"DESTiNATiON -ちいさな心が行く先-\"【#AZKi生誕ライブ2023】",
+  "published_at": "2023-07-01T11:03:47Z",
+  "duration_seconds": 3639,
+  "category": "3d_live",
+  "type_bucket": "3d_live",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "AZKi",
+    "Tokino Sora"
+  ],
+  "stream_summary_zh_tw": "AZKi 第五週年生日 3D 紀念演唱會《DESTiNATiON -ちいさな心が行く先-》，回顧出道以來的多首代表性原創曲，並邀請ときのそら作為驚喜嘉賓合唱《Our Bright Parade》及首次公開的 SorAZ 新曲《Scale the walls》，最後發表新曲《エンドロールは終わらない》與主流出道 EP 消息。",
+  "track_count": 9,
+  "playable_track_count": 9,
+  "talk_chapter_count": 5,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_f00200269b",
+      "start_seconds": 126,
+      "end_seconds": 395,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "小さな心が決めたこと",
+      "title_canonical": "小さな心が決めたこと",
+      "original_artist": "AZKi",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_db0421fb96",
+      "start_seconds": 565,
+      "end_seconds": 820,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "without U",
+      "title_canonical": "without U",
+      "original_artist": "AZKi",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_fdf8a283b0",
+      "start_seconds": 855,
+      "end_seconds": 1108,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "in this world",
+      "title_canonical": "in this world",
+      "original_artist": "AZKi",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_82a73a330e",
+      "start_seconds": 1142,
+      "end_seconds": 1335,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "画面の中の君が好き",
+      "title_canonical": "画面の中の君が好き",
+      "original_artist": "AZKi",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_3e28d8371a",
+      "start_seconds": 1635,
+      "end_seconds": 1880,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "大切なお知らせ",
+      "title_canonical": "大切なお知らせ",
+      "original_artist": "AZKi",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_0bcca684ac",
+      "start_seconds": 1910,
+      "end_seconds": 2150,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "いのち",
+      "title_canonical": "いのち",
+      "original_artist": "AZKi",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_1aa47a8f60",
+      "start_seconds": 2203,
+      "end_seconds": 2445,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Our Bright Parade",
+      "title_canonical": "Our Bright Parade",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "AZKi",
+        "Tokino Sora"
+      ],
+      "version_note": "與嘉賓ときのそら合唱",
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_1b3a724374",
+      "start_seconds": 2618,
+      "end_seconds": 2805,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Scale the walls",
+      "title_canonical": "Scale the walls",
+      "original_artist": "SorAZ",
+      "singers": [
+        "AZKi",
+        "Tokino Sora"
+      ],
+      "version_note": "未發行新曲首次公開",
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_7a850a6f50",
+      "start_seconds": 2994,
+      "end_seconds": 3185,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "エンドロールは終わらない",
+      "title_canonical": "エンドロールは終わらない",
+      "original_artist": "AZKi",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": "新曲首次公開",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 399,
+      "end_seconds": 555,
+      "title_zh_tw": "開場問候與演唱會標題意涵說明",
+      "summary_zh_tw": "感謝開拓者前來慶祝五週年生日，說明演唱會標題意涵與第一首曲目選曲緣由。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1355,
+      "end_seconds": 1625,
+      "title_zh_tw": "活動歷程回顧與對開拓者的感謝",
+      "summary_zh_tw": "回顧從 INNK Music 到轉入 hololive 的轉折與一路走來的感觸，感謝粉絲的支持。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 2464,
+      "end_seconds": 2612,
+      "title_zh_tw": "驚喜嘉賓ときのそら對談",
+      "summary_zh_tw": "與嘉賓ときのそら聊聊彼此扶持的回憶，並預告將首次公開 SorAZ 新曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 2845,
+      "end_seconds": 2985,
+      "title_zh_tw": "第三張地圖的決心朗讀",
+      "summary_zh_tw": "以「迄今為止的 1690 天」為題，訴說從依賴路標到自己繪製地圖、邁向第三張地圖的決心。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 3187,
+      "end_seconds": 3570,
+      "title_zh_tw": "重大發表與生日紀念周邊介紹",
+      "summary_zh_tw": "公布將於 10 月 4 日由 Victor Entertainment 主流出道並發行 EP 的喜訊，並介紹 2023 生日紀念周邊與會員安可預告。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b019",
+  "source_generated_at": "2026-12-14T09:31:29Z"
+}

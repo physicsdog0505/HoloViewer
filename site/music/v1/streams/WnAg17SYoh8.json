@@ -1,0 +1,150 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "WnAg17SYoh8",
+  "channel_id": "UCvInZx9h3jC2JzsIzoOebWg",
+  "channel_name": "Shiranui Flare",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【#3期生歌枠リレー】ライブ前だ！心を一つに！【不知火フレア/ホロライブ】",
+  "published_at": "2021-11-23T14:45:42Z",
+  "duration_seconds": 1875,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Shiranui Flare"
+  ],
+  "stream_summary_zh_tw": "hololive 三期生 1st Live《FAN FUN ISLAND》前的 30 分鐘歌枠接力第四棒，由不知火フレア擔任演唱。全場一口氣唱完〈風になる〉、〈ココロオドル〉、〈あの日タイムマシン〉、〈Give a reason〉、〈創聖のアクエリオン〉與原創曲〈Smile & Go!!〉共六首曲目，並於結尾交棒給白銀ノエル。",
+  "track_count": 6,
+  "playable_track_count": 6,
+  "talk_chapter_count": 3,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_c20b76eae8",
+      "start_seconds": 190,
+      "end_seconds": 432,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "風になる",
+      "title_canonical": "風になる",
+      "original_artist": "つじあやの",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_702100aa02",
+      "start_seconds": 446,
+      "end_seconds": 690,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ココロオドル",
+      "title_canonical": "ココロオドル",
+      "original_artist": "nobodyknows+",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_ccde86d996",
+      "start_seconds": 701,
+      "end_seconds": 940,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "あの日タイムマシン",
+      "title_canonical": "あの日タイムマシン",
+      "original_artist": "LONG SHOT PARTY",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_cb59bc4ebf",
+      "start_seconds": 971,
+      "end_seconds": 1204,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Give a reason",
+      "title_canonical": "Give a reason",
+      "original_artist": "林原めぐみ",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_89655055d1",
+      "start_seconds": 1224,
+      "end_seconds": 1495,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "創聖のアクエリオン",
+      "title_canonical": "創聖のアクエリオン",
+      "original_artist": "AKINO",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_9cefcba806",
+      "start_seconds": 1564,
+      "end_seconds": 1835,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Smile & Go!!",
+      "title_canonical": "Smile & Go!!",
+      "original_artist": "不知火フレア",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 190,
+      "title_zh_tw": "三期生歌回接力開場",
+      "summary_zh_tw": "承接潤羽るしあ之後登場，向觀眾打招呼並熱鬧展開 30 分鐘接力。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1495,
+      "end_seconds": 1564,
+      "title_zh_tw": "原創曲與演唱會感言",
+      "summary_zh_tw": "感謝觀眾支持並準備壓軸演唱自己的原創曲〈Smile & Go!!〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1835,
+      "end_seconds": 1874,
+      "title_zh_tw": "結尾道別與交棒",
+      "summary_zh_tw": "結束個人接力時段，引導觀眾前往壓軸登場的白銀ノエル直播。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b065",
+  "source_generated_at": "2026-12-14T08:34:04Z"
+}

@@ -1,0 +1,166 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "yay60Ahkhhc",
+  "channel_id": "UCQ0UDLQCjY0rmuxCDE38FGg",
+  "channel_name": "Natsuiro Matsuri",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】今宵はお歌を歌います！/Singing KARAOKE【ホロライブ/夏色まつり】",
+  "published_at": "2023-05-04T11:32:49Z",
+  "duration_seconds": 5030,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Natsuiro Matsuri"
+  ],
+  "stream_summary_zh_tw": "本場為夏色祭剛睡醒不久便開台的小型夜間歌回，前半段與觀眾暢聊日前與友人進行牛舌聚餐及飯店女子會的趣事，隨後首次試用 Hololive 卡拉 OK 應用程式演唱〈ミックスナッツ〉、〈アイドル〉、〈強風オールバック〉、〈ダーリンダンス〉，應觀眾點歌獻唱〈ヨドバシカメラの歌〉與〈ミラクルショッピング〉，最後以〈DANZEN! ふたりはプリキュア〉收尾並進行 Super Chat 讀謝。",
+  "track_count": 7,
+  "playable_track_count": 7,
+  "talk_chapter_count": 3,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_bac5100873",
+      "start_seconds": 1020,
+      "end_seconds": 1215,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ミックスナッツ",
+      "title_canonical": "ミックスナッツ",
+      "original_artist": "Official髭男dism",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_561cfeab3f",
+      "start_seconds": 1320,
+      "end_seconds": 1525,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "アイドル",
+      "title_canonical": "アイドル",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_41e150d0d7",
+      "start_seconds": 1660,
+      "end_seconds": 1793,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "強風オールバック",
+      "title_canonical": "強風オールバック",
+      "original_artist": "ゆこぴ",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_fd9f635288",
+      "start_seconds": 2640,
+      "end_seconds": 2790,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ダーリンダンス",
+      "title_canonical": "ダーリンダンス",
+      "original_artist": "かいりきベア",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_974a65571c",
+      "start_seconds": 2933,
+      "end_seconds": 3095,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ヨドバシカメラの歌",
+      "title_canonical": "ヨドバシカメラの歌",
+      "original_artist": "ヨドバシカメラ (CMソング)",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_2e637f2477",
+      "start_seconds": 3235,
+      "end_seconds": 3430,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ミラクルショッピング〜ドン・キホーテのテーマ〜",
+      "title_canonical": "ミラクルショッピング〜ドン・キホーテのテーマ〜",
+      "original_artist": "田中マイミ",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_008d177b07",
+      "start_seconds": 3563,
+      "end_seconds": 3805,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "DANZEN! ふたりはプリキュア",
+      "title_canonical": "DANZEN! ふたりはプリキュア",
+      "original_artist": "五條真由美",
+      "singers": [
+        "Natsuiro Matsuri"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 120,
+      "end_seconds": 1020,
+      "title_zh_tw": "剛睡醒開場與女子會近況閒聊",
+      "summary_zh_tw": "表示開台前才剛睡醒，接著分享日前與友人吃牛舌涮涮鍋及舉辦飯店女子會的趣事。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1800,
+      "end_seconds": 2640,
+      "title_zh_tw": "與觀眾互動雜談：交往觀與真愛話題",
+      "summary_zh_tw": "從星川莎拉與其他成員的互動聊起，深入談論自己對友情、嫉妒與真愛粉的看法。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 3805,
+      "end_seconds": 5030,
+      "title_zh_tw": "結尾感言、訂餐閒聊與 Super Chat 讀謝",
+      "summary_zh_tw": "討論外送點餐與晚餐選擇後，逐一朗讀並感謝觀眾的 Super Chat。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b022",
+  "source_generated_at": "2026-12-14T10:10:00Z"
+}

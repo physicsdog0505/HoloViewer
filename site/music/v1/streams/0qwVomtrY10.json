@@ -1,0 +1,206 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "0qwVomtrY10",
+  "channel_id": "UCdyqAaZDKHXg4Ahi7VENThQ",
+  "channel_name": "Shirogane Noel",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【三周年】祝✨歌枠＋重大告知ありいいいい！【白銀ノエル/ホロライブ】",
+  "published_at": "2022-08-08T13:34:22Z",
+  "duration_seconds": 5228,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "白銀ノエル"
+  ],
+  "stream_summary_zh_tw": "白銀ノエル出道三週年紀念歌回暨重大告知實況，共演唱 9 首風格多元的歌曲，並於實況中說明三週年 3D 紀念 LIVE 延期原因，同時正式公布新衣裝將於 8 月 19 日晚間公開。",
+  "track_count": 9,
+  "playable_track_count": 9,
+  "talk_chapter_count": 4,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_d541b66577",
+      "start_seconds": 228,
+      "end_seconds": 450,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "シャカビーチ〜Laka Laka La〜",
+      "title_canonical": "シャカビーチ〜Laka Laka La〜",
+      "original_artist": "UVERworld",
+      "singers": [
+        "白銀ノエル"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_c20b76eae8",
+      "start_seconds": 764,
+      "end_seconds": 960,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "風になる",
+      "title_canonical": "風になる",
+      "original_artist": "つじあやの",
+      "singers": [
+        "白銀ノエル"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_a4876d4897",
+      "start_seconds": 1141,
+      "end_seconds": 1363,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "香水",
+      "title_canonical": "香水",
+      "original_artist": "瑛人",
+      "singers": [
+        "白銀ノエル"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_79e7f1c82f",
+      "start_seconds": 1649,
+      "end_seconds": 1844,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "踊",
+      "title_canonical": "踊",
+      "original_artist": "Ado",
+      "singers": [
+        "白銀ノエル"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_637e72c3eb",
+      "start_seconds": 1980,
+      "end_seconds": 2095,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "KING",
+      "title_canonical": "KING",
+      "original_artist": "Kanaria",
+      "singers": [
+        "白銀ノエル"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_62b9d99249",
+      "start_seconds": 2221,
+      "end_seconds": 2553,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ハロ／ハワユ",
+      "title_canonical": "ハロ／ハワユ",
+      "original_artist": "ナノウ",
+      "singers": [
+        "白銀ノエル"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_0719479172",
+      "start_seconds": 2730,
+      "end_seconds": 2965,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ファンサ",
+      "title_canonical": "ファンサ",
+      "original_artist": "mona",
+      "singers": [
+        "白銀ノエル"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_3bd3fc3326",
+      "start_seconds": 3371,
+      "end_seconds": 3592,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "眠るサカナ",
+      "title_canonical": "眠るサカナ",
+      "original_artist": "花澤香菜",
+      "singers": [
+        "白銀ノエル"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_1fa9fdfb78",
+      "start_seconds": 3640,
+      "end_seconds": 3954,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "愛言葉Ⅲ",
+      "title_canonical": "愛言葉Ⅲ",
+      "original_artist": "DECO*27",
+      "singers": [
+        "白銀ノエル"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 228,
+      "title_zh_tw": "開場動畫",
+      "summary_zh_tw": "播放原創曲「ほめのび」開場影像。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 450,
+      "end_seconds": 764,
+      "title_zh_tw": "三週年問候與 3D LIVE 延期說明",
+      "summary_zh_tw": "感謝觀眾迎來三週年，並說明三週年 3D 紀念 LIVE 延期的原因。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 2965,
+      "end_seconds": 3371,
+      "title_zh_tw": "重大告知：新衣裝公開預告",
+      "summary_zh_tw": "正式宣布將於 8 月 19 日晚間公開全新衣裝。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 3954,
+      "end_seconds": 5220,
+      "title_zh_tw": "週年感言與雜談結尾",
+      "summary_zh_tw": "回顧出道三年來的點滴並分享近況，感謝粉絲支持。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b041",
+  "source_generated_at": "2026-12-14T08:07:00Z"
+}

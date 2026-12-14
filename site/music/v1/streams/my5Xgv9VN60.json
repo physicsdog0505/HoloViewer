@@ -1,0 +1,262 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "my5Xgv9VN60",
+  "channel_id": "UCp-5t9SrOQwXMU7iIjQfARg",
+  "channel_name": "Ookami Mio",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】ゲリラカラオケ枠【 ホロライブ / 大神ミオ 】",
+  "published_at": "2023-04-02T09:18:52Z",
+  "duration_seconds": 4224,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "Ookami Mio"
+  ],
+  "stream_summary_zh_tw": "本場為大神澪的突發卡拉OK歌回，因臨時開台擔心與其他成員時段撞車而提前開唱，共接連演唱 12 首涵蓋搖滾、動畫、J-POP 與自身原創曲〈夜光通信〉在內的熱門曲目。",
+  "track_count": 12,
+  "playable_track_count": 12,
+  "talk_chapter_count": 5,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_bbd3a2b5dc",
+      "start_seconds": 145,
+      "end_seconds": 335,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Gunjou Biyori / 群青日和",
+      "title_canonical": "群青日和",
+      "original_artist": "東京事変",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_0a7e8aee66",
+      "start_seconds": 367,
+      "end_seconds": 685,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Northern Cross / ノーザンクロス",
+      "title_canonical": "ノーザンクロス",
+      "original_artist": "シェリル・ノーム starring May'n",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_1f041d138e",
+      "start_seconds": 795,
+      "end_seconds": 1050,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Dakara Boku wa Ongaku wo Yameta / だから僕は音楽を辞めた",
+      "title_canonical": "だから僕は音楽を辞めた",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_5a2c63ecbb",
+      "start_seconds": 1064,
+      "end_seconds": 1325,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Yoru ni Kakeru / 夜に駆ける",
+      "title_canonical": "夜に駆ける",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_25c6c49a8c",
+      "start_seconds": 1351,
+      "end_seconds": 1645,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Dried Flower /ドライフラワー",
+      "title_canonical": "ドライフラワー",
+      "original_artist": "優里",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_3355df1049",
+      "start_seconds": 1685,
+      "end_seconds": 1952,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Kanden / 感電",
+      "title_canonical": "感電",
+      "original_artist": "米津玄師",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_970061e06a",
+      "start_seconds": 2003,
+      "end_seconds": 2271,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Melt / メルト",
+      "title_canonical": "メルト",
+      "original_artist": "ryo (supercell)",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_79e7f1c82f",
+      "start_seconds": 2376,
+      "end_seconds": 2595,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Odo / 踊",
+      "title_canonical": "踊",
+      "original_artist": "Ado",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_69b4660e38",
+      "start_seconds": 2665,
+      "end_seconds": 3000,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Asu e no Tegami / 明日への手紙",
+      "title_canonical": "明日への手紙",
+      "original_artist": "手嶌葵",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_1605a413e1",
+      "start_seconds": 3064,
+      "end_seconds": 3310,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Betelgeuse / ベテルギウス",
+      "title_canonical": "ベテルギウス",
+      "original_artist": "優里",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_9efd1886ea",
+      "start_seconds": 3522,
+      "end_seconds": 3753,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Yakou Tsuushinn / 夜光通信",
+      "title_canonical": "夜光通信",
+      "original_artist": "大神ミオ",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_55e5456aba",
+      "start_seconds": 3885,
+      "end_seconds": 4175,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Kirameki Rider / キラメキライダー☆",
+      "title_canonical": "キラメキライダー☆",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 145,
+      "title_zh_tw": "開場問候與突發歌回緣由",
+      "summary_zh_tw": "與觀眾打招呼，說明因臨時想開歌回又擔心與其他成員時段重疊而決定提前開唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 685,
+      "end_seconds": 795,
+      "title_zh_tw": "中場休息與拿飲料",
+      "summary_zh_tw": "因突發開台沒來得及準備飲品，暫時離席去拿水後回來繼續演唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 2271,
+      "end_seconds": 2376,
+      "title_zh_tw": "連唱感想與感謝斗內",
+      "summary_zh_tw": "自嘲像不停游動的鮪魚一樣連續唱歌，同時感謝會員與 Super Chat 並挑選後續曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 3310,
+      "end_seconds": 3522,
+      "title_zh_tw": "閱讀觀眾點歌與愚人節趣事",
+      "summary_zh_tw": "保護喉嚨稍作休息並瀏覽聊天室點歌，順道聊到愚人節企劃趣聞後決定演唱原創曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 4175,
+      "end_seconds": 4224,
+      "title_zh_tw": "結尾道別與預告",
+      "summary_zh_tw": "感謝觀眾收聽這次約一小時的突發歌回，並預告隔天的早安直播。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b024",
+  "source_generated_at": "2026-12-14T10:25:00Z"
+}

@@ -1,0 +1,126 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "ReoD_rk2S9s",
+  "channel_id": "UC1iA6_NT4mtAcIII6ygrvCw",
+  "channel_name": "Todoroki Hajime",
+  "group": "DEV_IS",
+  "member_status": "active",
+  "title": "【＃ホロクリスマス歌枠リレー】わいがサンタじゃ！！【轟はじめ/ReGLOSS】＃hololiveDEV_IS",
+  "published_at": "2023-12-25T06:42:01Z",
+  "duration_seconds": 1201,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Todoroki Hajime"
+  ],
+  "stream_summary_zh_tw": "ReGLOSS成員轟はじめ帶來充滿冬日氣息的聖誕歌回，從溫暖抒情的〈瞬き〉開場，接續演唱〈からくりピエロ〉與〈不可思議のカルテ〉，最後以經典City Pop〈プラスティック・ラブ〉收尾並交棒給赤井心。",
+  "track_count": 4,
+  "playable_track_count": 4,
+  "talk_chapter_count": 4,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_0816a8ddda",
+      "start_seconds": 133,
+      "end_seconds": 448,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "瞬き",
+      "title_canonical": "瞬き",
+      "original_artist": "back number",
+      "singers": [
+        "Todoroki Hajime"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_2ee003a8ae",
+      "start_seconds": 526,
+      "end_seconds": 727,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "からくりピエロ",
+      "title_canonical": "からくりピエロ",
+      "original_artist": "40mP",
+      "singers": [
+        "Todoroki Hajime"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_5179c29ada",
+      "start_seconds": 765,
+      "end_seconds": 1003,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "不可思議のカルテ",
+      "title_canonical": "不可思議のカルテ",
+      "original_artist": "桜島麻衣 (瀬戸麻沙美) 他",
+      "singers": [
+        "Todoroki Hajime"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_2d29d563c8",
+      "start_seconds": 1051,
+      "end_seconds": 1180,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "プラスティック・ラブ",
+      "title_canonical": "プラスティック・ラブ",
+      "original_artist": "竹内まりや",
+      "singers": [
+        "Todoroki Hajime"
+      ],
+      "version_note": "時間都合により途中終了 (因時間關係於結尾前結束)",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 45,
+      "end_seconds": 132,
+      "title_zh_tw": "開場問候與造型吐槽",
+      "summary_zh_tw": "笑稱標題寫著「我是聖誕老人」結果畫面卻變成了馴鹿裝扮，調整好BGM後準備開唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 449,
+      "end_seconds": 525,
+      "title_zh_tw": "上半場感想與過場",
+      "summary_zh_tw": "表示用溫柔曲風開場有點緊張發抖，希望能用歌聲溫暖大家。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1004,
+      "end_seconds": 1050,
+      "title_zh_tw": "喝水休息與最後一曲預告",
+      "summary_zh_tw": "稍作補水休息後，宣布最後一首將以竹內瑪莉亞的〈プラスティック・ラブ〉作為收尾。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1181,
+      "end_seconds": 1201,
+      "title_zh_tw": "結尾致謝與交棒",
+      "summary_zh_tw": "因接力時間已到而匆忙結束最後一曲，祝大家聖誕快樂並交棒給赤井心前輩。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b005",
+  "source_generated_at": "2026-12-14T06:00:00Z"
+}

@@ -1,0 +1,134 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "9PK0v90U0-M",
+  "channel_id": "UC5CwaMl1eIgY8h02uZw7u8A",
+  "channel_name": "Hoshimachi Suisei",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【#ホロクリスマス歌枠リレー】ウタッチャウゾ～【ホロライブ / 星街すいせい】",
+  "published_at": "2021-12-25T14:22:27Z",
+  "duration_seconds": 1190,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Hoshimachi Suisei"
+  ],
+  "stream_summary_zh_tw": "星街彗星參與聖誕歌回接力，在緊湊的 20 分鐘內高效獻唱《白い雪のプリンセスは》、《from the edge》、《テレキャスタービーボーイ》與《Pale Blue》四首歌曲，曲風橫跨經典 VOCALOID、動畫歌曲與抒情流行，最後宣傳新曲並將接力棒交給不知火芙蕾雅。",
+  "track_count": 4,
+  "playable_track_count": 4,
+  "talk_chapter_count": 5,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_520261c389",
+      "start_seconds": 63,
+      "end_seconds": 304,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "白い雪のプリンセスは",
+      "title_canonical": "白い雪のプリンセスは",
+      "original_artist": "のぼる↑",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_dc5d58566a",
+      "start_seconds": 335,
+      "end_seconds": 615,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "from the edge",
+      "title_canonical": "from the edge",
+      "original_artist": "FictionJunction feat. LiSA",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_b08df1c761",
+      "start_seconds": 644,
+      "end_seconds": 811,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "テレキャスタービーボーイ",
+      "title_canonical": "テレキャスタービーボーイ",
+      "original_artist": "すりぃ",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_64e49b3e71",
+      "start_seconds": 868,
+      "end_seconds": 1161,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Pale Blue",
+      "title_canonical": "Pale Blue",
+      "original_artist": "米津玄師",
+      "singers": [
+        "Hoshimachi Suisei"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 63,
+      "title_zh_tw": "開場問候",
+      "summary_zh_tw": "簡短向觀眾打招呼後隨即進入第一首歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 304,
+      "end_seconds": 335,
+      "title_zh_tw": "時間提醒與選曲說明",
+      "summary_zh_tw": "說明今日僅有 20 分鐘時間，預告接下來演唱一首完全沒有聖誕氣氛的新學曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 615,
+      "end_seconds": 644,
+      "title_zh_tw": "曲間短聊",
+      "summary_zh_tw": "介紹剛才演唱的曲目後，迅速切換至下一首快節奏歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 811,
+      "end_seconds": 868,
+      "title_zh_tw": "喝水休息與壓軸預告",
+      "summary_zh_tw": "感謝觀眾掌聲並補充水分，預告演唱本日最後一首抒情曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 1161,
+      "end_seconds": 1190,
+      "title_zh_tw": "結尾交棒不知火芙蕾雅與新曲宣傳",
+      "summary_zh_tw": "宣布個人歌回接力結束，引導觀眾前往不知火芙蕾雅的頻道並宣傳新發布的原創曲。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b061",
+  "source_generated_at": "2026-12-14T08:25:00Z"
+}

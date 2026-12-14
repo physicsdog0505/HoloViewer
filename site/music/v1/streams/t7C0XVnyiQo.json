@@ -1,0 +1,184 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "t7C0XVnyiQo",
+  "channel_id": "UC0TXe_LYZ4scaW2XMyi5_kw",
+  "channel_name": "AZKi",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【生演奏歌枠】今夜だけのACOUSTIC SESSION!!! プチお披露目あり【#あずきんち】",
+  "published_at": "2022-12-03T14:13:21Z",
+  "duration_seconds": 3895,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "AZKi",
+    "アシノ",
+    "イトイ"
+  ],
+  "stream_summary_zh_tw": "AZKi 邀請吉他手アシノ與鋼琴手イトイ現場伴奏的不插電生演奏歌回，同時公開全新爵士酒吧背景「JAZZ BAR AZKi」，共演唱 8 首改編為不插電編制的歌曲（含兩首原創曲《フェリシア》與《いのち》）。",
+  "track_count": 8,
+  "playable_track_count": 8,
+  "talk_chapter_count": 3,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_aeabb36ab6",
+      "start_seconds": 470,
+      "end_seconds": 704,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "秒針を噛む",
+      "title_canonical": "秒針を噛む",
+      "original_artist": "ずっと真夜中でいいのに。",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": "不插電生演奏版（吉他＆鋼琴伴奏）",
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_cd83490150",
+      "start_seconds": 835,
+      "end_seconds": 1080,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ウンディーネ",
+      "title_canonical": "ウンディーネ",
+      "original_artist": "牧野由依",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": "不插電生演奏版（吉他＆鋼琴伴奏）",
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_fdbb344456",
+      "start_seconds": 1260,
+      "end_seconds": 1500,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "冬びより",
+      "title_canonical": "冬びより",
+      "original_artist": "佐々木恵梨",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": "不插電生演奏版（吉他＆鋼琴伴奏）",
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_c52fc6757c",
+      "start_seconds": 1698,
+      "end_seconds": 1906,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "光るなら",
+      "title_canonical": "光るなら",
+      "original_artist": "Goose house",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": "不插電生演奏版（吉他＆鋼琴伴奏）",
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_709f2cdbd4",
+      "start_seconds": 2103,
+      "end_seconds": 2329,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "プラチナ",
+      "title_canonical": "プラチナ",
+      "original_artist": "坂本真綾",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": "不插電生演奏版（吉他＆鋼琴伴奏）",
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_37aaa935f1",
+      "start_seconds": 2557,
+      "end_seconds": 2760,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "月のワルツ",
+      "title_canonical": "月のワルツ",
+      "original_artist": "諫山実生",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": "不插電生演奏版（吉他＆鋼琴伴奏）",
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_b1dd184f26",
+      "start_seconds": 2908,
+      "end_seconds": 3180,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "フェリシア",
+      "title_canonical": "フェリシア",
+      "original_artist": "AZKi",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": "不插電生演奏版（吉他＆鋼琴伴奏）",
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_0bcca684ac",
+      "start_seconds": 3310,
+      "end_seconds": 3540,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "いのち",
+      "title_canonical": "いのち",
+      "original_artist": "AZKi",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": "不插電生演奏版（吉他＆鋼琴伴奏）",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 469,
+      "title_zh_tw": "新場景「JAZZ BAR AZKi」揭曉與樂手介紹",
+      "summary_zh_tw": "展示全新製作的爵士酒吧配信房間背景，並介紹今日擔任吉他與鋼琴伴奏的アシノ與イトイ。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 2330,
+      "end_seconds": 2556,
+      "title_zh_tw": "中場休息與「AZKi Bar」名稱趣談",
+      "summary_zh_tw": "讓演奏菅野洋子曲目的吉他手稍微休息，並與來賓討論酒吧名稱與冰棒「あずきバー」的雙關話題。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 3541,
+      "end_seconds": 3894,
+      "title_zh_tw": "結尾公告與會員限定安可預告",
+      "summary_zh_tw": "宣傳會限徽章更新、聖誕語音、全家聯名、四週年紀念周邊及イトイ的 VR 活動情報，並預告隨後轉往會員限定安可直播。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b033",
+  "source_generated_at": "2026-12-14T05:38:00Z"
+}

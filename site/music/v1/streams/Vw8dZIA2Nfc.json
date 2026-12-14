@@ -1,0 +1,166 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "Vw8dZIA2Nfc",
+  "channel_id": "UCyl1z3jo3XHR1riLFKG5UAg",
+  "channel_name": "Watson Amelia",
+  "group": "EN",
+  "member_status": "affiliate",
+  "title": "🎉〘BDAY〙Mini LIVE & Party!",
+  "published_at": "2023-01-07T02:49:35Z",
+  "duration_seconds": 5612,
+  "category": "music_live",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Watson Amelia"
+  ],
+  "stream_summary_zh_tw": "本場為 Watson Amelia 的 2023 年生日 3D 迷你演唱會與派對直播，前半段帶來 6 首 3D 歌舞演出，包含〈おじゃま虫〉、Smol Ame 演出的〈Catch You Catch Me〉、雙人共演〈愛のしるし〉、〈Shiny Smily Story〉、〈オオカミブルース〉與〈ハレ晴レユカイ〉；後半段由本人驚喜宣布已抵達日本的消息，展示生日紀念周邊、互動式夾娃娃機待機畫面與粉絲製作的生日紀念冊，最後更搶先公開原創曲〈ChikuTaku〉純音樂預告。",
+  "track_count": 6,
+  "playable_track_count": 6,
+  "talk_chapter_count": 5,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_1759cb807d",
+      "start_seconds": 144,
+      "end_seconds": 388,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "おじゃま虫",
+      "title_canonical": "おじゃま虫",
+      "original_artist": "DECO*27",
+      "singers": [
+        "Watson Amelia"
+      ],
+      "version_note": "3D Live",
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_f9770cdbc4",
+      "start_seconds": 425,
+      "end_seconds": 640,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Catch You Catch Me",
+      "title_canonical": "Catch You Catch Me",
+      "original_artist": "グミ (日向めぐみ)",
+      "singers": [
+        "Watson Amelia"
+      ],
+      "version_note": "Smol Ame 3D Live",
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_581d70342d",
+      "start_seconds": 641,
+      "end_seconds": 810,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "愛のしるし",
+      "title_canonical": "愛のしるし",
+      "original_artist": "PUFFY",
+      "singers": [
+        "Watson Amelia"
+      ],
+      "version_note": "Amelia & Smol Ame 3D Live",
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_f8df3a45a1",
+      "start_seconds": 812,
+      "end_seconds": 995,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Shiny Smily Story",
+      "title_canonical": "Shiny Smily Story",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "Watson Amelia"
+      ],
+      "version_note": "3D Live (Alt Ame)",
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_531f98f52e",
+      "start_seconds": 996,
+      "end_seconds": 1210,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "オオカミブルース",
+      "title_canonical": "オオカミブルース",
+      "original_artist": "荒井麻珠",
+      "singers": [
+        "Watson Amelia"
+      ],
+      "version_note": "3D Live",
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_1a8b0c051b",
+      "start_seconds": 1215,
+      "end_seconds": 1435,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ハレ晴レユカイ",
+      "title_canonical": "ハレ晴レユカイ",
+      "original_artist": "平野綾・茅原実里・後藤邑子",
+      "singers": [
+        "Watson Amelia"
+      ],
+      "version_note": "3D Live (Ame Variants)",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 144,
+      "title_zh_tw": "互動式夾娃娃機待機與開場",
+      "summary_zh_tw": "聊天室觀眾可輸入指令控制互動式夾娃娃機，抓取開始按鈕後正式進入生日 3D 迷你演唱會。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1435,
+      "end_seconds": 1850,
+      "title_zh_tw": "生日周邊發表與日本行驚喜公開",
+      "summary_zh_tw": "由 Smol Ame 率先帶過商品後，Amelia 本人登場詳細介紹抱枕套、磁鐵任務板與 Bubba 小夜燈等生日周邊，並分享已抵達日本的驚喜近況。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1850,
+      "end_seconds": 2530,
+      "title_zh_tw": "日本美食體驗與出遊趣事",
+      "summary_zh_tw": "分享與 Mumei、Kiara 在日本吃迴轉壽司、咖哩烏龍麵、便利商店食物與夾娃娃機的趣事，以及吃日本麵包意外沒有過敏的驚喜。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 2530,
+      "end_seconds": 4815,
+      "title_zh_tw": "粉絲生日紀念冊鑑賞與幕後分享",
+      "summary_zh_tw": "翻閱全球 Teamates 共同製作的生日紀念冊，邊吃水果三明治邊閱讀祝福訊息，並分享這次 3D 動作捕捉與錄音的幕後花絮。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 4815,
+      "end_seconds": 5611,
+      "title_zh_tw": "原創曲〈ChikuTaku〉搶先試聽與道別",
+      "summary_zh_tw": "讓觀眾用夾娃娃機抓出最終驚喜，公開即將推出的原創曲〈ChikuTaku〉純音樂預告片段，感謝所有協力人員與粉絲後結束直播。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b029",
+  "source_generated_at": "2026-12-14T11:28:00Z"
+}

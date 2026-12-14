@@ -1,0 +1,196 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "Y_n8tWcMFj8",
+  "channel_id": "UCAWSyEs_Io8MtpY3m-zqILA",
+  "channel_name": "Momosuzu Nene",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【 #桃鈴ねね誕生日2023 】3D LIVE✨毎日誰かの誕生日！重大発表あり！【 桃鈴ねね / ホロライブ 】",
+  "published_at": "2023-03-28T12:24:34Z",
+  "duration_seconds": 4708,
+  "category": "3d_live",
+  "type_bucket": "3d_live",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "Momosuzu Nene",
+    "Omaru Polka",
+    "Yukihana Lamy",
+    "Shishiro Botan"
+  ],
+  "stream_summary_zh_tw": "本場為桃鈴音音 2023 年生日 3D LIVE，前半段先在體育館進行「20 分鐘現場記舞挑戰」，隨後移師春意盎然的花朵舞台獻唱 6 首動畫歌曲與個人新曲〈コングラッCHU☆マーチ〉，並邀請五期生夥伴波爾卡、菈米與牡丹擔任嘉賓合唱。",
+  "track_count": 6,
+  "playable_track_count": 6,
+  "talk_chapter_count": 8,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_103120395c",
+      "start_seconds": 2152,
+      "end_seconds": 2381,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "【 Golden Time／堀江由衣 】",
+      "title_canonical": "Golden Time",
+      "original_artist": "堀江由衣",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_c07a9c6f06",
+      "start_seconds": 2606,
+      "end_seconds": 2839,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "【 ハッピー☆マテリアル(Happy ☆ Material)／麻帆良学園中等部2-A 】",
+      "title_canonical": "ハッピー☆マテリアル",
+      "original_artist": "麻帆良学園中等部2-A",
+      "singers": [
+        "Momosuzu Nene",
+        "Omaru Polka",
+        "Yukihana Lamy",
+        "Shishiro Botan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_3e0ef0df93",
+      "start_seconds": 3026,
+      "end_seconds": 3300,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "【 ユキトキ(Yukitoki)／やなぎなぎ 】",
+      "title_canonical": "ユキトキ",
+      "original_artist": "やなぎなぎ",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_eb681a81c3",
+      "start_seconds": 3377,
+      "end_seconds": 3662,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "【 Love Destiny／堀江由衣】",
+      "title_canonical": "Love Destiny",
+      "original_artist": "堀江由衣",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": "現場記舞挑戰驗收",
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_9a9dff909e",
+      "start_seconds": 3795,
+      "end_seconds": 4157,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "【 一番の宝物Original Ver.(Ichiban no takara mono)／karuta 】",
+      "title_canonical": "一番の宝物 (Original Ver.)",
+      "original_artist": "karuta",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": "Original Ver.",
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_7263b89acc",
+      "start_seconds": 4347,
+      "end_seconds": 4542,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "【 コングラッCHU☆マーチ／桃鈴ねね 】",
+      "title_canonical": "コングラッCHU☆マーチ",
+      "original_artist": "桃鈴ねね",
+      "singers": [
+        "Momosuzu Nene"
+      ],
+      "version_note": "新曲初披露",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 287,
+      "title_zh_tw": "開場待機",
+      "summary_zh_tw": "生日 3D LIVE 開始前的待機時間。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 287,
+      "end_seconds": 2141,
+      "title_zh_tw": "20 分鐘現場記舞挑戰",
+      "summary_zh_tw": "在體育館舞台邀請舞動老師示範並指導〈Love Destiny〉完整編舞，限時 20 分鐘苦練準備於演唱會後半驗收。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 2381,
+      "end_seconds": 2533,
+      "title_zh_tw": "選曲理由、舞台介紹與嘉賓預告",
+      "summary_zh_tw": "說明選擇〈Golden Time〉的原因、展示充滿花朵與花瓣的生日舞台，並預告三位嘉賓登場。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 2839,
+      "end_seconds": 3026,
+      "title_zh_tw": "五期生 NePoLaBo 互動與截圖時間",
+      "summary_zh_tw": "與尾丸波爾卡、雪花菈米、獅白牡丹互動祝賀生日，並進行自由姿勢截圖時間。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 3300,
+      "end_seconds": 3377,
+      "title_zh_tw": "選曲心得與驗收預告",
+      "summary_zh_tw": "分享喜歡《果青》並挑戰〈ユキトキ〉的感想，準備迎接〈Love Destiny〉記舞挑戰驗收。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 3662,
+      "end_seconds": 3795,
+      "title_zh_tw": "記舞挑戰感想與換裝 Bright 禮服",
+      "summary_zh_tw": "與老師一起回顧剛剛的驗收表現，隨後換上 hololive 4th fes Bright 衣裝走向中央舞台。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 4157,
+      "end_seconds": 4347,
+      "title_zh_tw": "2023 生日紀念周邊介紹",
+      "summary_zh_tw": "介紹壓克力立牌、隨機吊飾、可穿脫外套的玩偶、紀念 ASMR 與親筆簽名明信片等生日周邊商品。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 4542,
+      "end_seconds": 4707,
+      "title_zh_tw": "新曲 MV 與會限安可預告",
+      "summary_zh_tw": "預告稍後公開新曲〈コングラッCHU☆マーチ〉MV 與會員限定安可談話，並向觀眾道別。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b024",
+  "source_generated_at": "2026-12-14T10:25:00Z"
+}

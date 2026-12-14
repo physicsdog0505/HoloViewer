@@ -1,0 +1,182 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "WS_iqDymXiQ",
+  "channel_id": "UC1uv2Oq6kNxgATlCiez59hw",
+  "channel_name": "Tokoyami Towa",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【ホロライブ曲縛り歌枠】👑100万人達成まで歌う！Reach a million people！【常闇トワ】",
+  "published_at": "2022-04-03T14:32:14Z",
+  "duration_seconds": 4774,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "常闇トワ"
+  ],
+  "stream_summary_zh_tw": "常闇永遠挑戰100萬訂閱的 hololive 歌曲限定歌回，演唱了自己與紫咲詩音、角卷綿芽、兔田佩克拉、桃鈴音音等成員的原創曲，並在演唱〈Palette〉後達成百萬訂閱里程碑。",
+  "track_count": 8,
+  "playable_track_count": 8,
+  "talk_chapter_count": 3,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_6f79bef2e4",
+      "start_seconds": 135,
+      "end_seconds": 336,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "FACT",
+      "title_canonical": "FACT",
+      "original_artist": "常闇トワ",
+      "singers": [
+        "常闇トワ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_d2afba61d5",
+      "start_seconds": 600,
+      "end_seconds": 779,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "メイジ・オブ・ヴァイオレット",
+      "title_canonical": "メイジ・オブ・ヴァイオレット",
+      "original_artist": "紫咲シオン",
+      "singers": [
+        "常闇トワ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_9bb264d30c",
+      "start_seconds": 1055,
+      "end_seconds": 1282,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "mayday,mayday",
+      "title_canonical": "mayday,mayday",
+      "original_artist": "角巻わため",
+      "singers": [
+        "常闇トワ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_7df22f236a",
+      "start_seconds": 1574,
+      "end_seconds": 1807,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ぺこらんだむぶれいん!",
+      "title_canonical": "ぺこらんだむぶれいん!",
+      "original_artist": "兎田ぺこら",
+      "singers": [
+        "常闇トワ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_d06f133b54",
+      "start_seconds": 2000,
+      "end_seconds": 2235,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ねねねねねねねね！大爆走",
+      "title_canonical": "ねねねねねねねね！大爆走",
+      "original_artist": "桃鈴ねね",
+      "singers": [
+        "常闇トワ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_0f813ae7f0",
+      "start_seconds": 2357,
+      "end_seconds": 2548,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Palette",
+      "title_canonical": "Palette",
+      "original_artist": "常闇トワ",
+      "singers": [
+        "常闇トワ"
+      ],
+      "version_note": "演唱後達成100萬訂閱",
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_8988ac6489",
+      "start_seconds": 3122,
+      "end_seconds": 3364,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "マイロア",
+      "title_canonical": "マイロア",
+      "original_artist": "常闇トワ",
+      "singers": [
+        "常闇トワ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_561753f5be",
+      "start_seconds": 3615,
+      "end_seconds": 3828,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "AKUMA",
+      "title_canonical": "AKUMA",
+      "original_artist": "常闇トワ",
+      "singers": [
+        "常闇トワ"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 134,
+      "title_zh_tw": "百萬訂閱耐久開場",
+      "summary_zh_tw": "說明本次為 hololive 歌曲限定歌回，目標達成100萬訂閱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 2549,
+      "end_seconds": 3121,
+      "title_zh_tw": "百萬訂閱達成感言",
+      "summary_zh_tw": "在〈Palette〉演唱後慶祝突破100萬訂閱並感謝粉絲支持。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 3829,
+      "end_seconds": 4774,
+      "title_zh_tw": "結尾感謝與感性道別",
+      "summary_zh_tw": "回顧活動歷程與對未來的展望後結束直播。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b051",
+  "source_generated_at": "2026-12-14T09:35:00Z"
+}

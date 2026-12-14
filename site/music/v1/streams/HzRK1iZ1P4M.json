@@ -1,0 +1,158 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "HzRK1iZ1P4M",
+  "channel_id": "UCs9_O1tRPMQTHQ-N_L6FU2g",
+  "channel_name": "Takane Lui",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【singing】冬の歌やバラードが多め／KARAOKE【鷹嶺ルイ/ホロライブ】",
+  "published_at": "2021-12-28T12:09:04Z",
+  "duration_seconds": 3814,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Takane Lui"
+  ],
+  "stream_summary_zh_tw": "本場為鷹嶺露依的冬季抒情主題歌回，開場慶祝頻道突破 37 萬訂閱，並分享聲帶結節復健近況與新麥克風禮物。全場共演唱 7 首冬季經典與抒情名曲，包含《Starry Heavens》、《Everything》及《LIFE》等，尾聲預告晚間 holoX 瑪利歐賽車連動。",
+  "track_count": 7,
+  "playable_track_count": 7,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_0016f34e66",
+      "start_seconds": 416,
+      "end_seconds": 660,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Starry Heavens",
+      "title_canonical": "Starry Heavens",
+      "original_artist": "day after tomorrow",
+      "singers": [
+        "Takane Lui"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_32ef11b443",
+      "start_seconds": 803,
+      "end_seconds": 1091,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "プロローグ",
+      "title_canonical": "プロローグ",
+      "original_artist": "Uru",
+      "singers": [
+        "Takane Lui"
+      ],
+      "version_note": "途中まで・一部省略（Cメロまで練習）",
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_211c5eb971",
+      "start_seconds": 1323,
+      "end_seconds": 1625,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Precious",
+      "title_canonical": "Precious",
+      "original_artist": "伊藤由奈",
+      "singers": [
+        "Takane Lui"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_a400f0d541",
+      "start_seconds": 1939,
+      "end_seconds": 2317,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Everything",
+      "title_canonical": "Everything",
+      "original_artist": "MISIA",
+      "singers": [
+        "Takane Lui"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_e64cb963a9",
+      "start_seconds": 2449,
+      "end_seconds": 2780,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Moon Crying",
+      "title_canonical": "Moon Crying",
+      "original_artist": "倖田來未",
+      "singers": [
+        "Takane Lui"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_d4f68ab956",
+      "start_seconds": 3040,
+      "end_seconds": 3261,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "LIFE",
+      "title_canonical": "LIFE",
+      "original_artist": "中島美嘉",
+      "singers": [
+        "Takane Lui"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_059bace006",
+      "start_seconds": 3454,
+      "end_seconds": 3650,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Rhapsody in Blue",
+      "title_canonical": "Rhapsody in Blue",
+      "original_artist": "DA PUMP",
+      "singers": [
+        "Takane Lui"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 415,
+      "title_zh_tw": "開場問候與聲帶復健近況",
+      "summary_zh_tw": "慶祝訂閱突破 37 萬人，說明聲帶結節休養與復健狀況，並展示收到的新麥克風禮物。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 3651,
+      "end_seconds": 3813,
+      "title_zh_tw": "結尾雜談與連動預告",
+      "summary_zh_tw": "感謝觀眾收聽，並預告晚間 22:00 的 holoX 瑪利歐賽車連動及新年服裝消息。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b060",
+  "source_generated_at": "2026-12-14T10:30:00Z"
+}

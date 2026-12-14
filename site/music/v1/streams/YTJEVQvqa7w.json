@@ -1,0 +1,247 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "YTJEVQvqa7w",
+  "channel_id": "UCCzUftO8KOVkV4wQG1vkUvg",
+  "channel_name": "Houshou Marine",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【ビジネス】ラブラブカラオケデート！重大告知あり！？【ホロライブ/宝鐘マリン・白銀ノエル】",
+  "published_at": "2023-02-08T12:14:49Z",
+  "duration_seconds": 3936,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Houshou Marine",
+    "Shirogane Noel"
+  ],
+  "stream_summary_zh_tw": "宝鐘マリン與白銀ノエル的 3D 雙人「商業情侶卡拉OK約會」聯動歌回，兩人合唱《シャカビーチ～Laka Laka La～》、《さくらんぼ》、《トウキョウ・シャンディ・ランデヴ》、《恋》、《可愛くてごめん》與彼此的原創曲《ほめのび》、《I'm Your Treasure Box》、《リリカルMonster》共 8 首曲目，並於尾聲重大告知 3 月 17 日發售雙人寫真集《ふたりデート》。",
+  "track_count": 8,
+  "playable_track_count": 8,
+  "talk_chapter_count": 10,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_4015e9e559",
+      "start_seconds": 585,
+      "end_seconds": 740,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "シャカビーチ～Laka Laka La～",
+      "title_canonical": "シャカビーチ～Laka Laka La～",
+      "original_artist": "UVERworld",
+      "singers": [
+        "Houshou Marine",
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_46ed5a8beb",
+      "start_seconds": 930,
+      "end_seconds": 1145,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "さくらんぼ",
+      "title_canonical": "さくらんぼ",
+      "original_artist": "大塚愛",
+      "singers": [
+        "Houshou Marine",
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_409dc868a5",
+      "start_seconds": 1306,
+      "end_seconds": 1470,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "トウキョウ・シャンディ・ランデヴ",
+      "title_canonical": "トウキョウ・シャンディ・ランデヴ",
+      "original_artist": "MAISONdes feat. 花譜, ツミキ",
+      "singers": [
+        "Houshou Marine",
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_42b7e0a3a6",
+      "start_seconds": 1724,
+      "end_seconds": 1930,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "恋",
+      "title_canonical": "恋",
+      "original_artist": "星野源",
+      "singers": [
+        "Houshou Marine",
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_e10ff894cb",
+      "start_seconds": 2224,
+      "end_seconds": 2425,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "可愛くてごめん",
+      "title_canonical": "可愛くてごめん",
+      "original_artist": "HoneyWorks",
+      "singers": [
+        "Houshou Marine",
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_4da01ec27c",
+      "start_seconds": 2551,
+      "end_seconds": 2715,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ほめのび",
+      "title_canonical": "ほめのび",
+      "original_artist": "白銀ノエル",
+      "singers": [
+        "Shirogane Noel",
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_30fcce08ce",
+      "start_seconds": 2820,
+      "end_seconds": 3070,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "I'm Your Treasure Box ＊あなたは マリンせんちょうを たからばこからみつけた。",
+      "title_canonical": "I'm Your Treasure Box ＊あなたは マリンせんちょうを たからばこからみつけた。",
+      "original_artist": "宝鐘マリン",
+      "singers": [
+        "Houshou Marine",
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_fda0dcd5e8",
+      "start_seconds": 3124,
+      "end_seconds": 3375,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "リリカルMonster",
+      "title_canonical": "リリカルMonster",
+      "original_artist": "白銀ノエル",
+      "singers": [
+        "Shirogane Noel",
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 131,
+      "title_zh_tw": "開場動畫與待機音樂",
+      "summary_zh_tw": "播放片頭動畫與背景歌曲等待直播正式開始。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 131,
+      "end_seconds": 585,
+      "title_zh_tw": "開場問候與 3D 攝影機位調整",
+      "summary_zh_tw": "兩人在 3D 卡拉OK包廂會合，調侃工商標籤與「商業情侶約會」主題並調整站位及麥克風音量。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 740,
+      "end_seconds": 930,
+      "title_zh_tw": "首曲感想與猜拳選曲",
+      "summary_zh_tw": "確認人聲與伴奏音量平衡，兩人透過猜拳互動並準備合唱卡拉OK定番曲〈さくらんぼ〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 1145,
+      "end_seconds": 1306,
+      "title_zh_tw": "卡拉OK趣事與站位微調",
+      "summary_zh_tw": "笑談合唱時各自顧著對拍的搞笑情景，微調角色身高與鏡頭後準備下一首歌。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 1470,
+      "end_seconds": 1724,
+      "title_zh_tw": "躲貓貓互動與前奏猜歌",
+      "summary_zh_tw": "在 3D 空間玩起躲貓貓與揮螢光棒互動，並以前奏提示預告下一首國民舞曲〈恋〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 1930,
+      "end_seconds": 2224,
+      "title_zh_tw": "商業情侶打鬧與雙馬尾話題",
+      "summary_zh_tw": "在包廂內追逐跑跳並聊到兩人同樣綁著馬尾的造型，隨後選定流行曲〈可愛くてごめん〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 2425,
+      "end_seconds": 2551,
+      "title_zh_tw": "曲間笑談與原創曲切換",
+      "summary_zh_tw": "笑稱剛才把原曲唱到崩壞，決定改唱白銀ノエル的原創曲〈ほめのび〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 2715,
+      "end_seconds": 2820,
+      "title_zh_tw": "首次雙人合唱〈マリ箱〉準備",
+      "summary_zh_tw": "討論過去從未一起合唱過這首曲子，測試伴奏音量後正式開唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 3070,
+      "end_seconds": 3124,
+      "title_zh_tw": "演唱心得與壓軸曲選定",
+      "summary_zh_tw": "感嘆〈I'm Your Treasure Box〉難度極高，接著選定〈リリカルMonster〉作為最後一首歌。",
+      "clips": []
+    },
+    {
+      "chapter_index": 10,
+      "start_seconds": 3375,
+      "end_seconds": 3935,
+      "title_zh_tw": "重大告知：雙人寫真集《ふたりデート》發表",
+      "summary_zh_tw": "正式宣布將於 3 月 17 日發售《白銀ノエル＆宝鐘マリン 1stフォトブック ふたりデート》，介紹各通路限定特典與外景拍攝幕後花絮，最後道別收播。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b027",
+  "source_generated_at": "2026-12-14T10:55:00Z"
+}

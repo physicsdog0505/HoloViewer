@@ -1,0 +1,238 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "TWpeEiHaRfM",
+  "channel_id": "UCAWSyEs_Io8MtpY3m-zqILA",
+  "channel_name": "Momosuzu Nene",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠/karaoke】寝る前にどう～？ミニライブ！【 桃鈴ねね / hololive 】",
+  "published_at": "2024-03-08T16:42:16Z",
+  "duration_seconds": 5451,
+  "category": "music_live",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "桃鈴ねね"
+  ],
+  "stream_summary_zh_tw": "桃鈴ねね在深夜開播的「睡前迷你演唱會」歌回，前半段由輕快元氣曲目漸進過渡到柔和抒情歌共 10 首，後半段則因喉嚨狀況與聊興大發，展開從剪頭髮、假髮與化妝品回憶到駕照筆試趣事的長篇深夜雜談。",
+  "track_count": 10,
+  "playable_track_count": 10,
+  "talk_chapter_count": 6,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_bb9518abe2",
+      "start_seconds": 350,
+      "end_seconds": 623,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Q&A リサイタル！",
+      "title_canonical": "Q&A リサイタル!",
+      "original_artist": "戸松遥",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_4b7559e263",
+      "start_seconds": 640,
+      "end_seconds": 812,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "モア！ジャンプ！モア！",
+      "title_canonical": "モア!ジャンプ!モア!",
+      "original_artist": "MORE MORE JUMP!",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_6bd9115299",
+      "start_seconds": 869,
+      "end_seconds": 1055,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ギミチョコ！！",
+      "title_canonical": "ギミチョコ!!",
+      "original_artist": "BABYMETAL",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_4b1b5805d3",
+      "start_seconds": 1224,
+      "end_seconds": 1412,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "惑星ループ",
+      "title_canonical": "惑星ループ",
+      "original_artist": "ナユタン星人",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_198d86873a",
+      "start_seconds": 1420,
+      "end_seconds": 1655,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ヒトリゴト",
+      "title_canonical": "ヒトリゴト",
+      "original_artist": "ClariS",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_88530e28a3",
+      "start_seconds": 1821,
+      "end_seconds": 2061,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ワンダーランドと羊の歌",
+      "title_canonical": "ワンダーランドと羊の歌",
+      "original_artist": "ハチ",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_0c0c94e80b",
+      "start_seconds": 2097,
+      "end_seconds": 2335,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "わたしの恋はホッチキス",
+      "title_canonical": "わたしの恋はホッチキス",
+      "original_artist": "放課後ティータイム",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_3e0ef0df93",
+      "start_seconds": 2674,
+      "end_seconds": 2904,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ユキトキ",
+      "title_canonical": "ユキトキ",
+      "original_artist": "やなぎなぎ",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_fa2f74e440",
+      "start_seconds": 2938,
+      "end_seconds": 3239,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ひまわりの約束",
+      "title_canonical": "ひまわりの約束",
+      "original_artist": "秦基博",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_ce9e251ed7",
+      "start_seconds": 3242,
+      "end_seconds": 3520,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Perfect Day",
+      "title_canonical": "Perfect Day",
+      "original_artist": "supercell",
+      "singers": [
+        "桃鈴ねね"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 1055,
+      "end_seconds": 1224,
+      "title_zh_tw": "遲到原因與睡前模式預告",
+      "summary_zh_tw": "解釋因為睡前暴飲暴食導致肚子痛而延後開播，吃藥後已好轉，並預告接下來將逐漸切換成助眠歌單。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 2335,
+      "end_seconds": 2674,
+      "title_zh_tw": "臨時更動歌單與麥克風畫質話題",
+      "summary_zh_tw": "決定將最後 3 首調整為更柔和的歌曲，同時與觀眾聊起畫面上特製麥克風的超高解析度。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 3520,
+      "end_seconds": 3862,
+      "title_zh_tw": "歌回感想與 hololive Fes 倒數",
+      "summary_zh_tw": "分享練習《Perfect Day》與過往 3D 演唱會跳舞的習慣，並談到距離 hololive Fes 僅剩一週的準備心情。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 3862,
+      "end_seconds": 4470,
+      "title_zh_tw": "剪頭髮與美容院緊張經驗",
+      "summary_zh_tw": "聊到睽違數月去整理頭髮，以及在美容院滑手機被看到螢幕、不敢要求再修短或對設計師搭話的尷尬心情。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 4470,
+      "end_seconds": 5080,
+      "title_zh_tw": "奶奶的假髮與鮮豔化妝品回憶",
+      "summary_zh_tw": "分享以前整理過世奶奶遺物時，發現許多社交舞用的局部假髮與誇張鮮豔色彩的眼影、口紅的懷舊家庭趣事。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 5080,
+      "end_seconds": 5450,
+      "title_zh_tw": "駕照筆試挫折與晚安道別",
+      "summary_zh_tw": "鼓勵隔天要考駕照的觀眾，自爆當年路考通過卻在充滿陷阱題的筆試落榜好幾次的往事，最後向大家道晚安。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w3-b021",
+  "source_generated_at": "2026-12-14T07:23:30Z"
+}

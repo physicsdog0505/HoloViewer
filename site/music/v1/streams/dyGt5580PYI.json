@@ -1,0 +1,190 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "dyGt5580PYI",
+  "channel_id": "UCS9uQI-jC3DE0L4IpXyvr6w",
+  "channel_name": "Kiryu Coco",
+  "group": "JP",
+  "member_status": "graduated",
+  "title": "【#桐生ココ】世界一伸びしろを感じる歌枠",
+  "published_at": "2020-08-28T15:07:11Z",
+  "duration_seconds": 9981,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Kiryu Coco"
+  ],
+  "stream_summary_zh_tw": "桐生ココ以「世界一伸びしろを感じる歌枠」為題的歌回，演唱〈HOT LIMIT〉、〈Driver's High〉、〈女々しくて〉、〈POP TEAM EPIC〉、〈Beautiful World〉等9首歌曲，後半則進行長達約一小時四十五分的SC感謝與雜談。",
+  "track_count": 9,
+  "playable_track_count": 9,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_f3b781ecda",
+      "start_seconds": 251,
+      "end_seconds": 457,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "HOT LIMIT",
+      "title_canonical": "HOT LIMIT",
+      "original_artist": "T.M.Revolution",
+      "singers": [
+        "Kiryu Coco"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_3f38543cd1",
+      "start_seconds": 599,
+      "end_seconds": 833,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Driver's High",
+      "title_canonical": "Driver's High",
+      "original_artist": "L'Arc〜en〜Ciel",
+      "singers": [
+        "Kiryu Coco"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_c607610847",
+      "start_seconds": 906,
+      "end_seconds": 1140,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "女々しくて",
+      "title_canonical": "女々しくて",
+      "original_artist": "ゴールデンボンバー",
+      "singers": [
+        "Kiryu Coco"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_cca3756c47",
+      "start_seconds": 1299,
+      "end_seconds": 1530,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "夏祭り",
+      "title_canonical": "夏祭り",
+      "original_artist": "JITTERIN'JINN",
+      "singers": [
+        "Kiryu Coco"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_173f6cf2c1",
+      "start_seconds": 1668,
+      "end_seconds": 1916,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Over Drive",
+      "title_canonical": "Over Drive",
+      "original_artist": "JUDY AND MARY",
+      "singers": [
+        "Kiryu Coco"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_dfcdf1c958",
+      "start_seconds": 2071,
+      "end_seconds": 2356,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "月のしずく",
+      "title_canonical": "月のしずく",
+      "original_artist": "RUI (柴咲コウ)",
+      "singers": [
+        "Kiryu Coco"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_5466356cbd",
+      "start_seconds": 2479,
+      "end_seconds": 2825,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "POP TEAM EPIC",
+      "title_canonical": "POP TEAM EPIC",
+      "original_artist": "上坂すみれ",
+      "singers": [
+        "Kiryu Coco"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_c97455c07e",
+      "start_seconds": 2904,
+      "end_seconds": 3214,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "手紙 〜拝啓 十五の君へ〜",
+      "title_canonical": "手紙 〜拝啓 十五の君へ〜",
+      "original_artist": "アンジェラ・アキ",
+      "singers": [
+        "Kiryu Coco"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_be35b72e44",
+      "start_seconds": 3345,
+      "end_seconds": 3651,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Beautiful World",
+      "title_canonical": "Beautiful World",
+      "original_artist": "宇多田ヒカル",
+      "singers": [
+        "Kiryu Coco"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 250,
+      "title_zh_tw": "開場問候與音準暖身",
+      "summary_zh_tw": "以「世界一伸びしろを感じる歌枠」開場，先試唱〈HOT LIMIT〉時稍微卡詞後重新開始。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 3651,
+      "end_seconds": 9981,
+      "title_zh_tw": "活動告知與長篇SC感謝雜談",
+      "summary_zh_tw": "宣布Anime Festival Asia相關消息後，進行約一小時四十五分的SC感謝，聊到「世界一」迷因、紅SC禮儀與周邊徽章等話題。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b106",
+  "source_generated_at": "2026-12-14T11:00:00Z"
+}

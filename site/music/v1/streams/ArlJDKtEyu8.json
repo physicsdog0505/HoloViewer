@@ -1,0 +1,190 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "ArlJDKtEyu8",
+  "channel_id": "UCdyqAaZDKHXg4Ahi7VENThQ",
+  "channel_name": "Shirogane Noel",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】Let's sing♡月末歌枠🎤1月もありがとう！【白銀ノエル/ホロライブ】",
+  "published_at": "2021-01-31T22:03:50Z",
+  "duration_seconds": 8918,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "白銀ノエル"
+  ],
+  "stream_summary_zh_tw": "白銀ノエル一月底歌回，演唱〈お願いマッスル〉、〈桃源郷エイリアン〉、〈モザイクカケラ〉、〈Ahoy!! 我ら宝鐘海賊団☆〉與〈*〜アスタリスク〜〉等 9 首歌曲，後半段並進行長時間超級留言感謝雜談。",
+  "track_count": 9,
+  "playable_track_count": 9,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_607d2c152e",
+      "start_seconds": 223,
+      "end_seconds": 450,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "お願いマッスル",
+      "title_canonical": "お願いマッスル",
+      "original_artist": "紗倉ひびき(ファイルーズあい)・街雄鳴造(石川界人)",
+      "singers": [
+        "白銀ノエル"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_1c6aa883f3",
+      "start_seconds": 690,
+      "end_seconds": 990,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "桃源郷エイリアン",
+      "title_canonical": "桃源郷エイリアン",
+      "original_artist": "serial TV drama",
+      "singers": [
+        "白銀ノエル"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_26cb310c5d",
+      "start_seconds": 1115,
+      "end_seconds": 1288,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "かさぶた",
+      "title_canonical": "かさぶた",
+      "original_artist": "千綿ヒデノリ",
+      "singers": [
+        "白銀ノエル"
+      ],
+      "version_note": "Stopped partway due to audio sync",
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_dad026a387",
+      "start_seconds": 1460,
+      "end_seconds": 1695,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "モザイクカケラ",
+      "title_canonical": "モザイクカケラ",
+      "original_artist": "SunSet Swish",
+      "singers": [
+        "白銀ノエル"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_e290d796dd",
+      "start_seconds": 1835,
+      "end_seconds": 2125,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Ahoy!! 我ら宝鐘海賊団☆",
+      "title_canonical": "Ahoy!! 我ら宝鐘海賊団☆",
+      "original_artist": "宝鐘マリン",
+      "singers": [
+        "白銀ノエル"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_4bdd38ed74",
+      "start_seconds": 2350,
+      "end_seconds": 2600,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "恋愛サーキュレーション",
+      "title_canonical": "恋愛サーキュレーション",
+      "original_artist": "千石撫子(花澤香菜)",
+      "singers": [
+        "白銀ノエル"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_b4ca1417a3",
+      "start_seconds": 2728,
+      "end_seconds": 2932,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "うっせぇわ",
+      "title_canonical": "うっせぇわ",
+      "original_artist": "Ado",
+      "singers": [
+        "白銀ノエル"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_c7f954c903",
+      "start_seconds": 3035,
+      "end_seconds": 3228,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "少女S",
+      "title_canonical": "少女S",
+      "original_artist": "SCANDAL",
+      "singers": [
+        "白銀ノエル"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_47603d9e1d",
+      "start_seconds": 3362,
+      "end_seconds": 3606,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "*〜アスタリスク〜",
+      "title_canonical": "*〜アスタリスク〜",
+      "original_artist": "ORANGE RANGE",
+      "singers": [
+        "白銀ノエル"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 223,
+      "title_zh_tw": "開場問候",
+      "summary_zh_tw": "與觀眾打招呼並調整麥克風與造型。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 3606,
+      "end_seconds": 8918,
+      "title_zh_tw": "超級留言感謝雜談",
+      "summary_zh_tw": "演唱結束後逐一朗讀並感謝觀眾的超級留言。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b091",
+  "source_generated_at": "2026-12-14T11:45:00Z"
+}

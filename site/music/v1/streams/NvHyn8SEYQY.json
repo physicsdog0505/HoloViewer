@@ -1,0 +1,246 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "NvHyn8SEYQY",
+  "channel_id": "UCqm3BQLlJfvkTsX_hvm0UmA",
+  "channel_name": "Tsunomaki Watame",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】第１００回！わためぇ Night Fever!!【角巻わため/ホロライブ４期生】",
+  "published_at": "2023-01-28T17:55:15Z",
+  "duration_seconds": 15161,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "Tsunomaki Watame"
+  ],
+  "stream_summary_zh_tw": "本場為角卷綿芽（Tsunomaki Watame）招牌歌回企劃「わためぇ Night Fever!!」第 100 回紀念直播，全場採用 Hololive 成員與團體歌曲限定歌單，包含〈Say!ファンファーレ!〉、〈いのち〉、〈BLUE CLAPPER〉、〈Shiny Smily Story〉等 11 首曲目（含安可 2 首原創曲），並於中段回顧第 1 回畫面、揭曉全新動態舞台背景，後半進行長達兩小時的感謝與音樂目標雜談。",
+  "track_count": 11,
+  "playable_track_count": 11,
+  "talk_chapter_count": 5,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_a874be47a3",
+      "start_seconds": 717,
+      "end_seconds": 968,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Say!ファンファーレ! [Say! Fanfare!]",
+      "title_canonical": "Say!ファンファーレ!",
+      "original_artist": "白上フブキ",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_9cefcba806",
+      "start_seconds": 2142,
+      "end_seconds": 2408,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Smile & Go!!",
+      "title_canonical": "Smile & Go!!",
+      "original_artist": "不知火フレア",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_134c15b010",
+      "start_seconds": 2669,
+      "end_seconds": 2865,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "もぐもぐYUMMY！ [Mogumogu YUMMY!]",
+      "title_canonical": "もぐもぐYUMMY！",
+      "original_artist": "猫又おかゆ",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_4da01ec27c",
+      "start_seconds": 3001,
+      "end_seconds": 3212,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ほめのび [Homenobi]",
+      "title_canonical": "ほめのび",
+      "original_artist": "白銀ノエル",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_0bcca684ac",
+      "start_seconds": 3310,
+      "end_seconds": 3575,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "いのち [Inochi]",
+      "title_canonical": "いのち",
+      "original_artist": "AZKi",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_2192d7611c",
+      "start_seconds": 3751,
+      "end_seconds": 3998,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "BLUE CLAPPER",
+      "title_canonical": "BLUE CLAPPER",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_6f79bef2e4",
+      "start_seconds": 4200,
+      "end_seconds": 4390,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "FACT",
+      "title_canonical": "FACT",
+      "original_artist": "常闇トワ",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_d4c40c71cd",
+      "start_seconds": 4508,
+      "end_seconds": 4738,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "駆けろ [Kakero]",
+      "title_canonical": "駆けろ",
+      "original_artist": "星街すいせい",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_f8df3a45a1",
+      "start_seconds": 5154,
+      "end_seconds": 5405,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Shiny Smily Story",
+      "title_canonical": "Shiny Smily Story",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_7521039a58",
+      "start_seconds": 5972,
+      "end_seconds": 6250,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "愛昧ショコラーテ [Ai-mai Chocolate]",
+      "title_canonical": "愛昧ショコラーテ",
+      "original_artist": "角巻わため",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": "アンコール",
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_4d11b774df",
+      "start_seconds": 6440,
+      "end_seconds": 6620,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Happy day to you!",
+      "title_canonical": "Happy day to you!",
+      "original_artist": "角巻わため",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": "アンコール",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 260,
+      "end_seconds": 715,
+      "title_zh_tw": "百回紀念開場與乾杯",
+      "summary_zh_tw": "慶祝第 100 回開播並說明本場採用 Hololive 歌曲限定歌單，與觀眾乾杯暖場。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1030,
+      "end_seconds": 2140,
+      "title_zh_tw": "回顧第 1 回畫面與新舞台揭曉",
+      "summary_zh_tw": "播放第 1 回歌回的懷舊片段後，正式公開全新的動態舞台與背景螢幕設計。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 5525,
+      "end_seconds": 5970,
+      "title_zh_tw": "安可橋段與換裝互動",
+      "summary_zh_tw": "進行慣例的安可離場橋段，換上紀念 T 恤與毛巾造型重返舞台。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 6640,
+      "end_seconds": 7430,
+      "title_zh_tw": "三週年周邊宣傳與謝幕",
+      "summary_zh_tw": "介紹三週年紀念周邊與 CD，並向到場支持的成員與觀眾致謝。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 7510,
+      "end_seconds": 15120,
+      "title_zh_tw": "新舞台幕後與未來音樂目標雜談",
+      "summary_zh_tw": "深入分享新舞台設計細節、OBS 濾鏡討論、對現場樂團與武道館演出的憧憬，以及三年來的活動感想。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b028",
+  "source_generated_at": "2026-12-14T11:00:00Z"
+}

@@ -1,0 +1,230 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "wo-tD47me1o",
+  "channel_id": "UCIBY1ollUsauvVi4hW4cumw",
+  "channel_name": "Sakamata Chloe",
+  "group": "JP",
+  "member_status": "affiliate",
+  "title": "【singing】デビュー半年ありがとう！アカペラあり歌枠【沙花叉クロヱ/ホロライブ】",
+  "published_at": "2022-05-29T13:49:11Z",
+  "duration_seconds": 16132,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Sakamata Chloe"
+  ],
+  "stream_summary_zh_tw": "沙花叉克羅ヱ出道半年紀念歌回，前 84 分鐘為歌唱本編，共演唱 11 首曲目（含 3 首清唱），中段穿插新翻唱曲〈フクロウさん〉首播宣傳，後半段則進行長達近 3 小時的 Superchat 感謝閱讀。",
+  "track_count": 11,
+  "playable_track_count": 11,
+  "talk_chapter_count": 3,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_b5671cabd9",
+      "start_seconds": 1127,
+      "end_seconds": 1290,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "sasakure.UK - トンデモワンダーズ",
+      "title_canonical": "トンデモワンダーズ",
+      "original_artist": "sasakure.UK",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_fccba5cb9e",
+      "start_seconds": 1488,
+      "end_seconds": 1705,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "YOASOBI - 優しい彗星",
+      "title_canonical": "優しい彗星",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_71fb1ece5d",
+      "start_seconds": 1928,
+      "end_seconds": 2140,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ぬゆり - ロウワー",
+      "title_canonical": "ロウワー",
+      "original_artist": "ぬゆり",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_15b0982f8a",
+      "start_seconds": 2369,
+      "end_seconds": 2555,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "米津玄師 - Flamingo",
+      "title_canonical": "Flamingo",
+      "original_artist": "米津玄師",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_64e49b3e71",
+      "start_seconds": 2750,
+      "end_seconds": 3028,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "米津玄師 - Pale Blue",
+      "title_canonical": "Pale Blue",
+      "original_artist": "米津玄師",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_1e20ec7d36",
+      "start_seconds": 3104,
+      "end_seconds": 3170,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Kanaria - アイデンティティ",
+      "title_canonical": "アイデンティティ",
+      "original_artist": "Kanaria",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": "清唱",
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_bd92482deb",
+      "start_seconds": 3202,
+      "end_seconds": 3268,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Kanaria - 酔いどれ知らず",
+      "title_canonical": "酔いどれ知らず",
+      "original_artist": "Kanaria",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": "清唱",
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_041b016685",
+      "start_seconds": 3344,
+      "end_seconds": 3455,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "香椎モイミ - キャットラビング",
+      "title_canonical": "キャットラビング",
+      "original_artist": "香椎モイミ",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_072209f69c",
+      "start_seconds": 3560,
+      "end_seconds": 3608,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "koyori - 独りんぼエンヴィー",
+      "title_canonical": "独りんぼエンヴィー",
+      "original_artist": "koyori",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": "清唱",
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_a823db7204",
+      "start_seconds": 4199,
+      "end_seconds": 4475,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "宇多田ヒカル - Flavor Of Life",
+      "title_canonical": "Flavor Of Life",
+      "original_artist": "宇多田ヒカル",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_50c24bf7bb",
+      "start_seconds": 4680,
+      "end_seconds": 4925,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Aimer - 蝶々結び",
+      "title_canonical": "蝶々結び",
+      "original_artist": "Aimer",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 1126,
+      "title_zh_tw": "出道半年感想與開場雜談",
+      "summary_zh_tw": "回顧出道半年的點滴與體感時間，並測試伴奏與麥克風音量。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 3609,
+      "end_seconds": 4198,
+      "title_zh_tw": "新翻唱曲首播預告與感想分享",
+      "summary_zh_tw": "貼出新翻唱曲〈フクロウさん〉連結與觀眾一同倒數觀看並分享錄音趣事。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 4926,
+      "end_seconds": 16132,
+      "title_zh_tw": "歌回本編結束、周邊宣傳與 Superchat 閱讀",
+      "summary_zh_tw": "宣布歌唱本編結束，介紹生誕祭周邊後進入長篇 Superchat 感謝閱讀。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b046",
+  "source_generated_at": "2026-12-14T09:26:00Z"
+}

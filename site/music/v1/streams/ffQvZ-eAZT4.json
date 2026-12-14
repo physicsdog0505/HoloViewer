@@ -1,0 +1,278 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "ffQvZ-eAZT4",
+  "channel_id": "UCdXAk5MpyLD8594lm_OvtGQ",
+  "channel_name": "Juufuutei Raden",
+  "group": "DEV_IS",
+  "member_status": "active",
+  "title": "【歌枠】祝！収益化！感謝を込めて歌います【 儒烏風亭らでん #ReGLOSS 】",
+  "published_at": "2023-09-26T11:20:43Z",
+  "duration_seconds": 4488,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Juufuutei Raden"
+  ],
+  "stream_summary_zh_tw": "儒烏風亭らでん慶祝頻道開啟營利的紀念歌回，全場共演唱13首歌曲。曲目涵蓋SMAP多首經典名曲、Vocaloid與動畫歌曲（如《God knows...》、《鏈鋸人》片尾曲〈錠剤〉），並特別以無伴奏清唱挑戰平澤進的〈金星〉，最後以SMAP的〈ハロー〉溫暖收尾。",
+  "track_count": 13,
+  "playable_track_count": 13,
+  "talk_chapter_count": 5,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_a969969e10",
+      "start_seconds": 130,
+      "end_seconds": 350,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "シュガーソングとビターステップ",
+      "title_canonical": "シュガーソングとビターステップ",
+      "original_artist": "UNISON SQUARE GARDEN",
+      "singers": [
+        "Juufuutei Raden"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_9e9d094808",
+      "start_seconds": 373,
+      "end_seconds": 650,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "SMAP - オリジナル スマイル",
+      "title_canonical": "オリジナル スマイル",
+      "original_artist": "SMAP",
+      "singers": [
+        "Juufuutei Raden"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_b5671cabd9",
+      "start_seconds": 704,
+      "end_seconds": 865,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "トンデモワンダーズ",
+      "title_canonical": "トンデモワンダーズ",
+      "original_artist": "sasakure.UK",
+      "singers": [
+        "Juufuutei Raden"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_b959bdb916",
+      "start_seconds": 1220,
+      "end_seconds": 1485,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "SMAP - 青いイナズマ",
+      "title_canonical": "青いイナズマ",
+      "original_artist": "SMAP",
+      "singers": [
+        "Juufuutei Raden"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_bd92482deb",
+      "start_seconds": 1528,
+      "end_seconds": 1645,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "酔いどれ知らず",
+      "title_canonical": "酔いどれ知らず",
+      "original_artist": "Kanaria",
+      "singers": [
+        "Juufuutei Raden"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_a9631e2a57",
+      "start_seconds": 1685,
+      "end_seconds": 1890,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "椎名林檎 - 丸ノ内サディスティック",
+      "title_canonical": "丸ノ内サディスティック",
+      "original_artist": "椎名林檎",
+      "singers": [
+        "Juufuutei Raden"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_3988f2361b",
+      "start_seconds": 2160,
+      "end_seconds": 2422,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "God knows...",
+      "title_canonical": "God knows...",
+      "original_artist": "涼宮ハルヒ (CV. 平野綾)",
+      "singers": [
+        "Juufuutei Raden"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_c8bd243580",
+      "start_seconds": 2470,
+      "end_seconds": 2683,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "錠剤",
+      "title_canonical": "錠剤",
+      "original_artist": "TOOBOE",
+      "singers": [
+        "Juufuutei Raden"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_35a91a8877",
+      "start_seconds": 2950,
+      "end_seconds": 3185,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "平沢進 - 金星",
+      "title_canonical": "金星",
+      "original_artist": "平沢進",
+      "singers": [
+        "Juufuutei Raden"
+      ],
+      "version_note": "アカペラ",
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_711688ee7e",
+      "start_seconds": 3187,
+      "end_seconds": 3481,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "大塚愛 - プラネタリウム",
+      "title_canonical": "プラネタリウム",
+      "original_artist": "大塚愛",
+      "singers": [
+        "Juufuutei Raden"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_f8253d7058",
+      "start_seconds": 3620,
+      "end_seconds": 3862,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "SMAP - この瞬間、きっと夢じゃない",
+      "title_canonical": "この瞬間、きっと夢じゃない",
+      "original_artist": "SMAP",
+      "singers": [
+        "Juufuutei Raden"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_2fa33209d9",
+      "start_seconds": 3875,
+      "end_seconds": 4099,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "中島みゆき - 糸",
+      "title_canonical": "糸",
+      "original_artist": "中島みゆき",
+      "singers": [
+        "Juufuutei Raden"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_15fdd92be6",
+      "start_seconds": 4130,
+      "end_seconds": 4340,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "SMAP - ハロー",
+      "title_canonical": "ハロー",
+      "original_artist": "SMAP",
+      "singers": [
+        "Juufuutei Raden"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 129,
+      "title_zh_tw": "待機畫面與開場準備",
+      "summary_zh_tw": "直播開始前的待機時段。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 870,
+      "end_seconds": 1219,
+      "title_zh_tw": "問候與營利開啟感謝",
+      "summary_zh_tw": "慶祝頻道開啟營利，感謝觀眾支持並說明今日歌單與清唱預告，期間遇到短暫畫面黑屏狀況並排除。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1891,
+      "end_seconds": 2159,
+      "title_zh_tw": "中場雜談與更換背景",
+      "summary_zh_tw": "回顧前三首大人氣息歌曲並聊到未飲酒的狀態，接著切換背景準備動畫歌曲段落。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 2684,
+      "end_seconds": 2949,
+      "title_zh_tw": "《鏈鋸人》話題與清唱準備",
+      "summary_zh_tw": "聊到《鏈鋸人》漫畫閱讀進度與帕瓦，並配戴節拍器準備平澤進〈金星〉的清唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 3482,
+      "end_seconds": 3619,
+      "title_zh_tw": "星空主題感想與換場",
+      "summary_zh_tw": "分享兩首與星空相關選曲的感想，並切換成晴空背景進入最後階段。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b012",
+  "source_generated_at": "2026-12-14T08:00:00Z"
+}

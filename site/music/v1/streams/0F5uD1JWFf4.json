@@ -1,0 +1,182 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "0F5uD1JWFf4",
+  "channel_id": "UC1uv2Oq6kNxgATlCiez59hw",
+  "channel_name": "Tokoyami Towa",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠 / Singing Stream】告知ありの歌枠だってえ！？！？！？【常闇トワ/ホロライブ】",
+  "published_at": "2023-07-17T12:03:02Z",
+  "duration_seconds": 3369,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Tokoyami Towa",
+    "Oozora Subaru",
+    "Shirakami Fubuki",
+    "Ookami Mio",
+    "Momosuzu Nene"
+  ],
+  "stream_summary_zh_tw": "本場為常闇永遠在錄音結束後穿著 Blue Journey 服裝舉辦的告知歌回，前兩首獨唱後驚喜揭曉大空昴、白上吹雪、大神澪、桃鈴音音四人就在她狹小的房間裡，五人一同熱鬧合聲《学園天国》並組成「大空合唱部」獻唱《旅立ちの日に》與《翼をください》，中段正式公告將於 7 月 19 日晚間公開久違的新衣裝。",
+  "track_count": 6,
+  "playable_track_count": 6,
+  "talk_chapter_count": 5,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_9d14188033",
+      "start_seconds": 401,
+      "end_seconds": 635,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "怪獣の花唄",
+      "title_canonical": "怪獣の花唄",
+      "original_artist": "Vaundy",
+      "singers": [
+        "Tokoyami Towa"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_9400c5666c",
+      "start_seconds": 735,
+      "end_seconds": 998,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "オリオンをなぞる",
+      "title_canonical": "オリオンをなぞる",
+      "original_artist": "UNISON SQUARE GARDEN",
+      "singers": [
+        "Tokoyami Towa"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_431be08bd6",
+      "start_seconds": 1295,
+      "end_seconds": 1470,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "学園天国",
+      "title_canonical": "学園天国",
+      "original_artist": "フィンガー5",
+      "singers": [
+        "Tokoyami Towa",
+        "Oozora Subaru",
+        "Shirakami Fubuki",
+        "Ookami Mio",
+        "Momosuzu Nene"
+      ],
+      "version_note": "由大空昴、白上吹雪、大神澪、桃鈴音音擔任背景合聲與呼喊",
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_977713c1e9",
+      "start_seconds": 1835,
+      "end_seconds": 2045,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "旅立ちの日に",
+      "title_canonical": "旅立ちの日に",
+      "original_artist": "小嶋登 / 坂本浩美",
+      "singers": [
+        "Tokoyami Towa",
+        "Oozora Subaru",
+        "Shirakami Fubuki",
+        "Ookami Mio",
+        "Momosuzu Nene"
+      ],
+      "version_note": "五人大合唱（大空合唱部）",
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_064c4fe4c9",
+      "start_seconds": 2400,
+      "end_seconds": 2725,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "桜",
+      "title_canonical": "桜",
+      "original_artist": "河口恭吾",
+      "singers": [
+        "Tokoyami Towa"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_0cca048893",
+      "start_seconds": 3110,
+      "end_seconds": 3265,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "翼をください",
+      "title_canonical": "翼をください",
+      "original_artist": "赤い鳥",
+      "singers": [
+        "Tokoyami Towa",
+        "Oozora Subaru",
+        "Shirakami Fubuki",
+        "Ookami Mio",
+        "Momosuzu Nene"
+      ],
+      "version_note": "五人大合唱",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 199,
+      "end_seconds": 400,
+      "title_zh_tw": "錄音結束開場與 Blue Journey 服裝展示",
+      "summary_zh_tw": "剛結束錄音開台，展示身上穿著的 Blue Journey 服裝並檢查音訊狀況。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 998,
+      "end_seconds": 1294,
+      "title_zh_tw": "驚喜嘉賓登場：五人擠進一疊空間",
+      "summary_zh_tw": "揭曉大空昴、白上吹雪、大神澪、桃鈴音音都在家中作客，眾人討論如何進行背景合聲與帶動氣氛。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1470,
+      "end_seconds": 1834,
+      "title_zh_tw": "大空合唱部企劃閒聊",
+      "summary_zh_tw": "嘉賓暫時退場後又被叫回，眾人決定挑戰畢業合唱曲《旅立ちの日に》。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 2045,
+      "end_seconds": 2399,
+      "title_zh_tw": "合唱比賽構想與舒緩選曲",
+      "summary_zh_tw": "笑稱想辦 hololive 合唱大賽，笑累之後決定先獨自唱一首平靜的歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 2725,
+      "end_seconds": 3109,
+      "title_zh_tw": "重大告知：7月19日新衣裝公開",
+      "summary_zh_tw": "正式宣布將於 7 月 19 日晚上 8 點公開睽違約一年半的帥氣可愛風新衣裝，並邀眾人回到台前準備壓軸合唱。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b018",
+  "source_generated_at": "2026-12-14T09:30:00Z"
+}

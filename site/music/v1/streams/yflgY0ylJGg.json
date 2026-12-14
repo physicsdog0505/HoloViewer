@@ -1,0 +1,302 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "yflgY0ylJGg",
+  "channel_id": "UCL_qhgtOy0dy1Agp8vkySQg",
+  "channel_name": "Mori Calliope",
+  "group": "EN",
+  "member_status": "active",
+  "title": "【KARAOKE】Full Body Tracking AHOY",
+  "published_at": "2022-11-21T04:22:26Z",
+  "duration_seconds": 7216,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Mori Calliope"
+  ],
+  "stream_summary_zh_tw": "Mori Calliope 使用全身動作捕捉（Full Body Tracking）進行的歌回直播，邊測試全身追蹤效果邊演唱動畫歌曲、Ado、Hololive 成員原創曲與自身作品，並反覆練習挑戰高難度饒舌曲《DOGGY GOD'S STREET》，最後為新 MV 首播預熱並收播。",
+  "track_count": 15,
+  "playable_track_count": 15,
+  "talk_chapter_count": 4,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_bc41bc8849",
+      "start_seconds": 612,
+      "end_seconds": 635,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Mera Mera",
+      "title_canonical": "Mera Mera",
+      "original_artist": "Mori Calliope",
+      "singers": [
+        "Mori Calliope"
+      ],
+      "version_note": "清唱短片段",
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_be9132c6fa",
+      "start_seconds": 1120,
+      "end_seconds": 1478,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "残酷な天使のテーゼ",
+      "title_canonical": "残酷な天使のテーゼ",
+      "original_artist": "高橋洋子",
+      "singers": [
+        "Mori Calliope"
+      ],
+      "version_note": "中間曾重來",
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_25e64070d3",
+      "start_seconds": 1488,
+      "end_seconds": 1605,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Touch the Sky",
+      "title_canonical": "Touch the Sky",
+      "original_artist": "Kanye West feat. Lupe Fiasco",
+      "singers": [
+        "Mori Calliope"
+      ],
+      "version_note": "清唱短片段",
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_5a2c63ecbb",
+      "start_seconds": 1812,
+      "end_seconds": 2070,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "夜に駆ける",
+      "title_canonical": "夜に駆ける",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Mori Calliope"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_aaa2cb58a6",
+      "start_seconds": 2181,
+      "end_seconds": 2455,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "空色デイズ",
+      "title_canonical": "空色デイズ",
+      "original_artist": "中川翔子",
+      "singers": [
+        "Mori Calliope"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_79e7f1c82f",
+      "start_seconds": 2623,
+      "end_seconds": 2965,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "踊",
+      "title_canonical": "踊",
+      "original_artist": "Ado",
+      "singers": [
+        "Mori Calliope"
+      ],
+      "version_note": "低八度版本，中間有調整音量重來",
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_b4ca1417a3",
+      "start_seconds": 3120,
+      "end_seconds": 3405,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "うっせぇわ",
+      "title_canonical": "うっせぇわ",
+      "original_artist": "Ado",
+      "singers": [
+        "Mori Calliope"
+      ],
+      "version_note": "開頭重來一次",
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_92343d7c0d",
+      "start_seconds": 3540,
+      "end_seconds": 3855,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "DO U",
+      "title_canonical": "DO U",
+      "original_artist": "Takanashi Kiara",
+      "singers": [
+        "Mori Calliope"
+      ],
+      "version_note": "開頭多次對拍後正式演唱",
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_b26d496d70",
+      "start_seconds": 4123,
+      "end_seconds": 4463,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Scuffed Up Age",
+      "title_canonical": "Scuffed Up Age",
+      "original_artist": "Mori Calliope",
+      "singers": [
+        "Mori Calliope"
+      ],
+      "version_note": "開頭重來一次",
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_77e4212e05",
+      "start_seconds": 4698,
+      "end_seconds": 4920,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "DOGGY GOD'S STREET (Attempt 1)",
+      "title_canonical": "DOGGY GOD'S STREET",
+      "original_artist": "戌神ころね",
+      "singers": [
+        "Mori Calliope"
+      ],
+      "version_note": "首次挑戰演唱",
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_77e4212e05",
+      "start_seconds": 5265,
+      "end_seconds": 5460,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "DOGGY GOD'S STREET (Attempt 2)",
+      "title_canonical": "DOGGY GOD'S STREET",
+      "original_artist": "戌神ころね",
+      "singers": [
+        "Mori Calliope"
+      ],
+      "version_note": "第二次挑戰演唱",
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_77e4212e05",
+      "start_seconds": 5580,
+      "end_seconds": 5760,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "DOGGY GOD'S STREET (Attempt 3)",
+      "title_canonical": "DOGGY GOD'S STREET",
+      "original_artist": "戌神ころね",
+      "singers": [
+        "Mori Calliope"
+      ],
+      "version_note": "第三次挑戰演唱",
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_19eceb1ad4",
+      "start_seconds": 6084,
+      "end_seconds": 6358,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "GHOST",
+      "title_canonical": "GHOST",
+      "original_artist": "星街すいせい",
+      "singers": [
+        "Mori Calliope"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_e290d796dd",
+      "start_seconds": 6551,
+      "end_seconds": 6855,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Ahoy!! 我ら宝鐘海賊団☆",
+      "title_canonical": "Ahoy!! 我ら宝鐘海賊団☆",
+      "original_artist": "宝鐘マリン",
+      "singers": [
+        "Mori Calliope"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_cb587dd020",
+      "start_seconds": 6960,
+      "end_seconds": 7145,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Sing My Pleasure",
+      "title_canonical": "Sing My Pleasure",
+      "original_artist": "ヴィヴィ (Vo.八木海莉)",
+      "singers": [
+        "Mori Calliope"
+      ],
+      "version_note": "因歌詞忘詞與時間接近 MV 首播而中斷",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 100,
+      "end_seconds": 1119,
+      "title_zh_tw": "開場寒暄與全身動捕測試",
+      "summary_zh_tw": "與觀眾打招呼並調整全身動捕套裝、頭部定位與麥克風，展示全身動作與搞笑舞步。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1606,
+      "end_seconds": 1811,
+      "title_zh_tw": "更換耳機與設備調整",
+      "summary_zh_tw": "因頭戴式耳機干擾頭部追蹤，起身尋找並換上有線入耳式耳機。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 4921,
+      "end_seconds": 5264,
+      "title_zh_tw": "《DOGGY GOD'S STREET》饒舌慢速練習",
+      "summary_zh_tw": "放慢原曲伴奏與人聲速度，拆解並跟練日文高速饒舌段落。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 7146,
+      "end_seconds": 7216,
+      "title_zh_tw": "收播預告與導流 MV 首播",
+      "summary_zh_tw": "因新 MV 即將首播而結束歌回，承諾下次寶可夢直播開場會補唱《Sing My Pleasure》。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b034",
+  "source_generated_at": "2026-12-14T06:05:00Z"
+}

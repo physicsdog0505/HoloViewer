@@ -1,0 +1,244 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "dsH4DXtSpqk",
+  "channel_id": "UCUKD-uaobj9jiqB-VXt71mA",
+  "channel_name": "Shishiro Botan",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【3DLIVE】『Connect Addict』✨3rd Anniversary Live【#獅白ぼたん3周年】",
+  "published_at": "2023-11-18T12:06:27Z",
+  "duration_seconds": 3771,
+  "category": "3d_live",
+  "type_bucket": "3d_live",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Shishiro Botan",
+    "Kazama Iroha",
+    "AZKi",
+    "Tokoyami Towa",
+    "Ookami Mio",
+    "Takane Lui",
+    "Tsunomaki Watame",
+    "Hoshimachi Suisei",
+    "Houshou Marine",
+    "Yukihana Lamy",
+    "Momosuzu Nene",
+    "Omaru Polka"
+  ],
+  "stream_summary_zh_tw": "本場為獅白牡丹三週年紀念 3D 演唱會《Connect Addict》，邀請十一位 hololive 成員輪番合唱多首經典動畫與流行歌曲，中段與五期生夥伴互動並首次發表新原創曲〈Connect:Addict〉。",
+  "track_count": 11,
+  "playable_track_count": 11,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_996ad25d5a",
+      "start_seconds": 268,
+      "end_seconds": 573,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Lioness’ Pride",
+      "title_canonical": "Lioness' Pride",
+      "original_artist": "獅白ぼたん",
+      "singers": [
+        "Shishiro Botan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_c8180ea667",
+      "start_seconds": 642,
+      "end_seconds": 902,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "IGNITE",
+      "title_canonical": "IGNITE",
+      "original_artist": "藍井エイル",
+      "singers": [
+        "Shishiro Botan",
+        "Kazama Iroha"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_53587d945e",
+      "start_seconds": 956,
+      "end_seconds": 1108,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "U",
+      "title_canonical": "U",
+      "original_artist": "millennium parade × Belle",
+      "singers": [
+        "Shishiro Botan",
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_4d7fa23f0c",
+      "start_seconds": 1126,
+      "end_seconds": 1354,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "蒼き炎",
+      "title_canonical": "蒼き炎",
+      "original_artist": "高橋洋子",
+      "singers": [
+        "Shishiro Botan",
+        "Tokoyami Towa"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_fef5cd9f6b",
+      "start_seconds": 1370,
+      "end_seconds": 1680,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "美しい人",
+      "title_canonical": "美しい人",
+      "original_artist": "坂本真綾",
+      "singers": [
+        "Shishiro Botan",
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_0f97513c5c",
+      "start_seconds": 1686,
+      "end_seconds": 1920,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ファティマ",
+      "title_canonical": "ファティマ",
+      "original_artist": "いとうかなこ",
+      "singers": [
+        "Shishiro Botan",
+        "Takane Lui"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_799869d326",
+      "start_seconds": 1960,
+      "end_seconds": 2246,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "1,000,000 TIMES feat. chelly (EGOIST)",
+      "title_canonical": "1,000,000 TIMES",
+      "original_artist": "MY FIRST STORY",
+      "singers": [
+        "Shishiro Botan",
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_2fd246b3ff",
+      "start_seconds": 2250,
+      "end_seconds": 2431,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ノミック",
+      "title_canonical": "ノミック",
+      "original_artist": "椎乃味醂",
+      "singers": [
+        "Shishiro Botan",
+        "Hoshimachi Suisei"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_5466356cbd",
+      "start_seconds": 2450,
+      "end_seconds": 2759,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "POP TEAM EPIC",
+      "title_canonical": "POP TEAM EPIC",
+      "original_artist": "上坂すみれ",
+      "singers": [
+        "Shishiro Botan",
+        "Houshou Marine"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_855186b45a",
+      "start_seconds": 3056,
+      "end_seconds": 3305,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Connect:Addict",
+      "title_canonical": "Connect:Addict",
+      "original_artist": "獅白ぼたん",
+      "singers": [
+        "Shishiro Botan"
+      ],
+      "version_note": "初披露",
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_048fb10f57",
+      "start_seconds": 3380,
+      "end_seconds": 3628,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "RADIANT FORCE",
+      "title_canonical": "RADIANT FORCE",
+      "original_artist": "立花響(悠木碧)・風鳴翼(水樹奈々)・雪音クリス(高垣彩陽)",
+      "singers": [
+        "Shishiro Botan",
+        "Momosuzu Nene",
+        "Omaru Polka",
+        "Yukihana Lamy"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 591,
+      "end_seconds": 635,
+      "title_zh_tw": "開場問候與三週年演唱會概念介紹",
+      "summary_zh_tw": "獅白牡丹向觀眾問候，說明本次三週年演唱會以邀請 hololive 成員演唱自己想聽或想合唱的曲目為主題。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 2769,
+      "end_seconds": 3028,
+      "title_zh_tw": "五期生互動與新原創曲發表",
+      "summary_zh_tw": "與雪花菈米、桃鈴音音、尾丸波爾卡大玩「123木頭人」並搞笑互動，隨後預告將首次演唱個人全新原創曲〈Connect:Addict〉。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b008",
+  "source_generated_at": "2026-12-14T06:40:00Z"
+}

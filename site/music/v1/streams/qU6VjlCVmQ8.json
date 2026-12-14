@@ -1,0 +1,262 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "qU6VjlCVmQ8",
+  "channel_id": "UCqm3BQLlJfvkTsX_hvm0UmA",
+  "channel_name": "Tsunomaki Watame",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】第３４回！わためぇ Night Fever!!【角巻わため/ホロライブ４期生】",
+  "published_at": "2020-11-16T14:45:30Z",
+  "duration_seconds": 5667,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Tsunomaki Watame"
+  ],
+  "stream_summary_zh_tw": "本場為角卷綿芽第 34 回「わためぇ Night Fever!!」歌回，共演唱 13 首橫跨搖滾、動畫、VOCALOID 與演歌的曲目，包含清唱練習及安可曲《天城越え》與《新宝島》。",
+  "track_count": 13,
+  "playable_track_count": 13,
+  "talk_chapter_count": 3,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_8040faa800",
+      "start_seconds": 503,
+      "end_seconds": 555,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Happy Birthday to You",
+      "title_canonical": "Happy Birthday to You",
+      "original_artist": "Traditional",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": "清唱 / お誕生日じゃない日の歌改編",
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_b3b866fb1b",
+      "start_seconds": 608,
+      "end_seconds": 843,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "狂乱 Hey Kids!!",
+      "title_canonical": "狂乱 Hey Kids!!",
+      "original_artist": "THE ORAL CIGARETTES",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_646b7a3d51",
+      "start_seconds": 983,
+      "end_seconds": 1283,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "サボテン",
+      "title_canonical": "サボテン",
+      "original_artist": "ポルノグラフィティ",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_6e072daf05",
+      "start_seconds": 1450,
+      "end_seconds": 1741,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "くじら12号",
+      "title_canonical": "くじら12号",
+      "original_artist": "JUDY AND MARY",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_c85ef5780a",
+      "start_seconds": 1915,
+      "end_seconds": 2166,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "微笑みの爆弾",
+      "title_canonical": "微笑みの爆弾",
+      "original_artist": "馬渡松子",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_d541b66577",
+      "start_seconds": 2311,
+      "end_seconds": 2595,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "シャカビーチ〜Laka Laka La〜",
+      "title_canonical": "シャカビーチ〜Laka Laka La〜",
+      "original_artist": "UVERworld",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_d34f187ea4",
+      "start_seconds": 2822,
+      "end_seconds": 3125,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "あんなに一緒だったのに",
+      "title_canonical": "あんなに一緒だったのに",
+      "original_artist": "See-Saw",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_923b9dd327",
+      "start_seconds": 3270,
+      "end_seconds": 3464,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "天ノ弱",
+      "title_canonical": "天ノ弱",
+      "original_artist": "164 feat. GUMI",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_4d40c693a5",
+      "start_seconds": 3710,
+      "end_seconds": 3950,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "限界突破×サバイバー",
+      "title_canonical": "限界突破×サバイバー",
+      "original_artist": "氷川きよし",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_f978a508a1",
+      "start_seconds": 4086,
+      "end_seconds": 4173,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "炎",
+      "title_canonical": "炎",
+      "original_artist": "LiSA",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": "短版練習 / 清唱",
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_d63bcaa5e9",
+      "start_seconds": 4225,
+      "end_seconds": 4417,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "さぁ",
+      "title_canonical": "さぁ",
+      "original_artist": "SURFACE",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_ca7bdbbcdd",
+      "start_seconds": 4738,
+      "end_seconds": 5000,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "天城越え",
+      "title_canonical": "天城越え",
+      "original_artist": "石川さゆり",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": "安可曲",
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_35c931c845",
+      "start_seconds": 5146,
+      "end_seconds": 5455,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "新宝島",
+      "title_canonical": "新宝島",
+      "original_artist": "サカナクション",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": "安可曲",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 503,
+      "title_zh_tw": "開場問候與節目介紹",
+      "summary_zh_tw": "向羊友們打招呼並開啟第 34 回夜間歌回。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 4417,
+      "end_seconds": 4738,
+      "title_zh_tw": "本篇結束與安可前雜談",
+      "summary_zh_tw": "回應觀眾安可請求並準備最後兩首安可曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 5455,
+      "end_seconds": 5667,
+      "title_zh_tw": "謝幕與晚安道別",
+      "summary_zh_tw": "感謝觀眾收聽並進行節目結尾。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b099",
+  "source_generated_at": "2026-12-14T11:15:00Z"
+}

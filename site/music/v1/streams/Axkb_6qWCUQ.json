@@ -1,0 +1,318 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "Axkb_6qWCUQ",
+  "channel_id": "UCp-5t9SrOQwXMU7iIjQfARg",
+  "channel_name": "Ookami Mio",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【 ゲリラ歌枠】いえ～～～～～～～い！歌う！【ホロライブ/大神ミオ】",
+  "published_at": "2023-08-15T06:53:53Z",
+  "duration_seconds": 7313,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Ookami Mio"
+  ],
+  "stream_summary_zh_tw": "本場為大神ミオ在盂蘭盆節期間臨時開台的兩小時突襲歌回。有別於平常緊湊的歌單節奏，這天以邊聊天邊悠閒唱歌的步調進行，除了選唱〈涙そうそう〉、〈ただ君に晴れ〉、〈夏祭り〉、〈真夏の果実〉等充滿夏日風情的歌曲，也挑戰了高難度的〈三文小説〉、〈ゴーストルール〉、〈群青〉與〈あいつら全員同窓会〉，中途還因忘記〈金曜日のおはよう〉副歌以外歌詞而改唱〈ファンサ〉救場，尾聲並預告即將到來的生誕祭 3D 直播。",
+  "track_count": 15,
+  "playable_track_count": 15,
+  "talk_chapter_count": 6,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_e011d05649",
+      "start_seconds": 715,
+      "end_seconds": 952,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "涙そうそう",
+      "title_canonical": "涙そうそう",
+      "original_artist": "夏川りみ",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_ba0359d16e",
+      "start_seconds": 1055,
+      "end_seconds": 1265,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ただ君に晴れ",
+      "title_canonical": "ただ君に晴れ",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_1a6360e59b",
+      "start_seconds": 1505,
+      "end_seconds": 1738,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "クラシック",
+      "title_canonical": "クラシック",
+      "original_artist": "JUDY AND MARY",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_aaa2cb58a6",
+      "start_seconds": 1920,
+      "end_seconds": 2180,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "空色デイズ",
+      "title_canonical": "空色デイズ",
+      "original_artist": "中川翔子",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_b733cf24f0",
+      "start_seconds": 2645,
+      "end_seconds": 2930,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "青空のラプソディ",
+      "title_canonical": "青空のラプソディ",
+      "original_artist": "fhána",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_56f2fe50ff",
+      "start_seconds": 3245,
+      "end_seconds": 3518,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "真夏の果実",
+      "title_canonical": "真夏の果実",
+      "original_artist": "サザンオールスターズ",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_8febdca808",
+      "start_seconds": 3650,
+      "end_seconds": 3896,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "プラチナディスコ",
+      "title_canonical": "プラチナディスコ",
+      "original_artist": "阿良々木月火 (CV.井口裕香)",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_709f2cdbd4",
+      "start_seconds": 4105,
+      "end_seconds": 4388,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "プラチナ",
+      "title_canonical": "プラチナ",
+      "original_artist": "坂本真綾",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_fe6510e93b",
+      "start_seconds": 4665,
+      "end_seconds": 4900,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "夏祭り",
+      "title_canonical": "夏祭り",
+      "original_artist": "Whiteberry",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_2eb12e7cb7",
+      "start_seconds": 5120,
+      "end_seconds": 5406,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "三文小説",
+      "title_canonical": "三文小説",
+      "original_artist": "King Gnu",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_611b8e0241",
+      "start_seconds": 5625,
+      "end_seconds": 5825,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ゴーストルール",
+      "title_canonical": "ゴーストルール",
+      "original_artist": "DECO*27",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_b42b5cd9de",
+      "start_seconds": 5975,
+      "end_seconds": 6236,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "群青",
+      "title_canonical": "群青",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_479e20000a",
+      "start_seconds": 6360,
+      "end_seconds": 6462,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "金曜日のおはよう",
+      "title_canonical": "金曜日のおはよう",
+      "original_artist": "HoneyWorks",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": "中途停止（忘記副歌以外歌詞）",
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_0432370895",
+      "start_seconds": 6535,
+      "end_seconds": 6794,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ファンサ",
+      "title_canonical": "ファンサ",
+      "original_artist": "mona (CV.夏川椎菜)",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_9ab27a8c9b",
+      "start_seconds": 6855,
+      "end_seconds": 7118,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "あいつら全員同窓会",
+      "title_canonical": "あいつら全員同窓会",
+      "original_artist": "ずっと真夜中でいいのに。",
+      "singers": [
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 715,
+      "title_zh_tw": "突襲開台開場與近況閒聊",
+      "summary_zh_tw": "切換白天背景並說明原本休假卻因太閒而臨時開歌回，聊到《實況野球》榮冠九人與想邊聊邊唱的心情。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 952,
+      "end_seconds": 1055,
+      "title_zh_tw": "感謝頻道突破 112 萬訂閱",
+      "summary_zh_tw": "感謝大家日常訂閱支持，分享後台可以看到千人單位數據的感受。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 2180,
+      "end_seconds": 2645,
+      "title_zh_tw": "聊一百首歌耐久構想與卡拉 OK 伴奏趣事",
+      "summary_zh_tw": "說明平常歌回節奏快、若唱百首得花十小時怕喉嚨受不了，並分享 hololive 卡拉 OK App 內建 Marc Panther 人聲的趣事。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 2930,
+      "end_seconds": 3245,
+      "title_zh_tw": "大打噴嚏與愛貓撒嬌近況",
+      "summary_zh_tw": "提到近期八月工作忙碌少陪貓咪導致貓咪一直喵喵叫，結束後要好好陪牠們。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 4388,
+      "end_seconds": 4665,
+      "title_zh_tw": "午餐話題與聊天室美食誘惑",
+      "summary_zh_tw": "分享只喝蔬菜湯就開唱導致肚子餓，看觀眾回報午餐菜單反而更餓了。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 7118,
+      "end_seconds": 7313,
+      "title_zh_tw": "生誕祭 3D 直播與見面會周邊告知",
+      "summary_zh_tw": "預告 8 月 20 日晚間八點的生誕祭 3D 直播將有重大發表，並宣傳粉絲見面會周邊庫存，最後與觀眾道別。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b015",
+  "source_generated_at": "2026-12-14T08:50:00Z"
+}

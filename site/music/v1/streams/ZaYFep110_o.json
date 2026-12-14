@@ -1,0 +1,326 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "ZaYFep110_o",
+  "channel_id": "UCIBY1ollUsauvVi4hW4cumw",
+  "channel_name": "Sakamata Chloe",
+  "group": "JP",
+  "member_status": "affiliate",
+  "title": "【singing】アカペラあり歌枠！ボカロ多め【沙花叉クロヱ/ホロライブ】",
+  "published_at": "2022-07-13T15:39:08Z",
+  "duration_seconds": 15618,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Sakamata Chloe"
+  ],
+  "stream_summary_zh_tw": "沙花叉克蘿伊以 Vocaloid 歌曲為主並穿插清唱演出的長時間歌回。前半場（約 105 分鐘）接連演唱《踊》、《Lemon》、《flos》、《ヒバナ》、《ロウワー》、《エゴロック》、《ツキミソウ》、《ゴーストルール》等 17 首歌曲與清唱片段；後半場則進行長達兩個半小時的雜談與超級留言感謝，分享開台前遇到的靈異怪事、配音訓練與日常趣事。",
+  "track_count": 17,
+  "playable_track_count": 17,
+  "talk_chapter_count": 3,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_79e7f1c82f",
+      "start_seconds": 269,
+      "end_seconds": 488,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "踊",
+      "title_canonical": "踊",
+      "original_artist": "Ado",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_7ad6384a43",
+      "start_seconds": 1007,
+      "end_seconds": 1225,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "バラライカ",
+      "title_canonical": "バラライカ",
+      "original_artist": "月島きらり starring 久住小春",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_d081b08393",
+      "start_seconds": 1544,
+      "end_seconds": 1805,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Lemon",
+      "title_canonical": "Lemon",
+      "original_artist": "米津玄師",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_7f70373a37",
+      "start_seconds": 1965,
+      "end_seconds": 2105,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "flos",
+      "title_canonical": "flos",
+      "original_artist": "R Sound Design",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": "アカペラ",
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_108b1e7a88",
+      "start_seconds": 2241,
+      "end_seconds": 2295,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ヴィラン",
+      "title_canonical": "ヴィラン",
+      "original_artist": "てにをは",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": "アカペラ・ショートver.",
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_fd9f635288",
+      "start_seconds": 2351,
+      "end_seconds": 2432,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ダーリンダンス",
+      "title_canonical": "ダーリンダンス",
+      "original_artist": "かいりきベア",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": "ショートver.",
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_0b017a9d97",
+      "start_seconds": 2563,
+      "end_seconds": 2655,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "シネマ",
+      "title_canonical": "シネマ",
+      "original_artist": "Ayase",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": "アカペラ・ショートver.",
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_245dd228fd",
+      "start_seconds": 2720,
+      "end_seconds": 2915,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ヒバナ -Reloaded-",
+      "title_canonical": "ヒバナ -Reloaded-",
+      "original_artist": "DECO*27",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_d541b66577",
+      "start_seconds": 3071,
+      "end_seconds": 3125,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "シャカビーチ〜Laka Laka La〜",
+      "title_canonical": "シャカビーチ〜Laka Laka La〜",
+      "original_artist": "UVERworld",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": "サビのみ",
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_71fb1ece5d",
+      "start_seconds": 3351,
+      "end_seconds": 3585,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ロウワー",
+      "title_canonical": "ロウワー",
+      "original_artist": "ぬゆり",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_fd301a404c",
+      "start_seconds": 3709,
+      "end_seconds": 3865,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "エゴロック",
+      "title_canonical": "エゴロック",
+      "original_artist": "すりぃ",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_271faf6bac",
+      "start_seconds": 4032,
+      "end_seconds": 4143,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ツギハギスタッカート",
+      "title_canonical": "ツギハギスタッカート",
+      "original_artist": "とあ",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": "アカペラ",
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_d36f3592a0",
+      "start_seconds": 4312,
+      "end_seconds": 4385,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ノーチラス",
+      "title_canonical": "ノーチラス",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": "アカペラ・ショートver.",
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_a3bffa7d2a",
+      "start_seconds": 4482,
+      "end_seconds": 4735,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "コネクト",
+      "title_canonical": "コネクト",
+      "original_artist": "ClariS",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_8f2194ab2c",
+      "start_seconds": 4917,
+      "end_seconds": 5130,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "First Love",
+      "title_canonical": "First Love",
+      "original_artist": "宇多田ヒカル",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_da0456d25b",
+      "start_seconds": 5280,
+      "end_seconds": 5566,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ツキミソウ",
+      "title_canonical": "ツキミソウ",
+      "original_artist": "Novelbright",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 17,
+      "song_id": "song_611b8e0241",
+      "start_seconds": 6139,
+      "end_seconds": 6326,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ゴーストルール",
+      "title_canonical": "ゴーストルール",
+      "original_artist": "DECO*27",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 268,
+      "title_zh_tw": "待機畫面與開場問候",
+      "summary_zh_tw": "待機畫面結束後登場問候，準備展開 Vocaloid 為主的歌回。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 490,
+      "end_seconds": 1006,
+      "title_zh_tw": "開台前靈異插曲與會員話題",
+      "summary_zh_tw": "分享開台前遇到燈光閃爍與怪聲的小插曲，以及預約驅邪和會員限定相關話題。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 6335,
+      "end_seconds": 15618,
+      "title_zh_tw": "長篇雜談與超級留言感謝",
+      "summary_zh_tw": "演唱結束後進行約兩個半小時的超級留言感謝與雜談，聊及發聲練習、靈異故事、家人、《SPY×FAMILY》與駕照等話題。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b043",
+  "source_generated_at": "2026-12-14T09:06:00Z"
+}

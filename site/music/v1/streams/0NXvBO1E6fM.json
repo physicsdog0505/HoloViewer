@@ -1,0 +1,190 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "0NXvBO1E6fM",
+  "channel_id": "UC0TXe_LYZ4scaW2XMyi5_kw",
+  "channel_name": "AZKi",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【3D LIVE】Route AZKi 3D Acoustic LIVE 「Route If」アルバムリリース記念ライブ【#ルートAZKiライブ】",
+  "published_at": "2024-07-01T12:11:46Z",
+  "duration_seconds": 4052,
+  "category": "3d_live",
+  "type_bucket": "3d_live",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "AZKi"
+  ],
+  "stream_summary_zh_tw": "AZKi 的夏日主題歌回直播，共演唱 9 首充滿夏季情懷與個人代表作的歌曲，包含〈エンドロールは終わらない〉、〈藍深く〉、〈夜明けとホタル〉、〈花に亡霊〉、〈変わらないもの〉、〈secret base ～君がくれたもの～〉、〈君の知らない物語〉，以及新曲〈Map in the Cup〉與〈いのち (2024 ver.)〉。",
+  "track_count": 9,
+  "playable_track_count": 9,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_7a850a6f50",
+      "start_seconds": 189,
+      "end_seconds": 380,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "エンドロールは終わらない",
+      "title_canonical": "エンドロールは終わらない",
+      "original_artist": "AZKi",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_5a467285fa",
+      "start_seconds": 398,
+      "end_seconds": 700,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "藍深く",
+      "title_canonical": "藍深く",
+      "original_artist": "AZKi",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_5542296666",
+      "start_seconds": 838,
+      "end_seconds": 1110,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "夜明けとホタル",
+      "title_canonical": "夜明けとホタル",
+      "original_artist": "ナブナ (n-buna)",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_fbc6af5cbb",
+      "start_seconds": 1136,
+      "end_seconds": 1390,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "花に亡霊",
+      "title_canonical": "花に亡霊",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_155181613d",
+      "start_seconds": 1419,
+      "end_seconds": 1700,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "変わらないもの",
+      "title_canonical": "変わらないもの",
+      "original_artist": "奥華子",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_61943005f8",
+      "start_seconds": 1791,
+      "end_seconds": 2050,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "secret base ～君がくれたもの～",
+      "title_canonical": "secret base ～君がくれたもの～",
+      "original_artist": "ZONE",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_48050c149b",
+      "start_seconds": 2074,
+      "end_seconds": 2400,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "君の知らない物語",
+      "title_canonical": "君の知らない物語",
+      "original_artist": "supercell",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_cdfa47a197",
+      "start_seconds": 2696,
+      "end_seconds": 3000,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Map in the Cup",
+      "title_canonical": "Map in the Cup",
+      "original_artist": "AZKi",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_0bcca684ac",
+      "start_seconds": 3540,
+      "end_seconds": 3880,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "いのち",
+      "title_canonical": "いのち",
+      "original_artist": "AZKi",
+      "singers": [
+        "AZKi"
+      ],
+      "version_note": "2024 ver.",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 189,
+      "title_zh_tw": "開場問候與歌回主題說明",
+      "summary_zh_tw": "AZKi 向觀眾問候並介紹本次歌回曲目安排。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 3880,
+      "end_seconds": 4052,
+      "title_zh_tw": "結尾感言與道別",
+      "summary_zh_tw": "感謝觀眾收聽並分享後續活動預告。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "w3-b015",
+  "source_generated_at": "2026-12-14T05:40:00Z"
+}

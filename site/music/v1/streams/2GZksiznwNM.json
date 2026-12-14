@@ -1,0 +1,270 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "2GZksiznwNM",
+  "channel_id": "UCIBY1ollUsauvVi4hW4cumw",
+  "channel_name": "Sakamata Chloe",
+  "group": "JP",
+  "member_status": "affiliate",
+  "title": "【singing】75万人ありがとう！歌枠で夜ふかし【沙花叉クロヱ/ホロライブ】",
+  "published_at": "2022-02-09T19:58:16Z",
+  "duration_seconds": 18540,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Sakamata Chloe"
+  ],
+  "stream_summary_zh_tw": "沙花叉克蘿伊紀念 YouTube 訂閱突破 75 萬人的深夜歌回直播。前半段接連演唱 14 首日語流行與 VOCALOID、動畫經典曲目，後半段則進行長達三小時的紅スパチャ感謝與觀眾深夜雜談。",
+  "track_count": 14,
+  "playable_track_count": 14,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_9ab27a8c9b",
+      "start_seconds": 605,
+      "end_seconds": 870,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ずっと真夜中でいいのに。 - あいつら全員同窓会",
+      "title_canonical": "あいつら全員同窓会",
+      "original_artist": "ずっと真夜中でいいのに。",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_fe0d08148d",
+      "start_seconds": 1009,
+      "end_seconds": 1299,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "宇多田ヒカル - Movin' on without you",
+      "title_canonical": "Movin' on without you",
+      "original_artist": "宇多田ヒカル",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_77340b24d5",
+      "start_seconds": 1512,
+      "end_seconds": 1862,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ヨルシカ - 藍二乗",
+      "title_canonical": "藍二乗",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_1e6813f97c",
+      "start_seconds": 1989,
+      "end_seconds": 2273,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "千石撫子(花澤香菜) - 妄想エクスプレス",
+      "title_canonical": "妄想エクスプレス",
+      "original_artist": "千石撫子 (CV: 花澤香菜)",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_264ba95262",
+      "start_seconds": 2572,
+      "end_seconds": 2736,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "meiyo - 何やってもうまくいかない",
+      "title_canonical": "なにやってもうまくいかない",
+      "original_artist": "meiyo",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_bef89f8baf",
+      "start_seconds": 2957,
+      "end_seconds": 3280,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Official髭男dism - Pretender",
+      "title_canonical": "Pretender",
+      "original_artist": "Official髭男dism",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_68269379c2",
+      "start_seconds": 3472,
+      "end_seconds": 3775,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "米津玄師 - アイネクライネ",
+      "title_canonical": "アイネクライネ",
+      "original_artist": "米津玄師",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_a55f43588d",
+      "start_seconds": 3943,
+      "end_seconds": 4018,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ハムちゃんず - ハム太郎とっとこうた",
+      "title_canonical": "ハム太郎とっとこうた",
+      "original_artist": "ハムちゃんず",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_7947ed93e2",
+      "start_seconds": 4166,
+      "end_seconds": 4382,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "YOASOBI - 怪物",
+      "title_canonical": "怪物",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_0d547a2a67",
+      "start_seconds": 4651,
+      "end_seconds": 4813,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "DECO*27 - モザイクロール",
+      "title_canonical": "モザイクロール",
+      "original_artist": "DECO*27",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_74ae06fd12",
+      "start_seconds": 5160,
+      "end_seconds": 5438,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "椎名林檎 - 罪と罰",
+      "title_canonical": "罪と罰",
+      "original_artist": "椎名林檎",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_003a2cd752",
+      "start_seconds": 5557,
+      "end_seconds": 5783,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "手嶌葵 - さよならの夏 ～コクリコ坂から～",
+      "title_canonical": "さよならの夏 ～コクリコ坂から～",
+      "original_artist": "手嶌葵",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_48050c149b",
+      "start_seconds": 5945,
+      "end_seconds": 6285,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "supercell - 君の知らない物語",
+      "title_canonical": "君の知らない物語",
+      "original_artist": "supercell",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_b42b5cd9de",
+      "start_seconds": 6371,
+      "end_seconds": 6625,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "YOASOBI - 群青",
+      "title_canonical": "群青",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 605,
+      "title_zh_tw": "開場問候與 75 萬訂閱感謝",
+      "summary_zh_tw": "慶祝頻道訂閱突破 75 萬人並宣布本場歌回規則，與觀眾互動暖身。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 6685,
+      "end_seconds": 18519,
+      "title_zh_tw": "紅スパチャ感謝與深夜長談",
+      "summary_zh_tw": "演唱結束後逐一唸讀觀眾的祝賀留言與紅スパチャ，分享歌唱練習心得、遊戲近況與未來規劃。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b056",
+  "source_generated_at": "2026-12-14T10:00:00Z"
+}

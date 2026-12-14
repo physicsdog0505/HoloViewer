@@ -1,0 +1,278 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "8X6fvfEaGLo",
+  "channel_id": "UCqm3BQLlJfvkTsX_hvm0UmA",
+  "channel_name": "Tsunomaki Watame",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】見せたいものがある！第５６回！わためぇ Night Fever!!【角巻わため/ホロライブ４期生】",
+  "published_at": "2021-06-19T20:45:43Z",
+  "duration_seconds": 23707,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Tsunomaki Watame"
+  ],
+  "stream_summary_zh_tw": "角卷綿芽的第 56 回「わためぇ Night Fever!!」歌回，前半段演唱多首 Vocaloid、動畫歌曲與搖滾金曲（包含兩度演唱〈怪物〉展示和聲），安可加碼三首歌曲後，展示新配件太陽眼鏡並進行長時間 Super Chat 感謝雜談。",
+  "track_count": 14,
+  "playable_track_count": 14,
+  "talk_chapter_count": 3,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_8e4fcdc01e",
+      "start_seconds": 1015,
+      "end_seconds": 1235,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "吉原ラメント",
+      "title_canonical": "吉原ラメント",
+      "original_artist": "亜沙",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_2ee003a8ae",
+      "start_seconds": 1320,
+      "end_seconds": 1622,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "からくりピエロ",
+      "title_canonical": "からくりピエロ",
+      "original_artist": "40mP",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": "含中段重唱",
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_c17e5b33d3",
+      "start_seconds": 1786,
+      "end_seconds": 2015,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ラック",
+      "title_canonical": "ラック",
+      "original_artist": "ポルノグラフィティ",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_15a56b094b",
+      "start_seconds": 2160,
+      "end_seconds": 2425,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "飾りじゃないのよ涙は",
+      "title_canonical": "飾りじゃないのよ涙は",
+      "original_artist": "中森明菜",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_be9132c6fa",
+      "start_seconds": 2571,
+      "end_seconds": 2828,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "残酷な天使のテーゼ",
+      "title_canonical": "残酷な天使のテーゼ",
+      "original_artist": "高橋洋子",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_d541b66577",
+      "start_seconds": 3380,
+      "end_seconds": 3618,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "シャカビーチ〜Laka Laka La〜",
+      "title_canonical": "シャカビーチ〜Laka Laka La〜",
+      "original_artist": "UVERworld",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_4dc526b546",
+      "start_seconds": 3840,
+      "end_seconds": 4074,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "紅蓮華",
+      "title_canonical": "紅蓮華",
+      "original_artist": "LiSA",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_d795311a70",
+      "start_seconds": 4330,
+      "end_seconds": 4595,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "至上主義アドトラック",
+      "title_canonical": "至上主義アドトラック",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_108b1e7a88",
+      "start_seconds": 4800,
+      "end_seconds": 5015,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ヴィラン",
+      "title_canonical": "ヴィラン",
+      "original_artist": "てにをは",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_7947ed93e2",
+      "start_seconds": 5255,
+      "end_seconds": 5465,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "怪物",
+      "title_canonical": "怪物",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": "第一次演唱（伴奏版）",
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_7947ed93e2",
+      "start_seconds": 5675,
+      "end_seconds": 5885,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "怪物",
+      "title_canonical": "怪物",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": "第二次演唱（含自錄和聲）",
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_bcb844bacb",
+      "start_seconds": 6590,
+      "end_seconds": 7012,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "純恋歌",
+      "title_canonical": "純恋歌",
+      "original_artist": "湘南乃風",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": "安可曲 1",
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_62b9d99249",
+      "start_seconds": 7180,
+      "end_seconds": 7475,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ハロ／ハワユ",
+      "title_canonical": "ハロ／ハワユ",
+      "original_artist": "ナノウ",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": "安可曲 2",
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_35c931c845",
+      "start_seconds": 7629,
+      "end_seconds": 7923,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "新宝島",
+      "title_canonical": "新宝島",
+      "original_artist": "サカナクション",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": "安可曲 3",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 1015,
+      "title_zh_tw": "開場問候與近況分享",
+      "summary_zh_tw": "第 56 回歌回開場與觀眾互動聊天。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 7930,
+      "end_seconds": 10711,
+      "title_zh_tw": "新配件太陽眼鏡展示",
+      "summary_zh_tw": "公開本次想要給大家看的新配件「太陽眼鏡」造型並拍照互動。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 10711,
+      "end_seconds": 23700,
+      "title_zh_tw": "Super Chat 讀感謝與雜談",
+      "summary_zh_tw": "長時間唸讀觀眾斗內與自由雜談，並以清唱祝賀生日觀眾。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b078",
+  "source_generated_at": "2026-12-14T09:55:00Z"
+}

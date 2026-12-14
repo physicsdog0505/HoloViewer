@@ -1,0 +1,206 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "AKCUPiA5OUs",
+  "channel_id": "UCHsx4Hqa-1ORjQTh9TYDhww",
+  "channel_name": "Takanashi Kiara",
+  "group": "EN",
+  "member_status": "active",
+  "title": "【LO-FI&CHILL KARAOKE】HOLOLIVE ORIGINALS ONLY #kfp #キアライブ",
+  "published_at": "2021-08-11T23:34:14Z",
+  "duration_seconds": 11304,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Takanashi Kiara"
+  ],
+  "stream_summary_zh_tw": "小鳥遊琪亞拉的 Lo-fi 與 Bossa Nova 風格 hololive 原創曲限定歌回，全程搭配官方混音伴奏演唱〈BLUE CLAPPER〉、〈Lunch with me〉、〈Say!ファンファーレ!〉、〈Candy-Go-Round〉等十首歌曲，並於後半段進行約一個半小時的超級留言讀回。",
+  "track_count": 10,
+  "playable_track_count": 10,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_2192d7611c",
+      "start_seconds": 801,
+      "end_seconds": 1181,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "BLUE CLAPPER",
+      "title_canonical": "BLUE CLAPPER",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "Takanashi Kiara"
+      ],
+      "version_note": "Midnight ver. (Lo-fi remix)",
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_2d3d4389ab",
+      "start_seconds": 1340,
+      "end_seconds": 1820,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Lunch with me",
+      "title_canonical": "Lunch with me",
+      "original_artist": "桃鈴ねね",
+      "singers": [
+        "Takanashi Kiara"
+      ],
+      "version_note": "Sunshine ver. (Bossa Nova remix)",
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_a874be47a3",
+      "start_seconds": 1890,
+      "end_seconds": 2293,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Say!ファンファーレ!",
+      "title_canonical": "Say!ファンファーレ!",
+      "original_artist": "白上フブキ",
+      "singers": [
+        "Takanashi Kiara"
+      ],
+      "version_note": "Sunshine ver. (Bossa Nova remix)",
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_60a2b6fb87",
+      "start_seconds": 2380,
+      "end_seconds": 2795,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Suspect",
+      "title_canonical": "Suspect",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "Takanashi Kiara"
+      ],
+      "version_note": "Midnight ver. (Lo-fi remix)",
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_7df22f236a",
+      "start_seconds": 2870,
+      "end_seconds": 3262,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ぺこらんだむぶれいん!",
+      "title_canonical": "ぺこらんだむぶれいん!",
+      "original_artist": "兎田ぺこら",
+      "singers": [
+        "Takanashi Kiara"
+      ],
+      "version_note": "Sunshine ver. (Bossa Nova remix)",
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_00e835022b",
+      "start_seconds": 3402,
+      "end_seconds": 3780,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Candy-Go-Round",
+      "title_canonical": "Candy-Go-Round",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "Takanashi Kiara"
+      ],
+      "version_note": "Midnight ver. (Lo-fi remix)",
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_4dd4080035",
+      "start_seconds": 3892,
+      "end_seconds": 4140,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "百花繚乱花吹雪",
+      "title_canonical": "百花繚乱花吹雪",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "Takanashi Kiara"
+      ],
+      "version_note": "Midnight ver. (Lo-fi remix)",
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_1e59c8df36",
+      "start_seconds": 4213,
+      "end_seconds": 4673,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "でいり〜だいあり〜！",
+      "title_canonical": "でいり〜だいあり〜！",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "Takanashi Kiara"
+      ],
+      "version_note": "Sunshine ver. (Bossa Nova remix)",
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_adf6792a9e",
+      "start_seconds": 4724,
+      "end_seconds": 5109,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "夢見る空へ",
+      "title_canonical": "夢見る空へ",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "Takanashi Kiara"
+      ],
+      "version_note": "Sunshine ver. (Bossa Nova remix)",
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_931c86b77d",
+      "start_seconds": 5300,
+      "end_seconds": 5442,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "HINOTORI",
+      "title_canonical": "HINOTORI",
+      "original_artist": "Takanashi Kiara",
+      "singers": [
+        "Takanashi Kiara"
+      ],
+      "version_note": "Fan-made chill remix by Umi Bisi, Encore",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 277,
+      "end_seconds": 671,
+      "title_zh_tw": "開場與 Lo-fi / Bossa Nova 歌回企劃介紹",
+      "summary_zh_tw": "展示新背景與 DJ 小雞，說明本次只唱 hololive 官方 Lo-fi 與 Bossa Nova 混音版原創曲的規則。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 5443,
+      "end_seconds": 11280,
+      "title_zh_tw": "超級留言讀回、生活趣事與 Dokomi 回顧",
+      "summary_zh_tw": "透過 StreamElements 讀回超級留言，分享匈牙利燉牛肉料理、過去在夜店與音樂祭的尷尬趣事、驚險車門夾眼經驗與愛貓撒嬌日常。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b073",
+  "source_generated_at": "2026-12-14T09:40:00Z"
+}

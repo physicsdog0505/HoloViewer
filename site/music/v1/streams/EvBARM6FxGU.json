@@ -1,0 +1,198 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "EvBARM6FxGU",
+  "channel_id": "UCDqI2jOz0weumE8s7paEk6g",
+  "channel_name": "Robocosan",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【song】スクールソングうたっちゃお？？？（かも）　【ホロライブ/ #ロボ子生放送】",
+  "published_at": "2022-08-02T10:21:38Z",
+  "duration_seconds": 4281,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Robocosan"
+  ],
+  "stream_summary_zh_tw": "蘿蔔子換上制服造型進行的校園與青春歌曲歌回，演唱《K-ON!》插曲、〈そばかす〉、〈Habit〉、〈手紙 ～拝啓 十五の君へ～〉與〈タッチ〉等曲目，途中還重溫音樂課考試用義大利語清唱〈Santa Lucia〉。",
+  "track_count": 9,
+  "playable_track_count": 9,
+  "talk_chapter_count": 3,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_61b141b110",
+      "start_seconds": 300,
+      "end_seconds": 535,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ふわふわ時間",
+      "title_canonical": "ふわふわ時間",
+      "original_artist": "放課後ティータイム",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_78fe6cf20f",
+      "start_seconds": 759,
+      "end_seconds": 950,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ごはんはおかず",
+      "title_canonical": "ごはんはおかず",
+      "original_artist": "放課後ティータイム",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_73a1b8439f",
+      "start_seconds": 1170,
+      "end_seconds": 1424,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "そばかす",
+      "title_canonical": "そばかす",
+      "original_artist": "JUDY AND MARY",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_ff7834a6e5",
+      "start_seconds": 1609,
+      "end_seconds": 1851,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Habit",
+      "title_canonical": "Habit",
+      "original_artist": "SEKAI NO OWARI",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_3988f2361b",
+      "start_seconds": 2210,
+      "end_seconds": 2460,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "God knows...",
+      "title_canonical": "God knows...",
+      "original_artist": "涼宮ハルヒ (CV.平野綾)",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_c7f954c903",
+      "start_seconds": 2616,
+      "end_seconds": 2795,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "少女S",
+      "title_canonical": "少女S",
+      "original_artist": "SCANDAL",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_700c8b664c",
+      "start_seconds": 2963,
+      "end_seconds": 3273,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "手紙 ～拝啓 十五の君へ～",
+      "title_canonical": "手紙 ～拝啓 十五の君へ～",
+      "original_artist": "アンジェラ・アキ",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_ff3a1a6e34",
+      "start_seconds": 3420,
+      "end_seconds": 3478,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Santa Lucia",
+      "title_canonical": "Santa Lucia",
+      "original_artist": "Traditional",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": "義大利語清唱一段",
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_dd99a1863e",
+      "start_seconds": 3809,
+      "end_seconds": 3993,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "タッチ",
+      "title_canonical": "タッチ",
+      "original_artist": "岩崎良美",
+      "singers": [
+        "Robocosan"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 300,
+      "title_zh_tw": "剛睡醒開場與制服造型展示",
+      "summary_zh_tw": "小睡後準時開播，介紹今天的校園青春歌曲主題。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1851,
+      "end_seconds": 2210,
+      "title_zh_tw": "鼻塞擤鼻涕與靜音驚魂雜談",
+      "summary_zh_tw": "因為鼻塞關麥擤鼻涕時與聊天室開玩笑互動，並挑選下一首懷舊動畫歌。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 3993,
+      "end_seconds": 4280,
+      "title_zh_tw": "收尾感想與哄睡台詞",
+      "summary_zh_tw": "回顧本場最喜歡的歌曲與學生時代音樂課回憶，最後用可愛哄睡台詞道晚安。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b042",
+  "source_generated_at": "2026-12-14T08:07:00Z"
+}

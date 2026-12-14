@@ -1,0 +1,144 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "_rJhAn6ZPuU",
+  "channel_id": "UCvInZx9h3jC2JzsIzoOebWg",
+  "channel_name": "Shiranui Flare",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【＃不知火フレア生誕祭 】3D Singing Live！誕生日だし一緒に盛り上がろう！ 【ホロライブ/不知火フレア】",
+  "published_at": "2021-04-02T13:05:06Z",
+  "duration_seconds": 3553,
+  "category": "music_live",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Shiranui Flare",
+    "Shirogane Noel"
+  ],
+  "stream_summary_zh_tw": "不知火芙蕾雅 2021 年生日 3D 紀念演唱會，由周防帕特拉協助製作多首伴奏，並邀請白銀諾艾爾擔任特別來賓合唱及進行 3D 互動環節，壓軸公開首支個人原創曲《Smile & Go!!》。",
+  "track_count": 5,
+  "playable_track_count": 5,
+  "talk_chapter_count": 4,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_16b314af31",
+      "start_seconds": 97,
+      "end_seconds": 319,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Welcome!2000",
+      "title_canonical": "Welcome!2000",
+      "original_artist": "真田アサミ・かとうひろこ",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_d374a2e839",
+      "start_seconds": 541,
+      "end_seconds": 853,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "絶望と希望",
+      "title_canonical": "絶望と希望",
+      "original_artist": "島みやえい子",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_61c2a8e314",
+      "start_seconds": 936,
+      "end_seconds": 1179,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "チューリングラブ",
+      "title_canonical": "チューリングラブ",
+      "original_artist": "ナナヲアカリ feat. Sou",
+      "singers": [
+        "Shiranui Flare",
+        "Shirogane Noel"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_ca30377f7d",
+      "start_seconds": 2015,
+      "end_seconds": 2275,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "RED",
+      "title_canonical": "RED",
+      "original_artist": "GOUACHE",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_9cefcba806",
+      "start_seconds": 3241,
+      "end_seconds": 3505,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Smile & Go!!",
+      "title_canonical": "Smile & Go!!",
+      "original_artist": "不知火フレア",
+      "singers": [
+        "Shiranui Flare"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 96,
+      "title_zh_tw": "開場 3D 舞台",
+      "summary_zh_tw": "生日 3D 紀念演唱會揭幕。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 320,
+      "end_seconds": 540,
+      "title_zh_tw": "生日問候與驚喜影片",
+      "summary_zh_tw": "感謝觀眾到場並觀看周防帕特拉的生日祝賀訊息。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1180,
+      "end_seconds": 2014,
+      "title_zh_tw": "白銀諾艾爾登場與 3D 互動",
+      "summary_zh_tw": "與特別來賓白銀諾艾爾進行雙人寫真拍照、兜風短劇與互動雜談。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 2276,
+      "end_seconds": 3240,
+      "title_zh_tw": "營運驚喜禮物與生日周邊介紹",
+      "summary_zh_tw": "展示新髮型與貓耳配件，並詳細介紹生日紀念套組周邊與原創曲情報。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b085",
+  "source_generated_at": "2026-12-14T10:35:00Z"
+}

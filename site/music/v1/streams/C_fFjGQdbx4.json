@@ -1,0 +1,262 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "C_fFjGQdbx4",
+  "channel_id": "UCqm3BQLlJfvkTsX_hvm0UmA",
+  "channel_name": "Tsunomaki Watame",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】第９６回！わためぇ Halloween Night Fever!!【角巻わため/ホロライブ４期生】",
+  "published_at": "2022-11-01T18:55:42Z",
+  "duration_seconds": 16264,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Tsunomaki Watame"
+  ],
+  "stream_summary_zh_tw": "角卷綿芽（Tsunomaki Watame）第 96 回「わためぇ Night Fever!!」萬聖節特別歌回。前半段約 2 小時 15 分鐘內共演唱 12 首萬聖節應景曲、搖滾與動畫歌曲（含 2 首安可曲），後半段為長篇 Super Chat 感謝讀信時間。",
+  "track_count": 12,
+  "playable_track_count": 12,
+  "talk_chapter_count": 5,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_c50ebe06b3",
+      "start_seconds": 863,
+      "end_seconds": 1080,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Crazy Party Night 〜ぱんぷきんの逆襲〜",
+      "title_canonical": "Crazy Party Night 〜ぱんぷきんの逆襲〜",
+      "original_artist": "きゃりーぱみゅぱみゅ",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_63b2a1b248",
+      "start_seconds": 1771,
+      "end_seconds": 1987,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Happy Halloween",
+      "title_canonical": "Happy Halloween",
+      "original_artist": "Junky feat. 鏡音リン",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": "復仇曲目",
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_0029f1c9e8",
+      "start_seconds": 2100,
+      "end_seconds": 2296,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "KICK BACK",
+      "title_canonical": "KICK BACK",
+      "original_artist": "米津玄師",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": "練習中曲目",
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_05abda5986",
+      "start_seconds": 2491,
+      "end_seconds": 2758,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "フラジール",
+      "title_canonical": "フラジール",
+      "original_artist": "ぬゆり",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_d1371034e6",
+      "start_seconds": 3030,
+      "end_seconds": 3297,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ワインディング・ロード",
+      "title_canonical": "ワインディング・ロード",
+      "original_artist": "ポルノグラフィティ",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_bd92482deb",
+      "start_seconds": 3527,
+      "end_seconds": 3652,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "酔いどれ知らず",
+      "title_canonical": "酔いどれ知らず",
+      "original_artist": "Kanaria",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_cfafc2ad9d",
+      "start_seconds": 3851,
+      "end_seconds": 4164,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "魂のルフラン",
+      "title_canonical": "魂のルフラン",
+      "original_artist": "高橋洋子",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_00d0af8efb",
+      "start_seconds": 4613,
+      "end_seconds": 4855,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "消せない罪",
+      "title_canonical": "消せない罪",
+      "original_artist": "北出菜奈",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_a532a4a12e",
+      "start_seconds": 5039,
+      "end_seconds": 5221,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ヴェノム",
+      "title_canonical": "ヴェノム",
+      "original_artist": "かいりきベア",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_d63bcaa5e9",
+      "start_seconds": 5400,
+      "end_seconds": 5561,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "さぁ",
+      "title_canonical": "さぁ",
+      "original_artist": "SURFACE",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_01e4e9926d",
+      "start_seconds": 6092,
+      "end_seconds": 6352,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "アイマイショコラテ",
+      "title_canonical": "アイマイショコラテ",
+      "original_artist": "角巻わため",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": "安可第1首（誤播含人聲版本）",
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_c50ebe06b3",
+      "start_seconds": 6722,
+      "end_seconds": 6941,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Crazy Party Night 〜ぱんぷきんの逆襲〜",
+      "title_canonical": "Crazy Party Night 〜ぱんぷきんの逆襲〜",
+      "original_artist": "きゃりーぱみゅぱみゅ",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": "安可第2首（開啟萬聖節滿版特效）",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 863,
+      "title_zh_tw": "開場動畫與萬聖節問候",
+      "summary_zh_tw": "播放 OP 後開場，分享九州外景與さわやか漢堡排趣事，說明10月行程忙碌未能於萬聖節當天開台。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1080,
+      "end_seconds": 1771,
+      "title_zh_tw": "萬聖節裝扮展示與運動會話題",
+      "summary_zh_tw": "展示狼耳、餅乾與棒棒糖麥克風配件，並分享 hololive 運動會水上賽艇與試音時的趣事。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 5561,
+      "end_seconds": 6092,
+      "title_zh_tw": "安可小劇場與切換造型",
+      "summary_zh_tw": "以晩餐秀（ディナーショー）短劇換上派對羊造型，準備「甜點」安可曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 6941,
+      "end_seconds": 8092,
+      "title_zh_tw": "慶生歌、截圖時間與猜拳",
+      "summary_zh_tw": "為生日觀眾獻唱生日快樂歌、進行棒棒糖截圖時間與例行猜拳，之後進入片尾。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 8092,
+      "end_seconds": 16263,
+      "title_zh_tw": "Super Chat 感謝讀信時間",
+      "summary_zh_tw": "依照章節標記進入長篇 Super Chat 感謝讀信環節直到直播結束。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b035",
+  "source_generated_at": "2026-12-14T06:05:00Z"
+}

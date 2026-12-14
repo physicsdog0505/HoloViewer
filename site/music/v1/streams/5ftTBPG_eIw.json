@@ -1,0 +1,302 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "5ftTBPG_eIw",
+  "channel_id": "UCqm3BQLlJfvkTsX_hvm0UmA",
+  "channel_name": "Tsunomaki Watame",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【歌枠】第７９回！わためぇ Night Fever!!【角巻わため/ホロライブ４期生】",
+  "published_at": "2022-03-06T16:56:12Z",
+  "duration_seconds": 12895,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Tsunomaki Watame"
+  ],
+  "stream_summary_zh_tw": "角卷綿芽第 79 回「わためぇ Night Fever!!」歌回，正篇與安可共演唱多首動畫、日系搖滾、VOCALOID 及個人原創曲，後段則進行與美麗奴羊的聯動預告、截圖時間與長篇雜談。",
+  "track_count": 16,
+  "playable_track_count": 16,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_acd4696399",
+      "start_seconds": 881,
+      "end_seconds": 1155,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "バリバリ最強No.1",
+      "title_canonical": "バリバリ最強No.1",
+      "original_artist": "FEEL SO BAD",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_1b0f955bce",
+      "start_seconds": 1523,
+      "end_seconds": 1697,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "死神",
+      "title_canonical": "死神",
+      "original_artist": "米津玄師",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_7131610baa",
+      "start_seconds": 1885,
+      "end_seconds": 2118,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "さよなら大好きな人",
+      "title_canonical": "さよなら大好きな人",
+      "original_artist": "花*花",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_b36eea6275",
+      "start_seconds": 2319,
+      "end_seconds": 2578,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "さくら（独唱）",
+      "title_canonical": "さくら（独唱）",
+      "original_artist": "森山直太朗",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_b6c55a719a",
+      "start_seconds": 2717,
+      "end_seconds": 3000,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "黄昏ロマンス",
+      "title_canonical": "黄昏ロマンス",
+      "original_artist": "ポルノグラフィティ",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_15b0982f8a",
+      "start_seconds": 3180,
+      "end_seconds": 3380,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Flamingo",
+      "title_canonical": "Flamingo",
+      "original_artist": "米津玄師",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_de031500d0",
+      "start_seconds": 3636,
+      "end_seconds": 3815,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "シル・ヴ・プレジデント",
+      "title_canonical": "シル・ヴ・プレジデント",
+      "original_artist": "P丸様。",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_108b1e7a88",
+      "start_seconds": 4004,
+      "end_seconds": 4200,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ヴィラン",
+      "title_canonical": "ヴィラン",
+      "original_artist": "てにをは",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_aaa2cb58a6",
+      "start_seconds": 4335,
+      "end_seconds": 4573,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "空色デイズ",
+      "title_canonical": "空色デイズ",
+      "original_artist": "中川翔子",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_bdb775785d",
+      "start_seconds": 4704,
+      "end_seconds": 4898,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "フォニイ",
+      "title_canonical": "フォニイ",
+      "original_artist": "ツミキ",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_5e0da97141",
+      "start_seconds": 5161,
+      "end_seconds": 5362,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "神っぽいな",
+      "title_canonical": "神っぽいな",
+      "original_artist": "ピノキオピー",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_9bb264d30c",
+      "start_seconds": 5684,
+      "end_seconds": 5920,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Mayday, Mayday",
+      "title_canonical": "Mayday, Mayday",
+      "original_artist": "角巻わため",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_e290d796dd",
+      "start_seconds": 6550,
+      "end_seconds": 6853,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Ahoy!! 我ら宝鐘海賊団☆",
+      "title_canonical": "Ahoy!! 我ら宝鐘海賊団☆",
+      "original_artist": "宝鐘マリン",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": "安可曲 1",
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_8129398b94",
+      "start_seconds": 7067,
+      "end_seconds": 7325,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ミツバチ",
+      "title_canonical": "ミツバチ",
+      "original_artist": "遊助",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": "安可曲 2",
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_cb00b58a1c",
+      "start_seconds": 7493,
+      "end_seconds": 7720,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "夜な夜なダンス（安可曲 3）",
+      "title_canonical": "夜な夜なダンス",
+      "original_artist": null,
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": "安可曲 3",
+      "clips": []
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_8040faa800",
+      "start_seconds": 12082,
+      "end_seconds": 12135,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Happy Birthday to You / Happy Day to You",
+      "title_canonical": "Happy Birthday to You",
+      "original_artist": "Traditional",
+      "singers": [
+        "Tsunomaki Watame"
+      ],
+      "version_note": "片尾雜談後生日祝福歌",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 870,
+      "title_zh_tw": "片頭曲與開場閒聊",
+      "summary_zh_tw": "播放片頭動畫後向觀眾問候，說明第 79 回歌回主題並暖身開唱。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 7730,
+      "end_seconds": 12894,
+      "title_zh_tw": "活動告知、截圖時間與超級留言雜談",
+      "summary_zh_tw": "預告聯動企劃與商品資訊、進行截圖互動與片尾曲，隨後在中場休息後進行超級留言感謝雜談並獻唱生日祝福歌。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b054",
+  "source_generated_at": "2026-12-14T09:50:00Z"
+}

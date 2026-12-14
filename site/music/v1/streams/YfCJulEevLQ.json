@@ -1,0 +1,214 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "YfCJulEevLQ",
+  "channel_id": "UCIBY1ollUsauvVi4hW4cumw",
+  "channel_name": "Sakamata Chloe",
+  "group": "JP",
+  "member_status": "affiliate",
+  "title": "【 歌枠 】朝からおうたの練習しちゃおっかな～～～ｗ singing!【ホロライブ/沙花叉クロヱ】",
+  "published_at": "2023-12-22T01:19:09Z",
+  "duration_seconds": 9310,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Sakamata Chloe"
+  ],
+  "stream_summary_zh_tw": "本場為沙花叉クロヱ難得在早上七點半突襲開播的練唱風格歌回，分享近期上發聲訓練課後對高音與鼻腔共鳴的成長體會，並依觀眾標籤點歌演唱〈リルビィ〉、〈雪の華〉、〈唱〉、〈私、アイドル宣言〉、〈美少女無罪♡パイレーツ〉、〈悪魔の子〉及多首ヨルシカ名曲，後半則讀念超級留言並暢聊耳機選購、睡眠與人生哲學。",
+  "track_count": 9,
+  "playable_track_count": 9,
+  "talk_chapter_count": 5,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_e3714e02bb",
+      "start_seconds": 426,
+      "end_seconds": 704,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "リルビィ",
+      "title_canonical": "リルビィ",
+      "original_artist": "ロボ子さん",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_02253d9119",
+      "start_seconds": 880,
+      "end_seconds": 1176,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "雪の華",
+      "title_canonical": "雪の華",
+      "original_artist": "中島美嘉",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_b67a09ef97",
+      "start_seconds": 1292,
+      "end_seconds": 1525,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "唱",
+      "title_canonical": "唱",
+      "original_artist": "Ado",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_200a8261d6",
+      "start_seconds": 1970,
+      "end_seconds": 2236,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "私、アイドル宣言",
+      "title_canonical": "私、アイドル宣言",
+      "original_artist": "HoneyWorks (CV: 早坂あかり / mona)",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_b484d62b7f",
+      "start_seconds": 2475,
+      "end_seconds": 2694,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "美少女無罪♡パイレーツ",
+      "title_canonical": "美少女無罪♡パイレーツ",
+      "original_artist": "宝鐘マリン",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_ec0387cf00",
+      "start_seconds": 3032,
+      "end_seconds": 3296,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "悪魔の子",
+      "title_canonical": "悪魔の子",
+      "original_artist": "ヒグチアイ",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_6f52deb7f7",
+      "start_seconds": 3493,
+      "end_seconds": 3768,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "言って。",
+      "title_canonical": "言って。",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_d33cd4a556",
+      "start_seconds": 3919,
+      "end_seconds": 4160,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ヒッチコック",
+      "title_canonical": "ヒッチコック",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_1f041d138e",
+      "start_seconds": 4162,
+      "end_seconds": 4454,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "だから僕は音楽を辞めた",
+      "title_canonical": "だから僕は音楽を辞めた",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "Sakamata Chloe"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 426,
+      "title_zh_tw": "晨間突襲開播與發聲練習近況",
+      "summary_zh_tw": "睡飽後突發奇想在早上七點半開台，分享近期去上發聲訓練課的新領悟，並決定以隨興方式挑選觀眾點歌。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1525,
+      "end_seconds": 1970,
+      "title_zh_tw": "高音切換與鼻腔共鳴成長心得",
+      "summary_zh_tw": "驚喜發現上完發聲課後高音切換與鼻腔共鳴變順暢許多，決定選唱以前常唱的曲目來檢視進步。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 2694,
+      "end_seconds": 3032,
+      "title_zh_tw": "VTuber 主流化與《進擊的巨人》完結感想",
+      "summary_zh_tw": "談及星街すいせい登上 Billboard 與宝鐘マリン登上電視節目等 VTuber 主流化現象，並聊到偏見與剛看完《進擊的巨人》完結篇的震撼。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 4454,
+      "end_seconds": 5112,
+      "title_zh_tw": "海外觀眾互動與西洋歌回計畫",
+      "summary_zh_tw": "用英語向早上收看的海外觀眾打招呼，分享想練習 Avril Lavigne 的〈Complicated〉、Billie Eilish 與 Sia 等西洋歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 5112,
+      "end_seconds": 9250,
+      "title_zh_tw": "超級留言感謝與生活哲學長談",
+      "summary_zh_tw": "邊讀念超級留言邊聊吃辛拉麵與壓力睡眠、新購入 Sennheiser 與ピヤホン耳機、不依賴手機與社群媒體的習慣、CD 與完全潛行 VR 想像，最後感性表達對人生與飼育員相遇的感謝。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b006",
+  "source_generated_at": "2026-12-14T06:00:00Z"
+}

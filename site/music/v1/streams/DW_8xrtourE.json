@@ -1,0 +1,143 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "DW_8xrtourE",
+  "channel_id": "UCK9V2B22uJYu3N7eR_BT9QA",
+  "channel_name": "Omaru Polka",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【BIRTHDAY💗3DLIVE】4人なら絶対てーきあつにまけないもん！【#尾丸ポルカ生誕祭2023】",
+  "published_at": "2023-01-30T12:06:25Z",
+  "duration_seconds": 3786,
+  "category": "3d_live",
+  "type_bucket": "3d_live",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "Omaru Polka",
+    "Ookami Mio",
+    "Oozora Subaru",
+    "Himemori Luna"
+  ],
+  "stream_summary_zh_tw": "本場為尾丸波爾卡 2023 生日紀念 3D Live，邀請大神澪、大空昴與姬森璐娜同台演出，共演唱 5 首歌曲。前半帶來雙人合唱與全員對談，中段邀請氣象主播山岸愛梨擔任特別來賓探討低氣壓天氣痛，最後介紹生日周邊並以《LOSER》壓軸。",
+  "track_count": 5,
+  "playable_track_count": 5,
+  "talk_chapter_count": 3,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_6eb89a7fc8",
+      "start_seconds": 299,
+      "end_seconds": 520,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "メリュー - n-buna 歌:🎪🍬",
+      "title_canonical": "メリュー",
+      "original_artist": "n-buna",
+      "singers": [
+        "Omaru Polka",
+        "Himemori Luna"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_7f70373a37",
+      "start_seconds": 526,
+      "end_seconds": 790,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "flos - R Sound Design 歌:🎪🌲",
+      "title_canonical": "flos",
+      "original_artist": "R Sound Design",
+      "singers": [
+        "Omaru Polka",
+        "Ookami Mio"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_6a477baf65",
+      "start_seconds": 809,
+      "end_seconds": 1075,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "サイレントマジョリティー - 欅坂46 歌:🎪🚑",
+      "title_canonical": "サイレントマジョリティー",
+      "original_artist": "欅坂46",
+      "singers": [
+        "Omaru Polka",
+        "Oozora Subaru"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_d46ccdc198",
+      "start_seconds": 2812,
+      "end_seconds": 3127,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ザ・ゴールデン・ヒストリー - ももいろクローバーZ 歌:全員🎪🚑🌲🍬",
+      "title_canonical": "ザ・ゴールデン・ヒストリー",
+      "original_artist": "ももいろクローバーZ",
+      "singers": [
+        "Omaru Polka",
+        "Oozora Subaru",
+        "Ookami Mio",
+        "Himemori Luna"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_09aabae76c",
+      "start_seconds": 3458,
+      "end_seconds": 3738,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "LOSER - 米津玄師 歌:🎪",
+      "title_canonical": "LOSER",
+      "original_artist": "米津玄師",
+      "singers": [
+        "Omaru Polka"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 121,
+      "end_seconds": 298,
+      "title_zh_tw": "開場問候與來賓登場",
+      "summary_zh_tw": "歡迎觀眾來到 2023 生日 3D Live，並介紹共同演出的三位 hololive 夥伴登場。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1081,
+      "end_seconds": 2811,
+      "title_zh_tw": "MC 與低氣壓對策綜藝企劃",
+      "summary_zh_tw": "四人分享低氣壓造成的頭痛與嗜睡困擾，並請來氣象主播山岸愛梨講解天氣痛機制與耳部按摩改善方式。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 3128,
+      "end_seconds": 3457,
+      "title_zh_tw": "生日紀念周邊介紹",
+      "summary_zh_tw": "介紹 2023 生日紀念掛軸、貼紙、證明書、70 公分尾巴抱枕與情境語音等商品，並預告會員限定安可。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b028",
+  "source_generated_at": "2026-12-14T11:00:00Z"
+}

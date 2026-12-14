@@ -1,0 +1,198 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "oGsgFxpC36M",
+  "channel_id": "UCdyqAaZDKHXg4Ahi7VENThQ",
+  "channel_name": "Shirogane Noel",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【KARAOKE／歌枠】アニメ＆ボカロ中心！！(たまにゲーム曲🎶)【白銀ノエル/ホロライブ】",
+  "published_at": "2021-07-01T11:11:20Z",
+  "duration_seconds": 7131,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "白銀ノエル"
+  ],
+  "stream_summary_zh_tw": "白銀ノエル以動畫與 VOCALOID 歌曲為主軸的歌回直播，前半約一小時共演唱〈甲賀忍法帖〉、〈promise〉、〈怪物〉、〈ロキ〉與〈ファンサ〉等九首歌曲（中間因音源格式問題跳過〈Sweet Parade〉），後半段約一小時則用來讀取 Super Chat 並與觀眾聊天。",
+  "track_count": 9,
+  "playable_track_count": 9,
+  "talk_chapter_count": 3,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_a1b249657e",
+      "start_seconds": 319,
+      "end_seconds": 452,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "どきっ! こういうのが恋なの♪",
+      "title_canonical": "どきっ! こういうのが恋なの♪",
+      "original_artist": "えり〜な (キャナァーリ倶楽部)",
+      "singers": [
+        "白銀ノエル"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_1ed9ccbfd8",
+      "start_seconds": 592,
+      "end_seconds": 831,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "甲賀忍法帖",
+      "title_canonical": "甲賀忍法帖",
+      "original_artist": "陰陽座",
+      "singers": [
+        "白銀ノエル"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_a786db793c",
+      "start_seconds": 1004,
+      "end_seconds": 1281,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "promise",
+      "title_canonical": "promise",
+      "original_artist": "広瀬香美",
+      "singers": [
+        "白銀ノエル"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_7947ed93e2",
+      "start_seconds": 1452,
+      "end_seconds": 1660,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "怪物",
+      "title_canonical": "怪物",
+      "original_artist": "YOASOBI",
+      "singers": [
+        "白銀ノエル"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_1cc4bc5b2d",
+      "start_seconds": 1927,
+      "end_seconds": 2123,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ロキ",
+      "title_canonical": "ロキ",
+      "original_artist": "みきとP feat. 鏡音リン",
+      "singers": [
+        "白銀ノエル"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_55c70dad17",
+      "start_seconds": 2290,
+      "end_seconds": 2614,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ハロ／ハワユ",
+      "title_canonical": "ハロ／ハワユ",
+      "original_artist": "ナノウ (ほえほえP)",
+      "singers": [
+        "白銀ノエル"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_8b07dbca37",
+      "start_seconds": 2829,
+      "end_seconds": 3050,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "スクランブル",
+      "title_canonical": "スクランブル",
+      "original_artist": "堀江由衣 with UNSCANDAL",
+      "singers": [
+        "白銀ノエル"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_ef178c4249",
+      "start_seconds": 3181,
+      "end_seconds": 3354,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "グッバイ宣言",
+      "title_canonical": "グッバイ宣言",
+      "original_artist": "Chinozo",
+      "singers": [
+        "白銀ノエル"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_27592c5ab4",
+      "start_seconds": 3447,
+      "end_seconds": 3682,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ファンサ",
+      "title_canonical": "ファンサ",
+      "original_artist": "mona (CV. 夏川椎菜) / HoneyWorks",
+      "singers": [
+        "白銀ノエル"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 310,
+      "title_zh_tw": "開場問候與歌單主題介紹",
+      "summary_zh_tw": "白銀ノエル向觀眾打招呼，說明本次以動畫與 VOCALOID 歌曲為主，偶爾穿插遊戲曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1750,
+      "end_seconds": 1915,
+      "title_zh_tw": "〈Sweet Parade〉音源無法播放插曲",
+      "summary_zh_tw": "嘗試播放 .aif 伴奏檔失敗而臨時改唱〈ロキ〉。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 3735,
+      "end_seconds": 7122,
+      "title_zh_tw": "Super Chat 感謝與雜談時間",
+      "summary_zh_tw": "唱歌環節結束後，花費約一小時逐一感謝 Super Chat 並與觀眾聊天至收播前。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b077",
+  "source_generated_at": "2026-12-14T09:50:00Z"
+}

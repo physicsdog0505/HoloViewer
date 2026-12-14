@@ -1,0 +1,302 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "DjiGIBKoDOo",
+  "channel_id": "UCt9H_RpQzhxzlyBxFqrdHqA",
+  "channel_name": "Fuwawa Abyssgard / Mococo Abyssgard",
+  "group": "EN",
+  "member_status": "active",
+  "title": "【FUWAMOCO ROCK N' RAWR PARTY】showa soul never stops ♪",
+  "published_at": "2023-09-24T03:11:25Z",
+  "duration_seconds": 7454,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Fuwawa Abyssgard",
+    "Mococo Abyssgard"
+  ],
+  "stream_summary_zh_tw": "FUWAMOCO 雙胞胎的昭和懷舊主題歌回，精選 1960 至 1980 年代經典日語老歌、動畫主題曲與 City Pop，兩人以默契十足的和聲演唱共 15 首曲目（含安可曲），並在後半段讀棉花糖與超級留言互動、分享下週直播行程。",
+  "track_count": 15,
+  "playable_track_count": 15,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_e1e45390fd",
+      "start_seconds": 557,
+      "end_seconds": 735,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Romanticが止まらない",
+      "title_canonical": "Romanticが止まらない",
+      "original_artist": "C-C-B",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_47ca24a634",
+      "start_seconds": 925,
+      "end_seconds": 1079,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "コンピューターおばあちゃん",
+      "title_canonical": "コンピューターおばあちゃん",
+      "original_artist": "酒井司優子",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_dd99a1863e",
+      "start_seconds": 1220,
+      "end_seconds": 1435,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "タッチ",
+      "title_canonical": "タッチ",
+      "original_artist": "岩崎良美",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_fc385bcfcc",
+      "start_seconds": 1531,
+      "end_seconds": 1790,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "バナナの涙",
+      "title_canonical": "バナナの涙",
+      "original_artist": "うしろゆびさされ組",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_70c27e6703",
+      "start_seconds": 1861,
+      "end_seconds": 2151,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "待つわ",
+      "title_canonical": "待つわ",
+      "original_artist": "あみん",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_408b30b1eb",
+      "start_seconds": 2275,
+      "end_seconds": 2510,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "悲しみよこんにちは",
+      "title_canonical": "悲しみよこんにちは",
+      "original_artist": "斉藤由貴",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_d3db32ccf5",
+      "start_seconds": 2572,
+      "end_seconds": 2757,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "UFO",
+      "title_canonical": "UFO",
+      "original_artist": "ピンク・レディー",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_b5886b6144",
+      "start_seconds": 2910,
+      "end_seconds": 3144,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "なんてったってアイドル",
+      "title_canonical": "なんてったってアイドル",
+      "original_artist": "小泉今日子",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_9216843041",
+      "start_seconds": 3240,
+      "end_seconds": 3475,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "赤いスイートピー",
+      "title_canonical": "赤いスイートピー",
+      "original_artist": "松田聖子",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_fe9382a87d",
+      "start_seconds": 3541,
+      "end_seconds": 3821,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "真夜中のドア〜stay with me",
+      "title_canonical": "真夜中のドア〜stay with me",
+      "original_artist": "松原みき",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_dd0acb7e32",
+      "start_seconds": 3900,
+      "end_seconds": 4093,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "恋のバカンス",
+      "title_canonical": "恋のバカンス",
+      "original_artist": "ザ・ピーナッツ",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_af87f96358",
+      "start_seconds": 4220,
+      "end_seconds": 4450,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "シーズン・イン・ザ・サン",
+      "title_canonical": "シーズン・イン・ザ・サン",
+      "original_artist": "TUBE",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_312c7fe4b1",
+      "start_seconds": 4543,
+      "end_seconds": 4831,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "レイニー ブルー",
+      "title_canonical": "レイニー ブルー",
+      "original_artist": "徳永英明",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_df2a69f210",
+      "start_seconds": 5065,
+      "end_seconds": 5245,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "恋のダイヤル6700",
+      "title_canonical": "恋のダイヤル6700",
+      "original_artist": "フィンガー5",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_fe9382a87d",
+      "start_seconds": 5331,
+      "end_seconds": 5651,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "真夜中のドア〜stay with me",
+      "title_canonical": "真夜中のドア〜stay with me",
+      "original_artist": "松原みき",
+      "singers": [
+        "Fuwawa Abyssgard",
+        "Mococo Abyssgard"
+      ],
+      "version_note": "安可曲",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 555,
+      "title_zh_tw": "開場寒暄與昭和主題介紹",
+      "summary_zh_tw": "介紹本次昭和懷舊歌回主題，聊到昭和年代的年份與早期音樂數位化不易的話題。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 5655,
+      "end_seconds": 7454,
+      "title_zh_tw": "一週行程預告與超級留言感謝",
+      "summary_zh_tw": "預告接下來一週的直播行程（含聯動與遊戲實況），並念讀超級留言與觀眾分享昭和老歌心得。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b012",
+  "source_generated_at": "2026-12-14T08:00:00Z"
+}

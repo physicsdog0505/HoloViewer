@@ -1,0 +1,358 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "EbiHGbvt0DI",
+  "channel_id": "UCgmPnx-EEeOrZSg5Tiw7ZRQ",
+  "channel_name": "Hakos Baelz",
+  "group": "EN",
+  "member_status": "active",
+  "title": "≪INUYASHA KARAOKE≫ The Time Has Come.",
+  "published_at": "2021-11-27T05:03:56Z",
+  "duration_seconds": 9712,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "partial_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Hakos Baelz"
+  ],
+  "stream_summary_zh_tw": "Hakos Baelz 於 2021 年 11 月 27 日舉行的《犬夜叉》主題曲專場歌回。全場共演唱 17 首本篇曲目與 2 首安可曲，涵蓋《CHANGE THE WORLD》、《I am》、《深い森》、《Every Heart -ミンナノキモチ-》、《終わりない夢》、《My Will》、《真実の詩》、《Grip!》、《Dearest》、《One Day, One Dream》、《楽園》、《ゆらゆら》、《ANGELUS -アンジェラス-》與《君がいない未来》等經典歷代動畫與劇場版主題曲，其中 3 首因英文字幕自動辨識標記為外語而無法確認具體曲名。",
+  "track_count": 19,
+  "playable_track_count": 19,
+  "talk_chapter_count": 3,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_a895f360b6",
+      "start_seconds": 554,
+      "end_seconds": 853,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "CHANGE THE WORLD",
+      "title_canonical": "CHANGE THE WORLD",
+      "original_artist": "V6",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_9ba42209ed",
+      "start_seconds": 930,
+      "end_seconds": 1190,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "I am",
+      "title_canonical": "I am",
+      "original_artist": "hitomi",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_2fbbf3336f",
+      "start_seconds": 1316,
+      "end_seconds": 1542,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "深い森",
+      "title_canonical": "深い森",
+      "original_artist": "Do As Infinity",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_66e89bbc15",
+      "start_seconds": 1649,
+      "end_seconds": 1906,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Every Heart -ミンナノキモチ-",
+      "title_canonical": "Every Heart -ミンナノキモチ-",
+      "original_artist": "BoA",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_224f540a2b",
+      "start_seconds": 1982,
+      "end_seconds": 2247,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "終わりない夢",
+      "title_canonical": "終わりない夢",
+      "original_artist": "相川七瀬",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_474af72894",
+      "start_seconds": 2662,
+      "end_seconds": 2984,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "My Will",
+      "title_canonical": "My Will",
+      "original_artist": "dream",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_6491e64f4f",
+      "start_seconds": 3098,
+      "end_seconds": 3342,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "真実の詩",
+      "title_canonical": "真実の詩",
+      "original_artist": "Do As Infinity",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_9bddc63cd4",
+      "start_seconds": 3497,
+      "end_seconds": 3816,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Grip!",
+      "title_canonical": "Grip!",
+      "original_artist": "Every Little Thing",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_9bb372e9b1",
+      "start_seconds": 4032,
+      "end_seconds": 4362,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Dearest",
+      "title_canonical": "Dearest",
+      "original_artist": "浜崎あゆみ",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_49e040352e",
+      "start_seconds": 4518,
+      "end_seconds": 4760,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "One Day, One Dream",
+      "title_canonical": "One Day, One Dream",
+      "original_artist": "タッキー&翼",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_3cf24575a4",
+      "start_seconds": 4868,
+      "end_seconds": 5186,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "楽園",
+      "title_canonical": "楽園",
+      "original_artist": "Do As Infinity",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_3ed71ce614",
+      "start_seconds": 5277,
+      "end_seconds": 5522,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "[未確認曲目 - 犬夜叉完結編曲目]",
+      "title_canonical": "[未確認曲目]",
+      "original_artist": null,
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": "字幕僅標示外語，口述提及為犬夜叉完結編曲目",
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_77a00f5891",
+      "start_seconds": 5672,
+      "end_seconds": 5873,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ゆらゆら",
+      "title_canonical": "ゆらゆら",
+      "original_artist": "Every Little Thing",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_3ed71ce614",
+      "start_seconds": 5981,
+      "end_seconds": 6288,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "[未確認曲目 - 犬夜叉曲目]",
+      "title_canonical": "[未確認曲目]",
+      "original_artist": null,
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": "字幕僅標示外語，無法確認具體曲名",
+      "clips": []
+    },
+    {
+      "track_index": 15,
+      "song_id": "song_3ed71ce614",
+      "start_seconds": 6380,
+      "end_seconds": 6587,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "[未確認曲目 - 犬夜叉曲目]",
+      "title_canonical": "[未確認曲目]",
+      "original_artist": null,
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": "字幕僅標示外語，無法確認具體曲名",
+      "clips": []
+    },
+    {
+      "track_index": 16,
+      "song_id": "song_ec0b805945",
+      "start_seconds": 6740,
+      "end_seconds": 7000,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ANGELUS -アンジェラス-",
+      "title_canonical": "ANGELUS -アンジェラス-",
+      "original_artist": "島谷ひとみ",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 17,
+      "song_id": "song_48ed48a2ee",
+      "start_seconds": 7215,
+      "end_seconds": 7461,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "君がいない未来",
+      "title_canonical": "君がいない未来",
+      "original_artist": "Do As Infinity",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 18,
+      "song_id": "song_2fbbf3336f",
+      "start_seconds": 7823,
+      "end_seconds": 8012,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "深い森",
+      "title_canonical": "深い森",
+      "original_artist": "Do As Infinity",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": "安可曲 1",
+      "clips": []
+    },
+    {
+      "track_index": 19,
+      "song_id": "song_a895f360b6",
+      "start_seconds": 8050,
+      "end_seconds": 8335,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "CHANGE THE WORLD",
+      "title_canonical": "CHANGE THE WORLD",
+      "original_artist": "V6",
+      "singers": [
+        "Hakos Baelz"
+      ],
+      "version_note": "安可曲 2",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 554,
+      "title_zh_tw": "《犬夜叉》專場歌回開場",
+      "summary_zh_tw": "Hakos Baelz 熱情開場並介紹本次以《犬夜叉》歷代動畫與劇場版主題曲為主題的歌回。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 7461,
+      "end_seconds": 7823,
+      "title_zh_tw": "本篇結束與安可互動",
+      "summary_zh_tw": "完成本篇 17 首曲目後與聊天室互動並準備進入安可時段。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 8335,
+      "end_seconds": 9712,
+      "title_zh_tw": "安可感想與超級留言致謝",
+      "summary_zh_tw": "演唱完兩首安可曲後分享心得，並感謝觀眾的支持與超級留言。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b064",
+  "source_generated_at": "2026-12-14T08:31:11Z"
+}

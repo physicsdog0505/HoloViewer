@@ -1,0 +1,366 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "kGAxmpIGN0c",
+  "channel_id": "UC8rcEBzJSleTkf_-agPM20g",
+  "channel_name": "IRyS",
+  "group": "EN",
+  "member_status": "active",
+  "title": "【CARaoke BREAKOUT finale】Valentine's Singing Escapade",
+  "published_at": "2024-02-14T06:47:13Z",
+  "duration_seconds": 9397,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "IRyS"
+  ],
+  "stream_summary_zh_tw": "本場為 IRyS 2024 年情人節特別企劃「CARaoke BREAKOUT finale」完結篇歌回，延續前兩年的車內約會劇情，從監獄探視、越獄開車前往海灘野餐、警衛追捕到雪地溫泉與夢境教室結局，全場穿插 14 首日語經典動畫曲、VOCALOID 與流行歌曲，並於結尾分享 24 小時趕工籌備的幕後花絮。",
+  "track_count": 14,
+  "playable_track_count": 14,
+  "talk_chapter_count": 14,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_46645a5161",
+      "start_seconds": 714,
+      "end_seconds": 934,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Renai Saiban",
+      "title_canonical": "恋愛裁判",
+      "original_artist": "40mP",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_f882dd8e87",
+      "start_seconds": 1145,
+      "end_seconds": 1412,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Sore ga anata no shiawase to shitemo",
+      "title_canonical": "それがあなたの幸せとしても",
+      "original_artist": "Heavenz",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_b06c9f7e22",
+      "start_seconds": 2175,
+      "end_seconds": 2469,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Shoujo Rei",
+      "title_canonical": "少女レイ",
+      "original_artist": "みきとP",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_526feb6ad4",
+      "start_seconds": 2857,
+      "end_seconds": 3145,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Shiwase Ne Tsuite watashi Ga 5",
+      "title_canonical": "幸せについて私が知っている5つの方法",
+      "original_artist": "坂本真綾",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_155181613d",
+      "start_seconds": 3379,
+      "end_seconds": 3718,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Kawaranai Mono",
+      "title_canonical": "変わらないもの",
+      "original_artist": "奥華子",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_ba0359d16e",
+      "start_seconds": 3985,
+      "end_seconds": 4192,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Tada Kimi ni Nare",
+      "title_canonical": "ただ君に晴れ",
+      "original_artist": "ヨルシカ",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_e10ff894cb",
+      "start_seconds": 4374,
+      "end_seconds": 4594,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Kawaite Gomen",
+      "title_canonical": "可愛くてごめん",
+      "original_artist": "HoneyWorks",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_2d58016669",
+      "start_seconds": 4811,
+      "end_seconds": 5069,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Kawaiku Naritai",
+      "title_canonical": "可愛くなりたい",
+      "original_artist": "HoneyWorks",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": "含部分即興改編歌詞",
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_3da1b4ffa6",
+      "start_seconds": 5543,
+      "end_seconds": 5844,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Yesterday",
+      "title_canonical": "イエスタデイ",
+      "original_artist": "Official髭男dism",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_072209f69c",
+      "start_seconds": 5990,
+      "end_seconds": 6187,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Hitorinbo Envy",
+      "title_canonical": "独りんぼエンヴィー",
+      "original_artist": "koyori",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_a38517eb1d",
+      "start_seconds": 6591,
+      "end_seconds": 6848,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Yume To Hazakura",
+      "title_canonical": "夢と葉桜",
+      "original_artist": "青木月光",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_7ca830d88f",
+      "start_seconds": 7073,
+      "end_seconds": 7344,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Tsuguru Kaikyo Fuyugeshiki",
+      "title_canonical": "津軽海峡・冬景色",
+      "original_artist": "石川さゆり",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_25c6c49a8c",
+      "start_seconds": 7629,
+      "end_seconds": 7920,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "Dry Flower",
+      "title_canonical": "ドライフラワー",
+      "original_artist": "優里",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": "無導唱伴奏（前段曾搶拍重來）",
+      "clips": []
+    },
+    {
+      "track_index": 14,
+      "song_id": "song_f3b781ecda",
+      "start_seconds": 7977,
+      "end_seconds": 8199,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "HOT LIMIT",
+      "title_canonical": "HOT LIMIT",
+      "original_artist": "T.M.Revolution",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 714,
+      "title_zh_tw": "開場與監獄探視劇情",
+      "summary_zh_tw": "接續前兩年的情人節企劃，被關在監獄長達一年的 GuyRyS 迎來 IRyS 探監，兩人鬥嘴並回顧去年的違規事件，準備以歌曲揭開序幕。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 934,
+      "end_seconds": 1145,
+      "title_zh_tw": "探監室對話與越獄鋪陳",
+      "summary_zh_tw": "IRyS 與 GuyRyS 爭論去年吃霸王餐與超速的責任歸屬，並提到兄長買鍵盤的話題，隨後預告將用魔法協助越獄。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1412,
+      "end_seconds": 2175,
+      "title_zh_tw": "影分身調虎離山與開車越獄",
+      "summary_zh_tw": "IRyS 說明用修好的車撞破牢房的計劃，並施展影分身之術分散警衛注意力後成功救出 GuyRyS，兩人開車前往海邊約會。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 2469,
+      "end_seconds": 2857,
+      "title_zh_tw": "車上閒聊與愛心便當",
+      "summary_zh_tw": "兩人聊起許久沒去海邊的話題，IRyS 拿出親手製作的梅干白飯便當給 GuyRyS 吃，並以此帶出美食動畫歌曲。",
+      "clips": []
+    },
+    {
+      "chapter_index": 5,
+      "start_seconds": 3145,
+      "end_seconds": 3379,
+      "title_zh_tw": "車窗插曲與海邊前夕",
+      "summary_zh_tw": "GuyRyS 偷偷把吃不下的食物吐出窗外被發現後找藉口掩飾，兩人慶祝迎來第三個情人節並繼續開車前往海灘。",
+      "clips": []
+    },
+    {
+      "chapter_index": 6,
+      "start_seconds": 3718,
+      "end_seconds": 3985,
+      "title_zh_tw": "抵達海灘與換裝約會",
+      "summary_zh_tw": "抵達海邊後 IRyS 換上新衣服登場，兩人一邊吹海風享用海邊大餐，一邊確保分身仍在拖住警衛。",
+      "clips": []
+    },
+    {
+      "chapter_index": 7,
+      "start_seconds": 4192,
+      "end_seconds": 4374,
+      "title_zh_tw": "冷盤拼盤發音烏龍",
+      "summary_zh_tw": "兩人研究桌上的法式冷肉拼盤（Charcuterie）發音，IRyS 誤以為對方在誇自己可愛而展開一段逗趣互動。",
+      "clips": []
+    },
+    {
+      "chapter_index": 8,
+      "start_seconds": 4594,
+      "end_seconds": 4811,
+      "title_zh_tw": "法式晚餐閒聊",
+      "summary_zh_tw": "IRyS 查完正確發音後發現並非稱讚自己可愛而有些小失落，笑稱這段即興演出沒有劇本，隨即準備下一首歌。",
+      "clips": []
+    },
+    {
+      "chapter_index": 9,
+      "start_seconds": 5069,
+      "end_seconds": 5543,
+      "title_zh_tw": "警衛追捕與泳裝脫身",
+      "summary_zh_tw": "警衛追到海邊餐廳，IRyS 讓 GuyRyS 先逃跑，自己則在桌下換上泳裝讓警衛暈眩倒地後，再度瞬移回車上前往下一個地點。",
+      "clips": []
+    },
+    {
+      "chapter_index": 10,
+      "start_seconds": 5844,
+      "end_seconds": 5990,
+      "title_zh_tw": "情人節巧克力香蕉危機",
+      "summary_zh_tw": "IRyS 拿出去年保存下來的巧克力香蕉想送給 GuyRyS，嚇得對方一度躲起來，最後巧克力融化才化解危機。",
+      "clips": []
+    },
+    {
+      "chapter_index": 11,
+      "start_seconds": 6187,
+      "end_seconds": 6591,
+      "title_zh_tw": "雪地溫泉會館",
+      "summary_zh_tw": "兩人開車來到下雪的山區溫泉，穿著泳裝泡進露天混浴，在溫暖的池水中準備演唱和風曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 12,
+      "start_seconds": 6848,
+      "end_seconds": 7073,
+      "title_zh_tw": "溫泉選曲與冬日氛圍",
+      "summary_zh_tw": "在雪中泡湯邊喝水邊討論適合冬天與雪景的歌單，整理歌單時決定挑戰演歌。",
+      "clips": []
+    },
+    {
+      "chapter_index": 13,
+      "start_seconds": 7344,
+      "end_seconds": 7629,
+      "title_zh_tw": "童年回憶與五十度高溫湯池",
+      "summary_zh_tw": "IRyS 分享小時候和爸爸去卡拉 OK 學唱演歌的回憶，同時溫泉水溫飆升到攝氏 50 度，讓 GuyRyS 快熱昏並開放觀眾點歌。",
+      "clips": []
+    },
+    {
+      "chapter_index": 14,
+      "start_seconds": 8199,
+      "end_seconds": 9396,
+      "title_zh_tw": "溫泉暈倒、夢境教室與大結局雜談",
+      "summary_zh_tw": "GuyRyS 在高溫溫泉中昏倒後醒來發現身處教室，原來一切只是夢境；隨後他又掉進異次元空間並被 IRyS 用傳送魔法救回，最後 IRyS 感謝大家收看並分享僅花 24 小時籌備本次企劃的心得。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b001",
+  "source_generated_at": "2026-12-14T04:56:00Z"
+}

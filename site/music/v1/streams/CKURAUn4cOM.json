@@ -1,0 +1,110 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "CKURAUn4cOM",
+  "channel_id": "UCP0BspO_AMEe3aQqqpo89Dg",
+  "channel_name": "Moona Hoshinova",
+  "group": "ID",
+  "member_status": "active",
+  "title": "Moona Hoshinova - Chill Acoustic Piano Night with Moona",
+  "published_at": "2021-12-03T17:30:13Z",
+  "duration_seconds": 1885,
+  "category": "music_live",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "Moona Hoshinova"
+  ],
+  "stream_summary_zh_tw": "Moona Hoshinova 參與 YouTube Music Weekend 的不插電鋼琴夜晚特別節目《Chill Acoustic Piano Night with Moona》。全場以溫柔的鋼琴伴奏重新詮釋了 4 首 hololive 相關曲目，依序為〈BLUE CLAPPER〉、〈至上主義アドトラック〉、個人首支原創曲〈愛の小さな歌〉（Ai no Chiisana Uta），以及 hololive Indonesia 團體曲〈id:entity voices〉。",
+  "track_count": 4,
+  "playable_track_count": 4,
+  "talk_chapter_count": 2,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_99d61dd9b9",
+      "start_seconds": 231,
+      "end_seconds": 463,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "BLUE CLAPPER",
+      "title_canonical": "BLUE CLAPPER",
+      "original_artist": "hololive 5th Generation",
+      "singers": [
+        "Moona Hoshinova"
+      ],
+      "version_note": "Acoustic piano version",
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_d795311a70",
+      "start_seconds": 560,
+      "end_seconds": 856,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "至上主義アドトラック",
+      "title_canonical": "至上主義アドトラック",
+      "original_artist": "hololive IDOL PROJECT",
+      "singers": [
+        "Moona Hoshinova"
+      ],
+      "version_note": "Acoustic piano version",
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_3e9e8f7099",
+      "start_seconds": 910,
+      "end_seconds": 1232,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Ai no Chiisana Uta",
+      "title_canonical": "愛の小さな歌",
+      "original_artist": "Moona Hoshinova",
+      "singers": [
+        "Moona Hoshinova"
+      ],
+      "version_note": "Acoustic piano version",
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_f8d541bb75",
+      "start_seconds": 1490,
+      "end_seconds": 1785,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "id:entity voices",
+      "title_canonical": "id:entity voices",
+      "original_artist": "hololive Indonesia",
+      "singers": [
+        "Moona Hoshinova"
+      ],
+      "version_note": "Acoustic piano version",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 231,
+      "title_zh_tw": "開場問候與鋼琴不插電企劃介紹",
+      "summary_zh_tw": "Moona 向觀眾問候並介紹本次 YouTube Music Weekend 鋼琴伴奏特別節目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1785,
+      "end_seconds": 1880,
+      "title_zh_tw": "謝幕與感謝",
+      "summary_zh_tw": "演唱完〈id:entity voices〉後感謝樂迷收聽並道別。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b064",
+  "source_generated_at": "2026-12-14T08:40:00Z"
+}

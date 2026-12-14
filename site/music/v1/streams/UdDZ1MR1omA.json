@@ -1,0 +1,254 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "UdDZ1MR1omA",
+  "channel_id": "UC8rcEBzJSleTkf_-agPM20g",
+  "channel_name": "IRyS",
+  "group": "EN",
+  "member_status": "active",
+  "title": "【Karaoke!!】Isn’t it time for some more Karaoke Night?",
+  "published_at": "2021-10-12T13:55:33Z",
+  "duration_seconds": 10057,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "partial_setlist",
+  "setlist_source": "gemini_reconstructed",
+  "participants": [
+    "IRyS"
+  ],
+  "stream_summary_zh_tw": "此場為 IRyS 於 2021 年 10 月 12 日舉辦的夜間歌回直播。全場共演唱 12 首歌曲，以《魔法少女小圓》及動畫主題曲（〈ルミナス〉、〈Magia〉、〈U〉、〈いけないボーダーライン〉、〈Beautiful World〉、〈Sing My Pleasure〉、〈ほうき星〉）與 Official髭男dism 曲目（〈ノーダウト〉、〈Sweet Tweet〉）為主軸，其中 3 首因英文字幕僅標記為外語演唱且缺乏曲名提及而暫無法確認曲名，曲間穿插雀尾螳螂蝦冷知識與生活雜談。",
+  "track_count": 12,
+  "playable_track_count": 12,
+  "talk_chapter_count": 4,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_64a477841d",
+      "start_seconds": 460,
+      "end_seconds": 780,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "未確認曲（日語或外語新練曲目）",
+      "title_canonical": "未確認曲（日語或外語新練曲目）",
+      "original_artist": "未確認",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": "開播前兩小時新學曲目；英文字幕僅標記為 foreign",
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_786ba86ee4",
+      "start_seconds": 1081,
+      "end_seconds": 1474,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "未確認曲（日語或外語曲目）",
+      "title_canonical": "未確認曲（日語或外語曲目）",
+      "original_artist": "未確認",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": "英文字幕僅標記為 foreign，未提及曲名",
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_0d54213670",
+      "start_seconds": 1980,
+      "end_seconds": 2114,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ルミナス",
+      "title_canonical": "ルミナス",
+      "original_artist": "ClariS",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": "TV Size",
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_3bb6d1d0de",
+      "start_seconds": 2481,
+      "end_seconds": 2616,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Magia",
+      "title_canonical": "Magia",
+      "original_artist": "Kalafina",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": "TV Size",
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_53587d945e",
+      "start_seconds": 2980,
+      "end_seconds": 3234,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "U",
+      "title_canonical": "U",
+      "original_artist": "millennium parade × Belle",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_7683859650",
+      "start_seconds": 3600,
+      "end_seconds": 3954,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "いけないボーダーライン",
+      "title_canonical": "いけないボーダーライン",
+      "original_artist": "ワルキューレ",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_1dc85b7fb5",
+      "start_seconds": 4227,
+      "end_seconds": 4454,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ノーダウト",
+      "title_canonical": "ノーダウト",
+      "original_artist": "Official髭男dism",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_04f1eeb6de",
+      "start_seconds": 4769,
+      "end_seconds": 5064,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Sweet Tweet",
+      "title_canonical": "Sweet Tweet",
+      "original_artist": "Official髭男dism",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_7bc14fedee",
+      "start_seconds": 5559,
+      "end_seconds": 5785,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "未確認曲（催淚動畫歌曲）",
+      "title_canonical": "未確認曲（催淚動畫歌曲）",
+      "original_artist": "未確認",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": "英文字幕僅標記為 foreign，僅提及看過該動畫後聽了會落淚",
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_be35b72e44",
+      "start_seconds": 6170,
+      "end_seconds": 6506,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Beautiful World",
+      "title_canonical": "Beautiful World",
+      "original_artist": "宇多田ヒカル",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_cb587dd020",
+      "start_seconds": 6781,
+      "end_seconds": 7094,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Sing My Pleasure",
+      "title_canonical": "Sing My Pleasure",
+      "original_artist": "ヴィヴィ（Vo.八木海莉）",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_1db35917ca",
+      "start_seconds": 7311,
+      "end_seconds": 7534,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "ほうき星",
+      "title_canonical": "ほうき星",
+      "original_artist": "ユンナ",
+      "singers": [
+        "IRyS"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 0,
+      "end_seconds": 460,
+      "title_zh_tw": "開場問候與歌單準備",
+      "summary_zh_tw": "感謝觀眾 Super Chat 並說明本場會演唱新學的歌曲與經典曲目。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 776,
+      "end_seconds": 1081,
+      "title_zh_tw": "汽水禁令與雀尾螳螂蝦雜談",
+      "summary_zh_tw": "談論因唱歌而少喝汽水，並分享近期在 YouTube 看到的雀尾螳螂蝦重拳冷知識。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 1525,
+      "end_seconds": 1980,
+      "title_zh_tw": "納豆飯與《銀河騎士傳》心得",
+      "summary_zh_tw": "分享沙拉與納豆飯的飲食習慣，並大力推薦《銀河騎士傳》動畫與劇場版。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 7534,
+      "end_seconds": 10056,
+      "title_zh_tw": "結尾感謝與 Super Chat 回應",
+      "summary_zh_tw": "安可結束後感謝觀眾收聽並進行結尾雜談與致謝。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "r-b068",
+  "source_generated_at": "2026-12-14T09:12:00Z"
+}
