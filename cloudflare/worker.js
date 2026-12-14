@@ -1,8 +1,11 @@
-/* Cloudflare Worker for HoloDocchi Music (/m/*)
+/* Cloudflare Worker for HoloDocchi Music (/m, /m/, /m/*)
  * - Routes /m/{videoId} and /m/{videoId}/{startSeconds} directly to /m/index.html
  *   without relaxing CSP or using inline scripts.
  * - Dynamically injects Open Graph / Twitter Card metadata from static
- *   /music/v1/streams/{videoId}.json assets (zero external API calls).
+ *   /music/v1/ JSON assets (zero external API calls) for:
+ *     1. Single track shares (/m/{videoId}/{sec})
+ *     2. Full stream shares (/m/{videoId})
+ *     3. Member playlists & keyword search shares (/m/?member=...&q=...)
  */
 
 const MUSIC_ROUTE_RE = /^\/m\/([A-Za-z0-9_-]{11})(?:\/(\d+))?\/?$/;
@@ -11,6 +14,10 @@ function cleanOneLine(text, maxLen) {
   const s = String(text || "").replace(/\s+/g, " ").trim();
   if (!maxLen || s.length <= maxLen) return s;
   return `${s.slice(0, Math.max(1, maxLen - 1)).trim()}…`;
+}
+
+function norm(s) {
+  return String(s || "").normalize("NFKC").toLowerCase().trim();
 }
 
 function findTrackAtSecond(tracks, startSec) {
@@ -52,7 +59,7 @@ function buildMetaForStream(detail, videoId, startSec, canonicalUrl) {
       : "";
     return {
       title: `♪ ${songTitle} — ${singers}｜HoloDocchi Music`,
-      ogTitle: `♪ ${songTitle} — ${singers}`,
+      ogTitle: `♪ ${songTitle} — ${singers}｜HoloDocchi Music`,
       description: cleanOneLine(
         `${artistPart}${streamTitle}（共 ${trackCount} 首，點開即播並自動跳過雜談）`,
         160
@@ -73,10 +80,133 @@ function buildMetaForStream(detail, videoId, startSec, canonicalUrl) {
 
   return {
     title: `${member} — ${streamTitle}｜HoloDocchi Music`,
-    ogTitle: `${member}｜${streamTitle}`,
+    ogTitle: `${member}｜${streamTitle}｜HoloDocchi Music`,
     description: cleanOneLine(desc, 160),
     ogImage,
     ogUrl: canonicalUrl,
+  };
+}
+
+function buildMetaForBrowseFilter(url, streams, members) {
+  const params = url.searchParams;
+  const q = (params.get("q") || "").trim();
+  const rawMembers = (params.get("member") || "")
+    .split(",")
+    .map((s) => s.trim())
+    .filter(Boolean);
+  const memberMode = params.get("mode") === "and" ? "and" : "or";
+  const typeFilter = params.get("type");
+
+  if (!q && rawMembers.length === 0 && typeFilter !== "karaoke" && typeFilter !== "3d_live") {
+    return null;
+  }
+
+  // Build member alias lookup
+  const byName = new Map();
+  const byChannel = new Map();
+  for (const m of members || []) {
+    if (m.channel_id) byChannel.set(m.channel_id, m);
+    for (const a of [m.canonical_name, m.display_name, ...(m.aliases || [])]) {
+      const k = norm(a);
+      if (k) byName.set(k, m);
+    }
+  }
+
+  const resolvedMembers = rawMembers.map((raw) => {
+    const entry = byName.get(norm(raw));
+    const aliasSet = new Set([norm(raw)]);
+    if (entry) {
+      for (const a of [entry.canonical_name, entry.display_name, ...(entry.aliases || [])]) {
+        const k = norm(a);
+        if (k) aliasSet.add(k);
+      }
+    }
+    return {
+      label: entry ? entry.canonical_name || entry.display_name : raw,
+      channelId: entry ? entry.channel_id : null,
+      aliasSet,
+    };
+  });
+
+  const tokens = q ? norm(q).split(/\s+/).filter(Boolean) : [];
+
+  const matched = [];
+  for (const s of streams || []) {
+    if (typeFilter === "karaoke" || typeFilter === "3d_live") {
+      if (s.type_bucket !== typeFilter) continue;
+    }
+
+    if (resolvedMembers.length > 0) {
+      const streamNames = new Set(
+        [s.channel_name, ...(s.participants || []), ...(s.tracks || []).flatMap((t) => t.sg || [])]
+          .map(norm)
+          .filter(Boolean)
+      );
+      const matchesOne = (rm) =>
+        (rm.channelId && s.channel_id === rm.channelId) ||
+        Array.from(rm.aliasSet).some((a) => streamNames.has(a));
+      const ok = memberMode === "and" ? resolvedMembers.every(matchesOne) : resolvedMembers.some(matchesOne);
+      if (!ok) continue;
+    }
+
+    if (tokens.length > 0) {
+      const hay = norm(
+        [
+          s.title,
+          s.channel_name,
+          ...(s.participants || []),
+          ...(s.tracks || []).flatMap((t) => [t.t, t.a, ...(t.sg || [])]),
+        ].join(" ")
+      );
+      if (!tokens.every((tok) => hay.includes(tok))) continue;
+    }
+
+    matched.push(s);
+  }
+
+  const totalTracks = matched.reduce((acc, s) => acc + (s.track_count || (s.tracks || []).length), 0);
+  const topStream = matched[0] || null;
+  const ogImage = topStream
+    ? `https://i.ytimg.com/vi/${topStream.video_id}/maxresdefault.jpg`
+    : `${url.origin}/assets/og-music.png`;
+
+  const memberLabels = resolvedMembers.map((m) => m.label).join(memberMode === "and" ? " × " : "・");
+  const typeLabel = typeFilter === "3d_live" ? "3D Live" : typeFilter === "karaoke" ? "歌回" : "歌回歌單";
+
+  let heading = "";
+  if (memberLabels && q) {
+    heading = `♪ ${memberLabels}「${q}」${typeLabel}（共 ${matched.length} 場）`;
+  } else if (memberLabels) {
+    heading = `♪ ${memberLabels} ${typeLabel}（共 ${matched.length} 場・${totalTracks} 首）`;
+  } else if (q) {
+    heading = `♪ 「${q}」Hololive 歌回搜尋（共 ${matched.length} 場）`;
+  } else {
+    heading = `♪ Hololive ${typeLabel}總整理（共 ${matched.length} 場・${totalTracks} 首）`;
+  }
+
+  const seenSongs = new Set();
+  const sampleSongs = [];
+  for (const s of matched.slice(0, 6)) {
+    for (const t of s.tracks || []) {
+      if (t.t && !seenSongs.has(t.t)) {
+        seenSongs.add(t.t);
+        sampleSongs.push(cleanOneLine(t.t, 24));
+        if (sampleSongs.length >= 5) break;
+      }
+    }
+    if (sampleSongs.length >= 5) break;
+  }
+
+  const desc = sampleSongs.length
+    ? `收錄曲目：${sampleSongs.join(" / ")}…｜點開即播並自動跳過雜談`
+    : "搜尋 Hololive 歌回與 3D Live 歌單，點一首就從那裡播，自動跳過雜談純聽歌。";
+
+  return {
+    title: `${heading}｜HoloDocchi Music`,
+    ogTitle: `${heading}｜HoloDocchi Music`,
+    description: cleanOneLine(desc, 160),
+    ogImage,
+    ogUrl: url.toString(),
   };
 }
 
@@ -105,14 +235,59 @@ class MetaRewriter {
   }
 }
 
+function rewriteHtml(htmlRes, meta) {
+  const rewriter = new MetaRewriter(meta);
+  return new HTMLRewriter()
+    .on("title", rewriter)
+    .on("meta[property^='og:']", rewriter)
+    .on("meta[name^='twitter:']", rewriter)
+    .on("meta[name='description']", rewriter)
+    .transform(htmlRes);
+}
+
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
     const match = url.pathname.match(MUSIC_ROUTE_RE);
+
+    // 1. Browse page with member / search query params (/m?member=... or /m/?q=...)
+    if (!match && (url.pathname === "/m" || url.pathname === "/m/")) {
+      const hasFilter =
+        url.searchParams.has("member") ||
+        url.searchParams.has("q") ||
+        url.searchParams.has("type");
+      if (!hasFilter) {
+        return env.ASSETS.fetch(request);
+      }
+
+      const indexReq = new Request(new URL("/m/index.html", url.origin), {
+        method: "GET",
+        headers: request.headers,
+      });
+      const htmlRes = await env.ASSETS.fetch(indexReq);
+      if (!htmlRes.ok) return htmlRes;
+
+      try {
+        const [streamsRes, membersRes] = await Promise.all([
+          env.ASSETS.fetch(new Request(new URL("/music/v1/index/streams.json", url.origin))),
+          env.ASSETS.fetch(new Request(new URL("/music/v1/index/members.json", url.origin))),
+        ]);
+        if (streamsRes.ok && membersRes.ok) {
+          const [streamsIdx, membersIdx] = await Promise.all([streamsRes.json(), membersRes.json()]);
+          const meta = buildMetaForBrowseFilter(url, streamsIdx.streams || [], membersIdx.members || []);
+          if (meta) return rewriteHtml(htmlRes, meta);
+        }
+      } catch {
+        // Fall through to static /m/index.html
+      }
+      return htmlRes;
+    }
+
     if (!match) {
       return env.ASSETS.fetch(request);
     }
 
+    // 2. Stream / Track share page (/m/{videoId} or /m/{videoId}/{sec})
     const videoId = match[1];
     const startSec = match[2] !== undefined ? Number(match[2]) : null;
     const indexReq = new Request(new URL("/m/index.html", url.origin), {
@@ -124,7 +299,6 @@ export default {
       return htmlRes;
     }
 
-    // Read static stream JSON directly from ASSETS (no external API calls)
     let detail = null;
     try {
       const jsonRes = await env.ASSETS.fetch(
@@ -143,12 +317,6 @@ export default {
 
     const canonicalUrl = `${url.origin}/m/${videoId}${startSec !== null ? `/${startSec}` : ""}`;
     const meta = buildMetaForStream(detail, videoId, startSec, canonicalUrl);
-    const rewriter = new MetaRewriter(meta);
-    return new HTMLRewriter()
-      .on("title", rewriter)
-      .on("meta[property^='og:']", rewriter)
-      .on("meta[name^='twitter:']", rewriter)
-      .on("meta[name='description']", rewriter)
-      .transform(htmlRes);
+    return rewriteHtml(htmlRes, meta);
   },
 };

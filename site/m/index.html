@@ -107,7 +107,15 @@
 
       <div class="mz-search-summary-row">
         <div id="mzSearchSummary" class="mz-search-summary" role="status" aria-live="polite"></div>
-        <button id="mzRandomFilteredBtn" class="mz-btn mz-btn-sm mz-btn-secondary" type="button" hidden>🔀 隨機聽這批結果</button>
+        <div class="mz-summary-actions">
+          <button id="mzRandomFilteredBtn" class="mz-btn mz-btn-sm mz-btn-secondary" type="button" hidden>🔀 隨機聽這批結果</button>
+          <button id="mzShareFilterBtn" class="mz-btn mz-btn-sm mz-share-x-btn" type="button" title="分享這份歌單清單到 X（手機開啟系統分享）" aria-label="分享清單到 X" hidden>
+            <svg class="mz-x-ico" viewBox="0 0 20 20" aria-hidden="true">
+              <path d="M11.6 8.8 17.5 2h-1.4l-5.1 5.9L6.9 2H2.2l6.2 9-6.2 7.2h1.4l5.4-6.3 4.3 6.3H18l-6.4-9.4zm-1.9 2.2-.6-.9L4.1 3h2.1l4 5.7.6.9 5.2 7.4h-2.1l-4.2-6z" fill="currentColor"/>
+            </svg>
+            <span>分享清單</span>
+          </button>
+        </div>
       </div>
 
       <!-- Streams results -->

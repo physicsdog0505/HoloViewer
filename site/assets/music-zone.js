@@ -1285,6 +1285,13 @@
       }
     }
 
+    const shareFilterBtn = $("mzShareFilterBtn");
+    if (shareFilterBtn) {
+      shareFilterBtn.hidden = !(hasActiveFilter && matchedStreams.length > 0);
+      shareFilterBtn.dataset.streamCount = String(matchedStreams.length);
+      shareFilterBtn.dataset.songCount = String(matchedSongs.length);
+    }
+
     const isEmpty =
       state.viewTab === "streams" ? matchedStreams.length === 0 : matchedSongs.length === 0;
     $("mzEmptyState").hidden = !isEmpty;
@@ -2460,6 +2467,37 @@
         showToast("目前沒有可隨機播放的曲目");
       }
     };
+
+    const shareFilterBtn = $("mzShareFilterBtn");
+    if (shareFilterBtn) {
+      shareFilterBtn.onclick = async () => {
+        const url = `${location.origin}${currentBrowseUrl()}`;
+        const streamCount = shareFilterBtn.dataset.streamCount || "0";
+        const songCount = shareFilterBtn.dataset.songCount || "0";
+        const memberLabels = state.selectedMembers.map((m) => m.label).join(state.memberMode === "and" ? " × " : "・");
+        const q = state.query.trim();
+        const activeType = effectiveTypeFilter();
+        const typeLbl = activeType === "3d_live" ? "3D Live" : activeType === "karaoke" ? "歌回" : "歌回歌單";
+        let head = "";
+        if (memberLabels && q) head = `${memberLabels}「${q}」${typeLbl}`;
+        else if (memberLabels) head = `${memberLabels} ${typeLbl}`;
+        else if (q) head = `「${q}」Hololive 歌回整理`;
+        else head = `Hololive ${typeLbl}整理`;
+        const text = `♪ ${head}（共 ${streamCount} 場・${songCount} 首） #ホロライブ #歌枠`;
+        const isCoarsePointer =
+          typeof window.matchMedia === "function" && window.matchMedia("(pointer: coarse)").matches;
+        if (isCoarsePointer && typeof navigator.share === "function") {
+          try {
+            await navigator.share({ title: `${head}｜HoloDocchi Music`, text, url });
+            return;
+          } catch (err) {
+            if (err && err.name === "AbortError") return;
+          }
+        }
+        const intentUrl = `https://x.com/intent/post?text=${encodeURIComponent(text)}&url=${encodeURIComponent(url)}`;
+        window.open(intentUrl, "_blank", "noopener,noreferrer");
+      };
+    }
 
     $("mzRandomFilteredBtn").onclick = () => {
       const pool = state.lastSearchCandidates || [];
