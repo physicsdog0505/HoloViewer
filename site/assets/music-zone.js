@@ -1313,6 +1313,7 @@
 
   function renderStreamCards(matchedStreams) {
     const container = $("mzStreamList");
+    container.removeAttribute("aria-busy");
     container.innerHTML = "";
 
     for (const { stream, matchedTrackIndices, isGuestMemberMatch, matchedGuestFilters } of matchedStreams) {
