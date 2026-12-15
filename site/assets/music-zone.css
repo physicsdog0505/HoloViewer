@@ -21,10 +21,17 @@
 
 * { box-sizing: border-box; }
 [hidden] { display: none !important; }
-html { scroll-behavior: smooth; }
+html {
+  scroll-behavior: smooth;
+  overflow-x: clip;
+  overscroll-behavior-x: none;
+}
 body {
   margin: 0;
   min-height: 100vh;
+  max-width: 100%;
+  overflow-x: clip;
+  overscroll-behavior-x: none;
   background: var(--bg);
   color: var(--text);
   font-family: Inter, "Noto Sans TC", "PingFang TC", system-ui, -apple-system, sans-serif;
@@ -133,19 +140,19 @@ code {
 .mz-link-btn:hover { color: var(--text); text-decoration: underline; }
 
 /* Main container */
-.mz-main { max-width: 1320px; margin: 0 auto; padding: 20px 20px 64px; }
+.mz-main { max-width: 1320px; margin: 0 auto; padding: 20px 20px 64px; overflow-x: clip; }
 
 /* Search Bar */
 .mz-search-bar {
   background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius);
   padding: 14px 16px; box-shadow: var(--shadow); margin-bottom: 16px;
-  display: grid; gap: 12px;
+  display: grid; grid-template-columns: minmax(0, 1fr); gap: 12px;
 }
 .mz-search-top-row {
-  display: flex; align-items: center; gap: 10px; flex-wrap: wrap;
+  display: flex; align-items: center; gap: 10px; flex-wrap: wrap; min-width: 0;
 }
 .mz-search-input-wrap {
-  position: relative; display: flex; align-items: center; flex: 1 1 320px;
+  position: relative; display: flex; align-items: center; flex: 1 1 280px; min-width: 0;
 }
 .mz-hero-quick { display: flex; gap: 8px; flex-wrap: wrap; flex-shrink: 0; }
 .mz-search-icon {
@@ -295,7 +302,7 @@ code {
 .mz-search-summary { font-size: 13px; color: var(--muted); font-weight: 600; }
 
 /* Stream cards (HoloIndex-style) */
-.mz-stream-list { display: grid; gap: 14px; }
+.mz-stream-list { display: grid; grid-template-columns: minmax(0, 1fr); gap: 14px; }
 @keyframes mzSkeletonPulse {
   0%, 100% { opacity: 0.55; }
   50% { opacity: 0.95; }
@@ -339,6 +346,7 @@ code {
 .mz-stream-title-btn {
   margin: 0; cursor: pointer; user-select: text;
   font-size: 16px; font-weight: 800; line-height: 1.35; letter-spacing: -0.015em;
+  overflow-wrap: anywhere;
 }
 .mz-stream-title-btn:hover { color: var(--brand); }
 
@@ -355,7 +363,7 @@ code {
 }
 
 /* Track preview list inside stream card */
-.mz-track-preview { display: grid; gap: 4px; }
+.mz-track-preview { display: grid; grid-template-columns: minmax(0, 1fr); gap: 4px; }
 .mz-track-row {
   display: grid; grid-template-columns: 56px minmax(0, 1fr) auto; align-items: start; gap: 6px 10px;
   padding: 7px 10px; border-radius: 10px; border: 1px solid transparent;
@@ -387,7 +395,7 @@ code {
 .mz-expand-btn:hover { color: var(--text); border-color: var(--text); background: var(--surface-2); }
 
 /* Song results cards */
-.mz-song-list { display: grid; gap: 12px; }
+.mz-song-list { display: grid; grid-template-columns: minmax(0, 1fr); gap: 12px; }
 .mz-song-card {
   background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius);
   padding: 14px 16px; display: grid; grid-template-columns: minmax(0, 1fr); gap: 10px;
@@ -717,14 +725,14 @@ body.has-mini-player .mz-main { padding-bottom: 120px; }
   background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius);
   padding: 16px;
 }
-.mz-details-block, .mz-clips-block { display: grid; gap: 14px; }
+.mz-details-block, .mz-clips-block { display: grid; grid-template-columns: minmax(0, 1fr); gap: 14px; }
 .mz-stream-info-head {
   display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap;
   margin-bottom: 8px;
 }
 .mz-meta-text { font-size: 12px; color: var(--muted); margin-left: 6px; }
-.mz-detail-title { margin: 0 0 8px; font-size: 17px; line-height: 1.4; }
-.mz-detail-summary { margin: 0; font-size: 13.5px; color: #3c3a36; line-height: 1.65; }
+.mz-detail-title { margin: 0 0 8px; font-size: 17px; line-height: 1.4; overflow-wrap: anywhere; }
+.mz-detail-summary { margin: 0; font-size: 13.5px; color: #3c3a36; line-height: 1.65; overflow-wrap: anywhere; }
 
 .mz-card-head {
   display: flex; align-items: flex-start; justify-content: space-between; gap: 10px;
@@ -832,30 +840,30 @@ body.has-mini-player .mz-main { padding-bottom: 120px; }
   .mz-search-bar { padding: 12px; gap: 9px; }
   .mz-search-top-row { gap: 8px; }
   .mz-hero-quick {
-    width: 100%; display: grid; grid-template-columns: 1fr 1fr; gap: 8px;
+    width: 100%; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px;
   }
   .mz-hero-quick .mz-btn { width: 100%; justify-content: center; }
   .mz-controls-row {
-    display: grid; grid-template-columns: 1fr; gap: 8px;
+    display: grid; grid-template-columns: minmax(0, 1fr); gap: 8px;
   }
   .mz-controls-row > .mz-segmented {
-    width: 100%; display: grid; grid-template-columns: 1fr 1fr;
+    width: 100%; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr));
   }
   .mz-controls-row > .mz-segmented .mz-seg-btn { justify-content: center; }
   .mz-filter-group {
-    width: 100%; display: grid; grid-template-columns: 1fr 1fr; gap: 8px;
+    width: 100%; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px;
   }
   .mz-filter-group .mz-chip { width: 100%; justify-content: center; }
   .mz-controls-right {
-    width: 100%; display: flex; align-items: center; gap: 8px;
+    width: 100%; display: flex; align-items: center; gap: 8px; min-width: 0;
   }
-  .mz-member-trigger { flex: 1 1 auto; justify-content: space-between; }
+  .mz-member-trigger { flex: 1 1 auto; min-width: 0; justify-content: space-between; }
   .mz-sort-label { flex-shrink: 0; }
   .mz-sort-label select { height: 34px; padding: 0 8px; }
-  .mz-stream-card { grid-template-columns: 1fr; gap: 10px; }
+  .mz-stream-card { grid-template-columns: minmax(0, 1fr); gap: 10px; }
   .mz-track-row { grid-template-columns: 48px minmax(0, 1fr); gap: 3px 8px; }
   .mz-track-singers { grid-column: 2; max-width: none; text-align: left; }
-  .mz-clip-list { grid-template-columns: 1fr; }
+  .mz-clip-list { grid-template-columns: minmax(0, 1fr); }
 
   /* Mobile player: flatten wrappers so ONLY the 16:9 video frame sticks at top:0 across full page scroll */
   .mz-player-grid {
@@ -960,6 +968,7 @@ body.has-pocket-overlay { overflow: hidden; background: #000 !important; }
   background: #000; color: #f5f5f7;
   display: flex; align-items: stretch; justify-content: center;
   padding: calc(max(24px, env(safe-area-inset-top) + 14px)) 24px calc(88px + env(safe-area-inset-bottom));
+  overflow: hidden; overscroll-behavior: none;
   touch-action: none; user-select: none;
   -webkit-user-select: none;
 }
