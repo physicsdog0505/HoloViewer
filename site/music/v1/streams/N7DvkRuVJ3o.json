@@ -19,7 +19,7 @@
   "track_count": 12,
   "playable_track_count": 12,
   "talk_chapter_count": 8,
-  "clip_count": 2,
+  "clip_count": 3,
   "tracks": [
     {
       "track_index": 1,
@@ -287,6 +287,19 @@
       "channel_name": "【時坂】高性能ロボ子烤肉店【復健模式】",
       "published_at": null,
       "duration_seconds": 90,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "VNUgdr93-os",
+      "title": "即使是不太喝酒的蘿蔔子,也知道喝醉的時候把酒吐出來會比較舒服,但她就是不想吐出來。蘿蔔子：馬自立跟法姆比喝酒喝到宿醉?【蘿蔔子/ロボ子/ROBOCO】【HOLOLIVE中文】",
+      "channel_name": "【時坂】高性能ロボ子烤肉店【復健模式】",
+      "published_at": null,
+      "duration_seconds": 73,
       "source_start_seconds": null,
       "attach_type": "stream",
       "track_index": null,
