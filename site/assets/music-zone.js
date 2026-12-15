@@ -1434,8 +1434,14 @@
 
         const singersEl = document.createElement("span");
         singersEl.className = "mz-track-singers";
-        if (t.sg && t.sg.length > 0 && (t.sg.length > 1 || t.sg[0] !== stream.channel_name)) {
-          singersEl.textContent = t.sg.map((sg) => resolveMemberDisplayName(state.memberIndex, sg, null)).join(" · ");
+        const resolvedSingers = (t.sg || []).map((sg) =>
+          resolveMemberDisplayName(state.memberIndex, sg, null)
+        );
+        const isSoloHost =
+          resolvedSingers.length === 1 &&
+          normalizeText(resolvedSingers[0]) === normalizeText(hostDisplayName);
+        if (resolvedSingers.length > 0 && !isSoloHost) {
+          singersEl.textContent = resolvedSingers.join(" · ");
         } else if (t.vn) {
           singersEl.textContent = t.vn;
         }
@@ -2158,8 +2164,15 @@
 
       const subParts = [];
       if (t.original_artist) subParts.push(t.original_artist);
-      if (t.singers && t.singers.length > 0 && (t.singers.length > 1 || t.singers[0] !== detail.channel_name)) {
-        subParts.push(`演唱：${t.singers.map((sg) => resolveMemberDisplayName(state.memberIndex, sg, null)).join("、")}`);
+      const setlistHostName = resolveMemberDisplayName(state.memberIndex, detail.channel_name, detail.channel_id);
+      const resolvedTrackSingers = (t.singers || []).map((sg) =>
+        resolveMemberDisplayName(state.memberIndex, sg, null)
+      );
+      const isSoloTrackHost =
+        resolvedTrackSingers.length === 1 &&
+        normalizeText(resolvedTrackSingers[0]) === normalizeText(setlistHostName);
+      if (resolvedTrackSingers.length > 0 && !isSoloTrackHost) {
+        subParts.push(T("sungBy", { singers: resolvedTrackSingers.join("、") }));
       }
       if (t.version_note) subParts.push(t.version_note);
       if (subParts.length) {
