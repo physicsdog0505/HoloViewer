@@ -15,10 +15,10 @@ const tailHeadInFlight = new Map();
 const tailHeadMem = new WeakMap();
 const windowInFlight = new Map();
 const binary = (a, b) => a === b ? 0 : a > b ? 1 : -1;
-const recentDesc = (a, b) => b.occurred_at.localeCompare(a.occurred_at)
-  || b.aid.localeCompare(a.aid)
+const recentDesc = (a, b) => binary(b.occurred_at, a.occurred_at)
+  || binary(b.aid, a.aid)
   || b.source_line - a.source_line
-  || b.push_id.localeCompare(a.push_id);
+  || binary(b.push_id, a.push_id);
 const todayDesc = (a, b) => binary(b.occurred_at, a.occurred_at)
   || binary(b.aid, a.aid)
   || b.source_line - a.source_line
