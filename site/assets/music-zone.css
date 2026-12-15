@@ -865,7 +865,7 @@ body.has-mini-player .mz-main { padding-bottom: 120px; }
   .mz-track-singers { grid-column: 2; max-width: none; text-align: left; }
   .mz-clip-list { grid-template-columns: minmax(0, 1fr); }
 
-  /* Mobile player: zero negative margins so iOS Safari never wobbles horizontally, and ONLY the 16:9 video frame sticks at top */
+  /* Mobile player: rock-solid fixed topbar + 16:9 video in portrait (zero iOS sticky jitter or top hairline gap) */
   body:has(.mz-player-view:not([hidden]):not(.is-mini)) .mz-main {
     padding: 0 0 48px;
   }
@@ -877,16 +877,10 @@ body.has-mini-player .mz-main { padding-bottom: 120px; }
     display: contents;
   }
   .mz-video-frame {
-    position: sticky; top: 0; z-index: 20;
+    position: relative;
     width: 100%; margin: 0;
     border-radius: 0;
     box-shadow: 0 4px 16px rgba(0, 0, 0, 0.16);
-  }
-  .mz-video-frame::before {
-    content: "";
-    position: absolute; left: 0; right: 0; bottom: 100%; height: 80px;
-    background: #0d0d0e;
-    pointer-events: none;
   }
   .mz-now-playing,
   .mz-mobile-tabs,
@@ -946,7 +940,6 @@ body.has-mini-player .mz-main { padding-bottom: 120px; }
     position: static; width: 84px; margin: 0; flex-shrink: 0;
     border-radius: 9px; overflow: hidden; box-shadow: none;
   }
-  .mz-player-view.is-mini .mz-video-frame::before { display: none; }
   .mz-player-view.is-mini .mz-now-playing {
     display: flex; flex-direction: column;
     flex: 1 1 0; min-width: 0; overflow: hidden; margin-inline: 0;
@@ -976,6 +969,25 @@ body.has-mini-player .mz-main { padding-bottom: 120px; }
   .mz-player-view.is-mini.has-mini-setlist .mz-setlist-aside { max-height: 210px; overflow: hidden; margin-inline: 0; }
   .mz-player-view.is-mini.has-mini-setlist .mz-setlist-scroll { overflow-y: auto; }
   .mz-player-view.is-mini.has-mini-setlist .mz-mini-resize-handle { display: none; }
+}
+
+@media (max-width: 900px) and (orientation: portrait) {
+  body:has(.mz-player-view:not([hidden]):not(.is-mini)) .mz-topbar {
+    position: fixed; top: 0; left: 0; right: 0; height: 50px; z-index: 40;
+    border-bottom: 0;
+  }
+  body:has(.mz-player-view:not([hidden]):not(.is-mini)) .mz-topbar-inner {
+    height: 100%; padding: 0 12px;
+  }
+  body:has(.mz-player-view:not([hidden]):not(.is-mini)) .mz-player-view:not(.is-mini) .mz-video-frame {
+    position: fixed; top: 49px; left: 0; right: 0; z-index: 35;
+    width: 100%; height: 56.25vw; aspect-ratio: auto;
+    margin: 0; border-radius: 0;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.16);
+  }
+  body:has(.mz-player-view:not([hidden]):not(.is-mini)) .mz-player-view:not(.is-mini) .mz-player-grid {
+    padding-top: calc(50px + 56.25vw + 12px);
+  }
 }
 
 /* Apple Music-style Focus Listening Overlay */
