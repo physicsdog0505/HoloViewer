@@ -865,7 +865,10 @@ body.has-mini-player .mz-main { padding-bottom: 120px; }
   .mz-track-singers { grid-column: 2; max-width: none; text-align: left; }
   .mz-clip-list { grid-template-columns: minmax(0, 1fr); }
 
-  /* Mobile player: flatten wrappers so ONLY the 16:9 video frame sticks at top:0 across full page scroll */
+  /* Mobile player: zero negative margins so iOS Safari never wobbles horizontally, and ONLY the 16:9 video frame sticks at top */
+  body:has(.mz-player-view:not([hidden]):not(.is-mini)) .mz-main {
+    padding: 0 0 48px;
+  }
   .mz-player-grid {
     display: flex; flex-direction: column; align-items: stretch; gap: 12px;
   }
@@ -874,10 +877,17 @@ body.has-mini-player .mz-main { padding-bottom: 120px; }
     display: contents;
   }
   .mz-video-frame {
-    position: sticky; top: 0; z-index: 20;
-    width: calc(100% + 24px); margin: -12px -12px 0;
+    position: sticky; top: -1px; z-index: 20;
+    width: 100%; margin: 0;
     border-radius: 0;
-    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.16);
+    box-shadow: 0 -4px 0 #0d0d0e, 0 4px 16px rgba(0, 0, 0, 0.16);
+  }
+  .mz-now-playing,
+  .mz-mobile-tabs,
+  .mz-setlist-aside,
+  .mz-details-block,
+  .mz-clips-block {
+    margin-inline: 12px;
   }
   .mz-now-playing {
     background: var(--surface); border: 1px solid var(--line); border-radius: 14px;
@@ -932,7 +942,7 @@ body.has-mini-player .mz-main { padding-bottom: 120px; }
   }
   .mz-player-view.is-mini .mz-now-playing {
     display: flex; flex-direction: column;
-    flex: 1 1 0; min-width: 0; overflow: hidden;
+    flex: 1 1 0; min-width: 0; overflow: hidden; margin-inline: 0;
     border: 0; box-shadow: none; background: transparent; padding: 0; gap: 4px;
   }
   .mz-player-view.is-mini .mz-np-header {
@@ -956,7 +966,7 @@ body.has-mini-player .mz-main { padding-bottom: 120px; }
   .mz-player-view.is-mini .mz-mini-mode-caption {
     margin-top: 0; font-size: 10px; white-space: nowrap;
   }
-  .mz-player-view.is-mini.has-mini-setlist .mz-setlist-aside { max-height: 210px; overflow: hidden; }
+  .mz-player-view.is-mini.has-mini-setlist .mz-setlist-aside { max-height: 210px; overflow: hidden; margin-inline: 0; }
   .mz-player-view.is-mini.has-mini-setlist .mz-setlist-scroll { overflow-y: auto; }
   .mz-player-view.is-mini.has-mini-setlist .mz-mini-resize-handle { display: none; }
 }
