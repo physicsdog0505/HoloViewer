@@ -1,7 +1,7 @@
 'use strict';
 
 const config=window.HOLOVIEWER_CONFIG||{};
-const PTT_POLL_MS=60000;
+const PTT_POLL_MS=20000;
 const $=id=>document.getElementById(id);
 let pttFollowing=true;
 let pttProgrammatic=false;
