@@ -51,6 +51,11 @@
 .st-ico-sun {
   display: none;
 }
+/* Ensure .live-channel-rail clears all 8 .rail-nav items (bottom of 論 is at 468px) */
+.live-channel-rail {
+  top: 482px;
+  max-height: calc(100vh - 494px);
+}
 
 /* ==========================================================================
    Dark Theme Tokens & Overrides (explicit data-theme="dark")
