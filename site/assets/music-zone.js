@@ -2465,6 +2465,28 @@
         }
       } catch (_) {}
     }
+    let pocketPrevThemeColor = null;
+    function setPocketThemeColor(active) {
+      let meta = document.querySelector('meta[name="theme-color"]');
+      if (active) {
+        if (!meta) {
+          meta = document.createElement("meta");
+          meta.name = "theme-color";
+          meta.dataset.mzTemp = "1";
+          document.head.appendChild(meta);
+        } else if (pocketPrevThemeColor === null && !meta.dataset.mzTemp) {
+          pocketPrevThemeColor = meta.getAttribute("content") || "";
+        }
+        meta.setAttribute("content", "#000000");
+      } else if (meta) {
+        if (meta.dataset.mzTemp === "1") {
+          meta.remove();
+        } else if (pocketPrevThemeColor !== null) {
+          meta.setAttribute("content", pocketPrevThemeColor);
+          pocketPrevThemeColor = null;
+        }
+      }
+    }
     function openPocketMode() {
       const ov = $("mzPocketOverlay");
       if (!ov) return;
@@ -2472,6 +2494,7 @@
       updateMiniModeUI();
       setPlayPauseIcon(state.isPlaying);
       document.body.classList.add("has-pocket-overlay");
+      setPocketThemeColor(true);
       ov.hidden = false;
       requestPocketWakeLock();
     }
@@ -2479,6 +2502,7 @@
       const ov = $("mzPocketOverlay");
       if (!ov) return;
       document.body.classList.remove("has-pocket-overlay");
+      setPocketThemeColor(false);
       ov.hidden = true;
       releasePocketWakeLock();
     }

@@ -995,6 +995,12 @@ html:has(body.has-pocket-overlay),
 body.has-pocket-overlay {
   overflow: hidden;
   background: #000 !important;
+  color-scheme: dark;
+}
+body.has-pocket-overlay .mz-topbar {
+  background: #000 !important;
+  border-bottom-color: transparent !important;
+  visibility: hidden !important;
 }
 body.has-pocket-overlay .mz-topbar,
 body.has-pocket-overlay .mz-now-playing,
