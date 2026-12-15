@@ -23,24 +23,38 @@
   }
  }
  async function historicalStaticRow(videoId,day,staticBase,signal=null){
-  const month=String(day||'').slice(0,7);
-  if(!VALID_ID.test(videoId)||!/^\d{4}-\d{2}$/.test(month))return null;
+  if(!VALID_ID.test(videoId))return null;
   const manifestResult=await fetchJson(staticBase,'/youtube/v1/manifest.json',signal);
   if(manifestResult.aborted||manifestResult.status!==200)return null;
   const manifest=manifestResult.payload||{};
   if(manifest.schema_version!==1||!Array.isArray(manifest.months))return null;
-  const monthState=String(manifest.availability?.month_state?.[month]?.state||manifest.availability?.month_state?.[month]||'').toLowerCase();
-  if(monthState&&monthState!=='published'&&monthState!=='available')return null;
-  const entry=manifest.months.find(item=>item&&String(item.month||'')===month&&typeof item.path==='string');
-  if(!entry||!String(entry.path).startsWith('youtube/v1/'))return null;
-  const monthResult=await fetchJson(staticBase,'/'+String(entry.path).replace(/^\/+/,''),signal);
-  if(monthResult.aborted||monthResult.status!==200)return null;
-  const payload=monthResult.payload||{};
-  if(payload.schema_version!==1||!Array.isArray(payload.videos))return null;
-  const row=payload.videos.find(item=>String(item?.video_id||'')===videoId);
-  const start=Date.parse(String(row?.actual_start||'')),end=Date.parse(String(row?.actual_end||''));
-  if(!row||!Number.isFinite(start)||!Number.isFinite(end)||end<=start)return null;
-  return {...row,lifecycle_state:'ended',state:'ended'};
+  const isPublished=(m)=>{
+   const st=String(manifest.availability?.month_state?.[m]?.state||manifest.availability?.month_state?.[m]||'').toLowerCase();
+   return !st||st==='published'||st==='available';
+  };
+  const candidateMonths=[];
+  const reqMonth=String(day||'').slice(0,7);
+  if(/^\d{4}-\d{2}$/.test(reqMonth)&&isPublished(reqMonth))candidateMonths.push(reqMonth);
+  if(!candidateMonths.length){
+   const latest=manifest.months
+    .filter(item=>item&&/^\d{4}-\d{2}$/.test(String(item.month||''))&&typeof item.path==='string'&&isPublished(String(item.month)))
+    .sort((a,b)=>String(b.month).localeCompare(String(a.month)))[0];
+   if(latest)candidateMonths.push(String(latest.month));
+  }
+  for(const month of candidateMonths){
+   const entry=manifest.months.find(item=>item&&String(item.month||'')===month&&typeof item.path==='string');
+   if(!entry||!String(entry.path).startsWith('youtube/v1/'))continue;
+   const monthResult=await fetchJson(staticBase,'/'+String(entry.path).replace(/^\/+/,''),signal);
+   if(monthResult.aborted||monthResult.status!==200)continue;
+   const payload=monthResult.payload||{};
+   if(payload.schema_version!==1||!Array.isArray(payload.videos))continue;
+   const row=payload.videos.find(item=>String(item?.video_id||'')===videoId);
+   const start=Date.parse(String(row?.actual_start||'')),end=Date.parse(String(row?.actual_end||''));
+   if(row&&Number.isFinite(start)&&Number.isFinite(end)&&end>start){
+    return {...row,lifecycle_state:'ended',state:'ended'};
+   }
+  }
+  return null;
  }
  async function resolve(videoId,options={}){
   const id=String(videoId||'');
@@ -75,8 +89,8 @@
     continue;
    }
    if(pending||busy)return {status:'pending',videoId:id,row:payload,httpStatus:result.status,attempt};
-   if(result.status===404&&/^\d{4}-\d{2}-\d{2}$/.test(String(options.pttDay||''))&&youtubeStaticBase){
-    const row=await historicalStaticRow(id,String(options.pttDay),youtubeStaticBase,signal);
+   if(result.status===404&&youtubeStaticBase){
+    const row=await historicalStaticRow(id,String(options.pttDay||''),youtubeStaticBase,signal);
     if(signal?.aborted)return {status:'aborted',videoId:id,row:null,httpStatus:0};
     if(row)return {status:'ready',videoId:id,row,httpStatus:200,source:'youtube-static',attempt};
    }

@@ -2371,7 +2371,10 @@ async function resolvePrimaryPtt(){
    row=await resolveStaticVodMetadata(id);
   }
   if(!row){
-   row=await videoMetadata(id);
+   const catRow=catalogRows.find(item=>String(item?.video_id||'')===id);
+   const hintStart=catRow?.actual_start||catRow?.start_at||catRow?.published_at||'';
+   const hintDay=hintStart?taipeiDayForDate(hintStart):'';
+   row=await videoMetadata(id,{pttDay:hintDay});
   }
   if(token!==pttResolveToken)return;
   const lifecycle=String(row?.lifecycle_state||row?.state||'').toLowerCase();
