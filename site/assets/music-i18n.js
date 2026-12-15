@@ -4,6 +4,14 @@
 (function (root) {
   "use strict";
 
+  // Apply persisted theme immediately (CSP-safe, zero inline script)
+  try {
+    const savedTheme = typeof localStorage !== "undefined" ? localStorage.getItem("holodocchi.music.theme") : null;
+    if (savedTheme === "dark" || savedTheme === "light") {
+      document.documentElement.dataset.theme = savedTheme;
+    }
+  } catch (_) {}
+
   function detectUiLang(langs) {
     const list =
       Array.isArray(langs) && langs.length > 0
@@ -27,6 +35,8 @@
     zh: {
       backToList: "返回列表",
       backShort: "列表",
+      themeToDark: "切換深色模式",
+      themeToLight: "切換淺色模式",
       searchPlaceholder: "搜尋成員、歌名、原唱、動畫名或別名…",
       docchiStream: "Docchi 歌回",
       docchiAll: "Docchi 全站",
@@ -135,6 +145,8 @@
     ja: {
       backToList: "一覧へ戻る",
       backShort: "一覧",
+      themeToDark: "ダークモードに切替",
+      themeToLight: "ライトモードに切替",
       searchPlaceholder: "メンバー・曲名・原曲・アニメ名で検索…",
       docchiStream: "Docchi 歌枠",
       docchiAll: "Docchi 全曲",
@@ -243,6 +255,8 @@
     en: {
       backToList: "Back to List",
       backShort: "List",
+      themeToDark: "Switch to Dark Mode",
+      themeToLight: "Switch to Light Mode",
       searchPlaceholder: "Search member, song, artist, anime…",
       docchiStream: "Docchi Stream",
       docchiAll: "Docchi Shuffle",

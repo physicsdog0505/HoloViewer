@@ -2383,6 +2383,29 @@
       e.preventDefault();
       openBrowseRoute(true, { minimize: state.activeView === "player" });
     };
+    const themeBtn = $("mzThemeToggle");
+    if (themeBtn) {
+      const isDarkNow = () => {
+        const dt = document.documentElement.dataset.theme;
+        if (dt === "dark") return true;
+        if (dt === "light") return false;
+        return Boolean(window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches);
+      };
+      const syncThemeBtnLabel = () => {
+        const lbl = isDarkNow() ? T("themeToLight") : T("themeToDark");
+        themeBtn.setAttribute("aria-label", lbl);
+        themeBtn.title = lbl;
+      };
+      syncThemeBtnLabel();
+      themeBtn.onclick = () => {
+        const next = isDarkNow() ? "light" : "dark";
+        document.documentElement.dataset.theme = next;
+        try {
+          localStorage.setItem("holodocchi.music.theme", next);
+        } catch (_) {}
+        syncThemeBtnLabel();
+      };
+    }
     $("mzBackToBrowse").onclick = () => openBrowseRoute(true, { minimize: true });
     $("mzMinimizeBtn").onclick = () => openBrowseRoute(true, { minimize: true });
     $("mzMiniExpandBtn").onclick = expandMiniPlayer;
