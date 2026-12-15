@@ -2465,73 +2465,30 @@
         }
       } catch (_) {}
     }
-    function setPocketTouchLocked(locked) {
-      const ov = $("mzPocketOverlay");
-      const lockBtn = $("mzPocketLockBtn");
-      const unlockBtn = $("mzPocketUnlockBtn");
-      if (!ov) return;
-      ov.classList.toggle("is-touch-locked", Boolean(locked));
-      if (lockBtn) lockBtn.hidden = Boolean(locked);
-      if (unlockBtn) unlockBtn.hidden = !locked;
-    }
     function openPocketMode() {
       const ov = $("mzPocketOverlay");
       if (!ov) return;
       syncPocketMeta(state.currentStream, getCurrentTrack());
       updateMiniModeUI();
       setPlayPauseIcon(state.isPlaying);
-      setPocketTouchLocked(false);
+      document.body.classList.add("has-pocket-overlay");
       ov.hidden = false;
       requestPocketWakeLock();
     }
     function closePocketMode() {
       const ov = $("mzPocketOverlay");
       if (!ov) return;
-      setPocketTouchLocked(false);
+      document.body.classList.remove("has-pocket-overlay");
       ov.hidden = true;
       releasePocketWakeLock();
     }
     if ($("mzPocketModeBtn")) $("mzPocketModeBtn").onclick = openPocketMode;
     if ($("mzPocketCloseBtn")) $("mzPocketCloseBtn").onclick = closePocketMode;
-    if ($("mzPocketLockBtn")) $("mzPocketLockBtn").onclick = () => setPocketTouchLocked(true);
     if ($("mzPocketPrevBtn")) $("mzPocketPrevBtn").onclick = () => $("mzPrevBtn").click();
     if ($("mzPocketPlayPauseBtn")) $("mzPocketPlayPauseBtn").onclick = () => $("mzPlayPauseBtn").click();
     if ($("mzPocketNextBtn")) $("mzPocketNextBtn").onclick = () => $("mzNextBtn").click();
     if ($("mzPocketShuffleBtn")) $("mzPocketShuffleBtn").onclick = () => $("mzMiniShuffleBtn").click();
     if ($("mzPocketRepeatBtn")) $("mzPocketRepeatBtn").onclick = () => $("mzMiniRepeatBtn").click();
-    const unlockBtn = $("mzPocketUnlockBtn");
-    const unlockFill = $("mzPocketUnlockFill");
-    if (unlockBtn && unlockFill) {
-      let holdTimer = null;
-      let holdStart = 0;
-      const HOLD_MS = 950;
-      const cancelHold = () => {
-        if (holdTimer) {
-          cancelAnimationFrame(holdTimer);
-          holdTimer = null;
-        }
-        unlockFill.style.width = "0%";
-      };
-      const tickHold = () => {
-        const pct = Math.min(100, ((performance.now() - holdStart) / HOLD_MS) * 100);
-        unlockFill.style.width = `${pct.toFixed(1)}%`;
-        if (pct >= 100) {
-          cancelHold();
-          setPocketTouchLocked(false);
-        } else {
-          holdTimer = requestAnimationFrame(tickHold);
-        }
-      };
-      unlockBtn.addEventListener("pointerdown", (e) => {
-        e.preventDefault();
-        cancelHold();
-        holdStart = performance.now();
-        holdTimer = requestAnimationFrame(tickHold);
-      });
-      ["pointerup", "pointerleave", "pointercancel"].forEach((ev) =>
-        unlockBtn.addEventListener(ev, cancelHold)
-      );
-    }
     document.addEventListener("visibilitychange", () => {
       const ov = $("mzPocketOverlay");
       if (document.visibilityState === "visible" && ov && !ov.hidden) {

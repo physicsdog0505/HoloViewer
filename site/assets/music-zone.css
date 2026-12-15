@@ -948,38 +948,38 @@ body.has-mini-player .mz-main { padding-bottom: 120px; }
   .mz-player-view.is-mini.has-mini-setlist .mz-mini-resize-handle { display: none; }
 }
 
-/* Apple Music-style OLED Black Screen / Pocket Mode Overlay */
+/* Apple Music-style Focus Listening Overlay */
+body.has-pocket-overlay { overflow: hidden; background: #000 !important; }
 .mz-pocket-overlay {
-  position: fixed; inset: 0; z-index: 95;
+  position: fixed; top: 0; left: 0; right: 0; bottom: -64px; z-index: 95;
   background: #000; color: #f5f5f7;
-  display: flex; align-items: center; justify-content: center;
-  padding: calc(16px + env(safe-area-inset-top)) 24px calc(24px + env(safe-area-inset-bottom));
+  display: flex; align-items: stretch; justify-content: center;
+  padding: calc(max(24px, env(safe-area-inset-top) + 14px)) 24px calc(88px + env(safe-area-inset-bottom));
   touch-action: none; user-select: none;
   -webkit-user-select: none;
 }
 .mz-pocket-inner {
-  width: 100%; max-width: 390px; height: 100%; max-height: 760px;
-  display: flex; flex-direction: column; justify-content: space-between; gap: 18px;
+  width: 100%; max-width: 390px;
+  display: flex; flex-direction: column;
 }
 .mz-pocket-top {
-  display: flex; align-items: center; justify-content: space-between;
-}
-.mz-pocket-wake-badge {
-  font-size: 11.5px; font-weight: 700; color: #9e9ea6;
-  background: rgba(255, 255, 255, 0.08); border: 1px solid rgba(255, 255, 255, 0.12);
-  padding: 4px 10px; border-radius: 999px; letter-spacing: 0.02em;
+  display: flex; align-items: center; justify-content: flex-end;
+  padding-top: 6px; flex-shrink: 0;
 }
 .mz-pocket-close {
-  width: 36px; height: 36px; border-radius: 999px; border: 0;
-  background: rgba(255, 255, 255, 0.10); color: #f5f5f7;
+  width: 38px; height: 38px; border-radius: 999px; border: 0;
+  background: rgba(255, 255, 255, 0.12); color: #f5f5f7;
   display: inline-flex; align-items: center; justify-content: center; cursor: pointer;
 }
 .mz-pocket-close svg { width: 17px; height: 17px; display: block; }
+.mz-pocket-center {
+  flex: 1 1 auto;
+  display: flex; flex-direction: column; justify-content: center; gap: 22px;
+}
 .mz-pocket-art-wrap {
   width: 100%; aspect-ratio: 16 / 9; border-radius: 18px; overflow: hidden;
   background: #0d0d0f;
   box-shadow: 0 22px 60px rgba(0, 0, 0, 0.85), 0 0 0 1px rgba(255, 255, 255, 0.08);
-  transition: opacity 0.25s ease, transform 0.25s ease;
 }
 .mz-pocket-art { width: 100%; height: 100%; object-fit: cover; display: block; }
 .mz-pocket-meta { text-align: left; }
@@ -1022,41 +1022,8 @@ body.has-mini-player .mz-main { padding-bottom: 120px; }
 #mzPocketPlayPauseBtn.is-playing .mz-ico-play { display: none; }
 #mzPocketPlayPauseBtn.is-playing .mz-ico-pause { display: block; }
 .mz-pocket-mode-caption {
-  text-align: center; font-size: 12px; font-weight: 600; color: #8e8e93; margin-top: -10px;
+  text-align: center; font-size: 12px; font-weight: 600; color: #8e8e93; margin-top: -12px;
 }
-.mz-pocket-footer { display: flex; justify-content: center; padding-top: 4px; }
-.mz-pocket-lock-btn {
-  display: inline-flex; align-items: center; justify-content: center; gap: 7px;
-  padding: 10px 18px; border-radius: 999px; border: 1px solid rgba(255, 255, 255, 0.16);
-  background: rgba(255, 255, 255, 0.08); color: #d6d6dc; font-size: 13px; font-weight: 700; cursor: pointer;
-}
-.mz-pocket-lock-btn svg { width: 15px; height: 15px; display: block; }
-.mz-pocket-unlock-btn {
-  position: relative; overflow: hidden; min-width: 196px;
-  padding: 12px 24px; border-radius: 999px;
-  border: 1px solid rgba(255, 255, 255, 0.18); background: rgba(255, 255, 255, 0.05);
-  color: #7c7c84; font-size: 13px; font-weight: 700; cursor: pointer;
-}
-.mz-pocket-unlock-fill {
-  position: absolute; inset: 0 auto 0 0; width: 0%;
-  background: rgba(227, 149, 198, 0.38); pointer-events: none;
-}
-.mz-pocket-unlock-label { position: relative; z-index: 1; }
-
-/* Ultra-dim OLED Touch-Locked state (pure black, anti-accidental touch) */
-.mz-pocket-overlay.is-touch-locked .mz-pocket-top,
-.mz-pocket-overlay.is-touch-locked .mz-pocket-transport,
-.mz-pocket-overlay.is-touch-locked .mz-pocket-mode-caption {
-  visibility: hidden; pointer-events: none;
-}
-.mz-pocket-overlay.is-touch-locked .mz-pocket-art-wrap {
-  opacity: 0.04; box-shadow: none; pointer-events: none;
-}
-.mz-pocket-overlay.is-touch-locked .mz-pocket-title { color: #3a3a40; }
-.mz-pocket-overlay.is-touch-locked .mz-pocket-subline { color: #2b2b30; }
-.mz-pocket-overlay.is-touch-locked .mz-pocket-bar { background: rgba(255, 255, 255, 0.07); }
-.mz-pocket-overlay.is-touch-locked .mz-pocket-bar-fill { background: rgba(255, 255, 255, 0.24); }
-.mz-pocket-overlay.is-touch-locked .mz-pocket-times { color: #34343a; }
 
 /* Dark Mode — auto-follows OS preference unless overridden via data-theme */
 :root[data-theme="dark"] {
