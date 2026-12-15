@@ -2484,6 +2484,11 @@
     }
     if ($("mzPocketModeBtn")) $("mzPocketModeBtn").onclick = openPocketMode;
     if ($("mzPocketCloseBtn")) $("mzPocketCloseBtn").onclick = closePocketMode;
+    if ($("mzPocketOverlay")) {
+      $("mzPocketOverlay").addEventListener("click", (e) => {
+        if (e.target === $("mzPocketOverlay")) closePocketMode();
+      });
+    }
     if ($("mzPocketPrevBtn")) $("mzPocketPrevBtn").onclick = () => $("mzPrevBtn").click();
     if ($("mzPocketPlayPauseBtn")) $("mzPocketPlayPauseBtn").onclick = () => $("mzPlayPauseBtn").click();
     if ($("mzPocketNextBtn")) $("mzPocketNextBtn").onclick = () => $("mzNextBtn").click();
