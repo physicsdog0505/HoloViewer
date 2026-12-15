@@ -296,6 +296,15 @@ code {
 
 /* Stream cards (HoloIndex-style) */
 .mz-stream-list { display: grid; gap: 14px; }
+@keyframes mzSkeletonPulse {
+  0%, 100% { opacity: 0.55; }
+  50% { opacity: 0.95; }
+}
+.mz-skeleton-card {
+  height: 176px; border-radius: var(--radius);
+  background: var(--surface-2); border: 1px solid var(--line);
+  animation: mzSkeletonPulse 1.5s ease-in-out infinite;
+}
 .mz-stream-card {
   background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius);
   padding: 14px; display: grid; grid-template-columns: 260px minmax(0, 1fr); gap: 16px;
@@ -986,8 +995,12 @@ body.has-mini-player .mz-main { padding-bottom: 120px; }
 :root[data-theme="dark"] .mz-theme-toggle .mz-ico-moon { display: none; }
 :root[data-theme="dark"] .mz-theme-toggle .mz-ico-sun { display: block; }
 :root[data-theme="dark"] .mz-topbar { background: rgba(17, 17, 19, 0.88); }
-:root[data-theme="dark"] .mz-btn-primary { background: #b45f94; color: #fff; border-color: #c26fa3; }
-:root[data-theme="dark"] .mz-btn-primary:hover { background: #c46da3; }
+:root[data-theme="dark"] .mz-btn-primary { background: #a64d85; color: #fff; border-color: #b45f94; }
+:root[data-theme="dark"] .mz-btn-primary:hover { background: #b45f94; }
+:root[data-theme="dark"] .mz-member-chip.active,
+:root[data-theme="dark"] .mz-selected-pill,
+:root[data-theme="dark"] .mz-member-trigger.has-selection { background: #a64d85; color: #fff; border-color: #b45f94; }
+:root[data-theme="dark"] .mz-selected-pill:hover { background: #b45f94; }
 :root[data-theme="dark"] .mz-btn-secondary { border-color: rgba(227, 149, 198, 0.34); }
 :root[data-theme="dark"] .mz-btn-secondary:hover { background: rgba(227, 149, 198, 0.26); }
 :root[data-theme="dark"] #mzSearchInput,
@@ -1031,8 +1044,10 @@ body.has-mini-player .mz-main { padding-bottom: 120px; }
 :root[data-theme="dark"] .mz-detail-summary { color: #d6d3cd; }
 :root[data-theme="dark"] .mz-talk-body { color: #ccc8c1; }
 :root[data-theme="dark"] .mz-talk-yt-link:hover { background: rgba(126, 192, 220, 0.28); }
+:root[data-theme="dark"] .mz-clip-item:hover { background: var(--accent-soft); border-color: var(--accent); }
 :root[data-theme="dark"] .mz-clip-thumb { background: #26262c; }
 :root[data-theme="dark"] .mz-clip-tag { background: #31313c; color: #e2e0dc; }
+:root[data-theme="dark"] .mz-clip-tag.is-attached { background: var(--brand-soft); color: var(--brand); }
 :root[data-theme="dark"] .mz-expand-btn { border-color: #4a4a58; color: #c4c0b9; }
 :root[data-theme="dark"] .mz-icon-btn { color: #f3f2f0; }
 :root[data-theme="dark"] .mz-icon-btn:hover { background: rgba(255, 255, 255, 0.10); }
@@ -1083,8 +1098,12 @@ body.has-mini-player .mz-main { padding-bottom: 120px; }
   :root:not([data-theme="light"]) .mz-theme-toggle .mz-ico-moon { display: none; }
   :root:not([data-theme="light"]) .mz-theme-toggle .mz-ico-sun { display: block; }
   :root:not([data-theme="light"]) .mz-topbar { background: rgba(17, 17, 19, 0.88); }
-  :root:not([data-theme="light"]) .mz-btn-primary { background: #b45f94; color: #fff; border-color: #c26fa3; }
-  :root:not([data-theme="light"]) .mz-btn-primary:hover { background: #c46da3; }
+  :root:not([data-theme="light"]) .mz-btn-primary { background: #a64d85; color: #fff; border-color: #b45f94; }
+  :root:not([data-theme="light"]) .mz-btn-primary:hover { background: #b45f94; }
+  :root:not([data-theme="light"]) .mz-member-chip.active,
+  :root:not([data-theme="light"]) .mz-selected-pill,
+  :root:not([data-theme="light"]) .mz-member-trigger.has-selection { background: #a64d85; color: #fff; border-color: #b45f94; }
+  :root:not([data-theme="light"]) .mz-selected-pill:hover { background: #b45f94; }
   :root:not([data-theme="light"]) .mz-btn-secondary { border-color: rgba(227, 149, 198, 0.34); }
   :root:not([data-theme="light"]) .mz-btn-secondary:hover { background: rgba(227, 149, 198, 0.26); }
   :root:not([data-theme="light"]) #mzSearchInput,
@@ -1128,8 +1147,10 @@ body.has-mini-player .mz-main { padding-bottom: 120px; }
   :root:not([data-theme="light"]) .mz-detail-summary { color: #d6d3cd; }
   :root:not([data-theme="light"]) .mz-talk-body { color: #ccc8c1; }
   :root:not([data-theme="light"]) .mz-talk-yt-link:hover { background: rgba(126, 192, 220, 0.28); }
+  :root:not([data-theme="light"]) .mz-clip-item:hover { background: var(--accent-soft); border-color: var(--accent); }
   :root:not([data-theme="light"]) .mz-clip-thumb { background: #26262c; }
   :root:not([data-theme="light"]) .mz-clip-tag { background: #31313c; color: #e2e0dc; }
+  :root:not([data-theme="light"]) .mz-clip-tag.is-attached { background: var(--brand-soft); color: var(--brand); }
   :root:not([data-theme="light"]) .mz-expand-btn { border-color: #4a4a58; color: #c4c0b9; }
   :root:not([data-theme="light"]) .mz-icon-btn { color: #f3f2f0; }
   :root:not([data-theme="light"]) .mz-icon-btn:hover { background: rgba(255, 255, 255, 0.10); }

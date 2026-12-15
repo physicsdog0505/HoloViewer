@@ -22,6 +22,7 @@
   <meta name="twitter:image" content="https://holodocchi.com/assets/og-music.png">
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
   <link rel="icon" href="/favicon.ico" sizes="any">
+  <script src="/assets/music-theme-init.js"></script>
   <link rel="stylesheet" href="/assets/music-zone.css">
 </head>
 <body>
@@ -60,8 +61,8 @@
 
         <div class="mz-controls-row">
           <div class="mz-segmented" role="tablist" aria-label="檢視模式">
-            <button type="button" role="tab" class="mz-seg-btn active" data-view-tab="streams" aria-selected="true"><span data-i18n="tabStreams">場次列表</span> <span id="mzTabStreamsCount" class="mz-count">0</span></button>
-            <button type="button" role="tab" class="mz-seg-btn" data-view-tab="songs" aria-selected="false"><span data-i18n="tabSongs">歌曲版本</span> <span id="mzTabSongsCount" class="mz-count">0</span></button>
+            <button type="button" role="tab" class="mz-seg-btn active" data-view-tab="streams" aria-selected="true"><span data-i18n="tabStreams">場次列表</span> <span id="mzTabStreamsCount" class="mz-count">—</span></button>
+            <button type="button" role="tab" class="mz-seg-btn" data-view-tab="songs" aria-selected="false"><span data-i18n="tabSongs">歌曲版本</span> <span id="mzTabSongsCount" class="mz-count">—</span></button>
           </div>
 
           <div class="mz-filter-group" role="group" aria-label="直播類型篩選">
@@ -134,7 +135,11 @@
 
       <!-- Streams results -->
       <section id="mzStreamsPanel" class="mz-results-panel">
-        <div id="mzStreamList" class="mz-stream-list"></div>
+        <div id="mzStreamList" class="mz-stream-list" aria-busy="true">
+          <div class="mz-skeleton-card" aria-hidden="true"></div>
+          <div class="mz-skeleton-card" aria-hidden="true"></div>
+          <div class="mz-skeleton-card" aria-hidden="true"></div>
+        </div>
       </section>
 
       <!-- Songs results -->
