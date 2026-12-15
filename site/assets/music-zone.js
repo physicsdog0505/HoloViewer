@@ -2489,6 +2489,10 @@
     if ($("mzPocketNextBtn")) $("mzPocketNextBtn").onclick = () => $("mzNextBtn").click();
     if ($("mzPocketShuffleBtn")) $("mzPocketShuffleBtn").onclick = () => $("mzMiniShuffleBtn").click();
     if ($("mzPocketRepeatBtn")) $("mzPocketRepeatBtn").onclick = () => $("mzMiniRepeatBtn").click();
+    document.addEventListener("keydown", (e) => {
+      const ov = $("mzPocketOverlay");
+      if (e.key === "Escape" && ov && !ov.hidden) closePocketMode();
+    });
     document.addEventListener("visibilitychange", () => {
       const ov = $("mzPocketOverlay");
       if (document.visibilityState === "visible" && ov && !ov.hidden) {
