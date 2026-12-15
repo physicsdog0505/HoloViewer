@@ -2493,6 +2493,7 @@
       syncPocketMeta(state.currentStream, getCurrentTrack());
       updateMiniModeUI();
       setPlayPauseIcon(state.isPlaying);
+      document.documentElement.classList.add("has-pocket-overlay");
       document.body.classList.add("has-pocket-overlay");
       setPocketThemeColor(true);
       ov.hidden = false;
@@ -2501,6 +2502,7 @@
     function closePocketMode() {
       const ov = $("mzPocketOverlay");
       if (!ov) return;
+      document.documentElement.classList.remove("has-pocket-overlay");
       document.body.classList.remove("has-pocket-overlay");
       setPocketThemeColor(false);
       ov.hidden = true;

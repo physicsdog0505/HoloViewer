@@ -991,6 +991,7 @@ body.has-mini-player .mz-main { padding-bottom: 120px; }
 }
 
 /* Apple Music-style Focus Listening Overlay */
+html.has-pocket-overlay,
 html:has(body.has-pocket-overlay),
 body.has-pocket-overlay {
   overflow: hidden;
@@ -998,11 +999,8 @@ body.has-pocket-overlay {
   color-scheme: dark;
 }
 body.has-pocket-overlay .mz-topbar {
-  background: #000 !important;
-  border-bottom-color: transparent !important;
-  visibility: hidden !important;
+  display: none !important;
 }
-body.has-pocket-overlay .mz-topbar,
 body.has-pocket-overlay .mz-now-playing,
 body.has-pocket-overlay .mz-mobile-tabs,
 body.has-pocket-overlay .mz-setlist-aside,
@@ -1013,10 +1011,10 @@ body.has-pocket-overlay .mz-browse-view {
   pointer-events: none !important;
 }
 .mz-pocket-overlay {
-  position: fixed; top: -120px; left: 0; right: 0; bottom: -200px; z-index: 95;
+  position: fixed; top: 0; left: 0; right: 0; bottom: -200px; z-index: 95;
   background: #000; color: #f5f5f7;
   display: flex; align-items: stretch; justify-content: center;
-  padding: calc(120px + max(24px, env(safe-area-inset-top) + 14px)) 24px calc(224px + env(safe-area-inset-bottom));
+  padding: max(24px, env(safe-area-inset-top) + 14px) 24px calc(224px + env(safe-area-inset-bottom));
   overflow: hidden; overscroll-behavior: none;
   touch-action: none; user-select: none;
   -webkit-user-select: none;
