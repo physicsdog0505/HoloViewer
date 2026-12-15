@@ -118,33 +118,51 @@
 }
 
 /* Home Page (app.css) */
+/* 3. Latest announcement banner (override app.css !important light colors) */
 :root[data-theme="dark"] .home-announcements {
-  background: rgba(218, 152, 52, 0.14) !important;
-  border-color: rgba(218, 152, 52, 0.38) !important;
+  background: #251f15 !important;
+  border-color: rgba(230, 168, 76, 0.42) !important;
   border-left-color: #e6a84c !important;
 }
 :root[data-theme="dark"] .announcement-heading {
-  color: #f6c967;
-  background: transparent;
+  color: #ffe29e !important;
+  background: rgba(230, 168, 76, 0.24) !important;
 }
 :root[data-theme="dark"] .announcement-messages,
-:root[data-theme="dark"] .announcement-messages a,
-:root[data-theme="dark"] .announcement-messages strong {
-  color: #f3f2f0;
+:root[data-theme="dark"] .announcement-messages a {
+  color: #f5efe6 !important;
   background: transparent;
+}
+:root[data-theme="dark"] .announcement-messages strong {
+  color: #ffd48a !important;
+  background: rgba(255, 255, 255, 0.11) !important;
+}
+:root[data-theme="dark"] .announcement-count {
+  color: #d4c4a2;
 }
 :root[data-theme="dark"] .announcement-controls button {
   background: var(--surface-2);
   color: var(--text);
-  border-color: var(--line);
+  border-color: rgba(230, 168, 76, 0.36);
 }
+
+/* 4 & 7. Section headings & Ended section background */
 :root[data-theme="dark"] .eyebrow,
+:root[data-theme="dark"] #home-live-section > .section-head h2,
 :root[data-theme="dark"] #home-upcoming-section > .section-head h2,
-:root[data-theme="dark"] #home-upcoming-section > .section-head p,
 :root[data-theme="dark"] #home-ended-section > .section-head h2,
 :root[data-theme="dark"] .highlight-type,
 :root[data-theme="dark"] .highlight-state {
   color: var(--text);
+}
+:root[data-theme="dark"] #home-live-section > .section-head p,
+:root[data-theme="dark"] #home-upcoming-section > .section-head p,
+:root[data-theme="dark"] #home-ended-section > .section-head p {
+  color: #b8b4ad;
+}
+:root[data-theme="dark"] #home-ended-section {
+  background: #16161a;
+  border-color: var(--line);
 }
 :root[data-theme="dark"] .highlight-state {
   background: var(--surface-2);
@@ -155,12 +173,71 @@
 :root[data-theme="dark"] .highlight-dots .highlight-dot.active {
   background: var(--brand-main);
 }
-:root[data-theme="dark"] .feature-card--learn,
-:root[data-theme="dark"] .feature-card--learn .eyebrow,
-:root[data-theme="dark"] .feature-card--learn strong,
-:root[data-theme="dark"] .feature-card--learn span,
-:root[data-theme="dark"] .feature-card--music span {
-  color: var(--text);
+
+/* 1. Feature cards (Learn & Music) */
+:root[data-theme="dark"] .feature-card--learn {
+  background: linear-gradient(135deg, #1b1f26 30%, #1d2e3a 100%);
+  border-color: rgba(126, 192, 220, 0.36);
+  color: #8fd2ef;
+}
+:root[data-theme="dark"] .feature-card--learn .eyebrow { color: #8fd2ef; }
+:root[data-theme="dark"] .feature-card--learn strong { color: #f3f2f0; }
+:root[data-theme="dark"] .feature-card--learn span { color: #c7d4dc; }
+:root[data-theme="dark"] .feature-card--music {
+  background: linear-gradient(135deg, #211b24 28%, #341f30 100%);
+  border-color: rgba(222, 143, 192, 0.38);
+  color: #e395c6;
+}
+:root[data-theme="dark"] .feature-card--music .eyebrow { color: #e395c6; }
+:root[data-theme="dark"] .feature-card--music strong { color: #f3f2f0; }
+:root[data-theme="dark"] .feature-card--music span { color: #d6c5d1; }
+
+/* 2. Active filter / mode pills (prevent white-on-white when --text is light) */
+:root[data-theme="dark"] .stream-filter-button.active,
+:root[data-theme="dark"] .player-toolbar button.active,
+:root[data-theme="dark"] .mode-tab.active,
+:root[data-theme="dark"] .time-hub-day.is-today .time-hub-day-number {
+  background: #a64d85;
+  border-color: #b45f94;
+  color: #fff;
+}
+
+/* 5. Left live channel avatar rail */
+:root[data-theme="dark"] .live-channel-rail {
+  background: rgba(20, 20, 24, 0.96);
+  border: 1px solid var(--line);
+}
+:root[data-theme="dark"] .live-channel-rail:hover,
+:root[data-theme="dark"] .live-channel-rail:focus-within {
+  box-shadow: 8px 8px 24px rgba(0, 0, 0, 0.48);
+}
+:root[data-theme="dark"] .live-channel-avatar {
+  background: #1b1b1f;
+  color: #f3f2f0;
+}
+:root[data-theme="dark"] .live-channel-avatar i {
+  border-color: #1b1b1f;
+}
+:root[data-theme="dark"] .live-channel-rail-item:hover,
+:root[data-theme="dark"] .live-channel-rail-item:focus-visible {
+  background: rgba(255, 255, 255, 0.08);
+}
+
+/* 6. Member representative colors lifted for high contrast on dark cards */
+:root[data-theme="dark"] .channel-name,
+:root[data-theme="dark"] .highlight-copy .highlight-channel,
+:root[data-theme="dark"] .live-channel-rail-item strong,
+:root[data-theme="dark"] .recent-watch-host {
+  color: color-mix(in srgb, var(--member-accent, #c8c4bd) 50%, #ffffff);
+}
+
+/* 8. Dark placeholders before thumbnails load */
+:root[data-theme="dark"] .card-thumb,
+:root[data-theme="dark"] .highlight-thumb,
+:root[data-theme="dark"] .recent-watch-thumb,
+:root[data-theme="dark"] .watchalong-static-thumb,
+:root[data-theme="dark"] .selected-master {
+  background: #1f1f25;
 }
 :root[data-theme="dark"] .stream-card:hover,
 :root[data-theme="dark"] .stream-card:focus-visible,
@@ -369,29 +446,71 @@
   :root:not([data-theme="light"]) .feedback-fab:hover,
   :root:not([data-theme="light"]) .feedback-fab:focus-visible { background: #32323c; color: #fff; }
   :root:not([data-theme="light"]) .home-announcements {
-    background: rgba(218, 152, 52, 0.14) !important;
-    border-color: rgba(218, 152, 52, 0.38) !important;
+    background: #251f15 !important;
+    border-color: rgba(230, 168, 76, 0.42) !important;
     border-left-color: #e6a84c !important;
   }
-  :root:not([data-theme="light"]) .announcement-heading { color: #f6c967; background: transparent; }
+  :root:not([data-theme="light"]) .announcement-heading { color: #ffe29e !important; background: rgba(230, 168, 76, 0.24) !important; }
   :root:not([data-theme="light"]) .announcement-messages,
-  :root:not([data-theme="light"]) .announcement-messages a,
-  :root:not([data-theme="light"]) .announcement-messages strong { color: #f3f2f0; background: transparent; }
-  :root:not([data-theme="light"]) .announcement-controls button { background: var(--surface-2); color: var(--text); border-color: var(--line); }
+  :root:not([data-theme="light"]) .announcement-messages a { color: #f5efe6 !important; background: transparent; }
+  :root:not([data-theme="light"]) .announcement-messages strong { color: #ffd48a !important; background: rgba(255, 255, 255, 0.11) !important; }
+  :root:not([data-theme="light"]) .announcement-count { color: #d4c4a2; }
+  :root:not([data-theme="light"]) .announcement-controls button { background: var(--surface-2); color: var(--text); border-color: rgba(230, 168, 76, 0.36); }
   :root:not([data-theme="light"]) .eyebrow,
+  :root:not([data-theme="light"]) #home-live-section > .section-head h2,
   :root:not([data-theme="light"]) #home-upcoming-section > .section-head h2,
-  :root:not([data-theme="light"]) #home-upcoming-section > .section-head p,
   :root:not([data-theme="light"]) #home-ended-section > .section-head h2,
   :root:not([data-theme="light"]) .highlight-type,
   :root:not([data-theme="light"]) .highlight-state { color: var(--text); }
+  :root:not([data-theme="light"]) #home-live-section > .section-head p,
+  :root:not([data-theme="light"]) #home-upcoming-section > .section-head p,
+  :root:not([data-theme="light"]) #home-ended-section > .section-head p { color: #b8b4ad; }
+  :root:not([data-theme="light"]) #home-ended-section { background: #16161a; border-color: var(--line); }
   :root:not([data-theme="light"]) .highlight-state { background: var(--surface-2); }
   :root:not([data-theme="light"]) .highlight-dots .highlight-dot { background: #484856; }
   :root:not([data-theme="light"]) .highlight-dots .highlight-dot.active { background: var(--brand-main); }
-  :root:not([data-theme="light"]) .feature-card--learn,
-  :root:not([data-theme="light"]) .feature-card--learn .eyebrow,
-  :root:not([data-theme="light"]) .feature-card--learn strong,
-  :root:not([data-theme="light"]) .feature-card--learn span,
-  :root:not([data-theme="light"]) .feature-card--music span { color: var(--text); }
+  :root:not([data-theme="light"]) .feature-card--learn {
+    background: linear-gradient(135deg, #1b1f26 30%, #1d2e3a 100%);
+    border-color: rgba(126, 192, 220, 0.36);
+    color: #8fd2ef;
+  }
+  :root:not([data-theme="light"]) .feature-card--learn .eyebrow { color: #8fd2ef; }
+  :root:not([data-theme="light"]) .feature-card--learn strong { color: #f3f2f0; }
+  :root:not([data-theme="light"]) .feature-card--learn span { color: #c7d4dc; }
+  :root:not([data-theme="light"]) .feature-card--music {
+    background: linear-gradient(135deg, #211b24 28%, #341f30 100%);
+    border-color: rgba(222, 143, 192, 0.38);
+    color: #e395c6;
+  }
+  :root:not([data-theme="light"]) .feature-card--music .eyebrow { color: #e395c6; }
+  :root:not([data-theme="light"]) .feature-card--music strong { color: #f3f2f0; }
+  :root:not([data-theme="light"]) .feature-card--music span { color: #d6c5d1; }
+  :root:not([data-theme="light"]) .stream-filter-button.active,
+  :root:not([data-theme="light"]) .player-toolbar button.active,
+  :root:not([data-theme="light"]) .mode-tab.active,
+  :root:not([data-theme="light"]) .time-hub-day.is-today .time-hub-day-number {
+    background: #a64d85;
+    border-color: #b45f94;
+    color: #fff;
+  }
+  :root:not([data-theme="light"]) .live-channel-rail { background: rgba(20, 20, 24, 0.96); border: 1px solid var(--line); }
+  :root:not([data-theme="light"]) .live-channel-rail:hover,
+  :root:not([data-theme="light"]) .live-channel-rail:focus-within { box-shadow: 8px 8px 24px rgba(0, 0, 0, 0.48); }
+  :root:not([data-theme="light"]) .live-channel-avatar { background: #1b1b1f; color: #f3f2f0; }
+  :root:not([data-theme="light"]) .live-channel-avatar i { border-color: #1b1b1f; }
+  :root:not([data-theme="light"]) .live-channel-rail-item:hover,
+  :root:not([data-theme="light"]) .live-channel-rail-item:focus-visible { background: rgba(255, 255, 255, 0.08); }
+  :root:not([data-theme="light"]) .channel-name,
+  :root:not([data-theme="light"]) .highlight-copy .highlight-channel,
+  :root:not([data-theme="light"]) .live-channel-rail-item strong,
+  :root:not([data-theme="light"]) .recent-watch-host {
+    color: color-mix(in srgb, var(--member-accent, #c8c4bd) 50%, #ffffff);
+  }
+  :root:not([data-theme="light"]) .card-thumb,
+  :root:not([data-theme="light"]) .highlight-thumb,
+  :root:not([data-theme="light"]) .recent-watch-thumb,
+  :root:not([data-theme="light"]) .watchalong-static-thumb,
+  :root:not([data-theme="light"]) .selected-master { background: #1f1f25; }
   :root:not([data-theme="light"]) .stream-card:hover,
   :root:not([data-theme="light"]) .stream-card:focus-visible,
   :root:not([data-theme="light"]) .recent-watch-card,

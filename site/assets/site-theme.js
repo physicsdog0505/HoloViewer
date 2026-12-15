@@ -55,21 +55,7 @@
   }
 
   function mountToggles() {
-    // 1. Desktop sidebar rail button
-    var railNav = document.querySelector(".client-rail .rail-nav");
-    if (railNav && !railNav.querySelector("[data-site-theme-toggle]")) {
-      var railBtn = document.createElement("button");
-      railBtn.type = "button";
-      railBtn.className = "site-theme-rail-btn";
-      railBtn.setAttribute("data-site-theme-toggle", "rail");
-      railBtn.innerHTML =
-        '<span class="rail-icon">' + svgIcons() + '</span>' +
-        '<span class="rail-label">深色模式</span>';
-      railBtn.addEventListener("click", toggleTheme);
-      railNav.appendChild(railBtn);
-    }
-
-    // 2. Topbar button (mobile & quick access)
+    // Topbar button (matches /m/ topbar placement and avoids colliding with .live-channel-rail)
     var topbar =
       document.querySelector(".client-topbar") ||
       document.querySelector(".viewer-topbar") ||
