@@ -89,7 +89,7 @@ export function buildPublicCachePolicy(request, now = new Date()) {
     if (!day) return null;
     params.set('day', day);
     params.set('limit', limit);
-    return { key: `${CACHE_HOST}${path}?${params.toString()}`, ttlSeconds: day < today ? 600 : 30 };
+    return { key: `${CACHE_HOST}${path}?${params.toString()}`, ttlSeconds: day < today ? 600 : 15 };
   }
 
   if (path === '/v1/ptt/recent') {
@@ -97,7 +97,7 @@ export function buildPublicCachePolicy(request, now = new Date()) {
     // Include Taipei day so the 2-day rolling window rolls over cleanly at midnight.
     params.set('day', today);
     params.set('limit', limit);
-    return { key: `${CACHE_HOST}${path}?${params.toString()}`, ttlSeconds: 30 };
+    return { key: `${CACHE_HOST}${path}?${params.toString()}`, ttlSeconds: 15 };
   }
 
   if (path === '/v1/ptt/history') {

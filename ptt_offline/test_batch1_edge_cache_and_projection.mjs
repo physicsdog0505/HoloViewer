@@ -49,7 +49,7 @@ test('cache key canonicalization, Taipei-day rollover, and cursor separation', (
 
   const pTodayPtt = buildPublicCachePolicy(new Request('https://api.example/v1/ptt/today?day=2026-12-06&limit=300'), beforeMidnight);
   const pPastPtt = buildPublicCachePolicy(new Request('https://api.example/v1/ptt/today?day=2026-12-05&limit=300'), beforeMidnight);
-  assert.equal(pTodayPtt.ttlSeconds, 30);
+  assert.equal(pTodayPtt.ttlSeconds, 15);
   assert.equal(pPastPtt.ttlSeconds, 600);
 
   const pTodayHist = buildPublicCachePolicy(new Request('https://api.example/v1/ptt/history?day=2026-12-06&limit=200'), beforeMidnight);

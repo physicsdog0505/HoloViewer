@@ -7,7 +7,7 @@ const dayRe = /^\d{4}-\d{2}-\d{2}$/;
 const keys = ['push_id','aid','source_line','kind','author','content','occurred_at','floor','source_url'];
 const select = keys.join(',');
 const TAIL_DELTA_CAP = 500;
-const TAIL_HEAD_TTL_SECONDS = 20;
+const TAIL_HEAD_TTL_SECONDS = 15;
 const WINDOW_CACHE_TTL_SECONDS = 300;
 const PAST_DAY_SCOPE_TTL_SECONDS = 300;
 const TAIL_HEAD_CACHE_HOST = 'https://edge-cache.holoviewer.internal';
@@ -26,7 +26,7 @@ const todayDesc = (a, b) => binary(b.occurred_at, a.occurred_at)
 const json = (body, status = 200, cacheControl = null) => new Response(JSON.stringify(body), {
   status, headers: {
     'content-type':'application/json; charset=utf-8',
-    'cache-control': cacheControl ?? (status === 200 ? 'public, max-age=30, s-maxage=30' : 'no-store')
+    'cache-control': cacheControl ?? (status === 200 ? 'public, max-age=15, s-maxage=15' : 'no-store')
   }
 });
 
