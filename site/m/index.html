@@ -269,6 +269,12 @@
                     </svg>
                     <span data-i18n="minimize">縮小</span>
                   </button>
+                  <button id="mzPocketModeBtn" class="mz-btn mz-btn-sm mz-pocket-btn" type="button" title="Apple Music 風格省電黑屏（防休眠＋防誤觸）" aria-label="開啟省電黑屏模式" data-i18n-title="pocketBtnTitle" data-i18n-aria="pocketBtnAria">
+                    <svg class="mz-pip-ico" viewBox="0 0 20 20" aria-hidden="true">
+                      <path d="M16.5 11.4A6.8 6.8 0 1 1 8.6 3.5a5.3 5.3 0 0 0 7.9 7.9Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                    <span data-i18n="pocketBtn">黑屏</span>
+                  </button>
                 </div>
               </div>
             </div>
@@ -335,6 +341,81 @@
       </div>
     </section>
   </main>
+
+  <!-- Apple Music-style OLED Black Screen / Pocket Mode Overlay -->
+  <div id="mzPocketOverlay" class="mz-pocket-overlay" role="dialog" aria-modal="true" aria-label="省電黑屏播放模式" hidden>
+    <div class="mz-pocket-inner">
+      <div class="mz-pocket-top">
+        <span id="mzPocketWakeBadge" class="mz-pocket-wake-badge" data-i18n="pocketWakeActive">防休眠中</span>
+        <button id="mzPocketCloseBtn" class="mz-pocket-close" type="button" aria-label="離開黑屏模式" data-i18n-aria="pocketClose">
+          <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5.2 5.2l9.6 9.6M14.8 5.2l-9.6 9.6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        </button>
+      </div>
+
+      <div class="mz-pocket-art-wrap">
+        <img id="mzPocketArt" class="mz-pocket-art" alt="" decoding="async">
+      </div>
+
+      <div class="mz-pocket-meta">
+        <h2 id="mzPocketTitle" class="mz-pocket-title">—</h2>
+        <p id="mzPocketSubline" class="mz-pocket-subline"></p>
+      </div>
+
+      <div class="mz-pocket-progress-wrap">
+        <div class="mz-pocket-bar"><div id="mzPocketBarFill" class="mz-pocket-bar-fill"></div></div>
+        <div class="mz-pocket-times">
+          <span id="mzPocketTimeCur">00:00</span>
+          <span id="mzPocketTimeEnd">--:--</span>
+        </div>
+      </div>
+
+      <div class="mz-pocket-transport">
+        <button id="mzPocketShuffleBtn" class="mz-pocket-ctl mz-pocket-ctl-sm" type="button" aria-label="切換隨機連播">
+          <svg viewBox="0 0 20 20" aria-hidden="true">
+            <path d="M14.2 3.8l2.6 2.5-2.6 2.5M14.2 11.2l2.6 2.5-2.6 2.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M3.2 6.3h2.1c1.7 0 2.8.8 3.9 2.4l1.6 2.6c1.1 1.6 2.2 2.4 3.9 2.4h2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+            <path d="M3.2 13.7h2.1c1.7 0 2.8-.8 3.9-2.4l1.6-2.6c1.1-1.6 2.2-2.4 3.9-2.4h2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+          </svg>
+        </button>
+        <button id="mzPocketPrevBtn" class="mz-pocket-ctl" type="button" aria-label="上一首">
+          <svg viewBox="0 0 20 20" aria-hidden="true">
+            <rect x="3.2" y="4.8" width="2" height="10.4" rx="1" fill="currentColor"/>
+            <path d="M15.8 5.4a1 1 0 0 0-1.52-.85l-7.5 4.6a1 1 0 0 0 0 1.7l7.5 4.6a1 1 0 0 0 1.52-.85V5.4z" fill="currentColor"/>
+          </svg>
+        </button>
+        <button id="mzPocketPlayPauseBtn" class="mz-pocket-ctl mz-pocket-ctl-primary" type="button" aria-label="播放或暫停">
+          <svg class="mz-ico-play" viewBox="0 0 20 20" aria-hidden="true"><path d="M6.2 4.3a1.2 1.2 0 0 1 1.84-1.02l8.7 5.7a1.2 1.2 0 0 1 0 2.04l-8.7 5.7A1.2 1.2 0 0 1 6.2 15.7V4.3z" fill="currentColor"/></svg>
+          <svg class="mz-ico-pause" viewBox="0 0 20 20" aria-hidden="true"><rect x="5" y="3.8" width="3.6" height="12.4" rx="1.2" fill="currentColor"/><rect x="11.4" y="3.8" width="3.6" height="12.4" rx="1.2" fill="currentColor"/></svg>
+        </button>
+        <button id="mzPocketNextBtn" class="mz-pocket-ctl" type="button" aria-label="下一首">
+          <svg viewBox="0 0 20 20" aria-hidden="true">
+            <path d="M4.2 5.4a1 1 0 0 1 1.52-.85l7.5 4.6a1 1 0 0 1 0 1.7l-7.5 4.6a1 1 0 0 1-1.52-.85V5.4z" fill="currentColor"/>
+            <rect x="14.8" y="4.8" width="2" height="10.4" rx="1" fill="currentColor"/>
+          </svg>
+        </button>
+        <button id="mzPocketRepeatBtn" class="mz-pocket-ctl mz-pocket-ctl-sm" type="button" aria-label="切換順序連播模式">
+          <svg viewBox="0 0 20 20" aria-hidden="true">
+            <path d="M14.2 3.6l2.4 2.4-2.4 2.4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M3.5 9.6V8.4A2.4 2.4 0 0 1 5.9 6h10.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+            <path d="M5.8 16.4L3.4 14l2.4-2.4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M16.5 10.4v1.2a2.4 2.4 0 0 1-2.4 2.4H3.6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+          </svg>
+        </button>
+      </div>
+      <div id="mzPocketModeCaption" class="mz-pocket-mode-caption">全站最新連播</div>
+
+      <div class="mz-pocket-footer">
+        <button id="mzPocketLockBtn" class="mz-pocket-lock-btn" type="button">
+          <svg viewBox="0 0 20 20" aria-hidden="true"><rect x="4.5" y="9" width="11" height="8" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M7 9V6.8a3 3 0 0 1 6 0V9" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+          <span data-i18n="pocketLockBtn">鎖定防誤觸（純黑省電）</span>
+        </button>
+        <button id="mzPocketUnlockBtn" class="mz-pocket-unlock-btn" type="button" hidden>
+          <span id="mzPocketUnlockFill" class="mz-pocket-unlock-fill"></span>
+          <span class="mz-pocket-unlock-label" data-i18n="pocketHoldUnlock">長按 1 秒解鎖</span>
+        </button>
+      </div>
+    </div>
+  </div>
 
   <div id="mzToast" class="mz-toast" role="status" aria-live="polite" hidden></div>
 

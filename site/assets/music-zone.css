@@ -502,6 +502,10 @@ code {
 .mz-minimize-btn:hover {
   background: var(--accent-deep); color: #fff; border-color: var(--accent-deep);
 }
+.mz-pocket-btn {
+  background: #1d1d1f; color: #f3f2f0; border-color: #1d1d1f; gap: 4px; padding: 0 9px;
+}
+.mz-pocket-btn:hover { background: #34343a; border-color: #34343a; color: #fff; }
 
 .mz-mini-util-btn {
   width: 28px; height: 28px; border-radius: 999px; border: 0;
@@ -871,10 +875,10 @@ body.has-mini-player .mz-main { padding-bottom: 120px; }
   .mz-mode-select-wrap { flex: 1 1 auto; min-width: 0; }
   .mz-mode-select-wrap select { width: 100%; height: 38px; padding: 0 10px; }
   .mz-share-group {
-    width: 100%; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 6px;
+    width: 100%; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 5px;
   }
   .mz-share-group .mz-btn-sm {
-    width: 100%; justify-content: center; padding: 0 4px; font-size: 12px;
+    width: 100%; justify-content: center; padding: 0 3px; font-size: 11px;
   }
 
   .mz-mobile-tabs {
@@ -943,6 +947,116 @@ body.has-mini-player .mz-main { padding-bottom: 120px; }
   .mz-player-view.is-mini.has-mini-setlist .mz-setlist-scroll { overflow-y: auto; }
   .mz-player-view.is-mini.has-mini-setlist .mz-mini-resize-handle { display: none; }
 }
+
+/* Apple Music-style OLED Black Screen / Pocket Mode Overlay */
+.mz-pocket-overlay {
+  position: fixed; inset: 0; z-index: 95;
+  background: #000; color: #f5f5f7;
+  display: flex; align-items: center; justify-content: center;
+  padding: calc(16px + env(safe-area-inset-top)) 24px calc(24px + env(safe-area-inset-bottom));
+  touch-action: none; user-select: none;
+  -webkit-user-select: none;
+}
+.mz-pocket-inner {
+  width: 100%; max-width: 390px; height: 100%; max-height: 760px;
+  display: flex; flex-direction: column; justify-content: space-between; gap: 18px;
+}
+.mz-pocket-top {
+  display: flex; align-items: center; justify-content: space-between;
+}
+.mz-pocket-wake-badge {
+  font-size: 11.5px; font-weight: 700; color: #9e9ea6;
+  background: rgba(255, 255, 255, 0.08); border: 1px solid rgba(255, 255, 255, 0.12);
+  padding: 4px 10px; border-radius: 999px; letter-spacing: 0.02em;
+}
+.mz-pocket-close {
+  width: 36px; height: 36px; border-radius: 999px; border: 0;
+  background: rgba(255, 255, 255, 0.10); color: #f5f5f7;
+  display: inline-flex; align-items: center; justify-content: center; cursor: pointer;
+}
+.mz-pocket-close svg { width: 17px; height: 17px; display: block; }
+.mz-pocket-art-wrap {
+  width: 100%; aspect-ratio: 16 / 9; border-radius: 18px; overflow: hidden;
+  background: #0d0d0f;
+  box-shadow: 0 22px 60px rgba(0, 0, 0, 0.85), 0 0 0 1px rgba(255, 255, 255, 0.08);
+  transition: opacity 0.25s ease, transform 0.25s ease;
+}
+.mz-pocket-art { width: 100%; height: 100%; object-fit: cover; display: block; }
+.mz-pocket-meta { text-align: left; }
+.mz-pocket-title {
+  margin: 0; font-size: 21px; font-weight: 800; line-height: 1.3; letter-spacing: -0.02em; color: #fff;
+  display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
+}
+.mz-pocket-subline {
+  margin: 4px 0 0; font-size: 14px; color: #a1a1a6;
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+}
+.mz-pocket-progress-wrap { display: grid; gap: 6px; }
+.mz-pocket-bar {
+  width: 100%; height: 4px; border-radius: 999px; background: rgba(255, 255, 255, 0.18); overflow: hidden;
+}
+.mz-pocket-bar-fill {
+  height: 100%; width: 0%; border-radius: 999px; background: rgba(255, 255, 255, 0.85);
+  transition: width 0.35s linear;
+}
+.mz-pocket-times {
+  display: flex; justify-content: space-between;
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 11.5px; font-weight: 700; color: #8e8e93; font-variant-numeric: tabular-nums;
+}
+.mz-pocket-transport {
+  display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 4px 6px;
+}
+.mz-pocket-ctl {
+  position: relative; width: 46px; height: 46px; border-radius: 999px; border: 0;
+  background: transparent; color: #f5f5f7;
+  display: inline-flex; align-items: center; justify-content: center; cursor: pointer;
+}
+.mz-pocket-ctl svg { width: 26px; height: 26px; display: block; }
+.mz-pocket-ctl-sm { width: 40px; height: 40px; color: #8e8e93; }
+.mz-pocket-ctl-sm svg { width: 20px; height: 20px; }
+.mz-pocket-ctl-sm.is-active { color: #e395c6; background: rgba(227, 149, 198, 0.16); }
+.mz-pocket-ctl-primary { width: 64px; height: 64px; background: rgba(255, 255, 255, 0.12); color: #fff; }
+.mz-pocket-ctl-primary svg { width: 32px; height: 32px; }
+#mzPocketPlayPauseBtn .mz-ico-pause { display: none; }
+#mzPocketPlayPauseBtn.is-playing .mz-ico-play { display: none; }
+#mzPocketPlayPauseBtn.is-playing .mz-ico-pause { display: block; }
+.mz-pocket-mode-caption {
+  text-align: center; font-size: 12px; font-weight: 600; color: #8e8e93; margin-top: -10px;
+}
+.mz-pocket-footer { display: flex; justify-content: center; padding-top: 4px; }
+.mz-pocket-lock-btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 7px;
+  padding: 10px 18px; border-radius: 999px; border: 1px solid rgba(255, 255, 255, 0.16);
+  background: rgba(255, 255, 255, 0.08); color: #d6d6dc; font-size: 13px; font-weight: 700; cursor: pointer;
+}
+.mz-pocket-lock-btn svg { width: 15px; height: 15px; display: block; }
+.mz-pocket-unlock-btn {
+  position: relative; overflow: hidden; min-width: 196px;
+  padding: 12px 24px; border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.18); background: rgba(255, 255, 255, 0.05);
+  color: #7c7c84; font-size: 13px; font-weight: 700; cursor: pointer;
+}
+.mz-pocket-unlock-fill {
+  position: absolute; inset: 0 auto 0 0; width: 0%;
+  background: rgba(227, 149, 198, 0.38); pointer-events: none;
+}
+.mz-pocket-unlock-label { position: relative; z-index: 1; }
+
+/* Ultra-dim OLED Touch-Locked state (pure black, anti-accidental touch) */
+.mz-pocket-overlay.is-touch-locked .mz-pocket-top,
+.mz-pocket-overlay.is-touch-locked .mz-pocket-transport,
+.mz-pocket-overlay.is-touch-locked .mz-pocket-mode-caption {
+  visibility: hidden; pointer-events: none;
+}
+.mz-pocket-overlay.is-touch-locked .mz-pocket-art-wrap {
+  opacity: 0.04; box-shadow: none; pointer-events: none;
+}
+.mz-pocket-overlay.is-touch-locked .mz-pocket-title { color: #3a3a40; }
+.mz-pocket-overlay.is-touch-locked .mz-pocket-subline { color: #2b2b30; }
+.mz-pocket-overlay.is-touch-locked .mz-pocket-bar { background: rgba(255, 255, 255, 0.07); }
+.mz-pocket-overlay.is-touch-locked .mz-pocket-bar-fill { background: rgba(255, 255, 255, 0.24); }
+.mz-pocket-overlay.is-touch-locked .mz-pocket-times { color: #34343a; }
 
 /* Dark Mode — auto-follows OS preference unless overridden via data-theme */
 :root[data-theme="dark"] {
@@ -1056,6 +1170,8 @@ body.has-mini-player .mz-main { padding-bottom: 120px; }
 :root[data-theme="dark"] .mz-share-x-btn { background: #f3f2f0; color: #111113; border-color: #f3f2f0; }
 :root[data-theme="dark"] .mz-share-x-btn:hover { background: #dcdad6; border-color: #dcdad6; color: #111113; }
 :root[data-theme="dark"] .mz-minimize-btn { border-color: rgba(126, 192, 220, 0.34); }
+:root[data-theme="dark"] .mz-pocket-btn { background: var(--surface-2); color: var(--text); border-color: var(--line); }
+:root[data-theme="dark"] .mz-pocket-btn:hover { background: #343440; color: #fff; }
 :root[data-theme="dark"] .mz-mini-util-btn { color: #b8b4ad; }
 :root[data-theme="dark"] .mz-mini-util-btn:hover { background: rgba(255, 255, 255, 0.10); color: #f3f2f0; }
 :root[data-theme="dark"] .mz-player-view.is-mini .mz-player-grid {
@@ -1159,6 +1275,8 @@ body.has-mini-player .mz-main { padding-bottom: 120px; }
   :root:not([data-theme="light"]) .mz-share-x-btn { background: #f3f2f0; color: #111113; border-color: #f3f2f0; }
   :root:not([data-theme="light"]) .mz-share-x-btn:hover { background: #dcdad6; border-color: #dcdad6; color: #111113; }
   :root:not([data-theme="light"]) .mz-minimize-btn { border-color: rgba(126, 192, 220, 0.34); }
+  :root:not([data-theme="light"]) .mz-pocket-btn { background: var(--surface-2); color: var(--text); border-color: var(--line); }
+  :root:not([data-theme="light"]) .mz-pocket-btn:hover { background: #343440; color: #fff; }
   :root:not([data-theme="light"]) .mz-mini-util-btn { color: #b8b4ad; }
   :root:not([data-theme="light"]) .mz-mini-util-btn:hover { background: rgba(255, 255, 255, 0.10); color: #f3f2f0; }
   :root:not([data-theme="light"]) .mz-player-view.is-mini .mz-player-grid {

@@ -792,12 +792,30 @@
     }
   }
 
+  function syncPocketMeta(detail, track) {
+    const art = $("mzPocketArt");
+    const title = $("mzPocketTitle");
+    const sub = $("mzPocketSubline");
+    if (art && detail && detail.video_id) {
+      const url = `https://i.ytimg.com/vi/${detail.video_id}/hqdefault.jpg`;
+      if (art.src !== url) art.src = url;
+    }
+    if (title) title.textContent = track ? track.title_canonical : detail ? detail.title : "—";
+    if (sub) sub.textContent = $("mzNpSubline") ? $("mzNpSubline").textContent : "";
+  }
+
   function setPlayPauseIcon(isPlaying) {
     const btn = $("mzPlayPauseBtn");
-    if (!btn) return;
-    btn.classList.toggle("is-playing", Boolean(isPlaying));
-    btn.setAttribute("aria-label", isPlaying ? T("pauseLabel") : T("playLabel"));
-    btn.title = isPlaying ? T("pauseLabel") : T("playLabel");
+    if (btn) {
+      btn.classList.toggle("is-playing", Boolean(isPlaying));
+      btn.setAttribute("aria-label", isPlaying ? T("pauseLabel") : T("playLabel"));
+      btn.title = isPlaying ? T("pauseLabel") : T("playLabel");
+    }
+    const pBtn = $("mzPocketPlayPauseBtn");
+    if (pBtn) {
+      pBtn.classList.toggle("is-playing", Boolean(isPlaying));
+      pBtn.setAttribute("aria-label", isPlaying ? T("pauseLabel") : T("playLabel"));
+    }
   }
 
   function updateMiniModeUI() {
@@ -831,6 +849,12 @@
     if (caption) {
       caption.textContent = label;
     }
+    const pShuf = $("mzPocketShuffleBtn");
+    if (pShuf) pShuf.classList.toggle("is-active", isShuffle);
+    const pRep = $("mzPocketRepeatBtn");
+    if (pRep) pRep.classList.toggle("is-active", isSeq);
+    const pCap = $("mzPocketModeCaption");
+    if (pCap) pCap.textContent = label;
   }
 
   function savePlayMode(mode) {
@@ -1901,6 +1925,18 @@
     if (track && win) {
       const endLabel = track.end_seconds !== null ? formatTime(track.end_seconds) : "--:--";
       $("mzNpTime").textContent = `${formatTime(now)} / ${endLabel}`;
+      const pCur = $("mzPocketTimeCur");
+      const pEnd = $("mzPocketTimeEnd");
+      const pFill = $("mzPocketBarFill");
+      if (pCur && pEnd && pFill) {
+        const elapsed = Math.max(0, now - track.start_seconds);
+        const total = track.end_seconds !== null && track.end_seconds > track.start_seconds
+          ? track.end_seconds - track.start_seconds
+          : 0;
+        pCur.textContent = formatTime(elapsed);
+        pEnd.textContent = total > 0 ? formatTime(total) : "--:--";
+        pFill.style.width = total > 0 ? `${Math.max(0, Math.min(100, (elapsed / total) * 100)).toFixed(1)}%` : "0%";
+      }
 
       // Arm auto-skip only after playback has genuinely entered the requested track window
       if (state.pendingTarget && !state.pendingTarget.armed) {
@@ -2363,6 +2399,7 @@
     const endLabel = track.end_seconds !== null ? formatTime(track.end_seconds) : "--:--";
     $("mzNpTime").textContent = `${formatTime(track.start_seconds)} / ${endLabel}`;
     document.title = `${track.title_canonical} · ${detailHostDisplay} · HoloDocchi Music`;
+    syncPocketMeta(detail, track);
 
     // Update setlist active highlight & auto-follow if user hasn't manually scrolled away
     const scroll = $("mzSetlistScroll");
@@ -2409,6 +2446,98 @@
     }
     $("mzBackToBrowse").onclick = () => openBrowseRoute(true, { minimize: true });
     $("mzMinimizeBtn").onclick = () => openBrowseRoute(true, { minimize: true });
+    let pocketWakeLock = null;
+    async function requestPocketWakeLock() {
+      try {
+        if (navigator.wakeLock && typeof navigator.wakeLock.request === "function") {
+          pocketWakeLock = await navigator.wakeLock.request("screen");
+          pocketWakeLock.addEventListener("release", () => {
+            pocketWakeLock = null;
+          });
+        }
+      } catch (_) {}
+    }
+    function releasePocketWakeLock() {
+      try {
+        if (pocketWakeLock) {
+          pocketWakeLock.release();
+          pocketWakeLock = null;
+        }
+      } catch (_) {}
+    }
+    function setPocketTouchLocked(locked) {
+      const ov = $("mzPocketOverlay");
+      const lockBtn = $("mzPocketLockBtn");
+      const unlockBtn = $("mzPocketUnlockBtn");
+      if (!ov) return;
+      ov.classList.toggle("is-touch-locked", Boolean(locked));
+      if (lockBtn) lockBtn.hidden = Boolean(locked);
+      if (unlockBtn) unlockBtn.hidden = !locked;
+    }
+    function openPocketMode() {
+      const ov = $("mzPocketOverlay");
+      if (!ov) return;
+      syncPocketMeta(state.currentStream, getCurrentTrack());
+      updateMiniModeUI();
+      setPlayPauseIcon(state.isPlaying);
+      setPocketTouchLocked(false);
+      ov.hidden = false;
+      requestPocketWakeLock();
+    }
+    function closePocketMode() {
+      const ov = $("mzPocketOverlay");
+      if (!ov) return;
+      setPocketTouchLocked(false);
+      ov.hidden = true;
+      releasePocketWakeLock();
+    }
+    if ($("mzPocketModeBtn")) $("mzPocketModeBtn").onclick = openPocketMode;
+    if ($("mzPocketCloseBtn")) $("mzPocketCloseBtn").onclick = closePocketMode;
+    if ($("mzPocketLockBtn")) $("mzPocketLockBtn").onclick = () => setPocketTouchLocked(true);
+    if ($("mzPocketPrevBtn")) $("mzPocketPrevBtn").onclick = () => $("mzPrevBtn").click();
+    if ($("mzPocketPlayPauseBtn")) $("mzPocketPlayPauseBtn").onclick = () => $("mzPlayPauseBtn").click();
+    if ($("mzPocketNextBtn")) $("mzPocketNextBtn").onclick = () => $("mzNextBtn").click();
+    if ($("mzPocketShuffleBtn")) $("mzPocketShuffleBtn").onclick = () => $("mzMiniShuffleBtn").click();
+    if ($("mzPocketRepeatBtn")) $("mzPocketRepeatBtn").onclick = () => $("mzMiniRepeatBtn").click();
+    const unlockBtn = $("mzPocketUnlockBtn");
+    const unlockFill = $("mzPocketUnlockFill");
+    if (unlockBtn && unlockFill) {
+      let holdTimer = null;
+      let holdStart = 0;
+      const HOLD_MS = 950;
+      const cancelHold = () => {
+        if (holdTimer) {
+          cancelAnimationFrame(holdTimer);
+          holdTimer = null;
+        }
+        unlockFill.style.width = "0%";
+      };
+      const tickHold = () => {
+        const pct = Math.min(100, ((performance.now() - holdStart) / HOLD_MS) * 100);
+        unlockFill.style.width = `${pct.toFixed(1)}%`;
+        if (pct >= 100) {
+          cancelHold();
+          setPocketTouchLocked(false);
+        } else {
+          holdTimer = requestAnimationFrame(tickHold);
+        }
+      };
+      unlockBtn.addEventListener("pointerdown", (e) => {
+        e.preventDefault();
+        cancelHold();
+        holdStart = performance.now();
+        holdTimer = requestAnimationFrame(tickHold);
+      });
+      ["pointerup", "pointerleave", "pointercancel"].forEach((ev) =>
+        unlockBtn.addEventListener(ev, cancelHold)
+      );
+    }
+    document.addEventListener("visibilitychange", () => {
+      const ov = $("mzPocketOverlay");
+      if (document.visibilityState === "visible" && ov && !ov.hidden) {
+        requestPocketWakeLock();
+      }
+    });
     $("mzMiniExpandBtn").onclick = expandMiniPlayer;
     $("mzMiniCloseBtn").onclick = closeMiniPlayer;
     const miniSetlistBtn = $("mzMiniSetlistBtn");
