@@ -986,7 +986,7 @@
   /* ---- Data Loading ---- */
 
   async function fetchJson(path) {
-    const res = await fetch(path, { cache: "no-store" });
+    const res = await fetch(path);
     if (!res.ok) throw new Error(`HTTP ${res.status} for ${path}`);
     return res.json();
   }
