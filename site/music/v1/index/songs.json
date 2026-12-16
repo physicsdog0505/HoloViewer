@@ -1,7 +1,7 @@
 {
   "schema_version": "holodocchi.music.static.v1",
-  "generated_at": "2026-12-15T01:30:20Z",
-  "song_count": 7501,
+  "generated_at": "2026-12-16T01:30:39Z",
+  "song_count": 7504,
   "songs": [
     {
       "song_id": "song_5a2c63ecbb",
@@ -5463,6 +5463,56 @@
       ]
     },
     {
+      "song_id": "song_7ca830d88f",
+      "title_canonical": "津軽海峡・冬景色",
+      "original_artist": "石川さゆり",
+      "aliases": [
+        "津軽海峡・冬景色",
+        "Tsugaru Kaikyou",
+        "石川さゆり",
+        "Tsugaru Kaikyo Fuyugeshiki",
+        "津輕海峽・冬景色",
+        "Tsugaru Kaikyou Fuyugeshiki",
+        "津軽海峡冬景色",
+        "津輕海峽冬景色",
+        "Sayuri Ishikawa",
+        "津軽海峡・冬景色 / 石川さゆり",
+        "石川小百合",
+        "つがるかいきょうふゆげしき",
+        "石川さゆり - 津軽海峡・冬景色",
+        "つがるかいきょう・ふゆげしき",
+        "Ishikawa Sayuri",
+        "Tsuguru Kaikyo Fuyugeshiki",
+        "津軽海峡・冬景色 - 石川さゆり",
+        "Tsugarukaikyou Fuyugeshiki"
+      ],
+      "performance_count": 61,
+      "channels": [
+        "AZKi",
+        "Akai Haato",
+        "Aki Rosenthal",
+        "Amane Kanata",
+        "Elizabeth Rose Bloodflame",
+        "Fuwawa Abyssgard / Mococo Abyssgard",
+        "Hakos Baelz",
+        "Hakui Koyori",
+        "Himemori Luna",
+        "Houshou Marine",
+        "IRyS",
+        "Inugami Korone",
+        "Kiryu Coco",
+        "La+ Darknesss",
+        "Natsuiro Matsuri",
+        "Ookami Mio",
+        "Sakamata Chloe",
+        "Sakura Miko",
+        "Shirakami Fubuki",
+        "Takane Lui",
+        "Tokino Sora",
+        "Tsunomaki Watame"
+      ]
+    },
+    {
       "song_id": "song_c4696d2e53",
       "title_canonical": "secret base 〜君がくれたもの〜",
       "original_artist": "ZONE",
@@ -5569,56 +5619,6 @@
         "Robocosan",
         "Shiranui Flare",
         "Shirogane Noel"
-      ]
-    },
-    {
-      "song_id": "song_7ca830d88f",
-      "title_canonical": "津軽海峡・冬景色",
-      "original_artist": "石川さゆり",
-      "aliases": [
-        "津軽海峡・冬景色",
-        "Tsugaru Kaikyou",
-        "石川さゆり",
-        "Tsugaru Kaikyo Fuyugeshiki",
-        "津輕海峽・冬景色",
-        "Tsugaru Kaikyou Fuyugeshiki",
-        "津軽海峡冬景色",
-        "津輕海峽冬景色",
-        "Sayuri Ishikawa",
-        "津軽海峡・冬景色 / 石川さゆり",
-        "石川小百合",
-        "つがるかいきょうふゆげしき",
-        "石川さゆり - 津軽海峡・冬景色",
-        "つがるかいきょう・ふゆげしき",
-        "Ishikawa Sayuri",
-        "Tsuguru Kaikyo Fuyugeshiki",
-        "津軽海峡・冬景色 - 石川さゆり",
-        "Tsugarukaikyou Fuyugeshiki"
-      ],
-      "performance_count": 60,
-      "channels": [
-        "AZKi",
-        "Akai Haato",
-        "Aki Rosenthal",
-        "Amane Kanata",
-        "Elizabeth Rose Bloodflame",
-        "Fuwawa Abyssgard / Mococo Abyssgard",
-        "Hakos Baelz",
-        "Hakui Koyori",
-        "Himemori Luna",
-        "Houshou Marine",
-        "IRyS",
-        "Inugami Korone",
-        "Kiryu Coco",
-        "La+ Darknesss",
-        "Natsuiro Matsuri",
-        "Ookami Mio",
-        "Sakamata Chloe",
-        "Sakura Miko",
-        "Shirakami Fubuki",
-        "Takane Lui",
-        "Tokino Sora",
-        "Tsunomaki Watame"
       ]
     },
     {
@@ -17208,6 +17208,42 @@
       ]
     },
     {
+      "song_id": "song_a786db793c",
+      "title_canonical": "promise",
+      "original_artist": "広瀬香美",
+      "aliases": [
+        "promise",
+        "広瀬香美",
+        "Get Down",
+        "プロミス",
+        "廣瀨香美",
+        "Kohmi Hirose",
+        "ゲッダン",
+        "Geddan",
+        "promise / Kohmi Hirose",
+        "ロマンスの神様",
+        "ロマンスの神様系列冬曲",
+        "Promise / 広瀬香美",
+        "ぷろみす",
+        "広瀬香美 - promise",
+        "承諾"
+      ],
+      "performance_count": 22,
+      "channels": [
+        "Aki Rosenthal",
+        "Fuwawa Abyssgard / Mococo Abyssgard",
+        "Himemori Luna",
+        "IRyS",
+        "Kiryu Coco",
+        "Nekomata Okayu",
+        "Nerissa Ravencroft",
+        "Ookami Mio",
+        "Sakamata Chloe",
+        "Shirogane Noel",
+        "Shishiro Botan"
+      ]
+    },
+    {
       "song_id": "song_d33cd4a556",
       "title_canonical": "ヒッチコック",
       "original_artist": "ヨルシカ",
@@ -17824,41 +17860,6 @@
         "Todoroki Hajime",
         "Tsunomaki Watame",
         "hololive ホロライブ - VTuber Group"
-      ]
-    },
-    {
-      "song_id": "song_a786db793c",
-      "title_canonical": "promise",
-      "original_artist": "広瀬香美",
-      "aliases": [
-        "promise",
-        "広瀬香美",
-        "Get Down",
-        "プロミス",
-        "廣瀨香美",
-        "Kohmi Hirose",
-        "ゲッダン",
-        "Geddan",
-        "promise / Kohmi Hirose",
-        "ロマンスの神様",
-        "ロマンスの神様系列冬曲",
-        "Promise / 広瀬香美",
-        "ぷろみす",
-        "広瀬香美 - promise",
-        "承諾"
-      ],
-      "performance_count": 21,
-      "channels": [
-        "Aki Rosenthal",
-        "Fuwawa Abyssgard / Mococo Abyssgard",
-        "IRyS",
-        "Kiryu Coco",
-        "Nekomata Okayu",
-        "Nerissa Ravencroft",
-        "Ookami Mio",
-        "Sakamata Chloe",
-        "Shirogane Noel",
-        "Shishiro Botan"
       ]
     },
     {
@@ -18935,6 +18936,31 @@
       ]
     },
     {
+      "song_id": "song_c04e61bae1",
+      "title_canonical": "WHITE BREATH",
+      "original_artist": "T.M.Revolution",
+      "aliases": [
+        "WHITE BREATH",
+        "T.M.Revolution",
+        "ホワイトブレス",
+        "T.M.R.",
+        "西川貴教",
+        "WHITE BREATH(take2)",
+        "ホワイト・ブレス",
+        "T.M.Revolution - WHITE BREATH"
+      ],
+      "performance_count": 20,
+      "channels": [
+        "Fuwawa Abyssgard / Mococo Abyssgard",
+        "Himemori Luna",
+        "IRyS",
+        "Rindo Chihaya",
+        "Shirogane Noel",
+        "Tokino Sora",
+        "Tsunomaki Watame"
+      ]
+    },
+    {
       "song_id": "song_c53c74a0c6",
       "title_canonical": "LOVEマシーン",
       "original_artist": "モーニング娘。",
@@ -19665,31 +19691,6 @@
         "Kobo Kanaeru",
         "La+ Darknesss",
         "Robocosan"
-      ]
-    },
-    {
-      "song_id": "song_c04e61bae1",
-      "title_canonical": "WHITE BREATH",
-      "original_artist": "T.M.Revolution",
-      "aliases": [
-        "WHITE BREATH",
-        "T.M.Revolution",
-        "ホワイトブレス",
-        "T.M.R.",
-        "西川貴教",
-        "WHITE BREATH(take2)",
-        "ホワイト・ブレス",
-        "T.M.Revolution - WHITE BREATH"
-      ],
-      "performance_count": 19,
-      "channels": [
-        "Fuwawa Abyssgard / Mococo Abyssgard",
-        "Himemori Luna",
-        "IRyS",
-        "Rindo Chihaya",
-        "Shirogane Noel",
-        "Tokino Sora",
-        "Tsunomaki Watame"
       ]
     },
     {
@@ -23213,6 +23214,29 @@
       ]
     },
     {
+      "song_id": "song_44daf04f06",
+      "title_canonical": "DEPARTURES",
+      "original_artist": "globe",
+      "aliases": [
+        "DEPARTURES",
+        "globe",
+        "デパーチャーズ",
+        "ディパーチャーズ",
+        "globe - DEPARTURES",
+        "地球樂團",
+        "DEPARTURES / globe"
+      ],
+      "performance_count": 15,
+      "channels": [
+        "Fuwawa Abyssgard / Mococo Abyssgard",
+        "Himemori Luna",
+        "Hoshimachi Suisei",
+        "Ookami Mio",
+        "Otonose Kanade",
+        "Shishiro Botan"
+      ]
+    },
+    {
       "song_id": "song_454a6a6bb1",
       "title_canonical": "輪舞-revolution",
       "original_artist": "奥井雅美",
@@ -24211,28 +24235,6 @@
       ]
     },
     {
-      "song_id": "song_44daf04f06",
-      "title_canonical": "DEPARTURES",
-      "original_artist": "globe",
-      "aliases": [
-        "DEPARTURES",
-        "globe",
-        "デパーチャーズ",
-        "ディパーチャーズ",
-        "globe - DEPARTURES",
-        "地球樂團",
-        "DEPARTURES / globe"
-      ],
-      "performance_count": 14,
-      "channels": [
-        "Fuwawa Abyssgard / Mococo Abyssgard",
-        "Hoshimachi Suisei",
-        "Ookami Mio",
-        "Otonose Kanade",
-        "Shishiro Botan"
-      ]
-    },
-    {
       "song_id": "song_4510d546ce",
       "title_canonical": "トウキョウ・シャンディ・ランデヴ",
       "original_artist": "MAISONdes",
@@ -24612,6 +24614,33 @@
         "Tokino Sora",
         "Usada Pekora",
         "Vestia Zeta"
+      ]
+    },
+    {
+      "song_id": "song_9c2becd34b",
+      "title_canonical": "White Love",
+      "original_artist": "SPEED",
+      "aliases": [
+        "White Love",
+        "SPEED",
+        "ホワイトラブ",
+        "スピード",
+        "白色之戀",
+        "ホワイト・ラブ",
+        "ホワイト・ラヴ",
+        "White Love / SPEED"
+      ],
+      "performance_count": 14,
+      "channels": [
+        "Aki Rosenthal",
+        "Fuwawa Abyssgard / Mococo Abyssgard",
+        "Hakui Koyori",
+        "Himemori Luna",
+        "Isaki Riona",
+        "Ookami Mio",
+        "Shirogane Noel",
+        "Shishiro Botan",
+        "Tokino Sora"
       ]
     },
     {
@@ -26135,32 +26164,6 @@
         "Takane Lui",
         "Tokoyami Towa",
         "Tsunomaki Watame"
-      ]
-    },
-    {
-      "song_id": "song_9c2becd34b",
-      "title_canonical": "White Love",
-      "original_artist": "SPEED",
-      "aliases": [
-        "White Love",
-        "SPEED",
-        "ホワイトラブ",
-        "スピード",
-        "白色之戀",
-        "ホワイト・ラブ",
-        "ホワイト・ラヴ",
-        "White Love / SPEED"
-      ],
-      "performance_count": 13,
-      "channels": [
-        "Aki Rosenthal",
-        "Fuwawa Abyssgard / Mococo Abyssgard",
-        "Hakui Koyori",
-        "Isaki Riona",
-        "Ookami Mio",
-        "Shirogane Noel",
-        "Shishiro Botan",
-        "Tokino Sora"
       ]
     },
     {
@@ -31037,6 +31040,30 @@
       ]
     },
     {
+      "song_id": "song_3f51625011",
+      "title_canonical": "クリスマス・イブ",
+      "original_artist": "山下達郎",
+      "aliases": [
+        "クリスマス・イブ",
+        "山下達郎",
+        "クリスマスイブ",
+        "Christmas Eve",
+        "Kurisumasu Ibu",
+        "聖誕夜",
+        "平安夜",
+        "Tatsuro Yamashita"
+      ],
+      "performance_count": 10,
+      "channels": [
+        "Aki Rosenthal",
+        "Himemori Luna",
+        "Inugami Korone",
+        "Ookami Mio",
+        "Rindo Chihaya",
+        "Tokino Sora"
+      ]
+    },
+    {
       "song_id": "song_461b47b87d",
       "title_canonical": "人生は夢だらけ",
       "original_artist": "椎名林檎",
@@ -32963,29 +32990,6 @@
         "Mizumiya Su",
         "Natsuiro Matsuri",
         "Robocosan"
-      ]
-    },
-    {
-      "song_id": "song_3f51625011",
-      "title_canonical": "クリスマス・イブ",
-      "original_artist": "山下達郎",
-      "aliases": [
-        "クリスマス・イブ",
-        "山下達郎",
-        "クリスマスイブ",
-        "Christmas Eve",
-        "Kurisumasu Ibu",
-        "聖誕夜",
-        "平安夜",
-        "Tatsuro Yamashita"
-      ],
-      "performance_count": 9,
-      "channels": [
-        "Aki Rosenthal",
-        "Inugami Korone",
-        "Ookami Mio",
-        "Rindo Chihaya",
-        "Tokino Sora"
       ]
     },
     {
@@ -36703,6 +36707,34 @@
       ]
     },
     {
+      "song_id": "song_bd4bbad62e",
+      "title_canonical": "あったかいんだからぁ♪",
+      "original_artist": "クマムシ",
+      "aliases": [
+        "あったかいんだからぁ♪",
+        "クマムシ",
+        "あったかいんだから",
+        "Attakainda Kara",
+        "あったかいんだからぁ",
+        "Attakain dakara",
+        "Kumamushi",
+        "好溫暖啊",
+        "Attakain Dakaraa",
+        "因為很溫暖嘛",
+        "因為很溫暖啊",
+        "Attakaindakaraa"
+      ],
+      "performance_count": 8,
+      "channels": [
+        "Himemori Luna",
+        "Murasaki Shion",
+        "Otonose Kanade",
+        "Robocosan",
+        "Shiranui Flare",
+        "Sorashina Sopia"
+      ]
+    },
+    {
       "song_id": "song_be2691cfb3",
       "title_canonical": "ジョジョ～その血の運命～",
       "original_artist": "富永TOMMY弘明",
@@ -40031,33 +40063,6 @@
         "Himemori Luna",
         "Koganei Niko",
         "Tokino Sora"
-      ]
-    },
-    {
-      "song_id": "song_bd4bbad62e",
-      "title_canonical": "あったかいんだからぁ♪",
-      "original_artist": "クマムシ",
-      "aliases": [
-        "あったかいんだからぁ♪",
-        "クマムシ",
-        "あったかいんだから",
-        "Attakainda Kara",
-        "あったかいんだからぁ",
-        "Attakain dakara",
-        "Kumamushi",
-        "好溫暖啊",
-        "Attakain Dakaraa",
-        "因為很溫暖嘛",
-        "因為很溫暖啊",
-        "Attakaindakaraa"
-      ],
-      "performance_count": 7,
-      "channels": [
-        "Murasaki Shion",
-        "Otonose Kanade",
-        "Robocosan",
-        "Shiranui Flare",
-        "Sorashina Sopia"
       ]
     },
     {
@@ -49144,6 +49149,25 @@
       ]
     },
     {
+      "song_id": "song_bb01bee3ed",
+      "title_canonical": "Winter, again",
+      "original_artist": "GLAY",
+      "aliases": [
+        "Winter, again",
+        "GLAY",
+        "Winter again",
+        "ウィンター・アゲイン",
+        "ウィンターアゲイン",
+        "グレイ"
+      ],
+      "performance_count": 5,
+      "channels": [
+        "Himemori Luna",
+        "Ookami Mio",
+        "Rindo Chihaya"
+      ]
+    },
+    {
       "song_id": "song_bb9ceab642",
       "title_canonical": "逆さまの蝶",
       "original_artist": "SNoW",
@@ -55840,25 +55864,6 @@
       ]
     },
     {
-      "song_id": "song_bb01bee3ed",
-      "title_canonical": "Winter, again",
-      "original_artist": "GLAY",
-      "aliases": [
-        "Winter, again",
-        "GLAY",
-        "Winter again",
-        "ウィンター・アゲイン",
-        "ウィンターアゲイン",
-        "グレイ"
-      ],
-      "performance_count": 4,
-      "channels": [
-        "Himemori Luna",
-        "Ookami Mio",
-        "Rindo Chihaya"
-      ]
-    },
-    {
       "song_id": "song_bb915215e6",
       "title_canonical": "スイミー",
       "original_artist": "Every Little Thing",
@@ -61641,6 +61646,22 @@
       ]
     },
     {
+      "song_id": "song_66b7ca13b9",
+      "title_canonical": "イルミネーション",
+      "original_artist": "B'z",
+      "aliases": [
+        "イルミネーション",
+        "B'z",
+        "いるみねーしょん",
+        "Illumination",
+        "ビーズ"
+      ],
+      "performance_count": 3,
+      "channels": [
+        "Himemori Luna"
+      ]
+    },
+    {
       "song_id": "song_66eb5ee832",
       "title_canonical": "MAKE 'EM AFRAID",
       "original_artist": "Mori Calliope",
@@ -62894,6 +62915,21 @@
         "Houshou Marine",
         "Natsuiro Matsuri",
         "hololive ホロライブ - VTuber Group"
+      ]
+    },
+    {
+      "song_id": "song_870ba1d6e2",
+      "title_canonical": "winter fall",
+      "original_artist": "L'Arc〜en〜Ciel",
+      "aliases": [
+        "winter fall",
+        "L'Arc〜en〜Ciel",
+        "ウィンター・フォール"
+      ],
+      "performance_count": 3,
+      "channels": [
+        "Himemori Luna",
+        "Kiryu Coco"
       ]
     },
     {
@@ -73825,22 +73861,6 @@
       ]
     },
     {
-      "song_id": "song_66b7ca13b9",
-      "title_canonical": "イルミネーション",
-      "original_artist": "B'z",
-      "aliases": [
-        "イルミネーション",
-        "B'z",
-        "いるみねーしょん",
-        "Illumination",
-        "ビーズ"
-      ],
-      "performance_count": 2,
-      "channels": [
-        "Himemori Luna"
-      ]
-    },
-    {
       "song_id": "song_66f1e57c93",
       "title_canonical": "talking",
       "original_artist": "KANA-BOON",
@@ -75892,21 +75912,6 @@
       "performance_count": 2,
       "channels": [
         "Aki Rosenthal",
-        "Kiryu Coco"
-      ]
-    },
-    {
-      "song_id": "song_870ba1d6e2",
-      "title_canonical": "winter fall",
-      "original_artist": "L'Arc〜en〜Ciel",
-      "aliases": [
-        "winter fall",
-        "L'Arc〜en〜Ciel",
-        "ウィンター・フォール"
-      ],
-      "performance_count": 2,
-      "channels": [
-        "Himemori Luna",
         "Kiryu Coco"
       ]
     },
@@ -101485,6 +101490,19 @@
       ]
     },
     {
+      "song_id": "song_4a5c5a6d74",
+      "title_canonical": "White Key",
+      "original_artist": "鈴木あみ",
+      "aliases": [
+        "White Key",
+        "鈴木あみ"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "Himemori Luna"
+      ]
+    },
+    {
       "song_id": "song_4a6767e011",
       "title_canonical": "グランドエスケープ (Movie edit) feat. 三浦透子",
       "original_artist": "RADWIMPS feat. 三浦透子",
@@ -116673,6 +116691,18 @@
       "performance_count": 1,
       "channels": [
         "Tsunomaki Watame"
+      ]
+    },
+    {
+      "song_id": "song_883c833718",
+      "title_canonical": "今日は配信お休みと言ったがあれはウソだ",
+      "original_artist": null,
+      "aliases": [
+        "今日は配信お休みと言ったがあれはウソだ"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "Himemori Luna"
       ]
     },
     {
@@ -139481,6 +139511,18 @@
       "performance_count": 1,
       "channels": [
         "Robocosan"
+      ]
+    },
+    {
+      "song_id": "song_edaa8a38e3",
+      "title_canonical": "アフタートーク",
+      "original_artist": null,
+      "aliases": [
+        "アフタートーク"
+      ],
+      "performance_count": 1,
+      "channels": [
+        "Himemori Luna"
       ]
     },
     {

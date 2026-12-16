@@ -1,0 +1,264 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "ALtS1P86xpE",
+  "channel_id": "UCa9Y57gfeY0Zro_noHRVrnw",
+  "channel_name": "Himemori Luna",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【 歌枠 】ゲリラでふなふな歌うのら~~!!!🎵KARAOKE【姫森ルーナ/ホロライブ】",
+  "published_at": "2026-12-15T10:57:31.000Z",
+  "duration_seconds": 5933,
+  "category": "karaoke",
+  "type_bucket": "karaoke",
+  "verification_status": "verified_setlist",
+  "setlist_source": "comment",
+  "participants": [
+    "姫森ルーナ"
+  ],
+  "stream_summary_zh_tw": "姫森ルーナ 的音樂直播「【 歌枠 】ゲリラでふなふな歌うのら~~!!!🎵KARAOKE【姫森ルーナ/ホロライブ】」，共收錄 13 首曲目。",
+  "track_count": 13,
+  "playable_track_count": 13,
+  "talk_chapter_count": 0,
+  "clip_count": 2,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_883c833718",
+      "start_seconds": 198,
+      "end_seconds": 399,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "今日は配信お休みと言ったがあれはウソだ",
+      "title_canonical": "今日は配信お休みと言ったがあれはウソだ",
+      "original_artist": null,
+      "singers": [
+        "姫森ルーナ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_c04e61bae1",
+      "start_seconds": 411,
+      "end_seconds": 638,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "WHITE BREATH",
+      "title_canonical": "WHITE BREATH",
+      "original_artist": "T.M.Revolution",
+      "singers": [
+        "姫森ルーナ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_9c2becd34b",
+      "start_seconds": 725,
+      "end_seconds": 1064,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "White Love",
+      "title_canonical": "White Love",
+      "original_artist": "SPEED",
+      "singers": [
+        "姫森ルーナ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_4a5c5a6d74",
+      "start_seconds": 1230,
+      "end_seconds": 1470,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "White Key",
+      "title_canonical": "White Key",
+      "original_artist": "鈴木あみ",
+      "singers": [
+        "姫森ルーナ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 5,
+      "song_id": "song_870ba1d6e2",
+      "start_seconds": 1558,
+      "end_seconds": 1858,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Winter fall",
+      "title_canonical": "Winter fall",
+      "original_artist": "L'Arc〜en〜Ciel",
+      "singers": [
+        "姫森ルーナ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 6,
+      "song_id": "song_bb01bee3ed",
+      "start_seconds": 1929,
+      "end_seconds": 2202,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "Winter, again",
+      "title_canonical": "Winter, again",
+      "original_artist": "GLAY",
+      "singers": [
+        "姫森ルーナ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 7,
+      "song_id": "song_44daf04f06",
+      "start_seconds": 2350,
+      "end_seconds": 2670,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "DEPARTURES",
+      "title_canonical": "DEPARTURES",
+      "original_artist": "globe",
+      "singers": [
+        "姫森ルーナ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 8,
+      "song_id": "song_3f51625011",
+      "start_seconds": 2747,
+      "end_seconds": 2936,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "クリスマス・イブ",
+      "title_canonical": "クリスマス・イブ",
+      "original_artist": "山下達郎",
+      "singers": [
+        "姫森ルーナ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 9,
+      "song_id": "song_66b7ca13b9",
+      "start_seconds": 3125,
+      "end_seconds": 3335,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "イルミネーション",
+      "title_canonical": "イルミネーション",
+      "original_artist": "B'z",
+      "singers": [
+        "姫森ルーナ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 10,
+      "song_id": "song_a786db793c",
+      "start_seconds": 3523,
+      "end_seconds": 3786,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "promise",
+      "title_canonical": "promise",
+      "original_artist": "広瀬香美",
+      "singers": [
+        "姫森ルーナ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 11,
+      "song_id": "song_bd4bbad62e",
+      "start_seconds": 3997,
+      "end_seconds": 4261,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "あったかいんだからぁ♪",
+      "title_canonical": "あったかいんだからぁ♪",
+      "original_artist": "クマムシ",
+      "singers": [
+        "姫森ルーナ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 12,
+      "song_id": "song_7ca830d88f",
+      "start_seconds": 4402,
+      "end_seconds": 4601,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "津軽海峡・冬景色",
+      "title_canonical": "津軽海峡・冬景色",
+      "original_artist": "石川さゆり",
+      "singers": [
+        "姫森ルーナ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 13,
+      "song_id": "song_edaa8a38e3",
+      "start_seconds": 4732,
+      "end_seconds": 4972,
+      "end_confidence": "estimated",
+      "auto_skip_eligible": true,
+      "title_raw": "アフタートーク",
+      "title_canonical": "アフタートーク",
+      "original_artist": null,
+      "singers": [
+        "姫森ルーナ"
+      ],
+      "version_note": null,
+      "clips": []
+    }
+  ],
+  "talk_chapters": [],
+  "clips": [
+    {
+      "clip_video_id": "6A8eqwWLf7M",
+      "title": "原來直播的聲音都是「夾」出來的?璐娜公主第一次被講得這麼直接w【姫森ルーナ】【hololive中文/翻譯/精華】",
+      "channel_name": "Dar烤肉!",
+      "published_at": null,
+      "duration_seconds": 503,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "XjkKzfRsv1U",
+      "title": "スタジオでの出来事からプロ意識の高さが垣間見えるルーナ姫【姫森ルーナ/ホロライブ切り抜き】",
+      "channel_name": "【毎日ルーナ姫切り抜き】うまいささみ",
+      "published_at": null,
+      "duration_seconds": 187,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
+  "source_batch_id": "ALtS1P86xpE",
+  "source_generated_at": "2026-12-16T01:30:20Z"
+}

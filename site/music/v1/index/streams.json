@@ -1,9 +1,227 @@
 {
   "schema_version": "holodocchi.music.static.v1",
-  "generated_at": "2026-12-15T01:30:20Z",
-  "stream_count": 3514,
-  "track_count": 40343,
+  "generated_at": "2026-12-16T01:30:39Z",
+  "stream_count": 3515,
+  "track_count": 40356,
   "streams": [
+    {
+      "video_id": "ALtS1P86xpE",
+      "channel_id": "UCa9Y57gfeY0Zro_noHRVrnw",
+      "channel_name": "Himemori Luna",
+      "group": "JP",
+      "member_status": "active",
+      "title": "【 歌枠 】ゲリラでふなふな歌うのら~~!!!🎵KARAOKE【姫森ルーナ/ホロライブ】",
+      "published_at": "2026-12-15T10:57:31.000Z",
+      "duration_seconds": 5933,
+      "category": "karaoke",
+      "type_bucket": "karaoke",
+      "verification_status": "verified_setlist",
+      "setlist_source": "comment",
+      "participants": [
+        "姫森ルーナ"
+      ],
+      "track_count": 13,
+      "playable_track_count": 13,
+      "talk_chapter_count": 0,
+      "clip_count": 2,
+      "tracks": [
+        {
+          "i": 1,
+          "sid": "song_883c833718",
+          "s": 198,
+          "e": 399,
+          "ec": "estimated",
+          "t": "今日は配信お休みと言ったがあれはウソだ",
+          "r": null,
+          "a": null,
+          "sg": [
+            "姫森ルーナ"
+          ],
+          "vn": null,
+          "cc": 0
+        },
+        {
+          "i": 2,
+          "sid": "song_c04e61bae1",
+          "s": 411,
+          "e": 638,
+          "ec": "estimated",
+          "t": "WHITE BREATH",
+          "r": null,
+          "a": "T.M.Revolution",
+          "sg": [
+            "姫森ルーナ"
+          ],
+          "vn": null,
+          "cc": 0
+        },
+        {
+          "i": 3,
+          "sid": "song_9c2becd34b",
+          "s": 725,
+          "e": 1064,
+          "ec": "estimated",
+          "t": "White Love",
+          "r": null,
+          "a": "SPEED",
+          "sg": [
+            "姫森ルーナ"
+          ],
+          "vn": null,
+          "cc": 0
+        },
+        {
+          "i": 4,
+          "sid": "song_4a5c5a6d74",
+          "s": 1230,
+          "e": 1470,
+          "ec": "estimated",
+          "t": "White Key",
+          "r": null,
+          "a": "鈴木あみ",
+          "sg": [
+            "姫森ルーナ"
+          ],
+          "vn": null,
+          "cc": 0
+        },
+        {
+          "i": 5,
+          "sid": "song_870ba1d6e2",
+          "s": 1558,
+          "e": 1858,
+          "ec": "estimated",
+          "t": "Winter fall",
+          "r": null,
+          "a": "L'Arc〜en〜Ciel",
+          "sg": [
+            "姫森ルーナ"
+          ],
+          "vn": null,
+          "cc": 0
+        },
+        {
+          "i": 6,
+          "sid": "song_bb01bee3ed",
+          "s": 1929,
+          "e": 2202,
+          "ec": "estimated",
+          "t": "Winter, again",
+          "r": null,
+          "a": "GLAY",
+          "sg": [
+            "姫森ルーナ"
+          ],
+          "vn": null,
+          "cc": 0
+        },
+        {
+          "i": 7,
+          "sid": "song_44daf04f06",
+          "s": 2350,
+          "e": 2670,
+          "ec": "estimated",
+          "t": "DEPARTURES",
+          "r": null,
+          "a": "globe",
+          "sg": [
+            "姫森ルーナ"
+          ],
+          "vn": null,
+          "cc": 0
+        },
+        {
+          "i": 8,
+          "sid": "song_3f51625011",
+          "s": 2747,
+          "e": 2936,
+          "ec": "estimated",
+          "t": "クリスマス・イブ",
+          "r": null,
+          "a": "山下達郎",
+          "sg": [
+            "姫森ルーナ"
+          ],
+          "vn": null,
+          "cc": 0
+        },
+        {
+          "i": 9,
+          "sid": "song_66b7ca13b9",
+          "s": 3125,
+          "e": 3335,
+          "ec": "estimated",
+          "t": "イルミネーション",
+          "r": null,
+          "a": "B'z",
+          "sg": [
+            "姫森ルーナ"
+          ],
+          "vn": null,
+          "cc": 0
+        },
+        {
+          "i": 10,
+          "sid": "song_a786db793c",
+          "s": 3523,
+          "e": 3786,
+          "ec": "estimated",
+          "t": "promise",
+          "r": null,
+          "a": "広瀬香美",
+          "sg": [
+            "姫森ルーナ"
+          ],
+          "vn": null,
+          "cc": 0
+        },
+        {
+          "i": 11,
+          "sid": "song_bd4bbad62e",
+          "s": 3997,
+          "e": 4261,
+          "ec": "estimated",
+          "t": "あったかいんだからぁ♪",
+          "r": null,
+          "a": "クマムシ",
+          "sg": [
+            "姫森ルーナ"
+          ],
+          "vn": null,
+          "cc": 0
+        },
+        {
+          "i": 12,
+          "sid": "song_7ca830d88f",
+          "s": 4402,
+          "e": 4601,
+          "ec": "estimated",
+          "t": "津軽海峡・冬景色",
+          "r": null,
+          "a": "石川さゆり",
+          "sg": [
+            "姫森ルーナ"
+          ],
+          "vn": null,
+          "cc": 0
+        },
+        {
+          "i": 13,
+          "sid": "song_edaa8a38e3",
+          "s": 4732,
+          "e": 4972,
+          "ec": "estimated",
+          "t": "アフタートーク",
+          "r": null,
+          "a": null,
+          "sg": [
+            "姫森ルーナ"
+          ],
+          "vn": null,
+          "cc": 0
+        }
+      ]
+    },
     {
       "video_id": "fHiiR0tStnM",
       "channel_id": "UCQ0UDLQCjY0rmuxCDE38FGg",
