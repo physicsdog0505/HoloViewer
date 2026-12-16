@@ -15,30 +15,14 @@
   "participants": [
     "姫森ルーナ"
   ],
-  "stream_summary_zh_tw": "姫森ルーナ 的音樂直播「【 歌枠 】ゲリラでふなふな歌うのら~~!!!🎵KARAOKE【姫森ルーナ/ホロライブ】」，共收錄 13 首曲目。",
-  "track_count": 13,
-  "playable_track_count": 13,
-  "talk_chapter_count": 0,
+  "stream_summary_zh_tw": "姫森ルーナ 的音樂直播「【 歌枠 】ゲリラでふなふな歌うのら~~!!!🎵KARAOKE【姫森ルーナ/ホロライブ】」，共收錄 11 首曲目。",
+  "track_count": 11,
+  "playable_track_count": 11,
+  "talk_chapter_count": 2,
   "clip_count": 2,
   "tracks": [
     {
       "track_index": 1,
-      "song_id": "song_883c833718",
-      "start_seconds": 198,
-      "end_seconds": 399,
-      "end_confidence": "estimated",
-      "auto_skip_eligible": true,
-      "title_raw": "今日は配信お休みと言ったがあれはウソだ",
-      "title_canonical": "今日は配信お休みと言ったがあれはウソだ",
-      "original_artist": null,
-      "singers": [
-        "姫森ルーナ"
-      ],
-      "version_note": null,
-      "clips": []
-    },
-    {
-      "track_index": 2,
       "song_id": "song_c04e61bae1",
       "start_seconds": 411,
       "end_seconds": 638,
@@ -54,7 +38,7 @@
       "clips": []
     },
     {
-      "track_index": 3,
+      "track_index": 2,
       "song_id": "song_9c2becd34b",
       "start_seconds": 725,
       "end_seconds": 1064,
@@ -70,7 +54,7 @@
       "clips": []
     },
     {
-      "track_index": 4,
+      "track_index": 3,
       "song_id": "song_4a5c5a6d74",
       "start_seconds": 1230,
       "end_seconds": 1470,
@@ -86,7 +70,7 @@
       "clips": []
     },
     {
-      "track_index": 5,
+      "track_index": 4,
       "song_id": "song_870ba1d6e2",
       "start_seconds": 1558,
       "end_seconds": 1858,
@@ -102,7 +86,7 @@
       "clips": []
     },
     {
-      "track_index": 6,
+      "track_index": 5,
       "song_id": "song_bb01bee3ed",
       "start_seconds": 1929,
       "end_seconds": 2202,
@@ -118,7 +102,7 @@
       "clips": []
     },
     {
-      "track_index": 7,
+      "track_index": 6,
       "song_id": "song_44daf04f06",
       "start_seconds": 2350,
       "end_seconds": 2670,
@@ -134,7 +118,7 @@
       "clips": []
     },
     {
-      "track_index": 8,
+      "track_index": 7,
       "song_id": "song_3f51625011",
       "start_seconds": 2747,
       "end_seconds": 2936,
@@ -150,7 +134,7 @@
       "clips": []
     },
     {
-      "track_index": 9,
+      "track_index": 8,
       "song_id": "song_66b7ca13b9",
       "start_seconds": 3125,
       "end_seconds": 3335,
@@ -166,7 +150,7 @@
       "clips": []
     },
     {
-      "track_index": 10,
+      "track_index": 9,
       "song_id": "song_a786db793c",
       "start_seconds": 3523,
       "end_seconds": 3786,
@@ -182,7 +166,7 @@
       "clips": []
     },
     {
-      "track_index": 11,
+      "track_index": 10,
       "song_id": "song_bd4bbad62e",
       "start_seconds": 3997,
       "end_seconds": 4261,
@@ -198,7 +182,7 @@
       "clips": []
     },
     {
-      "track_index": 12,
+      "track_index": 11,
       "song_id": "song_7ca830d88f",
       "start_seconds": 4402,
       "end_seconds": 4601,
@@ -212,25 +196,26 @@
       ],
       "version_note": null,
       "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 198,
+      "end_seconds": 411,
+      "title_zh_tw": "今日は配信お休みと言ったがあれはウソだ",
+      "summary_zh_tw": "",
+      "clips": []
     },
     {
-      "track_index": 13,
-      "song_id": "song_edaa8a38e3",
+      "chapter_index": 2,
       "start_seconds": 4732,
-      "end_seconds": 4972,
-      "end_confidence": "estimated",
-      "auto_skip_eligible": true,
-      "title_raw": "アフタートーク",
-      "title_canonical": "アフタートーク",
-      "original_artist": null,
-      "singers": [
-        "姫森ルーナ"
-      ],
-      "version_note": null,
+      "end_seconds": 5933,
+      "title_zh_tw": "アフタートーク",
+      "summary_zh_tw": "",
       "clips": []
     }
   ],
-  "talk_chapters": [],
   "clips": [
     {
       "clip_video_id": "6A8eqwWLf7M",
