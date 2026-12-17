@@ -1292,6 +1292,24 @@ process.stdout.write(JSON.stringify({
         self.assertIn('streams.forEach((stream,index)=>mountWatchPlayer(index))',js)
         self.assertIn('script[src="https://www.youtube.com/iframe_api"]',js)
 
+    def test_focus_hidden_players_pause_and_embeds_keep_permission_policies(self):
+        js=(ROOT/'site/assets/4174-shared-viewing-a144bb3.js').read_text(encoding='utf-8')
+        dom=(ROOT/'site/assets/4174-shared-viewing-a144bb3-dom.js').read_text(encoding='utf-8')
+        app=(ROOT/'site/assets/app.js').read_text(encoding='utf-8')
+        self.assertIn('function focusConceals(index)',js)
+        self.assertIn("card.classList.contains('focus-hidden')",js)
+        self.assertIn('function pauseFocusConcealed(index,{armResume=false}={})',js)
+        self.assertIn('function revealFocusPlayer(index)',js)
+        self.assertIn('syncFocusConcealment();',js)
+        policy=(ROOT/'site/assets/youtube-embed-policy.js').read_text(encoding='utf-8')
+        self.assertIn("media-playback-while-not-visible 'none'",policy)
+        self.assertIn("focus-without-user-activation 'none'",policy)
+        self.assertIn("HoloViewerYoutubeEmbed.mount(YT,",js)
+        self.assertIn("focus-without-user-activation \\'none\\'",dom)
+        self.assertIn('function withYoutubeEmbedAllow(allow)',app)
+        self.assertIn("withYoutubeEmbedAllow('accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share')",app)
+        self.assertIn("withYoutubeEmbedAllow('autoplay; encrypted-media; picture-in-picture')",app)
+
     def test_custom_url_entry_reports_add_and_standalone_start(self):
         js=(ROOT/'site/assets/app.js').read_text(encoding='utf-8')
         html=(ROOT/'site/index.html').read_text(encoding='utf-8')

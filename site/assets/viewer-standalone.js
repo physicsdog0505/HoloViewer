@@ -149,6 +149,10 @@ let viewerLocalSubtitleTimer=null;
 let staticVodMetaIndexPromise=null;
 let catalogRows=[];
 const syncExpected=new WeakMap();
+const focusResumePlayers=new WeakSet();
+const focusPausePending=new WeakSet();
+const focusSuppressedPlayers=new WeakSet();
+const viewingClockResumes=new WeakMap();
 const timelineGapPovs=new Set();
 let carouselTimer=null;
 let lockedIndex=workspaceLayout==='focus'?primaryIndex:null;
@@ -798,6 +802,7 @@ function refreshControlState(){
   secondaryIndexes.forEach(index=>playerCards[index]?.classList.toggle('viewer-hidden',!visible.has(index)));
   [...visible].forEach((index,slot)=>playerCards[index]?.classList.add('secondary-'+(slot+1)));
  }
+ syncFocusConcealedPlayback();
 }
 function applyLayout(){
  const wasFollowing=pttFollowing||pttAtBottom();
@@ -867,10 +872,69 @@ function handleFocusAvatarClick(index){
  }
  setPrimary(index);
 }
+function focusConcealsIndex(index){
+ const card=playerCards[index];
+ return Boolean(card?.hidden||card?.classList.contains('viewer-hidden'));
+}
+function readViewerPlayerState(player){
+ if(!player||typeof player.getPlayerState!=='function')return null;
+ try{const state=player.getPlayerState();return typeof state==='number'?state:null}catch{return null}
+}
+function viewerStateIsQuiet(state){
+ if(!window.YT?.PlayerState||typeof state!=='number')return false;
+ return state===YT.PlayerState.UNSTARTED||state===YT.PlayerState.ENDED||state===YT.PlayerState.PAUSED||state===YT.PlayerState.CUED;
+}
+function pauseViewerIfConcealed(player,{armResume=false}={}){
+ if(!player||typeof player.pauseVideo!=='function')return;
+ const state=readViewerPlayerState(player);
+ if(armResume)focusSuppressedPlayers.delete(player);
+ if(!focusSuppressedPlayers.has(player)&&(armResume||state===YT.PlayerState.PLAYING||state===YT.PlayerState.BUFFERING))focusResumePlayers.add(player);
+ if(viewerStateIsQuiet(state))return;
+ try{
+  focusPausePending.add(player);
+  syncExpected.set(player,{state:YT.PlayerState.PAUSED,until:Date.now()+900});
+  player.pauseVideo();
+ }catch{focusPausePending.delete(player);syncExpected.delete(player)}
+}
+function syncFocusConcealedPlayback(){
+ playerCards.forEach((card,index)=>{
+  const player=players[index];
+  if(!player)return;
+  if(!window.YT?.PlayerState){
+   if(focusConcealsIndex(index)){try{player.pauseVideo()}catch{}}
+   return;
+  }
+  if(focusConcealsIndex(index)){
+   pauseViewerIfConcealed(player);
+   return;
+  }
+  focusSuppressedPlayers.delete(player);
+  if(!focusResumePlayers.has(player))return;
+  if(viewingTimelineActive()&&streams[index]?.povId){
+   const resolved=viewingAdapter.resolution(streams[index].povId);
+   // Source changes and gaps are reconciled by the timeline before resuming.
+   if(resolved?.status!=='READY'||timelineGapPovs.has(streams[index].povId)||String(resolved.video_id)!==String(streams[index].videoId))return;
+   if(!viewingSessionPlaying()){focusResumePlayers.delete(player);return;}
+   seekViewingResume(player,index,resolved.source_time_ms/1000);
+  }
+  focusResumePlayers.delete(player);
+  const state=readViewerPlayerState(player);
+  if(state===YT.PlayerState.PLAYING||state===YT.PlayerState.BUFFERING)return;
+  try{
+   syncExpected.set(player,{state:YT.PlayerState.PLAYING,until:Date.now()+900});
+   player.playVideo();
+  }catch{syncExpected.delete(player)}
+ });
+}
 function syncPlayers(state,sourceIndex){
  if(watchMode!=='multi'||!syncPlayback.checked||streams.length<2)return;
+ if(state===YT.PlayerState.PAUSED)players.forEach(player=>{if(player){focusResumePlayers.delete(player);focusSuppressedPlayers.add(player)}});
  players.forEach((player,index)=>{
   if(!player||index===sourceIndex)return;
+  if(focusConcealsIndex(index)){
+   pauseViewerIfConcealed(player,{armResume:state===YT.PlayerState.PLAYING});
+   return;
+  }
   try{
    syncExpected.set(player,{state,until:Date.now()+900});
    if(state===YT.PlayerState.PLAYING)player.playVideo();
@@ -879,6 +943,21 @@ function syncPlayers(state,sourceIndex){
  });
 }
 function handlePlayerStateChange(player,state){
+ const concealedIndex=players.indexOf(player);
+ if(state===YT.PlayerState.PAUSED&&focusPausePending.has(player)){
+  focusPausePending.delete(player);
+  if(syncExpected.get(player)?.state===state)syncExpected.delete(player);
+  return;
+ }
+ if(concealedIndex>=0&&focusConcealsIndex(concealedIndex)){
+  // A hidden player's asynchronous state events cannot change session intent.
+  if(state===YT.PlayerState.PLAYING)pauseViewerIfConcealed(player);
+  return;
+ }
+ if(state===YT.PlayerState.PLAYING){
+  focusPausePending.delete(player);
+  focusSuppressedPlayers.delete(player);
+ }
  if(players[primaryIndex]===player&&pttVodMode()){
   if(state===YT.PlayerState.PLAYING)pttVodHasPlayed=true;
   syncVodPttTimeline();
@@ -900,13 +979,20 @@ function mountPlayerAt(index,autoplay=false,seekSeconds=null){
  if(!window.YT?.Player||players[index]||!streams[index])return;
  const host=document.getElementById(playerHostId(streams[index]));
  if(!host)return;
- players[index]=new YT.Player(host,{
+ players[index]=window.HoloViewerYoutubeEmbed.mount(YT,host,{
   videoId:streams[index].videoId,
   playerVars:{playsinline:1,rel:0,enablejsapi:1,origin:location.origin},
   events:{
    onReady:event=>{
+    index=players.indexOf(event.target);
+    if(index<0)return;
     if(Number.isFinite(seekSeconds)){try{event.target.seekTo(Math.max(0,seekSeconds),true)}catch{}}
     if(index===primaryIndex&&pttVodMode())setTimeout(()=>syncVodPttTimeline({forceFollow:true}),0);
+    if(focusConcealsIndex(index)){
+     try{if(index!==audioMaster)event.target.mute()}catch{}
+     pauseViewerIfConcealed(event.target,{armResume:Boolean(autoplay)});
+     return;
+    }
     if(autoplay){
      try{if(index!==audioMaster)event.target.mute()}catch{}
      try{event.target.playVideo()}catch{}
@@ -998,7 +1084,7 @@ function replaceSingleStream(row){
  const host=node('div',undefined,'player-host');
  host.id=playerHostId(streams[0]);
  card.append(host);
- players[0]=new YT.Player(host,{
+ players[0]=window.HoloViewerYoutubeEmbed.mount(YT,host,{
   videoId:id,
   playerVars:{playsinline:1,rel:0,enablejsapi:1,autoplay:0,origin:location.origin},
   events:{
@@ -1236,7 +1322,7 @@ function viewingClockStream(){
  return index>=0?{index,stream:streams[index],player:players[index]}:null;
 }
 function viewingSessionPlaying(){
- if(viewingTimelineActive()&&viewingRunIntent)return true;
+ if(viewingTimelineActive())return viewingRunIntent;
  return players.some(player=>{
   try{return player?.getPlayerState?.()===YT.PlayerState.PLAYING}catch{return false}
  });
@@ -1273,11 +1359,18 @@ function applyViewingCoverage(plan){
  mountCallOverlay();
  return true;
 }
+function seekViewingResume(player,index,seconds){
+ if(streams[index]?.povId===viewingClockPovId){
+  viewingClockResumes.set(player,{until:performance.now()+5000});
+  viewingClockSample=null;
+ }
+ try{player.seekTo(seconds,true)}catch{}
+}
 function sampleViewingMasterClock(){
  const now=performance.now();
  const owner=viewingClockStream();
  let mapped=null,ownerState=null;
- if(owner?.stream){
+ if(owner?.stream&&!focusConcealsIndex(owner.index)){
   const resolved=viewingAdapter.resolution(owner.stream.povId);
   try{ownerState=owner.player?.getPlayerState?.()}catch{}
   if(resolved?.status==='READY'&&
@@ -1285,7 +1378,10 @@ function sampleViewingMasterClock(){
    let seconds=null;try{seconds=owner.player?.getCurrentTime?.()}catch{}
    if(Number.isFinite(seconds)){
     const candidate=viewingAdapter.masterFromSource(owner.stream.povId,owner.stream.videoId,seconds*1000);
-    if(Number.isFinite(candidate)){
+    const resume=viewingClockResumes.get(owner.player);
+    const waitingForSeek=resume&&now<resume.until&&Math.abs(candidate-viewingAdapter.masterTimeMs)>2500;
+    if(Number.isFinite(candidate)&&!waitingForSeek){
+     viewingClockResumes.delete(owner.player);
      if(viewingClockSample){
       const elapsed=Math.max(0,now-viewingClockSample.wallMs);
       const expected=viewingClockSample.masterMs+
@@ -1298,6 +1394,7 @@ function sampleViewingMasterClock(){
    }
   }
  }
+ if(mapped===null)viewingClockSample=null;
  if(viewingClockPolicy){
   return viewingClockPolicy.step({nowMs:now,running:viewingSessionPlaying(),mappedMasterMs:mapped});
  }
@@ -1339,8 +1436,12 @@ function reconcileViewingTimeline({sampleClock=true}={}){
    const player=players[index];
    const target=resolved.source_time_ms/1000;
    if(player&&resumedFromGap){
-    try{player.seekTo(target,true)}catch{}
+    if(!focusConcealsIndex(index)){
+     seekViewingResume(player,index,target);
+     focusResumePlayers.delete(player);
+    }
     if(viewingSessionPlaying()){
+     if(focusConcealsIndex(index)){pauseViewerIfConcealed(player,{armResume:true});continue;}
      try{
       syncExpected.set(player,{state:YT.PlayerState.PLAYING,until:Date.now()+900});
       player.playVideo?.();
@@ -1348,7 +1449,7 @@ function reconcileViewingTimeline({sampleClock=true}={}){
     }
     continue;
    }
-   if(player&&resyncOthers&&povId!==viewingClockPovId){
+   if(player&&resyncOthers&&povId!==viewingClockPovId&&!focusConcealsIndex(index)){
     let currentSeconds=null;try{currentSeconds=player.getCurrentTime?.()}catch{}
     if(!Number.isFinite(currentSeconds)||Math.abs(currentSeconds-target)>1.2){
      try{player.seekTo(target,true)}catch{}
@@ -2753,8 +2854,27 @@ document.querySelectorAll('[data-layout-preset]').forEach(button=>button.addEven
  setLayoutPreset(button.dataset.layoutPreset);
 }));
 function flashTransport(button){button.classList.add('is-feedback');clearTimeout(button._feedbackTimer);button._feedbackTimer=setTimeout(()=>button.classList.remove('is-feedback'),300)}
-playAll.addEventListener('click',()=>{flashTransport(playAll);players.forEach(player=>{try{player?.playVideo()}catch{}})});
-pauseAll.addEventListener('click',()=>{flashTransport(pauseAll);players.forEach(player=>{try{player?.pauseVideo()}catch{}})});
+playAll.addEventListener('click',()=>{
+ flashTransport(playAll);
+ if(viewingTimelineActive())viewingRunIntent=true;
+ players.forEach((player,index)=>{
+  if(!player)return;
+  focusSuppressedPlayers.delete(player);
+  if(focusConcealsIndex(index)){
+   pauseViewerIfConcealed(player,{armResume:true});
+   return;
+  }
+  try{player.playVideo()}catch{}
+ });
+});
+pauseAll.addEventListener('click',()=>{
+ flashTransport(pauseAll);
+ if(viewingTimelineActive())viewingRunIntent=false;
+ players.forEach(player=>{
+  if(player){focusResumePlayers.delete(player);focusSuppressedPlayers.add(player);}
+  try{player?.pauseVideo()}catch{}
+ });
+});
 carousel.addEventListener('change',()=>{
  carouselIntervalGroup.hidden=!carousel.checked;
  startCarousel();

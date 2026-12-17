@@ -984,7 +984,7 @@
       if (!state.activeLesson || state.activeLesson.id !== lesson.id) {
         return;
       }
-      state.player = new YT.Player("lessonYoutubePlayer", {
+      state.player = window.HoloViewerYoutubeEmbed.mount(YT,"lessonYoutubePlayer", {
         videoId: lesson.meta.video_id,
         playerVars: {
           start: Math.floor(lesson.meta.clip_start),

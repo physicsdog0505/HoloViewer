@@ -175,7 +175,7 @@
         <button id="pttNewest" class="ptt-newest" type="button" hidden>最新</button>
         <div id="youtubeChatPane" class="youtube-chat-pane" hidden>
           <div id="youtubeChatStatus" class="youtube-chat-status">聊天室資料準備中</div>
-          <iframe id="youtubeChatFrame" title="YouTube Chat" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+          <iframe id="youtubeChatFrame" title="YouTube Chat" referrerpolicy="strict-origin-when-cross-origin" allow="media-playback-while-not-visible 'none'; focus-without-user-activation 'none'"></iframe>
         </div>
         <div id="vodMusicSetlistPane" class="vod-music-setlist-pane" hidden></div>
       </aside>
@@ -194,6 +194,7 @@
 <script src="/assets/viewing-timeline-core.js"></script>
 <script src="/assets/viewing-timeline-viewer-adapter.js"></script>
 <script src="https://www.youtube.com/iframe_api"></script>
+<script src="/assets/youtube-embed-policy.js"></script>
 <script src="/assets/viewer-standalone.js" defer></script>
 <script src="/assets/feedback-fab.js" defer></script>
 <script src="/assets/clarity-loader.js" defer></script>

@@ -1782,7 +1782,7 @@
     if (!state.ytPlayer) {
       state.ytLoadedVideoId = videoId;
       state.ytPlayerReady = false;
-      state.ytPlayer = new window.YT.Player("mzYtPlayerHost", {
+      state.ytPlayer = window.HoloViewerYoutubeEmbed.mount(window.YT,"mzYtPlayerHost", {
         videoId,
         playerVars: {
           autoplay: 1,

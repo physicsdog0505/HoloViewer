@@ -18,6 +18,11 @@ EXPECTED.add("watchalong-static/data/watchalong/events/ZpGtQNsS0Fs.json")
 EXPECTED.add("watchalong-static/data/watchalong/events/hRrLTHudlN8.json")
 EXPECTED.add("watchalong-static/data/watchalong/events/xQb9WBYcunk.json")
 EXPECTED.add("site/assets/youtube-chat-replay.js")
+EXPECTED.update({
+    "site/assets/youtube-embed-policy.js",
+    "test_viewer_focus_playback.js",
+    ".github/workflows/viewer-playback-ci.yml",
+})
 EXPECTED.add("test_public_repo_hygiene.py")
 EXPECTED.update({
     ".agents/plugins.json",

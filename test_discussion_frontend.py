@@ -116,6 +116,13 @@ class DiscussionFrontendTests(unittest.TestCase):
         self.assertIn("holodocchi_feedback_fab_pos_v1", fab_js)
         self.assertIn("touch-action:none", fab_css)
         self.assertIn(".feedback-fab.is-dragging", fab_css)
+        self.assertIn('path === "/viewer"', fab_js)
+        self.assertIn('path === "/watchalong-viewer"', fab_js)
+        self.assertIn('path === "/viewer/index.html"', fab_js)
+        self.assertIn('path === "/watchalong-viewer/index.html"', fab_js)
+        self.assertIn('window.location.pathname.indexOf("/discuss") === 0', fab_js)
+        self.assertIn("body.custom-session-watching .feedback-fab", fab_css)
+        self.assertIn("body.ptt-focus-mode .feedback-fab", fab_css)
 
     def test_all_existing_pages_have_both_entries(self):
         pages = (

@@ -2,7 +2,7 @@
  * Only the server-injected PTT fragment is selected at runtime. */
 window.render4174SharedViewerDOM=function render4174SharedViewerDOM(showLivePtt){
  const pttPanel=showLivePtt?
- '<aside class="ptt-live-panel" aria-label="PTT 今日專串"><div class="ptt-panel-heading"><span>PTT 今日專串<small>今日公開推文・尚未與影片時間軸連動</small></span><a href="/ptt-today" target="_blank" rel="noopener">獨立閱讀 ↗</a><span class="ptt-embed-controls"><label class="ptt-embed-floor"><input id="pttEmbedShowFloor" type="checkbox" checked> 樓</label><label class="ptt-embed-font">字體 <input id="pttFontSize" type="range" min="12" max="26" value="16" step="2" aria-label="調整推文字體大小"><output id="pttFontValue">16px</output></label></span></div><iframe title="PTT 今日專串即時閱讀" src="/ptt-today?focus=1&embed=1" loading="lazy"></iframe></aside>':'';
+ '<aside class="ptt-live-panel" aria-label="PTT 今日專串"><div class="ptt-panel-heading"><span>PTT 今日專串<small>今日公開推文・尚未與影片時間軸連動</small></span><a href="/ptt-today" target="_blank" rel="noopener">獨立閱讀 ↗</a><span class="ptt-embed-controls"><label class="ptt-embed-floor"><input id="pttEmbedShowFloor" type="checkbox" checked> 樓</label><label class="ptt-embed-font">字體 <input id="pttFontSize" type="range" min="12" max="26" value="16" step="2" aria-label="調整推文字體大小"><output id="pttFontValue">16px</output></label></span></div><iframe title="PTT 今日專串即時閱讀" src="/ptt-today?focus=1&embed=1" loading="lazy" allow="focus-without-user-activation \'none\'"></iframe></aside>':'';
  const template=document.createElement('template');
  template.innerHTML=`
 <div class="viewer-workspace">

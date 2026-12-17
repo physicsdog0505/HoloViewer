@@ -159,10 +159,20 @@
     });
   }
 
+  function isDedicatedViewerPath(pathname) {
+    var path = String(pathname || "/");
+    if (path.length > 1 && path.charAt(path.length - 1) === "/") path = path.slice(0, -1);
+    return path === "/viewer" || path === "/watchalong-viewer" ||
+      path === "/viewer/index.html" || path === "/watchalong-viewer/index.html";
+  }
+
   function mountFab() {
     var cfg = window.HOLOVIEWER_CONFIG && window.HOLOVIEWER_CONFIG.discussion;
     if (cfg && cfg.enabled === false) return;
     if (window.location.pathname.indexOf("/discuss") === 0) return;
+    // Viewer surfaces put a YouTube player in the bottom-right corner.
+    // The home shell hides the same button via body.custom-session-watching.
+    if (isDedicatedViewerPath(window.location.pathname)) return;
     if (document.getElementById("holodocchiFeedbackFab")) return;
 
     var link = document.createElement("a");

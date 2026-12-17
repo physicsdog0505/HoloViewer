@@ -89,7 +89,7 @@ assert.equal(adapter.masterFromSource('A','AAAAAAAAAAA',45000),40000);
         self.assertIn("if(String(stream.videoId)===String(resolved.video_id))return false;", VIEWER)
         self.assertIn("if(resolved.replace){\n    replaceTimelinePovSource(index,resolved);", VIEWER)
         self.assertNotIn("if(player&&(!Number.isFinite(currentSeconds)||Math.abs(currentSeconds-target)>1.2))", VIEWER)
-        self.assertIn("if(player&&resyncOthers&&povId!==viewingClockPovId)", VIEWER)
+        self.assertIn("if(player&&resyncOthers&&povId!==viewingClockPovId&&!focusConcealsIndex(index))", VIEWER)
         self.assertNotIn("destroyPlayers();\n  const plan=viewingAdapter.plan", VIEWER)
 
     def test_share_time_state_is_parked_without_disabling_timeline_runtime(self):
@@ -198,7 +198,7 @@ assert.equal(adapter.absoluteTimeMs(),1060500);
         self.assertIn("player.pauseVideo?.();", body)
         self.assertIn("const resumedFromGap=timelineGapPovs.delete(povId);", body)
         self.assertIn("if(player&&resumedFromGap)", body)
-        self.assertIn("player.seekTo(target,true)", body)
+        self.assertIn("seekViewingResume(player,index,target)", body)
         self.assertIn(
             "syncExpected.set(player,{state:YT.PlayerState.PLAYING,until:Date.now()+900});",
             body,
@@ -210,7 +210,7 @@ assert.equal(adapter.absoluteTimeMs(),1060500);
         reconcile_end = VIEWER.index("function initViewingTimeline", reconcile_start)
         body = VIEWER[reconcile_start:reconcile_end]
         self.assertIn("const resyncOthers=viewingResyncPending;", body)
-        self.assertIn("if(player&&resyncOthers&&povId!==viewingClockPovId)", body)
+        self.assertIn("if(player&&resyncOthers&&povId!==viewingClockPovId&&!focusConcealsIndex(index))", body)
         self.assertNotIn(
             "if(player&&(!Number.isFinite(currentSeconds)||Math.abs(currentSeconds-target)>1.2))",
             body,
@@ -233,9 +233,15 @@ assert.equal(adapter.absoluteTimeMs(),1060500);
 
     def test_collab_clock_keeps_running_across_zero_coverage_gap(self):
         self.assertIn("let viewingRunIntent=false;", VIEWER)
-        self.assertIn("if(viewingTimelineActive()&&viewingRunIntent)return true;", VIEWER)
+        self.assertIn("if(viewingTimelineActive())return viewingRunIntent;", VIEWER)
         self.assertIn("if(state===YT.PlayerState.PLAYING)viewingRunIntent=true;", VIEWER)
         self.assertIn("else if(state===YT.PlayerState.PAUSED)viewingRunIntent=false;", VIEWER)
+        self.assertIn("function focusConcealsIndex(index)", VIEWER)
+        self.assertIn("card?.classList.contains('viewer-hidden')", VIEWER)
+        self.assertIn("function pauseViewerIfConcealed(player,{armResume=false}={})", VIEWER)
+        self.assertIn("syncFocusConcealedPlayback();", VIEWER)
+        self.assertIn("HoloViewerYoutubeEmbed.mount(YT,host", VIEWER)
+        self.assertIn("youtube-embed-policy.js", HTML)
         self.assertIn("viewingClockSample=null;viewingResyncPending=false;viewingRunIntent=false;", VIEWER)
 
     def test_cross_day_vod_ptt_uses_per_day_coverage_policy(self):

@@ -910,7 +910,7 @@ function youtubePlayerErrorLabel(code){
 function mountPlayers(){
  if(!window.YT?.Player)return;
  if(hostVideoId&&!hostPlayer){
-  hostPlayer=new YT.Player('hostPlayer',{
+  hostPlayer=window.HoloViewerYoutubeEmbed.mount(YT,'hostPlayer',{
    videoId:hostVideoId,playerVars:{playsinline:1,rel:0,enablejsapi:1,origin:location.origin},
    events:{
     onStateChange:onHostStateChange,
@@ -928,7 +928,7 @@ function mountPlayers(){
    const playlistStart=Math.max(1,Number(params.get('playlist_start'))||1);
    vars.index=playlistStart-1;
   }
-  sourcePlayer=new YT.Player('sourcePlayer',{
+  sourcePlayer=window.HoloViewerYoutubeEmbed.mount(YT,'sourcePlayer',{
    videoId:sourceVideoId||undefined,playerVars:vars,
    events:{
     onReady:()=>{sourcePlayerReady=true;sourceStatus.textContent=PLAYLIST_ID?'Playlist 已就緒':'片源已就緒';if(mobileWatchMedia.matches){try{sourcePlayer.mute();mobileSourceMutedForSync=true}catch{}}refreshMobileSourceAudioUi();startSyncLoop();startSubtitleLoop();maybeApplyResume()},

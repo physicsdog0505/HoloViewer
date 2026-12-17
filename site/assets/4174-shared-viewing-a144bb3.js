@@ -283,6 +283,7 @@ function applyImmersiveState(active){
  mountImmersiveSurface(immersiveEnabled);
  forceSingleImmersiveGeometry(immersiveEnabled);
  forceMultiImmersiveGeometry(immersiveEnabled);
+ syncFocusConcealment();
  repinWorkerPttAfterLayout();
  immerse?.setAttribute('aria-pressed',String(immersiveEnabled));
  if(watchImmersive)watchImmersive.textContent=immersiveEnabled?'退出沉浸模式':'沉浸模式';
@@ -386,7 +387,12 @@ const focusCarouselIntervalOutput=document.getElementById('focusCarouselInterval
 const audioFollowFocus=document.getElementById('audioFollowFocus');
 let focusTimer=null,focusCarouselMs=10000;
 let syncMaster=primaryIndex;
+let syncRunIntent=null;
+let archiveSyncAnchor=null;
 const syncEchoes=new Map();
+const focusResumePlayers=new WeakSet();
+const focusPausePending=new WeakSet();
+const focusSuppressedPlayers=new WeakSet();
 const pendingArchiveFollowers=new Set();
 let nextPlayerSlotId=0;
 const players=Array(streams.length).fill(null),stage=document.getElementById('stage'),statusBox=document.getElementById('status');
@@ -424,6 +430,63 @@ function persistWatchState(){
   window.history.replaceState(null,'',url.pathname+'?'+url.searchParams.toString()+url.hash);
  }catch(_error){}
 }
+function readYtState(player){
+ if(!player||typeof player.getPlayerState!=='function')return null;
+ try{const state=player.getPlayerState();return typeof state==='number'?state:null}catch{return null}
+}
+function ytNamed(name){
+ const fallback={UNSTARTED:-1,ENDED:0,PLAYING:1,PAUSED:2,BUFFERING:3,CUED:5};
+ const value=window.YT?.PlayerState?.[name];
+ return typeof value==='number'?value:fallback[name];
+}
+function ytStateIsQuiet(state){
+ return state===ytNamed('UNSTARTED')||state===ytNamed('ENDED')||state===ytNamed('PAUSED')||state===ytNamed('CUED');
+}
+function ytStateIsAudible(state){
+ return state===ytNamed('PLAYING')||state===ytNamed('BUFFERING');
+}
+function focusConceals(index){
+ const card=stage?.querySelector('.player-card[data-index="'+index+'"]');
+ if(!card)return false;
+ if(card.hidden)return true;
+ if(!card.classList.contains('focus-hidden'))return false;
+ if(card.style.display==='none')return true;
+ try{return window.getComputedStyle(card).display==='none'}catch{return false}
+}
+function pauseFocusConcealed(index,{armResume=false}={}){
+ const player=players[index];
+ if(!player||typeof player.pauseVideo!=='function')return;
+ const state=readYtState(player);
+ if(armResume)focusSuppressedPlayers.delete(player);
+ if(!focusSuppressedPlayers.has(player)&&(armResume||ytStateIsAudible(state)))focusResumePlayers.add(player);
+ if(ytStateIsQuiet(state))return;
+ focusPausePending.add(player);
+ syncEchoes.set(index,{expected:ytNamed('PAUSED'),expires:Date.now()+2000});
+ try{player.pauseVideo()}catch{focusPausePending.delete(player);syncEchoes.delete(index)}
+}
+function revealFocusPlayer(index){
+ const player=players[index];
+ if(!player)return;
+ focusSuppressedPlayers.delete(player);
+ if(!focusResumePlayers.has(player)||typeof player.playVideo!=='function')return;
+ if(syncPlayback?.checked&&hasVerifiedTimeline&&!alignFollower(index,syncMaster)){
+  pendingArchiveFollowers.add(index);
+  return;
+ }
+ focusResumePlayers.delete(player);
+ pendingArchiveFollowers.delete(index);
+ if(ytStateIsAudible(readYtState(player)))return;
+ syncEchoes.set(index,{expected:ytNamed('PLAYING'),expires:Date.now()+2000});
+ try{player.playVideo()}catch{syncEchoes.delete(index)}
+}
+function syncFocusConcealment(){
+ selectVisibleSyncMaster();
+ players.forEach((player,index)=>{
+  if(!player)return;
+  if(focusConceals(index))pauseFocusConcealed(index);
+  else revealFocusPlayer(index);
+ });
+}
 function applyLayout(){
   const tileCount=stage.children.length;
   const tileColumns=tileCount<=1?1:tileCount<=4?2:tileCount<=9?3:tileCount<=16?4:5;
@@ -458,6 +521,7 @@ function applyLayout(){
    if(focus)focus.hidden=streams.length===1||(layout==='primary'&&index===primaryIndex);
   });
   if(immersiveEnabled&&streams.length>1)forceMultiImmersiveGeometry(true);
+  syncFocusConcealment();
 }
 const globalVolume=document.getElementById('globalVolume');
 const globalVolumeValue=document.getElementById('globalVolumeValue');
@@ -538,11 +602,27 @@ function timelineSeconds(index){
  return player&&typeof player.getCurrentTime==='function'
   ?Math.max(0,Number(player.getCurrentTime())||0):0;
 }
+function selectVisibleSyncMaster(){
+ if(!syncPlayback?.checked||(!focusConceals(syncMaster)&&!archiveSyncAnchor))return;
+ // Take the current archive position before pausing the concealed master.
+ if(hasVerifiedTimeline&&!archiveSyncAnchor&&players[syncMaster]){
+  archiveSyncAnchor={seconds:timelineStartFor(syncMaster)+timelineSeconds(syncMaster),wallMs:Date.now()};
+ }
+ const candidates=[primaryIndex,...players.keys()];
+ const next=candidates.find(index=>players[index]&&!focusConceals(index)&&ytStateIsAudible(readYtState(players[index])));
+ if(next!==undefined){
+  syncMaster=next;
+  archiveSyncAnchor=null;
+ }
+}
 function alignFollower(index,master){
- if(!hasVerifiedTimeline||index===master)return true;
+ if(!hasVerifiedTimeline||index===master&&!archiveSyncAnchor)return true;
  const player=players[index],source=players[master];
- if(!player||!source||typeof player.seekTo!=='function')return false;
- const expected=timelineStartFor(master)+timelineSeconds(master)-timelineStartFor(index);
+ if(!player||(!source&&!archiveSyncAnchor)||typeof player.seekTo!=='function')return false;
+ const absolute=archiveSyncAnchor
+  ?archiveSyncAnchor.seconds+(syncRunIntent?Math.max(0,Date.now()-archiveSyncAnchor.wallMs)/1000:0)
+  :timelineStartFor(master)+timelineSeconds(master);
+ const expected=absolute-timelineStartFor(index);
  if(expected<0)return false;
  // YouTube can silently clamp seeks past the VOD end. Never chase that
  // unreachable position every 500ms. Treat it as standby until the
@@ -555,8 +635,20 @@ function alignFollower(index,master){
 function syncFollowers(master,playing){
   if(!syncPlayback?.checked)return;
   syncMaster=master;
+  syncRunIntent=playing;
+  archiveSyncAnchor=null;
   players.forEach((player,index)=>{
     if(index===master||!player)return;
+    if(focusConceals(index)){
+     if(playing)pauseFocusConcealed(index,{armResume:true});
+     else{
+      focusResumePlayers.delete(player);
+      focusSuppressedPlayers.add(player);
+      pauseFocusConcealed(index);
+     }
+     pendingArchiveFollowers.delete(index);
+     return;
+    }
     const canPlay=alignFollower(index,master);
     if(playing&&!canPlay){
       pendingArchiveFollowers.add(index);
@@ -576,6 +668,20 @@ function syncFollowers(master,playing){
   });
 }
 function handlePlayerState(index,event){
+ const player=players[index];
+ if(event?.data===ytNamed('PAUSED')&&player&&focusPausePending.has(player)){
+  focusPausePending.delete(player);
+  if(syncEchoes.get(index)?.expected===event.data)syncEchoes.delete(index);
+  return;
+ }
+ if(focusConceals(index)){
+  if(event?.data===ytNamed('PLAYING'))pauseFocusConcealed(index);
+  return;
+ }
+ if(event?.data===ytNamed('PLAYING')&&player){
+  focusPausePending.delete(player);
+  focusSuppressedPlayers.delete(player);
+ }
  if(!syncPlayback?.checked||!window.YT?.PlayerState)return;
  const echo=syncEchoes.get(index);
  if(echo){
@@ -593,9 +699,10 @@ function handlePlayerState(index,event){
 }
 syncPlayback?.addEventListener('change',()=>{
  syncEchoes.clear();
- if(!syncPlayback.checked)pendingArchiveFollowers.clear();
+ if(!syncPlayback.checked){pendingArchiveFollowers.clear();archiveSyncAnchor=null;syncRunIntent=null;}
  statusBox.textContent=syncPlayback.checked?'已啟用連動：操作任一播放器可一起播放／暫停':'獨立播放：播放器互不影響';
  if(!syncPlayback.checked)return;
+ selectVisibleSyncMaster();
  const master=players[syncMaster];
  if(!master||typeof master.getPlayerState!=='function')return;
  const state=master.getPlayerState();
@@ -619,7 +726,7 @@ manualTimelineAlign?.addEventListener('change',()=>{
   const state=master&&typeof master.getPlayerState==='function'?master.getPlayerState():null;
   if(state===YT.PlayerState.PLAYING)syncFollowers(syncMaster,true);
   else if(state===YT.PlayerState.PAUSED)syncFollowers(syncMaster,false);
-  else players.forEach((_,index)=>{if(index!==syncMaster)alignFollower(index,syncMaster);});
+  else players.forEach((_,index)=>{if(index!==syncMaster&&!focusConceals(index))alignFollower(index,syncMaster);});
   statusBox.textContent='已啟用依實際開播時間自動對齊';
  }else{
   recomputeVerifiedTimeline();
@@ -630,10 +737,18 @@ function controlAllPlayback(playing){
  syncEchoes.clear();
  if(!playing)pendingArchiveFollowers.clear();
  syncMaster=primaryIndex;
+ syncRunIntent=playing;
+ archiveSyncAnchor=null;
  // Explicit archive group-play is consent to keep the verified timeline in sync.
  if(playing&&hasVerifiedTimeline&&syncPlayback)syncPlayback.checked=true;
  players.forEach((player,index)=>{
   if(!player)return;
+  if(playing)focusSuppressedPlayers.delete(player);
+  else{focusResumePlayers.delete(player);focusSuppressedPlayers.add(player);}
+  if(focusConceals(index)){
+   pauseFocusConcealed(index,{armResume:playing});
+   return;
+  }
   if(playing&&hasVerifiedTimeline&&index!==syncMaster&&!alignFollower(index,syncMaster)){
    pendingArchiveFollowers.add(index);
    if(typeof player.pauseVideo==='function'){
@@ -653,36 +768,43 @@ function controlAllPlayback(playing){
 }
 // Explicit group controls remain permitted; never infer archive offsets.
 playAll?.addEventListener('click',()=>controlAllPlayback(true));
-setInterval(()=>{
- if(!hasVerifiedTimeline||!syncPlayback?.checked)return;
- const master=players[syncMaster];
- if(!master||typeof master.getPlayerState!=='function')return;
- const state=master.getPlayerState();
- if(state!==YT.PlayerState.PLAYING&&state!==YT.PlayerState.PAUSED)return;
- players.forEach((_,index)=>{
-  if(index===syncMaster)return;
-  const ready=alignFollower(index,syncMaster);
-  if(!ready){
-   pendingArchiveFollowers.add(index);
-   const follower=players[index];
-   if(follower&&typeof follower.pauseVideo==='function'&&
-      typeof follower.getPlayerState==='function'&&
-      follower.getPlayerState()!==YT.PlayerState.PAUSED){
-    syncEchoes.set(index,{expected:YT.PlayerState.PAUSED,expires:Date.now()+2000});
-    follower.pauseVideo();
+function syncArchiveFollowers(){
+ if(!hasVerifiedTimeline||!syncPlayback?.checked||syncRunIntent===null)return;
+ selectVisibleSyncMaster();
+ if(!players[syncMaster]&&!archiveSyncAnchor)return;
+ players.forEach((player,index)=>{
+  if(!player)return;
+  if(focusConceals(index)){
+   if(syncRunIntent)pauseFocusConcealed(index,{armResume:true});
+   else{
+    focusResumePlayers.delete(player);
+    focusSuppressedPlayers.add(player);
+    pauseFocusConcealed(index);
    }
    return;
   }
-  if(ready&&pendingArchiveFollowers.has(index)){
-   pendingArchiveFollowers.delete(index);
-   const follower=players[index];
-   if(state===YT.PlayerState.PLAYING&&follower&&typeof follower.playVideo==='function'){
-    syncEchoes.set(index,{expected:YT.PlayerState.PLAYING,expires:Date.now()+2000});
-    follower.playVideo();
+  if(index===syncMaster&&!archiveSyncAnchor)return;
+  const ready=alignFollower(index,syncMaster);
+  if(!ready){
+   pendingArchiveFollowers.add(index);
+   if(!ytStateIsQuiet(readYtState(player))){
+    syncEchoes.set(index,{expected:YT.PlayerState.PAUSED,expires:Date.now()+2000});
+    player.pauseVideo();
    }
+   return;
+  }
+  if(syncRunIntent&&(pendingArchiveFollowers.has(index)||focusResumePlayers.has(player)||archiveSyncAnchor)){
+   const state=readYtState(player);
+   if(!ytStateIsAudible(state)){
+    syncEchoes.set(index,{expected:YT.PlayerState.PLAYING,expires:Date.now()+2000});
+    player.playVideo();
+   }
+   pendingArchiveFollowers.delete(index);
+   focusResumePlayers.delete(player);
   }
  });
-},500);
+}
+setInterval(syncArchiveFollowers,500);
 pauseAll?.addEventListener('click',()=>controlAllPlayback(false));
 function buildCard(stream,index){
   const card=document.createElement('section');card.className='player-card';card.dataset.index=String(index);card.dataset.slotId=String(nextPlayerSlotId++);
@@ -710,6 +832,7 @@ function removeWatchStream(index){
  if(primaryIndex===index)primaryIndex=Math.min(index,streams.length-1);
  else if(primaryIndex>index)primaryIndex--;
  if(audioMaster===index)audioMaster=primaryIndex;else if(audioMaster>index)audioMaster--;
+ if(syncMaster===index){syncMaster=primaryIndex;archiveSyncAnchor=null;}else if(syncMaster>index)syncMaster--;
  if(replacementTarget>=streams.length)replacementTarget=0;
  // Rebuild only the lightweight focus buttons, never the surviving YouTube players.
  focusChoices?.replaceChildren();streams.forEach((stream,i)=>{const b=document.createElement('button');b.type='button';b.dataset.focusIndex=String(i);b.textContent='Focus '+String.fromCharCode(65+i);b.onclick=()=>setPrimary(i);focusChoices?.appendChild(b);});
@@ -780,9 +903,9 @@ function mountWatchPlayer(index){
   if(!stream||players[index])return;
   const card=stage.querySelector('.player-card[data-index="'+index+'"]');
   if(!card)return;
-  const mounted=new YT.Player('player-'+card.dataset.slotId,{
+  const mounted=window.HoloViewerYoutubeEmbed.mount(YT,'player-'+card.dataset.slotId,{
       videoId:stream.videoId,width:'100%',height:'100%',playerVars:{playsinline:1,rel:0,controls:1},
-      events:{onReady:()=>{const current=players.indexOf(mounted);if(current<0)return;applyAudio();if(playAll)playAll.disabled=false;if(pauseAll)pauseAll.disabled=false;if(typeof startPttBridge==='function')startPttBridge(current);},onStateChange:event=>{const current=players.indexOf(mounted);if(current>=0)handlePlayerState(current,event);},onError:event=>{const current=players.indexOf(mounted);if(current<0)return;const code=Number(event?.data);statusBox.textContent='YouTube 內嵌播放失敗'+(Number.isFinite(code)?'（錯誤 '+code+'）':'')+'；可用 YouTube ↗ 開啟原影片確認。';}}
+      events:{onReady:()=>{const current=players.indexOf(mounted);if(current<0)return;applyAudio();if(focusConceals(current))pauseFocusConcealed(current);if(playAll)playAll.disabled=false;if(pauseAll)pauseAll.disabled=false;if(typeof startPttBridge==='function')startPttBridge(current);},onStateChange:event=>{const current=players.indexOf(mounted);if(current>=0)handlePlayerState(current,event);},onError:event=>{const current=players.indexOf(mounted);if(current<0)return;const code=Number(event?.data);statusBox.textContent='YouTube 內嵌播放失敗'+(Number.isFinite(code)?'（錯誤 '+code+'）':'')+'；可用 YouTube ↗ 開啟原影片確認。';}}
   });
   players[index]=mounted;
 }
