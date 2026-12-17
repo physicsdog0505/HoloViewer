@@ -1764,37 +1764,6 @@
     );
   }
 
-  function applyMusicYoutubeAllow(target) {
-    const tokens = ["media-playback-while-not-visible 'none'", "focus-without-user-activation 'none'"];
-    let iframe = null;
-    if (target && typeof target.getIframe === "function") {
-      try { iframe = target.getIframe(); } catch { iframe = null; }
-    } else {
-      iframe = target;
-    }
-    if (!iframe || String(iframe.tagName || "").toUpperCase() !== "IFRAME" || typeof iframe.getAttribute !== "function") return;
-    const parts = String(iframe.getAttribute("allow") || "").split(";").map((part) => part.trim()).filter(Boolean);
-    tokens.forEach((token) => {
-      const feature = token.split(/\s+/)[0];
-      if (!parts.some((part) => part.split(/\s+/)[0] === feature)) parts.push(token);
-    });
-    const next = parts.join("; ");
-    if ((iframe.getAttribute("allow") || "") !== next) iframe.setAttribute("allow", next);
-  }
-
-  function bindMusicYoutubeAllow(player) {
-    const apply = () => applyMusicYoutubeAllow(player);
-    apply();
-    if (typeof queueMicrotask === "function") queueMicrotask(apply);
-    setTimeout(apply, 0);
-    let iframe = null;
-    try { iframe = player?.getIframe?.() || null; } catch { iframe = null; }
-    if (!iframe || typeof MutationObserver !== "function") return;
-    const observer = new MutationObserver(apply);
-    observer.observe(iframe, { attributes: true, attributeFilter: ["allow"] });
-    setTimeout(() => observer.disconnect(), 4000);
-  }
-
   async function playVideoAt(videoId, startSeconds) {
     const startSec = Math.max(0, Number(startSeconds || 0));
     restoreFadeVolume();
@@ -1813,7 +1782,7 @@
     if (!state.ytPlayer) {
       state.ytLoadedVideoId = videoId;
       state.ytPlayerReady = false;
-      state.ytPlayer = new window.YT.Player("mzYtPlayerHost", {
+      state.ytPlayer = window.HoloViewerYoutubeEmbed.mount(window.YT,"mzYtPlayerHost", {
         videoId,
         playerVars: {
           autoplay: 1,
@@ -1826,7 +1795,6 @@
         },
         events: {
           onReady: (e) => {
-            bindMusicYoutubeAllow(e.target);
             state.ytPlayerReady = true;
             const target = state.pendingTarget;
             try {
@@ -1844,7 +1812,6 @@
           onError: onYtError,
         },
       });
-      bindMusicYoutubeAllow(state.ytPlayer);
       return;
     }
 

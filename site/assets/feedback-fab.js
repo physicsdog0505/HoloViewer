@@ -162,7 +162,8 @@
   function isDedicatedViewerPath(pathname) {
     var path = String(pathname || "/");
     if (path.length > 1 && path.charAt(path.length - 1) === "/") path = path.slice(0, -1);
-    return path === "/viewer" || path === "/watchalong-viewer";
+    return path === "/viewer" || path === "/watchalong-viewer" ||
+      path === "/viewer/index.html" || path === "/watchalong-viewer/index.html";
   }
 
   function mountFab() {

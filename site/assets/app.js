@@ -17,12 +17,9 @@ function youtubeEmbedUrl(id){
  return url.toString();
 }
 function withYoutubeEmbedAllow(allow){
- const extras=["media-playback-while-not-visible 'none'","focus-without-user-activation 'none'"];
- const parts=String(allow||'').split(';').map(part=>part.trim()).filter(Boolean);
- extras.forEach(token=>{const feature=token.split(' ')[0];if(!parts.some(part=>part.split(' ')[0]===feature))parts.push(token)});
- return parts.join('; ');
+ return window.HoloViewerYoutubeEmbed.withAllow(allow);
 }
-function frame(id){const f=document.createElement('iframe');f.className='frame';f.title='YouTube player '+id;f.src=youtubeEmbedUrl(id);f.allow=withYoutubeEmbedAllow('accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share');f.referrerPolicy='strict-origin-when-cross-origin';f.allowFullscreen=true;return f}
+function frame(id){const f=document.createElement('iframe');f.className='frame';f.title='YouTube player '+id;f.allow=withYoutubeEmbedAllow('accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share');f.src=youtubeEmbedUrl(id);f.referrerPolicy='strict-origin-when-cross-origin';f.allowFullscreen=true;return f}
 function single(id,target='single-player'){if(!id){if($(target))message(target,'請輸入有效的 YouTube 網址或影片 ID。');return}if(!$(target)){openStandaloneViewer([id],{pttMode:'video'});return}$(target).replaceChildren(frame(id))}
 function renderMulti(){sessionStorage.setItem('hvMulti',JSON.stringify(state.multi))}
 
@@ -377,8 +374,8 @@ function scheduleHomeHoverPreview(thumb,id){
   const preview=document.createElement('iframe');
   preview.className='home-hover-preview';
   preview.title='YouTube 靜音預覽';
-  preview.src=homeHoverPreviewUrl(id);
   preview.allow=withYoutubeEmbedAllow('autoplay; encrypted-media; picture-in-picture');
+  preview.src=homeHoverPreviewUrl(id);
   preview.referrerPolicy='strict-origin-when-cross-origin';
   preview.tabIndex=-1;
   preview.setAttribute('aria-hidden','true');

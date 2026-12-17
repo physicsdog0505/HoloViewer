@@ -56,9 +56,11 @@ await page.route(api+'/**',async route=>{
 await page.route('https://www.youtube.com/iframe_api',async route=>{
  const body=`
  window.YT={PlayerState:{PLAYING:1,PAUSED:2,ENDED:0},Player:function(id,opts){
-   const host=document.getElementById(id);
-   const frame=document.createElement('iframe');frame.setAttribute('data-test-youtube','1');frame.src='about:blank';
-   if(host)host.appendChild(frame);
+   const frame=typeof id==='string'?document.getElementById(id):id;
+   if(frame?.tagName!=='IFRAME')throw new Error('Expected a preconfigured YouTube iframe');
+   if(!frame.allow.includes("media-playback-while-not-visible 'none'")||!frame.allow.includes("focus-without-user-activation 'none'"))throw new Error('Missing initial iframe permissions');
+   frame.setAttribute('data-test-youtube','1');
+   this.getIframe=()=>frame;
    this.getPlayerState=()=>2;this.getCurrentTime=()=>0;this.getDuration=()=>3600;
    this.playVideo=()=>{};this.pauseVideo=()=>{};this.seekTo=()=>{};this.mute=()=>{};this.unMute=()=>{};this.setVolume=()=>{};
    this.destroy=()=>{frame.remove()};
@@ -68,6 +70,7 @@ await page.route('https://www.youtube.com/iframe_api',async route=>{
  `;
  await route.fulfill({status:200,contentType:'application/javascript',body});
 });
+await page.route('https://www.youtube.com/embed/**',route=>route.fulfill({status:200,contentType:'text/html',body:'<html></html>'}));
 const transparentGif=Buffer.from('R0lGODlhAQABAAD/ACwAAAAAAQABAAACADs=','base64');
 await page.route(/https:\/\/(i\.ytimg\.com|yt3\.ggpht\.com)\/.*/,route=>route.fulfill({status:200,contentType:'image/gif',body:transparentGif}));
 

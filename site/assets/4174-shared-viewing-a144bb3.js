@@ -387,8 +387,12 @@ const focusCarouselIntervalOutput=document.getElementById('focusCarouselInterval
 const audioFollowFocus=document.getElementById('audioFollowFocus');
 let focusTimer=null,focusCarouselMs=10000;
 let syncMaster=primaryIndex;
+let syncRunIntent=null;
+let archiveSyncAnchor=null;
 const syncEchoes=new Map();
 const focusResumePlayers=new WeakSet();
+const focusPausePending=new WeakSet();
+const focusSuppressedPlayers=new WeakSet();
 const pendingArchiveFollowers=new Set();
 let nextPlayerSlotId=0;
 const players=Array(streams.length).fill(null),stage=document.getElementById('stage'),statusBox=document.getElementById('status');
@@ -441,53 +445,42 @@ function ytStateIsQuiet(state){
 function ytStateIsAudible(state){
  return state===ytNamed('PLAYING')||state===ytNamed('BUFFERING');
 }
-function applyYoutubeEmbedAllow(target){
- const tokens=["media-playback-while-not-visible 'none'","focus-without-user-activation 'none'"];
- let iframe=null;
- if(target&&typeof target.getIframe==='function'){try{iframe=target.getIframe()}catch{iframe=null}}
- else iframe=target;
- if(!iframe||String(iframe.tagName||'').toUpperCase()!=='IFRAME'||typeof iframe.getAttribute!=='function')return;
- const parts=String(iframe.getAttribute('allow')||'').split(';').map(part=>part.trim()).filter(Boolean);
- tokens.forEach(token=>{const feature=token.split(' ')[0];if(!parts.some(part=>part.split(/\s+/)[0]===feature))parts.push(token)});
- const next=parts.join('; ');
- if((iframe.getAttribute('allow')||'')!==next)iframe.setAttribute('allow',next);
-}
-function bindYoutubePlayerAllow(player){
- const apply=()=>applyYoutubeEmbedAllow(player);
- apply();
- if(typeof queueMicrotask==='function')queueMicrotask(apply);
- setTimeout(apply,0);
- let iframe=null;
- try{iframe=player?.getIframe?.()}catch{iframe=null}
- if(!iframe||typeof MutationObserver!=='function')return;
- const observer=new MutationObserver(apply);
- observer.observe(iframe,{attributes:true,attributeFilter:['allow']});
- setTimeout(()=>observer.disconnect(),4000);
-}
 function focusConceals(index){
  const card=stage?.querySelector('.player-card[data-index="'+index+'"]');
- if(!card||!card.classList.contains('focus-hidden'))return false;
- if(card.hidden||card.style.display==='none')return true;
+ if(!card)return false;
+ if(card.hidden)return true;
+ if(!card.classList.contains('focus-hidden'))return false;
+ if(card.style.display==='none')return true;
  try{return window.getComputedStyle(card).display==='none'}catch{return false}
 }
 function pauseFocusConcealed(index,{armResume=false}={}){
  const player=players[index];
  if(!player||typeof player.pauseVideo!=='function')return;
  const state=readYtState(player);
- if(armResume||ytStateIsAudible(state))focusResumePlayers.add(player);
+ if(armResume)focusSuppressedPlayers.delete(player);
+ if(!focusSuppressedPlayers.has(player)&&(armResume||ytStateIsAudible(state)))focusResumePlayers.add(player);
  if(ytStateIsQuiet(state))return;
+ focusPausePending.add(player);
  syncEchoes.set(index,{expected:ytNamed('PAUSED'),expires:Date.now()+2000});
- try{player.pauseVideo()}catch{syncEchoes.delete(index)}
+ try{player.pauseVideo()}catch{focusPausePending.delete(player);syncEchoes.delete(index)}
 }
 function revealFocusPlayer(index){
  const player=players[index];
- if(!player||!focusResumePlayers.has(player)||typeof player.playVideo!=='function')return;
+ if(!player)return;
+ focusSuppressedPlayers.delete(player);
+ if(!focusResumePlayers.has(player)||typeof player.playVideo!=='function')return;
+ if(syncPlayback?.checked&&hasVerifiedTimeline&&!alignFollower(index,syncMaster)){
+  pendingArchiveFollowers.add(index);
+  return;
+ }
  focusResumePlayers.delete(player);
+ pendingArchiveFollowers.delete(index);
  if(ytStateIsAudible(readYtState(player)))return;
  syncEchoes.set(index,{expected:ytNamed('PLAYING'),expires:Date.now()+2000});
  try{player.playVideo()}catch{syncEchoes.delete(index)}
 }
 function syncFocusConcealment(){
+ selectVisibleSyncMaster();
  players.forEach((player,index)=>{
   if(!player)return;
   if(focusConceals(index))pauseFocusConcealed(index);
@@ -609,11 +602,27 @@ function timelineSeconds(index){
  return player&&typeof player.getCurrentTime==='function'
   ?Math.max(0,Number(player.getCurrentTime())||0):0;
 }
+function selectVisibleSyncMaster(){
+ if(!syncPlayback?.checked||(!focusConceals(syncMaster)&&!archiveSyncAnchor))return;
+ // Take the current archive position before pausing the concealed master.
+ if(hasVerifiedTimeline&&!archiveSyncAnchor&&players[syncMaster]){
+  archiveSyncAnchor={seconds:timelineStartFor(syncMaster)+timelineSeconds(syncMaster),wallMs:Date.now()};
+ }
+ const candidates=[primaryIndex,...players.keys()];
+ const next=candidates.find(index=>players[index]&&!focusConceals(index)&&ytStateIsAudible(readYtState(players[index])));
+ if(next!==undefined){
+  syncMaster=next;
+  archiveSyncAnchor=null;
+ }
+}
 function alignFollower(index,master){
- if(!hasVerifiedTimeline||index===master)return true;
+ if(!hasVerifiedTimeline||index===master&&!archiveSyncAnchor)return true;
  const player=players[index],source=players[master];
- if(!player||!source||typeof player.seekTo!=='function')return false;
- const expected=timelineStartFor(master)+timelineSeconds(master)-timelineStartFor(index);
+ if(!player||(!source&&!archiveSyncAnchor)||typeof player.seekTo!=='function')return false;
+ const absolute=archiveSyncAnchor
+  ?archiveSyncAnchor.seconds+(syncRunIntent?Math.max(0,Date.now()-archiveSyncAnchor.wallMs)/1000:0)
+  :timelineStartFor(master)+timelineSeconds(master);
+ const expected=absolute-timelineStartFor(index);
  if(expected<0)return false;
  // YouTube can silently clamp seeks past the VOD end. Never chase that
  // unreachable position every 500ms. Treat it as standby until the
@@ -626,21 +635,21 @@ function alignFollower(index,master){
 function syncFollowers(master,playing){
   if(!syncPlayback?.checked)return;
   syncMaster=master;
+  syncRunIntent=playing;
+  archiveSyncAnchor=null;
   players.forEach((player,index)=>{
     if(index===master||!player)return;
-    const canPlay=alignFollower(index,master);
     if(focusConceals(index)){
-     if(playing)focusResumePlayers.add(player);
-     else focusResumePlayers.delete(player);
-     if(playing&&!canPlay)pendingArchiveFollowers.add(index);
-     else pendingArchiveFollowers.delete(index);
-     const concealedState=readYtState(player);
-     if(!ytStateIsQuiet(concealedState)){
-      syncEchoes.set(index,{expected:ytNamed('PAUSED'),expires:Date.now()+2000});
-      try{player.pauseVideo()}catch{syncEchoes.delete(index)}
+     if(playing)pauseFocusConcealed(index,{armResume:true});
+     else{
+      focusResumePlayers.delete(player);
+      focusSuppressedPlayers.add(player);
+      pauseFocusConcealed(index);
      }
+     pendingArchiveFollowers.delete(index);
      return;
     }
+    const canPlay=alignFollower(index,master);
     if(playing&&!canPlay){
       pendingArchiveFollowers.add(index);
       if(typeof player.pauseVideo==='function'){
@@ -658,19 +667,20 @@ function syncFollowers(master,playing){
     else syncEchoes.delete(index);
   });
 }
-let focusConcealLock=false;
 function handlePlayerState(index,event){
- if(event?.data===ytNamed('PLAYING')&&focusConceals(index)){
-  if(focusConcealLock)return;
-  const player=players[index];
-  if(player){
-   focusResumePlayers.add(player);
-   focusConcealLock=true;
-   syncEchoes.set(index,{expected:ytNamed('PAUSED'),expires:Date.now()+2000});
-   try{player.pauseVideo()}catch{syncEchoes.delete(index)}
-   finally{focusConcealLock=false}
-  }
+ const player=players[index];
+ if(event?.data===ytNamed('PAUSED')&&player&&focusPausePending.has(player)){
+  focusPausePending.delete(player);
+  if(syncEchoes.get(index)?.expected===event.data)syncEchoes.delete(index);
   return;
+ }
+ if(focusConceals(index)){
+  if(event?.data===ytNamed('PLAYING'))pauseFocusConcealed(index);
+  return;
+ }
+ if(event?.data===ytNamed('PLAYING')&&player){
+  focusPausePending.delete(player);
+  focusSuppressedPlayers.delete(player);
  }
  if(!syncPlayback?.checked||!window.YT?.PlayerState)return;
  const echo=syncEchoes.get(index);
@@ -689,9 +699,10 @@ function handlePlayerState(index,event){
 }
 syncPlayback?.addEventListener('change',()=>{
  syncEchoes.clear();
- if(!syncPlayback.checked)pendingArchiveFollowers.clear();
+ if(!syncPlayback.checked){pendingArchiveFollowers.clear();archiveSyncAnchor=null;syncRunIntent=null;}
  statusBox.textContent=syncPlayback.checked?'已啟用連動：操作任一播放器可一起播放／暫停':'獨立播放：播放器互不影響';
  if(!syncPlayback.checked)return;
+ selectVisibleSyncMaster();
  const master=players[syncMaster];
  if(!master||typeof master.getPlayerState!=='function')return;
  const state=master.getPlayerState();
@@ -715,7 +726,7 @@ manualTimelineAlign?.addEventListener('change',()=>{
   const state=master&&typeof master.getPlayerState==='function'?master.getPlayerState():null;
   if(state===YT.PlayerState.PLAYING)syncFollowers(syncMaster,true);
   else if(state===YT.PlayerState.PAUSED)syncFollowers(syncMaster,false);
-  else players.forEach((_,index)=>{if(index!==syncMaster)alignFollower(index,syncMaster);});
+  else players.forEach((_,index)=>{if(index!==syncMaster&&!focusConceals(index))alignFollower(index,syncMaster);});
   statusBox.textContent='已啟用依實際開播時間自動對齊';
  }else{
   recomputeVerifiedTimeline();
@@ -726,19 +737,16 @@ function controlAllPlayback(playing){
  syncEchoes.clear();
  if(!playing)pendingArchiveFollowers.clear();
  syncMaster=primaryIndex;
+ syncRunIntent=playing;
+ archiveSyncAnchor=null;
  // Explicit archive group-play is consent to keep the verified timeline in sync.
  if(playing&&hasVerifiedTimeline&&syncPlayback)syncPlayback.checked=true;
  players.forEach((player,index)=>{
   if(!player)return;
-  if(!playing)focusResumePlayers.delete(player);
-  if(playing&&focusConceals(index)){
-   focusResumePlayers.add(player);
-   if(hasVerifiedTimeline&&index!==syncMaster&&!alignFollower(index,syncMaster))pendingArchiveFollowers.add(index);
-   const concealedState=readYtState(player);
-   if(!ytStateIsQuiet(concealedState)){
-    syncEchoes.set(index,{expected:ytNamed('PAUSED'),expires:Date.now()+2000});
-    try{player.pauseVideo()}catch{syncEchoes.delete(index)}
-   }
+  if(playing)focusSuppressedPlayers.delete(player);
+  else{focusResumePlayers.delete(player);focusSuppressedPlayers.add(player);}
+  if(focusConceals(index)){
+   pauseFocusConcealed(index,{armResume:playing});
    return;
   }
   if(playing&&hasVerifiedTimeline&&index!==syncMaster&&!alignFollower(index,syncMaster)){
@@ -760,46 +768,43 @@ function controlAllPlayback(playing){
 }
 // Explicit group controls remain permitted; never infer archive offsets.
 playAll?.addEventListener('click',()=>controlAllPlayback(true));
-setInterval(()=>{
- if(!hasVerifiedTimeline||!syncPlayback?.checked)return;
- const master=players[syncMaster];
- if(!master||typeof master.getPlayerState!=='function')return;
- const state=master.getPlayerState();
- if(state!==YT.PlayerState.PLAYING&&state!==YT.PlayerState.PAUSED)return;
- players.forEach((_,index)=>{
-  if(index===syncMaster)return;
+function syncArchiveFollowers(){
+ if(!hasVerifiedTimeline||!syncPlayback?.checked||syncRunIntent===null)return;
+ selectVisibleSyncMaster();
+ if(!players[syncMaster]&&!archiveSyncAnchor)return;
+ players.forEach((player,index)=>{
+  if(!player)return;
   if(focusConceals(index)){
-   const follower=players[index];
-   if(follower&&state===YT.PlayerState.PLAYING)focusResumePlayers.add(follower);
-   else if(follower)focusResumePlayers.delete(follower);
-   if(follower&&ytStateIsAudible(readYtState(follower))){
-    syncEchoes.set(index,{expected:YT.PlayerState.PAUSED,expires:Date.now()+2000});
-    try{follower.pauseVideo()}catch{syncEchoes.delete(index)}
+   if(syncRunIntent)pauseFocusConcealed(index,{armResume:true});
+   else{
+    focusResumePlayers.delete(player);
+    focusSuppressedPlayers.add(player);
+    pauseFocusConcealed(index);
    }
    return;
   }
+  if(index===syncMaster&&!archiveSyncAnchor)return;
   const ready=alignFollower(index,syncMaster);
   if(!ready){
    pendingArchiveFollowers.add(index);
-   const follower=players[index];
-   if(follower&&typeof follower.pauseVideo==='function'&&
-      typeof follower.getPlayerState==='function'&&
-      follower.getPlayerState()!==YT.PlayerState.PAUSED){
+   if(!ytStateIsQuiet(readYtState(player))){
     syncEchoes.set(index,{expected:YT.PlayerState.PAUSED,expires:Date.now()+2000});
-    follower.pauseVideo();
+    player.pauseVideo();
    }
    return;
   }
-  if(ready&&pendingArchiveFollowers.has(index)){
-   pendingArchiveFollowers.delete(index);
-   const follower=players[index];
-   if(state===YT.PlayerState.PLAYING&&follower&&typeof follower.playVideo==='function'){
+  if(syncRunIntent&&(pendingArchiveFollowers.has(index)||focusResumePlayers.has(player)||archiveSyncAnchor)){
+   const state=readYtState(player);
+   if(!ytStateIsAudible(state)){
     syncEchoes.set(index,{expected:YT.PlayerState.PLAYING,expires:Date.now()+2000});
-    follower.playVideo();
+    player.playVideo();
    }
+   pendingArchiveFollowers.delete(index);
+   focusResumePlayers.delete(player);
   }
  });
-},500);
+}
+setInterval(syncArchiveFollowers,500);
 pauseAll?.addEventListener('click',()=>controlAllPlayback(false));
 function buildCard(stream,index){
   const card=document.createElement('section');card.className='player-card';card.dataset.index=String(index);card.dataset.slotId=String(nextPlayerSlotId++);
@@ -827,6 +832,7 @@ function removeWatchStream(index){
  if(primaryIndex===index)primaryIndex=Math.min(index,streams.length-1);
  else if(primaryIndex>index)primaryIndex--;
  if(audioMaster===index)audioMaster=primaryIndex;else if(audioMaster>index)audioMaster--;
+ if(syncMaster===index){syncMaster=primaryIndex;archiveSyncAnchor=null;}else if(syncMaster>index)syncMaster--;
  if(replacementTarget>=streams.length)replacementTarget=0;
  // Rebuild only the lightweight focus buttons, never the surviving YouTube players.
  focusChoices?.replaceChildren();streams.forEach((stream,i)=>{const b=document.createElement('button');b.type='button';b.dataset.focusIndex=String(i);b.textContent='Focus '+String.fromCharCode(65+i);b.onclick=()=>setPrimary(i);focusChoices?.appendChild(b);});
@@ -897,12 +903,11 @@ function mountWatchPlayer(index){
   if(!stream||players[index])return;
   const card=stage.querySelector('.player-card[data-index="'+index+'"]');
   if(!card)return;
-  const mounted=new YT.Player('player-'+card.dataset.slotId,{
+  const mounted=window.HoloViewerYoutubeEmbed.mount(YT,'player-'+card.dataset.slotId,{
       videoId:stream.videoId,width:'100%',height:'100%',playerVars:{playsinline:1,rel:0,controls:1},
-      events:{onReady:()=>{const current=players.indexOf(mounted);if(current<0)return;bindYoutubePlayerAllow(mounted);applyAudio();if(focusConceals(current))pauseFocusConcealed(current);if(playAll)playAll.disabled=false;if(pauseAll)pauseAll.disabled=false;if(typeof startPttBridge==='function')startPttBridge(current);},onStateChange:event=>{const current=players.indexOf(mounted);if(current>=0)handlePlayerState(current,event);},onError:event=>{const current=players.indexOf(mounted);if(current<0)return;const code=Number(event?.data);statusBox.textContent='YouTube 內嵌播放失敗'+(Number.isFinite(code)?'（錯誤 '+code+'）':'')+'；可用 YouTube ↗ 開啟原影片確認。';}}
+      events:{onReady:()=>{const current=players.indexOf(mounted);if(current<0)return;applyAudio();if(focusConceals(current))pauseFocusConcealed(current);if(playAll)playAll.disabled=false;if(pauseAll)pauseAll.disabled=false;if(typeof startPttBridge==='function')startPttBridge(current);},onStateChange:event=>{const current=players.indexOf(mounted);if(current>=0)handlePlayerState(current,event);},onError:event=>{const current=players.indexOf(mounted);if(current<0)return;const code=Number(event?.data);statusBox.textContent='YouTube 內嵌播放失敗'+(Number.isFinite(code)?'（錯誤 '+code+'）':'')+'；可用 YouTube ↗ 開啟原影片確認。';}}
   });
   players[index]=mounted;
-  bindYoutubePlayerAllow(mounted);
 }
 window.onYouTubeIframeAPIReady=function(){streams.forEach((stream,index)=>mountWatchPlayer(index));};
 if(window.YT?.Player){

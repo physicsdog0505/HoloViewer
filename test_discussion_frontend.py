@@ -118,6 +118,8 @@ class DiscussionFrontendTests(unittest.TestCase):
         self.assertIn(".feedback-fab.is-dragging", fab_css)
         self.assertIn('path === "/viewer"', fab_js)
         self.assertIn('path === "/watchalong-viewer"', fab_js)
+        self.assertIn('path === "/viewer/index.html"', fab_js)
+        self.assertIn('path === "/watchalong-viewer/index.html"', fab_js)
         self.assertIn('window.location.pathname.indexOf("/discuss") === 0', fab_js)
         self.assertIn("body.custom-session-watching .feedback-fab", fab_css)
         self.assertIn("body.ptt-focus-mode .feedback-fab", fab_css)

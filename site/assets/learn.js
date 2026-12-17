@@ -972,37 +972,6 @@
     }, 60);
   }
 
-  function applyLessonYoutubeAllow(target) {
-    const tokens = ["media-playback-while-not-visible 'none'", "focus-without-user-activation 'none'"];
-    let iframe = null;
-    if (target && typeof target.getIframe === "function") {
-      try { iframe = target.getIframe(); } catch (e) { iframe = null; }
-    } else {
-      iframe = target;
-    }
-    if (!iframe || String(iframe.tagName || "").toUpperCase() !== "IFRAME" || typeof iframe.getAttribute !== "function") return;
-    const parts = String(iframe.getAttribute("allow") || "").split(";").map(function (part) { return part.trim(); }).filter(Boolean);
-    tokens.forEach(function (token) {
-      const feature = token.split(/\s+/)[0];
-      if (!parts.some(function (part) { return part.split(/\s+/)[0] === feature; })) parts.push(token);
-    });
-    const next = parts.join("; ");
-    if ((iframe.getAttribute("allow") || "") !== next) iframe.setAttribute("allow", next);
-  }
-
-  function bindLessonYoutubeAllow(player) {
-    const apply = function () { applyLessonYoutubeAllow(player); };
-    apply();
-    if (typeof queueMicrotask === "function") queueMicrotask(apply);
-    setTimeout(apply, 0);
-    let iframe = null;
-    try { iframe = player && player.getIframe ? player.getIframe() : null; } catch (e) { iframe = null; }
-    if (!iframe || typeof MutationObserver !== "function") return;
-    const observer = new MutationObserver(apply);
-    observer.observe(iframe, { attributes: true, attributeFilter: ["allow"] });
-    setTimeout(function () { observer.disconnect(); }, 4000);
-  }
-
   function mountYouTubePlayer(lesson) {
     destroyPlayer();
     const mountParent = document.querySelector(".lesson-player-aspect");
@@ -1015,7 +984,7 @@
       if (!state.activeLesson || state.activeLesson.id !== lesson.id) {
         return;
       }
-      state.player = new YT.Player("lessonYoutubePlayer", {
+      state.player = window.HoloViewerYoutubeEmbed.mount(YT,"lessonYoutubePlayer", {
         videoId: lesson.meta.video_id,
         playerVars: {
           start: Math.floor(lesson.meta.clip_start),
@@ -1026,13 +995,11 @@
         },
         events: {
           onReady: function () {
-            bindLessonYoutubeAllow(state.player);
             state.playerReady = true;
             startPolling();
           }
         }
       });
-      bindLessonYoutubeAllow(state.player);
     });
   }
 
