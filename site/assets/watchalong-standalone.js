@@ -907,6 +907,29 @@ function youtubePlayerErrorLabel(code){
  const labels={2:'無效影片參數',5:'播放器 HTML5 錯誤',100:'影片不存在或已設為私人',101:'影片禁止嵌入',150:'影片禁止嵌入'};
  return labels[Number(code)]||('播放器錯誤 '+String(code??'unknown'));
 }
+function applyYoutubeEmbedAllow(target){
+ const tokens=["media-playback-while-not-visible 'none'","focus-without-user-activation 'none'"];
+ let iframe=null;
+ if(target&&typeof target.getIframe==='function'){try{iframe=target.getIframe()}catch{iframe=null}}
+ else iframe=target;
+ if(!iframe||String(iframe.tagName||'').toUpperCase()!=='IFRAME'||typeof iframe.getAttribute!=='function')return;
+ const parts=String(iframe.getAttribute('allow')||'').split(';').map(part=>part.trim()).filter(Boolean);
+ tokens.forEach(token=>{const feature=token.split(/\s+/)[0];if(!parts.some(part=>part.split(/\s+/)[0]===feature))parts.push(token)});
+ const next=parts.join('; ');
+ if((iframe.getAttribute('allow')||'')!==next)iframe.setAttribute('allow',next);
+}
+function bindYoutubePlayerAllow(player){
+ const apply=()=>applyYoutubeEmbedAllow(player);
+ apply();
+ if(typeof queueMicrotask==='function')queueMicrotask(apply);
+ setTimeout(apply,0);
+ let iframe=null;
+ try{iframe=player?.getIframe?.()}catch{iframe=null}
+ if(!iframe||typeof MutationObserver!=='function')return;
+ const observer=new MutationObserver(apply);
+ observer.observe(iframe,{attributes:true,attributeFilter:['allow']});
+ setTimeout(()=>observer.disconnect(),4000);
+}
 function mountPlayers(){
  if(!window.YT?.Player)return;
  if(hostVideoId&&!hostPlayer){
@@ -914,10 +937,11 @@ function mountPlayers(){
    videoId:hostVideoId,playerVars:{playsinline:1,rel:0,enablejsapi:1,origin:location.origin},
    events:{
     onStateChange:onHostStateChange,
-    onReady:()=>{hostPlayerReady=true;hostStatus.textContent='已就緒';refreshHostVolumeUi();startSyncLoop();startCheckpointLoop();maybeApplyResume()},
+    onReady:()=>{bindYoutubePlayerAllow(hostPlayer);hostPlayerReady=true;hostStatus.textContent='已就緒';refreshHostVolumeUi();startSyncLoop();startCheckpointLoop();maybeApplyResume()},
     onError:event=>{hostPlayerReady=false;hostStatus.textContent=youtubePlayerErrorLabel(event?.data)}
    }
   });
+  bindYoutubePlayerAllow(hostPlayer);
  }else if(!hostVideoId){
   hostStatus.textContent='缺少 Hololive 主影片';
  }
@@ -931,11 +955,12 @@ function mountPlayers(){
   sourcePlayer=new YT.Player('sourcePlayer',{
    videoId:sourceVideoId||undefined,playerVars:vars,
    events:{
-    onReady:()=>{sourcePlayerReady=true;sourceStatus.textContent=PLAYLIST_ID?'Playlist 已就緒':'片源已就緒';if(mobileWatchMedia.matches){try{sourcePlayer.mute();mobileSourceMutedForSync=true}catch{}}refreshMobileSourceAudioUi();startSyncLoop();startSubtitleLoop();maybeApplyResume()},
+    onReady:()=>{bindYoutubePlayerAllow(sourcePlayer);sourcePlayerReady=true;sourceStatus.textContent=PLAYLIST_ID?'Playlist 已就緒':'片源已就緒';if(mobileWatchMedia.matches){try{sourcePlayer.mute();mobileSourceMutedForSync=true}catch{}}refreshMobileSourceAudioUi();startSyncLoop();startSubtitleLoop();maybeApplyResume()},
     onStateChange:onSourceStateChange,
     onError:event=>{sourcePlayerReady=false;sourceStatus.textContent=youtubePlayerErrorLabel(event?.data)}
    }
   });
+  bindYoutubePlayerAllow(sourcePlayer);
  }else if(!sourceVideoId&&!PLAYLIST_ID){
   sourceStatus.textContent='缺少 YouTube 片源';
  }

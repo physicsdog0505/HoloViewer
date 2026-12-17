@@ -236,6 +236,12 @@ assert.equal(adapter.absoluteTimeMs(),1060500);
         self.assertIn("if(viewingTimelineActive()&&viewingRunIntent)return true;", VIEWER)
         self.assertIn("if(state===YT.PlayerState.PLAYING)viewingRunIntent=true;", VIEWER)
         self.assertIn("else if(state===YT.PlayerState.PAUSED)viewingRunIntent=false;", VIEWER)
+        self.assertIn("function focusConcealsIndex(index)", VIEWER)
+        self.assertIn("card?.classList.contains('viewer-hidden')", VIEWER)
+        self.assertIn("function pauseViewerIfConcealed(player,{armResume=false}={})", VIEWER)
+        self.assertIn("syncFocusConcealedPlayback();", VIEWER)
+        self.assertIn("media-playback-while-not-visible 'none'", VIEWER)
+        self.assertIn("focus-without-user-activation 'none'", VIEWER)
         self.assertIn("viewingClockSample=null;viewingResyncPending=false;viewingRunIntent=false;", VIEWER)
 
     def test_cross_day_vod_ptt_uses_per_day_coverage_policy(self):

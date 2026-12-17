@@ -149,6 +149,7 @@ let viewerLocalSubtitleTimer=null;
 let staticVodMetaIndexPromise=null;
 let catalogRows=[];
 const syncExpected=new WeakMap();
+const focusResumePlayers=new WeakSet();
 const timelineGapPovs=new Set();
 let carouselTimer=null;
 let lockedIndex=workspaceLayout==='focus'?primaryIndex:null;
@@ -798,6 +799,7 @@ function refreshControlState(){
   secondaryIndexes.forEach(index=>playerCards[index]?.classList.toggle('viewer-hidden',!visible.has(index)));
   [...visible].forEach((index,slot)=>playerCards[index]?.classList.add('secondary-'+(slot+1)));
  }
+ syncFocusConcealedPlayback();
 }
 function applyLayout(){
  const wasFollowing=pttFollowing||pttAtBottom();
@@ -867,10 +869,84 @@ function handleFocusAvatarClick(index){
  }
  setPrimary(index);
 }
+function applyYoutubeEmbedAllow(target){
+ const tokens=["media-playback-while-not-visible 'none'","focus-without-user-activation 'none'"];
+ let iframe=null;
+ if(target&&typeof target.getIframe==='function'){try{iframe=target.getIframe()}catch{iframe=null}}
+ else iframe=target;
+ if(!iframe||String(iframe.tagName||'').toUpperCase()!=='IFRAME'||typeof iframe.getAttribute!=='function')return;
+ const parts=String(iframe.getAttribute('allow')||'').split(';').map(part=>part.trim()).filter(Boolean);
+ tokens.forEach(token=>{const feature=token.split(/\s+/)[0];if(!parts.some(part=>part.split(/\s+/)[0]===feature))parts.push(token)});
+ const next=parts.join('; ');
+ if((iframe.getAttribute('allow')||'')!==next)iframe.setAttribute('allow',next);
+}
+function bindYoutubePlayerAllow(player){
+ const apply=()=>applyYoutubeEmbedAllow(player);
+ apply();
+ if(typeof queueMicrotask==='function')queueMicrotask(apply);
+ setTimeout(apply,0);
+ let iframe=null;
+ try{iframe=player?.getIframe?.()}catch{iframe=null}
+ if(!iframe||typeof MutationObserver!=='function')return;
+ const observer=new MutationObserver(apply);
+ observer.observe(iframe,{attributes:true,attributeFilter:['allow']});
+ setTimeout(()=>observer.disconnect(),4000);
+}
+function focusConcealsIndex(index){
+ return Boolean(playerCards[index]?.classList.contains('viewer-hidden'));
+}
+function readViewerPlayerState(player){
+ if(!player||typeof player.getPlayerState!=='function')return null;
+ try{const state=player.getPlayerState();return typeof state==='number'?state:null}catch{return null}
+}
+function viewerStateIsQuiet(state){
+ if(!window.YT?.PlayerState||typeof state!=='number')return false;
+ return state===YT.PlayerState.UNSTARTED||state===YT.PlayerState.ENDED||state===YT.PlayerState.PAUSED||state===YT.PlayerState.CUED;
+}
+function pauseViewerIfConcealed(player,{armResume=false}={}){
+ if(!player||typeof player.pauseVideo!=='function')return;
+ const state=readViewerPlayerState(player);
+ if(armResume||state===YT.PlayerState.PLAYING||state===YT.PlayerState.BUFFERING)focusResumePlayers.add(player);
+ if(viewerStateIsQuiet(state))return;
+ try{
+  syncExpected.set(player,{state:YT.PlayerState.PAUSED,until:Date.now()+900});
+  player.pauseVideo();
+ }catch{syncExpected.delete(player)}
+}
+function syncFocusConcealedPlayback(){
+ playerCards.forEach((card,index)=>{
+  const player=players[index];
+  if(!player)return;
+  if(!window.YT?.PlayerState){
+   if(card?.classList.contains('viewer-hidden')){try{player.pauseVideo()}catch{}}
+   return;
+  }
+  if(card?.classList.contains('viewer-hidden')){
+   const state=readViewerPlayerState(player);
+   if(state===YT.PlayerState.PLAYING||state===YT.PlayerState.BUFFERING)focusResumePlayers.add(player);
+   pauseViewerIfConcealed(player);
+   return;
+  }
+  if(!focusResumePlayers.has(player))return;
+  focusResumePlayers.delete(player);
+  const state=readViewerPlayerState(player);
+  if(state===YT.PlayerState.PLAYING||state===YT.PlayerState.BUFFERING)return;
+  try{
+   syncExpected.set(player,{state:YT.PlayerState.PLAYING,until:Date.now()+900});
+   player.playVideo();
+  }catch{syncExpected.delete(player)}
+ });
+}
 function syncPlayers(state,sourceIndex){
  if(watchMode!=='multi'||!syncPlayback.checked||streams.length<2)return;
+ if(state===YT.PlayerState.PAUSED)players.forEach(player=>{if(player)focusResumePlayers.delete(player)});
  players.forEach((player,index)=>{
   if(!player||index===sourceIndex)return;
+  if(focusConcealsIndex(index)){
+   if(state===YT.PlayerState.PLAYING)focusResumePlayers.add(player);
+   pauseViewerIfConcealed(player);
+   return;
+  }
   try{
    syncExpected.set(player,{state,until:Date.now()+900});
    if(state===YT.PlayerState.PLAYING)player.playVideo();
@@ -878,7 +954,20 @@ function syncPlayers(state,sourceIndex){
   }catch{}
  });
 }
+let viewerConcealLock=false;
 function handlePlayerStateChange(player,state){
+ const concealedIndex=players.indexOf(player);
+ if(concealedIndex>=0&&focusConcealsIndex(concealedIndex)&&state===YT.PlayerState.PLAYING){
+  if(viewerConcealLock)return;
+  focusResumePlayers.add(player);
+  viewerConcealLock=true;
+  try{
+   syncExpected.set(player,{state:YT.PlayerState.PAUSED,until:Date.now()+900});
+   player.pauseVideo();
+  }catch{syncExpected.delete(player)}
+  finally{viewerConcealLock=false}
+  return;
+ }
  if(players[primaryIndex]===player&&pttVodMode()){
   if(state===YT.PlayerState.PLAYING)pttVodHasPlayed=true;
   syncVodPttTimeline();
@@ -905,8 +994,14 @@ function mountPlayerAt(index,autoplay=false,seekSeconds=null){
   playerVars:{playsinline:1,rel:0,enablejsapi:1,origin:location.origin},
   events:{
    onReady:event=>{
+    bindYoutubePlayerAllow(event.target);
     if(Number.isFinite(seekSeconds)){try{event.target.seekTo(Math.max(0,seekSeconds),true)}catch{}}
     if(index===primaryIndex&&pttVodMode())setTimeout(()=>syncVodPttTimeline({forceFollow:true}),0);
+    if(focusConcealsIndex(index)){
+     try{if(index!==audioMaster)event.target.mute()}catch{}
+     pauseViewerIfConcealed(event.target,{armResume:Boolean(autoplay)});
+     return;
+    }
     if(autoplay){
      try{if(index!==audioMaster)event.target.mute()}catch{}
      try{event.target.playVideo()}catch{}
@@ -1003,6 +1098,7 @@ function replaceSingleStream(row){
   playerVars:{playsinline:1,rel:0,enablejsapi:1,autoplay:0,origin:location.origin},
   events:{
    onReady:event=>{
+    bindYoutubePlayerAllow(event.target);
     try{if(wasMuted)event.target.mute();else event.target.unMute()}catch{}
    },
    onStateChange:event=>handlePlayerStateChange(event.target,event.data)
@@ -2753,8 +2849,24 @@ document.querySelectorAll('[data-layout-preset]').forEach(button=>button.addEven
  setLayoutPreset(button.dataset.layoutPreset);
 }));
 function flashTransport(button){button.classList.add('is-feedback');clearTimeout(button._feedbackTimer);button._feedbackTimer=setTimeout(()=>button.classList.remove('is-feedback'),300)}
-playAll.addEventListener('click',()=>{flashTransport(playAll);players.forEach(player=>{try{player?.playVideo()}catch{}})});
-pauseAll.addEventListener('click',()=>{flashTransport(pauseAll);players.forEach(player=>{try{player?.pauseVideo()}catch{}})});
+playAll.addEventListener('click',()=>{
+ flashTransport(playAll);
+ players.forEach((player,index)=>{
+  if(!player)return;
+  if(focusConcealsIndex(index)){
+   pauseViewerIfConcealed(player,{armResume:true});
+   return;
+  }
+  try{player.playVideo()}catch{}
+ });
+});
+pauseAll.addEventListener('click',()=>{
+ flashTransport(pauseAll);
+ players.forEach(player=>{
+  if(player)focusResumePlayers.delete(player);
+  try{player?.pauseVideo()}catch{}
+ });
+});
 carousel.addEventListener('change',()=>{
  carouselIntervalGroup.hidden=!carousel.checked;
  startCarousel();
