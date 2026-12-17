@@ -13,12 +13,14 @@ import json
 import os
 import subprocess
 import sys
+import time
 from pathlib import Path
 
 MAX_FILES = 80
 MAX_BYTES = 16_000_000
 MAX_CONTEXT = 4000
-PER_CHECK_TIMEOUT_SECONDS = 10
+PER_CHECK_TIMEOUT_SECONDS = 3
+TOTAL_CHECK_TIMEOUT_SECONDS = 8
 
 CHECK_SUFFIXES = {
     ".py": "python",
@@ -91,8 +93,13 @@ def main() -> int:
             f"{len(paths) - MAX_FILES} additional edited files were not syntax-checked "
             f"(limit is {MAX_FILES} per edit)."
         )
-    for path in selected:
-        finding = check_file(path, event_cwd(event))
+    deadline = time.monotonic() + TOTAL_CHECK_TIMEOUT_SECONDS
+    for index, path in enumerate(selected):
+        remaining = deadline - time.monotonic()
+        if remaining <= 0:
+            findings.append(f"{len(selected) - index} edited files were not syntax-checked (time budget exhausted).")
+            break
+        finding = check_file(path, event_cwd(event), min(PER_CHECK_TIMEOUT_SECONDS, remaining))
         if finding:
             findings.append(finding)
     if findings:
@@ -171,7 +178,24 @@ def is_native_edit(tool_name: object) -> bool:
     return normalized in NATIVE_EDIT_TOOLS
 
 
+def paths_from_patch(patch: str) -> list[str]:
+    """Read apply_patch operation headers, including moved destinations."""
+    if not patch.startswith("*** Begin Patch"):
+        return []
+    paths: list[str] = []
+    for line in patch.splitlines():
+        if line.startswith("*** Add File: "):
+            paths.append(line.removeprefix("*** Add File: "))
+        elif line.startswith("*** Update File: "):
+            paths.append(line.removeprefix("*** Update File: "))
+        elif line.startswith("*** Move to: ") and paths:
+            paths[-1] = line.removeprefix("*** Move to: ")
+    return paths
+
+
 def paths_from_native_input(tool_input: object) -> list[str]:
+    if isinstance(tool_input, str):
+        return paths_from_patch(tool_input)
     if not isinstance(tool_input, dict):
         return []
     paths: list[str] = []
@@ -181,6 +205,8 @@ def paths_from_native_input(tool_input: object) -> list[str]:
         lowered = key.lower()
         if lowered in PATH_KEYS and isinstance(value, str):
             paths.append(value)
+        elif lowered in {"patch", "input"} and isinstance(value, str):
+            paths.extend(paths_from_patch(value))
         elif lowered in {"operations", "edits"} and isinstance(value, list):
             for item in value:
                 if isinstance(item, dict):
@@ -233,7 +259,7 @@ def is_relative_to(path: Path, root: Path) -> bool:
     return True
 
 
-def check_file(path: Path, cwd: Path | None) -> str | None:
+def check_file(path: Path, cwd: Path | None, timeout: float) -> str | None:
     label = display_path(path, cwd)
     try:
         size = path.stat().st_size
@@ -246,11 +272,20 @@ def check_file(path: Path, cwd: Path | None) -> str | None:
     kind = CHECK_SUFFIXES[path.suffix.lower()]
     try:
         if kind == "python":
-            return run_process(label, [sys.executable, "-B", "-m", "py_compile", str(path)])
+            try:
+                compile(path.read_bytes(), str(path), "exec", dont_inherit=True)
+            except SyntaxError as exc:
+                return f"{label}: Python syntax error at line {exc.lineno}: {exc.msg}"
+            return None
         if kind == "javascript":
-            return run_process(label, ["node", "--check", str(path)])
+            return run_process(label, ["node", "--check", str(path)], timeout)
         if kind == "shell":
-            return run_process(label, ["sh", "-n", str(path)])
+            with path.open("rb") as stream:
+                shebang = stream.readline(4096)
+            shell = "bash" if path.suffix.lower() == ".bash" or (
+                shebang.startswith(b"#!") and b"bash" in shebang
+            ) else "sh"
+            return run_process(label, [shell, "-n", str(path)], timeout)
         return check_json(label, path)
     except Exception as exc:  # noqa: BLE001 — one bad file should not hide the rest
         return f"{label}: syntax check failed to run: {exc}"
@@ -270,19 +305,19 @@ def check_json(label: str, path: Path) -> str | None:
     return None
 
 
-def run_process(label: str, argv: list[str]) -> str | None:
+def run_process(label: str, argv: list[str], timeout: float) -> str | None:
     try:
         completed = subprocess.run(
             argv,
             capture_output=True,
             text=True,
-            timeout=PER_CHECK_TIMEOUT_SECONDS,
+            timeout=timeout,
             check=False,
         )
     except FileNotFoundError:
         return f"{label}: {argv[0]} is not installed, so the syntax check did not run"
     except subprocess.TimeoutExpired:
-        return f"{label}: syntax check timed out after {PER_CHECK_TIMEOUT_SECONDS}s"
+        return f"{label}: syntax check timed out after {timeout:.1f}s"
     if completed.returncode == 0:
         return None
     detail = compact(completed.stderr or completed.stdout or f"exit {completed.returncode}")

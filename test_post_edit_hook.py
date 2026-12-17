@@ -3,12 +3,16 @@
 from __future__ import annotations
 
 import json
+import importlib.machinery
+import importlib.util
+import io
 import os
 import stat
 import subprocess
 import tempfile
 import unittest
 from pathlib import Path
+from unittest.mock import patch
 
 ROOT = Path(__file__).resolve().parent
 PLUGIN = ROOT / "plugins" / "holoviewer-post-edit"
@@ -190,6 +194,54 @@ class PostEditHookTests(unittest.TestCase):
         self.assertEqual(result.returncode, 0, result.stderr)
         payload = json.loads(result.stdout)
         self.assertIn("native.py", payload["additional_context"])
+
+    def test_native_patch_paths_and_move(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            workspace = Path(tmp)
+            for name in ("added.py", "moved.py", "deleted.py"):
+                (workspace / name).write_text("def (", encoding="utf-8")
+            patch_text = (
+                "*** Begin Patch\n*** Add File: added.py\n+def (\n"
+                "*** Update File: original.py\n*** Move to: moved.py\n"
+                "*** Delete File: deleted.py\n*** End Patch"
+            )
+            for tool_input in (patch_text, {"patch": patch_text}, {"input": patch_text}):
+                with self.subTest(tool_input=tool_input):
+                    result = _run({"cwd": tmp, "tool_name": "apply_patch",
+                                   "tool_input": tool_input})
+                    context = json.loads(result.stdout)["additional_context"]
+                    self.assertIn("added.py", context)
+                    self.assertIn("moved.py", context)
+                    self.assertNotIn("deleted.py", context)
+
+    def test_clean_python_and_bash_do_not_write_cache_or_report_errors(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            workspace = Path(tmp)
+            (workspace / "valid.py").write_bytes(b"# coding: latin-1\nname = '\xe9'\n")
+            for name in ("valid.bash", "valid.sh"):
+                (workspace / name).write_text("#!/usr/bin/env bash\narr=(one two)\n")
+            event = _modify(workspace, [
+                {"kind": "write", "path": str(path)} for path in workspace.iterdir()
+            ])
+            result = _run(event)
+            self.assertEqual(result.stdout, "", result.stdout)
+            self.assertFalse((workspace / "__pycache__").exists())
+
+    def test_total_check_budget_reports_unchecked_files(self):
+        loader = importlib.machinery.SourceFileLoader("post_edit_hook", str(HOOK))
+        spec = importlib.util.spec_from_loader(loader.name, loader)
+        module = importlib.util.module_from_spec(spec)
+        loader.exec_module(module)
+        paths = [Path("first.js"), Path("second.js"), Path("third.js")]
+        output = io.StringIO()
+        with patch.object(module.sys, "stdin", io.StringIO("{}")), \
+             patch.object(module.sys, "stdout", output), \
+             patch.object(module, "paths_to_check", return_value=paths), \
+             patch.object(module.time, "monotonic", side_effect=[0, 0, 7, 8]), \
+             patch.object(module, "check_file", return_value=None) as check:
+            self.assertEqual(module.main(), 0)
+        self.assertEqual([call.args[2] for call in check.call_args_list], [3, 1])
+        self.assertIn("1 edited files were not syntax-checked", output.getvalue())
 
     def test_invalid_stdin_is_silent(self):
         result = subprocess.run(

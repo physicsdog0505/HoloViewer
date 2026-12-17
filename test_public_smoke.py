@@ -20,6 +20,17 @@ EXPECTED.add("watchalong-static/data/watchalong/events/xQb9WBYcunk.json")
 EXPECTED.add("site/assets/youtube-chat-replay.js")
 EXPECTED.add("test_public_repo_hygiene.py")
 EXPECTED.update({
+    ".agents/plugins.json",
+    ".agents/plugins/marketplace.json",
+    ".codex/config.toml",
+    ".grok/plugins/holoviewer-post-edit",
+    ".github/workflows/post-edit-hook-ci.yml",
+    "plugins/holoviewer-post-edit/plugin.json",
+    "plugins/holoviewer-post-edit/hooks.json",
+    "plugins/holoviewer-post-edit/hooks/check-edited-files",
+    "test_post_edit_hook.py",
+})
+EXPECTED.update({
     "scripts/daily_digest_related_clips.py",
     "scripts/daily_digest_related_clips_runtime.py",
     "scripts/daily_digest_related_clips_worker.py",
@@ -67,7 +78,7 @@ EXPECTED.update({
 class PublicSmokeTests(unittest.TestCase):
     def test_repository_file_allowlist(self):
         present = {p.relative_to(ROOT).as_posix() for p in ROOT.rglob("*")
-                   if p.is_file() and ".git" not in p.parts and ".wrangler" not in p.parts
+                   if (p.is_file() or p.is_symlink()) and ".git" not in p.parts and ".wrangler" not in p.parts
                    and "__pycache__" not in p.parts and not p.name.endswith(".pyc")}
         self.assertEqual(present, EXPECTED)
 
@@ -951,6 +962,10 @@ class PublicSmokeTests(unittest.TestCase):
     def test_no_accidental_credentials_or_publishable_data(self):
         for p in ROOT.rglob("*"):
             if ".git" in p.parts or "__pycache__" in p.parts:
+                continue
+            if p.relative_to(ROOT).as_posix() == ".grok/plugins/holoviewer-post-edit":
+                self.assertTrue(p.is_symlink())
+                self.assertEqual(p.resolve(), (ROOT / "plugins/holoviewer-post-edit").resolve())
                 continue
             self.assertFalse(p.is_symlink())
             if p.is_file():

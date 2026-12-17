@@ -1,0 +1,28 @@
+name: Post-edit hook regression
+on:
+  pull_request:
+    paths:
+      - '.agents/**'
+      - '.codex/**'
+      - '.grok/**'
+      - 'plugins/holoviewer-post-edit/**'
+      - 'test_post_edit_hook.py'
+      - '.github/workflows/post-edit-hook-ci.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  regression:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: python -B -m unittest -v test_post_edit_hook test_public_smoke.PublicSmokeTests.test_no_accidental_credentials_or_publishable_data
