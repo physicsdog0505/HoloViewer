@@ -1,0 +1,13 @@
+{
+  "name": "holoviewer-post-edit",
+  "version": "1.0.0",
+  "description": "After an agent edits files, syntax-check the changed Python, JavaScript, JSON, and shell files and return any failures to the agent.",
+  "repository": "https://github.com/physicsdog0505/HoloViewer",
+  "license": "MIT",
+  "keywords": [
+    "holoviewer",
+    "hooks",
+    "syntax"
+  ],
+  "hooks": "./codex-hooks.json"
+}

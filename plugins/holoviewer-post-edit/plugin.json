@@ -1,0 +1,10 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.1.0/plugin.schema.json",
+  "name": "holoviewer-post-edit",
+  "displayName": "HoloViewer post-edit checks",
+  "version": "1.0.0",
+  "description": "After an agent edits files, syntax-check the changed Python, JavaScript, JSON, and shell files and return any failures to the agent.",
+  "repository": "https://github.com/physicsdog0505/HoloViewer",
+  "license": "MIT",
+  "keywords": ["holoviewer", "hooks", "syntax"]
+}

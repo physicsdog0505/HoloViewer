@@ -1,0 +1,17 @@
+{
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "^apply_patch$",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"${PLUGIN_ROOT}/check-edited-files\" --codex",
+            "timeout": 15,
+            "statusMessage": "Checking edited file syntax"
+          }
+        ]
+      }
+    ]
+  }
+}
