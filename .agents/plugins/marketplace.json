@@ -1,0 +1,20 @@
+{
+  "name": "holoviewer",
+  "interface": {
+    "displayName": "HoloViewer"
+  },
+  "plugins": [
+    {
+      "name": "holoviewer-post-edit",
+      "source": {
+        "source": "local",
+        "path": "./plugins/holoviewer-post-edit"
+      },
+      "policy": {
+        "installation": "INSTALLED_BY_DEFAULT",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    }
+  ]
+}
