@@ -4,7 +4,8 @@
 The client starts this process with the plugin root as its working directory,
 writes one JSON event to stdin, and then closes stdin. On success with nothing
 to report, the process writes no stdout. When a check fails, it writes one
-JSON object: {"additional_context": "..."} and exits 0.
+JSON object: {"additional_context": "..."} and exits 0. The --codex
+compatibility entry point uses Codex's native PostToolUse output envelope.
 """
 
 from __future__ import annotations
@@ -205,7 +206,7 @@ def paths_from_native_input(tool_input: object) -> list[str]:
         lowered = key.lower()
         if lowered in PATH_KEYS and isinstance(value, str):
             paths.append(value)
-        elif lowered in {"patch", "input"} and isinstance(value, str):
+        elif lowered in {"patch", "input", "command"} and isinstance(value, str):
             paths.extend(paths_from_patch(value))
         elif lowered in {"operations", "edits"} and isinstance(value, list):
             for item in value:
@@ -343,7 +344,14 @@ def compact(text: str, limit: int = 500) -> str:
 def emit_context(message: str) -> None:
     if len(message) > MAX_CONTEXT:
         message = message[: MAX_CONTEXT - 1].rstrip() + "…"
-    sys.stdout.write(json.dumps({"additional_context": message}, ensure_ascii=False))
+    if "--codex" in sys.argv[1:]:
+        payload = {"hookSpecificOutput": {
+            "hookEventName": "PostToolUse",
+            "additionalContext": message,
+        }}
+    else:
+        payload = {"additional_context": message}
+    sys.stdout.write(json.dumps(payload, ensure_ascii=False))
     sys.stdout.write("\n")
 
 

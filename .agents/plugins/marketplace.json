@@ -8,7 +8,7 @@
       "name": "holoviewer-post-edit",
       "source": {
         "source": "local",
-        "path": "./plugins/holoviewer-post-edit"
+        "path": "./plugins/holoviewer-post-edit/hooks"
       },
       "policy": {
         "installation": "INSTALLED_BY_DEFAULT",

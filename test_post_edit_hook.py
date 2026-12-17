@@ -21,9 +21,9 @@ SCHEMA = "https://agent-plugins.org/schemas/1.1.0/hooks.schema.json"
 PLUGIN_SCHEMA = "https://agent-plugins.org/schemas/1.1.0/plugin.schema.json"
 
 
-def _run(event: dict, cwd: Path | None = None) -> subprocess.CompletedProcess[str]:
+def _run(event: dict, cwd: Path | None = None, *, codex: bool = False) -> subprocess.CompletedProcess[str]:
     return subprocess.run(
-        [str(HOOK)],
+        [str(HOOK), *(["--codex"] if codex else [])],
         cwd=PLUGIN,
         input=json.dumps(event),
         text=True,
@@ -71,7 +71,17 @@ class PostEditHookTests(unittest.TestCase):
         )
         self.assertEqual(marketplace["name"], "holoviewer")
         source = marketplace["plugins"][0]["source"]
-        self.assertEqual(source["path"], "./plugins/holoviewer-post-edit")
+        self.assertEqual(source["path"], "./plugins/holoviewer-post-edit/hooks")
+        native_root = ROOT / source["path"]
+        native = json.loads((native_root / ".codex-plugin/plugin.json").read_text())
+        self.assertEqual(native["name"], manifest["name"])
+        self.assertEqual(native["version"], manifest["version"])
+        native_hooks = json.loads((native_root / native["hooks"]).read_text())
+        group = native_hooks["hooks"]["PostToolUse"][0]
+        self.assertEqual(group["matcher"], "^apply_patch$")
+        self.assertEqual(group["hooks"][0]["command"],
+                         'python3 "${PLUGIN_ROOT}/check-edited-files" --codex')
+        self.assertEqual((native_root / "check-edited-files").resolve(), HOOK.resolve())
         link = ROOT / ".grok" / "plugins" / "holoviewer-post-edit"
         self.assertTrue(link.is_symlink())
         self.assertEqual(link.resolve(), PLUGIN.resolve())
@@ -205,7 +215,7 @@ class PostEditHookTests(unittest.TestCase):
                 "*** Update File: original.py\n*** Move to: moved.py\n"
                 "*** Delete File: deleted.py\n*** End Patch"
             )
-            for tool_input in (patch_text, {"patch": patch_text}, {"input": patch_text}):
+            for tool_input in (patch_text, {"patch": patch_text}, {"input": patch_text}, {"command": patch_text}):
                 with self.subTest(tool_input=tool_input):
                     result = _run({"cwd": tmp, "tool_name": "apply_patch",
                                    "tool_input": tool_input})
@@ -213,6 +223,26 @@ class PostEditHookTests(unittest.TestCase):
                     self.assertIn("added.py", context)
                     self.assertIn("moved.py", context)
                     self.assertNotIn("deleted.py", context)
+
+    def test_codex_native_apply_patch_input_and_output(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            workspace = Path(tmp)
+            invalid = workspace / "codex-invalid.py"
+            invalid.write_text("def (", encoding="utf-8")
+            event = {
+                "hook_event_name": "PostToolUse",
+                "cwd": str(workspace),
+                "tool_name": "apply_patch",
+                "tool_input": {"command": "*** Begin Patch\n*** Add File: codex-invalid.py\n+def (\n*** End Patch"},
+                "tool_response": "Success",
+            }
+            result = _run(event, codex=True)
+            self.assertEqual(result.returncode, 0, result.stderr)
+            payload = json.loads(result.stdout)["hookSpecificOutput"]
+            self.assertEqual(payload["hookEventName"], "PostToolUse")
+            self.assertIn("codex-invalid.py", payload["additionalContext"])
+            invalid.write_text("print('ok')", encoding="utf-8")
+            self.assertEqual(_run(event, codex=True).stdout, "")
 
     def test_clean_python_and_bash_do_not_write_cache_or_report_errors(self):
         with tempfile.TemporaryDirectory() as tmp:

@@ -28,6 +28,8 @@ EXPECTED.update({
     "plugins/holoviewer-post-edit/plugin.json",
     "plugins/holoviewer-post-edit/hooks.json",
     "plugins/holoviewer-post-edit/hooks/check-edited-files",
+    "plugins/holoviewer-post-edit/hooks/.codex-plugin/plugin.json",
+    "plugins/holoviewer-post-edit/hooks/codex-hooks.json",
     "test_post_edit_hook.py",
 })
 EXPECTED.update({
