@@ -98,21 +98,21 @@
 
     <div class="viewer-watch-actions">
       <details id="viewerLocalSubtitlePanel" class="viewer-local-subtitle-panel">
-        <summary>字幕 A/B</summary>
+        <summary>字幕大小</summary>
         <div class="viewer-local-subtitle-body">
-          <div class="viewer-local-subtitle-source" role="group" aria-label="字幕來源">
+          <div class="viewer-local-subtitle-source" role="group" aria-label="字幕來源" hidden>
             <button type="button" data-viewer-local-subtitle-mode="holodocchi" class="active" aria-pressed="true">Holodocchi</button>
             <button type="button" data-viewer-local-subtitle-mode="A" aria-pressed="false" disabled>A</button>
             <button type="button" data-viewer-local-subtitle-mode="B" aria-pressed="false" disabled>B</button>
             <button type="button" data-viewer-local-subtitle-mode="A-B" aria-pressed="false" disabled>A-B</button>
           </div>
-          <div class="viewer-local-subtitle-slot">
+          <div class="viewer-local-subtitle-slot" hidden>
             <strong>A</strong>
             <label class="viewer-local-subtitle-file">載入檔案<input id="viewerLocalSubtitleFileA" type="file" accept=".srt,.vtt,.json,text/vtt,application/json" hidden></label>
             <span id="viewerLocalSubtitleNameA">未載入</span>
             <button id="viewerLocalSubtitleClearA" type="button" disabled>清除</button>
           </div>
-          <div class="viewer-local-subtitle-slot">
+          <div class="viewer-local-subtitle-slot" hidden>
             <strong>B</strong>
             <label class="viewer-local-subtitle-file">載入檔案<input id="viewerLocalSubtitleFileB" type="file" accept=".srt,.vtt,.json,text/vtt,application/json" hidden></label>
             <span id="viewerLocalSubtitleNameB">未載入</span>
@@ -122,8 +122,8 @@
             <input id="viewerLocalSubtitleFontSize" type="range" min="18" max="40" step="1" value="28" aria-label="字幕大小">
             <output id="viewerLocalSubtitleFontValue" for="viewerLocalSubtitleFontSize">28px</output>
           </label>
-          <output id="viewerLocalSubtitleStatus" class="viewer-local-subtitle-status" aria-live="polite"></output>
-          <small>只套用目前主視角；內建字幕為 AI 翻譯，可能有誤。<a id="viewerSubtitleReportLink" href="/discuss/?from=/viewer/&topic=subtitle" target="_blank" rel="noopener noreferrer">回報翻譯錯誤</a></small>
+          <output id="viewerLocalSubtitleStatus" class="viewer-local-subtitle-status" aria-live="polite" hidden></output>
+          <small>內建字幕為 AI 翻譯，可能有誤。<a id="viewerSubtitleReportLink" href="/discuss/?from=/viewer/&topic=subtitle" target="_blank" rel="noopener noreferrer">回報翻譯錯誤</a></small>
         </div>
       </details>
       <button id="viewerCallMode" type="button" aria-pressed="false" title="關閉打 Call 模式" hidden>Call ✓</button>

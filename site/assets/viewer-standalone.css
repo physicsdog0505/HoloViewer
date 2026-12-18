@@ -732,6 +732,7 @@ body.immersive .viewer-workspace.workspace-focus.layout-primary{
 .viewer-local-subtitle-panel>summary::-webkit-details-marker{display:none}
 .viewer-local-subtitle-panel[open]>summary{background:#242321;color:#fff}
 .viewer-local-subtitle-body{position:absolute;z-index:40;right:0;top:calc(100% + 8px);width:min(520px,calc(100vw - 24px));padding:12px;border:1px solid var(--line);border-radius:14px;background:var(--surface,#fff);box-shadow:0 16px 42px rgba(35,31,28,.18);display:grid;gap:10px}
+.viewer-local-subtitle-source[hidden],.viewer-local-subtitle-slot[hidden],.viewer-local-subtitle-status[hidden]{display:none!important}
 .viewer-local-subtitle-source{display:flex;gap:4px;flex-wrap:wrap}
 .viewer-local-subtitle-source button,.viewer-local-subtitle-slot button,.viewer-local-subtitle-file{min-height:30px;padding:0 9px;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--text);font:inherit;font-size:12px;font-weight:800;display:inline-flex;align-items:center;cursor:pointer}
 .viewer-local-subtitle-source button.active{background:#242321;color:#fff}
