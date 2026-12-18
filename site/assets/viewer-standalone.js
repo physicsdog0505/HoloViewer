@@ -94,7 +94,10 @@ const persistentPlaybackControls=document.getElementById('persistentPlaybackCont
 const settingsButton=document.getElementById('viewerSettings');
 const shareTimeButton=document.getElementById('viewerShareTime');
 const callModeButton=document.getElementById('viewerCallMode');
+const toggleSidebarButton=document.getElementById('viewerToggleSidebar');
 const fullscreenButton=document.getElementById('viewerFullscreen');
+const immersiveToggleSidebarButton=document.getElementById('viewerImmersiveToggleSidebar');
+const immersiveExitButton=document.getElementById('viewerImmersiveExit');
 const viewerLocalSubtitleFileA=document.getElementById('viewerLocalSubtitleFileA');
 const viewerLocalSubtitleFileB=document.getElementById('viewerLocalSubtitleFileB');
 const viewerLocalSubtitleNameA=document.getElementById('viewerLocalSubtitleNameA');
@@ -162,7 +165,10 @@ workspaceLayout='sidebar';
 let secondaryOffset=0;
 const mobileViewerMedia=window.matchMedia('(max-width:760px), (max-width:900px) and (orientation:landscape)');
 const mobilePortraitMedia=window.matchMedia('(max-width:760px) and (orientation:portrait)');
+const desktopSidebarMedia=window.matchMedia('(min-width:901px)');
 let mobileSubtitleOpen=false;
+let sidebarHidden=false;
+let immersiveBarTimer=null;
 let pttFollowing=true;
 let pttLoaded=false;
 let pttLayoutRepinTimer=null;
@@ -1841,7 +1847,7 @@ function repinPttAfterLayout({force=false}={}){
  const shouldFollow=force||pttFollowing;
  clearTimeout(pttLayoutRepinTimer);
  cancelAnimationFrame(pttResizeFrame);
- if(!shouldFollow||pttPanel.hidden)return;
+ if(!shouldFollow||pttPanel.hidden||isSidebarEffectivelyHidden())return;
  pttLayoutRepinTimer=setTimeout(()=>{
   pttResizeFrame=requestAnimationFrame(()=>{
    if(pttVodMode())syncVodPttTimeline({forceFollow:true});
@@ -2919,6 +2925,48 @@ pttFeed.addEventListener('dblclick',event=>{
  window.open('/ptt-today','_blank','noopener,noreferrer');
 });
 pttNewest.addEventListener('click',pttToLatest);
+function isSidebarEffectivelyHidden(){return sidebarHidden&&desktopSidebarMedia.matches}
+function syncSidebarToggleButtons(){
+ const hidden=Boolean(sidebarHidden);
+ const label=hidden?'顯示右側欄':'隱藏右側欄';
+ [toggleSidebarButton,immersiveToggleSidebarButton].forEach(button=>{
+  if(!button)return;
+  button.textContent=label;
+  button.classList.toggle('active',hidden);
+  button.setAttribute('aria-pressed',String(hidden));
+ });
+}
+function setSidebarHidden(hidden){
+ const next=Boolean(hidden);
+ if(next===sidebarHidden)return;
+ const wasFollowing=pttFollowing||pttAtBottom();
+ sidebarHidden=next;
+ document.body.classList.toggle('sidebar-hidden',sidebarHidden);
+ syncSidebarToggleButtons();
+ if(!isSidebarEffectivelyHidden()&&wasFollowing){
+  pttFollowing=true;
+  repinPttAfterLayout({force:true});
+ }
+}
+function flashImmersiveBar(ms=2600){
+ clearTimeout(immersiveBarTimer);
+ document.body.classList.add('immersive-bar-visible');
+ immersiveBarTimer=setTimeout(()=>{
+  document.body.classList.remove('immersive-bar-visible');
+ },ms);
+}
+toggleSidebarButton?.addEventListener('click',()=>setSidebarHidden(!sidebarHidden));
+immersiveToggleSidebarButton?.addEventListener('click',()=>{
+ setSidebarHidden(!sidebarHidden);
+ flashImmersiveBar(1800);
+});
+immersiveExitButton?.addEventListener('click',async()=>{
+ try{if(document.fullscreenElement)await document.exitFullscreen()}catch{}
+});
+desktopSidebarMedia.addEventListener?.('change',()=>{
+ if(!isSidebarEffectivelyHidden()&&pttFollowing)repinPttAfterLayout({force:true});
+});
+syncSidebarToggleButtons();
 fullscreenButton.addEventListener('click',async()=>{
  const wasFollowing=pttFollowing||pttAtBottom();
  try{
@@ -2956,7 +3004,7 @@ document.addEventListener('visibilitychange',()=>{
 });
 window.addEventListener('pagehide',()=>{
  clearInterval(collabPollTimer);clearInterval(collabVodTimer);clearInterval(viewingTimer);clearInterval(pttVodPollTimer);clearInterval(pttPollTimer);clearInterval(viewerLocalSubtitleTimer);clearInterval(youtubeChatSyncTimer);
- clearTimeout(pttLayoutRepinTimer);cancelAnimationFrame(pttResizeFrame);
+ clearTimeout(pttLayoutRepinTimer);cancelAnimationFrame(pttResizeFrame);clearTimeout(immersiveBarTimer);
  pttResizeObserver?.disconnect();
 });
 document.addEventListener('fullscreenchange',()=>{
@@ -2964,6 +3012,11 @@ document.addEventListener('fullscreenchange',()=>{
  const on=Boolean(document.fullscreenElement);
  document.body.classList.toggle('immersive',on);
  fullscreenButton.textContent=on?'退出沉浸模式':'沉浸模式';
+ if(on)flashImmersiveBar(2600);
+ else{
+  clearTimeout(immersiveBarTimer);
+  document.body.classList.remove('immersive-bar-visible');
+ }
  if(wasFollowing){
   pttFollowing=true;
   repinPttAfterLayout({force:true});

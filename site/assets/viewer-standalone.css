@@ -779,3 +779,43 @@ body.immersive .viewer-workspace.workspace-focus.layout-primary{
 .vod-music-copy{display:grid;gap:1px;min-width:0}
 .vod-music-copy strong{font-size:12.5px;line-height:1.35;color:#242321}
 .vod-music-copy small{font-size:11px;color:#77736c}
+
+/* Desktop-only right sidebar (PTT / YouTube Chat / Setlist) toggle & immersive bar */
+.viewer-immersive-bar{display:none}
+@media(min-width:901px){
+ body.sidebar-hidden .viewer-workspace:not(.layout-primary){grid-template-columns:1fr}
+ body.sidebar-hidden .viewer-workspace.layout-primary.count-2{grid-template-rows:minmax(0,1fr)}
+ body.sidebar-hidden .viewer-workspace.layout-primary.count-3{grid-template-rows:repeat(2,minmax(0,1fr))}
+ body.sidebar-hidden .viewer-workspace.layout-primary.count-4{grid-template-rows:repeat(3,minmax(0,1fr))}
+ body.sidebar-hidden .viewer-ptt{display:none!important}
+
+ body.immersive .viewer-immersive-bar{
+  position:fixed;top:0;right:0;z-index:60;
+  display:flex;align-items:center;gap:6px;
+  padding:10px 12px 18px 24px
+ }
+ body.immersive .viewer-immersive-bar button{
+  min-height:32px;padding:0 11px;
+  border:1px solid rgba(255,255,255,.22);border-radius:9px;
+  background:rgba(17,19,23,.82);color:#f4f6f8;
+  font-size:12px;font-weight:700;cursor:pointer;
+  backdrop-filter:blur(8px);
+  opacity:0;transform:translateY(-6px);pointer-events:none;
+  transition:opacity .18s ease,transform .18s ease,background .15s ease,border-color .15s ease
+ }
+ body.immersive.immersive-bar-visible .viewer-immersive-bar button,
+ body.immersive .viewer-immersive-bar:hover button,
+ body.immersive .viewer-immersive-bar:focus-within button{
+  opacity:1;transform:translateY(0);pointer-events:auto
+ }
+ body.immersive .viewer-immersive-bar button:hover{
+  background:rgba(36,39,46,.94);border-color:rgba(255,255,255,.38)
+ }
+ body.immersive .viewer-immersive-bar button.active{
+  background:var(--brand-main,#a65788);border-color:var(--brand-main,#a65788);color:#fff
+ }
+}
+@media(max-width:900px){
+ #viewerToggleSidebar{display:none!important}
+ .viewer-immersive-bar{display:none!important}
+}
