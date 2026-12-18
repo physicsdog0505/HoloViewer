@@ -1658,12 +1658,20 @@ function reconcileCollabRows(desired,{absoluteMs=null}={}){
   if(!streams.length)showCollabWaiting(collabKind==='live'?'等待同一多人連動的新直播開始…':'這個時間點沒有進行中的 POV。');
  }finally{collabReconciling=false}
 }
+function selectLiveCollabRows(event){
+ const all=collabStreams(event);
+ const live=all.filter(row=>collabState(row)==='live');
+ if(live.length)return live;
+ // Pre-show standby: keep upcoming/waiting rooms visible until the first POV goes live.
+ return all.filter(row=>['upcoming','waiting'].includes(collabState(row)));
+}
 async function reconcileLiveCollab(){
  const event=await fetchCollabEvent();
  if(!event)return;
  applyCollabEvent(event);
- const live=collabStreams(event).filter(row=>collabState(row)==='live');
- reconcileCollabRows(live);
+ const desired=selectLiveCollabRows(event);
+ desired.forEach(row=>{if(collabState(row)==='live')confirmedLiveIds.add(String(row.video_id))});
+ reconcileCollabRows(desired);
 }
 function reconcileVodCollab(){
  if(viewingTimelineActive()){reconcileViewingTimeline();return}

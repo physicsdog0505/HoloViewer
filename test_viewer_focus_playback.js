@@ -327,4 +327,22 @@ function standaloneRuntime() {
   assert.equal(players.filter(Boolean).length, 20, "all 20 streams eventually mount in staggered equal grid");
 }
 
+{
+  // Pre-show standby: keep all upcoming/waiting rooms until the first POV goes live
+  const ctx = vm.createContext({});
+  vm.runInContext(
+    section(viewer, "function collabStreams(", "function collabStartMs(") +
+    section(viewer, "function selectLiveCollabRows(", "async function reconcileLiveCollab("),
+    ctx
+  );
+  const mk = (n, state) => ({ video_id: ("mk" + String(n).padStart(9, "0")).slice(0, 11), lifecycle_state: state });
+  const allWaiting = { streams: Array.from({ length: 20 }, (_, i) => mk(i, i % 2 === 0 ? "upcoming" : "waiting")) };
+  assert.equal(ctx.selectLiveCollabRows(allWaiting).length, 20, "all-waiting collab keeps all 20 waiting rooms");
+  const oneLive = { streams: [mk(0, "live"), ...Array.from({ length: 19 }, (_, i) => mk(i + 1, "upcoming"))] };
+  assert.deepEqual(Array.from(ctx.selectLiveCollabRows(oneLive)).map(r => r.video_id), [mk(0, "live").video_id],
+    "once first POV goes live, switches strictly to live POVs");
+  const allEnded = { streams: [mk(0, "ended"), mk(1, "ended")] };
+  assert.equal(ctx.selectLiveCollabRows(allEnded).length, 0, "all-ended collab returns empty list");
+}
+
 console.log("Focus playback, lazy-mount, carousel pre-warm, and iframe policy regression tests passed.");
