@@ -38,6 +38,7 @@ def test_viewer_sidebar_toggle_is_desktop_only():
     assert "body.sidebar-hidden .viewer-workspace.layout-primary.count-4{grid-template-rows:repeat(3,minmax(0,1fr))}" in desktop_block
     assert "body.sidebar-hidden .viewer-ptt{display:none!important}" in desktop_block
     assert "body.immersive .viewer-immersive-bar{" in desktop_block
+    assert "position:fixed;top:50%;right:0;z-index:60;" in desktop_block
     assert "body.immersive.immersive-bar-visible:not(.sidebar-hidden) .viewer-immersive-bar button," in desktop_block
     assert "viewer-immersive-bar:focus-within" not in desktop_block
 
