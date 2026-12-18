@@ -1,0 +1,126 @@
+{
+  "schema_version": "holodocchi.music.static.v1",
+  "video_id": "zcUf0ved65A",
+  "channel_id": "UCs9_O1tRPMQTHQ-N_L6FU2g",
+  "channel_name": "Takane Lui",
+  "group": "JP",
+  "member_status": "active",
+  "title": "【チラ見せ】鷹嶺ルイ1stライブ “REBELLION”【#鷹嶺ルイの反逆】",
+  "published_at": "2026-12-16T09:00:22Z",
+  "duration_seconds": 3415,
+  "category": "3d_live",
+  "type_bucket": "3d_live",
+  "verification_status": "verified_setlist",
+  "setlist_source": "none",
+  "participants": [
+    "鷹嶺ルイ"
+  ],
+  "stream_summary_zh_tw": "鷹嶺ルイ 1st Live『REBELLION』免費試看場：包含開場周邊介紹影片、場內影廣播，以及〈B4N〉、〈DARE!?〉、〈ばかばっか〉三首完整演出、MC 1（白湯補給與付費幕後花絮預告）及〈オーバード〉前段。",
+  "track_count": 4,
+  "playable_track_count": 4,
+  "talk_chapter_count": 4,
+  "clip_count": 0,
+  "tracks": [
+    {
+      "track_index": 1,
+      "song_id": "song_dfbc960f13",
+      "start_seconds": 1967,
+      "end_seconds": 2175,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "B4N",
+      "title_canonical": "B4N",
+      "original_artist": "鷹嶺ルイ",
+      "singers": [
+        "鷹嶺ルイ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 2,
+      "song_id": "song_a5fbb585b2",
+      "start_seconds": 2185,
+      "end_seconds": 2371,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "DARE!?",
+      "title_canonical": "DARE!?",
+      "original_artist": "鷹嶺ルイ",
+      "singers": [
+        "鷹嶺ルイ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 3,
+      "song_id": "song_9676f38bcc",
+      "start_seconds": 2377,
+      "end_seconds": 2589,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "ばかばっか",
+      "title_canonical": "ばかばっか",
+      "original_artist": "鷹嶺ルイ",
+      "singers": [
+        "鷹嶺ルイ"
+      ],
+      "version_note": null,
+      "clips": []
+    },
+    {
+      "track_index": 4,
+      "song_id": "song_38ee8f317d",
+      "start_seconds": 3047,
+      "end_seconds": 3099,
+      "end_confidence": "verified",
+      "auto_skip_eligible": true,
+      "title_raw": "オーバード",
+      "title_canonical": "オーバード",
+      "original_artist": "鷹嶺ルイ",
+      "singers": [
+        "鷹嶺ルイ"
+      ],
+      "version_note": "前段試看",
+      "clips": []
+    }
+  ],
+  "talk_chapters": [
+    {
+      "chapter_index": 1,
+      "start_seconds": 922,
+      "end_seconds": 1069,
+      "title_zh_tw": "周邊商品介紹",
+      "summary_zh_tw": "鷹嶺ルイ介紹 1st Live『REBELLION』官方周邊商品。",
+      "clips": []
+    },
+    {
+      "chapter_index": 2,
+      "start_seconds": 1490,
+      "end_seconds": 1966,
+      "title_zh_tw": "場內影廣播與開場",
+      "summary_zh_tw": "開演前的場內注意事項廣播與演唱會開場影片。",
+      "clips": []
+    },
+    {
+      "chapter_index": 3,
+      "start_seconds": 2590,
+      "end_seconds": 3046,
+      "title_zh_tw": "MC 1 / 白湯補給與幕後預告",
+      "summary_zh_tw": "三首歌後的 MC 環節，白湯水分補給、與觀眾互動並預告付費幕後花絮。",
+      "clips": []
+    },
+    {
+      "chapter_index": 4,
+      "start_seconds": 3100,
+      "end_seconds": 3400,
+      "title_zh_tw": "免費試看結束與告知",
+      "summary_zh_tw": "免費試看片段結束，引導觀眾至 PPV 觀看完整版。",
+      "clips": []
+    }
+  ],
+  "clips": [],
+  "source_batch_id": "zcUf0ved65A",
+  "source_generated_at": "2026-12-18T01:05:36Z"
+}
