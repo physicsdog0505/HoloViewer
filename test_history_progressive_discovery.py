@@ -91,6 +91,8 @@ class HistoryProgressiveDiscoveryTests(unittest.TestCase):
         self.assertIn("img.decoding='async'", js)
         self.assertIn("const HOME_START_FORMATTER=new Intl.DateTimeFormat", js)
         self.assertIn("const YOUTUBE_HISTORY_DAY_FORMATTER=new Intl.DateTimeFormat", js)
+        self.assertIn("uniqueSortedHistoryRows([...liveSubRows,...subtitleCatalog.items])", js)
+        self.assertIn("if(!append||selectedHomeVideos.size)homeSelection()", js)
         self.assertIn("#history-list .stream-card{content-visibility:auto;contain-intrinsic-size:auto 320px}", css)
         self.assertIn("@media(hover:hover) and (pointer:fine){", css)
         self.assertNotIn(".thumb-badge,.thumb-time{display:inline-flex;align-items:center;min-height:22px;padding:0 7px;border-radius:6px;font-size:10px;font-weight:800;backdrop-filter:blur(6px)}", css)

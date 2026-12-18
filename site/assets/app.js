@@ -1980,7 +1980,7 @@ function renderHistoryFacetCards({append=false}={}){
   if(id)historyRenderedVideoIds.add(id);
  }
  if(fragment.childNodes.length)list.append(fragment);
- const ids=new Set(rendered.map(item=>item.video_id));for(const id of selectedHomeVideos){if(!ids.has(id))selectedHomeVideos.delete(id)}homeSelection();
+ const ids=new Set(rendered.map(item=>item.video_id));for(const id of selectedHomeVideos){if(!ids.has(id))selectedHomeVideos.delete(id)}if(!append||selectedHomeVideos.size)homeSelection();
  $('history-empty').hidden=Boolean(rendered.length);
  const pagination=$('history-pagination');pagination.replaceChildren();
  if(!historyDiscoveryLoading&&(rendered.length<rows.length||historySearchSourceHasMore)){
@@ -2058,7 +2058,18 @@ async function loadHistory({append=false}={}){
    const subtitleCatalog=subtitleOnly?await loadVodSubtitleCatalog():null;
    if(generation!==historyLoadGeneration)return;
    if(subtitleCatalog&&subtitleCatalog.items.length){
-    data=subtitleCatalog;
+    let mergedItems=subtitleCatalog.items;
+    if(manifest){
+     const liveCurrent=await loadYoutubeHistorySearchMonth(taipeiDay()).catch(()=>null);
+     if(generation!==historyLoadGeneration)return;
+     const liveSubRows=Array.isArray(liveCurrent?.items)
+      ?liveCurrent.items.filter(row=>historySubtitleAvailabilityIds.has(String(row?.video_id||'')))
+      :[];
+     if(liveSubRows.length){
+      mergedItems=uniqueSortedHistoryRows([...liveSubRows,...subtitleCatalog.items]);
+     }
+    }
+    data={...subtitleCatalog,items:mergedItems,total:mergedItems.length};
    }else{
     if(!manifest)throw Error('YouTube 歷史 manifest 暫時無法使用');
     setHistoryLoading(true);
