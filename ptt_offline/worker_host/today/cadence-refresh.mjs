@@ -28,44 +28,50 @@ export async function refreshKnownTodayLifecycle(env,{fetchImpl=fetch,now=new Da
   const observed_at=now.toISOString().replace(/\.\d{3}Z$/,'Z');
   const unknownCheckCutoff=new Date(now.getTime()-2*3600_000).toISOString().replace(/\.\d{3}Z$/,'Z');
   const unknownMaxAgeCutoff=new Date(now.getTime()-24*3600_000).toISOString().replace(/\.\d{3}Z$/,'Z');
-  let requests=0,selected=0,updated=0,unchanged=0,missing=0,removed_non_live=0;
-  const processedIds=new Set();
+  const totalLimit=limit*maxBatches;
 
-  for(let batch=0;batch<maxBatches;batch++){
-    const got=await env.DB.prepare(`
-      SELECT video_id,publisher_channel_id,roster_version,channel_group,title,channel_name,lifecycle_state,
-        lifecycle_observed_at,checked_at,scheduled_start,actual_start,actual_end,source_label,
-        EXISTS(
-          SELECT 1 FROM public_today_websub_events e
-          WHERE e.video_id=public_today_canonical.video_id AND e.status='processed'
-        ) AS from_discovery
-      FROM public_today_canonical
-      WHERE (
-        lifecycle_state IN ('live','upcoming')
-        AND (checked_at IS NULL OR checked_at<?)
-      ) OR (
-        lifecycle_state='unknown'
-        AND COALESCE(actual_start,scheduled_start,lifecycle_observed_at)>=?
-        AND (checked_at IS NULL OR checked_at<?)
-      )
-      ORDER BY
-        CASE lifecycle_state
-          WHEN 'live' THEN 0
-          WHEN 'upcoming' THEN 1
-          ELSE 2
-        END ASC,
-        checked_at ASC,
-        video_id ASC
-      LIMIT ?`).bind(observed_at,unknownMaxAgeCutoff,unknownCheckCutoff,limit).all();
-    const rows=(got.results??[]).filter(r=>ID.test(r?.video_id??'')&&!processedIds.has(r.video_id));
+  // Single indexed SELECT (up to 150 rows), then chunk in memory into <=50-ID YouTube videos.list calls.
+  const got=await env.DB.prepare(`
+    SELECT video_id,publisher_channel_id,roster_version,channel_group,title,channel_name,lifecycle_state,
+      lifecycle_observed_at,checked_at,scheduled_start,actual_start,actual_end,source_label,
+      EXISTS(
+        SELECT 1 FROM public_today_websub_events e
+        WHERE e.video_id=public_today_canonical.video_id AND e.status='processed'
+      ) AS from_discovery
+    FROM public_today_canonical
+    WHERE (
+      lifecycle_state IN ('live','upcoming')
+      AND (checked_at IS NULL OR checked_at<?)
+    ) OR (
+      lifecycle_state='unknown'
+      AND COALESCE(actual_start,scheduled_start,lifecycle_observed_at)>=?
+      AND (checked_at IS NULL OR checked_at<?)
+    )
+    ORDER BY
+      CASE lifecycle_state
+        WHEN 'live' THEN 0
+        WHEN 'upcoming' THEN 1
+        ELSE 2
+      END ASC,
+      checked_at ASC,
+      video_id ASC
+    LIMIT ?`).bind(observed_at,unknownMaxAgeCutoff,unknownCheckCutoff,totalLimit).all();
+
+  const seen=new Set();
+  const allRows=[];
+  for(const r of got.results??[]){
+    const id=r?.video_id??'';
+    if(ID.test(id)&&!seen.has(id)){seen.add(id);allRows.push(r);}
+  }
+  if(!allRows.length)return {status:'idle',requests:0,updated:0,selected:0};
+
+  let requests=0,updated=0,unchanged=0,missing=0,removed_non_live=0;
+  const checkedOnlyIds=[];
+  const missingIds=[];
+
+  for(let offset=0;offset<allRows.length;offset+=limit){
+    const rows=allRows.slice(offset,offset+limit);
     const ids=rows.map(r=>r.video_id);
-    if(!ids.length){
-      if(batch===0)return {status:'idle',requests:0,updated:0,selected:0};
-      break;
-    }
-    ids.forEach(id=>processedIds.add(id));
-    selected+=ids.length;
-
     const url=new URL('https://www.googleapis.com/youtube/v3/videos');
     url.searchParams.set('part','snippet,liveStreamingDetails');
     url.searchParams.set('id',ids.join(','));
@@ -80,8 +86,6 @@ export async function refreshKnownTodayLifecycle(env,{fetchImpl=fetch,now=new Da
     if(!Array.isArray(payload.items))throw Error('malformed videos.list');
     const byId=new Map(payload.items.map(item=>[item.id,item]));
     const expected=new Map(rows.map(r=>[r.video_id,r]));
-    const checkedOnlyIds=[];
-    const missingIds=[];
 
     for(const id of ids){
       const base=expected.get(id),v=byId.get(id),s=v?.snippet,d=v?.liveStreamingDetails??{};
@@ -127,29 +131,31 @@ export async function refreshKnownTodayLifecycle(env,{fetchImpl=fetch,now=new Da
       const result=await writeEvidence(env.DB,evidence);
       if(result.changed)updated++;
     }
+  }
 
-    if(checkedOnlyIds.length){
-      const placeholders=checkedOnlyIds.map(()=>'?').join(',');
-      await env.DB.prepare(`UPDATE public_today_canonical
-        SET checked_at=?
-        WHERE video_id IN (${placeholders})`)
-        .bind(observed_at,...checkedOnlyIds).run();
-    }
-    if(missingIds.length){
-      const placeholders=missingIds.map(()=>'?').join(',');
-      await env.DB.prepare(`UPDATE public_today_canonical
-        SET lifecycle_state='unknown', checked_at=?
-        WHERE video_id IN (${placeholders}) AND lifecycle_state!='ended'`)
-        .bind(observed_at,...missingIds).run();
-    }
-
-    if(rows.length<limit)break;
+  // Keep bind count <= 90 per UPDATE (D1/SQLite safe parameter bound).
+  const WRITE_CHUNK=90;
+  for(let i=0;i<checkedOnlyIds.length;i+=WRITE_CHUNK){
+    const chunk=checkedOnlyIds.slice(i,i+WRITE_CHUNK);
+    const placeholders=chunk.map(()=>'?').join(',');
+    await env.DB.prepare(`UPDATE public_today_canonical
+      SET checked_at=?
+      WHERE video_id IN (${placeholders})`)
+      .bind(observed_at,...chunk).run();
+  }
+  for(let i=0;i<missingIds.length;i+=WRITE_CHUNK){
+    const chunk=missingIds.slice(i,i+WRITE_CHUNK);
+    const placeholders=chunk.map(()=>'?').join(',');
+    await env.DB.prepare(`UPDATE public_today_canonical
+      SET lifecycle_state='unknown', checked_at=?
+      WHERE video_id IN (${placeholders}) AND lifecycle_state!='ended'`)
+      .bind(observed_at,...chunk).run();
   }
 
   return {
     status:'refreshed',
     requests,
-    selected,
+    selected:allRows.length,
     updated,
     unchanged,
     missing,
