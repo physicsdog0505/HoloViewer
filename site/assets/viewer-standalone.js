@@ -117,7 +117,7 @@ const focusCarouselStatus=document.getElementById('focusCarouselStatus');
 const syncPlayback=document.getElementById('syncPlayback');
 const playAll=document.getElementById('playAll');
 const pauseAll=document.getElementById('pauseAll');
-const equalAudioToggle=document.getElementById('equalAudioToggle');
+const equalAudioGroup=document.getElementById('equalAudioGroup');
 const carousel=document.getElementById('focusCarousel');
 const carouselControl=document.getElementById('carouselControl');
 const carouselIntervalGroup=document.getElementById('carouselIntervalGroup');
@@ -689,6 +689,20 @@ function createPlayerCard(index){
  const card=node('section',undefined,'player-card');
  card.dataset.index=String(index);
  const label=node('div',playerDisplayLabel(stream),'player-label');
+ label.title='點擊切換聲音到此頻道';
+ label.addEventListener('click',event=>{
+  if(watchMode!=='multi'||streams.length<2)return;
+  event.stopPropagation();
+  focusAudioOnIndex(Number(card.dataset.index));
+ });
+ const audioPick=node('button','🔇','player-audio-pick');
+ audioPick.type='button';
+ audioPick.title='切換聲音到此頻道';
+ audioPick.setAttribute('aria-label','切換聲音到此頻道');
+ audioPick.addEventListener('click',event=>{
+  event.stopPropagation();
+  focusAudioOnIndex(Number(card.dataset.index));
+ });
  const remove=node('button','×','player-remove');
  remove.type='button';
  remove.title='移除此直播';
@@ -729,7 +743,7 @@ function createPlayerCard(index){
  previous.addEventListener('click',event=>{event.stopPropagation();cycleMobileSecondary(-1)});
  next.addEventListener('click',event=>{event.stopPropagation();cycleMobileSecondary(1)});
  pager.append(previous,status,next);
- card.append(label,remove,host,subtitleOverlay,pager);
+ card.append(label,audioPick,remove,host,subtitleOverlay,pager);
  playerCards[index]=card;
  return card;
 }
@@ -771,15 +785,21 @@ function renderControls(){
  });
  const multi=watchMode==='multi'&&streams.length>1;
  const focusMode=multi&&currentLayoutPreset()!=='equal';
- playerCards.forEach(card=>{const remove=card?.querySelector('.player-remove');if(remove)remove.hidden=!multi});
+ playerCards.forEach(card=>{
+  const remove=card?.querySelector('.player-remove');if(remove)remove.hidden=!multi;
+  const audioPick=card?.querySelector('.player-audio-pick');if(audioPick)audioPick.hidden=!multi;
+ });
  document.getElementById('layoutGroup').hidden=!multi;
  document.getElementById('focusGroup').hidden=!focusMode;
- if(equalAudioToggle){
+ if(equalAudioGroup){
   const showEqualAudio=multi&&!focusMode;
-  equalAudioToggle.hidden=!showEqualAudio;
-  equalAudioToggle.classList.toggle('active',equalAudioAll);
-  equalAudioToggle.setAttribute('aria-pressed',String(equalAudioAll));
-  equalAudioToggle.title=equalAudioAll?'目前全部視角開聲；點擊切回只留主視角':'只保留主視角聲音；點擊切換為全部開聲';
+  equalAudioGroup.hidden=!showEqualAudio;
+  equalAudioGroup.querySelectorAll('[data-equal-audio]').forEach(btn=>{
+   const isAll=btn.dataset.equalAudio==='all';
+   const active=isAll?equalAudioAll:!equalAudioAll;
+   btn.classList.toggle('active',active);
+   btn.setAttribute('aria-pressed',String(active));
+  });
  }
  persistentPlaybackControls.hidden=!multi;
  const carouselVisible=multi&&currentLayoutPreset()!=='equal';
@@ -838,6 +858,7 @@ function refreshControlState(){
   [...visible].forEach((index,slot)=>playerCards[index]?.classList.add('secondary-'+(slot+1)));
  }
  syncFocusConcealedPlayback();
+ syncAudioVisualState();
 }
 function applyLayout(){
  const wasFollowing=pttFollowing||pttAtBottom();
@@ -863,6 +884,54 @@ function applyLayout(){
   repinPttAfterLayout({force:true});
  }
 }
+function isIndexAudioActive(index){
+ if(watchMode!=='multi'||streams.length<2)return false;
+ if(focusConcealsIndex(index))return false;
+ if(equalAudioAll&&currentLayoutPreset()==='equal')return true;
+ return index===audioMaster;
+}
+function syncAudioVisualState(){
+ const multi=watchMode==='multi'&&streams.length>1;
+ playerCards.forEach((card,index)=>{
+  if(!card)return;
+  const active=multi&&isIndexAudioActive(index);
+  card.classList.toggle('audio-active',active);
+  const btn=card.querySelector('.player-audio-pick');
+  if(btn){
+   btn.hidden=!multi;
+   btn.classList.toggle('is-active',active);
+   btn.textContent=active?'🔊':'🔇';
+   const name=streams[index]?.label||'此頻道';
+   btn.title=active
+    ?(equalAudioAll&&currentLayoutPreset()==='equal'?'點一下改為只聽：'+name:'目前發聲中：'+name)
+    :'切換為只聽：'+name;
+   btn.setAttribute('aria-label',btn.title);
+  }
+ });
+}
+function setEqualAudioMode(allOn){
+ if(watchMode!=='multi'||streams.length<2||currentLayoutPreset()!=='equal')return;
+ equalAudioAll=Boolean(allOn);
+ if(equalAudioAll){
+  players.forEach((player,index)=>{
+   if(!player||focusConcealsIndex(index))return;
+   try{player.unMute()}catch{}
+  });
+ }else{
+  setAudioMaster(audioMaster>=0&&audioMaster<streams.length?audioMaster:primaryIndex);
+ }
+ renderControls();
+}
+function focusAudioOnIndex(index){
+ if(index<0||index>=streams.length)return;
+ if(currentLayoutPreset()==='equal'){
+  equalAudioAll=false;
+  setAudioMaster(index);
+  renderControls();
+ }else{
+  setPrimary(index);
+ }
+}
 function setAudioMaster(index){
  if(index<0||index>=streams.length)return;
  audioMaster=index;
@@ -870,6 +939,7 @@ function setAudioMaster(index){
   if(!player)return;
   try{if(i===audioMaster)player.unMute();else player.mute();}catch{}
  });
+ syncAudioVisualState();
  updateUrl();
 }
 function setPrimary(index){
@@ -3110,19 +3180,9 @@ syncPlayback.addEventListener('change',()=>{
 document.querySelectorAll('[data-layout-preset]').forEach(button=>button.addEventListener('click',()=>{
  setLayoutPreset(button.dataset.layoutPreset);
 }));
-equalAudioToggle?.addEventListener('click',()=>{
- if(watchMode!=='multi'||streams.length<2||currentLayoutPreset()!=='equal')return;
- equalAudioAll=!equalAudioAll;
- if(equalAudioAll){
-  players.forEach((player,index)=>{
-   if(!player||focusConcealsIndex(index))return;
-   try{player.unMute()}catch{}
-  });
- }else{
-  setAudioMaster(primaryIndex);
- }
- renderControls();
-});
+equalAudioGroup?.querySelectorAll('[data-equal-audio]').forEach(button=>button.addEventListener('click',()=>{
+ setEqualAudioMode(button.dataset.equalAudio==='all');
+}));
 function flashTransport(button){button.classList.add('is-feedback');clearTimeout(button._feedbackTimer);button._feedbackTimer=setTimeout(()=>button.classList.remove('is-feedback'),300)}
 playAll.addEventListener('click',()=>{
  flashTransport(playAll);
