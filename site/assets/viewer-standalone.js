@@ -168,6 +168,7 @@ const prewarmedIndexes=new Set();
 let multiPlaybackIntent=null;
 let subtitleOverlayDirty=false;
 let viewerReadyForPlayers=false;
+let settingsTouchedByUser=false;
 let lockedIndex=workspaceLayout==='focus'?primaryIndex:null;
 // "focus" is accepted only as a legacy URL marker for Lock. Runtime geometry
 // stays sidebar for both Carousel and Lock so PTT never changes containers/rows.
@@ -366,6 +367,12 @@ function setLayoutPreset(preset){
   repinPttAfterLayout({force:true});
  }
 }
+function showSettings(){
+ document.body.classList.add('settings-open');
+ controls.hidden=false;
+ settingsButton.classList.add('active');
+ settingsButton.setAttribute('aria-expanded','true');
+}
 function hideSettings(){
  document.body.classList.remove('settings-open');
  controls.hidden=true;
@@ -377,6 +384,8 @@ function applyModeClass(){
  document.body.classList.toggle('mode-multi',watchMode==='multi');
  if(watchMode==='single'){
   hideSettings();
+ }else if(!settingsTouchedByUser&&streams.length>1&&desktopSidebarMedia.matches){
+  showSettings();
  }
 }
 function buildViewerQuery({includeTimestamp=false,timestampSeconds=null}={}){
@@ -3067,16 +3076,16 @@ document.addEventListener('keyup',handleCallKeyUp);
 
 settingsButton.addEventListener('click',()=>{
  if(watchMode==='single')return;
- const open=controls.hidden;
- if(open){
-  document.body.classList.add('settings-open');
-  controls.hidden=false;
-  settingsButton.classList.add('active');
-  settingsButton.setAttribute('aria-expanded','true');
- }else{
-  hideSettings();
- }
+ settingsTouchedByUser=true;
+ if(controls.hidden)showSettings();
+ else hideSettings();
 });
+focusChoices?.addEventListener('wheel',event=>{
+ if(Math.abs(event.deltaY)<=Math.abs(event.deltaX))return;
+ if(focusChoices.scrollWidth<=focusChoices.clientWidth)return;
+ event.preventDefault();
+ focusChoices.scrollLeft+=event.deltaY;
+},{passive:false});
 multiModeSwitch.addEventListener('change',()=>switchWatchMode(multiModeSwitch.checked?'multi':'single'));
 syncPlayback.addEventListener('change',()=>{
  if(!syncPlayback.checked||watchMode!=='multi'||streams.length<2)return;
