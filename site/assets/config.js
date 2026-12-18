@@ -3,6 +3,7 @@ window.HOLOVIEWER_CONFIG = Object.freeze({
   youtubeStaticBase: "https://holoviewer-youtube-static-assets.singlebagel.workers.dev",
   watchalongStaticBase: "https://holoviewer-watchalong-static-assets.singlebagel.workers.dev",
   vodSubtitleStaticBase: "https://holoviewer-vod-subtitles-static-assets.singlebagel.workers.dev",
+  talentStaticBase: "https://holoviewer-talent-static-assets.singlebagel.workers.dev",
   vodSubtitleAvailability: Object.freeze({
     base: "https://holoviewer-vod-subtitles-static-assets.singlebagel.workers.dev",
     indexPath: "/data/subtitles/index.json",

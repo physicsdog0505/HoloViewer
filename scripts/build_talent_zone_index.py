@@ -32,6 +32,7 @@ DEFAULT_STAGED_SUBS = (
     / "videos"
 )
 DEFAULT_MUSIC_STREAMS = REPO_ROOT / "site" / "music" / "v1" / "streams"
+DEFAULT_TALENT_STATIC_DIR = Path.home() / ".holoviewer" / "talent-static-publication"
 
 TALENT_CONFIGS: dict[str, dict[str, Any]] = {
     "ayame": {
@@ -743,9 +744,10 @@ def main() -> None:
     parser.add_argument("--curated-dir", type=Path, default=None, help="Directory of Gemini-curated batch JSONs")
     parser.add_argument("--include-unsubtitled", action="store_true", help="Include VODs without zh-TW subtitles")
     parser.add_argument("--out", type=Path, default=None)
+    parser.add_argument("--deploy", action="store_true", help="Deploy holoviewer-talent-static-assets via wrangler")
     args = parser.parse_args()
 
-    out = args.out or (REPO_ROOT / "site" / "data" / "talent" / f"{args.talent}.json")
+    out = args.out or (DEFAULT_TALENT_STATIC_DIR / "public" / "data" / "talent" / f"{args.talent}.json")
     payload = build_talent_index(
         talent_key=args.talent,
         sqlite_path=args.sqlite,
@@ -755,6 +757,9 @@ def main() -> None:
         curated_dir=args.curated_dir,
         only_subtitled_vods=not args.include_unsubtitled,
     )
+    if args.deploy:
+        import subprocess
+        subprocess.run(["npx", "wrangler", "deploy"], cwd=str(DEFAULT_TALENT_STATIC_DIR), check=True)
     size_kb = out.stat().st_size / 1024
     print(f"Wrote {out} ({size_kb:.1f} KB)")
     print("Stats:", json.dumps(payload["stats"], ensure_ascii=False, indent=2))
