@@ -1572,11 +1572,23 @@ function initViewingTimeline(event){
  const restored=viewingSharedStateFor(session);
  const fallbackPrimary=streams[primaryIndex]?.povId||session.povs[0].pov_id;
  const primary=restored?.primaryPovId||fallbackPrimary;
+ let defaultMasterMs=0;
+ {
+  const candidates=[...new Set(session.povs.flatMap(pov=>(pov.segments||[]).map(seg=>Number(seg.master_start_ms)).filter(Number.isFinite)))].sort((a,b)=>a-b);
+  let bestCount=-1;
+  for(const t of candidates){
+   let active=0;
+   for(const pov of session.povs){
+    if((pov.segments||[]).some(seg=>t>=seg.master_start_ms&&t<seg.master_end_ms))active+=1;
+   }
+   if(active>bestCount){bestCount=active;defaultMasterMs=t}
+  }
+ }
  try{
   viewingSession=session;
   viewingAdapter=viewingAdapterFactory.create(session,{
    timeline:viewingTimelineCore,
-   initialMasterTimeMs:Number.isFinite(initialSeekSeconds)?Math.round(initialSeekSeconds*1000):(restored?.masterTimeMs||0),
+   initialMasterTimeMs:Number.isFinite(initialSeekSeconds)?Math.round(initialSeekSeconds*1000):(restored?.masterTimeMs??defaultMasterMs),
    primaryPovId:primary
   });
   viewingClockPovId=String(session.povs[0]?.pov_id||'');
@@ -1588,6 +1600,13 @@ function initViewingTimeline(event){
  }
  const restoredIndex=streams.findIndex(stream=>String(stream.povId)===String(viewingAdapter.primaryPovId));
  if(restoredIndex>=0){primaryIndex=restoredIndex;audioMaster=restoredIndex}
+ if(!viewingPovVisible(primaryIndex)){
+  const firstVisible=streams.findIndex((_,index)=>viewingPovVisible(index));
+  if(firstVisible>=0){
+   primaryIndex=firstVisible;audioMaster=firstVisible;
+   try{viewingAdapter.setPrimaryPov(streams[firstVisible].povId)}catch{}
+  }
+ }
  const current={};streams.forEach(stream=>{if(stream?.povId)current[stream.povId]=stream.videoId});
  for(const resolved of viewingAdapter.plan(current)){
   if(resolved.status!=='READY')continue;
