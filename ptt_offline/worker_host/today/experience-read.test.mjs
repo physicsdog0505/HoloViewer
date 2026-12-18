@@ -51,3 +51,19 @@ test('single stream or same-channel rows never become a collab event',()=>{
     {video_id:'bbbbbbbbbbb',channel_id:C1,channel_name:'A',title:'Misty Mountain Gaming Collab',lifecycle_state:'live',actual_start:'2026-10-16T10:05:00Z'}
   ]),[]);
 });
+
+test('unrelated same-time YouTube streams never merge via source_label',()=>{
+  const C3='UC'+'C'.repeat(22);
+  const C4='UC'+'D'.repeat(22);
+  const events=detectCollabCandidates([
+    {video_id:'vcr00000001',channel_id:C1,channel_name:'Uyu',source_label:'YouTube',title:'VCRSTORY #6',lifecycle_state:'live',actual_start:'2026-12-18T09:20:00Z'},
+    {video_id:'vcr00000002',channel_id:C2,channel_name:'Fuma',source_label:'YouTube',title:'VCRSTORY #6 回胴王',lifecycle_state:'live',actual_start:'2026-12-18T09:22:00Z'},
+    {video_id:'mk000000001',channel_id:C3,channel_name:'Okayu',source_label:'YouTube',title:'【#ホロ年末CUP2026】本番当日',lifecycle_state:'upcoming',scheduled_start:'2026-12-18T09:30:00Z'},
+    {video_id:'mk000000002',channel_id:C4,channel_name:'Miko',source_label:'YouTube',title:'【#ホロ年末CUP2026】本番いくにぇ',lifecycle_state:'upcoming',scheduled_start:'2026-12-18T09:30:00Z'}
+  ]);
+  assert.equal(events.length,2,'VCRSTORY and Mario Kart must stay two separate events');
+  assert.deepEqual(events.map(e=>e.streams.map(s=>s.video_id).sort()).sort(),[
+    ['mk000000001','mk000000002'],
+    ['vcr00000001','vcr00000002']
+  ]);
+});

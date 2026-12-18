@@ -26,6 +26,8 @@ export async function refreshKnownTodayLifecycle(env,{fetchImpl=fetch,now=new Da
   if(!Number.isInteger(maxBatches)||maxBatches<1||maxBatches>5)throw Error('invalid lifecycle refresh maxBatches');
 
   const observed_at=now.toISOString().replace(/\.\d{3}Z$/,'Z');
+  const unknownCheckCutoff=new Date(now.getTime()-2*3600_000).toISOString().replace(/\.\d{3}Z$/,'Z');
+  const unknownMaxAgeCutoff=new Date(now.getTime()-24*3600_000).toISOString().replace(/\.\d{3}Z$/,'Z');
   let requests=0,selected=0,updated=0,unchanged=0,missing=0,removed_non_live=0;
   const processedIds=new Set();
 
@@ -38,7 +40,14 @@ export async function refreshKnownTodayLifecycle(env,{fetchImpl=fetch,now=new Da
           WHERE e.video_id=public_today_canonical.video_id AND e.status='processed'
         ) AS from_discovery
       FROM public_today_canonical
-      WHERE lifecycle_state!='ended' AND (checked_at IS NULL OR checked_at<?)
+      WHERE (
+        lifecycle_state IN ('live','upcoming')
+        AND (checked_at IS NULL OR checked_at<?)
+      ) OR (
+        lifecycle_state='unknown'
+        AND COALESCE(actual_start,scheduled_start,lifecycle_observed_at)>=?
+        AND (checked_at IS NULL OR checked_at<?)
+      )
       ORDER BY
         CASE lifecycle_state
           WHEN 'live' THEN 0
@@ -47,7 +56,7 @@ export async function refreshKnownTodayLifecycle(env,{fetchImpl=fetch,now=new Da
         END ASC,
         checked_at ASC,
         video_id ASC
-      LIMIT ?`).bind(observed_at,limit).all();
+      LIMIT ?`).bind(observed_at,unknownMaxAgeCutoff,unknownCheckCutoff,limit).all();
     const rows=(got.results??[]).filter(r=>ID.test(r?.video_id??'')&&!processedIds.has(r.video_id));
     const ids=rows.map(r=>r.video_id);
     if(!ids.length){

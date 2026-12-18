@@ -201,7 +201,11 @@ export async function readToday(db,{day,limit=200,offset=0,now=new Date(),profil
     JOIN public_today_canonical c ON c.video_id=e.video_id
     JOIN public_today_approved_channels ac
       ON ac.channel_id=c.publisher_channel_id AND ac.roster_version=?
-    ORDER BY c.lifecycle_observed_at DESC,c.video_id DESC LIMIT ? OFFSET ?`)
+    ORDER BY
+      CASE WHEN c.lifecycle_state='live' THEN 0 ELSE 1 END ASC,
+      c.lifecycle_observed_at DESC,
+      c.video_id DESC
+    LIMIT ? OFFSET ?`)
     .bind(dayStart,dayEnd,carryStart,dayStart,dayEnd,dayStart,dayEnd,
       start,dayEnd,start,dayEnd,start,dayEnd,start,dayEnd,dayEnd,
       new Date(Date.parse(start)-86400000).toISOString().replace(/\.\d{3}Z$/,'Z'),

@@ -6,7 +6,11 @@ const DAY=/^\d{4}-\d{2}-\d{2}$/;
 const EVENT_ID=/^[A-Za-z0-9:_-]{1,160}$/;
 const ARK=/(?<![a-z])ARK(?![a-z])|ホロARK|ロゼキャンARK|ホロ鯖ARK/i;
 const EXPLICIT=/#?ホロARK|ホロ鯖ARK|ロゼキャンARK/i;
-const STOPWORDS=new Set(['hololive','ホロライブ','live','配信','初見','雑談','vtuber','ホロドリ','holodream','コラボ','collab']);
+const STOPWORDS=new Set([
+ 'hololive','ホロライブ','holostars','ホロスターズ','regloss','holox','uproar','flowglow','english',
+ 'youtube','live','stream','shorts','配信','初見','雑談','vtuber','ホロドリ','holodream','コラボ','collab',
+ '2024','2025','2026','2027'
+]);
 const MAX_HISTORY_ROWS=1000;
 
 function json(body,status=200,age=30){
@@ -63,7 +67,7 @@ function normalizeStream(row,{state=null}={}){
  };
 }
 function titleTokens(stream){
- const text=(stream.title+' '+stream.source_label).toLowerCase();
+ const text=String(stream.title||'').toLowerCase();
  const tokens=new Set();
  for(const re of [/[a-z0-9]{4,}/g,/[ァ-ヶー]{4,}/g,/[一-龠]{3,}/g]){
   for(const match of text.matchAll(re)){
