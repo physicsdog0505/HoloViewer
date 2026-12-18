@@ -7,6 +7,7 @@ import tempfile
 import unittest
 
 from vod_subtitle_publisher import (
+    CATALOG_INDEX_PATH,
     GLOBAL_INDEX_PATH,
     MONTH_INDEX_DIR,
     VodSubtitlePublishError,
@@ -241,6 +242,55 @@ class VodSubtitlePublisherTests(unittest.TestCase):
         extra = self.candidate / "data/subtitles/videos/AAAAAAAAAAA.json"
         extra.write_bytes(self._asset("AAAAAAAAAAA", "extra"))
         with self.assertRaisesRegex(VodSubtitlePublishError, "asset set"):
+            validate_candidate(self.candidate, self.receipts, self.catalog)
+
+    def test_subtitle_catalog_index_emits_sorted_lightweight_metadata(self):
+        self._write_catalog({
+            "2024-06": ["VzgiaEu59Uk"],
+            "2026-10": ["5cDfZaII0_0"],
+        })
+        older = self.catalog / "youtube/v1/months/2024-06.json"
+        older.write_bytes(canonical({
+            "schema_version": 1,
+            "month": "2024-06",
+            "videos": [{
+                "video_id": "VzgiaEu59Uk",
+                "channel_id": "UC7fk0CB07ly8oSl0aqKkqFg",
+                "title": "Old Ayame Stream",
+                "actual_start": "2024-06-10T12:00:00Z",
+                "actual_end": "2024-06-10T13:30:00Z",
+                "is_live": 1,
+                "availability": "public",
+                "ignored_blob": "should-not-leak",
+            }],
+        }))
+        newer = self.catalog / "youtube/v1/months/2026-10.json"
+        newer.write_bytes(canonical({
+            "schema_version": 1,
+            "month": "2026-10",
+            "videos": [{
+                "video_id": "5cDfZaII0_0",
+                "channel_id": "UCDqI2jOz0weumE8s7paEk6g",
+                "title": "New Roboco Stream",
+                "actual_start": "2026-10-20T12:00:00Z",
+                "actual_end": "2026-10-20T14:00:00Z",
+                "is_live": 1,
+                "availability": "public",
+            }],
+        }))
+        self._stage("VzgiaEu59Uk", "older")
+        self._stage("5cDfZaII0_0", "newer")
+        build_candidate(self.assets, self.receipts, self.catalog, self.candidate)
+        catalog = json.loads((self.candidate / CATALOG_INDEX_PATH).read_text())
+        self.assertEqual(catalog["schema_version"], 1)
+        self.assertEqual(catalog["video_count"], 2)
+        self.assertEqual([row["video_id"] for row in catalog["videos"]], ["5cDfZaII0_0", "VzgiaEu59Uk"])
+        self.assertEqual(catalog["videos"][1]["title"], "Old Ayame Stream")
+        self.assertEqual(catalog["videos"][1]["month"], "2024-06")
+        self.assertNotIn("ignored_blob", catalog["videos"][1])
+
+        (self.candidate / CATALOG_INDEX_PATH).write_bytes(canonical({"schema_version": 1, "video_count": 0, "videos": []}))
+        with self.assertRaisesRegex(VodSubtitlePublishError, "subtitle catalog index"):
             validate_candidate(self.candidate, self.receipts, self.catalog)
 
 

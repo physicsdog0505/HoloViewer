@@ -18,8 +18,23 @@ HEX64_RE = re.compile(r"^[0-9a-f]{64}$")
 MONTH_RE = re.compile(r"^\d{4}-\d{2}$")
 VIDEO_PATH = "/data/subtitles/videos/{video_id}.json"
 GLOBAL_INDEX_PATH = "data/subtitles/index.json"
+CATALOG_INDEX_PATH = "data/subtitles/catalog.json"
 MONTH_INDEX_DIR = "data/subtitles/manifests/by-vod-month"
 DEFAULT_CATALOG_MANIFEST = "youtube/v1/manifest.json"
+CATALOG_METADATA_FIELDS = (
+    "channel_id",
+    "channel_name",
+    "channel_title",
+    "title",
+    "actual_start",
+    "actual_end",
+    "scheduled_start",
+    "published_at",
+    "duration",
+    "is_live",
+    "availability",
+    "group",
+)
 
 
 class VodSubtitlePublishError(ValueError):
@@ -185,13 +200,13 @@ def _safe_catalog_path(root: Path, raw_path: str) -> Path:
     return root / relative
 
 
-def catalog_video_months(catalog_root: str | Path, manifest_path: str = DEFAULT_CATALOG_MANIFEST) -> dict[str, str]:
+def catalog_video_entries(catalog_root: str | Path, manifest_path: str = DEFAULT_CATALOG_MANIFEST) -> dict[str, tuple[str, dict[str, object]]]:
     root = Path(catalog_root)
     manifest_file = _safe_catalog_path(root, "/" + manifest_path.lstrip("/"))
     _raw, value = _read_json(manifest_file)
     if not isinstance(value, dict) or value.get("schema_version") != 1 or not isinstance(value.get("months"), list):
         raise VodSubtitlePublishError("existing VOD catalog manifest contract mismatch")
-    result: dict[str, str] = {}
+    result: dict[str, tuple[str, dict[str, object]]] = {}
     for entry in value["months"]:
         if not isinstance(entry, dict):
             raise VodSubtitlePublishError("invalid VOD catalog month entry")
@@ -214,10 +229,14 @@ def catalog_video_months(catalog_root: str | Path, manifest_path: str = DEFAULT_
             if not VIDEO_ID_RE.fullmatch(video_id):
                 continue
             previous = result.get(video_id)
-            if previous is not None and previous != month:
+            if previous is not None and previous[0] != month:
                 raise VodSubtitlePublishError(f"video appears in multiple VOD catalog months: {video_id}")
-            result[video_id] = month
+            result[video_id] = (month, row)
     return result
+
+
+def catalog_video_months(catalog_root: str | Path, manifest_path: str = DEFAULT_CATALOG_MANIFEST) -> dict[str, str]:
+    return {video_id: month for video_id, (month, _row) in catalog_video_entries(catalog_root, manifest_path).items()}
 
 
 def _tree_digest(root: Path) -> str:
@@ -232,7 +251,48 @@ def _index_entry(receipt: dict[str, object]) -> dict[str, object]:
     return {"video_id": receipt["video_id"], "staged_at": receipt["staged_at"]}
 
 
-def _validate_indexes(candidate_root: Path, receipts: dict[str, dict[str, object]], months: dict[str, str]) -> None:
+def _catalog_entry(receipt: dict[str, object], month: str, raw_row: dict[str, object]) -> dict[str, object]:
+    entry: dict[str, object] = {
+        "video_id": receipt["video_id"],
+        "staged_at": receipt["staged_at"],
+        "month": month,
+    }
+    for key in CATALOG_METADATA_FIELDS:
+        if key in raw_row and raw_row[key] not in (None, ""):
+            entry[key] = raw_row[key]
+    return entry
+
+
+def _catalog_entries_payload(
+    receipts: dict[str, dict[str, object]],
+    entries: dict[str, tuple[str, dict[str, object]]],
+) -> dict[str, object]:
+    rows: list[dict[str, object]] = []
+    for video_id in sorted(receipts):
+        found = entries.get(video_id)
+        if found is None:
+            raise VodSubtitlePublishError(f"VOD catalog month lookup failed: {video_id}")
+        month, raw_row = found
+        rows.append(_catalog_entry(receipts[video_id], month, raw_row))
+    rows.sort(
+        key=lambda item: (
+            str(item.get("actual_start") or item.get("scheduled_start") or item.get("published_at") or ""),
+            str(item["video_id"]),
+        ),
+        reverse=True,
+    )
+    return {
+        "schema_version": INDEX_SCHEMA_VERSION,
+        "video_count": len(rows),
+        "videos": rows,
+    }
+
+
+def _validate_indexes(
+    candidate_root: Path,
+    receipts: dict[str, dict[str, object]],
+    entries: dict[str, tuple[str, dict[str, object]]],
+) -> None:
     _raw, global_value = _read_json(candidate_root / GLOBAL_INDEX_PATH)
     if not isinstance(global_value, dict) or set(global_value) != {"schema_version", "video_count", "videos"}:
         raise VodSubtitlePublishError("global index contract mismatch")
@@ -242,11 +302,19 @@ def _validate_indexes(candidate_root: Path, receipts: dict[str, dict[str, object
     if global_value["videos"] != expected_global:
         raise VodSubtitlePublishError("global index is not derived from receipts")
 
+    _catalog_raw, catalog_value = _read_json(candidate_root / CATALOG_INDEX_PATH)
+    expected_catalog = _catalog_entries_payload(receipts, entries)
+    if not isinstance(catalog_value, dict) or set(catalog_value) != {"schema_version", "video_count", "videos"}:
+        raise VodSubtitlePublishError("subtitle catalog index contract mismatch")
+    if catalog_value != expected_catalog:
+        raise VodSubtitlePublishError("subtitle catalog index content mismatch")
+
     grouped: dict[str, list[dict[str, object]]] = {}
     for video_id in sorted(receipts):
-        month = months.get(video_id)
-        if month is None:
+        found = entries.get(video_id)
+        if found is None:
             raise VodSubtitlePublishError(f"VOD catalog month lookup failed: {video_id}")
+        month, _row = found
         grouped.setdefault(month, []).append(_index_entry(receipts[video_id]))
     month_dir = candidate_root / MONTH_INDEX_DIR
     actual = sorted(p.name for p in month_dir.glob("*.json")) if month_dir.exists() else []
@@ -264,7 +332,7 @@ def _validate_indexes(candidate_root: Path, receipts: dict[str, dict[str, object
 def validate_candidate(candidate_root: str | Path, receipts_root: str | Path, catalog_root: str | Path, *, catalog_manifest: str = DEFAULT_CATALOG_MANIFEST) -> dict[str, object]:
     root = Path(candidate_root)
     receipts = load_receipts(receipts_root)
-    months = catalog_video_months(catalog_root, catalog_manifest)
+    entries = catalog_video_entries(catalog_root, catalog_manifest)
     if any((root / "data/subtitles/manifests").glob("[0-9][0-9][0-9][0-9]-[0-9][0-9].json")):
         raise VodSubtitlePublishError("old manifests/<YYYY-MM>.json contract is forbidden")
     if (root / "data/subtitles/receipts").exists() or (root / "data/watchalong").exists():
@@ -282,15 +350,15 @@ def validate_candidate(candidate_root: str | Path, receipts_root: str | Path, ca
     expected_assets = [f"{video_id}.json" for video_id in sorted(receipts)]
     if actual_assets != expected_assets:
         raise VodSubtitlePublishError("candidate video asset set does not match receipts")
-    _validate_indexes(root, receipts, months)
+    _validate_indexes(root, receipts, entries)
     return {"video_count": len(receipts), "tree_sha256": _tree_digest(root)}
 
 
 def build_candidate(asset_root: str | Path, receipts_root: str | Path, catalog_root: str | Path, candidate_root: str | Path, *, catalog_manifest: str = DEFAULT_CATALOG_MANIFEST) -> dict[str, object]:
     receipts = load_receipts(receipts_root)
-    months = catalog_video_months(catalog_root, catalog_manifest)
+    entries = catalog_video_entries(catalog_root, catalog_manifest)
     for video_id in receipts:
-        if video_id not in months:
+        if video_id not in entries:
             raise VodSubtitlePublishError(f"VOD catalog month lookup failed: {video_id}")
 
     destination = Path(candidate_root)
@@ -321,9 +389,13 @@ def build_candidate(asset_root: str | Path, receipts_root: str | Path, catalog_r
         (temp / GLOBAL_INDEX_PATH).parent.mkdir(parents=True, exist_ok=True)
         (temp / GLOBAL_INDEX_PATH).write_bytes(_canonical_json(global_index))
 
+        catalog_index = _catalog_entries_payload(receipts, entries)
+        (temp / CATALOG_INDEX_PATH).write_bytes(_canonical_json(catalog_index))
+
         grouped: dict[str, list[dict[str, object]]] = {}
         for video_id in sorted(receipts):
-            grouped.setdefault(months[video_id], []).append(_index_entry(receipts[video_id]))
+            month, _row = entries[video_id]
+            grouped.setdefault(month, []).append(_index_entry(receipts[video_id]))
         month_dir = temp / MONTH_INDEX_DIR
         month_dir.mkdir(parents=True, exist_ok=True)
         for month, rows in sorted(grouped.items()):

@@ -28,7 +28,7 @@ class HistoryProgressiveDiscoveryTests(unittest.TestCase):
         self.assertIn("const HISTORY_DISCOVERY_BATCH_SIZE=30;", js)
         self.assertIn("async function loadYoutubeHistoryDiscovery", js)
         self.assertIn("historyPublishedMonths(manifest).slice().sort().reverse()", js)
-        self.assertIn("if(collected.length>=target)break", js)
+        self.assertIn("if(collected.length>=effectiveTarget)break", js)
         self.assertIn("historyDiscoveryTarget+=HISTORY_DISCOVERY_BATCH_SIZE", js)
         self.assertIn("historySearchSourceHasMore=Boolean(discoverySource&&data.has_more===true)", js)
         self.assertIn("new IntersectionObserver", js)
@@ -41,7 +41,9 @@ class HistoryProgressiveDiscoveryTests(unittest.TestCase):
         self.assertIn("async function loadVodSubtitleMonthIds(month)", js)
         self.assertIn("monthIds=await loadVodSubtitleMonthIds(month)", js)
         self.assertIn("if(!monthIds.size){scanned+=1;continue}", js)
-        self.assertIn("rows=rows.filter(row=>monthIds.has(String(row?.video_id||'')))", js)
+        self.assertIn("if(!monthIds.has(vid))return false;", js)
+        self.assertIn("async function loadVodSubtitleCatalog()", js)
+        self.assertIn("/data/subtitles/catalog.json", js)
 
     def test_subtitle_filter_is_contextual_to_search_intent(self):
         js = (ROOT / "site/assets/app.js").read_text(encoding="utf-8")
@@ -60,7 +62,7 @@ class HistoryProgressiveDiscoveryTests(unittest.TestCase):
 
         self.assertIn("if(searchQuery||historySubtitleDiscoveryEnabled)", js)
         self.assertIn("if(query||historySubtitleDiscoveryEnabled)", js)
-        self.assertIn("if(historySubtitleDiscoveryEnabled){\n       renderHistoryChannelFacets(historyChannelFacetRows);", js)
+        self.assertIn("if(historySubtitleDiscoveryEnabled){\n        renderHistoryChannelFacets(historyChannelFacetRows);", js)
         self.assertIn("if(historySubtitleDiscoveryEnabled){\n    renderHistoryChannelFacets(historyChannelFacetRows);", js)
 
     def test_progressive_discovery_keeps_existing_cards_and_shows_spinner(self):
@@ -78,6 +80,20 @@ class HistoryProgressiveDiscoveryTests(unittest.TestCase):
         self.assertIn("if(append&&historyRenderedVideoIds.has(id))continue;", js)
         self.assertIn("await onProgress", js)
         self.assertIn("historySearchRenderLimit=historyDiscoveryTarget", js)
+
+    def test_subtitle_list_uses_batched_rendering_and_mobile_scroll_optimizations(self):
+        js = (ROOT / "site/assets/app.js").read_text(encoding="utf-8")
+        css = (ROOT / "site/assets/app.css").read_text(encoding="utf-8")
+
+        self.assertIn("const rendered=rows.slice(0,historySearchRenderLimit);", js)
+        self.assertNotIn("historySubtitleConstraintEnabled()?rows.length", js)
+        self.assertIn("document.createDocumentFragment()", js)
+        self.assertIn("img.decoding='async'", js)
+        self.assertIn("const HOME_START_FORMATTER=new Intl.DateTimeFormat", js)
+        self.assertIn("const YOUTUBE_HISTORY_DAY_FORMATTER=new Intl.DateTimeFormat", js)
+        self.assertIn("#history-list .stream-card{content-visibility:auto;contain-intrinsic-size:auto 320px}", css)
+        self.assertIn("@media(hover:hover) and (pointer:fine){", css)
+        self.assertNotIn(".thumb-badge,.thumb-time{display:inline-flex;align-items:center;min-height:22px;padding:0 7px;border-radius:6px;font-size:10px;font-weight:800;backdrop-filter:blur(6px)}", css)
 
 if __name__ == "__main__":
     unittest.main()

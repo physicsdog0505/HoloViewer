@@ -5,7 +5,8 @@ window.HOLOVIEWER_CONFIG = Object.freeze({
   vodSubtitleStaticBase: "https://holoviewer-vod-subtitles-static-assets.singlebagel.workers.dev",
   vodSubtitleAvailability: Object.freeze({
     base: "https://holoviewer-vod-subtitles-static-assets.singlebagel.workers.dev",
-    indexPath: "/data/subtitles/index.json"
+    indexPath: "/data/subtitles/index.json",
+    catalogPath: "/data/subtitles/catalog.json"
   }),
   dailyDigest: Object.freeze({
     base: "https://holoviewer-daily-digest-static-assets.singlebagel.workers.dev",

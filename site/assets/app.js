@@ -510,6 +510,7 @@ function applyHomeSupportStyle(el,item){
   el.dataset.supportMode=mode==='neutral'?'neutral':'solid';
  }
 }
+const HOME_START_FORMATTER=new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Taipei',year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',hourCycle:'h23'});
 function homeStartLabel(item,{includeYear=false}={}){
  const legacy=String(item?.start_label||item?.start_time_label||'').trim();
  if(legacy&&!includeYear)return legacy;
@@ -517,7 +518,7 @@ function homeStartLabel(item,{includeYear=false}={}){
  if(!raw)return legacy||'時間未明';
  const date=new Date(raw);
  if(!Number.isFinite(date.getTime()))return legacy||'時間未明';
- const parts=new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Taipei',year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).formatToParts(date);
+ const parts=HOME_START_FORMATTER.formatToParts(date);
  const out=Object.fromEntries(parts.filter(x=>x.type!=='literal').map(x=>[x.type,x.value]));
  return (includeYear?out.year+'/':'')+out.month+'/'+out.day+' '+out.hour+':'+out.minute;
 }
@@ -539,7 +540,7 @@ function homeAvatarUrl(item){
 }
 function homeAvatarChild(item,name){
  const url=homeAvatarUrl(item);
- if(url){const img=node('img',undefined,'channel-avatar-img');img.src=url;img.alt='';img.loading='lazy';return img}
+ if(url){const img=node('img',undefined,'channel-avatar-img');img.src=url;img.alt='';img.loading='lazy';img.decoding='async';return img}
  const first=[...name].find(c=>/[a-zA-Z0-9]/.test(c))||'H';
  return node('span',first.toUpperCase(),'channel-avatar-fallback');
 }
@@ -709,12 +710,11 @@ function homeLifecycleBucket(item){
  if(lifecycle==='ended')return 'ended';
  return 'unknown';
 }
+const HOME_TAIPEI_DAY_FORMATTER=new Intl.DateTimeFormat('en-US',{timeZone:'Asia/Taipei',year:'numeric',month:'2-digit',day:'2-digit'});
 function homeTaipeiDayForTimestamp(raw){
  const ms=Date.parse(String(raw||'').trim());
  if(!Number.isFinite(ms))return '';
- const parts=new Intl.DateTimeFormat('en-US',{
-  timeZone:'Asia/Taipei',year:'numeric',month:'2-digit',day:'2-digit'
- }).formatToParts(new Date(ms));
+ const parts=HOME_TAIPEI_DAY_FORMATTER.formatToParts(new Date(ms));
  const value=Object.fromEntries(parts.filter(x=>x.type!=='literal').map(x=>[x.type,x.value]));
  return value.year+'-'+value.month+'-'+value.day;
 }
@@ -747,7 +747,7 @@ function homeCard(item,container,{collabMap=homeCollabByVideo,history=false}={})
  const states={live:['LIVE','live'],waiting:['等待中','upcoming'],upcoming:['即將開始','upcoming'],ended:['已結束','ended'],unknown:['狀態待更新','']};
  const status=lifecycleBucket==='unknown'?states.unknown:(states[lifecycle]||states.unknown);
  if(lifecycleBucket!=='unknown'){card.dataset.multiviewId=id;card.setAttribute('aria-selected','false')}
- const thumb=node('div',undefined,'card-thumb');const img=node('img');img.src='https://i.ytimg.com/vi/'+id+'/mqdefault.jpg';img.alt='';img.loading='lazy';thumb.append(img);
+ const thumb=node('div',undefined,'card-thumb');const img=node('img');img.src='https://i.ytimg.com/vi/'+id+'/mqdefault.jpg';img.alt='';img.loading='lazy';img.decoding='async';thumb.append(img);
  const youTube=node('span','YouTube ↗','youtube-source-link');youTube.role='link';youTube.tabIndex=0;youTube.dataset.youtubeHref='https://www.youtube.com/watch?v='+id;thumb.append(youTube);
  const overlay=node('div',undefined,'thumb-overlay');
  if(!history)overlay.append(node('span',status[0],'thumb-badge '+status[1]));
@@ -1073,11 +1073,43 @@ function vodSubtitleAvailabilityUrl(){
  if(base)return base+path;
  return /^(localhost|127\.0\.0\.1)$/.test(location.hostname)?path:'';
 }
+function vodSubtitleCatalogUrl(){
+ const cfg=vodSubtitleAvailabilityConfig(),path=String(cfg.catalogPath||'/data/subtitles/catalog.json');
+ if(!path.startsWith('/data/subtitles/'))return '';
+ const base=vodSubtitleAvailabilityBase();
+ if(base)return base+path;
+ return /^(localhost|127\.0\.0\.1)$/.test(location.hostname)?path:'';
+}
 function vodSubtitleMonthUrl(month){
  if(!/^\d{4}-\d{2}$/.test(String(month)))return '';
  const base=vodSubtitleAvailabilityBase(),path='/data/subtitles/manifests/by-vod-month/'+month+'.json';
  if(base)return base+path;
  return /^(localhost|127\.0\.0\.1)$/.test(location.hostname)?path:'';
+}
+const VOD_SUBTITLE_CATALOG_TTL_MS=60000;
+let vodSubtitleCatalogCache=null;
+let vodSubtitleCatalogSavedAt=0;
+let vodSubtitleCatalogPromise=null;
+async function loadVodSubtitleCatalog(){
+ const url=vodSubtitleCatalogUrl();
+ if(!url)return null;
+ const now=Date.now();
+ if(vodSubtitleCatalogCache&&now-vodSubtitleCatalogSavedAt<VOD_SUBTITLE_CATALOG_TTL_MS)return vodSubtitleCatalogCache;
+ if(vodSubtitleCatalogPromise)return vodSubtitleCatalogPromise;
+ vodSubtitleCatalogPromise=fetch(url,{mode:url.startsWith('https://')?'cors':'same-origin',credentials:'omit',headers:{Accept:'application/json'},cache:'no-cache'})
+  .then(response=>{if(!response.ok)throw Error('Subtitle catalog HTTP '+response.status);return response.json()})
+  .then(data=>{
+   if(data?.schema_version!==1||!Array.isArray(data.videos))throw Error('Subtitle catalog format');
+   const items=uniqueSortedHistoryRows(data.videos);
+   if(!items.length&&data.videos.length)throw Error('Subtitle catalog empty');
+   const result={items,total:items.length,has_more:false,source:'vod-subtitle-catalog'};
+   vodSubtitleCatalogCache=result;
+   vodSubtitleCatalogSavedAt=Date.now();
+   return result;
+  })
+  .catch(()=>null)
+  .finally(()=>{vodSubtitleCatalogPromise=null});
+ return vodSubtitleCatalogPromise;
 }
 async function loadVodSubtitleAvailabilityIndex(){
  const url=vodSubtitleAvailabilityUrl();
@@ -1206,11 +1238,12 @@ async function loadYoutubeHistoryMonth(day){
 function youtubeHistoryVideoStart(row){
  return String(row?.actual_start||row?.scheduled_start||row?.start_at||row?.published_at||'');
 }
+const YOUTUBE_HISTORY_DAY_FORMATTER=new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Taipei',year:'numeric',month:'2-digit',day:'2-digit'});
 function youtubeHistoryTaipeiDay(row){
  const raw=youtubeHistoryVideoStart(row);
  const ms=Date.parse(raw);
  if(!Number.isFinite(ms))return '';
- const parts=new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Taipei',year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(new Date(ms));
+ const parts=YOUTUBE_HISTORY_DAY_FORMATTER.formatToParts(new Date(ms));
  const p=Object.fromEntries(parts.filter(x=>x.type!=='literal').map(x=>[x.type,x.value]));
  return p.year+'-'+p.month+'-'+p.day;
 }
@@ -1938,14 +1971,15 @@ function renderHistoryFacetCards({append=false}={}){
  const list=$('history-list');
  if(!append){list.replaceChildren();historyVodWindows.clear();historyRenderedVideoIds.clear()}
  const rows=historyFacetFilteredRows();
- const effectiveRenderLimit=historySubtitleConstraintEnabled()?rows.length:historySearchRenderLimit;
- const rendered=rows.slice(0,effectiveRenderLimit);
+ const rendered=rows.slice(0,historySearchRenderLimit);
+ const fragment=document.createDocumentFragment();
  for(const item of rendered){
   const id=String(item?.video_id||'');
   if(append&&historyRenderedVideoIds.has(id))continue;
-  homeCard(item,list,{collabMap:historyChannelFacetCollabMap,history:true});
+  homeCard(item,fragment,{collabMap:historyChannelFacetCollabMap,history:true});
   if(id)historyRenderedVideoIds.add(id);
  }
+ if(fragment.childNodes.length)list.append(fragment);
  const ids=new Set(rendered.map(item=>item.video_id));for(const id of selectedHomeVideos){if(!ids.has(id))selectedHomeVideos.delete(id)}homeSelection();
  $('history-empty').hidden=Boolean(rendered.length);
  const pagination=$('history-pagination');pagination.replaceChildren();
@@ -2018,38 +2052,44 @@ async function loadHistory({append=false}={}){
   if(dateIntent?.kind==='range'){
    data=await loadYoutubeHistoryRange(dateIntent.start,dateIntent.end);
   }else if(discoverySource){
-   if(!manifest)throw Error('YouTube 歷史 manifest 暫時無法使用');
    const subtitleOnly=historySubtitleConstraintEnabled();
    const context=[searchQuery,subtitleOnly?'subtitles':'all'].join('|');
    if(historyDiscoveryContext!==context){historyDiscoveryContext=context;historyDiscoveryTarget=HISTORY_DISCOVERY_BATCH_SIZE}
-   setHistoryLoading(true);
-   data=await loadYoutubeHistoryDiscovery({
-    manifest,parsedSearch,subtitleOnly,target:historyDiscoveryTarget,
-    onProgress:async progress=>{
-     if(generation!==historyLoadGeneration)return;
-     const progressDisplayByChannel=await historyDisplayMetadataByChannel(progress.items,catalogRows);
-     if(generation!==historyLoadGeneration)return;
-     let progressItems=progress.items.map(item=>historyDisplayRow({...item,lifecycle_state:'ended'},progressDisplayByChannel));
-     progressItems=historySubtitleFilterRows(progressItems);
-     historyChannelFacetRows=progressItems;
-     historyChannelFacetCollabMap=new Map();
-     historySearchSourceHasMore=Boolean(progress.has_more);
-     historySearchSummaryState=query?{dateIntent,searchQuery,parsedSearch,resultCount:progressItems.length}:null;
-     if(searchQuery||historySubtitleDiscoveryEnabled){
-      const progressSearchRows=searchQuery?historySearchRows(progressItems,parsedSearch):[];
-      if(searchQuery&&!historyRenderedVideoIds.size)renderHistorySearchIntent(parsedSearch,progressSearchRows);
-      if(historySubtitleDiscoveryEnabled){
-       renderHistoryChannelFacets(historyChannelFacetRows);
-      }else if(!historyRenderedVideoIds.size){
-       renderHistoryChannelFacets(historyChannelFacetRows);
-      }else{
-       updateHistoryChannelFacetCounts(historyChannelFacetRows);
+   const subtitleCatalog=subtitleOnly?await loadVodSubtitleCatalog():null;
+   if(generation!==historyLoadGeneration)return;
+   if(subtitleCatalog&&subtitleCatalog.items.length){
+    data=subtitleCatalog;
+   }else{
+    if(!manifest)throw Error('YouTube 歷史 manifest 暫時無法使用');
+    setHistoryLoading(true);
+    data=await loadYoutubeHistoryDiscovery({
+     manifest,parsedSearch,subtitleOnly,target:historyDiscoveryTarget,
+     onProgress:async progress=>{
+      if(generation!==historyLoadGeneration)return;
+      const progressDisplayByChannel=await historyDisplayMetadataByChannel(progress.items,catalogRows);
+      if(generation!==historyLoadGeneration)return;
+      let progressItems=progress.items.map(item=>historyDisplayRow({...item,lifecycle_state:'ended'},progressDisplayByChannel));
+      progressItems=historySubtitleFilterRows(progressItems);
+      historyChannelFacetRows=progressItems;
+      historyChannelFacetCollabMap=new Map();
+      historySearchSourceHasMore=Boolean(progress.has_more);
+      historySearchSummaryState=query?{dateIntent,searchQuery,parsedSearch,resultCount:progressItems.length}:null;
+      if(searchQuery||historySubtitleDiscoveryEnabled){
+       const progressSearchRows=searchQuery?historySearchRows(progressItems,parsedSearch):[];
+       if(searchQuery&&!historyRenderedVideoIds.size)renderHistorySearchIntent(parsedSearch,progressSearchRows);
+       if(historySubtitleDiscoveryEnabled){
+        renderHistoryChannelFacets(historyChannelFacetRows);
+       }else if(!historyRenderedVideoIds.size){
+        renderHistoryChannelFacets(historyChannelFacetRows);
+       }else{
+        updateHistoryChannelFacetCounts(historyChannelFacetRows);
+       }
       }
+      renderHistoryFacetCards({append:true});
      }
-     renderHistoryFacetCards({append:true});
-    }
-   });
-   setHistoryLoading(false);
+    });
+    setHistoryLoading(false);
+   }
   }else{
    historyDiscoveryContext='';
    data=await loadHistoryData(day,state.offset);
