@@ -162,6 +162,7 @@
 
   function openMediaModal({ videoId, title, meta, startSec = 0, isShort = false, vodLink = false }) {
     if (!els.modal) return;
+    els.modal.classList.add("is-video-mode");
     els.modalMeta.textContent = meta || "";
     els.modalTitle.textContent = title || "";
     els.modalYtLink.href = ytUrl(videoId, startSec);
@@ -186,6 +187,7 @@
 
   function closeMediaModal() {
     if (!els.modal) return;
+    els.modal.classList.remove("is-video-mode");
     els.modalBody.innerHTML = "";
     if (els.modal.open) els.modal.close();
   }
@@ -1369,7 +1371,8 @@
         const vid = openTracklist.dataset.openTracklist;
         const vod = state.vodById.get(vid);
         if (vod && vod.tracks && vod.tracks.length && els.modal) {
-          els.modalMeta.textContent = `歌回曲目（${vod.tracks.length} 首） · ${vod.date}`;
+          els.modal.classList.remove("is-video-mode");
+          els.modalMeta.textContent = t("setlistModalMeta", { n: vod.tracks.length, date: vod.date });
           els.modalTitle.textContent = vod.title;
           els.modalYtLink.href = viewerUrl(vod.id);
           els.modalYtLink.textContent = "前往完整 VOD →";
