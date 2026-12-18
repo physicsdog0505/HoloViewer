@@ -46,6 +46,7 @@ process.stdout.write(JSON.stringify(mod.deriveDigestCollabEvents(digest,metadata
         events = self.run_case(digest, metadata)
         self.assertEqual(len(events), 1)
         self.assertEqual({row["channel_id"] for row in events[0]["streams"]}, {"channel-a", "channel-b"})
+        self.assertEqual(events[0].get("sync"), {"available": True})
 
     def test_same_channel_multi_video_is_skipped(self):
         digest = self.base_digest(["AAAAAAAAAAA", "BBBBBBBBBBB"])

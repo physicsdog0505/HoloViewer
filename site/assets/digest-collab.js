@@ -127,11 +127,13 @@ function deriveDigestCollabEvents(digest,metadata){
   if(!timingCompatible(rows))continue;
   seenSets.add(key);
   const sortedIds=ids.slice().sort();
+  const syncAvailable=rows.every(completeActualWindow);
   events.push({
    event_id:'digest-'+day+'-'+stableHash(day+'|'+sortedIds.join('|')),
    day,
    label:group.label||'多人連動',
    confidence:'candidate',
+   sync:{available:syncAvailable},
    streams:rows,
    source:{kind:'daily_digest',target_day:day,group_kind:group.kind,group_index:group.index}
   });

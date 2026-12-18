@@ -203,4 +203,128 @@ function standaloneRuntime() {
     "autoplay; media-playback-while-not-visible 'none'; focus-without-user-activation 'none'");
 }
 
-console.log("Focus playback and initial iframe policy regression tests passed.");
+// --- Unlimited streams, lazy-mount, staggered equal grid, carousel pre-warm & eviction ---
+{
+  const app = fs.readFileSync("./site/assets/app.js", "utf8");
+  assert(!viewer.includes("MAX_STREAMS=16"), "viewer-standalone.js must not hard-cap at 16 streams");
+  assert(!app.includes(".map(x=>x.video_id).slice(0,16)"), "app.js openStandaloneCollab must not hard-cap at 16 streams");
+  assert(viewer.includes("Math.ceil(Math.sqrt(count))"), "equal grid columns must scale dynamically beyond 16 streams");
+}
+
+{
+  // 20-stream Carousel mode: only 4 visible streams mount initially; pre-warm mounts upcoming; far concealed evicts
+  const count = 20;
+  const players = Array(count).fill(null);
+  const destroyed = [];
+  const mounted = [];
+  const timers = [];
+  const streams = Array.from({ length: count }, (_, i) => ({
+    videoId: ("vid" + String(i).padStart(8, "0")).slice(0, 11),
+    label: "M" + i,
+  }));
+  const cards = streams.map((_, i) => {
+    const c = {
+      hidden: false,
+      concealed: i >= 4,
+      hostPresent: true,
+      classList: { contains(cls) { return cls === "viewer-hidden" && c.concealed; } },
+      querySelector(sel) {
+        if (sel === "iframe") return { remove() {} };
+        if (sel === ".player-host") return c.hostPresent ? {} : null;
+        return null;
+      },
+      insertBefore() { c.hostPresent = true; },
+      append() { c.hostPresent = true; },
+    };
+    return c;
+  });
+  const context = vm.createContext({
+    FOCUS_VISIBLE_SLOTS: 4,
+    CAROUSEL_PREWARM_LEAD_MS: 5000,
+    CAROUSEL_WARM_POOL_THRESHOLD: 8,
+    EQUAL_MOUNT_IMMEDIATE: 4,
+    EQUAL_MOUNT_BATCH_SIZE: 2,
+    EQUAL_MOUNT_BATCH_MS: 180,
+    players, playerCards: cards, streams,
+    YT: { Player: function () {}, PlayerState: states },
+    window: { YT: { Player: function () {}, PlayerState: states } },
+    document: { hidden: false, getElementById: () => ({}) },
+    Date: { now: () => 1000 },
+    setTimeout(fn, ms) { timers.push({ fn, ms }); return timers.length; },
+    clearTimeout() {},
+    node: () => ({}),
+    playerHostId: s => "host-" + s.videoId,
+    viewingTimelineActive: () => false,
+    viewingPovVisible: () => true,
+    confirmedLiveIds: new Set(streams.map(s => s.videoId)),
+    initialSeekSeconds: null,
+    multiPlaybackIntent: null,
+    primaryIndex: 3,
+    audioMaster: 3,
+    watchMode: "multi",
+    secondaryOffset: 0,
+    viewerReadyForPlayers: true,
+    staggeredMountTimer: null,
+    carouselPrewarmTimer: null,
+    prewarmedIndexes: new Set(),
+    focusResumePlayers: new WeakSet(),
+    focusPausePending: new WeakSet(),
+    focusSuppressedPlayers: new WeakSet(),
+    syncExpected: new WeakMap(),
+    viewingClockResumes: new WeakMap(),
+    mobileViewerMedia: { matches: false },
+    currentLayoutPreset: () => "primary",
+    mobileSecondaryIndexes: () => streams.map((_, i) => (i !== context.primaryIndex ? i : -1)).filter(i => i >= 0),
+    mountPlayerAt(idx, autoplay) {
+      mounted.push({ idx, autoplay });
+      const p = player(states.PLAYING);
+      p.destroy = () => { destroyed.push(idx); };
+      players[idx] = p;
+    },
+  });
+  vm.runInContext(
+    section(viewer, "function focusConcealsIndex(", "function mountPlayerAt(") +
+    section(viewer, "function cancelStaggeredMount(", "function destroyPlayers(") +
+    section(viewer, "function upcomingCarouselIndexes(", "function startCarousel("),
+    context
+  );
+
+  // Initial mount in 20-stream carousel: ONLY 4 visible slots mounted, 0 concealed mounted
+  context.mountPlayers();
+  assert.deepEqual(mounted.map(m => m.idx).sort((a, b) => a - b), [0, 1, 2, 3],
+    "carousel mode must lazy-mount only the 4 visible streams out of 20");
+  assert.equal(players.filter(Boolean).length, 4);
+
+  // Pre-warm before rotating primaryIndex 3 -> 4: mounts ONLY stream 4
+  const upcoming = Array.from(context.upcomingCarouselIndexes());
+  assert.deepEqual(upcoming, [4], "next carousel primary stream 4 should be pre-warmed");
+  context.prewarmUpcomingCarouselPlayers();
+  assert.equal(players[4] !== null, true, "stream 4 must be mounted during pre-warm");
+  assert.equal(players.filter(Boolean).length, 5, "only 4 visible + 1 pre-warmed stream mounted");
+  assert.equal(context.shouldEvictConcealedIndex(4), false, "pre-warmed stream must not be evicted");
+
+  // Simulate rotation: stream 4 becomes visible, stream 3 becomes concealed (not pre-warmed)
+  context.primaryIndex = 4;
+  cards[4].concealed = false;
+  cards[3].concealed = true;
+  context.prewarmedIndexes.clear();
+  context.syncFocusConcealedPlayback();
+  assert.equal(players[3], null, "concealed stream outside warm pool must be evicted when >8 streams");
+  assert.deepEqual(destroyed, [3], "evicted stream player.destroy() must be called");
+  assert.equal(players.filter(Boolean).length, 4, "active mounted iframe count stays capped at 4");
+
+  // Switching to 20-stream Equal Grid: staggered batch mounting (4 immediate + batches of 2)
+  mounted.length = 0;
+  timers.length = 0;
+  cards.forEach(c => { c.concealed = false; });
+  context.syncFocusConcealedPlayback();
+  assert.equal(mounted.length, 4, "equal grid must mount first batch of 4 immediately");
+  assert.equal(timers.length, 1, "remaining 12 streams must be scheduled in staggered batches");
+  while (timers.length) {
+    const next = timers.shift();
+    next.fn();
+  }
+  assert.equal(players.filter(Boolean).length, 20, "all 20 streams eventually mount in staggered equal grid");
+}
+
+console.log("Focus playback, lazy-mount, carousel pre-warm, and iframe policy regression tests passed.");
