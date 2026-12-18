@@ -1,0 +1,743 @@
+#!/usr/bin/env python3
+"""Build static Talent Zone index JSON (reusable across Hololive talents).
+
+Separates:
+  - vods: Live stream VODs (with zh-TW subtitle availability + music/v1 tracklists)
+  - music_videos: Channel Original Songs & Covers (kept out of site-wide VOD list)
+  - non_live_videos: Channel non-live specials & Shorts (kept out of site-wide VOD list)
+"""
+
+from __future__ import annotations
+
+import argparse
+import collections
+import glob
+import json
+import os
+import re
+import sqlite3
+from datetime import datetime, timezone
+from pathlib import Path
+from typing import Any
+
+REPO_ROOT = Path(__file__).resolve().parent.parent
+DEFAULT_SQLITE = Path.home() / ".holoviewer" / "hololive_history_66.sqlite3"
+DEFAULT_STAGED_SUBS = (
+    Path.home()
+    / ".holoviewer"
+    / "vod-subtitle-publication"
+    / "staged-assets"
+    / "data"
+    / "subtitles"
+    / "videos"
+)
+DEFAULT_MUSIC_STREAMS = REPO_ROOT / "site" / "music" / "v1" / "streams"
+
+TALENT_CONFIGS: dict[str, dict[str, Any]] = {
+    "ayame": {
+        "slug": "ayame",
+        "channel_id": "UC7fk0CB07ly8oSl0aqKkqFg",
+        "name_zh": "百鬼綾目",
+        "nickname_zh": "百鬼大小姐",
+        "name_jp": "百鬼あやめ",
+        "name_en": "Nakiri Ayame",
+        "generation": "hololive JP 2期生",
+        "debut_date": "2018-09-03",
+        "birthday": "12-13",
+        "oshi_mark": "😈",
+        "fan_name": "百鬼組",
+        "greeting": "こんちなきり！",
+        "zone_subtitle": "百鬼組集散地",
+        "official_url": "https://hololive.hololivepro.com/talents/nakiri-ayame/",
+        "bio": "😈バーチャル鬼神😈の百鬼あやめ (なきり あやめ)というぞ✨式神と共に幽世からやってきた！ 実は生徒会長もやっていたり… 色々なことを放送して現世の皆と仲良くしていけたらいいなと思っている！ 💭母上：【@nana_kaguraaa】",
+        "tagline": "😈バーチャル鬼神😈の百鬼あやめ (なきり あやめ)というぞ✨式神と共に幽世からやってきた！ 実は生徒会長もやっていたり… 色々なことを放送して現世の皆と仲良くしていけたらいいなと思っている！ 💭母上：【@nana_kaguraaa】",
+        "theme": {
+            "accent": "#a64b5a",
+            "accent_soft": "#f7ecef",
+            "accent_deep": "#7c3240",
+            "gold": "#b8925a",
+        },
+        "youtube_url": "https://www.youtube.com/@NakiriAyame",
+        "illustrator": {
+            "handle": "@physics_dog",
+            "label": "@physics_dog",
+            "url": "https://x.com/physics_dog",
+        },
+        "links": [
+            {"id": "youtube", "label": "Nakiri Ayame Ch.", "sub": "YouTube · @NakiriAyame", "avatar": "/assets/talent/ayame/avatar-yt.jpg", "url": "https://www.youtube.com/@NakiriAyame"},
+            {"id": "twitter", "label": "百鬼あやめ", "sub": "X 主帳 · @nakiriayame", "avatar": "/assets/talent/ayame/avatar-x-main.jpg", "url": "https://x.com/nakiriayame"},
+            {"id": "twitter_sub", "label": "余", "sub": "X 小帳 · @YODAYOsub", "avatar": "/assets/talent/ayame/avatar-x-sub.jpg", "url": "https://x.com/YODAYOsub"},
+        ],
+        "avatar_url": "https://yt3.googleusercontent.com/X6pC0hS8nK2R5e2W4m6o3yN0j3Y8fQ2K4fG9R2jM5z8qQ0=s176-c-k-c0x00ffffff-no-rj",
+        "unit_presets": [
+            {"id": "gen2", "label": "2期生", "members": ["subaru", "aqua", "shion", "choco"]},
+            {"id": "fams", "label": "FAMS", "members": ["fubuki", "mio", "subaru"]},
+            {"id": "okfams", "label": "OKFAMS", "members": ["okayu", "korone", "fubuki", "mio", "subaru"]},
+            {"id": "manji", "label": "卍組", "members": ["aqua", "shion"]},
+            {"id": "onishio", "label": "鬼栞（あやシオン）", "members": ["shion"]},
+            {"id": "ayarobo", "label": "あやロボ", "members": ["roboco"]},
+        ],
+        "non_live_ids": {
+            "original": ["aOcYn6YAO5E", "GDCq9cNnk50", "irMD1KMIYE4", "ECkxzFgbJqQ"],
+            "cover": ["isKfR7BopUU", "mySACB_aVAE", "k4IJROgvWHc", "eGfyyU9qouA", "z1W4c7ym49Y", "uTO0KnDsVH0"],
+            "special": ["jZDCbRsBf7s", "YrYgXgPbxmI"],
+            "shorts": ["qq5Cm2vrg4s", "nSAt9UDpqhI", "kvw9xAlppR8"],
+        },
+        "featured_vod_ids": [
+            "uRa-uLMea7w",  # 2025-09-03 7週年3D LIVE ～天女繚華～
+            "d4l17lJKhDE",  # 2024-12-13 生誕祭2024 Dream Festival!!
+            "FOai83VIogA",  # 2023-12-13 生誕祭2023 Shoot the heart
+            "mwJGZ8YU7o4",  # 2022-09-03 4週年3D LIVE
+            "bn7OaRnM9-A",  # 2021-12-13 4th BirthDay 3D LIVE
+            "N0mQHlL7Qo4",  # 2021-10-02 3週年3D LIVE
+        ],
+        "announcements": [
+            {
+                "tag": "LIVE 情報",
+                "title": "AyaFubuMi 1st Live「百花繚乱あやふぶみ」開催決定！",
+                "meta": "2027/02/13 (六) 陽花の宴 ・ 02/14 (日) 月華の宴 ｜ 有明アリーナ ＆ 線上配信（白上フブキ・百鬼あやめ・大神ミオ）",
+                "event_date": "2027-02-13T18:00:00+09:00",
+                "expires_at": "2027-02-16T00:00:00+09:00",
+                "url": "https://hyakka-ryoran-ayafubumi.hololivepro.com",
+            }
+        ],
+    }
+}
+
+# Canonical game normalization rules: (id, display_name_zh, genre, regex_patterns)
+GAME_RULES: list[tuple[str, str, str, list[str]]] = [
+    ("valorant", "VALORANT 特戰英豪", "fps", [r"valorant", r"ヴァロ", r"ハルヴァロ", r"v最", r"ちねる", r"おにべろす", r"vcr\s*val"]),
+    ("apex", "Apex Legends", "fps", [r"\bapex\b", r"エーペックス", r"えぺ"]),
+    ("minecraft", "Minecraft", "sandbox", [r"minecraft", r"マイクラ", r"ホロ鯖", r"新ホロ鯖", r"マインクラフト", r"ホロクラ"]),
+    ("vcr-rust", "VCR RUST / RUST", "survival", [r"\brust\b", r"vcr\s*rust", r"ラスト"]),
+    ("mario-kart", "瑪利歐賽車 8DX / 世界", "nintendo", [r"マリオカート", r"マリカ", r"ホロお正月cup", r"ホロ年末cup"]),
+    ("splatoon", "漆彈大作戰 Splatoon", "nintendo", [r"スプラトゥーン", r"スプラ2", r"スプラ3", r"スプラ"]),
+    ("monster-hunter", "魔物獵人 Monster Hunter", "action", [r"monster\s*hunter", r"モンハン", r"モンスターハンター", r"mhrise", r"mhサンブレイク", r"ワイルズ"]),
+    ("fall-guys", "Fall Guys 糖豆人", "party", [r"fall\s*guys", r"フォールガイズ"]),
+    ("among-us", "Among Us", "party", [r"among\s*us", r"アモアス", r"あもんぐあす"]),
+    ("resident-evil", "惡靈古堡 Resident Evil", "horror", [r"バイオハザード", r"バイオ\d", r"resident\s*evil", r"レクイエム"]),
+    ("papers-please", "Papers, Please", "indie", [r"papers,?\s*please"]),
+    ("repo", "R.E.P.O.", "horror", [r"r\.e\.p\.o", r"\brepo\b"]),
+    ("lethal-company", "Lethal Company", "horror", [r"lethal\s*company"]),
+    ("phasmophobia", "恐鬼症 Phasmophobia", "horror", [r"phasmophobia", r"ファズモフォビア"]),
+    ("dead-by-daylight", "黎明死線 Dead by Daylight", "horror", [r"dead\s*by\s*daylight", r"\bdbd\b", r"デッドバイ"]),
+    ("fast-food-sim", "Fast Food Simulator", "indie", [r"fast\s*food\s*simulator"]),
+    ("dave-the-diver", "潛水員戴夫 DAVE THE DIVER", "indie", [r"dave\s*the\s*diver", r"デイヴ"]),
+    ("street-fighter-6", "快打旋風 6 Street Fighter 6", "action", [r"スト6", r"スト６", r"street\s*fighter"]),
+    ("pokemon", "寶可夢 Pokémon", "nintendo", [r"ポケモン", r"pokemon", r"ポケポケ", r"ぽこ\s*あ\s*ポケモン"]),
+    ("animal-crossing", "集合啦！動物森友會", "nintendo", [r"あつまれどうぶつの森", r"あつ森", r"どうぶつの森"]),
+    ("mario-tennis", "瑪利歐網球", "nintendo", [r"マリオテニス"]),
+    ("mario-party", "瑪利歐派對", "party", [r"マリオパーティ", r"マリパ"]),
+    ("super-mario", "超級瑪利歐系列", "nintendo", [r"マリオメーカー", r"マリオワンダー", r"ペーパーマリオ", r"スーパーマリオ", r"ルイージマンション"]),
+    ("zelda", "薩爾達傳說", "nintendo", [r"ゼルダ", r"ティアキン", r"ブレワイ"]),
+    ("palworld", "幻獸帕魯 Palworld", "survival", [r"palworld", r"パルワールド"]),
+    ("7dtd", "7 Days to Die", "survival", [r"7dtd", r"7\s*days\s*to\s*die"]),
+    ("mahjong", "雀魂／麻將", "party", [r"雀魂", r"麻雀", r"ホロじゃん"]),
+    ("overwatch", "鬥陣特攻 Overwatch", "fps", [r"overwatch", r"オーバーウォッチ", r"\bow2?\b"]),
+    ("pubg", "PUBG", "fps", [r"pubg"]),
+    ("sekiro", "隻狼 SEKIRO", "action", [r"sekiro", r"隻狼"]),
+    ("elden-ring", "艾爾登法環 Elden Ring", "action", [r"elden\s*ring", r"エルデンリング"]),
+    ("dark-souls", "黑暗靈魂 Dark Souls", "action", [r"dark\s*souls", r"ダークソウル"]),
+    ("genshin", "原神 Genshin Impact", "action", [r"原神", r"genshin"]),
+    ("honkai-star-rail", "崩壞：星穹鐵道", "action", [r"崩壊：スターレイル", r"スターレイル"]),
+    ("momotetsu", "桃太郎電鐵", "party", [r"桃鉄", r"桃太郎電鉄"]),
+    ("asobi-51", "世界遊戲大全 51", "party", [r"アソビ大全", r"世界のアソビ"]),
+    ("suika", "西瓜遊戲", "indie", [r"スイカゲーム"]),
+    ("exit-8", "8號出口／8號月台", "horror", [r"8番出口", r"８番出口", r"8番のりば"]),
+    ("chillas-art", "Chilla's Art 恐怖系列", "horror", [r"閉店事件", r"夜間警備", r"パラソーシャル", r"誘拐事件", r"事故物件", r"新幹線0号", r"ヒトカラ", r"幽霊列車", r"終焉介護"]),
+    ("kuukiyomi", "閱讀空氣系列", "indie", [r"空気読み"]),
+    ("kanji-de-go", "漢字でGO!", "indie", [r"漢字でgo"]),
+    ("getting-over-it", "壺男 Getting Over It", "indie", [r"壺おじ", r"getting\s*over\s*it"]),
+    ("ark", "ARK 方舟", "survival", [r"\bark\b", r"ホロark"]),
+    ("gta", "GTA / ホロGTA", "sandbox", [r"\bgta\b", r"ホロgta", r"vcr\s*gta"]),
+    ("smash-bros", "任天堂明星大亂鬥", "nintendo", [r"スマブラ"]),
+    ("ring-fit", "健身環大冒險", "nintendo", [r"リングフィット"]),
+    ("tetris", "俄羅斯方塊 Tetris", "party", [r"テトリス", r"tetris"]),
+    ("project-winter", "雪山狼人殺 Project Winter", "party", [r"project\s*winter", r"雪山人狼"]),
+    ("goose-goose-duck", "鵝鴨殺 Goose Goose Duck", "party", [r"goose\s*goose\s*duck"]),
+    ("content-warning", "Content Warning", "horror", [r"content\s*warning"]),
+    ("holocure", "HoloCure", "indie", [r"holocure", r"ホロキュア"]),
+    ("cursed-companions", "Cursed Companions", "horror", [r"cursed\s*companions"]),
+    ("mimesis", "MIMESIS", "horror", [r"\bmimesis\b"]),
+    ("school-666", "School 666", "horror", [r"school\s*666"]),
+    ("overcooked", "胡鬧廚房 Overcooked", "party", [r"overcooked", r"オーバークック"]),
+    ("unrailed", "Unrailed!", "party", [r"unrailed"]),
+    ("human-fall-flat", "人類一敗塗地", "party", [r"ヒューマンフォールフラット", r"human\s*fall\s*flat"]),
+    ("pico-park", "PICO PARK", "party", [r"pico\s*park"]),
+    ("undertale", "Undertale", "indie", [r"undertale", r"アンダーテール"]),
+    ("omori", "OMORI", "indie", [r"\bomori\b"]),
+    ("stardew-valley", "星露谷物語", "indie", [r"stardew", r"スターデュー"]),
+    ("solo-leveling", "我獨自升級 KARMA", "action", [r"俺だけレベルアップ"]),
+    ("seven-deadly-sins", "七大罪 Origin", "action", [r"七つの大罪：origin", r"七つの大罪.*origin"]),
+    ("bits-and-bops", "Bits & Bops", "indie", [r"bits\s*&\s*bops"]),
+    ("hologuard", "HoloGuard", "indie", [r"hologuard"]),
+    ("bombanana", "BOMBANANA!", "party", [r"bombanana"]),
+    ("buckshot-roulette", "惡魔輪盤 Buckshot Roulette", "horror", [r"buckshot\s*roulette"]),
+    ("liars-bar", "Liar's Bar", "party", [r"liar'?s\s*bar"]),
+    ("supermarket-sim", "Supermarket Simulator", "indie", [r"supermarket\s*simulator"]),
+    ("shadowverse", "闇影詩章 Shadowverse", "indie", [r"シャドバ", r"shadowverse"]),
+    ("uno", "UNO", "party", [r"\buno\b"]),
+    ("monopoly", "大富翁／人生遊戲", "party", [r"人生ゲーム", r"モノポリー"]),
+    ("tricky-towers", "Tricky Towers", "party", [r"tricky\s*towers"]),
+    ("devour", "DEVOUR", "horror", [r"\bdevour\b"]),
+    ("pacify", "Pacify", "horror", [r"\bpacify\b"]),
+    ("outlast", "絕命精神病院 Outlast", "horror", [r"outlast", r"アウトラスト"]),
+    ("little-nightmares", "小小夢魘 Little Nightmares", "horror", [r"リトルナイトメア", r"little\s*nightmares"]),
+    ("ib", "Ib 恐怖美術館", "horror", [r"【\s*ib\s*】", r"\bib\b.*美術館"]),
+    ("ao-oni", "青鬼", "horror", [r"青鬼"]),
+    ("poppy-playtime", "Poppy Playtime", "horror", [r"poppy\s*playtime"]),
+    ("amnesia", "失憶症 Amnesia", "horror", [r"amnesia"]),
+    ("visage", "Visage", "horror", [r"\bvisage\b"]),
+    ("in-silence", "In Silence", "horror", [r"in\s*silence"]),
+    ("unturned", "Unturned", "survival", [r"unturned"]),
+    ("minecraft-dungeons", "Minecraft Dungeons", "action", [r"マイクラダンジョン", r"minecraft\s*dungeons"]),
+    ("mortal-kombat", "Mortal Kombat", "action", [r"mortal\s*kombat"]),
+    ("jump-king", "Jump King", "indie", [r"jump\s*king", r"ジャンプキング"]),
+    ("only-up", "Only Up!", "indie", [r"only\s*up"]),
+    ("chained-together", "Chained Together", "party", [r"chained\s*together"]),
+    ("gartic-phone", "Gartic Phone 傳話繪畫", "party", [r"gartic\s*phone", r"ガーティック"]),
+    ("codenames", "機密代號 Codenames", "party", [r"コードネーム", r"codenames"]),
+    ("word-wolf", "文字狼人殺", "party", [r"ワードウルフ"]),
+    ("puyo-puyo", "魔法氣泡", "party", [r"ぷよぷよ"]),
+    ("clubhouse", "桌遊／猜謎派對", "party", [r"クイズ", r"ビンゴ", r"お絵描き", r"伝言ゲーム"]),
+    ("horrors-misc", "恐怖靈異實況精選", "horror", [r"ホラゲ", r"ホラー", r"心霊", r"怪異", r"呪", r"恐怖", r"肝試し", r"幽霊"]),
+]
+
+# Collab roster detection: (id, display_zh, patterns)
+COLLAB_MEMBERS: list[tuple[str, str, list[str]]] = [
+    ("subaru", "大空昴", [r"スバル", r"大空", r"すばる", r"fams", r"2期生", r"二期生"]),
+    ("mio", "大神澪", [r"ミオ", r"大神", r"みお", r"fams", r"あやみお", r"みおあや"]),
+    ("fubuki", "白上吹雪", [r"フブキ", r"白上", r"ふぶき", r"fams", r"フブあや"]),
+    ("shion", "紫咲詩音", [r"シオン", r"紫咲", r"しおん", r"卍組", r"あやシオン", r"2期生", r"二期生"]),
+    ("aqua", "湊阿庫婭", [r"あくあ", r"湊", r"アクア", r"卍組", r"2期生", r"二期生"]),
+    ("choco", "癒月巧可", [r"ちょこ", r"癒月", r"チョコ", r"2期生", r"二期生"]),
+    ("okayu", "貓又小粥", [r"おかゆ", r"猫又", r"okfams"]),
+    ("korone", "戌神沁音", [r"ころね", r"戌神", r"okfams"]),
+    ("roboco", "蘿蔔子", [r"ロボ子", r"あやロボ", r"ろぼこ"]),
+    ("miko", "櫻巫女", [r"みこ", r"さくらみこ", r"みこち", r"あやみこ"]),
+    ("suisei", "星街彗星", [r"すいせい", r"星街", r"すいちゃん"]),
+    ("sora", "時乃空", [r"ときのそら", r"そらちゃん", r"そら先輩"]),
+    ("azki", "AZKi", [r"\bazki\b", r"あずきち"]),
+    ("matsuri", "夏色祭", [r"まつり", r"夏色"]),
+    ("haato", "赤井心", [r"はあと", r"はあちゃま", r"赤井"]),
+    ("aki", "亞綺·羅森塔爾", [r"アキロゼ", r"アキ・ローゼンタール"]),
+    ("pekora", "兔田佩克拉", [r"ぺこら", r"兎田", r"うさおに"]),
+    ("marine", "寶鐘瑪琳", [r"マリン", r"宝鐘", r"船長"]),
+    ("flare", "不知火芙蕾雅", [r"フレア", r"不知火"]),
+    ("noel", "白銀諾艾爾", [r"ノエル", r"白銀", r"団長"]),
+    ("kanata", "天音彼方", [r"かなた", r"天音"]),
+    ("watame", "角卷綿芽", [r"わため", r"角巻"]),
+    ("towa", "常闇永遠", [r"トワ", r"常闇"]),
+    ("luna", "姬森璐娜", [r"ルーナ", r"姫森"]),
+    ("lamy", "雪花菈米", [r"ラミィ", r"雪花"]),
+    ("nene", "桃鈴音音", [r"ねね", r"桃鈴"]),
+    ("botan", "獅白牡丹", [r"ぼたん", r"獅白", r"ししろん"]),
+    ("polka", "尾丸波爾卡", [r"ポルカ", r"尾丸"]),
+    ("laplus", "拉普拉斯", [r"ラプラス", r"ラプ様"]),
+    ("lui", "鷹嶺露依", [r"鷹嶺", r"ルイ姉", r"ルイちゃん", r"ルイさん", r"おにかん"]),
+    ("koyori", "博衣小夜璃", [r"こより", r"博衣"]),
+    ("chloe", "沙花叉克蘿耶", [r"クロヱ", r"沙花叉"]),
+    ("iroha", "風真伊呂波", [r"いろは", r"風真", r"ござる", r"あやいろ"]),
+    ("ao", "火威青", [r"火威青", r"青くん"]),
+    ("kanade", "音乃瀨奏", [r"音乃瀬", r"奏ちゃん", r"かなで"]),
+    ("ririka", "一條莉莉華", [r"莉々華", r"一条莉々華"]),
+    ("raden", "儒烏風亭螺鈿", [r"らでん", r"螺鈿"]),
+    ("hajime", "轟一", [r"轟はじめ", r"はじめちゃん", r"ばんちょー"]),
+    ("vivi", "綺綺羅羅薇薇", [r"ヴィヴィ", r"綺々羅々"]),
+    ("riona", "響咲莉歐娜", [r"リオナ", r"響咲"]),
+    ("niko", "虎金妃笑虎", [r"笑虎", r"虎金妃"]),
+    ("su", "水宮樞", [r"水宮枢"]),
+    ("rushia", "潤羽露西婭", [r"るしあ", r"潤羽"]),
+    ("coco", "桐生可可", [r"ココ", r"桐生"]),
+    ("mel", "夜空梅露", [r"メル", r"夜空"]),
+    ("kagura_nana", "神樂七奈", [r"かぐらなな", r"神楽なな", r"母上"]),
+    ("calli", "森美聲", [r"カリオペ", r"calli"]),
+    ("kiara", "小鳥遊琪亞拉", [r"キアラ", r"kiara"]),
+    ("ina", "一伊那爾棲", [r"イナニス", r"ina"]),
+    ("gura", "噶嗚·古拉", [r"ぐら", r"gura"]),
+    ("ame", "華生·艾米莉亞", [r"アメリア", r"ame"]),
+    ("irys", "IRyS", [r"irys"]),
+    ("kronii", "奧羅·克洛尼", [r"クロニー", r"kronii"]),
+    ("mumei", "七詩無銘", [r"ムメイ", r"mumei"]),
+    ("baelz", "哈庫斯·貝爾茲", [r"ベールズ", r"baelz", r"bae"]),
+    ("ollie", "克蕾西·奧莉", [r"オリー", r"ollie"]),
+    ("moona", "暮娜·星諾瓦", [r"ムーナ", r"moona"]),
+    ("risu", "阿芸妲·莉絲", [r"リス", r"risu"]),
+    ("reine", "帕沃莉亞·蕾內", [r"レイネ", r"reine"]),
+    ("zeta", "維斯蒂亞·澤塔", [r"ゼータ", r"zeta"]),
+    ("kaela", "卡埃拉·科瓦爾斯基亞", [r"カエラ", r"kaela"]),
+    ("kobo", "可波·卡娜埃露", [r"こぼ", r"kobo"]),
+    ("chihaya", "輪堂千速", [r"輪堂千速", r"千速ちゃん"]),
+]
+
+
+def parse_iso_duration(dur: str | None) -> int:
+    if not dur:
+        return 0
+    m = re.match(r"PT(?:(\d+)H)?(?:(\d+)M)?(?:(\d+)S)?", str(dur))
+    if not m:
+        return 0
+    return int(m.group(1) or 0) * 3600 + int(m.group(2) or 0) * 60 + int(m.group(3) or 0)
+
+
+def detect_game(title: str, desc: str) -> tuple[str | None, str | None, str | None]:
+    tl = title.lower()
+    # First check title strongly
+    for gid, gname, genre, patterns in GAME_RULES:
+        for pat in patterns:
+            if re.search(pat, tl, re.IGNORECASE):
+                return gid, gname, genre
+    # Fallback: check bracket tag if it looks like a standalone game title
+    # Exclude non-game brackets
+    non_game_words = [
+        "雑談", "歌枠", "歌ってみ", "生放送", "晩酌", "朝活", "スパチャ", "おはなし",
+        "同時視聴", "カウントダウン", "節分", "謹賀新年", "あけおめ", "新衣装", "お披露目",
+        "周年", "生誕祭", "誕生日", "記念", "凸待ち", "告知", "振り返り", "食レポ",
+        "視聴者参加型", "百鬼あやめ", "ホロライブ", "視点", "アニメmv", "3d", "３d",
+        "live", "ライブ", "クリスマス", "ハロウィン", "バレンタイン", "コラボ", "オフコラボ",
+        "実食", "開封", "案件", "ブレインスリープ", "三ツ星ファーム", "カプとれ", "コラボカフェ",
+    ]
+    brackets = re.findall(r"【([^】]{2,36})】", title)
+    for b in brackets:
+        bl = b.strip()
+        if any(w in bl.lower() for w in non_game_words):
+            continue
+        if bl.startswith("#") or bl.startswith("＃"):
+            continue
+        # If it's a clean English/Katakana/Kanji game title in brackets
+        slug = re.sub(r"[^a-z0-9]+", "-", bl.lower()).strip("-")
+        if not slug:
+            slug = f"game-{abs(hash(bl)) % 100000}"
+        return slug, bl, "other"
+    return None, None, None
+
+
+def detect_collabs(title: str, desc: str) -> list[str]:
+    text = f"{title}\n{(desc or '')[:600]}"
+    found = []
+    for mid, _label, patterns in COLLAB_MEMBERS:
+        for pat in patterns:
+            if re.search(pat, text, re.IGNORECASE):
+                found.append(mid)
+                break
+    return found
+
+
+def classify_vod(title: str, desc: str, has_music_tracks: bool) -> dict[str, Any]:
+    tl = title.lower()
+    is_singing = bool(
+        has_music_tracks
+        or re.search(r"歌枠|歌う|カラオケ|歌リレー|歌回|3d\s*live|３dライブ|生誕祭.*live|周年.*live|ミニライブ", tl)
+    )
+    is_milestone = bool(
+        re.search(
+            r"周年|生誕祭|誕生日|カウントダウン|新衣装|お披露目|3d|３d|100万人|50万人|記念|初配信|デビュー|凸待ち|重大告知|告知",
+            tl,
+        )
+    )
+    is_watchalong = bool(re.search(r"同時視聴|鑑賞会", tl))
+    is_zatsudan = bool(
+        re.search(
+            r"雑談|おはなし|お話|朝活|晩酌|スパチャ|振り返り|あけおめ|謹賀新年|節分|実食|食レポ|三ツ星|ブレインスリープ|カプとれ|開封|質問|マシュマロ|ただいま|おかえり",
+            tl,
+        )
+    )
+
+    game_id, game_name, game_genre = detect_game(title, desc)
+
+    # Primary category priority
+    if is_singing and not game_id:
+        category = "singing"
+    elif is_watchalong and not game_id:
+        category = "event"
+    elif game_id and not (is_singing or is_watchalong):
+        category = "game"
+    elif is_milestone and not game_id:
+        category = "event"
+    elif is_zatsudan:
+        category = "zatsudan"
+    elif is_singing:
+        category = "singing"
+    elif game_id:
+        category = "game"
+    else:
+        # Default fallback for pure 生放送 / unclassified talk streams
+        category = "zatsudan"
+
+    sub_tags: list[str] = []
+    if category == "zatsudan":
+        if re.search(r"猫|ねこ|ジル|うーちゃん|うー", title + (desc or "")[:300]):
+            sub_tags.append("貓咪日常")
+        if re.search(r"晩酌|お酒|飲み|実食|食レポ|三ツ星|食べ", tl):
+            sub_tags.append("吃播／晩酌")
+        if re.search(r"朝活|おはよう", tl):
+            sub_tags.append("朝活")
+        if re.search(r"スパチャ|記念|振り返り|周年|生誕|あけおめ|謹賀新年|節分", tl):
+            sub_tags.append("慶祝回顧")
+        if re.search(r"三ツ星|ブレインスリープ|カプとれ|案件|pr", tl):
+            sub_tags.append("工商／企劃")
+        if not sub_tags:
+            sub_tags.append("日常閒聊")
+    elif category == "singing":
+        if re.search(r"3d|３d|live|ライブ|生誕祭|周年", tl):
+            sub_tags.append("3D LIVE／紀念")
+        elif re.search(r"耐久|万人|リレー", tl):
+            sub_tags.append("耐久／接力")
+        else:
+            sub_tags.append("一般歌回")
+    elif category == "event":
+        if is_watchalong:
+            sub_tags.append("同時視聽")
+        if re.search(r"新衣装|お披露目|3d|３d", tl):
+            sub_tags.append("新衣裝／3D")
+        if re.search(r"周年|生誕祭|誕生日|カウントダウン", tl):
+            sub_tags.append("生日／週年")
+        if re.search(r"凸待ち", tl):
+            sub_tags.append("凸待")
+        if not sub_tags:
+            sub_tags.append("特別企劃")
+
+    collabs = detect_collabs(title, desc)
+
+    return {
+        "category": category,
+        "sub_tags": sub_tags,
+        "game_id": game_id if category == "game" else None,
+        "game_name": game_name if category == "game" else None,
+        "game_genre": game_genre if category == "game" else None,
+        "is_milestone": is_milestone,
+        "is_singing": is_singing,
+        "collabs": collabs,
+    }
+
+
+def load_music_tracks(music_dir: Path, video_id: str) -> list[dict[str, Any]]:
+    p = music_dir / f"{video_id}.json"
+    if not p.exists():
+        return []
+    try:
+        data = json.loads(p.read_text(encoding="utf-8"))
+    except Exception:
+        return []
+    tracks = []
+    for t in data.get("tracks", []):
+        title = str(t.get("title_canonical") or t.get("title_raw") or t.get("title") or "").strip()
+        if not title:
+            continue
+        start_s = int(t.get("start_seconds") or t.get("start_sec") or t.get("start") or 0)
+        artist = str(t.get("original_artist") or t.get("artist") or "").strip()
+        tracks.append({"t": start_s, "title": title, "artist": artist})
+    return tracks
+
+
+def load_curated_overrides(curated_dir: Path | None) -> dict[str, dict[str, Any]]:
+    if not curated_dir or not curated_dir.exists():
+        return {}
+    overrides: dict[str, dict[str, Any]] = {}
+    for p in sorted(curated_dir.glob("*.json")):
+        try:
+            data = json.loads(p.read_text(encoding="utf-8"))
+        except Exception as exc:
+            print(f"[warn] Skipping unreadable curated file {p.name}: {exc}")
+            continue
+        items = data.get("items", data) if isinstance(data, dict) else data
+        if not isinstance(items, list):
+            continue
+        for item in items:
+            if not isinstance(item, dict) or not item.get("video_id"):
+                continue
+            overrides[str(item["video_id"])] = item
+    return overrides
+
+
+def build_talent_index(
+    talent_key: str,
+    sqlite_path: Path,
+    staged_subs_dir: Path,
+    music_streams_dir: Path,
+    output_path: Path,
+    curated_dir: Path | None = None,
+    only_subtitled_vods: bool = True,
+) -> dict[str, Any]:
+    cfg = TALENT_CONFIGS[talent_key]
+    channel_id = cfg["channel_id"]
+    curated_map = load_curated_overrides(curated_dir)
+    if curated_map:
+        print(f"Loaded {len(curated_map)} curated video classifications from {curated_dir}")
+
+    staged_ids = {
+        Path(f).stem for f in glob.glob(str(staged_subs_dir / "*.json"))
+    }
+
+    conn = sqlite3.connect(str(sqlite_path))
+    conn.row_factory = sqlite3.Row
+    rows = conn.execute(
+        """
+        SELECT video_id, title, description, published_at, duration, actual_start, actual_end
+        FROM videos
+        WHERE channel_id = ?
+        ORDER BY published_at DESC
+        """,
+        (channel_id,),
+    ).fetchall()
+    conn.close()
+
+    non_live_lookup: dict[str, str] = {}
+    for kind, ids in cfg["non_live_ids"].items():
+        for vid in ids:
+            non_live_lookup[vid] = kind
+
+    vods: list[dict[str, Any]] = []
+    recent_streams: list[dict[str, Any]] = []
+    music_videos: list[dict[str, Any]] = []
+    non_live_videos: list[dict[str, Any]] = []
+
+    for r in rows:
+        vid = r["video_id"]
+        title = (r["title"] or "").strip()
+        desc = r["description"] or ""
+        pub = (r["published_at"] or "")[:10]
+        year = pub[:4] if len(pub) >= 4 else "unknown"
+        dur_sec = parse_iso_duration(r["duration"])
+        has_sub = vid in staged_ids
+
+        curated = curated_map.get(vid)
+        if curated and curated.get("category") in ("music_original", "music_cover", "non_live_special", "shorts"):
+            ck = curated["category"]
+            kind_map = {
+                "music_original": "original",
+                "music_cover": "cover",
+                "non_live_special": "special",
+                "shorts": "shorts",
+            }
+            kind = kind_map[ck]
+            item = {
+                "id": vid,
+                "title": title,
+                "date": pub,
+                "year": year,
+                "duration": dur_sec,
+                "kind": kind,
+                "has_zh_sub": has_sub,
+            }
+            if curated.get("summary_zh"):
+                item["summary_zh"] = str(curated["summary_zh"]).strip()
+            if kind in ("original", "cover"):
+                item["collabs"] = curated.get("collabs") or []
+                music_videos.append(item)
+            else:
+                non_live_videos.append(item)
+            continue
+
+        if not curated and vid in non_live_lookup:
+            kind = non_live_lookup[vid]
+            item = {
+                "id": vid,
+                "title": title,
+                "date": pub,
+                "year": year,
+                "duration": dur_sec,
+                "kind": kind,
+                "has_zh_sub": has_sub,
+            }
+            if kind in ("original", "cover"):
+                item["collabs"] = detect_collabs(title, desc)
+                music_videos.append(item)
+            else:
+                non_live_videos.append(item)
+            continue
+
+        tracks = load_music_tracks(music_streams_dir, vid)
+        if curated and curated.get("category") in ("game", "zatsudan", "singing", "event"):
+            cat = curated["category"]
+            meta = {
+                "category": cat,
+                "sub_tags": list(curated.get("sub_tags") or []),
+                "game_id": curated.get("game_id") if cat == "game" else None,
+                "game_name": curated.get("game_name") if cat == "game" else None,
+                "game_genre": (curated.get("game_genre") or "other") if cat == "game" else None,
+                "is_milestone": bool(curated.get("is_milestone", False)),
+                "collabs": list(curated.get("collabs") or []),
+            }
+        else:
+            meta = classify_vod(title, desc, bool(tracks))
+
+        vod_entry: dict[str, Any] = {
+            "id": vid,
+            "title": title,
+            "date": pub,
+            "year": year,
+            "duration": dur_sec,
+            "has_zh_sub": has_sub,
+            "category": meta["category"],
+            "sub_tags": meta["sub_tags"],
+            "is_milestone": meta["is_milestone"],
+            "collabs": meta["collabs"],
+        }
+        if curated and curated.get("summary_zh"):
+            vod_entry["summary_zh"] = str(curated["summary_zh"]).strip()
+        if meta["game_id"]:
+            vod_entry["game_id"] = meta["game_id"]
+            vod_entry["game_name"] = meta["game_name"]
+            vod_entry["game_genre"] = meta["game_genre"]
+        if tracks:
+            vod_entry["tracks"] = tracks
+
+        if len(recent_streams) < 4:
+            recent_streams.append(vod_entry)
+
+        if only_subtitled_vods and not has_sub:
+            continue
+
+        vods.append(vod_entry)
+
+    # Build Game Library (grouped by game_id, episodes ordered oldest -> newest for binge watching)
+    games_map: dict[str, list[dict[str, Any]]] = collections.defaultdict(list)
+    for v in vods:
+        if v.get("game_id"):
+            games_map[v["game_id"]].append(v)
+
+    games: list[dict[str, Any]] = []
+    for gid, eps in games_map.items():
+        eps_asc = sorted(eps, key=lambda x: (x["date"], x["id"]))
+        latest = eps_asc[-1]
+        earliest = eps_asc[0]
+        years = sorted({e["year"] for e in eps_asc if e["year"] != "unknown"})
+        count = len(eps_asc)
+        series_type = "長篇系列" if count >= 3 else ("短期遊玩" if count == 2 else "單回試玩")
+        games.append(
+            {
+                "id": gid,
+                "name": latest["game_name"],
+                "genre": latest["game_genre"],
+                "count": count,
+                "series_type": series_type,
+                "earliest_date": earliest["date"],
+                "latest_date": latest["date"],
+                "years": years,
+                "cover_video_id": latest["id"],
+                "episode_ids": [e["id"] for e in eps_asc],
+                "zh_sub_count": sum(1 for e in eps_asc if e["has_zh_sub"]),
+            }
+        )
+    games.sort(key=lambda g: (-g["count"], g["latest_date"]), reverse=False)
+    # Fix secondary sort: latest_date descending when count ties
+    games.sort(key=lambda g: (g["count"], g["latest_date"]), reverse=True)
+
+    # Collab roster stats
+    member_labels = {mid: label for mid, label, _ in COLLAB_MEMBERS}
+    collab_counts = collections.Counter()
+    for v in vods:
+        for m in v["collabs"]:
+            collab_counts[m] += 1
+    collab_roster = [
+        {"id": mid, "name": member_labels.get(mid, mid), "count": cnt}
+        for mid, cnt in collab_counts.most_common()
+        if cnt >= 2
+    ]
+
+    # Yearly timeline summary
+    years_all = sorted({v["year"] for v in vods if v["year"] != "unknown"}, reverse=True)
+    timeline: list[dict[str, Any]] = []
+    for yr in years_all:
+        yr_vods = [v for v in vods if v["year"] == yr]
+        yr_milestones = [
+            {"id": v["id"], "date": v["date"], "title": v["title"], "kind": "vod"}
+            for v in yr_vods
+            if v["is_milestone"]
+        ]
+        yr_songs = [
+            {"id": m["id"], "date": m["date"], "title": m["title"], "kind": m["kind"]}
+            for m in music_videos
+            if m["year"] == yr
+        ]
+        timeline.append(
+            {
+                "year": yr,
+                "vod_count": len(yr_vods),
+                "zh_sub_count": sum(1 for v in yr_vods if v["has_zh_sub"]),
+                "milestones": sorted(yr_milestones + yr_songs, key=lambda x: x["date"], reverse=True)[:10],
+            }
+        )
+
+    total_seconds = sum(v["duration"] for v in vods)
+    stats = {
+        "total_vods": len(vods),
+        "zh_sub_vods": sum(1 for v in vods if v["has_zh_sub"]),
+        "total_hours": round(total_seconds / 3600),
+        "zatsudan_count": sum(1 for v in vods if v["category"] == "zatsudan"),
+        "singing_vod_count": sum(1 for v in vods if v["category"] == "singing"),
+        "game_vod_count": sum(1 for v in vods if v["category"] == "game"),
+        "event_vod_count": sum(1 for v in vods if v["category"] == "event"),
+        "collab_vod_count": sum(1 for v in vods if v["collabs"]),
+        "game_titles_count": len(games),
+        "original_songs_count": sum(1 for m in music_videos if m["kind"] == "original"),
+        "cover_songs_count": sum(1 for m in music_videos if m["kind"] == "cover"),
+        "non_live_count": len(non_live_videos),
+        "song_tracks_count": sum(len(v.get("tracks", [])) for v in vods),
+        "year_span": f"{years_all[-1]}–{years_all[0]}" if years_all else "",
+    }
+
+    payload = {
+        "schema_version": 1,
+        "generated_at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+        "talent": {
+            k: v
+            for k, v in cfg.items()
+            if k not in ("non_live_ids", "featured_vod_ids")
+        },
+        "stats": stats,
+        "featured_vod_ids": cfg["featured_vod_ids"],
+        "announcements": cfg.get("announcements", []),
+        "featured_game_ids": [g["id"] for g in games[:8]],
+        "recent_streams": recent_streams,
+        "collab_roster": collab_roster,
+        "timeline": timeline,
+        "music_videos": music_videos,
+        "non_live_videos": non_live_videos,
+        "games": games,
+        "vods": vods,
+    }
+
+    output_path.parent.mkdir(parents=True, exist_ok=True)
+    output_path.write_text(
+        json.dumps(payload, ensure_ascii=False, separators=(",", ":")),
+        encoding="utf-8",
+    )
+    return payload
+
+
+def main() -> None:
+    parser = argparse.ArgumentParser(description="Build Talent Zone static JSON index.")
+    parser.add_argument("--talent", default="ayame", choices=sorted(TALENT_CONFIGS.keys()))
+    parser.add_argument("--sqlite", type=Path, default=DEFAULT_SQLITE)
+    parser.add_argument("--staged-subs", type=Path, default=DEFAULT_STAGED_SUBS)
+    parser.add_argument("--music-streams", type=Path, default=DEFAULT_MUSIC_STREAMS)
+    parser.add_argument("--curated-dir", type=Path, default=None, help="Directory of Gemini-curated batch JSONs")
+    parser.add_argument("--include-unsubtitled", action="store_true", help="Include VODs without zh-TW subtitles")
+    parser.add_argument("--out", type=Path, default=None)
+    args = parser.parse_args()
+
+    out = args.out or (REPO_ROOT / "site" / "data" / "talent" / f"{args.talent}.json")
+    payload = build_talent_index(
+        talent_key=args.talent,
+        sqlite_path=args.sqlite,
+        staged_subs_dir=args.staged_subs,
+        music_streams_dir=args.music_streams,
+        output_path=out,
+        curated_dir=args.curated_dir,
+        only_subtitled_vods=not args.include_unsubtitled,
+    )
+    size_kb = out.stat().st_size / 1024
+    print(f"Wrote {out} ({size_kb:.1f} KB)")
+    print("Stats:", json.dumps(payload["stats"], ensure_ascii=False, indent=2))
+    print("\nTop 20 Games:")
+    for g in payload["games"][:20]:
+        print(f"  {g['count']:3d} eps | {g['genre']:8s} | {g['name']} ({g['earliest_date'][:4]}–{g['latest_date'][:4]})")
+    print("\nTop 15 Collab Members:")
+    for m in payload["collab_roster"][:15]:
+        print(f"  {m['count']:3d} | {m['name']}")
+
+
+if __name__ == "__main__":
+    main()

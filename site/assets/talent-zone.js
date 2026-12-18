@@ -1,0 +1,1491 @@
+(() => {
+  "use strict";
+
+  const i18n = window.TALENT_I18N || {
+    t: (k) => k,
+    getLang: () => "zh",
+    localizeSubTag: (s) => s,
+    localizeGameName: (_id, name) => name,
+    onChange: () => {},
+  };
+  const t = (k, vars) => i18n.t(k, vars);
+  const locTag = (s) => (i18n.localizeSubTag ? i18n.localizeSubTag(s) : s);
+  const locGame = (id, name) => (i18n.localizeGameName ? i18n.localizeGameName(id, name) : name);
+  const isZh = () => i18n.getLang() === "zh";
+
+  function genreLabel(key) {
+    return t(`genre_${key || "other"}`);
+  }
+
+  function categoryLabel(key) {
+    return t(`cat_${key || "zatsudan"}`);
+  }
+
+  function seriesTypeLabel(st) {
+    if (st === "長篇系列") return t("series_long");
+    if (st === "短期遊玩") return t("series_short");
+    return t("series_single");
+  }
+
+  const root = document.getElementById("talentZoneRoot");
+  if (!root) return;
+
+  const indexUrl = root.dataset.indexUrl || "/data/talent/ayame.json";
+  const els = {
+    eyebrow: document.getElementById("tzEyebrow"),
+    title: document.getElementById("tzTitle"),
+    tagline: document.getElementById("tzTagline"),
+    socialLinks: document.getElementById("tzSocialLinks"),
+    stats: document.getElementById("tzStats"),
+    searchInput: document.getElementById("tzSearchInput"),
+    searchClear: document.getElementById("tzSearchClear"),
+    randomBtn: document.getElementById("tzRandomBtn"),
+    newsStrip: document.getElementById("tzNewsStrip"),
+    recentStrip: document.getElementById("tzRecentStrip"),
+    energyModal: document.getElementById("tzEnergyModal"),
+    energyStage: document.getElementById("tzEnergyStage"),
+    tabs: document.getElementById("tzTabs"),
+    status: document.getElementById("tzStatus"),
+    content: document.getElementById("tzContent"),
+    modal: document.getElementById("tzMediaModal"),
+    modalMeta: document.getElementById("tzModalMeta"),
+    modalTitle: document.getElementById("tzModalTitle"),
+    modalYtLink: document.getElementById("tzModalYtLink"),
+    modalBody: document.getElementById("tzModalBody"),
+    modalClose: document.getElementById("tzModalClose"),
+  };
+
+  const state = {
+    data: null,
+    vodById: new Map(),
+    gameById: new Map(),
+    memberNameById: new Map(),
+    activeTab: "overview",
+    query: "",
+    // Games tab
+    gameGenre: "all",
+    gameSort: "count",
+    selectedGameId: null,
+    seriesOrder: "desc",
+    // Programs tab
+    programSub: "zatsudan",
+    zatsudanTag: "all",
+    collabUnit: "all",
+    collabMember: "all",
+    programYear: "all",
+    programLimit: 36,
+    // Music tab
+    songQuery: "",
+    // All streams tab
+    allYear: "all",
+    allCategory: "all",
+    allOrder: "desc",
+    allLimit: 36,
+  };
+
+  function esc(str) {
+    return String(str ?? "")
+      .replace(/&/g, "&amp;")
+      .replace(/</g, "&lt;")
+      .replace(/>/g, "&gt;")
+      .replace(/"/g, "&quot;")
+      .replace(/'/g, "&#39;");
+  }
+
+  function thumbUrl(videoId) {
+    return `https://i.ytimg.com/vi/${encodeURIComponent(videoId)}/hqdefault.jpg`;
+  }
+
+  function viewerUrl(videoId) {
+    return `/viewer/?stream=${encodeURIComponent(videoId)}`;
+  }
+
+  function ytUrl(videoId, startSec = 0) {
+    const base = `https://www.youtube.com/watch?v=${encodeURIComponent(videoId)}`;
+    return startSec > 0 ? `${base}&t=${Math.floor(startSec)}s` : base;
+  }
+
+  function formatDuration(sec) {
+    const s = Math.max(0, Math.floor(Number(sec) || 0));
+    if (!s) return "";
+    const h = Math.floor(s / 3600);
+    const m = Math.floor((s % 3600) / 60);
+    const r = s % 60;
+    if (h > 0) return `${h}:${String(m).padStart(2, "0")}:${String(r).padStart(2, "0")}`;
+    return `${m}:${String(r).padStart(2, "0")}`;
+  }
+
+  function applyTheme(theme) {
+    if (!theme) return;
+    const docStyle = document.documentElement.style;
+    if (theme.accent) docStyle.setProperty("--tz-accent", theme.accent);
+    if (theme.accent_deep) docStyle.setProperty("--tz-accent-deep", theme.accent_deep);
+    if (theme.gold) docStyle.setProperty("--tz-gold", theme.gold);
+  }
+
+  function syncUrl() {
+    const params = new URLSearchParams();
+    if (state.activeTab !== "overview") params.set("tab", state.activeTab);
+    if (state.activeTab === "games" && state.selectedGameId) params.set("game", state.selectedGameId);
+    if (state.activeTab === "programs" && state.programSub !== "zatsudan") params.set("sub", state.programSub);
+    if (state.query.trim()) params.set("q", state.query.trim());
+    const qs = params.toString();
+    const next = qs ? `${location.pathname}?${qs}` : location.pathname;
+    history.replaceState(null, "", next);
+  }
+
+  function readUrlState() {
+    const params = new URLSearchParams(location.search);
+    const tab = params.get("tab");
+    if (["overview", "all", "music", "games", "programs", "nonlive"].includes(tab)) {
+      state.activeTab = tab;
+    }
+    const game = params.get("game");
+    if (game) state.selectedGameId = game;
+    const sub = params.get("sub");
+    if (["zatsudan", "event", "collab"].includes(sub)) state.programSub = sub;
+    const q = params.get("q");
+    if (q) {
+      state.query = q;
+      if (els.searchInput) els.searchInput.value = q;
+      if (els.searchClear) els.searchClear.hidden = false;
+    }
+  }
+
+  function openMediaModal({ videoId, title, meta, startSec = 0, isShort = false, vodLink = false }) {
+    if (!els.modal) return;
+    els.modalMeta.textContent = meta || "";
+    els.modalTitle.textContent = title || "";
+    els.modalYtLink.href = ytUrl(videoId, startSec);
+    els.modalYtLink.textContent = t("openYoutube");
+
+    const startParam = startSec > 0 ? `&start=${Math.floor(startSec)}` : "";
+    const embedSrc = `https://www.youtube.com/embed/${encodeURIComponent(videoId)}?autoplay=1&rel=0${startParam}`;
+    const extraBtn = vodLink
+      ? `<div style="margin-top:12px;display:flex;justify-content:flex-end;">
+           <a class="tz-btn tz-btn-primary" href="${viewerUrl(videoId)}">${esc(t("watchWithSub"))}</a>
+         </div>`
+      : "";
+
+    els.modalBody.innerHTML = `
+      <div class="tz-embed-wrap ${isShort ? "is-short" : ""}">
+        <iframe src="${embedSrc}" title="${esc(title)}" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+      </div>
+      ${extraBtn}
+    `;
+    els.modal.showModal();
+  }
+
+  function closeMediaModal() {
+    if (!els.modal) return;
+    els.modalBody.innerHTML = "";
+    if (els.modal.open) els.modal.close();
+  }
+
+  function renderSocialLink(lk) {
+    return `
+      <a class="tz-social-card" href="${esc(lk.url)}" target="_blank" rel="noopener noreferrer">
+        <img class="tz-social-avatar" src="${esc(lk.avatar)}" alt="${esc(lk.label)}" loading="eager">
+        <span class="tz-social-info">
+          <span class="tz-social-name">${esc(lk.label)}</span>
+          <span class="tz-social-handle">${esc(lk.sub || lk.badge || "")}</span>
+        </span>
+      </a>
+    `;
+  }
+
+  function renderHero() {
+    const { talent, stats } = state.data;
+    applyTheme(talent.theme);
+    els.eyebrow.textContent = t("zoneEyebrow");
+    const officialUrl = talent.official_url || talent.youtube_url || "#";
+    const subName = i18n.getLang() === "en" ? talent.name_en : i18n.getLang() === "ja" ? "" : talent.name_zh;
+    els.title.innerHTML = `<a class="tz-title-link" href="${esc(officialUrl)}" target="_blank" rel="noopener noreferrer"><span class="tz-title-main">${esc(talent.name_jp)}</span>${subName ? `<span class="tz-title-sub">${esc(subName)}</span>` : ""}<span class="tz-title-ext" aria-hidden="true">↗</span></a>`;
+    const rawBio = talent.bio || talent.tagline || "";
+    els.tagline.innerHTML = esc(rawBio).replace(
+      /@([A-Za-z0-9_]{1,20})/g,
+      '<a class="tz-bio-link" href="https://x.com/$1" target="_blank" rel="noopener noreferrer">@$1</a>'
+    );
+
+    if (els.socialLinks && Array.isArray(talent.links)) {
+      const accountLinks = talent.links.filter((lk) => lk.avatar);
+      els.socialLinks.innerHTML = accountLinks.map(renderSocialLink).join("");
+    }
+
+    const artCredit = document.getElementById("tzArtCredit");
+    if (artCredit && artCredit.hidden && talent.illustrator && talent.illustrator.url) {
+      artCredit.href = talent.illustrator.url;
+      artCredit.textContent = `Illust. ${talent.illustrator.label || talent.illustrator.handle || ""} ↗`;
+      artCredit.hidden = false;
+    }
+
+    const uS = t("unitStream");
+    const uM = t("unitSong");
+    const uG = t("unitGame");
+    const pills = [
+      { label: t("statStreams"), val: `${stats.total_vods}${uS ? " " + uS : ""}`, highlight: true, tab: "all" },
+      { label: t("statYears"), val: stats.year_span, tab: "all" },
+      { label: t("statHours"), val: `${stats.total_hours.toLocaleString()} hr`, tab: "programs", sub: "zatsudan" },
+      { label: t("statSongs"), val: `${stats.original_songs_count + stats.cover_songs_count}${uM ? " " + uM : ""}`, tab: "music" },
+      { label: t("statTracks"), val: `${stats.song_tracks_count}${uM ? " " + uM : ""}`, tab: "music", focusSong: true },
+      { label: t("statGames"), val: `${stats.game_titles_count}${uG ? " " + uG : ""}`, tab: "games" },
+    ];
+    els.stats.innerHTML = pills
+      .map(
+        (p) =>
+          `<button type="button" class="tz-stat-pill ${p.highlight ? "is-highlight" : ""}" data-stat-tab="${p.tab}" ${p.sub ? `data-stat-sub="${p.sub}"` : ""} ${p.focusSong ? `data-stat-song="1"` : ""}>
+            <strong>${esc(p.val)}</strong><span>${esc(p.label)}</span>
+          </button>`
+      )
+      .join("");
+  }
+
+  function renderVodCard(v, { showTracklist = false } = {}) {
+    const dur = formatDuration(v.duration);
+    const tags = [];
+    if (v.game_name) tags.push(`<span class="tz-tag is-accent">${esc(locGame(v.game_id, v.game_name))}</span>`);
+    else if (v.sub_tags && v.sub_tags.length) {
+      v.sub_tags.slice(0, 2).forEach((tg) => tags.push(`<span class="tz-tag is-accent">${esc(locTag(tg))}</span>`));
+    }
+    if (v.collabs && v.collabs.length) {
+      const names = v.collabs
+        .slice(0, 2)
+        .map((id) => state.memberNameById.get(id) || id)
+        .join("・");
+      const extra = v.collabs.length > 2 ? ` +${v.collabs.length - 2}` : "";
+      tags.push(`<span class="tz-tag">🤝 ${esc(names)}${extra}</span>`);
+    }
+
+    let trackHtml = "";
+    if (showTracklist && v.tracks && v.tracks.length) {
+      trackHtml = `
+        <button type="button" class="tz-tracklist-toggle" data-open-tracklist="${esc(v.id)}">
+          ${esc(t("viewSetlist", { n: v.tracks.length }))}
+        </button>
+      `;
+    }
+
+    return `
+      <article class="tz-card">
+        <a class="tz-card-media" href="${viewerUrl(v.id)}">
+          <img src="${thumbUrl(v.id)}" alt="${esc(v.title)}" loading="lazy">
+          ${dur ? `<span class="tz-badge-br">${dur}</span>` : ""}
+        </a>
+        <div class="tz-card-body">
+          <div class="tz-card-meta">
+            <span>${esc(v.date)}</span>
+            <span>${esc(categoryLabel(v.category))}</span>
+          </div>
+          <a href="${viewerUrl(v.id)}"><h3 class="tz-card-title">${esc(v.title)}</h3></a>
+          ${isZh() ? `<p class="tz-card-summary">${esc(v.summary_zh || "")}</p>` : ""}
+          <div class="tz-card-tags">${tags.join("")}</div>
+          ${trackHtml}
+        </div>
+      </article>
+    `;
+  }
+
+  function renderMusicVideoCard(m) {
+    const isOrig = m.kind === "original";
+    const dur = formatDuration(m.duration);
+    return `
+      <article class="tz-card">
+        <a class="tz-card-media" href="${ytUrl(m.id)}" data-open-media="${esc(m.id)}" data-media-title="${esc(m.title)}" data-media-meta="${isOrig ? "原創曲 MV" : "翻唱曲 Cover"} · ${esc(m.date)}">
+          <img src="${thumbUrl(m.id)}" alt="${esc(m.title)}" loading="lazy">
+          ${dur ? `<span class="tz-badge-br">${dur}</span>` : ""}
+        </a>
+        <div class="tz-card-body">
+          <div class="tz-card-meta">
+            <span>${esc(m.date)}</span>
+          </div>
+          <a href="${ytUrl(m.id)}" data-open-media="${esc(m.id)}" data-media-title="${esc(m.title)}" data-media-meta="${isOrig ? "原創曲 MV" : "翻唱曲 Cover"} · ${esc(m.date)}">
+            <h3 class="tz-card-title">${esc(m.title)}</h3>
+          </a>
+        </div>
+      </article>
+    `;
+  }
+
+  function renderMusicCarousel(items) {
+    return `
+      <div class="tz-carousel-wrap">
+        <button type="button" class="tz-carousel-arrow is-prev" data-carousel-dir="-1" aria-label="向左滑動" hidden>‹</button>
+        <div class="tz-carousel-track">${items.map(renderMusicVideoCard).join("")}</div>
+        <button type="button" class="tz-carousel-arrow is-next" data-carousel-dir="1" aria-label="向右滑動" hidden>›</button>
+      </div>
+    `;
+  }
+
+  function syncCarouselArrows() {
+    els.content.querySelectorAll(".tz-carousel-wrap").forEach((wrap) => {
+      const track = wrap.querySelector(".tz-carousel-track");
+      const prev = wrap.querySelector(".tz-carousel-arrow.is-prev");
+      const next = wrap.querySelector(".tz-carousel-arrow.is-next");
+      if (!track || !prev || !next) return;
+      const update = () => {
+        const overflow = track.scrollWidth > track.clientWidth + 4;
+        if (!overflow) {
+          prev.hidden = true;
+          next.hidden = true;
+          return;
+        }
+        prev.hidden = track.scrollLeft <= 2;
+        next.hidden = track.scrollLeft + track.clientWidth >= track.scrollWidth - 2;
+      };
+      if (!track.dataset.arrowBound) {
+        track.dataset.arrowBound = "1";
+        track.addEventListener("scroll", update, { passive: true });
+      }
+      update();
+    });
+  }
+
+  function renderGameCard(g) {
+    const span = g.earliest_date.slice(0, 4) === g.latest_date.slice(0, 4)
+      ? g.latest_date.slice(0, 4)
+      : `${g.earliest_date.slice(0, 4)}–${g.latest_date.slice(0, 4)}`;
+    return `
+      <button type="button" class="tz-game-card" data-open-game="${esc(g.id)}">
+        <div class="tz-game-cover">
+          <img src="${thumbUrl(g.cover_video_id)}" alt="${esc(g.name)}" loading="lazy">
+          <span class="tz-game-ep-badge">${esc(t("epCount", { n: g.count }))}</span>
+        </div>
+        <div class="tz-game-body">
+          <h3>${esc(locGame(g.id, g.name))}</h3>
+          <div class="tz-game-meta">
+            <span>${esc(genreLabel(g.genre))} · ${esc(seriesTypeLabel(g.series_type))}</span>
+            <span>${esc(span)}</span>
+          </div>
+        </div>
+      </button>
+    `;
+  }
+
+  function renderSearchResults(q) {
+    const needle = q.trim().toLowerCase();
+    const { vods, games, music_videos, non_live_videos } = state.data;
+
+    const matchedGames = games.filter((g) => g.name.toLowerCase().includes(needle));
+    const matchedSongs = [];
+    vods.forEach((v) => {
+      (v.tracks || []).forEach((tr) => {
+        if (tr.title.toLowerCase().includes(needle) || (tr.artist || "").toLowerCase().includes(needle)) {
+          matchedSongs.push({ vod: v, track: tr });
+        }
+      });
+    });
+    const matchedMv = music_videos.filter((m) => m.title.toLowerCase().includes(needle));
+    const matchedNonLive = non_live_videos.filter((m) => m.title.toLowerCase().includes(needle));
+    const matchedVods = vods.filter((v) => {
+      if (v.title.toLowerCase().includes(needle)) return true;
+      if ((v.game_name || "").toLowerCase().includes(needle)) return true;
+      if ((v.collabs || []).some((id) => (state.memberNameById.get(id) || id).toLowerCase().includes(needle))) return true;
+      return false;
+    });
+
+    const total = matchedGames.length + matchedSongs.length + matchedMv.length + matchedNonLive.length + matchedVods.length;
+    els.status.textContent = `搜尋「${q.trim()}」找到 ${total} 筆相關結果`;
+
+    if (!total) {
+      els.content.innerHTML = `<div class="tz-empty">找不到符合「${esc(q.trim())}」的內容，試試看其他關鍵字（如：VALORANT、惡靈古堡、雜談、大空昴）。</div>`;
+      return;
+    }
+
+    const parts = [];
+    if (matchedGames.length) {
+      parts.push(`
+        <section class="tz-section">
+          <div class="tz-section-head"><h2>🎮 相關遊戲系列（${matchedGames.length}）</h2></div>
+          <div class="tz-game-grid">${matchedGames.slice(0, 8).map(renderGameCard).join("")}</div>
+        </section>
+      `);
+    }
+    if (matchedSongs.length) {
+      parts.push(`
+        <section class="tz-section">
+          <div class="tz-section-head"><h2>🎵 符合的歌回曲目（${matchedSongs.length}）</h2><p class="tz-section-sub">點擊直接跳轉開唱秒數</p></div>
+          <div class="tz-song-results">
+            ${matchedSongs
+              .slice(0, 20)
+              .map(
+                ({ vod, track }) => `
+              <div class="tz-song-row">
+                <div>
+                  <strong>${esc(track.title)}</strong>
+                  ${track.artist ? `<span style="color:var(--muted);margin-left:8px;font-size:13px;">${esc(track.artist)}</span>` : ""}
+                  <div style="font-size:12px;color:var(--muted);margin-top:2px;">${esc(vod.date)} · ${esc(vod.title)}</div>
+                </div>
+                <div style="display:flex;gap:8px;align-items:center;">
+                  <button type="button" class="tz-btn tz-btn-ghost" data-play-track="${esc(vod.id)}" data-track-start="${track.t}" data-track-title="${esc(track.title)}" data-vod-title="${esc(vod.title)}">▶ ${formatDuration(track.t)} 播放</button>
+                  <a class="tz-btn tz-btn-ghost" href="${viewerUrl(vod.id)}">繁中 VOD</a>
+                </div>
+              </div>`
+              )
+              .join("")}
+          </div>
+        </section>
+      `);
+    }
+    if (matchedMv.length) {
+      parts.push(`
+        <section class="tz-section">
+          <div class="tz-section-head"><h2>🎤 頻道原創＆翻唱 MV（${matchedMv.length}）</h2></div>
+          <div class="tz-grid-music">${matchedMv.map(renderMusicVideoCard).join("")}</div>
+        </section>
+      `);
+    }
+    if (matchedVods.length) {
+      parts.push(`
+        <section class="tz-section">
+          <div class="tz-section-head"><h2>📺 直播存檔 VOD（${matchedVods.length}）</h2></div>
+          <div class="tz-grid">${matchedVods.slice(0, 48).map((v) => renderVodCard(v)).join("")}</div>
+        </section>
+      `);
+    }
+    els.content.innerHTML = parts.join("");
+  }
+
+  function renderNewsStrip() {
+    if (!els.newsStrip || !state.data) return;
+    const now = Date.now();
+    const items = (state.data.announcements || []).filter((a) => {
+      if (!a.expires_at) return true;
+      const exp = Date.parse(a.expires_at);
+      return Number.isNaN(exp) || exp >= now;
+    });
+    if (!items.length) {
+      els.newsStrip.hidden = true;
+      els.newsStrip.innerHTML = "";
+      return;
+    }
+    const lang = i18n.getLang();
+    els.newsStrip.hidden = false;
+    els.newsStrip.innerHTML = items
+      .map((a) => {
+        let countdownHtml = "";
+        if (a.event_date) {
+          const target = Date.parse(a.event_date);
+          if (!Number.isNaN(target)) {
+            const days = Math.ceil((target - now) / 86400000);
+            if (days > 0) countdownHtml = `<span class="tz-news-countdown">${esc(t("countdownDays", { n: days }))}</span>`;
+            else if (days === 0) countdownHtml = `<span class="tz-news-countdown">${esc(t("countdownToday"))}</span>`;
+          }
+        }
+        const tagTxt = (a.tag_i18n && a.tag_i18n[lang]) || a.tag || "LIVE";
+        const titleTxt = (a.title_i18n && a.title_i18n[lang]) || a.title || "";
+        const metaTxt = (a.meta_i18n && a.meta_i18n[lang]) || a.meta || "";
+        return `
+          <a class="tz-news-card" href="${esc(a.url)}" target="_blank" rel="noopener noreferrer">
+            <div class="tz-news-main">
+              <span class="tz-news-tag">${esc(tagTxt)}</span>
+              <div class="tz-news-text">
+                <strong>${esc(titleTxt)}</strong>
+                <span>${esc(metaTxt)}</span>
+              </div>
+            </div>
+            <div class="tz-news-right">
+              ${countdownHtml}
+              <span class="tz-news-cta">${esc(t("officialSite"))}</span>
+            </div>
+          </a>
+        `;
+      })
+      .join("");
+  }
+
+  function renderRecentStrip() {
+    if (!els.recentStrip || !state.data) return;
+    const list = state.data.recent_streams && state.data.recent_streams.length
+      ? state.data.recent_streams
+      : state.data.vods.slice(0, 4);
+    if (!list.length) {
+      els.recentStrip.innerHTML = "";
+      return;
+    }
+    els.recentStrip.innerHTML = `
+      <div class="tz-section-head">
+        <h2>Latest Streams</h2>
+        <button type="button" class="tz-link-btn" data-jump-tab="all">${esc(t("viewAll"))}</button>
+      </div>
+      <div class="tz-recent-grid">
+        ${list
+          .map((v) => {
+            const dur = formatDuration(v.duration);
+            const pendingBadge = v.has_zh_sub ? "" : `<span class="tz-badge-tl is-pending">${esc(t("subPending"))}</span>`;
+            const tagHtml = v.game_name
+              ? `<span class="tz-tag is-accent">${esc(locGame(v.game_id, v.game_name))}</span>`
+              : (v.sub_tags && v.sub_tags[0] ? `<span class="tz-tag is-accent">${esc(locTag(v.sub_tags[0]))}</span>` : "");
+            return `
+              <article class="tz-card">
+                <a class="tz-card-media" href="${viewerUrl(v.id)}">
+                  <img src="${thumbUrl(v.id)}" alt="${esc(v.title)}" loading="eager">
+                  ${pendingBadge}
+                  ${dur ? `<span class="tz-badge-br">${dur}</span>` : ""}
+                </a>
+                <div class="tz-card-body">
+                  <div class="tz-card-meta">
+                    <span>${esc(v.date)}</span>
+                    <span>${esc(categoryLabel(v.category))}</span>
+                  </div>
+                  <a href="${viewerUrl(v.id)}"><h3 class="tz-card-title">${esc(v.title)}</h3></a>
+                  ${isZh() ? `<p class="tz-card-summary">${esc(v.summary_zh || "")}</p>` : ""}
+                  <div class="tz-card-tags">${tagHtml}</div>
+                </div>
+              </article>
+            `;
+          })
+          .join("")}
+      </div>
+    `;
+  }
+
+  function renderOverview() {
+    const { stats, featured_vod_ids, featured_game_ids, music_videos } = state.data;
+    const featuredVods = featured_vod_ids.map((id) => state.vodById.get(id)).filter(Boolean);
+    const featuredGames = featured_game_ids.map((id) => state.gameById.get(id)).filter(Boolean);
+    const originals = music_videos.filter((m) => m.kind === "original");
+
+    els.status.textContent = "";
+    els.content.innerHTML = `
+      <section class="tz-section">
+        <div class="tz-section-head">
+          <h2>3D Live</h2>
+          <button type="button" class="tz-link-btn" data-jump-tab="music">${esc(t("viewAllMusic"))}</button>
+        </div>
+        <div class="tz-grid">${featuredVods.map((v) => renderVodCard(v)).join("")}</div>
+      </section>
+
+      <section class="tz-section">
+        <div class="tz-section-head">
+          <h2>Original Songs</h2>
+          <button type="button" class="tz-link-btn" data-jump-tab="music">${esc(t("viewAllMusic"))}</button>
+        </div>
+        ${renderMusicCarousel(originals)}
+      </section>
+
+      <section class="tz-section">
+        <div class="tz-section-head">
+          <h2>Popular Games</h2>
+          <button type="button" class="tz-link-btn" data-jump-tab="games">${esc(t("viewAllGames", { n: stats.game_titles_count }))}</button>
+        </div>
+        <div class="tz-game-grid">${featuredGames.map(renderGameCard).join("")}</div>
+      </section>
+    `;
+  }
+
+  function renderMusicTab() {
+    const { music_videos, vods, stats } = state.data;
+    const originals = music_videos.filter((m) => m.kind === "original");
+    const covers = music_videos.filter((m) => m.kind === "cover");
+    const singingVods = vods.filter((v) => v.category === "singing" || (v.tracks && v.tracks.length));
+
+    // Song quick search inside Music tab
+    const sq = state.songQuery.trim().toLowerCase();
+    let songSearchHtml = "";
+    if (sq) {
+      const hits = [];
+      singingVods.forEach((v) => {
+        (v.tracks || []).forEach((tr) => {
+          if (tr.title.toLowerCase().includes(sq) || (tr.artist || "").toLowerCase().includes(sq)) {
+            hits.push({ vod: v, track: tr });
+          }
+        });
+      });
+      songSearchHtml = hits.length
+        ? `<div class="tz-song-results">${hits
+            .slice(0, 30)
+            .map(
+              ({ vod, track }) => `
+            <div class="tz-song-row">
+              <div>
+                <strong>${esc(track.title)}</strong>
+                ${track.artist ? `<span style="color:var(--muted);margin-left:8px;font-size:13px;">${esc(track.artist)}</span>` : ""}
+                <div style="font-size:12px;color:var(--muted);margin-top:2px;">${esc(vod.date)} · ${esc(vod.title)}</div>
+              </div>
+              <div style="display:flex;gap:8px;">
+                <button type="button" class="tz-btn tz-btn-ghost" data-play-track="${esc(vod.id)}" data-track-start="${track.t}" data-track-title="${esc(track.title)}" data-vod-title="${esc(vod.title)}">▶ ${formatDuration(track.t)}</button>
+                <a class="tz-btn tz-btn-ghost" href="${viewerUrl(vod.id)}">繁中 VOD</a>
+              </div>
+            </div>`
+            )
+            .join("")}</div>`
+        : `<div class="tz-empty" style="margin-top:10px;">在 ${stats.song_tracks_count} 首已收錄歌回曲目中找不到「${esc(state.songQuery)}」。</div>`;
+    }
+
+    els.status.textContent = "";
+    els.content.innerHTML = `
+      <section class="tz-section">
+        <div class="tz-section-head">
+          <h2>Original Songs (${originals.length})</h2>
+        </div>
+        ${renderMusicCarousel(originals)}
+      </section>
+
+      <section class="tz-section">
+        <div class="tz-section-head">
+          <h2>Cover Songs (${covers.length})</h2>
+        </div>
+        ${renderMusicCarousel(covers)}
+      </section>
+
+      <section class="tz-section">
+        <div class="tz-section-head">
+          <h2>Karaoke & Live (${singingVods.length})</h2>
+        </div>
+        <div class="tz-search-box" style="max-width:480px;margin-bottom:14px;">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></svg>
+          <input id="tzSongSearchInput" type="search" value="${esc(state.songQuery)}" placeholder="${esc(t("songSearchPlaceholder", { n: stats.song_tracks_count }))}">
+        </div>
+        ${songSearchHtml}
+        <div class="tz-grid" style="margin-top:14px;">${singingVods.map((v) => renderVodCard(v, { showTracklist: true })).join("")}</div>
+      </section>
+    `;
+
+    const songInput = document.getElementById("tzSongSearchInput");
+    if (songInput) {
+      songInput.addEventListener("input", (e) => {
+        state.songQuery = e.target.value;
+        renderMusicTab();
+        const nextInput = document.getElementById("tzSongSearchInput");
+        if (nextInput) {
+          nextInput.focus();
+          nextInput.setSelectionRange(nextInput.value.length, nextInput.value.length);
+        }
+      });
+    }
+  }
+
+  function renderGamesTab() {
+    const { games } = state.data;
+
+    if (state.selectedGameId && state.gameById.has(state.selectedGameId)) {
+      const g = state.gameById.get(state.selectedGameId);
+      const eps = g.episode_ids.map((id) => state.vodById.get(id)).filter(Boolean);
+      const ordered = state.seriesOrder === "asc" ? eps : [...eps].reverse();
+
+      els.status.textContent = "";
+      els.content.innerHTML = `
+        <div class="tz-series-header">
+          <div>
+            <button type="button" class="tz-link-btn" data-close-game="1" style="padding-left:0;margin-bottom:4px;">${esc(t("backToGames"))}</button>
+            <h2 style="margin:0;font-size:22px;">${esc(g.name)}</h2>
+            <p class="tz-section-sub" style="margin-top:4px;">${esc(t("epTotalMeta", { n: g.count, from: g.earliest_date, to: g.latest_date, genre: genreLabel(g.genre) }))}</p>
+          </div>
+          <div style="display:flex;gap:8px;align-items:center;">
+            <button type="button" class="tz-btn tz-btn-ghost" data-toggle-series-order="1">
+              ${esc(state.seriesOrder === "desc" ? t("sortDesc") : t("sortAsc"))}
+            </button>
+            ${eps.length ? `<a class="tz-btn tz-btn-primary" href="${viewerUrl(eps[0].id)}">${esc(t("startFromEp1"))}</a>` : ""}
+          </div>
+        </div>
+        <div class="tz-series-list">
+          ${ordered
+            .map((v, idx) => {
+              const epNum = state.seriesOrder === "asc" ? idx + 1 : eps.length - idx;
+              const collabTxt = (v.collabs || []).length
+                ? `<span>🤝 ${esc(v.collabs.slice(0, 3).map((id) => state.memberNameById.get(id) || id).join("・"))}</span>`
+                : "";
+              return `
+                <a class="tz-episode-row" href="${viewerUrl(v.id)}">
+                  <div class="tz-ep-num">#${epNum}</div>
+                  <img class="tz-ep-thumb" src="${thumbUrl(v.id)}" alt="${esc(v.title)}" loading="lazy">
+                  <div class="tz-ep-info">
+                    <h3>${esc(v.title)}</h3>
+                    ${v.summary_zh ? `<p style="margin:0 0 5px;font-size:12.5px;line-height:1.45;color:var(--muted);">${esc(v.summary_zh)}</p>` : ""}
+                    <div class="tz-ep-sub">
+                      <span>${esc(v.date)}</span>
+                      ${v.duration ? `<span>⏱ ${formatDuration(v.duration)}</span>` : ""}
+                      ${collabTxt}
+                    </div>
+                  </div>
+                  <span class="tz-btn tz-btn-ghost tz-ep-cta">觀看 →</span>
+                </a>
+              `;
+            })
+            .join("")}
+        </div>
+      `;
+      return;
+    }
+
+    const genreCounts = new Map([["all", games.length]]);
+    games.forEach((g) => genreCounts.set(g.genre, (genreCounts.get(g.genre) || 0) + 1));
+
+    let list = state.gameGenre === "all" ? [...games] : games.filter((g) => g.genre === state.gameGenre);
+    if (state.gameSort === "recent") {
+      list.sort((a, b) => b.latest_date.localeCompare(a.latest_date));
+    } else if (state.gameSort === "oldest") {
+      list.sort((a, b) => a.earliest_date.localeCompare(b.earliest_date));
+    } else {
+      list.sort((a, b) => b.count - a.count || b.latest_date.localeCompare(a.latest_date));
+    }
+
+    const genres = ["all", "fps", "horror", "nintendo", "sandbox", "party", "action", "survival", "indie", "other"].filter(
+      (g) => (genreCounts.get(g) || 0) > 0
+    );
+
+    els.status.textContent = "";
+    els.content.innerHTML = `
+      <div class="tz-filter-bar">
+        ${genres
+          .map(
+            (g) =>
+              `<button type="button" class="tz-chip ${state.gameGenre === g ? "active" : ""}" data-game-genre="${g}">
+                ${esc(genreLabel(g))}<span class="tz-chip-count">${genreCounts.get(g)}</span>
+              </button>`
+          )
+          .join("")}
+        <select id="tzGameSort" class="tz-select" style="height:34px;margin-left:auto;" aria-label="Sort">
+          <option value="count" ${state.gameSort === "count" ? "selected" : ""}>${esc(t("sortCount"))}</option>
+          <option value="recent" ${state.gameSort === "recent" ? "selected" : ""}>${esc(t("sortRecent"))}</option>
+          <option value="oldest" ${state.gameSort === "oldest" ? "selected" : ""}>${esc(t("sortOldest"))}</option>
+        </select>
+      </div>
+      <div class="tz-game-grid">${list.map(renderGameCard).join("")}</div>
+    `;
+
+    const sortSel = document.getElementById("tzGameSort");
+    if (sortSel) {
+      sortSel.addEventListener("change", (e) => {
+        state.gameSort = e.target.value;
+        renderGamesTab();
+      });
+    }
+  }
+
+  function renderProgramsTab() {
+    const { vods, talent, collab_roster, stats } = state.data;
+    const subTabs = [
+      { id: "zatsudan", label: t("subZatsudan", { n: stats.zatsudan_count }) },
+      { id: "event", label: t("subEvent", { n: stats.event_vod_count }) },
+      { id: "collab", label: t("subCollab", { n: stats.collab_vod_count }) },
+    ];
+
+    let filtered = [];
+    let extraFilterHtml = "";
+
+    if (state.programSub === "zatsudan") {
+      const base = vods.filter((v) => v.category === "zatsudan");
+      const tagCounts = new Map([["all", base.length]]);
+      base.forEach((v) => (v.sub_tags || []).forEach((t) => tagCounts.set(t, (tagCounts.get(t) || 0) + 1)));
+      extraFilterHtml = `<div class="tz-filter-bar">${[...tagCounts.entries()]
+        .map(
+          ([tg, c]) =>
+            `<button type="button" class="tz-chip ${state.zatsudanTag === tg ? "active" : ""}" data-zatsudan-tag="${esc(tg)}">
+              ${tg === "all" ? esc(t("allZatsudan")) : esc(locTag(tg))}<span class="tz-chip-count">${c}</span>
+            </button>`
+        )
+        .join("")}</div>`;
+      filtered = state.zatsudanTag === "all" ? base : base.filter((v) => (v.sub_tags || []).includes(state.zatsudanTag));
+    } else if (state.programSub === "event") {
+      filtered = vods.filter((v) => v.category === "event" || v.is_milestone);
+    } else {
+      const base = vods.filter((v) => (v.collabs || []).length > 0);
+      const presets = talent.unit_presets || [];
+      extraFilterHtml = `
+        <div class="tz-filter-bar">
+          <button type="button" class="tz-chip ${state.collabUnit === "all" && state.collabMember === "all" ? "active" : ""}" data-collab-reset="1">${esc(t("allCollabs"))}<span class="tz-chip-count">${base.length}</span></button>
+          ${presets
+            .map(
+              (u) =>
+                `<button type="button" class="tz-chip ${state.collabUnit === u.id ? "active" : ""}" data-collab-unit="${esc(u.id)}">✨ ${esc(u.label)}</button>`
+            )
+            .join("")}
+        </div>
+        <div class="tz-filter-bar">
+          ${collab_roster
+            .slice(0, 18)
+            .map(
+              (m) =>
+                `<button type="button" class="tz-chip ${state.collabMember === m.id ? "active" : ""}" data-collab-member="${esc(m.id)}">
+                  ${esc(m.name)}<span class="tz-chip-count">${m.count}</span>
+                </button>`
+            )
+            .join("")}
+        </div>
+      `;
+      if (state.collabUnit !== "all") {
+        const unit = presets.find((u) => u.id === state.collabUnit);
+        const set = new Set(unit ? unit.members : []);
+        filtered = base.filter((v) => (v.collabs || []).some((m) => set.has(m)));
+      } else if (state.collabMember !== "all") {
+        filtered = base.filter((v) => (v.collabs || []).includes(state.collabMember));
+      } else {
+        filtered = base;
+      }
+    }
+
+    const years = [...new Set(filtered.map((v) => v.year).filter((y) => y && y !== "unknown"))].sort().reverse();
+    if (state.programYear !== "all") {
+      filtered = filtered.filter((v) => v.year === state.programYear);
+    }
+
+    const visible = filtered.slice(0, state.programLimit);
+    els.status.textContent = "";
+
+    els.content.innerHTML = `
+      <div class="tz-filter-bar">
+        ${subTabs
+          .map(
+            (s) =>
+              `<button type="button" class="tz-chip ${state.programSub === s.id ? "active" : ""}" data-program-sub="${s.id}">${esc(s.label)}</button>`
+          )
+          .join("")}
+        <select id="tzProgramYear" class="tz-select" style="height:34px;margin-left:auto;" aria-label="Year">
+          <option value="all" ${state.programYear === "all" ? "selected" : ""}>${esc(t("allYears"))}</option>
+          ${years.map((y) => `<option value="${y}" ${state.programYear === y ? "selected" : ""}>${y}</option>`).join("")}
+        </select>
+      </div>
+      ${extraFilterHtml}
+      ${
+        visible.length
+          ? `<div class="tz-grid">${visible.map((v) => renderVodCard(v)).join("")}</div>`
+          : `<div class="tz-empty">${esc(t("filterEmpty"))}</div>`
+      }
+      ${
+        filtered.length > visible.length
+          ? `<div class="tz-load-more"><button type="button" class="tz-btn tz-btn-ghost" data-load-more="1">${esc(t("loadMore", { n: filtered.length - visible.length }))}</button></div>`
+          : ""
+      }
+    `;
+
+    const yrSel = document.getElementById("tzProgramYear");
+    if (yrSel) {
+      yrSel.addEventListener("change", (e) => {
+        state.programYear = e.target.value;
+        state.programLimit = 36;
+        renderProgramsTab();
+      });
+    }
+  }
+
+  function renderNonLiveTab() {
+    const { non_live_videos } = state.data;
+    const specials = non_live_videos.filter((v) => v.kind !== "shorts");
+    const shorts = non_live_videos.filter((v) => v.kind === "shorts");
+
+    els.status.textContent = "";
+    els.content.innerHTML = `
+      <section class="tz-section">
+        <div class="tz-section-head">
+          <h2>Special Videos (${specials.length})</h2>
+        </div>
+        <div class="tz-grid-music">
+          ${specials
+            .map(
+              (v) => `
+            <article class="tz-card">
+              <a class="tz-card-media" href="${ytUrl(v.id)}" data-open-media="${esc(v.id)}" data-media-title="${esc(v.title)}" data-media-meta="非直播特別影片 · ${esc(v.date)}">
+                <img src="${thumbUrl(v.id)}" alt="${esc(v.title)}" loading="lazy">
+                <span class="tz-badge-tl is-special">特別影片</span>
+                ${v.duration ? `<span class="tz-badge-br">${formatDuration(v.duration)}</span>` : ""}
+              </a>
+              <div class="tz-card-body">
+                <div class="tz-card-meta"><span>${esc(v.date)}</span><span>頻道非直播</span></div>
+                <a href="${ytUrl(v.id)}" data-open-media="${esc(v.id)}" data-media-title="${esc(v.title)}" data-media-meta="非直播特別影片 · ${esc(v.date)}">
+                  <h3 class="tz-card-title">${esc(v.title)}</h3>
+                </a>
+              </div>
+            </article>`
+            )
+            .join("")}
+        </div>
+      </section>
+
+      <section class="tz-section">
+        <div class="tz-section-head">
+          <h2>Shorts (${shorts.length})</h2>
+        </div>
+        <div class="tz-shorts-grid">
+          ${shorts
+            .map(
+              (v) => `
+            <button type="button" class="tz-short-card" data-open-media="${esc(v.id)}" data-media-title="${esc(v.title)}" data-media-meta="YouTube Shorts · ${esc(v.date)}" data-media-short="1">
+              <div class="tz-short-media">
+                <img src="${thumbUrl(v.id)}" alt="${esc(v.title)}" loading="lazy">
+                <span class="tz-badge-tl is-mv">Shorts</span>
+                ${v.duration ? `<span class="tz-badge-br">${formatDuration(v.duration)}</span>` : ""}
+              </div>
+              <div class="tz-short-body">
+                <span style="font-size:11px;color:var(--muted);">${esc(v.date)}</span>
+                <h3>${esc(v.title)}</h3>
+              </div>
+            </button>`
+            )
+            .join("")}
+        </div>
+      </section>
+    `;
+  }
+
+  function renderAllStreamsTab() {
+    const { vods } = state.data;
+    const yearCounts = new Map([["all", vods.length]]);
+    vods.forEach((v) => {
+      if (v.year && v.year !== "unknown") {
+        yearCounts.set(v.year, (yearCounts.get(v.year) || 0) + 1);
+      }
+    });
+    const years = [...yearCounts.keys()].filter((y) => y !== "all").sort().reverse();
+
+    let list = vods;
+    if (state.allYear !== "all") list = list.filter((v) => v.year === state.allYear);
+    if (state.allCategory !== "all") list = list.filter((v) => v.category === state.allCategory);
+    if (state.allOrder === "asc") list = [...list].reverse();
+
+    const visible = list.slice(0, state.allLimit);
+    els.status.textContent = "";
+
+    const cats = [
+      { id: "all", label: t("allTypes") },
+      { id: "game", label: t("cat_game") },
+      { id: "zatsudan", label: t("cat_zatsudan") },
+      { id: "singing", label: t("cat_singing") },
+      { id: "event", label: t("cat_event") },
+    ];
+
+    els.content.innerHTML = `
+      <div class="tz-filter-bar">
+        <button type="button" class="tz-chip ${state.allYear === "all" ? "active" : ""}" data-all-year="all">
+          ${esc(t("allYears"))}<span class="tz-chip-count">${vods.length}</span>
+        </button>
+        ${years
+          .map(
+            (y) =>
+              `<button type="button" class="tz-chip ${state.allYear === y ? "active" : ""}" data-all-year="${y}">
+                ${y}<span class="tz-chip-count">${yearCounts.get(y)}</span>
+              </button>`
+          )
+          .join("")}
+        <button type="button" class="tz-btn tz-btn-ghost" style="margin-left:auto;height:34px;" data-toggle-all-order="1">
+          ${esc(state.allOrder === "desc" ? t("sortDesc") : t("sortAsc"))}
+        </button>
+      </div>
+      <div class="tz-filter-bar">
+        ${cats
+          .map(
+            (c) =>
+              `<button type="button" class="tz-chip ${state.allCategory === c.id ? "active" : ""}" data-all-cat="${c.id}">
+                ${esc(c.label)}
+              </button>`
+          )
+          .join("")}
+      </div>
+      ${
+        visible.length
+          ? `<div class="tz-grid">${visible.map((v) => renderVodCard(v)).join("")}</div>`
+          : `<div class="tz-empty">${esc(t("filterEmpty"))}</div>`
+      }
+      ${
+        list.length > visible.length
+          ? `<div class="tz-load-more"><button type="button" class="tz-btn tz-btn-ghost" data-all-more="1">${esc(t("loadMore", { n: list.length - visible.length }))}</button></div>`
+          : ""
+      }
+    `;
+  }
+
+  function renderActiveView() {
+    els.tabs.querySelectorAll(".tz-tab").forEach((btn) => {
+      const on = btn.dataset.tab === state.activeTab;
+      btn.classList.toggle("active", on);
+      btn.setAttribute("aria-selected", String(on));
+    });
+
+    if (state.query.trim()) {
+      renderSearchResults(state.query);
+      return;
+    }
+
+    switch (state.activeTab) {
+      case "all":
+        renderAllStreamsTab();
+        break;
+      case "music":
+        renderMusicTab();
+        break;
+      case "games":
+        renderGamesTab();
+        break;
+      case "programs":
+        renderProgramsTab();
+        break;
+      case "nonlive":
+        renderNonLiveTab();
+        break;
+      default:
+        renderOverview();
+        break;
+    }
+    requestAnimationFrame(syncCarouselArrows);
+  }
+
+  function pickRandomVod() {
+    if (!state.data || !els.energyModal || !els.energyStage) return;
+    const pool = state.data.vods;
+    const pick = pool[Math.floor(Math.random() * pool.length)];
+    if (!pick) return;
+
+    const tag = pick.game_name || (pick.sub_tags && pick.sub_tags[0]) || categoryLabel(pick.category) || "";
+    const dur = formatDuration(pick.duration);
+
+    els.energyStage.innerHTML = "";
+    const cardHtml = `
+      <div class="tz-energy-card">
+        <div class="tz-energy-top">
+          <span class="tz-energy-kicker">${esc(t("energyKicker"))}</span>
+          <button type="button" class="tz-energy-close" data-close-energy="1" aria-label="${esc(t("close"))}">×</button>
+        </div>
+        <a class="tz-energy-media" href="${viewerUrl(pick.id)}">
+          <img src="${thumbUrl(pick.id)}" alt="${esc(pick.title)}">
+          ${dur ? `<span class="tz-badge-br">${dur}</span>` : ""}
+        </a>
+        <div class="tz-energy-body">
+          <div class="tz-energy-meta">
+            <span>${esc(pick.date)}</span>
+            ${tag ? `<span class="tz-tag is-accent">${esc(tag)}</span>` : ""}
+          </div>
+          <h3>${esc(pick.title)}</h3>
+          ${pick.summary_zh ? `<p class="tz-energy-summary">${esc(pick.summary_zh)}</p>` : ""}
+          <div class="tz-energy-actions">
+            <a class="tz-btn tz-btn-primary" href="${viewerUrl(pick.id)}">${esc(t("watchNow"))}</a>
+            <button type="button" class="tz-btn tz-btn-ghost" data-reroll-energy="1">${esc(t("rerollEnergy"))}</button>
+          </div>
+        </div>
+      </div>
+    `;
+
+    if (!els.energyModal.open) {
+      els.energyModal.showModal();
+    }
+    requestAnimationFrame(() => {
+      els.energyStage.innerHTML = cardHtml;
+    });
+  }
+
+  function scrollToSubbar() {
+    const subbar = document.querySelector(".tz-subbar");
+    if (!subbar) return;
+    const top = subbar.getBoundingClientRect().top + window.scrollY - 62;
+    window.scrollTo({ top: Math.max(0, top), behavior: "smooth" });
+  }
+
+  function bindEvents() {
+    els.tabs.addEventListener("click", (e) => {
+      const btn = e.target.closest(".tz-tab");
+      if (!btn) return;
+      state.activeTab = btn.dataset.tab;
+      if (state.activeTab !== "games") state.selectedGameId = null;
+      state.query = "";
+      if (els.searchInput) els.searchInput.value = "";
+      if (els.searchClear) els.searchClear.hidden = true;
+      syncUrl();
+      renderActiveView();
+      scrollToSubbar();
+    });
+
+    if (els.searchInput) {
+      els.searchInput.addEventListener("input", (e) => {
+        state.query = e.target.value;
+        if (els.searchClear) els.searchClear.hidden = !state.query;
+        syncUrl();
+        renderActiveView();
+      });
+    }
+
+    if (els.searchClear) {
+      els.searchClear.addEventListener("click", () => {
+        state.query = "";
+        els.searchInput.value = "";
+        els.searchClear.hidden = true;
+        syncUrl();
+        renderActiveView();
+        els.searchInput.focus();
+      });
+    }
+
+    if (els.randomBtn) {
+      els.randomBtn.addEventListener("click", pickRandomVod);
+    }
+
+    if (els.energyModal) {
+      els.energyModal.addEventListener("click", (e) => {
+        if (e.target === els.energyModal || e.target.closest("[data-close-energy]")) {
+          els.energyModal.close();
+          return;
+        }
+        if (e.target.closest("[data-reroll-energy]")) {
+          pickRandomVod();
+        }
+      });
+    }
+
+    if (els.recentStrip) {
+      els.recentStrip.addEventListener("click", (e) => {
+        const jumpBtn = e.target.closest("[data-jump-tab]");
+        if (!jumpBtn) return;
+        state.activeTab = jumpBtn.dataset.jumpTab;
+        state.selectedGameId = null;
+        state.query = "";
+        if (els.searchInput) els.searchInput.value = "";
+        if (els.searchClear) els.searchClear.hidden = true;
+        syncUrl();
+        renderActiveView();
+        scrollToSubbar();
+      });
+    }
+
+    els.content.addEventListener("click", (e) => {
+      const carBtn = e.target.closest("[data-carousel-dir]");
+      if (carBtn) {
+        const wrap = carBtn.closest(".tz-carousel-wrap");
+        const track = wrap && wrap.querySelector(".tz-carousel-track");
+        if (track) {
+          const dir = Number(carBtn.dataset.carouselDir || 1);
+          track.scrollBy({ left: dir * 636, behavior: "smooth" });
+        }
+        return;
+      }
+
+      const jumpBtn = e.target.closest("[data-jump-tab]");
+      if (jumpBtn) {
+        state.activeTab = jumpBtn.dataset.jumpTab;
+        if (jumpBtn.dataset.jumpSub) state.programSub = jumpBtn.dataset.jumpSub;
+        state.selectedGameId = null;
+        syncUrl();
+        renderActiveView();
+        scrollToSubbar();
+        return;
+      }
+
+      const openGame = e.target.closest("[data-open-game]");
+      if (openGame) {
+        state.activeTab = "games";
+        state.selectedGameId = openGame.dataset.openGame;
+        state.query = "";
+        if (els.searchInput) els.searchInput.value = "";
+        if (els.searchClear) els.searchClear.hidden = true;
+        syncUrl();
+        renderActiveView();
+        scrollToSubbar();
+        return;
+      }
+
+      if (e.target.closest("[data-close-game]")) {
+        state.selectedGameId = null;
+        syncUrl();
+        renderActiveView();
+        scrollToSubbar();
+        return;
+      }
+
+      if (e.target.closest("[data-toggle-series-order]")) {
+        state.seriesOrder = state.seriesOrder === "asc" ? "desc" : "asc";
+        renderGamesTab();
+        return;
+      }
+
+      const genreBtn = e.target.closest("[data-game-genre]");
+      if (genreBtn) {
+        state.gameGenre = genreBtn.dataset.gameGenre;
+        renderGamesTab();
+        return;
+      }
+
+      const progSub = e.target.closest("[data-program-sub]");
+      if (progSub) {
+        state.programSub = progSub.dataset.programSub;
+        state.programYear = "all";
+        state.programLimit = 36;
+        syncUrl();
+        renderProgramsTab();
+        return;
+      }
+
+      const zTag = e.target.closest("[data-zatsudan-tag]");
+      if (zTag) {
+        state.zatsudanTag = zTag.dataset.zatsudanTag;
+        state.programLimit = 36;
+        renderProgramsTab();
+        return;
+      }
+
+      if (e.target.closest("[data-collab-reset]")) {
+        state.collabUnit = "all";
+        state.collabMember = "all";
+        state.programLimit = 36;
+        renderProgramsTab();
+        return;
+      }
+
+      const cUnit = e.target.closest("[data-collab-unit]");
+      if (cUnit) {
+        state.collabUnit = cUnit.dataset.collabUnit;
+        state.collabMember = "all";
+        state.programLimit = 36;
+        renderProgramsTab();
+        return;
+      }
+
+      const cMem = e.target.closest("[data-collab-member]");
+      if (cMem) {
+        state.collabMember = cMem.dataset.collabMember;
+        state.collabUnit = "all";
+        state.programLimit = 36;
+        renderProgramsTab();
+        return;
+      }
+
+      if (e.target.closest("[data-load-more]")) {
+        state.programLimit += 36;
+        renderProgramsTab();
+        return;
+      }
+
+      const allYr = e.target.closest("[data-all-year]");
+      if (allYr) {
+        state.allYear = allYr.dataset.allYear;
+        state.allLimit = 36;
+        renderAllStreamsTab();
+        return;
+      }
+
+      const allCat = e.target.closest("[data-all-cat]");
+      if (allCat) {
+        state.allCategory = allCat.dataset.allCat;
+        state.allLimit = 36;
+        renderAllStreamsTab();
+        return;
+      }
+
+      if (e.target.closest("[data-toggle-all-order]")) {
+        state.allOrder = state.allOrder === "desc" ? "asc" : "desc";
+        renderAllStreamsTab();
+        return;
+      }
+
+      if (e.target.closest("[data-all-more]")) {
+        state.allLimit += 36;
+        renderAllStreamsTab();
+        return;
+      }
+
+      const openTracklist = e.target.closest("[data-open-tracklist]");
+      if (openTracklist) {
+        const vid = openTracklist.dataset.openTracklist;
+        const vod = state.vodById.get(vid);
+        if (vod && vod.tracks && vod.tracks.length && els.modal) {
+          els.modalMeta.textContent = `歌回曲目（${vod.tracks.length} 首） · ${vod.date}`;
+          els.modalTitle.textContent = vod.title;
+          els.modalYtLink.href = viewerUrl(vod.id);
+          els.modalYtLink.textContent = "前往完整 VOD →";
+          els.modalBody.innerHTML = `
+            <ul class="tz-tracklist" style="max-height:60vh;border-top:0;padding-top:0;">
+              ${vod.tracks
+                .map(
+                  (tr) =>
+                    `<li class="tz-track-item"><a href="#" data-play-track="${esc(vod.id)}" data-track-start="${tr.t}" data-track-title="${esc(tr.title)}" data-vod-title="${esc(vod.title)}">
+                      <span class="tz-track-time">${formatDuration(tr.t)}</span>
+                      <span class="tz-track-name">${esc(tr.title)}</span>
+                      ${tr.artist ? `<span class="tz-track-artist">${esc(tr.artist)}</span>` : ""}
+                    </a></li>`
+                )
+                .join("")}
+            </ul>
+          `;
+          els.modal.showModal();
+        }
+        return;
+      }
+
+      const playTrack = e.target.closest("[data-play-track]");
+      if (playTrack) {
+        e.preventDefault();
+        openMediaModal({
+          videoId: playTrack.dataset.playTrack,
+          title: `${playTrack.dataset.trackTitle} — ${playTrack.dataset.vodTitle}`,
+          meta: `歌回單曲試聽 · 從 ${formatDuration(playTrack.dataset.trackStart)} 開始`,
+          startSec: Number(playTrack.dataset.trackStart || 0),
+          vodLink: true,
+        });
+        return;
+      }
+
+      const openMedia = e.target.closest("[data-open-media]");
+      if (openMedia) {
+        e.preventDefault();
+        openMediaModal({
+          videoId: openMedia.dataset.openMedia,
+          title: openMedia.dataset.mediaTitle,
+          meta: openMedia.dataset.mediaMeta,
+          isShort: openMedia.dataset.mediaShort === "1",
+        });
+      }
+    });
+
+    window.addEventListener("resize", syncCarouselArrows);
+
+    if (els.modalClose) els.modalClose.addEventListener("click", closeMediaModal);
+    if (els.modal) {
+      els.modal.addEventListener("click", (e) => {
+        if (e.target === els.modal) {
+          closeMediaModal();
+          return;
+        }
+        const playTrack = e.target.closest("[data-play-track]");
+        if (playTrack) {
+          e.preventDefault();
+          openMediaModal({
+            videoId: playTrack.dataset.playTrack,
+            title: `${playTrack.dataset.trackTitle} — ${playTrack.dataset.vodTitle}`,
+            meta: `歌回單曲試聽 · 從 ${formatDuration(playTrack.dataset.trackStart)} 開始`,
+            startSec: Number(playTrack.dataset.trackStart || 0),
+            vodLink: true,
+          });
+        }
+      });
+      els.modal.addEventListener("close", () => {
+        els.modalBody.innerHTML = "";
+      });
+    }
+
+    if (els.stats) {
+      els.stats.addEventListener("click", (e) => {
+        const btn = e.target.closest("[data-stat-tab]");
+        if (!btn) return;
+        state.activeTab = btn.dataset.statTab;
+        if (btn.dataset.statSub) state.programSub = btn.dataset.statSub;
+        state.selectedGameId = null;
+        state.query = "";
+        if (els.searchInput) els.searchInput.value = "";
+        if (els.searchClear) els.searchClear.hidden = true;
+        syncUrl();
+        renderActiveView();
+        if (btn.dataset.statSong === "1") {
+          const songInput = document.getElementById("tzSongSearchInput");
+          if (songInput) {
+            songInput.scrollIntoView({ behavior: "smooth", block: "center" });
+            songInput.focus();
+          }
+        } else {
+          scrollToSubbar();
+        }
+      });
+    }
+
+    // Automatic cross-fade hero artwork carousel (exact 20s static hold + 2.6s smooth cross-fade)
+    const imgA = document.getElementById("tzHeroArtA");
+    const imgB = document.getElementById("tzHeroArtB");
+    const artCreditEl = document.getElementById("tzArtCredit");
+    const reducedMotion = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    const slides = [
+      { src: "/assets/talent/ayame/hero-classic.jpg", pos: "50% 15%", url: "https://x.com/physics_dog/status/2074187034776969629" },
+      { src: "/assets/talent/ayame/hero-new-outfit.jpg", pos: "50% 14%", url: "https://x.com/physics_dog/status/1974371792698675299" },
+      { src: "/assets/talent/ayame/hero-maid.jpg", pos: "50% 16%", url: "https://x.com/physics_dog/status/2053747235742167471" },
+      { src: "/assets/talent/ayame/hero-birthday-2025.jpg", pos: "50% 12%", url: "https://x.com/physics_dog/status/2000392414922784958" },
+      { src: "/assets/talent/ayame/hero-military.jpg", pos: "50% 12%", url: "https://x.com/physics_dog/status/1988867787205337421" },
+    ];
+    if (artCreditEl) {
+      artCreditEl.href = slides[0].url;
+      artCreditEl.textContent = "Illust. @physics_dog ↗";
+      artCreditEl.hidden = false;
+    }
+    if (imgA && imgB && !reducedMotion) {
+      // Preload all 5 artworks into browser cache so decode never stalls a transition
+      slides.forEach((s) => {
+        const pre = new Image();
+        pre.src = s.src;
+      });
+
+      const HOLD_MS = 20000;
+      const FADE_MS = 2600;
+      let idx = 0;
+      let showingA = true;
+      let timerId = null;
+
+      const scheduleNext = (delay) => {
+        if (timerId) window.clearTimeout(timerId);
+        timerId = window.setTimeout(advanceSlide, delay);
+      };
+
+      const loadImage = (img, slide) =>
+        new Promise((resolve) => {
+          img.onload = null;
+          img.onerror = null;
+          img.style.objectPosition = slide.pos;
+          const finish = () => {
+            if (typeof img.decode === "function") {
+              img.decode().catch(() => {}).finally(resolve);
+            } else {
+              resolve();
+            }
+          };
+          if (img.getAttribute("src") === slide.src && img.complete && img.naturalWidth > 0) {
+            finish();
+            return;
+          }
+          img.onload = () => {
+            img.onload = null;
+            finish();
+          };
+          img.onerror = () => {
+            img.onerror = null;
+            resolve();
+          };
+          img.src = slide.src;
+        });
+
+      async function advanceSlide() {
+        if (document.hidden) {
+          scheduleNext(2000);
+          return;
+        }
+        idx = (idx + 1) % slides.length;
+        const nextSlide = slides[idx];
+        const incoming = showingA ? imgB : imgA;
+        const outgoing = showingA ? imgA : imgB;
+
+        await loadImage(incoming, nextSlide);
+        // Ensure browser commits opacity:0 frame before starting 2.6s CSS transition
+        requestAnimationFrame(() => {
+          requestAnimationFrame(() => {
+            incoming.classList.add("is-active");
+            outgoing.classList.remove("is-active");
+            if (artCreditEl) artCreditEl.href = nextSlide.url;
+            showingA = !showingA;
+            scheduleNext(FADE_MS + HOLD_MS);
+          });
+        });
+      }
+
+      scheduleNext(HOLD_MS);
+    }
+  }
+
+  async function init() {
+    readUrlState();
+    bindEvents();
+    try {
+      const res = await fetch(indexUrl, { cache: "no-cache" });
+      if (!res.ok) throw new Error(`HTTP ${res.status}`);
+      const data = await res.json();
+      state.data = data;
+      data.vods.forEach((v) => state.vodById.set(v.id, v));
+      data.games.forEach((g) => state.gameById.set(g.id, g));
+      data.collab_roster.forEach((m) => state.memberNameById.set(m.id, m.name));
+      renderHero();
+      renderNewsStrip();
+      renderRecentStrip();
+      renderActiveView();
+      i18n.onChange(() => {
+        renderHero();
+        renderNewsStrip();
+        renderRecentStrip();
+        renderActiveView();
+      });
+    } catch (err) {
+      els.status.textContent = `載入專區資料失敗：${err.message}`;
+    }
+  }
+
+  init();
+})();

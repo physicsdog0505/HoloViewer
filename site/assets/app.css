@@ -76,6 +76,11 @@ button,input,select{font:inherit}
 .feature-card--music .eyebrow{color:#a65788}
 .feature-card--music strong{color:#783460}
 .feature-card--music span{color:#6d5866;max-width:78%}
+.feature-card--ayame{background:linear-gradient(135deg,#fffdfa 28%,#fcebef 100%);border-color:#ebc4ce;color:#c83246}
+.feature-card--ayame .eyebrow{color:#c83246}
+.feature-card--ayame strong{color:#7e1a29}
+.feature-card--ayame span{color:#6f5257;max-width:70%}
+.feature-card-art--photo{right:0;top:0;bottom:0;width:44%;height:100%;object-fit:cover;object-position:50% 16%;opacity:.92;-webkit-mask-image:linear-gradient(to right,transparent 0%,rgba(0,0,0,.45) 28%,#000 70%);mask-image:linear-gradient(to right,transparent 0%,rgba(0,0,0,.45) 28%,#000 70%)}
 .tool-card{padding:20px;border:1px solid var(--line);border-radius:18px;background:var(--surface)}
 input,select{width:100%;border:1px solid #d8d3cc;border-radius:11px;padding:11px 12px;background:white;color:var(--text)}
 input:focus,select:focus{outline:2px solid #cfe4ed;border-color:#9fc7d7}
