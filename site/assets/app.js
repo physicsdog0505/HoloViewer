@@ -631,7 +631,22 @@ function historyDisplayRow(item,byChannel){
 
 let homeCollabEvents=[],homeCollabByVideo=new Map();
 function collabEventStreams(event){
- return Array.isArray(event?.streams)?event.streams.filter(x=>x&&/^[A-Za-z0-9_-]{11}$/.test(String(x.video_id||''))):[];
+ const rows=Array.isArray(event?.streams)?event.streams.filter(x=>x&&/^[A-Za-z0-9_-]{11}$/.test(String(x.video_id||''))):[];
+ if(rows.length<3)return rows;
+ const counts=new Map();
+ const tagsPerRow=rows.map(row=>{
+  const tags=new Set((String(row?.title||'').match(/#[^\s#【】「」『』\[\]()（）<>≪≫、。!！?？/／]+/gu)||[]).map(t=>t.toUpperCase()));
+  tags.forEach(t=>counts.set(t,(counts.get(t)||0)+1));
+  return tags;
+ });
+ let dominant='',dominantCount=0;
+ for(const [tag,count] of counts.entries()){
+  if(count>dominantCount){dominant=tag;dominantCount=count}
+ }
+ if(dominant&&dominantCount>=3&&dominantCount*2>=rows.length&&dominantCount<rows.length){
+  return rows.filter((_,i)=>tagsPerRow[i].has(dominant));
+ }
+ return rows;
 }
 function collabEventMap(data,historyDay=''){
  const events=data?.schema_version==='public-experience-v1'&&data?.kind==='collab'&&Array.isArray(data.events)?data.events:[];
