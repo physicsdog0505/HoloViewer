@@ -9,9 +9,55 @@ const EXPLICIT=/#?ホロARK|ホロ鯖ARK|ロゼキャンARK/i;
 const STOPWORDS=new Set([
  'hololive','ホロライブ','holostars','ホロスターズ','regloss','holox','uproar','flowglow','english',
  'youtube','live','stream','shorts','配信','初見','雑談','vtuber','ホロドリ','holodream','コラボ','collab',
+ '同時視聴','歌枠','切り抜き',
  '2024','2025','2026','2027'
 ]);
+const HASHTAG_RE=/[#＃][^\s#＃【】「」『』\[\]()（）<>≪≫、。!！?？/／]+/gu;
 const MAX_HISTORY_ROWS=1000;
+
+function stableHash(value){
+ let h=2166136261;
+ for(let i=0;i<value.length;i++){
+  h^=value.charCodeAt(i);
+  h=Math.imul(h,16777619)>>>0;
+ }
+ return h.toString(16).padStart(8,'0');
+}
+export function parseCollabOverrides(raw){
+ const empty={extraStopwords:new Set(),excludeVideoIds:new Set(),pinRules:[]};
+ if(!raw||typeof raw!=='string')return empty;
+ try{
+  const parsed=JSON.parse(raw);
+  if(!parsed||typeof parsed!=='object')return empty;
+  if(Array.isArray(parsed.extra_stopwords)){
+   for(const w of parsed.extra_stopwords){
+    const s=String(w||'').trim().replace(/^[#＃]/,'').toLowerCase();
+    if(s)empty.extraStopwords.add(s);
+   }
+  }
+  if(Array.isArray(parsed.exclude_video_ids)){
+   for(const id of parsed.exclude_video_ids){
+    const s=String(id||'').trim();
+    if(VIDEO.test(s))empty.excludeVideoIds.add(s);
+   }
+  }
+  if(Array.isArray(parsed.pin_rules)){
+   for(const rule of parsed.pin_rules){
+    if(!rule||typeof rule!=='object')continue;
+    const id=String(rule.id||'').trim().replace(/[^A-Za-z0-9_-]/g,'');
+    const match=Array.isArray(rule.match)?rule.match.map(x=>String(x||'').trim().toLowerCase()).filter(Boolean):[];
+    if(!id||!match.length)continue;
+    empty.pinRules.push({
+     id,
+     label:String(rule.label||id).trim()||'多人連動',
+     match,
+     day:DAY.test(String(rule.day||''))?String(rule.day):''
+    });
+   }
+  }
+ }catch{}
+ return empty;
+}
 
 function json(body,status=200,age=30){
  return new Response(JSON.stringify(body),{status,headers:{
@@ -66,16 +112,27 @@ function normalizeStream(row,{state=null}={}){
   avatar_url:typeof row?.avatar_url==='string'?row.avatar_url:null
  };
 }
-function titleTokens(stream){
+function titleTokens(stream,extraStopwords=null){
  const text=String(stream.title||'').toLowerCase();
  const tokens=new Set();
  for(const re of [/[a-z0-9]{4,}/g,/[ァ-ヶー]{4,}/g,/[一-龠]{3,}/g]){
   for(const match of text.matchAll(re)){
    const token=match[0].toLowerCase();
-   if(!STOPWORDS.has(token))tokens.add(token);
+   if(!STOPWORDS.has(token)&&!extraStopwords?.has(token))tokens.add(token);
   }
  }
  return tokens;
+}
+function titleHashtags(stream,extraStopwords=null){
+ const raw=String(stream.title||'').match(HASHTAG_RE)||[];
+ const out=new Map();
+ for(const hit of raw){
+  const display='#'+hit.slice(1);
+  const key=display.slice(1).toLowerCase();
+  if(key.length<2||STOPWORDS.has(key)||extraStopwords?.has(key))continue;
+  if(!out.has(key))out.set(key,display);
+ }
+ return out;
 }
 function overlap(a,b){for(const x of a)if(b.has(x))return true;return false;}
 function eventPayload(candidate,allStreams){
@@ -101,17 +158,50 @@ function eventPayload(candidate,allStreams){
   }))
  };
 }
-export function detectCollabCandidates(input){
- const rows=input.map(x=>normalizeStream(x)).filter(Boolean);
- const eligible=rows.filter(s=>ARK.test(s.title+' '+s.source_label)&&EXPLICIT.test(s.title+' '+s.source_label)&&['live','ended','upcoming'].includes(s.lifecycle_state)&&s.start_at);
+export function detectCollabCandidates(input,overrides=null){
+ const cfg=overrides&&typeof overrides==='object'&&overrides.extraStopwords instanceof Set
+  ?overrides
+  :parseCollabOverrides(typeof overrides==='string'?overrides:'');
+ const rows=input.map(x=>normalizeStream(x)).filter(s=>s&&!cfg.excludeVideoIds.has(s.video_id));
+ const out=[];
+ const claimed=new Set();
+
+ // 0. Owner hotfix pin_rules (cross-window, custom label, highest priority)
+ for(const rule of cfg.pinRules){
+  const matched=rows.filter(s=>{
+   if(claimed.has(s.video_id)||!['live','ended','upcoming'].includes(s.lifecycle_state)||!s.start_at)return false;
+   const day=taipeiDayWithSixHourRollover(s.start_at);
+   if(rule.day&&day!==rule.day)return false;
+   const hay=(s.title+' '+s.channel_name).toLowerCase();
+   return rule.match.some(m=>hay.includes(m));
+  }).sort((a,b)=>Date.parse(a.start_at)-Date.parse(b.start_at)||a.video_id.localeCompare(b.video_id));
+  const byDay=new Map();
+  for(const s of matched){
+   const day=taipeiDayWithSixHourRollover(s.start_at);
+   if(day)byDay.set(day,[...(byDay.get(day)??[]),s]);
+  }
+  for(const [day,cluster] of byDay){
+   const byChannel=new Map();
+   for(const s of cluster){
+    const key=s.channel_id||s.channel_name;
+    if(key&&!byChannel.has(key))byChannel.set(key,s);
+   }
+   if(byChannel.size>1){
+    const ids=[...byChannel.values()].map(x=>x.video_id);
+    ids.forEach(x=>claimed.add(x));
+    out.push({label:rule.label,video_ids:ids,confidence:'pinned',event_key:'pinned',event_id:'pinned:'+day+':'+rule.id});
+   }
+  }
+ }
+
+ // 1. Explicit HoloARK same-day rule
+ const eligible=rows.filter(s=>!claimed.has(s.video_id)&&ARK.test(s.title+' '+s.source_label)&&EXPLICIT.test(s.title+' '+s.source_label)&&['live','ended','upcoming'].includes(s.lifecycle_state)&&s.start_at);
  eligible.sort((a,b)=>Date.parse(a.start_at)-Date.parse(b.start_at)||a.video_id.localeCompare(b.video_id));
  const byDay=new Map();
  for(const s of eligible){
   const day=taipeiDayWithSixHourRollover(s.start_at);
   if(day)byDay.set(day,[...(byDay.get(day)??[]),s]);
  }
- const out=[];
- const claimed=new Set();
  for(const [day,cluster] of byDay){
   const byChannel=new Map();
   for(const s of cluster){
@@ -124,17 +214,54 @@ export function detectCollabCandidates(input){
    out.push({label:'ホロARK · 多人連動候選',video_ids:ids,confidence:'candidate',event_key:'ark',event_id:'ark:'+day});
   }
  }
+
+ // 2. Automatic same-day shared #hashtag rule (cross-window, largest shared hashtag wins)
+ const tagBuckets=new Map();
+ for(const s of rows){
+  if(claimed.has(s.video_id)||!['live','ended','upcoming'].includes(s.lifecycle_state)||!s.start_at)continue;
+  const day=taipeiDayWithSixHourRollover(s.start_at);
+  if(!day)continue;
+  for(const [tagKey,display] of titleHashtags(s,cfg.extraStopwords)){
+   const bucketKey=day+'|'+tagKey;
+   if(!tagBuckets.has(bucketKey))tagBuckets.set(bucketKey,{day,tagKey,display,streams:[]});
+   tagBuckets.get(bucketKey).streams.push(s);
+  }
+ }
+ const rankedBuckets=[...tagBuckets.values()].sort((a,b)=>b.streams.length-a.streams.length||a.tagKey.localeCompare(b.tagKey));
+ for(const bucket of rankedBuckets){
+  const active=bucket.streams.filter(s=>!claimed.has(s.video_id))
+   .sort((a,b)=>Date.parse(a.start_at)-Date.parse(b.start_at)||a.video_id.localeCompare(b.video_id));
+  const byChannel=new Map();
+  for(const s of active){
+   const key=s.channel_id||s.channel_name;
+   if(key&&!byChannel.has(key))byChannel.set(key,s);
+  }
+  if(byChannel.size>1){
+   const ids=[...byChannel.values()].map(x=>x.video_id);
+   ids.forEach(x=>claimed.add(x));
+   out.push({
+    label:bucket.display+' · 多人連動',
+    video_ids:ids,
+    confidence:'hashtag',
+    event_key:'hashtag',
+    event_id:'hashtag:'+bucket.day+':'+stableHash(bucket.tagKey)
+   });
+  }
+ }
+
+ // 3. Generic same-time (<=20m) shared-topic fallback
  const remaining=rows.filter(s=>!claimed.has(s.video_id)&&s.start_at&&['live','ended','upcoming'].includes(s.lifecycle_state))
    .sort((a,b)=>Date.parse(a.start_at)-Date.parse(b.start_at)||a.video_id.localeCompare(b.video_id));
  const pairs=[];
  for(let i=0;i<remaining.length;i++){
   const left=remaining[i],lc=left.channel_id||left.channel_name;
   if(!lc)continue;
+  const leftTokens=titleTokens(left,cfg.extraStopwords);
   for(let j=i+1;j<remaining.length;j++){
    const right=remaining[j],rc=right.channel_id||right.channel_name;
    if(!rc||rc===lc)continue;
    if(Math.abs(Date.parse(right.start_at)-Date.parse(left.start_at))>20*60_000)continue;
-   if(overlap(titleTokens(left),titleTokens(right)))pairs.push(new Set([left.video_id,right.video_id]));
+   if(overlap(leftTokens,titleTokens(right,cfg.extraStopwords)))pairs.push(new Set([left.video_id,right.video_id]));
   }
  }
  const groups=[];
@@ -176,7 +303,7 @@ async function historyRows(db,day){
   streams:normalized.slice(0,MAX_HISTORY_ROWS)
  };
 }
-async function collabLive(db,{now=new Date(),profileTableEnabled=false}={}){
+async function collabLive(db,{now=new Date(),profileTableEnabled=false,overrides=null}={}){
  const day=new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Taipei',year:'numeric',month:'2-digit',day:'2-digit'}).format(now);
  const today=await readToday(db,{day,limit:200,offset:0,now,profileTableEnabled});
  return {
@@ -185,7 +312,7 @@ async function collabLive(db,{now=new Date(),profileTableEnabled=false}={}){
   scope:'live',
   day,
   completeness:today.completeness,
-  events:detectCollabCandidates(today.streams)
+  events:detectCollabCandidates(today.streams,overrides)
  };
 }
 async function collabHistory(db,day,{limit=50,offset=0}={}){
@@ -254,7 +381,11 @@ export async function handleExperienceRead(request,env,now=new Date()){
  let url;try{url=new URL(request.url);}catch{return json({error:'bad_request'},400,0);}
  try{
   if(url.pathname==='/v1/collab/live'){
-   return json(await collabLive(env.DB,{now,profileTableEnabled:env.TODAY_PROFILES_ENABLED==='true'}));
+   return json(await collabLive(env.DB,{
+    now,
+    profileTableEnabled:env.TODAY_PROFILES_ENABLED==='true',
+    overrides:env.TODAY_COLLAB_OVERRIDES_JSON
+   }));
   }
   if(url.pathname==='/v1/collab/history'){
    const day=url.searchParams.get('day')??'';
@@ -272,7 +403,11 @@ export async function handleExperienceRead(request,env,now=new Date()){
     if(!validDay(day))return json({error:'invalid_day'},400,0);
     const source=await historyRows(env.DB,day);
     events=detectCollabCandidates(source.streams);
-   }else events=(await collabLive(env.DB,{now,profileTableEnabled:env.TODAY_PROFILES_ENABLED==='true'})).events;
+   }else events=(await collabLive(env.DB,{
+    now,
+    profileTableEnabled:env.TODAY_PROFILES_ENABLED==='true',
+    overrides:env.TODAY_COLLAB_OVERRIDES_JSON
+   })).events;
    const event=events.find(x=>x.event_id===eventId);
    return event?json({schema_version:'public-experience-v1',event}):json({error:'not_found'},404,0);
   }
