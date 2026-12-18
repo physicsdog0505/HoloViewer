@@ -328,8 +328,10 @@ function standaloneRuntime() {
 }
 
 {
-  // Pre-show standby: keep all upcoming/waiting rooms until the first POV goes live
-  const ctx = vm.createContext({});
+  // Pre-show standby & no-drop protection during live collab reconcile
+  const ctx = vm.createContext({
+    collabRowFor: id => ({ video_id: id, lifecycle_state: "unknown" }),
+  });
   vm.runInContext(
     section(viewer, "function collabStreams(", "function collabStartMs(") +
     section(viewer, "function selectLiveCollabRows(", "async function reconcileLiveCollab("),
@@ -340,7 +342,15 @@ function standaloneRuntime() {
   assert.equal(ctx.selectLiveCollabRows(allWaiting).length, 20, "all-waiting collab keeps all 20 waiting rooms");
   const oneLive = { streams: [mk(0, "live"), ...Array.from({ length: 19 }, (_, i) => mk(i + 1, "upcoming"))] };
   assert.deepEqual(Array.from(ctx.selectLiveCollabRows(oneLive)).map(r => r.video_id), [mk(0, "live").video_id],
-    "once first POV goes live, switches strictly to live POVs");
+    "fresh entry with live POV selects live POVs");
+  // Already-mounted streams stay on screen even if still 'upcoming' or drifted out of event; only 'ended' is removed
+  const current = [{ videoId: mk(0, "live").video_id }, { videoId: mk(1, "upcoming").video_id }, { videoId: mk(99, "live").video_id }, { videoId: mk(2, "ended").video_id }];
+  const mixedEvent = { streams: [mk(0, "live"), mk(1, "upcoming"), mk(2, "ended")] };
+  const kept = Array.from(ctx.selectLiveCollabRows(mixedEvent, current)).map(r => r.video_id);
+  assert(kept.includes(mk(0, "live").video_id), "live stream kept");
+  assert(kept.includes(mk(1, "upcoming").video_id), "already-mounted upcoming stream must not be dropped");
+  assert(kept.includes(mk(99, "live").video_id), "stream that drifted out of shared-topic must not be dropped");
+  assert(!kept.includes(mk(2, "ended").video_id), "explicitly ended stream is removed");
   const allEnded = { streams: [mk(0, "ended"), mk(1, "ended")] };
   assert.equal(ctx.selectLiveCollabRows(allEnded).length, 0, "all-ended collab returns empty list");
 }

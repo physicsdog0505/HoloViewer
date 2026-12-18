@@ -1807,18 +1807,33 @@ function reconcileCollabRows(desired,{absoluteMs=null}={}){
   if(!streams.length)showCollabWaiting(collabKind==='live'?'等待同一多人連動的新直播開始…':'這個時間點沒有進行中的 POV。');
  }finally{collabReconciling=false}
 }
-function selectLiveCollabRows(event){
+function selectLiveCollabRows(event,currentStreams=[]){
  const all=collabStreams(event);
+ const byId=new Map(all.map(row=>[String(row.video_id),row]));
  const live=all.filter(row=>collabState(row)==='live');
- if(live.length)return live;
- // Pre-show standby: keep upcoming/waiting rooms visible until the first POV goes live.
- return all.filter(row=>['upcoming','waiting'].includes(collabState(row)));
+ const base=live.length
+  ?live
+  // Pre-show standby: keep upcoming/waiting rooms visible until the first POV goes live.
+  :all.filter(row=>['upcoming','waiting'].includes(collabState(row)));
+ const desired=base.slice();
+ const seen=new Set(desired.map(row=>String(row.video_id)));
+ // Never auto-drop a stream already on screen unless the API explicitly marks it 'ended'.
+ // Protects against Collector live-status lag (some POVs still 'upcoming') and shared-topic cluster drift.
+ for(const stream of currentStreams){
+  const id=String(stream?.videoId||'');
+  if(!id||seen.has(id))continue;
+  const row=byId.get(id)||collabRowFor(id);
+  if(collabState(row)==='ended')continue;
+  desired.push(row);
+  seen.add(id);
+ }
+ return desired;
 }
 async function reconcileLiveCollab(){
  const event=await fetchCollabEvent();
  if(!event)return;
  applyCollabEvent(event);
- const desired=selectLiveCollabRows(event);
+ const desired=selectLiveCollabRows(event,streams);
  desired.forEach(row=>{if(collabState(row)==='live')confirmedLiveIds.add(String(row.video_id))});
  reconcileCollabRows(desired);
 }
