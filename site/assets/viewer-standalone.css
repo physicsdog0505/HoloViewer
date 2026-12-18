@@ -803,9 +803,9 @@ body.immersive .viewer-workspace.workspace-focus.layout-primary{
   opacity:0;transform:translateY(-6px);pointer-events:none;
   transition:opacity .18s ease,transform .18s ease,background .15s ease,border-color .15s ease
  }
- body.immersive.immersive-bar-visible .viewer-immersive-bar button,
+ body.immersive.immersive-bar-visible:not(.sidebar-hidden) .viewer-immersive-bar button,
  body.immersive .viewer-immersive-bar:hover button,
- body.immersive .viewer-immersive-bar:focus-within button{
+ body.immersive .viewer-immersive-bar button:focus-visible{
   opacity:1;transform:translateY(0);pointer-events:auto
  }
  body.immersive .viewer-immersive-bar button:hover{

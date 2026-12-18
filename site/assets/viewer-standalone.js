@@ -2958,7 +2958,9 @@ function flashImmersiveBar(ms=2600){
 toggleSidebarButton?.addEventListener('click',()=>setSidebarHidden(!sidebarHidden));
 immersiveToggleSidebarButton?.addEventListener('click',()=>{
  setSidebarHidden(!sidebarHidden);
- flashImmersiveBar(1800);
+ immersiveToggleSidebarButton.blur();
+ clearTimeout(immersiveBarTimer);
+ document.body.classList.remove('immersive-bar-visible');
 });
 immersiveExitButton?.addEventListener('click',async()=>{
  try{if(document.fullscreenElement)await document.exitFullscreen()}catch{}
@@ -3012,7 +3014,7 @@ document.addEventListener('fullscreenchange',()=>{
  const on=Boolean(document.fullscreenElement);
  document.body.classList.toggle('immersive',on);
  fullscreenButton.textContent=on?'退出沉浸模式':'沉浸模式';
- if(on)flashImmersiveBar(2600);
+ if(on&&!sidebarHidden)flashImmersiveBar(2600);
  else{
   clearTimeout(immersiveBarTimer);
   document.body.classList.remove('immersive-bar-visible');

@@ -20,7 +20,8 @@ def test_viewer_sidebar_toggle_html_and_js_contract():
     assert "function setSidebarHidden(hidden)" in js
     assert "document.body.classList.toggle('sidebar-hidden',sidebarHidden)" in js
     assert "if(!isSidebarEffectivelyHidden()&&wasFollowing)" in js
-    assert "flashImmersiveBar(2600)" in js
+    assert "if(on&&!sidebarHidden)flashImmersiveBar(2600)" in js
+    assert "immersiveToggleSidebarButton.blur()" in js
 
 
 def test_viewer_sidebar_toggle_is_desktop_only():
@@ -37,6 +38,8 @@ def test_viewer_sidebar_toggle_is_desktop_only():
     assert "body.sidebar-hidden .viewer-workspace.layout-primary.count-4{grid-template-rows:repeat(3,minmax(0,1fr))}" in desktop_block
     assert "body.sidebar-hidden .viewer-ptt{display:none!important}" in desktop_block
     assert "body.immersive .viewer-immersive-bar{" in desktop_block
+    assert "body.immersive.immersive-bar-visible:not(.sidebar-hidden) .viewer-immersive-bar button," in desktop_block
+    assert "viewer-immersive-bar:focus-within" not in desktop_block
 
     mobile_block = css[mobile_hide_idx:]
     assert "#viewerToggleSidebar{display:none!important}" in mobile_block
