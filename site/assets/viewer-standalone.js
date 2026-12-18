@@ -167,6 +167,7 @@ let staggeredMountTimer=null;
 const prewarmedIndexes=new Set();
 let multiPlaybackIntent=null;
 let subtitleOverlayDirty=false;
+let viewerReadyForPlayers=false;
 let lockedIndex=workspaceLayout==='focus'?primaryIndex:null;
 // "focus" is accepted only as a legacy URL marker for Lock. Runtime geometry
 // stays sidebar for both Carousel and Lock so PTT never changes containers/rows.
@@ -2612,7 +2613,7 @@ async function resolvePrimaryPtt(){
   }
   if(token!==pttResolveToken)return;
   const lifecycle=String(row?.lifecycle_state||row?.state||'').toLowerCase();
-  if(lifecycle==='live'){
+  if(lifecycle==='live'||(!archiveVodEntry&&['upcoming','waiting'].includes(lifecycle))){
    pttContext={mode:'live',videoId:id,start:'',end:'',day:taipeiDay()};
    updateUrl();
    await loadLivePtt();
@@ -2649,7 +2650,7 @@ async function resolvePrimaryPtt(){
   if(token!==pttResolveToken)return;
   const todayRow=catalogRows.find(row=>String(row?.video_id||'')===id);
   const todayState=String(todayRow?.lifecycle_state||todayRow?.state||'').toLowerCase();
-  if(todayState==='live'){
+  if(todayState==='live'||(!archiveVodEntry&&['upcoming','waiting'].includes(todayState))){
    pttContext={mode:'live',videoId:id,start:'',end:'',day:taipeiDay()};
    updateUrl();
    await loadLivePtt();
@@ -3243,7 +3244,6 @@ applyModeClass();
 startCarousel();
 startViewerLocalSubtitleLoop();
 
-let viewerReadyForPlayers=false;
 function tryMountPlayers(){
  if(!viewerReadyForPlayers||!window.YT?.Player)return;
  mountPlayers();
