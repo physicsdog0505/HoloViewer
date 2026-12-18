@@ -113,6 +113,8 @@ const viewerLocalSubtitleFontSize=document.getElementById('viewerLocalSubtitleFo
 const viewerLocalSubtitleFontValue=document.getElementById('viewerLocalSubtitleFontValue');
 const multiModeSwitch=document.getElementById('multiModeSwitch');
 const focusChoices=document.getElementById('focusChoices');
+const focusChoicesPrev=document.getElementById('focusChoicesPrev');
+const focusChoicesNext=document.getElementById('focusChoicesNext');
 const focusCarouselStatus=document.getElementById('focusCarouselStatus');
 const syncPlayback=document.getElementById('syncPlayback');
 const playAll=document.getElementById('playAll');
@@ -820,6 +822,7 @@ function renderControls(){
  applyModeClass();
  settingsButton.classList.toggle('active',!controls.hidden);
  refreshControlState();
+ requestAnimationFrame(updateFocusScrollButtons);
 }
 function refreshControlState(){
  document.querySelectorAll('[data-layout-preset]').forEach(button=>{
@@ -3243,11 +3246,29 @@ settingsButton.addEventListener('click',()=>{
  if(controls.hidden)showSettings();
  else hideSettings();
 });
+function updateFocusScrollButtons(){
+ if(!focusChoices||!focusChoicesPrev||!focusChoicesNext)return;
+ const focusGroup=document.getElementById('focusGroup');
+ const overflow=!focusGroup?.hidden&&!controls.hidden&&(focusChoices.scrollWidth-focusChoices.clientWidth>2);
+ focusChoicesPrev.hidden=!overflow;
+ focusChoicesNext.hidden=!overflow;
+ if(!overflow)return;
+ focusChoicesPrev.disabled=focusChoices.scrollLeft<=2;
+ focusChoicesNext.disabled=focusChoices.scrollLeft+focusChoices.clientWidth>=focusChoices.scrollWidth-2;
+}
+focusChoicesPrev?.addEventListener('click',()=>{
+ focusChoices.scrollBy({left:-240,behavior:'smooth'});
+});
+focusChoicesNext?.addEventListener('click',()=>{
+ focusChoices.scrollBy({left:240,behavior:'smooth'});
+});
+focusChoices?.addEventListener('scroll',updateFocusScrollButtons,{passive:true});
 focusChoices?.addEventListener('wheel',event=>{
  if(Math.abs(event.deltaY)<=Math.abs(event.deltaX))return;
  if(focusChoices.scrollWidth<=focusChoices.clientWidth)return;
  event.preventDefault();
  focusChoices.scrollLeft+=event.deltaY;
+ updateFocusScrollButtons();
 },{passive:false});
 multiModeSwitch.addEventListener('change',()=>switchWatchMode(multiModeSwitch.checked?'multi':'single'));
 syncPlayback.addEventListener('change',()=>{
@@ -3389,6 +3410,7 @@ fullscreenButton.addEventListener('click',async()=>{
  }
 });
 window.addEventListener('resize',()=>{
+ updateFocusScrollButtons();
  const wasFollowing=pttFollowing||pttAtBottom();
  if(!wasFollowing)return;
  pttFollowing=true;
