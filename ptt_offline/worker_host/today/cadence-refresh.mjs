@@ -72,12 +72,13 @@ export async function refreshKnownTodayLifecycle(env,{fetchImpl=fetch,now=new Da
     const byId=new Map(payload.items.map(item=>[item.id,item]));
     const expected=new Map(rows.map(r=>[r.video_id,r]));
     const checkedOnlyIds=[];
+    const missingIds=[];
 
     for(const id of ids){
       const base=expected.get(id),v=byId.get(id),s=v?.snippet,d=v?.liveStreamingDetails??{};
       if(!base||!v||!s){
         missing++;
-        checkedOnlyIds.push(id);
+        missingIds.push(id);
         continue;
       }
       if(!CHANNEL.test(base.publisher_channel_id??'')||s.channelId!==base.publisher_channel_id)throw Error('publisher mismatch');
@@ -124,6 +125,13 @@ export async function refreshKnownTodayLifecycle(env,{fetchImpl=fetch,now=new Da
         SET checked_at=?
         WHERE video_id IN (${placeholders})`)
         .bind(observed_at,...checkedOnlyIds).run();
+    }
+    if(missingIds.length){
+      const placeholders=missingIds.map(()=>'?').join(',');
+      await env.DB.prepare(`UPDATE public_today_canonical
+        SET lifecycle_state='unknown', checked_at=?
+        WHERE video_id IN (${placeholders}) AND lifecycle_state!='ended'`)
+        .bind(observed_at,...missingIds).run();
     }
 
     if(rows.length<limit)break;
