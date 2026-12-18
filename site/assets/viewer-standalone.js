@@ -171,6 +171,7 @@ let subtitleOverlayDirty=false;
 let viewerReadyForPlayers=false;
 let settingsTouchedByUser=false;
 let equalAudioAll=false;
+const equalAudioMutedIds=new Set();
 let lockedIndex=workspaceLayout==='focus'?primaryIndex:null;
 // "focus" is accepted only as a legacy URL marker for Lock. Runtime geometry
 // stays sidebar for both Carousel and Lock so PTT never changes containers/rows.
@@ -353,8 +354,8 @@ function setLayoutPreset(preset){
  pttLayoutTransitionDepth+=1;
  try{
   if(preset==='equal'){layout='equal';lockedIndex=null}
-  else if(preset==='focus'){layout='primary';lockedIndex=primaryIndex;equalAudioAll=false}
-  else{layout='primary';lockedIndex=null;equalAudioAll=false}
+  else if(preset==='focus'){layout='primary';lockedIndex=primaryIndex;equalAudioAll=false;equalAudioMutedIds.clear()}
+  else{layout='primary';lockedIndex=null;equalAudioAll=false;equalAudioMutedIds.clear()}
   workspaceLayout='sidebar';
   carousel.checked=preset!=='equal';
   secondaryOffset=0;
@@ -887,7 +888,9 @@ function applyLayout(){
 function isIndexAudioActive(index){
  if(watchMode!=='multi'||streams.length<2)return false;
  if(focusConcealsIndex(index))return false;
- if(equalAudioAll&&currentLayoutPreset()==='equal')return true;
+ if(equalAudioAll&&currentLayoutPreset()==='equal'){
+  return !equalAudioMutedIds.has(String(streams[index]?.videoId||''));
+ }
  return index===audioMaster;
 }
 function syncAudioVisualState(){
@@ -902,9 +905,9 @@ function syncAudioVisualState(){
    btn.classList.toggle('is-active',active);
    btn.textContent=active?'🔊':'🔇';
    const name=streams[index]?.label||'此頻道';
-   btn.title=active
-    ?(equalAudioAll&&currentLayoutPreset()==='equal'?'點一下改為只聽：'+name:'目前發聲中：'+name)
-    :'切換為只聽：'+name;
+   btn.title=equalAudioAll&&currentLayoutPreset()==='equal'
+    ?(active?'將此頻道靜音：'+name:'取消靜音：'+name)
+    :(active?'目前發聲中：'+name:'切換為只聽：'+name);
    btn.setAttribute('aria-label',btn.title);
   }
  });
@@ -912,6 +915,7 @@ function syncAudioVisualState(){
 function setEqualAudioMode(allOn){
  if(watchMode!=='multi'||streams.length<2||currentLayoutPreset()!=='equal')return;
  equalAudioAll=Boolean(allOn);
+ equalAudioMutedIds.clear();
  if(equalAudioAll){
   players.forEach((player,index)=>{
    if(!player||focusConcealsIndex(index))return;
@@ -925,7 +929,19 @@ function setEqualAudioMode(allOn){
 function focusAudioOnIndex(index){
  if(index<0||index>=streams.length)return;
  if(currentLayoutPreset()==='equal'){
-  equalAudioAll=false;
+  if(equalAudioAll){
+   const id=String(streams[index]?.videoId||'');
+   if(!id)return;
+   if(equalAudioMutedIds.has(id)){
+    equalAudioMutedIds.delete(id);
+    try{players[index]?.unMute?.()}catch{}
+   }else{
+    equalAudioMutedIds.add(id);
+    try{players[index]?.mute?.()}catch{}
+   }
+   syncAudioVisualState();
+   return;
+  }
   setAudioMaster(index);
   renderControls();
  }else{
@@ -1157,7 +1173,12 @@ function mountPlayerAt(index,autoplay=false,seekSeconds=null){
      pauseViewerIfConcealed(event.target,{armResume:Boolean(autoplay)});
      return;
     }
-    try{if(index===audioMaster||(equalAudioAll&&currentLayoutPreset()==='equal'))event.target.unMute();else event.target.mute()}catch{}
+    try{
+     const shouldUnmute=equalAudioAll&&currentLayoutPreset()==='equal'
+      ?!equalAudioMutedIds.has(String(streams[index]?.videoId||''))
+      :index===audioMaster;
+     if(shouldUnmute)event.target.unMute();else event.target.mute();
+    }catch{}
     if(autoplay){
      try{event.target.playVideo()}catch{}
     }
