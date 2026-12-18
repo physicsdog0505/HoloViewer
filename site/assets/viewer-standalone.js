@@ -23,7 +23,10 @@ const streams=[...new Set(rawStreamParams.map(s=>String(s||'').trim()).filter(id
 let layout=['equal','primary'].includes(params.get('layout'))?params.get('layout'):'equal';
 let workspaceLayout=['sidebar','focus'].includes(params.get('workspace'))?params.get('workspace'):'sidebar';
 let primaryIndex=Math.max(0,Math.min(Math.max(0,streams.length-1),Number(params.get('primary'))||0));
-let audioMaster=primaryIndex;
+const rawAudioParam=params.get('audio');
+let audioMaster=rawAudioParam!==null&&/^\d+$/.test(rawAudioParam)
+ ?Math.max(0,Math.min(Math.max(0,streams.length-1),Number(rawAudioParam)))
+ :primaryIndex;
 let watchMode=params.get('mode')==='multi'||streams.length>1?'multi':'single';
 const requestedPttMode=params.get('ptt')||'live';
 const collabEventId=String(params.get('collab_event')||'');
@@ -1348,12 +1351,15 @@ function showCollabWaiting(message='目前沒有符合這個多人連動狀態�
 function removeMultiStreamInternal(index,{allowEmpty=false,deferUi=false}={}){
  if(watchMode!=='multi'||(!allowEmpty&&streams.length<=1)||index<0||index>=streams.length)return;
  const removedWasPrimary=index===primaryIndex;
+ const removedWasAudioMaster=index===audioMaster;
+ const removedId=String(streams[index]?.videoId||'');
  const removedPlayer=players[index];
  const removedCard=playerCards[index];
 
  streams.splice(index,1);
  players.splice(index,1);
  playerCards.splice(index,1);
+ equalAudioMutedIds.delete(removedId);
  prewarmedIndexes.clear();
  removedCard?.remove();
  try{removedPlayer?.destroy()}catch{}
@@ -1368,7 +1374,9 @@ function removeMultiStreamInternal(index,{allowEmpty=false,deferUi=false}={}){
  }
  if(index<primaryIndex)primaryIndex-=1;
  else if(removedWasPrimary)primaryIndex=Math.min(index,streams.length-1);
- audioMaster=primaryIndex;
+ if(index<audioMaster)audioMaster-=1;
+ else if(removedWasAudioMaster)audioMaster=primaryIndex;
+ audioMaster=Math.max(0,Math.min(streams.length-1,audioMaster));
  if(currentLayoutPreset()==='focus')lockedIndex=primaryIndex;
  secondaryOffset=0;
 
@@ -1376,7 +1384,11 @@ function removeMultiStreamInternal(index,{allowEmpty=false,deferUi=false}={}){
  if(deferUi)return;
  renderControls();
  applyLayout();
- setAudioMaster(primaryIndex);
+ if(equalAudioAll&&currentLayoutPreset()==='equal'){
+  syncAudioVisualState();
+ }else{
+  setAudioMaster(audioMaster);
+ }
  renderLiveRail(catalogRows);
  updateUrl();
  if(removedWasPrimary)resolvePrimaryPtt();
@@ -1444,7 +1456,7 @@ function collabStreams(event){
  if(rows.length<3)return rows;
  const counts=new Map();
  const tagsPerRow=rows.map(row=>{
-  const tags=new Set((String(row?.title||'').match(/#[^\s#【】「」『』\[\]()（）<>≪≫、。!！?？/／]+/gu)||[]).map(t=>t.toUpperCase()));
+  const tags=new Set((String(row?.title||'').match(/[#＃][^\s#＃【】「」『』\[\]()（）<>≪≫、。!！?？/／]+/gu)||[]).map(t=>t.replace(/^＃/,'#').toUpperCase()));
   tags.forEach(t=>counts.set(t,(counts.get(t)||0)+1));
   return tags;
  });

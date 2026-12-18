@@ -635,7 +635,7 @@ function collabEventStreams(event){
  if(rows.length<3)return rows;
  const counts=new Map();
  const tagsPerRow=rows.map(row=>{
-  const tags=new Set((String(row?.title||'').match(/#[^\s#【】「」『』\[\]()（）<>≪≫、。!！?？/／]+/gu)||[]).map(t=>t.toUpperCase()));
+  const tags=new Set((String(row?.title||'').match(/[#＃][^\s#＃【】「」『』\[\]()（）<>≪≫、。!！?？/／]+/gu)||[]).map(t=>t.replace(/^＃/,'#').toUpperCase()));
   tags.forEach(t=>counts.set(t,(counts.get(t)||0)+1));
   return tags;
  });

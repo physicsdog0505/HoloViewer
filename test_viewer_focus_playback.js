@@ -353,6 +353,21 @@ function standaloneRuntime() {
   assert(!kept.includes(mk(2, "ended").video_id), "explicitly ended stream is removed");
   const allEnded = { streams: [mk(0, "ended"), mk(1, "ended")] };
   assert.equal(ctx.selectLiveCollabRows(allEnded).length, 0, "all-ended collab returns empty list");
+
+  // Dominant hashtag filter handles fullwidth ＃ and drops unrelated stray streams
+  const mixedHash = {
+    streams: [
+      { video_id: "mk000000001", title: "【#ホロ年末CUP2026】A" },
+      { video_id: "mk000000002", title: "【＃ホロ年末CUP2026】B" },
+      { video_id: "mk000000003", title: "【#ホロ年末CUP2026】C" },
+      { video_id: "stray000001", title: "VCRSTORY #6" },
+    ],
+  };
+  assert.deepEqual(
+    Array.from(ctx.collabStreams(mixedHash)).map(r => r.video_id),
+    ["mk000000001", "mk000000002", "mk000000003"],
+    "fullwidth ＃ must match dominant ASCII # hashtag while dropping unrelated stray streams"
+  );
 }
 
 console.log("Focus playback, lazy-mount, carousel pre-warm, and iframe policy regression tests passed.");
