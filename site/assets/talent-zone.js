@@ -97,7 +97,11 @@
   }
 
   function viewerUrl(videoId) {
-    return `/viewer/?stream=${encodeURIComponent(videoId)}`;
+    const entry = state.vodById.get(videoId) || (state.data && (state.data.recent_streams || []).find((v) => v.id === videoId));
+    if (entry && entry.w) {
+      return `/viewer/?stream=${encodeURIComponent(videoId)}&ptt=video&w=${encodeURIComponent(entry.w)}`;
+    }
+    return `/viewer/?stream=${encodeURIComponent(videoId)}&ptt=video`;
   }
 
   function ytUrl(videoId, startSec = 0) {

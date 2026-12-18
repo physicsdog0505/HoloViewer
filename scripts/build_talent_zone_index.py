@@ -430,6 +430,30 @@ def load_music_tracks(music_dir: Path, video_id: str) -> list[dict[str, Any]]:
     return tracks
 
 
+def _to_base36(n: int) -> str:
+    chars = "0123456789abcdefghijklmnopqrstuvwxyz"
+    if n <= 0:
+        return "0"
+    out = []
+    while n:
+        n, r = divmod(n, 36)
+        out.append(chars[r])
+    return "".join(reversed(out))
+
+
+def encode_compact_window(video_id: str, actual_start: str | None, actual_end: str | None) -> str | None:
+    if not actual_start or not actual_end:
+        return None
+    try:
+        st = int(datetime.fromisoformat(str(actual_start).replace("Z", "+00:00")).timestamp())
+        en = int(datetime.fromisoformat(str(actual_end).replace("Z", "+00:00")).timestamp())
+    except Exception:
+        return None
+    if en <= st:
+        return None
+    return f"{video_id}.{_to_base36(st)}.{_to_base36(max(1, en - st))}"
+
+
 def load_curated_overrides(curated_dir: Path | None) -> dict[str, dict[str, Any]]:
     if not curated_dir or not curated_dir.exists():
         return {}
@@ -582,6 +606,9 @@ def build_talent_index(
             vod_entry["game_genre"] = meta["game_genre"]
         if tracks:
             vod_entry["tracks"] = tracks
+        compact_w = encode_compact_window(vid, r["actual_start"], r["actual_end"])
+        if compact_w:
+            vod_entry["w"] = compact_w
 
         if len(recent_streams) < 4:
             recent_streams.append(vod_entry)
