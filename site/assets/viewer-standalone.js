@@ -118,6 +118,8 @@ const syncPlayback=document.getElementById('syncPlayback');
 const playAll=document.getElementById('playAll');
 const pauseAll=document.getElementById('pauseAll');
 const equalAudioGroup=document.getElementById('equalAudioGroup');
+const collabAutoSyncControl=document.getElementById('collabAutoSyncControl');
+const collabAutoSyncInput=document.getElementById('collabAutoSync');
 const carousel=document.getElementById('focusCarousel');
 const carouselControl=document.getElementById('carouselControl');
 const carouselIntervalGroup=document.getElementById('carouselIntervalGroup');
@@ -172,6 +174,7 @@ let viewerReadyForPlayers=false;
 let settingsTouchedByUser=false;
 let equalAudioAll=false;
 const equalAudioMutedIds=new Set();
+let collabAutoSyncEnabled=false;
 let lockedIndex=workspaceLayout==='focus'?primaryIndex:null;
 // "focus" is accepted only as a legacy URL marker for Lock. Runtime geometry
 // stays sidebar for both Carousel and Lock so PTT never changes containers/rows.
@@ -802,6 +805,11 @@ function renderControls(){
    btn.setAttribute('aria-pressed',String(active));
   });
  }
+ if(collabAutoSyncControl){
+  const showAutoSync=watchMode==='multi'&&collabManaged&&collabKind==='live';
+  collabAutoSyncControl.hidden=!showAutoSync;
+  if(collabAutoSyncInput)collabAutoSyncInput.checked=collabAutoSyncEnabled;
+ }
  persistentPlaybackControls.hidden=!multi;
  const carouselVisible=multi&&currentLayoutPreset()!=='equal';
  focusCarouselStatus.hidden=!carouselVisible;
@@ -1370,11 +1378,15 @@ function removeMultiStreamInternal(index,{allowEmpty=false,deferUi=false}={}){
  updateUrl();
  if(removedWasPrimary)resolvePrimaryPtt();
 }
-function removeMultiStream(index){removeMultiStreamInternal(index,{allowEmpty:false})}
+function removeMultiStream(index){
+ setCollabAutoSync(false);
+ removeMultiStreamInternal(index,{allowEmpty:false});
+}
 function addDraggedLive(row){
  const id=String(row?.video_id||'');
  if(!/^[A-Za-z0-9_-]{11}$/.test(id))return;
  if(streams.some(stream=>stream.videoId===id))return;
+ setCollabAutoSync(false);
  if(watchMode==='single')switchWatchMode('multi');
  appendMultiStream(row);
 }
@@ -1416,7 +1428,10 @@ function hideDragDropOverlay(){
  overlay.hidden=true;
 }
 function handleLiveRailClick(row){
- if(watchMode==='multi')appendMultiStream(row);
+ if(watchMode==='multi'){
+  setCollabAutoSync(false);
+  appendMultiStream(row);
+ }
  else replaceSingleStream(row);
 }
 function collabStreams(event){
@@ -1829,9 +1844,21 @@ function selectLiveCollabRows(event,currentStreams=[]){
  }
  return desired;
 }
+function setCollabAutoSync(enabled,{runNow=false}={}){
+ const next=Boolean(enabled)&&collabManaged&&collabKind==='live';
+ collabAutoSyncEnabled=next;
+ if(collabAutoSyncInput)collabAutoSyncInput.checked=next;
+ clearInterval(collabPollTimer);
+ collabPollTimer=null;
+ if(next){
+  if(runNow)void reconcileLiveCollab();
+  collabPollTimer=setInterval(()=>{if(!document.hidden&&collabAutoSyncEnabled)reconcileLiveCollab()},10000);
+ }
+}
 async function reconcileLiveCollab(){
+ if(!collabAutoSyncEnabled)return;
  const event=await fetchCollabEvent();
- if(!event)return;
+ if(!event||!collabAutoSyncEnabled)return;
  applyCollabEvent(event);
  const desired=selectLiveCollabRows(event,streams);
  desired.forEach(row=>{if(collabState(row)==='live')confirmedLiveIds.add(String(row.video_id))});
@@ -1875,8 +1902,9 @@ async function initCollabManager(){
  applyCollabEvent(event);
  if(collabKind==='vod'&&event?.sync?.available===true&&initViewingTimeline(event))return;
  if(collabKind==='live'){
-  await reconcileLiveCollab();
-  collabPollTimer=setInterval(()=>{if(!document.hidden)reconcileLiveCollab()},10000);
+  // Default OFF so users can freely add/remove streams; turning the toggle ON enables 10s auto-sync.
+  setCollabAutoSync(false);
+  renderControls();
   return;
  }
  if(event?.sync?.available===true){
@@ -3234,6 +3262,9 @@ document.querySelectorAll('[data-layout-preset]').forEach(button=>button.addEven
 equalAudioGroup?.querySelectorAll('[data-equal-audio]').forEach(button=>button.addEventListener('click',()=>{
  setEqualAudioMode(button.dataset.equalAudio==='all');
 }));
+collabAutoSyncInput?.addEventListener('change',()=>{
+ setCollabAutoSync(collabAutoSyncInput.checked,{runNow:collabAutoSyncInput.checked});
+});
 function flashTransport(button){button.classList.add('is-feedback');clearTimeout(button._feedbackTimer);button._feedbackTimer=setTimeout(()=>button.classList.remove('is-feedback'),300)}
 playAll.addEventListener('click',()=>{
  flashTransport(playAll);

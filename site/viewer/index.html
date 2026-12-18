@@ -85,6 +85,11 @@
         <button type="button" data-equal-audio="single" aria-pressed="true" title="只保留一個主視角的聲音">單台發聲</button>
         <button type="button" data-equal-audio="all" aria-pressed="false" title="全部視角同時開聲">全部開聲</button>
       </div>
+      <label class="control-toggle compact-toggle" id="collabAutoSyncControl" title="開啟後會自動補進同場新開播的台並移除已結束的台；手動增減直播時會自動關閉" hidden>
+        <input id="collabAutoSync" type="checkbox">
+        <span class="toggle-ui" aria-hidden="true"></span>
+        <span>自動同步連動</span>
+      </label>
       <div class="control-group" id="focusGroup">
         <div id="focusChoices" class="choice-row" aria-label="選擇主視角"></div>
         <span id="focusCarouselStatus" class="focus-carousel-status" hidden></span>
