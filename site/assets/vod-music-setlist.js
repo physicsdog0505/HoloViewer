@@ -171,11 +171,16 @@
       const controls = document.createElement("div");
       controls.className = "vod-music-controls";
 
+      const transport = document.createElement("div");
+      transport.className = "vod-music-transport";
+
       const prevBtn = document.createElement("button");
       prevBtn.type = "button";
-      prevBtn.className = "vod-music-btn";
-      prevBtn.innerHTML = `<svg width="13" height="13" viewBox="0 0 20 20" style="vertical-align:-2px;margin-right:4px" aria-hidden="true"><rect x="3.2" y="4.8" width="2" height="10.4" rx="1" fill="currentColor"/><path d="M15.8 5.4a1 1 0 0 0-1.52-.85l-7.5 4.6a1 1 0 0 0 0 1.7l7.5 4.6a1 1 0 0 0 1.52-.85V5.4z" fill="currentColor"/></svg><span></span>`;
-      prevBtn.querySelector("span").textContent = i18nT("vodPrev", null, "上一首");
+      prevBtn.className = "vod-music-icon-btn";
+      const prevTxt = i18nT("vodPrev", null, "上一首");
+      prevBtn.setAttribute("aria-label", prevTxt);
+      prevBtn.title = prevTxt;
+      prevBtn.innerHTML = `<svg width="17" height="17" viewBox="0 0 20 20" aria-hidden="true"><rect x="3.2" y="4.6" width="2" height="10.8" rx="1" fill="currentColor"/><path d="M16 5.2a1 1 0 0 0-1.54-.84l-7.6 4.8a1 1 0 0 0 0 1.68l7.6 4.8A1 1 0 0 0 16 14.8V5.2z" fill="currentColor"/></svg>`;
       prevBtn.onclick = () => {
         const idx = lastActivePos > 0 ? lastActivePos - 1 : 0;
         if (tracks[idx]) seekToTrack(tracks[idx]);
@@ -183,25 +188,36 @@
 
       const nextBtn = document.createElement("button");
       nextBtn.type = "button";
-      nextBtn.className = "vod-music-btn";
-      nextBtn.innerHTML = `<span></span><svg width="13" height="13" viewBox="0 0 20 20" style="vertical-align:-2px;margin-left:4px" aria-hidden="true"><path d="M4.2 5.4a1 1 0 0 1 1.52-.85l7.5 4.6a1 1 0 0 1 0 1.7l-7.5 4.6a1 1 0 0 1-1.52-.85V5.4z" fill="currentColor"/><rect x="14.8" y="4.8" width="2" height="10.4" rx="1" fill="currentColor"/></svg>`;
-      nextBtn.querySelector("span").textContent = i18nT("vodNext", null, "下一首");
+      nextBtn.className = "vod-music-icon-btn";
+      const nextTxt = i18nT("vodNext", null, "下一首");
+      nextBtn.setAttribute("aria-label", nextTxt);
+      nextBtn.title = nextTxt;
+      nextBtn.innerHTML = `<svg width="17" height="17" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 5.2a1 1 0 0 1 1.54-.84l7.6 4.8a1 1 0 0 1 0 1.68l-7.6 4.8A1 1 0 0 1 4 14.8V5.2z" fill="currentColor"/><rect x="14.8" y="4.6" width="2" height="10.8" rx="1" fill="currentColor"/></svg>`;
       nextBtn.onclick = () => {
         const idx = lastActivePos >= 0 && lastActivePos + 1 < tracks.length ? lastActivePos + 1 : 0;
         if (tracks[idx]) seekToTrack(tracks[idx]);
       };
 
-      const skipLabel = document.createElement("label");
-      skipLabel.className = "vod-music-skip-toggle";
-      const skipChk = document.createElement("input");
-      skipChk.type = "checkbox";
-      skipChk.checked = skipTalkEnabled;
-      skipChk.onchange = () => {
-        skipTalkEnabled = skipChk.checked;
-      };
-      skipLabel.append(skipChk, document.createTextNode(i18nT("vodSkipTalk", null, " Skip 雜談")));
+      const countPill = document.createElement("span");
+      countPill.className = "vod-music-count";
+      countPill.textContent = `${tracks.length} tracks`;
 
-      controls.append(prevBtn, nextBtn, skipLabel);
+      transport.append(prevBtn, nextBtn, countPill);
+
+      const skipBtn = document.createElement("button");
+      skipBtn.type = "button";
+      skipBtn.className = "vod-music-skip-pill" + (skipTalkEnabled ? " is-active" : "");
+      skipBtn.setAttribute("aria-pressed", String(skipTalkEnabled));
+      const skipText = String(i18nT("vodSkipTalk", null, "Skip 雜談")).trim();
+      skipBtn.innerHTML = `<span class="vod-music-skip-dot" aria-hidden="true"></span><span></span>`;
+      skipBtn.querySelector("span:last-child").textContent = skipText;
+      skipBtn.onclick = () => {
+        skipTalkEnabled = !skipTalkEnabled;
+        skipBtn.classList.toggle("is-active", skipTalkEnabled);
+        skipBtn.setAttribute("aria-pressed", String(skipTalkEnabled));
+      };
+
+      controls.append(transport, skipBtn);
       paneEl.appendChild(controls);
 
       const list = document.createElement("div");

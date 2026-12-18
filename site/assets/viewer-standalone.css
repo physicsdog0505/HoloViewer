@@ -766,20 +766,27 @@ body.immersive .viewer-workspace.workspace-focus.layout-primary{
 }
 
 /* Lightweight VOD Setlist Panel (#595) */
-.vod-music-setlist-pane{flex:1 1 auto;min-height:0;display:flex;flex-direction:column;background:var(--surface,#fffdfa);overflow:hidden}
+.vod-music-setlist-pane{flex:1 1 auto;min-height:0;display:flex;flex-direction:column;background:#111114;color:#f3f2f0;overflow:hidden}
 .vod-music-setlist-pane[hidden]{display:none!important}
-.vod-music-controls{display:flex;align-items:center;gap:6px;padding:8px 10px;border-bottom:1px solid var(--line,#e6e1da);background:var(--surface-2,#f1efeb);flex-wrap:wrap}
-.vod-music-btn{border:1px solid var(--line,#d8d3cc);background:#fff;border-radius:8px;padding:4px 9px;font-size:12px;font-weight:700;cursor:pointer}
-.vod-music-btn:hover{background:#f5e9f0;border-color:#d8b3c9}
-.vod-music-skip-toggle{margin-left:auto;display:inline-flex;align-items:center;gap:4px;font-size:12px;font-weight:700;color:#555;cursor:pointer}
-.vod-music-list{flex:1 1 auto;overflow-y:auto;padding:6px;display:grid;gap:4px;align-content:start}
-.vod-music-item{display:grid;grid-template-columns:52px minmax(0,1fr);align-items:start;gap:8px;padding:7px 8px;border:1px solid transparent;border-radius:9px;background:transparent;text-align:left;cursor:pointer;width:100%}
-.vod-music-item:hover{background:#f1efeb}
-.vod-music-item.active{background:#f5e9f0;border-color:#dfbdd2}
-.vod-music-ts{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:11.5px;font-weight:700;color:#3d7d99;font-variant-numeric:tabular-nums;padding-top:2px}
-.vod-music-copy{display:grid;gap:1px;min-width:0}
-.vod-music-copy strong{font-size:12.5px;line-height:1.35;color:#242321}
-.vod-music-copy small{font-size:11px;color:#77736c}
+.vod-music-controls{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:8px 12px;border-bottom:1px solid rgba(255,255,255,.08);background:rgba(255,255,255,.03)}
+.vod-music-transport{display:inline-flex;align-items:center;gap:6px}
+.vod-music-icon-btn{width:34px;height:34px;border-radius:999px;border:1px solid rgba(255,255,255,.12);background:rgba(255,255,255,.06);color:#f3f2f0;display:inline-flex;align-items:center;justify-content:center;cursor:pointer;transition:background .14s ease,border-color .14s ease,transform .1s ease}
+.vod-music-icon-btn:hover{background:rgba(227,149,198,.18);border-color:rgba(227,149,198,.42);color:#fff}
+.vod-music-icon-btn:active{transform:scale(.93)}
+.vod-music-count{font-size:11.5px;font-weight:700;color:#8e8e93;margin-left:4px;font-variant-numeric:tabular-nums}
+.vod-music-skip-pill{display:inline-flex;align-items:center;gap:7px;height:30px;padding:0 12px;border-radius:999px;border:1px solid rgba(255,255,255,.14);background:rgba(255,255,255,.05);color:#c7c5c0;font:inherit;font-size:12px;font-weight:700;cursor:pointer;transition:background .15s ease,border-color .15s ease,color .15s ease}
+.vod-music-skip-pill:hover{background:rgba(255,255,255,.1);color:#fff}
+.vod-music-skip-pill.is-active{background:rgba(166,87,136,.28);border-color:rgba(227,149,198,.55);color:#ffd6ee}
+.vod-music-skip-dot{width:8px;height:8px;border-radius:999px;background:#6e6e73;transition:background .15s ease,box-shadow .15s ease}
+.vod-music-skip-pill.is-active .vod-music-skip-dot{background:#e395c6;box-shadow:0 0 8px rgba(227,149,198,.8)}
+.vod-music-list{flex:1 1 auto;overflow-y:auto;padding:6px 8px;display:grid;gap:3px;align-content:start}
+.vod-music-item{display:grid;grid-template-columns:52px minmax(0,1fr);align-items:start;gap:8px;padding:8px 10px;border:1px solid transparent;border-radius:10px;background:transparent;text-align:left;cursor:pointer;width:100%;transition:background .14s ease,border-color .14s ease}
+.vod-music-item:hover{background:rgba(255,255,255,.06)}
+.vod-music-item.active{background:rgba(166,87,136,.2);border-color:rgba(227,149,198,.38)}
+.vod-music-ts{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12px;font-weight:700;color:#8fd2ef;font-variant-numeric:tabular-nums;padding-top:1px}
+.vod-music-copy{display:grid;gap:2px;min-width:0}
+.vod-music-copy strong{font-size:13px;line-height:1.38;color:#f3f2f0;font-weight:700}
+.vod-music-copy small{font-size:11.5px;color:#989690}
 
 /* Desktop-only right sidebar (PTT / YouTube Chat / Setlist) toggle & immersive bar */
 .viewer-immersive-bar{display:none}
