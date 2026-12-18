@@ -41,6 +41,7 @@
     searchClear: document.getElementById("tzSearchClear"),
     randomBtn: document.getElementById("tzRandomBtn"),
     newsStrip: document.getElementById("tzNewsStrip"),
+    liveStrip: document.getElementById("tzLiveStrip"),
     recentStrip: document.getElementById("tzRecentStrip"),
     energyModal: document.getElementById("tzEnergyModal"),
     energyStage: document.getElementById("tzEnergyStage"),
@@ -81,6 +82,9 @@
     allCategory: "all",
     allOrder: "desc",
     allLimit: 36,
+    // Live & Upcoming from public API
+    liveStreams: [],
+    upcomingStreams: [],
   };
 
   function esc(str) {
@@ -495,6 +499,93 @@
         `;
       })
       .join("");
+  }
+
+  function formatScheduleTime(iso) {
+    if (!iso) return "";
+    const dt = new Date(iso);
+    if (Number.isNaN(dt.getTime())) return "";
+    const mm = String(dt.getMonth() + 1).padStart(2, "0");
+    const dd = String(dt.getDate()).padStart(2, "0");
+    const hh = String(dt.getHours()).padStart(2, "0");
+    const mi = String(dt.getMinutes()).padStart(2, "0");
+    return `${mm}/${dd} ${hh}:${mi}`;
+  }
+
+  function renderLiveStrip() {
+    if (!els.liveStrip) return;
+    const all = [...state.liveStreams, ...state.upcomingStreams];
+    if (!all.length) {
+      els.liveStrip.hidden = true;
+      els.liveStrip.innerHTML = "";
+      return;
+    }
+    const heading = state.liveStreams.length && state.upcomingStreams.length
+      ? "Live & Upcoming Livestreams"
+      : state.liveStreams.length
+      ? "Live Now"
+      : "Upcoming Livestreams";
+
+    els.liveStrip.hidden = false;
+    els.liveStrip.innerHTML = `
+      <div class="tz-section-head">
+        <h2>${heading}</h2>
+      </div>
+      <div class="tz-live-grid">
+        ${all
+          .map((s) => {
+            const isLive = s.lifecycle_state === "live";
+            const badge = isLive
+              ? `<span class="tz-badge-tl is-live">${esc(t("liveBadge"))}</span>`
+              : `<span class="tz-badge-tl is-upcoming">${esc(t("upcomingBadge"))}</span>`;
+            const viewers = Number(s.concurrent_viewers);
+            const metaRight = isLive && Number.isFinite(viewers) && viewers > 0
+              ? t("watchingNow", { n: viewers.toLocaleString() })
+              : s.start_at
+              ? t("scheduledAt", { time: formatScheduleTime(s.start_at) })
+              : "";
+            const href = `/viewer/?stream=${encodeURIComponent(s.video_id)}&ptt=live`;
+            return `
+              <article class="tz-card">
+                <a class="tz-card-media" href="${href}">
+                  <img src="${thumbUrl(s.video_id)}" alt="${esc(s.title)}" loading="eager">
+                  ${badge}
+                </a>
+                <div class="tz-card-body">
+                  <div class="tz-card-meta">
+                    <span>${esc(metaRight)}</span>
+                  </div>
+                  <a href="${href}"><h3 class="tz-card-title">${esc(s.title)}</h3></a>
+                </div>
+              </article>
+            `;
+          })
+          .join("")}
+      </div>
+    `;
+  }
+
+  async function fetchLiveAndUpcoming() {
+    if (!state.data || !state.data.talent || !state.data.talent.channel_id) return;
+    const cid = state.data.talent.channel_id;
+    try {
+      const res = await fetch("https://holoviewer-public-api.singlebagel.workers.dev/v1/catalog/today", {
+        mode: "cors",
+        credentials: "omit",
+        headers: { Accept: "application/json" },
+      });
+      if (!res.ok) return;
+      const json = await res.json();
+      const rows = Array.isArray(json.streams) ? json.streams : [];
+      const mine = rows.filter((r) => r && r.channel_id === cid && r.video_id);
+      state.liveStreams = mine.filter((r) => String(r.lifecycle_state || "").toLowerCase() === "live");
+      state.upcomingStreams = mine
+        .filter((r) => String(r.lifecycle_state || "").toLowerCase() === "upcoming")
+        .sort((a, b) => String(a.start_at || "").localeCompare(String(b.start_at || "")));
+      renderLiveStrip();
+    } catch {
+      // Non-blocking: silently ignore network errors
+    }
   }
 
   function renderRecentStrip() {
@@ -1480,9 +1571,11 @@
       renderNewsStrip();
       renderRecentStrip();
       renderActiveView();
+      fetchLiveAndUpcoming();
       i18n.onChange(() => {
         renderHero();
         renderNewsStrip();
+        renderLiveStrip();
         renderRecentStrip();
         renderActiveView();
       });

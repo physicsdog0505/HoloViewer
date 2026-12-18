@@ -55,6 +55,10 @@
       countdownDays: "倒數 {n} 天",
       countdownToday: "就是今天！",
       subPending: "字幕製作中",
+      liveBadge: "LIVE 直播中",
+      upcomingBadge: "即將開播",
+      watchingNow: "{n} 人觀看中",
+      scheduledAt: "預定 {time} 開播",
 
       // Tabs & Search
       tabOverview: "精選總覽",
@@ -149,6 +153,10 @@
       countdownDays: "あと {n} 日",
       countdownToday: "本日開催！",
       subPending: "字幕準備中",
+      liveBadge: "LIVE 配信中",
+      upcomingBadge: "配信予定",
+      watchingNow: "{n} 人視聴中",
+      scheduledAt: "{time} 開始予定",
 
       tabOverview: "おすすめ",
       tabAll: "すべての配信",
@@ -240,6 +248,10 @@
       countdownDays: "In {n} days",
       countdownToday: "Today!",
       subPending: "Subtitling",
+      liveBadge: "LIVE NOW",
+      upcomingBadge: "UPCOMING",
+      watchingNow: "{n} watching",
+      scheduledAt: "Starts {time}",
 
       tabOverview: "Overview",
       tabAll: "All Streams",

@@ -873,6 +873,48 @@ html[data-theme="dark"] .tz-art-switcher {
   white-space: nowrap;
 }
 
+/* Live Now & Upcoming Livestreams Strip */
+.tz-live-strip {
+  margin: 0 0 24px;
+}
+
+.tz-live-strip[hidden] {
+  display: none !important;
+}
+
+.tz-live-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 16px;
+}
+
+.tz-badge-tl.is-live {
+  background: #d92d3f;
+  color: #fff;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.tz-badge-tl.is-live::before {
+  content: "";
+  width: 7px;
+  height: 7px;
+  border-radius: 999px;
+  background: #fff;
+  animation: tz-live-pulse 1.4s ease-in-out infinite;
+}
+
+@keyframes tz-live-pulse {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.45; transform: scale(0.8); }
+}
+
+.tz-badge-tl.is-upcoming {
+  background: color-mix(in srgb, var(--tz-accent) 92%, #111);
+  color: #fff;
+}
+
 /* Recent Streams Strip right below Hero */
 .tz-recent-strip {
   margin: 6px 0 26px;
