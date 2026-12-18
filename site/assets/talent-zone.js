@@ -82,9 +82,10 @@
     allCategory: "all",
     allOrder: "desc",
     allLimit: 36,
-    // Live & Upcoming from public API
+    // Live & Upcoming + dynamic recent ended streams from public workers
     liveStreams: [],
     upcomingStreams: [],
+    liveRecentStreams: null,
   };
 
   function esc(str) {
@@ -101,11 +102,31 @@
   }
 
   function viewerUrl(videoId) {
-    const entry = state.vodById.get(videoId) || (state.data && (state.data.recent_streams || []).find((v) => v.id === videoId));
+    const entry =
+      state.vodById.get(videoId) ||
+      (state.liveRecentStreams && state.liveRecentStreams.find((v) => v.id === videoId)) ||
+      (state.data && (state.data.recent_streams || []).find((v) => v.id === videoId));
     if (entry && entry.w) {
       return `/viewer/?stream=${encodeURIComponent(videoId)}&ptt=video&w=${encodeURIComponent(entry.w)}`;
     }
     return `/viewer/?stream=${encodeURIComponent(videoId)}&ptt=video`;
+  }
+
+  function encodeCompactWindow(videoId, startIso, endIso) {
+    const sMs = Date.parse(String(startIso || ""));
+    const eMs = Date.parse(String(endIso || ""));
+    if (!/^[A-Za-z0-9_-]{11}$/.test(String(videoId || "")) || !Number.isFinite(sMs) || !Number.isFinite(eMs) || eMs <= sMs) {
+      return "";
+    }
+    const startSec = Math.floor(sMs / 1000);
+    const durSec = Math.max(1, Math.round((eMs - sMs) / 1000));
+    return `${videoId}.${startSec.toString(36)}.${durSec.toString(36)}`;
+  }
+
+  function parseIsoDurationSec(dur) {
+    const m = /^PT(?:(\d+)H)?(?:(\d+)M)?(?:(\d+)S)?$/.exec(String(dur || ""));
+    if (!m) return 0;
+    return Number(m[1] || 0) * 3600 + Number(m[2] || 0) * 60 + Number(m[3] || 0);
   }
 
   function ytUrl(videoId, startSec = 0) {
@@ -570,31 +591,144 @@
   async function fetchLiveAndUpcoming() {
     if (!state.data || !state.data.talent || !state.data.talent.channel_id) return;
     const cid = state.data.talent.channel_id;
-    try {
-      const res = await fetch("https://holoviewer-public-api.singlebagel.workers.dev/v1/catalog/today", {
+    const YT_BASE = "https://holoviewer-youtube-static-assets.singlebagel.workers.dev";
+    const SUB_INDEX_URL = "https://holoviewer-vod-subtitles-static-assets.singlebagel.workers.dev/data/subtitles/index.json";
+
+    const [todayRes, manifestRes, subRes] = await Promise.allSettled([
+      fetch("https://holoviewer-public-api.singlebagel.workers.dev/v1/catalog/today", {
         mode: "cors",
         credentials: "omit",
         headers: { Accept: "application/json" },
-      });
-      if (!res.ok) return;
-      const json = await res.json();
-      const rows = Array.isArray(json.streams) ? json.streams : [];
-      const mine = rows.filter((r) => r && r.channel_id === cid && r.video_id);
+      }).then((r) => (r.ok ? r.json() : null)),
+      fetch(`${YT_BASE}/youtube/v1/manifest.json`, {
+        mode: "cors",
+        credentials: "omit",
+        headers: { Accept: "application/json" },
+      }).then((r) => (r.ok ? r.json() : null)),
+      fetch(SUB_INDEX_URL, {
+        mode: "cors",
+        credentials: "omit",
+        headers: { Accept: "application/json" },
+      }).then((r) => (r.ok ? r.json() : null)),
+    ]);
+
+    const subIds = new Set(
+      subRes.status === "fulfilled" && subRes.value && Array.isArray(subRes.value.videos)
+        ? subRes.value.videos
+        : []
+    );
+
+    const endedCandidates = new Map();
+
+    // 1. Live, Upcoming & today's freshly ended streams from /v1/catalog/today
+    if (todayRes.status === "fulfilled" && todayRes.value && Array.isArray(todayRes.value.streams)) {
+      const mine = todayRes.value.streams.filter((r) => r && r.channel_id === cid && r.video_id);
       state.liveStreams = mine.filter((r) => String(r.lifecycle_state || "").toLowerCase() === "live");
       state.upcomingStreams = mine
         .filter((r) => String(r.lifecycle_state || "").toLowerCase() === "upcoming")
         .sort((a, b) => String(a.start_at || "").localeCompare(String(b.start_at || "")));
+      mine
+        .filter((r) => String(r.lifecycle_state || "").toLowerCase() === "ended")
+        .forEach((r) => {
+          const startIso = r.actual_start || r.start_at || r.observed_at || "";
+          const endIso = r.actual_end || r.end_at || "";
+          const dateStr = String(startIso).slice(0, 10);
+          endedCandidates.set(r.video_id, {
+            id: r.video_id,
+            title: r.title || "",
+            date: dateStr,
+            year: dateStr.slice(0, 4),
+            duration: Number(r.duration_seconds || 0) || (startIso && endIso ? Math.max(0, Math.round((Date.parse(endIso) - Date.parse(startIso)) / 1000)) : 0),
+            has_zh_sub: subIds.size ? subIds.has(r.video_id) : false,
+            category: "game",
+            sub_tags: [],
+            collabs: [],
+            w: encodeCompactWindow(r.video_id, startIso, endIso),
+            _sortTs: Date.parse(startIso || endIso || "") || 0,
+          });
+        });
       renderLiveStrip();
+    }
+
+    // 2. Latest month's ended streams from YouTube static assets worker (auto-catches newly ended streams!)
+    try {
+      const manifest = manifestRes.status === "fulfilled" ? manifestRes.value : null;
+      const months = manifest && Array.isArray(manifest.months) ? manifest.months : [];
+      const latestMonth = months.length ? months[months.length - 1] : null;
+      if (latestMonth && latestMonth.path) {
+        const mRes = await fetch(`${YT_BASE}/${String(latestMonth.path).replace(/^\/+/, "")}`, {
+          mode: "cors",
+          credentials: "omit",
+          headers: { Accept: "application/json" },
+        });
+        if (mRes.ok) {
+          const mJson = await mRes.json();
+          const videos = Array.isArray(mJson.videos) ? mJson.videos : [];
+          videos
+            .filter((v) => v && v.channel_id === cid && v.video_id && v.actual_start && v.actual_end)
+            .forEach((v) => {
+              const dateStr = String(v.actual_start || v.published_at || "").slice(0, 10);
+              endedCandidates.set(v.video_id, {
+                id: v.video_id,
+                title: v.title || "",
+                date: dateStr,
+                year: dateStr.slice(0, 4),
+                duration: parseIsoDurationSec(v.duration) || Math.max(0, Math.round((Date.parse(v.actual_end) - Date.parse(v.actual_start)) / 1000)),
+                has_zh_sub: subIds.size ? subIds.has(v.video_id) : false,
+                category: "game",
+                sub_tags: [],
+                collabs: [],
+                w: encodeCompactWindow(v.video_id, v.actual_start, v.actual_end),
+                _sortTs: Date.parse(v.actual_start || v.published_at || "") || 0,
+              });
+            });
+        }
+      }
     } catch {
-      // Non-blocking: silently ignore network errors
+      // Non-blocking
+    }
+
+    // 3. Merge with static recent_streams & refresh subtitle availability
+    const staticRecent = Array.isArray(state.data.recent_streams) ? state.data.recent_streams : state.data.vods.slice(0, 4);
+    const merged = new Map();
+    staticRecent.forEach((v) => {
+      const copy = { ...v, _sortTs: Date.parse(v.date || "") || 0 };
+      if (subIds.size && subIds.has(v.id)) copy.has_zh_sub = true;
+      merged.set(v.id, copy);
+    });
+    endedCandidates.forEach((liveItem, vid) => {
+      const existing = merged.get(vid) || state.vodById.get(vid);
+      if (existing) {
+        const updated = {
+          ...existing,
+          has_zh_sub: subIds.size ? subIds.has(vid) : existing.has_zh_sub,
+          w: existing.w || liveItem.w,
+          _sortTs: liveItem._sortTs || Date.parse(existing.date || "") || 0,
+        };
+        merged.set(vid, updated);
+      } else {
+        merged.set(vid, liveItem);
+      }
+    });
+
+    const sortedTop4 = [...merged.values()]
+      .sort((a, b) => (b._sortTs || 0) - (a._sortTs || 0) || String(b.date || "").localeCompare(String(a.date || "")))
+      .slice(0, 4);
+
+    if (sortedTop4.length) {
+      state.liveRecentStreams = sortedTop4;
+      renderRecentStrip();
     }
   }
 
   function renderRecentStrip() {
     if (!els.recentStrip || !state.data) return;
-    const list = state.data.recent_streams && state.data.recent_streams.length
-      ? state.data.recent_streams
-      : state.data.vods.slice(0, 4);
+    const list =
+      state.liveRecentStreams && state.liveRecentStreams.length
+        ? state.liveRecentStreams
+        : state.data.recent_streams && state.data.recent_streams.length
+        ? state.data.recent_streams
+        : state.data.vods.slice(0, 4);
     if (!list.length) {
       els.recentStrip.innerHTML = "";
       return;
