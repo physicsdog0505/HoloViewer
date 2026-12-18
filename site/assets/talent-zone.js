@@ -742,7 +742,6 @@
         ${list
           .map((v) => {
             const dur = formatDuration(v.duration);
-            const pendingBadge = v.has_zh_sub ? "" : `<span class="tz-badge-tl is-pending">${esc(t("subPending"))}</span>`;
             const tagHtml = v.game_name
               ? `<span class="tz-tag is-accent">${esc(locGame(v.game_id, v.game_name))}</span>`
               : (v.sub_tags && v.sub_tags[0] ? `<span class="tz-tag is-accent">${esc(locTag(v.sub_tags[0]))}</span>` : "");
@@ -750,7 +749,6 @@
               <article class="tz-card">
                 <a class="tz-card-media" href="${viewerUrl(v.id)}">
                   <img src="${thumbUrl(v.id)}" alt="${esc(v.title)}" loading="eager">
-                  ${pendingBadge}
                   ${dur ? `<span class="tz-badge-br">${dur}</span>` : ""}
                 </a>
                 <div class="tz-card-body">
