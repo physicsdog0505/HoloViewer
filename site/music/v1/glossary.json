@@ -1,7 +1,7 @@
 {
   "schema_version": "holodocchi.music.glossary.v1",
-  "generated_at": "2026-12-18T01:08:39Z",
-  "song_count": 7562,
+  "generated_at": "2026-12-18T01:17:03Z",
+  "song_count": 7572,
   "songs": {
     "song_0016f34e66": {
       "song_id": "song_0016f34e66",
@@ -32213,7 +32213,7 @@
         "無限",
         "夢幻"
       ],
-      "performance_count": 3,
+      "performance_count": 4,
       "first_seen_at": "2026-12-14T12:06:29Z",
       "updated_at": "2026-12-14T13:24:51Z"
     },
@@ -32669,7 +32669,7 @@
         "Rising Hope - LiSA",
         "魔法科高中的劣等生片頭曲"
       ],
-      "performance_count": 65,
+      "performance_count": 66,
       "first_seen_at": "2026-12-14T01:48:35Z",
       "updated_at": "2026-12-14T13:24:51Z"
     },
@@ -35614,6 +35614,19 @@
       "performance_count": 1,
       "first_seen_at": "2026-12-14T12:06:29Z",
       "updated_at": "2026-12-14T12:06:29Z"
+    },
+    "song_46a19a7e38": {
+      "song_id": "song_46a19a7e38",
+      "canonical_key": "千本桜senbonzakura||黒うさpfeat初音ミク",
+      "title_canonical": "千本桜 [Senbonzakura]",
+      "original_artist": "黒うさP feat. 初音ミク",
+      "aliases": [
+        "千本桜 [Senbonzakura]",
+        "黒うさP feat. 初音ミク"
+      ],
+      "performance_count": 1,
+      "first_seen_at": "2026-12-18T01:16:50Z",
+      "updated_at": "2026-12-18T01:16:50Z"
     },
     "song_46b3f1b4aa": {
       "song_id": "song_46b3f1b4aa",
@@ -47723,6 +47736,19 @@
       "first_seen_at": "2026-12-13T18:28:13Z",
       "updated_at": "2026-12-14T12:06:29Z"
     },
+    "song_5d2b884420": {
+      "song_id": "song_5d2b884420",
+      "canonical_key": "睡蓮花suirenka||湘南乃風",
+      "title_canonical": "睡蓮花 [Suirenka]",
+      "original_artist": "湘南乃風",
+      "aliases": [
+        "睡蓮花 [Suirenka]",
+        "湘南乃風"
+      ],
+      "performance_count": 1,
+      "first_seen_at": "2026-12-18T01:16:50Z",
+      "updated_at": "2026-12-18T01:16:50Z"
+    },
     "song_5d2e449dc1": {
       "song_id": "song_5d2e449dc1",
       "canonical_key": "bealllie||ユアネス",
@@ -48035,6 +48061,19 @@
       "performance_count": 55,
       "first_seen_at": "2026-12-13T19:13:52Z",
       "updated_at": "2026-12-14T13:24:51Z"
+    },
+    "song_5dcc75414d": {
+      "song_id": "song_5dcc75414d",
+      "canonical_key": "16の夢旅人2002rokubunnnoichinoyumetabibito2002||樋口了一",
+      "title_canonical": "1/6の夢旅人2002 [Rokubunn No Ichi No Yume Tabibito 2002]",
+      "original_artist": "樋口了一",
+      "aliases": [
+        "1/6の夢旅人2002 [Rokubunn No Ichi No Yume Tabibito 2002]",
+        "樋口了一"
+      ],
+      "performance_count": 1,
+      "first_seen_at": "2026-12-18T01:16:50Z",
+      "updated_at": "2026-12-18T01:16:50Z"
     },
     "song_5dcfef0715": {
       "song_id": "song_5dcfef0715",
@@ -62034,7 +62073,7 @@
         "Pen-Pineapple-Apple-Pen",
         "Pikotaro"
       ],
-      "performance_count": 2,
+      "performance_count": 3,
       "first_seen_at": "2026-12-14T12:06:29Z",
       "updated_at": "2026-12-14T12:06:29Z"
     },
@@ -71105,6 +71144,19 @@
       "first_seen_at": "2026-12-14T05:33:30Z",
       "updated_at": "2026-12-14T05:33:30Z"
     },
+    "song_8a54972fe8": {
+      "song_id": "song_8a54972fe8",
+      "canonical_key": "オドループoddloop||フレデリック",
+      "title_canonical": "オドループ [OddLoop]",
+      "original_artist": "フレデリック",
+      "aliases": [
+        "オドループ [OddLoop]",
+        "フレデリック"
+      ],
+      "performance_count": 1,
+      "first_seen_at": "2026-12-18T01:16:50Z",
+      "updated_at": "2026-12-18T01:16:50Z"
+    },
     "song_8a5e43cc63": {
       "song_id": "song_8a5e43cc63",
       "canonical_key": "カタオモイ||aimer",
@@ -72787,7 +72839,7 @@
         "フィンズ",
         "角巻わため - Fins"
       ],
-      "performance_count": 7,
+      "performance_count": 8,
       "first_seen_at": "2026-12-14T05:33:30Z",
       "updated_at": "2026-12-14T12:06:29Z"
     },
@@ -81771,7 +81823,7 @@
         "ゴッド・ノウズ",
         "ごっどのうず"
       ],
-      "performance_count": 59,
+      "performance_count": 60,
       "first_seen_at": "2026-12-13T18:28:13Z",
       "updated_at": "2026-12-14T12:06:29Z"
     },
@@ -83585,6 +83637,19 @@
       "performance_count": 1,
       "first_seen_at": "2026-12-14T05:33:30Z",
       "updated_at": "2026-12-14T05:33:30Z"
+    },
+    "song_a3e7329568": {
+      "song_id": "song_a3e7329568",
+      "canonical_key": "リスポーンrespawn||角巻わため",
+      "title_canonical": "リスポーン!! [RESPAWN!!]",
+      "original_artist": "角巻わため",
+      "aliases": [
+        "リスポーン!! [RESPAWN!!]",
+        "角巻わため"
+      ],
+      "performance_count": 1,
+      "first_seen_at": "2026-12-18T01:16:50Z",
+      "updated_at": "2026-12-18T01:16:50Z"
     },
     "song_a3e958e630": {
       "song_id": "song_a3e958e630",
@@ -90131,7 +90196,7 @@
         "刀劍神域OP",
         "刀劍神域 Alicization War of Underworld OP2"
       ],
-      "performance_count": 50,
+      "performance_count": 51,
       "first_seen_at": "2026-12-13T18:28:13Z",
       "updated_at": "2026-12-14T12:06:29Z"
     },
@@ -95637,6 +95702,19 @@
       "performance_count": 1,
       "first_seen_at": "2026-12-14T01:48:35Z",
       "updated_at": "2026-12-14T01:48:35Z"
+    },
+    "song_ba0e13e936": {
+      "song_id": "song_ba0e13e936",
+      "canonical_key": "ペンパイナッポーアッポーペンppaplongver||ピコ太郎",
+      "title_canonical": "ペンパイナッポーアッポーペン (PPAP) (Long ver.)",
+      "original_artist": "ピコ太郎",
+      "aliases": [
+        "ペンパイナッポーアッポーペン (PPAP) (Long ver.)",
+        "ピコ太郎"
+      ],
+      "performance_count": 1,
+      "first_seen_at": "2026-12-18T01:16:50Z",
+      "updated_at": "2026-12-18T01:16:50Z"
     },
     "song_ba118b3db2": {
       "song_id": "song_ba118b3db2",
@@ -106727,6 +106805,19 @@
       "performance_count": 20,
       "first_seen_at": "2026-12-13T18:28:35Z",
       "updated_at": "2026-12-14T12:06:29Z"
+    },
+    "song_cf2fe0d080": {
+      "song_id": "song_cf2fe0d080",
+      "canonical_key": "心拍数#0822shinpakusuu#0822||蝶々pfeat初音ミク",
+      "title_canonical": "心拍数 # 0822 [Shinpakusuu # 0822]",
+      "original_artist": "蝶々P feat.初音ミク",
+      "aliases": [
+        "心拍数 # 0822 [Shinpakusuu # 0822]",
+        "蝶々P feat.初音ミク"
+      ],
+      "performance_count": 1,
+      "first_seen_at": "2026-12-18T01:16:50Z",
+      "updated_at": "2026-12-18T01:16:50Z"
     },
     "song_cf551cf96c": {
       "song_id": "song_cf551cf96c",
@@ -118321,6 +118412,19 @@
       "first_seen_at": "2026-12-14T05:33:30Z",
       "updated_at": "2026-12-14T05:33:30Z"
     },
+    "song_e57713eb39": {
+      "song_id": "song_e57713eb39",
+      "canonical_key": "独りんぼエンヴィーhitorinboenvy||koyori電ポルp",
+      "title_canonical": "独りんぼエンヴィー [Hitorinbo Envy]",
+      "original_artist": "koyori(電ポルP)",
+      "aliases": [
+        "独りんぼエンヴィー [Hitorinbo Envy]",
+        "koyori(電ポルP)"
+      ],
+      "performance_count": 1,
+      "first_seen_at": "2026-12-18T01:16:50Z",
+      "updated_at": "2026-12-18T01:16:50Z"
+    },
     "song_e579bc46b7": {
       "song_id": "song_e579bc46b7",
       "canonical_key": "lovesosweet||嵐",
@@ -129307,6 +129411,19 @@
       "first_seen_at": "2026-12-14T01:48:35Z",
       "updated_at": "2026-12-14T01:48:35Z"
     },
+    "song_fb5f5da705": {
+      "song_id": "song_fb5f5da705",
+      "canonical_key": "夜の踊り子yorunoodoriko||サカナクション",
+      "title_canonical": "夜の踊り子 [Yoru No Odoriko]",
+      "original_artist": "サカナクション",
+      "aliases": [
+        "夜の踊り子 [Yoru No Odoriko]",
+        "サカナクション"
+      ],
+      "performance_count": 1,
+      "first_seen_at": "2026-12-18T01:16:50Z",
+      "updated_at": "2026-12-18T01:16:50Z"
+    },
     "song_fb5f9d8e64": {
       "song_id": "song_fb5f9d8e64",
       "canonical_key": "ラムのラブソング||松谷祐子",
@@ -131411,6 +131528,19 @@
       "performance_count": 1,
       "first_seen_at": "2026-12-14T12:06:29Z",
       "updated_at": "2026-12-14T12:06:29Z"
+    },
+    "song_ff422622d9": {
+      "song_id": "song_ff422622d9",
+      "canonical_key": "新宝島shintakarajima||サカナクション",
+      "title_canonical": "新宝島 [Shin Takarajima]",
+      "original_artist": "サカナクション",
+      "aliases": [
+        "新宝島 [Shin Takarajima]",
+        "サカナクション"
+      ],
+      "performance_count": 1,
+      "first_seen_at": "2026-12-18T01:16:50Z",
+      "updated_at": "2026-12-18T01:16:50Z"
     },
     "song_ff44432e8e": {
       "song_id": "song_ff44432e8e",
