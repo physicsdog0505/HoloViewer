@@ -128,3 +128,24 @@ test('Today read scopes ended to Taipei day while preserving cross-midnight and 
   fixture.raw.close();
  }
 });
+
+test('overnight Taipei window (00:00-05:59) preserves previous evening ended streams until 06:00 rollover',async()=>{
+ const fixture=makeDb();
+ // 2026-11-05 22:00 Asia/Taipei = 2026-11-05T14:00:00Z
+ fixture.add({
+  id:'eveended001',state:'ended',observed:'2026-11-05T14:05:00Z',
+  start:'2026-11-05T10:00:00Z',end:'2026-11-05T14:00:00Z'
+ });
+ try{
+  // At 2026-11-06 01:24 Asia/Taipei (2026-11-05T17:24:00Z), previous evening ended stream stays visible
+  const overnightRes=await readToday(fixture.db,{day:'2026-11-06',now:new Date('2026-11-05T17:24:00Z')});
+  assert.equal(overnightRes.completeness.overnight,true);
+  assert.ok(overnightRes.streams.some(r=>r.video_id==='eveended001'),'evening ended stream must stay visible before 06:00');
+  // At 2026-11-06 06:05 Asia/Taipei (2026-11-05T22:05:00Z), rolls over cleanly
+  const morningRes=await readToday(fixture.db,{day:'2026-11-06',now:new Date('2026-11-05T22:05:00Z')});
+  assert.equal(morningRes.completeness.overnight,false);
+  assert.equal(morningRes.streams.some(r=>r.video_id==='eveended001'),false,'previous evening ended stream clears at 06:00');
+ }finally{
+  fixture.raw.close();
+ }
+});

@@ -165,6 +165,8 @@ export async function readToday(db,{day,limit=200,offset=0,now=new Date(),profil
   const dayStart=requestedStart.toISOString().replace(/\.\d{3}Z$/,'Z');
   const dayEnd=new Date(requestedStart.getTime()+86400000).toISOString().replace(/\.\d{3}Z$/,'Z');
   const carryStart=new Date(requestedStart.getTime()-86400000).toISOString().replace(/\.\d{3}Z$/,'Z');
+  const endedStart=new Date(requestedStart.getTime()-(overnight?18*3600_000:0)).toISOString().replace(/\.\d{3}Z$/,'Z');
+  const endedCarryStart=new Date(Date.parse(endedStart)-86400000).toISOString().replace(/\.\d{3}Z$/,'Z');
   const start=new Date(requestedStart.getTime()-(overnight?86400000:0)).toISOString().replace(/\.\d{3}Z$/,'Z');
   // Profile table is a separate owner-approved migration; legacy SQL remains
   // unchanged until that table is proven available and explicitly enabled.
@@ -206,7 +208,7 @@ export async function readToday(db,{day,limit=200,offset=0,now=new Date(),profil
       c.lifecycle_observed_at DESC,
       c.video_id DESC
     LIMIT ? OFFSET ?`)
-    .bind(dayStart,dayEnd,carryStart,dayStart,dayEnd,dayStart,dayEnd,
+    .bind(endedStart,dayEnd,endedCarryStart,endedStart,dayEnd,endedStart,dayEnd,
       start,dayEnd,start,dayEnd,start,dayEnd,start,dayEnd,dayEnd,
       new Date(Date.parse(start)-86400000).toISOString().replace(/\.\d{3}Z$/,'Z'),
       coverage?.roster_version??'',limit+1,offset).all();
