@@ -19,97 +19,122 @@ function sameLifecycleFacts(base,evidence){
     base.source_label===evidence.source_label;
 }
 
-export async function refreshKnownTodayLifecycle(env,{fetchImpl=fetch,now=new Date(),limit=50}={}){
+export async function refreshKnownTodayLifecycle(env,{fetchImpl=fetch,now=new Date(),limit=50,maxBatches=3}={}){
   if(env?.TODAY_CADENCE_ENABLED!=='true')return {status:'disabled',requests:0,updated:0};
   if(!env?.DB?.prepare||!env?.YOUTUBE_API_KEY)throw Error('Today cadence configuration missing');
   if(!Number.isInteger(limit)||limit<1||limit>50)throw Error('invalid lifecycle refresh limit');
+  if(!Number.isInteger(maxBatches)||maxBatches<1||maxBatches>5)throw Error('invalid lifecycle refresh maxBatches');
 
-  const got=await env.DB.prepare(`
-    SELECT video_id,publisher_channel_id,roster_version,channel_group,title,channel_name,lifecycle_state,
-      lifecycle_observed_at,checked_at,scheduled_start,actual_start,actual_end,source_label,
-      EXISTS(
-        SELECT 1 FROM public_today_websub_events e
-        WHERE e.video_id=public_today_canonical.video_id AND e.status='processed'
-      ) AS from_discovery
-    FROM public_today_canonical
-    WHERE lifecycle_state!='ended'
-    ORDER BY checked_at ASC,video_id ASC
-    LIMIT ?`).bind(limit).all();
-  const rows=got.results??[];
-  const ids=rows.map(r=>r.video_id).filter(id=>ID.test(id??''));
-  if(!ids.length)return {status:'idle',requests:0,updated:0,selected:0};
-
-  const url=new URL('https://www.googleapis.com/youtube/v3/videos');
-  url.searchParams.set('part','snippet,liveStreamingDetails');
-  url.searchParams.set('id',ids.join(','));
-  url.searchParams.set('key',String(env.YOUTUBE_API_KEY));
-  const response=await fetchImpl(url.toString(),{
-    headers:{accept:'application/json'},
-    signal:AbortSignal.timeout(12000)
-  });
-  if(!response.ok)throw Error('YouTube videos.list failed HTTP '+response.status);
-  const payload=await response.json();
-  if(!Array.isArray(payload.items))throw Error('malformed videos.list');
-  const byId=new Map(payload.items.map(item=>[item.id,item]));
-  const expected=new Map(rows.map(r=>[r.video_id,r]));
   const observed_at=now.toISOString().replace(/\.\d{3}Z$/,'Z');
-  let updated=0,missing=0,removed_non_live=0;
-  const unchangedIds=[];
+  let requests=0,selected=0,updated=0,unchanged=0,missing=0,removed_non_live=0;
+  const processedIds=new Set();
 
-  for(const id of ids){
-    const base=expected.get(id),v=byId.get(id),s=v?.snippet,d=v?.liveStreamingDetails??{};
-    if(!base||!v||!s){missing++;continue;}
-    if(!CHANNEL.test(base.publisher_channel_id??'')||s.channelId!==base.publisher_channel_id)throw Error('publisher mismatch');
-    const actualEnd=iso(d.actualEndTime),actualStart=iso(d.actualStartTime),scheduled=iso(d.scheduledStartTime);
-    const hasLivestreamEvidence=Boolean(
-      actualEnd || actualStart || scheduled ||
-      s.liveBroadcastContent==='live' || s.liveBroadcastContent==='upcoming'
-    );
-    if(!hasLivestreamEvidence && Boolean(base.from_discovery)){
-      await env.DB.prepare('DELETE FROM public_today_canonical WHERE video_id=?').bind(id).run();
-      removed_non_live++;
-      continue;
+  for(let batch=0;batch<maxBatches;batch++){
+    const got=await env.DB.prepare(`
+      SELECT video_id,publisher_channel_id,roster_version,channel_group,title,channel_name,lifecycle_state,
+        lifecycle_observed_at,checked_at,scheduled_start,actual_start,actual_end,source_label,
+        EXISTS(
+          SELECT 1 FROM public_today_websub_events e
+          WHERE e.video_id=public_today_canonical.video_id AND e.status='processed'
+        ) AS from_discovery
+      FROM public_today_canonical
+      WHERE lifecycle_state!='ended' AND (checked_at IS NULL OR checked_at<?)
+      ORDER BY
+        CASE lifecycle_state
+          WHEN 'live' THEN 0
+          WHEN 'upcoming' THEN 1
+          ELSE 2
+        END ASC,
+        checked_at ASC,
+        video_id ASC
+      LIMIT ?`).bind(observed_at,limit).all();
+    const rows=(got.results??[]).filter(r=>ID.test(r?.video_id??'')&&!processedIds.has(r.video_id));
+    const ids=rows.map(r=>r.video_id);
+    if(!ids.length){
+      if(batch===0)return {status:'idle',requests:0,updated:0,selected:0};
+      break;
     }
-    const lifecycle=actualEnd?'ended':s.liveBroadcastContent==='live'?'live':
-      s.liveBroadcastContent==='upcoming'?'upcoming':actualStart?'live':'unknown';
-    const evidence={
-      video_id:id,
-      channel_id:base.publisher_channel_id,
-      roster_version:base.roster_version,
-      group:base.channel_group,
-      title:String(s.title??base.title??''),
-      channel_name:String(s.channelTitle??base.channel_name??''),
-      lifecycle_state:lifecycle,
-      observed_at,
-      scheduled_start:scheduled,
-      actual_start:actualStart,
-      actual_end:actualEnd,
-      source_label:'YouTube'
-    };
+    ids.forEach(id=>processedIds.add(id));
+    selected+=ids.length;
 
-    if(sameLifecycleFacts(base,evidence)){
-      unchangedIds.push(id);
-      continue;
+    const url=new URL('https://www.googleapis.com/youtube/v3/videos');
+    url.searchParams.set('part','snippet,liveStreamingDetails');
+    url.searchParams.set('id',ids.join(','));
+    url.searchParams.set('key',String(env.YOUTUBE_API_KEY));
+    const response=await fetchImpl(url.toString(),{
+      headers:{accept:'application/json'},
+      signal:AbortSignal.timeout(12000)
+    });
+    if(!response.ok)throw Error('YouTube videos.list failed HTTP '+response.status);
+    requests++;
+    const payload=await response.json();
+    if(!Array.isArray(payload.items))throw Error('malformed videos.list');
+    const byId=new Map(payload.items.map(item=>[item.id,item]));
+    const expected=new Map(rows.map(r=>[r.video_id,r]));
+    const checkedOnlyIds=[];
+
+    for(const id of ids){
+      const base=expected.get(id),v=byId.get(id),s=v?.snippet,d=v?.liveStreamingDetails??{};
+      if(!base||!v||!s){
+        missing++;
+        checkedOnlyIds.push(id);
+        continue;
+      }
+      if(!CHANNEL.test(base.publisher_channel_id??'')||s.channelId!==base.publisher_channel_id)throw Error('publisher mismatch');
+      const actualEnd=iso(d.actualEndTime),actualStart=iso(d.actualStartTime),scheduled=iso(d.scheduledStartTime);
+      const hasLivestreamEvidence=Boolean(
+        actualEnd || actualStart || scheduled ||
+        s.liveBroadcastContent==='live' || s.liveBroadcastContent==='upcoming'
+      );
+      if(!hasLivestreamEvidence && Boolean(base.from_discovery)){
+        await env.DB.prepare('DELETE FROM public_today_canonical WHERE video_id=?').bind(id).run();
+        removed_non_live++;
+        continue;
+      }
+      const lifecycle=actualEnd?'ended':s.liveBroadcastContent==='live'?'live':
+        s.liveBroadcastContent==='upcoming'?'upcoming':actualStart?'live':'unknown';
+      const evidence={
+        video_id:id,
+        channel_id:base.publisher_channel_id,
+        roster_version:base.roster_version,
+        group:base.channel_group,
+        title:String(s.title??base.title??''),
+        channel_name:String(s.channelTitle??base.channel_name??''),
+        lifecycle_state:lifecycle,
+        observed_at,
+        scheduled_start:scheduled,
+        actual_start:actualStart,
+        actual_end:actualEnd,
+        source_label:'YouTube'
+      };
+
+      if(sameLifecycleFacts(base,evidence)){
+        unchanged++;
+        checkedOnlyIds.push(id);
+        continue;
+      }
+
+      const result=await writeEvidence(env.DB,evidence);
+      if(result.changed)updated++;
     }
 
-    const result=await writeEvidence(env.DB,evidence);
-    if(result.changed)updated++;
-  }
+    if(checkedOnlyIds.length){
+      const placeholders=checkedOnlyIds.map(()=>'?').join(',');
+      await env.DB.prepare(`UPDATE public_today_canonical
+        SET checked_at=?
+        WHERE video_id IN (${placeholders})`)
+        .bind(observed_at,...checkedOnlyIds).run();
+    }
 
-  if(unchangedIds.length){
-    const placeholders=unchangedIds.map(()=>'?').join(',');
-    await env.DB.prepare(`UPDATE public_today_canonical
-      SET checked_at=?
-      WHERE video_id IN (${placeholders})`)
-      .bind(observed_at,...unchangedIds).run();
+    if(rows.length<limit)break;
   }
 
   return {
     status:'refreshed',
-    requests:1,
-    selected:ids.length,
+    requests,
+    selected,
     updated,
-    unchanged:unchangedIds.length,
+    unchanged,
     missing,
     removed_non_live
   };
