@@ -22,6 +22,7 @@
    getStreamAvatarUrl,
    isStreamTimelineVisible,
    isSidebarHidden,
+   onSyncSidebarHidden,
    onImportHolodex,
    onLayoutChanged
   }=deps;
@@ -37,7 +38,6 @@
   let toolbarEl=null;
   let rosterEl=null;
   let editBtn=null;
-  let pttToggleBtn=null;
   let presetPopover=null;
   let importPopover=null;
   let importInput=null;
@@ -202,20 +202,6 @@
    });
    presetWrap.append(presetBtn,presetPopover);
 
-   pttToggleBtn=el('button','grid24-btn','＋聊天室');
-   pttToggleBtn.type='button';
-   pttToggleBtn.title='加入或移除聊天室（內建 PTT／YouTube Chat 切換）';
-   pttToggleBtn.addEventListener('click',()=>{
-    const hasPtt=cells.some(c=>c.kind==='ptt');
-    if(hasPtt){
-     cells=Core.removeCell(cells,'ptt0',{family:activeFamily});
-    }else{
-     cells=Core.addPttColumn(cells,{family:activeFamily});
-    }
-    render();
-    notifyChanged();
-   });
-
    const importWrap=el('div','grid24-import-wrap');
    const importBtn=el('button','grid24-btn','匯入 Holodex');
    importBtn.type='button';
@@ -265,6 +251,9 @@
     standbyVideoIds.clear();
     activeFamily='custom';
     cells=res.cells;
+    if(typeof onSyncSidebarHidden==='function'){
+     onSyncSidebarHidden(!cells.some(c=>c.kind==='ptt'));
+    }
     if(typeof onImportHolodex==='function'){
      onImportHolodex(res.videoIds,cells);
     }else{
@@ -292,7 +281,7 @@
    rosterEl=el('div','grid24-roster');
    rosterEl.id='grid24Roster';
    rosterEl.hidden=true;
-   toolbarEl.append(editBtn,presetWrap,pttToggleBtn,importWrap,copyHolodexBtn,rosterEl);
+   toolbarEl.append(editBtn,presetWrap,importWrap,copyHolodexBtn,rosterEl);
    if(typeof toolbarMount==='function'){
     toolbarMount(toolbarEl);
    }else{
@@ -620,9 +609,8 @@
     clearCellBox(pttPanel);
     pttPanel.hidden=true;
    }
-   if(pttToggleBtn){
-    pttToggleBtn.textContent=pttPlaced?'移除聊天室':'＋聊天室';
-    pttToggleBtn.classList.toggle('active',pttPlaced);
+   if(typeof onSyncSidebarHidden==='function'){
+    onSyncSidebarHidden(!pttPlaced);
    }
    renderRoster();
    cleanupUnusedExtraChats(new Set());
@@ -644,8 +632,12 @@
    }else if(presetName==='auto'||presetName==='equal-full'){
     standbyVideoIds.clear();
    }
+   const wantChat=presetName!=='equal-full';
+   if(typeof onSyncSidebarHidden==='function'){
+    onSyncSidebarHidden(!wantChat);
+   }
    cells=Core.buildDefaultLayout(currentVideoIds(),{
-    includePtt:presetName!=='equal-full'&&!isSidebarHidden(),
+    includePtt:wantChat,
     preset:presetName
    });
    render();

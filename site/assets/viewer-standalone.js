@@ -179,6 +179,13 @@ const grid24Controller=window.HoloViewerGrid24UI?.createController?.({
  getStreamAvatarUrl:(stream)=>streamAvatarUrl(stream),
  isStreamTimelineVisible:(idx)=>viewingPovVisible(idx),
  isSidebarHidden:()=>isSidebarEffectivelyHidden(),
+ onSyncSidebarHidden:(hidden)=>{
+  if(Boolean(hidden)!==sidebarHidden){
+   sidebarHidden=Boolean(hidden);
+   document.body.classList.toggle('sidebar-hidden',sidebarHidden);
+   syncSidebarToggleButtons();
+  }
+ },
  onImportHolodex:(videoIds,importedCells)=>{
   if(!Array.isArray(videoIds)||!videoIds.length)return;
   if(videoIds.length>1&&watchMode!=='multi'){
@@ -3484,7 +3491,7 @@ pttNewest.addEventListener('click',pttToLatest);
 function isSidebarEffectivelyHidden(){return sidebarHidden&&desktopSidebarMedia.matches}
 function syncSidebarToggleButtons(){
  const hidden=Boolean(sidebarHidden);
- const label=hidden?'顯示右側欄':'隱藏右側欄';
+ const label=hidden?'加回聊天室':'移除聊天室';
  [toggleSidebarButton,immersiveToggleSidebarButton].forEach(button=>{
   if(!button)return;
   button.textContent=label;
