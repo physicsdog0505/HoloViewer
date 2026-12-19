@@ -45,6 +45,45 @@ EXTRA_GROUP_OVERRIDES = {
     "UChpRPsAeSZn5DistGacR3iA": "mekpark",  # ACHRORA - mekPark
     "UCLGFMR7JOmPUuLXRh0hliTQ": "mekpark",  # mekPark official
 }
+SUPPORT_COLOR_OVERRIDES = {
+    # FLOW GLOW
+    "UC9LSiN9hXI55svYEBrrK-tw": "#FE3480",  # Isaki Riona (Pink)
+    "UCuI_opAVX6qbxZY-a-AxFuQ": "#F58017",  # Koganei Niko (Orange)
+    "UCjk2nKmHzgH5Xy-C5qYRd5A": "#64CCE4",  # Mizumiya Su (Light Blue)
+    "UCKMWFR6lAstLa7Vbf5dH7ig": "#66D17A",  # Rindo Chihaya (Light Green)
+    "UCGzTVXqMQHa4AgJVJIVvtDQ": "#FF99CC",  # Kikirara Vivi (Light Pink)
+    # Asobi Mawari-tai!
+    "UC8eitCE9Z6EwUCs-VUi1blg": "#53B0FF",  # Achichi Mela (Sky Blue)
+    "UCROQtXcp2loQEmvpe5rhJzQ": "#7B85FF",  # Sorashina Sopia (Indigo Blue)
+    "UCSjQDxud2HkAO2DVD3lwxmw": "#FF862E",  # Hyakuto Kyoko (Orange)
+    "UCy9mgxB8pn2C4aNK_MPthDQ": "#BB1F25",  # Suzuna Tsuzuri (Red)
+    # HOLOSTARS TEMPUS + UPROAR!!
+    "UCyxtGMdWlURZ30WSnEjDOQw": "#45B6FE",  # Regis Altare (Cyan/Sky Blue)
+    "UC2hx0xVkMoHGWijwr_lA01w": "#F58017",  # Axel Syrios (Orange)
+    "UCHP4f7G2dWD4qib7BMatGAw": "#D63384",  # Gavis Bettel (Magenta)
+    "UC060r4zABV18vcahAWR1n7w": "#E53935",  # Machina X Flayon (Red)
+    "UC7gxU6NXjKF1LrgOddPzgTw": "#4B4FA8",  # Banzoin Hakka (Indigo)
+    "UCMqGG8BRAiI1lJfKOpETM_w": "#C87528",  # Josuiji Shinri (Brown-Orange/Gold)
+    "UCc88OV45ICgHbn3ZqLLb52w": "#FFD835",  # Yatogami Fuma (Yellow)
+    "UCgRqGV1gBf2Esxh0Tz1vxzw": "#E2E6EE",  # Utsugi Uyu (White/Silver)
+    # Graduated / Topic channels
+    "UCIBY1ollUsauvVi4hW4cumw": "#C62828",  # Sakamata Chloe (Red)
+    "UCyl1z3jo3XHR1riLFKG5UAg": "#F4C430",  # Watson Amelia (Yellow/Gold)
+    "UCA4CUIySvg5p-vYJ_3KfLrA": "#2979FF",  # Hoshimachi Suisei (Topic)
+    "UC3G2QylAJ8NN3_ZzrPV6vzg": "#2979FF",  # Tokino Sora (Topic)
+    "UC5g0kkbZtBX6_rwRcDSqZBQ": "#FF4F99",  # AZKi (Topic)
+    # Official brand & mekPark channels
+    "UCJFZiqLMntJufDCHc6bQixg": "#27C7FF",  # hololive official
+    "UCotXwY6s8pWmuWd_snKYjhg": "#27C7FF",  # hololive English
+    "UCfrWoRGlawPQDQxxeIDRP0Q": "#27C7FF",  # hololive Indonesia
+    "UC10wVt6hoQiwySRhz7RdOUA": "#27C7FF",  # hololive ReGLOSS
+    "UCu2n3qHuOuQIygREMnWeQWg": "#27C7FF",  # hololive FLOW GLOW
+    "UCozx5csNhCx1wsVq3SZVkBQ": "#27C7FF",  # holoAN room
+    "UCJxZpzx4wHzEYD-eCiZPikg": "#3B5BDB",  # HOLOSTARS English
+    "UC3OH5FKQ3qtl4uRme_vZTgA": "#00BFA5",  # UNIT B - mekPark
+    "UChpRPsAeSZn5DistGacR3iA": "#00BFA5",  # ACHRORA - mekPark
+    "UCLGFMR7JOmPUuLXRh0hliTQ": "#00BFA5",  # mekPark official
+}
 SAFE_AVATAR_HOSTS = {"yt3.ggpht.com", "yt3.googleusercontent.com", "i.ytimg.com"}
 OG_TITLE_RE = re.compile(r'<meta\s+property="og:title"\s+content="([^"]+)"', re.I)
 OG_IMAGE_RE = re.compile(r'<meta\s+property="og:image"\s+content="([^"]+)"', re.I)
@@ -261,6 +300,7 @@ def normalize_profile(
     member_accent = (
         str(canonical.get("member_accent") or "").strip()
         or str(existing.get("member_accent") or "").strip()
+        or SUPPORT_COLOR_OVERRIDES.get(cid)
         or None
     )
     dual_raw = canonical.get("member_accent_dual")
@@ -268,15 +308,21 @@ def normalize_profile(
         dual_raw = existing.get("member_accent_dual")
     member_accent_dual = dual_raw if (isinstance(dual_raw, list) and len(dual_raw) == 2) else None
 
-    support_mode = (
-        str(canonical.get("support_mode") or "").strip()
-        or str(existing.get("support_mode") or "").strip()
-        or "neutral"
-    )
+    canonical_mode = str(canonical.get("support_mode") or "").strip()
+    existing_mode = str(existing.get("support_mode") or "").strip()
+    if canonical_mode and canonical_mode != "neutral":
+        support_mode = canonical_mode
+    elif existing_mode and existing_mode != "neutral":
+        support_mode = existing_mode
+    elif member_accent:
+        support_mode = "solid"
+    else:
+        support_mode = "neutral"
+
     support_color_source = (
         canonical.get("support_color_source")
         or existing.get("support_color_source")
-        or None
+        or ("official_member_color_2026" if (cid in SUPPORT_COLOR_OVERRIDES and member_accent) else None)
     )
 
     return {

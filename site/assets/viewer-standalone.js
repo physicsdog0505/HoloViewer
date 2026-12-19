@@ -391,18 +391,62 @@ function viewerSubtitleSpeaker(cue){
 function viewerPrimaryAuthor(){
  try{return String(players[primaryIndex]?.getVideoData?.()?.author||'')}catch{return ''}
 }
+function subtitleReadableStrokeColor(hex){
+ const raw=String(hex||'').trim();
+ if(!/^#[0-9a-fA-F]{6}$/.test(raw))return '#111111';
+ let r=parseInt(raw.slice(1,3),16)/255;
+ let g=parseInt(raw.slice(3,5),16)/255;
+ let b=parseInt(raw.slice(5,7),16)/255;
+ const toLin=c=>c<=0.03928?c/12.92:Math.pow((c+0.055)/1.055,2.4);
+ const lum=0.2126*toLin(r)+0.7152*toLin(g)+0.0722*toLin(b);
+ // White subtitle text needs a dark enough stroke (contrast >= ~4.5:1, relative luminance <= 0.18).
+ if(lum<=0.18)return raw;
+ const max=Math.max(r,g,b),min=Math.min(r,g,b),d=max-min;
+ // Pure white / silver / very low-saturation accents (e.g. Zeta, Fubuki, Noel, Botan, Shiori, Uyu)
+ // would blend into white subtitle text; map to a crisp slate-charcoal stroke.
+ if(d<0.08)return '#3B4252';
+ let h=0;
+ if(max===r)h=((g-b)/d+(g<b?6:0))/6;
+ else if(max===g)h=((b-r)/d+2)/6;
+ else h=((r-g)/d+4)/6;
+ const l0=(max+min)/2;
+ const s0=d/(1-Math.abs(2*l0-1));
+ const s=Math.min(0.92,Math.max(s0,0.58));
+ // Binary-search HSL lightness down until WCAG luminance <= 0.17 (preserving member hue).
+ const hslToRgb=(hh,ss,ll)=>{
+  const hue2rgb=(p,q,t)=>{
+   if(t<0)t+=1;if(t>1)t-=1;
+   if(t<1/6)return p+(q-p)*6*t;
+   if(t<1/2)return q;
+   if(t<2/3)return p+(q-p)*(2/3-t)*6;
+   return p;
+  };
+  const q=ll<0.5?ll*(1+ss):ll+ss-ll*ss,p=2*ll-q;
+  return [hue2rgb(p,q,hh+1/3),hue2rgb(p,q,hh),hue2rgb(p,q,hh-1/3)];
+ };
+ let lo=0.14,hi=Math.min(l0,0.48);
+ for(let i=0;i<10;i++){
+  const mid=(lo+hi)/2;
+  const [cr,cg,cb]=hslToRgb(h,s,mid);
+  const cl=0.2126*toLin(cr)+0.7152*toLin(cg)+0.0722*toLin(cb);
+  if(cl>0.17)hi=mid;else lo=mid;
+ }
+ const [fr,fg,fb]=hslToRgb(h,s,lo);
+ const toHex=v=>Math.round(Math.max(0,Math.min(1,v))*255).toString(16).padStart(2,'0');
+ return '#'+toHex(fr)+toHex(fg)+toHex(fb);
+}
 function viewerSubtitleColorForCue(cue){
  const explicit=String(cue?.speakerAccent||'');
- if(/^#[0-9a-fA-F]{6}$/.test(explicit))return explicit;
+ if(/^#[0-9a-fA-F]{6}$/.test(explicit))return subtitleReadableStrokeColor(explicit);
  const speaker=viewerSubtitleSpeaker(cue);
  if(speaker){
   const speakerAccent=viewerMemberAccent(speaker);
-  if(speakerAccent)return speakerAccent;
+  if(speakerAccent)return subtitleReadableStrokeColor(speakerAccent);
  }
  const stream=streams[primaryIndex];
  const catalogAccent=stream?accentFor(streamCatalogRow(stream)||{}):'';
- if(catalogAccent&&catalogAccent!=='#9ab8c4')return catalogAccent;
- return viewerMemberAccent(viewerPrimaryAuthor())||'#111111';
+ if(catalogAccent&&catalogAccent!=='#9ab8c4')return subtitleReadableStrokeColor(catalogAccent);
+ return subtitleReadableStrokeColor(viewerMemberAccent(viewerPrimaryAuthor())||'#111111');
 }
 function streamCatalogRow(stream){
  return catalogRows.find(row=>String(row?.video_id||'')===String(stream?.videoId||''))||null;
