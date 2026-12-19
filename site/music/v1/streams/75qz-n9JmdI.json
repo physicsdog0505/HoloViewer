@@ -19,7 +19,7 @@
   "track_count": 16,
   "playable_track_count": 16,
   "talk_chapter_count": 0,
-  "clip_count": 0,
+  "clip_count": 2,
   "tracks": [
     {
       "track_index": 1,
@@ -279,7 +279,34 @@
     }
   ],
   "talk_chapters": [],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "9x1BQYaGrVY",
+      "title": "角巻わためが絶対に動画の字幕を削除しない理由が優しさにあふれていた【角巻わため/ホロライブ切り抜き】",
+      "channel_name": "わたあめの切り抜きチャンネル",
+      "published_at": null,
+      "duration_seconds": 255,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "CtZ8LwZksmo",
+      "title": "わため会った時ギリわる出来るホロメンとマリンに話確認する時ドキドキだった裏話【角巻わため/宝鐘マリン/兎田ぺこら/ホロライブ切り抜き】",
+      "channel_name": "ホロDEV_ISの部屋",
+      "published_at": null,
+      "duration_seconds": 496,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "75qz-n9JmdI",
   "source_generated_at": "2026-12-18T01:16:50Z"
 }

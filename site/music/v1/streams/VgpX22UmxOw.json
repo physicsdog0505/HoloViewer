@@ -20,7 +20,7 @@
   "track_count": 7,
   "playable_track_count": 7,
   "talk_chapter_count": 1,
-  "clip_count": 0,
+  "clip_count": 2,
   "tracks": [
     {
       "track_index": 1,
@@ -152,7 +152,34 @@
       "clips": []
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "clip_video_id": "0JP9isORVfQ",
+      "title": "Niko and Riona (don't) stink!",
+      "channel_name": "Random WaEi",
+      "published_at": null,
+      "duration_seconds": 286,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "wpmCKuSCzvo",
+      "title": "Niko-tan Tries to Explain Their Singing Chemistry, but Riona Turns It Into a Wedding (˶˃𐃷˂˶)",
+      "channel_name": "NeetDoStuff",
+      "published_at": null,
+      "duration_seconds": 129,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    }
+  ],
   "source_batch_id": "VgpX22UmxOw",
   "source_generated_at": "2026-12-18T01:05:47Z"
 }

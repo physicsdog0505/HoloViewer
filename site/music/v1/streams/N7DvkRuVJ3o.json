@@ -19,7 +19,7 @@
   "track_count": 12,
   "playable_track_count": 12,
   "talk_chapter_count": 8,
-  "clip_count": 3,
+  "clip_count": 4,
   "tracks": [
     {
       "track_index": 1,
@@ -313,6 +313,19 @@
       "channel_name": "【時坂】高性能ロボ子烤肉店【復健模式】",
       "published_at": null,
       "duration_seconds": 110,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "scds9D6tUXQ",
+      "title": "蘿蔔子以前有到官方店抽過一番賞,然而因為當時受的傷太深了,之後就再也沒去過了。蘿蔔子：原來官方店也是會抽光的啊。【蘿蔔子/ロボ子/ROBOCO】【HOLOLIVE中文】",
+      "channel_name": "【時坂】高性能ロボ子烤肉店【復健模式】",
+      "published_at": null,
+      "duration_seconds": 74,
       "source_start_seconds": null,
       "attach_type": "stream",
       "track_index": null,

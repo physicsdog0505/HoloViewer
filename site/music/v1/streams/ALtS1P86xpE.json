@@ -19,7 +19,7 @@
   "track_count": 11,
   "playable_track_count": 11,
   "talk_chapter_count": 2,
-  "clip_count": 2,
+  "clip_count": 3,
   "tracks": [
     {
       "track_index": 1,
@@ -223,6 +223,19 @@
       "channel_name": "Dar烤肉!",
       "published_at": null,
       "duration_seconds": 503,
+      "source_start_seconds": null,
+      "attach_type": "stream",
+      "track_index": null,
+      "talk_index": null,
+      "match_method": "unresolved_stream_level",
+      "needs_gemini_match": true
+    },
+    {
+      "clip_video_id": "Ok0Yup-UjYU",
+      "title": "Luna Was Told Her IRL Voice Is Different From Her Stream Voice【Hololive】",
+      "channel_name": "Hololive Subs",
+      "published_at": null,
+      "duration_seconds": 127,
       "source_start_seconds": null,
       "attach_type": "stream",
       "track_index": null,
