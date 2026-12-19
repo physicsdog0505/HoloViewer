@@ -139,6 +139,7 @@
           <small>內建字幕為 AI 翻譯，可能有誤。<a id="viewerSubtitleReportLink" href="/discuss/?from=/viewer/&topic=subtitle" target="_blank" rel="noopener noreferrer">回報翻譯錯誤</a></small>
         </div>
       </details>
+      <button id="viewerMemberChatsToggle" type="button" aria-pressed="true" title="顯示或隱藏播放中的同場成員留言氣泡" hidden>成員留言 ✓</button>
       <button id="viewerCallMode" type="button" aria-pressed="false" title="關閉打 Call 模式" hidden>Call ✓</button>
       <button id="viewerShareTime" type="button" title="複製目前時間點短連結">分享時間點</button>
       <button id="viewerSettings" type="button" aria-expanded="false">觀看設定</button>
@@ -190,6 +191,7 @@
             <output id="pttFontValue">14px</output>
           </label>
         </div>
+        <details id="viewerMemberChatsTimeline" class="vmc-timeline" hidden></details>
         <div id="pttFeed" class="ptt-feed"></div>
         <button id="pttNewest" class="ptt-newest" type="button" hidden>最新</button>
         <div id="youtubeChatPane" class="youtube-chat-pane" hidden>
@@ -205,6 +207,7 @@
 <script src="/assets/config.js"></script>
 <script src="/assets/local-subtitle-core.js"></script>
 <script src="/assets/vod-subtitle-core.js"></script>
+<script src="/assets/vod-member-chats.js"></script>
 <script src="/assets/ptt-links.js"></script>
 <script src="/assets/video-metadata-resolver.js"></script>
 <script src="/assets/youtube-chat-replay.js"></script>

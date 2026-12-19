@@ -219,6 +219,7 @@
 :root[data-theme="dark"] .tb-pill.active,
 :root[data-theme="dark"] .library-tabs button[aria-selected="true"],
 :root[data-theme="dark"] .viewer-watch-actions #viewerCallMode.active,
+:root[data-theme="dark"] .viewer-watch-actions #viewerMemberChatsToggle.active,
 :root[data-theme="dark"] .viewer-local-subtitle-source button.active,
 :root[data-theme="dark"] .time-hub-day.is-today .time-hub-day-number {
   background: #3c3c4a;
@@ -554,6 +555,12 @@
   color: var(--text);
   border-color: var(--line);
 }
+:root[data-theme="dark"] .vmc-timeline { background: var(--surface-2); border-color: var(--line); }
+:root[data-theme="dark"] .vmc-timeline-summary:hover { background: rgba(255,255,255,.04); }
+:root[data-theme="dark"] .vmc-item { background: var(--surface); border-color: var(--line); border-left-color: var(--vmc-accent, #9ab8c4); }
+:root[data-theme="dark"] .vmc-item:hover { background: rgba(255,255,255,.06); }
+:root[data-theme="dark"] .vmc-item.is-active { background: rgba(166,87,136,.22); border-color: rgba(227,149,198,.42); border-left-color: var(--vmc-accent, #9ab8c4); }
+:root[data-theme="dark"] .vmc-item .vmc-owner-badge { background: rgba(255,216,53,.18); border-color: rgba(255,216,53,.45); color: #ffe46b; }
 :root[data-theme="dark"] .layout-segment button,
 :root[data-theme="dark"] .sync-controls button,
 :root[data-theme="dark"] .segment-controls button,
@@ -723,6 +730,7 @@
   :root:not([data-theme="light"]) .tb-pill.active,
   :root:not([data-theme="light"]) .library-tabs button[aria-selected="true"],
   :root:not([data-theme="light"]) .viewer-watch-actions #viewerCallMode.active,
+  :root:not([data-theme="light"]) .viewer-watch-actions #viewerMemberChatsToggle.active,
   :root:not([data-theme="light"]) .viewer-local-subtitle-source button.active,
   :root:not([data-theme="light"]) .time-hub-day.is-today .time-hub-day-number {
     background: #3c3c4a;
@@ -897,6 +905,12 @@
   :root:not([data-theme="light"]) .tb-done-tag,
   :root:not([data-theme="light"]) .tb-origin-badge.native,
   :root:not([data-theme="light"]) .tb-quiz-opt.correct { color: #8ee0b4; }
+  :root:not([data-theme="light"]) .vmc-timeline { background: var(--surface-2); border-color: var(--line); }
+  :root:not([data-theme="light"]) .vmc-timeline-summary:hover { background: rgba(255,255,255,.04); }
+  :root:not([data-theme="light"]) .vmc-item { background: var(--surface); border-color: var(--line); border-left-color: var(--vmc-accent, #9ab8c4); }
+  :root:not([data-theme="light"]) .vmc-item:hover { background: rgba(255,255,255,.06); }
+  :root:not([data-theme="light"]) .vmc-item.is-active { background: rgba(166,87,136,.22); border-color: rgba(227,149,198,.42); border-left-color: var(--vmc-accent, #9ab8c4); }
+  :root:not([data-theme="light"]) .vmc-item .vmc-owner-badge { background: rgba(255,216,53,.18); border-color: rgba(255,216,53,.45); color: #ffe46b; }
   :root:not([data-theme="light"]) ::-webkit-scrollbar { width: 8px; height: 8px; }
   :root:not([data-theme="light"]) ::-webkit-scrollbar-track { background: #18181c; }
   :root:not([data-theme="light"]) ::-webkit-scrollbar-thumb { background: #3f3f4c; border-radius: 999px; }

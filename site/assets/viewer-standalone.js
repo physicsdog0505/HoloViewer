@@ -161,6 +161,8 @@ const mobileSubtitleText=document.getElementById('mobileSubtitleText');
 const mobileSubtitleAiBar=document.getElementById('mobileSubtitleAiBar');
 const mobileSubtitleReportLink=document.getElementById('mobileSubtitleReportLink');
 const viewerSubtitleReportLink=document.getElementById('viewerSubtitleReportLink');
+const viewerMemberChatsToggle=document.getElementById('viewerMemberChatsToggle');
+const viewerMemberChatsTimeline=document.getElementById('viewerMemberChatsTimeline');
 
 const players=[];
 const playerCards=[];
@@ -2272,6 +2274,24 @@ const vodMusicSetlist=window.HoloViewerVodMusicSetlist?.createController?.({
   if(!has&&discussionSource==='music')setDiscussionSource('ptt');
  }
 });
+const vodMemberChats=window.HoloViewerVodMemberChats?.createController?.({
+ toggleButtonEl:viewerMemberChatsToggle,
+ timelineEl:viewerMemberChatsTimeline,
+ getOverlayHost:()=>playerCards[primaryIndex]||playerCards[0]||null,
+ getCurrentSeconds:()=>viewerPrimaryCurrentSeconds(),
+ seekTo:(seconds)=>{
+  const player=players[primaryIndex]||players[0]||null;
+  if(!player||!Number.isFinite(seconds))return;
+  try{
+   player.seekTo(Math.max(0,seconds),true);
+   if(typeof player.playVideo==='function')player.playVideo();
+  }catch{}
+ },
+ getProfilesMap:()=>loadStaticChannelProfilesMap(),
+ fallbackAccent:(name)=>viewerMemberAccent(name),
+ baseUrl:String(window.HOLOVIEWER_CONFIG?.vodSubtitleStaticBase||window.HOLOVIEWER_CONFIG?.vodSubtitleAvailability?.base||''),
+ indexPath:String(window.HOLOVIEWER_CONFIG?.vodSubtitleAvailability?.memberChatsIndexPath||'/data/member-chats/index.json')
+});
 function refreshVodMusicSetlist(){
  const isSingleVod=Boolean(pttContext.mode!=='live'&&(pttVodMode()||archiveVodEntry)&&streams.length===1&&streams[0]?.videoId);
  vodMusicSetlist?.probe?.(isSingleVod?streams[0].videoId:null,isSingleVod);
@@ -2958,6 +2978,7 @@ async function resolvePrimaryPtt(){
   if(token!==pttResolveToken)return;
   const lifecycle=String(row?.lifecycle_state||row?.state||'').toLowerCase();
   if(lifecycle==='live'||(!archiveVodEntry&&['upcoming','waiting'].includes(lifecycle))){
+   vodMemberChats?.clear?.();
    pttContext={mode:'live',videoId:id,start:'',end:'',day:taipeiDay()};
    updateUrl();
    await loadLivePtt();
@@ -2995,6 +3016,7 @@ async function resolvePrimaryPtt(){
   const todayRow=catalogRows.find(row=>String(row?.video_id||'')===id);
   const todayState=String(todayRow?.lifecycle_state||todayRow?.state||'').toLowerCase();
   if(todayState==='live'||(!archiveVodEntry&&['upcoming','waiting'].includes(todayState))){
+   vodMemberChats?.clear?.();
    pttContext={mode:'live',videoId:id,start:'',end:'',day:taipeiDay()};
    updateUrl();
    await loadLivePtt();
@@ -3131,6 +3153,7 @@ function viewerPrimaryVideoId(){
  return String(streams[primaryIndex]?.videoId||'');
 }
 async function loadViewerVodSubtitle(videoId){
+ void vodMemberChats?.load?.(videoId);
  if(!/^[A-Za-z0-9_-]{11}$/.test(videoId)||!window.HoloViewerVodSubtitles)return null;
  if(viewerVodSubtitleCache.has(videoId)){
   viewerVodSubtitle=viewerVodSubtitleCache.get(videoId);
@@ -3318,6 +3341,7 @@ function clearViewerLocalSubtitle(slotName){
 }
 function renderViewerLocalSubtitle(){
  if(document.hidden)return;
+ vodMemberChats?.sync?.();
  const videoId=viewerPrimaryVideoId();
  const selection=mobileSubtitleSelection(videoId);
  if(!selection){
