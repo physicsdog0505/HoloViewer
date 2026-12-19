@@ -142,23 +142,45 @@
   return rects;
  }
 
+ const AUTO_PRESETS={
+  1:[{x:0,y:0,w:24,h:24}],
+  2:[{x:0,y:0,w:12,h:24},{x:12,y:0,w:12,h:24}],
+  3:[{x:0,y:0,w:12,h:24},{x:12,y:0,w:12,h:12},{x:12,y:12,w:12,h:12}],
+  4:[{x:0,y:0,w:12,h:12},{x:0,y:12,w:12,h:12},{x:12,y:0,w:12,h:12},{x:12,y:12,w:12,h:12}],
+  5:[{x:0,y:0,w:12,h:12},{x:0,y:12,w:12,h:12},{x:12,y:0,w:12,h:8},{x:12,y:8,w:12,h:8},{x:12,y:16,w:12,h:8}],
+  6:[{x:0,y:0,w:8,h:12},{x:0,y:12,w:8,h:12},{x:8,y:0,w:8,h:12},{x:8,y:12,w:8,h:12},{x:16,y:0,w:8,h:12},{x:16,y:12,w:8,h:12}],
+  7:[
+   {x:0,y:0,w:9,h:12},{x:0,y:12,w:9,h:12},
+   {x:9,y:0,w:9,h:12},{x:9,y:12,w:9,h:12},
+   {x:18,y:0,w:6,h:8},{x:18,y:8,w:6,h:8},{x:18,y:16,w:6,h:8}
+  ],
+  8:[
+   {x:0,y:0,w:10,h:12},{x:0,y:12,w:10,h:12},
+   {x:10,y:0,w:7,h:8},{x:10,y:8,w:7,h:8},{x:10,y:16,w:7,h:8},
+   {x:17,y:0,w:7,h:8},{x:17,y:8,w:7,h:8},{x:17,y:16,w:7,h:8}
+  ],
+  9:[
+   {x:0,y:0,w:8,h:8},{x:0,y:8,w:8,h:8},{x:0,y:16,w:8,h:8},
+   {x:8,y:0,w:8,h:8},{x:8,y:8,w:8,h:8},{x:8,y:16,w:8,h:8},
+   {x:16,y:0,w:8,h:8},{x:16,y:8,w:8,h:8},{x:16,y:16,w:8,h:8}
+  ]
+ };
+
+ function autoGridSlots(count){
+  if(count<=0)return [];
+  if(AUTO_PRESETS[count])return AUTO_PRESETS[count].map(r=>({...r}));
+  return splitGridArea(count,0,0,GRID_COLS,GRID_ROWS);
+ }
+
+ function reflowCells(cells){
+  const list=cells.map(c=>({...c}));
+  const slots=autoGridSlots(list.length);
+  return list.map((cell,i)=>clampCell({...cell,...slots[i]}));
+ }
+
  function buildDefaultLayout(videoIds,{includePtt=true,preset='auto'}={}){
   const vids=(Array.isArray(videoIds)?videoIds:[]).filter(id=>VIDEO_ID_RE.test(String(id||'')));
   const cells=[];
-
-  if(preset==='dualchat-5'&&vids.length>=1){
-   const slots=[
-    {x:0,y:0,w:8,h:12},
-    {x:0,y:12,w:8,h:12},
-    {x:8,y:0,w:8,h:12},
-    {x:16,y:0,w:8,h:12},
-    {x:16,y:12,w:8,h:12}
-   ];
-   vids.slice(0,5).forEach((vid,i)=>cells.push({id:'video:'+vid,kind:'video',videoId:vid,...slots[i]}));
-   cells.push({id:'ptt0',kind:'ptt',chatIndex:0,x:8,y:12,w:4,h:12});
-   cells.push({id:'chat1',kind:'chat',chatIndex:1,videoIndex:Math.min(1,Math.max(0,vids.length-1)),x:12,y:12,w:4,h:12});
-   return cells;
-  }
 
   if(preset==='focus-ptt'&&vids.length>=2){
    const mainW=17,sideW=7;
@@ -173,18 +195,21 @@
   }
 
   if(preset==='equal-full'||!includePtt){
-   const rects=splitGridArea(vids.length,0,0,GRID_COLS,GRID_ROWS);
-   vids.forEach((vid,i)=>cells.push({id:'video:'+vid,kind:'video',videoId:vid,...rects[i]}));
-   return cells;
+   const items=vids.map(vid=>({id:'video:'+vid,kind:'video',videoId:vid}));
+   return reflowCells(items);
   }
 
-  // Default 'auto': videos on left 18 cols, PTT panel on right 6 cols
-  const pttW=6;
-  const videoW=GRID_COLS-pttW;
-  const rects=splitGridArea(vids.length,0,0,videoW,GRID_ROWS);
-  vids.forEach((vid,i)=>cells.push({id:'video:'+vid,kind:'video',videoId:vid,...rects[i]}));
-  cells.push({id:'ptt0',kind:'ptt',chatIndex:0,x:videoW,y:0,w:pttW,h:GRID_ROWS});
-  return cells;
+  // Default 'auto': treat PTT chat as one equal cell in the N-cell Holodex auto-grid
+  // (for 1 video + 1 chat, keep classic 18:6 wide video + sidebar ratio)
+  if(vids.length===1&&includePtt){
+   return [
+    {id:'video:'+vids[0],kind:'video',videoId:vids[0],x:0,y:0,w:18,h:24},
+    {id:'ptt0',kind:'ptt',chatIndex:0,x:18,y:0,w:6,h:24}
+   ];
+  }
+  const items=vids.map(vid=>({id:'video:'+vid,kind:'video',videoId:vid}));
+  if(includePtt)items.push({id:'ptt0',kind:'ptt',chatIndex:0});
+  return reflowCells(items);
  }
 
  function moveOrSwapCell(cells,id,targetX,targetY){
@@ -295,85 +320,32 @@
   if(!Array.isArray(cells)||!cells.length){
    return buildDefaultLayout([...validIds],{includePtt});
   }
+  const existingVideos=cells.filter(c=>c.kind==='video').map(c=>c.videoId);
+  const removedAny=existingVideos.some(id=>!validIds.has(id));
+  const addedAny=[...validIds].some(id=>!existingVideos.includes(id));
   let next=cells.filter(c=>c.kind==='ptt'||(c.kind==='video'&&validIds.has(c.videoId))).map(c=>({...c}));
+  if(!removedAny&&!addedAny)return next;
+
   const presentVideos=new Set(next.filter(c=>c.kind==='video').map(c=>c.videoId));
   for(const vid of validIds){
-   if(presentVideos.has(vid))continue;
-   const free=findFreeSlot(next,8,12);
-   if(free){
-    next.push({id:'video:'+vid,kind:'video',videoId:vid,...free});
-   }else{
-    const split=splitLargestCellForNew(next,{id:'video:'+vid,kind:'video',videoId:vid});
-    if(split)next=split;
-    else next.push(clampCell({id:'video:'+vid,kind:'video',videoId:vid,x:0,y:0,w:6,h:6}));
+   if(!presentVideos.has(vid)){
+    next.push({id:'video:'+vid,kind:'video',videoId:vid,x:0,y:0,w:6,h:6});
    }
   }
-  return next;
+  return reflowCells(next);
  }
 
- function scaleCellsHorizontally(cells,fromW,toW){
-  if(!cells.length||fromW<=0||toW<=0)return cells.map(c=>({...c}));
-  return cells.map(c=>{
-   const x0=Math.round((c.x*toW)/fromW);
-   const x1=Math.round(((c.x+c.w)*toW)/fromW);
-   return clampCell({...c,x:x0,w:Math.max(MIN_W,x1-x0)});
-  });
- }
-
- function addPttColumn(cells,colW=6){
+ function addPttColumn(cells){
   const list=cells.map(c=>({...c}));
   if(list.some(c=>c.kind==='ptt'))return list;
-  const free=findFreeSlot(list,colW,GRID_ROWS)||findFreeSlot(list,4,12);
-  if(free){
-   list.push({id:'ptt0',kind:'ptt',chatIndex:0,...free});
-   return list;
-  }
-  const targetW=GRID_COLS-colW;
-  const scaled=scaleCellsHorizontally(list,GRID_COLS,targetW);
-  scaled.push({id:'ptt0',kind:'ptt',chatIndex:0,x:targetW,y:0,w:colW,h:GRID_ROWS});
-  return scaled;
- }
-
- function addExtraChatCell(cells,videoCount=1){
-  const list=cells.map(c=>({...c}));
-  const usedChatIndexes=new Set(list.filter(c=>c.kind==='chat'||c.kind==='ptt').map(c=>Number(c.chatIndex)||0));
-  let idx=1;
-  while(usedChatIndexes.has(idx))idx++;
-  const newCell={id:'chat'+idx,kind:'chat',chatIndex:idx,videoIndex:Math.min(idx,Math.max(0,videoCount-1))};
-  const free=findFreeSlot(list,4,12);
-  if(free){
-   list.push({...newCell,...free});
-   return list;
-  }
-  // Prefer splitting the PTT panel if large enough, else largest cell
-  const pttIdx=list.findIndex(c=>c.kind==='ptt'&&(c.w>=MIN_W*2||c.h>=MIN_H*2));
-  if(pttIdx>=0){
-   const host=list[pttIdx];
-   if(host.w>=MIN_W*2){
-    const w1=Math.floor(host.w/2),w2=host.w-w1;
-    list[pttIdx]={...host,w:w1};
-    list.push({...newCell,x:host.x+w1,y:host.y,w:w2,h:host.h});
-    return list;
-   }
-   const h1=Math.floor(host.h/2),h2=host.h-h1;
-   list[pttIdx]={...host,h:h1};
-   list.push({...newCell,x:host.x,y:host.y+h1,w:host.w,h:h2});
-   return list;
-  }
-  const split=splitLargestCellForNew(list,newCell);
-  return split||list;
+  list.push({id:'ptt0',kind:'ptt',chatIndex:0,x:0,y:0,w:6,h:8});
+  return reflowCells(list);
  }
 
  function removeCell(cells,id){
-  const removed=cells.find(c=>c.id===id);
   const remaining=cells.filter(c=>c.id!==id).map(c=>({...c}));
-  if(removed&&remaining.length&&removed.y===0&&removed.h===GRID_ROWS&&removed.x+removed.w===GRID_COLS){
-   const allLeft=remaining.every(c=>c.x+c.w<=removed.x);
-   if(allLeft&&removed.x>0){
-    return scaleCellsHorizontally(remaining,removed.x,GRID_COLS);
-   }
-  }
-  return remaining;
+  if(!remaining.length)return [];
+  return reflowCells(remaining);
  }
 
  return Object.freeze({
@@ -390,8 +362,9 @@
   moveOrSwapCell,
   resizeCell,
   syncCellsWithStreams,
+  autoGridSlots,
+  reflowCells,
   addPttColumn,
-  addExtraChatCell,
   removeCell
  });
 });

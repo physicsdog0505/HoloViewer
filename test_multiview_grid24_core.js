@@ -47,37 +47,35 @@ const resizedA=resizeRes.cells.find(c=>c.id==='video:aaaaaaaaaaa');
 assert.strictEqual(resizedA.w,14,'Width must clamp at neighbor x=14');
 assert.strictEqual(resizedA.h,16,'Height can grow freely to 16');
 
-// 5. Add extra chat cell & sync streams
+// 5. Default layout & syncing streams (Holodex N-cell auto-reflow)
 const baseLayout=Core.buildDefaultLayout(['aaaaaaaaaaa','bbbbbbbbbbb'],{includePtt:true,preset:'auto'});
 assert.strictEqual(baseLayout.length,3);
-const withExtra=Core.addExtraChatCell(baseLayout,2);
-assert.strictEqual(withExtra.length,4,'Should split PTT or find space for extra chat');
-assert.ok(withExtra.some(c=>c.kind==='chat'));
-
 const synced=Core.syncCellsWithStreams(baseLayout,['aaaaaaaaaaa','bbbbbbbbbbb','ccccccccccc'],{includePtt:true});
-assert.strictEqual(synced.filter(c=>c.kind==='video').length,3,'Should auto-place new video');
+assert.strictEqual(synced.filter(c=>c.kind==='video').length,3,'Should auto-reflow with new video');
+assert.strictEqual(synced.length,4,'3 videos + 1 chat = 4-cell 2x2 grid');
 
-// 6. Video-only 7-stream Holodex URL (fills 100% of 24x24, 0 chats) + full-column PTT add & remove
+// 6. Video-only 7-stream Holodex URL -> +chat reflows to Holodex 8-cell grid (10x12 x2 + 7x8 x6), remove reflows back to 7-cell
 const sevenVideoUrl='https://holodex.net/multiview/AAJMoNNxUcxpXcM%2CAMJMiJqQojGuZGM%2CJAJMN2ceXGfhRto%2CJMJMHhYw2jQ3D_I%2CSAGIKwch3yTEk98%2CSIGIPZT_3RynGKY%2CSQGIm8jVzrmn2U4';
 const parsed7=Core.parseHolodexMultiview(sevenVideoUrl);
 assert.strictEqual(parsed7.ok,true);
 assert.strictEqual(parsed7.cells.length,7);
 assert.strictEqual(parsed7.cells.some(c=>c.kind==='ptt'||c.kind==='chat'),false);
 
-const withPttCol=Core.addPttColumn(parsed7.cells,6);
-assert.strictEqual(withPttCol.length,8);
-const pttCol=withPttCol.find(c=>c.kind==='ptt');
-assert.deepStrictEqual({x:pttCol.x,y:pttCol.y,w:pttCol.w,h:pttCol.h},{x:18,y:0,w:6,h:24},'PTT should get a full 6x24 right column');
-// Verify zero overlaps after horizontal compression
-for(let i=0;i<withPttCol.length;i++){
- for(let j=i+1;j<withPttCol.length;j++){
-  assert.strictEqual(Core.rectsOverlap(withPttCol[i],withPttCol[j]),false,`Cells ${withPttCol[i].id} and ${withPttCol[j].id} must not overlap`);
+const withChat8=Core.addPttColumn(parsed7.cells);
+assert.strictEqual(withChat8.length,8);
+const firstCell8=withChat8[0];
+const pttCell8=withChat8.find(c=>c.kind==='ptt');
+assert.deepStrictEqual({x:firstCell8.x,y:firstCell8.y,w:firstCell8.w,h:firstCell8.h},{x:0,y:0,w:10,h:12},'8-cell layout left col should be 10x12');
+assert.deepStrictEqual({x:pttCell8.x,y:pttCell8.y,w:pttCell8.w,h:pttCell8.h},{x:17,y:16,w:7,h:8},'8th cell (chat) should occupy full 7x8 bottom-right slot');
+for(let i=0;i<withChat8.length;i++){
+ for(let j=i+1;j<withChat8.length;j++){
+  assert.strictEqual(Core.rectsOverlap(withChat8[i],withChat8[j]),false,`Cells ${withChat8[i].id} and ${withChat8[j].id} must not overlap`);
  }
 }
 
-const afterRemovePtt=Core.removeCell(withPttCol,'ptt0');
+const afterRemovePtt=Core.removeCell(withChat8,'ptt0');
 assert.strictEqual(afterRemovePtt.length,7);
-assert.strictEqual(Math.max(...afterRemovePtt.map(c=>c.x+c.w)),24,'Removing full-height right PTT column should expand videos back to 24 cols');
+assert.deepStrictEqual({x:afterRemovePtt[0].x,y:afterRemovePtt[0].y,w:afterRemovePtt[0].w,h:afterRemovePtt[0].h},{x:0,y:0,w:9,h:12},'Removing 8th cell should cleanly reflow back to 7-cell layout');
 // Verify syncCellsWithStreams does NOT resurrect removed ptt0
 const syncedAfterRemove=Core.syncCellsWithStreams(afterRemovePtt,parsed7.videoIds,{includePtt:true});
 assert.strictEqual(syncedAfterRemove.some(c=>c.kind==='ptt'),false,'syncCellsWithStreams must not resurrect removed chat panel');
