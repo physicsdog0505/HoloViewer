@@ -265,15 +265,18 @@
    return reflowCells(items);
   }
 
-  // Default 'auto': treat PTT chat as one equal cell in the N-cell Holodex auto-grid
-  if(vids.length===1&&includePtt){
-   return [
-    {id:'video:'+vids[0],kind:'video',videoId:vids[0],x:0,y:0,w:18,h:24},
-    {id:'ptt0',kind:'ptt',chatIndex:0,x:18,y:0,w:6,h:24}
-   ];
+  // Default 'auto': when chat is enabled, reserve a clean full-height 6x24 right column for PTT/Chat
+  // and adaptively tile all active videos in the left 18x24 area so PTT is never squished into a short box.
+  if(includePtt){
+   const pttW=6;
+   const areaW=GRID_COLS-pttW;
+   const rects=splitGridArea(vids.length,0,0,areaW,GRID_ROWS);
+   vids.forEach((vid,i)=>cells.push({id:'video:'+vid,kind:'video',videoId:vid,...rects[i]}));
+   cells.push({id:'ptt0',kind:'ptt',chatIndex:0,x:areaW,y:0,w:pttW,h:GRID_ROWS});
+   return cells;
   }
+
   const items=vids.map(vid=>({id:'video:'+vid,kind:'video',videoId:vid}));
-  if(includePtt)items.push({id:'ptt0',kind:'ptt',chatIndex:0});
   return reflowCells(items);
  }
 
@@ -393,51 +396,29 @@
   let next=cells.filter(c=>c.kind==='ptt'||(c.kind==='video'&&validIds.has(c.videoId))).map(c=>({...c}));
   if(!removedAny&&!addedAny)return next;
 
-  // Custom manually-edited layout: preserve user positions (use free space or split largest cell)
-  if(family==='custom'){
-   const presentVideos=new Set(next.filter(c=>c.kind==='video').map(c=>c.videoId));
-   for(const vid of validList){
-    if(presentVideos.has(vid))continue;
-    const free=findFreeSlot(next,6,8);
-    if(free){
-     next.push({id:'video:'+vid,kind:'video',videoId:vid,...free});
-    }else{
-     const split=splitLargestCellForNew(next,{id:'video:'+vid,kind:'video',videoId:vid});
-     if(split)next=split;
-     else next.push(clampCell({id:'video:'+vid,kind:'video',videoId:vid,x:0,y:0,w:6,h:6}));
-    }
-   }
-   return next;
-  }
-
-  // Preset family evolution (auto / focus / equal-full): preserve order & reflow smoothly
+  // Whenever the active stream count changes (e.g. toggling avatars ON/OFF or adding streams),
+  // adaptively reflow all remaining active streams cleanly using the active preset family
+  // (falling back to 'auto' if previously 'custom' so no empty holes or tiny crumbs remain).
+  const targetPreset=family==='custom'?'auto':family;
   const orderedVideos=[...existingVideos.filter(id=>validIds.has(id)),...validList.filter(id=>!existingVideos.includes(id))];
-  return buildDefaultLayout(orderedVideos,{includePtt:hasPtt,preset:family});
+  return buildDefaultLayout(orderedVideos,{includePtt:hasPtt,preset:targetPreset});
  }
 
  function addPttColumn(cells,{family='auto'}={}){
   const list=cells.map(c=>({...c}));
   if(list.some(c=>c.kind==='ptt'))return list;
-  if(family==='custom'){
-   const free=findFreeSlot(list,6,12);
-   if(free){
-    list.push({id:'ptt0',kind:'ptt',chatIndex:0,...free});
-    return list;
-   }
-   const split=splitLargestCellForNew(list,{id:'ptt0',kind:'ptt',chatIndex:0});
-   if(split)return split;
-  }
   const vids=list.filter(c=>c.kind==='video').map(c=>c.videoId);
-  return buildDefaultLayout(vids,{includePtt:true,preset:family==='equal-full'?'auto':family});
+  const targetPreset=(family==='equal-full'||family==='custom')?'auto':family;
+  return buildDefaultLayout(vids,{includePtt:true,preset:targetPreset});
  }
 
  function removeCell(cells,id,{family='auto'}={}){
   const remaining=cells.filter(c=>c.id!==id).map(c=>({...c}));
   if(!remaining.length)return [];
-  if(family==='custom')return remaining;
   const vids=remaining.filter(c=>c.kind==='video').map(c=>c.videoId);
   const hasPtt=remaining.some(c=>c.kind==='ptt');
-  return buildDefaultLayout(vids,{includePtt:hasPtt,preset:family});
+  const targetPreset=family==='custom'?'auto':family;
+  return buildDefaultLayout(vids,{includePtt:hasPtt,preset:targetPreset});
  }
 
  return Object.freeze({

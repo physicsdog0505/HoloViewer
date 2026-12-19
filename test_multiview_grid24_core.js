@@ -54,7 +54,7 @@ const synced=Core.syncCellsWithStreams(baseLayout,['aaaaaaaaaaa','bbbbbbbbbbb','
 assert.strictEqual(synced.filter(c=>c.kind==='video').length,3,'Should auto-reflow with new video');
 assert.strictEqual(synced.length,4,'3 videos + 1 chat = 4-cell 2x2 grid');
 
-// 6. Video-only 7-stream Holodex URL -> +chat reflows to Holodex 8-cell grid (10x12 x2 + 7x8 x6), remove reflows back to 7-cell
+// 6. Video-only 7-stream Holodex URL -> +chat gives full-height 6x24 PTT column, remove reflows back to full 7-cell
 const sevenVideoUrl='https://holodex.net/multiview/AAJMoNNxUcxpXcM%2CAMJMiJqQojGuZGM%2CJAJMN2ceXGfhRto%2CJMJMHhYw2jQ3D_I%2CSAGIKwch3yTEk98%2CSIGIPZT_3RynGKY%2CSQGIm8jVzrmn2U4';
 const parsed7=Core.parseHolodexMultiview(sevenVideoUrl);
 assert.strictEqual(parsed7.ok,true);
@@ -63,10 +63,8 @@ assert.strictEqual(parsed7.cells.some(c=>c.kind==='ptt'||c.kind==='chat'),false)
 
 const withChat8=Core.addPttColumn(parsed7.cells);
 assert.strictEqual(withChat8.length,8);
-const firstCell8=withChat8[0];
 const pttCell8=withChat8.find(c=>c.kind==='ptt');
-assert.deepStrictEqual({x:firstCell8.x,y:firstCell8.y,w:firstCell8.w,h:firstCell8.h},{x:0,y:0,w:10,h:12},'8-cell layout left col should be 10x12');
-assert.deepStrictEqual({x:pttCell8.x,y:pttCell8.y,w:pttCell8.w,h:pttCell8.h},{x:17,y:16,w:7,h:8},'8th cell (chat) should occupy full 7x8 bottom-right slot');
+assert.deepStrictEqual({x:pttCell8.x,y:pttCell8.y,w:pttCell8.w,h:pttCell8.h},{x:18,y:0,w:6,h:24},'Chat should get a full-height 6x24 right column');
 for(let i=0;i<withChat8.length;i++){
  for(let j=i+1;j<withChat8.length;j++){
   assert.strictEqual(Core.rectsOverlap(withChat8[i],withChat8[j]),false,`Cells ${withChat8[i].id} and ${withChat8[j].id} must not overlap`);
@@ -75,7 +73,7 @@ for(let i=0;i<withChat8.length;i++){
 
 const afterRemovePtt=Core.removeCell(withChat8,'ptt0');
 assert.strictEqual(afterRemovePtt.length,7);
-assert.deepStrictEqual({x:afterRemovePtt[0].x,y:afterRemovePtt[0].y,w:afterRemovePtt[0].w,h:afterRemovePtt[0].h},{x:0,y:0,w:9,h:12},'Removing 8th cell should cleanly reflow back to 7-cell layout');
+assert.deepStrictEqual({x:afterRemovePtt[0].x,y:afterRemovePtt[0].y,w:afterRemovePtt[0].w,h:afterRemovePtt[0].h},{x:0,y:0,w:9,h:12},'Removing chat should cleanly reflow back to 7-cell full-screen layout');
 // Verify syncCellsWithStreams does NOT resurrect removed ptt0
 const syncedAfterRemove=Core.syncCellsWithStreams(afterRemovePtt,parsed7.videoIds,{includePtt:true});
 assert.strictEqual(syncedAfterRemove.some(c=>c.kind==='ptt'),false,'syncCellsWithStreams must not resurrect removed chat panel');
@@ -91,7 +89,7 @@ for(const presetName of ['focus-2','focus-4']){
  }
 }
 
-// 8. Smooth Focus family progression (3 -> 4 -> 5 videos) and custom layout protection
+// 8. Smooth Focus family progression (3 -> 4 videos) and adaptive reflow on stream toggle
 const f3=Core.buildDefaultLayout(['aaaaaaaaaaa','bbbbbbbbbbb','ccccccccccc'],{includePtt:true,preset:'focus'});
 assert.strictEqual(f3.length,4,'focus with 3 vids + chat = 4 cells (1+2+chat)');
 const f4=Core.syncCellsWithStreams(f3,['aaaaaaaaaaa','bbbbbbbbbbb','ccccccccccc','ddddddddddd'],{includePtt:true,family:'focus'});
@@ -107,9 +105,9 @@ const customBase=[
  {id:'ptt0',kind:'ptt',chatIndex:0,x:18,y:0,w:6,h:24}
 ];
 const customAdded=Core.syncCellsWithStreams(customBase,['aaaaaaaaaaa','bbbbbbbbbbb'],{includePtt:true,family:'custom'});
-assert.deepStrictEqual({x:customAdded[0].x,y:customAdded[0].y,w:customAdded[0].w,h:customAdded[0].h},{x:0,y:0,w:12,h:24},'custom mode preserves existing manual cell');
-const customNew=customAdded.find(c=>c.videoId==='bbbbbbbbbbb');
-assert.strictEqual(customNew.x,12,'custom mode places new video in existing free space');
+assert.strictEqual(customAdded.length,3,'Adding a stream adaptively reflows to 2 videos + full-height PTT');
+const pttAfterToggle=customAdded.find(c=>c.kind==='ptt');
+assert.deepStrictEqual({x:pttAfterToggle.x,y:pttAfterToggle.y,w:pttAfterToggle.w,h:pttAfterToggle.h},{x:18,y:0,w:6,h:24});
 
 // 9. 14-stream Minecraft collab stress test (zero overlaps in auto)
 const mc14=['HhYw2jQ3D_I','5CumhTtWF-Y','dabPXAppHa8','fDHG1c-OzPw','FFSQWjZnH1A','fzOmYrKDHJg','hReJcn6vJdg','ifGSIlYODVA','LWOM6SrxCdQ','M6-VCnoeq-4','QxCB_K8as94','Y68SoknZFv4','ykQg3EKKTaA','z2Gdu35dSiI'];
